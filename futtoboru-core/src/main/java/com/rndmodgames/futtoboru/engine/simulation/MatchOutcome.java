@@ -12,7 +12,15 @@ import java.util.List;
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
-        String engineSnapshot) {
+        String engineSnapshot, String stats) {
+
+    /** F-12b: without the stored team stats. */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, null);
+    }
 
     /** F-07b: without a snapshot of the engine inputs. */
     public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,

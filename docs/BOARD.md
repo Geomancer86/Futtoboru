@@ -6,9 +6,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| F-16 half-time team talk (3–4 period choices → morale/condition/aggression for the 2nd half in ECS; AI clubs talk too) | WORKSTATION | `ws/F-16-team-talk` | 2026-11-28 |
+| F-17 Player Detail polish: portrait header, attribute bars, form/rating sparkline, match log, bio + fan tier | WORKSTATION | `ws/F-17-player-detail` | 2026-11-28 |
 | F-15 season calendar screen: month grid with fixtures, results, cup ties, friendlies, training weeks away, AGMs/authority dates | WORKSTATION | `ws/F-15-calendar` | 2026-11-28 |
-| F-12b store the live match stats on the Match so the result screen shows the same figures as the full-time panel | WORKSTATION | `ws/F-12b-stats-stored` | 2026-11-28 |
-| F-14 League table polish: kit swatches, last-5 form chips, position movement, goal average (1888 rule), click → club | WORKSTATION | `ws/F-14-league-table` | 2026-11-28 |
 | R-02 + R-11a recruitment data (rules, wages, origins under `recruitment/`) + languages/literacy data and person language attributes (saves v3) | BOOK3PRO (parked) | `b3/R-02-recruitment-data` | 2026-11-28 |
 | G-10 history and fan tiers on screen (club facts, prose en+es, fan-tier meter) | BOOK3PRO (parked) | `b3/G-10-history-ui` | 2026-11-28 |
 | G-13 AI-to-AI friendlies and away guarantees | BOOK3PRO (parked) | `b3/G-13-ai-friendlies` | 2026-11-28 |

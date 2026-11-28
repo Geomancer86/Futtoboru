@@ -78,8 +78,45 @@ public final class MatchStats {
         return value(Row.SHOTS, true) == UNKNOWN;
     }
 
-    /** @return the stats of a played match: from its events, else its goals alone */
+    private static final String FORMAT = "T1:";
+
+    /** The saved form: {@code "T1:"} and the home then away values of every row, comma separated. */
+    public String encode() {
+        StringBuilder sb = new StringBuilder(FORMAT);
+        for (int side = 0; side < 2; side++) {
+            for (int v : values[side]) {
+                sb.append(sb.length() > FORMAT.length() ? "," : "").append(v);
+            }
+        }
+        return sb.toString();
+    }
+
+    /** @return the stats of a saved form, null when it is not one this version reads */
+    public static MatchStats decode(String saved) {
+        if (saved == null || !saved.startsWith(FORMAT)) {
+            return null;
+        }
+        String[] parts = saved.substring(FORMAT.length()).split(",");
+        if (parts.length != 2 * Row.values().length) {
+            return null;
+        }
+        MatchStats s = new MatchStats();
+        try {
+            for (int i = 0; i < parts.length; i++) {
+                s.values[i / Row.values().length][i % Row.values().length] = Integer.parseInt(parts[i].trim());
+            }
+        } catch (NumberFormatException e) {
+            return null;
+        }
+        return s;
+    }
+
+    /** @return the stats of a played match: the stored ones, else from its events, else its goals alone */
     public static MatchStats of(Match match) {
+        MatchStats stored = match == null ? null : decode(match.getStats());
+        if (stored != null) {
+            return stored;
+        }
         MatchEventLog log = MatchEvents.of(match);
         if (log != null && log.size() > 0) {
             return fromEvents(log, null);

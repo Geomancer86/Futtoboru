@@ -101,6 +101,9 @@ public class Match implements Serializable {
      */
     private String ratings;
 
+    /** F-12b: the team stats counted live, compact (see {@code engine.report.MatchStats}); null for older matches. */
+    private String stats;
+
     /**
      * F-07: the {@code EcsMatchEngine.ENGINE_VERSION} that played the match (null: the instant engine, an unplayed match
      * or a save made before F-07; such a match cannot be watched again).
@@ -427,6 +430,14 @@ public class Match implements Serializable {
 
     public void setRatings(String ratings) {
         this.ratings = ratings;
+    }
+
+    public String getStats() {
+        return stats;
+    }
+
+    public void setStats(String stats) {
+        this.stats = stats;
     }
 
     /** F-07: engine version that played the match, null when unknown. */
