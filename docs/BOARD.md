@@ -6,8 +6,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| Q-03 season-long playthrough (cup draws/ties, league end, rollover) — runs on Jenkins only (xvfb), never on the desktop | WORKSTATION | `ws/Q-03-season-playthrough` | 2026-11-28 |
-| E-19b ECS per-tick cost (AI share) → a season on ECS < 2 min | WORKSTATION | `ws/E-19b-ecs-perf` | 2026-11-28 |
 | R-02 + R-11a recruitment data (rules, wages, origins under `recruitment/`) + languages/literacy data and person language attributes (saves v3) | BOOK3PRO (parked) | `b3/R-02-recruitment-data` | 2026-11-28 |
 | G-10 history and fan tiers on screen (club facts, prose en+es, fan-tier meter) | BOOK3PRO (parked) | `b3/G-10-history-ui` | 2026-11-28 |
 | G-13 AI-to-AI friendlies and away guarantees | BOOK3PRO (parked) | `b3/G-13-ai-friendlies` | 2026-11-28 |
