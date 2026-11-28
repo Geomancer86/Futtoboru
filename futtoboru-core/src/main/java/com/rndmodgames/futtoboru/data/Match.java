@@ -100,6 +100,8 @@ public class Match implements Serializable {
      * an unplayed match or an older save.
      */
     private String ratings;
+
+    /**
      * F-07: the {@code EcsMatchEngine.ENGINE_VERSION} that played the match (null: the instant engine, an unplayed match
      * or a save made before F-07; such a match cannot be watched again).
      */
