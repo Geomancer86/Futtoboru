@@ -21,12 +21,13 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * Re-pinned by E-20 (ecs-0.8) calibration: home advantage (the away side's noise x 1.3 on the home ground) and the
  * contact injury rate cut to a fifth (E-20c, ecs-0.9: shot range 28 to 27 m, re-pinned); the dry match went from 7-6 to 4-2, the wet one is 6-2.
  * Re-pinned by E-23 (ecs-0.11): seeded toss. Before: E-18 (ecs-0.10): the crowd sections (CrowdComponent hashed) and their small confidence effect on noise.
+ * Re-pinned by CAL-01 (ecs-0.12): shot range 27 to 28.5 m, CALM talk keeps its shot range.
  */
 @Tag("slow")
 class EcsPlayGoldenTest {
 
-    static final long GOLDEN_PLAY_DRY = 0x83047958717c1d74L;
-    static final long GOLDEN_PLAY_RAIN = 0x4eb63b416b1f1406L;
+    static final long GOLDEN_PLAY_DRY = 0x3b59b7bd4f5f308dL;
+    static final long GOLDEN_PLAY_RAIN = 0x0a0195250bd15f63L;
 
     @Test
     void playIsDeterministicAndPinnedByAGoldenHash() {
