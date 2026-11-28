@@ -213,6 +213,23 @@ public final class CompetitionUi {
         private final boolean rounded;
         private TextureRegion white;
 
+        /**
+         * A 1x1 white pixel of our own: the skin has "white" only as a drawable, not as a TextureRegion, so
+         * {@code getRegion("white")} threw on the match preview (Jenkins smoke #156). Made once, never disposed (tiny).
+         */
+        private static TextureRegion whitePixel() {
+            if (sharedWhite == null) {
+                com.badlogic.gdx.graphics.Pixmap p = new com.badlogic.gdx.graphics.Pixmap(1, 1,
+                        com.badlogic.gdx.graphics.Pixmap.Format.RGBA8888);
+                p.drawPixel(0, 0, 0xFFFFFFFF); // opaque white; tinted by the batch colour when drawn
+                sharedWhite = new TextureRegion(new com.badlogic.gdx.graphics.Texture(p));
+                p.dispose();
+            }
+            return sharedWhite;
+        }
+
+        private static TextureRegion sharedWhite;
+
         RimDrawable(Color fill, Color rim, boolean rounded) {
             this.fill = fill.cpy();
             this.rim = rim.cpy();
@@ -227,7 +244,7 @@ public final class CompetitionUi {
         @Override
         public void draw(Batch batch, float x, float y, float width, float height) {
             if (white == null) {
-                white = VisUI.getSkin().getRegion("white");
+                white = whitePixel();
             }
             Color old = batch.getColor().cpy();
             float a = old.a;
