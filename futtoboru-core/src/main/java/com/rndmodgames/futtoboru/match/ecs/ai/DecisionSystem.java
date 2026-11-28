@@ -1,10 +1,11 @@
 package com.rndmodgames.futtoboru.match.ecs.ai;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
-import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -162,8 +163,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
     @Override
     public void addedToEngine(Engine engine) {
         players = engine.getEntitiesFor(PerceptionSystem.family());
-        teams = engine.getEntitiesFor(Family.all(TeamTacticsComponent.class).get());
-        balls = engine.getEntitiesFor(Family.all(BallComponent.class, PlayStateComponent.class).get());
+        teams = engine.getEntitiesFor(Families.all(TeamTacticsComponent.class));
+        balls = engine.getEntitiesFor(Families.all(BallComponent.class, PlayStateComponent.class));
     }
 
     @Override

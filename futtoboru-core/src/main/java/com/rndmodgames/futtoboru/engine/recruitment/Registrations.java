@@ -193,6 +193,22 @@ public final class Registrations {
         return out;
     }
 
+    /**
+     * A man leaves {@code club}'s squad (engagement ended, released): the club's pending registrations of him lapse
+     * (refused) and he is no longer held back by them.
+     */
+    public static void cancelPending(SaveGame game, Club club, Player p) {
+        if (p == null || p.getId() == null || club == null || club.getId() == null) {
+            return;
+        }
+        for (Registration r : game.getRegistrations()) {
+            if (r.isPending() && p.getId().equals(r.getPlayer()) && club.getId().equals(r.getClub())) {
+                r.setStatus(Registration.REFUSED);
+                p.setRegistrationDue(null);
+            }
+        }
+    }
+
     /** @return his pending registration, or null */
     public static Registration pendingOf(SaveGame game, Long player) {
         for (Registration r : game.getRegistrations()) {

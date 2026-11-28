@@ -1,10 +1,11 @@
 package com.rndmodgames.futtoboru.match.ecs.laws;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
-import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
@@ -155,8 +156,8 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     public void addedToEngine(Engine engine) {
         this.engine = engine;
         players = engine.getEntitiesFor(LocomotionSystem.family());
-        balls = engine.getEntitiesFor(Family.all(BallComponent.class).get());
-        officialEntities = engine.getEntitiesFor(Family.all(OfficialComponent.class).get());
+        balls = engine.getEntitiesFor(Families.all(BallComponent.class));
+        officialEntities = engine.getEntitiesFor(Families.all(OfficialComponent.class));
     }
 
     /** The ground (lines, goal frames, penalty markings). Default: 110 x 70 yd, 1888-89. */

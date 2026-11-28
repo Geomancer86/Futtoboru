@@ -38,8 +38,12 @@
         "El St George's nació en Aston en 1875 y se trasladó al oeste, a Smethwick, cuando Harry Mitchell, hijo del dueño de la cervecera de Cape Hill, les dio un hogar y empleos para los jugadores. En 1888 la prensa los contaba entre los cuatro mejores equipos de las Midlands, pero la Liga quería un club por ciudad y el Aston Villa tenía Birmingham. Quitando \"Mitchell\" del nombre, ingresaron en la Combination y llegaron a cuartos de final de la Copa antes de caer en Preston."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El St George's jugó la Combination y acabó con seis victorias, seis empates y cuatro derrotas, entre ellas un 10-1 al Notts Rangers el 12 de enero de 1889. En la Copa, exento de la clasificación, venció 3-2 al Long Eaton Rangers en la primera ronda y 3-2 al Halliwell a domicilio en la segunda. El 2 de marzo de 1889 cayó 0-2 en Preston, en los cuartos de final. Su solicitud de ingreso en la Liga obtuvo cinco votos ese verano, y fue socio fundador de la Football Alliance."
+      }
     },
     "blackburn-rovers": {
       "hook": "Tres FA Cup seguidas (1884-86): los viejos reyes de la copa de la ciudad algodonera, ahora a la caza de la gloria en la Liga con una mezcla de veteranos y jóvenes goleadores.",
@@ -81,8 +85,12 @@
         "El Bootle nació como equipo parroquial en 1879 y se convirtió en el principal rival local del Everton. Cuando se formó la Football League, William McGregor invitó al Everton a representar a Liverpool, de modo que el Bootle entró en la Combination. Su gran fichaje fue Andrew Watson, tres veces internacional con Escocia y considerado ampliamente el primer futbolista internacional negro, que se incorporó en 1887. En la Copa les tocó el invicto campeón, el Preston."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
-      ]
+        "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El Bootle jugó la Combination en Hawthorne Road, campo que compartía con el club de críquet. Exento de las rondas previas, le tocó recibir al Preston North End en la primera ronda y perdió 0-3 el 2 de febrero de 1889, ante el equipo que acabaría ganando el doblete de Liga y Copa. Vendría una temporada mejor: en 1889-90 fue socio fundador de la Football Alliance, acabó segundo y llegó a los cuartos de final de la Copa."
+      }
     },
     "burnley": {
       "hook": "Un antiguo club de rugby de una ciudad algodonera que contrató escoceses a carretadas y recibió una visita real antes de tener liga.",
@@ -108,8 +116,13 @@
         "El Chatham es un joven club de Kent con raíces militares, que viste camisetas a franjas horizontales rojas y azules. En 1888-89 superó cuatro rondas de clasificación, luego venció al South Shore y, tras tres partidos, al Nottingham Forest para llegar a los cuartos de final, la mejor carrera de cualquier equipo aficionado del sur ese año. Su campo era un terreno militar abierto donde no se podía cobrar entrada, así que los visitantes viajaban gratis; las quejas llevaron a la FA a exigir recintos cerrados, y el Chatham se mudó a Maidstone Road en 1889."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Chatham_Town_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+      ],
+      "seasons": {
+        "1888-89": "El Chatham, un club de ciudad militar que jugaba en un terreno abierto llamado «The Lines», donde no se podía cobrar entrada, vivió una gran temporada de Copa. Superó cuatro rondas previas (2-1 en Old Wykehamists, 4-0 al London Caledonians, 1-0 en Clapton y victoria en el desempate ante el Crusaders), y batió por 2-1 al South Shore en la primera ronda, eliminatoria que provocó una protesta por el campo sin cercar y la norma de que los clubes cerrasen sus terrenos. Tras empatar 1-1 y 2-2 con el Nottingham Forest, ganó 3-2 en el Oval el 28 de febrero, pero en los cuartos de final, el 2 de marzo, perdió 1-10 ante el West Bromwich Albion. Ganó además la Copa Sénior de Kent."
+      }
     },
     "crewe-alexandra": {
       "hook": "El club de los talleres ferroviarios, semifinalista de la FA Cup en 1888 y fundador de la rival Combination.",
@@ -117,8 +130,12 @@
         "El Crewe Alexandra surgió del club de críquet de los talleres del ferrocarril y juega junto a la estación. Llegó a las semifinales de la FA Cup en 1888, ayudado por una protesta por un larguero demasiado bajo que anuló una derrota ante el Swifts. Su secretario J. G. Hall encabezó a los clubes dejados fuera de la Liga en la Combination, y el propio campo del Crewe fue elegido para la semifinal de la Copa de 1889. En el terreno de juego, 1888-89 trajo una dura derrota en la repetición de Copa ante el Halliwell."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El Crewe jugaba la Combination en el Alexandra Recreation Ground, junto a la estación del ferrocarril. Exento de las rondas previas, se midió al Halliwell en la primera ronda y empató 2-2 el 2 de febrero de 1889, pero perdió el desempate por 1-5 el 9 de febrero, de nuevo en Crewe, porque el Halliwell había cedido la ventaja de campo. Ese mismo año se eligió el campo Alexandra para la semifinal entre Wolverhampton Wanderers y Blackburn Rovers y su repetición. En 1889 el Crewe fue socio fundador de la Football Alliance."
+      }
     },
     "derby-county": {
       "hook": "Un club de fútbol creado para pagar las facturas del club de críquet, que juega de ámbar, chocolate y azul en un hipódromo.",
@@ -144,8 +161,12 @@
         "El Derby Junction nació como el equipo de antiguos alumnos de la Junction Street School y se mantuvo firmemente aficionado. En 1887-88 sorprendieron al campeón de Copa Blackburn Rovers por 2-1 en un campo helado y lleno de baches para llegar a las semifinales de la FA Cup, perdieron ante el West Bromwich Albion y después se convirtieron en el primer equipo de Derby en ganar la Derbyshire Senior Cup. En 1888-89 lucharon en la Combination y perdieron en la Copa un derbi de Derby ante el County, equipo de la Liga."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Derby_Junction_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El Derby Junction, club del Arboretum Field, ingresó en la Combination y solo ganó dos de sus doce partidos antes de que la liga se hundiera. Exento de las rondas previas de la Copa, se enfrentó a su vecino el Derby County en la primera ronda el 2 de febrero de 1889 y perdió 0-1. Su mejor momento había llegado el año anterior, al ganar la Copa Sénior de Derbyshire tras un 2-0 en el desempate con el Staveley."
+      }
     },
     "everton": {
       "hook": "Un equipo de capilla metodista convertido en club de gran ciudad, con las mayores asistencias de la Liga en Anfield y un casero con el que pronto se enemistaría.",
@@ -172,8 +193,13 @@
         "El Grimsby Town nació como Grimsby Pelham en 1878, por la familia del conde de Yarborough, y pronto se convirtió en el club más fuerte de Lincolnshire. En 1888-89 jugó en la efímera Combination y superó cuatro rondas de clasificación, incluidos tres partidos con el Lincoln City. Venció al Sunderland Albion y luego recibió al Preston, el invicto campeón, antes de dejar Clee Park por Abbey Park."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Grimsby_Town_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+      ],
+      "seasons": {
+        "1888-89": "El Grimsby, que jugaba la Combination en Clee Park, necesitó tres partidos para batir al Lincoln City en la primera ronda previa (1-1, 1-1 y 3-1), y un 9-0 en el desempate tras un 4-4 en Newark; el Cleethorpes Town cayó por 5-0 y el Gainsborough Trinity concedió el pase. En la primera ronda, el 2 de febrero de 1889, venció por 3-1 al Sunderland Albion, pero en la segunda, el 16 de febrero, el Preston North End ganó 2-0 en Clee Park. La Liga lo rechazó en 1889, así que ingresó en la Football Alliance y se mudó a Abbey Park."
+      }
     },
     "halliwell": {
       "hook": "El otro club profesional de Bolton, respaldado por fábricas, lleno de escoceses y dejado fuera de la Liga.",
@@ -181,8 +207,12 @@
         "El Halliwell, del noroeste de Bolton, se hizo profesional pronto con la ayuda de dueños de fábricas locales y en 1885 tenía más jugadores escoceses que casi cualquier otro club de Inglaterra. Ganaron la Bolton Charity Cup en 1887, pero la Liga solo quería un club de Bolton y eligió al Wanderers. En 1888-89 jugaron en la Combination, golearon al Crewe en una repetición de Copa y vencieron a equipos mermados del Bolton y del Burnley en la Lancashire Cup antes de caer ante el Birmingham St George's."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Halliwell_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Halliwell_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El Halliwell de Bolton, que jugaba en The Bennetts, militaba en la Combination, de la que salió al ser abandonada, con seis victorias, dos empates y cinco derrotas. En la Copa estuvo exento de la clasificación; un 2-2 en Crewe el 2 de febrero de 1889 fue seguido de un 5-1 en el desempate el 9 de febrero, jugado en Crewe porque el Halliwell renunció a la ventaja de campo. En la segunda ronda, el 16 de febrero, el Birmingham St George's ganó por 3-2 en el campo del Halliwell. La Football Alliance lo rechazó en 1889; en la Copa de Lancashire venció por 8-1 al Bolton y por 9-4 al Burnley."
+      }
     },
     "heeley": {
       "hook": "Los primeros grandes rivales del Wednesday, todavía aficionados, que superaron cuatro rondas de clasificación en 1888-89.",
@@ -190,8 +220,13 @@
         "El Heeley, un club parroquial del barrio de Sheffield del mismo nombre, fue uno de los equipos principales de la era de las reglas de Sheffield y jugó contra el Wednesday la primera final de la Sheffield Challenge Cup en 1877. Jack Hunter, más tarde del Blackburn Olympic, fue internacional con Inglaterra aquí. En 1888 los profesionales habían dejado atrás a los aficionados, pero el Heeley aún ganó cuatro eliminatorias de clasificación antes de caer en Walsall."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Heeley_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Heeley_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+      ],
+      "seasons": {
+        "1888-89": "El Heeley, club de Meersbrook, en Sheffield, superó cuatro rondas previas, todas en casa, venciendo 6-1 al Redcar, 2-1 al South Bank, 3-1 al Park Grange y 5-1 al Owlerton. En la primera ronda, el 2 de febrero de 1889, viajó a Walsall y perdió 5-1 ante el Walsall Town Swifts. Fue una buena temporada para un modesto club de barrio; su última andadura en la Copa acabaría en 1889-90, ante el Sheffield United, en la segunda ronda previa."
+      }
     },
     "linfield": {
       "hook": "El club de los obreros de las fábricas de Belfast que venció al Bolton, jugó una eliminatoria de Copa el día de Navidad y empató en Nottingham Forest.",
@@ -199,8 +234,13 @@
         "El Linfield Athletic se formó en 1886 por trabajadores del Linfield Mill, en Sandy Row, y pronto se ganó fama por un juego de pase nuevo en el fútbol irlandés. En 1888-89 eliminó en la clasificación a un equipo de la Football League, el Bolton Wanderers, venció al Cliftonville el día de Navidad y empató 2-2 en Nottingham Forest. Después tuvo que ceder la eliminatoria por un jugador no elegible; los clubes lo mantuvieron en secreto y jugaron la \"repetición\" de Belfast como amistoso, que el Linfield ganó ante un público numeroso y ajeno a todo."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Linfield_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Linfield_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+      ],
+      "seasons": {
+        "1888-89": "El Linfield, el club principal de Belfast, disputó la Copa desde la segunda ronda previa: 7-1 al Ulster, un 4-0 en la tercera ronda y, tras dos empates a 3 con el Cliftonville, un 7-0 el 25 de diciembre de 1888, el único partido de FA Cup jugado jamás el día de Navidad. En la primera ronda empató 2-2 en el campo del Nottingham Forest el 2 de febrero de 1889, pero cedió después el pase por alinear a un jugador no elegible, William Johnston; el partido de vuelta en Belfast, ganado por 3-1, solo contó como amistoso. En 1889 dejó el Meadow por Ulsterville Avenue."
+      }
     },
     "long-eaton-rangers": {
       "hook": "Un pequeño club de una localidad de Derbyshire que ganó la Birmingham Senior Cup de 1887 contra el West Bromwich Albion.",
@@ -208,8 +248,12 @@
         "El Long Eaton Rangers se formó en 1881 y estuvo invicto en casa durante dos temporadas. Su momento álgido llegó en 1887, cuando un tiro libre desviado en los últimos minutos venció al West Bromwich Albion en la final de la Birmingham Senior Cup en Wellington Road. La Liga consideró la localidad demasiado pequeña, así que el Rangers ingresó en la Combination en 1888-89 y le fue bien. El sorteo de la FA Cup fue cruel como de costumbre y los envió al Birmingham St George's."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El Long Eaton Rangers jugó la Combination y acabó segundo entre los clubes que completaron sus dieciséis partidos, con ocho victorias, cuatro empates y cuatro derrotas, y ganó la Copa de Caridad de Derbyshire. Exento de las rondas previas de la Copa, perdió 2-3 en el campo del Birmingham St George's en la primera ronda, el 2 de febrero de 1889. En 1889 ingresó en la Football Alliance por el voto de calidad del presidente, por delante del Witton, pero terminó último y perdió 1-9 en el campo del Wednesday."
+      }
     },
     "nottingham-forest": {
       "hook": "Los rojos \"Garibaldi\" de 1865, rechazados por la Liga y eliminados de la Copa por el Chatham en campo neutral.",
@@ -217,8 +261,12 @@
         "El Forest se fundó en 1865 por jugadores de shinty en el Clinton Arms y eligió el \"rojo Garibaldi\" por las camisas rojas del patriota italiano, el primer club en vestir oficialmente de rojo. Regalaron un juego de camisetas rojas al Arsenal en 1886, y su mejor jugador, el delantero centro inglés Tinsley Lindley, volvió de Cambridge en 1888. La Liga se negó a admitirlos, así que 1888-89 es una temporada de amistosos y eliminatorias de Copa, que termina con una derrota sorpresa ante el Chatham tras tres partidos."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El Forest, cuya solicitud para entrar en la Football League había sido rechazada en 1888, jugó la temporada en el Gregory Ground de Lenton y estuvo exento de las rondas previas de la Copa. Su eliminatoria de primera ronda con el Linfield Athletic acabó 2-2 el 2 de febrero de 1889, y los irlandeses cedieron después el pase por alinear a un jugador no elegible. En la segunda ronda el Chatham los frenó dos veces, 1-1 y 2-2, hasta que el Forest cayó por 2-3 en el segundo partido de desempate, en el Oval, el 28 de febrero. En 1889 ingresaría en la Football Alliance."
+      }
     },
     "notts-county": {
       "hook": "El club más antiguo de la Liga: caballeros aficionados y jugadores de críquet del condado aprendiendo a convivir con los profesionales.",
@@ -245,8 +293,12 @@
         "El Notts Rangers creció a partir de un equipo parroquial, St James, hasta convertirse en un club lo bastante bueno para ganar la Nottinghamshire Senior Cup en 1888 y 1889. La FA lo incluyó entre los clubes exentos de la clasificación en 1888-89, para cierta sorpresa, y llevó al Wednesday a una repetición. En la Combination tuvo el mejor registro de cualquier club que jugó su programa completo, pero el público era minúsculo comparado con el del Notts County y el Forest, y sus mejores jugadores se fueron marchando."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Notts_Rangers_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Notts_Rangers_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El Notts Rangers, de Meadow Lane, tuvo el mejor registro de los clubes de la Combination que completaron dieciséis partidos: once victorias, un empate y dos derrotas, con 47 goles a favor y 28 en contra, y ganó de nuevo la Copa Sénior de Notts. Estuvo exento de las rondas previas de la Copa, decisión que el público cuestionó. En la primera ronda, el 2 de febrero de 1889, empató 1-1 con el Wednesday y perdió el desempate 0-3 en Sheffield el 9 de febrero. El club había desaparecido a finales de mayo de 1890."
+      }
     },
     "old-brightonians": {
       "hook": "Antiguos alumnos del Brighton College afincados en Londres que se abrieron paso por cuatro rondas de clasificación para enfrentarse a un club de la Liga.",
@@ -254,8 +306,13 @@
         "Los Old Brightonians son antiguos alumnos del Brighton College que juegan desde Londres. Su mejor carrera en la FA Cup los llevó a la tercera ronda en 1887-88, y en 1888-89, la primera temporada con rondas de clasificación, ganaron cuatro eliminatorias para llegar a la primera ronda propiamente dicha, uno de solo dos equipos de antiguos alumnos que lo lograron. Cayeron 2-0 en Notts County, el primer gol en propia puerta y el segundo en el último suspiro."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Old_Brightonians_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Old_Brightonians_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+      ],
+      "seasons": {
+        "1888-89": "Los antiguos alumnos del Brighton College superaron cuatro rondas clasificatorias en el invierno de 1888: un pase sin juego ante el Hendon, 2-1 en Maidenhead, 3-1 al Luton Town y 5-2 al Marlow. En la primera ronda, el 2 de febrero de 1889, visitaron al Notts County y perdieron por 0-2, con un primer gol en propia puerta y el segundo en el último minuto. Eran aficionados, y el otoño siguiente se retirarían de la Copa porque sus jugadores eran necesarios para el partido universitario Oxford-Cambridge."
+      }
     },
     "old-carthusians": {
       "hook": "Antiguos alumnos de Charterhouse, campeones de la FA Cup de 1881 y hogar de los laterales ingleses \"Morning and Afternoon\" (Mañana y Tarde).",
@@ -263,8 +320,12 @@
         "Los Old Carthusians reúnen a los antiguos alumnos de Charterhouse, una de las escuelas que dieron forma al juego de pase. Ganaron la FA Cup en 1881, pero su derrota en semifinales de 1883 ante los obreros del Blackburn Olympic marcó el final de la era de los antiguos alumnos. Su equipo aún cuenta con internacionales ingleses, entre ellos los hermanos Walters y William Cobbold, y en 1888-89 apretaron al Wolves de la Liga hasta el final antes de perder 4-3."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Old_Carthusians_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "Los Old Carthusians, antiguos alumnos de Charterhouse y campeones de la Copa en 1881, quedaron exentos de la clasificación y visitaron al Wolverhampton Wanderers en la primera ronda el 2 de febrero de 1889. Perdieron por 3-4 ante un equipo que llegaría a la final. Era el club más meridional de los interesados en la nueva Football League, aunque nunca fue admitido, y el fútbol aficionado de su clase iba perdiendo terreno."
+      }
     },
     "old-westminsters": {
       "hook": "Antiguos alumnos de la Westminster School, a menudo el mejor equipo de copa de Londres, que llevaron a un club de la Liga hasta el 4-3 en una tormenta de nieve.",
@@ -272,8 +333,12 @@
         "Los Old Westminsters reúnen a los antiguos alumnos de la Westminster School, cuyo fútbol de claustro ayudó a dar forma al juego de pase. Formados como club propiamente dicho en 1880, llegaron a tres cuartos de final de la FA Cup en la década de 1880 y solían ser el equipo más fuerte de la capital, pero en 1888 los profesionales del norte y de las Midlands habían dejado atrás a los antiguos alumnos. Siguen siendo una fuerza en las copas de Londres y ganaron la London Charity Cup en 1888-89."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Old_Westminsters_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "Los Old Westminsters, caballeros aficionados del colegio de Vincent Square, quedaron exentos de las rondas clasificatorias y les tocó visitar al Burnley en la primera ronda, el 2 de febrero de 1889. Perdían por 1-3 al descanso, igualaron a 3 y cayeron por 3-4 al final; protestaron que el partido había acabado bajo una nevada, pero la protesta fue desestimada. La temporada terminó bien, con todo: el club ganó la Copa de Caridad de Londres."
+      }
     },
     "preston-north-end": {
       "hook": "Los Invincibles (the Invincibles): una máquina de pase de factura escocesa que ganó la primera Liga invicta y la Copa sin encajar un gol.",
@@ -300,8 +365,12 @@
         "El Wednesday nació de un club de críquet en 1867 y pronto dominó el fútbol de Sheffield, ganando la primera Sheffield Challenge Cup. En 1887 sus mejores jugadores amenazaron con marcharse y formar un Sheffield Rovers profesional; el club cedió, se hizo profesional y construyó Olive Grove para no tener que compartir taquilla con Bramall Lane. Sin liga en 1888-89, el Wednesday llegó a los cuartos de final de la FA Cup, venciendo al Notts County por el camino."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El Wednesday jugaba en Olive Grove, arrendado al duque de Norfolk, y llegó más lejos en la Copa que ningún otro club ajeno a la Liga. Exento de la clasificación, empató 1-1 en el campo del Notts Rangers el 2 de febrero de 1889 y ganó el desempate por 3-0 en casa una semana después. En la segunda ronda, el 16 de febrero, venció por 3-2 al Notts County, pero en los cuartos de final, el 2 de marzo, cayó 0-3 en Wolverhampton. En 1889-90 sería el primer campeón de la Football Alliance."
+      }
     },
     "small-heath": {
       "hook": "Los \"Heathens\" de Birmingham, el primer club de fútbol que se constituyó como sociedad limitada, en 1888.",
@@ -309,8 +378,13 @@
         "El Small Heath Alliance nació en 1875 en un solar de Bordesley Green y se asentó en 1877 en un campo alquilado junto a Coventry Road. Se hicieron profesionales en 1885, llegaron a semifinales de la FA Cup en 1886, y en 1888 se convirtieron en el primer club de fútbol en formar una sociedad limitada con un consejo, quitando \"Alliance\" del nombre. En 1888-89 ganaron tres eliminatorias de clasificación en casa, marcando 16 goles, antes de perder por la mínima ante el campeón de Copa West Bromwich Albion."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Birmingham_City_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+      ],
+      "seasons": {
+        "1888-89": "El Small Heath, el club de Muntz Street de Birmingham, se convirtió en Small Heath F.C. Ltd en 1888, el primer club con consejo de administración. Empezó la Copa en la segunda ronda previa y ganó tres partidos en casa: 3-2 al Burslem Port Vale, 4-0 al Leek y 9-0 al Burton Wanderers. En la primera ronda, el 2 de febrero de 1889, perdió 2-3 en casa ante el West Bromwich Albion, el vecino que llegaría a la semifinal. En 1889 ingresó en la Football Alliance."
+      }
     },
     "south-shore": {
       "hook": "El club principal de Blackpool, matagigantes de la Copa de 1886, cuyo viaje a Chatham cambió las reglas de la FA Cup.",
@@ -318,8 +392,13 @@
         "El South Shore es el club principal de Blackpool y pagaba a sus jugadores media corona por partido desde 1885-86. Esa temporada venció en casa al Notts County y llegó a cuartos de final de la FA Cup. En 1888-89 jugó en la efímera Combination y luego viajó a Chatham para la Copa, donde el campo abierto permitió a los anfitriones no cobrar entrada y los visitantes no recibieron parte de la taquilla; su queja llevó a la FA a exigir recintos cerrados. Su intento de ingresar en la Football League en 1889 no obtuvo ningún voto, y un nuevo club local, el Blackpool, empezó a superarlos."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/South_Shore_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/South_Shore_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+      ],
+      "seasons": {
+        "1888-89": "El South Shore, club de Blackpool, ocupó el puesto del Witton en la Combination, que nunca concluyó su temporada. En la Copa empezó en la segunda ronda previa y ganó sus tres partidos en casa: 7-1 al Southport Central, 4-0 al Oswaldtwistle Rovers y 5-0 al Higher Walton. El 2 de febrero de 1889 visitó al Chatham y perdió por 1-2; protestó entonces porque el campo del club militar no tenía entrada, protesta que cambió las reglas sobre los campos cercados. En 1889 su solicitud de ingreso en la Liga no obtuvo ningún voto."
+      }
     },
     "stoke": {
       "hook": "El club de las Potteries cuyo secretario-mánager dirigió toda la Football League, y que acabó último en ella dos veces.",
@@ -344,8 +423,13 @@
         "El Sunderland Albion nació de una disputa: cuando el Sunderland AFC fue expulsado de la Copa de 1887-88 por alinear escoceses con nombres falsos, el fundador del club, James Allan, se marchó y creó un rival, oficialmente aficionado, con empleos en tabernas y vidrierías locales para sus jugadores. Dos veces en 1888-89 los sorteos de Copa emparejaron a los dos clubes de Sunderland, y dos veces se retiró el Sunderland AFC. El Albion ganó la Durham Challenge Cup en su primera temporada, aunque cayó en Grimsby en la FA Cup."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+      ],
+      "seasons": {
+        "1888-89": "El Albion, el club escindido de Sunderland, jugaba en Blue House Field, en Hendon. Superó las rondas previas con un 2-1 en Newcastle West End, un 5-2 en Birtley y un pase sin juego cuando el Sunderland AFC se retiró de la eliminatoria en diciembre; 14.000 personas vieron en su lugar un amistoso con el Sunderland, ganado por este 2-0. Un segundo amistoso de rivalidad en enero de 1889 acabó con los jugadores abandonando el campo y los del Albion apedreados. El 2 de febrero perdió 1-3 en Grimsby en la primera ronda, sin varios de sus jugadores, aunque ese año ganó la Copa Challenge de Durham por 3-0 al Birtley."
+      }
     },
     "swifts": {
       "hook": "Los caballeros aficionados de Slough, tres veces semifinalistas de la FA Cup y hogar de los hermanos Bambridge.",
@@ -353,8 +437,12 @@
         "El Swifts es un club de caballeros de Berkshire y Buckinghamshire que llegó a semifinales de la FA Cup en 1874, 1876 y 1886. Charles Bambridge, el más internacional de los tres hermanos Bambridge, los hizo famosos, y la estrella escocesa Andrew Watson también jugó con ellos. Juegan en el Dolphin Ground, en Slough, y aún vencen a buenos equipos, pero el fútbol aficionado se va encogiendo a su alrededor."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Swifts_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Swifts_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "Los aficionados de Slough quedaron exentos de la clasificación y vencieron por 3-1 al Wrexham en la primera ronda, el 2 de febrero de 1889, poniendo fin a la primera gran carrera de los galeses en las rondas previas. La segunda ronda contra el Blackburn Rovers consta como victoria sin juego para los de Blackburn, que llegarían a la final. Los Swifts habían ganado la Copa de Caridad de Londres en 1887 y 1888 y alcanzaron de nuevo la final de 1889, donde fueron subcampeones."
+      }
     },
     "walsall": {
       "hook": "Una fusión recién estrenada de dos viejos rivales de Walsall, en su primera temporada en el Chuckery.",
@@ -362,8 +450,12 @@
         "El Walsall Town Swifts se formó a comienzos de 1888 cuando los dos clubes principales de la ciudad, el Walsall Town y el Walsall Swifts, unieron fuerzas en el Chuckery. Su primer partido fue la final de la Birmingham Charity Cup contra el Aston Villa, y ese verano vencieron al Burnley y contuvieron al West Bromwich Albion ante 7.000 personas. En 1888-89 acabaron terceros en la Midland Association y ganaron una eliminatoria de FA Cup antes de una dura derrota en Wolves."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Walsall_F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Walsall_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+      ],
+      "seasons": {
+        "1888-89": "El Walsall Town Swifts, nacido de la fusión de dos clubes que compartían el Chuckery, acabó tercero en la Midland Association, y su primer partido fue un empate 2-2 con el Bromley el 22 de septiembre de 1888. En la Copa estuvo exento de la clasificación y venció 5-1 al Sheffield Heeley en la primera ronda, el 2 de febrero de 1889. En la segunda ronda, el 16 de febrero, perdió 1-6 en Wolverhampton. Había jugado contra el Aston Villa en su primer partido, en abril de 1888, y en 1889 fue elegido para la Football Alliance."
+      }
     },
     "west-bromwich-albion": {
       "hook": "Los campeones de la FA Cup: un equipo de fábrica de chicos del lugar, liderado por el extremo adolescente Billy Bassett.",
@@ -390,7 +482,10 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Witton_F.C.",
         "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
-      ]
+      ],
+      "seasons": {
+        "1888-89": "El Witton, el club de Blackburn de Redlam Brow, había abandonado la proyectada Combination en junio de 1888 y pasó la temporada entre amistosos y la Copa. Exento de la clasificación, visitó al Aston Villa en la primera ronda el 2 de febrero de 1889 y perdió por 2-3 ante el campeón de la Copa de 1887. Dos de sus hombres, Haresnape y Almond, se habían marchado ese verano al Blackburn Rovers. En 1889 el club no logró ingresar en la Football Alliance por el voto de calidad del presidente, que fue para el Long Eaton Rangers."
+      }
     },
     "wolverhampton-wanderers": {
       "hook": "Un equipo de escuela parroquial hecho mayor: chicos del lugar, maestros de escuela como capitanes y una carrera hasta la primera final de Copa de la era de la Liga.",
@@ -413,8 +508,13 @@
         "Formado por jugadores de críquet en la Turf Tavern en 1864, el Wrexham es el club más antiguo de Gales y juega en el Racecourse, donde Gales disputó su primer partido internacional en casa. Ganó la primera Copa de Gales en 1878, pero los disturbios del público en un partido de FA Cup en 1883 hicieron que el club fuera expulsado y tuviera que empezar de nuevo como Wrexham Olympic. En 1888-89 ganó cuatro rondas de clasificación para llegar por primera vez a la primera ronda propiamente dicha."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Wrexham_A.F.C."
-      ]
+        "https://en.wikipedia.org/wiki/Wrexham_A.F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds"
+      ],
+      "seasons": {
+        "1888-89": "El Wrexham superó cuatro rondas clasificatorias, ganando 3-0 al Davenham, 3-2 al Northwich Victoria y 2-1 al Chirk, y 3-2 en Chester, para llegar por primera vez a la primera ronda. El 2 de febrero de 1889 viajó a Slough para enfrentarse a los Swifts y perdió por 1-3. Fue una temporada de recuperación para el viejo club galés, expulsado de la Copa en 1883, que no ingresaría en la Combination hasta 1890."
+      }
     }
   },
   "person": {
@@ -1485,6 +1585,150 @@
       "bio": "Lateral inglés nacido en Walsall.",
       "sources": [
         "https://en.wikipedia.org/wiki/Albert_Aldridge"
+      ]
+    },
+    "alex-mckinnon-1864": {
+      "bio": "Delantero de Edimburgo, llegó del Hibernian al Everton en 1888 y jugó sobre todo de extremo. Marcó cuatro goles en el 6-2 al Derby el 27 de octubre de 1888 (cinco goles de Liga en seis partidos) y dejó el club de forma repentina aquel invierno, sin que se conozca el motivo.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alex_McKinnon_(footballer)"
+      ]
+    },
+    "george-fleming-1864": {
+      "bio": "Delantero de Arbroath que se trasladó a Liverpool en 1885 y fichó por el Everton; marcó 47 goles en 84 partidos antes de la Liga. Hizo los dos goles del 2-1 al Accrington el 8 de septiembre de 1888, los primeros del Everton en la Liga, disputó cuatro partidos de Liga y se retiró para dedicarse a su carrera bancaria. Murió en 1912, a los 47 años, de esclerosis múltiple.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Fleming_(footballer,_born_1863)"
+      ]
+    },
+    "david-waugh-1864": {
+      "bio": "Interior que jugó en el Padiham y en el Burnley (desde 1886) antes de fichar por el Everton en julio de 1888. Siete partidos de Liga y dos goles en 1888-89; no fue retenido para la temporada siguiente y no se sabe nada más de él. Se desconoce su lugar de nacimiento.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/David_Waugh"
+      ]
+    },
+    "james-costley-1865": {
+      "bio": "Delantero nacido en Liverpool que marcó el gol de la victoria del Blackburn Olympic en la final de la Copa de 1883 contra los Old Etonians (2-1). Fichó por el Everton en 1886, con 22 goles en 59 partidos en sus dos primeras temporadas; seis partidos de Liga y tres goles en 1888-89, y fue dado de baja en mayo de 1889. Murió en Blackburn en 1931.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Costley"
+      ]
+    },
+    "frank-sugg-1862": {
+      "bio": "Delantero centro nacido en Ilkeston, también bateador diestro que jugó dos Tests con Inglaterra en 1888. Había pasado por Bolton, Sheffield Wednesday, Derby y Burnley; fichó por el Everton en septiembre de 1888 y jugó diez partidos de Liga sin marcar antes de volver al Burnley en 1890.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frank_Sugg"
+      ]
+    },
+    "jack-angus-1865": {
+      "bio": "Portero de Aberdeen (nacido en 1867 según su ficha) que jugó en el King's Park y el Sunderland Albion antes de llegar al Everton, donde disputó 11 partidos de Liga. Murió de fiebre tifoidea en 1891, a los 24 años. En 1888-89 solo constan cinco partidos.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Angus_(early_footballer)"
+      ]
+    },
+    "william-lewis-1865": {
+      "bio": "Delantero centro galés de Bangor que jugó en el Bangor City, luego en el Everton (tres partidos de Liga en 1888, un gol), el Crewe Alexandra, el Chester y el Manchester City. Internacional con Gales entre 1885 y 1898; las fuentes difieren en el número de partidos.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Billy_Lewis_(footballer,_born_1864)"
+      ]
+    },
+    "william-briscoe-1864": {
+      "bio": "Delantero de Liverpool, en el Everton de 1886 a 1889 (69 partidos y 25 goles en total). Debutó en la Liga el 13 de octubre de 1888 en Notts County y jugó tres partidos de Liga esa temporada; se marchó en mayo de 1889.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_Briscoe_(footballer)"
+      ]
+    },
+    "albert-chadwick-1866": {
+      "bio": "Defensa de Liverpool, en el Everton de 1888 a 1892, con cinco partidos de Liga en total. Debutó el 1 de diciembre de 1888 contra el West Bromwich Albion.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albert_Chadwick_(English_footballer)"
+      ]
+    },
+    "joe-davies-1870": {
+      "bio": "Interior derecho galés de Chirk que jugó en el Chirk, el Everton, el Ardwick (Manchester City), el Sheffield United, el Millwall, el Reading y el Stockport County. Once veces internacional con Gales entre 1889 y 1900.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joe_Davies_(footballer_born_1866)"
+      ]
+    },
+    "thomas-allin-1865": {
+      "bio": "Delantero centro de Boston (Lincolnshire), nacido en 1862 según su ficha; jugó en el Boston y luego en el Notts County, donde marcó dos goles en su debut de Liga contra el West Bromwich Albion, con seis partidos de Liga en la primera temporada.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Allin_(footballer)"
+      ]
+    },
+    "herbert-emmitt-1864": {
+      "bio": "Medio nacido en Nottingham (en 1857 según su ficha) con cuatro partidos de Liga con el Notts County en 1888-89; figura también en el Nottingham Forest. Murió en 1901.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Herbert_Emmitt"
+      ]
+    },
+    "ted-harker-1865": {
+      "bio": "Delantero de Nottingham (nacido en 1862 según su ficha) cuyo único club fue el Notts County: dos partidos de Liga en 1888-89 sin marcar. Murió en Newark en 1950.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ted_Harker"
+      ]
+    },
+    "billy-may-1864": {
+      "bio": "Delantero nacido en Hull en 1865, del Long Eaton Rangers y el Notts Rangers; cuatro partidos de Liga con el Notts County y uno con el Burton Swifts. Murió en Nottingham en 1936.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Billy_May_(footballer)"
+      ]
+    },
+    "herbert-snook-1865": {
+      "bio": "Defensa de Nottingham, nacido en diciembre de 1867 según su ficha, que había jugado en el Trent College; ingresó en el Notts County al cumplir 21 años y disputó un partido de Liga en 1888-89. Murió en Lenton en 1947.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Herbert_Snook"
+      ]
+    },
+    "ben-warburton-1864": {
+      "bio": "Medio nacido en Worksop, descrito como un medio sólido, con dos partidos de Liga con el Notts County en 1888-89. Trabajó después de 1889 en el servicio telegráfico de Sudáfrica y murió en Nottingham en 1943.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ben_Warburton"
+      ]
+    },
+    "edwin-wardle-1864": {
+      "bio": "Delantero de Nottingham (nacido en enero de 1870 según su ficha), cuyo único club fue el Notts County; debutó el 15 de septiembre de 1888 en la derrota por 2-1 en Everton y jugó dos partidos de Liga en total.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Edwin_Wardle"
+      ]
+    },
+    "charles-dobson-1865": {
+      "bio": "Medio nacido en Basford (Nottinghamshire), una vez internacional con Inglaterra en 1886 y miembro de las giras del Corinthian a comienzos de la década de 1880; hermano del internacional Alfred Dobson. Un partido de Liga con el Notts County. Murió en Ealing en 1939.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charles_Dobson"
+      ]
+    },
+    "fred-weightman-1865": {
+      "bio": "Delantero de Newark-on-Trent (1863-1897) que marcó un gol en su único partido de Liga con el Notts County en 1888; figura también en el Nottingham Forest.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fred_Weightman"
+      ]
+    },
+    "hugh-owen-1864": {
+      "bio": "Portero nacido en Bath en 1859, con un partido de Liga con el Notts County en 1888 antes de pasar al Nottingham Forest. Más conocido como jugador de críquet del Essex: abridor de 1882 a 1902 y capitán del condado de 1895 a 1901. Murió en 1912.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hugh_Owen_(footballer)"
+      ]
+    },
+    "tom-wainwright-1865": {
+      "bio": "Interior de Stoke-upon-Trent (1860-1940); su único partido de Liga fue la derrota por 5-1 en Aston Villa en septiembre de 1888. Marcó en un partido de FA Cup y se marchó al Stoke Priory en 1889.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tom_Wainwright"
+      ]
+    },
+    "wilf-merritt-1865": {
+      "bio": "Portero de Leek (nacido en 1864 según su ficha), primero en el Leek y en el Stoke desde 1889 como suplente de Bill Rowley; cinco partidos de Liga y Alliance y un título de la Football Alliance en 1890-91.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wilf_Merritt"
+      ]
+    },
+    "charlie-hassall-1864": {
+      "bio": "Portero nacido en Stoke-upon-Trent (1863 según su ficha), en el Judes en 1887, en el Stoke en 1888-89 (un partido de FA Cup, la derrota ante el Warwick County) y en el Leek desde 1889.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charlie_Hassall"
+      ]
+    },
+    "bob-barr-1864": {
+      "bio": "Delantero centro nacido en Kilmarnock en 1865, en la primera temporada de Liga del Stoke y después en el Abercorn, el Preston North End, el Bury, el Reading, el Albion Rovers y el Barrow. 72 partidos de Liga y 29 goles en su carrera; murió en 1935.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob_Barr_(footballer,_born_1865)"
       ]
     }
   }

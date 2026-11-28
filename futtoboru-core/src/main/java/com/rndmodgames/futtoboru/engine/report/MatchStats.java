@@ -1,11 +1,12 @@
 package com.rndmodgames.futtoboru.engine.report;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
 import com.badlogic.ashley.core.Entity;
-import com.badlogic.ashley.core.Family;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
@@ -242,7 +243,7 @@ public final class MatchStats {
 
         public Tally(MatchWorld world) {
             Entity ball = null;
-            for (Entity e : world.engine().getEntitiesFor(Family.all(BallComponent.class).get())) {
+            for (Entity e : world.engine().getEntitiesFor(Families.all(BallComponent.class))) {
                 ball = e;
             }
             possession = ball == null ? null : ball.getComponent(PossessionComponent.class);
