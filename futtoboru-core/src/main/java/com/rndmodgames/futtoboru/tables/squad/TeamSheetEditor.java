@@ -95,23 +95,27 @@ public class TeamSheetEditor extends VisTable {
         }
         Map<Long, Player> squad = TeamSheets.squadById(club);
 
-        // shape, style, captain
+        // U-20: two columns of cards: the eleven on the left; shape, style and captain with the warnings, then the
+        // reserves (the squad men not on the sheet) on the right
+        VisTable tactics = card("team_sheet_tactics_heading");
         VisTable head = new VisTable(true);
         head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_shape")),
-                sheet.getShape().tipKey())).left().width(UiTheme.size("col.long"));
+                sheet.getShape().tipKey())).left().width(UiTheme.size("col.number"));
         head.add(editable ? shapeBox() : UiTooltips.tip(new VisLabel(sheet.getShape().label()),
                 sheet.getShape().tipKey())).left().width(UiTheme.size("col.wide"));
         head.row();
         head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_style")),
-                sheet.getStyle().tipKey())).left().width(UiTheme.size("col.long"));
+                sheet.getStyle().tipKey())).left().width(UiTheme.size("col.number"));
         head.add(editable ? styleBox() : UiTooltips.tip(new VisLabel(LanguageModLoader.getValue(
                 sheet.getStyle().labelKey())), sheet.getStyle().tipKey())).left().width(UiTheme.size("col.wide"));
         head.row();
-        head.add(new VisLabel(LanguageModLoader.getValue("team_sheet_captain"))).left().width(UiTheme.size("col.long"));
+        head.add(new VisLabel(LanguageModLoader.getValue("team_sheet_captain"))).left().width(UiTheme.size("col.number"));
         Player captain = sheet.getCaptainId() != null ? squad.get(sheet.getCaptainId()) : null;
         head.add(editable ? captainBox(squad) : new VisLabel(captain != null ? name(captain) : "-")).left()
                 .width(UiTheme.size("col.wide"));
         head.row();
+        tactics.add(head).left();
+        tactics.row();
         if (editable) {
             VisTextButton auto = new VisTextButton(LanguageModLoader.getValue("team_sheet_auto_pick"));
             UiTooltips.tip(auto, "tip_team_sheet_auto_pick");
@@ -123,13 +127,32 @@ public class TeamSheetEditor extends VisTable {
                     TeamSheetEditor.this.changed();
                 }
             });
-            head.add(auto).colspan(2).left().padTop(UiTheme.space("xs"));
-            head.row();
+            tactics.add(auto).left().padTop(UiTheme.space("xs"));
+            tactics.row();
         }
-        add(head).left();
-        row();
+
+        // warnings, under the controls they are about
+        TeamSheets.Check check = TeamSheets.check(sheet, club);
+        VisTable warnings = new VisTable(true);
+        if (check.playsShort()) {
+            warning(warnings, LanguageModLoader.format("team_sheet_short", check.fitMen()), "state.critical");
+        } else if (check.hasEmptyPlaces()) {
+            warning(warnings, LanguageModLoader.format("team_sheet_empty_places", check.filled()), "state.warning");
+        }
+        if (!check.outOfPosition().isEmpty()) {
+            warning(warnings, LanguageModLoader.format("team_sheet_out_of_position_count",
+                    check.outOfPosition().size()), "state.warning");
+        }
+        if (editable && check.noCaptain()) {
+            warning(warnings, LanguageModLoader.getValue("team_sheet_no_captain"), "state.warning");
+        }
+        if (warnings.hasChildren()) {
+            tactics.add(warnings).left().padTop(UiTheme.space("xs"));
+            tactics.row();
+        }
 
         // the places
+        VisTable eleven = card("team_sheet_selected_heading");
         VisTable places = new VisTable(true);
         places.add(new VisLabel(LanguageModLoader.getValue("team_sheet_place"))).left().width(UiTheme.size("col.long"));
         places.add(new VisLabel(LanguageModLoader.getValue("team_sheet_man"))).left().width(UiTheme.size("col.wide"));
@@ -137,7 +160,6 @@ public class TeamSheetEditor extends VisTable {
         places.add(UiTooltips.header("team_sheet_captain_mark", "tip_team_sheet_captain_mark")).left()
                 .width(UiTheme.size("col.short"));
         places.row();
-        places.addSeparator().colspan(4);
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Position slot = sheet.position(s);
             Player p = sheet.getPlayerId(s) != null ? squad.get(sheet.getPlayerId(s)) : null;
@@ -157,32 +179,66 @@ public class TeamSheetEditor extends VisTable {
                     "tip_team_sheet_captain_mark") : new VisLabel("")).left();
             places.row();
         }
-        add(places).left().padTop(UiTheme.space("sm"));
-        row();
+        eleven.add(places).left();
 
-        // warnings
-        TeamSheets.Check check = TeamSheets.check(sheet, club);
-        VisTable warnings = new VisTable(true);
-        if (check.playsShort()) {
-            warning(warnings, LanguageModLoader.format("team_sheet_short", check.fitMen()), "state.critical");
-        } else if (check.hasEmptyPlaces()) {
-            warning(warnings, LanguageModLoader.format("team_sheet_empty_places", check.filled()), "state.warning");
+        // the reserves: every squad man not on the sheet, by position then name
+        VisTable reserves = card("team_sheet_reserves_heading");
+        java.util.Set<Long> picked = new java.util.HashSet<>();
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            if (sheet.getPlayerId(s) != null) {
+                picked.add(sheet.getPlayerId(s));
+            }
         }
-        if (!check.outOfPosition().isEmpty()) {
-            warning(warnings, LanguageModLoader.format("team_sheet_out_of_position_count",
-                    check.outOfPosition().size()), "state.warning");
+        List<Player> rest = new ArrayList<>();
+        for (Player p : squad.values()) {
+            if (!picked.contains(p.getId())) {
+                rest.add(p);
+            }
         }
-        if (editable && check.noCaptain()) {
-            warning(warnings, LanguageModLoader.getValue("team_sheet_no_captain"), "state.warning");
+        rest.sort(Comparator.comparing((Player p) -> p.getPosition() == null ? Integer.MAX_VALUE
+                : p.getPosition().ordinal()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
+        VisTable restRows = new VisTable(true);
+        for (Player p : rest) {
+            restRows.add(new VisLabel(name(p))).left().width(UiTheme.size("col.wide"));
+            restRows.add(ownPosition(p, null)).left().width(UiTheme.size("col.short"));
+            restRows.row();
         }
-        add(warnings).left().padTop(UiTheme.space("xs"));
+        if (rest.isEmpty()) {
+            VisLabel none = new VisLabel("-");
+            none.setColor(UiTheme.color("text.muted"));
+            restRows.add(none).left();
+        }
+        reserves.add(restRows).left();
+
+        VisTable side = new VisTable(true);
+        side.add(tactics).growX().top();
+        side.row();
+        side.add(reserves).growX().top().padTop(UiTheme.space("sm"));
+
+        add(eleven).top().left();
+        add(side).top().left().padLeft(UiTheme.space("sm"));
+    }
+
+    /** a card: the old dark box (the in-game dress rims it), a heading and a hairline */
+    private static VisTable card(String headingKey) {
+        VisTable card = new VisTable(true);
+        card.setBackground("button");
+        card.pad(UiTheme.space("sm"));
+        card.top().left();
+        VisLabel heading = new VisLabel(LanguageModLoader.getValue(headingKey));
+        heading.setFontScale(UiTheme.fontScale("subheading"));
+        heading.setColor(UiTheme.color("text.heading"));
+        card.add(heading).left().growX();
+        card.row();
+        card.addSeparator();
+        return card;
     }
 
     private static void warning(VisTable table, String text, String colour) {
         VisLabel label = new VisLabel(text);
         label.setColor(UiTheme.color(colour));
         label.setWrap(true);
-        table.add(label).left().width(UiTheme.size("panel.list"));
+        table.add(label).left().width(UiTheme.size("col.xwide"));
         table.row();
     }
 
@@ -193,7 +249,7 @@ public class TeamSheetEditor extends VisTable {
         }
         VisLabel label = new VisLabel(LanguageModLoader.getValue(abbreviationKey(p.getPosition())));
         String own = LanguageModLoader.getValue(p.getPosition().labelKey());
-        if (TeamRatings.outOfPosition(p, slot)) {
+        if (slot != null && TeamRatings.outOfPosition(p, slot)) {
             label.setColor(UiTheme.color("state.warning"));
             UiTooltips.tipText(label, LanguageModLoader.format("team_sheet_out_of_position", own));
         } else {

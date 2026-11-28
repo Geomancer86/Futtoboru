@@ -144,10 +144,12 @@ public class MainMenuManager {
         // other windows
         homeScreenTable = new HomeScreenTable(game);
         homeScreenTable.setMenuManager(this);
+        homeScreenTable.setSkin(skin); // U-20 polish: the cards on the theme's panels
         personDetailsScreenTable = new PersonDetailsScreenTable(game);
         authorityScreenTable = new AuthorityScreenTable(game);
         inboxScreenTable = new InboxScreenTable(game);
         inboxScreenTable.setMenuManager(this);
+        inboxScreenTable.setSkin(skin); // U-20 polish: the message list as selectable rows
         squadScreenTable = new SquadScreenTable(game);
         scheduleScreenTable = new ScheduleScreenTable(game);
         matchPreviewScreenTable = new MatchPreviewScreenTable(game);
@@ -160,6 +162,7 @@ public class MainMenuManager {
         trainingScreenTable = new com.rndmodgames.futtoboru.tables.club.TrainingScreenTable(game);
         calendarScreenTable = new com.rndmodgames.futtoboru.tables.schedule.CalendarScreenTable(game);
         calendarScreenTable.setMenuManager(this);
+        calendarScreenTable.setSkin(skin); // U-20 polish: a faint box per day
         competitionsScreenTable = new CompetitionsScreenTable(game);
         competitionsScreenTable.setMenuManager(this);
         leagueDetailScreenTable = new LeagueDetailScreenTable(game);
@@ -232,7 +235,9 @@ public class MainMenuManager {
         for (final MenuEntry entry : MenuEntries.forProfession(isManager())) {
 
             if (lastGroup >= 0 && entry.group() != lastGroup) {
-                buttonsMenu.addSeparator();
+                // U-20 polish: a hairline between the groups (the walker makes it 1 px) with air around it
+                buttonsMenu.addSeparator().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs"))
+                        .padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm"));
             }
             lastGroup = entry.group();
 

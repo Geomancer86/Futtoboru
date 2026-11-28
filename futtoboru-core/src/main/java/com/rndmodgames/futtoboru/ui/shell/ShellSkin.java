@@ -200,6 +200,15 @@ public final class ShellSkin implements Disposable {
     public final Drawable rowHover;
     /** the colour separators are drawn in (a hairline of the border); null keeps the skin's */
     public final Color dividerTint;
+    /** U-20 polish: a VisUI separator as a 1 px hairline (drawn white, tinted {@link #dividerTint}); null keeps VisUI's */
+    public final com.kotcrab.vis.ui.widget.Separator.SeparatorStyle separatorStyle;
+    /** U-20 polish: a row of an in-game list (a message, a filter): flat, a wash under the mouse, the accent bar when
+     * checked; small padding */
+    public final Button.ButtonStyle listRowStyle;
+    /** U-20 polish: a toast: the tooltip panel; null keeps VisUI's */
+    public final com.kotcrab.vis.ui.widget.toast.Toast.ToastStyle toastStyle;
+    /** U-20 polish: the busy bar under the top bar's action: a thin accent segment */
+    public final com.kotcrab.vis.ui.widget.BusyBar.BusyBarStyle busyBarStyle;
     /** the skin's bitmap font and the VisUI styles the in-game walker maps to the theme's */
     final BitmapFont skinFont;
     final LabelStyle visSmallLabel;
@@ -501,6 +510,10 @@ public final class ShellSkin implements Disposable {
             rowZebra = null;
             rowHover = null;
             dividerTint = null;
+            separatorStyle = null;
+            listRowStyle = vis.get("toggle", VisTextButtonStyle.class);
+            toastStyle = null;
+            busyBarStyle = vis.get(com.kotcrab.vis.ui.widget.BusyBar.BusyBarStyle.class);
         } else {
             gameButtonStyle = withFont(buttonStyle, gameFont);
             gamePrimaryStyle = withFont(primaryStyle, gameFont);
@@ -542,6 +555,25 @@ public final class ShellSkin implements Disposable {
             rowZebra = tint(alpha(light() ? Color.BLACK : Color.WHITE, light() ? 0.04f : 0.03f));
             rowHover = tint(alpha(theme.accent, 0.12f));
             dividerTint = alpha(theme.border, rim);
+            separatorStyle = new com.kotcrab.vis.ui.widget.Separator.SeparatorStyle(tint(Color.WHITE), 1);
+
+            Button.ButtonStyle listRow = new Button.ButtonStyle();
+            listRow.up = navFace(0f, 0f, 10, 8, 4);
+            listRow.over = navFace(0.07f, 0f, 10, 8, 4);
+            listRow.down = navFace(0.14f, 0f, 10, 8, 4);
+            listRow.checked = navFace(0.12f, 1f, 10, 8, 4);
+            listRow.checkedOver = navFace(0.16f, 1f, 10, 8, 4);
+            listRowStyle = listRow;
+
+            com.kotcrab.vis.ui.widget.toast.Toast.ToastStyle visToast = vis.get(
+                    com.kotcrab.vis.ui.widget.toast.Toast.ToastStyle.class);
+            toastStyle = new com.kotcrab.vis.ui.widget.toast.Toast.ToastStyle(tooltipBackground,
+                    visToast.closeButtonStyle);
+
+            com.kotcrab.vis.ui.widget.BusyBar.BusyBarStyle visBusy = vis.get(
+                    com.kotcrab.vis.ui.widget.BusyBar.BusyBarStyle.class);
+            busyBarStyle = new com.kotcrab.vis.ui.widget.BusyBar.BusyBarStyle(tint(alpha(theme.accent, 0.9f)),
+                    visBusy.segmentOverflow, visBusy.segmentWidth, 3);
         }
 
         // dark themes: the picture in the glow colour, dim (dusk); the light theme: a faded sepia print
@@ -1238,6 +1270,11 @@ public final class ShellSkin implements Disposable {
 
     /** an entry of the in-game menu: a wash of the accent at {@code fill}, a 3 px accent bar on the left at {@code bar} */
     private NinePatchDrawable navFace(float fill, float bar) {
+        return navFace(fill, bar, 16, 12, 7);
+    }
+
+    /** {@link #navFace(float, float)} with its own padding (a list row is smaller than a menu entry) */
+    private NinePatchDrawable navFace(float fill, float bar, float padLeft, float padRight, float padY) {
         Pixmap p = pixmap(16, 16);
         if (fill > 0f) {
             paint(p, rounded(0, 0, 16, 16, Math.min(3, smallRadius())), alpha(theme.accent, fill));
@@ -1246,7 +1283,7 @@ public final class ShellSkin implements Disposable {
             paint(p, rect(0, 2, 3, 12), alpha(theme.accent, bar));
         }
         NinePatchDrawable drawable = smoothPatch(p, 4, 4, 4, 4);
-        pads(drawable, 16, 12, 7, 7);
+        pads(drawable, padLeft, padRight, padY, padY);
         return drawable;
     }
 
@@ -1435,20 +1472,33 @@ public final class ShellSkin implements Disposable {
         return new TextureRegionDrawable(new TextureRegion(texture(p, true)));
     }
 
-    /** the scroll bar: a faint track and a slim knob */
+    /**
+     * the scroll bar: a faint track and a slim rounded knob, 6 px inside an 8 px lane. The horizontal bar has patches of
+     * its own (U-20 polish: it used the vertical ones, so it stood 24 px tall: the thick gold bar under the content).
+     */
     private ScrollPaneStyle themeScroll(Drawable background) {
         ScrollPaneStyle style = new ScrollPaneStyle();
-        Pixmap track = pixmap(10, 16);
-        Pixmap knob = pixmap(10, 24);
-        paint(track, rounded(3, 0, 4, 16, 2), alpha(theme.text, 0.06f));
-        paint(knob, rounded(3, 0, 4, 24, 2), alpha(theme.accent, 0.5f));
-        style.vScroll = smoothPatch(track, 4, 4, 5, 5);
-        style.vScrollKnob = smoothPatch(knob, 4, 4, 6, 6);
-        style.hScroll = style.vScroll;
-        style.hScrollKnob = style.vScrollKnob;
+        Color trackColor = alpha(theme.text, 0.06f);
+        Color knobColor = alpha(theme.accent, 0.55f);
+        Pixmap vTrack = pixmap(SCROLL_LANE, 16);
+        Pixmap vKnob = pixmap(SCROLL_LANE, 24);
+        paint(vTrack, rounded(1, 0, SCROLL_BAR, 16, SCROLL_BAR / 2f), trackColor);
+        paint(vKnob, rounded(1, 0, SCROLL_BAR, 24, SCROLL_BAR / 2f), knobColor);
+        Pixmap hTrack = pixmap(16, SCROLL_LANE);
+        Pixmap hKnob = pixmap(24, SCROLL_LANE);
+        paint(hTrack, rounded(0, 1, 16, SCROLL_BAR, SCROLL_BAR / 2f), trackColor);
+        paint(hKnob, rounded(0, 1, 24, SCROLL_BAR, SCROLL_BAR / 2f), knobColor);
+        style.vScroll = smoothPatch(vTrack, 3, 3, 4, 4);
+        style.vScrollKnob = smoothPatch(vKnob, 3, 3, 6, 6);
+        style.hScroll = smoothPatch(hTrack, 4, 4, 3, 3);
+        style.hScrollKnob = smoothPatch(hKnob, 6, 6, 3, 3);
         style.background = background;
         return style;
     }
+
+    /** the width of a scroll bar's lane and of the knob inside it */
+    private static final int SCROLL_LANE = 8;
+    private static final int SCROLL_BAR = 6;
 
     /** the well rows sit in */
     private NinePatchDrawable themeInset() {

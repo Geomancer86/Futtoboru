@@ -213,7 +213,12 @@
     "save.list.h": 240,
     "game.badge": 40,
     "game.nav.w": 190,
-    "game.gap": 8
+    "game.gap": 8,
+    "inbox.filters.w": 210,
+    "inbox.dot.w": 14,
+    "inbox.date.w": 90,
+    "inbox.sender.w": 110,
+    "schedule.form.w": 340
   },
   "styles": {
     "button.primary": "blue",

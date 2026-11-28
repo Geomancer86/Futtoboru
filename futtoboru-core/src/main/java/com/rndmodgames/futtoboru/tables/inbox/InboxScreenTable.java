@@ -13,6 +13,7 @@ import java.util.List;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
+import com.badlogic.gdx.scenes.scene2d.ui.Button;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -84,7 +85,32 @@ public class InboxScreenTable extends VisTable {
     public void setMenuManager(com.rndmodgames.futtoboru.menu.MainMenuManager menuManager) {
         this.menuManager = menuManager;
     }
-    
+
+    /** U-20 polish: the theme of the rows (null: VisUI's toggle buttons) */
+    private com.rndmodgames.futtoboru.ui.shell.ShellSkin skin;
+
+    public void setSkin(com.rndmodgames.futtoboru.ui.shell.ShellSkin skin) {
+        this.skin = skin;
+    }
+
+    /** a selectable row: the theme's list row (flat, the accent bar when checked), or VisUI's toggle */
+    private Button rowButton(boolean checked) {
+        Button.ButtonStyle style = skin != null ? skin.listRowStyle
+                : com.kotcrab.vis.ui.VisUI.getSkin().get("toggle",
+                        com.kotcrab.vis.ui.widget.VisTextButton.VisTextButtonStyle.class);
+        Button row = new Button(style);
+        row.setProgrammaticChangeEvents(false);
+        row.setChecked(checked);
+        return row;
+    }
+
+    /** a label in a token colour (labels inside a button keep the colour they are given) */
+    private static VisLabel label(String text, String colorToken, boolean small) {
+        VisLabel label = small ? new VisLabel(text, UiTheme.style("label.small")) : new VisLabel(text);
+        label.setColor(UiTheme.color(colorToken));
+        return label;
+    }
+
     /**
      * Select a message by message type (e.g., "LEAGUE_DRAW")
      * This is used when navigating from the main button to show a specific message
@@ -128,6 +154,9 @@ public class InboxScreenTable extends VisTable {
         // Refresh currentGame reference to avoid stale references
         this.currentGame = ((Futtoboru)game).getSession().getGame();
         
+        // keep the list where it was scrolled to (a click on a row rebuilds the screen)
+        float keptScrollY = messagesScrollPane.getScrollY();
+
         // Clear all tables
         this.clear();
         filtersTable.clear();
@@ -140,21 +169,22 @@ public class InboxScreenTable extends VisTable {
         // ========================================
         // LEFT PANEL: Filters
         // ========================================
-        filtersTable.add(new VisLabel(LanguageModLoader.getValue("inbox_filters"))).row();
-        filtersTable.add().height(UiTheme.space("sm")).row(); // Spacing
-        
+        // U-20 polish: the filters as a list of selectable rows (the name left, the unread count right), not boxed buttons
+        filtersTable.top().left();
+        filtersTable.defaults().growX().left();
+        filtersTable.add(label(LanguageModLoader.getValue("inbox_filters"), "text.secondary", true))
+                .padBottom(UiTheme.space("xs")).row();
+
         // F-19: the tabs, each with its unread count, then "Mark all read"
         java.util.Map<InboxData.Tab, Integer> unread = InboxData.unreadCounts(relevantMessages());
         for (InboxData.Tab t : InboxData.Tab.values()) {
             int n = unread.get(t);
-            String text = n > 0 ? LanguageModLoader.format("inbox_tab_count", LanguageModLoader.getValue(t.key), n)
-                    : LanguageModLoader.getValue(t.key);
-            VisTextButton tabButton = new VisTextButton(text);
-            if (tab == t) {
-                tabButton.setColor(UiTheme.color("selection"));
+            Button tabButton = rowButton(tab == t);
+            tabButton.add(label(LanguageModLoader.getValue(t.key), tab == t ? "selection" : "text.primary", false))
+                    .left().growX();
+            if (n > 0) {
+                tabButton.add(label(String.valueOf(n), "text.secondary", true)).right().padLeft(UiTheme.space("xs"));
             }
-            tabButton.getLabel().setEllipsis(true);
-            tabButton.getLabelCell().minWidth(UiTheme.space("none"));
             tabButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
@@ -163,12 +193,10 @@ public class InboxScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            filtersTable.add(tabButton).width(UiTheme.size("col.label")).pad(UiTheme.space("xxs")).row();
+            filtersTable.add(tabButton).padBottom(UiTheme.space("xxs")).row();
         }
         filtersTable.add().height(UiTheme.space("sm")).row();
         VisTextButton markAll = new VisTextButton(LanguageModLoader.getValue("inbox_mark_all_read"));
-        markAll.getLabel().setEllipsis(true);
-        markAll.getLabelCell().minWidth(UiTheme.space("none"));
         markAll.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
@@ -177,16 +205,16 @@ public class InboxScreenTable extends VisTable {
                 updateDynamicComponents();
             }
         });
-        filtersTable.add(markAll).width(UiTheme.size("col.label")).pad(UiTheme.space("xxs")).row();
+        filtersTable.add(markAll).fill(false, false).left().row();
 
         // ========================================
         // MIDDLE PANEL: Message List
         // ========================================
-        messagesListTable.add(new VisLabel(LanguageModLoader.format("inbox_messages_count", messagesToDisplay.size()))).row();
-        messagesListTable.add().height(UiTheme.space("xs")).row();
-        
+        messagesListTable.top().left();
+        messagesListTable.defaults().growX().left();
         if (messagesToDisplay.isEmpty()) {
-            messagesListTable.add(new VisLabel(LanguageModLoader.getValue("inbox_no_messages"))).row();
+            messagesListTable.add(label(LanguageModLoader.getValue("inbox_no_messages"), "text.muted", false))
+                    .pad(UiTheme.space("sm")).row();
         } else {
             for (Message message : messagesToDisplay) { // already in InboxData order
                 addMessageToList(message);
@@ -197,65 +225,80 @@ public class InboxScreenTable extends VisTable {
         // RIGHT PANEL: Message Detail
         // ========================================
         if (selectedMessage != null) {
+            messageDetailTable.top().left();
+            messageDetailTable.defaults().left();
             displayMessageDetail(selectedMessage);
         } else {
-            messageDetailTable.add(new VisLabel(LanguageModLoader.getValue("inbox_select_message"))).row();
+            messageDetailTable.center();
+            messageDetailTable.defaults().center();
+            messageDetailTable.add(label(LanguageModLoader.getValue("inbox_select_message"), "text.muted", false)).row();
         }
-        
+
         // ========================================
         // LAYOUT: Three-column layout
         // ========================================
+        // U-20 polish: the list's title over its scroll pane (it stays when the list scrolls)
+        VisTable listColumn = new VisTable();
+        listColumn.add(label(LanguageModLoader.format("inbox_messages_count", messagesToDisplay.size()),
+                "text.secondary", true)).left().padBottom(UiTheme.space("xs")).padLeft(UiTheme.space("xs"));
+        listColumn.row();
+        listColumn.add(messagesScrollPane).grow();
+
         this.row();
-        filtersTable.top(); // U-12: the filters start at the top like the list beside them
-        this.add(filtersTable).width(UiTheme.size("col.label")).fillY().top();
-        this.add(messagesScrollPane).width(UiTheme.size("panel.list")).fillY();
+        this.add(filtersTable).width(UiTheme.size("inbox.filters.w")).fillY().top();
+        this.add(listColumn).width(UiTheme.size("panel.list")).fillY().top();
         this.add(messageDetailScrollPane).grow().fill();
+
+        messagesScrollPane.layout();
+        messagesScrollPane.setScrollY(keptScrollY);
+        messagesScrollPane.updateVisualScroll();
     }
     
     /**
      * Add a message to the message list
      */
     private void addMessageToList(Message message) {
-        VisTable messageRow = new VisTable(true);
-        
-        // Unread indicator
-        String indicator = (message.getIsRead() == null || !message.getIsRead()) ? "●" : "○";
-        VisLabel indicatorLabel = new VisLabel(indicator);
-        if (message.getIsRead() == null || !message.getIsRead()) {
-            indicatorLabel.setColor(UiTheme.color("indicator.unread")); // Blue for unread
+        // U-20 polish: a selectable row (the theme's list row), not a boxed centred button tinted by hand
+        boolean unread = message.getIsRead() == null || !message.getIsRead();
+        Button messageRow = rowButton(message == selectedMessage);
+
+        // Unread indicator: the accent dot (its space kept when read)
+        if (unread && skin != null && !skin.isStock()) {
+            messageRow.add(skin.dot()).width(UiTheme.size("inbox.dot.w"));
         } else {
-            indicatorLabel.setColor(UiTheme.color("text.muted")); // Gray for read
+            messageRow.add(label(unread ? "\u25cf" : "", "indicator.unread", true)).width(UiTheme.size("inbox.dot.w"));
         }
-        messageRow.add(indicatorLabel).width(UiTheme.size("indicator"));
 
         // Priority marker
-        VisLabel priorityLabel = new VisLabel(
-                message.getPriority() == com.rndmodgames.futtoboru.data.MessagePriority.URGENT
-                        ? LanguageModLoader.getValue("inbox_priority_marker") : "");
-        priorityLabel.setColor(UiTheme.color("state.critical"));
-        messageRow.add(priorityLabel).width(UiTheme.size("indicator"));
-        
-        // Title (clickable)
+        boolean urgent = message.getPriority() == com.rndmodgames.futtoboru.data.MessagePriority.URGENT;
+        messageRow.add(label(urgent ? LanguageModLoader.getValue("inbox_priority_marker") : "", "state.critical", false))
+                .width(UiTheme.size("inbox.dot.w"));
+
+        // Subject: left, cut with "..." when long; the text colour when unread, dim when read
         String titleText = message.getTitle() != null ? message.getTitle() : LanguageModLoader.getValue("inbox_no_title");
-        VisTextButton titleButton = new VisTextButton(titleText);
-        if (message == selectedMessage) {
-            // Highlight selected by changing color
-            titleButton.setColor(UiTheme.color("selection")); // Light blue for selected
-        } else if (message.getIsRead() == null || !message.getIsRead()) {
-            // Unread messages: make text bold/darker
-            titleButton.setColor(UiTheme.color("text.unread")); // Lighter color for unread
-        } else {
-            // Read messages: normal color
-            titleButton.setColor(UiTheme.color("text.read")); // Gray for read
+        VisLabel subject = label(titleText, message == selectedMessage ? "selection"
+                : unread ? "text.unread" : "text.read", false);
+        subject.setEllipsis(true);
+        messageRow.add(subject).left().growX().minWidth(UiTheme.space("none")); // a Label's min width is its whole text
+
+        // Date
+        String dateStr = LanguageModLoader.getValue("inbox_no_date");
+        if (message.getMessageTime() != null) {
+            dateStr = message.getMessageTime().format(dateFormatter);
         }
-        titleButton.addListener(new InputListener() {
+        VisLabel date = label(dateStr, "text.secondary", true);
+        date.setAlignment(com.badlogic.gdx.utils.Align.right);
+        messageRow.add(date).width(UiTheme.size("inbox.date.w")).padLeft(UiTheme.space("xs"));
+
+        // Sender, coloured by the category
+        VisLabel senderLabel = new VisLabel(MessageView.senderName(message), UiTheme.style("label.small"));
+        senderLabel.setEllipsis(true);
+        senderLabel.setColor(getCategoryColor(message.getCategory()));
+        messageRow.add(senderLabel).width(UiTheme.size("inbox.sender.w")).padLeft(UiTheme.space("sm"));
+
+        messageRow.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
-            }
-            
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 selectedMessage = message;
                 // Mark as read when clicked
                 if (message.getIsRead() == null || !message.getIsRead()) {
@@ -264,26 +307,10 @@ public class InboxScreenTable extends VisTable {
                 updateDynamicComponents();
             }
         });
-        titleButton.getLabel().setEllipsis(true);
-        titleButton.getLabelCell().minWidth(UiTheme.space("none")); // a Label's min width is its whole text
-        messageRow.add(titleButton).growX().minWidth(UiTheme.space("none")); // may shrink: the label ends in "..."
-        
-        // Date
-        String dateStr = LanguageModLoader.getValue("inbox_no_date");
-        if (message.getMessageTime() != null) {
-            dateStr = message.getMessageTime().format(dateFormatter);
-        }
-        messageRow.add(new VisLabel(dateStr)).width(UiTheme.size("col.number"));
-        
-        // Sender
-        VisLabel senderLabel = new VisLabel(MessageView.senderName(message));
-        senderLabel.setEllipsis(true);
-        senderLabel.setColor(getCategoryColor(message.getCategory()));
-        messageRow.add(senderLabel).width(UiTheme.size("col.number"));
-        
-        messagesListTable.add(messageRow).growX().pad(UiTheme.space("xxs")).row();
+
+        messagesListTable.add(messageRow).padBottom(UiTheme.space("xxs")).row();
     }
-    
+
     /** G-13: Accept / Decline buttons of a friendly invitation, or a line saying it is no longer open. */
     private VisTable invitationActions(Message message) {
         VisTable actions = new VisTable();

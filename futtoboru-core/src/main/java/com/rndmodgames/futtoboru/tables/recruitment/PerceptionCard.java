@@ -85,13 +85,16 @@ public final class PerceptionCard {
     public static VisTable card(GameSession session, String title, Player p, Perception.Report report,
             Runnable refresh) {
         boolean numbers = session.isPerceptionNumbers();
-        VisTable card = new VisTable(true);
+        // U-20: a card (the dress rims it), the title in the section font, a hairline under the title row
+        VisTable card = com.rndmodgames.futtoboru.tables.player.Cards.card();
         VisTable top = new VisTable(true);
-        VisLabel heading = new VisLabel(LanguageModLoader.format("perceive_card_title", title));
-        heading.setColor(UiTheme.color("text.heading"));
+        VisLabel heading = com.rndmodgames.futtoboru.tables.player.Cards.titleLabel(
+                LanguageModLoader.format("perceive_card_title", title));
         top.add(heading).left();
         top.add(toggle(session, refresh)).left().padLeft(UiTheme.space("lg"));
         card.add(top).left().colspan(2).row();
+        card.addSeparator().colspan(2);
+        card.row();
 
         VisLabel club = new VisLabel(LanguageModLoader.format("perceive_club_view", summary(report.consensus(), p,
                 numbers)));
@@ -108,9 +111,8 @@ public final class PerceptionCard {
         }
         card.add(groups).left().colspan(2).row();
 
-        VisLabel who = new VisLabel(text("perceive_observers"));
-        who.setColor(UiTheme.color("text.heading"));
-        card.add(who).left().colspan(2).row();
+        VisLabel who = com.rndmodgames.futtoboru.tables.player.Cards.titleLabel(text("perceive_observers"));
+        card.add(who).left().colspan(2).padTop(UiTheme.space("xs")).row();
         List<Perception.ObserverView> views = report.observers();
         if (views.isEmpty()) {
             card.add(new VisLabel(text("perceive_no_observers"))).left().colspan(2).row();
@@ -142,7 +144,8 @@ public final class PerceptionCard {
             if (e.getKey().group() != g) {
                 continue;
             }
-            t.add(new VisLabel(attributeLabel(e.getKey()))).left().width(UiTheme.size("col.label"));
+            t.add(com.rndmodgames.futtoboru.tables.player.Cards.dim(attributeLabel(e.getKey()))).left()
+                    .width(UiTheme.size("col.label"));
             VisLabel v = new VisLabel(attributeText(e.getValue(), numbers));
             if (!e.getValue().seen()) {
                 v.setColor(UiTheme.color("text.muted"));

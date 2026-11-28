@@ -51,4 +51,16 @@ class GameDressTest {
         assertTrue(sizes[2] > sizes[0]);
         assertTrue(sizes[3] < sizes[4] && sizes[4] < sizes[5]);
     }
+    @Test
+    void aVisUiSeparatorTakesTheHairlineStyle() {
+        // U-20 polish: VisUI's separator is 4 px thick and has no setStyle; the walker sets the 1 px hairline
+        com.kotcrab.vis.ui.widget.Separator.SeparatorStyle thick =
+                new com.kotcrab.vis.ui.widget.Separator.SeparatorStyle(null, 4);
+        com.kotcrab.vis.ui.widget.Separator.SeparatorStyle hairline =
+                new com.kotcrab.vis.ui.widget.Separator.SeparatorStyle(null, 1);
+        com.kotcrab.vis.ui.widget.Separator separator = new com.kotcrab.vis.ui.widget.Separator(thick);
+        assertTrue(GameDress.restyle(separator, hairline));
+        assertEquals(hairline, separator.getStyle());
+        assertEquals(1f, separator.getPrefHeight(), 0.001f);
+    }
 }

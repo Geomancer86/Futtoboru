@@ -110,6 +110,13 @@ class UiThemeTest {
     }
 
     @Test
+    void installClearsAColourOverrideLeftByAnEarlierBoot() {
+        UiTheme.setColorOverride(token -> new Color(Color.RED));
+        UiTheme.install(theme);
+        assertEquals(Color.WHITE, UiTheme.color("text.primary"));
+    }
+
+    @Test
     void unknownTokenThrowsWithClearMessage() {
         UiTheme.install(theme);
         IllegalArgumentException e = assertThrows(IllegalArgumentException.class, () -> UiTheme.color("text.primay"));

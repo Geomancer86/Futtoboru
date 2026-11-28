@@ -58,11 +58,11 @@ public class ArrangeFriendlyTable extends VisTable {
         groundSelectBox.setItems(text("friendly_ground_home"), text("friendly_ground_away"));
         this.row();
         this.add(text("friendly_ground")).left();
-        this.add(groundSelectBox).fill();
+        this.add(groundSelectBox).growX().minWidth(UiTheme.space("none"));
 
         this.row();
         this.add(text("friendly_opponent")).left();
-        this.add(opponentSelectBox).fill();
+        this.add(opponentSelectBox).growX().minWidth(UiTheme.space("none"));
 
         ChangeListener validate = new ChangeListener() {
             @Override
@@ -76,11 +76,11 @@ public class ArrangeFriendlyTable extends VisTable {
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.row();
-        this.add(hint).colspan(2).left().width(UiTheme.size("text.wrap.narrow"));
+        this.add(hint).colspan(2).left().growX(); // U-20 polish: wraps to the form's width
 
         statusLabel.setWrap(true);
         this.row();
-        this.add(statusLabel).colspan(2).left().width(UiTheme.size("text.wrap.narrow"));
+        this.add(statusLabel).colspan(2).left().growX();
 
         sendButton.addListener(new ChangeListener() {
             @Override
@@ -98,8 +98,8 @@ public class ArrangeFriendlyTable extends VisTable {
         });
 
         this.row().padTop(UiTheme.space("lg"));
-        this.add(sendButton).bottom();
-        this.add(clearButton).bottom();
+        this.add(sendButton).bottom().left();
+        this.add(clearButton).bottom().right();
         this.align(Align.top);
 
         updateDynamicComponents();

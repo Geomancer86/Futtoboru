@@ -154,9 +154,8 @@ public class ShortlistScreenTable extends VisTable {
                 "candidates_col_plays_for", "shortlist_col_source", "shortlist_col_suggested", "shortlist_col_since",
                 "candidates_col_view", "signing_col_offer", "shortlist_col_action" };
         for (String h : headers) {
-            VisLabel l = new VisLabel(text(h));
-            l.setColor(UiTheme.color("text.heading"));
-            rows.add(l).left();
+            // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
+            rows.add(new VisLabel(text(h))).left();
         }
         rows.row();
         if (list.isEmpty()) {
@@ -181,7 +180,7 @@ public class ShortlistScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            rows.add(name).left().width(UiTheme.size("col.label"));
+            rows.add(name).left().minWidth(UiTheme.size("col.label"));
             rows.add(new VisLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today))
                     : "-")).left();
             rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
@@ -197,7 +196,8 @@ public class ShortlistScreenTable extends VisTable {
             VisLabel view = new VisLabel(PerceptionCard.summary(Perception.report(save, p, game.random()).consensus(),
                     p, game.getSession().isPerceptionNumbers()));
             view.setColor(UiTheme.color("text.secondary"));
-            rows.add(view).left();
+            view.setWrap(true); // U-20: wrapped, so the offer and the buttons stay on screen
+            rows.add(view).left().width(UiTheme.size("col.wide"));
             Offer last = Signings.lastOffer(save, currentClub.getId(), e.getPlayer());
             VisTable offerCell = new VisTable(true);
             if (last != null) {

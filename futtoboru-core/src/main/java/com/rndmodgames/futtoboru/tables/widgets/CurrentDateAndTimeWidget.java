@@ -50,10 +50,9 @@ public class CurrentDateAndTimeWidget extends VisTable {
         
         // Date Value Label
         this.add(dateValueLabel).right();
-        this.row();
-        
-        // Time Value Label
-        this.add(timeValueLabel).right();
+
+        // U-20 polish: no time line. The game advances a day at a time (FuttoboruGameEngine.continueGame), so the
+        // clock always read the start hour ("4:00 AM"); add timeValueLabel back here when the game has times of day.
     }
 
     /** U-20h: the date in the theme's heading font, the time small and dim under it */

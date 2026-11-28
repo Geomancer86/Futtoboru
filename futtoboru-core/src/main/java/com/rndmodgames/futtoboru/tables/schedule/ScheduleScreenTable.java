@@ -5,6 +5,7 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.components.AutoFocusScrollPane;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.ui.UiTheme;
 
 /**
  * The Schedule screen (U-08): the club's calendar on the left, the form to arrange a friendly on the right.
@@ -22,11 +23,14 @@ public class ScheduleScreenTable extends VisTable {
 
         fixturesTable = new FixturesTable(game, this);
         AutoFocusScrollPane fixturesScrollPane = new AutoFocusScrollPane(fixturesTable);
+        fixturesScrollPane.setScrollingDisabled(true, false); // U-20 polish: the weeks fit the width, they scroll down
+        fixturesScrollPane.setFadeScrollBars(false);
         arrangeFriendlyTable = new ArrangeFriendlyTable(game, this);
 
         this.row();
         this.add(fixturesScrollPane).fill().expand();
-        this.add(arrangeFriendlyTable).top();
+        // U-20 polish: the form has a width of its own (its hint used to ask for 500 px and push the panel sideways)
+        this.add(arrangeFriendlyTable).top().width(UiTheme.size("schedule.form.w")).padLeft(UiTheme.space("md"));
     }
 
     public void updateDynamicComponents() {

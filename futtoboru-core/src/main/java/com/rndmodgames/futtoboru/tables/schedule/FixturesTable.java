@@ -51,7 +51,8 @@ public class FixturesTable extends VisTable {
         super(true);
         this.game = parent;
         this.parentTable = scheduleScreenTable;
-        this.add(matchListTable);
+        this.add(matchListTable).growX().top();
+        this.top();
     }
 
     public void updateDynamicComponents() {
@@ -63,14 +64,18 @@ public class FixturesTable extends VisTable {
         LocalDate today = save.getGameDate().toLocalDate();
         LocalDate firstMonday = today.with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY));
 
+        // U-20 polish: seven equal columns across the width, the day names left over their days, long lines wrap
         matchListTable.row();
         for (String key : DAY_KEYS) {
-            matchListTable.add(text(key));
+            VisLabel name = new VisLabel(text(key), UiTheme.style("label.small"));
+            name.setColor(UiTheme.color("text.secondary"));
+            matchListTable.add(name).left().uniformX().expandX().fillX().padBottom(UiTheme.space("xs"));
         }
         matchListTable.row();
         for (int i = 0; i < WEEKS * 7; i++) {
             LocalDate day = firstMonday.plusDays(i);
-            matchListTable.add(dayCell(day, today, matchesOn(day))).top().left();
+            matchListTable.add(dayCell(day, today, matchesOn(day))).top().left().uniformX().expandX().fill()
+                    .minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs"));
             if ((i + 1) % 7 == 0) {
                 matchListTable.row();
             }
@@ -102,7 +107,8 @@ public class FixturesTable extends VisTable {
     }
 
     private VisTable dayCell(LocalDate day, LocalDate today, List<Match> matches) {
-        VisTable cell = new VisTable(true);
+        VisTable cell = new VisTable();
+        cell.defaults().left().growX();
         cell.setTouchable(Touchable.enabled);
         cell.addListener(new ClickListener() {
             @Override
@@ -124,26 +130,35 @@ public class FixturesTable extends VisTable {
         cell.add(dateLabel).left();
         if (selected || day.equals(today)) {
             cell.row();
-            cell.add(new VisLabel(selected ? text("schedule_selected") : text("schedule_today"))).left();
+            cell.add(line(selected ? text("schedule_selected") : text("schedule_today"), "accent"));
         }
 
         for (Match match : matches) {
             cell.row();
-            cell.add(new VisLabel(typeLabel(match))).left();
+            cell.add(line(typeLabel(match), "text.secondary")).padTop(UiTheme.space("xxs"));
             cell.row();
-            cell.add(new VisLabel(opponentLine(match))).left();
+            cell.add(line(opponentLine(match), "text.primary"));
             if (NeutralVenues.isNeutral(match)) {
                 cell.row();
-                cell.add(neutralGroundThumb(match)).left();
+                cell.add(neutralGroundThumb(match)).left().fill(false, false);
             }
             cell.row();
-            cell.add(new VisLabel(stateLabel(match))).left();
+            cell.add(line(stateLabel(match), "text.secondary"));
         }
         cell.align(Align.topLeft);
         return cell;
     }
 
-    /** The day in a cell ({@code schedule_day_pattern}: "d MMM", numeric in Spanish). */
+    /** a line of a day: the small font, wrapped to the column */
+    private static VisLabel line(String text, String colorToken) {
+        VisLabel label = new VisLabel(text, UiTheme.style("label.small"));
+        label.setColor(UiTheme.color(colorToken));
+        label.setWrap(true);
+        label.setAlignment(Align.left);
+        return label;
+    }
+
+    /** The day in a cell({@code schedule_day_pattern}: "d MMM", numeric in Spanish). */
     private static DateTimeFormatter dayFormatter() {
         // U-12: month names in the game language; a bad pattern in a language file falls back to "d MMM"
         return GameFormat.formatter("schedule_day_pattern", "d MMM");

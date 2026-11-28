@@ -6,7 +6,6 @@ import java.util.Collections;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
-import com.kotcrab.vis.ui.widget.LinkLabel;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -98,13 +97,13 @@ public class MatchHistoryScreenTable extends VisTable {
         this.row().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("sm"));
         VisLabel headerLabel = new VisLabel(LanguageModLoader.getValue("match_history_title"));
         headerLabel.setFontScale(UiTheme.fontScale("title"));
-        this.add(headerLabel).colspan(5).padBottom(UiTheme.space("md"));
+        this.add(headerLabel).colspan(5).left().padBottom(UiTheme.space("md")); // U-20 polish: left, like every title
         
         // Column headers
         this.row().padBottom(UiTheme.space("xs"));
-        this.add(new VisLabel(LanguageModLoader.getValue("history_date"))).width(UiTheme.size("col.number"));
+        this.add(new VisLabel(LanguageModLoader.getValue("history_date"))).width(UiTheme.size("col.long")).left();
         this.add(new VisLabel(LanguageModLoader.getValue("history_home"))).expandX().left();
-        this.add(new VisLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.value"));
+        this.add(new VisLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.value")).center();
         this.add(new VisLabel(LanguageModLoader.getValue("history_away"))).expandX().left();
         this.add(new VisLabel("")).width(UiTheme.size("col.value"));
         
@@ -132,13 +131,15 @@ public class MatchHistoryScreenTable extends VisTable {
             String matchDate = match.getMatchDateTime() != null 
                 ? match.getMatchDateTime().format(dateFormatter) 
                 : LanguageModLoader.getValue("unknown");
-            this.add(new VisLabel(matchDate)).width(UiTheme.size("col.number"));
+            VisLabel dateLabel = new VisLabel(matchDate);
+            dateLabel.setColor(UiTheme.color("text.secondary"));
+            this.add(dateLabel).width(UiTheme.size("col.long")).left();
             
             // Home team, score and away team open the match result and report (G-03)
             this.add(matchLink(homeClub.getName(), match)).expandX().left();
             int homeGoals = match.getHomeGoals() != null ? match.getHomeGoals() : 0;
             int awayGoals = match.getAwayGoals() != null ? match.getAwayGoals() : 0;
-            this.add(matchLink(homeGoals + " - " + awayGoals, match)).width(UiTheme.size("col.value"));
+            this.add(matchLink(homeGoals + " - " + awayGoals, match)).width(UiTheme.size("col.value")).center();
             this.add(matchLink(awayClub.getName(), match)).expandX().left();
             // F-07: a match the ECS engine played can be watched again
             if (com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.canWatchAgain(match)) {
@@ -162,12 +163,34 @@ public class MatchHistoryScreenTable extends VisTable {
      * A link that opens the match. A LinkLabel without its own listener opens its text as a web address (VisUI's
      * default), so the row's links used to send "Preston North End" to the browser as well.
      */
-    private LinkLabel matchLink(String text, Match match) {
-        LinkLabel link = new LinkLabel(text);
-        link.setListener(new LinkLabel.LinkLabelListener() {
+    private VisLabel matchLink(String text, Match match) {
+        // U-20 polish: a plain label in the body font and text colour (a LinkLabel is drawn small and dim by the
+        // theme), clickable with the hand cursor; the row's hover band shows it can be clicked
+        VisLabel link = new VisLabel(text);
+        link.setColor(UiTheme.color("text.primary"));
+        link.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.enabled);
+        link.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ClickListener() {
             @Override
-            public void clicked(String url) {
+            public void clicked(com.badlogic.gdx.scenes.scene2d.InputEvent event, float x, float y) {
                 viewMatchDetails(match);
+            }
+
+            @Override
+            public void enter(com.badlogic.gdx.scenes.scene2d.InputEvent event, float x, float y, int pointer,
+                    Actor fromActor) {
+                super.enter(event, x, y, pointer, fromActor);
+                if (pointer == -1 && com.badlogic.gdx.Gdx.graphics != null) {
+                    com.badlogic.gdx.Gdx.graphics.setSystemCursor(com.badlogic.gdx.graphics.Cursor.SystemCursor.Hand);
+                }
+            }
+
+            @Override
+            public void exit(com.badlogic.gdx.scenes.scene2d.InputEvent event, float x, float y, int pointer,
+                    Actor toActor) {
+                super.exit(event, x, y, pointer, toActor);
+                if (pointer == -1 && com.badlogic.gdx.Gdx.graphics != null) {
+                    com.badlogic.gdx.Gdx.graphics.setSystemCursor(com.badlogic.gdx.graphics.Cursor.SystemCursor.Arrow);
+                }
             }
         });
         return link;

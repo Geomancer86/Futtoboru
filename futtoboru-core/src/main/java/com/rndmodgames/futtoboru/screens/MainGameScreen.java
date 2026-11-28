@@ -141,7 +141,14 @@ public class MainGameScreen implements Screen {
 
         // Initialize Toast Manager
         toastManager = new ToastManager(stage);
-        toastManager.setScreenPadding((int) UiTheme.size("toast.padX"), (int) UiTheme.size("toast.padY")); // hardcoded to let the toast show on not under the top menu, 
+        if (skin.isStock()) {
+            toastManager.setScreenPadding((int) UiTheme.size("toast.padX"), (int) UiTheme.size("toast.padY")); // below the top menu
+        } else {
+            // U-20 polish: a small panel at the bottom right, over the content panel's corner, clear of the top bar
+            toastManager.setAlignment(com.badlogic.gdx.utils.Align.bottomRight);
+            int inset = (int) (UiTheme.size("game.gap") * 3);
+            toastManager.setScreenPadding(inset, inset);
+        }
         toastManager.toFront(); // TODO FIX: showing the toast in front/foreground is not priority as they are mostly for debug
         
         //
@@ -338,9 +345,15 @@ public class MainGameScreen implements Screen {
      * Displays short toast
      */
     public void toastShort(String text) {
-        
-        // 
-        toastManager.show(text, 5);
+
+        if (skin != null && skin.toastStyle != null) {
+            // U-20 polish: the theme's panel and small text instead of VisUI's grey box
+            VisTable content = new VisTable();
+            content.add(new com.badlogic.gdx.scenes.scene2d.ui.Label(text, skin.smallTextStyle)).left();
+            toastManager.show(new com.kotcrab.vis.ui.widget.toast.Toast(skin.toastStyle, content), 5);
+        } else {
+            toastManager.show(text, 5);
+        }
         
         //
         toastManager.toFront();
