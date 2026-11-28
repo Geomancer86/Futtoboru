@@ -50,7 +50,15 @@ public class MatchResultScreenTable extends VisTable {
     /** G-03: show this played match (null: the current club's latest). */
     public void setSelectedMatch(Match match) {
         this.selectedMatch = match;
+        this.olderEngineNote = false;
     }
+
+    /** F-07: show "played with an older engine" over the report; cleared by the next {@link #setSelectedMatch}. */
+    public void setOlderEngineNote(boolean note) {
+        this.olderEngineNote = note;
+    }
+
+    private boolean olderEngineNote;
 
     public Match getSelectedMatch() {
         return selectedMatch;
@@ -186,6 +194,11 @@ public class MatchResultScreenTable extends VisTable {
         VisLabel reportHeading = new VisLabel(LanguageModLoader.getValue("match_report_heading"));
         reportHeading.setColor(UiTheme.color("text.heading"));
         this.add(reportHeading).row();
+        if (olderEngineNote) {
+            VisLabel note = new VisLabel(LanguageModLoader.getValue("match_older_engine"));
+            note.setColor(UiTheme.color("text.secondary"));
+            this.add(note).padTop(UiTheme.space("xs")).row();
+        }
         VisLabel headline = new VisLabel(report.getHeadline());
         headline.setFontScale(UiTheme.fontScale("subheading"));
         this.add(headline).padTop(UiTheme.space("xs")).row();

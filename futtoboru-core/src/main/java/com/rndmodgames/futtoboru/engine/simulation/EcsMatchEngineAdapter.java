@@ -119,6 +119,18 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands()));
     }
 
+    /** F-07: the match readied from tick 0 with its recorded orders queued (they apply at their own ticks). */
+    WatchedMatch replay(MatchFixture fixture, RandomSource rng,
+            List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands) {
+        Eleven home = Eleven.of(fixture.homeSheet(), fixture.home(), fixture);
+        Eleven away = Eleven.of(fixture.awaySheet(), fixture.away(), fixture);
+        EcsMatchEngine.Live live = engineFor(fixture).start(input(fixture, home, away), rng);
+        for (com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand c : commands) {
+            live.command(c);
+        }
+        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands()));
+    }
+
     private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r,
             List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands) {
         List<Integer> homeMinutes = new ArrayList<>();

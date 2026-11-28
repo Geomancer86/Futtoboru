@@ -1242,8 +1242,30 @@ public class MainMenuManager {
         return true;
     }
 
+    /**
+     * F-07: "Watch again" from the match history: the match replayed read-only; when its rebuild no longer plays to the
+     * saved result, the saved report is shown with a note instead.
+     */
+    public void watchAgain(com.rndmodgames.futtoboru.data.Match match) {
+        if (watchLauncher == null || !com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.canWatchAgain(match)) {
+            return;
+        }
+        com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.WatchSession session =
+                ((com.rndmodgames.futtoboru.game.Futtoboru) gameRef).getGameEngine().startRewatch(match);
+        if (session == null) {
+            matchResultScreenTable.setOlderEngineNote(true);
+            showMatchResult(match);
+            return;
+        }
+        watchLauncher.accept(session);
+    }
+
     /** The watched match is over: record it and show its result, as the top bar's Match Result does. */
     public void matchWatched(com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.WatchSession session) {
+        if (session.readOnly()) { // F-07: nothing to record, back to the match's report
+            showMatchResult(session.prepared().match());
+            return;
+        }
         ((com.rndmodgames.futtoboru.game.Futtoboru) gameRef).getGameEngine().finishWatch(session);
         if (topMenuTable != null) {
             topMenuTable.matchResultShown();
