@@ -499,18 +499,26 @@ def draw_pitch(cv: Canvas, sc: Scene):
     mx = (FAR_L + FAR_R) // 2
     cv.line(mx, sc.far_y(mx) + 1, W // 2, NEAR_Y - 2, line)
     # goals: posts, tape-or-bar crossbar, no nets (nets came in 1891)
+    # Each goal stands on its (receding) goal line: both post feet lie on that line, the far post is a
+    # little shorter than the near one (pitch width per row gives the depth scale) and the bar joins the tops.
+    def span(y):
+        lx, rx = sc.edges(y)
+        return rx - lx
+
     for side in (0, 1):
-        fx, fy = (FAR_L, sc.far_yl) if side == 0 else (FAR_R, sc.far_yr)
-        nx = 6 if side == 0 else W - 7
-        gx = (fx + nx) // 2
-        gy = (fy + NEAR_Y) // 2
-        w = 7
-        for dy in (-w, w):
-            px = gx + (dy * (nx - fx)) // (NEAR_Y - fy)
-            cv.vline(px, gy + dy // 2 - 11, gy + dy // 2, "white")
-        p0 = gx + (-w * (nx - fx)) // (NEAR_Y - fy)
-        p1 = gx + (w * (nx - fx)) // (NEAR_Y - fy)
-        cv.line(p0, gy - w // 2 - 11, p1, gy + w // 2 - 11, "white")
+        fx, fy = (FAR_L, sc.far_yl + 1) if side == 0 else (FAR_R, sc.far_yr + 1)
+        nx, ny = (6 if side == 0 else W - 7), NEAR_Y - 2
+        gy = (fy + ny) / 2
+        half = 7  # half the goal mouth, in rows along the goal line
+        tops = []
+        for py in (gy - half, gy + half):
+            px = fx + (py - fy) * (nx - fx) / (ny - fy)
+            h = 11 * span(py) / span(gy)
+            bx, by = round(px), round(py)
+            top = round(py - h)
+            cv.vline(bx, top, by, "white")
+            tops.append((bx, top))
+        cv.line(tops[0][0], tops[0][1], tops[1][0], tops[1][1], "white")
     # corner flags
     for x, y in ((FAR_L, sc.far_yl), (FAR_R, sc.far_yr), (6, NEAR_Y - 2), (W - 7, NEAR_Y - 2)):
         cv.vline(x, y - 5, y, "ink")
