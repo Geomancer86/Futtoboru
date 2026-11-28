@@ -148,6 +148,15 @@ Checked against the code on `b3/DOC-03-council-docs` (cut from develop 33db717f)
 - **NP-03 (press director):** a weekly budget and quiet weeks so the inbox does not flood: a cap on informational
   letters per week and a "quiet week" line when nothing happened. Rule: more systems, same cap. **Size:** S, after
   the play reports show whether the inbox is too full (PLAYTEST: decisions per week).
+- **NP-04 (regional papers, D37-2):** every country, region, state or city can have its own fictional paper with its
+  own regional personality and design: masthead name, typeface and rule style, column layout, tone (sober, partisan,
+  sensational), house phrases and dialect words, which clubs it favours and which rivals it needles, and how much
+  rumour it prints. A paper is data (`gamedata/<pack>/press/papers.json`: id, place id, founded/closed seasons,
+  personality, design tokens, phrase sets; `placeholder` until researched); `NewspaperView` draws a paper from its
+  design tokens instead of one fixed look. The player reads the paper of the club's place (and can open others'
+  back numbers); AI clubs' press coverage comes from the same papers (D31). New regions or countries add a paper by
+  data only (packs, mods). **Checks:** two papers covering the same match tell the same facts in different words;
+  no paper prints a fact that is not stored. **Size:** M (data + view), after NP-01.
 - **Data:** `gamedata/core/text/en/paper.json` (headline and rumour templates, `placeholder`; sourced period phrasing
   later); the existing newspapers in `recruitment/newspapers.json` are 14 real mastheads at `estimate` confidence,
   valid as advertising places, not as bylines. **AI side:** the paper is built from stored facts about every club, so
@@ -204,28 +213,11 @@ Checked against the code on `b3/DOC-03-council-docs` (cut from develop 33db717f)
   current SHA is green; `green/develop` moves; the rule text is the same in CLAUDE.md, BUILD.md, CODE_GUIDE.md.
   **Size:** M (Jenkinsfile; not a code lane).
 
-## Open questions (conflicts with existing decisions or facts; each with options and a recommendation)
-1. **Start date and "August" (D36-10).** The game starts 1 Apr 1888, the first League Saturday is 8 Sep, and
-   `PLAYTEST.md` said "1 Aug". Options: (A) keep 1 Apr and present the pre-season (FS-01 already does, plus practice
-   matches), (B) move the default start to 1 Aug 1888 (saves, contracts and many seeded tests pin 1 Apr; the 1 May
-   engagement calendar would start a season late), (C) both: start 1 Apr but "Continue to event" lands on 1 Aug.
-   **Recommend A** (as D36-10 says "keep the start date").
-2. **Masthead.** F-09 prints the real "The Athletic News" (`paper_name`) over generated text; the D36 review advises the
-   game's own masthead for invented content, real names only for sourced facts (adverts). Options: (A) keep it,
-   (B) rename to a fictional own masthead, (C) real name in the advert list only. **Recommend B** (generated
-   reports must not be attributed to a real paper; VISION "no imitation").
-3. **Saturday or Monday.** The D36 review calls it a Saturday paper; F-09 is a Monday paper. Options: (A) keep Monday
-   and extend it (NP-01), (B) move to Saturday evening, (C) both (a short Saturday digest, a long Monday paper).
-   **Recommend A** (no duplicate; I have not sourced which day 1888 football papers appeared on, so I make no era claim).
-4. **Fade shape (D36-11).** Options: (A) full strength until 1 May 1889, then 0 (matches D36's wording), (B) linear
-   fade over 1888-89, (C) keep for every season (CI-D11 B, rejected). **Recommend A.**
-5. **Overrule scope (D36-8).** It amends G-01 and agrees with the sourced "committee picks" in
-   `RECRUITMENT_AND_TRIALS.md` §1. Options: (A) every club's sheet is ratified the same way, (B) the player's club only,
-   (C) also ratify nothing in the first season month. **Recommend A with C's grace** (new players are never
-   overruled before the committee has met; AI symmetry, D31).
-6. **Secretary-only vs the job system (D36-9 vs J-01, G-05).** Dismissal puts the player on a Job Board of manager,
-   director and scout posts. Options: (A) the board lists secretary / secretary-manager posts only, (B) dismissal ends
-   the career with a "new club" pick, (C) keep manager posts for the job seeker only. **Recommend A.**
-7. **Pace target vs script length.** VISION says a season is about four 30-minute sittings; PLAYTEST allows 30-60
-   minutes per sitting while bugs are found. Options: (A) keep both and tighten PLAYTEST once two clean sittings
-   exist, (B) cap PLAYTEST at 30 now. **Recommend A.**
+## Answered (D37, producer 2026-11-28)
+1. Start date: keep 1 Apr 1888 and present the pre-season (FS-01 + dated practice matches).
+2. Masthead: the game's own fictional mastheads, one per place (see NP-04); real paper names only as advert places.
+3. Paper day: keep Monday and extend it (NP-01).
+4. D19-1 fade: full strength until the 1 May 1889 rollover, then 0.
+5. Overrule: every club's sheet is ratified the same way (D31), with no overrule in the first month of the season.
+6. Job Board: secretary and secretary-manager posts only; `professions.json` makes `secretary` selectable.
+7. Sitting length: PLAYTEST allows 30-60 min until two clean sittings, then 30 (VISION target).
