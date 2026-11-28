@@ -94,6 +94,8 @@ public final class ShellSkin implements Disposable {
 
     public final Drawable backdrop;
     public final Drawable panel;
+    /** the panel of a dialog or window over a screen: as {@link #panel} but opaque, so nothing behind reads through */
+    public final Drawable dialogPanel;
     public final Drawable card;
     public final Drawable rule;
     /** a veil in the background colour, opaque on the left and clear on the right (keeps a left column readable) */
@@ -237,6 +239,7 @@ public final class ShellSkin implements Disposable {
         if (stock) {
             backdrop = tint(theme.background);
             panel = vis.getDrawable("window");
+            dialogPanel = panel;
             card = vis.newDrawable("white", alpha(theme.panel, theme.panelAlpha));
             pads(card, 10, 10, 10, 10);
             rule = vis.newDrawable("white", alpha(theme.border, theme.borderAlpha));
@@ -259,8 +262,9 @@ public final class ShellSkin implements Disposable {
             linkStyle = vis.get(LinkLabelStyle.class);
         } else {
             backdrop = new TextureRegionDrawable(new TextureRegion(backdropTexture()));
-            panel = panelPatch(theme.shadow);
-            card = panelPatch(0f);
+            panel = panelPatch(theme.shadow, theme.panelAlpha);
+            dialogPanel = panelPatch(theme.shadow, 1f);
+            card = panelPatch(0f, theme.panelAlpha);
             rule = new TextureRegionDrawable(new TextureRegion(ruleTexture()));
             sideVeil = new TextureRegionDrawable(new TextureRegion(sideVeilTexture()));
             vignette = new TextureRegionDrawable(new TextureRegion(vignetteTexture()));
@@ -304,10 +308,11 @@ public final class ShellSkin implements Disposable {
 
         windowStyle = new WindowStyle(vis.get(WindowStyle.class));
         if (!stock) {
-            windowStyle.background = panel;
+            windowStyle.background = dialogPanel;
             windowStyle.titleFont = headingFont;
             windowStyle.titleFontColor = new Color(theme.accent);
-            windowStyle.stageBackground = tint(alpha(Color.BLACK, theme.scrim));
+            // the scrim: black on the dark themes, the ink on the paper of a light one
+            windowStyle.stageBackground = tint(alpha(light() ? theme.text : Color.BLACK, theme.scrim));
         }
 
         buttonFocusStyle = focusOf(buttonStyle, Rank.PLAIN);
@@ -662,6 +667,34 @@ public final class ShellSkin implements Disposable {
         }
         tag.add(new Label(word, danger ? smallDangerStyle : smallAccentStyle));
         return tag;
+    }
+
+    /**
+     * A club badge of {@code size}: the initials in {@code style} on the round {@link #badge}. Three letters ("WBA")
+     * are drawn smaller so they stay inside the ring; one or two keep the style's size.
+     */
+    public Table badge(String initials, LabelStyle style, float size) {
+        Table badge = new Table();
+        badge.setBackground(this.badge);
+        Label label = new Label(initials == null ? "" : initials, style);
+        float scale = badgeFontScale(label.getPrefWidth(), size);
+        if (scale < 1f) {
+            label.setFontScale(scale);
+        }
+        badge.add(label);
+        return badge;
+    }
+
+    /** the share of a badge's width its initials may take (inside the ring, with a little air) */
+    static final float BADGE_TEXT_SHARE = 0.68f;
+
+    /** the font scale that fits text {@code textWidth} wide in a badge {@code size} across: 1 when it fits already */
+    static float badgeFontScale(float textWidth, float size) {
+        float room = size * BADGE_TEXT_SHARE;
+        if (textWidth <= room || textWidth <= 0f) {
+            return 1f;
+        }
+        return Math.max(0.5f, room / textWidth);
     }
 
     /** U-20d: the changed-from-default dot of a settings row (hide it, the space stays) */
@@ -1027,7 +1060,7 @@ public final class ShellSkin implements Disposable {
     }
 
     /** a panel with a soft shadow (0: a flat card), a hairline rim and a fainter inner hairline */
-    private NinePatchDrawable panelPatch(float shadow) {
+    private NinePatchDrawable panelPatch(float shadow, float bodyAlpha) {
         final float sh = shadow;
         final float r = theme.radius;
         final float bw = theme.borderWidth;
@@ -1049,7 +1082,7 @@ public final class ShellSkin implements Disposable {
                     alpha(shade, a));
         }
 
-        Color body = alpha(theme.panel, theme.panelAlpha);
+        Color body = alpha(theme.panel, bodyAlpha);
         p.setBlending(Pixmap.Blending.None);
         paint(p, rounded(bx, by, bwid, bh, r), alpha(Color.BLACK, 0f));
         p.setBlending(Pixmap.Blending.SourceOver);

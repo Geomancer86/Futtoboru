@@ -256,9 +256,8 @@ public class LoadGameDialog extends VisDialog {
         if (save.isLoadable()) {
             VisTable head = new VisTable();
             String club = save.getClub();
-            Table badge = new Table();
-            badge.setBackground(skin.badge);
-            badge.add(new Label(MenuScreen.initials(club != null ? club : save.getManager()), skin.headingStyle));
+            Table badge = skin.badge(MenuScreen.initials(club != null ? club : save.getManager()), skin.headingStyle,
+                    UiTheme.size("load.badge"));
             head.add(badge).size(UiTheme.size("load.badge")).padRight(UiTheme.space("md"));
             VisTable who = new VisTable();
             who.defaults().left();

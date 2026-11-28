@@ -32,6 +32,8 @@ import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.NewGameClubs;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
 
 /**
@@ -137,6 +139,54 @@ public final class NewCareerBuilder {
                     .add(competition.getName());
         }
         return new CountryOption(country, clubs.size(), playersOf(clubs), leagues, cups);
+    }
+
+    /**
+     * The country the new-manager form starts on: the first country of the career (the starting one, England for
+     * 1888-89), else the season's first, else the data's default country, else the first in the list.
+     */
+    public static Country birthCountry(List<Country> chosen, Season season, List<Country> all) {
+        if (chosen != null) {
+            for (Country country : chosen) {
+                if (country != null && all.contains(country)) {
+                    return country;
+                }
+            }
+        }
+        if (season != null && season.getCountries() != null) {
+            for (Country country : season.getCountries()) {
+                if (country != null && all.contains(country)) {
+                    return country;
+                }
+            }
+        }
+        for (Country country : all) {
+            if (Boolean.TRUE.equals(country.getDefaultCountry())) {
+                return country;
+            }
+        }
+        return all.isEmpty() ? null : all.get(0);
+    }
+
+    /**
+     * The towns of a country for the place of birth, in data order: the {@code places} of its areas
+     * ({@code areas.json}), each once; empty when the data has none.
+     */
+    public List<String> towns(Country country) {
+        if (country == null || country.getDataId() == null) {
+            return Collections.emptyList();
+        }
+        GameData data = database().getGameData();
+        if (data == null) {
+            return Collections.emptyList();
+        }
+        Set<String> out = new LinkedHashSet<>();
+        for (DataRecord area : data.all(GameData.AREA)) {
+            if (country.getDataId().equals(area.ref("country"))) {
+                out.addAll(area.strs("places"));
+            }
+        }
+        return new ArrayList<>(out);
     }
 
     /** the competitions the clubs of these countries play in (a club of the country takes part), data order */

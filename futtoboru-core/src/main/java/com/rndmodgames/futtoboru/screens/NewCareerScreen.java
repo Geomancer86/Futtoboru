@@ -97,6 +97,8 @@ public class NewCareerScreen implements Screen {
     private final VisTextField lastNameField = new VisTextField();
     private final VisTextField birthDateField = new VisTextField();
     private final CountryAndCitySelectBox placeOfBirth;
+    /** the country of birth the form last defaulted to (it follows the career's countries until the player picks) */
+    private Country birthDefault;
     private Label formErrors;
 
     // the widgets of the last build
@@ -111,7 +113,7 @@ public class NewCareerScreen implements Screen {
         this.stage = new Stage(UiScale.newViewport());
         this.skin = ShellSkin.acquire();
         this.builder = new NewCareerBuilder(game);
-        this.placeOfBirth = new CountryAndCitySelectBox(game.getSession().database().getCountries());
+        this.placeOfBirth = new CountryAndCitySelectBox(game.getSession().database().getCountries(), builder::towns);
 
         seasons = builder.seasons();
         managers = builder.savedManagers();
@@ -400,6 +402,13 @@ public class NewCareerScreen implements Screen {
         form.add(lastNameField).width(fieldWidth).padBottom(UiTheme.space("md")).row();
         form.add(new Label(text("newcareer_birth_date"), skin.smallDimStyle)).colspan(2).row();
         form.add(birthDateField).width(fieldWidth).colspan(2).padBottom(UiTheme.space("md")).row();
+        Country home = NewCareerBuilder.birthCountry(choices.countries(), choices.season(),
+                game.getSession().database().getCountries());
+        if (home != null && home != birthDefault
+                && (birthDefault == null || placeOfBirth.getSelectedCountry() == birthDefault)) {
+            placeOfBirth.selectCountry(home);
+            birthDefault = home;
+        }
         form.add(new Label(text("place_of_birth"), skin.smallDimStyle)).colspan(2).row();
         form.add(placeOfBirth).colspan(2).padBottom(UiTheme.space("md")).row();
 
@@ -469,8 +478,13 @@ public class NewCareerScreen implements Screen {
     // step 4: background, starting country, starting club
     private void buildStart(Table content) {
         content.add(caption("newcareer_background")).padBottom(UiTheme.space("xs")).row();
+        // left-aligned rows filled up to the content width, the same gap across and down
+        float gap = UiTheme.space("xs");
+        float room = UiTheme.size("newcareer.content.w");
         VisTable chips = new VisTable();
         chips.left();
+        VisTable line = null;
+        float used = 0f;
         List<Profession> professions = builder.professions();
         for (int i = 0; i < professions.size(); i++) {
             final Profession profession = professions.get(i);
@@ -484,10 +498,15 @@ public class NewCareerScreen implements Screen {
                 fitClub();
                 rebuildLater();
             }));
-            chips.add(chip).padRight(UiTheme.space("xs")).padBottom(UiTheme.space("xs"));
-            if (i % 4 == 3) {
-                chips.row();
+            float width = chip.getPrefWidth();
+            if (line == null || used + gap + width > room) {
+                line = new VisTable();
+                line.left();
+                chips.add(line).left().padBottom(gap).row();
+                used = 0f;
             }
+            line.add(chip).left().padLeft(used > 0f ? gap : 0f);
+            used += (used > 0f ? gap : 0f) + width;
         }
         content.add(chips).left().row();
         if (choices.profession() != null) {
@@ -551,9 +570,7 @@ public class NewCareerScreen implements Screen {
                 fillSummary();
             });
             card.setName("club:" + club.getDataId());
-            Table badge = new Table();
-            badge.setBackground(skin.badge);
-            badge.add(new Label(MenuScreen.initials(club.getName()), skin.smallAccentStyle));
+            Table badge = skin.badge(MenuScreen.initials(club.getName()), skin.smallAccentStyle, badgeSize);
             card.add(badge).size(badgeSize).padRight(UiTheme.space("sm"));
             Label name = new Label(club.getName(), skin.smallTextStyle);
             name.setWrap(true);

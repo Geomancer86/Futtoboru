@@ -3,7 +3,9 @@ package com.rndmodgames.components;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
+import java.util.function.Function;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.files.FileHandle;
@@ -17,130 +19,133 @@ import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.State;
 import com.rndmodgames.localization.LanguageModLoader;
 
+/**
+ * The place of birth: a country, then a place in it. The second box holds the country's provinces when
+ * {@code mods/states/<country>.txt} lists them (labelled "Province"), else its towns from the game data (labelled
+ * "Town"); with neither, the second box is hidden.
+ */
 public class CountryAndCitySelectBox extends VisTable {
 
     private Country selectedCountry;
     private State selectedState;
     private City selectedCity;
-    
+
+    private final VisSelectBox<Country> countrySelectBox = new VisSelectBox<>();
+    private final VisSelectBox<State> stateSelectBox = new VisSelectBox<>();
+    private final VisLabel stateLabel = new VisLabel("");
+    private final Function<Country, List<String>> towns;
+
+    /** a selector over these countries, without towns (provinces from the states files only) */
+    public CountryAndCitySelectBox(List<Country> countries) {
+        this(countries, null);
+    }
+
     /**
-     * Creates a Country and City Selector based on SelectBox and Automatic
-     *  Loading of Countries and Cities
+     * A selector over these countries; {@code towns} gives a country's towns (data order) for countries without a
+     * states file, may be null.
      */
-    public CountryAndCitySelectBox(List<Country> countries){
+    public CountryAndCitySelectBox(List<Country> countries, Function<Country, List<String>> towns) {
 
         // This enables the automatic component spacing
         super(true);
-        
-        
+        this.towns = towns;
+
         VisLabel countryLabel = new VisLabel(LanguageModLoader.getValue("country"));
-        VisLabel stateLabel = new VisLabel(LanguageModLoader.getValue("state"));
-        
-        VisSelectBox<Country> countrySelectBox = new VisSelectBox<>();
-        VisSelectBox<State> stateSelectBox = new VisSelectBox<>();
 
-        /**
-         * Load the list of Countries from the game data and Load the SelectBox
-         * 
-         *  - The City SelectBox will be automatically filled with the right Cities for each Country
-         */
-        List<Country> availableCountries = new ArrayList<>(countries);
-
-        /**
-         * Load Countries Select Box
-         */
-        countrySelectBox.setItems(availableCountries.toArray(new Country[availableCountries.size()]));
-        
-        /**
-         * Countries Select Box Listener
-         */
+        countrySelectBox.setItems(countries.toArray(new Country[countries.size()]));
         countrySelectBox.addListener(new ChangeListener() {
-            
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                
-                // The selected Country
-                selectedCountry = countrySelectBox.getSelected();
-
-                /**
-                 * Search for the Country States txt file
-                 */
-                FileHandle statesTxt = Gdx.files.internal("mods/states/" + selectedCountry.getCommonName().toLowerCase() + ".txt");
-                List<State> availableStates = new ArrayList<>();
-
-                if (statesTxt.exists()){
-                    BufferedReader reader = new BufferedReader(statesTxt.reader());
-                    
-                    String line;
-                    
-                    try {
-                        line = reader.readLine();
-
-                        // Use # symbol as starting for comment (to enable or disable available resolutions)
-                        while (line != null) {
-                            
-                            if (!line.startsWith("#")) {
-
-                                String [] splitted = line.split(",");
-                                
-                                /**
-                                 * Country Format
-                                 * 
-                                 *  # COLUMNS
-                                 *  # id, common name
-                                 */
-                                State state = new State();
-                                
-                                state.setId(Long.valueOf(splitted[0]));
-                                state.setName(splitted[1]);
-                                
-                                availableStates.add(state);
-                            }
-                            
-                            line = reader.readLine();
-                        }
-                        
-                    } catch (IOException e) {
-                        // TODO: If error, restore default resolutions.txt file
-                    }
-                    
-                } else {
-                    // TODO: If file doesn't exist, restore from default
-                }
-                
-                if (availableStates != null && !availableStates.isEmpty()) {
-                    // State Select Box
-                    stateSelectBox.setItems(availableStates.toArray(new State[availableStates.size()]));
-
-                    // hacky
-                    stateSelectBox.setSelectedIndex(1);
-                    stateSelectBox.setSelectedIndex(0);
-                } else {
-                    
-                    stateSelectBox.clearItems();
-                }
+                fillPlaces(countrySelectBox.getSelected());
             }
         });
-        
+
         stateSelectBox.addListener(new ChangeListener() {
-            
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                
-                // The selected State
                 selectedState = stateSelectBox.getSelected();
-
             }
         });
-        
-        // hacky
-        countrySelectBox.setSelectedIndex(1);
-        countrySelectBox.setSelectedIndex(0);
-        
+
         super.add(countryLabel);
         super.add(countrySelectBox);
         super.add(stateLabel);
         super.add(stateSelectBox).grow();
+
+        if (!countries.isEmpty()) {
+            fillPlaces(countries.get(0));
+        }
+    }
+
+    /** selects this country (when listed) and its first province or town */
+    public void selectCountry(Country country) {
+        if (country == null) {
+            return;
+        }
+        if (countrySelectBox.getSelected() == country) {
+            fillPlaces(country);
+        } else {
+            countrySelectBox.setSelected(country);
+        }
+    }
+
+    /** the second box for this country: provinces, else towns, else hidden; the first entry selected */
+    private void fillPlaces(Country country) {
+        selectedCountry = country;
+        List<State> places = provinces(country);
+        String labelKey = "place_province";
+        if (places.isEmpty()) {
+            labelKey = "place_town";
+            long id = 1;
+            for (String town : towns != null && country != null ? towns.apply(country)
+                    : Collections.<String>emptyList()) {
+                State state = new State();
+                state.setId(id++);
+                state.setName(town);
+                places.add(state);
+            }
+        }
+        boolean any = !places.isEmpty();
+        stateLabel.setText(LanguageModLoader.getValue(labelKey));
+        stateLabel.setVisible(any);
+        stateSelectBox.setVisible(any);
+        if (any) {
+            stateSelectBox.setItems(places.toArray(new State[places.size()]));
+            stateSelectBox.setSelectedIndex(0);
+            selectedState = stateSelectBox.getSelected();
+        } else {
+            stateSelectBox.clearItems();
+            selectedState = null;
+        }
+        invalidateHierarchy();
+    }
+
+    /** the provinces of {@code mods/states/<country>.txt} ("id,name" lines, # for comments), or an empty list */
+    private static List<State> provinces(Country country) {
+        List<State> out = new ArrayList<>();
+        if (country == null || country.getCommonName() == null) {
+            return out;
+        }
+        FileHandle statesTxt = Gdx.files.internal("mods/states/" + country.getCommonName().toLowerCase() + ".txt");
+        if (!statesTxt.exists()) {
+            return out;
+        }
+        try (BufferedReader reader = new BufferedReader(statesTxt.reader())) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                if (line.startsWith("#") || line.isBlank()) {
+                    continue;
+                }
+                String[] splitted = line.split(",");
+                State state = new State();
+                state.setId(Long.valueOf(splitted[0].trim()));
+                state.setName(splitted[1].trim());
+                out.add(state);
+            }
+        } catch (IOException | RuntimeException e) {
+            out.clear();
+        }
+        return out;
     }
 
     public Country getSelectedCountry() {

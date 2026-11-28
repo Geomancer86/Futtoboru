@@ -276,10 +276,8 @@ public class MenuScreen implements Screen {
             card.add(skin.heading(text("menu_last_career"))).growX().colspan(2).padBottom(UiTheme.space("md")).row();
 
             String club = latest.getClub();
-            Table badge = new Table();
-            badge.setBackground(skin.badge);
-            badge.add(new Label(initials(club != null ? club : latest.getManager()), skin.headingStyle));
             float size = UiTheme.size("menu.badge");
+            Table badge = skin.badge(initials(club != null ? club : latest.getManager()), skin.headingStyle, size);
             card.add(badge).size(size).padRight(UiTheme.space("md"));
 
             VisTable who = new VisTable();

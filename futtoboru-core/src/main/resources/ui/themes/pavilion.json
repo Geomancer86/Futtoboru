@@ -14,6 +14,6 @@
     "body": "fonts/inter/Inter-Variable.ttf", "bodySize": 15, "smallSize": 13,
     "heading": "fonts/cinzel/Cinzel-Variable.ttf", "headingSize": 19, "titleSize": 28, "displaySize": 64
   },
-  "radius": 2, "border": 1, "shadow": 8, "scrim": 0.55,
+  "radius": 2, "border": 1, "shadow": 8, "scrim": 0.62,
   "motion": { "fast": 0.15, "normal": 0.28 }
 }
