@@ -91,3 +91,5 @@
 - 2026-11-28 · DONE · G-10 finish · 05e59319: fan meter moves with appearances, goals, derby goals, cup runs, absences; Player detail bar, squad Fans column; saved. Fan rules ids 1062-1071.
 - 2026-11-28 · DONE · bundles · 875c2bd1: duplicate keys removed (quit_game, equipment, wood, orc); `BundleDuplicateKeysTest`.
 - 2026-11-28 · DONE · G-13 rework · fe0e38fd: AI invitations to the player's club (Accept/Decline, lapse 2 days before), visitors' guarantee on every friendly (data in economy.json), no inbox letters for AI-v-AI friendlies. Finances-screen rows follow as G-13b.
+- 2026-11-28 · DONE · G-13b · 7bc342c4: Finances screen rows "Friendly guarantees received/paid" (season, month); `FriendlyGuaranteeTotalsTests`.
+- 2026-11-28 · CLAIM · D36 queue (single-thread, Sonnet, unit tests only): PT-01 docs/PLAYTEST.md -> LP-01 -> FS-01 -> CAL-00.
