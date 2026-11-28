@@ -7,6 +7,10 @@ import java.util.Locale;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.kotcrab.vis.ui.VisUI;
+import com.kotcrab.vis.ui.widget.LinkLabel;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -112,6 +116,14 @@ public class PlayerDetailScreenTable extends VisTable {
         contentTable.row();
         contentTable.add(playerNameLabel).colspan(2).center().padBottom(UiTheme.space("lg"));
         contentTable.row();
+
+        // F-17: header, season block and match log
+        buildHeaderSection();
+        contentTable.row();
+        buildSeasonSection();
+        contentTable.row();
+        contentTable.addSeparator().colspan(2).pad(UiTheme.space("sm"));
+        contentTable.row();
         
         // Player Information Section
         buildInfoSection();
@@ -149,6 +161,12 @@ public class PlayerDetailScreenTable extends VisTable {
             return;
         }
 
+        // Technical Attributes Section
+        buildTechnicalAttributesSection();
+        contentTable.row();
+        contentTable.addSeparator().colspan(2).pad(UiTheme.space("sm"));
+        contentTable.row();
+        
         // Physical Attributes Section
         buildPhysicalAttributesSection();
         contentTable.row();
@@ -157,12 +175,6 @@ public class PlayerDetailScreenTable extends VisTable {
         
         // Mental Attributes Section
         buildMentalAttributesSection();
-        contentTable.row();
-        contentTable.addSeparator().colspan(2).pad(UiTheme.space("sm"));
-        contentTable.row();
-        
-        // Technical Attributes Section
-        buildTechnicalAttributesSection();
         contentTable.row();
         contentTable.addSeparator().colspan(2).pad(UiTheme.space("sm"));
         contentTable.row();
@@ -184,19 +196,6 @@ public class PlayerDetailScreenTable extends VisTable {
         long age = ChronoUnit.YEARS.between(currentPlayer.getPerson().getBirthDate(), 
             futtoboru.getSession().getGame().getGameDate());
         
-        // F-10: pixel portrait from his id and club kit
-        String portraitClub = null;
-        if (currentPlayer.getPerson().getCurrentClubId() != null && futtoboru.getSession().getGame() != null) {
-            com.rndmodgames.futtoboru.data.Club pc = futtoboru.getSession().getGame().getClubById(
-                currentPlayer.getPerson().getCurrentClubId());
-            portraitClub = pc == null ? null : pc.getDataId();
-        }
-        int portraitScale = (int) UiTheme.size("portrait.detail.scale");
-        infoTable.row();
-        infoTable.add(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(currentPlayer.getPerson().getId(),
-                currentPlayer.getPerson().getDataId(), portraitClub, portraitScale))
-            .colspan(2).left().size(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.W * portraitScale,
-                com.rndmodgames.futtoboru.ui.gfx.PortraitArt.H * portraitScale).padBottom(UiTheme.space("xs"));
         infoTable.row();
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_name"))).left().width(UiTheme.size("col.label"));
         infoTable.add(new VisLabel(currentPlayer.getPerson().getName() + " " + currentPlayer.getPerson().getLastname())).left();
@@ -764,22 +763,16 @@ public class PlayerDetailScreenTable extends VisTable {
         }
         VisLabel valueLabel = new VisLabel(valueText);
         
-        // Color coding for exceptional attributes (20+)
-        if (currentValue != null && currentValue >= 20) {
-            valueLabel.setColor(UiTheme.color("rating.exceptional")); // Gold for exceptional (20+)
-        } else if (currentValue != null && currentValue >= 18) {
-            valueLabel.setColor(UiTheme.color("rating.excellent")); // Green for excellent (18-19)
-        } else if (currentValue != null && currentValue >= 15) {
-            valueLabel.setColor(UiTheme.color("rating.good")); // Light green for good (15-17)
-        } else if (currentValue != null && currentValue >= 12) {
-            valueLabel.setColor(UiTheme.color("rating.average")); // White for average (12-14)
-        } else if (currentValue != null && currentValue >= 9) {
-            valueLabel.setColor(UiTheme.color("rating.below")); // Orange for below average (9-11)
-        } else if (currentValue != null) {
-            valueLabel.setColor(UiTheme.color("rating.poor")); // Red for poor (3-8)
-        }
-        
+        valueLabel.setColor(UiTheme.color(PlayerDetailData.bandToken(currentValue)));
+
         table.add(valueLabel).left().width(UiTheme.size("col.value"));
+
+        // F-17: the bar, in the colour of the value band
+        float barW = UiTheme.size("attr.bar.w");
+        VisTable bar = new VisTable();
+        bar.add(new Image(VisUI.getSkin().newDrawable("white", UiTheme.color(PlayerDetailData.bandToken(currentValue)))))
+                .size(Math.max(1f, barW * PlayerDetailData.barFraction(currentValue)), UiTheme.size("attr.bar.h")).left();
+        table.add(bar).left().width(barW);
         
         // Change indicator (30-day tracking)
         String changeText = formatAttributeChange(attributeKey, currentValue);
@@ -889,6 +882,157 @@ public class PlayerDetailScreenTable extends VisTable {
         case 4: return "state.warning";
         default: return "state.winner";
         }
+    }
+
+    /** F-17: portrait, name, age, position, club with its kit swatch, contract status and the fans' tier. */
+    private void buildHeaderSection() {
+        VisTable header = new VisTable(true);
+        com.rndmodgames.futtoboru.data.Person person = currentPlayer.getPerson();
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = squadOf(currentPlayer);
+        String clubDataId = club == null ? null : club.getDataId();
+        int scale = (int) UiTheme.size("portrait.detail.scale");
+        header.add(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(person.getId(), person.getDataId(), clubDataId, scale))
+                .size(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.W * scale,
+                        com.rndmodgames.futtoboru.ui.gfx.PortraitArt.H * scale).top().padRight(UiTheme.space("md"));
+
+        VisTable text = new VisTable(true);
+        VisLabel name = new VisLabel(person.getName() + " " + person.getLastname());
+        name.setFontScale(UiTheme.fontScale("title"));
+        text.add(name).left();
+        text.row();
+        long age = ChronoUnit.YEARS.between(person.getBirthDate(), save.getGameDate());
+        String position = currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")
+                : LanguageModLoader.getValue(currentPlayer.getPosition().labelKey());
+        text.add(new VisLabel(LanguageModLoader.format("player_age_years", age) + "  /  " + position)).left();
+        text.row();
+        VisTable clubLine = new VisTable(true);
+        if (club != null) {
+            Color c = com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable.kitColour(club,
+                    save.getGameDate().toLocalDate());
+            clubLine.add(new Image(VisUI.getSkin().newDrawable("white", c))).size(UiTheme.size("swatch"));
+            clubLine.add(new VisLabel(club.getName())).left();
+        } else {
+            clubLine.add(new VisLabel(LanguageModLoader.getValue("not_available"))).left();
+        }
+        text.add(clubLine).left();
+        text.row();
+        text.add(new VisLabel(contractSummary(club))).left();
+        text.row();
+        int tier = com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(currentPlayer, club);
+        VisLabel badge = new VisLabel(LanguageModLoader.getValue("player_fan_tier") + " "
+                + LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(tier)));
+        badge.setColor(UiTheme.color(fanTierColor(tier)));
+        text.add(badge).left();
+        header.add(text).left().top();
+        contentTable.add(header).colspan(2).left().pad(UiTheme.space("sm"));
+    }
+
+    /** The contract line: the type and pay from the club's contract, or "no contract". */
+    private String contractSummary(com.rndmodgames.futtoboru.data.Club club) {
+        String info = LanguageModLoader.getValue("player_no_contract");
+        if (club != null) {
+            com.rndmodgames.futtoboru.data.PlayerContract contract = club.getContractForPlayer(
+                    currentPlayer.getId() != null ? currentPlayer.getId() : currentPlayer.getPerson().getId());
+            if (contract != null) {
+                info = LanguageModLoader.format("player_contract_summary",
+                        LanguageModLoader.getValue(com.rndmodgames.futtoboru.data.ContractType.labelKey(contract.getContractType())),
+                        com.rndmodgames.futtoboru.engine.contracts.ContractManager.terms(contract));
+            }
+        }
+        return info;
+    }
+
+    /** F-17: apps, goals, average rating, the last ratings as bars, and the match log (a row opens the match). */
+    private void buildSeasonSection() {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = squadOf(currentPlayer);
+        VisTable block = new VisTable(true);
+        block.add(new VisLabel(LanguageModLoader.getValue("player_season_block"))).colspan(3).left().padBottom(UiTheme.space("xs"));
+        block.row();
+        PlayerDetailData.Season season = PlayerDetailData.season(club, currentPlayer, save.getGameDate().toLocalDate());
+        block.add(new VisLabel(LanguageModLoader.getValue("player_season_apps"))).left().width(UiTheme.size("col.label"));
+        block.add(new VisLabel(String.valueOf(season.apps))).left().colspan(2);
+        block.row();
+        block.add(new VisLabel(LanguageModLoader.getValue("player_season_goals"))).left().width(UiTheme.size("col.label"));
+        block.add(new VisLabel(String.valueOf(season.goals))).left().colspan(2);
+        block.row();
+        block.add(new VisLabel(LanguageModLoader.getValue("player_season_rating"))).left().width(UiTheme.size("col.label"));
+        VisLabel avg = new VisLabel(season.average > 0 ? GameFormat.decimal(season.average, 1)
+                : LanguageModLoader.getValue("player_season_rating_none"));
+        if (season.average > 0) {
+            avg.setColor(UiTheme.color(PlayerDetailData.ratingBandToken(season.average)));
+        }
+        block.add(avg).left().colspan(2);
+        block.row();
+        block.add(new VisLabel(LanguageModLoader.getValue("player_last_ratings"))).left().width(UiTheme.size("col.label"));
+        VisTable spark = new VisTable();
+        float maxH = UiTheme.size("spark.bar.h");
+        for (double r : season.lastRatings) {
+            spark.add(new Image(VisUI.getSkin().newDrawable("white", UiTheme.color(PlayerDetailData.ratingBandToken(r)))))
+                    .size(UiTheme.size("spark.bar.w"), Math.max(1f, (float) (maxH * r / 10.0))).bottom()
+                    .padRight(UiTheme.space("xs"));
+        }
+        block.add(spark).left().height(maxH).colspan(2);
+        block.row();
+
+        block.add(new VisLabel(LanguageModLoader.getValue("player_match_log"))).colspan(3).left()
+                .padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
+        java.util.List<PlayerDetailData.LogRow> rows = PlayerDetailData.log(club, currentPlayer,
+                id -> { com.rndmodgames.futtoboru.data.Club c = save.getClubById(id); return c == null ? "?" : c.getName(); },
+                id -> competitionName(save, id), LOG_ROWS);
+        if (rows.isEmpty()) {
+            block.row();
+            block.add(new VisLabel(LanguageModLoader.getValue("player_match_log_empty"))).colspan(3).left();
+        }
+        VisTable log = new VisTable(true);
+        for (PlayerDetailData.LogRow row : rows) {
+            log.row();
+            log.add(new VisLabel(row.date.format(dateFormatter))).left().width(UiTheme.size("col.number"));
+            log.add(matchLink(row.opponent, row.match)).left().width(UiTheme.size("col.club"));
+            log.add(new VisLabel(row.competition == null ? "" : row.competition)).left().width(UiTheme.size("col.wide"));
+            VisLabel result = new VisLabel(row.result);
+            result.setColor(UiTheme.color(row.outcome > 0 ? "state.positive" : row.outcome < 0 ? "state.negative" : "text.secondary"));
+            log.add(result).left().width(UiTheme.size("col.score"));
+            VisLabel rating = new VisLabel(row.rating > 0 ? GameFormat.decimal(row.rating, 1) : "");
+            if (row.rating > 0) {
+                rating.setColor(UiTheme.color(PlayerDetailData.ratingBandToken(row.rating)));
+            }
+            log.add(rating).left().width(UiTheme.size("col.short"));
+            log.add(new VisLabel(row.goals > 0 ? String.valueOf(row.goals) : "")).left().width(UiTheme.size("col.short"));
+        }
+        block.row();
+        block.add(log).colspan(3).left();
+        contentTable.add(block).colspan(2).left().pad(UiTheme.space("sm"));
+    }
+
+    private static final int LOG_ROWS = 15;
+
+    private static String competitionName(com.rndmodgames.futtoboru.system.SaveGame save, Long id) {
+        java.util.List<com.rndmodgames.futtoboru.data.Competition> all = new java.util.ArrayList<>();
+        if (save.getAllLeagues() != null) {
+            all.addAll(save.getAllLeagues());
+        }
+        if (save.getAllCups() != null) {
+            all.addAll(save.getAllCups());
+        }
+        for (com.rndmodgames.futtoboru.data.Competition c : all) {
+            if (c != null && id.equals(c.getId())) {
+                return c.getName();
+            }
+        }
+        return null;
+    }
+
+    /** A link that opens the match result (a LinkLabel without a listener would open its text as a web address). */
+    private LinkLabel matchLink(String text, com.rndmodgames.futtoboru.data.Match match) {
+        LinkLabel link = new LinkLabel(text);
+        link.setListener(url -> {
+            if (menuManager != null) {
+                menuManager.showMatchResult(match);
+            }
+        });
+        return link;
     }
 
     /** G-01: the club whose squad holds this very player (a person listed twice has a copy per squad). */
