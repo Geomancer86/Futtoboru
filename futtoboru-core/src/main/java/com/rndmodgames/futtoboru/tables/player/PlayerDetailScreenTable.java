@@ -222,6 +222,10 @@ public class PlayerDetailScreenTable extends VisTable {
         VisLabel fitnessLabel;
         if (fitness.isAvailable()) {
             fitnessLabel = new VisLabel(LanguageModLoader.getValue("player_fit"));
+        } else if (fitness.getInjury() == null) {
+            // R-07: signed, waiting for his registration
+            fitnessLabel = new VisLabel(LanguageModLoader.format("player_unregistered_days", fitness.getDaysLeft()));
+            fitnessLabel.setColor(UiTheme.color("state.injured"));
         } else {
             com.rndmodgames.futtoboru.data.InjuryKind kind = fitness.getInjury().getKindEnum();
             fitnessLabel = new VisLabel(LanguageModLoader.format("player_injured_days",

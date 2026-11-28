@@ -679,7 +679,7 @@ public class ContractManager {
         return bandOf(game(), club, season);
     }
 
-    static ContractBand bandOf(SaveGame g, Club club, int season) {
+    public static ContractBand bandOf(SaveGame g, Club club, int season) {
         return ContractBand.forClub(DatabaseLoader.getInstance().getContractBands(season), club != null ? club.getDataId() : null,
                 isLeagueClub(g, club));
     }
@@ -708,7 +708,7 @@ public class ContractManager {
         return false;
     }
 
-    static boolean isLeagueClub(SaveGame g, Club club) {
+    public static boolean isLeagueClub(SaveGame g, Club club) {
         if (g == null || club == null || club.getId() == null || g.getMainAuthority() == null) {
             return false;
         }

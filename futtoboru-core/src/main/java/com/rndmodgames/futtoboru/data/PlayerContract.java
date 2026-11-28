@@ -120,6 +120,10 @@ public class PlayerContract implements Serializable {
     private BigDecimal summerWage = BigDecimal.ZERO;
     /** An amateur's weekly expenses in the playing season (fares, loss of time); amateurs take no wage */
     private BigDecimal weeklyExpenses = BigDecimal.ZERO;
+    /** R-07: the job found for him (an occupation id of {@code Signings.JOBS}), or null */
+    private String jobFound;
+    /** R-07: the weekly wage of that job (paid by his employer, not the club) */
+    private BigDecimal jobWage;
 
     /** The retained list: the club's decision for next season (null = not decided yet) */
     public enum Retain { RETAINED, NOT_RETAINED }
@@ -641,6 +645,22 @@ public class PlayerContract implements Serializable {
 
     public void setWeeklyExpenses(BigDecimal weeklyExpenses) {
         this.weeklyExpenses = weeklyExpenses;
+    }
+
+    public String getJobFound() {
+        return jobFound;
+    }
+
+    public void setJobFound(String jobFound) {
+        this.jobFound = jobFound;
+    }
+
+    public BigDecimal getJobWage() {
+        return jobWage != null ? jobWage : BigDecimal.ZERO;
+    }
+
+    public void setJobWage(BigDecimal jobWage) {
+        this.jobWage = jobWage;
     }
 
     /** @return true for an amateur (no wage, expenses only) */

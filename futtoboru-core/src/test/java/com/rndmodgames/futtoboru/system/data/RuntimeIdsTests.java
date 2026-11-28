@@ -76,6 +76,13 @@ class RuntimeIdsTests {
         Map<Long, String> matchKeys = new HashMap<>();
         List<String> problems = new ArrayList<>();
 
+        // R-07: men signed during play (from the pools, with game ids) and their engagements are made in play
+        java.util.Set<Long> signed = new java.util.HashSet<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.Registration r : game.getRegistrations()) {
+            signed.add(r.getPlayer());
+        }
+        List<Object> madeInSquads = new ArrayList<>();
+
         // data objects (built at startup)
         List<Object> data = new ArrayList<>();
         data.addAll(DatabaseLoader.getInstance().getContinents());
@@ -91,9 +98,12 @@ class RuntimeIdsTests {
                 data.add(club.getStadium());
             }
             for (Player p : club.getPlayers()) {
-                data.add(p.getPerson()); // a Player shares its Person's id (it is the person's football role)
+                // a Player shares its Person's id (it is the person's football role)
+                (signed.contains(p.getId()) ? madeInSquads : data).add(p.getPerson());
             }
-            data.addAll(club.getPlayerContracts());
+            for (com.rndmodgames.futtoboru.data.PlayerContract k : club.getPlayerContracts()) {
+                (signed.contains(k.getPlayerId()) ? madeInSquads : data).add(k);
+            }
         }
         for (Competition comp : DatabaseLoader.getInstance().getCompetitions()) {
             data.add(comp);
@@ -105,7 +115,7 @@ class RuntimeIdsTests {
         }
 
         // objects made during play
-        List<Object> made = new ArrayList<>();
+        List<Object> made = new ArrayList<>(madeInSquads);
         made.addAll(game.getAllPersons());
         made.addAll(game.getMainAuthority().getLeagues());
         for (League league : game.getMainAuthority().getLeagues()) {

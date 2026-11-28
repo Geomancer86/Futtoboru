@@ -520,6 +520,9 @@ public class FuttoboruGameEngine {
         // R-05: letters, advert replies, tips, agents, "not retained" lists reach every club's shortlist
         com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.daily(gameInstance.getCurrentGame(), newDate,
                 gameInstance.random());
+        // R-07: registrations due, answers to offers, close-season approaches, AI clubs' offers
+        com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(gameInstance.getCurrentGame(), newDate,
+                gameInstance.random());
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date

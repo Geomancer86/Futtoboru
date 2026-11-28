@@ -94,10 +94,25 @@ public class Player implements Serializable {
      * {@link com.rndmodgames.futtoboru.engine.injuries.Availability}; set after a match, cleared by the daily recovery.
      */
     private PlayerInjury injury;
+
+    /**
+     * R-07: the day his registration with his new club is approved, or null when he is registered (every man of a
+     * squad before R-07). Read through {@link com.rndmodgames.futtoboru.engine.injuries.Availability}; cleared by
+     * the daily registration round ({@code engine.recruitment.Registrations}).
+     */
+    private java.time.LocalDateTime registrationDue;
     
     //
     public Player() {
         
+    }
+
+    public java.time.LocalDateTime getRegistrationDue() {
+        return registrationDue;
+    }
+
+    public void setRegistrationDue(java.time.LocalDateTime registrationDue) {
+        this.registrationDue = registrationDue;
     }
 
     public PlayerInjury getInjury() {

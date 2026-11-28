@@ -272,6 +272,7 @@ public final class GameplayRun {
         GameInvariants.injuriesHeal(w, g, bot.today());
         GameInvariants.perceivedRangesHoldTheTruth(w, g, bot.app.random());
         GameInvariants.shortlistsAreSound(w, g);
+        GameInvariants.signingsAreSound(w, g);
         GameInvariants.contracts(w, g, bot.app.getGameEngine().getContractManager().runningSeason(g));
     }
 

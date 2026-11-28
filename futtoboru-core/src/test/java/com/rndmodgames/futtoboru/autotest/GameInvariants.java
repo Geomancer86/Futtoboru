@@ -32,7 +32,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * A-01: what must hold in any game on any day. Each check throws an {@link AssertionError} naming the seed, the
  * date and what is wrong; {@code where} carries the seed and the date.
  */
-final class GameInvariants {
+public final class GameInvariants {
 
     /** Attributes are on the 3d6 + bonus scale (PlayerAttributeGenerator). */
     static final float ATTRIBUTE_MIN = 3f;
@@ -484,6 +484,49 @@ final class GameInvariants {
             check(men.containsKey(e.getPlayer()), where, e + ": the man is neither a candidate nor a free agent");
             check(!atClubs.contains(e.getPlayer()), where, e + ": the man is in a squad");
             check(game.getClubById(e.getClub()) != null, where, e + ": no such club");
+        }
+    }
+
+    /**
+     * R-07: every squad man has an engagement (professional, or an amateur's expenses-only one); no man is registered
+     * with two clubs in a season (a later registration must be the FA Council's consented move from the earlier club);
+     * a man waiting for his registration waits at the club he is in, and only he is marked unregistered.
+     */
+    public static void signingsAreSound(String where, SaveGame game) {
+        for (Club c : game.getAllClubs()) {
+            for (Player p : c.getPlayers()) {
+                PlayerContract k = c.getContractForPlayer(p.getId());
+                check(k != null && (k.isAmateur() || Boolean.TRUE.equals(k.getIsActive())), where + " " + c.getName(),
+                        "squad man " + p.getId() + " has no engagement");
+                if (p.getRegistrationDue() != null) {
+                    com.rndmodgames.futtoboru.data.recruitment.Registration r =
+                            com.rndmodgames.futtoboru.engine.recruitment.Registrations.pendingOf(game, p.getId());
+                    check(r != null && c.getId().equals(r.getClub()), where + " " + c.getName(), "player " + p.getId()
+                            + " is marked unregistered without a pending registration here");
+                }
+            }
+        }
+        Map<String, com.rndmodgames.futtoboru.data.recruitment.Registration> first = new HashMap<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.Registration r : game.getRegistrations()) {
+            if (r.isPending() && !r.isConsent()) {
+                Club c = game.getClubById(r.getClub());
+                boolean in = false;
+                for (Player p : c != null ? c.getPlayers() : List.<Player>of()) {
+                    in |= p != null && r.getPlayer().equals(p.getId());
+                }
+                check(in, where, r + ": pending, but the man is not in the club's squad");
+            }
+            if (!com.rndmodgames.futtoboru.data.recruitment.Registration.APPROVED.equals(r.getStatus())) {
+                continue;
+            }
+            String key = r.getPlayer() + ":" + r.getSeason();
+            com.rndmodgames.futtoboru.data.recruitment.Registration before = first.get(key);
+            if (before != null && !before.getClub().equals(r.getClub())) {
+                check(r.isConsent() && before.getClub().equals(r.getFromClub()), where, "player " + r.getPlayer()
+                        + " is registered with clubs " + before.getClub() + " and " + r.getClub() + " in "
+                        + r.getSeason());
+            }
+            first.put(key, r);
         }
     }
 
