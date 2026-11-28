@@ -6,6 +6,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-05 pending registration of a man no longer in the squad (Soak #6 GameplayLongTests seed 103, 1892) | WORKSTATION | `ws/FIX-05-registration` | 2026-11-28 |
+| H-07 1888-89 history data: full League squads with bios + fan tiers, en/es (data only) | WORKSTATION | `ws/H-07-history-more` | 2026-11-28 |
 | U-20 UI rework (front end done; U-20h in-game baseline + per-screen polish running) — other lanes keep off menu/**, screens/**, tables/**, dialogs/**, ui/** until it lands | WORKSTATION | `ws/U-20-menus` | 2026-11-28 |
 | REL-0.6 pre-release long pass on Jenkins (DEV smoke + playthrough, Soak) — PM | WORKSTATION | `—` | 2026-11-28 |
 
