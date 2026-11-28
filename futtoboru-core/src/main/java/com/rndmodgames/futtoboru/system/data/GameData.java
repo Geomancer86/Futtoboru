@@ -84,11 +84,13 @@ public class GameData {
     public static final String TRAINING_PLAN = "training-plan";
     public static final String TRAINING_WEEK = "training-week";
     public static final String TRAINING_RULE = "training-rule";
+    // G-10 fan-love meter rules
+    public static final String FAN_RULE = "fan-rule";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
-            TRAINING_WEEK, TRAINING_RULE);
+            TRAINING_WEEK, TRAINING_RULE, FAN_RULE);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -137,6 +139,9 @@ public class GameData {
         ENUMS.put("club_standing", new TreeSet<>(Arrays.asList("league", "other", "amateur")));
         // R-02 / R-11a (same lists as tools/data/validate.py)
         ENUMS.put("injury_kind", new TreeSet<>(Arrays.asList("knock", "passenger", "carried-off")));
+        // G-10: the fan-love meter's rules (same list as tools/data/validate.py)
+        ENUMS.put("fan_rule_kind", new TreeSet<>(Arrays.asList("appearance", "goal", "derby-goal", "cup-tie-won",
+                "cup-final-won", "absence", "band", "hysteresis", "legend-damping", "jitter")));
         // G-09 (same list as tools/data/validate.py)
         ENUMS.put("training_group", new TreeSet<>(Arrays.asList("physical", "technical", "rest")));
         ENUMS.put("data_confidence", new TreeSet<>(Arrays.asList("high", "medium", "low", "estimate", "placeholder")));
@@ -330,6 +335,9 @@ public class GameData {
                 "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("training_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // G-10: one record per fan-meter rule
+        spec("fan_rule", "id", "str!", "rule", "enum:fan_rule_kind!", "value", "num!", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("upbringing", "style", "str!", "tendencies", "attrs!", "chance", "num!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("pool_person", "person", "ref:person!", "from", "int!", "until", "int", "kind", "enum:source_kind!",
@@ -371,6 +379,7 @@ public class GameData {
         PACK_FILES.put("training/plans.json", new String[] { "training_plan", TRAINING_PLAN });
         PACK_FILES.put("training/weeks.json", new String[] { "training_week", TRAINING_WEEK });
         PACK_FILES.put("training/rules.json", new String[] { "training_rule", TRAINING_RULE });
+        PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         SEASON_FILES.put("nationality_modifiers.json", new String[] { "nationality_modifier", null });
         SEASON_FILES.put("region_modifiers.json", new String[] { "region", REGION });
@@ -1409,6 +1418,10 @@ public class GameData {
             checkSourced(v, where);
             checkInjury(v, where);
             return;
+        case "fan_rule":
+            checkSourced(v, where);
+            checkFanRule(v, where);
+            return;
         case "pool_region":
         case "upbringing":
         case "pool_person":
@@ -1623,6 +1636,21 @@ public class GameData {
     }
 
     /** G-02: 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1 (each kind once: validate.py). */
+    /** G-10: legend-damping and jitter are shares 0..1, the band positive (the cross-rule checks are validate.py's). */
+    private void checkFanRule(JsonValue v, String where) {
+        String rule = v.getString("rule", "");
+        JsonValue x = v.get("value");
+        if (x == null || !x.isNumber()) {
+            return;
+        }
+        if (("legend-damping".equals(rule) || "jitter".equals(rule)) && (x.asDouble() < 0 || x.asDouble() > 1)) {
+            report.error(where + ".value", "must be from 0 to 1");
+        }
+        if ("band".equals(rule) && x.asDouble() <= 0) {
+            report.error(where + ".value", "must be positive");
+        }
+    }
+
     /** R-03, same checks as validate.py check_pools (the cross-record ones stay in validate.py). */
     private void checkPoolRecord(String specName, JsonValue v, String where) {
         if ("pool_region".equals(specName)) {

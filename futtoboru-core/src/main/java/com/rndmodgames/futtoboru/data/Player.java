@@ -95,6 +95,17 @@ public class Player implements Serializable {
      */
     private PlayerInjury injury;
 
+    /** G-10: his club's fans' meter and tier (null until the first match after a new game or an older save). */
+    private FanStanding fans;
+
+    public FanStanding getFans() {
+        return fans;
+    }
+
+    public void setFans(FanStanding fans) {
+        this.fans = fans;
+    }
+
     /**
      * R-07: the day his registration with his new club is approved, or null when he is registered (every man of a
      * squad before R-07). Read through {@link com.rndmodgames.futtoboru.engine.injuries.Availability}; cleared by

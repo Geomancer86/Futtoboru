@@ -60,6 +60,8 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          "rule", "wage", "origin", "origin-club", "area", "language",
          # G-02 injury kinds (DATA_MODEL.md "Injuries")
          "injury",
+         # G-10 fan-love meter rules (DATA_MODEL.md "Fan-love meter")
+         "fan-rule",
          # R-03 candidate pool regions (DATA_MODEL.md "Recruitment and languages")
          "pool-region",
          # R-05 candidate sources: newspapers for adverts, Scottish agents (DATA_MODEL.md "Recruitment and languages")
@@ -84,6 +86,9 @@ ORIGIN_CLUB_KINDS = {"church", "sunday-school", "works", "junior", "school", "sc
 NUDGE_MAX = 2                 # an origin's attribute nudge is small (D28 Q12): -2..+2
 LITERACY_SHIFT_MAX = 1        # an origin moves literacy by at most one level
 RATE_FIELDS = ("speaks", "only", "signsMen", "signsWomen", "parentsBorn", "readWriteIfSigns")
+# G-10: the fan-love meter's weights and shape (fans.json, one record each)
+FAN_RULES = {"appearance", "goal", "derby-goal", "cup-tie-won", "cup-final-won", "absence", "band", "hysteresis",
+             "legend-damping", "jitter"}
 INJURY_KINDS = {"knock", "passenger", "carried-off"}  # D19-3: plays on / stays on hurt / leaves, may return
 # G-09 training: what a session trains, and the attributes a session may train (Player fields, PlayerAttributeGenerator)
 TRAINING_GROUPS = {"physical", "technical", "rest"}
@@ -114,7 +119,7 @@ ENUMS = {"era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidenc
          "rule_kind": RULE_KINDS, "rule_body": RULE_BODIES, "applies_to": APPLIES_TO, "wage_type": WAGE_TYPES,
          "standing": STANDINGS, "source_kind": SOURCE_KINDS, "origin_club_kind": ORIGIN_CLUB_KINDS,
          "weekday": WEEKDAYS, "cup_round": CUP_ROUNDS, "neutral_gate": NEUTRAL_GATES, "later_draws": LATER_DRAWS,
-         "club_origin": CLUB_ORIGINS, "injury_kind": INJURY_KINDS,
+         "club_origin": CLUB_ORIGINS, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS}
 SPECS = {
     "era_event": {"id": ("str", True), "kind": ("enum:era_kind", True), "authority": ("enum:era_authority", True),
@@ -262,6 +267,9 @@ SPECS = {
                "minDays": ("int", True), "maxDays": ("int", True), "returnChance": ("num", False),
                "strengthWhileHurt": ("num", False), "confidence": ("enum:data_confidence", True),
                "sources": ("strs", True), "notes": ("str", False)},
+    # G-10: one record per fan-meter rule (points per event, or the meter's band / hysteresis / damping / jitter)
+    "fan_rule": {"id": ("str", True), "rule": ("enum:fan_rule_kind", True), "value": ("num", True),
+                 "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-03 (RECRUITMENT_AND_TRIALS.md 3.2): a candidate pool region; `foreignBorn` = share of its men born in that
     # country (D28 Q13), `upbringing` = the football culture he learned the game in (Q14), `people` = real men first (Q2)
     "pool_region": {"id": ("str", True), "name": ("str", True), "country": ("ref:country", True),
@@ -323,6 +331,7 @@ PACK_FILES = {
     "languages.json": ("language", "language"), "areas.json": ("area", "area"),
     "language_rates.json": ("language_rate", None),
     "injuries.json": ("injury", "injury"),
+    "fans.json": ("fan_rule", "fan-rule"),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "training/activities.json": ("training_activity", "training-activity"),
@@ -777,6 +786,31 @@ def check_injuries(data, where: str, rep: Report):
                 rep.error(f"{w}.{f}", "must be from 0 to 1")
 
 
+def check_fans(data, where: str, rep: Report):
+    """G-10: each rule once; a positive band, hysteresis from 0 to below band / 2, legend-damping and jitter 0..1."""
+    seen: dict = {}
+    vals: dict = {}
+    for i, r in enumerate(data if isinstance(data, list) else []):
+        w = f"{where}[{i}]"
+        if not isinstance(r, dict):
+            continue
+        check_sourced(r, w, rep)
+        k = r.get("rule")
+        if k in seen:
+            rep.error(w, f"fan rule `{k}` is listed twice (also {seen[k]})")
+        seen[k] = w
+        if is_num(r.get("value")):
+            vals[k] = r["value"]
+            if k in ("legend-damping", "jitter") and not 0 <= r["value"] <= 1:
+                rep.error(f"{w}.value", "must be from 0 to 1")
+    band = vals.get("band")
+    if band is not None and band <= 0:
+        rep.error(where, "`band` must be positive")
+    hyst = vals.get("hysteresis")
+    if hyst is not None and (hyst < 0 or (band is not None and band > 0 and hyst >= band / 2)):
+        rep.error(where, "`hysteresis` must be from 0 to below band / 2")
+
+
 def check_pools(data, where: str, rep: Report):
     """R-03 pools: a size, foreign-born shares under 1, small whole tendencies with a chance 0-1, a club in one region,
     a real man listed once with `from` <= `until`; sources unless an estimate or placeholder."""
@@ -914,7 +948,8 @@ def check_training_rules(data, where: str, rep: Report):
 FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.json": check_wages,
                "recruitment/origins.json": check_origins, "recruitment/origin_clubs.json": check_sources_listed,
                "languages.json": check_sources_listed, "areas.json": check_areas, "language_rates.json": check_rates,
-               "injuries.json": check_injuries, "recruitment/pools.json": check_pools,
+               "injuries.json": check_injuries, "fans.json": check_fans,
+               "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "training/activities.json": check_training_activities,
                "training/intensities.json": check_training_intensities,

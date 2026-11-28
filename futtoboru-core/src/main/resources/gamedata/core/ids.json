@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1062,
+  "next": 1072,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1044,6 +1044,18 @@
       "knock": 996,
       "passenger": 997,
       "carried-off": 998
+    },
+    "fan-rule": {
+      "appearance": 1062,
+      "goal": 1063,
+      "derby-goal": 1064,
+      "cup-tie-won": 1065,
+      "cup-final-won": 1066,
+      "absence": 1067,
+      "band": 1068,
+      "hysteresis": 1069,
+      "legend-damping": 1070,
+      "jitter": 1071
     },
     "pool-region": {
       "lancashire": 1005,
