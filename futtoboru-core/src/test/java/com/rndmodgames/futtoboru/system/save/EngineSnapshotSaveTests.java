@@ -48,6 +48,7 @@ class EngineSnapshotSaveTests {
         m.setAwayGoals(0);
         m.getHomeGoalMinutes().add(23);
         m.setEngineSnapshot(snapshot);
+        m.setSeed(snapshot.length() * 1234567890123L);
         home.getPlayedMatches().add(m);
         away.getPlayedMatches().add(m);
         return m;
@@ -95,6 +96,7 @@ class EngineSnapshotSaveTests {
                 written = snapshot.equals(m.getString("engineSnapshot", null));
             }
             if (m.getLong("id") == old.getId()) {
+                m.remove("seed");
                 m.remove("engineSnapshot"); // a save made before F-07b never had the field
             }
         }
@@ -103,5 +105,7 @@ class EngineSnapshotSaveTests {
         assertTrue(loaded.isLoaded(), loaded.toString());
         assertEquals(snapshot, find(loaded.getGame(), with.getId()).getEngineSnapshot());
         assertNull(find(loaded.getGame(), old.getId()).getEngineSnapshot());
+        assertEquals(with.getSeed(), find(loaded.getGame(), with.getId()).getSeed());
+        assertNull(find(loaded.getGame(), old.getId()).getSeed());
     }
 }
