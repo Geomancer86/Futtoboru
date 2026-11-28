@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.view;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.Family;
@@ -8,7 +10,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 /** A player's (or official's) ground position (z = 0) for {@link InterpolationPass}. */
 public final class BodyPose implements PoseSource {
 
-    private static final Family FAMILY = Family.all(BodyComponent.class).get();
+    private static final Family FAMILY = Families.all(BodyComponent.class);
     private final ComponentMapper<BodyComponent> bodies = ComponentMapper.getFor(BodyComponent.class);
 
     @Override

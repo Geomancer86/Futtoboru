@@ -1,9 +1,10 @@
 package com.rndmodgames.futtoboru.match.ecs.events;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import java.util.Arrays;
 
 import com.badlogic.ashley.core.Entity;
-import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
@@ -107,7 +108,7 @@ public final class MatchEventDetector {
         this.saveWindowTicks = Math.round(SAVE_WINDOW_SECONDS * tickHz);
 
         int n = 0;
-        ImmutableArray<Entity> all = world.engine().getEntitiesFor(Family.all(IdentityComponent.class).get());
+        ImmutableArray<Entity> all = world.engine().getEntitiesFor(Families.all(IdentityComponent.class));
         for (Entity e : all) {
             n = Math.max(n, e.getComponent(IdentityComponent.class).index + 1);
         }
@@ -116,7 +117,7 @@ public final class MatchEventDetector {
         athleteOf = new AthleteComponent[n];
         Arrays.fill(teamOf, -1);
         Arrays.fill(slotOf, -1);
-        for (Entity e : world.engine().getEntitiesFor(Family.all(BodyComponent.class, IdentityComponent.class).get())) {
+        for (Entity e : world.engine().getEntitiesFor(Families.all(BodyComponent.class, IdentityComponent.class))) {
             int index = e.getComponent(IdentityComponent.class).index;
             BodyComponent body = e.getComponent(BodyComponent.class);
             teamOf[index] = body.team.ordinal();

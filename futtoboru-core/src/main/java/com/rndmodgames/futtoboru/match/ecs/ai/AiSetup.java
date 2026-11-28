@@ -1,7 +1,8 @@
 package com.rndmodgames.futtoboru.match.ecs.ai;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.Entity;
-import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
@@ -41,11 +42,11 @@ public final class AiSetup {
      * @param ends the ends of the first half
      */
     public static void install(MatchWorld world, Side home, Side away, MatchEnds ends) {
-        ImmutableArray<Entity> balls = world.engine().getEntitiesFor(Family.all(BallComponent.class).get());
+        ImmutableArray<Entity> balls = world.engine().getEntitiesFor(Families.all(BallComponent.class));
         if (balls.size() == 0 || balls.get(0).getComponent(PlayStateComponent.class) == null) {
             throw new IllegalStateException("spawn the ball and attach the laws (PlayStateComponent) first");
         }
-        ImmutableArray<Entity> players = world.engine().getEntitiesFor(Family.all(BodyComponent.class).get());
+        ImmutableArray<Entity> players = world.engine().getEntitiesFor(Families.all(BodyComponent.class));
         int n = players.size();
         for (int i = 0; i < n; i++) {
             players.get(i).add(new PerceptionComponent(n));
