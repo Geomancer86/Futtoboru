@@ -139,3 +139,4 @@
 - 2026-11-28 · DONE · F-12 · `engine/report/MatchStats` + newsprint stats panel at half-time ("Second half") and full time ("Match result"), "Match statistics" block on Match Result (possession, goals, shots, on target, corners, free kicks, fouls, charges, offsides, saves, injuries; era-aware rows; instant → goals only). Gap: result screen re-estimates from the event log (no corner events) → differs slightly from the live panel; F-12b claimed. Sonnet, ~35 min.
 - 2026-11-28 · DONE · F-13 · `match/watch/Commentary`: period-reporter ticker lines for every ECS event (3-5 deterministic variants, no back-to-back repeat, mud/frost/rain/wind flavour, umpires' appeal + referee verdict), `watch_cm_*` in 4 bundles (es translated); `MatchTickerText.line` delegates. `CommentaryTest`. Sonnet, ~25 min.
 - 2026-11-28 · CLAIM · F-12b (Sonnet).
+- 2026-11-28 · CLAIM · F-15 (Sonnet).
