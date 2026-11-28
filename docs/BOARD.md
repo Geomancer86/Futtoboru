@@ -8,10 +8,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | F-16 half-time team talk (3–4 period choices → morale/condition/aggression for the 2nd half in ECS; AI clubs talk too) | WORKSTATION | `ws/F-16-team-talk` | 2026-11-28 |
 | F-17 Player Detail polish: portrait header, attribute bars, form/rating sparkline, match log, bio + fan tier | WORKSTATION | `ws/F-17-player-detail` | 2026-11-28 |
-| R-02 + R-11a recruitment data (rules, wages, origins under `recruitment/`) + languages/literacy data and person language attributes (saves v3) | BOOK3PRO (parked) | `b3/R-02-recruitment-data` | 2026-11-28 |
-| G-10 history and fan tiers on screen (club facts, prose en+es, fan-tier meter) | BOOK3PRO (parked) | `b3/G-10-history-ui` | 2026-11-28 |
-| G-13 AI-to-AI friendlies and away guarantees | BOOK3PRO (parked) | `b3/G-13-ai-friendlies` | 2026-11-28 |
-| G-11 follow-up: era via `GameData`, instant-result rules read `EraProfile`, more 1888-1900 events | BOOK3PRO (parked) | `b3/G-11-era-events` | 2026-11-28 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
