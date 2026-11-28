@@ -7,7 +7,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | F-02 livelier match view: camera director, goal moment, player names | WORKSTATION | `ws/F-02-match-view` | 2026-11-28 |
-| F-03 Spanish history texts (`text/es/history.json`) | WORKSTATION | `ws/F-03-history-es` | 2026-11-28 |
 | S-02 stabilise: slow tier + bot seasons after R-04/R-05/R-07/T-06/G-09 (Jenkins down), PlayerBot signing step | BOOK3PRO | `b3/S-02-stabilise` | 2026-11-28 |
 | R-02 + R-11a recruitment data (rules, wages, origins under `recruitment/`) + languages/literacy data and person language attributes (saves v3) | BOOK3PRO (parked) | `b3/R-02-recruitment-data` | 2026-11-28 |
 | G-10 history and fan tiers on screen (club facts, prose en+es, fan-tier meter) | BOOK3PRO (parked) | `b3/G-10-history-ui` | 2026-11-28 |
