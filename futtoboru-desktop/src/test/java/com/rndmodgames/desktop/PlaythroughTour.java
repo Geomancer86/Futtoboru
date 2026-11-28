@@ -368,7 +368,7 @@ public final class PlaythroughTour extends Futtoboru {
                 "the manager is not at Preston: " + game().getCurrentClub()));
         openEveryMenuEntry(true);
         chooseEngine(MatchEngine.INSTANT);
-        advanceUntil("the first match day", () -> visible(topButton("matchPreviewButton")), 200);
+        continueToEvent();
         step("match preview", () -> pressButton(topButton("matchPreviewButton")));
         expectScreen(GameScreenId.MATCH_PREVIEW);
         step("match result", () -> pressButton(topButton("matchResultButton")));
@@ -543,6 +543,56 @@ public final class PlaythroughTour extends Futtoboru {
             playOneAction();
             return false;
         }, maxDays * 600);
+    }
+
+    /**
+     * Q-02: the manager's way to the first match: "Continue to next event" in the top bar, once for each stop. It must
+     * stop on the draw message (draw done on the draw screens), go on, and stop ON the match day before it is played.
+     */
+    private void continueToEvent() {
+        java.time.LocalDateTime[] from = {null};
+        int[] clicks = {0};
+        int[] drawStops = {0};
+        step("continue to the first match day", () -> {
+            if (from[0] == null) {
+                from[0] = game().getGameDate();
+            }
+            if (visible(topButton("matchPreviewButton"))) {
+                long days = java.time.Duration.between(from[0], game().getGameDate()).toDays();
+                expect(drawStops[0] >= 1, "Continue to next event never stopped on a draw message");
+                expect(days > clicks[0] * 3L, "Continue to next event moved " + days + " days in " + clicks[0] + " clicks");
+                return true;
+            }
+            if (java.time.Duration.between(from[0], game().getGameDate()).toDays() > 200 || clicks[0] > 40) {
+                problems.add(route + "the first match day not reached by Continue to next event (" + game().getGameDate() + ")");
+                abort();
+                return false;
+            }
+            if (UiDialogs.isOpen()) {
+                playOneClick();
+                return false;
+            }
+            if (Boolean.TRUE.equals(field(topMenu(), "isProcessing")) || Boolean.TRUE.equals(field(topMenu(), "autoAdvancing"))) {
+                idleFrames = 0;
+                return false;
+            }
+            GameScreenId screen = current();
+            boolean drawScreen = screen == GameScreenId.LEAGUE_DRAW || screen == GameScreenId.CUP_DRAW;
+            if (drawScreen || visible(topButton("drawButton"))) {
+                if (visible(topButton("drawButton"))) {
+                    drawStops[0]++;
+                }
+                playOneClick();
+                return false;
+            }
+            Button more = topButton("continueToEventButton");
+            if (visible(more) && !more.isDisabled()) {
+                clicks[0]++;
+                pressButton(more);
+                cooldown = 10;
+            }
+            return false;
+        }, 12000);
     }
 
     private void advanceDays(int count) {
