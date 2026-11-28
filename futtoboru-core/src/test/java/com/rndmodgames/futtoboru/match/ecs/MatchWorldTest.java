@@ -242,7 +242,7 @@ class MatchWorldTest {
      * masses are in {@link EcsPlayGoldenTest} (slow tier). Pinned by E-15 (ecs-0.5); re-pinned by E-16b (ecs-0.6);
      * by E-20 (ecs-0.8): home advantage and a fifth of the injury rate; E-20c (ecs-0.9): shot range 28 to 27 m; E-18 (ecs-0.10): crowd sections; E-23 (ecs-0.11): seeded toss.
      */
-    static final long GOLDEN_SHORT_PLAY = 0x6fb97b2d6404564eL;
+    static final long GOLDEN_SHORT_PLAY = 0xca962735db0f5118L; // E-23 value (FIX-03: E-23 pinned this one without running it)
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

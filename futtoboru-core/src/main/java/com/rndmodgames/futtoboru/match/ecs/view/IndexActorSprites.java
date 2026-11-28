@@ -83,7 +83,7 @@ public final class IndexActorSprites implements ActorSprites {
     private double[] phase = new double[64];
     private double[] downSince = new double[64];
     private boolean[] wasDown = new boolean[64];
-    private double[] upSince = new double[64];
+    private double[] upSince = negativeInfinity(64); // never stood up yet: no get-up pose at kick-off
     private double ballPhase;
 
     /** Default season, Preston North End against Accrington. */
@@ -410,6 +410,12 @@ public final class IndexActorSprites implements ActorSprites {
     /** A per-actor idle offset so a team does not breathe in step. */
     private static double offset(int key) {
         return ((key * 0.6180339887) % 1.0) * 2.0;
+    }
+
+    private static double[] negativeInfinity(int n) {
+        double[] a = new double[n];
+        Arrays.fill(a, Double.NEGATIVE_INFINITY);
+        return a;
     }
 
     private static double fallSeconds(Loaded sheet, boolean keeper) {
