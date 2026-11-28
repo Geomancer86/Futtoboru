@@ -170,6 +170,44 @@ public final class ShellSkin implements Disposable {
     private final Drawable tagFrame;
     private final Drawable tagDangerFrame;
 
+    // U-20h: the in-game pieces (docs/design/FRONTEND_MENUS.md section 4, U-20h)
+    /** the in-game fonts, one per UiTheme font role: body, small, subheading, heading, title, display */
+    public final BitmapFont gameFont;
+    public final BitmapFont gameSmallFont;
+    public final BitmapFont gameLeadFont;
+    public final BitmapFont gameHeadingFont;
+    public final BitmapFont gameTitleFont;
+    public final BitmapFont gameDisplayFont;
+    /** the in-game buttons: the front end's faces in the in-game font; a toggle has the accent rim when checked */
+    public final VisTextButtonStyle gameButtonStyle;
+    public final VisTextButtonStyle gameToggleStyle;
+    public final VisTextButtonStyle gamePrimaryStyle;
+    public final VisTextButtonStyle gameQuietStyle;
+    /** an entry of the in-game menu: flat, a wash under the mouse, the accent bar and text when checked */
+    public final VisTextButtonStyle navStyle;
+    public final VisCheckBoxStyle gameSwitchStyle;
+    public final SelectBoxStyle gameSelectStyle;
+    public final VisTextFieldStyle gameTextFieldStyle;
+    public final ListStyle gameListStyle;
+    /** the header of a data table: the small font (dim through the label colour) */
+    public final LabelStyle gameHeaderStyle;
+    /** a tooltip: a small opaque panel with a hairline rim; null keeps the skin's */
+    public final Drawable tooltipBackground;
+    /** a box around a few lines inside a screen (the old dark "button" background); null keeps the skin's */
+    public final Drawable box;
+    /** the faint fill of every other row of a data table, and of the row under the mouse; null: no bands */
+    public final Drawable rowZebra;
+    public final Drawable rowHover;
+    /** the colour separators are drawn in (a hairline of the border); null keeps the skin's */
+    public final Color dividerTint;
+    /** the skin's bitmap font and the VisUI styles the in-game walker maps to the theme's */
+    final BitmapFont skinFont;
+    final LabelStyle visSmallLabel;
+    final VisTextButtonStyle visToggle;
+    final VisTextButtonStyle visBlue;
+    final Drawable visButton;
+    private GameDress gameDress;
+
     // ------------------------------------------------------------------ sharing
 
     /** the skin for a new owner (a screen); give it back with {@link #release(ShellSkin)} in its dispose */
@@ -435,6 +473,77 @@ public final class ShellSkin implements Disposable {
             stepDoneStyle.overFontColor = accent;
         }
 
+        // U-20h: the in-game pieces
+        gameFont = fonts.gameBody;
+        gameSmallFont = fonts.gameSmall;
+        gameLeadFont = fonts.gameLead;
+        gameHeadingFont = fonts.gameHeading;
+        gameTitleFont = fonts.gameTitle;
+        gameDisplayFont = fonts.gameDisplay;
+        skinFont = vis.getFont("default-font");
+        visSmallLabel = vis.has("small", LabelStyle.class) ? vis.get("small", LabelStyle.class) : null;
+        visToggle = vis.get("toggle", VisTextButtonStyle.class);
+        visBlue = vis.get("blue", VisTextButtonStyle.class);
+        visButton = vis.getDrawable("button");
+        gameHeaderStyle = new LabelStyle(gameSmallFont, Color.WHITE);
+        if (stock) {
+            gameButtonStyle = buttonStyle;
+            gameToggleStyle = visToggle;
+            gamePrimaryStyle = primaryStyle;
+            gameQuietStyle = quietStyle;
+            navStyle = visToggle;
+            gameSwitchStyle = switchStyle;
+            gameSelectStyle = selectStyle;
+            gameTextFieldStyle = textFieldStyle;
+            gameListStyle = listStyle;
+            tooltipBackground = null;
+            box = null;
+            rowZebra = null;
+            rowHover = null;
+            dividerTint = null;
+        } else {
+            gameButtonStyle = withFont(buttonStyle, gameFont);
+            gamePrimaryStyle = withFont(primaryStyle, gameFont);
+            gameQuietStyle = withFont(quietStyle, gameFont);
+            gameToggleStyle = withFont(buttonStyle, gameFont);
+            gameToggleStyle.checked = rimmed(theme.accent, 0.16f, 0.95f, 14, 7);
+            gameToggleStyle.checkedOver = gameToggleStyle.checked;
+            gameToggleStyle.checkedFontColor = accent;
+            gameToggleStyle.checkedOverFontColor = accent;
+
+            navStyle = new VisTextButtonStyle();
+            navStyle.font = font;
+            navStyle.up = navFace(0f, 0f);
+            navStyle.over = navFace(0.07f, 0f);
+            navStyle.down = navFace(0.14f, 0f);
+            navStyle.checked = navFace(0.12f, 1f);
+            navStyle.checkedOver = navFace(0.16f, 1f);
+            navStyle.fontColor = textDim;
+            navStyle.overFontColor = text;
+            navStyle.downFontColor = text;
+            navStyle.checkedFontColor = accent;
+            navStyle.checkedOverFontColor = accent;
+            navStyle.disabledFontColor = alpha(theme.textDim, 0.5f);
+
+            gameSwitchStyle = new VisCheckBoxStyle(switchStyle);
+            gameSwitchStyle.font = gameFont;
+            gameSelectStyle = new SelectBoxStyle(selectStyle);
+            gameSelectStyle.font = gameFont;
+            gameSelectStyle.listStyle = new ListStyle(selectStyle.listStyle);
+            gameSelectStyle.listStyle.font = gameFont;
+            gameListStyle = gameSelectStyle.listStyle;
+            gameTextFieldStyle = new VisTextFieldStyle(textFieldStyle);
+            gameTextFieldStyle.font = gameFont;
+            gameTextFieldStyle.messageFont = gameFont;
+
+            tooltipBackground = tooltipFace();
+            float rim = Math.max(0.25f, theme.borderAlpha);
+            box = rimmed(theme.border, light() ? 0.05f : 0.06f, rim, 8, 5);
+            rowZebra = tint(alpha(light() ? Color.BLACK : Color.WHITE, light() ? 0.04f : 0.03f));
+            rowHover = tint(alpha(theme.accent, 0.12f));
+            dividerTint = alpha(theme.border, rim);
+        }
+
         // dark themes: the picture in the glow colour, dim (dusk); the light theme: a faded sepia print
         pictureTint = stock ? null
                 : light() ? alpha(mix(theme.background, Color.WHITE, 0.2f), 0.30f)
@@ -521,6 +630,71 @@ public final class ShellSkin implements Disposable {
             children.end();
         }
     }
+
+    /** marks a label whose font and font scale the in-game walker leaves alone (a badge's initials) */
+    public static final Object KEEP_FONT = new Object();
+
+    /**
+     * U-20h: the in-game walker: the theme on every widget under {@code actor} in the in-game sizes (UiTheme font roles
+     * mapped to the theme's fonts), VisUI toggles and primary buttons to the theme's, separators and tooltips in the
+     * theme, data tables with row bands and a hover highlight. Cheap when nothing changed: the game screen calls it on
+     * its stage every frame, so content built or rebuilt later is dressed before it is drawn. Classic: nothing.
+     */
+    public void dressGame(Actor actor) {
+        if (stock) {
+            return;
+        }
+        if (gameDress == null) {
+            gameDress = new GameDress(this);
+        }
+        gameDress.walk(actor);
+    }
+
+    /** U-20h: a dialog on the game stage not dressed yet (UiDialogs.info/confirm, VisUI's own) gets the theme frame */
+    public void dressDialogs(Stage stage) {
+        for (Actor actor : stage.getRoot().getChildren()) {
+            if (actor instanceof Window && ((Window) actor).getStyle() != windowStyle) {
+                dialog((Window) actor);
+            }
+        }
+    }
+
+    /** the in-game font of a UiTheme font role scale (display 1.5, title 1.3, heading 1.2, subheading 1.1, small 0.9) */
+    public BitmapFont gameRoleFont(float roleScale) {
+        switch (GameDress.role(roleScale)) {
+        case GameDress.DISPLAY:
+            return gameDisplayFont;
+        case GameDress.TITLE:
+            return gameTitleFont;
+        case GameDress.HEADING:
+            return gameHeadingFont;
+        case GameDress.SUBHEADING:
+            return gameLeadFont;
+        case GameDress.SMALL:
+            return gameSmallFont;
+        default:
+            return gameFont;
+        }
+    }
+
+    /** the scale a font of this skin is drawn at in the stage (1 / UI scale for a FreeType font, 1 for the skin's) */
+    public float baseScale(BitmapFont f) {
+        return f == skinFont ? 1f : UiFonts.drawScale(scale);
+    }
+
+    /** whether {@code f} is one of the in-game fonts */
+    boolean isGameFont(BitmapFont f) {
+        return f != skinFont && (f == gameFont || f == gameSmallFont || f == gameLeadFont || f == gameHeadingFont
+                || f == gameTitleFont || f == gameDisplayFont);
+    }
+
+    /** the label style {@code old} in {@code f} (the colour kept), one per pair */
+    LabelStyle restyle(LabelStyle old, BitmapFont f) {
+        Map<BitmapFont, LabelStyle> byFont = gameRestyled.computeIfAbsent(old, o -> new IdentityHashMap<>());
+        return byFont.computeIfAbsent(f, k -> new LabelStyle(k, old.fontColor));
+    }
+
+    private final Map<LabelStyle, Map<BitmapFont, LabelStyle>> gameRestyled = new IdentityHashMap<>();
 
     /** the main action of a screen: filled in the accent (one per screen) */
     public <T extends TextButton> T primary(T button) {
@@ -679,8 +853,10 @@ public final class ShellSkin implements Disposable {
         Label label = new Label(initials == null ? "" : initials, style);
         float scale = badgeFontScale(label.getPrefWidth(), size);
         if (scale < 1f) {
-            label.setFontScale(scale);
+            // relative to the font's own scale (1/UI scale for a FreeType font): an absolute 0.8 would draw it 2x at 200%
+            label.setFontScale(scale * style.font.getData().scaleX);
         }
+        label.setUserObject(KEEP_FONT);
         badge.add(label);
         return badge;
     }
@@ -769,6 +945,7 @@ public final class ShellSkin implements Disposable {
         textures.clear();
         fonts.dispose();
         restyled.clear();
+        gameRestyled.clear();
     }
 
     // ------------------------------------------------------------------ ranks and focus
@@ -793,7 +970,9 @@ public final class ShellSkin implements Disposable {
         Button.ButtonStyle style = button.getStyle();
         return style == buttonStyle || style == buttonFocusStyle || style == primaryStyle || style == primaryFocusStyle
                 || style == quietStyle || style == quietFocusStyle || style == segmentStyle || style == tabStyle
-                || style == dangerStyle || style == chipStyle || style == stepStyle || style == stepDoneStyle;
+                || style == dangerStyle || style == chipStyle || style == stepStyle || style == stepDoneStyle
+                || style == gameButtonStyle || style == gameToggleStyle || style == gamePrimaryStyle
+                || style == gameQuietStyle || style == navStyle;
     }
 
     /** the focus variant of a style: the focus face as its up face, the hover text colour */
@@ -1047,6 +1226,39 @@ public final class ShellSkin implements Disposable {
         paint(p, ring(0, 0, size, size, r, 1), alpha(color, rim));
         NinePatchDrawable drawable = smoothPatch(p, 5, 5, 5, 5);
         pads(drawable, padX, padX, padY, padY);
+        return drawable;
+    }
+
+    /** a copy of {@code base} in {@code f} */
+    private static VisTextButtonStyle withFont(VisTextButtonStyle base, BitmapFont f) {
+        VisTextButtonStyle style = new VisTextButtonStyle(base);
+        style.font = f;
+        return style;
+    }
+
+    /** an entry of the in-game menu: a wash of the accent at {@code fill}, a 3 px accent bar on the left at {@code bar} */
+    private NinePatchDrawable navFace(float fill, float bar) {
+        Pixmap p = pixmap(16, 16);
+        if (fill > 0f) {
+            paint(p, rounded(0, 0, 16, 16, Math.min(3, smallRadius())), alpha(theme.accent, fill));
+        }
+        if (bar > 0f) {
+            paint(p, rect(0, 2, 3, 12), alpha(theme.accent, bar));
+        }
+        NinePatchDrawable drawable = smoothPatch(p, 4, 4, 4, 4);
+        pads(drawable, 16, 12, 7, 7);
+        return drawable;
+    }
+
+    /** a tooltip: the panel colour, opaque, with a hairline rim */
+    private NinePatchDrawable tooltipFace() {
+        final float size = 16;
+        final float r = smallRadius();
+        Pixmap p = pixmap((int) size, (int) size);
+        paint(p, rounded(0, 0, size, size, r), mix(alpha(theme.panel, 1f), light() ? Color.WHITE : Color.BLACK, 0.1f));
+        paint(p, ring(0, 0, size, size, r, 1), alpha(theme.border, Math.max(0.4f, theme.borderAlpha)));
+        NinePatchDrawable drawable = smoothPatch(p, 5, 5, 5, 5);
+        pads(drawable, 10, 10, 6, 6);
         return drawable;
     }
 

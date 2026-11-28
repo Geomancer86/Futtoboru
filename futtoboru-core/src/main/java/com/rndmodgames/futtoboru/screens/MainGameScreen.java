@@ -22,6 +22,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.tools.SharingUtils;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
+import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.rndmodgames.futtoboru.system.Log;
 
 /**
@@ -75,22 +77,29 @@ public class MainGameScreen implements Screen {
         
         //
         stage = new Stage(UiScale.newViewport());
-        
+
+        // U-20h: the theme of the front end on the game too (its colours are read by the screens built below)
+        skin = ShellSkin.acquire();
+        skin.backdrop(stage);
+
         // Full Game Window
-        final VisTable gameWindowTable = new VisTable(true);
+        final VisTable gameWindowTable = new VisTable();
         gameWindowTable.setFillParent(true);
-        gameWindowTable.pad(UiTheme.space("xs"));
-        
-        // Top Menu (save, load, settings, advance time)
-        mainGameMenu = new MainGameMenuTable(game, stage);
-        
+        gameWindowTable.pad(UiTheme.size("game.gap"));
+
+        // Top Menu (save, load, settings, advance time): one panel across the top
+        mainGameMenu = new MainGameMenuTable(game, stage, skin);
+        if (!skin.isStock()) {
+            mainGameMenu.setBackground(skin.card);
+        }
+
         //
-        gameWindowTable.row().colspan(2);
-        gameWindowTable.add(mainGameMenu).growX().top().right();
-        
+        gameWindowTable.add(mainGameMenu).colspan(2).growX().top().padBottom(UiTheme.size("game.gap"));
+        gameWindowTable.row();
+
         // Takes care of Buttons Menu Dynamically
         mainTable = new VisTable(true);
-        menuManager = new MainMenuManager(game, currentGame, mainTable);
+        menuManager = new MainMenuManager(game, currentGame, mainTable, skin);
         
         // Set the reference to allow dynamic screen updates from the Game Engine after data changes
         FuttoboruGameEngine gameEngine = ((Futtoboru)game).getGameEngine();
@@ -112,10 +121,23 @@ public class MainGameScreen implements Screen {
         // Set the reference to allow MainMenuManager to refresh button state
         menuManager.setTopMenuTable(mainGameMenu);
         
-        //
-        gameWindowTable.row();
-        gameWindowTable.add(menuManager.getButtonsMenu()).top();
-        gameWindowTable.add(UiScale.newWideOverflowScrollPane(mainTable)).grow(); // U-03a: a too-wide panel scrolls, the top bar stays
+        // U-20h: the menu as a sidebar on the left, the screen in one panel on the right
+        VisTable sidebar = new VisTable();
+        sidebar.top();
+        if (!skin.isStock()) {
+            sidebar.setBackground(skin.card);
+        }
+        sidebar.add(menuManager.getButtonsMenu()).top().growX().minWidth(skin.isStock() ? 0 : UiTheme.size("game.nav.w"));
+        gameWindowTable.add(sidebar).top().fillY().padRight(UiTheme.size("game.gap"));
+
+        VisScrollPane contentScroll = UiScale.newWideOverflowScrollPane(mainTable); // U-03a: a too-wide panel scrolls, the top bar stays
+        VisTable contentPanel = new VisTable();
+        if (!skin.isStock()) {
+            contentPanel.setBackground(skin.panel);
+            contentScroll.setStyle(skin.scrollBareStyle);
+        }
+        contentPanel.add(contentScroll).grow();
+        gameWindowTable.add(contentPanel).grow();
 
         // Initialize Toast Manager
         toastManager = new ToastManager(stage);
@@ -124,7 +146,11 @@ public class MainGameScreen implements Screen {
         
         //
         stage.addActor(gameWindowTable);
+        toastManager.toFront();
     }
+
+    /** U-20h: the theme of the front end, held while the screen lives; a new theme or UI scale builds a new screen */
+    private ShellSkin skin;
     
     @Override
     public void show() {
@@ -201,7 +227,11 @@ public class MainGameScreen implements Screen {
 
         // Draw
         stage.act();
+        // U-20h: dialogs and content built or rebuilt this frame get the theme before they are drawn
+        skin.dressDialogs(stage);
+        skin.dressGame(stage.getRoot());
         stage.draw();
+        rebuildIfStale();
     }
 
     /** The match screen of a watched match (E-21f), null while the game screen itself shows. */
@@ -233,6 +263,25 @@ public class MainGameScreen implements Screen {
         if (watch != null) {
             watch.resize(width, height);
         }
+        // U-20h: a new UI scale (Auto follows the window) needs fonts and drawables made for it: the screen is built
+        // again from the game session (the screen shown, its Back history and the game stay; a day being processed
+        // keeps this screen until it is done)
+        rebuildIfStale();
+    }
+
+    private boolean rebuildPosted;
+
+    /** U-20h: builds a new game screen when the skin is no longer the current theme's or UI scale's */
+    private void rebuildIfStale() {
+        if (rebuildPosted || disposed || watch != null || ShellSkin.isCurrent(skin) || mainGameMenu.isBusy()) {
+            return;
+        }
+        rebuildPosted = true;
+        Gdx.app.postRunnable(() -> {
+            if (!disposed && ((Futtoboru) game).getScreen() == this) {
+                ((Futtoboru) game).changeScreen(Futtoboru.GAME_SCREEN);
+            }
+        });
     }
 
     @Override
@@ -265,6 +314,8 @@ public class MainGameScreen implements Screen {
             watch = null;
         }
         stage.dispose();
+        ShellSkin.release(skin);
+        skin = null;
     }
 
     private boolean disposed = false;

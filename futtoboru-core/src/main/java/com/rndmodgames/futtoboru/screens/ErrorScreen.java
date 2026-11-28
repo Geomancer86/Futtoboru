@@ -56,7 +56,18 @@ public class ErrorScreen extends ScreenAdapter {
         buttons.add(button("error_quit", () -> Gdx.app.exit()));
         table.add(buttons);
         stage.addActor(table);
+
+        // U-20h: the theme of the front end when it can be made (a crash in the skin itself keeps the plain look)
+        try {
+            skin = com.rndmodgames.futtoboru.ui.shell.ShellSkin.acquire();
+            skin.backdrop(stage);
+            skin.shell(table);
+        } catch (RuntimeException | LinkageError noTheme) {
+            skin = null;
+        }
     }
+
+    private com.rndmodgames.futtoboru.ui.shell.ShellSkin skin;
 
     /**
      * The crash goes to the log and its file and comes back as the screen that says where it is. Before the skin is
@@ -139,5 +150,7 @@ public class ErrorScreen extends ScreenAdapter {
     @Override
     public void dispose() {
         stage.dispose();
+        com.rndmodgames.futtoboru.ui.shell.ShellSkin.release(skin);
+        skin = null;
     }
 }

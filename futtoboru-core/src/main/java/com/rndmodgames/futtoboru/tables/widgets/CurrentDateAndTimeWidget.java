@@ -31,8 +31,8 @@ public class CurrentDateAndTimeWidget extends VisTable {
     /**
      * TODO: date formats should be set on user settings and persisted
      */
-    DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.NUMERIC); // U-12: the game language
-    DateTimeFormatter timeFormatter = GameFormat.formatter(GameFormat.CLOCK);
+    DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.LONG); // U-12: the game language (U-20h: the long date in the top bar)
+    DateTimeFormatter timeFormatter = GameFormat.formatter(GameFormat.TIME);
     
     //
     public CurrentDateAndTimeWidget(Game game) {
@@ -49,11 +49,20 @@ public class CurrentDateAndTimeWidget extends VisTable {
         updateDynamicComponents();
         
         // Date Value Label
-        this.add(dateValueLabel);
+        this.add(dateValueLabel).right();
         this.row();
         
         // Time Value Label
-        this.add(timeValueLabel);
+        this.add(timeValueLabel).right();
+    }
+
+    /** U-20h: the date in the theme's heading font, the time small and dim under it */
+    public void dress(com.rndmodgames.futtoboru.ui.shell.ShellSkin skin) {
+        if (skin.isStock()) {
+            return;
+        }
+        dateValueLabel.setStyle(skin.headingTextStyle);
+        timeValueLabel.setStyle(skin.smallDimStyle);
     }
     
     //

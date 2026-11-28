@@ -28,6 +28,9 @@ import com.rndmodgames.localization.LanguageModLoader;
 import java.util.function.BooleanSupplier;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.rndmodgames.futtoboru.system.Log;
 
 /**
@@ -104,13 +107,21 @@ public class MainGameMenuTable extends VisTable {
     
     CurrentDateAndTimeWidget dateTimeWidget = null;
     
-    public MainGameMenuTable(Game game, Stage stage) {
-        
+    /** U-20h: the theme the bar is drawn in */
+    private final ShellSkin skin;
+
+    /**
+     * U-20h: the top bar on a panel: Back, the club badge and name on the left; the date (heading font), the Options box
+     * and the one action button (the primary) with the busy bar under it on the right.
+     */
+    public MainGameMenuTable(Game game, Stage stage, ShellSkin skin) {
+
         super(true);
-        pad(5);
+        pad(UiTheme.space("xs"));
 
         //
         this.game = game;
+        this.skin = skin;
         
         /**
          * Open Options Drop Down Menu Button/SelectBox -
@@ -221,7 +232,8 @@ public class MainGameMenuTable extends VisTable {
                 }
             }
         });
-        dynamicMainGameMenuTable.add(backButton).left();
+        dynamicMainGameMenuTable.add(backButton).left().minWidth(backButton.getPrefWidth());
+        dynamicMainGameMenuTable.add(clubIdentity()).left().padLeft(UiTheme.space("sm"));
 
         add(dynamicMainGameMenuTable).expandX().left();
         
@@ -238,12 +250,56 @@ public class MainGameMenuTable extends VisTable {
         processingBusyBar.setWidth(UiTheme.size("busybar.w"));
         buttonAndProgressContainer.add(processingBusyBar).width(UiTheme.size("busybar.w")).height(UiTheme.size("busybar.h")).padTop(UiTheme.space("xxs"));
         
+        rightMenu.add(dateTimeWidget).right().padRight(UiTheme.space("md"));
         rightMenu.add(gameSettingsSelectBox).right();
-        rightMenu.add(dateTimeWidget).width(UiTheme.size("widget.date")).right();
         rightMenu.add(buttonAndProgressContainer).right();
-        
+
         //
         add(rightMenu).expandX().right();
+
+        // U-20h: the ranks of the bar's buttons (the walker gives every other widget the theme)
+        dateTimeWidget.dress(skin);
+        skin.quiet(backButton);
+        skin.primary(continueGameButton);
+        skin.primary(matchPreviewButton);
+        skin.primary(matchResultButton);
+        skin.primary(drawButton);
+        skin.dressGame(this);
+    }
+
+    /** U-20h: the club's badge (initials) and name, the owner under it; the owner alone without a club */
+    private Table clubIdentity() {
+        refreshIdentity();
+        return identity;
+    }
+
+    private final VisTable identity = new VisTable();
+
+    /** U-20h: the badge and name again (a new post, a dismissal) */
+    public void refreshIdentity() {
+        identity.clearChildren();
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save != null ? save.getCurrentClub() : null;
+        String owner = save != null && save.getOwner() != null ? save.getOwner().getName() : null;
+        String title = club != null && club.getName() != null ? club.getName() : owner;
+        if (title == null) {
+            return;
+        }
+        float size = UiTheme.size("game.badge");
+        identity.add(skin.badge(com.rndmodgames.futtoboru.screens.MenuScreen.initials(title), skin.headingStyle, size))
+                .size(size).padRight(UiTheme.space("sm"));
+        VisTable names = new VisTable();
+        names.defaults().left();
+        names.add(new Label(title, skin.headingTextStyle)).row();
+        if (club != null && owner != null) {
+            names.add(new Label(owner, skin.smallDimStyle)).row();
+        }
+        identity.add(names).left();
+    }
+
+    /** U-20h: true while a day is processed (the screen is not rebuilt meanwhile) */
+    public boolean isBusy() {
+        return isProcessing || autoAdvancing;
     }
     
     /** Options select box entries, in the order they are listed (U-04d). */

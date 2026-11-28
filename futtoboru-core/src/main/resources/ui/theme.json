@@ -210,7 +210,10 @@
     "newcareer.badge": 34,
     "newcareer.content.w": 790,
     "save.w": 560,
-    "save.list.h": 240
+    "save.list.h": 240,
+    "game.badge": 40,
+    "game.nav.w": 190,
+    "game.gap": 8
   },
   "styles": {
     "button.primary": "blue",

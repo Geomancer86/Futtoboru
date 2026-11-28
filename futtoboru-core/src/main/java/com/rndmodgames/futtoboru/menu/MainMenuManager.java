@@ -129,9 +129,11 @@ public class MainMenuManager {
     /**
      * 
      */
-    public MainMenuManager(Game game, SaveGame currentGame, VisTable parentTable) {
+    public MainMenuManager(Game game, SaveGame currentGame, VisTable parentTable,
+            com.rndmodgames.futtoboru.ui.shell.ShellSkin skin) {
         
         //
+        this.skin = skin;
         this.currentGame = currentGame;
         this.navigation = ((com.rndmodgames.futtoboru.game.Futtoboru) game).getSession().navigation();
         this.gameRef = game;
@@ -236,6 +238,12 @@ public class MainMenuManager {
 
             final VisTextButton button = new VisTextButton(LanguageModLoader.getValue(entry.labelKey()),
                     UiTheme.style("button.toggle"));
+            if (skin != null && !skin.isStock()) {
+                // U-20h: a sidebar entry: flat, left aligned, the accent bar and text on the screen shown
+                button.setStyle(skin.navStyle);
+                button.setFocusBorderEnabled(false);
+                button.getLabel().setAlignment(com.badlogic.gdx.utils.Align.left);
+            }
             button.setProgrammaticChangeEvents(false);
             button.addListener(new ChangeListener() {
                 @Override
@@ -245,12 +253,18 @@ public class MainMenuManager {
             });
 
             entryButtons.put(entry.screen(), button);
-            buttonsMenu.add(button).fill();
+            buttonsMenu.add(button).fill().growX();
             buttonsMenu.row();
         }
 
         syncMenuState();
+        if (topMenuTable != null) {
+            topMenuTable.refreshIdentity(); // U-20h: the club in the top bar follows a new post or a dismissal
+        }
     }
+
+    /** U-20h: the theme of the game screen (the menu entries' look) */
+    private final com.rndmodgames.futtoboru.ui.shell.ShellSkin skin;
 
     /** G-05: whether the left menu was built as the club menu (a dismissal turns it into the job-seeker menu). */
     private boolean menuForClub;
