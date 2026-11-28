@@ -118,3 +118,4 @@
 - 2026-11-28 · DONE · E-19b · ECS ~20 % faster per match (Contact 4.6→2.3, Locomotion 4.7→3.8, Decision 6.1→5.3, Perception 4.1→3.6 µs/tick), results bit-identical (goldens unchanged); `EcsPerfBenchTest` (slow). Sonnet, ~25 min.
 - 2026-11-28 · CLAIM · F-01, F-02, F-03 (features; unit tests for new code only).
 - 2026-11-28 · NOTE · producer · Long tests (full suite, smoke, playthrough, season soak) only before each 0.x.0 release or by hand — no nightly. Jenkinsfile nightly cron and Jenkinsfile.soak cron removed; develop commits keep the fast tier. Push features; fix slipped bugs when found.
+- 2026-11-28 · DONE · F-01 · Watch screen Orders panel: shape 2-3-5/2-2-6/1-2-7, style dribbling/combination, instruction (press them / keep it tight / play to the wings) for the manager's side; logged `MatchCommand`s applied at the next dead ball, kept on `MatchOutcome.orders`; `EcsMatchEngine.replay(input, rng, commands)`. `MatchCommandTest` (4). Sonnet, ~55 min.

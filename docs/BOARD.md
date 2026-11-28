@@ -6,7 +6,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| F-01 orders while watching: shape/style/half-time instructions as logged commands | WORKSTATION | `ws/F-01-match-orders` | 2026-11-28 |
 | F-02 livelier match view: camera director, goal moment, player names | WORKSTATION | `ws/F-02-match-view` | 2026-11-28 |
 | F-03 Spanish history texts (`text/es/history.json`) | WORKSTATION | `ws/F-03-history-es` | 2026-11-28 |
 | S-02 stabilise: slow tier + bot seasons after R-04/R-05/R-07/T-06/G-09 (Jenkins down), PlayerBot signing step | BOOK3PRO | `b3/S-02-stabilise` | 2026-11-28 |
