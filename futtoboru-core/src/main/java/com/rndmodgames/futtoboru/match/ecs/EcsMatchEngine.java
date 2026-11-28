@@ -42,13 +42,30 @@ public final class EcsMatchEngine {
     public static final String ENGINE_VERSION = "ecs-0.10";
 
     private final PhysicsParams params;
+    private final PitchParams pitchParams;
+    private final KitParams kit;
 
     public EcsMatchEngine() {
         this(new PhysicsParams());
     }
 
     public EcsMatchEngine(PhysicsParams params) {
+        this(params, PitchParams.defaults1888(), KitParams.season1888());
+    }
+
+    /** An engine for one era: its Laws and ball in {@code params}, its ground and kit (F-05). */
+    public EcsMatchEngine(PhysicsParams params, PitchParams pitchParams, KitParams kit) {
         this.params = params.validate();
+        this.pitchParams = pitchParams;
+        this.kit = kit.validate();
+    }
+
+    public PhysicsParams params() {
+        return params;
+    }
+
+    public PitchParams pitchParams() {
+        return pitchParams;
     }
 
     /**
@@ -249,11 +266,11 @@ public final class EcsMatchEngine {
     }
 
     private Setup setUp(EcsMatchInput input, RandomSource rng) {
-        PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
+        PitchGeometry pitch = new PitchGeometry(pitchParams);
         MatchWorld world = new MatchWorld(params, input.pitch(), rng);
         MatchSystems.installSimulation(world, pitch);
         MatchEnds ends = new MatchEnds(Team.HOME);
-        BodySpawner.spawnTeams(world, pitch, input.home().sheet(), input.away().sheet(), KitParams.season1888(), ends,
+        BodySpawner.spawnTeams(world, pitch, input.home().sheet(), input.away().sheet(), kit, ends,
                 Team.HOME);
         Entity ballEntity = world.spawn(SpawnRole.BALL);
         BallComponent ball = BallComponent.atRest(0, 0, params.ballDryMassKg * (1.0 + input.ballCarryShare()));
