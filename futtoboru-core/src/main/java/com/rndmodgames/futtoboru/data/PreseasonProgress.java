@@ -18,6 +18,8 @@ public class PreseasonProgress implements Serializable {
     private java.time.LocalDateTime began;
     /** The first-day letter was sent. */
     private boolean welcomed;
+    /** FS-01b: the day-one welcome (who they are, ground, money) was sent. Absent in older saves. */
+    private boolean introduced;
     /** Item ids already sent or skipped (an item never repeats). */
     private List<String> sent = new ArrayList<>();
     /** Item ids cleared (the action happened). */
@@ -47,6 +49,14 @@ public class PreseasonProgress implements Serializable {
 
     public void setWelcomed(boolean welcomed) {
         this.welcomed = welcomed;
+    }
+
+    public boolean isIntroduced() {
+        return introduced;
+    }
+
+    public void setIntroduced(boolean introduced) {
+        this.introduced = introduced;
     }
 
     public List<String> getSent() {

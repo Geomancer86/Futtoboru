@@ -26,7 +26,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * FS-01 (D36-2): the first day and a presented August. The new game's committee writes a welcome to the new secretary
- * (who they are, the season's expectations, the wage band, the ground, the money); then the pre-season month (game
+ * on day one (who they are, the ground, the money, the wage band; the expectations follow with the committee's
+ * first meeting, the ordinary {@code COMMITTEE_EXPECTATIONS} letter); then the pre-season month (game
  * start to the first League match) is a dated sequence of inbox items, each with one button to the right screen.
  * An item is sent on its day unless the action is already done, is marked read once the action happens, never
  * repeats, and none is sent from the first League match on. Only the player's club is guided; AI clubs need nothing.
@@ -88,34 +89,39 @@ public final class Preseason {
 
     // ------------------------------------------------------------------------------------------ the first day
 
-    /** @return true when the new game's welcome letter has still to be sent for this football year */
-    public static boolean welcomeDue(SaveGame game, int year) {
-        return game != null && game.getGameStartDate() != null && !game.getPreseason().isWelcomed()
-                && CommitteeManager.footballYear(game.getGameStartDate()) == year;
+    /** A save older than the day-one letter is not welcomed late: only the game's first days send it. */
+    static final int WELCOME_WINDOW_DAYS = 7;
+
+    /**
+     * FS-01b: the day-one welcome from the committee (who they are, the ground, the money, the wage the secretary may
+     * agree alone; the expectations follow once the League is settled). Sent once, on the game's first day.
+     */
+    public static void firstDay(SaveGame game, LocalDateTime today, MessageManager messages) {
+        Club club = game != null ? game.getCurrentClub() : null;
+        if (club == null || messages == null || today == null || game.getGameStartDate() == null
+                || game.getPreseason().isIntroduced() || club.getCommittee() == null
+                || ChronoUnit.DAYS.between(game.getGameStartDate().toLocalDate(),
+                        today.toLocalDate()) > WELCOME_WINDOW_DAYS) {
+            return;
+        }
+        messages.deliverMessage(welcome(game, club, club.getCommittee(), today));
     }
 
-    /** The committee's welcome to the new secretary; marks it sent. */
-    public static Message welcome(SaveGame game, Club club, ClubCommittee c, LocalDateTime today) {
-        PreseasonProgress p = game.getPreseason();
-        p.setWelcomed(true);
-        p.setYear(CommitteeManager.footballYear(today));
+    /** The committee's day-one welcome to the new secretary; marks it sent. */
+    static Message welcome(SaveGame game, Club club, ClubCommittee c, LocalDateTime today) {
+        game.getPreseason().setIntroduced(true);
         StringBuilder members = new StringBuilder();
         for (CommitteeMember m : c.getMembers()) {
             members.append("- ").append(m.getFullName()).append(", ")
                     .append(LanguageModLoader.getValue(Committee.roleKey(m.getRole()))).append(", ")
                     .append(LanguageModLoader.getValue(Committee.occupationKey(m.getOccupation()))).append('\n');
         }
-        StringBuilder lines = new StringBuilder();
-        for (String line : CommitteeManager.expectationLines(game, c, club)) {
-            lines.append("- ").append(line).append('\n');
-        }
         String ground = club.getStadium() != null && club.getStadium().getName() != null ? club.getStadium().getName()
                 : club.getName();
         Message m = CommitteeManager.letter(game, club, c, MSG_WELCOME, today, "msg_preseason_welcome_title",
-                "msg_preseason_welcome_text", owner(game),
-                com.rndmodgames.futtoboru.data.Season.label(c.getSeasonYear()), members.toString().trim(),
-                lines.toString().trim(), ground,
-                Money.format(club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO));
+                "msg_preseason_welcome_text", owner(game), members.toString().trim(), ground,
+                Money.format(club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO),
+                Money.format(Committee.bandWeekly(club)));
         m.setActionScreen(GameScreenId.COMMITTEE);
         return m;
     }
@@ -130,6 +136,7 @@ public final class Preseason {
 
     /** One game day, after the committees': sends the day's items, clears the ones whose action happened. */
     public static void daily(SaveGame game, LocalDateTime today, MessageManager messages) {
+        firstDay(game, today, messages);
         Club club = game != null ? game.getCurrentClub() : null;
         if (club == null || game.getGameStartDate() == null || today == null || messages == null) {
             return;
