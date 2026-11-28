@@ -124,6 +124,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven home = sides[0];
         Eleven away = sides[1];
         EcsMatchEngine.Live live = engineFor(fixture).start(input(fixture, home, away), rng);
+        // F-16: as headless, both sides get the AI's talk at the break (the manager's assistant); a pick made in the
+        // view is ordered after it and overrides it
+        live.autoTalks(Team.HOME, Team.AWAY);
         return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands(), fixture));
     }
 
