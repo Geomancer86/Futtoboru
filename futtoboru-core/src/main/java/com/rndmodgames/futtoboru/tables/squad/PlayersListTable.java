@@ -204,7 +204,7 @@ public class PlayersListTable extends VisTable {
                 }
             });
             VisTable nameCell = new VisTable();
-            nameCell.add(thumbnail(player)).size(UiTheme.size("portrait.thumb.w"), UiTheme.size("portrait.thumb.h")).padRight(4);
+            nameCell.add(thumbnail(player)).size(UiTheme.size("portrait.thumb.w"), UiTheme.size("portrait.thumb.h")).padRight(UiTheme.space("xs"));
             nameCell.add(playerDetailLink).left().expandX();
             this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
             

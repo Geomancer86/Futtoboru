@@ -196,7 +196,7 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.add(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(currentPlayer.getPerson().getId(),
                 currentPlayer.getPerson().getDataId(), portraitClub, portraitScale))
             .colspan(2).left().size(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.W * portraitScale,
-                com.rndmodgames.futtoboru.ui.gfx.PortraitArt.H * portraitScale).padBottom(4);
+                com.rndmodgames.futtoboru.ui.gfx.PortraitArt.H * portraitScale).padBottom(UiTheme.space("xs"));
         infoTable.row();
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_name"))).left().width(UiTheme.size("col.label"));
         infoTable.add(new VisLabel(currentPlayer.getPerson().getName() + " " + currentPlayer.getPerson().getLastname())).left();
