@@ -88,3 +88,6 @@
 - 2026-11-28 · DONE · S-02 · 4 real bugs fixed with regression tests (April 1888 signings dated 1887; retaining fees not booked; trainer's cut ignored in match injuries; AI clubs signed/poached pros they couldn't pay). PlayerBot signing step (`PlayerBotSigningTests`). Slow re-pins left for Jenkins before the release (new dev cycle).
 - 2026-11-28 · DONE · G-11 finish · e6fe2ddd: `GameData.era()` (core + mod packs), `EraRules`, five more 1888-1900 era events in 4 bundles; shin-pads ramp start 0.65 (estimate).
 - 2026-11-28 · NOTE · D36 · Producer answered the invited DarkBlade council (CI-D1..D12: all A except CI-D6=B): play first; D36 in ROADMAP, gate text in CLAUDE.md/CODE_GUIDE, next order on BOARD.
+- 2026-11-28 · DONE · G-10 finish · 05e59319: fan meter moves with appearances, goals, derby goals, cup runs, absences; Player detail bar, squad Fans column; saved. Fan rules ids 1062-1071.
+- 2026-11-28 · DONE · bundles · 875c2bd1: duplicate keys removed (quit_game, equipment, wood, orc); `BundleDuplicateKeysTest`.
+- 2026-11-28 · DONE · G-13 rework · fe0e38fd: AI invitations to the player's club (Accept/Decline, lapse 2 days before), visitors' guarantee on every friendly (data in economy.json), no inbox letters for AI-v-AI friendlies. Finances-screen rows follow as G-13b.
