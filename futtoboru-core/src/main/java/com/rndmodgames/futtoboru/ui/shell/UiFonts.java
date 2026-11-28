@@ -39,6 +39,15 @@ final class UiFonts implements Disposable {
     final BitmapFont title;
     final BitmapFont display;
 
+    // U-20h: the in-game sizes: denser than the front end (the screens were laid out for the 13 px bitmap font), one
+    // per UiTheme font role (body, small, subheading, heading, title, display)
+    final BitmapFont gameBody;
+    final BitmapFont gameSmall;
+    final BitmapFont gameLead;
+    final BitmapFont gameHeading;
+    final BitmapFont gameTitle;
+    final BitmapFont gameDisplay;
+
     UiFonts(ShellTheme theme, int scale) {
         BitmapFont skinFont = VisUI.getSkin().getFont("default-font");
         body = font(theme.bodyFont, theme.bodySize, scale, skinFont);
@@ -46,6 +55,23 @@ final class UiFonts implements Disposable {
         heading = font(theme.headingFont, theme.headingSize, scale, skinFont);
         title = font(theme.headingFont, theme.titleSize, scale, skinFont);
         display = font(theme.headingFont, theme.displaySize, scale, skinFont);
+
+        int[] game = gameSizes(theme);
+        gameBody = font(theme.bodyFont, game[0], scale, skinFont);
+        gameSmall = font(theme.bodyFont, game[1], scale, skinFont);
+        gameLead = font(theme.bodyFont, game[2], scale, skinFont);
+        gameHeading = font(theme.headingFont, game[3], scale, skinFont);
+        gameTitle = font(theme.headingFont, game[4], scale, skinFont);
+        gameDisplay = font(theme.headingFont, game[5], scale, skinFont);
+    }
+
+    /**
+     * U-20h: the in-game sizes at 1x: body, small, subheading (the body font), heading, title, display (the heading
+     * font). Body and small one pixel under the front end's; the headings between the front end's heading and title.
+     */
+    static int[] gameSizes(ShellTheme theme) {
+        return new int[] { theme.bodySize - 1, theme.smallSize - 1, theme.bodySize + 1, theme.headingSize - 2,
+                theme.headingSize + 2, Math.max(theme.headingSize + 4, theme.titleSize - 4) };
     }
 
     /** whether {@code font} is the skin's bitmap font (a theme without fonts, or the fallback) */
