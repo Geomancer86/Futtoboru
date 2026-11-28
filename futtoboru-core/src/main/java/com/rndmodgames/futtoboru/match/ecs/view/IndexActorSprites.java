@@ -83,6 +83,7 @@ public final class IndexActorSprites implements ActorSprites {
     private double[] phase = new double[64];
     private double[] downSince = new double[64];
     private boolean[] wasDown = new boolean[64];
+    private double[] upSince = new double[64];
     private double ballPhase;
 
     /** Default season, Preston North End against Accrington. */
@@ -189,6 +190,9 @@ public final class IndexActorSprites implements ActorSprites {
         if (down && !wasDown[p.key]) {
             downSince[p.key] = viewSeconds;
         }
+        if (wasDown[p.key] && !down) {
+            upSince[p.key] = viewSeconds;
+        }
         wasDown[p.key] = down;
         double speed = p.speed();
         boolean keeper = !official && p.index == 0;
@@ -213,6 +217,40 @@ public final class IndexActorSprites implements ActorSprites {
             default -> f = loopFrame(viewSeconds, anim.info.fps(), frames, offset(p.key));
         }
         int dir = direction(p);
+        if (!official && !down) {
+            // F-20: action poses over run / idle, from view-side cues only
+            Anim over = null;
+            String overName = null;
+            int of = 0;
+            String who = keeper ? "keeper/" : "player/";
+            if (p.cue != PoseCues.Cue.NONE) {
+                overName = who + p.cue.anim;
+                over = sheet.animations.get(overName);
+                if (over != null) {
+                    of = cueFrame(p.cue, p.cueAge, over.info.fps(), over.info.frames());
+                    if (p.cue == PoseCues.Cue.DIVE && !Double.isNaN(p.cueHeading)) {
+                        dir = direction(p.cueHeading);
+                    }
+                }
+            } else if (p.windup) {
+                overName = who + "kick";
+                over = sheet.animations.get(overName);
+            } else if (p.stumble) {
+                overName = who + "fall";
+                over = sheet.animations.get(overName);
+            } else if (viewSeconds - upSince[p.key] < PoseCues.GET_UP_S) {
+                overName = who + "fall";
+                over = sheet.animations.get(overName);
+                if (over != null) {
+                    of = gettingUpFrame(viewSeconds - upSince[p.key], over.info.frames());
+                }
+            }
+            if (over != null) {
+                anim = over;
+                name = overName;
+                f = of;
+            }
+        }
         frame.sprite = anim.frames[anim.frames.length == 1 ? 0 : dir][Math.max(0, f)];
         frame.texel = SpriteScale.texel(choice);
         frame.animation = name;
@@ -310,6 +348,19 @@ public final class IndexActorSprites implements ActorSprites {
         };
     }
 
+    /** Frame of an action cue {@code age} seconds in: frames at the baked rate, the last held. */
+    public static int cueFrame(PoseCues.Cue cue, double age, double fps, int frames) {
+        if (cue == PoseCues.Cue.THROW_READY) {
+            return 0;
+        }
+        return (int) Math.max(0, Math.min(frames - 1, Math.floor(age * fps)));
+    }
+
+    /** Frame while standing up {@code seconds} after leaving the ground: the fall played backwards in GET_UP_S. */
+    public static int gettingUpFrame(double seconds, int frames) {
+        return (int) Math.max(0, Math.min(frames - 1, frames - 1 - Math.floor(seconds / PoseCues.GET_UP_S * frames)));
+    }
+
     /** Direction 0..7 (0 = S, 2 = E, 4 = N, 6 = W) for a heading in rad (0 = +x, counter-clockwise, +y away). */
     public static int direction(double headingRad) {
         int d = (int) Math.round(headingRad / (Math.PI / 4));
@@ -372,6 +423,9 @@ public final class IndexActorSprites implements ActorSprites {
             phase = Arrays.copyOf(phase, n);
             downSince = Arrays.copyOf(downSince, n);
             wasDown = Arrays.copyOf(wasDown, n);
+            int old = upSince.length;
+            upSince = Arrays.copyOf(upSince, n);
+            Arrays.fill(upSince, old, n, Double.NEGATIVE_INFINITY);
         }
     }
 

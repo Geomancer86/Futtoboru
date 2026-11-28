@@ -123,15 +123,19 @@ public class FriendlyArrangerTests extends BaseTest {
         assertEquals(0, gate.getTicketRevenue().compareTo(friendly.getMatchRevenue()));
         assertTrue(preston.getSeasonIncome().subtract(incomeBefore).compareTo(gate.getTicketRevenue()) >= 0,
                 "the gate is in the club's income");
-        assertTrue(visitors.getMatchIncomes().stream().noneMatch(i -> friendly.getId().equals(i.getMatchId())),
+        assertTrue(visitors.getMatchIncomes().stream().noneMatch(i -> friendly.getId().equals(i.getMatchId())
+                && i.getTicketRevenue().signum() != 0),
                 "the visitors sell no tickets for a friendly at the other club's ground");
+        // G-13: they are paid their guarantee instead, once
+        assertTrue(friendly.getGuarantee().signum() > 0);
         // G-12a: their income moved only by their own gates and members' subscriptions, never by this gate
         BigDecimal subscriptions = visitors.getExpensesHistory()
                 .subList(visitorsWeeksBefore, visitors.getExpensesHistory().size()).stream()
                 .map(com.rndmodgames.futtoboru.data.ClubExpenses::getSubscriptions)
                 .reduce(BigDecimal.ZERO, BigDecimal::add);
         assertEquals(0, visitors.getSeasonIncome().subtract(visitorsIncomeBefore)
-                .compareTo(subscriptions.add(gates(visitors)).subtract(visitorsGatesBefore)));
+                .compareTo(subscriptions.add(gates(visitors)).subtract(visitorsGatesBefore)
+                        .add(friendly.getGuarantee())));
 
         NewGameFixture.play(application, game, 1, true);
         assertEquals(1, preston.getPlayedMatches().stream().filter(m -> m == friendly).count(), "recorded once");

@@ -132,12 +132,13 @@ class CommitteeTests extends BaseTest {
         assertTrue(game.getAllClubs().stream().anyMatch(cl -> CommitteeManager.leagueOf(game, cl) == null
                 && cl.getCommittee().getTargetPosition() == null), "a club outside the League has no League target");
 
+        // FS-01b: the first expectations come in the committee's expectations letter (the welcome was day one)
         List<Message> letters = letters(CommitteeManager.MSG_EXPECTATIONS);
         assertEquals(1, letters.size(), "only the player's club gets the expectations");
         assertEquals(MessageCategory.JOB, letters.get(0).getCategory());
         assertTrue(letters.get(0).getPlainTextMessage().contains(preston.getName()));
         passDays(10);
-        assertEquals(1, letters(CommitteeManager.MSG_EXPECTATIONS).size(), "once a season");
+        assertEquals(1, letters(CommitteeManager.MSG_EXPECTATIONS).size(), "once");
         assertTrue(letters.get(0).getPlainTextMessage().contains("1888-89"));
     }
 

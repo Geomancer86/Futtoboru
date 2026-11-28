@@ -123,6 +123,17 @@ public class SaveGame implements Serializable {
      */
     private List<String> announcedEraEvents = new ArrayList<>();
 
+    /** FS-01: the guided pre-season's progress. Optional: null in older saves ({@link #getPreseason()} makes it). */
+    private com.rndmodgames.futtoboru.data.PreseasonProgress preseason;
+
+    /** @return the guided pre-season's progress (never null) */
+    public com.rndmodgames.futtoboru.data.PreseasonProgress getPreseason() {
+        if (preseason == null) {
+            preseason = new com.rndmodgames.futtoboru.data.PreseasonProgress();
+        }
+        return preseason;
+    }
+
     /**
      * Scripts Support
      */

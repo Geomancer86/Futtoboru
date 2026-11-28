@@ -50,8 +50,10 @@ public final class ViewFrame implements FrameContext {
     private double crowdMood;
     private CrowdSystem crowd;
     private final GoalMoment moment = new GoalMoment();
+    private final PoseCues cues = new PoseCues();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private ActorLabels.Names names;
+    private PreMatchScene intro;
     private double pointerX = Double.NaN;
     private double pointerY = Double.NaN;
 
@@ -98,6 +100,15 @@ public final class ViewFrame implements FrameContext {
 
     void setMatchSpeed(double matchSpeed) {
         this.matchSpeed = matchSpeed;
+    }
+
+    /** F-21: the pre-match scene being drawn, or null. */
+    public PreMatchScene intro() {
+        return intro;
+    }
+
+    void setIntro(PreMatchScene intro) {
+        this.intro = intro;
     }
 
     public boolean paused() {
@@ -171,6 +182,11 @@ public final class ViewFrame implements FrameContext {
     /** The last goal's look: celebration, crowd cheer, banner (view state fed from the match's events). */
     public GoalMoment moment() {
         return moment;
+    }
+
+    /** Action poses (kick, header, throw-in, keeper dive ...): view state fed from the tick's records (F-20). */
+    public PoseCues cues() {
+        return cues;
     }
 
     /** The camera shake of goals and big charges. */

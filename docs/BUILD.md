@@ -74,10 +74,18 @@ git switch develop ; git pull --ff-only ; git merge --no-ff b3/<item> ; python t
 Never force-push. If `git push origin develop` is rejected, merge origin/develop and run the gate again (it only
 runs what the merge brought).
 
+## The gate: three nets (D36-1)
+This is the one statement of the gate rule; other docs link here.
+1. **A merge needs the fast tier** (D35): while coding `tools/test-changed`, once before the merge `python tools/test_level.py --run`. No slow classes, bot seasons or `-Pfull` on the laptop before a merge.
+2. **One unattended verdict a day on Jenkins** (xvfb on `EXECUTOR_BACKUP`): full + smoke + playthrough + soak. A green verdict moves `green/develop` and archives `playable-latest`. A red verdict is fixed first (D31). E-06 (the physics engine as default) needs **seven consecutive green daily verdicts**.
+3. **A 0.x.0 release also needs the hand-played script** [PLAYTEST.md](PLAYTEST.md) (four sittings, reports in `docs/playtests/`). Alphas are free; a 0.x.0 tag means played.
+
+**State today:** nets 1 and 3 work. Net 2 is **not yet** what the `Jenkinsfile` does: it runs the fast tier per develop commit and has no nightly (the nightly was removed on 2026-11-28; slow tests ran only before a release). Changing the `Jenkinsfile` to the daily verdict is **GATE-01** (INF-03 is the verdict itself), still to do. Until then a release runs `-Pfull,smoke` once (D35). Off the home network, when Jenkins is out of reach, the laptop runs the slow tier once per merge train and releases come only from `green/develop`.
+
 ## Test tiers (T-01, D27: DarkBlade's cycle, from Gradle to Maven)
 | Tier | Command | What |
 |---|---|---|
-| fast | `./mvnw -B verify` (default) | every test without a tag (~300 tests, ~15 s of tests) |
+| fast | `./mvnw -B verify` (default) | every test without a tag (~600 tests; the net-1 gate) |
 | slow | `-Pslow` | `@Tag("slow")` (and the old `season`): full seasons, save round trips, seeded databases |
 | full | `-Pfull` | fast + slow |
 | smoke | `-Pfull,smoke` | + `DesktopSmokeIT`: the real desktop jar opens, loads the data, shows the main menu, exits 0; and `PlaythroughIT` (Q-01): `PlaythroughTour` plays the jar by clicking (new game both ways, every menu entry, job applied/accepted, draws, first match watched on the new engine), fails on an exception, a `Log.error` or a stuck screen; log `futtoboru-desktop/target/playthrough.log`; locally `tools/ui/playthrough.sh` (failsafe, after `package`; skipped without a display) |
@@ -114,10 +122,11 @@ git worktree add .worktrees/<item> -b b3/<item> origin/develop
 
 ## CI
 - **GitHub is git storage only (D32):** no GitHub Actions (the workflow was removed), no PRs, Releases or API use.
-- **Local Jenkins**, job "Futtoboru DEV" (`Jenkinsfile`, agent `EXECUTOR_BACKUP` on WORKSTATION): `TEST_TIER=auto`
-  runs the slow tier + coverage after each develop commit (polls every 15 min), full + smoke + coverage at night
-  (cron) with a first-parent `git bisect` between the last green nightly and HEAD when red, full + smoke for main,
-  the fast tier for other branches. **To verify a lane's branch without a local full run:** "Build with Parameters",
+- **Local Jenkins**, job "Futtoboru DEV" (`Jenkinsfile`, agent `EXECUTOR_BACKUP` on WORKSTATION). **Today** (before
+  GATE-01): `TEST_TIER=auto` runs the fast tier per develop commit (polls every 15 min; green moves `green/develop` and
+  archives `playable-latest`), full + smoke for main, the fast tier for other branches; the nightly was removed. **Target
+  (D36-1, GATE-01):** the daily verdict above, with a first-parent `git bisect` between the last green verdict and HEAD
+  when red. **To verify a lane's branch without a local full run:** "Build with Parameters",
   `BUILD_BRANCH=b3/<item>`, `TEST_TIER=full`, or on the home LAN `python tools/ci_jenkins.py run --branch b3/<item>
   [--tier full]` (`status`: the last builds), which reads `~/.futtoboru/jenkins.properties` (`url=`, and `user=` + `token=` or
   `credentials=<file with them>`; never in the repo). Publishes JUnit results and archives the desktop jar. Job setup

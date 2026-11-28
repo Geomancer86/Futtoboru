@@ -1,6 +1,8 @@
 # Futtoboru
 Futtoboru is an Open Source Alternative to the Football Manager Series
 
+What it is for, who it is for and what 1.0 contains: [docs/VISION.md](docs/VISION.md).
+
 ## Requirements
 - Java 17 or higher
 - Maven 3.6+ (or use Maven wrapper if available)

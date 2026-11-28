@@ -55,6 +55,7 @@ public final class MenuEntries {
             new MenuEntry("squad", GameScreenId.MAIN_SQUAD, Audience.MANAGER, GROUP_MAIN),
 
             new MenuEntry("schedule", GameScreenId.SCHEDULE, Audience.MANAGER, GROUP_MATCHES),
+            new MenuEntry("calendar", GameScreenId.CALENDAR, Audience.MANAGER, GROUP_MATCHES),
             new MenuEntry("match_history", GameScreenId.MATCH_HISTORY, Audience.MANAGER, GROUP_MATCHES),
             new MenuEntry("competitions", GameScreenId.COMPETITIONS, Audience.MANAGER, GROUP_MATCHES),
             new MenuEntry("history", GameScreenId.HISTORY, Audience.ALL, GROUP_MATCHES),

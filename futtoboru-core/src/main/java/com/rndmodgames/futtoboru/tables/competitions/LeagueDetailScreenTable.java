@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
+import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.Comparator;
 import java.util.List;
@@ -7,6 +8,10 @@ import java.util.List;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
+import com.badlogic.gdx.utils.Align;
+import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -16,7 +21,10 @@ import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -198,42 +206,62 @@ public class LeagueDetailScreenTable extends VisTable {
         contentTable.add(new VisLabel(LanguageModLoader.getValue("league_standings"))).pad(UiTheme.space("xs")).row();
         contentTable.addSeparator().pad(UiTheme.space("xxs")).row();
         
-        // Header
+        // Header (F-14): position, movement, kit swatch, club, P W D L GF GA GD GAv Pts, form
         VisTable standingsHeader = new VisTable(true);
-        // labels and tooltips from the language files (U-09)
-        String[] columnWidths = { "table.league.pos", "table.league.club", "table.league.stat", "table.league.stat",
-                "table.league.stat", "table.league.stat", "table.league.stat", "table.league.stat", "table.league.gd",
-                "table.league.pts" };
-        for (int c = 0; c < UiTooltips.LEAGUE_COLUMNS.size(); c++) {
-            String[] column = UiTooltips.LEAGUE_COLUMNS.get(c);
-            standingsHeader.add(UiTooltips.header(column[0], column[1])).width(UiTheme.size(columnWidths[c]));
+        standingsHeader.add(UiTooltips.header(UiTooltips.LEAGUE_COLUMNS.get(0)[0], UiTooltips.LEAGUE_COLUMNS.get(0)[1]))
+            .width(UiTheme.size("table.league.pos"));
+        standingsHeader.add().width(UiTheme.size("table.league.move"));
+        standingsHeader.add().size(UiTheme.size("preview.swatch"));
+        standingsHeader.add(UiTooltips.header("table_club", null)).width(UiTheme.size("table.league.club"));
+        for (int c = 2; c <= 7; c++) {
+            standingsHeader.add(UiTooltips.header(UiTooltips.LEAGUE_COLUMNS.get(c)[0], UiTooltips.LEAGUE_COLUMNS.get(c)[1]))
+                .width(UiTheme.size("table.league.stat"));
         }
+        standingsHeader.add(UiTooltips.header("table_gd", "tip_goal_difference")).width(UiTheme.size("table.league.gd"));
+        standingsHeader.add(UiTooltips.header("table_gavg", "tip_gavg")).width(UiTheme.size("table.league.gavg"));
+        standingsHeader.add(UiTooltips.header("table_pts", "tip_points")).width(UiTheme.size("table.league.pts"));
+        standingsHeader.add(UiTooltips.header("table_form", "tip_form")).width(UiTheme.size("table.league.form"));
         contentTable.add(standingsHeader).pad(UiTheme.space("xxs")).row();
         contentTable.addSeparator().pad(UiTheme.space("xxs")).row();
-        
-        // Use LeagueStandingsManager to calculate standings based on competition rules
-        // This will sort by rules even when all stats are 0 (alphabetical fallback)
-        List<Club> sortedClubs = standingsManager.calculateStandings(selectedLeague);
-        
-        int position = 1;
-        for (Club club : sortedClubs) {
-            if (club == null) continue;
-            
+
+        // The rows come from LeagueTableData (sorted by the league's tie-break rules, even with all stats 0)
+        LocalDate seasonDate = currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
+        for (LeagueTableData.Row r : LeagueTableData.rows(selectedLeague, currentGame.getCurrentClub())) {
+            Club club = r.club();
             VisTable row = new VisTable(true);
-            row.add(new VisLabel(String.valueOf(position++))).width(UiTheme.size("table.league.pos"));
-            row.add(new VisLabel(club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club"))).width(UiTheme.size("table.league.club"));
-            row.add(new VisLabel(String.valueOf(club.getMatchesPlayed() != null ? club.getMatchesPlayed() : 0))).width(UiTheme.size("table.league.stat"));
-            row.add(new VisLabel(String.valueOf(club.getMatchesWon() != null ? club.getMatchesWon() : 0))).width(UiTheme.size("table.league.stat"));
-            row.add(new VisLabel(String.valueOf(club.getMatchesDrawn() != null ? club.getMatchesDrawn() : 0))).width(UiTheme.size("table.league.stat"));
-            row.add(new VisLabel(String.valueOf(club.getMatchesLost() != null ? club.getMatchesLost() : 0))).width(UiTheme.size("table.league.stat"));
-            row.add(new VisLabel(String.valueOf(club.getGoalsScored() != null ? club.getGoalsScored() : 0))).width(UiTheme.size("table.league.stat"));
-            row.add(new VisLabel(String.valueOf(club.getGoalsConceded() != null ? club.getGoalsConceded() : 0))).width(UiTheme.size("table.league.stat"));
-            row.add(new VisLabel(String.valueOf(club.getGoalDifference() != null ? club.getGoalDifference() : 0))).width(UiTheme.size("table.league.gd"));
-            row.add(new VisLabel(String.valueOf(club.getPoints() != null ? club.getPoints() : 0))).width(UiTheme.size("table.league.pts"));
-            
+            if (r.own()) {
+                row.setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color("table.row.own")));
+            }
+            row.add(new VisLabel(String.valueOf(r.position()))).width(UiTheme.size("table.league.pos"));
+            row.add(movementLabel(r.movement())).width(UiTheme.size("table.league.move"));
+            row.add(new Image(VisUI.getSkin().newDrawable("white", MatchPreviewScreenTable.kitColour(club, seasonDate))))
+                .size(UiTheme.size("preview.swatch"));
+            VisLabel name = new VisLabel(club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club"));
+            if (r.own()) {
+                name.setColor(UiTheme.color("state.winner"));
+            }
+            row.add(name).width(UiTheme.size("table.league.club")).left();
+            int[] stats = { r.played(), r.won(), r.drawn(), r.lost(), r.goalsFor(), r.goalsAgainst() };
+            for (int v : stats) {
+                row.add(new VisLabel(String.valueOf(v))).width(UiTheme.size("table.league.stat"));
+            }
+            row.add(new VisLabel(String.valueOf(r.goalDifference()))).width(UiTheme.size("table.league.gd"));
+            row.add(new VisLabel(goalAverageText(r.goalAverage()))).width(UiTheme.size("table.league.gavg"));
+            row.add(new VisLabel(String.valueOf(r.points()))).width(UiTheme.size("table.league.pts"));
+            row.add(formChips(r.form())).width(UiTheme.size("table.league.form")).left();
+            row.addListener(new ClickListener() {
+                @Override
+                public void clicked(InputEvent event, float x, float y) {
+                    if (menuManager != null) {
+                        Log.info(Log.UI_MENU, "LeagueDetail", "Club detail from the table: " + club.getName());
+                        menuManager.setSelectedClubForDetail(club);
+                        menuManager.setActiveMainScreen(GameScreenId.CLUB_DETAIL);
+                    }
+                }
+            });
             contentTable.add(row).pad(UiTheme.space("xxs")).row();
         }
-        
+
         contentTable.add().height(UiTheme.space("sm")).row();
         
         // Latest results (G-03): every club's matches, each score opens its result and report
@@ -295,6 +323,33 @@ public class LeagueDetailScreenTable extends VisTable {
         
     }
     
+    /** Places gained since the last matchday: "+2" green, "-1" red, "=" muted. */
+    private static VisLabel movementLabel(int movement) {
+        VisLabel l = new VisLabel(movement > 0 ? "+" + movement : movement < 0 ? String.valueOf(movement) : "=");
+        l.setColor(UiTheme.color(movement > 0 ? "state.positive" : movement < 0 ? "state.negative" : "text.muted"));
+        return l;
+    }
+
+    /** GF / GA with two decimals, "-" while no goal was conceded. */
+    private static String goalAverageText(double average) {
+        return Double.isNaN(average) ? "-" : GameFormat.decimal(average, 2);
+    }
+
+    /** The last results as W/D/L chips (same look as the Match Preview). */
+    public static VisTable formChips(List<Character> form) {
+        VisTable chips = new VisTable(true);
+        for (Character r : form) {
+            String token = r == 'W' ? "state.positive" : r == 'L' ? "state.negative" : "state.warning";
+            VisLabel chip = new VisLabel(String.valueOf(r), Align.center);
+            chip.setColor(UiTheme.color("text.primary"));
+            VisTable box = new VisTable();
+            box.setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color(token)));
+            box.add(chip).center();
+            chips.add(box).size(UiTheme.size("preview.chip"));
+        }
+        return chips;
+    }
+
     /** How many played league matches "Latest Results" lists (a 12-club matchday is 6 matches). */
     private static final int LATEST_RESULTS = 6;
 

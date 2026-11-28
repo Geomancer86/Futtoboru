@@ -14,6 +14,8 @@ import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.report.MatchReport;
+import com.rndmodgames.futtoboru.engine.report.MatchStats;
+import com.rndmodgames.futtoboru.match.watch.MatchStatsTable;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -195,6 +197,14 @@ public class MatchResultScreenTable extends VisTable {
 
         // F-06: the ratings of both XIs, the man of the match highlighted
         this.add(ratingsTable(match)).padTop(UiTheme.space("md")).row();
+
+        // F-12: the team stats (an instant match: goals only, a dash elsewhere)
+        VisLabel statsHeading = new VisLabel(LanguageModLoader.getValue("match_stats_heading"));
+        statsHeading.setColor(UiTheme.color("text.heading"));
+        this.add(statsHeading).padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
+        this.add(new MatchStatsTable(MatchStats.of(match), homeClub.getName(), awayClub.getName(), year,
+            "text.primary", "text.secondary")).row();
 
         // Report (G-03)
         this.addSeparator().padTop(UiTheme.space("md")).padBottom(UiTheme.space("md"));

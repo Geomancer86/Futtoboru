@@ -141,6 +141,7 @@ public final class CommitteeManager {
             setExpectations(game, club, c, year, today);
             c.setLastReview(today);
             if (ours && messages != null) {
+                // FS-01b: the new game's first letter was the day-one welcome; this one carries the expectations
                 messages.deliverMessage(expectationsLetter(game, club, c, today));
             }
         } else if (!newSeason && !Objects.equals(c.getReviewedYear(), c.getSeasonYear())
@@ -547,7 +548,7 @@ public final class CommitteeManager {
      * A committee letter: title ({0} club, {1} date) and text ({0} club, {1} president,
      * then {@code args} from {2}).
      */
-    static Message letter(SaveGame game, Club club, ClubCommittee c, String type, LocalDateTime today,
+    public static Message letter(SaveGame game, Club club, ClubCommittee c, String type, LocalDateTime today,
             String titleKey, String textKey, Object... args) {
         CommitteeMember president = c.member(CommitteeMember.PRESIDENT);
         Object[] all = new Object[args.length + 2];

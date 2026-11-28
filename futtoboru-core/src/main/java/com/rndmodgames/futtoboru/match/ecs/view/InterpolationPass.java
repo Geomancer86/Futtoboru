@@ -45,6 +45,7 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     private long capturedTick = -1;
     private ReplayBuffer replay;
     private double replayAt;
+    private PreMatchScene intro;
 
     public InterpolationPass(MatchWorld world, PoseSource... sources) {
         super(SystemPriority.DRAW_INTERPOLATION);
@@ -117,6 +118,14 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
             t.y = (float) (t.prevY + (t.currY - t.prevY) * a);
             t.z = (float) (t.prevZ + (t.currZ - t.prevZ) * a);
         }
+        if (intro != null && intro.active()) {
+            intro.apply(this);
+        }
+    }
+
+    /** F-21: the pre-match scene that overrides the drawn positions of players and officials while it plays. */
+    void setIntro(PreMatchScene scene) {
+        this.intro = scene;
     }
 
     /**

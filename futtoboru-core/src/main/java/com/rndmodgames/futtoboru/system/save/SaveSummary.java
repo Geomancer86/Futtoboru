@@ -17,17 +17,40 @@ public class SaveSummary {
     private final LocalDateTime gameDate;
     private final LocalDateTime savedAt;
     private final LoadResult.Status status;
+    private final String clubDataId;
+    private final Long managerId;
+    private final String managerDataId;
+    private final Integer position;
+    private final Integer leagueSize;
+    private final String season;
     /** U-20c: the version of the game that wrote it ("gameVersion" in the save), null when unknown */
     private final String gameVersion;
 
     public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
             LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status) {
-        this(file, saveVersion, name, manager, club, gameDate, savedAt, status, null);
+        this(file, saveVersion, name, manager, club, gameDate, savedAt, status, null, null, null, null, null, null);
     }
 
+    /** F-22: with the header fields (all optional; null in saves written before them). */
     public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
-            LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status, String gameVersion) {
+            LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status, Long managerId,
+            String managerDataId, String clubDataId, Integer position, Integer leagueSize, String season) {
+        this(file, saveVersion, name, manager, club, gameDate, savedAt, status, managerId, managerDataId, clubDataId,
+                position, leagueSize, season, null);
+    }
+
+    /** F-22 header fields plus U-20c's game version (all optional). The one constructor the save list reads with. */
+    public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
+            LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status, Long managerId,
+            String managerDataId, String clubDataId, Integer position, Integer leagueSize, String season,
+            String gameVersion) {
         this.gameVersion = gameVersion;
+        this.managerId = managerId;
+        this.clubDataId = clubDataId;
+        this.managerDataId = managerDataId;
+        this.position = position;
+        this.leagueSize = leagueSize;
+        this.season = season;
         this.file = file;
         this.saveVersion = saveVersion;
         this.name = name;
@@ -67,6 +90,34 @@ public class SaveSummary {
     /** @return when it was saved (the file's time for old saves) */
     public LocalDateTime getSavedAt() {
         return savedAt;
+    }
+
+    /** @return the manager's person id (portrait seed), or null when the save has no header for it */
+    public Long getManagerId() {
+        return managerId;
+    }
+
+    public String getManagerDataId() {
+        return managerDataId;
+    }
+
+    /** @return the club's league position on the save day, or null */
+    public Integer getPosition() {
+        return position;
+    }
+
+    public Integer getLeagueSize() {
+        return leagueSize;
+    }
+
+    /** @return the season label such as "1888-89", or null */
+    public String getSeason() {
+        return season;
+    }
+
+    /** @return the club's data id (kit lookup), or null */
+    public String getClubDataId() {
+        return clubDataId;
     }
 
     /** @return {@code OK} when it can be loaded, else why not */

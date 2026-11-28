@@ -305,8 +305,14 @@ public class SaveLoadSystem {
         String club = s != null ? s.getString("club", null) : null;
         LocalDateTime gameDate = s != null ? parse(s.getString("gameDate", null)) : null;
         LocalDateTime savedAt = parse(root.getString("savedAt", null));
+        Long managerId = s != null && s.has("managerId") && s.get("managerId").isNumber() ? s.getLong("managerId") : null;
+        Integer position = s != null && s.has("position") && s.get("position").isNumber() ? s.getInt("position") : null;
+        Integer leagueSize = s != null && s.has("leagueSize") && s.get("leagueSize").isNumber() ? s.getInt("leagueSize")
+                : null;
         return new SaveSummary(file, version, name, manager, club, gameDate, savedAt != null ? savedAt : fileTime(file),
-                status, root.getString("gameVersion", null));
+                status, managerId, s != null ? s.getString("managerDataId", null) : null,
+                s != null ? s.getString("clubDataId", null) : null, position, leagueSize,
+                s != null ? s.getString("season", null) : null, root.getString("gameVersion", null));
     }
 
     private static LocalDateTime parse(String s) {

@@ -215,7 +215,7 @@ public final class HomeDashboard {
     }
 
     /** @return the name of the league or cup with that id, or null */
-    static String competitionName(SaveGame game, Long competitionId) {
+    public static String competitionName(SaveGame game, Long competitionId) {
         if (competitionId == null) {
             return null;
         }

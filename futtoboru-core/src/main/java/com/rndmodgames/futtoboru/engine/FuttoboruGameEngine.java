@@ -137,10 +137,10 @@ public class FuttoboruGameEngine {
         return eraScheduler;
     }
 
-    /** The era events and baseline (H-06), loaded on first use. */
+    /** The era events and baseline (H-06) of the loaded game data, core + mods ({@code EraRules}, G-11). */
     public com.rndmodgames.futtoboru.system.data.EraProfile era() {
         if (eraProfile == null) {
-            eraProfile = com.rndmodgames.futtoboru.system.data.EraProfile.loadDefault();
+            eraProfile = com.rndmodgames.futtoboru.engine.era.EraRules.profile();
         }
         return eraProfile;
     }
@@ -588,6 +588,10 @@ public class FuttoboruGameEngine {
         // so a dismissed secretary's post is advertised at once
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(gameInstance.getCurrentGame(),
                 Futtoboru.randomOf(gameInstance), gameInstance.getClubStaffManager(), messageManager);
+
+        // FS-01: the presented August (the items of the pre-season month, cleared when done)
+        com.rndmodgames.futtoboru.engine.preseason.Preseason.daily(gameInstance.getCurrentGame(), newDate,
+                messageManager);
 
         // Update Job Openings (v1.0)
         if (gameInstance.getJobManager() != null) {

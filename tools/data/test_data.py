@@ -366,9 +366,13 @@ def test_era_effect_param_must_exist_in_baseline(pack):
     assert "unknown parameter `rules.penaltyKik`" in errors(pack)
 
 
+def event(d, eid):
+    return next(e for e in d if e["id"] == eid)
+
+
 def test_era_effect_value_type_and_op(pack):
     edit(era(pack, "events.json"),
-         lambda d: d[1]["effects"].extend([{"param": "rules.penaltyKick", "op": "set", "value": 3},
+         lambda d: event(d, "ifab-1889-ball-weight")["effects"].extend([{"param": "rules.penaltyKick", "op": "set", "value": 3},
                                            {"param": "rules.officials", "op": "scale", "value": 2},
                                            {"param": "ball.massMinG", "op": "mul", "value": 2}]))
     e = errors(pack)
@@ -418,6 +422,16 @@ def test_era_message_key_must_match_id_and_exist_in_every_bundle(pack):
                     encoding="utf-8")
     e = errors(pack)
     assert "`era.ifab-1925-offside-two.body` missing or empty in BaseBundle_sp_la.properties" in e
+
+
+def test_era_message_placeholders_need_args(pack):
+    lang = pack.parent / "mods" / "language" / "BaseBundle_en_us.properties"
+    text = lang.read_text(encoding="utf-8")
+    lang.write_text(text.replace("era.ifab-1925-offside-two.body=", "era.ifab-1925-offside-two.body=From {0}, ", 1),
+                    encoding="utf-8")
+    assert "`era.ifab-1925-offside-two.body` in BaseBundle_en_us.properties uses {0} but the event gives 0 args"         in errors(pack)
+    edit(era(pack, "events.json"), lambda d: event(d, "ifab-1925-offside-two")["message"].update({"args": ["1925"]}))
+    assert "uses {0}" not in errors(pack)
 
 
 def test_era_scope_refs_and_sources(pack):
@@ -502,13 +516,13 @@ def test_history_season_key_must_be_a_season(pack):
 
 
 def test_translation_may_only_hold_keys_of_en(pack):
-    add_lang(pack, "es", ("stoke",))
+    add_lang(pack, "fr", ("stoke",))  # Spanish ships complete (G-10), so a partial French file
     rep = validate.validate(pack)
     assert rep.errors == [] and any("not translated" in w for w in rep.warnings)
-    edit(pack / "core" / "text" / "es" / "history.json", lambda d: d["club"].update({"everton-9": d["club"]["stoke"]}))
+    edit(pack / "core" / "text" / "fr" / "history.json", lambda d: d["club"].update({"everton-9": d["club"]["stoke"]}))
     assert "unknown club `everton-9`" in errors(pack)
     # a key that resolves but has no English entry is an orphan
-    edit(pack / "core" / "text" / "es" / "history.json",
+    edit(pack / "core" / "text" / "fr" / "history.json",
          lambda d: (d["club"].pop("everton-9"), d["club"].update({"swifts": d["club"]["stoke"]})))
     edit(pack / "core" / "text" / "en" / "history.json", lambda d: d["club"].pop("swifts", None))
     assert "`swifts` has no entry in text/en (orphan translation)" in errors(pack)
@@ -760,6 +774,36 @@ def test_injury_typos_are_errors(pack):
     assert "no source" in out
 
 
+# G-10 fan-love meter rules and the Spanish history text
+def test_shipped_fan_rules_and_spanish_text():
+    rep = validate.validate(ROOT)
+    assert rep.errors == []
+    assert not any("not translated" in w for w in rep.warnings), "Spanish history is complete"
+    data = json.loads((ROOT / "core" / "fans.json").read_text(encoding="utf-8"))
+    assert sorted(r["rule"] for r in data) == sorted(validate.FAN_RULES)
+    en = json.loads((ROOT / "core" / "text" / "en" / "history.json").read_text(encoding="utf-8"))
+    es = json.loads((ROOT / "core" / "text" / "es" / "history.json").read_text(encoding="utf-8"))
+    for kind in ("club", "person"):
+        assert set(es[kind]) == set(en[kind])
+
+
+def test_fan_rule_typos_are_errors(pack):
+    def bad(d):
+        d[1]["rule"] = "appearance"
+        d[2]["rule"] = "cheering"
+        for r in d:
+            if r["rule"] == "jitter":
+                r["value"] = 1.5
+            if r["rule"] == "hysteresis":
+                r["value"] = 60
+        d[0]["confidence"] = "high"
+    edit(pack.joinpath("core", "fans.json"), bad)
+    out = errors(pack)
+    assert "fan rule `appearance` is listed twice" in out
+    assert "cheering" in out
+    assert "must be from 0 to 1" in out
+    assert "`hysteresis` must be from 0 to below band / 2" in out
+    assert "no source" in out
 # ---------------------------------------------------------------------------------------------- R-03 pools
 def test_shipped_pools_cover_the_league_clubs_and_name_real_men_once():
     pools = json.loads(ROOT.joinpath(*REC, "pools.json").read_text(encoding="utf-8"))

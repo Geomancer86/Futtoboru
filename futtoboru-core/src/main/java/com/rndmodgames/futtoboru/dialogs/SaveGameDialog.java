@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.dialogs;
 
 import java.io.IOException;
+import java.util.List;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
@@ -17,7 +18,7 @@ import com.kotcrab.vis.ui.widget.VisTextField;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.save.SaveSlots;
-import com.rndmodgames.futtoboru.system.save.SaveSummary;
+import com.rndmodgames.futtoboru.system.save.SaveSlotsData;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
@@ -241,17 +242,20 @@ public class SaveGameDialog extends VisDialog {
         nameField.setText(saveGame != null && saveGame.getSaveName() != null ? saveGame.getSaveName() : defaultName());
 
         savesTable.clearChildren();
-        for (SaveSummary save : SaveLoadSystem.listSaves()) {
-            if (!save.isLoadable()) {
-                continue;
-            }
-            final String name = save.getName();
+        // F-22: only the loadable slots, never the autosave; club · date · position · saved time on each row
+        List<SaveSlotsData.Slot> slots = SaveSlotsData.overwritable();
+        if (slots.isEmpty()) {
+            savesTable.add(new Label(t("no_saves"), skin.dimStyle)).pad(UiTheme.space("md")).row();
+        }
+        for (SaveSlotsData.Slot slot : slots) {
+            final String name = slot.summary().getName();
             Button pick = new Button(skin.rowStyle);
             pick.setProgrammaticChangeEvents(false);
             Label title = new Label(name, skin.textStyle);
             title.setEllipsis(true);
             pick.add(title).left().growX().minWidth(UiTheme.space("none")).row();
-            Label line = new Label(LoadGameDialog.describe(save), skin.smallDimStyle);
+            Label line = new Label(SaveSlotRow.join(SaveSlotRow.compact(slot), SaveSlotRow.savedLine(slot.summary())),
+                    skin.smallDimStyle);
             line.setEllipsis(true);
             pick.add(line).left().growX().minWidth(UiTheme.space("none"));
             pick.addListener(new ClickListener() {

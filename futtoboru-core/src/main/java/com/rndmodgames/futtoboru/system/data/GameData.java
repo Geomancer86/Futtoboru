@@ -84,11 +84,13 @@ public class GameData {
     public static final String TRAINING_PLAN = "training-plan";
     public static final String TRAINING_WEEK = "training-week";
     public static final String TRAINING_RULE = "training-rule";
+    // G-10 fan-love meter rules
+    public static final String FAN_RULE = "fan-rule";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
-            TRAINING_WEEK, TRAINING_RULE);
+            TRAINING_WEEK, TRAINING_RULE, FAN_RULE);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -137,6 +139,9 @@ public class GameData {
         ENUMS.put("club_standing", new TreeSet<>(Arrays.asList("league", "other", "amateur")));
         // R-02 / R-11a (same lists as tools/data/validate.py)
         ENUMS.put("injury_kind", new TreeSet<>(Arrays.asList("knock", "passenger", "carried-off")));
+        // G-10: the fan-love meter's rules (same list as tools/data/validate.py)
+        ENUMS.put("fan_rule_kind", new TreeSet<>(Arrays.asList("appearance", "goal", "derby-goal", "cup-tie-won",
+                "cup-final-won", "absence", "band", "hysteresis", "legend-damping", "jitter")));
         // G-09 (same list as tools/data/validate.py)
         ENUMS.put("training_group", new TreeSet<>(Arrays.asList("physical", "technical", "rest")));
         ENUMS.put("data_confidence", new TreeSet<>(Arrays.asList("high", "medium", "low", "estimate", "placeholder")));
@@ -276,6 +281,7 @@ public class GameData {
         spec("economy", "standing", "enum:club_standing!", "startingBalance", "num!", "leagueAdmissionPence", "num!",
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
+                "friendlyGuarantee", "num", "friendlyGateShare", "num",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "files", "strs!");
@@ -330,6 +336,9 @@ public class GameData {
                 "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("training_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // G-10: one record per fan-meter rule
+        spec("fan_rule", "id", "str!", "rule", "enum:fan_rule_kind!", "value", "num!", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("upbringing", "style", "str!", "tendencies", "attrs!", "chance", "num!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("pool_person", "person", "ref:person!", "from", "int!", "until", "int", "kind", "enum:source_kind!",
@@ -371,6 +380,7 @@ public class GameData {
         PACK_FILES.put("training/plans.json", new String[] { "training_plan", TRAINING_PLAN });
         PACK_FILES.put("training/weeks.json", new String[] { "training_week", TRAINING_WEEK });
         PACK_FILES.put("training/rules.json", new String[] { "training_rule", TRAINING_RULE });
+        PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         SEASON_FILES.put("nationality_modifiers.json", new String[] { "nationality_modifier", null });
         SEASON_FILES.put("region_modifiers.json", new String[] { "region", REGION });
@@ -404,6 +414,13 @@ public class GameData {
     private final Map<String, Registry> registries = new LinkedHashMap<>();
     /** kind -> lower id -> runtime id of every live record (and of the old ids that alias to one). */
     private final Map<String, Map<String, Long>> numbers = new HashMap<>();
+
+    /** G-11: era files, collected while the packs are read and built once after them. */
+    private String eraBaseline;
+    private String eraBaselineWhere;
+    private final List<String> eraEvents = new ArrayList<>();
+    private final List<String> eraEventsWhere = new ArrayList<>();
+    private EraProfile era;
 
     /** Continues after the last data record, for runtime copies made at load (still below GAME_START). */
     private IdAllocator dataIds;
@@ -648,6 +665,7 @@ public class GameData {
         for (String pack : packs) {
             readPack(source, pack);
         }
+        buildEra();
         checkAliases();
         resolveReferences();
         resolveTexts();
@@ -698,7 +716,8 @@ public class GameData {
                 continue;
             }
             if (f.startsWith("era/")) {
-                continue; // era events (H-06): read by EraProfile, checked by validate.py
+                readEra(source, f, where); // era events (H-06, G-11): built into EraProfile after all packs
+                continue;
             }
             if (parts.length == 3 && parts[0].equals("text")) {
                 readText(data, where, parts[1], parts[2]);
@@ -741,6 +760,54 @@ public class GameData {
                 report.error(manifestWhere, "season `" + s.asString() + "` has no seasons/" + s.asString() + "/season.json");
             }
         }
+    }
+
+    /**
+     * G-11: {@code era/baseline.json} (one pack only, normally core) and every pack's {@code era/events.json}
+     * (core first, then mods in index order). Schema and sources are checked by {@code validate.py}; here a file
+     * that EraProfile refuses (unknown parameter, wrong type) is a load error.
+     */
+    private void readEra(Source source, String f, String where) {
+        String text = source.read(where);
+        if (text == null) {
+            return;
+        }
+        if (f.equals("era/baseline.json")) {
+            if (eraBaseline != null) {
+                report.error(where, "a second era baseline (" + eraBaselineWhere + " has one); mods add events only");
+                return;
+            }
+            eraBaseline = text;
+            eraBaselineWhere = where;
+        } else if (f.equals("era/events.json")) {
+            eraEvents.add(text);
+            eraEventsWhere.add(where);
+        } else {
+            report.error(where, "unknown era file (only era/baseline.json and era/events.json)");
+        }
+    }
+
+    private void buildEra() {
+        if (eraBaseline == null) {
+            if (!eraEvents.isEmpty()) {
+                report.error(eraEventsWhere.get(0), "era events without an era/baseline.json");
+            }
+            return;
+        }
+        try {
+            era = EraProfile.parse(eraBaseline, eraEvents);
+        } catch (RuntimeException e) {
+            report.error(eraEventsWhere.isEmpty() ? eraBaselineWhere : String.join(", ", eraEventsWhere),
+                    "era profile: " + e.getMessage());
+        }
+    }
+
+    /**
+     * G-11: the era profile (baseline + the dated events of every pack), or null when the data has none or it
+     * failed to load (see the report). Laws, ball, kit and league rules on a date: {@code era().at(date)}.
+     */
+    public EraProfile era() {
+        return era;
     }
 
     /** A text entry read from {@code text/<lang>/history.json}, waiting for its key to be resolved. */
@@ -1254,13 +1321,13 @@ public class GameData {
     /** G-12a: money and admission are not negative; the crowd, overheads and friendly chance are shares 0-1. */
     private void checkEconomy(JsonValue b, String where) {
         for (String f : new String[] { "startingBalance", "leagueAdmissionPence", "cupAdmissionPence",
-                "friendlyAdmissionPence", "subscriptions", "friendlyCrowdMax" }) {
+                "friendlyAdmissionPence", "subscriptions", "friendlyCrowdMax", "friendlyGuarantee" }) {
             JsonValue v = b.get(f);
             if (v != null && v.isNumber() && v.asDouble() < 0) {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is negative");
             }
         }
-        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance" }) {
+        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare" }) {
             JsonValue v = b.get(f);
             if (v != null && v.isNumber() && (v.asDouble() < 0 || v.asDouble() > 1)) {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is outside 0-1");
@@ -1351,6 +1418,10 @@ public class GameData {
         case "injury":
             checkSourced(v, where);
             checkInjury(v, where);
+            return;
+        case "fan_rule":
+            checkSourced(v, where);
+            checkFanRule(v, where);
             return;
         case "pool_region":
         case "upbringing":
@@ -1566,6 +1637,21 @@ public class GameData {
     }
 
     /** G-02: 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1 (each kind once: validate.py). */
+    /** G-10: legend-damping and jitter are shares 0..1, the band positive (the cross-rule checks are validate.py's). */
+    private void checkFanRule(JsonValue v, String where) {
+        String rule = v.getString("rule", "");
+        JsonValue x = v.get("value");
+        if (x == null || !x.isNumber()) {
+            return;
+        }
+        if (("legend-damping".equals(rule) || "jitter".equals(rule)) && (x.asDouble() < 0 || x.asDouble() > 1)) {
+            report.error(where + ".value", "must be from 0 to 1");
+        }
+        if ("band".equals(rule) && x.asDouble() <= 0) {
+            report.error(where + ".value", "must be positive");
+        }
+    }
+
     /** R-03, same checks as validate.py check_pools (the cross-record ones stay in validate.py). */
     private void checkPoolRecord(String specName, JsonValue v, String where) {
         if ("pool_region".equals(specName)) {

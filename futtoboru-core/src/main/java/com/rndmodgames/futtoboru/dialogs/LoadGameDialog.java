@@ -11,6 +11,7 @@ import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.badlogic.gdx.scenes.scene2d.ui.Button;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
@@ -26,9 +27,11 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveList;
 import com.rndmodgames.futtoboru.system.save.SaveSlots;
+import com.rndmodgames.futtoboru.system.save.SaveSlotsData;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.gfx.PortraitArt;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -37,14 +40,18 @@ import com.rndmodgames.localization.LanguageModLoader;
  * Load Game Dialog v3 (U-20c; P2-5, U-06)
  *
  * A window over a scrim, in the front-end theme ({@link ShellSkin}): the saves newest first on the left (badges AUTO,
- * DAMAGED, old / newer version), the selected save's details on the right (club, manager, game date, season, saved
- * on, game and save version) and one Load and one Delete... for the selected save. A save that cannot be loaded says
+ * DAMAGED, old / newer version; club, date and league position, F-22), the selected save's details on the right (the
+ * manager's portrait in the club's kit, club, manager, game date, season, league position, saved on, game and save
+ * version) and one Load and one Delete... for the selected save. A save that cannot be loaded says
  * why and keeps Load off. Keys: Up / Down choose, Enter loads, Delete asks to delete, Esc closes. The main menu's
  * Load game and the in-game Options both open it; Continue loads through {@link #loadAndStart} too.
  *
  * @author Geomancer86
  */
 public class LoadGameDialog extends VisDialog {
+
+    /** the portrait in the details is drawn at twice its pixel size (F-22 art, 64 x 80) */
+    private static final int PORTRAIT_SCALE = 2;
 
     private final Game game;
     private final VisTable body = new VisTable();
@@ -210,7 +217,8 @@ public class LoadGameDialog extends VisDialog {
         }
         row.add(title).growX().minWidth(UiTheme.space("none")).row();
 
-        String line = save.isLoadable() ? describe(save) : reason(save.getStatus());
+        // F-22: club · date · position in the row; the rest is in the details
+        String line = save.isLoadable() ? SaveSlotRow.compact(SaveSlotsData.of(save)) : reason(save.getStatus());
         Label sub = new Label(line, save.isLoadable() ? skin.smallDimStyle : skin.smallDangerStyle);
         sub.setEllipsis(true);
         row.add(sub).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs"));
@@ -255,10 +263,18 @@ public class LoadGameDialog extends VisDialog {
 
         if (save.isLoadable()) {
             VisTable head = new VisTable();
-            String club = save.getClub();
-            Table badge = skin.badge(MenuScreen.initials(club != null ? club : save.getManager()), skin.headingStyle,
-                    UiTheme.size("load.badge"));
-            head.add(badge).size(UiTheme.size("load.badge")).padRight(UiTheme.space("md"));
+            SaveSlotsData.Slot slot = SaveSlotsData.of(save);
+            String club = SaveSlotRow.club(slot);
+            // F-22: the manager's portrait in the club's kit; the club badge when there is no manager to draw
+            Image portrait = SaveSlotRow.portrait(save, PORTRAIT_SCALE);
+            if (portrait != null) {
+                head.add(portrait).size(PortraitArt.W * PORTRAIT_SCALE, PortraitArt.H * PORTRAIT_SCALE)
+                        .padRight(UiTheme.space("md"));
+            } else {
+                Table badge = skin.badge(MenuScreen.initials(club != null ? club : save.getManager()),
+                        skin.headingStyle, UiTheme.size("load.badge"));
+                head.add(badge).size(UiTheme.size("load.badge")).padRight(UiTheme.space("md"));
+            }
             VisTable who = new VisTable();
             who.defaults().left();
             Label clubLabel = new Label(club != null && !club.isEmpty() ? club : t("menu_no_club"),
@@ -268,6 +284,9 @@ public class LoadGameDialog extends VisDialog {
             String sub = join(save.getManager(), save.getGameDate() != null ? GameFormat.longDate(save.getGameDate()) : null);
             if (!sub.isEmpty()) {
                 who.add(new Label(sub, skin.dimStyle)).padTop(UiTheme.space("xxs")).row();
+            }
+            if (slot.olderSave()) {
+                who.add(new Label(t("save_older_header"), skin.smallDimStyle)).padTop(UiTheme.space("xxs")).row();
             }
             head.add(who).growX();
             details.add(head).growX().row();
@@ -291,12 +310,14 @@ public class LoadGameDialog extends VisDialog {
         VisTable facts = new VisTable();
         facts.defaults().left().top().growX().padBottom(UiTheme.space("md"));
         fact(facts, "load_slot", save.getName());
-        fact(facts, "load_saved_on", save.getSavedAt() != null
-                ? GameFormat.mediumDate(save.getSavedAt()) + " " + GameFormat.time(save.getSavedAt()) : null);
+        fact(facts, "load_saved_on", SaveSlotRow.savedAt(save));
         facts.row();
         if (save.isLoadable()) {
-            fact(facts, "load_season", SaveList.season(save.getGameDate()));
+            fact(facts, "load_season", SaveSlotRow.season(save));
+            fact(facts, "load_position", SaveSlotRow.positionOf(save)); // F-22
+            facts.row();
             fact(facts, "load_version", version(save));
+            facts.add().uniformX();
             facts.row();
         }
         details.add(facts).growX().padTop(UiTheme.space("lg")).row();
@@ -404,18 +425,6 @@ public class LoadGameDialog extends VisDialog {
         return true;
     }
 
-    /** @return "manager, club, in-game date" of a save */
-    static String describe(SaveSummary save) {
-        StringBuilder sb = new StringBuilder();
-        for (Object part : new Object[] { save.getManager(), save.getClub(),
-                save.getGameDate() != null ? GameFormat.mediumDate(save.getGameDate()) : null }) { // U-12: game language
-            if (part != null && !part.toString().isEmpty()) {
-                sb.append(sb.length() > 0 ? ", " : "").append(part);
-            }
-        }
-        return sb.toString();
-    }
-
     /** "v0.5.0 · save format 3" (the parts known) */
     private static String version(SaveSummary save) {
         if (save.getGameVersion() != null && save.getSaveVersion() != null) {
@@ -451,14 +460,7 @@ public class LoadGameDialog extends VisDialog {
     }
 
     private static String reason(LoadResult.Status status) {
-        switch (status) {
-        case OLDER_VERSION:
-            return LanguageModLoader.getValue("save_older_version");
-        case NEWER_VERSION:
-            return LanguageModLoader.getValue("save_newer_version");
-        default:
-            return LanguageModLoader.getValue("save_unreadable");
-        }
+        return SaveSlotRow.reason(status);
     }
 
     private static String t(String key) {

@@ -139,7 +139,8 @@ public class MatchSimulator {
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
                 InjuryRules.current(), match.getEngineSnapshot());
         return new Replay(new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture),
-                new EcsMatchEngineAdapter(), root.fork("match:" + matchKey), match);
+                new EcsMatchEngineAdapter(),
+                match.getSeed() != null ? RandomSource.seeded(match.getSeed()) : root.fork("match:" + matchKey), match);
     }
 
     /** F-07: the rebuilt match; {@link #start} gives a fresh world to watch, {@link #matchesRecord} checks it. */
@@ -183,7 +184,7 @@ public class MatchSimulator {
         }
     }
 
-    private static String matchKeyOf(Match match) {
+    static String matchKeyOf(Match match) {
         return match.getId() != null ? String.valueOf(match.getId())
                 : match.getHomeClubId() + "-" + match.getAwayClubId() + "@" + match.getMatchDateTime();
     }
@@ -343,6 +344,8 @@ public class MatchSimulator {
         }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());
+        // F-12b: the team stats counted live (ball control, corners), so the result screen shows what was played
+        match.setStats(outcome.stats());
         // F-06: ratings and the man of the match, from the events (or the result for an instant match)
         com.rndmodgames.futtoboru.engine.report.MatchRatings.apply(match, homeClub, awayClub);
         // F-07: what a "watch again" needs to rebuild the match: the engine version and the manager's orders
@@ -350,6 +353,8 @@ public class MatchSimulator {
         match.setOrders(outcome.orders());
         // F-07b: the exact engine inputs, so "watch again" never reads today's ratings
         match.setEngineSnapshot(outcome.engineSnapshot());
+        // E-22: the exact stream seed, so a later change to the fork naming or the root seed cannot break old replays
+        match.setSeed(root.fork("match:" + matchKey).getSeed());
 
         // Calculate attendance (simple: based on the capacity of the ground played at, P2-14: a neutral venue)
         Stadium ground = neutral ? DatabaseLoader.getInstance().getGroundByDataId(match.getVenue()) : null;

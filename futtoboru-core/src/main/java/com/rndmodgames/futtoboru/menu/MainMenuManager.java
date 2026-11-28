@@ -85,6 +85,7 @@ public class MainMenuManager {
     private FinancesScreenTable financesScreenTable = null;
     private com.rndmodgames.futtoboru.tables.club.CommitteeScreenTable committeeScreenTable = null;
     private com.rndmodgames.futtoboru.tables.club.TrainingScreenTable trainingScreenTable = null;
+    private com.rndmodgames.futtoboru.tables.schedule.CalendarScreenTable calendarScreenTable = null;
     private CompetitionsScreenTable competitionsScreenTable = null;
     private LeagueDetailScreenTable leagueDetailScreenTable = null;
     private CupDetailScreenTable cupDetailScreenTable = null;
@@ -155,6 +156,8 @@ public class MainMenuManager {
         financesScreenTable = new FinancesScreenTable(game);
         committeeScreenTable = new com.rndmodgames.futtoboru.tables.club.CommitteeScreenTable(game);
         trainingScreenTable = new com.rndmodgames.futtoboru.tables.club.TrainingScreenTable(game);
+        calendarScreenTable = new com.rndmodgames.futtoboru.tables.schedule.CalendarScreenTable(game);
+        calendarScreenTable.setMenuManager(this);
         competitionsScreenTable = new CompetitionsScreenTable(game);
         competitionsScreenTable.setMenuManager(this);
         leagueDetailScreenTable = new LeagueDetailScreenTable(game);
@@ -321,6 +324,9 @@ public class MainMenuManager {
         // Set/Change the active screen (the shown one becomes the previous one)
         navigation.show(screen);
         history.visit(screen);
+        if (currentGame != null) {
+            currentGame.getPreseason().visit(screen.id()); // FS-01: "done" for the screens the August items point to
+        }
 
         /**
          * Get the Current Club Instance
@@ -615,8 +621,18 @@ public class MainMenuManager {
             
             break;
             
+        case CALENDAR:
+            // F-15: the month grid of the club's fixtures, training weeks and letters
+            if (currentClub == null) {
+                redirectTo(GameScreenId.HOME);
+                return;
+            }
+            calendarScreenTable.updateDynamicComponents();
+            parentTable.add(calendarScreenTable).grow();
+            break;
+
         case MATCH_PREVIEW:
-            
+
             // Update dynamic components
             matchPreviewScreenTable.updateDynamicComponents();
             
@@ -961,7 +977,11 @@ public class MainMenuManager {
         case SCHEDULE:
             scheduleScreenTable.updateDynamicComponents();
             break;
-            
+
+        case CALENDAR:
+            calendarScreenTable.updateDynamicComponents();
+            break;
+
         case FINANCES:
             financesScreenTable.updateDynamicComponents();
             break;

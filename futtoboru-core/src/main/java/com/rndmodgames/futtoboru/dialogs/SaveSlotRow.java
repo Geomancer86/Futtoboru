@@ -1,0 +1,99 @@
+package com.rndmodgames.futtoboru.dialogs;
+
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.rndmodgames.futtoboru.system.save.LoadResult;
+import com.rndmodgames.futtoboru.system.save.SaveList;
+import com.rndmodgames.futtoboru.system.save.SaveSlotsData;
+import com.rndmodgames.futtoboru.system.save.SaveSummary;
+import com.rndmodgames.futtoboru.ui.gfx.PortraitArt;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * F-22: what a save slot tells about itself (portrait with the club's kit, club, date, league position, season, saved
+ * time), shared by Load and Save. The U-20 dialogs draw it in the front-end theme; this class only gives the words and
+ * the portrait.
+ */
+final class SaveSlotRow {
+
+    private SaveSlotRow() {
+    }
+
+    /** @return the manager's portrait in the club's kit, or null when the save has no manager to draw */
+    static Image portrait(SaveSummary s, int scale) {
+        if (!s.isLoadable() || s.getManager() == null) {
+            return null;
+        }
+        return PortraitArt.image(s.getManagerId(), s.getManagerDataId(), s.getClubDataId(), scale);
+    }
+
+    /** @return the club, "Unemployed" for a manager without one, else null */
+    static String club(SaveSlotsData.Slot slot) {
+        SaveSummary s = slot.summary();
+        if (s.getClub() != null && !s.getClub().isEmpty()) {
+            return s.getClub();
+        }
+        return slot.unemployed() ? LanguageModLoader.getValue("unemployed") : null;
+    }
+
+    /** @return the compact line of a list row: club · in-game date · position ("Older save" first for old headers) */
+    static String compact(SaveSlotsData.Slot slot) {
+        SaveSummary s = slot.summary();
+        String club = club(slot);
+        String line = join(club != null ? club : s.getManager(),
+                s.getGameDate() != null ? GameFormat.mediumDate(s.getGameDate()) : null, position(s));
+        return slot.olderSave() ? join(LanguageModLoader.getValue("save_older_header"), line) : line;
+    }
+
+    /** @return "Position 3", or null when the save does not know it */
+    static String position(SaveSummary s) {
+        return s.getPosition() != null ? LanguageModLoader.format("save_position", s.getPosition()) : null;
+    }
+
+    /** @return "3 of 12" (or "3" without the league size), or null */
+    static String positionOf(SaveSummary s) {
+        if (s.getPosition() == null) {
+            return null;
+        }
+        return s.getLeagueSize() != null ? LanguageModLoader.format("load_position_value", s.getPosition(),
+                s.getLeagueSize()) : String.valueOf(s.getPosition());
+    }
+
+    /** @return the season label from the header, else worked out from the in-game date */
+    static String season(SaveSummary s) {
+        return s.getSeason() != null ? s.getSeason() : SaveList.season(s.getGameDate());
+    }
+
+    /** @return the real date and time it was saved, or null */
+    static String savedAt(SaveSummary s) {
+        return s.getSavedAt() != null ? GameFormat.mediumDate(s.getSavedAt()) + " " + GameFormat.time(s.getSavedAt())
+                : null;
+    }
+
+    /** @return "Saved 28 Nov 2026 14:00", or null */
+    static String savedLine(SaveSummary s) {
+        String at = savedAt(s);
+        return at != null ? LanguageModLoader.format("save_saved_at", at) : null;
+    }
+
+    static String join(String... parts) {
+        StringBuilder sb = new StringBuilder();
+        for (String p : parts) {
+            if (p != null && !p.isEmpty()) {
+                sb.append(sb.length() > 0 ? " · " : "").append(p);
+            }
+        }
+        return sb.toString();
+    }
+
+    static String reason(LoadResult.Status status) {
+        switch (status) {
+        case OLDER_VERSION:
+            return LanguageModLoader.getValue("save_older_version");
+        case NEWER_VERSION:
+            return LanguageModLoader.getValue("save_newer_version");
+        default:
+            return LanguageModLoader.getValue("save_unreadable");
+        }
+    }
+}

@@ -186,6 +186,8 @@ public final class SaveCodec {
         json.writeValue("name", saveName);
         Person owner = game.getOwner();
         if (owner != null) {
+            json.writeValue("managerId", owner.getId());
+            json.writeValue("managerDataId", owner.getDataId());
             json.writeValue("manager", ((owner.getName() == null ? "" : owner.getName()) + " "
                     + (owner.getLastname() == null ? "" : owner.getLastname())).trim());
         }
@@ -196,8 +198,31 @@ public final class SaveCodec {
         }
         if (game.getGameDate() != null) {
             json.writeValue("gameDate", game.getGameDate().toString());
+            LocalDateTime d = game.getGameDate();
+            int start = d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
+            json.writeValue("season", com.rndmodgames.futtoboru.data.Season.label(start)); // same text, no machine locale
         }
+        writePosition(json, club);
         json.writeObjectEnd();
+    }
+
+    /** F-22: the club's league position for the load list; skipped when it can't be worked out. */
+    private static void writePosition(Json json, Club club) {
+        try {
+            if (club == null || club.getCurrentLeague() == null) {
+                return;
+            }
+            java.util.List<Club> table = new com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager()
+                    .calculateStandings(club.getCurrentLeague());
+            int at = table.indexOf(club);
+            if (at >= 0) {
+                json.writeValue("position", at + 1);
+                json.writeValue("leagueSize", table.size());
+            }
+        } catch (RuntimeException e) {
+            com.rndmodgames.futtoboru.system.Log.warn(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT, "SaveCodec",
+                    "no league position for the save header: " + e);
+        }
     }
 
     /** State of one encode: the Json with its serializers and the game objects found, per table, by id. */

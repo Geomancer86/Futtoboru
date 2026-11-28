@@ -11,6 +11,7 @@ import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.AiSetup;
 import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamTalk;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodySpawner;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.MatchEnds;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
+import com.rndmodgames.futtoboru.match.ecs.pitch.PitchEnd;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
@@ -39,7 +41,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.10";
+    public static final String ENGINE_VERSION = "ecs-0.11";
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -130,16 +132,47 @@ public final class EcsMatchEngine {
         private double halfTimeMass;
         private final List<MatchCommand> commands = new ArrayList<>();
         private final List<MatchCommand> queued = new ArrayList<>();
+        /** F-16: these sides' AI talks are given by the engine itself at the break (headless AI matches). */
+        private final java.util.Set<Team> autoTalks = java.util.EnumSet.noneOf(Team.class);
+        private boolean talked;
+        /** F-12b: ball-control time, corners and free kicks, counted every tick played (watched or not). */
+        private final com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally;
 
         private Live(Setup s, EcsMatchInput input, RandomSource rng) {
             this.s = s;
             this.input = input;
             this.rng = rng;
             this.halfTicks = (long) input.halfMinutes() * 60L * params.tickHz;
+            this.tally = new com.rndmodgames.futtoboru.engine.report.MatchStats.Tally(s.world());
         }
 
         public MatchWorld world() {
             return s.world();
+        }
+
+        /** The input this match was started with (the pre-match scene reads attendance and ground from it). */
+        public EcsMatchInput input() {
+            return input;
+        }
+
+        /** The side that kicked off the first half (the engine's decision; the pre-match toss is phrased from it). */
+        public Team kickingOff() {
+            return Team.values()[s.play().kickedOffFirst];
+        }
+
+        /** E-23: the side that won the toss (the other kicks off). */
+        public Team tossWinner() {
+            return kickingOff().other();
+        }
+
+        /** E-23: the end the toss winner chose to defend. */
+        public PitchEnd tossWinnerDefends() {
+            return firstHalfEnds().endDefendedBy(tossWinner());
+        }
+
+        /** The ends of the first half as the engine set them (valid before the first tick). */
+        public MatchEnds firstHalfEnds() {
+            return s.play().ends();
         }
 
         /**
@@ -163,6 +196,30 @@ public final class EcsMatchEngine {
             MatchCommand c = new MatchCommand(done, side, kind, arg);
             command(c);
             return c;
+        }
+
+        /** F-16: the engine gives these sides' half-time talks by {@link TeamTalk#aiChoice} (headless matches). */
+        public void autoTalks(Team... sides) {
+            autoTalks.addAll(java.util.Arrays.asList(sides));
+        }
+
+        /** True once the break has come (second half). */
+        public boolean inSecondHalf() {
+            return s.play().half == 2;
+        }
+
+        /**
+         * F-16 (D31): the talk an AI side gives at the break, chosen from the score and the two sheets' strength and
+         * ordered now, so it is logged and replays. Nothing for NONE.
+         */
+        public void aiTalk(Team side) {
+            int diff = side == Team.HOME ? homeGoals() - awayGoals() : awayGoals() - homeGoals();
+            double mine = TeamTalk.strength((side == Team.HOME ? input.home() : input.away()).sheet());
+            double theirs = TeamTalk.strength((side == Team.HOME ? input.away() : input.home()).sheet());
+            TeamTalk talk = TeamTalk.aiChoice(diff, mine - theirs);
+            if (talk != TeamTalk.NONE) {
+                order(side, MatchCommand.Kind.TALK, talk.ordinal());
+            }
         }
 
         /** Every order given so far, in the order given: what the recorded result keeps. */
@@ -201,6 +258,11 @@ public final class EcsMatchEngine {
             return s.play().awayGoals;
         }
 
+        /** F-12b: the live tally behind the team stats. */
+        public com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally() {
+            return tally;
+        }
+
         /** The events so far (grows while the match is played). */
         public MatchEventLog events() {
             return s.events().log();
@@ -223,7 +285,14 @@ public final class EcsMatchEngine {
             int away = play.awayGoals;
             s.world().tick();
             s.events().afterTick();
+            tally.afterTick();
             done++;
+            if (!autoTalks.isEmpty() && !talked && s.play().half == 2) {
+                talked = true;
+                for (Team t : autoTalks) {
+                    aiTalk(t);
+                }
+            }
             if (done == halfTicks) {
                 halfTimeMass = s.ball().massKg;
             }
@@ -248,7 +317,8 @@ public final class EcsMatchEngine {
             long actions = s.world().engine().getSystem(ActionSystem.class).totalActions();
             return new EcsMatchResult(input.matchKey(), ENGINE_VERSION, rng.getSeed(), s.world().tickCount(),
                     s.world().stateHash(), halfTimeMass, s.ball().massKg, play.homeGoals, play.awayGoals, actions,
-                    play.offsidesGiven, play.foulsGiven, goals, s.events().log());
+                    play.offsidesGiven, play.foulsGiven, goals, s.events().log(),
+                    com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), tally).encode());
         }
     }
 
@@ -269,15 +339,21 @@ public final class EcsMatchEngine {
         PitchGeometry pitch = new PitchGeometry(pitchParams);
         MatchWorld world = new MatchWorld(params, input.pitch(), rng);
         MatchSystems.installSimulation(world, pitch);
-        MatchEnds ends = new MatchEnds(Team.HOME);
+        // E-23: the captains toss, from its own sub-stream so no other draw moves. The winner chooses ends (no wind or
+        // slope in the input to weigh, so the choice is a coin), the loser kicks off (1888 laws).
+        RandomSource tossRng = rng.fork("toss");
+        Team tossWinner = tossRng.nextBoolean() ? Team.HOME : Team.AWAY;
+        PitchEnd winnerDefends = tossRng.nextBoolean() ? PitchEnd.WEST : PitchEnd.EAST;
+        Team kickingOff = tossWinner.other();
+        MatchEnds ends = new MatchEnds(winnerDefends == PitchEnd.WEST ? tossWinner : kickingOff);
         BodySpawner.spawnTeams(world, pitch, input.home().sheet(), input.away().sheet(), kit, ends,
-                Team.HOME);
+                kickingOff);
         Entity ballEntity = world.spawn(SpawnRole.BALL);
         BallComponent ball = BallComponent.atRest(0, 0, params.ballDryMassKg * (1.0 + input.ballCarryShare()));
         ballEntity.add(ball);
         Officials.spawn(world, pitch, ends);
         CrowdSystem.spawn(world, pitch, input.attendance(), input.neutral());
-        PlayStateComponent play = PlayStateComponent.attach(ballEntity, ends, Team.HOME, input.halfMinutes(),
+        PlayStateComponent play = PlayStateComponent.attach(ballEntity, ends, kickingOff, input.halfMinutes(),
                 params.tickHz);
         AiSetup.install(world, side(input.home()), side(input.away()), ends);
         world.engine().getSystem(ActionSystem.class).setHomeGround(!input.neutral());
@@ -294,6 +370,7 @@ public final class EcsMatchEngine {
 
         MatchEventDetector events = new MatchEventDetector(world, pitch, ballEntity, play, input.pitch(),
                 input.halfMinutes(), params.ballDryMassKg);
+        events.logToss(tossWinner, winnerDefends);
         return new Setup(world, ballEntity, ball, play, teamOf, slotOf, events);
     }
 

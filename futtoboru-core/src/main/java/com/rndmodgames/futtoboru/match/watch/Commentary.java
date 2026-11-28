@@ -1,0 +1,181 @@
+package com.rndmodgames.futtoboru.match.watch;
+
+import java.util.EnumMap;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.function.IntFunction;
+
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * F-13: the reporter on the touchline. Turns each match event into one period-phrased line (surnames; the minute is
+ * shown by the ticker beside it) out of the 3 to 5 variants the language bundles hold ({@code
+ * watch_cm_<token>_<n>}), chosen from the event alone (a hash of minute, type and players, no Random), never the one
+ * used last for the same kind of event, with a touch of mud, frost, rain or wind from the ground. Headless; the same
+ * log gives the same text when events are fed in order. A line is remembered per event, so asking again never
+ * rotates it.
+ */
+public final class Commentary {
+
+    private static final int SURFACE_MUDDY = 2, SURFACE_FROZEN = 3;
+    private static final double WET = 0.4;
+
+    private final String homeName;
+    private final String awayName;
+    private final IntFunction<String> surname;
+    private int surface = -1;
+    private double wetness;
+
+    private final Map<MatchEvent, String> done = new HashMap<>();
+    private final Map<String, Integer> lastVariant = new HashMap<>();
+    private final Map<MatchEventType, Integer> lastFlavour = new EnumMap<>(MatchEventType.class);
+
+    public Commentary(String homeName, String awayName, IntFunction<String> surname) {
+        this.homeName = homeName;
+        this.awayName = awayName;
+        this.surname = surname;
+    }
+
+    /** The ground of the match ({@code Surface.ordinal()}, -1 unknown; wetness 0..1): sets the flavour. */
+    public void ground(int surface, double wetness) {
+        this.surface = surface;
+        this.wetness = wetness;
+    }
+
+    /** The line for an event, or null when there is nothing to report (a refused appeal, a quiet kind). */
+    public String line(MatchEvent e) {
+        if (done.containsKey(e)) {
+            return done.get(e);
+        }
+        String text = build(e);
+        done.put(e, text);
+        return text;
+    }
+
+    private String build(MatchEvent e) {
+        String token = token(e);
+        if (token == null) {
+            return null;
+        }
+        String text = pick(token, e, 0);
+        if (e.type() == MatchEventType.DISPUTED_GOAL) {
+            String verdict = (e.refereeCalled() ? "disputed_ref_" : "disputed_ump_") + (e.goalStood() ? "stood" : "off");
+            text = text + " " + pick(verdict, e, 1);
+        }
+        String flavour = flavour(e);
+        return flavour == null ? text : text + " " + flavour;
+    }
+
+    private static String token(MatchEvent e) {
+        switch (e.type()) {
+            case KICK_OFF:
+                return e.minute() > 45 ? "kickoff_second" : "kickoff";
+            case SHOT:
+                return e.header() ? "header" : "shot";
+            case SAVE:
+                return "save";
+            case GOAL:
+                return e.ownGoal() ? "goal_own" : "goal";
+            case DISPUTED_GOAL:
+                return "disputed";
+            case OFFSIDE_APPEAL:
+                return e.given() ? "offside" : null;
+            case FOUL:
+                return e.given() ? "foul_" + Math.max(1, Math.min(5, e.foulKind())) : null;
+            case INJURY:
+                return "injury_" + Math.max(1, Math.min(3, e.severity()));
+            case LACE_CUT:
+                return "lace";
+            case HEAVY_BALL:
+                return "heavy";
+            case HALF_TIME:
+                return "half_time";
+            case FULL_TIME:
+                return "full_time";
+            case SENDING_OFF:
+                return "sent_off";
+            case TOSS:
+                return e.data() == 0 ? "toss_west" : "toss_east";
+            default:
+                return null;
+        }
+    }
+
+    /** Variant of a token for this event: hash of the event, stepped on when it is the one used last. */
+    private String pick(String token, MatchEvent e, int salt) {
+        String base = "watch_cm_" + token + "_";
+        int n = variants(base);
+        if (n == 0) {
+            return LanguageModLoader.getValue(base + 1);
+        }
+        int v = Math.floorMod(hash(e, salt), n);
+        Integer last = lastVariant.get(token);
+        if (n > 1 && last != null && last == v) {
+            v = (v + 1) % n;
+        }
+        lastVariant.put(token, v);
+        return LanguageModLoader.format(base + (v + 1), name(e.actor()), name(e.other()), clubOf(e.side()), homeName,
+                awayName, e.homeScore(), e.awayScore());
+    }
+
+    private String flavour(MatchEvent e) {
+        switch (e.type()) {
+            case KICK_OFF:
+            case SHOT:
+            case SAVE:
+            case GOAL:
+            case FOUL:
+            case OFFSIDE_APPEAL:
+                break;
+            default:
+                return null;
+        }
+        String kind = surface == SURFACE_FROZEN ? "frost" : surface == SURFACE_MUDDY ? "mud"
+                : wetness >= WET ? "rain" : "wind";
+        int h = hash(e, 77);
+        if (Math.floorMod(h, "wind".equals(kind) ? 5 : 3) != 0) {
+            return null;
+        }
+        String base = "watch_cm_flavour_" + kind + "_";
+        int n = variants(base);
+        if (n == 0) {
+            return null;
+        }
+        int v = Math.floorMod(h >>> 4, n);
+        Integer last = lastFlavour.get(e.type());
+        if (n > 1 && last != null && last == v) {
+            v = (v + 1) % n;
+        }
+        lastFlavour.put(e.type(), v);
+        return LanguageModLoader.getValue(base + (v + 1));
+    }
+
+    /** How many numbered variants of {@code base} the bundle holds. */
+    private static int variants(String base) {
+        int n = 0;
+        while (!LanguageModLoader.getValue(base + (n + 1)).equals(base + (n + 1))) {
+            n++;
+        }
+        return n;
+    }
+
+    static int hash(MatchEvent e, int salt) {
+        int h = e.minute() * 31 + e.type().code() * 131 + e.actor() * 17 + e.other() * 7 + salt * 1009;
+        h ^= h >>> 15;
+        h *= 0x2c1b3c6d;
+        h ^= h >>> 12;
+        return h & 0x7fffffff;
+    }
+
+    private String clubOf(Team side) {
+        return side == Team.HOME ? homeName : side == Team.AWAY ? awayName : "";
+    }
+
+    private String name(int ref) {
+        String n = ref < 0 ? null : surname.apply(ref);
+        return n != null ? n : LanguageModLoader.getValue("watch_unknown_player");
+    }
+}

@@ -101,6 +101,9 @@ public class Match implements Serializable {
      */
     private String ratings;
 
+    /** F-12b: the team stats counted live, compact (see {@code engine.report.MatchStats}); null for older matches. */
+    private String stats;
+
     /**
      * F-07: the {@code EcsMatchEngine.ENGINE_VERSION} that played the match (null: the instant engine, an unplayed match
      * or a save made before F-07; such a match cannot be watched again).
@@ -116,6 +119,18 @@ public class Match implements Serializable {
      * saved before F-07b (rebuilt from the current ratings).
      */
     private String engineSnapshot;
+
+    /**
+     * E-22: the exact seed of the match's own random stream ({@code root.fork("match:" + key).getSeed()}), so a replay
+     * never depends on how the stream is named or the root seeded later. Null: a save made before E-22.
+     */
+    private Long seed;
+
+    /**
+     * G-13: what the home club of a friendly paid its visitors (their guarantee or share of the gate, in pounds),
+     * booked once when the match is recorded; null before that (and for league and cup matches, older saves).
+     */
+    private java.math.BigDecimal guarantee;
 
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
@@ -390,6 +405,15 @@ public class Match implements Serializable {
         this.venue = venue;
     }
 
+    /** G-13: the visitors' guarantee of a played friendly in pounds; null until booked. */
+    public java.math.BigDecimal getGuarantee() {
+        return guarantee;
+    }
+
+    public void setGuarantee(java.math.BigDecimal guarantee) {
+        this.guarantee = guarantee;
+    }
+
     /** E-17: the match's events in their compact saved form, null when none (instant engine, older save). */
     public String getEventLog() {
         return eventLog;
@@ -406,6 +430,14 @@ public class Match implements Serializable {
 
     public void setRatings(String ratings) {
         this.ratings = ratings;
+    }
+
+    public String getStats() {
+        return stats;
+    }
+
+    public void setStats(String stats) {
+        this.stats = stats;
     }
 
     /** F-07: engine version that played the match, null when unknown. */
@@ -428,6 +460,14 @@ public class Match implements Serializable {
 
     public void setEngineSnapshot(String engineSnapshot) {
         this.engineSnapshot = engineSnapshot;
+    }
+
+    public Long getSeed() {
+        return seed;
+    }
+
+    public void setSeed(Long seed) {
+        this.seed = seed;
     }
 
     public void setOrders(String orders) {

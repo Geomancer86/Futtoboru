@@ -23,10 +23,13 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.report.MatchEvents;
+import com.rndmodgames.futtoboru.engine.report.MatchStats;
 import com.rndmodgames.futtoboru.engine.simulation.MatchFixture;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.match.ecs.CrowdSystem;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
 import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamTalk;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
@@ -40,10 +43,12 @@ import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
+import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewerClock;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
@@ -89,12 +94,23 @@ public final class MatchWatchView {
     private final VisTable banner = new VisTable();
     private final VisLabel bannerTitle = new VisLabel(LanguageModLoader.getValue("watch_goal_banner"));
     private final VisLabel bannerSub = new VisLabel();
+    /** F-21: the pre-match scene (card, walk-out, toss), view only; shown again on "Watch again". */
+    private final PreMatchScene intro;
+    private PreMatchCard introCard;
+    private final VisLabel tossLine = new VisLabel();
+    private final VisTable tossBox = new VisTable();
     private final VisTable lines = new VisTable();
     private final VisScrollPane scroll;
     private final VisTextButton pauseButton;
     private final VisTextButton skipButton;
     private final VisTextButton resultButton;
     private final VisTextButton replayButton;
+    private final MatchStats.Tally tally;
+    /** F-12: the half-time / full-time stats panel over the pitch. */
+    private final VisTable statsPanel = new VisTable();
+    private boolean statsFullTime;
+    private boolean halfTimeShown;
+    private boolean fullTimeShown;
     private final java.util.ArrayDeque<MatchEvent> printed = new java.util.ArrayDeque<>();
 
     /** The last ~20 s up to a goal, copied from the viewer's ring when the replay starts (E-21j). */
@@ -117,6 +133,7 @@ public final class MatchWatchView {
         this.session = session;
         this.onDone = onDone;
         this.live = session.watched().live();
+        this.tally = live.tally();
         this.match = session.prepared().match();
         this.homeClub = session.prepared().homeClub();
         this.awayClub = session.prepared().awayClub();
@@ -146,6 +163,8 @@ public final class MatchWatchView {
         scroll = new VisScrollPane(lines);
         stage.addActor(buildLayout());
         buildBanner();
+        intro = buildIntro(game);
+        statsPanel.setVisible(false);
         frame.setNames(new ActorLabels.Names() {
             private final String[] surnames = new String[32];
             private final String[] positions = new String[32];
@@ -184,6 +203,65 @@ public final class MatchWatchView {
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         refreshScore();
         Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
+    }
+
+    /** F-21: the pre-match scene from the engine's own decisions (kick-off side, ends, gate, ground). */
+    private PreMatchScene buildIntro(Futtoboru game) {
+        PreMatchScene scene = new PreMatchScene(frame.pitch(), live.firstHalfEnds(), live.kickingOff());
+        int gate = live.input().attendance() > 0 ? live.input().attendance() : CrowdSystem.DEFAULT_ATTENDANCE;
+        frame.setCrowdSize(gate);
+        String[] homeXi = new String[11];
+        String[] awayXi = new String[11];
+        for (int k = 0; k < 11; k++) {
+            homeXi[k] = MatchEvents.surname(game.getCurrentGame(), match, MatchEvent.ref(Team.HOME.ordinal(), k));
+            awayXi[k] = MatchEvents.surname(game.getCurrentGame(), match, MatchEvent.ref(Team.AWAY.ordinal(), k));
+        }
+        String ground = homeClub.getStadium() == null ? null : homeClub.getStadium().getName();
+        String competition = HomeDashboard.competitionName(game.getCurrentGame(), match.getCompetitionId());
+        introCard = new PreMatchCard(competition, ground, PreMatchText.attendance(gate),
+                PreMatchText.ground(live.events().surface()), homeClub.getName(), awayClub.getName(), homeXi, awayXi);
+        introCard.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        tossLine.setText(PreMatchText.toss(scene, homeClub.getName(), awayClub.getName()));
+        tossLine.setFontScale(UiTheme.fontScale("subheading"));
+        tossLine.setColor(UiTheme.color("ticker.ink"));
+        tossBox.setBackground(tinted("ticker.paper"));
+        tossBox.pad(UiTheme.space("sm"));
+        tossBox.add(tossLine);
+        tossBox.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        stage.addActor(introCard);
+        stage.addActor(tossBox);
+        viewer.setIntro(scene);
+        return scene;
+    }
+
+    /** Ends the pre-match scene now (SPACE, a click, skipping the match). */
+    public void skipIntro() {
+        if (intro.active()) {
+            intro.skip();
+            Log.info(Log.UI_MATCH, "MatchWatchView", "pre-match scene skipped");
+        }
+    }
+
+    public boolean introActive() {
+        return intro.active();
+    }
+
+    /** Keeps the card and the toss line over the pitch while the scene plays; hides them after. */
+    private void layoutIntro() {
+        boolean on = intro.active() && !skipping;
+        introCard.setVisible(on && intro.cardAlpha() > 0);
+        tossBox.setVisible(on && intro.tossShown());
+        if (!on) {
+            return;
+        }
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        float centre = (worldW - UiTheme.size("ticker.w")) / 2f;
+        introCard.getColor().a = (float) intro.cardAlpha();
+        introCard.pack();
+        introCard.setPosition(centre - introCard.getWidth() / 2f, worldH * 0.5f - introCard.getHeight() / 2f);
+        tossBox.pack();
+        tossBox.setPosition(centre - tossBox.getWidth() / 2f, worldH * 0.12f);
     }
 
     /** One simulation tick, the engine's own (events, goals) while the match is on. */
@@ -394,6 +472,7 @@ public final class MatchWatchView {
         if (done) {
             return;
         }
+        skipIntro();
         skipping = true;
         stopReplay();
         viewer.setPaused(false);
@@ -461,9 +540,28 @@ public final class MatchWatchView {
         in.addProcessor(stage);
         in.addProcessor(new InputAdapter() {
             @Override
+            public boolean touchDown(int screenX, int screenY, int pointer, int button) {
+                if (intro.active()) {
+                    skipIntro(); // a click anywhere off the buttons
+                    return true;
+                }
+                return false;
+            }
+
+            @Override
             public boolean keyDown(int keycode) {
                 if (live.finished()) {
                     return false;
+                }
+                if (intro.active() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER)) {
+                    skipIntro();
+                    return true;
+                }
+                if (statsPanel.isVisible()) {
+                    if (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER) {
+                        closeStats();
+                    }
+                    return true;
                 }
                 switch (keycode) {
                 case Input.Keys.SPACE:
@@ -531,9 +629,8 @@ public final class MatchWatchView {
                 live.tick();
             }
             if (live.finished()) {
-                syncTicker();
-                finish();
-                return;
+                skipping = false;
+                syncTicker(); // F-12: the full-time stats come up, their button goes to the result
             }
         } else {
             if (autoReplayTick >= 0 && !viewer.replaying()
@@ -549,6 +646,8 @@ public final class MatchWatchView {
         }
         syncTicker();
         updateBanner();
+        layoutIntro();
+        layoutStats();
         stage.getViewport().apply(true);
         stage.act(delta);
         stage.draw();
@@ -593,6 +692,7 @@ public final class MatchWatchView {
     /** Prints the events the match has made since the last frame and refreshes the score. */
     private void syncTicker() {
         MatchEventLog log = live.events();
+        text.ground(log.surface(), log.wetness());
         boolean added = false;
         for (; eventsRead < log.size(); eventsRead++) {
             MatchEvent e = log.get(eventsRead);
@@ -602,6 +702,10 @@ public final class MatchWatchView {
             }
             if (e.type() == MatchEventType.GOAL) {
                 lastGoalTick = e.tick();
+            }
+            if (e.type() == MatchEventType.HALF_TIME && !halfTimeShown && !skipping) {
+                halfTimeShown = true;
+                showStats(false);
             }
             if (e.type() == MatchEventType.GOAL || e.type() == MatchEventType.DISPUTED_GOAL) {
                 autoReplayTick = e.tick() + 2L * 30;
@@ -623,6 +727,122 @@ public final class MatchWatchView {
             skipButton.setVisible(false);
             pauseButton.setDisabled(true);
         }
+        if (live.finished() && !fullTimeShown) {
+            fullTimeShown = true;
+            showStats(true);
+        }
+    }
+
+    // ---- F-12: stats at half-time and full time ---------------------------------------------------------------------
+
+    private void showStats(boolean fullTime) {
+        statsFullTime = fullTime;
+        if (!fullTime) {
+            setPaused(true);
+        }
+        statsPanel.clear();
+        statsPanel.setBackground(tinted("ticker.paper"));
+        statsPanel.pad(UiTheme.space("md"));
+        VisLabel title = new VisLabel(LanguageModLoader.getValue(fullTime ? "watch_full_time" : "watch_half_time"));
+        title.setFontScale(UiTheme.fontScale("heading"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        VisLabel score = new VisLabel(homeClub.getName() + " " + live.homeGoals() + " - " + live.awayGoals() + " "
+                + awayClub.getName());
+        score.setColor(UiTheme.color("ticker.ink"));
+        score.setFontScale(UiTheme.fontScale("subheading"));
+        statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+        statsPanel.add(title).center().padTop(UiTheme.space("xs")).row();
+        statsPanel.add(score).center().padBottom(UiTheme.space("xs")).row();
+        statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
+        int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
+        statsPanel.add(new MatchStatsTable(MatchStats.fromEvents(live.events(), tally), homeClub.getName(),
+                awayClub.getName(), year, "ticker.ink", "ticker.ink.soft")).row();
+        statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).padTop(UiTheme.space("xs"))
+                .padBottom(UiTheme.space("xs")).row();
+        if (!fullTime && !session.readOnly()) {
+            statsPanel.add(teamTalks()).growX().padBottom(UiTheme.space("xs")).row();
+        }
+        VisTextButton go = new VisTextButton(LanguageModLoader.getValue(fullTime ? "watch_continue" : "watch_second_half"));
+        go.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                closeStats();
+            }
+        });
+        statsPanel.add(go).growX();
+        if (statsPanel.getStage() == null) {
+            stage.addActor(statsPanel);
+        }
+        statsPanel.setVisible(true);
+        statsPanel.pack();
+        Log.info(Log.UI_MATCH, "MatchWatchView", (fullTime ? "full time" : "half time") + " stats shown");
+    }
+
+    /** F-16: the half-time team talk, one choice (default: say nothing); it bites from the second half. */
+    private VisTable teamTalks() {
+        VisTable t = new VisTable(true);
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_talk"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        t.add(title).colspan(3).left().row();
+        VisLabel note = new VisLabel(LanguageModLoader.getValue("watch_talk_none_note"));
+        note.setWrap(true);
+        note.setColor(UiTheme.color("ticker.ink.soft"));
+        ButtonGroup<VisTextButton> group = new ButtonGroup<>();
+        TeamTalk[] talks = { TeamTalk.PRAISE, TeamTalk.DEMAND_MORE, TeamTalk.CALM, TeamTalk.ROUSE, TeamTalk.NONE };
+        int n = 0;
+        for (TeamTalk talk : talks) {
+            String key = "watch_talk_" + talk.name().toLowerCase();
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(key), UiTheme.style("button.toggle"));
+            b.setProgrammaticChangeEvents(false);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (b.isChecked()) {
+                        giveTalk(talk);
+                        note.setText(LanguageModLoader.getValue(key + "_note"));
+                    }
+                }
+            });
+            group.add(b);
+            t.add(b).growX();
+            if (++n % 3 == 0) {
+                t.row();
+            }
+        }
+        group.getButtons().get(talks.length - 1).setChecked(true);
+        t.row();
+        t.add(note).colspan(3).growX().width(UiTheme.size("ticker.w"));
+        return t;
+    }
+
+    /** The manager's talk now (the break); logged on the match as a TALK order, effective from the second half. */
+    void giveTalk(TeamTalk talk) {
+        if (live.finished() || session.readOnly()) {
+            return;
+        }
+        live.order(managerSide, MatchCommand.Kind.TALK, talk.ordinal());
+        Log.info(Log.UI_MATCH, "MatchWatchView", "team talk " + talk);
+    }
+
+    private void closeStats() {
+        statsPanel.setVisible(false);
+        if (statsFullTime) {
+            finish();
+        } else {
+            setPaused(false);
+        }
+    }
+
+    /** Keeps the panel centred over the pitch (left of the ticker column). */
+    private void layoutStats() {
+        if (!statsPanel.isVisible()) {
+            return;
+        }
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        statsPanel.pack();
+        statsPanel.setPosition((worldW - UiTheme.size("ticker.w")) / 2f - statsPanel.getWidth() / 2f,
+                worldH / 2f - statsPanel.getHeight() / 2f);
     }
 
     private void refreshScore() {

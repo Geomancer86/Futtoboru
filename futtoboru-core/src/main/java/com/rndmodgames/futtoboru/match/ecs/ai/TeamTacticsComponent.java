@@ -27,6 +27,10 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     public TeamStyle style;
     /** The side's half-time instruction. */
     public TeamInstruction instruction = TeamInstruction.NONE;
+    /** F-16: the talk in force (second half) and what it does at the score it was taken at. */
+    public TeamTalk talk = TeamTalk.NONE;
+    public TeamTalk.Effect talkEffect = TeamTalk.Effect.NONE;
+    private TeamTalk pendingTalk;
     private Shape pendingShape;
     private TeamStyle pendingStyle;
     private TeamInstruction pendingInstruction;
@@ -60,7 +64,22 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             case SHAPE -> pendingShape = Shape.values()[c.arg()];
             case STYLE -> pendingStyle = TeamStyle.values()[c.arg()];
             case INSTRUCTION -> pendingInstruction = TeamInstruction.values()[c.arg()];
+            case TALK -> pendingTalk = TeamTalk.values()[c.arg()];
         }
+    }
+
+    /**
+     * F-16: puts a held team talk in force; the second half's dead ball calls it. Returns the new effect, or null when
+     * no talk was waiting.
+     */
+    public TeamTalk.Effect applyTalk(int goalDiff) {
+        if (pendingTalk == null) {
+            return null;
+        }
+        talk = pendingTalk;
+        pendingTalk = null;
+        talkEffect = talk.effect(goalDiff);
+        return talkEffect;
     }
 
     /** Puts the held orders in force (called at a dead ball). A new shape keeps who is off and who is a passenger. */
@@ -215,6 +234,9 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         h.mix("tac.passenger", passengerMask);
         h.mix("tac.taker", restartTaker);
         h.mix("tac.takerTick", takerForRestart);
+        if (talk != TeamTalk.NONE) { // likewise for a match with no talk
+            h.mix("tac.talk", talk.ordinal());
+        }
         if (instruction != TeamInstruction.NONE) { // a match with no orders hashes as before
             h.mix("tac.instruction", instruction.ordinal());
         }

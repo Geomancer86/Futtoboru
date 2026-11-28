@@ -116,3 +116,20 @@ def test_sizes_follow_s1_scale():
         g = doll.render("idle", 0, 0, m.PPM * scale, {"role": "player"})
         x0, y0, x1, y1 = g.bbox()
         assert lo <= y1 - y0 + 1 <= hi, (scale, y1 - y0 + 1)
+
+
+def test_keeper_dive_is_baked_in_every_direction(index):
+    names = [n for lay in index["layouts"].values() for n in lay["animations"]]
+    assert "keeper/dive" in names and "player/dive" not in names
+    for lay in index["layouts"].values():
+        a = lay["animations"].get("keeper/dive")
+        if a:
+            assert a["frames"] == 3 and a["dirs"] == 8 and not a["loop"]
+
+
+def test_dive_flies_low_and_wide():
+    look = {"role": "player"}
+    x0, y0, x1, y1 = doll.render("dive", 1, 2, 10, look).bbox()
+    s = doll.render("idle", 0, 2, 10, look).bbox()
+    assert (x1 - x0) > (s[2] - s[0])  # stretched along the heading
+    assert (y1 - y0) < (s[3] - s[1])  # lower than standing
