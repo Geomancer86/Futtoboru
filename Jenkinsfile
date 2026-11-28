@@ -115,7 +115,8 @@ pipeline {
                         sh '''
                             chmod +x mvnw
                             if command -v xvfb-run >/dev/null 2>&1; then
-                                xvfb-run -a ./mvnw -B -ntp clean verify $MVN_PROFILES
+                                # Q-01: a 1080p 24-bit screen (the default 640x480x8 cannot hold the 1280x720 playthrough window)
+                                xvfb-run -a -s "-screen 0 1920x1080x24" ./mvnw -B -ntp clean verify $MVN_PROFILES
                             else
                                 ./mvnw -B -ntp clean verify $MVN_PROFILES
                             fi
@@ -129,6 +130,8 @@ pipeline {
             post {
                 always {
                     junit testResults: '**/target/surefire-reports/TEST-*.xml, **/target/failsafe-reports/TEST-*.xml', allowEmptyResults: true
+                    // Q-01: the UI playthrough's own log (smoke tier)
+                    archiveArtifacts artifacts: 'futtoboru-desktop/target/playthrough.log', allowEmptyArchive: true
                 }
                 success {
                     archiveArtifacts artifacts: 'futtoboru-desktop/target/*-jar-with-dependencies.jar', fingerprint: true
