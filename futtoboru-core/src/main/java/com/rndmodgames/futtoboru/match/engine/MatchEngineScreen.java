@@ -123,7 +123,7 @@ public class MatchEngineScreen implements Screen {
         if (config != null && config.homeTeam != null && config.awayTeam != null) {
             matchInfo = config.homeTeam.getName() + " vs " + config.awayTeam.getName() + " | Press ESC to return";
         }
-        matchInfoLabel = new Label(matchInfo, new Label.LabelStyle(font, UiTheme.color("text.primary")));
+        matchInfoLabel = new Label(matchInfo, new Label.LabelStyle(font, UiTheme.color("debug.text")));
         uiTable.add(matchInfoLabel).left();
         uiStage.addActor(uiTable);
         

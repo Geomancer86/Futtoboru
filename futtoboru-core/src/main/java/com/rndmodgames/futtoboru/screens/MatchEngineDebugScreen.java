@@ -166,7 +166,7 @@ public class MatchEngineDebugScreen implements Screen {
         // Build info at bottom
         mainTable.row();
         VisLabel buildInfoLabel = new VisLabel(MatchEngineVersion.getBuildInfoString());
-        buildInfoLabel.setColor(UiTheme.color("text.secondary"));
+        buildInfoLabel.setColor(UiTheme.color("debug.text.dim"));
         mainTable.add(buildInfoLabel).left().bottom().padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("sm"));
         
         stage.addActor(mainTable);
@@ -428,7 +428,7 @@ public class MatchEngineDebugScreen implements Screen {
         
         // Stadium Info (shows capacity, etc.)
         stadiumInfoLabel = new VisLabel("");
-        stadiumInfoLabel.setColor(UiTheme.color("text.secondary"));
+        stadiumInfoLabel.setColor(UiTheme.color("debug.text.dim"));
         stadiumInfoLabel.setFontScale(UiTheme.fontScale("small"));
         contentTable.add(new VisLabel("")).left().width(UiTheme.size("col.label")); // Spacer
         contentTable.add(stadiumInfoLabel).left().colspan(2);
@@ -455,7 +455,7 @@ public class MatchEngineDebugScreen implements Screen {
         // Date display (large, readable)
         dateDisplayLabel = new VisLabel(dateFormatter.format(selectedMatchDate));
         dateDisplayLabel.setFontScale(UiTheme.fontScale("subheading"));
-        dateDisplayLabel.setColor(UiTheme.color("text.primary"));
+        dateDisplayLabel.setColor(UiTheme.color("debug.text"));
         datePickerTable.add(dateDisplayLabel).colspan(5).padBottom(UiTheme.space("xs"));
         datePickerTable.row();
         

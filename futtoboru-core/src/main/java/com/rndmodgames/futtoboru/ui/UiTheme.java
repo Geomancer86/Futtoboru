@@ -231,9 +231,31 @@ public final class UiTheme {
 
     // ------------------------------------------------------------------ static accessors (installed theme)
 
-    /** A copy of the colour for a semantic token, e.g. {@code UiTheme.color("state.positive")}. */
+    /**
+     * A copy of the colour for a semantic token, e.g. {@code UiTheme.color("state.positive")}. The token must exist in
+     * theme.json; the colour comes from the {@link #setColorOverride override} when it has one for the token (U-20h:
+     * the shade made for the front-end theme), else from theme.json.
+     */
     public static Color color(String token) {
-        return get().getColor(token);
+        Color color = get().getColor(token);
+        java.util.function.Function<String, Color> override = colorOverride;
+        if (override != null) {
+            Color themed = override.apply(token);
+            if (themed != null) {
+                return new Color(themed);
+            }
+        }
+        return color;
+    }
+
+    private static volatile java.util.function.Function<String, Color> colorOverride;
+
+    /**
+     * U-20h: a source of per-theme colours for the semantic tokens ({@code ui/shell/ThemeTokens}); it answers null
+     * for a token it keeps as theme.json has it. Null removes it (tests).
+     */
+    public static void setColorOverride(java.util.function.Function<String, Color> override) {
+        colorOverride = override;
     }
 
     /** Spacing in design pixels, e.g. {@code .pad(UiTheme.space("sm"))}. */

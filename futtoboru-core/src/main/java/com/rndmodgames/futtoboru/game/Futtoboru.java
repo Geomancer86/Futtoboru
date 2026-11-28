@@ -281,6 +281,8 @@ public class Futtoboru extends Game {
 
         // U-20a: the front-end theme and reduced motion
         ShellOptions.load(preferences);
+        // U-20h: the semantic colours (UiTheme.color) in the shade of the front-end theme (none for classic)
+        com.rndmodgames.futtoboru.ui.UiTheme.setColorOverride(com.rndmodgames.futtoboru.ui.shell.ThemeTokens::current);
 
         // U-13: the saved match engine (the -Dfuttoboru.match.engine flag still wins)
         com.rndmodgames.futtoboru.engine.simulation.MatchEngines.applyPreference(preferences.getMatchEngine());

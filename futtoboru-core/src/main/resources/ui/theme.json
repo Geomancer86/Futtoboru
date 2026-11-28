@@ -85,6 +85,8 @@
     "pitch.home": "blue-bright",
     "pitch.away": "red-bright",
     "debug.note": "khaki",
+    "debug.text": "white",
+    "debug.text.dim": "grey-70",
     "ticker.paper": "newsprint",
     "ticker.paper.shade": "newsprint-shade",
     "ticker.ink": "newsprint-ink",
