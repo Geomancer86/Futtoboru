@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -55,185 +57,326 @@ public class FinancesScreenTable extends VisTable {
     }
     
     /**
-     * TODO: skin doesn't support pound symbol
+     * U-20 lane D: a summary card on top (the balance large in its state colour, the month's and the season's profit
+     * or loss beside it), then income, expenditure, the wage bill and the budget as tables: the category labels dim,
+     * the money right-aligned, each total on its own emphasised row.
      */
     public void updateDynamicComponents() {
-        
-        //
+
         this.clear();
-        
+        this.top().left();
+
         Club club = game.getSession().getGame().getCurrentClub();
         if (club == null) {
-            this.add(new VisLabel(LanguageModLoader.getValue("finances_no_club"))).pad(UiTheme.space("lg")).row();
+            this.add(new VisLabel(LanguageModLoader.getValue("finances_no_club"))).left().pad(UiTheme.space("lg")).row();
             return;
         }
+        float gap = UiTheme.space("sm");
 
-        // ========================================
-        // SUMMARY SECTION
-        // ========================================
-        this.row();
-        VisLabel summaryLabel = new VisLabel(LanguageModLoader.getValue("finances_summary"));
-        summaryLabel.setFontScale(UiTheme.fontScale("heading"));
-        this.add(summaryLabel).colspan(2).pad(UiTheme.space("sm")).row();
-        this.addSeparator().colspan(2).pad(UiTheme.space("xs")).row();
-        
-        // Overall Balance
-        this.row();
-        this.add(new VisLabel(LanguageModLoader.getValue("finances_balance")));
-        this.add(new VisLabel(Money.format(club.getClubBalance()))).left().row();
-        
-        // Profit/Loss (This Month)
-        BigDecimal monthProfitLoss = club.getMonthIncome().subtract(club.getMonthExpenditure());
-        this.row().padTop(UiTheme.space("xs"));
-        this.add(new VisLabel(LanguageModLoader.getValue("finances_profit_month")));
-        VisLabel profitLossLabel = new VisLabel(Money.format(monthProfitLoss));
-        if (monthProfitLoss.compareTo(BigDecimal.ZERO) >= 0) {
-            profitLossLabel.setColor(UiTheme.color("state.positive")); // Green for profit
-        } else {
-            profitLossLabel.setColor(UiTheme.color("state.negative")); // Red for loss
-        }
-        this.add(profitLossLabel).left().row();
-        
-        // Profit/Loss (This Season)
-        BigDecimal seasonProfitLoss = club.getSeasonIncome().subtract(club.getSeasonExpenditure());
-        this.row().padTop(UiTheme.space("xs"));
-        this.add(new VisLabel(LanguageModLoader.getValue("finances_profit_season")));
-        VisLabel seasonProfitLossLabel = new VisLabel(Money.format(seasonProfitLoss));
-        if (seasonProfitLoss.compareTo(BigDecimal.ZERO) >= 0) {
-            seasonProfitLossLabel.setColor(UiTheme.color("state.positive")); // Green for profit
-        } else {
-            seasonProfitLossLabel.setColor(UiTheme.color("state.negative")); // Red for loss
-        }
-        this.add(seasonProfitLossLabel).left().row();
-        
-        this.add().height(UiTheme.space("lg")).colspan(2).row();
-        
-        // ========================================
-        // INCOME SECTION
-        // ========================================
-        this.row();
-        VisLabel incomeLabel = new VisLabel(LanguageModLoader.getValue("finances_income_season"));
-        incomeLabel.setFontScale(UiTheme.fontScale("subheading"));
-        this.add(incomeLabel).colspan(2).pad(UiTheme.space("sm")).row();
-        this.addSeparator().colspan(2).pad(UiTheme.space("xs")).row();
-        
-        // Match Day Income Table
-        this.row();
-        VisLabel matchIncomeLabel = new VisLabel(LanguageModLoader.getValue("finances_match_income"));
-        matchIncomeLabel.setFontScale(UiTheme.fontScale("subheading.minor"));
-        this.add(matchIncomeLabel).colspan(4).pad(UiTheme.space("xs")).row();
-        
-        // Table Header
-        VisTable headerTable = new VisTable(true);
-        headerTable.add(new VisLabel(LanguageModLoader.getValue("finances_match_type"))).width(UiTheme.size("col.label"));
-        headerTable.add(new VisLabel(LanguageModLoader.getValue("finances_revenue"))).width(UiTheme.size("col.long"));
-        headerTable.add(new VisLabel(LanguageModLoader.getValue("finances_avg_attendance"))).width(UiTheme.size("col.long"));
-        headerTable.add(new VisLabel(LanguageModLoader.getValue("finances_matches"))).width(UiTheme.size("col.value"));
-        this.add(headerTable).colspan(4).pad(UiTheme.space("xxs")).row();
-        this.addSeparator().colspan(4).pad(UiTheme.space("xxs")).row();
-        
-        // Calculate and display League Matches
-        MatchIncomeStats leagueStats = calculateMatchIncomeStats(club, Match.LEAGUE_MATCH);
-        displayMatchIncomeRow(LanguageModLoader.getValue("finances_league_matches"), leagueStats);
-        
-        // Calculate and display Cup Matches
-        MatchIncomeStats cupStats = calculateMatchIncomeStats(club, Match.CUP_MATCH);
-        displayMatchIncomeRow(LanguageModLoader.getValue("finances_cup_matches"), cupStats);
-        
-        // Calculate and display Friendly Matches
-        MatchIncomeStats friendlyStats = calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH);
-        displayMatchIncomeRow(LanguageModLoader.getValue("finances_friendly_matches"), friendlyStats);
-        
-        // Total Match Day Income
-        BigDecimal matchDayIncome = calculateMatchDayIncome(club);
-        this.addSeparator().colspan(4).pad(UiTheme.space("xxs")).row();
-        VisTable matchIncomeTotalTable = new VisTable(true);
-        matchIncomeTotalTable.add(new VisLabel(LanguageModLoader.getValue("finances_total_match_income"))).width(UiTheme.size("col.label"));
-        matchIncomeTotalTable.add(new VisLabel(Money.format(matchDayIncome))).width(UiTheme.size("col.long"));
-        matchIncomeTotalTable.add(new VisLabel("")).width(UiTheme.size("col.long")); // Empty for avg attendance
-        matchIncomeTotalTable.add(new VisLabel("")).width(UiTheme.size("col.value")); // Empty for match count
-        this.add(matchIncomeTotalTable).colspan(4).pad(UiTheme.space("xxs")).row();
-        
-        // G-13: friendly guarantees, season and month
+        // ======================================== SUMMARY
+        this.add(Cards.heading(LanguageModLoader.getValue("finances_summary"), "title")).left().pad(gap).row();
+        this.add(summaryCard(club)).left().growX().pad(gap).row();
+
+        // ======================================== INCOME
+        section(LanguageModLoader.getValue("finances_income_season"));
+        sub(LanguageModLoader.getValue("finances_match_income"));
+        VisTable income = new VisTable(true);
+        income.add(Cards.header(LanguageModLoader.getValue("finances_match_type"))).left().minWidth(UiTheme.size("col.wide"));
+        moneyHeader(income, LanguageModLoader.getValue("finances_revenue"));
+        moneyHeader(income, LanguageModLoader.getValue("finances_avg_attendance"));
+        moneyHeader(income, LanguageModLoader.getValue("finances_matches"));
+        income.row();
+        displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_league_matches"),
+                calculateMatchIncomeStats(club, Match.LEAGUE_MATCH));
+        displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_cup_matches"),
+                calculateMatchIncomeStats(club, Match.CUP_MATCH));
+        displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_friendly_matches"),
+                calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH));
+        totalRow(income, LanguageModLoader.getValue("finances_total_match_income"),
+                Money.format(calculateMatchDayIncome(club)), null, 4);
+        this.add(income).left().pad(gap).row();
+
+        // G-13: friendly guarantees, season and month; then the season's whole income
         LocalDateTime monthStart = currentGame.getGameDate().toLocalDate().withDayOfMonth(1).atStartOfDay();
-        this.addSeparator().colspan(4).pad(UiTheme.space("xxs")).row();
-        guaranteeRow("finances_guarantees_received", FriendlyGuarantee.received(club, getCurrentSeasonStart()),
+        VisTable ledger = new VisTable(true);
+        guaranteeRow(ledger, "finances_guarantees_received", FriendlyGuarantee.received(club, getCurrentSeasonStart()),
                 FriendlyGuarantee.received(club, monthStart), "state.positive");
-        guaranteeRow("finances_guarantees_paid", FriendlyGuarantee.paid(club, getCurrentSeasonStart()),
+        guaranteeRow(ledger, "finances_guarantees_paid", FriendlyGuarantee.paid(club, getCurrentSeasonStart()),
                 FriendlyGuarantee.paid(club, monthStart), "state.negative");
+        totalRow(ledger, LanguageModLoader.getValue("finances_total_income"), Money.format(club.getSeasonIncome()),
+                null, 3);
+        this.add(ledger).left().pad(gap).row();
 
-        // Total Income
-        BigDecimal totalIncome = club.getSeasonIncome();
-        this.addSeparator().colspan(2).pad(UiTheme.space("xxs")).row();
-        this.row();
-        this.add(new VisLabel(LanguageModLoader.getValue("finances_total_income")));
-        this.add(new VisLabel(Money.format(totalIncome))).left().row();
-        
-        this.add().height(UiTheme.space("lg")).colspan(2).row();
-        
-        // ========================================
-        // EXPENDITURE SECTION
-        // ========================================
-        this.row();
-        VisLabel expenditureLabel = new VisLabel(LanguageModLoader.getValue("finances_expenditure_season"));
-        expenditureLabel.setFontScale(UiTheme.fontScale("subheading"));
-        this.add(expenditureLabel).colspan(2).pad(UiTheme.space("sm")).row();
-        this.addSeparator().colspan(2).pad(UiTheme.space("xs")).row();
-        
-        // Calculate expense breakdown for current season
+        // ======================================== EXPENDITURE
+        section(LanguageModLoader.getValue("finances_expenditure_season"));
+        sub(LanguageModLoader.getValue("finances_expense_breakdown"));
         ExpenseBreakdown breakdown = calculateExpenseBreakdown(club);
-        
-        // Expense Breakdown Table
-        this.row();
-        VisLabel breakdownLabel = new VisLabel(LanguageModLoader.getValue("finances_expense_breakdown"));
-        breakdownLabel.setFontScale(UiTheme.fontScale("subheading.minor"));
-        this.add(breakdownLabel).colspan(2).pad(UiTheme.space("xs")).row();
-        
-        // Table Header
-        VisTable expenseHeaderTable = new VisTable(true);
-        expenseHeaderTable.add(new VisLabel(LanguageModLoader.getValue("finances_category"))).width(UiTheme.size("col.wide"));
-        expenseHeaderTable.add(new VisLabel(LanguageModLoader.getValue("finances_amount"))).width(UiTheme.size("col.long"));
-        this.add(expenseHeaderTable).colspan(2).pad(UiTheme.space("xxs")).row();
-        this.addSeparator().colspan(2).pad(UiTheme.space("xxs")).row();
-        
-        // Display each expense category
-        displayExpenseRow(LanguageModLoader.getValue("finances_stadium_maintenance"), breakdown.stadiumMaintenance);
-        displayExpenseRow(LanguageModLoader.getValue("finances_pitch_maintenance"), breakdown.pitchMaintenance);
-        displayExpenseRow(LanguageModLoader.getValue("finances_materials"), breakdown.materialsEquipment);
-        displayExpenseRow(LanguageModLoader.getValue("finances_staff_wages"), breakdown.staffWages);
-        displayExpenseRow(LanguageModLoader.getValue("finances_administrative"), breakdown.administrativeExpenses);
-        displayExpenseRow(LanguageModLoader.getValue("finances_stadium_rent"), breakdown.stadiumRent);
-        displayExpenseRow(LanguageModLoader.getValue("finances_other"), breakdown.otherExpenses);
-        displayExpenseRow(LanguageModLoader.getValue("finances_interest"), breakdown.interest);
-        displayExpenseRow(LanguageModLoader.getValue("finances_player_wages"), breakdown.playerWages, true); // Italic if zero (not implemented yet)
-        
-        // Total Expenditure
+        VisTable expenses = new VisTable(true);
+        expenses.add(Cards.header(LanguageModLoader.getValue("finances_category"))).left().minWidth(UiTheme.size("col.xwide"));
+        moneyHeader(expenses, LanguageModLoader.getValue("finances_amount"));
+        expenses.row();
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_stadium_maintenance"), breakdown.stadiumMaintenance);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_pitch_maintenance"), breakdown.pitchMaintenance);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_materials"), breakdown.materialsEquipment);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_staff_wages"), breakdown.staffWages);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_administrative"), breakdown.administrativeExpenses);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_stadium_rent"), breakdown.stadiumRent);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_other"), breakdown.otherExpenses);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_interest"), breakdown.interest);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_player_wages"), breakdown.playerWages);
         BigDecimal totalExpenditure = breakdown.getTotal();
-        this.addSeparator().colspan(2).pad(UiTheme.space("xxs")).row();
-        VisTable expenseTotalTable = new VisTable(true);
-        expenseTotalTable.add(new VisLabel(LanguageModLoader.getValue("finances_total_expenditure"))).width(UiTheme.size("col.wide"));
-        VisLabel totalLabel = new VisLabel(Money.format(totalExpenditure));
-        totalLabel.setColor(UiTheme.color("state.negative")); // Red for expenses
-        expenseTotalTable.add(totalLabel).width(UiTheme.size("col.long"));
-        this.add(expenseTotalTable).colspan(2).pad(UiTheme.space("xxs")).row();
-        
-        // Verify total matches season expenditure
+        totalRow(expenses, LanguageModLoader.getValue("finances_total_expenditure"), Money.format(totalExpenditure),
+                totalExpenditure.signum() > 0 ? "state.negative" : null, 2);
+        this.add(expenses).left().pad(gap).row();
+
+        // the season's expenditure as the club books it, when the breakdown does not add up to it
         BigDecimal seasonExpenditure = club.getSeasonExpenditure();
         if (totalExpenditure.compareTo(seasonExpenditure) != 0) {
-            // Show both for debugging
-            this.row();
-            this.add(new VisLabel(LanguageModLoader.format("finances_season_total", Money.format(seasonExpenditure)))).colspan(2).left().padTop(UiTheme.space("xxs"));
+            this.add(Cards.tinted(LanguageModLoader.format("finances_season_total", Money.format(seasonExpenditure)),
+                    "text.secondary")).left().padLeft(gap).row();
         }
 
         // G-04: what the engagements cost each week
-        this.add().height(UiTheme.space("lg")).colspan(2).row();
         displayWageBill(club);
 
         // G-12: the season's budget against what happened, and the debt
-        this.add().height(UiTheme.space("lg")).colspan(2).row();
         displayBudget(club);
     }
-    
+
+    // ------------------------------------------------------------------ U-20 lane D: layout helpers
+
+    private static String bare(String label) {
+        String s = label == null ? "" : label.trim();
+        return s.endsWith(":") ? s.substring(0, s.length() - 1) : s;
+    }
+
+    /** the token of an amount: green when it is a gain (or nothing), red when a loss */
+    static String stateToken(BigDecimal amount) {
+        return amount != null && amount.signum() < 0 ? "state.negative" : "state.positive";
+    }
+
+    /** the summary card: the balance large in its state colour, the month's and the season's profit or loss */
+    private VisTable summaryCard(Club club) {
+        VisTable card = Cards.card();
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        VisTable left = new VisTable();
+        left.add(Cards.header(bare(LanguageModLoader.getValue("finances_balance")))).left().row();
+        VisLabel balanceLabel = new VisLabel(Money.format(balance));
+        balanceLabel.setFontScale(UiTheme.fontScale("display"));
+        balanceLabel.setColor(UiTheme.color(stateToken(balance)));
+        left.add(balanceLabel).left();
+        card.add(left).left().top().expandX().padRight(UiTheme.space("xl"));
+
+        BigDecimal month = club.getMonthIncome().subtract(club.getMonthExpenditure());
+        BigDecimal season = club.getSeasonIncome().subtract(club.getSeasonExpenditure());
+        card.add(stat(LanguageModLoader.getValue("finances_profit_month"), month)).left().top()
+                .padRight(UiTheme.space("xl"));
+        card.add(stat(LanguageModLoader.getValue("finances_profit_season"), season)).left().top();
+        return card;
+    }
+
+    private static VisTable stat(String label, BigDecimal amount) {
+        VisTable t = new VisTable();
+        t.add(Cards.header(bare(label))).left().row();
+        VisLabel value = new VisLabel(Money.format(amount));
+        value.setFontScale(UiTheme.fontScale("heading"));
+        value.setColor(UiTheme.color(stateToken(amount)));
+        t.add(value).left().padTop(UiTheme.space("xxs"));
+        return t;
+    }
+
+    /** a section: the heading font in the heading colour, left, air above */
+    private void section(String title) {
+        this.add(Cards.heading(bare(title), "heading")).left().padLeft(UiTheme.space("sm")).padTop(UiTheme.space("md"))
+                .row();
+    }
+
+    /** a sub-title of a section */
+    private void sub(String title) {
+        this.add(Cards.tinted(bare(title), "text.secondary")).left().padLeft(UiTheme.space("sm")).row();
+    }
+
+    /** a header over a column of money or counts: right-aligned */
+    private static void moneyHeader(VisTable t, String text) {
+        VisLabel h = Cards.header(text);
+        h.setAlignment(Align.right);
+        t.add(h).right().minWidth(UiTheme.size("col.long"));
+    }
+
+    /** the category label of a row: dim, left */
+    private static void category(VisTable t, String text) {
+        t.add(Cards.tinted(text, "text.secondary")).left();
+    }
+
+    /** an amount: right-aligned in its column, in a colour token (null: the plain text) */
+    private static void amount(VisTable t, String text, String token) {
+        VisLabel l = new VisLabel(text);
+        l.setAlignment(Align.right);
+        if (token != null) {
+            l.setColor(UiTheme.color(token));
+        }
+        t.add(l).right().minWidth(UiTheme.size("col.long"));
+    }
+
+    /** the total of a table: a rule above, the label and the amount in the subheading font, the amount right */
+    private static void totalRow(VisTable t, String label, String amount, String token, int columns) {
+        t.addSeparator().colspan(columns).padTop(UiTheme.space("xxs"));
+        VisLabel l = new VisLabel(bare(label));
+        l.setFontScale(UiTheme.fontScale("subheading"));
+        t.add(l).left();
+        VisLabel a = new VisLabel(amount);
+        a.setFontScale(UiTheme.fontScale("subheading"));
+        a.setAlignment(Align.right);
+        if (token != null) {
+            a.setColor(UiTheme.color(token));
+        }
+        t.add(a).right().minWidth(UiTheme.size("col.long"));
+        for (int i = 2; i < columns; i++) {
+            t.add();
+        }
+        t.row();
+    }
+
+    /** a row of the expense breakdown: the category dim, the amount right (dim when nothing was spent) */
+    private static void displayExpenseRow(VisTable t, String category, BigDecimal amount) {
+        category(t, category);
+        amount(t, Money.format(amount), amount.signum() == 0 ? "text.muted" : null);
+        t.row();
+    }
+
+    /** G-13: one guarantee row: label, season amount, month amount. */
+    private static void guaranteeRow(VisTable t, String key, BigDecimal season, BigDecimal month, String colorToken) {
+        t.add(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary")).left().minWidth(UiTheme.size("col.xwide"));
+        amount(t, Money.format(season), season.signum() != 0 ? colorToken : null);
+        VisLabel monthLabel = Cards.tinted(LanguageModLoader.format("finances_guarantees_month", Money.format(month)),
+                month.signum() != 0 ? colorToken : "text.secondary");
+        t.add(monthLabel).left().padLeft(UiTheme.space("md"));
+        t.row();
+    }
+
+    /** a row of the match income table */
+    private static void displayMatchIncomeRow(VisTable t, String matchTypeLabel, MatchIncomeStats stats) {
+        category(t, matchTypeLabel);
+        amount(t, Money.format(stats.totalRevenue), null);
+        amount(t, stats.matchCount > 0 ? GameFormat.integer((int) Math.round(stats.getAverageAttendance())) : "-", null);
+        amount(t, String.valueOf(stats.matchCount), null);
+        t.row();
+    }
+
+    /** G-04: the club's weekly wage bill from its engagements (playing season, close season) and its men by type */
+    private void displayWageBill(Club club) {
+        section(LanguageModLoader.getValue("finances_wage_bill"));
+        int professionals = 0;
+        int amateurs = 0;
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c == null || !Boolean.TRUE.equals(c.getIsActive())) {
+                continue;
+            }
+            if (c.isAmateur()) {
+                amateurs++;
+            } else {
+                professionals++;
+            }
+        }
+        VisTable t = new VisTable(true);
+        t.add().minWidth(UiTheme.size("col.xwide"));
+        t.add().minWidth(UiTheme.size("col.long"));
+        t.row();
+        displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_season"), ContractTerms.wageBill(club, false));
+        displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_summer"), ContractTerms.wageBill(club, true));
+        t.add(Cards.tinted(LanguageModLoader.format("finances_wage_bill_men", professionals, amateurs), "text.secondary"))
+                .colspan(2).left().padTop(UiTheme.space("xxs")).row();
+        this.add(t).left().pad(UiTheme.space("sm")).row();
+    }
+
+    private static final String[] DEBT_LEVEL = { null, "finances_debt_level1", "finances_debt_level2",
+            "finances_debt_level3" };
+
+    /** G-12: budget vs actual (whole season, to date, so far) and the club's debt */
+    private void displayBudget(Club club) {
+        Budget b = club.getBudget();
+        section(LanguageModLoader.getValue("finances_budget"));
+        if (b == null || !b.isPlanned()) {
+            this.add(Cards.prose(LanguageModLoader.getValue("finances_budget_none"), "text.secondary")).left()
+                    .width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("sm")).row();
+            return;
+        }
+        sub(LanguageModLoader.format("finances_budget_season", ContractCalendar.seasonName(b.getSeason())));
+        VisTable t = new VisTable(true);
+        t.add(Cards.header(LanguageModLoader.getValue("finances_category"))).left().minWidth(UiTheme.size("col.wide"));
+        moneyHeader(t, LanguageModLoader.getValue("finances_budget_season_col"));
+        moneyHeader(t, LanguageModLoader.getValue("finances_budget_to_date"));
+        moneyHeader(t, LanguageModLoader.getValue("finances_budget_actual"));
+        t.row();
+        budgetRow(t, LanguageModLoader.getValue("finances_budget_gates"), b.getExpectedGates(), b.gatesToDate(),
+                b.getActualGates(), b.getActualGates().compareTo(b.gatesToDate()) >= 0);
+        budgetRow(t, LanguageModLoader.getValue("finances_player_wages"), b.getExpectedWages(), b.wagesToDate(),
+                b.getActualWages(), b.getActualWages().compareTo(b.wagesToDate()) <= 0);
+        budgetRow(t, LanguageModLoader.getValue("finances_budget_ground"), b.getExpectedGround(), b.groundToDate(),
+                b.getActualGround(), b.getActualGround().compareTo(b.groundToDate()) <= 0);
+        budgetRow(t, LanguageModLoader.getValue("finances_other"), b.getExpectedOther(), b.otherToDate(),
+                b.getActualOther(), b.getActualOther().compareTo(b.otherToDate()) <= 0);
+        budgetRow(t, LanguageModLoader.getValue("finances_interest"), BigDecimal.ZERO, BigDecimal.ZERO,
+                b.getActualInterest(), b.getActualInterest().signum() == 0);
+        // the total: a rule, then the three columns emphasised
+        t.addSeparator().colspan(4).padTop(UiTheme.space("xxs"));
+        VisLabel total = new VisLabel(bare(LanguageModLoader.getValue("finances_total_expenditure")));
+        total.setFontScale(UiTheme.fontScale("subheading"));
+        t.add(total).left();
+        boolean onBudget = b.actualSpend().compareTo(b.spendToDate()) <= 0;
+        BigDecimal[] totals = { b.expectedSpend(), b.spendToDate(), b.actualSpend() };
+        for (int i = 0; i < totals.length; i++) {
+            VisLabel l = new VisLabel(Money.format(totals[i]));
+            l.setFontScale(UiTheme.fontScale("subheading"));
+            l.setAlignment(Align.right);
+            if (i == totals.length - 1) {
+                l.setColor(UiTheme.color(onBudget ? "state.positive" : "state.negative"));
+            }
+            t.add(l).right().minWidth(UiTheme.size("col.long"));
+        }
+        t.row();
+        this.add(t).left().pad(UiTheme.space("sm")).row();
+
+        // the debt
+        section(LanguageModLoader.getValue("finances_debt"));
+        VisTable d = new VisTable(true);
+        d.add().minWidth(UiTheme.size("col.xwide"));
+        d.add().minWidth(UiTheme.size("col.long"));
+        d.row();
+        BigDecimal debt = BudgetManager.debt(club);
+        if (debt.signum() == 0) {
+            d.add(Cards.tinted(LanguageModLoader.getValue("finances_debt_none"), "state.positive")).colspan(2).left().row();
+        } else {
+            category(d, LanguageModLoader.getValue("finances_debt_owed"));
+            amount(d, Money.format(debt), "state.negative");
+            d.row();
+            displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_bank"), BudgetManager.bankDebt(club));
+            displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_patrons"), BudgetManager.patronDebt(club));
+        }
+        displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_facility"), b.getFacilityLimit());
+        displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_interest"), b.getActualInterest());
+        int level = BudgetManager.debtLevel(club);
+        if (level > 0) {
+            d.add(Cards.tinted(LanguageModLoader.getValue(DEBT_LEVEL[level]), level >= 3 ? "state.negative" : "state.warning"))
+                    .colspan(2).left().padTop(UiTheme.space("xxs")).row();
+        }
+        if (b.isCommitteeConcern()) {
+            d.add(Cards.tinted(LanguageModLoader.getValue("finances_debt_concern"), "state.negative")).colspan(2).left()
+                    .row();
+        }
+        this.add(d).left().pad(UiTheme.space("sm")).row();
+    }
+
+    /** One line of the budget table: the category dim, the money right, the actual green on budget, red over */
+    private static void budgetRow(VisTable t, String category, BigDecimal season, BigDecimal toDate, BigDecimal actual,
+            boolean good) {
+        category(t, category);
+        amount(t, Money.format(season), null);
+        amount(t, Money.format(toDate), null);
+        amount(t, Money.format(actual), good ? "state.positive" : "state.negative");
+        t.row();
+    }
+
     /**
      * Expense Breakdown helper class
      */
@@ -293,44 +436,6 @@ public class FinancesScreenTable extends VisTable {
         return breakdown;
     }
     
-    /**
-     * Display an expense row in the breakdown table
-     */
-    private void displayExpenseRow(String category, BigDecimal amount) {
-        displayExpenseRow(category, amount, false);
-    }
-    
-    /**
-     * Display an expense row in the breakdown table
-     */
-    private void displayExpenseRow(String category, BigDecimal amount, boolean italicIfZero) {
-        VisTable rowTable = new VisTable(true);
-        VisLabel categoryLabel = new VisLabel(category);
-        if (italicIfZero && amount.compareTo(BigDecimal.ZERO) == 0) {
-            categoryLabel.setColor(UiTheme.color("text.secondary")); // Gray if not implemented
-        }
-        rowTable.add(categoryLabel).width(UiTheme.size("col.wide"));
-        rowTable.add(new VisLabel(Money.format(amount))).width(UiTheme.size("col.long"));
-        this.add(rowTable).colspan(2).pad(UiTheme.space("xxs")).row();
-    }
-    
-    /** G-13: one guarantee row: label, season amount, month amount. */
-    private void guaranteeRow(String key, BigDecimal season, BigDecimal month, String colorToken) {
-        VisTable row = new VisTable(true);
-        row.add(new VisLabel(LanguageModLoader.getValue(key))).width(UiTheme.size("col.label"));
-        VisLabel seasonLabel = new VisLabel(Money.format(season));
-        VisLabel monthLabel = new VisLabel(LanguageModLoader.format("finances_guarantees_month", Money.format(month)));
-        if (season.signum() != 0) {
-            seasonLabel.setColor(UiTheme.color(colorToken));
-        }
-        if (month.signum() != 0) {
-            monthLabel.setColor(UiTheme.color(colorToken));
-        }
-        row.add(seasonLabel).width(UiTheme.size("col.long"));
-        row.add(monthLabel).width(UiTheme.size("col.long"));
-        this.add(row).colspan(4).pad(UiTheme.space("xxs")).row();
-    }
-
     /**
      * Calculate total match day income for current season
      */
@@ -442,28 +547,6 @@ public class FinancesScreenTable extends VisTable {
     }
     
     /**
-     * Display a row in the match income table
-     */
-    private void displayMatchIncomeRow(String matchTypeLabel, MatchIncomeStats stats) {
-        VisTable rowTable = new VisTable(true);
-        rowTable.add(new VisLabel(matchTypeLabel)).width(UiTheme.size("col.label"));
-        rowTable.add(new VisLabel(Money.format(stats.totalRevenue))).width(UiTheme.size("col.long"));
-        
-        // Average attendance
-        if (stats.matchCount > 0) {
-            int avgAttendance = (int)Math.round(stats.getAverageAttendance());
-            rowTable.add(new VisLabel(GameFormat.integer(avgAttendance))).width(UiTheme.size("col.long"));
-        } else {
-            rowTable.add(new VisLabel("-")).width(UiTheme.size("col.long"));
-        }
-        
-        // Match count
-        rowTable.add(new VisLabel(String.valueOf(stats.matchCount))).width(UiTheme.size("col.value"));
-        
-        this.add(rowTable).colspan(4).pad(UiTheme.space("xxs")).row();
-    }
-    
-    /**
      * The start of the club's financial season (G-04): the last 1 May rollover of the engagements, or the game's start
      * in its first season (the club's season totals are reset at the rollover). It used to be the game start forever,
      * with the machine's clock as a fallback.
@@ -481,116 +564,5 @@ public class FinancesScreenTable extends VisTable {
         return gameStart != null ? gameStart : save.getGameDate();
     }
 
-    /** G-04: the club's weekly wage bill from its engagements (playing season, close season) and its men by type */
-    private void displayWageBill(Club club) {
-        this.row();
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("finances_wage_bill"));
-        title.setFontScale(UiTheme.fontScale("subheading.minor"));
-        this.add(title).colspan(2).pad(UiTheme.space("xs")).row();
-        int professionals = 0;
-        int amateurs = 0;
-        for (PlayerContract c : club.getPlayerContracts()) {
-            if (c == null || !Boolean.TRUE.equals(c.getIsActive())) {
-                continue;
-            }
-            if (c.isAmateur()) {
-                amateurs++;
-            } else {
-                professionals++;
-            }
-        }
-        displayExpenseRow(LanguageModLoader.getValue("finances_wage_bill_season"), ContractTerms.wageBill(club, false));
-        displayExpenseRow(LanguageModLoader.getValue("finances_wage_bill_summer"), ContractTerms.wageBill(club, true));
-        this.add(new VisLabel(LanguageModLoader.format("finances_wage_bill_men", professionals, amateurs)))
-                .colspan(2).left().pad(UiTheme.space("xxs")).row();
-    }
 
-    private static final String[] DEBT_LEVEL = { null, "finances_debt_level1", "finances_debt_level2",
-            "finances_debt_level3" };
-
-    /** G-12: budget vs actual (whole season, to date, so far) and the club's debt */
-    private void displayBudget(Club club) {
-        Budget b = club.getBudget();
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("finances_budget"));
-        title.setFontScale(UiTheme.fontScale("subheading"));
-        this.add(title).colspan(2).pad(UiTheme.space("sm")).row();
-        this.addSeparator().colspan(2).pad(UiTheme.space("xs")).row();
-        if (b == null || !b.isPlanned()) {
-            this.add(new VisLabel(LanguageModLoader.getValue("finances_budget_none"))).colspan(2).left()
-                    .pad(UiTheme.space("xxs")).row();
-            return;
-        }
-        this.add(new VisLabel(LanguageModLoader.format("finances_budget_season",
-                ContractCalendar.seasonName(b.getSeason())))).colspan(2).left().pad(UiTheme.space("xxs")).row();
-        budgetRow(LanguageModLoader.getValue("finances_category"),
-                LanguageModLoader.getValue("finances_budget_season_col"),
-                LanguageModLoader.getValue("finances_budget_to_date"),
-                LanguageModLoader.getValue("finances_budget_actual"), null);
-        this.addSeparator().colspan(2).pad(UiTheme.space("xxs")).row();
-        budgetRow(LanguageModLoader.getValue("finances_budget_gates"), Money.format(b.getExpectedGates()),
-                Money.format(b.gatesToDate()), Money.format(b.getActualGates()),
-                b.getActualGates().compareTo(b.gatesToDate()) >= 0);
-        budgetRow(LanguageModLoader.getValue("finances_player_wages"), Money.format(b.getExpectedWages()),
-                Money.format(b.wagesToDate()), Money.format(b.getActualWages()),
-                b.getActualWages().compareTo(b.wagesToDate()) <= 0);
-        budgetRow(LanguageModLoader.getValue("finances_budget_ground"), Money.format(b.getExpectedGround()),
-                Money.format(b.groundToDate()), Money.format(b.getActualGround()),
-                b.getActualGround().compareTo(b.groundToDate()) <= 0);
-        budgetRow(LanguageModLoader.getValue("finances_other"), Money.format(b.getExpectedOther()),
-                Money.format(b.otherToDate()), Money.format(b.getActualOther()),
-                b.getActualOther().compareTo(b.otherToDate()) <= 0);
-        budgetRow(LanguageModLoader.getValue("finances_interest"), Money.format(BigDecimal.ZERO),
-                Money.format(BigDecimal.ZERO), Money.format(b.getActualInterest()), b.getActualInterest().signum() == 0);
-        this.addSeparator().colspan(2).pad(UiTheme.space("xxs")).row();
-        budgetRow(LanguageModLoader.getValue("finances_total_expenditure"), Money.format(b.expectedSpend()),
-                Money.format(b.spendToDate()), Money.format(b.actualSpend()),
-                b.actualSpend().compareTo(b.spendToDate()) <= 0);
-
-        this.add().height(UiTheme.space("lg")).colspan(2).row();
-        VisLabel debtTitle = new VisLabel(LanguageModLoader.getValue("finances_debt"));
-        debtTitle.setFontScale(UiTheme.fontScale("subheading.minor"));
-        this.add(debtTitle).colspan(2).pad(UiTheme.space("xs")).row();
-        BigDecimal debt = BudgetManager.debt(club);
-        if (debt.signum() == 0) {
-            VisLabel none = new VisLabel(LanguageModLoader.getValue("finances_debt_none"));
-            none.setColor(UiTheme.color("state.positive"));
-            this.add(none).colspan(2).left().pad(UiTheme.space("xxs")).row();
-        } else {
-            VisLabel owed = new VisLabel(Money.format(debt));
-            owed.setColor(UiTheme.color("state.negative"));
-            VisTable owedRow = new VisTable(true);
-            owedRow.add(new VisLabel(LanguageModLoader.getValue("finances_debt_owed"))).width(UiTheme.size("col.wide"));
-            owedRow.add(owed).width(UiTheme.size("col.long"));
-            this.add(owedRow).colspan(2).pad(UiTheme.space("xxs")).row();
-            displayExpenseRow(LanguageModLoader.getValue("finances_debt_bank"), BudgetManager.bankDebt(club));
-            displayExpenseRow(LanguageModLoader.getValue("finances_debt_patrons"), BudgetManager.patronDebt(club));
-        }
-        displayExpenseRow(LanguageModLoader.getValue("finances_debt_facility"), b.getFacilityLimit());
-        displayExpenseRow(LanguageModLoader.getValue("finances_debt_interest"), b.getActualInterest());
-        int level = BudgetManager.debtLevel(club);
-        if (level > 0) {
-            VisLabel state = new VisLabel(LanguageModLoader.getValue(DEBT_LEVEL[level]));
-            state.setColor(UiTheme.color(level >= 3 ? "state.negative" : "text.secondary"));
-            this.add(state).colspan(2).left().pad(UiTheme.space("xxs")).row();
-        }
-        if (b.isCommitteeConcern()) {
-            VisLabel concern = new VisLabel(LanguageModLoader.getValue("finances_debt_concern"));
-            concern.setColor(UiTheme.color("state.negative"));
-            this.add(concern).colspan(2).left().pad(UiTheme.space("xxs")).row();
-        }
-    }
-
-    /** One line of the budget table; {@code good} colours the actual column (null: a heading line) */
-    private void budgetRow(String category, String season, String toDate, String actual, Boolean good) {
-        VisTable row = new VisTable(true);
-        row.add(new VisLabel(category)).width(UiTheme.size("col.wide"));
-        row.add(new VisLabel(season)).width(UiTheme.size("col.long"));
-        row.add(new VisLabel(toDate)).width(UiTheme.size("col.long"));
-        VisLabel actualLabel = new VisLabel(actual);
-        if (good != null) {
-            actualLabel.setColor(UiTheme.color(good ? "state.positive" : "state.negative"));
-        }
-        row.add(actualLabel).width(UiTheme.size("col.long"));
-        this.add(row).colspan(2).pad(UiTheme.space("xxs")).row();
-    }
 }

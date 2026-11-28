@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -57,7 +58,8 @@ public class JobBoardScreenTable extends VisTable {
 
         // Title
         this.row();
-        this.add(new VisLabel(LanguageModLoader.getValue("job_board"))).colspan(2);
+        this.add(Cards.heading(LanguageModLoader.getValue("job_board"), "heading")).colspan(2).left()
+                .padLeft(UiTheme.space("sm"));
         this.row();
         this.addSeparator();
 
@@ -84,7 +86,8 @@ public class JobBoardScreenTable extends VisTable {
         List<JobOpening> jobs = jobManager.getAvailableJobs();
         if (jobs.isEmpty()) {
             jobsListTable.row();
-            jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_no_openings"))).colspan(COLUMNS);
+            jobsListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_openings"), "text.secondary"))
+                    .colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
             return;
         }
 
@@ -119,9 +122,9 @@ public class JobBoardScreenTable extends VisTable {
             JobApplication application = owner != null ? jobManager.getApplicationFor(owner, job) : null;
             VisTextButton applyButton;
             if (application != null) {
-                // one application per post: its state instead of Apply
-                applyButton = new VisTextButton(statusName(application.getStatus()));
-                applyButton.setDisabled(true);
+                // one application per post: its state (a chip) instead of Apply
+                jobsListTable.add(StatusChip.of(application.getStatus())).left();
+                continue;
             } else {
                 applyButton = new VisTextButton(LanguageModLoader.getValue("jobs_apply"));
                 final Long jobId = job.getId();

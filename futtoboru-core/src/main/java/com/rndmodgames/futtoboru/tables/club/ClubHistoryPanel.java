@@ -38,8 +38,10 @@ public final class ClubHistoryPanel {
         if (h.isEmpty()) {
             return null;
         }
-        float wrap = UiTheme.size("text.wrap.narrow");
+        // U-20 lane D: about 70 characters a line, left-aligned (the panel sits in a full-width card)
+        float wrap = UiTheme.size("text.wrap");
         VisTable body = new VisTable(true);
+        body.top().left();
         if (h.hook != null && !h.hook.isEmpty()) {
             body.add(wrapped(h.hook, "text.primary")).left().width(wrap).row();
         }
@@ -88,6 +90,7 @@ public final class ClubHistoryPanel {
         scroll.setFadeScrollBars(false);
         scroll.setScrollingDisabled(true, false);
         VisTable panel = new VisTable(true);
+        panel.top().left();
         panel.add(heading(LanguageModLoader.getValue("history_header"))).left().row();
         panel.add(scroll).left().width(wrap + 2 * UiTheme.space("lg")).height(UiTheme.size("history.panel.h"));
         return panel;

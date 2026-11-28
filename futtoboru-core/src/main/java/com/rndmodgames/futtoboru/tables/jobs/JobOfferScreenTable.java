@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -60,13 +61,14 @@ public class JobOfferScreenTable extends VisTable {
 
         // Title
         this.row();
-        this.add(new VisLabel(LanguageModLoader.getValue("jobs_offers"))).colspan(COLUMNS);
+        this.add(Cards.heading(LanguageModLoader.getValue("jobs_offers"), "heading")).colspan(COLUMNS).left()
+                .padLeft(UiTheme.space("sm"));
         this.row();
         this.addSeparator();
 
         // Offers list
         offersListTable = new VisTable(true);
-        offersListTable.top(); // V-01: rows start under the title, not mid-screen
+        offersListTable.top().left(); // V-01: rows start under the title, not mid-screen
 
         offersScrollPane = new VisScrollPane(offersListTable);
         offersScrollPane.setFadeScrollBars(false);
@@ -91,21 +93,13 @@ public class JobOfferScreenTable extends VisTable {
         List<JobOffer> offers = jobManager.getPlayerOffers(currentGame.getOwner());
         if (offers.isEmpty()) {
             offersListTable.row();
-            offersListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_no_offers"))).colspan(COLUMNS);
+            offersListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_offers"), "text.secondary")).left()
+                    .width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
             return;
         }
 
-        // Header
-        offersListTable.row();
-        offersListTable.add(new VisLabel(LanguageModLoader.getValue("table_club"))).width(UiTheme.size("col.wide"));
-        offersListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.label"));
-        offersListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_salary"))).width(UiTheme.size("col.label"));
-        offersListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.label"));
-        offersListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_offer_answer_by"))).width(UiTheme.size("col.label"));
-        offersListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_actions"))).width(UiTheme.size("col.xwide"));
-        offersListTable.row();
-        offersListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
-
+        // U-20 lane D: one card per offer: the club and the post, the terms as aligned rows, the answers bottom-right
+        // (Accept the primary action)
         LocalDateTime gameDate = currentGame.getGameDate();
         for (JobOffer offer : offers) {
             JobOpening jobOpening = jobManager.getJobOpeningById(offer.getJobOpeningId());
@@ -115,33 +109,39 @@ public class JobOfferScreenTable extends VisTable {
                 continue;
             }
 
-            offersListTable.row();
-            offersListTable.add(new VisLabel(club.getName())).width(UiTheme.size("col.wide"));
-            offersListTable.add(new VisLabel(profession.getName())).width(UiTheme.size("col.label"));
-            offersListTable.add(new VisLabel(LanguageModLoader.format("jobs_per_month", Money.format(offer.getSalary())))).width(UiTheme.size("col.label"));
-            offersListTable.add(new VisLabel(LanguageModLoader.format("jobs_months", offer.getContractLengthMonths()))).width(UiTheme.size("col.label"));
-            offersListTable.add(new VisLabel(offer.getExpirationDate() != null ? DATE.format(offer.getExpirationDate())
-                    : LanguageModLoader.getValue("not_available"))).width(UiTheme.size("col.label"));
+            VisTable card = Cards.card();
+            card.add(Cards.heading(club.getName(), "heading")).colspan(2).left().row();
+            card.add(Cards.tinted(profession.getName(), "text.secondary")).colspan(2).left()
+                    .padBottom(UiTheme.space("xs")).row();
+            Cards.fact(card, LanguageModLoader.getValue("jobs_salary"),
+                    LanguageModLoader.format("jobs_per_month", Money.format(offer.getSalary())));
+            Cards.fact(card, LanguageModLoader.getValue("jobs_contract"),
+                    LanguageModLoader.format("jobs_months", offer.getContractLengthMonths()));
+            Cards.fact(card, LanguageModLoader.getValue("jobs_offer_answer_by"),
+                    offer.getExpirationDate() != null ? DATE.format(offer.getExpirationDate())
+                            : LanguageModLoader.getValue("not_available"));
 
             VisTable buttonsTable = new VisTable(true);
-            buttonsTable.add(button("jobs_accept", () -> accept(offer, club, profession)));
-            buttonsTable.add(button("jobs_reject", () -> {
+            buttonsTable.add(button("jobs_reject", null, () -> {
                 jobManager.rejectOffer(offer);
                 Log.info(Log.UI_JOBS, "JobOfferScreenTable", "Declined offer: " + offer.getId());
                 updateDynamicComponents();
             }));
             if (offer.canNegotiate(gameDate)) {
-                buttonsTable.add(button("jobs_negotiate", () -> {
+                buttonsTable.add(button("jobs_negotiate", null, () -> {
                     if (menuManager != null) {
                         menuManager.setCurrentNegotiationOffer(offer);
                         menuManager.setActiveMainScreen(GameScreenId.NEGOTIATION);
                     }
                 }));
             }
-            offersListTable.add(buttonsTable).width(UiTheme.size("col.xwide"));
+            buttonsTable.add(button("jobs_accept", UiTheme.style("button.primary"),() -> accept(offer, club, profession)));
+            card.add(buttonsTable).colspan(2).right().padTop(UiTheme.space("sm")).row();
+
+            offersListTable.row();
+            offersListTable.add(card).left().width(UiTheme.size("dashboard.card.w")).pad(UiTheme.space("sm"));
         }
     }
-
     /** Takes the post: the club menu replaces the job-seeker menu and Home opens (J-01). */
     private void accept(JobOffer offer, Club club, Profession profession) {
         if (jobManager.acceptOffer(offer)) {
@@ -161,8 +161,10 @@ public class JobOfferScreenTable extends VisTable {
         }
     }
 
-    private VisTextButton button(String labelKey, Runnable action) {
-        VisTextButton button = new VisTextButton(LanguageModLoader.getValue(labelKey));
+    /** a button; {@code style} "blue" for the primary action (the walker gives it the theme's primary face) */
+    private VisTextButton button(String labelKey, String style, Runnable action) {
+        VisTextButton button = style == null ? new VisTextButton(LanguageModLoader.getValue(labelKey))
+                : new VisTextButton(LanguageModLoader.getValue(labelKey), style);
         button.addCaptureListener(new InputListener() {
             @Override
             public boolean touchDown(InputEvent event, float x, float y, int pointer, int b) {

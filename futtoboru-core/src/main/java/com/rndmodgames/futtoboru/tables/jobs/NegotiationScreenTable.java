@@ -25,6 +25,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -85,7 +86,7 @@ public class NegotiationScreenTable extends VisTable {
             this.row();
             this.add(new VisLabel(LanguageModLoader.getValue("jobs_offer_closed")));
             this.row();
-            this.add(button("back", this::backToOffers));
+            this.add(button("back", null, this::backToOffers));
             return;
         }
 
@@ -93,56 +94,54 @@ public class NegotiationScreenTable extends VisTable {
         Club club = jobOpening != null ? currentGame.getClubById(jobOpening.getClubId()) : null;
         Profession profession = jobOpening != null ? ((Futtoboru) game).getSession().database().getProfessionById(jobOpening.getProfessionId()) : null;
 
-        // Title
-        this.row();
-        this.add(new VisLabel(club != null ? LanguageModLoader.format("jobs_negotiate_offer_club",
-                club.getName() + (profession != null ? " (" + profession.getName() + ")" : ""))
-                : LanguageModLoader.getValue("jobs_negotiate_offer"))).colspan(2);
-        this.row();
-        this.addSeparator().colspan(2); // V-01: a one-column separator pushed column 2 to the right edge
+        // U-20 lane D: one card: the title, the offer's terms as aligned rows, the counter-offer fields aligned the same
+        // way, the actions bottom-right (Submit the primary action)
+        this.top().left();
+        VisTable card = Cards.card();
+        card.add(Cards.heading(club != null ? club.getName() : LanguageModLoader.getValue("jobs_negotiate_offer"),
+                "heading")).colspan(2).left().row();
+        if (profession != null) {
+            card.add(Cards.tinted(profession.getName(), "text.secondary")).colspan(2).left()
+                    .padBottom(UiTheme.space("xs")).row();
+        }
 
         // Current offer
-        this.row();
-        this.add(new VisLabel(LanguageModLoader.getValue("jobs_current_offer"))).colspan(2);
-        this.row();
-        this.add(new VisLabel(LanguageModLoader.format("jobs_salary_value",
-                LanguageModLoader.format("jobs_per_month", Money.format(currentOffer.getSalary())))));
-        this.add(new VisLabel(LanguageModLoader.format("jobs_contract_value", currentOffer.getContractLengthMonths())));
-        this.row();
-        this.add(new VisLabel(LanguageModLoader.format("jobs_negotiation_round", currentOffer.getNegotiationRound(),
-                JobConstants.MAX_NEGOTIATION_ROUNDS))).colspan(2);
-        this.row();
-        this.addSeparator().colspan(2); // V-01: a one-column separator pushed column 2 to the right edge
+        Cards.section(card, LanguageModLoader.getValue("jobs_current_offer"), 2);
+        Cards.fact(card, LanguageModLoader.getValue("jobs_salary"),
+                LanguageModLoader.format("jobs_per_month", Money.format(currentOffer.getSalary())));
+        Cards.fact(card, LanguageModLoader.getValue("jobs_contract"),
+                LanguageModLoader.format("jobs_months", currentOffer.getContractLengthMonths()));
+        card.add(Cards.tinted(LanguageModLoader.format("jobs_negotiation_round", currentOffer.getNegotiationRound(),
+                JobConstants.MAX_NEGOTIATION_ROUNDS), "text.secondary")).colspan(2).left().row();
 
         VisTable buttonsTable = new VisTable(true);
+        buttonsTable.add(button("cancel", null, this::backToOffers));
         if (currentOffer.canNegotiate(gameDate)) {
             // Counter-offer inputs
-            this.row();
-            this.add(new VisLabel(LanguageModLoader.getValue("jobs_counter_offer"))).colspan(2);
-            this.row();
-            this.add(new VisLabel(LanguageModLoader.format("jobs_new_salary_in", Money.SYMBOL)));
+            Cards.section(card, LanguageModLoader.getValue("jobs_counter_offer"), 2);
+            card.add(Cards.tinted(LanguageModLoader.format("jobs_new_salary_in", Money.SYMBOL), "text.secondary")).left()
+                    .padRight(UiTheme.space("sm"));
             salaryField = new VisTextField(NegotiationInput.salaryText(currentOffer.getSalary()));
-            this.add(salaryField).width(UiTheme.size("col.wide"));
-            this.row();
-            this.add(new VisLabel(LanguageModLoader.getValue("jobs_new_contract_length")));
+            card.add(salaryField).left().width(UiTheme.size("col.wide"));
+            card.row();
+            card.add(Cards.tinted(LanguageModLoader.getValue("jobs_new_contract_length"), "text.secondary")).left()
+                    .padRight(UiTheme.space("sm"));
             contractLengthField = new VisTextField(String.valueOf(currentOffer.getContractLengthMonths()));
-            this.add(contractLengthField).width(UiTheme.size("col.wide"));
-            this.row();
+            card.add(contractLengthField).left().width(UiTheme.size("col.wide"));
+            card.row();
             problemLabel = new VisLabel("", UiTheme.color("state.negative"));
-            this.add(problemLabel).colspan(2);
-            this.row();
-            this.addSeparator().colspan(2); // V-01: a one-column separator pushed column 2 to the right edge
-            buttonsTable.add(button("jobs_submit_counter_offer", this::submit));
+            problemLabel.setWrap(true);
+            card.add(problemLabel).colspan(2).left().growX();
+            card.row();
+            buttonsTable.add(button("jobs_submit_counter_offer", UiTheme.style("button.primary"),this::submit));
         } else {
-            this.row();
-            this.add(new VisLabel(LanguageModLoader.getValue("jobs_no_more_rounds"))).colspan(2);
+            card.add(Cards.prose(LanguageModLoader.getValue("jobs_no_more_rounds"), "text.secondary")).colspan(2).left()
+                    .width(UiTheme.size("text.wrap.narrow")).padTop(UiTheme.space("xs")).row();
         }
-        buttonsTable.add(button("cancel", this::backToOffers));
+        card.add(buttonsTable).colspan(2).right().padTop(UiTheme.space("sm"));
 
-        this.row();
-        this.add(buttonsTable).colspan(2);
+        this.add(card).top().left().width(UiTheme.size("panel.list")).pad(UiTheme.space("sm"));
     }
-
     /** Reads the fields; a counter-offer goes to the club, whose answer is shown on the offers screen. */
     private void submit() {
         if (jobManager == null || currentOffer == null) {
@@ -187,8 +186,10 @@ public class NegotiationScreenTable extends VisTable {
         }
     }
 
-    private VisTextButton button(String labelKey, Runnable action) {
-        VisTextButton button = new VisTextButton(LanguageModLoader.getValue(labelKey));
+    /** a button; {@code style} "blue" for the primary action (the walker gives it the theme's primary face) */
+    private VisTextButton button(String labelKey, String style, Runnable action) {
+        VisTextButton button = style == null ? new VisTextButton(LanguageModLoader.getValue(labelKey))
+                : new VisTextButton(LanguageModLoader.getValue(labelKey), style);
         button.addCaptureListener(new InputListener() {
             @Override
             public boolean touchDown(InputEvent event, float x, float y, int pointer, int b) {

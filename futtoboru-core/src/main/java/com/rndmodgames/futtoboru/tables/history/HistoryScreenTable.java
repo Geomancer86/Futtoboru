@@ -65,12 +65,17 @@ public class HistoryScreenTable extends VisTable {
         content.top().left();
 
         VisLabel title = new VisLabel(LanguageModLoader.getValue("history_title"));
-        title.setFontScale(UiTheme.fontScale("heading"));
+        // U-20 lane D: the title in the title font and the heading colour; prose left at a readable width
+        title.setFontScale(UiTheme.fontScale("title"));
+        title.setColor(UiTheme.color("text.heading"));
         content.add(title).left().pad(UiTheme.space("sm")).row();
         content.addSeparator().pad(UiTheme.space("xs")).row();
 
         if (entries.isEmpty()) {
-            content.add(new VisLabel(LanguageModLoader.getValue("history_none"))).left().pad(UiTheme.space("sm")).row();
+            VisLabel none = new VisLabel(LanguageModLoader.getValue("history_none"));
+            none.setWrap(true);
+            none.setColor(UiTheme.color("text.secondary"));
+            content.add(none).left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm")).row();
             return;
         }
 
@@ -119,8 +124,11 @@ public class HistoryScreenTable extends VisTable {
 
     private void heading(String text) {
         VisLabel label = new VisLabel(text);
+        label.setFontScale(UiTheme.fontScale("subheading"));
         label.setColor(UiTheme.color("text.heading"));
-        content.add(label).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        label.setWrap(true);
+        content.add(label).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("xs"))
+                .padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
     }
 
     private static String sourceLabel(HistoryEntry e) {

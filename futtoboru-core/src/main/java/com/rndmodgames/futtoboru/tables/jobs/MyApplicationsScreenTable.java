@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 
 /**
@@ -28,6 +29,8 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * @author Geomancer86
  */
 public class MyApplicationsScreenTable extends VisTable {
+
+    private static final int COLUMNS = 5;
 
     Game game;
     SaveGame currentGame;
@@ -46,7 +49,8 @@ public class MyApplicationsScreenTable extends VisTable {
         
         // Title
         this.row();
-        this.add(new VisLabel(LanguageModLoader.getValue("my_applications"))).colspan(3);
+        this.add(Cards.heading(LanguageModLoader.getValue("my_applications"), "heading")).colspan(3).left()
+                .padLeft(UiTheme.space("sm"));
         this.row();
         this.addSeparator();
         
@@ -74,18 +78,20 @@ public class MyApplicationsScreenTable extends VisTable {
         
         if (applications.isEmpty()) {
             applicationsListTable.row();
-            applicationsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_no_applications"))).colspan(4);
+            applicationsListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_applications"), "text.secondary"))
+                    .colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
             return;
         }
         
         // Header
         applicationsListTable.row();
-        applicationsListTable.add(new VisLabel(LanguageModLoader.getValue("table_club"))).width(UiTheme.size("col.wide"));
-        applicationsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.label"));
-        applicationsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_status"))).width(UiTheme.size("col.label"));
-        applicationsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_match_percent"))).width(UiTheme.size("col.number"));
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("table_club"))).width(UiTheme.size("col.wide"));
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.label"));
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_status"))).width(UiTheme.size("col.label"));
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_match_percent"))).width(UiTheme.size("col.number"));
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_actions"))).width(UiTheme.size("col.long"));
         applicationsListTable.row();
-        applicationsListTable.addSeparator().colspan(4); // V-01: full width, not the first column only
+        applicationsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
         
         // Applications
         for (JobApplication application : applications) {
@@ -106,14 +112,8 @@ public class MyApplicationsScreenTable extends VisTable {
             applicationsListTable.add(new VisLabel(profession.getName())).width(UiTheme.size("col.label"));
             
             // Status with color
-            String statusText = JobBoardScreenTable.statusName(application.getStatus());
-            VisLabel statusLabel = new VisLabel(statusText);
-            if (application.getStatus() == ApplicationStatus.OFFER_RECEIVED) {
-                statusLabel.setColor(UiTheme.color("application.offer")); // Green
-            } else if (application.getStatus() == ApplicationStatus.REJECTED) {
-                statusLabel.setColor(UiTheme.color("application.rejected")); // Red
-            }
-            applicationsListTable.add(statusLabel).width(UiTheme.size("col.label"));
+            // U-20 lane D: the state as a chip (offer green, refused red, waiting amber)
+            applicationsListTable.add(StatusChip.of(application.getStatus())).left();
             
             applicationsListTable.add(new VisLabel(
                 application.getMatchPercentage() != null ? application.getMatchPercentage() + "%" : LanguageModLoader.getValue("not_available")
@@ -125,8 +125,7 @@ public class MyApplicationsScreenTable extends VisTable {
                     && jobManager.getPlayerOffers(currentGame.getOwner()).stream()
                             .anyMatch(o -> finalJobOpening.getId().equals(o.getJobOpeningId()));
             if (offerWaiting) {
-                applicationsListTable.row();
-                VisTextButton viewOfferButton = new VisTextButton(LanguageModLoader.getValue("jobs_view_offer"));
+                VisTextButton viewOfferButton = new VisTextButton(LanguageModLoader.getValue("jobs_view_offer"), UiTheme.style("button.primary"));
                 viewOfferButton.addCaptureListener(new com.badlogic.gdx.scenes.scene2d.InputListener() {
                     @Override
                     public boolean touchDown(com.badlogic.gdx.scenes.scene2d.InputEvent event, float x, float y, int pointer, int button) {
@@ -148,7 +147,10 @@ public class MyApplicationsScreenTable extends VisTable {
                         }
                     }
                 });
-                applicationsListTable.add(viewOfferButton).colspan(4);
+                // in the row of its application (the primary action of the screen)
+                applicationsListTable.add(viewOfferButton).left();
+            } else {
+                applicationsListTable.add();
             }
         }
     }

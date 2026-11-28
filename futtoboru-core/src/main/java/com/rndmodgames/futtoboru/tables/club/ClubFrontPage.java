@@ -61,13 +61,19 @@ public final class ClubFrontPage {
 
     private static VisTable header(Club club, ClubDetailData data, Futtoboru game, SaveGame save) {
         VisTable header = new VisTable(true);
-        header.add(game.getGroundArt().panel(club.getStadium(), UiTheme.size("art.ground.panel.w"),
-                UiTheme.size("art.ground.panel.h"))).top().left().padRight(UiTheme.space("md"));
+        // U-20 lane D: the ground picture in a thin rim (its name and capacity are in the facts beside it)
+        header.add(Cards.framed(game.getGroundArt().picture(com.rndmodgames.futtoboru.ui.GroundArt.groundId(
+                club.getStadium()), false, UiTheme.size("art.ground.panel.w"), UiTheme.size("art.ground.panel.h"))))
+                .top().left().padRight(UiTheme.space("md"));
         VisTable info = new VisTable(true);
-        VisLabel name = new VisLabel(club.getName());
-        name.setFontScale(UiTheme.fontScale("heading"));
-        name.setColor(UiTheme.color("text.heading"));
-        info.add(name).left().colspan(2).row();
+        // the badge and the name in the title font
+        VisTable title = new VisTable(true);
+        com.badlogic.gdx.scenes.scene2d.ui.Table badge = Cards.badge(club.getName(), UiTheme.size("game.badge"));
+        if (badge != null) {
+            title.add(badge).size(UiTheme.size("game.badge")).padRight(UiTheme.space("sm"));
+        }
+        title.add(Cards.heading(club.getName(), "title")).left();
+        info.add(title).left().colspan(2).padBottom(UiTheme.space("xs")).row();
         if (club.getYear() != null) {
             line(info, "club_founded", club.getYear().toString());
         }
@@ -103,7 +109,7 @@ public final class ClubFrontPage {
     private static void line(VisTable t, String labelKey, String value) {
         VisLabel k = new VisLabel(LanguageModLoader.getValue(labelKey));
         k.setColor(UiTheme.color("text.secondary"));
-        t.add(k).left();
+        t.add(k).left().minWidth(UiTheme.size("col.value")).padRight(UiTheme.space("sm"));
         t.add(new VisLabel(value)).left().row();
     }
 

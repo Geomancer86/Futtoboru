@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.jobs.StatusChip;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -19,6 +20,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * G-05: the Committee screen of the player's club (club menu): the season's expectations, the confidence in the
  * secretary in words, warnings given, and the members (name, role, occupation, year of birth). No numbers for the
  * confidence: the committee speaks in words.
+ *
+ * <p>U-20 lane D: the standing of the secretary (confidence and warnings as chips) and the season's expectations on
+ * cards, the members as a table of their own (header, row bands from the in-game walker).
  */
 public class CommitteeScreenTable extends VisTable {
 
@@ -31,91 +35,81 @@ public class CommitteeScreenTable extends VisTable {
 
     public void updateDynamicComponents() {
         clear();
+        top().left();
         SaveGame currentGame = game.getSession().getGame();
         Club club = currentGame != null ? currentGame.getCurrentClub() : null;
         if (club == null) {
-            add(new VisLabel(LanguageModLoader.getValue("club_none_selected"))).pad(UiTheme.space("lg"));
+            add(new VisLabel(LanguageModLoader.getValue("club_none_selected"))).left().pad(UiTheme.space("lg"));
             return;
         }
         ClubCommittee c = club.getCommittee();
+        float gap = UiTheme.space("sm");
 
-        VisTable body = new VisTable(true);
-        VisLabel header = new VisLabel(LanguageModLoader.format("committee_title", club.getName()));
-        header.setFontScale(UiTheme.fontScale("heading"));
-        header.setColor(UiTheme.color("text.heading"));
-        body.add(header).colspan(4).left().pad(UiTheme.space("sm"));
-        body.row();
-        body.addSeparator().colspan(4).pad(UiTheme.space("xs"));
-        body.row();
+        add(Cards.heading(LanguageModLoader.format("committee_title", club.getName()), "title")).colspan(2).left()
+                .pad(gap).row();
 
         if (c == null || c.getSeasonYear() == null) {
-            body.add(new VisLabel(LanguageModLoader.getValue("committee_no_season"))).colspan(4).left();
-            add(body).expand().top().left().pad(UiTheme.space("md"));
+            add(Cards.prose(LanguageModLoader.getValue("committee_no_season"), "text.primary")).colspan(2).left()
+                    .width(UiTheme.size("text.wrap")).pad(gap);
             return;
         }
 
-        // secretary, confidence, warnings
+        // the secretary's standing: who, the confidence in words, warnings
+        VisTable standing = Cards.card();
         Person secretary = c.getSecretaryId() != null ? personById(currentGame, c.getSecretaryId()) : null;
-        row(body, LanguageModLoader.getValue("committee_secretary"), secretary != null
+        Cards.fact(standing, LanguageModLoader.getValue("committee_secretary"), secretary != null
                 ? (secretary.getName() + " " + secretary.getLastname()).trim()
-                : LanguageModLoader.getValue("committee_secretary_none"), null);
-        row(body, LanguageModLoader.getValue("committee_confidence"),
+                : LanguageModLoader.getValue("committee_secretary_none"));
+        chipRow(standing, LanguageModLoader.getValue("committee_confidence"),
                 LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())), confidenceColour(c.getConfidence()));
         String warnings = c.getWarnings() >= 2 ? "committee_warnings_final"
                 : c.getWarnings() == 1 ? "committee_warnings_one" : "committee_warnings_none";
-        row(body, LanguageModLoader.getValue("committee_warnings"), LanguageModLoader.getValue(warnings),
-                c.getWarnings() > 0 ? "state.warning" : null);
+        chipRow(standing, LanguageModLoader.getValue("committee_warnings"), LanguageModLoader.getValue(warnings),
+                c.getWarnings() >= 2 ? "state.negative" : c.getWarnings() == 1 ? "state.warning" : "text.secondary");
 
-        // expectations
-        section(body, LanguageModLoader.format("committee_expectations", Season.label(c.getSeasonYear())));
+        // the season's expectations (and the wage band that needs a vote)
+        VisTable expectations = Cards.card();
+        Cards.section(expectations, LanguageModLoader.format("committee_expectations", Season.label(c.getSeasonYear())), 1);
         for (String line : CommitteeManager.expectationLines(currentGame, c, club)) {
-            VisLabel label = new VisLabel("- " + line);
-            label.setWrap(true);
-            body.add(label).colspan(4).left().width(UiTheme.size("text.wrap"));
-            body.row();
+            expectations.add(Cards.prose("- " + line, "text.primary")).left().width(UiTheme.size("text.wrap.narrow"))
+                    .row();
         }
 
-        // members
-        section(body, LanguageModLoader.getValue("committee_members"));
+        add(standing).top().left().growX().fillY().pad(gap);
+        add(expectations).top().left().growX().fillY().pad(gap);
+        row();
+
+        // members: a table of their own (header, bands)
+        add(Cards.heading(LanguageModLoader.getValue("committee_members"), "subheading")).colspan(2).left()
+                .padLeft(gap).padTop(gap).row();
+        VisTable members = new VisTable(true);
         for (String key : new String[] { "committee_col_name", "committee_col_role", "committee_col_occupation",
                 "committee_col_born" }) {
-            VisLabel col = new VisLabel(LanguageModLoader.getValue(key));
-            col.setColor(UiTheme.color("text.secondary"));
-            body.add(col).left().minWidth(UiTheme.size("col.label"));
+            members.add(Cards.header(LanguageModLoader.getValue(key))).left().minWidth(UiTheme.size("col.label"));
         }
-        body.row();
+        members.row();
         for (CommitteeMember m : c.getMembers()) {
-            body.add(new VisLabel(m.getFullName())).left();
-            body.add(new VisLabel(LanguageModLoader.getValue(Committee.roleKey(m.getRole())))).left();
-            body.add(new VisLabel(LanguageModLoader.getValue(Committee.occupationKey(m.getOccupation())))).left();
-            body.add(new VisLabel(m.getBirthYear() != null ? String.valueOf(m.getBirthYear()) : "")).left();
-            body.row();
+            members.add(new VisLabel(m.getFullName())).left();
+            members.add(new VisLabel(LanguageModLoader.getValue(Committee.roleKey(m.getRole())))).left();
+            members.add(new VisLabel(LanguageModLoader.getValue(Committee.occupationKey(m.getOccupation())))).left();
+            members.add(new VisLabel(m.getBirthYear() != null ? String.valueOf(m.getBirthYear()) : "")).left();
+            members.row();
         }
-        add(body).expand().top().left().pad(UiTheme.space("md"));
+        add(members).colspan(2).top().left().growX().pad(gap);
     }
 
-    private static void row(VisTable body, String label, String value, String colourToken) {
-        body.add(new VisLabel(label)).left().minWidth(UiTheme.size("col.wide"));
-        VisLabel v = new VisLabel(value);
-        if (colourToken != null) {
-            v.setColor(UiTheme.color(colourToken));
-        }
-        body.add(v).colspan(3).left().expandX();
-        body.row();
-    }
-
-    private static void section(VisTable body, String title) {
-        body.addSeparator().colspan(4).padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
-        body.row();
-        VisLabel header = new VisLabel(title);
-        header.setFontScale(UiTheme.fontScale("subheading"));
-        body.add(header).colspan(4).left();
-        body.row();
+    /** a fact row whose value is a chip in a state colour */
+    private static void chipRow(VisTable table, String label, String value, String colourToken) {
+        VisLabel k = new VisLabel(label);
+        k.setColor(UiTheme.color("text.secondary"));
+        table.add(k).left().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
+        table.add(new StatusChip(value, colourToken)).left().expandX();
+        table.row();
     }
 
     private static String confidenceColour(int confidence) {
-        return confidence >= 65 ? "state.positive" : confidence >= 35 ? null : confidence >= 20 ? "state.warning"
-                : "state.negative";
+        return confidence >= 65 ? "state.positive" : confidence >= 35 ? "text.secondary"
+                : confidence >= 20 ? "state.warning" : "state.negative";
     }
 
     private static Person personById(SaveGame game, Long id) {

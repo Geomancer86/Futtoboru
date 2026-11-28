@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 
 /**
@@ -52,7 +53,8 @@ public class ClubBrowserScreenTable extends VisTable {
         
         // Title
         this.row();
-        this.add(new VisLabel(LanguageModLoader.getValue("club_browser"))).colspan(4);
+        this.add(Cards.heading(LanguageModLoader.getValue("club_browser"), "heading")).colspan(4).left()
+                .padLeft(UiTheme.space("sm"));
         this.row();
         this.addSeparator();
         
@@ -79,7 +81,8 @@ public class ClubBrowserScreenTable extends VisTable {
         
         if (allClubs == null || allClubs.isEmpty()) {
             clubsListTable.row();
-            clubsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_no_clubs"))).colspan(4);
+            clubsListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_clubs"), "text.secondary")).colspan(4)
+                    .left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
             return;
         }
         
@@ -137,7 +140,9 @@ public class ClubBrowserScreenTable extends VisTable {
             });
             clubsListTable.add(clubNameLabel).width(UiTheme.size("col.club"));
             clubsListTable.add(new VisLabel(countryName)).width(UiTheme.size("col.label"));
-            clubsListTable.add(new VisLabel(LanguageModLoader.format("jobs_vacant", openPositions))).width(UiTheme.size("col.label"));
+            // U-20 lane D: the open posts as a chip (vacant in the vacant colour, none muted)
+            clubsListTable.add(new StatusChip(LanguageModLoader.format("jobs_vacant", openPositions),
+                    openPositions > 0 ? "status.vacant" : "text.muted")).left();
             
             // Action buttons
             VisTable actionButtons = new VisTable(true);
