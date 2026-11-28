@@ -93,3 +93,4 @@
 - 2026-11-28 · DONE · G-13 rework · fe0e38fd: AI invitations to the player's club (Accept/Decline, lapse 2 days before), visitors' guarantee on every friendly (data in economy.json), no inbox letters for AI-v-AI friendlies. Finances-screen rows follow as G-13b.
 - 2026-11-28 · DONE · G-13b · 7bc342c4: Finances screen rows "Friendly guarantees received/paid" (season, month); `FriendlyGuaranteeTotalsTests`.
 - 2026-11-28 · CLAIM · D36 queue (single-thread, Sonnet, unit tests only): PT-01 docs/PLAYTEST.md -> LP-01 -> FS-01 -> CAL-00.
+- 2026-11-28 · DONE · PT-01 · 10e96c9b: `docs/PLAYTEST.md`, four 1888-89 sittings with Do / Pass / Report-if steps, how to report, checklist.
