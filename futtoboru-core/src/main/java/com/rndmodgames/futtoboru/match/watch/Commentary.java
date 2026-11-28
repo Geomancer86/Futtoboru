@@ -97,6 +97,8 @@ public final class Commentary {
                 return "full_time";
             case SENDING_OFF:
                 return "sent_off";
+            case TOSS:
+                return e.data() == 0 ? "toss_west" : "toss_east";
             default:
                 return null;
         }
