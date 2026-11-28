@@ -1,0 +1,53 @@
+# Vision (D36-7)
+
+Futtoboru is an open-source football manager that starts where league football starts: the 1888-89 Football League.
+You are the club secretary. A committee sits over you, the laws are those of the season, and every result comes from
+a simulation you can watch. One page; if a plan contradicts it, the plan changes (or this page does, by a producer decision).
+
+## Who it is for
+A pure open-source project: players, modders and contributors who like football history and simulation. No product
+plan, no sales target. Marketing and business notes stay in the private repository (D2, `PRIVACY.md`).
+
+## Three pillars
+1. **Era truth.** The laws, money, contracts, registration and calendar of the season being played (D7, D19-11,
+   `era/` data), with a source and a confidence on every record (D14).
+2. **History is the start, never the script.** Real tables, squads and fixtures begin the world and calibrate the
+   engine; they never decide, script or nudge a match you play (D17).
+3. **One living world.** AI clubs use the same systems as you (D31), and every result comes from a simulation you
+   can watch (D5, D20, D30), not from an author's dice.
+
+## What 1.0 is
+**Playable seasons 1888-89 to 1891-92**, ending at the 1891 laws: penalty kick, goal nets, the referee on the pitch.
+Later seasons ship as packs after 1.0 (Phase 5, "seasons as releases"). 1.0 is not a feature list; it is a game a
+person can start, play through four seasons and want to continue.
+
+## Pace targets (measured, not decreed: LP-01 and `docs/PLAYTEST.md`)
+- First kick-off within **15 minutes** of starting a new career.
+- A game week takes **2-5 minutes** and holds **3-6 real decisions** (not 3-6 letters).
+- A season takes about **four sittings of 30 minutes**.
+
+## Playable and done (for 1.0)
+**Playable** means a person who is not the author, on the released jar, with a fresh seed at 1280x720:
+1. starts a New Game from the menu and reaches the first kick-off inside the pace target;
+2. plays every season to its end (League table final, re-election vote, rollover) without a crash, a stuck screen
+   or a button that does nothing (no dead end, INV-01);
+3. can always see why a result, a refusal or the committee's mood happened (a "why" line);
+4. can save, quit, load and continue, and a save from an earlier tag still loads.
+
+**Done** for an item means: merged, the daily verdict green (D36-1), and played by hand with the play report saved in
+`docs/playtests/`. A bot season is not played (PlayerBot calls the engine; it cannot see a dead button).
+**Done for 1.0** means: all four seasons are packs with a source per record and the placeholder register
+(PH-01) printed; the hand-played script covers each season; the engine on screen is the engine that calibrated;
+the producer answers "would you start the next season?" with yes after each sitting set.
+
+## Never
+- **No anachronisms by default.** A modern option (roles, substitutes, cards...) may exist only as an option in
+  Settings, labelled as an anachronism, off at New Game.
+- **No scripted history.** Stories come from the simulation (D17).
+- **No pay-to-win, no microtransactions.**
+- **No imitation of real licences:** no modern badges, kits or licensed look. Club art is code-generated or
+  hand-authored in this repo (D26).
+
+## How to use this page
+A feature has to serve a pillar and give the secretary a visible choice, or it waits. Designs stay free (D36-6) but
+are re-read against the play reports before they are sliced into code lanes.
