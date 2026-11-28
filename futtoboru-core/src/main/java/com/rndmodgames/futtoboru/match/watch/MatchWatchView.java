@@ -26,6 +26,11 @@ import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.simulation.MatchFixture;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
+import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
+import com.rndmodgames.futtoboru.match.ecs.body.Shape;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
@@ -75,6 +80,9 @@ public final class MatchWatchView {
 
     private final VisLabel scoreLabel = new VisLabel();
     private final VisLabel minuteLabel = new VisLabel();
+    private final VisLabel orderNote = new VisLabel();
+    private final java.util.List<VisTextButton> ordersButtons = new java.util.ArrayList<>();
+    private final Team managerSide;
     private final VisTable lines = new VisTable();
     private final VisScrollPane scroll;
     private final VisTextButton pauseButton;
@@ -106,6 +114,7 @@ public final class MatchWatchView {
         this.match = session.prepared().match();
         this.homeClub = session.prepared().homeClub();
         this.awayClub = session.prepared().awayClub();
+        this.managerSide = game.getCurrentGame().getCurrentClub() == awayClub ? Team.AWAY : Team.HOME;
         MatchFixture fixture = session.prepared().fixture();
         this.text = new MatchTickerText(homeClub.getName(), awayClub.getName(),
                 ref -> MatchEvents.surname(game.getCurrentGame(), match, ref));
@@ -179,8 +188,57 @@ public final class MatchWatchView {
         column.add(scroll).grow().row();
 
         column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
+        column.add(orders()).growX().row();
+        column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
         column.add(controls()).growX();
         return column;
+    }
+
+    /** F-01: the manager's orders for his side: shape, style and an instruction; they bite at the next dead ball. */
+    private VisTable orders() {
+        VisTable t = new VisTable(true);
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_orders"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        t.add(title).colspan(3).left().row();
+        for (Shape shape : Shape.values()) {
+            t.add(orderButton(shape.label(), () -> order(MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
+        }
+        t.row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_style_dribbling"),
+                () -> order(MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal()))).colspan(2).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_style_combination"),
+                () -> order(MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal()))).growX().row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_press"),
+                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal()))).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"),
+                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal()))).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"),
+                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal()))).growX().row();
+        orderNote.setWrap(true);
+        orderNote.setColor(UiTheme.color("ticker.ink.soft"));
+        t.add(orderNote).colspan(3).growX();
+        return t;
+    }
+
+    private VisTextButton orderButton(String label, Runnable action) {
+        VisTextButton b = new VisTextButton(label);
+        ordersButtons.add(b);
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                action.run();
+            }
+        });
+        return b;
+    }
+
+    /** Gives an order to the manager's side now; it is logged on the match and takes effect at the next restart. */
+    void order(MatchCommand.Kind kind, int arg) {
+        if (live.finished() || skipping) {
+            return;
+        }
+        live.order(managerSide, kind, arg);
+        orderNote.setText(LanguageModLoader.getValue("watch_order_noted"));
     }
 
     private VisTable controls() {

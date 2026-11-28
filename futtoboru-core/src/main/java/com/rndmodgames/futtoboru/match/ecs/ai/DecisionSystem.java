@@ -184,6 +184,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         injuries();
         for (int t = 0; t < 2; t++) {
             tactics[t].attackSign = play.attackSign(tactics[t].team);
+            if (play.stopped()) {
+                tactics[t].applyPending(); // the manager's orders (F-01) take effect at a dead ball
+            }
         }
         if (play.fullTime()) {
             for (int i = 0; i < cached; i++) {
@@ -425,7 +428,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             onBall(i, ourBall);
             return;
         }
-        int chasers = tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination;
+        int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
+                + tc.instruction.extraChasers();
         if (!ourBall && rank < chasers && !passenger) {
             press(i);
             return;
@@ -629,7 +633,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         double wGround = r.nextDouble() * p.whim;
         double wLofted = r.nextDouble() * p.whim;
         double style = tc.style == TeamStyle.COMBINATION ? p.passStyleCombination : p.passStyleDribbling;
-        double shortM = tc.style == TeamStyle.COMBINATION ? p.shortPassCombinationM : p.shortPassDribblingM;
+        double shortM = (tc.style == TeamStyle.COMBINATION ? p.shortPassCombinationM : p.shortPassDribblingM)
+                + tc.instruction.shortPassBiasM();
         for (int j = 0; j < cached; j++) {
             if (j == i || side[j] != side[i] || !onField(j)) {
                 continue;
@@ -941,7 +946,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             x = Math.max(onside - p.onsideMarginM, lo); // keep onside of the third-last man
         }
         double spread = attacking ? (tc.style == TeamStyle.COMBINATION ? p.spreadCombination : p.spreadDribbling)
-                : p.spreadDefend;
+                + tc.instruction.spreadBias() : p.spreadDefend;
         double y = sl.lateral() * hw * spread + p.lateralPull * byT;
         y = clamp(y, -(hw - 2), hw - 2);
         ax = s * x;
