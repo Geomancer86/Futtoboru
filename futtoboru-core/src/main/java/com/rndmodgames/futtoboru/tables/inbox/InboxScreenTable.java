@@ -248,7 +248,9 @@ public class InboxScreenTable extends VisTable {
         this.add(filtersTable).width(UiTheme.size("inbox.filters.w")).fillY().top();
         // U-20 final: filters + list + detail must fit the ~990 px content area at 1280x720 (they overflowed sideways):
         // the list takes what is left, the detail pane has a fixed width
-        this.add(listColumn).grow().fillY().top().minWidth(UiTheme.space("none"));
+        // pref width 0: the list asks for no width of its own (its rows' full titles made the screen wider than the
+        // content area), grow then gives it exactly what the filters and the detail pane leave
+        this.add(listColumn).grow().fillY().top().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
         this.add(messageDetailScrollPane).width(UiTheme.size("inbox.detail.w")).fill();
 
         messagesScrollPane.layout();
