@@ -39,7 +39,9 @@ public enum MatchEventType {
     /** Full time: data = home goals | away goals &lt;&lt; 8. */
     FULL_TIME(12),
     /** A man sent off by the referee: side = his side, actor = him. */
-    SENDING_OFF(13);
+    SENDING_OFF(13),
+    /** E-23: the toss before the first tick: side = the winner, data = the PitchEnd ordinal he chose to defend. */
+    TOSS(14);
 
     private static final MatchEventType[] BY_CODE = new MatchEventType[32];
     static {

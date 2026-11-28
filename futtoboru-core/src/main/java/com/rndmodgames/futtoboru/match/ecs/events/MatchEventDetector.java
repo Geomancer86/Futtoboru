@@ -70,6 +70,12 @@ public final class MatchEventDetector {
     private final int[] slotOf;
     private final AthleteComponent[] athleteOf;
 
+    /** E-23: notes the toss at tick 0 (call once, before the first tick). */
+    public void logToss(com.rndmodgames.futtoboru.match.ecs.pitch.Team winner,
+            com.rndmodgames.futtoboru.match.ecs.pitch.PitchEnd defends) {
+        log.add(0, MatchEventType.TOSS, winner.ordinal(), -1, -1, 0, 0, defends.ordinal());
+    }
+
     private boolean nextKickOffOpens = true;
     private boolean heavyLogged;
     private int shotTeam = -1;
