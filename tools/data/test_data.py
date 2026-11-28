@@ -134,7 +134,8 @@ def test_removed_record_keeps_its_number_reserved(pack):
                               positions={k: v for k, v in sq["positions"].items() if k != "fred-dewhurst-1863"},
                               fanTiers={k: v for k, v in sq.get("fanTiers", {}).items() if k != "fred-dewhurst-1863"})
                     for sq in d])
-    edit(pack / "core" / "text" / "en" / "history.json", lambda d: d["person"].pop("fred-dewhurst-1863", None))
+    for lang in ("en", "es"):
+        edit(pack / "core" / "text" / lang / "history.json", lambda d: d["person"].pop("fred-dewhurst-1863", None))
     assert "person `fred-dewhurst-1863` (" in errors(pack) and "has no record" in errors(pack)
     edit(pack / "core" / "ids.json", lambda d: d["retired"].setdefault("person", []).append("fred-dewhurst-1863"))
     assert errors(pack) == ""
@@ -446,8 +447,12 @@ SQUADS = ("core", "seasons", "1888-89", "squads.json")
 def add_lang(pack, lang="es", club_keys=("stoke",)):
     src = json.loads((pack / "core" / "text" / "en" / "history.json").read_text(encoding="utf-8"))
     out = {"club": {k: src["club"][k] for k in club_keys if k in src["club"]}, "person": {}}
+    # the shipped pack may already hold this language: start from a clean slate
+    shutil.rmtree(pack / "core" / "text" / lang, ignore_errors=True)
     (pack / "core" / "text" / lang).mkdir(parents=True)
     (pack / "core" / "text" / lang / "history.json").write_text(json.dumps(out), encoding="utf-8")
+    edit(pack / "core" / "pack.json", lambda d: d["files"].remove(f"text/{lang}/history.json")
+         if f"text/{lang}/history.json" in d["files"] else None)
     edit(pack / "core" / "pack.json", lambda d: d["files"].append(f"text/{lang}/history.json"))
     return out
 

@@ -63,6 +63,42 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         this.engine = engine;
     }
 
+    private static com.rndmodgames.futtoboru.system.data.EraProfile era;
+
+    private static synchronized com.rndmodgames.futtoboru.system.data.EraProfile era() {
+        if (era == null) {
+            era = com.rndmodgames.futtoboru.system.data.EraProfile.loadDefault();
+        }
+        return era;
+    }
+
+    /** Season (starting year) of a kick-off: seasons start in July. */
+    static int seasonStartYear(java.time.LocalDateTime kickOff) {
+        return kickOff.getMonthValue() >= 7 ? kickOff.getYear() : kickOff.getYear() - 1;
+    }
+
+    /**
+     * The engine for this fixture's date (F-05): the era's Laws, ball, kit and ground on a copy of the engine's
+     * parameters. A fixture without a date plays by the engine as built; one before the 1888-89 season plays by the
+     * 1888-89 baseline.
+     */
+    EcsMatchEngine engineFor(MatchFixture fixture) {
+        if (fixture.kickOff() == null) {
+            return engine;
+        }
+        java.time.LocalDate date = fixture.kickOff().toLocalDate();
+        if (date.isBefore(java.time.LocalDate.of(1888, 7, 1))) {
+            date = java.time.LocalDate.of(1888, 7, 1);
+        }
+        int year = Math.max(1888, seasonStartYear(fixture.kickOff()));
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = era().at(date);
+        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams
+                .forSeason(year, com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_LENGTH_YD,
+                        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_WIDTH_YD);
+        return new EcsMatchEngine(engine.params().withEra(resolved, year), pitch,
+                com.rndmodgames.futtoboru.match.ecs.body.KitParams.fromEra(resolved));
+    }
+
     @Override
     public String id() {
         return ECS;
@@ -72,18 +108,31 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     public MatchOutcome play(MatchFixture fixture, RandomSource rng) {
         Eleven home = Eleven.of(fixture.homeSheet(), fixture.home(), fixture);
         Eleven away = Eleven.of(fixture.awaySheet(), fixture.away(), fixture);
-        return outcome(home, away, engine.play(input(fixture, home, away), rng));
+        return outcome(home, away, engineFor(fixture).play(input(fixture, home, away), rng), List.of());
     }
 
     @Override
     public WatchedMatch watch(MatchFixture fixture, RandomSource rng) {
         Eleven home = Eleven.of(fixture.homeSheet(), fixture.home(), fixture);
         Eleven away = Eleven.of(fixture.awaySheet(), fixture.away(), fixture);
-        EcsMatchEngine.Live live = engine.start(input(fixture, home, away), rng);
-        return new WatchedMatch(live, () -> outcome(home, away, live.result()));
+        EcsMatchEngine.Live live = engineFor(fixture).start(input(fixture, home, away), rng);
+        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands()));
     }
 
-    private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r) {
+    /** F-07: the match readied from tick 0 with its recorded orders queued (they apply at their own ticks). */
+    WatchedMatch replay(MatchFixture fixture, RandomSource rng,
+            List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands) {
+        Eleven home = Eleven.of(fixture.homeSheet(), fixture.home(), fixture);
+        Eleven away = Eleven.of(fixture.awaySheet(), fixture.away(), fixture);
+        EcsMatchEngine.Live live = engineFor(fixture).start(input(fixture, home, away), rng);
+        for (com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand c : commands) {
+            live.command(c);
+        }
+        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands()));
+    }
+
+    private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r,
+            List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands) {
         List<Integer> homeMinutes = new ArrayList<>();
         List<Integer> awayMinutes = new ArrayList<>();
         for (MatchEvent e : r.events().of(MatchEventType.GOAL)) {
@@ -106,7 +155,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             }
         }
         return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
-                r.events().encode());
+                r.events().encode(),
+                commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands));
     }
 
     /** The engine's input for the fixture with these two sides (also the calibration harness's, E-20). */

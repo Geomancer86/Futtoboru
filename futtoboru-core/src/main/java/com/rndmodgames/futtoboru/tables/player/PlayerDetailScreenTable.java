@@ -258,6 +258,14 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.row();
         }
 
+        // F-06: his average match rating this season
+        infoTable.add(new VisLabel(LanguageModLoader.getValue("player_season_rating"))).left().width(UiTheme.size("col.label"));
+        double seasonRating = com.rndmodgames.futtoboru.engine.report.MatchRatings.seasonAverage(sheetClub,
+                currentPlayer.getId(), futtoboru.getSession().getGame().getGameDate().toLocalDate());
+        infoTable.add(new VisLabel(seasonRating > 0 ? GameFormat.decimal(seasonRating, 1)
+                : LanguageModLoader.getValue("player_season_rating_none"))).left();
+        infoTable.row();
+
         // Player Profession (day job for amateur/semi-pro)
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_profession"))).left().width(UiTheme.size("col.label"));
         String professionName = LanguageModLoader.getValue("player_profession_none");

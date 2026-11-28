@@ -80,10 +80,12 @@ public final class MatchReport {
         VARIANTS.put("report_sent_off", 2);
         VARIANTS.put("report_heavy_ball", 2);
         VARIANTS.put("report_keeper", 3);
+        // F-06: the man of the match
+        VARIANTS.put("report_motm", 4);
     }
 
     /** E-17: most sentences a report from events may have (one without events has 3 to 6). */
-    static final int MAX_SENTENCES_WITH_EVENTS = 8;
+    static final int MAX_SENTENCES_WITH_EVENTS = 9;
     /** E-17: a keeper this busy gets a sentence. */
     static final int BUSY_KEEPER_SAVES = 4;
     /** E-17: a side with this many shots in the opening minutes (and twice the other's) pressed from the kick-off. */
@@ -286,7 +288,7 @@ public final class MatchReport {
             boolean press = false;
             boolean keeper = false;
             if (play != null) {
-                int room = MAX_SENTENCES_WITH_EVENTS - sentences.size() - 2 - (h + a > 0 ? 1 : 0);
+                int room = MAX_SENTENCES_WITH_EVENTS - 1 - sentences.size() - 2 - (h + a > 0 ? 1 : 0);
                 MatchFacts.Incident dispute = null;
                 List<MatchFacts.Incident> others = new ArrayList<>();
                 for (MatchFacts.Incident i : play.incidents()) {
@@ -342,6 +344,9 @@ public final class MatchReport {
             }
             if (h + a > 0) {
                 sentences.add(scorers(known));
+            }
+            if (f.motm() != null) {
+                sentences.add(format(variant("report_motm"), f.motm()));
             }
             sentences.add(close(s, winner, loser));
 

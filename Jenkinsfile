@@ -46,7 +46,7 @@ pipeline {
     // GitHub webhooks can't reach the LAN Jenkins: poll develop instead (cheap, no build when nothing changed)
     triggers {
         pollSCM(env.BRANCH_NAME ? '' : 'H/15 * * * *')
-        cron(env.BRANCH_NAME ? '' : 'H 3 * * *')   // T-01: the nightly full tier of develop
+        // no nightly: producer 2026-11-28 — full/smoke/season tests only before a 0.x.0 release (TEST_TIER=smoke by hand or main)
     }
 
     options {

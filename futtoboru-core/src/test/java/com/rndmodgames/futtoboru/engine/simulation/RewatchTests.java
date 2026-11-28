@@ -1,0 +1,71 @@
+package com.rndmodgames.futtoboru.engine.simulation;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.EngineTestWorld;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
+
+/** F-07: a recorded ECS match is rebuilt from its saved data and plays to its saved result; otherwise report only. */
+public class RewatchTests extends BaseTest {
+
+    private Match played(EngineTestWorld world, MatchSimulator sim) {
+        MatchResultRecorder recorder = new MatchResultRecorder(application, world.engine.getMessageManager());
+        Match match = world.leagueMatch(world.club(0), world.club(1));
+        assertTrue(recorder.play(match, sim));
+        return match;
+    }
+
+    @Test
+    void aRecordedMatchIsRebuiltToTheSameScoreScorersAndEvents() {
+        EngineTestWorld world = new EngineTestWorld(application, 4);
+        MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(7), new EcsMatchEngineAdapter());
+        Match match = played(world, sim);
+        assertEquals(EcsMatchEngine.ENGINE_VERSION, match.getEngineVersion());
+        assertTrue(MatchSimulator.canWatchAgain(match));
+
+        MatchSimulator.Replay replay = sim.replay(match);
+        assertNotNull(replay);
+        WatchedMatch w = replay.start();
+        w.playToEnd();
+        MatchOutcome o = w.outcome();
+        assertEquals(match.getHomeGoals().intValue(), o.homeGoals());
+        assertEquals(match.getAwayGoals().intValue(), o.awayGoals());
+        assertEquals(match.getHomeScorerIds(), o.homeScorerIds());
+        assertEquals(match.getAwayScorerIds(), o.awayScorerIds());
+        assertEquals(match.getEventLog(), o.eventLog());
+        assertTrue(replay.matchesRecord());
+    }
+
+    @Test
+    void anOlderEngineOrAChangedRecordIsReportOnly() {
+        EngineTestWorld world = new EngineTestWorld(application, 4);
+        MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(7), new EcsMatchEngineAdapter());
+        Match match = played(world, sim);
+        MatchSimulator.Replay replay = sim.replay(match);
+        assertTrue(replay.matchesRecord());
+
+        match.setHomeGoals(match.getHomeGoals() + 1);
+        assertFalse(replay.matchesRecord(), "a different stored score");
+        match.setHomeGoals(match.getHomeGoals() - 1);
+        match.setEngineVersion("ecs-0.0");
+        assertFalse(replay.matchesRecord(), "a different engine version");
+    }
+
+    @Test
+    void anInstantMatchCannotBeWatchedAgain() {
+        EngineTestWorld world = new EngineTestWorld(application, 4);
+        MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(7), new InstantMatchEngine());
+        Match match = played(world, sim);
+        assertFalse(MatchSimulator.canWatchAgain(match));
+        assertNull(sim.replay(match));
+    }
+}

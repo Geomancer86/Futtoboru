@@ -9,6 +9,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.AiSetup;
+import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodySpawner;
@@ -40,13 +42,30 @@ public final class EcsMatchEngine {
     public static final String ENGINE_VERSION = "ecs-0.10";
 
     private final PhysicsParams params;
+    private final PitchParams pitchParams;
+    private final KitParams kit;
 
     public EcsMatchEngine() {
         this(new PhysicsParams());
     }
 
     public EcsMatchEngine(PhysicsParams params) {
+        this(params, PitchParams.defaults1888(), KitParams.season1888());
+    }
+
+    /** An engine for one era: its Laws and ball in {@code params}, its ground and kit (F-05). */
+    public EcsMatchEngine(PhysicsParams params, PitchParams pitchParams, KitParams kit) {
         this.params = params.validate();
+        this.pitchParams = pitchParams;
+        this.kit = kit.validate();
+    }
+
+    public PhysicsParams params() {
+        return params;
+    }
+
+    public PitchParams pitchParams() {
+        return pitchParams;
     }
 
     /**
@@ -62,7 +81,20 @@ public final class EcsMatchEngine {
      */
     public EcsMatchResult play(EcsMatchInput input, RandomSource rng,
             java.util.function.Consumer<MatchWorld> atFullTime) {
+        return play(input, rng, atFullTime, List.of());
+    }
+
+    /** Replays a watched match from its seed and its recorded orders (F-01): the same result as the watched one. */
+    public EcsMatchResult replay(EcsMatchInput input, RandomSource rng, List<MatchCommand> commands) {
+        return play(input, rng, null, commands);
+    }
+
+    private EcsMatchResult play(EcsMatchInput input, RandomSource rng,
+            java.util.function.Consumer<MatchWorld> atFullTime, List<MatchCommand> commands) {
         Live live = start(input, rng);
+        for (MatchCommand c : commands) {
+            live.command(c);
+        }
         while (!live.finished()) {
             live.tick();
         }
@@ -96,6 +128,8 @@ public final class EcsMatchEngine {
         private final List<EcsMatchResult.Goal> goals = new ArrayList<>();
         private long done;
         private double halfTimeMass;
+        private final List<MatchCommand> commands = new ArrayList<>();
+        private final List<MatchCommand> queued = new ArrayList<>();
 
         private Live(Setup s, EcsMatchInput input, RandomSource rng) {
             this.s = s;
@@ -106,6 +140,43 @@ public final class EcsMatchEngine {
 
         public MatchWorld world() {
             return s.world();
+        }
+
+        /**
+         * The manager's order (F-01), logged and applied at the start of tick {@code c.tick()} (not before the next
+         * tick to play); it takes effect at the next dead ball. Same seed + same commands = same match.
+         */
+        public void command(MatchCommand c) {
+            if (c.tick() < done) {
+                throw new IllegalArgumentException("tick " + c.tick() + " is already played (" + done + ")");
+            }
+            int at = queued.size();
+            while (at > 0 && queued.get(at - 1).tick() > c.tick()) {
+                at--;
+            }
+            queued.add(at, c);
+            commands.add(c);
+        }
+
+        /** An order given now, at the next tick to play. */
+        public MatchCommand order(Team side, MatchCommand.Kind kind, int arg) {
+            MatchCommand c = new MatchCommand(done, side, kind, arg);
+            command(c);
+            return c;
+        }
+
+        /** Every order given so far, in the order given: what the recorded result keeps. */
+        public List<MatchCommand> commands() {
+            return java.util.Collections.unmodifiableList(commands);
+        }
+
+        private void give(MatchCommand c) {
+            for (Entity e : s.world().engine().getEntitiesFor(Family.all(TeamTacticsComponent.class).get())) {
+                TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
+                if (tc.team == c.side()) {
+                    tc.order(c);
+                }
+            }
         }
 
         /** Ticks played so far. */
@@ -143,6 +214,9 @@ public final class EcsMatchEngine {
         public void tick() {
             if (finished()) {
                 throw new IllegalStateException("the match is over");
+            }
+            while (!queued.isEmpty() && queued.get(0).tick() <= done) {
+                give(queued.remove(0));
             }
             PlayStateComponent play = s.play();
             int home = play.homeGoals;
@@ -192,11 +266,11 @@ public final class EcsMatchEngine {
     }
 
     private Setup setUp(EcsMatchInput input, RandomSource rng) {
-        PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
+        PitchGeometry pitch = new PitchGeometry(pitchParams);
         MatchWorld world = new MatchWorld(params, input.pitch(), rng);
         MatchSystems.installSimulation(world, pitch);
         MatchEnds ends = new MatchEnds(Team.HOME);
-        BodySpawner.spawnTeams(world, pitch, input.home().sheet(), input.away().sheet(), KitParams.season1888(), ends,
+        BodySpawner.spawnTeams(world, pitch, input.home().sheet(), input.away().sheet(), kit, ends,
                 Team.HOME);
         Entity ballEntity = world.spawn(SpawnRole.BALL);
         BallComponent ball = BallComponent.atRest(0, 0, params.ballDryMassKg * (1.0 + input.ballCarryShare()));

@@ -95,6 +95,21 @@ public class Match implements Serializable {
      */
     private String eventLog;
 
+    /**
+     * F-06: the players' ratings and the man of the match, compact (see {@code engine.report.MatchRatings}); null for
+     * an unplayed match or an older save.
+     */
+    private String ratings;
+
+    /**
+     * F-07: the {@code EcsMatchEngine.ENGINE_VERSION} that played the match (null: the instant engine, an unplayed match
+     * or a save made before F-07; such a match cannot be watched again).
+     */
+    private String engineVersion;
+
+    /** F-07: the manager's orders given while the match was watched, {@code MatchCommand.encode} form; null when none. */
+    private String orders;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -375,5 +390,32 @@ public class Match implements Serializable {
 
     public void setEventLog(String eventLog) {
         this.eventLog = eventLog;
+    }
+
+    /** F-06: the match's ratings in their compact saved form, null when none. */
+    public String getRatings() {
+        return ratings;
+    }
+
+    public void setRatings(String ratings) {
+        this.ratings = ratings;
+    }
+
+    /** F-07: engine version that played the match, null when unknown. */
+    public String getEngineVersion() {
+        return engineVersion;
+    }
+
+    public void setEngineVersion(String engineVersion) {
+        this.engineVersion = engineVersion;
+    }
+
+    /** F-07: the encoded manager's orders of the match, null when none. */
+    public String getOrders() {
+        return orders;
+    }
+
+    public void setOrders(String orders) {
+        this.orders = orders;
     }
 }

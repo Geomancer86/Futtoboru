@@ -1,21 +1,39 @@
 package com.rndmodgames.futtoboru.tables.match.preview;
 
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.Pixmap;
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.utils.Align;
+import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Match;
-import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
-import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor;
 import com.rndmodgames.futtoboru.ui.GroundArt;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -70,7 +88,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class MatchPreviewScreenTable extends VisTable {
 
-    //
+    /** kit sheet path -> shirt colour, read once */
+    private static final Map<String, Color> KIT_COLOURS = new HashMap<>();
+
     Futtoboru game;
     
     // Dynamic Components
@@ -140,28 +160,99 @@ public class MatchPreviewScreenTable extends VisTable {
             return;
         }
 
-        // Header: the two clubs, then the venue with its picture (U-11)
+
+        buildHeader(match, homeClub, awayClub);
+
+        // G-01 / F-08: both expected elevens side by side in their shape, each with kit swatch, position, rating
+        VisTable sheets = new VisTable(true);
+        addSheet(sheets, match, homeClub, true);
+        addSheet(sheets, match, awayClub, false);
         this.row();
+        this.add(sheets).center().top();
+
+        buildButtons();
+    }
+
+    /** Competition, round, date, the ground picture, the venue and the kick-off forecast. */
+    private void buildHeader(Match match, Club homeClub, Club awayClub) {
+        SaveGame save = game.getSession().getGame();
+
         VisLabel fixture = new VisLabel(homeClub.getName() + " " + LanguageModLoader.getValue("match_vs") + " "
                 + awayClub.getName());
         fixture.setFontScale(UiTheme.fontScale("heading"));
+        this.row();
         this.add(fixture).center();
 
-        // Venue: the match's neutral ground (P2-14: a cup semi-final or final, e.g. Kennington Oval), else the home
-        // club's season ground
-        Stadium venue = NeutralVenues.stadiumOf(match, game.getSession().getGame());
+        // P2-14: the match's neutral ground (a cup semi-final or final), else the home club's season ground
+        Stadium venue = NeutralVenues.stadiumOf(match, save);
+        VisTable info = new VisTable(true);
+        info.top().left();
+        String competition = competitionName(match, save);
+        String round = match.getRound() != null ? LanguageModLoader.format("preview_round", match.getRound()) : null;
+        if (competition != null || round != null) {
+            String line = competition != null ? competition : "";
+            if (round != null) {
+                line = line.isEmpty() ? round : line + ", " + round;
+            }
+            VisLabel l = new VisLabel(line);
+            l.setColor(UiTheme.color("text.heading"));
+            info.add(l).left();
+            info.row();
+        }
+        if (match.getMatchDateTime() != null) {
+            info.add(new VisLabel(GameFormat.longDate(match.getMatchDateTime()) + "  "
+                    + LanguageModLoader.format("preview_kickoff", GameFormat.time(match.getMatchDateTime())))).left();
+            info.row();
+        }
         if (venue != null) {
-            this.row();
             String line = LanguageModLoader.getValue("ground_venue") + ": " + venue.getName();
             if (NeutralVenues.isNeutral(match)) {
                 line += " " + LanguageModLoader.getValue("ground_neutral_suffix");
             }
-            this.add(new VisLabel(line)).center();
+            info.add(new VisLabel(line)).left();
+            info.row();
         }
-        this.row();
-        this.add(game.getGroundArt().picture(GroundArt.groundId(venue), false, UiTheme.size("art.ground.panel.w"),
-                UiTheme.size("art.ground.panel.h"))).center().pad(UiTheme.space("sm"));
+        // the same weather the match will be played in (MatchSimulator draws it from the same stream)
+        String groundKey = NeutralVenues.isNeutral(match) && match.getVenue() != null ? match.getVenue()
+                : MatchWeather.groundOf(homeClub);
+        MatchWeather weather = MatchWeather.of(game.random(),
+                match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
+        MatchPreviewData.Forecast forecast = MatchPreviewData.forecast(weather);
+        VisLabel forecastLabel = new VisLabel(LanguageModLoader.format("weather_forecast",
+                LanguageModLoader.getValue(forecast.skyKey()), LanguageModLoader.getValue(forecast.groundKey())));
+        forecastLabel.setColor(UiTheme.color("state.warning"));
+        info.add(forecastLabel).left();
 
+        VisTable header = new VisTable(true);
+        header.add(game.getGroundArt().picture(GroundArt.groundId(venue), false, UiTheme.size("art.ground.panel.w"),
+                UiTheme.size("art.ground.panel.h"))).top();
+        header.add(info).top().left().padLeft(UiTheme.space("md"));
+        this.row();
+        this.add(header).center().pad(UiTheme.space("sm"));
+    }
+
+    private static String competitionName(Match match, SaveGame save) {
+        if (match.getCompetitionId() == null) {
+            return null;
+        }
+        List<Competition> all = new ArrayList<>();
+        if (save.getAllLeagues() != null) {
+            all.addAll(save.getAllLeagues());
+        }
+        if (save.getAllCups() != null) {
+            all.addAll(save.getAllCups());
+        }
+        for (Competition c : all) {
+            if (c != null && match.getCompetitionId().equals(c.getId())) {
+                return c.getName();
+            }
+        }
+        return null;
+    }
+
+    /** Watch (new engine), Play match, Team sheet. */
+    private void buildButtons() {
+        VisTable buttons = new VisTable(true);
         // E-21f: with the ECS engine the match can be watched (the instant engine has nothing to show)
         if (game.getGameEngine() != null && game.getGameEngine().canWatchMatch()) {
             VisTextButton watch = new VisTextButton(LanguageModLoader.getValue("watch_match"),
@@ -169,22 +260,42 @@ public class MatchPreviewScreenTable extends VisTable {
             watch.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine().getMainMenuManager();
+                    Log.info(Log.UI_MENU, "MatchPreview", "Watch match");
+                    MainMenuManager menu = game.getGameEngine().getMainMenuManager();
                     if (menu != null) {
                         menu.watchMatch();
                     }
                 }
             });
-            this.row();
-            this.add(watch).center();
+            buttons.add(watch).pad(UiTheme.space("sm"));
         }
-
-        // G-01: both team sheets; the player's club's stays editable until kick-off, the other is the opponent's pick
-        VisTable sheets = new VisTable(true);
-        addSheet(sheets, match, homeClub, true);
-        addSheet(sheets, match, awayClub, false);
+        VisTextButton play = new VisTextButton(LanguageModLoader.getValue("preview_play_match"),
+                UiTheme.style("button.primary"));
+        play.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                Log.info(Log.UI_MENU, "MatchPreview", "Play match");
+                MainMenuManager menu = game.getGameEngine().getMainMenuManager();
+                if (menu != null && menu.getTopMenu() != null) {
+                    menu.getTopMenu().matchResult();
+                }
+            }
+        });
+        buttons.add(play).pad(UiTheme.space("sm"));
+        VisTextButton sheet = new VisTextButton(LanguageModLoader.getValue("preview_team_sheet"));
+        sheet.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                Log.info(Log.UI_MENU, "MatchPreview", "Open team sheet");
+                MainMenuManager menu = game.getGameEngine().getMainMenuManager();
+                if (menu != null) {
+                    menu.openTeamSheet();
+                }
+            }
+        });
+        buttons.add(sheet).pad(UiTheme.space("sm"));
         this.row();
-        this.add(sheets).center().top();
+        this.add(buttons).center();
     }
 
     private void addSheet(VisTable sheets, Match match, Club fallback, boolean home) {
@@ -193,16 +304,97 @@ public class MatchPreviewScreenTable extends VisTable {
         if (club == null) {
             club = fallback;
         }
+        LocalDate date = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        TeamSheet sheet = TeamSheets.preview(match, club, home, save, game.random());
+
         VisTable column = new VisTable(true);
-        VisLabel title = new VisLabel(club.getName());
+        column.top().left();
+        Color shirt = kitColour(club, date);
+        VisLabel title = new VisLabel(club.getName() + (sheet != null ? "  " + sheet.getShape().label() : ""));
         title.setFontScale(UiTheme.fontScale("subheading"));
         title.setColor(UiTheme.color("text.heading"));
-        column.add(title).left();
+        column.add(title).left().colspan(4);
         column.row();
-        boolean own = TeamSheets.isManaged(club, save);
-        TeamSheetEditor editor = new TeamSheetEditor();
-        editor.show(club, TeamSheets.preview(match, club, home, save, game.random()), own, null);
-        column.add(editor).left().top();
+        addForm(column, club);
+        for (MatchPreviewData.Line line : MatchPreviewData.eleven(sheet, club)) {
+            column.add(swatch(shirt)).size(UiTheme.size("preview.swatch")).left();
+            column.add(new VisLabel(line.player() != null ? name(line.player())
+                    : LanguageModLoader.getValue("preview_empty_place"))).left().width(UiTheme.size("preview.col.name"));
+            VisLabel pos = new VisLabel(LanguageModLoader.getValue(line.slot().labelKey()));
+            pos.setColor(UiTheme.color("text.secondary"));
+            column.add(pos).left().width(UiTheme.size("preview.col.pos"));
+            column.add(new VisLabel(line.player() != null ? GameFormat.decimal(line.rating(), 1) : "-")).right()
+                    .width(UiTheme.size("preview.col.rating"));
+            column.row();
+        }
         sheets.add(column).top().left().padLeft(UiTheme.space("md")).padRight(UiTheme.space("md"));
+    }
+
+    /** The last results as W/D/L chips. */
+    private void addForm(VisTable column, Club club) {
+        VisTable chips = new VisTable(true);
+        VisLabel caption = new VisLabel(LanguageModLoader.getValue("preview_form"));
+        caption.setColor(UiTheme.color("text.secondary"));
+        chips.add(caption).left().padRight(UiTheme.space("sm"));
+        for (Character r : MatchPreviewData.recentForm(club)) {
+            String token = r == 'W' ? "state.positive" : r == 'L' ? "state.negative" : "state.warning";
+            VisLabel chip = new VisLabel(String.valueOf(r), Align.center);
+            chip.setColor(UiTheme.color("text.primary"));
+            VisTable box = new VisTable();
+            box.setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color(token)));
+            box.add(chip).center();
+            chips.add(box).size(UiTheme.size("preview.chip"));
+        }
+        column.add(chips).left().colspan(4);
+        column.row();
+    }
+
+    private Image swatch(Color colour) {
+        return new Image(VisUI.getSkin().newDrawable("white", colour));
+    }
+
+    /** Colour of the club's shirt: the most frequent colour of its kit sheet; the neutral theme grey when none. */
+    private static Color kitColour(Club club, LocalDate date) {
+        String path = MatchPreviewData.kitPath(club, date);
+        if (path != null && Gdx.files != null) {
+            Color cached = KIT_COLOURS.get(path);
+            if (cached != null) {
+                return cached;
+            }
+            try {
+                if (Gdx.files.internal(path).exists()) {
+                    Pixmap pm = new Pixmap(Gdx.files.internal(path));
+                    try {
+                        int[] px = new int[pm.getWidth() * pm.getHeight()];
+                        for (int y = 0; y < pm.getHeight(); y++) {
+                            for (int x = 0; x < pm.getWidth(); x++) {
+                                px[y * pm.getWidth() + x] = pm.getPixel(x, y);
+                            }
+                        }
+                        int c = MatchPreviewData.dominantColour(px);
+                        if (c != 0) {
+                            Color colour = UiTheme.color("text.muted"); // a copy, overwritten with the kit's pixel
+                            Color.rgba8888ToColor(colour, c);
+                            KIT_COLOURS.put(path, colour);
+                            return colour;
+                        }
+                    } finally {
+                        pm.dispose();
+                    }
+                }
+            } catch (RuntimeException e) {
+                Log.warn(Log.UI_MENU, "MatchPreview", "Kit colour unavailable for " + path + ": " + e);
+            }
+        }
+        return UiTheme.color("text.muted");
+    }
+
+    private static String name(Player p) {
+        if (p.getPerson() == null) {
+            return String.valueOf(p.getId());
+        }
+        String first = p.getPerson().getName() == null ? "" : p.getPerson().getName();
+        String last = p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname();
+        return (first + " " + last).trim();
     }
 }
