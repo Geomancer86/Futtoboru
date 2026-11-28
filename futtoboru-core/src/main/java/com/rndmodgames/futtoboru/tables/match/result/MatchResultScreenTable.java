@@ -10,7 +10,11 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.engine.report.MatchEvents;
+import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.report.MatchReport;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.ui.GroundArt;
@@ -181,6 +185,9 @@ public class MatchResultScreenTable extends VisTable {
         // Goals (G-03): both sides in minute order, the half-time line between the halves
         this.add(goalsTable(report)).row();
 
+        // F-06: the ratings of both XIs, the man of the match highlighted
+        this.add(ratingsTable(match)).padTop(UiTheme.space("md")).row();
+
         // Report (G-03)
         this.addSeparator().padTop(UiTheme.space("md")).padBottom(UiTheme.space("md"));
         VisLabel reportHeading = new VisLabel(LanguageModLoader.getValue("match_report_heading"));
@@ -234,6 +241,43 @@ public class MatchResultScreenTable extends VisTable {
             table.add(note).colspan(3).padTop(UiTheme.space("xs")).row();
         }
         return table;
+    }
+
+    /** F-06: one line per place, the home XI left and the away XI right, each "Name (7.4)"; the best man in gold. */
+    private VisTable ratingsTable(Match match) {
+        VisTable table = new VisTable(true);
+        VisLabel heading = new VisLabel(LanguageModLoader.getValue("match_ratings_heading"));
+        heading.setColor(UiTheme.color("text.heading"));
+        table.add(heading).colspan(2).padBottom(UiTheme.space("xs")).row();
+        MatchRatings ratings = MatchRatings.of(match);
+        if (ratings == null) {
+            VisLabel none = new VisLabel(LanguageModLoader.getValue("match_ratings_none"));
+            none.setColor(UiTheme.color("text.muted"));
+            table.add(none).colspan(2).row();
+            return table;
+        }
+        for (int slot = 0; slot < TeamShape.SLOTS; slot++) {
+            table.add(ratingLabel(match, ratings, true, slot)).width(UiTheme.size("col.club")).left();
+            table.add(ratingLabel(match, ratings, false, slot)).width(UiTheme.size("col.club")).left().row();
+        }
+        VisLabel legend = new VisLabel(LanguageModLoader.getValue("match_ratings_motm"));
+        legend.setColor(UiTheme.color("state.winner"));
+        table.add(legend).colspan(2).padTop(UiTheme.space("xs")).row();
+        return table;
+    }
+
+    private VisLabel ratingLabel(Match match, MatchRatings ratings, boolean home, int slot) {
+        if (ratings.tenths((home ? 0 : TeamShape.SLOTS) + slot) == 0) {
+            return new VisLabel("");
+        }
+        String name = MatchEvents.surname(game.getSession().getGame(), match,
+                MatchEvent.ref(home ? 0 : 1, slot));
+        VisLabel label = new VisLabel(LanguageModLoader.format("match_ratings_row", name != null ? name : "?",
+                GameFormat.decimal(ratings.rating(home, slot), 1)));
+        if (ratings.isMotm(home, slot)) {
+            label.setColor(UiTheme.color("state.winner"));
+        }
+        return label;
     }
 
     private static void addHalfTime(VisTable table, MatchReport report) {

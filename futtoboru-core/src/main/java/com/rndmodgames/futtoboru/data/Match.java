@@ -95,6 +95,12 @@ public class Match implements Serializable {
      */
     private String eventLog;
 
+    /**
+     * F-06: the players' ratings and the man of the match, compact (see {@code engine.report.MatchRatings}); null for
+     * an unplayed match or an older save.
+     */
+    private String ratings;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -375,5 +381,14 @@ public class Match implements Serializable {
 
     public void setEventLog(String eventLog) {
         this.eventLog = eventLog;
+    }
+
+    /** F-06: the match's ratings in their compact saved form, null when none. */
+    public String getRatings() {
+        return ratings;
+    }
+
+    public void setRatings(String ratings) {
+        this.ratings = ratings;
     }
 }

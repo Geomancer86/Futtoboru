@@ -265,6 +265,8 @@ public class MatchSimulator {
         }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());
+        // F-06: ratings and the man of the match, from the events (or the result for an instant match)
+        com.rndmodgames.futtoboru.engine.report.MatchRatings.apply(match, homeClub, awayClub);
 
         // Calculate attendance (simple: based on the capacity of the ground played at, P2-14: a neutral venue)
         Stadium ground = neutral ? DatabaseLoader.getInstance().getGroundByDataId(match.getVenue()) : null;
