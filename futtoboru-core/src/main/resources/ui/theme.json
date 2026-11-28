@@ -35,7 +35,7 @@
   },
   "colors": {
     "bg.screen": "black",
-    "bg.splash": "red-pure",
+    "bg.splash": "black",
     "text.primary": "white",
     "text.secondary": "grey-70",
     "text.muted": "grey-50",
@@ -148,7 +148,17 @@
     "ticker.w": 320,
     "ticker.line.w": 290,
     "ticker.rule": 1,
-    "ticker.rule.heavy": 3
+    "ticker.rule.heavy": 3,
+    "menu.column.w": 300,
+    "menu.card.w": 380,
+    "menu.margin.x": 80,
+    "menu.margin.top": 72,
+    "menu.badge": 48,
+    "menu.wordmark.gap": 7,
+    "menu.rule.h": 1,
+    "menu.group.gap": 22,
+    "menu.button.gap": 8,
+    "credits.w": 720
   },
   "styles": {
     "button.primary": "blue",

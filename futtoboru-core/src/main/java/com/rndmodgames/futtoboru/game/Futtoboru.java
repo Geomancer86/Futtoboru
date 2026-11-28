@@ -28,6 +28,17 @@ import com.rndmodgames.futtoboru.screens.NewGameSeasonScreen;
 import com.rndmodgames.futtoboru.screens.NewGameSetupScreen;
 import com.rndmodgames.futtoboru.screens.NewManagerScreen;
 import com.rndmodgames.futtoboru.screens.SettingsScreen;
+import com.rndmodgames.futtoboru.screens.SplashScreen;
+import com.rndmodgames.futtoboru.screens.CreditsScreen;
+import com.rndmodgames.futtoboru.ui.shell.ScreenFade;
+import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
+import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
+import com.badlogic.gdx.InputProcessor;
+import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
+import com.badlogic.gdx.math.Matrix4;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.generators.PersonGenerator;
@@ -60,6 +71,7 @@ public class Futtoboru extends Game {
     public static final int SETTINGS_SCREEN             = 3;
     public static final int MATCH_ENGINE_DEBUG_SCREEN    = 4;
     public static final int MATCH_ENGINE_SCREEN          = 5;
+    public static final int CREDITS_SCREEN               = 6;
     
     // New Game Setup
     public static final int NEW_GAME_SCREEN             = 10;
@@ -231,6 +243,9 @@ public class Futtoboru extends Game {
         // U-03a: Auto (default), 100% or 200%; every UI stage reads it through UiScale
         UiScale.setSetting(preferences.getUiScale());
 
+        // U-20a: the front-end theme and reduced motion
+        ShellOptions.load(preferences);
+
         // U-13: the saved match engine (the -Dfuttoboru.match.engine flag still wins)
         com.rndmodgames.futtoboru.engine.simulation.MatchEngines.applyPreference(preferences.getMatchEngine());
 
@@ -264,10 +279,10 @@ public class Futtoboru extends Game {
         // Script Manager, Person Generator, Authority Manager and Game Engine
         createEngine();
 
-        // Show Main Menu 
+        // U-20b: the splash (wordmark fade, skippable) then the main menu
         // NOTE: this fails during unit tests because "com.badlogic.gdx.Gdx.gl" is null
         if (com.badlogic.gdx.Gdx.gl != null) {
-            changeScreen(MENU_SCREEN);
+            changeScreen(SPLASH_SCREEN);
         }
     }
     
@@ -310,11 +325,14 @@ public class Futtoboru extends Game {
         
         switch(screen) {
         
-        // TODO: restore splash screen before the main menu screen
-//        case SPLASH_SCREEN:
-//            this.setScreen(new SplashScreen(this));
-//            break;
-            
+        case SPLASH_SCREEN:
+            this.setScreen(new SplashScreen(this));
+            break;
+
+        case CREDITS_SCREEN:
+            this.setScreen(new CreditsScreen(this));
+            break;
+
         case MENU_SCREEN:
             awaitAutosave(); // Quit to menu: the running autosave of the game left is finished first (U-06)
             this.setScreen(new MenuScreen(this));
@@ -475,7 +493,78 @@ public class Futtoboru extends Game {
         //
         this.screen.resize(width, height);
     }
-    
+
+    // ------------------------------------------------------------------ U-20a: the screen fade
+
+    /** the one fade of a screen change, drawn over the screen at the end of each frame */
+    private final ScreenFade fade = new ScreenFade();
+    private final Matrix4 fadeProjection = new Matrix4();
+    private ShapeRenderer fadeShape;
+    private Color fadeColor;
+    private final java.nio.IntBuffer savedViewport = com.badlogic.gdx.utils.BufferUtils.newIntBuffer(16);
+
+    /** U-20a: the fade of the screen changes (tests, the screenshot tour) */
+    public ScreenFade fade() {
+        return fade;
+    }
+
+    /**
+     * U-20a: the new screen is shown at once; a veil in the theme background starts opaque and fades over the
+     * {@link com.rndmodgames.futtoboru.ui.shell.Motion} duration (none with reduced motion or in a theme without
+     * motion), blocking presses until it is gone.
+     */
+    @Override
+    public void setScreen(Screen next) {
+        super.setScreen(next);
+        ShellTheme theme = ShellTheme.current();
+        fadeColor = theme.background;
+        fade.start(ScreenFade.seconds(theme.motionFast, ShellOptions.reducedMotion()));
+        fadeInput();
+    }
+
+    @Override
+    public void render() {
+        super.render();
+        drawFade();
+    }
+
+    /** the blocker in place while the veil fades, the screen's own processor back after it */
+    private void fadeInput() {
+        if (Gdx.input == null) {
+            return;
+        }
+        InputProcessor current = Gdx.input.getInputProcessor();
+        InputProcessor wanted = fade.input(current);
+        if (wanted != current) {
+            Gdx.input.setInputProcessor(wanted);
+        }
+    }
+
+    /** one frame of the veil, over the whole window, after the screen drew (nothing made per frame) */
+    private void drawFade() {
+        fade.advance(Gdx.graphics != null ? Gdx.graphics.getDeltaTime() : 0f);
+        float alpha = fade.alpha();
+        if (alpha > 0f && Gdx.gl != null && fadeColor != null) {
+            if (fadeShape == null) {
+                fadeShape = new ShapeRenderer();
+            }
+            int width = Gdx.graphics.getBackBufferWidth();
+            int height = Gdx.graphics.getBackBufferHeight();
+            // the screen's own viewport (a letterboxed one too) is put back after the veil
+            Gdx.gl.glGetIntegerv(GL20.GL_VIEWPORT, savedViewport);
+            Gdx.gl.glViewport(0, 0, width, height);
+            Gdx.gl.glEnable(GL20.GL_BLEND);
+            Gdx.gl.glBlendFunc(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA);
+            fadeShape.setProjectionMatrix(fadeProjection.setToOrtho2D(0, 0, width, height));
+            fadeShape.begin(ShapeRenderer.ShapeType.Filled);
+            fadeShape.setColor(fadeColor.r, fadeColor.g, fadeColor.b, alpha);
+            fadeShape.rect(0, 0, width, height);
+            fadeShape.end();
+            Gdx.gl.glViewport(savedViewport.get(0), savedViewport.get(1), savedViewport.get(2), savedViewport.get(3));
+        }
+        fadeInput();
+    }
+
     /**
      * Dispose elements after closing
      */
@@ -485,6 +574,9 @@ public class Futtoboru extends Game {
         // window close and Quit to desktop (Gdx.app.exit) both end here: never exit mid-autosave (U-06)
         awaitAutosave();
         groundArt.dispose();
+        if (fadeShape != null) {
+            fadeShape.dispose();
+        }
         VisUI.dispose();
     }
 

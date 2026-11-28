@@ -1,0 +1,19 @@
+{
+  "id": "classic",
+  "frame": "STOCK",
+  "palette": {
+    "background": "#000000", "backgroundEdge": "#000000",
+    "glow": "#000000", "glowAlpha": 0,
+    "panel": "#2b2b2b", "panelAlpha": 1.0,
+    "border": "#ffffff", "borderAlpha": 0.25,
+    "text": "#ffffff", "textDim": "#b2b2b2",
+    "accent": "#d9800d", "onAccent": "#000000",
+    "danger": "#ff3333"
+  },
+  "fonts": {
+    "body": "default", "bodySize": 13, "smallSize": 13,
+    "heading": "default", "headingSize": 13, "titleSize": 13, "displaySize": 13
+  },
+  "radius": 0, "border": 1, "shadow": 0, "scrim": 0.45,
+  "motion": { "fast": 0, "normal": 0 }
+}

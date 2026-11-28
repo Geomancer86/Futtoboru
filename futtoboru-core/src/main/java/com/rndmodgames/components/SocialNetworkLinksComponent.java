@@ -29,7 +29,21 @@ public class SocialNetworkLinksComponent extends VisTable {
     static final String INSTAGRAM_LINK = "RndModGames @ Instagram";
     static final String RNDMODGAMES_LINK = "RndModGames.com";
     static final String FUTTOBORU_GITHUB_LINK = "Futtoboru @ Github";
-    
+
+    /** U-20b: the short names of the main menu's three quiet links (proper names, not in the bundles). */
+    static final String PATREON_SHORT = "Patreon";
+    static final String GITHUB_SHORT = "GitHub";
+    static final String SITE_SHORT = "rndmodgames.com";
+
+    /**
+     * U-20b: the main menu footer's three quiet links (Patreon, GitHub, the site) instead of the six lines below;
+     * the front-end skin styles them.
+     */
+    public static java.util.List<LinkLabel> quietLinks() {
+        return java.util.List.of(new LinkLabel(PATREON_SHORT, PATREON_URL), new LinkLabel(GITHUB_SHORT, FUTTOBORU_GITHUB_URL),
+                new LinkLabel(SITE_SHORT, RNDMODGAMES_URL));
+    }
+
     public SocialNetworkLinksComponent() {
 
         row();

@@ -8,6 +8,8 @@ import com.rndmodgames.darkblade.screens.tables.SoundSettingsTable;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
+import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
 
 /**
  * Preferences Manager v1
@@ -41,6 +43,11 @@ public class PreferencesManager {
 	public static final String SETTINGS_DAMAGE_COUNTERS_RENDERING_PREF = "settings.damage_counters_rendering";
 	public static final String SETTINGS_DEBUG_SIGHT_PREF = "settings.debug_sight_rendering";
 	
+	/** U-20a: the front-end theme id (ui/themes/<id>.json); the default is ShellTheme.DEFAULT_ID */
+	public static final String UI_THEME_PREF = "ui.theme";
+	/** U-20a: "enabled" turns the screen fade and the pops off */
+	public static final String UI_REDUCE_MOTION_PREF = "ui.reduce_motion";
+
 	/** U-13: "instant" (Classic, default) or "ecs" (New, beta) */
 	public static final String SETTINGS_MATCH_ENGINE_PREF = "settings.match_engine";
 
@@ -259,6 +266,41 @@ public class PreferencesManager {
 		String engine = "ecs".equals(id) ? "ecs" : "instant";
 		updateUserPreference(SETTINGS_MATCH_ENGINE_PREF, engine);
 		MatchEngines.applyPreference(engine);
+	}
+
+	/**
+	 * Returns the front-end theme id (U-20a); {@link ShellTheme#DEFAULT_ID} when none or unknown
+	 */
+	public String getUiTheme() {
+
+		return ShellOptions.normalize(prefs.getString(UI_THEME_PREF, null));
+	}
+
+	/**
+	 * Saves the front-end theme id (U-20a) and makes it the current one
+	 */
+	public void updateUiTheme(String id) {
+
+		String theme = ShellOptions.normalize(id);
+		ShellOptions.setThemeId(theme);
+		updateUserPreference(UI_THEME_PREF, theme);
+	}
+
+	/**
+	 * Returns the reduce motion setting (U-20a): no screen fade, no pops; off by default
+	 */
+	public boolean getReducedMotion() {
+
+		return ENABLED.equals(prefs.getString(UI_REDUCE_MOTION_PREF, null));
+	}
+
+	/**
+	 * Saves the reduce motion setting (U-20a) and applies it at once
+	 */
+	public void updateReducedMotion(boolean reduced) {
+
+		ShellOptions.setReducedMotion(reduced);
+		updateUserPreference(UI_REDUCE_MOTION_PREF, reduced ? ENABLED : DISABLED);
 	}
 
 	/**

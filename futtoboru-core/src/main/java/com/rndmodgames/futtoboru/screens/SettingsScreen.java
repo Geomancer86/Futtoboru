@@ -33,6 +33,8 @@ import com.rndmodgames.futtoboru.tables.settings.DebugLoggingSettingsTable;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
+import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
 import com.rndmodgames.futtoboru.system.Log;
 
 /**
@@ -231,6 +233,36 @@ public class SettingsScreen implements Screen {
         VisLabel matchEngineNote = new VisLabel(LanguageModLoader.getValue("match_engine_note"));
         matchEngineNote.setWrap(true);
 
+        /**
+         * U-20a: the front-end theme (main menu, splash, credits) and reduced motion (no screen fade, no pops)
+         */
+        final VisSelectBox<String> themeSelectBox = new VisSelectBox<>();
+        String[] themeItems = new String[ShellTheme.IDS.size()];
+        for (int i = 0; i < themeItems.length; i++) {
+            String themeKey = "ui_theme_" + ShellTheme.IDS.get(i); // ui_theme_pavilion ... ui_theme_classic
+            themeItems[i] = LanguageModLoader.getValue(themeKey);
+        }
+        themeSelectBox.setItems(themeItems);
+        themeSelectBox.setSelectedIndex(ShellTheme.IDS.indexOf(ShellOptions.themeId()));
+        themeSelectBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                ((Futtoboru) game).preferences.updateUiTheme(ShellTheme.IDS.get(themeSelectBox.getSelectedIndex()));
+                Log.info(Log.SYSTEM_CONFIG, "UI theme " + ShellOptions.themeId());
+            }
+        });
+        VisLabel themeLabel = new VisLabel(LanguageModLoader.getValue("ui_theme"));
+
+        final VisCheckBox reduceMotionCheckBox = new VisCheckBox("");
+        reduceMotionCheckBox.setChecked(ShellOptions.reducedMotion());
+        reduceMotionCheckBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                ((Futtoboru) game).preferences.updateReducedMotion(reduceMotionCheckBox.isChecked());
+            }
+        });
+        VisLabel reduceMotionLabel = new VisLabel(LanguageModLoader.getValue("reduce_motion"));
+
         // Set FullScreen to Saved Value
 //        fullScreenCheckBox.setChecked(DarkBlade.FULLSCREEN);
         fullScreenCheckBox.addListener(new ChangeListener() {
@@ -372,6 +404,14 @@ public class SettingsScreen implements Screen {
         graphicsSettings.add(matchEngineSelectBox).pad(UiTheme.space("xs")).fill();
         graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
         graphicsSettings.add(matchEngineNote).pad(UiTheme.space("xs")).colspan(2).growX();
+        graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
+
+        // U-20a: front-end theme and reduced motion
+        graphicsSettings.add(themeLabel).pad(UiTheme.space("xs")).fill().align(Align.center);
+        graphicsSettings.add(themeSelectBox).pad(UiTheme.space("xs")).fill();
+        graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
+        graphicsSettings.add(reduceMotionLabel).pad(UiTheme.space("xs")).fill().align(Align.center);
+        graphicsSettings.add(reduceMotionCheckBox).pad(UiTheme.space("none")).align(Align.right);
         graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
 
         // V-01: the DarkBlade rows (day-night tint, shadows, damage counters, debug physics / path finding / sight /

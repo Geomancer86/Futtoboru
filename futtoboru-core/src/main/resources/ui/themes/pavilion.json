@@ -1,0 +1,19 @@
+{
+  "id": "pavilion",
+  "frame": "FLAT",
+  "palette": {
+    "background": "#14251b", "backgroundEdge": "#020403",
+    "glow": "#46784e", "glowAlpha": 0.45,
+    "panel": "#0a100c", "panelAlpha": 0.90,
+    "border": "#c8a85a", "borderAlpha": 0.35,
+    "text": "#ece5d3", "textDim": "#a8a290",
+    "accent": "#c8a85a", "onAccent": "#15110a",
+    "danger": "#e08a76"
+  },
+  "fonts": {
+    "body": "fonts/inter/Inter-Variable.ttf", "bodySize": 15, "smallSize": 13,
+    "heading": "fonts/cinzel/Cinzel-Variable.ttf", "headingSize": 19, "titleSize": 28, "displaySize": 64
+  },
+  "radius": 2, "border": 1, "shadow": 8, "scrim": 0.55,
+  "motion": { "fast": 0.15, "normal": 0.28 }
+}

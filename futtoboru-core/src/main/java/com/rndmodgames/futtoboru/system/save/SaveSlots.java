@@ -34,6 +34,35 @@ public final class SaveSlots {
         return SaveLoadSystem.saveExists(saveName) ? NameCheck.OVERWRITE : NameCheck.NEW;
     }
 
+    /**
+     * U-20b: the save the main menu's Continue loads: the newest loadable one (manual or autosave).
+     *
+     * @return null when there is none
+     */
+    public static SaveSummary latest() {
+        return latest(SaveLoadSystem.listSaves());
+    }
+
+    /** @return the loadable save saved last of {@code saves} (any order), or null */
+    public static SaveSummary latest(java.util.List<SaveSummary> saves) {
+        SaveSummary best = null;
+        if (saves != null) {
+            for (SaveSummary save : saves) {
+                if (save != null && save.isLoadable() && (best == null || newer(save, best))) {
+                    best = save;
+                }
+            }
+        }
+        return best;
+    }
+
+    private static boolean newer(SaveSummary a, SaveSummary b) {
+        if (a.getSavedAt() == null) {
+            return false;
+        }
+        return b.getSavedAt() == null || a.getSavedAt().isAfter(b.getSavedAt());
+    }
+
     /** Deletes the save of a load-list row (the autosave included). @return true when the file is gone */
     public static boolean delete(SaveSummary save) {
         return save != null && SaveLoadSystem.deleteSave(save.getFile());

@@ -98,4 +98,19 @@ class SaveSlotsTests {
         assertTrue(SaveSlots.awaitAutosave(null, 10));
         assertTrue(SaveSlots.awaitAutosave(new Autosave(), 10), "no autosave started");
     }
+
+    @Test
+    void continueTakesTheNewestLoadableSave() {
+        LocalDateTime now = LocalDateTime.of(1888, 9, 8, 15, 0);
+        SaveSummary old = new SaveSummary(new File("a.json"), SaveCodec.SAVE_VERSION, "old", null, null, null,
+                now.minusDays(2), LoadResult.Status.OK);
+        SaveSummary auto = new SaveSummary(new File("b.json"), SaveCodec.SAVE_VERSION, "auto", null, null, null,
+                now.minusDays(1), LoadResult.Status.OK);
+        SaveSummary broken = new SaveSummary(new File("c.json"), null, "broken", null, null, null, now,
+                LoadResult.Status.UNREADABLE);
+        assertEquals("auto", SaveSlots.latest(java.util.List.of(old, broken, auto)).getName());
+        assertEquals(null, SaveSlots.latest(java.util.List.of(broken)));
+        assertEquals(null, SaveSlots.latest(java.util.List.of()));
+        assertEquals(null, SaveSlots.latest()); // the empty test folder
+    }
 }

@@ -119,28 +119,10 @@ public class LoadGameDialog extends VisDialog {
                 @Override
                 public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
 
-                    /**
-                     * Load Saved Game From File (after the running autosave, if any, is on disk)
-                     */
-                    ((Futtoboru) game).awaitAutosave();
-                    LoadResult result = SaveLoadSystem.loadGame(save.getFile());
-
-                    if (!result.isLoaded()) {
-                        UiDialogs.info(getStage(), LanguageModLoader.getValue("load_game"), reason(result.getStatus()));
-                        return;
+                    if (loadAndStart((Futtoboru) game, getStage(), save)) {
+                        // hide if needed
+                        hide();
                     }
-
-                    ((Futtoboru) game).startLoadedGame(result.getGame());
-                    ((Futtoboru) game).getSession().progress().markSaved(result.getGame());
-                    ((Futtoboru) game).getSession().navigation().reset();
-
-                    /**
-                     * Redirect to Main Game Screen with Game Loaded
-                     */
-                    ((Futtoboru) game).changeScreen(Futtoboru.GAME_SCREEN);
-
-                    // hide if needed
-                    hide();
                 }
             });
 
@@ -190,6 +172,33 @@ public class LoadGameDialog extends VisDialog {
         });
 
         return delete;
+    }
+
+    /**
+     * Loads a save and opens the game screen with it (the Load button of a row and the main menu's Continue, U-20b),
+     * after the running autosave, if any, is on disk. A save that cannot be loaded says why in a message on
+     * {@code stage}.
+     *
+     * @return true when the game was loaded and its screen opened
+     */
+    public static boolean loadAndStart(Futtoboru game, Stage stage, SaveSummary save) {
+        game.awaitAutosave();
+        LoadResult result = SaveLoadSystem.loadGame(save.getFile());
+
+        if (!result.isLoaded()) {
+            if (stage != null) {
+                UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), reason(result.getStatus()));
+            }
+            return false;
+        }
+
+        game.startLoadedGame(result.getGame());
+        game.getSession().progress().markSaved(result.getGame());
+        game.getSession().navigation().reset();
+
+        // Redirect to Main Game Screen with Game Loaded
+        game.changeScreen(Futtoboru.GAME_SCREEN);
+        return true;
     }
 
     /** @return "manager, club, in-game date" of a save */
