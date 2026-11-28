@@ -18,6 +18,9 @@ public final class MatchViewer {
     private final InterpolationPass interpolation;
     private final Runnable step;
     private boolean paused;
+    private final ReplayBuffer recorder = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
+    private ReplayBuffer replayClip;
+    private double replayAt;
 
     /** A viewer with the default clock and the shipped quality knobs. */
     public MatchViewer(MatchWorld world) {
@@ -57,6 +60,7 @@ public final class MatchViewer {
         this.step = () -> {
             tick.run();
             interpolation.capture();
+            recorder.record(interpolation, world.tickCount());
         };
     }
 
@@ -67,14 +71,72 @@ public final class MatchViewer {
      * @return ticks run
      */
     public int frame(double frameSeconds) {
-        int steps = paused ? 0 : clock.runFrame(frameSeconds, step);
-        frame.setPaused(paused);
+        if (replayClip != null) {
+            replayAt += frameSeconds / world.tickSeconds();
+            if (replayAt >= replayClip.size() - 1) {
+                stopReplay();
+            }
+        }
+        boolean replaying = replayClip != null;
+        int steps = paused || replaying ? 0 : clock.runFrame(frameSeconds, step);
+        interpolation.setReplay(replayClip, replayAt);
+        frame.setPaused(paused && !replaying);
         frame.setMatchSpeed(clock.speed());
         frame.setWetness(world.pitch().wetness());
         frame.setSurface(world.pitch().surfaceAt(0, 0));
-        frame.begin(frameSeconds, paused ? 1.0 : clock.alpha(), world.tickCount());
+        frame.begin(frameSeconds, paused || replaying ? 1.0 : clock.alpha(), world.tickCount());
         world.draw(frame);
         return steps;
+    }
+
+    /** The poses of the last ~20 s of ticks run through this viewer. */
+    public ReplayBuffer recorder() {
+        return recorder;
+    }
+
+    /**
+     * Plays {@code clip} (a {@link ReplayBuffer#copyFrom copy} of the recorder, normally) at normal speed in place of
+     * the live match: no ticks run until it ends or {@link #stopReplay()}; the simulation stays on the tick it was.
+     */
+    public void startReplay(ReplayBuffer clip) {
+        if (clip == null || clip.size() < 2 || clip.entities() == 0) {
+            return;
+        }
+        replayClip = clip;
+        replayAt = 0;
+        interpolation.setReplay(clip, 0);
+        int b = ballIndex();
+        if (b >= 0 && b < clip.entities()) {
+            frame.viewCamera().snapTo(clip.at(0, b, 0));
+        }
+    }
+
+    /** Back to the live match, on the same tick. */
+    public void stopReplay() {
+        if (replayClip == null) {
+            return;
+        }
+        replayClip = null;
+        interpolation.setReplay(null, 0);
+        int b = ballIndex();
+        if (b >= 0) {
+            frame.viewCamera().snapTo(interpolation.get(b).currX());
+        }
+    }
+
+    public boolean replaying() {
+        return replayClip != null;
+    }
+
+    private int ballIndex() {
+        CameraPass camera = world.engine().getSystem(CameraPass.class);
+        ViewTransform ball = camera == null ? null : camera.ball();
+        for (int i = 0; ball != null && i < interpolation.size(); i++) {
+            if (interpolation.get(i) == ball) {
+                return i;
+            }
+        }
+        return -1;
     }
 
     /** Paused: no ticks, the view clock stops, passes still draw (at alpha 1, the last tick). */
