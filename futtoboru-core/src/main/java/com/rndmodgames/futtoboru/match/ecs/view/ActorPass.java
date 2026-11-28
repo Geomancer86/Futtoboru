@@ -200,6 +200,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             MoveCommand cmd = commands.get(t.entity);
             p.charge = cmd != null && cmd.charge;
             p.celebrate = view.moment().celebrating(body.team, body.slot, view.viewSeconds());
+            if (view.intro() != null) {
+                view.intro().override(id.index, p);
+            }
         } else if (ball != null) {
             p.vx = ball.vx;
             p.vy = ball.vy;
@@ -210,6 +213,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             double dt = view.tickSeconds();
             p.vx = (t.currX() - t.prevX()) / dt;
             p.vy = (t.currY() - t.prevY()) / dt;
+            if (view.intro() != null) {
+                view.intro().override(id.index, p);
+            }
         }
         return p;
     }

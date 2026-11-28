@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
 import com.rndmodgames.futtoboru.engine.simulation.MatchFixture;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.match.ecs.CrowdSystem;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
 import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamTalk;
@@ -42,10 +43,12 @@ import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
+import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewerClock;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
@@ -91,6 +94,11 @@ public final class MatchWatchView {
     private final VisTable banner = new VisTable();
     private final VisLabel bannerTitle = new VisLabel(LanguageModLoader.getValue("watch_goal_banner"));
     private final VisLabel bannerSub = new VisLabel();
+    /** F-21: the pre-match scene (card, walk-out, toss), view only; shown again on "Watch again". */
+    private final PreMatchScene intro;
+    private PreMatchCard introCard;
+    private final VisLabel tossLine = new VisLabel();
+    private final VisTable tossBox = new VisTable();
     private final VisTable lines = new VisTable();
     private final VisScrollPane scroll;
     private final VisTextButton pauseButton;
@@ -155,6 +163,7 @@ public final class MatchWatchView {
         scroll = new VisScrollPane(lines);
         stage.addActor(buildLayout());
         buildBanner();
+        intro = buildIntro(game);
         statsPanel.setVisible(false);
         frame.setNames(new ActorLabels.Names() {
             private final String[] surnames = new String[32];
@@ -194,6 +203,65 @@ public final class MatchWatchView {
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         refreshScore();
         Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
+    }
+
+    /** F-21: the pre-match scene from the engine's own decisions (kick-off side, ends, gate, ground). */
+    private PreMatchScene buildIntro(Futtoboru game) {
+        PreMatchScene scene = new PreMatchScene(frame.pitch(), live.firstHalfEnds(), live.kickingOff());
+        int gate = live.input().attendance() > 0 ? live.input().attendance() : CrowdSystem.DEFAULT_ATTENDANCE;
+        frame.setCrowdSize(gate);
+        String[] homeXi = new String[11];
+        String[] awayXi = new String[11];
+        for (int k = 0; k < 11; k++) {
+            homeXi[k] = MatchEvents.surname(game.getCurrentGame(), match, MatchEvent.ref(Team.HOME.ordinal(), k));
+            awayXi[k] = MatchEvents.surname(game.getCurrentGame(), match, MatchEvent.ref(Team.AWAY.ordinal(), k));
+        }
+        String ground = homeClub.getStadium() == null ? null : homeClub.getStadium().getName();
+        String competition = HomeDashboard.competitionName(game.getCurrentGame(), match.getCompetitionId());
+        introCard = new PreMatchCard(competition, ground, PreMatchText.attendance(gate),
+                PreMatchText.ground(live.events().surface()), homeClub.getName(), awayClub.getName(), homeXi, awayXi);
+        introCard.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        tossLine.setText(PreMatchText.toss(scene, homeClub.getName(), awayClub.getName()));
+        tossLine.setFontScale(UiTheme.fontScale("subheading"));
+        tossLine.setColor(UiTheme.color("ticker.ink"));
+        tossBox.setBackground(tinted("ticker.paper"));
+        tossBox.pad(UiTheme.space("sm"));
+        tossBox.add(tossLine);
+        tossBox.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        stage.addActor(introCard);
+        stage.addActor(tossBox);
+        viewer.setIntro(scene);
+        return scene;
+    }
+
+    /** Ends the pre-match scene now (SPACE, a click, skipping the match). */
+    public void skipIntro() {
+        if (intro.active()) {
+            intro.skip();
+            Log.info(Log.UI_MATCH, "MatchWatchView", "pre-match scene skipped");
+        }
+    }
+
+    public boolean introActive() {
+        return intro.active();
+    }
+
+    /** Keeps the card and the toss line over the pitch while the scene plays; hides them after. */
+    private void layoutIntro() {
+        boolean on = intro.active() && !skipping;
+        introCard.setVisible(on && intro.cardAlpha() > 0);
+        tossBox.setVisible(on && intro.tossShown());
+        if (!on) {
+            return;
+        }
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        float centre = (worldW - UiTheme.size("ticker.w")) / 2f;
+        introCard.getColor().a = (float) intro.cardAlpha();
+        introCard.pack();
+        introCard.setPosition(centre - introCard.getWidth() / 2f, worldH * 0.5f - introCard.getHeight() / 2f);
+        tossBox.pack();
+        tossBox.setPosition(centre - tossBox.getWidth() / 2f, worldH * 0.12f);
     }
 
     /** One simulation tick, the engine's own (events, goals) while the match is on. */
@@ -404,6 +472,7 @@ public final class MatchWatchView {
         if (done) {
             return;
         }
+        skipIntro();
         skipping = true;
         stopReplay();
         viewer.setPaused(false);
@@ -471,9 +540,22 @@ public final class MatchWatchView {
         in.addProcessor(stage);
         in.addProcessor(new InputAdapter() {
             @Override
+            public boolean touchDown(int screenX, int screenY, int pointer, int button) {
+                if (intro.active()) {
+                    skipIntro(); // a click anywhere off the buttons
+                    return true;
+                }
+                return false;
+            }
+
+            @Override
             public boolean keyDown(int keycode) {
                 if (live.finished()) {
                     return false;
+                }
+                if (intro.active() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER)) {
+                    skipIntro();
+                    return true;
                 }
                 if (statsPanel.isVisible()) {
                     if (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER) {
@@ -564,6 +646,7 @@ public final class MatchWatchView {
         }
         syncTicker();
         updateBanner();
+        layoutIntro();
         layoutStats();
         stage.getViewport().apply(true);
         stage.act(delta);

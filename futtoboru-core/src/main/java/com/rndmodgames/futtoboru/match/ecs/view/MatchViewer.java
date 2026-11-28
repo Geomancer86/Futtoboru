@@ -21,6 +21,7 @@ public final class MatchViewer {
     private final ReplayBuffer recorder = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
     private ReplayBuffer replayClip;
     private double replayAt;
+    private PreMatchScene intro;
 
     /** A viewer with the default clock and the shipped quality knobs. */
     public MatchViewer(MatchWorld world) {
@@ -71,6 +72,10 @@ public final class MatchViewer {
      * @return ticks run
      */
     public int frame(double frameSeconds) {
+        boolean introOn = intro != null && intro.active();
+        if (introOn) {
+            this.intro.advance(frameSeconds);
+        }
         if (replayClip != null) {
             replayAt += frameSeconds / world.tickSeconds();
             if (replayAt >= replayClip.size() - 1) {
@@ -78,15 +83,30 @@ public final class MatchViewer {
             }
         }
         boolean replaying = replayClip != null;
-        int steps = paused || replaying ? 0 : clock.runFrame(frameSeconds, step);
+        int steps = paused || replaying || introOn ? 0 : clock.runFrame(frameSeconds, step);
         interpolation.setReplay(replayClip, replayAt);
         frame.setPaused(paused && !replaying);
         frame.setMatchSpeed(clock.speed());
         frame.setWetness(world.pitch().wetness());
         frame.setSurface(world.pitch().surfaceAt(0, 0));
-        frame.begin(frameSeconds, paused || replaying ? 1.0 : clock.alpha(), world.tickCount());
+        frame.begin(frameSeconds, paused || replaying || introOn ? 1.0 : clock.alpha(), world.tickCount());
         world.draw(frame);
         return steps;
+    }
+
+    /**
+     * F-21: shows the pre-match scene before kick-off: no ticks run and the scene overrides the drawn positions of the
+     * players and officials until it ends or is skipped; the simulation starts unchanged afterwards. {@code null}
+     * for none.
+     */
+    public void setIntro(PreMatchScene scene) {
+        this.intro = scene;
+        frame.setIntro(scene);
+        interpolation.setIntro(scene);
+    }
+
+    public PreMatchScene intro() {
+        return intro;
     }
 
     /** The poses of the last ~20 s of ticks run through this viewer. */
