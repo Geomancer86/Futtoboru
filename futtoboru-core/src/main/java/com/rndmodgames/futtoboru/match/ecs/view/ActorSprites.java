@@ -104,6 +104,8 @@ public interface ActorSprites {
         public int injury;
         /** Putting his shoulder into a charge. */
         public boolean charge;
+        /** Celebrating a goal (a view-side moment, never the simulation). */
+        public boolean celebrate;
         /** Ball: spin about the vertical, rad/s; water share 0..1. */
         public double spin, saturation;
         /** Where the ball is (idle actors face it). */
@@ -123,7 +125,7 @@ public interface ActorSprites {
             role = null;
             index = 0;
             x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = 0;
-            hasFacing = down = charge = false;
+            hasFacing = down = charge = celebrate = false;
             injury = 0;
             pixelsPerMetre = ViewCamera.PIXELS_PER_METRE;
             magnification = 1;

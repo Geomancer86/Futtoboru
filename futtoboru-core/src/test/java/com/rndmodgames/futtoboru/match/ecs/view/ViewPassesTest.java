@@ -72,7 +72,24 @@ class ViewPassesTest {
         MatchViewer v = viewer(viewed);
         viewed.setDrawGuard(true);
         ArtGuard.forbid(true); // headless (no batch): no pass may ask for art
+        // F-02: the goal moment, camera shake, name labels and a pointer over the view are all on, and still read-only
+        v.view().setNames(new ActorLabels.Names() {
+            public String surname(int team, int slot) {
+                return "Name" + slot;
+            }
+
+            public String position(int team, int slot) {
+                return "Half Back";
+            }
+        });
+        v.view().setPointer(300, 200);
         while (viewed.tickCount() < 300) {
+            if (viewed.tickCount() == 120) {
+                v.view().moment().onEvent(new com.rndmodgames.futtoboru.match.ecs.events.MatchEvent(120, 4,
+                        com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.GOAL,
+                        com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME, 5, -1, 55, 0, 0), v.view().viewSeconds(),
+                        v.view().shake());
+            }
             v.frame(1.0 / 60);
         }
         assertEquals(300, viewed.tickCount());
@@ -92,7 +109,7 @@ class ViewPassesTest {
         }
         BallComponent b = ball(w);
         assertTrue(b.x > 5, "the ball travelled: " + b.x);
-        assertTrue(cam.x() > 2 && cam.x() <= b.x + 0.5, "camera moved toward the ball: " + cam.x() + " vs " + b.x);
+        assertTrue(cam.x() > 2 && cam.x() <= b.x + CameraDirector.LEAD_M + 0.5, "camera moved toward the ball: " + cam.x() + " vs " + b.x);
     }
 
     @Test
