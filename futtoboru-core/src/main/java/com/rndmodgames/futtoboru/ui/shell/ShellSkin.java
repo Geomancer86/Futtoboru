@@ -151,6 +151,15 @@ public final class ShellSkin implements Disposable {
     public final LabelStyle smallDangerStyle;
     /** a box around a warning (a damaged save): the danger rim */
     public final Drawable dangerBox;
+    // U-20f: the pieces of the new career wizard
+    /** a selectable card (a season, a country, a club): a thin rim, the accent rim and a wash when checked */
+    public final Button.ButtonStyle cardStyle;
+    /** a chip (a background): a small rimmed button, the accent text and rim when checked */
+    public final VisTextButtonStyle chipStyle;
+    /** a step of a stepper: the current one as a checked tab, the ones not reached yet off (dim) */
+    public final VisTextButtonStyle stepStyle;
+    /** a finished step of a stepper: the text colour (a press goes back to it) */
+    public final VisTextButtonStyle stepDoneStyle;
     /** the thickness of a {@link #divider()} */
     public final float hairline = 1f;
     private final Drawable dotDrawable;
@@ -336,6 +345,10 @@ public final class ShellSkin implements Disposable {
             segmentFrame = null;
             tagFrame = null;
             tagDangerFrame = null;
+            cardStyle = new VisTextButtonStyle(toggle);
+            chipStyle = new VisTextButtonStyle(toggle);
+            stepStyle = new VisTextButtonStyle(toggle);
+            stepDoneStyle = new VisTextButtonStyle(toggle);
         } else {
             segmentStyle = new VisTextButtonStyle();
             segmentStyle.font = font;
@@ -385,6 +398,36 @@ public final class ShellSkin implements Disposable {
             segmentFrame = rimmed(theme.accent, 0f, 0.38f, 1, 1);
             tagFrame = rimmed(theme.accent, 0f, 0.9f, 6, 1);
             tagDangerFrame = rimmed(theme.danger, 0f, 0.9f, 6, 1);
+
+            float rim = Math.max(0.25f, theme.borderAlpha);
+            Button.ButtonStyle cardFace = new Button.ButtonStyle();
+            cardFace.up = rimmed(theme.border, 0f, rim, 16, 12);
+            cardFace.over = rimmed(theme.accent, 0.07f, 0.8f, 16, 12);
+            cardFace.down = rimmed(theme.accent, 0.14f, 0.9f, 16, 12);
+            cardFace.checked = rimmed(theme.accent, 0.10f, 0.9f, 16, 12);
+            cardFace.checkedOver = cardFace.checked;
+            cardFace.disabled = rimmed(theme.border, 0f, rim * 0.5f, 16, 12);
+            cardStyle = cardFace;
+
+            chipStyle = new VisTextButtonStyle();
+            chipStyle.font = font;
+            chipStyle.up = rimmed(theme.border, 0f, rim, 14, 6);
+            chipStyle.over = rimmed(theme.accent, 0.07f, 0.8f, 14, 6);
+            chipStyle.down = rimmed(theme.accent, 0.14f, 0.9f, 14, 6);
+            chipStyle.checked = rimmed(theme.accent, 0.10f, 0.9f, 14, 6);
+            chipStyle.checkedOver = chipStyle.checked;
+            chipStyle.fontColor = text;
+            chipStyle.overFontColor = accent;
+            chipStyle.downFontColor = accent;
+            chipStyle.checkedFontColor = accent;
+            chipStyle.checkedOverFontColor = accent;
+            chipStyle.disabledFontColor = alpha(theme.textDim, 0.5f);
+
+            stepStyle = new VisTextButtonStyle(tabStyle);
+            stepStyle.disabledFontColor = alpha(theme.textDim, 0.5f);
+            stepDoneStyle = new VisTextButtonStyle(stepStyle);
+            stepDoneStyle.fontColor = text;
+            stepDoneStyle.overFontColor = accent;
         }
 
         // dark themes: the picture in the glow colour, dim (dusk); the light theme: a faded sepia print
@@ -585,6 +628,31 @@ public final class ShellSkin implements Disposable {
         return choice;
     }
 
+    /**
+     * U-20f: the steps of a wizard in a row ("1  Season"): {@code current} underlined in the accent, the finished
+     * ones before it in the text colour (a press goes back to one: {@code onPick} gets its index), the ones after it
+     * off.
+     */
+    public ShellChoice stepper(String[] labels, int current, IntConsumer onPick) {
+        ShellChoice choice = new ShellChoice();
+        choice.left();
+        for (int i = 0; i < labels.length; i++) {
+            VisTextButton button = new VisTextButton((i + 1) + "  " + labels[i], i < current ? stepDoneStyle : stepStyle);
+            button.setFocusBorderEnabled(false);
+            button.setDisabled(i > current);
+            choice.add(button).padRight(i < labels.length - 1 ? 28 : 0);
+            choice.addOption(button);
+        }
+        choice.select(current);
+        choice.onPick(onPick);
+        return choice;
+    }
+
+    /** U-20f: a chip (one of a few choices that wrap, a background): checked in the accent */
+    public <T extends TextButton> T chip(T button) {
+        return rank(button, chipStyle);
+    }
+
     /** U-20c: a small badge (AUTO, DAMAGED): the word in capitals in a thin frame, the accent or the danger colour */
     public Table tag(String word, boolean danger) {
         Table tag = new Table();
@@ -692,7 +760,7 @@ public final class ShellSkin implements Disposable {
         Button.ButtonStyle style = button.getStyle();
         return style == buttonStyle || style == buttonFocusStyle || style == primaryStyle || style == primaryFocusStyle
                 || style == quietStyle || style == quietFocusStyle || style == segmentStyle || style == tabStyle
-                || style == dangerStyle;
+                || style == dangerStyle || style == chipStyle || style == stepStyle || style == stepDoneStyle;
     }
 
     /** the focus variant of a style: the focus face as its up face, the hover text colour */

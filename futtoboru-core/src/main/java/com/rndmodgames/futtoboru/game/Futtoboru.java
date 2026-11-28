@@ -1,6 +1,5 @@
 package com.rndmodgames.futtoboru.game;
 
-import java.util.List;
 import java.util.Locale;
 
 import com.badlogic.gdx.Application;
@@ -11,8 +10,6 @@ import com.badlogic.gdx.assets.loaders.I18NBundleLoader;
 import com.badlogic.gdx.utils.I18NBundle;
 import com.kotcrab.vis.ui.VisUI;
 import com.rndmodgames.PreferencesManager;
-import com.rndmodgames.futtoboru.data.Country;
-import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.AuthorityManager;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.ScriptsManager;
@@ -23,10 +20,7 @@ import com.rndmodgames.futtoboru.system.save.SaveSlots;
 import com.rndmodgames.futtoboru.screens.MainGameScreen;
 import com.rndmodgames.futtoboru.screens.MatchEngineDebugScreen;
 import com.rndmodgames.futtoboru.screens.MenuScreen;
-import com.rndmodgames.futtoboru.screens.NewGameOverviewScreen;
-import com.rndmodgames.futtoboru.screens.NewGameSeasonScreen;
-import com.rndmodgames.futtoboru.screens.NewGameSetupScreen;
-import com.rndmodgames.futtoboru.screens.NewManagerScreen;
+import com.rndmodgames.futtoboru.screens.NewCareerScreen;
 import com.rndmodgames.futtoboru.screens.SettingsScreen;
 import com.rndmodgames.futtoboru.screens.SplashScreen;
 import com.rndmodgames.futtoboru.screens.CreditsScreen;
@@ -73,11 +67,8 @@ public class Futtoboru extends Game {
     public static final int MATCH_ENGINE_SCREEN          = 5;
     public static final int CREDITS_SCREEN               = 6;
     
-    // New Game Setup
+    // New career (U-20f: one wizard screen)
     public static final int NEW_GAME_SCREEN             = 10;
-    public static final int NEW_MANAGER_SCREEN          = 11;
-    public static final int NEW_GAME_SETUP_SCREEN       = 12;
-    public static final int NEW_GAME_OVERVIEW_SCREEN    = 13;
     
     // Simulation
     public static final int GAME_SCREEN                 = 100;
@@ -342,11 +333,7 @@ public class Futtoboru extends Game {
             break;
             
         case NEW_GAME_SCREEN:
-            this.setScreen(new NewGameSeasonScreen(this));
-            break;
-            
-        case NEW_MANAGER_SCREEN:
-            this.setScreen(new NewManagerScreen(this));
+            this.setScreen(new NewCareerScreen(this));
             break;
             
         case GAME_ADD_PLAYER_SCREEN:
@@ -387,27 +374,6 @@ public class Futtoboru extends Game {
             
         default:
             // TODO: handle unknown screen
-            break;
-        }
-    }
-    
-    /**
-     * Manages the Active Screen when you need to pass parameters between them
-     *  
-     *  - This will be used to switch back and forth on some screens such as NEW GAME and NEW GAME OVERVIEW
-     *      while keeping track of User Selections (Countries, Leagues, Options, etc).
-     */
-    public void changeScreen(int screen, Season startingSeason, List<Country> selectedCountries) {
-        
-        Log.info(Log.SYSTEM_INIT, "Starting Season: " + startingSeason);
-        
-        switch (screen) {
-        case NEW_GAME_SETUP_SCREEN:
-            this.setScreen(new NewGameSetupScreen(this, startingSeason, selectedCountries));
-            break;
-            
-        case NEW_GAME_OVERVIEW_SCREEN:
-            this.setScreen(new NewGameOverviewScreen(this, startingSeason, selectedCountries));
             break;
         }
     }

@@ -25,7 +25,6 @@ import com.badlogic.gdx.scenes.scene2d.ui.SelectBox;
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.kotcrab.vis.ui.widget.VisTextField;
 import com.badlogic.gdx.utils.I18NBundle;
-import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -37,10 +36,7 @@ import com.rndmodgames.futtoboru.menu.MenuEntries;
 import com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable;
 import com.rndmodgames.futtoboru.screens.MainGameScreen;
 import com.rndmodgames.futtoboru.screens.MenuScreen;
-import com.rndmodgames.futtoboru.screens.NewGameOverviewScreen;
-import com.rndmodgames.futtoboru.screens.NewGameSeasonScreen;
-import com.rndmodgames.futtoboru.screens.NewGameSetupScreen;
-import com.rndmodgames.futtoboru.screens.NewManagerScreen;
+import com.rndmodgames.futtoboru.screens.NewCareerScreen;
 import com.rndmodgames.futtoboru.screens.SettingsScreen;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -234,9 +230,10 @@ public final class PlaythroughTour extends Futtoboru {
         waitFor("main menu", () -> getScreen() instanceof MenuScreen);
         settle();
         click("menu_new_career"); // U-20b: the main menu button
-        waitFor("new game screen", () -> getScreen() instanceof NewGameSeasonScreen);
-        click("create_manager");
-        waitFor("create manager screen", () -> getScreen() instanceof NewManagerScreen);
+        waitFor("new career screen", () -> getScreen() instanceof NewCareerScreen);
+        click("next"); // U-20f: 1 Season -> 2 Manager
+        waitForStep(1);
+        pressNamed("new-manager"); // "+ Create a new manager" (the form is open already without saved managers)
         act("type the manager", () -> {
             List<VisTextField> fields = new ArrayList<>();
             collect(stage().getRoot(), VisTextField.class, fields);
@@ -245,19 +242,15 @@ public final class PlaythroughTour extends Futtoboru {
             type(fields.get(1), "Tour");
             type(fields.get(2), "01/06/1850");
         });
-        click("create_manager");
-        waitFor("back on the new game screen", () -> getScreen() instanceof NewGameSeasonScreen);
-        click("start");
-        waitFor("countries screen", () -> getScreen() instanceof NewGameSetupScreen);
-        click("next");
-        waitFor("new game overview", () -> getScreen() instanceof NewGameOverviewScreen);
-        act("pick Retired Player", () -> {
-            selectProfession(System.getProperty("futtoboru.playthrough.profession", Profession.RETIRED_PLAYER));
-            SelectBox<?> clubs = selectBoxWith(Club.class);
-            expect(clubs == null || clubs.isDisabled() || System.getProperty("futtoboru.playthrough.profession") != null,
-                    "a retired player can pick a club");
-        });
-        click("start_game");
+        click("create_manager"); // saved and selected
+        click("next"); // 2 Manager -> 3 World
+        waitForStep(2);
+        click("next"); // 3 World -> 4 Your start
+        waitForStep(3);
+        selectProfession(System.getProperty("futtoboru.playthrough.profession", Profession.RETIRED_PLAYER));
+        act("no club for a retired player", () -> expect(clubCards() == 0
+                || System.getProperty("futtoboru.playthrough.profession") != null, "a retired player can pick a club"));
+        click("newcareer_start");
         waitFor("in game", () -> getScreen() instanceof MainGameScreen);
         settle();
         act("the created manager", () -> expect("Tour".equals(game().getOwner().getLastname()),
@@ -355,21 +348,12 @@ public final class PlaythroughTour extends Futtoboru {
         click("discard_progress");
         waitFor("main menu", () -> getScreen() instanceof MenuScreen);
         settle();
-        click("menu_new_career"); // U-20b: the main menu button
-        waitFor("new game screen", () -> getScreen() instanceof NewGameSeasonScreen);
-        click("start");
-        waitFor("countries screen", () -> getScreen() instanceof NewGameSetupScreen);
-        click("next");
-        waitFor("new game overview", () -> getScreen() instanceof NewGameOverviewScreen);
-        act("pick Manager at Preston", () -> {
-            selectProfession(Profession.MANAGER);
-            SelectBox<?> clubs = selectBoxWith(Club.class);
-            expect(clubs != null && !clubs.isDisabled() && clubs.getItems().size > 1,
-                    "a manager cannot pick a club (box " + (clubs == null ? "missing" : clubs.getItems().size
-                            + " items, disabled " + clubs.isDisabled()) + ")");
-            selectInBox(Club.class, c -> "preston-north-end".equals(((Club) c).getDataId()));
-        });
-        click("start_game");
+        newCareerToYourStart();
+        selectProfession(Profession.MANAGER);
+        act("clubs for a manager", () -> expect(clubCards() > 1, "a manager cannot pick a club (" + clubCards()
+                + " club cards)"));
+        pressNamed("club:preston-north-end");
+        click("newcareer_start");
         waitFor("in game", () -> getScreen() instanceof MainGameScreen);
         settle();
         act("at Preston", () -> expect(game().getCurrentClub() != null
@@ -391,14 +375,9 @@ public final class PlaythroughTour extends Futtoboru {
         click("discard_progress");
         waitFor("main menu", () -> getScreen() instanceof MenuScreen);
         settle();
-        click("menu_new_career"); // U-20b: the main menu button
-        waitFor("new game screen", () -> getScreen() instanceof NewGameSeasonScreen);
-        click("start");
-        waitFor("countries screen", () -> getScreen() instanceof NewGameSetupScreen);
-        click("next");
-        waitFor("new game overview", () -> getScreen() instanceof NewGameOverviewScreen);
-        act("pick Agent", () -> selectProfession(Profession.AGENT));
-        click("start_game");
+        newCareerToYourStart();
+        selectProfession(Profession.AGENT);
+        click("newcareer_start");
         waitFor("in game", () -> getScreen() instanceof MainGameScreen);
         settle();
         click("my_applications");
@@ -837,8 +816,52 @@ public final class PlaythroughTour extends Futtoboru {
         return true;
     }
 
+    /** U-20f: the background chip of a profession (its name from the bundles) */
     private void selectProfession(String dataId) {
-        selectInBox(Profession.class, p -> ((Profession) p).is(dataId));
+        pressNamed("profession:" + dataId);
+    }
+
+    /** U-20f: main menu New career, then Next through Season, Manager (the newest saved) and World */
+    private void newCareerToYourStart() {
+        click("menu_new_career"); // U-20b: the main menu button
+        waitFor("new career screen", () -> getScreen() instanceof NewCareerScreen);
+        for (int step = 1; step <= 3; step++) {
+            click("next");
+            waitForStep(step);
+        }
+    }
+
+    private void waitForStep(int step) {
+        waitFor("new career step " + (step + 1), () -> getScreen() instanceof NewCareerScreen
+                && ((NewCareerScreen) getScreen()).step() == step && stage().getRoot().findActor("step-" + step) != null);
+    }
+
+    /** the starting club cards on the screen */
+    private int clubCards() {
+        List<Actor> all = new ArrayList<>();
+        collect(stage().getRoot(), Actor.class, all);
+        int cards = 0;
+        for (Actor a : all) {
+            if (a.getName() != null && a.getName().startsWith("club:")) {
+                cards++;
+            }
+        }
+        return cards;
+    }
+
+    /** presses the actor named {@code name} (a card or chip of the New career screen) */
+    private void pressNamed(String name) {
+        step("press " + name, () -> {
+            Actor actor = stage().getRoot().findActor(name);
+            if (actor == null) {
+                problems.add(route + "no \"" + name + "\" on " + screenName());
+                abort();
+                return false;
+            }
+            pressButton(actor);
+            return true;
+        });
+        settle();
     }
 
     // ------------------------------------------------------------------------------------------------ UI input
@@ -927,18 +950,6 @@ public final class PlaythroughTour extends Futtoboru {
             }
         }
         throw new IllegalStateException("no select box item of " + type.getSimpleName() + " to pick on " + screenName());
-    }
-
-    @SuppressWarnings("rawtypes")
-    private SelectBox<?> selectBoxWith(Class<?> type) {
-        List<SelectBox> boxes = new ArrayList<>();
-        collect(stage().getRoot(), SelectBox.class, boxes);
-        for (SelectBox box : boxes) {
-            if (box.getItems().size > 0 && type.isInstance(box.getItems().first())) {
-                return box;
-            }
-        }
-        return null;
     }
 
     /** the last visible button labelled {@code key} (dialogs are added last, so they win) */

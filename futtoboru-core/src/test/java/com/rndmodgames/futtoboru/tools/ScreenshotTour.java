@@ -33,7 +33,6 @@ import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Profession;
-import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.jobs.JobOffer;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
 import com.rndmodgames.futtoboru.dialogs.LoadGameDialog;
@@ -46,7 +45,8 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.menu.MenuEntries;
 import com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable;
 import com.rndmodgames.futtoboru.screens.MainGameScreen;
-import com.rndmodgames.futtoboru.screens.NewGameOverviewScreen;
+import com.rndmodgames.futtoboru.screens.NewCareerScreen;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
@@ -271,13 +271,17 @@ public final class ScreenshotTour extends Futtoboru {
             waitFrames(SETTLE_FRAMES);
             once("settings-" + tab, () -> { });
         }
-        once("new-game-season", () -> {
+        // U-20f: the New career wizard, one step after the other (a step is built on the frame after the call)
+        once("new-career-season", () -> {
             prepareNewGame();
             changeScreen(NEW_GAME_SCREEN);
         });
-        once("new-manager", () -> changeScreen(NEW_MANAGER_SCREEN));
-        once("new-game-setup", () -> changeScreen(NEW_GAME_SETUP_SCREEN, season(), england()));
-        once("new-game-overview", () -> changeScreen(NEW_GAME_OVERVIEW_SCREEN, season(), england()));
+        for (int step = 1; step < 4; step++) {
+            final int index = step;
+            once(null, () -> ((NewCareerScreen) getScreen()).showStep(index));
+            waitFrames(SETTLE_FRAMES);
+            once("new-career-" + new String[] { "season", "manager", "world", "start" }[index], () -> { });
+        }
         once("match-engine-debug", () -> changeScreen(MATCH_ENGINE_DEBUG_SCREEN));
 
         // in game, manager at Preston
@@ -459,11 +463,9 @@ public final class ScreenshotTour extends Futtoboru {
             game.getOwner().setPrimaryProfession(DatabaseLoader.getInstance().getProfessionByDataId(Profession.RETIRED_PLAYER));
             game.getOwner().setCurrentClubId(null);
         }
-        // what NewGameOverviewScreen's Start does after the fixture's part
-        NewGameOverviewScreen overview = new NewGameOverviewScreen(this, season(), england());
-        invoke(overview, "generateAttributesForAllPlayers", game);
-        invoke(overview, "createInitialAttributeSnapshots", game);
-        overview.dispose();
+        // what NewCareerBuilder.start does after the fixture's part
+        NewCareerBuilder.generateAttributesForAllPlayers(this, game);
+        NewCareerBuilder.createInitialAttributeSnapshots(game);
         Message welcome = getGameEngine().getMessageManager().createWelcomeMessage(game.getOwner(),
                 game.getOwner().getPrimaryProfession(), england().get(0), game.getCurrentClub(),
                 game.getGameStartDate());
@@ -646,10 +648,6 @@ public final class ScreenshotTour extends Futtoboru {
             fbo.dispose();
             screen.resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         }
-    }
-
-    private Season season() {
-        return DatabaseLoader.getInstance().getSeasonByDataId("1888-89");
     }
 
     private List<Country> england() {

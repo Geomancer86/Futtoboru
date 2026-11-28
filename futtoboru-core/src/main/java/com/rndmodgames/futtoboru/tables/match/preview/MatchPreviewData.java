@@ -106,7 +106,7 @@ public final class MatchPreviewData {
             return null;
         }
         int start = date.getMonthValue() >= 7 ? date.getYear() : date.getYear() - 1;
-        return start + "-" + String.format("%02d", (start + 1) % 100);
+        return com.rndmodgames.futtoboru.data.Season.label(start); // "1899-00": two digits, no machine locale
     }
 
     /** Asset path of the club's kit sheet for the date's season, or null for a club without a data id. */
