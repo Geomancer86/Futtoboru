@@ -103,7 +103,7 @@ class GameFormatTest {
     @Test
     void spanishLatinAmerica() {
         load("sp_LA");
-        assertEquals("13 oct. 1888", GameFormat.mediumDate(SATURDAY));
+        assertEquals("13 oct 1888", GameFormat.mediumDate(SATURDAY));
         assertEquals("sábado 13 de octubre de 1888", GameFormat.longDate(SATURDAY));
         assertEquals("11.0", GameFormat.decimal(11.0, 1));
     }
@@ -125,7 +125,9 @@ class GameFormatTest {
                     GameFormat.TIME, GameFormat.CLOCK, "schedule_date_pattern", "schedule_day_pattern")) {
                 String pattern = LanguageModLoader.baseBundle.get(key);
                 assertDoesNotThrow(() -> DateTimeFormatter.ofPattern(pattern), language + " " + key + "=" + pattern);
-                assertEquals(DateTimeFormatter.ofPattern(pattern, GameFormat.locale()).format(SATURDAY),
+                // S-03: Latin American Spanish takes Spain's month/day names (es-419 abbreviations differ by JDK)
+                java.util.Locale names = language.equals("sp_LA") ? GameFormat.localeOf("sp_SP") : GameFormat.locale();
+                assertEquals(DateTimeFormatter.ofPattern(pattern, names).format(SATURDAY),
                         GameFormat.date(SATURDAY, key), language + " " + key);
             }
         }

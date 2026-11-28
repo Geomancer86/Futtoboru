@@ -115,7 +115,10 @@ public final class GameFormat {
     }
 
     private static DateTimeFormatter ofPattern(String pattern, Locale in) {
-        return FORMATTERS.computeIfAbsent(in.toLanguageTag() + "|" + pattern, k -> DateTimeFormatter.ofPattern(pattern, in));
+        // month and day names: es-419 abbreviations differ between JDK/CLDR builds ("oct." or "oct"), so Latin America
+        // takes Spain's names (the full names are the same); numbers keep the real locale (decimal point)
+        Locale names = in.equals(SPANISH_LATIN_AMERICA) ? SPANISH_SPAIN : in;
+        return FORMATTERS.computeIfAbsent(in.toLanguageTag() + "|" + pattern, k -> DateTimeFormatter.ofPattern(pattern, names));
     }
 
     /** {@code value} (a date or date-time) with the bundle pattern {@code patternKey}; "" for null. */

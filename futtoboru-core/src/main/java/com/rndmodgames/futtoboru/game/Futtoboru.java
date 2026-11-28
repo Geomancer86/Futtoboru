@@ -212,9 +212,9 @@ public class Futtoboru extends Game {
     @Override
     public void render() {
         if (showErrorScreen) {
-            crashGuard.run(super::render, this::crashed);
+            crashGuard.run(this::renderFrame, this::crashed);
         } else {
-            super.render();
+            renderFrame();
         }
     }
 
@@ -539,8 +539,8 @@ public class Futtoboru extends Game {
         }
     }
 
-    @Override
-    public void render() {
+    /** U-20: the screen, then the fade veil over it (run inside the L-01 crash guard) */
+    private void renderFrame() {
         super.render();
         drawFade();
     }

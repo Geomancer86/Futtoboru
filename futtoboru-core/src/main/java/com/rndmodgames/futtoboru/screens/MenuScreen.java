@@ -31,10 +31,8 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.ArchiveLine;
 import com.rndmodgames.futtoboru.history.HistoryFacts;
 import com.rndmodgames.futtoboru.system.BuildInfo;
-import com.rndmodgames.futtoboru.system.CrashReport;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
-import com.rndmodgames.futtoboru.system.LogFile;
 import com.rndmodgames.futtoboru.system.save.SaveSlots;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
@@ -219,6 +217,18 @@ public class MenuScreen implements Screen {
         // group 3: Quit to desktop (asks first)
         column.add(item(skin.quiet(new VisTextButton(text("menu_quit"))), this::confirmQuit)).width(width).row();
 
+        // L-01: a crash file from an earlier session is announced once (kept through the U-20 rework)
+        java.io.File crashFolder = com.rndmodgames.futtoboru.system.LogFile.folder();
+        java.io.File crash = com.rndmodgames.futtoboru.system.CrashReport.pending(crashFolder);
+        if (crash != null) {
+            com.kotcrab.vis.ui.widget.VisLabel crashLabel = new com.kotcrab.vis.ui.widget.VisLabel(
+                    text("last_session_crashed").replace("{0}", crash.getAbsolutePath()));
+            crashLabel.setWrap(true);
+            crashLabel.setColor(UiTheme.color("text.secondary"));
+            column.add(crashLabel).width(width).padTop(UiTheme.space("sm")).row();
+            com.rndmodgames.futtoboru.system.CrashReport.markSeen(crashFolder, crash);
+        }
+
         return column;
     }
 
@@ -313,17 +323,6 @@ public class MenuScreen implements Screen {
             line.setWrap(true);
             from.add(line).width(UiTheme.size("menu.card.w")).row();
             column.add(from).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs")).row();
-        }
-
-        // L-01: a crash file from an earlier session is announced once
-        java.io.File crashFolder = LogFile.folder();
-        java.io.File crash = CrashReport.pending(crashFolder);
-        if (crash != null) {
-            Label crashLabel = new Label(LanguageModLoader.getValue("last_session_crashed").replace("{0}", crash.getAbsolutePath()),
-                    skin.smallDimStyle);
-            crashLabel.setWrap(true);
-            column.add(crashLabel).width(UiTheme.size("menu.card.w")).padTop(UiTheme.space("lg")).row();
-            CrashReport.markSeen(crashFolder, crash);
         }
 
         return column;

@@ -215,9 +215,7 @@ class UiThemeTest {
             "com/rndmodgames/futtoboru/ui/shell/ShellTheme.java", "the shell theme token accessor",
             "com/rndmodgames/futtoboru/ui/shell/ShellSkin.java", "the shell rasteriser: tokens into drawables",
             // U-20h: the semantic colours per shell theme (base hues, contrast maths)
-            "com/rndmodgames/futtoboru/ui/shell/ThemeTokens.java", "the semantic colours per shell theme",
-            // L-01: the crash screen draws without the theme (it may come before ui/theme.json is read)
-            "com/rndmodgames/futtoboru/screens/ErrorScreen.java", "the crash screen: no theme needed");
+            "com/rndmodgames/futtoboru/ui/shell/ThemeTokens.java", "the semantic colours per shell theme");
 
     /** Literal patterns the UI must take from {@code UiTheme} instead (docs/design/UI_AUDIT.md 2.6). */
     static final java.util.Map<String, Pattern> STYLE_LITERALS = java.util.Map.of(
