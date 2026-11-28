@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.tables.finances;
 
 import java.math.BigDecimal;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
+import com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.finances.Budget;
 import java.time.LocalDateTime;
@@ -153,6 +154,14 @@ public class FinancesScreenTable extends VisTable {
         matchIncomeTotalTable.add(new VisLabel("")).width(UiTheme.size("col.value")); // Empty for match count
         this.add(matchIncomeTotalTable).colspan(4).pad(UiTheme.space("xxs")).row();
         
+        // G-13: friendly guarantees, season and month
+        LocalDateTime monthStart = currentGame.getGameDate().toLocalDate().withDayOfMonth(1).atStartOfDay();
+        this.addSeparator().colspan(4).pad(UiTheme.space("xxs")).row();
+        guaranteeRow("finances_guarantees_received", FriendlyGuarantee.received(club, getCurrentSeasonStart()),
+                FriendlyGuarantee.received(club, monthStart), "state.positive");
+        guaranteeRow("finances_guarantees_paid", FriendlyGuarantee.paid(club, getCurrentSeasonStart()),
+                FriendlyGuarantee.paid(club, monthStart), "state.negative");
+
         // Total Income
         BigDecimal totalIncome = club.getSeasonIncome();
         this.addSeparator().colspan(2).pad(UiTheme.space("xxs")).row();
@@ -305,6 +314,23 @@ public class FinancesScreenTable extends VisTable {
         this.add(rowTable).colspan(2).pad(UiTheme.space("xxs")).row();
     }
     
+    /** G-13: one guarantee row: label, season amount, month amount. */
+    private void guaranteeRow(String key, BigDecimal season, BigDecimal month, String colorToken) {
+        VisTable row = new VisTable(true);
+        row.add(new VisLabel(LanguageModLoader.getValue(key))).width(UiTheme.size("col.label"));
+        VisLabel seasonLabel = new VisLabel(Money.format(season));
+        VisLabel monthLabel = new VisLabel(LanguageModLoader.format("finances_guarantees_month", Money.format(month)));
+        if (season.signum() != 0) {
+            seasonLabel.setColor(UiTheme.color(colorToken));
+        }
+        if (month.signum() != 0) {
+            monthLabel.setColor(UiTheme.color(colorToken));
+        }
+        row.add(seasonLabel).width(UiTheme.size("col.long"));
+        row.add(monthLabel).width(UiTheme.size("col.long"));
+        this.add(row).colspan(4).pad(UiTheme.space("xxs")).row();
+    }
+
     /**
      * Calculate total match day income for current season
      */

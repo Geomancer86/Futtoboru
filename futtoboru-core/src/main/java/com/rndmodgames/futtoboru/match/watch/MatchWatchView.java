@@ -186,8 +186,8 @@ public final class MatchWatchView {
                         : LanguageModLoader.getValue(p.getPosition().labelKey());
             }
         });
-        if (!session.readOnly()) { // F-16 (D31): the other club's manager gives his own half-time talk
-            live.autoTalks(managerSide == Team.HOME ? Team.AWAY : Team.HOME);
+        if (!session.readOnly()) { // F-16 (D31): both sides get the AI talk unless the manager picks
+            live.autoTalks(Team.HOME, Team.AWAY); // the manager's own pick, ordered later at the break, overrides his assistant's
         }
         if (session.readOnly()) { // F-07: a match shown again keeps its saved orders; none can be given
             for (VisTextButton b : ordersButtons) {

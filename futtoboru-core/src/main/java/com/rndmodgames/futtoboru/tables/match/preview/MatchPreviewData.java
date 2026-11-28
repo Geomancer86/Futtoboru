@@ -106,7 +106,8 @@ public final class MatchPreviewData {
             return null;
         }
         int start = date.getMonthValue() >= 7 ? date.getYear() : date.getYear() - 1;
-        return start + "-" + String.format("%02d", (start + 1) % 100);
+        int next = (start + 1) % 100;
+        return start + "-" + (next < 10 ? "0" : "") + next;
     }
 
     /** Asset path of the club's kit sheet for the date's season, or null for a club without a data id. */

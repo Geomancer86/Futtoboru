@@ -23,6 +23,8 @@ import java.util.concurrent.ConcurrentHashMap;
  */
 public final class GameFormat {
 
+    /** Month and year, "October 1888" (F-15 calendar title). */
+    public static final String MONTH = "date_month_pattern";
     /** Numeric date, "10/13/1888" (US) or "13/10/1888". */
     public static final String NUMERIC = "date_numeric_pattern";
     /** Date with a short month name, "Oct 13, 1888" (US), "13 Oct 1888", "13 oct 1888". */
@@ -39,6 +41,7 @@ public final class GameFormat {
     /** Built-in patterns when a bundle lacks a key or holds a bad pattern (English US, like the label fallback). */
     private static final Map<String, String> FALLBACK = Map.of(
             NUMERIC, "MM/dd/yyyy",
+            MONTH, "MMMM yyyy",
             MEDIUM, "MMM d, yyyy",
             LONG, "EEEE, MMMM d, yyyy",
             WEEKDAY, "EEE, MMM d, yyyy",

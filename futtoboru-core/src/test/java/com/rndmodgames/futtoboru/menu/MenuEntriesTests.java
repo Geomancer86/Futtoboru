@@ -24,7 +24,7 @@ class MenuEntriesTests {
     @Test
     void managerMenu() {
         assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.MAIN_SQUAD,
-                GameScreenId.SCHEDULE, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
+                GameScreenId.SCHEDULE, GameScreenId.CALENDAR, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
                 GameScreenId.HISTORY, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
                 GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.CANDIDATES,
                 GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY),

@@ -740,6 +740,12 @@ public class DatabaseLoader {
             e.setSubscriptions(r.decimal("subscriptions"));
             e.setOverheads(r.decimal("overheads").doubleValue());
             e.setFriendlyChance(r.decimal("friendlyChance").doubleValue());
+            if (r.has("friendlyGuarantee")) {
+                e.setFriendlyGuarantee(r.decimal("friendlyGuarantee").doubleValue());
+            }
+            if (r.has("friendlyGateShare")) {
+                e.setFriendlyGateShare(r.decimal("friendlyGateShare").doubleValue());
+            }
             e.setConfidence(r.str("confidence"));
             out.add(e);
         }

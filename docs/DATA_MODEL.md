@@ -177,6 +177,7 @@ the ground's), `friendlyChance` (an AI club with a free Saturday Sep-Apr seeks a
 pounds a year, booked weekly with the week's expenses as income); `confidence`, `sources`, `notes`. Sourced: League
 admission 4d (Burnley 1888-89; Bolton 3d/6d); the rest is `placeholder` (D30). A later season without the file uses
 the latest earlier one. No ids. Errors: negative money or admission, a share outside 0-1, two records of one standing.
+Optional (G-13, visitors of a friendly, estimates): `friendlyGuarantee` (shillings, 60/20/10 by the visitors' standing) and `friendlyGateShare` (0-1, 0.5): the home club pays the visitors the larger of the two.
 Saves: `ClubExpenses.subscriptions` is optional (no `saveVersion` bump).
 ## History facts and texts (H-05, D30)
 Approved shape of `docs/design/HISTORY_DATA_PROPOSAL.md`; the research is in `docs/data/history/`. Nothing here is

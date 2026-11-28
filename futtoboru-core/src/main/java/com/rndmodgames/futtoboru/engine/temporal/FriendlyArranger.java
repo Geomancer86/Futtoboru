@@ -52,6 +52,9 @@ public class FriendlyArranger {
     public static final String MESSAGE_ACCEPTED = "FRIENDLY_ACCEPTED";
     public static final String MESSAGE_DECLINED = "FRIENDLY_DECLINED";
     public static final String MESSAGE_CANCELLED = "FRIENDLY_CANCELLED";
+    /** G-13: an AI club invites the manager's club (actionData = match id); answered from the inbox. */
+    public static final String MESSAGE_INVITATION = "FRIENDLY_INVITATION";
+    public static final String MESSAGE_LAPSED = "FRIENDLY_LAPSED";
 
     /** Why a friendly cannot be proposed (shown on the arrange form) or was declined (sent by letter). */
     public enum Reason {
@@ -158,6 +161,105 @@ public class FriendlyArranger {
         return match;
     }
 
+    /** G-13: an invitation from an AI club to the manager's club waits for the manager's answer. */
+    private boolean awaitsManager(Club proposer, Club opponent) {
+        Club current = game().getCurrentClub();
+        return current != null && current.getId() != null && opponent != null
+                && current.getId().equals(opponent.getId()) && !current.getId().equals(proposer.getId());
+    }
+
+    /** G-13: true while the invitation {@code matchId} to the manager's club can still be answered. */
+    public boolean isOpenInvitation(Long matchId) {
+        return matchId != null && proposerOf(matchId) != null;
+    }
+
+    private Club proposerOf(Long matchId) {
+        if (game() == null || matchId == null) {
+            return null;
+        }
+        for (Club club : game().getAllClubs()) {
+            if (club == null || club.getProposedMatches() == null) {
+                continue;
+            }
+            for (Match m : club.getProposedMatches()) {
+                if (m != null && matchId.equals(m.getId())) {
+                    return club;
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * G-13: the manager answers an AI club's invitation from the inbox. Accepting fixes the friendly (through the
+     * same scheduled lists as any friendly) unless one of the clubs now has a match that day or the day has come;
+     * declining just drops it.
+     *
+     * @return {@link Reason#NONE} when the answer was taken (accepted and fixed, or declined); otherwise why the
+     *         friendly could not be fixed ({@link Reason#TOO_LATE} also when the invitation is no longer open)
+     */
+    public Reason answerInvitation(Long matchId, boolean accept) {
+        Club proposer = proposerOf(matchId);
+        Club manager = game() != null ? game().getCurrentClub() : null;
+        if (proposer == null || manager == null) {
+            return Reason.TOO_LATE;
+        }
+        Match match = null;
+        for (Match m : proposer.getProposedMatches()) {
+            if (m != null && matchId.equals(m.getId())) {
+                match = m;
+            }
+        }
+        proposer.getProposedMatches().remove(match);
+        match.setIsProposed(false);
+        if (!accept) {
+            Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", manager.getName() + " decline the invitation of "
+                    + proposer.getName() + " for " + match.getMatchDateTime());
+            return Reason.NONE;
+        }
+        LocalDate today = game().getGameDate().toLocalDate();
+        LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        Reason reason = Reason.NONE;
+        if (day == null || !day.isAfter(today)) {
+            reason = Reason.TOO_LATE;
+        } else if (hasMatchOn(manager, day, match)) {
+            reason = Reason.OWN_ENGAGED;
+        } else if (hasMatchOn(proposer, day, match)) {
+            reason = Reason.ENGAGED;
+        }
+        if (reason != Reason.NONE) {
+            return reason;
+        }
+        match.setIsAccepted(true);
+        proposer.getScheduledMatches().add(match);
+        manager.getScheduledMatches().add(match);
+        Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", manager.getName() + " accept the invitation of "
+                + proposer.getName() + " for " + day);
+        return Reason.NONE;
+    }
+
+    /** G-13: the letter inviting the manager's club ({@code to}) to a friendly with {@code from}. */
+    private void invitationLetter(Match match, Club from, Club to) {
+        MessageManager messages = app.getGameEngine() != null ? app.getGameEngine().getMessageManager() : null;
+        if (messages == null) {
+            return;
+        }
+        String date = formatDate(match.getMatchDateTime());
+        boolean away = !to.getId().equals(match.getHomeClubId());
+        String ground = LanguageModLoader.getValue(away ? "friendly_letter_away" : "friendly_letter_home");
+        Message message = new Message();
+        message.setCategory(MessageCategory.MATCH);
+        message.setMessageType(MESSAGE_INVITATION);
+        message.setPriority(MessagePriority.NORMAL);
+        message.setActionData(match.getId());
+        message.setTitle(fill(LanguageModLoader.getValue("friendly_invitation_title"), from.getName(), date));
+        message.setPlainTextMessage(fill(LanguageModLoader.getValue("friendly_invitation_body"), from.getName(), date,
+                ground));
+        message.setIsRead(false);
+        message.setIsDeleted(false);
+        messages.deliverMessage(message);
+    }
+
     /**
      * The other club answers each invitation of {@code club} posted before today.
      *
@@ -177,8 +279,20 @@ public class FriendlyArranger {
             if (match.getProposeDateTime() != null && !match.getProposeDateTime().toLocalDate().isBefore(today)) {
                 continue; // the letter is still in the post
             }
-            club.getProposedMatches().remove(match);
             Club opponent = game().getClubById(otherClubId(match, club));
+            if (opponent != null && awaitsManager(club, opponent)) {
+                // G-13: the manager answers from the inbox; still unanswered two days before the match, it lapses
+                LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+                if (day != null && day.isAfter(today.plusDays(MIN_NOTICE_DAYS))) {
+                    continue;
+                }
+                club.getProposedMatches().remove(match);
+                match.setIsProposed(false);
+                answers.put(match.getId(), Reason.TOO_LATE);
+                letter(opponent, MESSAGE_LAPSED, "friendly_lapsed_title", "friendly_lapsed_body", match, club, null);
+                continue;
+            }
+            club.getProposedMatches().remove(match);
             if (opponent == null) {
                 Log.warn(Log.ENGINE_SCHEDULING, "FriendlyArranger: dropping friendly " + match.getId()
                         + ", opponent not found");
@@ -247,6 +361,7 @@ public class FriendlyArranger {
             }
         }
         java.util.Collections.shuffle(seekers, random.asRandom());
+        invitePlayer(player, seekers, day, Futtoboru.randomOf(app).fork("ai-invitations:" + day));
         while (seekers.size() >= 2) {
             Club own = seekers.remove(0);
             int pick = 0;
@@ -277,6 +392,54 @@ public class FriendlyArranger {
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", fixed.size() + " AI friendlies fixed for " + day);
         }
         return fixed;
+    }
+
+    /**
+     * G-13: the first seeker in the shuffled order writes to the manager's club instead of pairing with an AI club,
+     * when the manager has nothing fixed or invited for {@code day} and the manager's standing's
+     * {@code friendlyChance} says a club writes. The invitation waits in the proposer's proposed list, with a letter
+     * in the inbox ({@link #answerInvitation}); it lapses two days before the match.
+     */
+    private void invitePlayer(Club player, List<Club> seekers, LocalDate day, RandomSource random) {
+        if (player == null || player.getId() == null || seekers.isEmpty() || hasMatchOn(player, day, null)
+                || hasProposalOn(player, day) || proposalToOn(player, day)) {
+            return;
+        }
+        double chance = com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(game(), player, day)
+                .getFriendlyChance();
+        if (random.nextDouble() >= chance) {
+            return;
+        }
+        Club from = seekers.remove(0);
+        boolean atHome = random.nextBoolean();
+        Match match = new Match();
+        match.setId(game().getIdAllocator().nextId());
+        match.setMatchType(Match.FRIENDLY_MATCH);
+        match.setHomeClubId(atHome ? from.getId() : player.getId());
+        match.setAwayClubId(atHome ? player.getId() : from.getId());
+        match.setProposeDateTime(game().getGameDate());
+        match.setMatchDateTime(day.atTime(KICK_OFF_HOUR, 0));
+        match.setIsProposed(true);
+        match.setIsAccepted(false);
+        from.getProposedMatches().add(match);
+        Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", from.getName() + " invite " + player.getName()
+                + " to a friendly on " + day);
+        invitationLetter(match, from, player);
+    }
+
+    /** True when an AI club's invitation to {@code club} for {@code day} is still unanswered. */
+    private boolean proposalToOn(Club club, LocalDate day) {
+        for (Club other : game().getAllClubs()) {
+            if (other == null || other.getProposedMatches() == null || other == club) {
+                continue;
+            }
+            for (Match m : other.getProposedMatches()) {
+                if (m != null && sameDay(m, day) && club.getId().equals(otherClubId(m, other))) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 
     private static boolean hasProposalOn(Club club, LocalDate day) {
