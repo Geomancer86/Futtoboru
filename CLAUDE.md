@@ -6,6 +6,37 @@ Futtoboru is a football manager that starts with the 1888-89 Football League.
 Java 17, Maven (`futtoboru-core`, `futtoboru-desktop`), libGDX 1.12 + VisUI.
 Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, see `docs/DATA_MODEL.md`).
 
+## Now (D38, producer 2026-11-28): UI and game-breaking bugs, nothing else
+1. **Game-breaking bugs** first: anything that crashes, blocks New Game → pick a club → play a match → next match, or loses a save.
+2. **The new UI** (U-20 menus/new-career wizard and its follow-ups): the old UI is unplayable, so every screen the player
+   touches gets the new look and works with the mouse at 1280×720.
+3. **The match engine is done for now.** No work on `match/ecs/**`, calibration (CAL-*), E-* items or the viewer, except a
+   crash fix. The game plays on the instant result (`MatchSimulator`), which is good enough.
+If an item is not 1 or 2, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
+
+## Tests: the whole rule (D38; one statement, BUILD.md "The gate" says the same)
+Never run again what already ran on the same commit. Tests check the code you wrote, not the whole game.
+1. **While coding:** write small unit tests for the new logic and run only those by name:
+   `./mvnw -B -q -pl futtoboru-core -Dtest='MyNewTests' -Dsurefire.failIfNoSpecifiedTests=false test`
+   (or `tools/test-changed.ps1`). Pure UI layout with no logic needs no new test.
+2. **Once, before you push:** your tests plus the four guards in one run (seconds):
+   `-Dtest='MyNewTests,UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest'`.
+   Data change: also `python tools/data/validate.py` and `python -m pytest tools/data`. Docs-only: nothing.
+3. **Push and stop.** No `./mvnw verify` (that is ~600 tests), no `tools/test_level.py --run`, no `-Pslow/-Pfull/smoke`,
+   no season/soak/bot runs, no UI playthrough, no launching the game, no re-test after merging develop, no waiting on Jenkins.
+   To build a jar: `./mvnw -B -DskipTests package`.
+4. **PM merges at once, no tests.** If the merge had a code conflict, run step 2's guards on the merged tree, nothing more.
+   After each merge batch, glance once at the latest "Futtoboru DEV" develop build (one API call, never wait): red →
+   start a fix lane now (D31).
+5. **Long tests** (full, smoke, `PlaythroughIT`, soak) run only on Jenkins, unattended, and once before a 0.x.0 release.
+Push features even if a small bug slips; it gets fixed when found.
+
+## Briefing a lane (PM)
+The lane reads this file by itself: never paste rules into a brief. A brief is at most 15 lines: item id and goal, the
+screens/files in scope, what "done" looks like for the player, the branch name, "report one line when pushed".
+Sub-agents run on Sonnet by default (`.claude/settings.json`); pass `model: "opus"` only for hard bugs, saves or
+determinism. One lane per item, one worktree per lane; no lane over ~45 minutes: split the item instead.
+
 ## Before you start
 1. `git fetch origin` and read `docs/BOARD.md` (claims, locks, ready) and the other machine's log in `docs/log/`: what it claimed, merged or left half-done.
 2. Claim your item in `docs/BOARD.md` (the machine's PM does it; commit + push to develop) before writing code. Lanes never edit BOARD or the logs; they report to their PM (D33, R-FUT-5).
@@ -13,11 +44,9 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
 
 ## Git rules (both machines are equals, decision D8)
 - One item = one branch from `origin/develop`: `ws/<item>` on WORKSTATION, `b3/<item>` on BOOK3PRO.
-- Tests (producer 2026-11-28: build features, don't over-test): write small unit tests for the NEW code you add and run only those (`tools/test-changed.ps1` or `-Dtest=...`). No local gates, no full suites, no season/soak runs, no UI playthrough per change. The PM merges without waiting. Gate (D36-1, three nets): a merge needs the fast tier; Jenkins runs one unattended daily verdict (full + smoke + playthrough + soak) that moves `green/develop`; a 0.x.0 release also needs the hand-played script. A red daily verdict is fixed first (D31). Push features even if a few easy bugs slip; fix them when found.
-- Every heavy Maven run goes through `python tools/suite_lock.py run -- <command>` (`FUTTOBORU_SUITE_SLOTS` concurrent runs per machine: WORKSTATION 4, default 1; it waits
-  inside and expires by itself): never your own wait loop. Long builds in the background. Push only green.
-- **Never run the UI playthrough or launch the game on the WORKSTATION desktop** (it pops a window while the producer works): `PlaythroughIT` runs on Jenkins (EXECUTOR_BACKUP, xvfb) for every develop commit and nightly; for a branch that touches screens/flow, trigger the "Futtoboru DEV" job with `BUILD_BRANCH=<branch>` and `TEST_TIER=smoke`. Passed on Jenkins = merge, no re-run.
-- A test class over 2 s gets `@Tag("slow")`; `python tools/test_tiers.py` fails on an untagged class over 5 s.
+- Tests: the section "Tests: the whole rule" above is all of it. Never your own wait loop on a build.
+- **Never run the UI playthrough or launch the game on the WORKSTATION desktop** (it pops a window while the producer works). Show the producer a build only when they ask.
+- A new test class over 2 s gets `@Tag("slow")`.
 - Each machine merges its own green branches into `develop` (no waiting on the other machine).
 - Never force-push. Never rewrite `develop` or `main`. `main` only gets tagged releases (fast-forward from a green `develop`); agents may do them (D25).
 - Parallel agents on one machine: one `git worktree` per item; never work in another session's worktree.
@@ -39,8 +68,8 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
 - Game data is JSON in `futtoboru-core/src/main/resources/gamedata/` (`docs/DATA_MODEL.md`): stable string ids that never change (renames via `aliases.json` + rename log), a source per record. Run `python tools/data/validate.py` and `python -m pytest tools/data` on every data change.
 - A new data record gets its runtime number with `python tools/data/assign_ids.py`; `ids.json` is append-only (never
   edit or delete a number; a removed record goes to `retired`).
-- Match results come from the instant result (`MatchSimulator`) until the ECS engine (D20) passes calibration; then
-  the engine replaces it behind `MatchResultRecorder` (D30). Gameplay lanes never wait for the engine. Unresearched
+- Match results come from the instant result (`MatchSimulator`); the ECS engine (D20) stays opt-in and frozen (D38).
+  Gameplay lanes never wait for the engine. Unresearched
   gameplay data may be `placeholder` (listed for review) so research never blocks a lane (D30).
 - Real historical results/fixtures (`docs/data/results_*.csv`, later `seasons/*/results.json`) are reference data (D17):
   engine calibration in test code, and history for seasons before the start season. Game code must never read them

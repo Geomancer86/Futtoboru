@@ -9,7 +9,7 @@
 ## Build and run
 ```
 ./mvnw -B -DskipTests package       # fast build (PowerShell/cmd: .\mvnw.cmd ...)
-./mvnw -B verify                    # build + fast tier tests (see "Test tiers"; the gate is tools/test_level.py)
+./mvnw -B verify                    # ~600 tests: Jenkins and releases only, never per change (see "The gate")
 java -jar futtoboru-desktop/target/futtoboru-desktop-0.6.0-SNAPSHOT-jar-with-dependencies.jar
 ```
 Scripts at the repo root, each in a Windows `.bat` and a POSIX `.sh` version (Linux, Git Bash, WSL):
@@ -74,13 +74,12 @@ git switch develop ; git pull --ff-only ; git merge --no-ff b3/<item> ; python t
 Never force-push. If `git push origin develop` is rejected, merge origin/develop and run the gate again (it only
 runs what the merge brought).
 
-## The gate: three nets (D36-1)
-This is the one statement of the gate rule; other docs link here.
-1. **A merge needs the fast tier** (D35): while coding `tools/test-changed`, once before the merge `python tools/test_level.py --run`. No slow classes, bot seasons or `-Pfull` on the laptop before a merge.
-2. **One unattended verdict a day on Jenkins** (xvfb on `EXECUTOR_BACKUP`): full + smoke + playthrough + soak. A green verdict moves `green/develop` and archives `playable-latest`. A red verdict is fixed first (D31). E-06 (the physics engine as default) needs **seven consecutive green daily verdicts**.
-3. **A 0.x.0 release also needs the hand-played script** [PLAYTEST.md](PLAYTEST.md) (four sittings, reports in `docs/playtests/`). Alphas are free; a 0.x.0 tag means played.
-
-**State today:** nets 1 and 3 work. Net 2 is **not yet** what the `Jenkinsfile` does: it runs the fast tier per develop commit and has no nightly (the nightly was removed on 2026-11-28; slow tests ran only before a release). Changing the `Jenkinsfile` to the daily verdict is **GATE-01** (INF-03 is the verdict itself), still to do. Until then a release runs `-Pfull,smoke` once (D35). Off the home network, when Jenkins is out of reach, the laptop runs the slow tier once per merge train and releases come only from `green/develop`.
+## The gate (D38, replaces D35 and D36-1 net 1)
+This is the one statement of the gate rule; CLAUDE.md "Tests: the whole rule" says the same.
+1. **While coding:** only the tests for the code you wrote, by name (`-Dtest=...` on `futtoboru-core`, or `tools/test-changed`).
+2. **Once before push:** your tests + `UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest` in one `-Dtest` run; data changes also `tools/data/validate.py` + `pytest tools/data`; docs nothing.
+3. **No local fast tier** (`./mvnw verify`, `tools/test_level.py --run`), no slow/full/smoke/soak, no playthrough on the desktop, no re-test after merging develop. The PM merges at once (guards only after a code conflict) and checks the latest Jenkins develop build once per batch; red is fixed first (D31).
+4. **Jenkins** runs the fast tier on every develop commit, unattended; nobody waits for it. Full + smoke + `PlaythroughIT` + soak run once before a 0.x.0 release (and in a daily verdict once GATE-01 lands), plus the hand-played script [PLAYTEST.md](PLAYTEST.md) for a 0.x.0 tag.
 
 ## Test tiers (T-01, D27: DarkBlade's cycle, from Gradle to Maven)
 | Tier | Command | What |

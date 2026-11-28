@@ -6,7 +6,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| CAL-01 retune ECS to the E-20 bands after E-23 + F-16 (4.21 goals/game, edge of 4.45±0.25) | WORKSTATION | `ws/CAL-01-ecs-goals` | 2026-11-28 |
+| ~~CAL-01 retune ECS~~ **parked by D38** (engine frozen): WIP commit on the branch and stop | WORKSTATION | `ws/CAL-01-ecs-goals` | 2026-11-28 |
 | REL-0.6 pre-release long pass on Jenkins (DEV smoke + playthrough, Soak) — PM | WORKSTATION | `—` | 2026-11-28 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
@@ -14,7 +14,12 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|
 | WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
 
-## Ready to take (2026-11-28, PM refresh after D33 lanes)
+## Priority (D38, 2026-11-28): only these two, in this order, on both machines
+1. **Game-breaking bugs**: crash, stuck screen, can't start/pick a club/play the next match, lost save. Merge `ws/S-03-fast-fixes` if green.
+2. **New UI**: finish and merge U-20 (`ws/U-20-menus`), then bring every in-game screen the player uses to the U-20 look (squad, inbox, fixtures/table, match day, jobs, settings), one screen per lane.
+Frozen: `match/ecs/**`, CAL-*, E-* (incl. E-21n, E-19, E-22, E-06), viewer. Everything listed below is on hold unless it is a bug or UI.
+
+## Ready to take (2026-11-28, PM refresh after D33 lanes; on hold except bugs/UI, D38)
 Done since DOC-01 (do not take): E-15, E-16b, E-17a, E-17, E-18, E-19a, E-20, E-20b, E-20c, E-DET, E-21f, E-21g, G-10, G-11, G-12, H-05, H-06, INF-01, INF-02, U-13, Q-01 (WORKSTATION). Front-end menus + new-career wizard: U-20 (WORKSTATION, other session, `ws/U-20-menus`).
 
 **Short term (WORKSTATION, claimed below):** Q-02 "Continue to next match/event" (no 140 clicks before the first match) · D-02 data leftovers (4 placeholder League positions, copied cup rosters review) · E-21j instant goal replay in the watch screen (D24 view buffer).
