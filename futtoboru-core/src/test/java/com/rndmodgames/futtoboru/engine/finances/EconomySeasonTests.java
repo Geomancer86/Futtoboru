@@ -188,6 +188,8 @@ class EconomySeasonTests extends BaseTest {
         BigDecimal weekTotals = BigDecimal.ZERO;
         /** S-02: one-off income (retaining fees repaid, R-07) */
         BigDecimal otherIncome = BigDecimal.ZERO;
+        /** G-13: friendly guarantees received minus paid (booked on the balance, not in the gates or the weeks) */
+        BigDecimal guarantees = BigDecimal.ZERO;
         Map<String, BigDecimal> expense = new LinkedHashMap<>();
 
         BigDecimal change() {
@@ -195,7 +197,7 @@ class EconomySeasonTests extends BaseTest {
         }
 
         BigDecimal income() {
-            return gates.add(subscriptions).add(prizes).add(otherIncome);
+            return gates.add(subscriptions).add(prizes).add(otherIncome).add(guarantees);
         }
 
         BigDecimal expenses() {
@@ -350,6 +352,9 @@ class EconomySeasonTests extends BaseTest {
                         revenueByMatch.put(m.getId(), m.getMatchRevenue());
                     }
                 }
+                LocalDateTime from = FROM.atStartOfDay();
+                r.guarantees = com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee.received(c, from)
+                        .subtract(com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee.paid(c, from));
                 r.prizes = prizeOf(c);
             }
         }
