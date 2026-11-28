@@ -32,7 +32,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * A-01: what must hold in any game on any day. Each check throws an {@link AssertionError} naming the seed, the
  * date and what is wrong; {@code where} carries the seed and the date.
  */
-final class GameInvariants {
+public final class GameInvariants {
 
     /** Attributes are on the 3d6 + bonus scale (PlayerAttributeGenerator). */
     static final float ATTRIBUTE_MIN = 3f;
@@ -484,6 +484,83 @@ final class GameInvariants {
             check(men.containsKey(e.getPlayer()), where, e + ": the man is neither a candidate nor a free agent");
             check(!atClubs.contains(e.getPlayer()), where, e + ": the man is in a squad");
             check(game.getClubById(e.getClub()) != null, where, e + ": no such club");
+        }
+    }
+
+    /**
+     * R-07: every squad man has an engagement (professional, or an amateur's expenses-only one); no man is registered
+     * with two clubs in a season (a later registration must be the FA Council's consented move from the earlier club);
+     * a man waiting for his registration waits at the club he is in, and only he is marked unregistered.
+     */
+    public static void signingsAreSound(String where, SaveGame game) {
+        for (Club c : game.getAllClubs()) {
+            for (Player p : c.getPlayers()) {
+                PlayerContract k = c.getContractForPlayer(p.getId());
+                check(k != null && (k.isAmateur() || Boolean.TRUE.equals(k.getIsActive())), where + " " + c.getName(),
+                        "squad man " + p.getId() + " has no engagement");
+                if (p.getRegistrationDue() != null) {
+                    com.rndmodgames.futtoboru.data.recruitment.Registration r =
+                            com.rndmodgames.futtoboru.engine.recruitment.Registrations.pendingOf(game, p.getId());
+                    check(r != null && c.getId().equals(r.getClub()), where + " " + c.getName(), "player " + p.getId()
+                            + " is marked unregistered without a pending registration here");
+                }
+            }
+        }
+        Map<String, com.rndmodgames.futtoboru.data.recruitment.Registration> first = new HashMap<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.Registration r : game.getRegistrations()) {
+            if (r.isPending() && !r.isConsent()) {
+                Club c = game.getClubById(r.getClub());
+                boolean in = false;
+                for (Player p : c != null ? c.getPlayers() : List.<Player>of()) {
+                    in |= p != null && r.getPlayer().equals(p.getId());
+                }
+                check(in, where, r + ": pending, but the man is not in the club's squad");
+            }
+            if (!com.rndmodgames.futtoboru.data.recruitment.Registration.APPROVED.equals(r.getStatus())) {
+                continue;
+            }
+            String key = r.getPlayer() + ":" + r.getSeason();
+            com.rndmodgames.futtoboru.data.recruitment.Registration before = first.get(key);
+            if (before != null && !before.getClub().equals(r.getClub())) {
+                check(r.isConsent() && before.getClub().equals(r.getFromClub()), where, "player " + r.getPlayer()
+                        + " is registered with clubs " + before.getClub() + " and " + r.getClub() + " in "
+                        + r.getSeason());
+            }
+            first.put(key, r);
+        }
+    }
+
+    /**
+     * G-09: every man's condition is within 0..100; every special week away was paid once (one one-off training
+     * expense per booked week, at its cost) and a tie has at most one week booked.
+     */
+    public static void training(String where, SaveGame game) {
+        for (Club c : game.getAllClubs()) {
+            String w = where + " " + c.getName();
+            for (Player p : c.getPlayers()) {
+                Double cond = p.getCondition();
+                check(cond == null || (!cond.isNaN() && cond >= 0 && cond <= 100), w,
+                        "player " + p.getId() + " condition " + cond);
+            }
+            com.rndmodgames.futtoboru.data.ClubTraining t = c.getTraining();
+            List<com.rndmodgames.futtoboru.data.SpecialTrainingWeek> weeks = t != null ? t.getWeeks() : List.of();
+            BigDecimal booked = BigDecimal.ZERO;
+            java.util.Set<Long> ties = new HashSet<>();
+            for (com.rndmodgames.futtoboru.data.SpecialTrainingWeek wk : weeks) {
+                check(ties.add(wk.getMatchId()), w, "two weeks away booked for match " + wk.getMatchId());
+                booked = booked.add(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(wk.getCostPence()));
+            }
+            BigDecimal paid = BigDecimal.ZERO;
+            int records = 0;
+            for (com.rndmodgames.futtoboru.data.ClubExpenses e : c.getExpensesHistory()) {
+                if (e != null && com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(e.getPeriodType())
+                        && e.getOtherExpenses() != null && e.getOtherExpenses().signum() > 0) {
+                    paid = paid.add(e.getOtherExpenses());
+                    records++;
+                }
+            }
+            check(records == weeks.size() && paid.compareTo(booked) == 0, w, weeks.size() + " weeks away cost "
+                    + booked + ", " + records + " training payments of " + paid);
         }
     }
 

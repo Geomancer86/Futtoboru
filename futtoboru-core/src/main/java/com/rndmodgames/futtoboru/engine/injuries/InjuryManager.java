@@ -22,8 +22,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * G-02: injuries outlast the match. After a recorded match the hurt men get their days out ({@link PlayerInjury});
  * every day the recovery clears the ones that are over. Every club alike (D31); only the player's club gets letters.
  *
- * <p>Trainer: 1888 clubs had a trainer (fitness and rubbing down, RECRUITMENT_1888-1900.md 6.3), but the game has no
- * trainer staff post yet, so nothing shortens a recovery (G-02 brief: "otherwise none").
+ * <p>Trainer: 1888 clubs had a trainer (fitness and rubbing down, RECRUITMENT_1888-1900.md 6.3); G-09: his skill takes
+ * a little off a man's days out ({@code engine.training.Training#recoveryDays}).
  */
 public final class InjuryManager {
 
@@ -64,6 +64,8 @@ public final class InjuryManager {
                 continue;
             }
             int days = i.getDaysOut() != null ? i.getDaysOut() : 0;
+            // G-09: the club's trainer takes a little off (rubbing down and care; nothing off at the lowest skill)
+            days = com.rndmodgames.futtoboru.engine.training.Training.recoveryDays(game, club, days);
             if (days > 0) {
                 p.setInjury(new PlayerInjury(kind, day.toLocalDate().atStartOfDay(), days, match.getId()));
             }

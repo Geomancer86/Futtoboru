@@ -173,6 +173,58 @@ public class FuttoboruGameEngine {
     }
     
     /**
+     * Q-02: what "Continue to next event" must not run past: unread, undeleted messages that are mandatory, urgent or
+     * a job offer, and answered job applications (anything but pending). Taken when a run starts.
+     */
+    public java.util.Set<Object> attentionSnapshot() {
+        java.util.Set<Object> keys = new java.util.HashSet<>();
+        SaveGame save = gameInstance.getCurrentGame();
+        if (save == null) {
+            return keys;
+        }
+        if (save.getAllMessages() != null) {
+            for (com.rndmodgames.futtoboru.data.Message m : save.getAllMessages()) {
+                if (m == null || Boolean.TRUE.equals(m.getIsRead()) || Boolean.TRUE.equals(m.getIsDeleted())) {
+                    continue;
+                }
+                if (Boolean.TRUE.equals(m.getIsMandatory())
+                        || m.getPriority() == com.rndmodgames.futtoboru.data.MessagePriority.URGENT
+                        || "JOB_OFFER".equals(m.getMessageType())) {
+                    keys.add(m);
+                }
+            }
+        }
+        if (gameInstance.getJobManager() != null && save.getOwner() != null) {
+            for (com.rndmodgames.futtoboru.data.jobs.JobApplication a : gameInstance.getJobManager().getPlayerApplications(save.getOwner())) {
+                if (a.getStatus() != com.rndmodgames.futtoboru.data.jobs.ApplicationStatus.PENDING) {
+                    keys.add("application:" + a.getId() + ":" + a.getStatus());
+                }
+            }
+        }
+        return keys;
+    }
+
+    /**
+     * Q-02: why "Continue to next event" must stop now, or null to go on: the next action is no longer Continue (a
+     * mandatory draw, or the player's match day) or something in {@link #attentionSnapshot()} is new since {@code baseline}.
+     */
+    public String autoAdvanceStopReason(java.util.Set<Object> baseline) {
+        int action = getNextGameAction();
+        if (action == DRAW_ACTION) {
+            return "draw";
+        }
+        if (action != CONTINUE_GAME_ACTION) {
+            return "match day";
+        }
+        for (Object key : attentionSnapshot()) {
+            if (!baseline.contains(key)) {
+                return "new important item";
+            }
+        }
+        return null;
+    }
+
+    /**
      * Check if the Game can CONTINUE or MATCH PREVIEW or DRAW
      * 
      * 1: CONTINUE GAME
@@ -520,6 +572,12 @@ public class FuttoboruGameEngine {
         // R-05: letters, advert replies, tips, agents, "not retained" lists reach every club's shortlist
         com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.daily(gameInstance.getCurrentGame(), newDate,
                 gameInstance.random());
+        // R-07: registrations due, answers to offers, close-season approaches, AI clubs' offers
+        com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(gameInstance.getCurrentGame(), newDate,
+                gameInstance.random());
+        // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
+        com.rndmodgames.futtoboru.engine.training.Training.daily(gameInstance.getCurrentGame(), newDate,
+                gameInstance.random(), messageManager);
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
@@ -634,8 +692,14 @@ public class FuttoboruGameEngine {
         for (Club club : gameInstance.getCurrentGame().getAllClubs()) {
             for (Player player : club.getPlayers()) {
                 if (player != null && player.getPerson() != null) {
-                    attributeGenerator.applyDailyAttributeChanges(player, currentDate,
-                            gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()));
+                    // G-09: the day's session shifts part of the random drift toward what was trained
+                    com.rndmodgames.futtoboru.engine.training.TrainingDrift drift =
+                            com.rndmodgames.futtoboru.engine.training.Training.driftFor(
+                                    gameInstance.getCurrentGame(), club, player, currentDate.toLocalDate());
+                    int trained = attributeGenerator.applyDailyAttributeChanges(player, currentDate,
+                            gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()),
+                            drift);
+                    com.rndmodgames.futtoboru.engine.training.Training.noteDrift(club, trained);
                     playersUpdated++;
                 }
             }

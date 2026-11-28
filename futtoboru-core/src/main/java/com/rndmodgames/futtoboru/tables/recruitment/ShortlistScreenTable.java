@@ -21,12 +21,14 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Advert;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
+import com.rndmodgames.futtoboru.data.recruitment.Offer;
 import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -38,7 +40,9 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * R-05: the club's shortlist (from the Candidates screen): each man, how he reached the club and who suggested him,
  * the club's view (a click opens his card), Remove. Below, the adverts: a paper (by region, its cost), the line
- * wanted, the period wording, Place; and the club's adverts with their replies so far.
+ * wanted, the period wording, Place; and the club's adverts with their replies so far. R-07: Offer opens the terms form
+ * ({@link SigningForm}) for a man; each man's last offer shows its status; then the approaches to the club's men and
+ * the registrations still pending.
  */
 public class ShortlistScreenTable extends VisTable {
 
@@ -49,6 +53,9 @@ public class ShortlistScreenTable extends VisTable {
     private Long selected;
     private String paperId;
     private String wanted = Advert.ANY;
+    /** R-07: the terms being drafted (null = no form open) and the last send's result */
+    private Offer draft;
+    private String result;
 
     public ShortlistScreenTable(Game parent) {
         super(true);
@@ -109,7 +116,31 @@ public class ShortlistScreenTable extends VisTable {
                         .padBottom(UiTheme.space("lg")).row();
             }
         }
+        if (draft != null) {
+            Player man = Shortlists.man(save, draft.getPlayer());
+            if (man == null || man.getPerson() == null) {
+                draft = null;
+            } else {
+                content.add(SigningForm.form(save, currentClub, man, draft, result, today, game.random(), r -> {
+                    result = r;
+                    if (Signings.SENT.equals(r)) {
+                        draft = null;
+                    }
+                    updateDynamicComponents();
+                }, () -> {
+                    draft = null;
+                    result = null;
+                    updateDynamicComponents();
+                }, this::updateDynamicComponents)).left().padBottom(UiTheme.space("lg")).row();
+            }
+        } else if (result != null) {
+            VisLabel done = new VisLabel(text(Signings.resultKey(result)));
+            done.setColor(UiTheme.color("text.secondary"));
+            content.add(done).left().row();
+        }
         content.add(rows(save, list, today)).left().top().row();
+        content.add(SigningForm.approaches(save, currentClub, today, this::updateDynamicComponents)).left().top()
+                .padTop(UiTheme.space("lg")).row();
         content.add(adverts(save, today)).left().top().padTop(UiTheme.space("lg")).row();
         VisScrollPane scroll = new VisScrollPane(content);
         scroll.setFadeScrollBars(false);
@@ -121,7 +152,7 @@ public class ShortlistScreenTable extends VisTable {
         VisTable rows = new VisTable(true);
         String[] headers = { "candidates_col_name", "candidates_col_age", "candidates_col_position",
                 "candidates_col_plays_for", "shortlist_col_source", "shortlist_col_suggested", "shortlist_col_since",
-                "candidates_col_view", "shortlist_col_action" };
+                "candidates_col_view", "signing_col_offer", "shortlist_col_action" };
         for (String h : headers) {
             VisLabel l = new VisLabel(text(h));
             l.setColor(UiTheme.color("text.heading"));
@@ -167,6 +198,26 @@ public class ShortlistScreenTable extends VisTable {
                     p, game.getSession().isPerceptionNumbers()));
             view.setColor(UiTheme.color("text.secondary"));
             rows.add(view).left();
+            Offer last = Signings.lastOffer(save, currentClub.getId(), e.getPlayer());
+            VisTable offerCell = new VisTable(true);
+            if (last != null) {
+                VisLabel st = new VisLabel(Signings.status(last));
+                st.setColor(UiTheme.color("text.secondary"));
+                offerCell.add(st).left();
+            }
+            if (last == null || !last.isOpen()) {
+                VisTextButton offer = new VisTextButton(text("signing_offer"));
+                offer.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        draft = Signings.redraft(save, currentClub, p, last, today);
+                        result = null;
+                        updateDynamicComponents();
+                    }
+                });
+                offerCell.add(offer).left();
+            }
+            rows.add(offerCell).left();
             VisTextButton remove = new VisTextButton(text("shortlist_remove"));
             remove.addListener(new ChangeListener() {
                 @Override

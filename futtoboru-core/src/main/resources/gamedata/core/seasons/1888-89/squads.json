@@ -126,7 +126,7 @@
       "jimmy-warner-1865": { "position": "goalkeeper", "source": "players-1888-89" },
       "arthur-wollaston-1865": { "position": "half-back", "source": "wp-season-1888-89" },
       "harry-yates-1861": { "position": "half-back", "source": "players-1888-89" },
-      "bob-thomas-1867": { "position": "left-wing", "source": "placeholder" }
+      "bob-thomas-1867": { "position": "full-back", "source": "wp-player" }
     },
     "dribbling": {
       "archie-hunter-1859": {
@@ -264,7 +264,7 @@
       "joe-beverley-1856": { "position": "full-back", "source": "players-1888-89" },
       "james-brown-1865": { "position": "inside-right", "source": "wp-season-1888-89-line" },
       "jimmy-douglas-1859": { "position": "half-back", "source": "players-1888-89" },
-      "james-duerden-1866": { "position": "inside-right", "source": "placeholder" },
+      "james-duerden-1866": { "position": "left-wing", "source": "wp-player" },
       "harry-fecitt-1864": { "position": "inside-right", "source": "players-1888-89-line" },
       "john-forbes-1862": { "position": "full-back", "source": "players-1888-89" },
       "jimmy-forrest-1864": { "position": "half-back", "source": "players-1888-89" },
@@ -686,14 +686,14 @@
       "walter-cox-1865": { "position": "goalkeeper", "source": "players-1888-89" },
       "william-tait-1864": { "position": "inside-left", "source": "players-1888-89-line" },
       "ross-mcmahon-1865": { "position": "centre-forward", "source": "players-1888-89" },
-      "thomas-midgley-1860": { "position": "full-back", "source": "placeholder" },
+      "thomas-midgley-1860": { "position": "inside-left", "source": "wp-player-line" },
       "alec-brady-1865": { "position": "inside-right", "source": "players-1888-89-line" },
       "fred-poland-1865": { "position": "centre-forward", "source": "players-1888-89" },
       "william-mckay-1865": { "position": "inside-left", "source": "players-1888-89-line" },
       "william-brady-1870": { "position": "right-wing", "source": "players-1888-89-line" },
       "robert-kay-1865": { "position": "goalkeeper", "source": "players-1888-89" },
       "william-smith-1865": { "position": "goalkeeper", "source": "players-1888-89" },
-      "robert-duckworth-1865": { "position": "right-wing", "source": "placeholder" }
+      "robert-duckworth-1865": { "position": "inside-right", "source": "wp-player" }
     }
   },
   {

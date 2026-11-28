@@ -304,6 +304,29 @@ public final class ScreenshotTour extends Futtoboru {
             waitFrames(60);
             once(null, () -> playWatched(30 * 60 * 30)); // the first 30 minutes, to have a ticker
             once("game-match-watch", () -> { });
+            // E-21j: the replay of the next goal: played through the viewer (its ring records), 2 s past the goal
+            once(null, () -> {
+                Object watch = field(getScreen(), "watch");
+                EcsMatchEngine.Live match = (EcsMatchEngine.Live) field(watch, "live");
+                Object viewer = field(watch, "viewer");
+                int goals = match.homeGoals() + match.awayGoals();
+                for (int i = 0; i < 30 * 60 * 40 && !match.finished()
+                        && match.homeGoals() + match.awayGoals() == goals; i++) {
+                    invoke(viewer, "frame", 1.0 / 30);
+                }
+                for (int i = 0; i < 65 && !match.finished(); i++) {
+                    invoke(viewer, "frame", 1.0 / 30);
+                }
+            });
+            waitFrames(5);
+            once(null, () -> {
+                Object watch = field(getScreen(), "watch");
+                if (!Boolean.TRUE.equals(invoke(watch, "replaying"))) {
+                    invoke(watch, "toggleReplay");
+                }
+            });
+            waitFrames(60);
+            once("game-match-replay", () -> { });
             once(null, () -> invoke(field(getScreen(), "watch"), "skip"));
             waitFrames(300);
             once("game-match-result", () -> MatchEngines.reset());

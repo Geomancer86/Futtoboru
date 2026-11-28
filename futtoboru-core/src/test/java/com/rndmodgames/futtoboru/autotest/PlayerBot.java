@@ -96,6 +96,8 @@ public final class PlayerBot {
         public int reElectionLetters;
         public int recruitmentLetters;
         public int unemployedDays;
+        public int trainingPlans;
+        public int weeksAway;
     }
 
     /** One reload: the fingerprints before and after (equal when the save is the game). */
@@ -358,6 +360,27 @@ public final class PlayerBot {
         tinker(club);
         retainedList(club);
         friendly(club);
+        train(club);
+    }
+
+    /**
+     * G-09, TrainingScreenTable: a sensible week of the day once (rest after Saturday, two walks, sprints, ball work,
+     * as usual), and a week at a country inn before a cup tie the club can well afford.
+     */
+    void train(Club club) {
+        com.rndmodgames.futtoboru.data.ClubTraining t = com.rndmodgames.futtoboru.engine.training.Training.of(club);
+        if (!t.isChosen()) {
+            com.rndmodgames.futtoboru.engine.training.Training.setPlan(club,
+                    List.of("rest", "walking", "sprints", "ball-practice", "walking", "rest"), "normal");
+            actions.trainingPlans++;
+        }
+        Match tie = com.rndmodgames.futtoboru.engine.training.Training.bookableTie(club, today());
+        if (tie != null && com.rndmodgames.futtoboru.engine.training.Training.bookedFor(club, tie) == null
+                && club.getClubBalance() != null && club.getClubBalance().compareTo(java.math.BigDecimal.valueOf(100)) > 0
+                && com.rndmodgames.futtoboru.engine.training.Training.bookSpecialWeek(game(), club, "country-retreat",
+                        game().getGameDate()) == com.rndmodgames.futtoboru.engine.training.Training.Booking.BOOKED) {
+            actions.weeksAway++;
+        }
     }
 
     /** The Match Preview: the standing sheet checked as the editor shows it. */

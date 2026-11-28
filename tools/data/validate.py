@@ -63,7 +63,9 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # R-03 candidate pool regions (DATA_MODEL.md "Recruitment and languages")
          "pool-region",
          # R-05 candidate sources: newspapers for adverts, Scottish agents (DATA_MODEL.md "Recruitment and languages")
-         "newspaper", "agent"]
+         "newspaper", "agent",
+         # G-09 training (DATA_MODEL.md "Training")
+         "training-activity", "training-intensity", "training-plan", "training-week", "training-rule"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -83,6 +85,11 @@ NUDGE_MAX = 2                 # an origin's attribute nudge is small (D28 Q12): 
 LITERACY_SHIFT_MAX = 1        # an origin moves literacy by at most one level
 RATE_FIELDS = ("speaks", "only", "signsMen", "signsWomen", "parentsBorn", "readWriteIfSigns")
 INJURY_KINDS = {"knock", "passenger", "carried-off"}  # D19-3: plays on / stays on hurt / leaves, may return
+# G-09 training: what a session trains, and the attributes a session may train (Player fields, PlayerAttributeGenerator)
+TRAINING_GROUPS = {"physical", "technical", "rest"}
+TRAINABLE = {"physical": {"acceleration", "speed", "stamina", "strength", "endurance", "jumping", "dexterity"},
+             "technical": {"passing", "kicking", "longShots", "trickShots", "heading", "oneTwos", "freeKicks",
+                           "cornerKicks", "penaltyKicks", "throwIns", "marking", "tackling", "dribbling"}}
 READ_WRITE_LEVELS = 4         # readWriteIfSigns: signs his name / reads slowly / reads well / writes well
 
 # H-06 era events (docs/design/ERA_EVENTS_PROPOSAL.md, D30): gamedata/<pack>/era/{baseline,events}.json
@@ -108,7 +115,7 @@ ENUMS = {"era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidenc
          "standing": STANDINGS, "source_kind": SOURCE_KINDS, "origin_club_kind": ORIGIN_CLUB_KINDS,
          "weekday": WEEKDAYS, "cup_round": CUP_ROUNDS, "neutral_gate": NEUTRAL_GATES, "later_draws": LATER_DRAWS,
          "club_origin": CLUB_ORIGINS, "injury_kind": INJURY_KINDS,
-         "club_standing": CLUB_STANDINGS}
+         "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS}
 SPECS = {
     "era_event": {"id": ("str", True), "kind": ("enum:era_kind", True), "authority": ("enum:era_authority", True),
                   "announced": ("str", True), "effective": ("str", True),
@@ -274,6 +281,29 @@ SPECS = {
     "agent": {"id": ("str", True), "name": ("str", True), "place": ("str", True), "region": ("ref:pool-region", True),
               "feePence": ("int", True), "names": ("int", True), "inflate": ("int", True),
               "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # G-09: a training session, an intensity, an era's default week, a special week away, a scalar rule
+    "training_activity": {"id": ("str", True), "group": ("enum:training_group", True), "attributes": ("strs", True),
+                          "condition": ("num", True), "injury": ("num", True),
+                          "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                          "notes": ("str", False)},
+    "training_intensity": {"id": ("str", True), "trainedShare": ("num", True), "up": ("num", True),
+                           "down": ("num", True), "condition": ("num", True), "injury": ("num", True),
+                           "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                           "notes": ("str", False)},
+    "training_plan": {"id": ("str", True), "from": ("int", True), "until": ("int", False),
+                      "monday": ("ref:training-activity", True), "tuesday": ("ref:training-activity", True),
+                      "wednesday": ("ref:training-activity", True), "thursday": ("ref:training-activity", True),
+                      "friday": ("ref:training-activity", True), "saturday": ("ref:training-activity", True),
+                      "intensity": ("ref:training-intensity", True),
+                      "cupWeek": ("bool", True), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", True), "notes": ("str", False)},
+    "training_week": {"id": ("str", True), "example": ("str", True), "days": ("int", True),
+                      "activities": ("refs:training-activity", True), "intensity": ("ref:training-intensity", True),
+                      "costPence": ("int", True), "condition": ("num", True), "injury": ("num", True),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                      "notes": ("str", False)},
+    "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "pool_person": {"person": ("ref:person", True), "from": ("int", True), "until": ("int", False),
@@ -295,6 +325,11 @@ PACK_FILES = {
     "injuries.json": ("injury", "injury"),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
+    "training/activities.json": ("training_activity", "training-activity"),
+    "training/intensities.json": ("training_intensity", "training-intensity"),
+    "training/plans.json": ("training_plan", "training-plan"),
+    "training/weeks.json": ("training_week", "training-week"),
+    "training/rules.json": ("training_rule", "training-rule"),
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
@@ -812,12 +847,79 @@ def check_agents(data, where: str, rep: Report):
             rep.error(f"{w}.inflate", f"must be from 0 to {NUDGE_MAX}")
 
 
+def check_training_activities(data, where: str, rep: Report):
+    """G-09 sessions: trained attributes of the session's group (none for rest); condition >= 0; injury in 0..1."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        group, attrs = r.get("group"), r.get("attributes")
+        if isinstance(attrs, list):
+            if group == "rest" and attrs:
+                rep.error(f"{w}.attributes", "a rest day trains nothing")
+            if group in TRAINABLE and not attrs:
+                rep.error(f"{w}.attributes", "a session trains at least one attribute")
+            for a in attrs:
+                if group in TRAINABLE and a not in TRAINABLE[group]:
+                    rep.error(f"{w}.attributes", f"`{a}` is not a {group} attribute")
+        if is_num(r.get("condition")) and r["condition"] < 0:
+            rep.error(f"{w}.condition", "must not be negative")
+        if is_num(r.get("injury")) and not 0 <= r["injury"] <= 1:
+            rep.error(f"{w}.injury", "must be from 0 to 1")
+
+
+def check_training_intensities(data, where: str, rep: Report):
+    """G-09 intensities: trainedShare, up, down in 0..1 with up + down <= 1; multipliers above 0."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        for f in ("trainedShare", "up", "down"):
+            if is_num(r.get(f)) and not 0 <= r[f] <= 1:
+                rep.error(f"{w}.{f}", "must be from 0 to 1")
+        if is_num(r.get("up")) and is_num(r.get("down")) and r["up"] + r["down"] > 1:
+            rep.error(w, "up + down is above 1")
+        for f in ("condition", "injury"):
+            if is_num(r.get(f)) and r[f] <= 0:
+                rep.error(f"{w}.{f}", "must be above 0")
+
+
+def check_training_plans(data, where: str, rep: Report):
+    """G-09 era plans (one activity a day Monday to Saturday, by the field spec): from <= until."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_int(r.get("from")) and is_int(r.get("until")) and r["until"] < r["from"]:
+            rep.error(w, f"`until` {r['until']} is before `from` {r['from']}")
+
+
+def check_training_weeks(data, where: str, rep: Report):
+    """G-09 special weeks: days 1..7, a cost and a boost above 0, injury in 0..1."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_int(r.get("days")) and not 1 <= r["days"] <= 7:
+            rep.error(f"{w}.days", "must be from 1 to 7")
+        if is_int(r.get("costPence")) and r["costPence"] < 1:
+            rep.error(f"{w}.costPence", "must be at least 1")
+        if is_num(r.get("condition")) and r["condition"] <= 0:
+            rep.error(f"{w}.condition", "must be above 0")
+        if is_num(r.get("injury")) and not 0 <= r["injury"] <= 1:
+            rep.error(f"{w}.injury", "must be from 0 to 1")
+
+
+def check_training_rules(data, where: str, rep: Report):
+    """G-09 rules: values not negative."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_num(r.get("value")) and r["value"] < 0:
+            rep.error(f"{w}.value", "must not be negative")
+
+
 # pack file -> its extra checks (beyond the field spec)
 FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.json": check_wages,
                "recruitment/origins.json": check_origins, "recruitment/origin_clubs.json": check_sources_listed,
                "languages.json": check_sources_listed, "areas.json": check_areas, "language_rates.json": check_rates,
                "injuries.json": check_injuries, "recruitment/pools.json": check_pools,
-               "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents}
+               "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
+               "training/activities.json": check_training_activities,
+               "training/intensities.json": check_training_intensities,
+               "training/plans.json": check_training_plans, "training/weeks.json": check_training_weeks,
+               "training/rules.json": check_training_rules}
 
 
 def check_results(data: list, where: str, sid: str, season: dict | None, rep: Report):

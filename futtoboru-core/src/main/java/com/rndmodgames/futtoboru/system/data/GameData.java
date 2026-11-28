@@ -78,10 +78,17 @@ public class GameData {
     // R-05 candidate sources
     public static final String NEWSPAPER = "newspaper";
     public static final String AGENT = "agent";
+    // G-09 training
+    public static final String TRAINING_ACTIVITY = "training-activity";
+    public static final String TRAINING_INTENSITY = "training-intensity";
+    public static final String TRAINING_PLAN = "training-plan";
+    public static final String TRAINING_WEEK = "training-week";
+    public static final String TRAINING_RULE = "training-rule";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
-            INJURY, POOL_REGION, NEWSPAPER, AGENT);
+            INJURY, POOL_REGION, NEWSPAPER, AGENT, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
+            TRAINING_WEEK, TRAINING_RULE);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -130,6 +137,8 @@ public class GameData {
         ENUMS.put("club_standing", new TreeSet<>(Arrays.asList("league", "other", "amateur")));
         // R-02 / R-11a (same lists as tools/data/validate.py)
         ENUMS.put("injury_kind", new TreeSet<>(Arrays.asList("knock", "passenger", "carried-off")));
+        // G-09 (same list as tools/data/validate.py)
+        ENUMS.put("training_group", new TreeSet<>(Arrays.asList("physical", "technical", "rest")));
         ENUMS.put("data_confidence", new TreeSet<>(Arrays.asList("high", "medium", "low", "estimate", "placeholder")));
         ENUMS.put("rule_kind", new TreeSet<>(Arrays.asList("registration", "residence", "second-registration-consent",
                 "registration-wait", "scottish-professional-ban", "retain-and-transfer", "max-wage")));
@@ -306,6 +315,21 @@ public class GameData {
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
                 "int!", "names", "int!", "inflate", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
+        // G-09: a training session, an intensity, an era's default week, a special week away, a scalar rule
+        spec("training_activity", "id", "str!", "group", "enum:training_group!", "attributes", "strs!", "condition",
+                "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("training_intensity", "id", "str!", "trainedShare", "num!", "up", "num!", "down", "num!", "condition",
+                "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("training_plan", "id", "str!", "from", "int!", "until", "int", "monday", "ref:training-activity!",
+                "tuesday", "ref:training-activity!", "wednesday", "ref:training-activity!", "thursday",
+                "ref:training-activity!", "friday", "ref:training-activity!", "saturday", "ref:training-activity!",
+                "intensity", "ref:training-intensity!", "cupWeek", "bool!", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
+        spec("training_week", "id", "str!", "example", "str!", "days", "int!", "activities",
+                "refs:training-activity!", "intensity", "ref:training-intensity!", "costPence", "int!", "condition",
+                "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("training_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
+                "strs!", "notes", "str");
         spec("upbringing", "style", "str!", "tendencies", "attrs!", "chance", "num!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("pool_person", "person", "ref:person!", "from", "int!", "until", "int", "kind", "enum:source_kind!",
@@ -342,6 +366,11 @@ public class GameData {
         PACK_FILES.put("recruitment/pools.json", new String[] { "pool_region", POOL_REGION });
         PACK_FILES.put("recruitment/newspapers.json", new String[] { "newspaper", NEWSPAPER });
         PACK_FILES.put("recruitment/agents.json", new String[] { "agent", AGENT });
+        PACK_FILES.put("training/activities.json", new String[] { "training_activity", TRAINING_ACTIVITY });
+        PACK_FILES.put("training/intensities.json", new String[] { "training_intensity", TRAINING_INTENSITY });
+        PACK_FILES.put("training/plans.json", new String[] { "training_plan", TRAINING_PLAN });
+        PACK_FILES.put("training/weeks.json", new String[] { "training_week", TRAINING_WEEK });
+        PACK_FILES.put("training/rules.json", new String[] { "training_rule", TRAINING_RULE });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         SEASON_FILES.put("nationality_modifiers.json", new String[] { "nationality_modifier", null });
         SEASON_FILES.put("region_modifiers.json", new String[] { "region", REGION });
@@ -1336,6 +1365,11 @@ public class GameData {
         case "language_rate":
         case "newspaper":
         case "agent":
+        case "training_activity":
+        case "training_intensity":
+        case "training_plan":
+        case "training_week":
+        case "training_rule":
             checkSourced(v, where);
             break;
         case "origin_club":

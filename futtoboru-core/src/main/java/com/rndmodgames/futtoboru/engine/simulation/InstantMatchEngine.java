@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
+import com.rndmodgames.futtoboru.engine.training.Training;
 
 /**
  * The instant result (v1.0 with G-01 team sheets; moved out of {@link MatchSimulator} by E-17a with the same draws in
@@ -21,7 +22,8 @@ import com.rndmodgames.futtoboru.engine.team.TeamStrength;
  * - strength comes from the eleven on each side's frozen sheet ({@link TeamStrength}: attack and defence by place,
  *   out of position and playing short cost, small shape / style / captain modifiers)
  * - home side x 1.15 (not at a neutral ground, P2-14)
- * - each side x a random 0.7..1.3, x its hurt factor (G-02: men hurt in the match)
+ * - each side x a random 0.7..1.3, x its hurt factor (G-02: men hurt in the match), x its condition factor (G-09:
+ *   {@link Training#sideFactor}, a few per cent either way)
  * - goals from a base distribution (30 % 0, 30 % 1, 25 % 2, 10 % 3, 5 % 4-5), each side's attack against the other's
  *   defence, shifted by the strength ratio, cap 5
  * - each goal's scorer is one of the eleven, weighted by place and finishing ({@link TeamStrength#pickScorer})
@@ -52,6 +54,10 @@ public final class InstantMatchEngine implements MatchEngine {
                 fixture.injuryRules());
         double awayHurt = hurtFactor(onField(fixture.awaySheet(), awayClub).size(), fixture.awayInjuries(),
                 fixture.injuryRules());
+
+        // G-09: the eleven's condition (training, matches) moves the side a little; no draw, so the dice stay the same
+        homeHurt *= Training.sideFactor(onField(fixture.homeSheet(), homeClub));
+        awayHurt *= Training.sideFactor(onField(fixture.awaySheet(), awayClub));
 
         double homeAdvantage = fixture.neutral() ? 1.0 : HOME_ADVANTAGE_MULTIPLIER;
 

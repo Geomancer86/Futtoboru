@@ -294,6 +294,18 @@ rates for the era were found). Both validators: each kind once, 0 <= minDays <= 
 out keeps the code default (`InjuryRules`). Saves: `Player.injury` (kind, since, until, daysOut, matchId) and
 `Match.home/awayInjuries` (person, kind, minute, returned minute, days out) are optional fields (no saveVersion bump).
 
+## Training (G-09)
+`training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:
+`activities.json` (`training-activity`: `group` physical/technical/rest, trained `attributes` of that group,
+`condition` per session, `injury` per man per session), `intensities.json` (`training-intensity`: `trainedShare`, `up`,
+`down`, `condition` and `injury` multipliers), `plans.json` (`training-plan`: era default week `monday`..`saturday`
+activity refs, `intensity`, `cupWeek`, `from`/`until` years), `weeks.json` (`training-week`: a week away before a cup
+tie, sourced `example`, `days` 1-7, `activities`, `intensity`, `costPence`, `condition` boost, `injury`),
+`rules.json` (`training-rule`: `id` + `value`: condition start/decay/match/pivot/result weight, trainer scale, recovery
+cut, training-injury days, week window, AI chance/balance, history weeks). Code defaults in `TrainingRules` equal the
+shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, weeks, current, reports) and
+`Player.condition` are optional fields (saveVersion stays 3).
+
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
 |---|---|---|---|---|---|

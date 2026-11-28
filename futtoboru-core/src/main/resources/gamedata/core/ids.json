@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1036,
+  "next": 1062,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1081,6 +1081,42 @@
       "agent-glasgow-rankin": 1019,
       "agent-dumbarton-gillies": 1020,
       "agent-edinburgh-forbes": 1021
+    },
+    "training-activity": {
+      "walking": 1036,
+      "sprints": 1037,
+      "skipping": 1038,
+      "ball-practice": 1039,
+      "rest": 1040
+    },
+    "training-intensity": {
+      "light": 1041,
+      "normal": 1042,
+      "hard": 1043
+    },
+    "training-plan": {
+      "era-1880s": 1044
+    },
+    "training-week": {
+      "country-retreat": 1060,
+      "seaside": 1061
+    },
+    "training-rule": {
+      "condition-start": 1045,
+      "condition-decay": 1046,
+      "condition-match": 1047,
+      "condition-pivot": 1048,
+      "condition-result-weight": 1049,
+      "trainer-scale-min": 1050,
+      "trainer-scale-max": 1051,
+      "no-trainer-scale": 1052,
+      "trainer-recovery-cut": 1053,
+      "injury-min-days": 1054,
+      "injury-max-days": 1055,
+      "week-window-days": 1056,
+      "ai-week-chance": 1057,
+      "ai-week-balance": 1058,
+      "history-weeks": 1059
     }
   },
   "retired": {

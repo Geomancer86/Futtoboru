@@ -22,7 +22,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * R-05: the buttons under a recruitment letter in the inbox. Per man in it: Add to shortlist / Ignore (or what was
- * done); an agent's letter: Pay the fee / Ignore for all his men at once.
+ * done); an agent's letter: Pay the fee / Ignore for all his men at once; R-07 a rival's approach to one of our men:
+ * Counter-offer / Let him go.
  */
 public final class RecruitmentLetterActions {
 
@@ -34,6 +35,12 @@ public final class RecruitmentLetterActions {
         Club club = game != null ? game.getCurrentClub() : null;
         if (club == null || letter == null || letter.getId() == null) {
             return null;
+        }
+        // R-07: a rival's approach to one of our men (Counter-offer / Let him go)
+        com.rndmodgames.futtoboru.data.recruitment.Approach approach =
+                com.rndmodgames.futtoboru.engine.recruitment.Poaching.ofLetter(game, letter.getId());
+        if (approach != null) {
+            return SigningForm.approachActions(game, approach, game.getGameDate(), refresh);
         }
         List<ShortlistEntry> entries = Shortlists.ofLetter(game, letter.getId());
         if (entries.isEmpty()) {

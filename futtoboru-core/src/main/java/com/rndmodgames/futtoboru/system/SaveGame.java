@@ -211,6 +211,12 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.recruitment.Advert> adverts = new ArrayList<>();
     /** R-05: the season (start year) whose May "not retained" lists went out */
     private Integer notRetainedListSeason;
+    /** R-07: the terms clubs put to men (engine/recruitment/Signings). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Offer> offers = new ArrayList<>();
+    /** R-07: the registrations of men signed by R-07 (engine/recruitment/Registrations). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Registration> registrations = new ArrayList<>();
+    /** R-07: close-season approaches to the player's men (engine/recruitment/Poaching). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -438,6 +444,30 @@ public class SaveGame implements Serializable {
 
     public void setKnowledgeCounted(boolean knowledgeCounted) {
         this.knowledgeCounted = knowledgeCounted;
+    }
+
+    /** @return the offers made (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Offer> getOffers() {
+        if (offers == null) {
+            offers = new ArrayList<>();
+        }
+        return offers;
+    }
+
+    /** @return the R-07 registrations (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Registration> getRegistrations() {
+        if (registrations == null) {
+            registrations = new ArrayList<>();
+        }
+        return registrations;
+    }
+
+    /** @return the close-season approaches (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Approach> getApproaches() {
+        if (approaches == null) {
+            approaches = new ArrayList<>();
+        }
+        return approaches;
     }
 
     /** @return every club's shortlist entries (never null) */

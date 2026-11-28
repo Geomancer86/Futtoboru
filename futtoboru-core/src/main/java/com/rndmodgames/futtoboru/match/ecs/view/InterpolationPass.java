@@ -43,6 +43,8 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
     private ViewTransform[] live = new ViewTransform[32];
     private int liveCount;
     private long capturedTick = -1;
+    private ReplayBuffer replay;
+    private double replayAt;
 
     public InterpolationPass(MatchWorld world, PoseSource... sources) {
         super(SystemPriority.DRAW_INTERPOLATION);
@@ -97,6 +99,15 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
 
     @Override
     public void draw(FrameContext frame) {
+        if (replay != null) {
+            for (int i = 0; i < liveCount && i < replay.entities(); i++) {
+                ViewTransform t = live[i];
+                t.x = replay.sample(replayAt, i, 0);
+                t.y = replay.sample(replayAt, i, 1);
+                t.z = replay.sample(replayAt, i, 2);
+            }
+            return;
+        }
         capture();
         double a = frame.alpha();
         a = a < 0 ? 0 : (a > 1 ? 1 : a);
@@ -106,6 +117,15 @@ public final class InterpolationPass extends EntitySystem implements DrawPass {
             t.y = (float) (t.prevY + (t.currY - t.prevY) * a);
             t.z = (float) (t.prevZ + (t.currZ - t.prevZ) * a);
         }
+    }
+
+    /**
+     * Shows recorded poses instead of the simulation's (goal replay): frame position {@code at} of {@code clip},
+     * blended; the view transforms only, nothing else is touched. {@code null} returns to the live blend.
+     */
+    void setReplay(ReplayBuffer clip, double at) {
+        this.replay = clip;
+        this.replayAt = at;
     }
 
     /** The entity's view transform, or null when no source reads it (or nothing was captured yet). */

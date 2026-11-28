@@ -317,7 +317,8 @@ public class PlayersListTable extends VisTable {
         if (status.isAvailable()) {
             return new VisLabel("");
         }
-        VisLabel label = new VisLabel(LanguageModLoader.format("squad_injury_mark", status.getDaysLeft()));
+        String markKey = status.getInjury() == null ? "squad_unregistered_mark" : "squad_injury_mark"; // R-07
+        VisLabel label = new VisLabel(LanguageModLoader.format(markKey, status.getDaysLeft()));
         label.setColor(UiTheme.color("state.injured"));
         return label;
     }

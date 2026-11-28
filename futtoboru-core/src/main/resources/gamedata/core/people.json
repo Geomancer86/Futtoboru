@@ -1357,9 +1357,10 @@
       "https://en.wikipedia.org/wiki/Robert_Haresnape",
       "https://en.wikipedia.org/wiki/James_Beresford_%28footballer%2C_born_1860%29",
       "https://en.wikipedia.org/wiki/Joe_Beverley",
+      "https://en.wikipedia.org/wiki/James_Duerden",
       "https://en.wikipedia.org/wiki/James_Duerden"
     ],
-    "notes": "Blackburn Rovers in 1888-89 (Burnley only 1890-91)."
+    "notes": "Blackburn Rovers in 1888-89 (Burnley only 1890-91). D-02: Wikipedia player article: two games in 1888-89, 19 Jan 1889 at Accrington selected outside-left, 15 Apr v Derby centre-half; position set to left-wing."
   },
   {
     "id": "harry-fecitt-1864",
@@ -3585,9 +3586,10 @@
       "https://en.wikipedia.org/wiki/Pat_Gallocher",
       "https://en.wikipedia.org/wiki/John_Yates",
       "https://en.wikipedia.org/wiki/Ross_McMahon",
+      "https://en.wikipedia.org/wiki/Thomas_Midgley_(footballer)",
       "https://en.wikipedia.org/wiki/Thomas_Midgley_(footballer)"
     ],
-    "notes": "H-01b (docs/data/history/clubs/burnley.md): born 1856 in Leeds, died 1957. The id keeps the old year (D11)."
+    "notes": "H-01b (docs/data/history/clubs/burnley.md): born 1856 in Leeds, died 1957. The id keeps the old year (D11). D-02: Wikipedia: inside forward, 1 League game (20 Oct 1888 at Stoke); side not stated, inside-left assigned (keeps the Burnley XI balanced)."
   },
   {
     "id": "walter-cox-1865",
@@ -6944,9 +6946,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Burnley_F.C._season"
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Burnley_F.C._season",
+      "https://wolvescompletehistory.co.uk/burnley-h-188889/"
     ],
-    "notes": "Burnley 1888-89 (1 app). Birth year not found; the year is an estimate."
+    "notes": "Burnley 1888-89 (1 app). Birth year not found; the year is an estimate. D-02: Wikipedia infobox inside forward; in the Burnley XI at Wolves 22 Sep 1888 listed between right wing Brady and centre Poland, so inside-right."
   },
   {
     "id": "samuel-torrans-1869",
@@ -8115,9 +8118,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Aston_Villa_F.C._season",
+      "https://avdb.co.uk/player/bob-thomas"
     ],
-    "notes": "H-01b (docs/data/history/clubs/aston-villa.md): named among the season's debutants in the Villa season article (no appearance figures). Birth year 1867 from the article's (red) link title 'Bob Thomas (footballer, born 1867)', an estimate; nationality not sourced (England assumed). Season article cites https://www.avfchistory.co.uk/player/bob-thomas (not read)."
+    "notes": "H-01b (docs/data/history/clubs/aston-villa.md): named among the season's debutants in the Villa season article (no appearance figures). Birth year 1867 from the article's (red) link title 'Bob Thomas (footballer, born 1867)', an estimate; nationality not sourced (England assumed). Season article cites https://www.avfchistory.co.uk/player/bob-thomas (not read). D-02: position full-back per the Aston Villa club history (avfchistory.co.uk): 1 app, debut 2 Mar 1889 v Blackburn; joined from Cocknage, later Walsall Town. Single-site source."
   },
   {
     "id": "mark-wright-1861",
