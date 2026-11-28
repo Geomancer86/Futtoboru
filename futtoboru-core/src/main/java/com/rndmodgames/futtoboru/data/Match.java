@@ -110,6 +110,13 @@ public class Match implements Serializable {
     /** F-07: the manager's orders given while the match was watched, {@code MatchCommand.encode} form; null when none. */
     private String orders;
 
+    /**
+     * F-07b: the engine inputs of the match (both sides' athletes, styles, crowd) as {@code "S1:" + Base64}, about 450
+     * characters; "watch again" reads these, not the players' ratings of today. Null: the instant engine, or a match
+     * saved before F-07b (rebuilt from the current ratings).
+     */
+    private String engineSnapshot;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -413,6 +420,14 @@ public class Match implements Serializable {
     /** F-07: the encoded manager's orders of the match, null when none. */
     public String getOrders() {
         return orders;
+    }
+
+    public String getEngineSnapshot() {
+        return engineSnapshot;
+    }
+
+    public void setEngineSnapshot(String engineSnapshot) {
+        this.engineSnapshot = engineSnapshot;
     }
 
     public void setOrders(String orders) {
