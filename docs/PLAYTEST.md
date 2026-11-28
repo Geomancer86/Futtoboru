@@ -1,7 +1,9 @@
 # Playtest script: 1888-89 in four sittings (PT-01, D36)
 
-A 0.x.0 release needs this script played by hand (D36-1). Each sitting is 30-60 minutes. Play as a person would:
-read the letters, do not hurry. Steps say what to do (screen, then button), what you should see (**Pass**) and
+A 0.x.0 release needs this script played by hand (D36-1): it is the third net, after the fast tier and the daily
+verdict. Targets are in [VISION.md](VISION.md): first kick-off within 15 minutes of a new career, a game week in
+2-5 minutes with 3-6 real decisions, a season in about four sittings of 30 minutes (this script allows 30-60 while
+it still finds bugs). Play as a person would: read the letters, do not hurry. Steps say what to do (screen, then button), what you should see (**Pass**) and
 when to tell us (**Report if**). Screen and button names are the English (UK) labels. The left menu has: Home,
 Inbox, Squad, Schedule, Calendar, Match History, Competitions, History, Club Info, Finances, Committee, Training,
 Candidates (a club secretary sees these; Job Board and the like only show with no club).
@@ -15,7 +17,20 @@ Candidates (a club secretary sees these; Job Board and the like only show with n
 4. **Pass:** the main menu shows New Game, Load Game, Settings, Quit. **Report if:** the window does not open or the menu is wrong.
 5. Save by hand at the end of each sitting (Save Game, name `sitting1`, `sitting2`, ...) and load it at the start of the next.
 
-## Sitting 1: new club, first day, first matches (1 Aug - mid Sep 1888)
+## What to time and note, every sitting
+Keep a clock (phone is fine). Write down:
+- **First kick-off** (sitting 1): minutes from pressing New Game to pressing Play match on your first match. Target 15.
+- **Game-week minutes** (sittings 1-4): for three ordinary weeks in season (Monday to Sunday), minutes spent and the
+  number of real decisions (a choice that could go two ways: sheet, wage, advert, friendly, training; not "read and close").
+  Target 2-5 minutes and 3-6 decisions.
+- **Longest run of Continue presses with nothing to decide** (count, then stop counting at 20).
+- **Notes:** where you got stuck; what you wanted to do and could not; what bored you; whether you knew *why* a result,
+  a refusal or the committee's mood happened.
+LP-01's lines in `target/autotest/<scenario>.md` give the bot's numbers for the same weeks; compare them, they do not replace your clock.
+
+## Sitting 1: new club, first day, first matches (1 Apr - mid Sep 1888)
+**Goal:** reach a first kick-off inside 15 minutes and understand what the season asks. The game starts on 1 April 1888;
+the first League Saturday is 8 Sep, so use Continue to event and the pre-season letters (FS-01).
 | # | Do | Pass | Report if |
 |---|---|---|---|
 | 1.1 | Main menu > New Game. Pick a League club from the club list, then Start Game. | The club picker shows a ground picture per club; the game opens on Home. | The picker is empty, a picture is missing, or Start Game does nothing. |
@@ -33,6 +48,7 @@ Candidates (a club secretary sees these; Job Board and the like only show with n
 | 1.13 | Save Game (`sitting1`), Quit to Menu, Load Game, pick it. | Same date, table, inbox, sheet, plan and balance as before. | Anything differs, or the load fails. |
 
 ## Sitting 2: autumn (Sep - Dec 1888)
+**Goal:** a normal game week, day after day: letters, recruitment, money, the cup draw.
 | # | Do | Pass | Report if |
 |---|---|---|---|
 | 2.1 | Load `sitting1`. Continue through October, reading each match report. | Matches have varied scores and reports; a knock shows in Squad as "Inj. Nd". | Many 0-0 or double-figure scores, or an injured man still plays. |
@@ -47,6 +63,7 @@ Candidates (a club secretary sees these; Job Board and the like only show with n
 | 2.10 | Save Game (`sitting2`). | Saves and the save list shows it. | The save fails. |
 
 ## Sitting 3: winter and spring (Jan - Apr 1889)
+**Goal:** the cup run, the committee's mood, the first look at the watched match, the end of the League.
 | # | Do | Pass | Report if |
 |---|---|---|---|
 | 3.1 | Load `sitting2`. Continue to 7 Jan 1889: the first round is drawn. | Draw letter; a bye or a tie for your club. | No draw by mid-January. |
@@ -61,6 +78,7 @@ Candidates (a club secretary sees these; Job Board and the like only show with n
 | 3.10 | Save Game (`sitting3`). | As before. | Save or load fails. |
 
 ## Sitting 4: close season and 1889-90 (late Apr - Sep 1889)
+**Goal:** the end is told (review, re-election, contracts) and season two starts clean.
 | # | Do | Pass | Report if |
 |---|---|---|---|
 | 4.1 | Load `sitting3`. Continue to the end of the League and the Cup final. | Prize letters (champion 500 pounds, runner-up 250); the final table is kept in History. | No prize letter, or the table is lost. |
@@ -73,10 +91,46 @@ Candidates (a club secretary sees these; Job Board and the like only show with n
 | 4.8 | Play the first 1889-90 League match. Save Game (`sitting4`), load it. | The season label, table (zeroed) and squads are right; the load matches. | A carry-over of last year's table, or a load failure. |
 
 ## How to report
-For every "Report if", write one line: **date in game**, **screen and button**, **what you saw**, **what you
-expected**. Always add the **seed** (1888, or the number in the save), the **jar name**, and the **save file**
-(copy it from the saves folder; the sitting save just before the problem is best). A screenshot of the screen helps.
-Also note anything slow, confusing or dull, even if it passed. Send notes to the BOOK3PRO inbox of `docs/HANDOFF.md`.
+Copy the template below to `docs/playtests/YYYY-MM-DD_<sitting>.md` (for example `2026-12-02_sitting1.md`), fill it
+in the same day and commit it with the fixes it started. Each "Report if" is one line: **date in game**, **screen and
+button**, **what you saw**, **what you expected**. Add the **seed** (1888, or the number in the save), the **jar name**
+and the **save file** (the sitting save just before the problem; copy it next to the report if it is small). A
+screenshot helps. Note anything slow, confusing or dull, even if the step passed.
+
+```
+# Playtest <sitting> - <YYYY-MM-DD>
+Build: <jar name / playable-latest build> · Seed: <1888 or other> · Player: <name> · Club: <club> · Language: <en_uk>
+Played: <game dates from - to> · Real time: <minutes>
+
+## Timings
+- First kick-off (sitting 1): <min> (target 15)
+- Game week A / B / C: <min> and <decisions> each (target 2-5 min, 3-6 decisions)
+- Longest run of Continue with nothing to decide: <n>
+
+## Steps
+Passed: <step numbers> · Failed: <step numbers, one line each as above>
+
+## Four lines
+1. Where did you get stuck?
+2. What did you want to do and could not?
+3. What bored you?
+4. How many times did you press Continue with nothing to decide?
+
+## Why? check
+Three outcomes you did not understand (result, refusal, committee mood): <what, and whether the game told you why>
+
+## Items
+<each failure becomes a fix item the same day (D31); list ids once the PM has them>
+
+## Verdict
+<Sitting passed / not passed.> Last sitting only: would you start season two? <yes / no, and why>
+```
+
+**The closing question.** After sitting 4 (and after any later full run) the report ends with: *"Would you start season
+two?"* A "no" is a release blocker as much as a crash is; the reason becomes the next item.
+
+Reports go in `docs/playtests/` (create the folder with the first report). The bot's season (A-01) and the playthrough
+(Q-01) are separate nets; this script is the only one that counts as "played by hand".
 
 ## Checklist (tick when the sitting passed; list the failing steps)
 | Sitting | Date played | Build / seed | Passed | Failing steps |

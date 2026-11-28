@@ -8,7 +8,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | CAL-01 retune ECS to the E-20 bands after E-23 + F-16 (4.21 goals/game, edge of 4.45±0.25) | WORKSTATION | `ws/CAL-01-ecs-goals` | 2026-11-28 |
 | FIX-02 REL-0.6 smoke finds: FullSeasonTests scorer not on the sheet; Burnley weekly expenses booked twice (week of 1888-07-30); EconomySeasonTests balance ≠ income − expenses | WORKSTATION | `ws/FIX-02-season-bugs` | 2026-11-28 |
-| DOC-03 council docs pass (D36, docs only): VISION, PLAYTEST, design notes for FS-01/CAL-00/PH-01/D36-8/9/11, RF-02/ORD-01, NP/AN, GATE-01 text, STATUS truth pass | BOOK3PRO | `b3/DOC-03-council-docs` | 2026-11-28 |
 | REL-0.6 pre-release long pass on Jenkins (DEV smoke + playthrough, Soak) — PM | WORKSTATION | `—` | 2026-11-28 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)

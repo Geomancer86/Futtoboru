@@ -1,5 +1,6 @@
-# Roadmap and decisions (2026-11-27)
+# Roadmap and decisions (decisions to D36, 2026-11-28)
 
+What the game is for and when it is done: [VISION.md](VISION.md). Hand-played script: [PLAYTEST.md](PLAYTEST.md). Slice designs of D36: [design/PLAY_FIRST.md](design/PLAY_FIRST.md).
 Full audit with evidence: `docs/analysis/FUTTOBORU_ANALYSIS_2026-11-27.html` (open in a browser).
 
 ## Decisions taken by the producer
@@ -100,16 +101,22 @@ Full audit with evidence: `docs/analysis/FUTTOBORU_ANALYSIS_2026-11-27.html` (op
 - E-06 replace `MatchSimulator` internals; keep the 2D prototype as a future viewer
 
 **Phase 4 ECS slice status** (2026-11-28; slice ids from `docs/design/MATCH_ENGINE_ECS.md`; D20/D22/D33)
-- ✔ E-10 `MatchWorld` + clock + state hash · E-11 ball physics · E-12 pitch/goal geometry (2026-11-27) · E-13 bodies · E-14 actions · E-15 AI v1 (plays a full 90-minute match; 30 seeded stub matches 5.10 goals/game vs 4.45 target) · E-16 laws + officials (all 2026-11-28)
-- Viewer E-21a..e and sprite bakes E-21s ✔ 2026-11-28; per D33 (1) no new viewer/art lanes until a seeded season completes on the ECS engine
-- In progress (WORKSTATION): E-17a engine flag `-Dfuttoboru.match.engine=instant|ecs` + contract test + season soak entry · E-16b realism (posts/bar, runs onto passes, foul rate)
-- Open: E-17 events + `MatchResult` stats · E-18 crowd sections · E-19 performance (~1.5-2.5 s a match est., over budget) · E-20 calibration (= E-05) · E-22 saves with events/seed/engine version · E-06 switch the game to ECS after E-20 + 7 green nightly soaks (D33-8)
-- The game still plays every match on the instant result (`MatchSimulator`, D30 A2).
+- ✔ E-10..E-16, E-16b, E-17a (engine flag), E-17 (events + `MatchResult` stats), E-18 (crowd sections), E-19a/E-19b (per-tick cost), E-20/E-20b/E-20c (calibration to 4.45 goals; 4.47 over 528 matches, H/D/A 55-57/17-18/26-27 against 59/17/24), E-22 (engine version, input snapshot and per-match seed saved, closed by F-11; saveVersion stays 3), E-21a..g, E-21s; Settings "Match engine: Classic / New (beta)" (U-13). ENGINE_VERSION `ecs-0.10`.
+- Open: E-19 a whole season inside its time budget on the producer's laptop · E-06 the engine becomes the default (D36-1: seven consecutive green daily verdicts, then the producer flips it; D33-8 amended) · RF-02/ORD-01 (D36-12) · whether the instant result stays as the off-screen path (D36-3, would amend D22-3).
+- The game still plays every match on the instant result unless the player picks "New (beta)" in Settings (D30 A2; the instant result was calibrated to the same bands by CAL-00). No new match-view features until E-06 (D36-4); viewer fixes allowed.
 
 **D33 process items** (R-FUT-1..9)
 - ✔ `HANDOFF.md` split into PM-only `BOARD.md` + `log/<MACHINE>.md` (2026-11-28) · ✔ GitHub is git storage only (D32)
 - In progress: INF-01 Jenkins (concurrent + branch builds, full + smoke per develop commit, `green/develop` + `playable-latest`, executors 4 day / 8 night, nightly soak 16 seeds x 3 seasons) · E-17a engine flag · DOC-01 board refresh
 - Open: G1 path-aware pre-merge gate in `test_level.py` (BOOK3PRO) · red develop fixed in 30 min or reverted · merge train per batch · two producer decision windows a day · weekly 10-minute play session on `playable-latest` · review 2026-12-01
+
+**Milestones after D34 (D36; the order of work, each with an exit check; one code agent at a time on BOOK3PRO, D34).** Slice designs: `docs/design/PLAY_FIRST.md`.
+- **A. Stabilise and tell the truth** (exit: a daily verdict green on the current SHA; the rule texts agree): S-02 ✔ · GATE-01 one gate text (CLAUDE.md, BUILD.md, CODE_GUIDE.md say D36-1; the `Jenkinsfile` change, a daily full + smoke + playthrough + soak run, is still to do) · INF-03 the daily unattended verdict that moves `green/develop` and archives `playable-latest` (to do) · DOC-02/DOC-03 truth pass, VISION, slim STATUS (this docs pass).
+- **B. The first played season → v0.6.0-beta** (exit: four play reports in `docs/playtests/`, the mid bot run green, both engines inside the bands, the producer answers "would you start season two?"): PT-01 ✔ · LP-01 ✔ · FS-01/FS-01b ✔ (practice matches open) · CAL-00 ✔ · INV-01 "no dead end" invariant · the producer plays 1888-89 in four sittings, fixes the same day (D31) · then the parked lanes one at a time: G-11 follow-up → G-13 → G-10 (the BOOK3PRO log already lists G-11 finish, G-13/G-13b and G-10 finish as done on 2026-11-28; none is played by hand yet).
+- **C. One engine → v0.6.0** (D22-4: v0.6.0 is the release where the physics engine is the default; exit: it is the default in `playable-latest`, a save fixture per tag, the instant result kept or retired by decision): E-19 · seven consecutive green daily verdicts with the physics soak · the producer watches three matches and flips E-06 (D33-8, D36-1) · RF-02 proof on training · ORD-01 day-order test.
+- **D. Our numbers; the world talks → v0.6.x**: PH-01 placeholder register · CAL-01 one calibration pass (economy, injuries, wages, perception, training, committee) · WHY-01 "why" lines on results, refusals and committee confidence · NP-01..03 the paper (builds on F-09) · AN-01/AN-02 season annual and record book · D36-8 committee overrule · D36-9 secretary-only roles · D19-1 fade. Exit: the placeholder count is printed per release and falls; a second hand-played season.
+- **E. 1889-90 and on → v0.7.0 and 1.0** (VISION: 1.0 = playable seasons 1888-89 to 1891-92): PK-01 the 1889-90 pack with a cost sheet (people, share sourced, research minutes) · institutions as data (AU-01..03) only as that pack needs them (D36-12) · CMD-01 one command path for human, bot and AI · R-06 trial scenes on the physics engine (D28 Q4) · TR and VH designs re-read against the play reports, then sliced · packs 1890-91 and 1891-92 (penalty kick, goal nets and the referee on the pitch arrive with 1891) · outside testers on `playable-latest`.
+- Version labels (v0.6.0-beta, v0.7.0) are proposals; a 0.x.0 tag needs the hand-played script (D36-1).
 
 **Phase 5: season 2 (1889-90)**: re-election vote, contract expiry and free agents, then "seasons as releases".
 Marketing only once a full season plays end to end.
