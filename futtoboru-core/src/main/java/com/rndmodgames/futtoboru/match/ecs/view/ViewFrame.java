@@ -53,6 +53,7 @@ public final class ViewFrame implements FrameContext {
     private final PoseCues cues = new PoseCues();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private ActorLabels.Names names;
+    private PreMatchScene intro;
     private double pointerX = Double.NaN;
     private double pointerY = Double.NaN;
 
@@ -99,6 +100,15 @@ public final class ViewFrame implements FrameContext {
 
     void setMatchSpeed(double matchSpeed) {
         this.matchSpeed = matchSpeed;
+    }
+
+    /** F-21: the pre-match scene being drawn, or null. */
+    public PreMatchScene intro() {
+        return intro;
+    }
+
+    void setIntro(PreMatchScene intro) {
+        this.intro = intro;
     }
 
     public boolean paused() {

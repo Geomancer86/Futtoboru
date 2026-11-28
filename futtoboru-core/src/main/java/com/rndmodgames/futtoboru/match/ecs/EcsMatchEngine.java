@@ -149,6 +149,21 @@ public final class EcsMatchEngine {
             return s.world();
         }
 
+        /** The input this match was started with (the pre-match scene reads attendance and ground from it). */
+        public EcsMatchInput input() {
+            return input;
+        }
+
+        /** The side that kicked off the first half (the engine's decision; the pre-match toss is phrased from it). */
+        public Team kickingOff() {
+            return Team.values()[s.play().kickedOffFirst];
+        }
+
+        /** The ends of the first half as the engine set them (valid before the first tick). */
+        public MatchEnds firstHalfEnds() {
+            return s.play().ends();
+        }
+
         /**
          * The manager's order (F-01), logged and applied at the start of tick {@code c.tick()} (not before the next
          * tick to play); it takes effect at the next dead ball. Same seed + same commands = same match.
