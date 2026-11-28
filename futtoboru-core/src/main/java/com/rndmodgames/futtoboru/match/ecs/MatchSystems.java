@@ -24,7 +24,11 @@ import com.rndmodgames.futtoboru.match.ecs.view.BallPose;
 import com.rndmodgames.futtoboru.match.ecs.view.BodyPose;
 import com.rndmodgames.futtoboru.match.ecs.view.CameraPass;
 import com.rndmodgames.futtoboru.match.ecs.view.CrowdPass;
+import com.rndmodgames.futtoboru.match.ecs.view.FogPass;
+import com.rndmodgames.futtoboru.match.ecs.view.WeatherPass;
 import com.rndmodgames.futtoboru.match.ecs.view.InterpolationPass;
+import com.rndmodgames.futtoboru.match.ecs.view.MarksPass;
+import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchPass;
 import com.rndmodgames.futtoboru.match.ecs.view.PoseSource;
@@ -74,7 +78,9 @@ public final class MatchSystems {
             OfficialComponent.class,
             // E-15 player AI
             TeamTacticsComponent.class,
-            PerceptionComponent.class);
+            PerceptionComponent.class,
+            // E-18 crowd sections
+            CrowdComponent.class);
 
     private MatchSystems() {
     }
@@ -97,7 +103,9 @@ public final class MatchSystems {
         world.addSimulation(new BallSystem(world)).setPitch(pitch);
         world.addSimulation(new ContactSystem(world));
         world.addSimulation(new LawsSystem(world)).setPitch(pitch);
+        CrowdSystem crowd = world.addSimulation(new CrowdSystem(world));
         world.engine().getSystem(ActionSystem.class).setPitch(pitch);
+        world.engine().getSystem(ActionSystem.class).setCrowd(crowd);
     }
 
     /**
@@ -123,12 +131,17 @@ public final class MatchSystems {
         world.addDrawPass(new CameraPass(frame, interpolation));
         world.addDrawPass(new SkylinePass(frame));
         world.addDrawPass(new PitchPass(frame));
+        world.addDrawPass(new MarksPass(frame, interpolation));
         world.addDrawPass(new ShadowPass(frame, interpolation));
         world.addDrawPass(new TouchlinePass.Buildings(frame));
+        frame.setCrowd(world.engine().getSystem(CrowdSystem.class));
         world.addDrawPass(new CrowdPass(frame));
         world.addDrawPass(new TouchlinePass(frame));
         world.addDrawPass(new ActorPass(frame, interpolation));
+        world.addDrawPass(new LabelPass(frame, interpolation));
         world.addDrawPass(new CrowdPass.Near(frame));
+        world.addDrawPass(new WeatherPass(frame));
+        world.addDrawPass(new FogPass(frame));
     }
 
     /**

@@ -147,6 +147,14 @@ public class MatchResultRecorder {
 
         moveToPlayed(match, homeClub);
         moveToPlayed(match, awayClub);
+        // A-01: a later cup round is listed by every entrant until its clubs are known (AuthorityManager
+        // generateCupDraw); once played it leaves every list, not only its two clubs'
+        for (Club other : game.getAllClubs()) {
+            if (other != null && other != homeClub && other != awayClub && other.getScheduledMatches() != null) {
+                other.getScheduledMatches().removeIf(m -> m == match
+                        || (m != null && m.getId() != null && m.getId().equals(match.getId())));
+            }
+        }
 
         if (messageManager != null) {
             Message resultMessage = messageManager.createMatchResultMessage(match, homeClub, awayClub);
@@ -164,6 +172,11 @@ public class MatchResultRecorder {
         boolean awayTie = cup && match.getAwayGoals() > match.getHomeGoals();
         com.rndmodgames.futtoboru.engine.fans.FanMeter.applyAfterMatch(game, match, Futtoboru.randomOf(gameInstance),
                 homeTie, awayTie, homeClub.getId().equals(champion), awayClub.getId().equals(champion));
+        // G-09: the match costs every man on the sheets some condition
+        com.rndmodgames.futtoboru.engine.training.Training.afterMatch(game, match);
+
+        // R-04: the player's club's observers who were there saw the other side
+        com.rndmodgames.futtoboru.engine.recruitment.Perception.afterMatch(game, match);
 
         Log.info(Log.ENGINE_MATCH, "MatchResultRecorder",
             "Recorded " + homeClub.getName() + " " + match.getHomeGoals() + " - " + match.getAwayGoals()

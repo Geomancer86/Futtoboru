@@ -184,6 +184,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         injuries();
         for (int t = 0; t < 2; t++) {
             tactics[t].attackSign = play.attackSign(tactics[t].team);
+            if (play.stopped()) {
+                tactics[t].applyPending(); // the manager's orders (F-01) take effect at a dead ball
+            }
         }
         if (play.fullTime()) {
             for (int i = 0; i < cached; i++) {
@@ -197,10 +200,15 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             cancelNonTakers();
         }
         keeperHolding(tick);
+        // (tick + i) % think == 0 without a long modulo per player: both terms are below think, so the sum is 0 or think
+        int phase = (int) (tick % think);
+        int stagger = 0;
         for (int i = 0; i < cached; i++) {
-            if ((tick + i) % think == 0) {
+            int sum = phase + stagger;
+            if (sum == 0 || sum == think) {
                 think(i, tick);
             }
+            stagger = stagger + 1 == think ? 0 : stagger + 1;
         }
     }
 
@@ -420,7 +428,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             onBall(i, ourBall);
             return;
         }
-        int chasers = tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination;
+        int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
+                + tc.instruction.extraChasers();
         if (!ourBall && rank < chasers && !passenger) {
             press(i);
             return;
@@ -434,7 +443,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
 
     /**
      * Quick time-to-ball for every player from i's beliefs: sets {@link #rank} (team-mates quicker than him, keeper
-     * left out of the outfield ranking), {@link #tMateBest} and {@link #tOppBest}; his own run target in ix, iy.
+     * left out of the outfield ranking), and for the keeper only {@link #tMateBest} and {@link #tOppBest}; his own run
+     * target in ix, iy.
      */
     private void ranking(int i, boolean keeper) {
         PerceptionComponent pc = perception[i];
@@ -447,6 +457,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         for (int j = 0; j < cached; j++) {
             if (j == i || !onField(j)) {
                 continue;
+            }
+            if (!keeper && side[j] != side[i]) {
+                continue; // only the keeper reads tOppBest: skip the opponents' times for everyone else
             }
             double t = quickTime(pc, pc.x[j], pc.y[j], sprint(j));
             if (side[j] == side[i]) {
@@ -620,7 +633,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         double wGround = r.nextDouble() * p.whim;
         double wLofted = r.nextDouble() * p.whim;
         double style = tc.style == TeamStyle.COMBINATION ? p.passStyleCombination : p.passStyleDribbling;
-        double shortM = tc.style == TeamStyle.COMBINATION ? p.shortPassCombinationM : p.shortPassDribblingM;
+        double shortM = (tc.style == TeamStyle.COMBINATION ? p.shortPassCombinationM : p.shortPassDribblingM)
+                + tc.instruction.shortPassBiasM();
         for (int j = 0; j < cached; j++) {
             if (j == i || side[j] != side[i] || !onField(j)) {
                 continue;
@@ -932,7 +946,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             x = Math.max(onside - p.onsideMarginM, lo); // keep onside of the third-last man
         }
         double spread = attacking ? (tc.style == TeamStyle.COMBINATION ? p.spreadCombination : p.spreadDribbling)
-                : p.spreadDefend;
+                + tc.instruction.spreadBias() : p.spreadDefend;
         double y = sl.lateral() * hw * spread + p.lateralPull * byT;
         y = clamp(y, -(hw - 2), hw - 2);
         ax = s * x;

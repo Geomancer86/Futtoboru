@@ -1,0 +1,313 @@
+package com.rndmodgames.futtoboru.engine.recruitment;
+
+import java.math.BigDecimal;
+import java.time.DayOfWeek;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.temporal.ChronoUnit;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ContractBand;
+import com.rndmodgames.futtoboru.data.ContractType;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.data.recruitment.Approach;
+import com.rndmodgames.futtoboru.data.recruitment.Registration;
+import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
+import com.rndmodgames.futtoboru.engine.committee.Committee;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * R-07 (D28 Q11, design §6.3): in the close season, while men move freely between seasons (before retain and
+ * transfer, 1893), AI clubs "visit in disguise" the player's professionals. Each Monday an AI club approaches one of
+ * the player's best men at {@link #POACH_A_WEEK} (one approach open at a time): a news letter, and
+ * {@link #ANSWER_DAYS} days for the secretary to counter-offer ({@link #counter}, voted on above the committee's band)
+ * or let him go. On the day the man decides by a seeded draw on {@code fork("recruit:poach:answer:<id>")}: a counter
+ * at least the rival's wage keeps him {@link #STAYS_IF_MATCHED} of the time, else the better the rival's terms the
+ * likelier he goes. A man who goes signs a second registration in the season, which waits for the FA Council's consent
+ * ({@link Registrations}); he plays for the player's club until then. The rival repays the retaining fees (the
+ * rule's sourced example). Placeholders (D30 A3).
+ */
+public final class Poaching {
+
+    public static final String MSG_APPROACH = "RECRUIT_APPROACH";
+    public static final String MSG_OUTCOME = "RECRUIT_APPROACH_OUTCOME";
+
+    static final double POACH_A_WEEK = 0.02;
+    static final int ANSWER_DAYS = 7;
+    /** the rival offers his wage times 1.15 to 1.5 */
+    static final double RAISE_MIN = 1.15;
+    static final double RAISE_SPAN = 0.35;
+    /** the rival looks at this many of the best men */
+    static final int LOOKS_AT = 5;
+    static final double STAYS_IF_MATCHED = 0.9;
+    static final double GOES_BASE = 0.25;
+    static final double GOES_PER_RAISE = 1.5;
+    static final double GOES_MAX = 0.9;
+
+    private Poaching() {
+    }
+
+    /** @return true on days approaches can be made (the close season, no retain and transfer yet) */
+    public static boolean season(LocalDate day) {
+        return ContractCalendar.isCloseSeason(day) && Registrations.freeBetweenSeasons(day);
+    }
+
+    /** The day: approaches due are decided; on Mondays of the poaching season new ones are made. */
+    static void daily(SaveGame game, LocalDateTime now, RandomSource root) {
+        resolve(game, now, root);
+        LocalDate day = now.toLocalDate();
+        if (day.getDayOfWeek() == DayOfWeek.MONDAY && season(day)) {
+            approach(game, now, root);
+        }
+    }
+
+    /** @return the open approach of a letter, or null */
+    public static Approach ofLetter(SaveGame game, Long letter) {
+        for (Approach a : game.getApproaches()) {
+            if (letter != null && letter.equals(a.getLetter())) {
+                return a;
+            }
+        }
+        return null;
+    }
+
+    /** @return the open approaches to the club's men */
+    public static List<Approach> open(SaveGame game, Club club) {
+        List<Approach> out = new ArrayList<>();
+        for (Approach a : game.getApproaches()) {
+            if (a.isOpen() && club != null && club.getId() != null && club.getId().equals(a.getOwnClub())) {
+                out.add(a);
+            }
+        }
+        return out;
+    }
+
+    static void approach(SaveGame game, LocalDateTime now, RandomSource root) {
+        Club mine = game.getCurrentClub();
+        if (mine == null || mine.getId() == null || !open(game, mine).isEmpty()) {
+            return;
+        }
+        LocalDate day = now.toLocalDate();
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club.getId() == null || club.getId().equals(mine.getId())) {
+                continue;
+            }
+            RandomSource rng = root.fork("recruit:poach:" + CandidateSources.clubKey(club) + ":" + day);
+            if (rng.nextDouble() >= POACH_A_WEEK) {
+                continue;
+            }
+            List<Player> men = new ArrayList<>();
+            for (Player p : mine.getPlayers()) {
+                PlayerContract c = p != null && p.getId() != null ? mine.getContractForPlayer(p.getId()) : null;
+                if (c != null && !c.isAmateur() && p.getRegistrationDue() == null
+                        && Registrations.pendingOf(game, p.getId()) == null) {
+                    men.add(p);
+                }
+            }
+            if (men.isEmpty()) {
+                return;
+            }
+            men.sort(Comparator.comparingDouble((Player p) -> -ContractTerms.ability(p)).thenComparing(Player::getId));
+            Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
+            int wage = ContractBand.shillings(mine.getContractForPlayer(p.getId()).getWeeklyWage());
+            int offered = (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble()));
+            if (!canPay(game, club, offered, day)) {
+                continue; // S-02: a club that could never pay him does not ask
+            }
+            make(game, club, mine, p, offered * 12, now);
+            return; // one approach at a time
+        }
+    }
+
+    /**
+     * S-02: a rival approaches only with a wage its band would pay (up to {@link Signings#AI_STRETCH} over its top)
+     * and a season of it in hand ({@link Signings#affords}); before, small clubs took the player's League men at League
+     * wages and fell into debt (G-12a: clubs outside the League roughly break even).
+     */
+    static boolean canPay(SaveGame game, Club club, int weeklyShillings, LocalDate day) {
+        ContractBand band = ContractManager.bandOf(game, club, CandidatePools.poolSeason(game, day));
+        int cap = (int) Math.floor(ContractBand.shillings(band.getSeasonWageMax()) * Signings.AI_STRETCH);
+        return weeklyShillings <= cap && Signings.affords(club, weeklyShillings * 12);
+    }
+
+    /** A rival's approach to one of the player's men, with its news letter. */
+    static Approach make(SaveGame game, Club rival, Club mine, Player p, int offeredPence, LocalDateTime now) {
+        Approach a = new Approach(rival.getId(), mine.getId(), p.getId(), offeredPence, now,
+                now.toLocalDate().plusDays(ANSWER_DAYS).atStartOfDay());
+        a.setId(game.getIdAllocator().nextId());
+        game.getApproaches().add(a);
+        PlayerContract c = mine.getContractForPlayer(p.getId());
+        String name = CandidateSources.name(p.getPerson());
+        Message m = Signings.post(game, mine, now, MSG_APPROACH,
+                LanguageModLoader.format("poach_title", name, rival.getName()),
+                LanguageModLoader.format("poach_body", name, rival.getName(), Signings.money(offeredPence),
+                        Signings.money(c != null ? Signings.pence(c.getWeeklyWage()) : 0),
+                        GameFormat.mediumDate(a.getDue().toLocalDate())));
+        a.setLetter(m.getId());
+        return a;
+    }
+
+    /**
+     * The secretary's counter-offer: a weekly wage (pence) for the rest of the engagement. Above the committee's band
+     * it is voted on first (the vote by letter).
+     *
+     * @return {@link Signings#SENT}, {@link Signings#VOTED_DOWN} or {@link Signings#GONE} (the approach is closed)
+     */
+    public static String counter(SaveGame game, Approach a, int weeklyPence, LocalDateTime now) {
+        Club own = a != null ? game.getClubById(a.getOwnClub()) : null;
+        Player p = own != null ? Registrations.findMan(game, a.getPlayer()) : null;
+        if (a == null || !a.isOpen() || own == null || p == null) {
+            return Signings.GONE;
+        }
+        Committee.WageDecision vote = Committee.approveWage(own, Shortlists.pounds(weeklyPence));
+        if (vote.voted() && Shortlists.isHuman(game, own)) {
+            Signings.post(game, own, now, Signings.MSG_VOTE,
+                    LanguageModLoader.format("signing_vote_title", CandidateSources.name(p.getPerson())),
+                    LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
+                            CandidateSources.name(p.getPerson()), Signings.money(weeklyPence),
+                            Money.format(vote.bandWeekly()), vote.yes(), vote.no()));
+        }
+        if (!vote.approved()) {
+            return Signings.VOTED_DOWN;
+        }
+        a.setCounterPence(weeklyPence);
+        a.setReleased(false);
+        return Signings.SENT;
+    }
+
+    /** The secretary lets him go: he leaves on the day. */
+    public static void letGo(Approach a) {
+        if (a != null && a.isOpen()) {
+            a.setReleased(true);
+            a.setCounterPence(null);
+        }
+    }
+
+    /** @return the chance he goes */
+    static double goes(Approach a, int currentPence) {
+        if (a.isReleased()) {
+            return 1;
+        }
+        int keep = a.getCounterPence() != null ? Math.max(a.getCounterPence(), currentPence) : currentPence;
+        if (keep >= a.getOfferedPence()) {
+            return 1 - STAYS_IF_MATCHED;
+        }
+        double ratio = a.getOfferedPence() / (double) Math.max(12, keep);
+        return Math.max(0.05, Math.min(GOES_MAX, GOES_BASE + (ratio - 1) * GOES_PER_RAISE));
+    }
+
+    static void resolve(SaveGame game, LocalDateTime now, RandomSource root) {
+        LocalDate today = now.toLocalDate();
+        for (Approach a : new ArrayList<>(game.getApproaches())) {
+            if (!a.isOpen() || a.getDue() == null || a.getDue().toLocalDate().isAfter(today)) {
+                continue;
+            }
+            Club own = game.getClubById(a.getOwnClub());
+            Club rival = game.getClubById(a.getClub());
+            Player p = Registrations.findMan(game, a.getPlayer());
+            PlayerContract c = own != null && p != null ? own.getContractForPlayer(p.getId()) : null;
+            if (own == null || rival == null || p == null || c == null || !own.getPlayers().contains(p)) {
+                a.setStatus(Approach.STAYED);
+                continue;
+            }
+            int current = Signings.pence(c.getWeeklyWage());
+            boolean go = root.fork("recruit:poach:answer:" + a.getId()).nextDouble() < goes(a, current);
+            String name = CandidateSources.name(p.getPerson());
+            String body;
+            if (!go) {
+                a.setStatus(Approach.STAYED);
+                if (a.getCounterPence() != null && a.getCounterPence() > current) {
+                    c.setWeeklyWage(Shortlists.pounds(a.getCounterPence()));
+                }
+                body = LanguageModLoader.format("poach_stayed_body", name, rival.getName(), terms(c));
+            } else {
+                a.setStatus(Approach.LEFT);
+                int season = CandidatePools.poolSeason(game, today);
+                boolean consent = Registrations.rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, today,
+                        true) != null;
+                Registration r = new Registration(p.getId(), rival.getId(), season, now);
+                r.setProfessional(true);
+                r.setFromClub(own.getId());
+                if (consent) {
+                    r.setConsent(true);
+                    r.setApproval(today.plusDays(Registrations.COUNCIL_DAYS).atStartOfDay());
+                    game.getRegistrations().add(r);
+                    body = LanguageModLoader.format("poach_left_council_body", name, rival.getName(),
+                            GameFormat.mediumDate(r.getApproval().toLocalDate()));
+                } else {
+                    r.setApproval(now);
+                    r.setStatus(Registration.APPROVED);
+                    game.getRegistrations().add(r);
+                    move(game, own, rival, p, r, now);
+                    body = LanguageModLoader.format("poach_left_body", name, rival.getName());
+                }
+            }
+            if (Shortlists.isHuman(game, own)) {
+                Signings.post(game, own, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name), body);
+            }
+        }
+    }
+
+    /**
+     * He moves from {@code from} to {@code to} (a consented or free move after an approach): off the old club's squad,
+     * sheet and books, onto the new club's on the terms the rival offered, which repays the retaining fees.
+     */
+    static void move(SaveGame game, Club from, Club to, Player p, Registration r, LocalDateTime now) {
+        Approach a = null;
+        for (Approach x : game.getApproaches()) {
+            if (p.getId().equals(x.getPlayer()) && to.getId().equals(x.getClub()) && from.getId().equals(x.getOwnClub())) {
+                a = x;
+            }
+        }
+        PlayerContract old = from.getContractForPlayer(p.getId());
+        from.getPlayers().remove(p);
+        if (old != null) {
+            from.getPlayerContracts().remove(old);
+        }
+        if (from.getTeamSheet() != null) {
+            TeamSheets.standing(from);
+        }
+        int season = r.getSeason() != null ? r.getSeason() : ContractCalendar.seasonOf(now.toLocalDate());
+        PlayerContract c = new PlayerContract();
+        c.setId(game.getIdAllocator().nextId());
+        c.setPlayerId(p.getId());
+        c.setClubId(to.getId());
+        c.setSeason(season);
+        c.setStartDate(now);
+        c.setEndDate(ContractCalendar.seasonEnd(season));
+        c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(now, c.getEndDate())));
+        c.setContractType(ContractType.PROFESSIONAL);
+        c.setWeeklyWage(a != null ? Shortlists.pounds(a.getOfferedPence())
+                : old != null ? old.getWeeklyWage() : BigDecimal.ZERO);
+        c.setSummerWage(old != null ? old.getSummerWage() : BigDecimal.ZERO);
+        c.setIsActive(true);
+        to.getPlayers().add(p);
+        to.addPlayerContract(c);
+        if (p.getPerson() != null) {
+            p.getPerson().setCurrentClubId(to.getId());
+            p.getPerson().setPreviousClubId(from.getId());
+        }
+        int fee = Registrations.retainingFeePence(now.toLocalDate());
+        if (fee > 0) {
+            Shortlists.book(to, fee, now);
+            Shortlists.receive(from, fee, now);
+        }
+    }
+
+    private static String terms(PlayerContract c) {
+        return Signings.money(Signings.pence(c.getWeeklyWage()));
+    }
+}

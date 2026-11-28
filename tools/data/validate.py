@@ -61,7 +61,13 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # G-02 injury kinds (DATA_MODEL.md "Injuries")
          "injury",
          # G-10 fan-love meter rules (DATA_MODEL.md "Fan-love meter")
-         "fan-rule"]
+         "fan-rule",
+         # R-03 candidate pool regions (DATA_MODEL.md "Recruitment and languages")
+         "pool-region",
+         # R-05 candidate sources: newspapers for adverts, Scottish agents (DATA_MODEL.md "Recruitment and languages")
+         "newspaper", "agent",
+         # G-09 training (DATA_MODEL.md "Training")
+         "training-activity", "training-intensity", "training-plan", "training-week", "training-rule"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -84,6 +90,11 @@ RATE_FIELDS = ("speaks", "only", "signsMen", "signsWomen", "parentsBorn", "readW
 FAN_RULES = {"appearance", "goal", "derby-goal", "cup-tie-won", "cup-final-won", "absence", "band", "hysteresis",
              "legend-damping", "jitter"}
 INJURY_KINDS = {"knock", "passenger", "carried-off"}  # D19-3: plays on / stays on hurt / leaves, may return
+# G-09 training: what a session trains, and the attributes a session may train (Player fields, PlayerAttributeGenerator)
+TRAINING_GROUPS = {"physical", "technical", "rest"}
+TRAINABLE = {"physical": {"acceleration", "speed", "stamina", "strength", "endurance", "jumping", "dexterity"},
+             "technical": {"passing", "kicking", "longShots", "trickShots", "heading", "oneTwos", "freeKicks",
+                           "cornerKicks", "penaltyKicks", "throwIns", "marking", "tackling", "dribbling"}}
 READ_WRITE_LEVELS = 4         # readWriteIfSigns: signs his name / reads slowly / reads well / writes well
 
 # H-06 era events (docs/design/ERA_EVENTS_PROPOSAL.md, D30): gamedata/<pack>/era/{baseline,events}.json
@@ -109,7 +120,7 @@ ENUMS = {"era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidenc
          "standing": STANDINGS, "source_kind": SOURCE_KINDS, "origin_club_kind": ORIGIN_CLUB_KINDS,
          "weekday": WEEKDAYS, "cup_round": CUP_ROUNDS, "neutral_gate": NEUTRAL_GATES, "later_draws": LATER_DRAWS,
          "club_origin": CLUB_ORIGINS, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
-         "club_standing": CLUB_STANDINGS}
+         "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS}
 SPECS = {
     "era_event": {"id": ("str", True), "kind": ("enum:era_kind", True), "authority": ("enum:era_authority", True),
                   "announced": ("str", True), "effective": ("str", True),
@@ -213,6 +224,14 @@ SPECS = {
                       "summerPayShare": ("num", True), "amateurExpenses": ("num", True),
                       "minimumSquad": ("int", True), "squadSize": ("int", True),
                       "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # G-12a: a club standing's money outside its players' wages (seasons/<id>/economy.json): starting balance and
+    # subscriptions in pounds, admission in pence, shares 0-1 (docs/DATA_MODEL.md)
+    "economy": {"standing": ("enum:club_standing", True), "startingBalance": ("num", True),
+                "leagueAdmissionPence": ("num", True), "cupAdmissionPence": ("num", True),
+                "friendlyAdmissionPence": ("num", True), "friendlyCrowd": ("num", True),
+                "friendlyCrowdMax": ("int", True),
+                "subscriptions": ("num", True), "overheads": ("num", True), "friendlyChance": ("num", True),
+                "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): registration rules by date, wages, origin backstories and
     # clubs. Money in pence (240 to the pound).
     "rule": {"id": ("str", True), "rule": ("enum:rule_kind", True), "from": ("date", True), "until": ("date", False),
@@ -251,6 +270,53 @@ SPECS = {
     # G-10: one record per fan-meter rule (points per event, or the meter's band / hysteresis / damping / jitter)
     "fan_rule": {"id": ("str", True), "rule": ("enum:fan_rule_kind", True), "value": ("num", True),
                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # R-03 (RECRUITMENT_AND_TRIALS.md 3.2): a candidate pool region; `foreignBorn` = share of its men born in that
+    # country (D28 Q13), `upbringing` = the football culture he learned the game in (Q14), `people` = real men first (Q2)
+    "pool_region": {"id": ("str", True), "name": ("str", True), "country": ("ref:country", True),
+                    "area": ("ref:area", False), "places": ("strs", True), "clubs": ("refs:club", True),
+                    "size": ("int", True), "monthly": ("int", True), "sourceKinds": ("enums:source_kind", True),
+                    "originClubs": ("refs:origin-club", False), "localClubs": ("strs", True),
+                    "foreignBorn": ("shares:country", False), "upbringing": ("obj:upbringing", True),
+                    "people": ("list:pool_person", False), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
+    # R-05 (RECRUITMENT_AND_TRIALS.md 3.3): a paper the secretary may advertise in (cost in pence, expected replies,
+    # replies arriving replyMinDays..replyMaxDays later) and an agent who sells names (fee per man, men a letter, how
+    # many attribute points he talks them up)
+    "newspaper": {"id": ("str", True), "name": ("str", True), "place": ("str", True),
+                  "region": ("ref:pool-region", True), "founded": ("int", True), "costPence": ("int", True),
+                  "replies": ("num", True), "replyMinDays": ("int", True), "replyMaxDays": ("int", True),
+                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    "agent": {"id": ("str", True), "name": ("str", True), "place": ("str", True), "region": ("ref:pool-region", True),
+              "feePence": ("int", True), "names": ("int", True), "inflate": ("int", True),
+              "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # G-09: a training session, an intensity, an era's default week, a special week away, a scalar rule
+    "training_activity": {"id": ("str", True), "group": ("enum:training_group", True), "attributes": ("strs", True),
+                          "condition": ("num", True), "injury": ("num", True),
+                          "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                          "notes": ("str", False)},
+    "training_intensity": {"id": ("str", True), "trainedShare": ("num", True), "up": ("num", True),
+                           "down": ("num", True), "condition": ("num", True), "injury": ("num", True),
+                           "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                           "notes": ("str", False)},
+    "training_plan": {"id": ("str", True), "from": ("int", True), "until": ("int", False),
+                      "monday": ("ref:training-activity", True), "tuesday": ("ref:training-activity", True),
+                      "wednesday": ("ref:training-activity", True), "thursday": ("ref:training-activity", True),
+                      "friday": ("ref:training-activity", True), "saturday": ("ref:training-activity", True),
+                      "intensity": ("ref:training-intensity", True),
+                      "cupWeek": ("bool", True), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", True), "notes": ("str", False)},
+    "training_week": {"id": ("str", True), "example": ("str", True), "days": ("int", True),
+                      "activities": ("refs:training-activity", True), "intensity": ("ref:training-intensity", True),
+                      "costPence": ("int", True), "condition": ("num", True), "injury": ("num", True),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                      "notes": ("str", False)},
+    "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", True), "notes": ("str", False)},
+    "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
+                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    "pool_person": {"person": ("ref:person", True), "from": ("int", True), "until": ("int", False),
+                    "kind": ("enum:source_kind", True), "playsFor": ("str", True), "position": ("enum:position", False),
+                    "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "pack": {"id": ("str", True), "name": ("str", True), "version": ("int", True), "dataVersion": ("int", True),
              "seasons": ("strs", True), "files": ("strs", True)},
 }
@@ -266,12 +332,20 @@ PACK_FILES = {
     "language_rates.json": ("language_rate", None),
     "injuries.json": ("injury", "injury"),
     "fans.json": ("fan_rule", "fan-rule"),
+    "recruitment/pools.json": ("pool_region", "pool-region"),
+    "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
+    "training/activities.json": ("training_activity", "training-activity"),
+    "training/intensities.json": ("training_intensity", "training-intensity"),
+    "training/plans.json": ("training_plan", "training-plan"),
+    "training/weeks.json": ("training_week", "training-week"),
+    "training/rules.json": ("training_rule", "training-rule"),
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
     "region_modifiers.json": ("region", "region"),
     "results.json": ("result", None),
     "contracts.json": ("contract_band", None),
+    "economy.json": ("economy", None),
 }
 
 
@@ -720,6 +794,7 @@ def check_fans(data, where: str, rep: Report):
         w = f"{where}[{i}]"
         if not isinstance(r, dict):
             continue
+        check_sourced(r, w, rep)
         k = r.get("rule")
         if k in seen:
             rep.error(w, f"fan rule `{k}` is listed twice (also {seen[k]})")
@@ -736,11 +811,150 @@ def check_fans(data, where: str, rep: Report):
         rep.error(where, "`hysteresis` must be from 0 to below band / 2")
 
 
+def check_pools(data, where: str, rep: Report):
+    """R-03 pools: a size, foreign-born shares under 1, small whole tendencies with a chance 0-1, a club in one region,
+    a real man listed once with `from` <= `until`; sources unless an estimate or placeholder."""
+    clubs: dict[str, str] = {}
+    people: dict[str, str] = {}
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_int(r.get("size")) and r["size"] < 1:
+            rep.error(f"{w}.size", "must be at least 1")
+        if is_int(r.get("monthly")) and r["monthly"] < 0:
+            rep.error(f"{w}.monthly", "must not be negative")
+        fb = r.get("foreignBorn")
+        if isinstance(fb, dict) and sum(x for x in fb.values() if is_num(x)) >= 1:
+            rep.error(f"{w}.foreignBorn", "the shares must add up to less than 1")
+        up = r.get("upbringing")
+        if isinstance(up, dict):
+            check_sourced(up, f"{w}.upbringing", rep)
+            if is_num(up.get("chance")) and not 0 <= up["chance"] <= 1:
+                rep.error(f"{w}.upbringing.chance", "must be from 0 to 1")
+            t = up.get("tendencies")
+            for k, x in (t.items() if isinstance(t, dict) else ()):
+                if is_num(x) and (x != int(x) or abs(x) > NUDGE_MAX):
+                    rep.error(f"{w}.upbringing.tendencies.{k}",
+                              f"a tendency is a whole number from -{NUDGE_MAX} to {NUDGE_MAX}")
+        for c in r.get("clubs") or []:
+            if isinstance(c, str):
+                if c in clubs:
+                    rep.error(w, f"club `{c}` is already in pool region `{clubs[c]}`")
+                clubs[c] = r.get("id")
+        for i, p in enumerate(r.get("people") or []):
+            if not isinstance(p, dict):
+                continue
+            pw = f"{w}.people[{i}]"
+            check_sourced(p, pw, rep)
+            if is_int(p.get("until")) and is_int(p.get("from")) and p["until"] < p["from"]:
+                rep.error(pw, f"`until` {p['until']} is before `from` {p['from']}")
+            pid = p.get("person")
+            if isinstance(pid, str):
+                if pid in people:
+                    rep.error(pw, f"`{pid}` is already in pool region `{people[pid]}`")
+                people[pid] = r.get("id")
+
+
+def check_newspapers(data, where: str, rep: Report):
+    """R-05 newspapers: a cost and replies above 0, 1 <= replyMinDays <= replyMaxDays; sourced unless a placeholder."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_int(r.get("costPence")) and r["costPence"] < 1:
+            rep.error(f"{w}.costPence", "must be at least 1")
+        if is_num(r.get("replies")) and r["replies"] <= 0:
+            rep.error(f"{w}.replies", "must be above 0")
+        lo, hi = r.get("replyMinDays"), r.get("replyMaxDays")
+        if is_int(lo) and lo < 1:
+            rep.error(f"{w}.replyMinDays", "must be at least 1")
+        if is_int(lo) and is_int(hi) and hi < lo:
+            rep.error(w, f"`replyMaxDays` {hi} is before `replyMinDays` {lo}")
+
+
+def check_agents(data, where: str, rep: Report):
+    """R-05 agents: a fee and men offered of at least 1, a small inflation 0..NUDGE_MAX."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_int(r.get("feePence")) and r["feePence"] < 1:
+            rep.error(f"{w}.feePence", "must be at least 1")
+        if is_int(r.get("names")) and r["names"] < 1:
+            rep.error(f"{w}.names", "must be at least 1")
+        if is_int(r.get("inflate")) and not 0 <= r["inflate"] <= NUDGE_MAX:
+            rep.error(f"{w}.inflate", f"must be from 0 to {NUDGE_MAX}")
+
+
+def check_training_activities(data, where: str, rep: Report):
+    """G-09 sessions: trained attributes of the session's group (none for rest); condition >= 0; injury in 0..1."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        group, attrs = r.get("group"), r.get("attributes")
+        if isinstance(attrs, list):
+            if group == "rest" and attrs:
+                rep.error(f"{w}.attributes", "a rest day trains nothing")
+            if group in TRAINABLE and not attrs:
+                rep.error(f"{w}.attributes", "a session trains at least one attribute")
+            for a in attrs:
+                if group in TRAINABLE and a not in TRAINABLE[group]:
+                    rep.error(f"{w}.attributes", f"`{a}` is not a {group} attribute")
+        if is_num(r.get("condition")) and r["condition"] < 0:
+            rep.error(f"{w}.condition", "must not be negative")
+        if is_num(r.get("injury")) and not 0 <= r["injury"] <= 1:
+            rep.error(f"{w}.injury", "must be from 0 to 1")
+
+
+def check_training_intensities(data, where: str, rep: Report):
+    """G-09 intensities: trainedShare, up, down in 0..1 with up + down <= 1; multipliers above 0."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        for f in ("trainedShare", "up", "down"):
+            if is_num(r.get(f)) and not 0 <= r[f] <= 1:
+                rep.error(f"{w}.{f}", "must be from 0 to 1")
+        if is_num(r.get("up")) and is_num(r.get("down")) and r["up"] + r["down"] > 1:
+            rep.error(w, "up + down is above 1")
+        for f in ("condition", "injury"):
+            if is_num(r.get(f)) and r[f] <= 0:
+                rep.error(f"{w}.{f}", "must be above 0")
+
+
+def check_training_plans(data, where: str, rep: Report):
+    """G-09 era plans (one activity a day Monday to Saturday, by the field spec): from <= until."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_int(r.get("from")) and is_int(r.get("until")) and r["until"] < r["from"]:
+            rep.error(w, f"`until` {r['until']} is before `from` {r['from']}")
+
+
+def check_training_weeks(data, where: str, rep: Report):
+    """G-09 special weeks: days 1..7, a cost and a boost above 0, injury in 0..1."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_int(r.get("days")) and not 1 <= r["days"] <= 7:
+            rep.error(f"{w}.days", "must be from 1 to 7")
+        if is_int(r.get("costPence")) and r["costPence"] < 1:
+            rep.error(f"{w}.costPence", "must be at least 1")
+        if is_num(r.get("condition")) and r["condition"] <= 0:
+            rep.error(f"{w}.condition", "must be above 0")
+        if is_num(r.get("injury")) and not 0 <= r["injury"] <= 1:
+            rep.error(f"{w}.injury", "must be from 0 to 1")
+
+
+def check_training_rules(data, where: str, rep: Report):
+    """G-09 rules: values not negative."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if is_num(r.get("value")) and r["value"] < 0:
+            rep.error(f"{w}.value", "must not be negative")
+
+
 # pack file -> its extra checks (beyond the field spec)
 FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.json": check_wages,
                "recruitment/origins.json": check_origins, "recruitment/origin_clubs.json": check_sources_listed,
                "languages.json": check_sources_listed, "areas.json": check_areas, "language_rates.json": check_rates,
-               "injuries.json": check_injuries, "fans.json": check_fans}
+               "injuries.json": check_injuries, "fans.json": check_fans,
+               "recruitment/pools.json": check_pools,
+               "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
+               "training/activities.json": check_training_activities,
+               "training/intensities.json": check_training_intensities,
+               "training/plans.json": check_training_plans, "training/weeks.json": check_training_weeks,
+               "training/rules.json": check_training_rules}
 
 
 def check_results(data: list, where: str, sid: str, season: dict | None, rep: Report):
@@ -763,6 +977,29 @@ def check_results(data: list, where: str, sid: str, season: dict | None, rep: Re
             rep.error(rw, "home and away are the same club")
         if isinstance(r.get("edition"), str) and r["edition"] not in own:
             rep.error(rw, f"edition `{r['edition']}` is not an edition of season {sid}")
+
+
+def check_economies(data: list, where: str, rep: Report):
+    """G-12a: money and admission are not negative, the crowd, overheads and friendly chance are shares 0-1, one
+    record per standing."""
+    seen = Counter()
+    for i, e in enumerate(data):
+        if not isinstance(e, dict):
+            continue
+        rw = f"{where}[{i}]"
+        seen[e.get("standing")] += 1
+        for f in ("startingBalance", "leagueAdmissionPence", "cupAdmissionPence", "friendlyAdmissionPence",
+                  "subscriptions", "friendlyCrowdMax"):
+            v = e.get(f)
+            if isinstance(v, (int, float)) and not isinstance(v, bool) and v < 0:
+                rep.error(rw, f"`{f}` {v} is negative")
+        for f in ("friendlyCrowd", "overheads", "friendlyChance"):
+            v = e.get(f)
+            if isinstance(v, (int, float)) and not isinstance(v, bool) and not 0 <= v <= 1:
+                rep.error(rw, f"`{f}` {v} is outside 0-1")
+    for standing, n in seen.items():
+        if n > 1:
+            rep.error(where, f"standing `{standing}` has {n} economies")
 
 
 def check_contract_bands(data: list, where: str, rep: Report):
@@ -810,23 +1047,29 @@ def is_number(v) -> bool:
     return isinstance(v, (int, float)) and not isinstance(v, bool)
 
 
-def read_bundle_keys(root: Path) -> dict[str, set[str]] | None:
-    """Bundle name -> keys with a non-empty value (mods/language next to the gamedata folder), or None."""
+def read_bundle_values(root: Path) -> dict[str, dict[str, str]] | None:
+    """Bundle name -> key -> non-empty value (mods/language next to the gamedata folder), or None."""
     folder = root.parent / "mods" / "language"
     if not folder.is_dir():
         return None
-    out: dict[str, set[str]] = {}
+    out: dict[str, dict[str, str]] = {}
     for b in BUNDLES:
-        keys: set[str] = set()
+        values: dict[str, str] = {}
         f = folder / f"{b}.properties"
         if f.exists():
             for line in f.read_text(encoding="utf-8").splitlines():
                 if "=" in line and not line.lstrip().startswith("#"):
                     k, v = line.split("=", 1)
                     if v.strip():
-                        keys.add(k.strip())
-        out[b] = keys
+                        values[k.strip()] = v
+        out[b] = values
     return out
+
+
+def read_bundle_keys(root: Path) -> dict[str, set[str]] | None:
+    """Bundle name -> keys with a non-empty value (mods/language next to the gamedata folder), or None."""
+    values = read_bundle_values(root)
+    return None if values is None else {b: set(v) for b, v in values.items()}
 
 
 def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list):
@@ -869,7 +1112,7 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
             if g not in groups:
                 rep.error(where, f"missing parameter group `{g}`")
 
-    bundles = read_bundle_keys(root)
+    bundles = read_bundle_values(root)
     seen: dict[str, str] = {}      # event id -> where
     eff_date: dict[str, date] = {}  # event id -> effective
     pending_requires: list[tuple[str, str, str]] = []
@@ -937,10 +1180,18 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
                 if key != f"era.{eid}":
                     rep.error(f"{ew}.message.key", f"must be `era.{eid}` (language keys `<key>.title` and `<key>.body`)")
                 elif bundles is not None:
-                    for b, keys in bundles.items():
+                    n_args = len(msg["args"]) if isinstance(msg.get("args"), list) else 0
+                    for b, texts in bundles.items():
                         for suffix in ("title", "body"):
-                            if f"{key}.{suffix}" not in keys:
+                            text = texts.get(f"{key}.{suffix}")
+                            if text is None:
                                 rep.error(f"{ew}.message", f"`{key}.{suffix}` missing or empty in {b}.properties")
+                                continue
+                            # G-11: every {n} in the text needs an arg, or the inbox would show "{n}"
+                            for n in sorted({int(x) for x in re.findall(r"\{(\d+)\}", text)}):
+                                if n >= n_args:
+                                    rep.error(f"{ew}.message", f"`{key}.{suffix}` in {b}.properties uses {{{n}}} "
+                                              f"but the event gives {n_args} args")
                 args = msg.get("args")
                 if isinstance(args, list) and not args:
                     rep.error(f"{ew}.message.args", "empty list: leave it out")
@@ -1100,6 +1351,8 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
                 results.append((data, where, parts[1]))
             if spec_name == "contract_band":
                 check_contract_bands(data, where, rep)
+            if spec_name == "economy":
+                check_economies(data, where, rep)
             if f in FILE_CHECKS:
                 FILE_CHECKS[f](data, where, rep)
         for sid in manifest.get("seasons", []):

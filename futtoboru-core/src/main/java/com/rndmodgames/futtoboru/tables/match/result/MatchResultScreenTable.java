@@ -10,7 +10,11 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.engine.report.MatchEvents;
+import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.report.MatchReport;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.ui.GroundArt;
@@ -50,7 +54,15 @@ public class MatchResultScreenTable extends VisTable {
     /** G-03: show this played match (null: the current club's latest). */
     public void setSelectedMatch(Match match) {
         this.selectedMatch = match;
+        this.olderEngineNote = false;
     }
+
+    /** F-07: show "played with an older engine" over the report; cleared by the next {@link #setSelectedMatch}. */
+    public void setOlderEngineNote(boolean note) {
+        this.olderEngineNote = note;
+    }
+
+    private boolean olderEngineNote;
 
     public Match getSelectedMatch() {
         return selectedMatch;
@@ -61,7 +73,7 @@ public class MatchResultScreenTable extends VisTable {
         if (selectedMatch != null) {
             return selectedMatch;
         }
-        Club currentClub = game.getCurrentGame().getCurrentClub();
+        Club currentClub = game.getSession().getGame().getCurrentClub();
         if (currentClub == null || currentClub.getPlayedMatches() == null || currentClub.getPlayedMatches().isEmpty()) {
             return null;
         }
@@ -83,8 +95,8 @@ public class MatchResultScreenTable extends VisTable {
         }
 
         // Get clubs
-        Club homeClub = game.getCurrentGame().getClubById(match.getHomeClubId());
-        Club awayClub = game.getCurrentGame().getClubById(match.getAwayClubId());
+        Club homeClub = game.getSession().getGame().getClubById(match.getHomeClubId());
+        Club awayClub = game.getSession().getGame().getClubById(match.getAwayClubId());
 
         if (homeClub == null || awayClub == null) {
             this.add(LanguageModLoader.getValue("match_load_error"));
@@ -92,7 +104,7 @@ public class MatchResultScreenTable extends VisTable {
             return;
         }
 
-        MatchReport report = MatchReport.of(game.getCurrentGame(), match);
+        MatchReport report = MatchReport.of(game.getSession().getGame(), match);
 
         // Format date
         DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language, not the machine's
@@ -108,7 +120,7 @@ public class MatchResultScreenTable extends VisTable {
 
         // Details: date, ground, type, attendance, capacity. P2-14: the ground played at is the match's neutral
         // venue (a cup semi-final or final), else the home club's, shown with its picture
-        Stadium ground = NeutralVenues.stadiumOf(match, game.getCurrentGame());
+        Stadium ground = NeutralVenues.stadiumOf(match, game.getSession().getGame());
         VisTable details = new VisTable(true);
         details.add(LanguageModLoader.getValue("match_date")).right().padRight(UiTheme.space("sm"));
         details.add(LanguageModLoader.format("match_date_time", matchDate, matchTime)).left().row();
@@ -138,7 +150,7 @@ public class MatchResultScreenTable extends VisTable {
         }
         // P2-14: who took the gate at a neutral ground (1888-89: the Football Association)
         if (NeutralVenues.isNeutral(match)) {
-            NeutralVenues.Gate gate = NeutralVenues.gateOf(match, game.getCurrentGame());
+            NeutralVenues.Gate gate = NeutralVenues.gateOf(match, game.getSession().getGame());
             details.add(LanguageModLoader.getValue("match_gate")).right().padRight(UiTheme.space("sm"));
             details.add(LanguageModLoader.getValue(gate == NeutralVenues.Gate.ASSOCIATION ? "match_gate_association"
                     : gate == NeutralVenues.Gate.SHARED ? "match_gate_shared" : "match_gate_home")).left().row();
@@ -181,11 +193,19 @@ public class MatchResultScreenTable extends VisTable {
         // Goals (G-03): both sides in minute order, the half-time line between the halves
         this.add(goalsTable(report)).row();
 
+        // F-06: the ratings of both XIs, the man of the match highlighted
+        this.add(ratingsTable(match)).padTop(UiTheme.space("md")).row();
+
         // Report (G-03)
         this.addSeparator().padTop(UiTheme.space("md")).padBottom(UiTheme.space("md"));
         VisLabel reportHeading = new VisLabel(LanguageModLoader.getValue("match_report_heading"));
         reportHeading.setColor(UiTheme.color("text.heading"));
         this.add(reportHeading).row();
+        if (olderEngineNote) {
+            VisLabel note = new VisLabel(LanguageModLoader.getValue("match_older_engine"));
+            note.setColor(UiTheme.color("text.secondary"));
+            this.add(note).padTop(UiTheme.space("xs")).row();
+        }
         VisLabel headline = new VisLabel(report.getHeadline());
         headline.setFontScale(UiTheme.fontScale("subheading"));
         this.add(headline).padTop(UiTheme.space("xs")).row();
@@ -234,6 +254,43 @@ public class MatchResultScreenTable extends VisTable {
             table.add(note).colspan(3).padTop(UiTheme.space("xs")).row();
         }
         return table;
+    }
+
+    /** F-06: one line per place, the home XI left and the away XI right, each "Name (7.4)"; the best man in gold. */
+    private VisTable ratingsTable(Match match) {
+        VisTable table = new VisTable(true);
+        VisLabel heading = new VisLabel(LanguageModLoader.getValue("match_ratings_heading"));
+        heading.setColor(UiTheme.color("text.heading"));
+        table.add(heading).colspan(2).padBottom(UiTheme.space("xs")).row();
+        MatchRatings ratings = MatchRatings.of(match);
+        if (ratings == null) {
+            VisLabel none = new VisLabel(LanguageModLoader.getValue("match_ratings_none"));
+            none.setColor(UiTheme.color("text.muted"));
+            table.add(none).colspan(2).row();
+            return table;
+        }
+        for (int slot = 0; slot < TeamShape.SLOTS; slot++) {
+            table.add(ratingLabel(match, ratings, true, slot)).width(UiTheme.size("col.club")).left();
+            table.add(ratingLabel(match, ratings, false, slot)).width(UiTheme.size("col.club")).left().row();
+        }
+        VisLabel legend = new VisLabel(LanguageModLoader.getValue("match_ratings_motm"));
+        legend.setColor(UiTheme.color("state.winner"));
+        table.add(legend).colspan(2).padTop(UiTheme.space("xs")).row();
+        return table;
+    }
+
+    private VisLabel ratingLabel(Match match, MatchRatings ratings, boolean home, int slot) {
+        if (ratings.tenths((home ? 0 : TeamShape.SLOTS) + slot) == 0) {
+            return new VisLabel("");
+        }
+        String name = MatchEvents.surname(game.getSession().getGame(), match,
+                MatchEvent.ref(home ? 0 : 1, slot));
+        VisLabel label = new VisLabel(LanguageModLoader.format("match_ratings_row", name != null ? name : "?",
+                GameFormat.decimal(ratings.rating(home, slot), 1)));
+        if (ratings.isMotm(home, slot)) {
+            label.setColor(UiTheme.color("state.winner"));
+        }
+        return label;
     }
 
     private static void addHalfTime(VisTable table, MatchReport report) {

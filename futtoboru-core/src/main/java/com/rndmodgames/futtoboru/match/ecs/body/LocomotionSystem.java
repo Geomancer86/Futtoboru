@@ -135,8 +135,12 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         if (wanted > 1e-9) {
             double dx = cmd.targetVx / wanted;
             double dy = cmd.targetVy / wanted;
-            double delta = StrictMath.atan2(hx * dy - hy * dx, hx * dx + hy * dy); // signed angle still to turn
+            double cross = hx * dy - hy * dx;
+            double dot = hx * dx + hy * dy;
             double maxTurn = Math.min(turn * dt, MAX_TURN_PER_TICK);
+            // |atan2(cross, dot)| <= |cross| / dot for dot > 0: well inside maxTurn, no need for the angle itself
+            boolean aligned = dot > 0 && Math.abs(cross) <= 0.99 * maxTurn * dot;
+            double delta = aligned ? 0 : StrictMath.atan2(cross, dot); // signed angle still to turn
             if (delta <= maxTurn && delta >= -maxTurn) {
                 hx = dx;
                 hy = dy;

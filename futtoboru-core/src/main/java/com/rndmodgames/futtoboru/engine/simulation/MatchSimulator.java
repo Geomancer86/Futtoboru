@@ -1,5 +1,14 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
+import java.util.concurrent.Semaphore;
+import java.util.concurrent.atomic.AtomicInteger;
+
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Stadium;
@@ -56,22 +65,153 @@ public class MatchSimulator {
         return engine;
     }
 
+    /** A match readied for its engine (fixture built, kick-off sheets and injuries written on the match). */
+    public static final class Prepared {
+        private final Match match;
+        private final Club homeClub;
+        private final Club awayClub;
+        private final String matchKey;
+        private final boolean neutral;
+        private final MatchFixture fixture;
+
+        private Prepared(Match match, Club homeClub, Club awayClub, String matchKey, boolean neutral,
+                MatchFixture fixture) {
+            this.match = match;
+            this.homeClub = homeClub;
+            this.awayClub = awayClub;
+            this.matchKey = matchKey;
+            this.neutral = neutral;
+            this.fixture = fixture;
+        }
+
+        public Match match() {
+            return match;
+        }
+
+        public Club homeClub() {
+            return homeClub;
+        }
+
+        public Club awayClub() {
+            return awayClub;
+        }
+
+        public MatchFixture fixture() {
+            return fixture;
+        }
+    }
+
     /**
-     * Simulate a match and generate result
-     *
-     * @param match The match to simulate
-     * @return true if simulation was successful, false otherwise
+     * E-21f: the prepared match readied to be watched, on the same stream {@link #compute} uses, so watching it to the
+     * end gives the outcome {@code compute} gives. Null when the engine has nothing to watch (the instant result).
      */
+    public WatchedMatch watch(Prepared p) {
+        return engine.watch(p.fixture, root.fork("match:" + p.matchKey));
+    }
+
+    /** F-07: a played match that can be watched again: ECS-played with its kick-off sheets and its seed's key saved. */
+    public static boolean canWatchAgain(Match match) {
+        return match != null && Boolean.TRUE.equals(match.getIsPlayed()) && match.getEngineVersion() != null
+                && match.getEventLog() != null && match.getEventLog().startsWith("E1:") && match.getHomeSheet() != null
+                && match.getAwaySheet() != null && match.getHomeClubId() != null && match.getAwayClubId() != null;
+    }
+
+    /**
+     * F-07: a played match rebuilt as it was kicked off (frozen sheets and injuries on the match, ground, weather, era
+     * by its date) on its own stream {@code root.fork("match:" + key)}, with its saved orders; nothing is written on the
+     * match. Null when {@link #canWatchAgain} is false or a club is gone.
+     */
+    public Replay replay(Match match) {
+        if (!canWatchAgain(match)) {
+            return null;
+        }
+        Club homeClub = currentGame.getClubById(match.getHomeClubId());
+        Club awayClub = currentGame.getClubById(match.getAwayClubId());
+        if (homeClub == null || awayClub == null) {
+            return null;
+        }
+        String matchKey = matchKeyOf(match);
+        boolean neutral = NeutralVenues.isNeutral(match);
+        String groundKey = neutral && match.getVenue() != null ? match.getVenue() : MatchWeather.groundOf(homeClub);
+        MatchWeather weather = MatchWeather.of(root,
+                match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
+        MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(), weather,
+                neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
+                InjuryRules.current(), match.getEngineSnapshot());
+        return new Replay(new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture),
+                new EcsMatchEngineAdapter(), root.fork("match:" + matchKey), match);
+    }
+
+    /** F-07: the rebuilt match; {@link #start} gives a fresh world to watch, {@link #matchesRecord} checks it. */
+    public static final class Replay {
+        private final Prepared prepared;
+        private final EcsMatchEngineAdapter adapter;
+        private final RandomSource rng;
+        private final Match match;
+
+        private Replay(Prepared prepared, EcsMatchEngineAdapter adapter, RandomSource rng, Match match) {
+            this.prepared = prepared;
+            this.adapter = adapter;
+            this.rng = rng;
+            this.match = match;
+        }
+
+        public Prepared prepared() {
+            return prepared;
+        }
+
+        /** The match readied again from tick 0 with its saved orders queued (a new world each call). */
+        public WatchedMatch start() {
+            return adapter.replay(prepared.fixture, rng,
+                    match.getOrders() == null ? java.util.List.of()
+                            : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.decode(match.getOrders()));
+        }
+
+        /** True when the rebuild plays to the saved score, scorers and events (same engine, same data). */
+        public boolean matchesRecord() {
+            if (!com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine.ENGINE_VERSION.equals(match.getEngineVersion())) {
+                return false;
+            }
+            WatchedMatch w = start();
+            w.playToEnd();
+            MatchOutcome o = w.outcome();
+            return match.getHomeGoals() != null && match.getAwayGoals() != null
+                    && o.homeGoals() == match.getHomeGoals() && o.awayGoals() == match.getAwayGoals()
+                    && o.homeScorerIds().equals(match.getHomeScorerIds())
+                    && o.awayScorerIds().equals(match.getAwayScorerIds())
+                    && java.util.Objects.equals(o.eventLog(), match.getEventLog());
+        }
+    }
+
+    private static String matchKeyOf(Match match) {
+        return match.getId() != null ? String.valueOf(match.getId())
+                : match.getHomeClubId() + "-" + match.getAwayClubId() + "@" + match.getMatchDateTime();
+    }
+
+    /** Simulate a match and generate result: prepare, compute, apply. */
     public boolean simulateMatch(Match match) {
+        Prepared prepared = prepare(match);
+        if (prepared == null) {
+            return false;
+        }
+        apply(prepared, compute(prepared));
+        return true;
+    }
+
+    /**
+     * Step 1 (single thread): validates the match, freezes the team sheets and rolls the injuries on it, builds the
+     * fixture. Null when the match cannot be played.
+     */
+    public Prepared prepare(Match match) {
         if (match == null || match.getIsPlayed()) {
-            return false; // Match already played or invalid
+            return null; // Match already played or invalid
         }
 
         // CRITICAL: Validate teams exist before simulation
         if (match.getHomeClubId() == null || match.getAwayClubId() == null) {
             Log.error(Log.ENGINE_MATCH, "MatchSimulator", "Cannot simulate match - missing teams (Home: " +
                 match.getHomeClubId() + ", Away: " + match.getAwayClubId() + ")");
-            return false;
+            return null;
         }
 
         Club homeClub = currentGame.getClubById(match.getHomeClubId());
@@ -80,13 +220,11 @@ public class MatchSimulator {
         if (homeClub == null || awayClub == null) {
             Log.error(Log.ENGINE_MATCH, "MatchSimulator", "Cannot simulate match - club not found (Home ID: " +
                 match.getHomeClubId() + ", Away ID: " + match.getAwayClubId() + ")");
-            return false;
+            return null;
         }
 
         // One stream per match (P2-0)
-        String matchKey = match.getId() != null ? String.valueOf(match.getId())
-                : match.getHomeClubId() + "-" + match.getAwayClubId() + "@" + match.getMatchDateTime();
-        RandomSource gate = root.fork("gate:" + matchKey);
+        String matchKey = matchKeyOf(match);
 
         // G-01: the team sheets at kick-off, frozen on the match
         TeamSheet homeSheet = TeamSheets.kickOff(match, homeClub, true, currentGame, root);
@@ -106,9 +244,86 @@ public class MatchSimulator {
         String groundKey = neutral && match.getVenue() != null ? match.getVenue() : MatchWeather.groundOf(homeClub);
         MatchWeather weather = MatchWeather.of(root,
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
-        MatchOutcome outcome = engine.play(new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
-                weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules),
-                root.fork("match:" + matchKey));
+        MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
+                weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules);
+        return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
+    }
+
+    /**
+     * Step 2 (any thread, E-19a): the engine's outcome for a prepared match. Reads only the fixture and the match's own
+     * random stream, so the day's matches may be computed in any order or in parallel with the same results.
+     */
+    public MatchOutcome compute(Prepared p) {
+        return engine.play(p.fixture, root.fork("match:" + p.matchKey));
+    }
+
+    /**
+     * The outcomes of a day's prepared matches, in the same order. The ECS engine (slow, pure per match) is computed in
+     * parallel on a shared daemon pool of {@code min(matches, processors - 1)} threads; the instant engine, or a single
+     * match or processor, stays on the calling thread. Same results either way (E-19a).
+     */
+    public List<MatchOutcome> computeAll(List<Prepared> prepared) {
+        int n = prepared.size();
+        int threads = Math.min(n, Runtime.getRuntime().availableProcessors() - 1);
+        if (!MatchEngine.ECS.equals(engine.id()) || threads < 2) {
+            List<MatchOutcome> out = new ArrayList<>(n);
+            for (Prepared p : prepared) {
+                out.add(compute(p));
+            }
+            return out;
+        }
+        ExecutorService pool = pool();
+        List<Future<MatchOutcome>> futures = new ArrayList<>(n);
+        // never more tasks in flight than threads: the shared pool may be larger than this day needs
+        Semaphore gate = new Semaphore(threads);
+        for (Prepared p : prepared) {
+            futures.add(pool.submit(() -> {
+                gate.acquire();
+                try {
+                    return compute(p);
+                } finally {
+                    gate.release();
+                }
+            }));
+        }
+        List<MatchOutcome> out = new ArrayList<>(n);
+        for (Future<MatchOutcome> f : futures) {
+            try {
+                out.add(f.get());
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                throw new IllegalStateException("interrupted while playing the match day", e);
+            } catch (ExecutionException e) {
+                throw new IllegalStateException("match failed on the pool", e.getCause());
+            }
+        }
+        return out;
+    }
+
+    private static ExecutorService sharedPool;
+
+    /** Created once, sized to the machine (processors - 1, at least 2), daemon threads. */
+    private static synchronized ExecutorService pool() {
+        if (sharedPool == null) {
+            int size = Math.max(2, Runtime.getRuntime().availableProcessors() - 1);
+            AtomicInteger id = new AtomicInteger();
+            sharedPool = Executors.newFixedThreadPool(size, r -> {
+                Thread t = new Thread(r, "match-day-" + id.incrementAndGet());
+                t.setDaemon(true);
+                return t;
+            });
+        }
+        return sharedPool;
+    }
+
+    /** Step 3 (single thread, in the day's order): writes the outcome and the gate on the match. */
+    public void apply(Prepared p, MatchOutcome outcome) {
+        Match match = p.match;
+        Club homeClub = p.homeClub;
+        Club awayClub = p.awayClub;
+        String matchKey = p.matchKey;
+        boolean neutral = p.neutral;
+        RandomSource gate = root.fork("gate:" + matchKey);
 
         match.setHomeGoals(outcome.homeGoals());
         match.setAwayGoals(outcome.awayGoals());
@@ -118,11 +333,26 @@ public class MatchSimulator {
         match.getHomeScorerIds().addAll(outcome.homeScorerIds());
         match.getAwayScorerIds().addAll(outcome.awayScorerIds());
 
-        // Goal minutes (G-03): after the scorers, on their own stream, so scores and scorers never depend on them
-        GoalMinutes.assign(match, root.fork("minutes:" + matchKey));
+        // Goal minutes: the engine's own (E-17, ECS events) when it timed its goals, else drawn (G-03) after the
+        // scorers, on their own stream, so scores and scorers never depend on them
+        if (outcome.hasGoalMinutes()) {
+            match.setHomeGoalMinutes(new java.util.ArrayList<>(outcome.homeGoalMinutes()));
+            match.setAwayGoalMinutes(new java.util.ArrayList<>(outcome.awayGoalMinutes()));
+        } else {
+            GoalMinutes.assign(match, root.fork("minutes:" + matchKey));
+        }
+        // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
+        match.setEventLog(outcome.eventLog());
+        // F-06: ratings and the man of the match, from the events (or the result for an instant match)
+        com.rndmodgames.futtoboru.engine.report.MatchRatings.apply(match, homeClub, awayClub);
+        // F-07: what a "watch again" needs to rebuild the match: the engine version and the manager's orders
+        match.setEngineVersion(outcome.eventLog() != null ? com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine.ENGINE_VERSION : null);
+        match.setOrders(outcome.orders());
+        // F-07b: the exact engine inputs, so "watch again" never reads today's ratings
+        match.setEngineSnapshot(outcome.engineSnapshot());
 
         // Calculate attendance (simple: based on the capacity of the ground played at, P2-14: a neutral venue)
-        Stadium ground = neutral ? DatabaseLoader.getGroundByDataId(match.getVenue()) : null;
+        Stadium ground = neutral ? DatabaseLoader.getInstance().getGroundByDataId(match.getVenue()) : null;
         if (ground == null || ground.getCapacity() == null) {
             ground = homeClub.getStadium();
         }
@@ -140,7 +370,5 @@ public class MatchSimulator {
                 " - " + outcome.awayGoals() + " " + awayClub.getName() + " (" + engine.id() + ")");
 
         // Club statistics, points, cup advancement and match lists: MatchResultRecorder.record (P2-2)
-
-        return true;
     }
 }

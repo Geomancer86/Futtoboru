@@ -68,7 +68,7 @@ class FanMeterTests extends BaseTest {
 
     @Test
     void theShippedRulesAreTheDefaults() {
-        FanRules shipped = FanRules.from(DatabaseLoader.getGameData());
+        FanRules shipped = FanRules.from(DatabaseLoader.getInstance().getGameData());
         for (String rule : new String[] { FanRules.APPEARANCE, FanRules.GOAL, FanRules.DERBY_GOAL, FanRules.CUP_TIE_WON,
                 FanRules.CUP_FINAL_WON, FanRules.ABSENCE, FanRules.BAND, FanRules.HYSTERESIS, FanRules.LEGEND_DAMPING,
                 FanRules.JITTER }) {
@@ -171,7 +171,7 @@ class FanMeterTests extends BaseTest {
         }
         assertNotNull(played);
         assertNotNull(played.getFans(), "the AI club's men get a meter from the recorder");
-        assertTrue(played.getFans().getPoints() > FanMeter.startPoints(FanMeter.startTier(DatabaseLoader.getGameData(),
+        assertTrue(played.getFans().getPoints() > FanMeter.startPoints(FanMeter.startTier(DatabaseLoader.getInstance().getGameData(),
                 played, villa), R), "an appearance adds points");
 
         // a cup tie won adds to every man on the sheet, the final more

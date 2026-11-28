@@ -79,6 +79,9 @@ public class Club implements Serializable {
      * the first game day ({@code engine.committee.CommitteeManager}); optional in saves.
      */
     private ClubCommittee committee;
+
+    /** G-09: the club's training ({@code engine.training.Training#of}); optional in saves. */
+    private ClubTraining training;
     
     /**
      * Proposed Matches (this will be almost always clean/empty)
@@ -134,6 +137,9 @@ public class Club implements Serializable {
     private BigDecimal seasonExpenditure = BigDecimal.ZERO;
     private BigDecimal monthIncome = BigDecimal.ZERO;
     private BigDecimal monthExpenditure = BigDecimal.ZERO;
+
+    /** G-12: this season's budget and debt state (null until the first weekly count) */
+    private com.rndmodgames.futtoboru.finances.Budget budget;
     
     /**
      * Club Staff Tracking (v1.0)
@@ -328,6 +334,15 @@ public class Club implements Serializable {
 
     public void setCommittee(ClubCommittee committee) {
         this.committee = committee;
+    }
+
+    /** G-09: the training (week plan, intensity, special weeks, reports), or null before the first game day. */
+    public ClubTraining getTraining() {
+        return training;
+    }
+
+    public void setTraining(ClubTraining training) {
+        this.training = training;
     }
 
     public BigDecimal getClubBalance() {
@@ -606,6 +621,14 @@ public class Club implements Serializable {
     /**
      * Current Period Financial Tracking Getters and Setters (v1.0)
      */
+    public com.rndmodgames.futtoboru.finances.Budget getBudget() {
+        return budget;
+    }
+
+    public void setBudget(com.rndmodgames.futtoboru.finances.Budget budget) {
+        this.budget = budget;
+    }
+
     public BigDecimal getSeasonIncome() {
         return seasonIncome != null ? seasonIncome : BigDecimal.ZERO;
     }

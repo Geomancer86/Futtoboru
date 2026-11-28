@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.engine.contracts;
 
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -469,6 +471,9 @@ public class ContractManager {
         if (p.getPerson() != null && club.getId() != null && club.getId().equals(p.getPerson().getCurrentClubId())) {
             p.getPerson().setCurrentClubId(null);
         }
+        if (p.getPerson() != null) {
+            p.getPerson().setPreviousClubId(club.getId()); // R-05: the May "not retained" lists name his late club
+        }
         if (!containsSame(g.getFreeAgents(), p)) {
             g.getFreeAgents().add(p);
         }
@@ -552,9 +557,9 @@ public class ContractManager {
     private Player localMan(SaveGame g, Club club, int season, int n, LocalDate day) {
         RandomSource rng = random().fork("contracts:local:" + season + ":" + club.getId() + ":" + n);
         Country country = club.getCountry();
-        if (country == null || DatabaseLoader.getFirstNames(country).size() < 2
-                || DatabaseLoader.getLastNames(country).size() < 2) {
-            country = DatabaseLoader.getCountryByDataId("england");
+        if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
+                || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
+            country = DatabaseLoader.getInstance().getCountryByDataId("england");
         }
         Person person = new Person();
         person.setId(g.getIdAllocator().nextId());
@@ -674,12 +679,36 @@ public class ContractManager {
         return bandOf(game(), club, season);
     }
 
-    static ContractBand bandOf(SaveGame g, Club club, int season) {
-        return ContractBand.forClub(DatabaseLoader.getContractBands(season), club != null ? club.getDataId() : null,
+    public static ContractBand bandOf(SaveGame g, Club club, int season) {
+        return ContractBand.forClub(DatabaseLoader.getInstance().getContractBands(season), club != null ? club.getDataId() : null,
                 isLeagueClub(g, club));
     }
 
-    static boolean isLeagueClub(SaveGame g, Club club) {
+    /**
+     * G-12a: the club's standing for a season ({@link ContractBand#LEAGUE}, {@link ContractBand#OTHER},
+     * {@link ContractBand#AMATEUR}): a League club once the game's League has its clubs; before that (a new game in
+     * the close season) the data season's League clubs.
+     */
+    public static String standingOf(SaveGame g, Club club, int season) {
+        boolean league = hasLeagueClubs(g) ? isLeagueClub(g, club)
+                : club != null && DatabaseLoader.getInstance().getSeasonLeagueClubs(season).contains(club.getDataId());
+        return ContractBand.forClub(DatabaseLoader.getInstance().getContractBands(season), club != null ? club.getDataId() : null,
+                league).getStanding();
+    }
+
+    static boolean hasLeagueClubs(SaveGame g) {
+        if (g == null || g.getMainAuthority() == null || g.getMainAuthority().getLeagues() == null) {
+            return false;
+        }
+        for (League league : g.getMainAuthority().getLeagues()) {
+            if (league != null && league.getLeagueClubs() != null && !league.getLeagueClubs().isEmpty()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public static boolean isLeagueClub(SaveGame g, Club club) {
         if (g == null || club == null || club.getId() == null || g.getMainAuthority() == null) {
             return false;
         }
@@ -851,7 +880,7 @@ public class ContractManager {
         m.setPlainTextMessage(body);
         m.setActionData(club.getId());
         if (linkToList) {
-            m.setActionScreen(MainMenuManager.RETAINED_LIST_SCREEN);
+            m.setActionScreen(GameScreenId.RETAINED_LIST);
         }
         m.setIsRead(false);
         m.setIsDeleted(false);

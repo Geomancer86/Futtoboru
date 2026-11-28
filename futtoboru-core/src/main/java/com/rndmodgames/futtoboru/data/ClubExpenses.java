@@ -56,8 +56,23 @@ public class ClubExpenses implements Serializable {
     // Other Expenses
     private BigDecimal otherExpenses = BigDecimal.ZERO; // Medical, insurance, training, entertainment
     
+    // Interest on the overdraft (G-12)
+    private BigDecimal interestExpenses = BigDecimal.ZERO;
+    
     // Calculated Total
     private BigDecimal totalExpenses = BigDecimal.ZERO;
+
+    /**
+     * G-12a: the week's share of the members' subscriptions, booked with the week's expenses. Income, so not part of
+     * {@link #calculateTotal()}; absent (zero) in older saves.
+     */
+    private BigDecimal subscriptions = BigDecimal.ZERO;
+
+    /**
+     * S-02: a one-off income booked with a {@code ONE_OFF} record (retaining fees repaid when a man is let go to a
+     * rival). Income, so not part of {@link #calculateTotal()}; absent (zero) in older saves.
+     */
+    private BigDecimal otherIncome = BigDecimal.ZERO;
     
     /**
      * Metadata for calculation context
@@ -91,11 +106,20 @@ public class ClubExpenses implements Serializable {
             .add(getMatchdayExpenses())
             .add(getAdministrativeExpenses())
             .add(getStadiumRent())
-            .add(getOtherExpenses());
+            .add(getOtherExpenses())
+            .add(getInterestExpenses());
         return totalExpenses;
     }
     
     // Getters and Setters
+    public BigDecimal getInterestExpenses() {
+        return interestExpenses != null ? interestExpenses : BigDecimal.ZERO;
+    }
+
+    public void setInterestExpenses(BigDecimal interestExpenses) {
+        this.interestExpenses = interestExpenses != null ? interestExpenses : BigDecimal.ZERO;
+    }
+
     public Long getId() {
         return id;
     }
@@ -206,6 +230,23 @@ public class ClubExpenses implements Serializable {
 
     public void setStadiumRent(BigDecimal stadiumRent) {
         this.stadiumRent = stadiumRent;
+    }
+
+    /** G-12a: the week's subscriptions income (never an expense) */
+    public BigDecimal getOtherIncome() {
+        return otherIncome != null ? otherIncome : BigDecimal.ZERO;
+    }
+
+    public void setOtherIncome(BigDecimal otherIncome) {
+        this.otherIncome = otherIncome;
+    }
+
+    public BigDecimal getSubscriptions() {
+        return subscriptions != null ? subscriptions : BigDecimal.ZERO;
+    }
+
+    public void setSubscriptions(BigDecimal subscriptions) {
+        this.subscriptions = subscriptions != null ? subscriptions : BigDecimal.ZERO;
     }
 
     public BigDecimal getOtherExpenses() {

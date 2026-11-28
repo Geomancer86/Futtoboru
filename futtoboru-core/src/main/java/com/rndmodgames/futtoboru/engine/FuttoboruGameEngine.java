@@ -22,7 +22,10 @@ import com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot;
 import com.rndmodgames.futtoboru.engine.finances.ExpenseCalculator;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.engine.simulation.MatchSimulator;
+import com.rndmodgames.futtoboru.engine.simulation.WatchedMatch;
 import com.rndmodgames.futtoboru.engine.temporal.CompetitionScheduler;
 import com.rndmodgames.futtoboru.engine.temporal.MatchScheduler;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -54,6 +57,8 @@ public class FuttoboruGameEngine {
     
     // Expense Calculator (v1.0)
     private ExpenseCalculator expenseCalculator;
+    /** G-12: season budget and debt of every club */
+    private com.rndmodgames.futtoboru.engine.finances.BudgetManager budgetManager;
     
     //
     private MainMenuManager mainMenuManager;
@@ -92,6 +97,8 @@ public class FuttoboruGameEngine {
         this.attributeGenerator = new PlayerAttributeGenerator();
         this.messageManager = new MessageManager(gameInstance);
         this.expenseCalculator = new ExpenseCalculator(gameInstance);
+        this.budgetManager = new com.rndmodgames.futtoboru.engine.finances.BudgetManager(
+                () -> gameInstance.getCurrentGame(), messageManager);
         this.contractManager = new com.rndmodgames.futtoboru.engine.contracts.ContractManager(gameInstance,
                 messageManager);
     }
@@ -130,10 +137,10 @@ public class FuttoboruGameEngine {
         return eraScheduler;
     }
 
-    /** The era events and baseline (H-06), loaded on first use. */
+    /** The era events and baseline (H-06) of the loaded game data, core + mods ({@code EraRules}, G-11). */
     public com.rndmodgames.futtoboru.system.data.EraProfile era() {
         if (eraProfile == null) {
-            eraProfile = com.rndmodgames.futtoboru.system.data.EraProfile.loadDefault();
+            eraProfile = com.rndmodgames.futtoboru.engine.era.EraRules.profile();
         }
         return eraProfile;
     }
@@ -165,6 +172,58 @@ public class FuttoboruGameEngine {
         this.mainMenuManager = mainMenuManager;
     }
     
+    /**
+     * Q-02: what "Continue to next event" must not run past: unread, undeleted messages that are mandatory, urgent or
+     * a job offer, and answered job applications (anything but pending). Taken when a run starts.
+     */
+    public java.util.Set<Object> attentionSnapshot() {
+        java.util.Set<Object> keys = new java.util.HashSet<>();
+        SaveGame save = gameInstance.getCurrentGame();
+        if (save == null) {
+            return keys;
+        }
+        if (save.getAllMessages() != null) {
+            for (com.rndmodgames.futtoboru.data.Message m : save.getAllMessages()) {
+                if (m == null || Boolean.TRUE.equals(m.getIsRead()) || Boolean.TRUE.equals(m.getIsDeleted())) {
+                    continue;
+                }
+                if (Boolean.TRUE.equals(m.getIsMandatory())
+                        || m.getPriority() == com.rndmodgames.futtoboru.data.MessagePriority.URGENT
+                        || "JOB_OFFER".equals(m.getMessageType())) {
+                    keys.add(m);
+                }
+            }
+        }
+        if (gameInstance.getJobManager() != null && save.getOwner() != null) {
+            for (com.rndmodgames.futtoboru.data.jobs.JobApplication a : gameInstance.getJobManager().getPlayerApplications(save.getOwner())) {
+                if (a.getStatus() != com.rndmodgames.futtoboru.data.jobs.ApplicationStatus.PENDING) {
+                    keys.add("application:" + a.getId() + ":" + a.getStatus());
+                }
+            }
+        }
+        return keys;
+    }
+
+    /**
+     * Q-02: why "Continue to next event" must stop now, or null to go on: the next action is no longer Continue (a
+     * mandatory draw, or the player's match day) or something in {@link #attentionSnapshot()} is new since {@code baseline}.
+     */
+    public String autoAdvanceStopReason(java.util.Set<Object> baseline) {
+        int action = getNextGameAction();
+        if (action == DRAW_ACTION) {
+            return "draw";
+        }
+        if (action != CONTINUE_GAME_ACTION) {
+            return "match day";
+        }
+        for (Object key : attentionSnapshot()) {
+            if (!baseline.contains(key)) {
+                return "new important item";
+            }
+        }
+        return null;
+    }
+
     /**
      * Check if the Game can CONTINUE or MATCH PREVIEW or DRAW
      * 
@@ -256,21 +315,122 @@ public class FuttoboruGameEngine {
     }
     
     /**
-     * Process match result - simulate match and update game state
-     * 
-     * v1.0: Uses MatchSimulator to generate actual match results
+     * E-21f: a match readied to be watched in the viewer: prepared once (sheets frozen, injuries rolled) and played on
+     * the ECS world, then recorded through {@link #finishWatch}, so the recorded result is the one watched.
      */
-    public void getMatchResult() {
-        
-        Log.info(Log.ENGINE_MATCH, "MATCH RESULT - SIMULATING MATCH");
-        
+    public static final class WatchSession {
+        private final MatchSimulator simulator;
+        private final MatchSimulator.Prepared prepared;
+        private final WatchedMatch watched;
+        private final boolean readOnly;
+
+        private WatchSession(MatchSimulator simulator, MatchSimulator.Prepared prepared, WatchedMatch watched) {
+            this(simulator, prepared, watched, false);
+        }
+
+        private WatchSession(MatchSimulator simulator, MatchSimulator.Prepared prepared, WatchedMatch watched,
+                boolean readOnly) {
+            this.simulator = simulator;
+            this.prepared = prepared;
+            this.watched = watched;
+            this.readOnly = readOnly;
+        }
+
+        /** F-07: a played match shown again; it is never applied or recorded. */
+        public boolean readOnly() {
+            return readOnly;
+        }
+
+        public MatchSimulator.Prepared prepared() {
+            return prepared;
+        }
+
+        public WatchedMatch watched() {
+            return watched;
+        }
+
+        /** Writes the finished match's outcome on the match, the same step the unwatched result takes. */
+        public void apply() {
+            if (readOnly) {
+                return;
+            }
+            simulator.apply(prepared, watched.outcome());
+        }
+    }
+
+    /** True when the selected engine can show the match (the ECS engine) and the player has a match to play. */
+    public boolean canWatchMatch() {
+        if (!MatchEngine.ECS.equals(MatchEngines.selectedId())) {
+            return false;
+        }
+        Club club = gameInstance.getCurrentGame().getCurrentClub();
+        return club != null && club.getScheduledMatches() != null && !club.getScheduledMatches().isEmpty();
+    }
+
+    /**
+     * Prepares the player's next match to be watched; null when the engine has nothing to watch or there is no
+     * playable match. Nothing is recorded until {@link #finishWatch}.
+     */
+    public WatchSession startWatch() {
+        if (!canWatchMatch()) {
+            return null;
+        }
+        Match match = nextPlayerMatch();
+        if (match == null || !resultRecorder().isPlayable(match)) {
+            return null;
+        }
+        MatchSimulator simulator = new MatchSimulator(gameInstance);
+        MatchSimulator.Prepared prepared = simulator.prepare(match);
+        WatchedMatch watched = prepared != null ? simulator.watch(prepared) : null;
+        if (watched == null) {
+            return null;
+        }
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Watching match " + match.getId());
+        return new WatchSession(simulator, prepared, watched);
+    }
+
+    /** F-07: true when this played match can be rebuilt and watched again (ECS-played, sheets and version saved). */
+    public static boolean canWatchAgain(Match match) {
+        return MatchSimulator.canWatchAgain(match);
+    }
+
+    /**
+     * F-07: the played match rebuilt to be watched again, read-only; null when it cannot be rebuilt or the rebuild no
+     * longer plays to the saved result (an older engine or changed data): then only the saved report can be shown.
+     */
+    public WatchSession startRewatch(Match match) {
+        MatchSimulator simulator = new MatchSimulator(gameInstance);
+        MatchSimulator.Replay replay = simulator.replay(match);
+        if (replay == null || !replay.matchesRecord()) {
+            return null;
+        }
+        return new WatchSession(simulator, replay.prepared(), replay.start(), true);
+    }
+
+    /** Records the watched (finished) match through the single result path and refreshes the screens. */
+    public void finishWatch(WatchSession session) {
+        if (session.readOnly()) {
+            return; // F-07: a match watched again records nothing
+        }
+        session.apply();
+        resultRecorder().record(session.prepared().match());
+        if (mainMenuManager != null) {
+            mainMenuManager.updateDynamicComponents();
+        }
+    }
+
+    /**
+     * The current club's next playable match (both teams determined, not played, today or past), after sorting its
+     * schedule; null (and logged) when there is none or the player is unemployed.
+     */
+    private Match nextPlayerMatch() {
         // Get Current Club
         Club currentClub = gameInstance.getCurrentGame().getCurrentClub();
         
         // Null check: unemployed players don't have a club
         if (currentClub == null || currentClub.getScheduledMatches() == null) {
             Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Cannot process match result: player is unemployed (no club)");
-            return;
+            return null;
         }
         
         // Sort matches chronologically
@@ -281,7 +441,7 @@ public class FuttoboruGameEngine {
         // Check we have at least one match
         if (currentClub.getScheduledMatches().isEmpty()) {
             Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "No scheduled matches to simulate");
-            return;
+            return null;
         }
         
         // Find the next playable match (both teams determined, not played, date is today or past)
@@ -298,6 +458,12 @@ public class FuttoboruGameEngine {
             if (match.getIsPlayed() != null && match.getIsPlayed()) {
                 continue;
             }
+
+            // A-01: a later cup round every entrant lists is not the club's match unless it plays in it
+            if (!currentClub.getId().equals(match.getHomeClubId())
+                    && !currentClub.getId().equals(match.getAwayClubId())) {
+                continue;
+            }
             
             // Skip if match day is in the future (by date: the game clock stays before the 15:00 kick-off, V-01)
             if (match.getMatchDateTime() != null
@@ -312,9 +478,24 @@ public class FuttoboruGameEngine {
         
         if (nextMatch == null) {
             Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "No playable matches found for club: " + currentClub.getName());
+        }
+        return nextMatch;
+    }
+
+    /**
+     * Process match result - simulate match and update game state
+     * 
+     * v1.0: Uses MatchSimulator to generate actual match results
+     */
+    public void getMatchResult() {
+
+        Log.info(Log.ENGINE_MATCH, "MATCH RESULT - SIMULATING MATCH");
+
+        Match nextMatch = nextPlayerMatch();
+        if (nextMatch == null) {
             return;
         }
-        
+
         // Create match simulator
         MatchSimulator simulator = new MatchSimulator(gameInstance);
         
@@ -421,13 +602,28 @@ public class FuttoboruGameEngine {
         // G-04: engagements (retained list from 16 April, answers the next day, the 1 May rollover for every club)
         contractManager.afterDay(newDate);
 
+        // R-09 + R-03: trainers and secretaries for every club, the candidate pools (close-season refresh, arrivals)
+        com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(gameInstance.getCurrentGame(), newDate,
+                gameInstance.random());
+        // R-05: letters, advert replies, tips, agents, "not retained" lists reach every club's shortlist
+        com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.daily(gameInstance.getCurrentGame(), newDate,
+                gameInstance.random());
+        // R-07: registrations due, answers to offers, close-season approaches, AI clubs' offers
+        com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(gameInstance.getCurrentGame(), newDate,
+                gameInstance.random());
+        // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
+        com.rndmodgames.futtoboru.engine.training.Training.daily(gameInstance.getCurrentGame(), newDate,
+                gameInstance.random(), messageManager);
+
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
          * This catches messages scheduled for the new date (same day events)
          */
         Log.info(Log.ENGINE_GAME, "STEP 5: Delivering scheduled messages for new date: " + newDate);
         messageManager.deliverScheduledMessages(newDate);
-        
+        // F-09: Mondays of the season, the newspaper of the week gone (after the day's authority news arrived)
+        messageManager.deliverWeeklyPaper(newDate);
+
         int finalScheduledCount = (gameInstance.getCurrentGame().getScheduledMessages() != null) ? 
             gameInstance.getCurrentGame().getScheduledMessages().size() : 0;
         int finalAllMessagesCount = (gameInstance.getCurrentGame().getAllMessages() != null) ? 
@@ -472,6 +668,9 @@ public class FuttoboruGameEngine {
          * P2-13: the game lists each club once (NewGameClubs for a new game, SaveGame.removeDuplicateClubs on
          * load), so this and every other per-club step runs once per club a day.
          */
+        // D31 / G-12a: the AI clubs fix their friendlies (Mondays of the playing season), before the clashes check
+        new com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger(gameInstance).arrangeAiFriendlies();
+
         for (Club currentClub : gameInstance.getCurrentGame().getAllClubs()) {
 
             //
@@ -531,8 +730,14 @@ public class FuttoboruGameEngine {
         for (Club club : gameInstance.getCurrentGame().getAllClubs()) {
             for (Player player : club.getPlayers()) {
                 if (player != null && player.getPerson() != null) {
-                    attributeGenerator.applyDailyAttributeChanges(player, currentDate,
-                            gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()));
+                    // G-09: the day's session shifts part of the random drift toward what was trained
+                    com.rndmodgames.futtoboru.engine.training.TrainingDrift drift =
+                            com.rndmodgames.futtoboru.engine.training.Training.driftFor(
+                                    gameInstance.getCurrentGame(), club, player, currentDate.toLocalDate());
+                    int trained = attributeGenerator.applyDailyAttributeChanges(player, currentDate,
+                            gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()),
+                            drift);
+                    com.rndmodgames.futtoboru.engine.training.Training.noteDrift(club, trained);
                     playersUpdated++;
                 }
             }
@@ -626,9 +831,23 @@ public class FuttoboruGameEngine {
                 continue;
             }
             
+            // G-12: plan the season's budget, charge the overdraft's interest
+            if (budgetManager != null) {
+                budgetManager.beforeBooking(club, expenses, currentDate);
+            }
+
             // Add to expense history
             club.addExpense(expenses);
             
+            // G-12a: the week's subscriptions come in with the week's books (income, not an expense)
+            BigDecimal subscriptions = expenses.getSubscriptions();
+            if (subscriptions.signum() > 0) {
+                BigDecimal balanceBefore = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+                club.setClubBalance(balanceBefore.add(subscriptions));
+                club.setSeasonIncome(club.getSeasonIncome().add(subscriptions));
+                club.setMonthIncome(club.getMonthIncome().add(subscriptions));
+            }
+
             // Deduct from club balance
             BigDecimal totalExpenses = expenses.getTotalExpenses();
             if (totalExpenses.compareTo(BigDecimal.ZERO) > 0) {
@@ -643,6 +862,9 @@ public class FuttoboruGameEngine {
                            " from " + club.getName() + " (New balance: " + Money.format(club.getClubBalance()) + ")");
                 expensesCalculated++;
             }
+            if (budgetManager != null) {
+                budgetManager.afterBooking(club, expenses, currentDate);
+            }
         }
         
         if (expensesCalculated > 0) {
@@ -650,6 +872,10 @@ public class FuttoboruGameEngine {
         }
     }
     
+    public com.rndmodgames.futtoboru.engine.finances.BudgetManager getBudgetManager() {
+        return budgetManager;
+    }
+
     /** G-04: the month's income and expenditure of every club start again on the 1st */
     private void resetMonthTotals() {
         for (Club club : gameInstance.getCurrentGame().getAllClubs()) {
@@ -675,7 +901,9 @@ public class FuttoboruGameEngine {
             }
             
             for (ClubExpenses expense : club.getExpensesHistory()) {
-                if (expense != null && expense.getPeriodStart() != null) {
+                // R-05: a one-off cost (an advert, an agent's fee) does not move the weekly books' clock
+                if (expense != null && expense.getPeriodStart() != null
+                        && !com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(expense.getPeriodType())) {
                     if (lastDate == null || expense.getPeriodStart().isAfter(lastDate)) {
                         lastDate = expense.getPeriodStart();
                     }
@@ -887,15 +1115,36 @@ public class FuttoboruGameEngine {
             }
         }
         
-        // Second pass: Simulate matches and update lists
-        for (Match match : matchesToSimulate) {
-            // Simulate and record through the single result path (P2-2)
-            if (resultRecorder().play(match, simulator)) {
+        // Second pass: simulate matches and update lists. On the ECS engine the day's outcomes are computed in
+        // parallel (E-19a, pure per match); results are applied one by one in the original order
+        if (matchesToSimulate.size() > 1 && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
+                .equals(simulator.engine().id())) {
+            List<MatchSimulator.Prepared> prepared = new ArrayList<>();
+            for (Match match : matchesToSimulate) {
+                MatchSimulator.Prepared p = resultRecorder().isPlayable(match) ? simulator.prepare(match) : null;
+                if (p != null) {
+                    prepared.add(p);
+                }
+            }
+            List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> outcomes = simulator.computeAll(prepared);
+            for (int i = 0; i < prepared.size(); i++) {
+                Match match = prepared.get(i).match();
+                simulator.apply(prepared.get(i), outcomes.get(i));
+                resultRecorder().record(match);
                 simulatedToday.add(match);
                 matchesSimulated++;
                 Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulated match " + match.getId() + " on " + targetDate);
-            } else {
-                Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Failed to simulate match " + match.getId());
+            }
+        } else {
+            for (Match match : matchesToSimulate) {
+                // Simulate and record through the single result path (P2-2)
+                if (resultRecorder().play(match, simulator)) {
+                    simulatedToday.add(match);
+                    matchesSimulated++;
+                    Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulated match " + match.getId() + " on " + targetDate);
+                } else {
+                    Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Failed to simulate match " + match.getId());
+                }
             }
         }
 

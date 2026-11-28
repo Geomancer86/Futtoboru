@@ -57,7 +57,7 @@ public final class IndexActorSprites implements ActorSprites {
 
     /** What an actor is doing, as far as the pictures go. */
     public enum Motion {
-        IDLE, RUN, CHARGE, WALK, FALL, INJURED
+        IDLE, RUN, CHARGE, WALK, FALL, INJURED, CELEBRATE
     }
 
     static final String[] OFFICIALS = { "referee", "umpire-a", "umpire-b" };
@@ -192,8 +192,9 @@ public final class IndexActorSprites implements ActorSprites {
         wasDown[p.key] = down;
         double speed = p.speed();
         boolean keeper = !official && p.index == 0;
-        Motion m = motion(official, speed, down, p.injury, p.charge, viewSeconds - downSince[p.key],
-                fallSeconds(sheet, keeper));
+        Motion m = p.celebrate && !official && !down ? Motion.CELEBRATE
+                : motion(official, speed, down, p.injury, p.charge, viewSeconds - downSince[p.key],
+                        fallSeconds(sheet, keeper));
         String name = animationName(m, official, keeper, p.index);
         Anim anim = sheet.animations.get(name);
         if (anim == null) {
@@ -295,6 +296,7 @@ public final class IndexActorSprites implements ActorSprites {
             return switch (m) {
                 case RUN, CHARGE, WALK -> "keeper/run";
                 case FALL, INJURED -> "keeper/fall";
+                case CELEBRATE -> "keeper/celebrate";
                 default -> "keeper/idle";
             };
         }
@@ -303,6 +305,7 @@ public final class IndexActorSprites implements ActorSprites {
             case CHARGE -> "player/charge";
             case FALL -> "player/fall";
             case INJURED -> "player/injured";
+            case CELEBRATE -> "player/celebrate";
             default -> "player/idle";
         };
     }

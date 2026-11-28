@@ -1,0 +1,665 @@
+package com.rndmodgames.futtoboru.match.watch;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.Input;
+import com.badlogic.gdx.InputAdapter;
+import com.badlogic.gdx.InputMultiplexer;
+import com.badlogic.gdx.InputProcessor;
+import com.badlogic.gdx.graphics.g2d.SpriteBatch;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
+import com.badlogic.gdx.utils.Align;
+import com.kotcrab.vis.ui.VisUI;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisScrollPane;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.report.MatchEvents;
+import com.rndmodgames.futtoboru.engine.simulation.MatchFixture;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
+import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
+import com.rndmodgames.futtoboru.match.ecs.body.Shape;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
+import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
+import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
+import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
+import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
+import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
+import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
+import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
+import com.rndmodgames.futtoboru.match.ecs.view.ViewerClock;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * The match screen (E-21f): the manager's own match, played on the ECS world, watched in the side-on viewer with a
+ * newspaper-column ticker (H2, D26) of its events beside it. The match is the one the engine records: the world is
+ * the {@link FuttoboruGameEngine.WatchSession}'s, ticked by the engine's own step ({@code Live.tick}); the draw passes
+ * only read it. Controls: pause, 1x/2x/4x, "Skip to result" (the rest is played at once, not drawn) and, at full time,
+ * "Match result". Keys: {@code SPACE} pause, {@code 1}/{@code 2}/{@code 4} speed, {@code ESC} skip.
+ *
+ * <p>Owned by the game screen, which draws it in place of its own stage while it is {@link #active()}; call every
+ * method on the render thread.
+ */
+public final class MatchWatchView {
+
+    /** Real time one frame may spend playing the rest of the match when skipping, seconds. */
+    static final double SKIP_BUDGET_SECONDS = 0.025;
+    private static final int MAX_LINES = 120;
+    private static final double[] SPEEDS = { 1, 2, 4 };
+
+    private final FuttoboruGameEngine.WatchSession session;
+    private final Runnable onDone;
+    private final EcsMatchEngine.Live live;
+    private final Match match;
+    private final Club homeClub;
+    private final Club awayClub;
+    private final MatchTickerText text;
+    private final java.util.function.IntFunction<String> surnameOf;
+
+    private final Stage stage;
+    private final SpriteBatch batch;
+    private final ViewFrame frame;
+    private final MatchViewer viewer;
+
+    private final VisLabel scoreLabel = new VisLabel();
+    private final VisLabel minuteLabel = new VisLabel();
+    private final VisLabel orderNote = new VisLabel();
+    private final java.util.List<VisTextButton> ordersButtons = new java.util.ArrayList<>();
+    private final Team managerSide;
+    /** The newspaper "GOAL!" banner over the pitch (a view of the last goal event, never the simulation). */
+    private final VisTable banner = new VisTable();
+    private final VisLabel bannerTitle = new VisLabel(LanguageModLoader.getValue("watch_goal_banner"));
+    private final VisLabel bannerSub = new VisLabel();
+    private final VisTable lines = new VisTable();
+    private final VisScrollPane scroll;
+    private final VisTextButton pauseButton;
+    private final VisTextButton skipButton;
+    private final VisTextButton resultButton;
+    private final VisTextButton replayButton;
+    private final java.util.ArrayDeque<MatchEvent> printed = new java.util.ArrayDeque<>();
+
+    /** The last ~20 s up to a goal, copied from the viewer's ring when the replay starts (E-21j). */
+    private final ReplayBuffer clip = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
+    /** Tick from which the automatic replay of the last goal starts (the goal plus 2 s), or -1. */
+    private long autoReplayTick = -1;
+    private boolean hasClip;
+    private int eventsRead;
+    private boolean skipping;
+    private boolean done;
+    private boolean disposed;
+    private double mood;
+    private int viewWidth = -1;
+    private int viewHeight = -1;
+    /** the window size the stage was last laid out for (U-21) */
+    private int laidOutWidth = -1;
+    private int laidOutHeight = -1;
+
+    public MatchWatchView(Futtoboru game, FuttoboruGameEngine.WatchSession session, Runnable onDone) {
+        this.session = session;
+        this.onDone = onDone;
+        this.live = session.watched().live();
+        this.match = session.prepared().match();
+        this.homeClub = session.prepared().homeClub();
+        this.awayClub = session.prepared().awayClub();
+        this.managerSide = game.getCurrentGame().getCurrentClub() == awayClub ? Team.AWAY : Team.HOME;
+        MatchFixture fixture = session.prepared().fixture();
+        this.surnameOf = ref -> MatchEvents.surname(game.getCurrentGame(), match, ref);
+        this.text = new MatchTickerText(homeClub.getName(), awayClub.getName(),
+                ref -> MatchEvents.surname(game.getCurrentGame(), match, ref));
+
+        // the viewer: the engine's own world, the engine's own tick
+        PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
+        frame = new ViewFrame(GraphicsQuality.load());
+        frame.setPitch(pitch, PitchArt.Style.of1888(), fixture.matchKey().hashCode());
+        frame.setSprites(new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
+                awayClub.getDataId()));
+        batch = new SpriteBatch(4000);
+        frame.setBatch(batch);
+        viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
+
+        // the ticker column and the controls
+        stage = new Stage(UiScale.newViewport());
+        pauseButton = new VisTextButton(LanguageModLoader.getValue("watch_pause"), UiTheme.style("button.toggle"));
+        skipButton = new VisTextButton(LanguageModLoader.getValue("watch_skip"));
+        resultButton = new VisTextButton(LanguageModLoader.getValue("watch_continue"));
+        replayButton = new VisTextButton(LanguageModLoader.getValue("watch_replay"));
+        replayButton.setDisabled(true);
+        scroll = new VisScrollPane(lines);
+        stage.addActor(buildLayout());
+        buildBanner();
+        frame.setNames(new ActorLabels.Names() {
+            private final String[] surnames = new String[32];
+            private final String[] positions = new String[32];
+            private final boolean[] known = new boolean[32];
+
+            @Override
+            public String surname(int team, int slot) {
+                load(team, slot);
+                return surnames[team * 16 + slot];
+            }
+
+            @Override
+            public String position(int team, int slot) {
+                load(team, slot);
+                return positions[team * 16 + slot];
+            }
+
+            private void load(int team, int slot) {
+                int i = team * 16 + slot;
+                if (known[i]) {
+                    return;
+                }
+                known[i] = true;
+                int ref = MatchEvent.ref(team, slot);
+                surnames[i] = MatchEvents.surname(game.getCurrentGame(), match, ref);
+                var p = MatchEvents.player(game.getCurrentGame(), match, ref);
+                positions[i] = p == null || p.getPosition() == null ? null
+                        : LanguageModLoader.getValue(p.getPosition().labelKey());
+            }
+        });
+        if (session.readOnly()) { // F-07: a match shown again keeps its saved orders; none can be given
+            for (VisTextButton b : ordersButtons) {
+                b.setDisabled(true);
+            }
+        }
+        resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+        refreshScore();
+        Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
+    }
+
+    /** One simulation tick, the engine's own (events, goals) while the match is on. */
+    private void step() {
+        if (!live.finished()) {
+            live.tick();
+        }
+    }
+
+    // ---- layout ----------------------------------------------------------------------------------------------------
+
+    private Actor buildLayout() {
+        Table root = new Table();
+        root.setFillParent(true);
+        root.add().grow(); // the viewer shows through here
+        root.add(buildColumn()).width(UiTheme.size("ticker.w")).growY();
+        return root;
+    }
+
+    private VisTable buildColumn() {
+        Drawable paper = tinted("ticker.paper");
+        VisTable column = new VisTable();
+        column.setBackground(paper);
+        column.pad(UiTheme.space("sm"));
+
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_title"));
+        title.setFontScale(UiTheme.fontScale("heading"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        column.add(title).center().padBottom(UiTheme.space("xs")).row();
+        column.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+        column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xxs")).padBottom(UiTheme.space("xs")).row();
+
+        scoreLabel.setColor(UiTheme.color("ticker.ink"));
+        scoreLabel.setFontScale(UiTheme.fontScale("subheading"));
+        scoreLabel.setAlignment(Align.center);
+        scoreLabel.setWrap(true);
+        column.add(scoreLabel).growX().row();
+        minuteLabel.setColor(UiTheme.color("ticker.ink.soft"));
+        column.add(minuteLabel).center().padBottom(UiTheme.space("xs")).row();
+        column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
+
+        lines.top().left();
+        scroll.setFadeScrollBars(false);
+        scroll.setScrollingDisabled(true, false);
+        column.add(scroll).grow().row();
+
+        column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
+        column.add(orders()).growX().row();
+        column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
+        column.add(controls()).growX();
+        return column;
+    }
+
+    /** F-01: the manager's orders for his side: shape, style and an instruction; they bite at the next dead ball. */
+    private VisTable orders() {
+        VisTable t = new VisTable(true);
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_orders"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        t.add(title).colspan(3).left().row();
+        for (Shape shape : Shape.values()) {
+            t.add(orderButton(shape.label(), () -> order(MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
+        }
+        t.row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_style_dribbling"),
+                () -> order(MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal()))).colspan(2).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_style_combination"),
+                () -> order(MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal()))).growX().row();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_press"),
+                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.PRESS.ordinal()))).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_tight"),
+                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.KEEP_TIGHT.ordinal()))).growX();
+        t.add(orderButton(LanguageModLoader.getValue("watch_order_wings"),
+                () -> order(MatchCommand.Kind.INSTRUCTION, TeamInstruction.WINGS.ordinal()))).growX().row();
+        orderNote.setWrap(true);
+        orderNote.setColor(UiTheme.color("ticker.ink.soft"));
+        t.add(orderNote).colspan(3).growX();
+        return t;
+    }
+
+    private VisTextButton orderButton(String label, Runnable action) {
+        VisTextButton b = new VisTextButton(label);
+        ordersButtons.add(b);
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                action.run();
+            }
+        });
+        return b;
+    }
+
+    /** Gives an order to the manager's side now; it is logged on the match and takes effect at the next restart. */
+    void order(MatchCommand.Kind kind, int arg) {
+        if (live.finished() || skipping || session.readOnly()) {
+            return;
+        }
+        live.order(managerSide, kind, arg);
+        orderNote.setText(LanguageModLoader.getValue("watch_order_noted"));
+    }
+
+    private VisTable controls() {
+        VisTable controls = new VisTable(true);
+        pauseButton.setProgrammaticChangeEvents(false);
+        pauseButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                setPaused(pauseButton.isChecked());
+            }
+        });
+        controls.add(pauseButton).growX();
+        ButtonGroup<VisTextButton> speeds = new ButtonGroup<>();
+        for (final double speed : SPEEDS) {
+            final VisTextButton b = new VisTextButton((int) speed + "x", UiTheme.style("button.toggle"));
+            b.setProgrammaticChangeEvents(false);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    setSpeed(speed);
+                }
+            });
+            speeds.add(b);
+            controls.add(b);
+        }
+        speeds.getButtons().get(0).setChecked(true);
+        controls.row();
+        skipButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                skip();
+            }
+        });
+        replayButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                toggleReplay();
+            }
+        });
+        controls.add(replayButton).colspan(4).growX().row();
+        controls.add(skipButton).colspan(4).growX().row();
+        resultButton.setVisible(false);
+        resultButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                finish();
+            }
+        });
+        controls.add(resultButton).colspan(4).growX();
+        return controls;
+    }
+
+    private void buildBanner() {
+        banner.setBackground(tinted("ticker.paper"));
+        banner.pad(UiTheme.space("md"));
+        bannerTitle.setFontScale(UiTheme.fontScale("display") * 1.6f);
+        bannerTitle.setColor(UiTheme.color("ticker.goal"));
+        bannerSub.setColor(UiTheme.color("ticker.ink"));
+        bannerSub.setFontScale(UiTheme.fontScale("subheading"));
+        banner.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+        banner.add(bannerTitle).center().padTop(UiTheme.space("xs")).row();
+        banner.add(bannerSub).center().padBottom(UiTheme.space("xs")).row();
+        banner.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy"));
+        banner.setVisible(false);
+        banner.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        stage.addActor(banner);
+    }
+
+    /** Fades the banner with the goal moment and keeps it centred over the pitch, a little crooked like a handbill. */
+    private void updateBanner() {
+        double alpha = frame.moment().bannerAlpha(frame.viewSeconds());
+        banner.setVisible(alpha > 0);
+        if (alpha <= 0) {
+            return;
+        }
+        banner.getColor().a = (float) alpha;
+        banner.pack();
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        banner.setOrigin(Align.center);
+        banner.setRotation(-3f);
+        banner.setPosition((worldW - UiTheme.size("ticker.w")) / 2f - banner.getWidth() / 2f,
+                worldH * 0.62f - banner.getHeight() / 2f);
+    }
+
+    private Drawable tinted(String colorToken) {
+        return VisUI.getSkin().newDrawable("white", UiTheme.color(colorToken));
+    }
+
+    private Image rule() {
+        Image rule = new Image(tinted("ticker.ink"));
+        return rule;
+    }
+
+    // ---- controls --------------------------------------------------------------------------------------------------
+
+    public void setPaused(boolean paused) {
+        viewer.setPaused(paused);
+        pauseButton.setProgrammaticChangeEvents(false);
+        pauseButton.setChecked(paused);
+        pauseButton.setText(LanguageModLoader.getValue(paused ? "watch_resume" : "watch_pause"));
+    }
+
+    public void setSpeed(double speed) {
+        viewer.setSpeed(speed);
+    }
+
+    /** Plays the rest of the match at once (a few ms of each frame, not drawn) and goes to the result. */
+    public void skip() {
+        if (done) {
+            return;
+        }
+        skipping = true;
+        stopReplay();
+        viewer.setPaused(false);
+        skipButton.setDisabled(true);
+        pauseButton.setDisabled(true);
+    }
+
+    /** Shows the clip of the last goal (the button, key R); while it plays, ends it. */
+    public void toggleReplay() {
+        autoReplayTick = -1;
+        if (viewer.replaying()) {
+            stopReplay();
+        } else if (hasClip && !skipping && !done) {
+            startReplay(false);
+        }
+    }
+
+    public boolean replaying() {
+        return viewer.replaying();
+    }
+
+    private void startReplay(boolean fresh) {
+        if (fresh) {
+            clip.copyFrom(viewer.recorder());
+            hasClip = true;
+        }
+        viewer.startReplay(clip);
+        refreshReplayButton();
+    }
+
+    private void stopReplay() {
+        viewer.stopReplay();
+        refreshReplayButton();
+    }
+
+    private void refreshReplayButton() {
+        replayButton.setDisabled(!hasClip);
+        replayButton.setText(LanguageModLoader.getValue(viewer.replaying() ? "watch_replay_skip" : "watch_replay"));
+    }
+
+    public boolean skipping() {
+        return skipping;
+    }
+
+    public boolean finished() {
+        return live.finished();
+    }
+
+    public boolean active() {
+        return !done;
+    }
+
+    /** Ends the screen: the match is recorded (the engine's outcome) and the result screen opens. */
+    public void finish() {
+        if (done || !live.finished()) {
+            return;
+        }
+        done = true;
+        onDone.run();
+    }
+
+    /** Input of the screen (the stage and its keys); the game screen sets it while the screen is active. */
+    public InputProcessor input() {
+        InputMultiplexer in = new InputMultiplexer();
+        in.addProcessor(stage);
+        in.addProcessor(new InputAdapter() {
+            @Override
+            public boolean keyDown(int keycode) {
+                if (live.finished()) {
+                    return false;
+                }
+                switch (keycode) {
+                case Input.Keys.SPACE:
+                    if (!skipping) {
+                        setPaused(!viewer.paused());
+                    }
+                    return true;
+                case Input.Keys.NUM_1:
+                    setSpeed(1);
+                    return true;
+                case Input.Keys.NUM_2:
+                    setSpeed(2);
+                    return true;
+                case Input.Keys.NUM_4:
+                    setSpeed(4);
+                    return true;
+                case Input.Keys.R:
+                    toggleReplay();
+                    return true;
+                case Input.Keys.ESCAPE:
+                    if (viewer.replaying()) {
+                        stopReplay();
+                        return true;
+                    }
+                    skip();
+                    return true;
+                default:
+                    return false;
+                }
+            }
+        });
+        return in;
+    }
+
+    // ---- frame -----------------------------------------------------------------------------------------------------
+
+    public void resize(int width, int height) {
+        UiScale.updateStageViewport(stage, width, height);
+        laidOutWidth = width;
+        laidOutHeight = height;
+        viewWidth = -1; // refit the viewer
+    }
+
+    /**
+     * U-21: true when the window is no longer the size the stage was laid out for (maximized, restored or dragged
+     * without the host passing the resize on); a zero size (minimized) never counts.
+     */
+    static boolean needsRefit(int laidOutWidth, int laidOutHeight, int width, int height) {
+        return width > 0 && height > 0 && (width != laidOutWidth || height != laidOutHeight);
+    }
+
+    public void render(float delta) {
+        if (disposed) {
+            return;
+        }
+        int width = Gdx.graphics.getWidth();
+        int height = Gdx.graphics.getHeight();
+        if (needsRefit(laidOutWidth, laidOutHeight, width, height)) {
+            resize(width, height); // the ticker column stays on the right edge, the pitch fills the rest
+        }
+        UiTheme.clearScreen();
+        if (skipping && !live.finished()) {
+            long start = System.nanoTime();
+            while (!live.finished() && (System.nanoTime() - start) / 1e9 < SKIP_BUDGET_SECONDS) {
+                live.tick();
+            }
+            if (live.finished()) {
+                syncTicker();
+                finish();
+                return;
+            }
+        } else {
+            if (autoReplayTick >= 0 && !viewer.replaying()
+                    && (live.world().tickCount() >= autoReplayTick || live.finished())) {
+                autoReplayTick = -1;
+                startReplay(true);
+            }
+            boolean was = viewer.replaying();
+            drawViewer(Math.min(0.1f, delta));
+            if (was && !viewer.replaying()) {
+                refreshReplayButton();
+            }
+        }
+        syncTicker();
+        updateBanner();
+        stage.getViewport().apply(true);
+        stage.act(delta);
+        stage.draw();
+    }
+
+    /** The viewer fills the window left of the ticker column. */
+    private void drawViewer(double dt) {
+        int bw = Gdx.graphics.getBackBufferWidth();
+        int bh = Gdx.graphics.getBackBufferHeight();
+        float worldW = stage.getViewport().getWorldWidth();
+        int vw = Math.max(1, Math.round(bw * Math.max(0f, worldW - UiTheme.size("ticker.w")) / worldW));
+        if (vw != viewWidth || bh != viewHeight) {
+            viewWidth = vw;
+            viewHeight = bh;
+            viewer.view().viewCamera().resize(vw, bh);
+        }
+        Gdx.gl.glViewport(0, 0, vw, bh);
+        updatePointer(vw, bh);
+        mood += ((recentGoal() ? 0.9 : 0.0) - mood) * Math.min(1, dt * 1.5);
+        frame.setCrowdMood(mood);
+        viewer.frame(dt);
+    }
+
+    /** The mouse over the viewer, in art pixels (the hover label); cleared over the ticker column. */
+    private void updatePointer(int vw, int bh) {
+        int mag = frame.viewCamera().magnification();
+        double px = Gdx.input.getX() * (double) Gdx.graphics.getBackBufferWidth() / Math.max(1, Gdx.graphics.getWidth());
+        double py = bh - Gdx.input.getY() * (double) bh / Math.max(1, Gdx.graphics.getHeight());
+        if (px < 0 || px >= vw || py < 0 || py >= bh) {
+            frame.clearPointer();
+        } else {
+            frame.setPointer(px / mag, py / mag);
+        }
+    }
+
+    private long lastGoalTick = Long.MIN_VALUE;
+
+    private boolean recentGoal() {
+        return lastGoalTick != Long.MIN_VALUE && live.ticksDone() - lastGoalTick < 12L * 30;
+    }
+
+    /** Prints the events the match has made since the last frame and refreshes the score. */
+    private void syncTicker() {
+        MatchEventLog log = live.events();
+        boolean added = false;
+        for (; eventsRead < log.size(); eventsRead++) {
+            MatchEvent e = log.get(eventsRead);
+            if (frame.moment().onEvent(e, frame.viewSeconds(), frame.shake())) {
+                String who = e.ownGoal() ? null : surnameOf.apply(e.actor());
+                bannerSub.setText(who == null ? e.minute() + "'" : who + "  " + e.minute() + "'");
+            }
+            if (e.type() == MatchEventType.GOAL) {
+                lastGoalTick = e.tick();
+            }
+            if (e.type() == MatchEventType.GOAL || e.type() == MatchEventType.DISPUTED_GOAL) {
+                autoReplayTick = e.tick() + 2L * 30;
+            }
+            if (text.shows(e)) {
+                printed.addFirst(e);
+                added = true;
+            }
+        }
+        while (printed.size() > MAX_LINES) {
+            printed.removeLast();
+        }
+        if (added) {
+            rebuildLines();
+        }
+        refreshScore();
+        if (live.finished() && !resultButton.isVisible()) {
+            resultButton.setVisible(true);
+            skipButton.setVisible(false);
+            pauseButton.setDisabled(true);
+        }
+    }
+
+    private void refreshScore() {
+        scoreLabel.setText(homeClub.getName() + " " + live.homeGoals() + " - " + live.awayGoals() + " "
+                + awayClub.getName());
+        MatchEventLog log = live.events();
+        minuteLabel.setText(viewer.replaying() ? LanguageModLoader.getValue("watch_replay_tag") : live.finished() ? LanguageModLoader.getValue("watch_full_time")
+                : LanguageModLoader.format("match_goal_minute", log.minuteOf(live.world().tickCount())));
+    }
+
+    private void rebuildLines() {
+        lines.clearChildren();
+        float lineW = UiTheme.size("ticker.line.w");
+        for (MatchEvent e : printed) {
+            boolean strong = MatchTickerText.emphasised(e);
+            VisLabel minute = new VisLabel(e.minute() + "'");
+            minute.setColor(UiTheme.color("ticker.ink.soft"));
+            VisLabel words = new VisLabel(text.line(e));
+            words.setWrap(true);
+            words.setColor(UiTheme.color(e.type() == MatchEventType.GOAL ? "ticker.goal" : "ticker.ink"));
+            if (strong) {
+                words.setFontScale(UiTheme.fontScale("subheading.minor"));
+            }
+            lines.add(minute).top().left().width(UiTheme.size("col.short") * 0.8f);
+            lines.add(words).width(lineW - UiTheme.size("col.short") * 0.8f).left().padBottom(UiTheme.space("xs"))
+                    .row();
+        }
+        scroll.setScrollPercentY(0f);
+    }
+
+    public void dispose() {
+        if (disposed) {
+            return;
+        }
+        disposed = true;
+        viewer.dispose();
+        batch.dispose();
+        stage.dispose();
+    }
+}

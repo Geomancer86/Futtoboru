@@ -199,6 +199,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             p.injury = injury == null ? 0 : injury.state;
             MoveCommand cmd = commands.get(t.entity);
             p.charge = cmd != null && cmd.charge;
+            p.celebrate = view.moment().celebrating(body.team, body.slot, view.viewSeconds());
         } else if (ball != null) {
             p.vx = ball.vx;
             p.vy = ball.vy;

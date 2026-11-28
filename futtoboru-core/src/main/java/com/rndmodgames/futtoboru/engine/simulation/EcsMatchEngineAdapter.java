@@ -7,9 +7,13 @@ import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubStyle;
+import com.rndmodgames.futtoboru.data.InjuryKind;
+import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
+import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
@@ -20,6 +24,8 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteInputs;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
@@ -31,10 +37,15 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *   place's position ({@link TeamShape} maps to the engine's {@link Shape} by label, {@link ClubStyle} to
  *   {@link TeamStyle} by name). The engine needs eleven bodies, so an empty place (a club playing short) gets a
  *   stand-in at the bottom of the rating scale who never scores (interim, until the engine can play with ten).
- * - Ground and weather: {@link MatchFixture#weather()}; home side defends west and kicks off; 2 x 45 minutes.
+ * - Ground and weather: {@link MatchFixture#weather()}; home side defends west and kicks off; 2 x 45 minutes; the away
+ *   side carries the home advantage ({@code ActionParams.awayNoiseGain}) unless the ground is neutral (E-20).
  * - Scorers: the last player of the scoring side to play the ball; an own goal has no scorer.
- * - Injuries: the G-02 injuries {@link MatchSimulator} rolls are recorded on the match for both engines, but the ECS
- *   play does not weaken the hurt men yet (its own contact injuries, E-13, are the later source; E-17 wires them).
+ * - Injuries (G-02, E-17): a man on the fixture's injury list starts weakened, by the share of the match he is worth
+ *   less ({@link #hurtShare}: a passenger from his minute on, a man carried off nothing while off and a passenger if
+ *   he came back; a knock costs nothing); his body ratings (speed, acceleration, dexterity, stamina, endurance,
+ *   strength) slide toward the bottom of the scale by that share. The engine's own contact injuries come on top.
+ * - Events (E-17): the engine's event log goes on the outcome in its compact saved form, and each goal's minute comes
+ *   from its GOAL event, so the match keeps the engine's own timing (no G-03 draw).
  */
 public final class EcsMatchEngineAdapter implements MatchEngine {
 
@@ -52,6 +63,42 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         this.engine = engine;
     }
 
+    private static com.rndmodgames.futtoboru.system.data.EraProfile era;
+
+    private static synchronized com.rndmodgames.futtoboru.system.data.EraProfile era() {
+        if (era == null) {
+            era = com.rndmodgames.futtoboru.system.data.EraProfile.loadDefault();
+        }
+        return era;
+    }
+
+    /** Season (starting year) of a kick-off: seasons start in July. */
+    static int seasonStartYear(java.time.LocalDateTime kickOff) {
+        return kickOff.getMonthValue() >= 7 ? kickOff.getYear() : kickOff.getYear() - 1;
+    }
+
+    /**
+     * The engine for this fixture's date (F-05): the era's Laws, ball, kit and ground on a copy of the engine's
+     * parameters. A fixture without a date plays by the engine as built; one before the 1888-89 season plays by the
+     * 1888-89 baseline.
+     */
+    EcsMatchEngine engineFor(MatchFixture fixture) {
+        if (fixture.kickOff() == null) {
+            return engine;
+        }
+        java.time.LocalDate date = fixture.kickOff().toLocalDate();
+        if (date.isBefore(java.time.LocalDate.of(1888, 7, 1))) {
+            date = java.time.LocalDate.of(1888, 7, 1);
+        }
+        int year = Math.max(1888, seasonStartYear(fixture.kickOff()));
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = era().at(date);
+        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams
+                .forSeason(year, com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_LENGTH_YD,
+                        com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_WIDTH_YD);
+        return new EcsMatchEngine(engine.params().withEra(resolved, year), pitch,
+                com.rndmodgames.futtoboru.match.ecs.body.KitParams.fromEra(resolved));
+    }
+
     @Override
     public String id() {
         return ECS;
@@ -59,12 +106,45 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     @Override
     public MatchOutcome play(MatchFixture fixture, RandomSource rng) {
-        Eleven home = Eleven.of(fixture.homeSheet(), fixture.home(), fixture);
-        Eleven away = Eleven.of(fixture.awaySheet(), fixture.away(), fixture);
-        EcsMatchInput input = new EcsMatchInput(fixture.matchKey(),
-                new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), 0.0, HALF_MINUTES,
-                new EcsMatchInput.Side(home.sheet, home.style), new EcsMatchInput.Side(away.sheet, away.style));
-        EcsMatchResult r = engine.play(input, rng);
+        Eleven[] sides = Eleven.pair(fixture);
+        Eleven home = sides[0];
+        Eleven away = sides[1];
+        return outcome(home, away, engineFor(fixture).play(input(fixture, home, away), rng), List.of(), fixture);
+    }
+
+    @Override
+    public WatchedMatch watch(MatchFixture fixture, RandomSource rng) {
+        Eleven[] sides = Eleven.pair(fixture);
+        Eleven home = sides[0];
+        Eleven away = sides[1];
+        EcsMatchEngine.Live live = engineFor(fixture).start(input(fixture, home, away), rng);
+        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands(), fixture));
+    }
+
+    /** F-07: the match readied from tick 0 with its recorded orders queued (they apply at their own ticks). */
+    WatchedMatch replay(MatchFixture fixture, RandomSource rng,
+            List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands) {
+        Eleven[] sides = Eleven.pair(fixture);
+        Eleven home = sides[0];
+        Eleven away = sides[1];
+        EcsMatchEngine.Live live = engineFor(fixture).start(input(fixture, home, away), rng);
+        for (com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand c : commands) {
+            live.command(c);
+        }
+        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands(), fixture));
+    }
+
+    private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r,
+            List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands, MatchFixture fixture) {
+        List<Integer> homeMinutes = new ArrayList<>();
+        List<Integer> awayMinutes = new ArrayList<>();
+        for (MatchEvent e : r.events().of(MatchEventType.GOAL)) {
+            (e.side() == Team.HOME ? homeMinutes : awayMinutes).add(e.minute());
+        }
+        if (homeMinutes.size() != r.homeGoals() || awayMinutes.size() != r.awayGoals()) {
+            homeMinutes.clear(); // a goal the log missed: let the simulator draw the minutes
+            awayMinutes.clear();
+        }
         List<Long> homeScorers = new ArrayList<>();
         List<Long> awayScorers = new ArrayList<>();
         for (EcsMatchResult.Goal g : r.goals()) {
@@ -77,7 +157,24 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 (g.scoringTeam() == Team.HOME ? homeScorers : awayScorers).add(id);
             }
         }
-        return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers);
+        return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
+                r.events().encode(),
+                commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
+                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style));
+    }
+
+    /** The engine's input for the fixture with these two sides (also the calibration harness's, E-20). */
+    static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away) {
+        return new EcsMatchInput(fixture.matchKey(),
+                new UniformPitch(fixture.weather().surface(), fixture.weather().wetness()), 0.0, HALF_MINUTES,
+                new EcsMatchInput.Side(home.sheet, home.style), new EcsMatchInput.Side(away.sheet, away.style),
+                fixture.neutral(), home.attendance);
+    }
+
+    /** Attendance the crowd is sized for: three quarters of the home ground's capacity (the sim draws 60-90%). */
+    static int expectedAttendance(MatchFixture fixture) {
+        com.rndmodgames.futtoboru.data.Stadium ground = fixture.home().getStadium();
+        return ground != null && ground.getCapacity() != null ? (int) (ground.getCapacity() * 0.75) : 0;
     }
 
     /** {@link Shape} of the engine for a sheet's {@link TeamShape} (same label, same slot positions). */
@@ -101,27 +198,123 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         final TeamSheet sheet;
         final TeamStyle style;
         final List<Long> personIds;
+        final int attendance;
 
-        private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds) {
+        private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance) {
             this.sheet = sheet;
             this.style = style;
             this.personIds = personIds;
+            this.attendance = attendance;
+        }
+
+        /**
+         * F-07b: the two sides the engine plays, as the fixture's snapshot records them, or (a match not played yet, a
+         * save from before F-07b) built from the clubs as they are now and rounded to what a snapshot keeps.
+         */
+        static Eleven[] pair(MatchFixture fixture) {
+            Eleven home = of(fixture.homeSheet(), fixture.home(), fixture);
+            Eleven away = of(fixture.awaySheet(), fixture.away(), fixture);
+            EngineSnapshot.Decoded d = EngineSnapshot.decode(fixture.engineSnapshot());
+            if (d == null) {
+                d = EngineSnapshot.decode(EngineSnapshot.encode(expectedAttendance(fixture), home.sheet, home.style,
+                        away.sheet, away.style));
+            }
+            return new Eleven[] { new Eleven(d.homeSheet(), d.homeStyle(), home.personIds, d.attendance()),
+                    new Eleven(d.awaySheet(), d.awayStyle(), away.personIds, d.attendance()) };
         }
 
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
             Shape shape = shapeOf(gameSheet.getShape());
             Map<Long, Player> squad = TeamSheets.squadById(club);
+            List<MatchInjury> injuries = club == fixture.home() ? fixture.homeInjuries()
+                    : club == fixture.away() ? fixture.awayInjuries() : List.of();
+            InjuryRules rules = fixture.injuryRules() != null ? fixture.injuryRules() : InjuryRules.DEFAULTS;
             List<AthleteInputs> inputs = new ArrayList<>(TeamShape.SLOTS);
             List<Long> ids = new ArrayList<>(TeamShape.SLOTS);
+            double shift = com.rndmodgames.futtoboru.history.ClubStrength.ratingShift(club.getDataId());
             for (int s = 0; s < TeamShape.SLOTS; s++) {
                 Position pos = shape.slot(s).position();
                 Long playerId = gameSheet.getPlayerId(s);
                 Player p = playerId != null ? squad.get(playerId) : null;
-                inputs.add(p == null ? standIn(pos) : inputs(p, pos, fixture));
+                AthleteInputs in = p == null ? standIn(pos) : shifted(inputs(p, pos, fixture), shift);
+                if (p != null && p.getPerson() != null) {
+                    in = weakened(in, hurtShare(injuryOf(injuries, p.getPerson().getId()), rules));
+                }
+                inputs.add(in);
                 ids.add(p != null && p.getPerson() != null ? p.getPerson().getId() : null);
             }
-            return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids);
+            return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
+                    expectedAttendance(fixture));
         }
+    }
+
+    /** The man's injury of this match, null when he was not hurt. */
+    static MatchInjury injuryOf(List<MatchInjury> injuries, Long personId) {
+        if (injuries == null || personId == null) {
+            return null;
+        }
+        for (MatchInjury i : injuries) {
+            if (i != null && personId.equals(i.getPersonId())) {
+                return i;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Share of the match (0..1) a hurt man is lost to his side, as the instant result weighs him
+     * ({@link MatchInjuries#effectiveMen}): a passenger loses {@code 1 - strengthWhileHurt} from his minute on; a man
+     * carried off is lost while off and a passenger after he comes back; a knock costs nothing.
+     */
+    static double hurtShare(MatchInjury injury, InjuryRules rules) {
+        if (injury == null || injury.getMinute() == null) {
+            return 0;
+        }
+        InjuryKind kind = injury.getKindEnum();
+        if (kind == null || kind == InjuryKind.KNOCK) {
+            return 0;
+        }
+        double minutes = MatchInjuries.MINUTES;
+        int from = Math.max(0, Math.min(MatchInjuries.MINUTES, injury.getMinute()));
+        double s = rules.get(kind).strengthWhileHurt;
+        if (kind == InjuryKind.PASSENGER) {
+            return Math.max(0, Math.min(1, (1 - s) * (minutes - from) / minutes));
+        }
+        int back = injury.getReturnedMinute() != null
+                ? Math.max(from, Math.min(MatchInjuries.MINUTES, injury.getReturnedMinute()))
+                : MatchInjuries.MINUTES;
+        return Math.max(0, Math.min(1, (back - from) / minutes + (1 - s) * (minutes - back) / minutes));
+    }
+
+    /** The body ratings slid toward the stand-in rating by {@code share} (0 = unchanged); ball skills kept. */
+    static AthleteInputs weakened(AthleteInputs a, double share) {
+        if (!(share > 0)) {
+            return a;
+        }
+        double k = 1 - Math.min(1, share);
+        return new AthleteInputs(a.position(), toward(a.speed(), k), toward(a.acceleration(), k),
+                toward(a.dexterity(), k), toward(a.stamina(), k), toward(a.endurance(), k), toward(a.strength(), k),
+                a.age(), a.condition(), a.shinPads(), a.kicking(), a.technique(), a.heading(), a.handling(),
+                a.dribbling());
+    }
+
+    /** D19-1: every rating moved by the club's strength shift (clamped to 3..23); age and condition kept. */
+    static AthleteInputs shifted(AthleteInputs a, double shift) {
+        if (shift == 0) {
+            return a;
+        }
+        return new AthleteInputs(a.position(), sh(a.speed(), shift), sh(a.acceleration(), shift),
+                sh(a.dexterity(), shift), sh(a.stamina(), shift), sh(a.endurance(), shift), sh(a.strength(), shift),
+                a.age(), a.condition(), a.shinPads(), sh(a.kicking(), shift), sh(a.technique(), shift),
+                sh(a.heading(), shift), sh(a.handling(), shift), sh(a.dribbling(), shift));
+    }
+
+    private static double sh(double r, double shift) {
+        return Math.max(STAND_IN_RATING, Math.min(23, r + shift));
+    }
+
+    private static double toward(double rating, double keep) {
+        return rating <= STAND_IN_RATING ? rating : STAND_IN_RATING + (rating - STAND_IN_RATING) * keep;
     }
 
     static AthleteInputs standIn(Position pos) {

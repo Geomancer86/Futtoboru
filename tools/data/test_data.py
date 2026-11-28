@@ -24,7 +24,11 @@ def test_every_person_is_in_a_squad_and_ids_are_unique():
     ids = [p["id"] for p in people]
     assert len(ids) == len(set(ids))
     in_squads = {pid for s in squads for pid in s["players"]}
-    assert set(ids) == in_squads
+    # R-03: a real man outside every squad is in a candidate pool (pools.json `people`), and only then
+    pools = json.loads((ROOT / "core" / "recruitment" / "pools.json").read_text(encoding="utf-8"))
+    in_pools = {p["person"] for r in pools for p in r.get("people", [])}
+    assert not in_squads & in_pools
+    assert set(ids) == in_squads | in_pools
 
 
 @pytest.fixture
@@ -130,8 +134,8 @@ def test_removed_record_keeps_its_number_reserved(pack):
                               positions={k: v for k, v in sq["positions"].items() if k != "fred-dewhurst-1863"},
                               fanTiers={k: v for k, v in sq.get("fanTiers", {}).items() if k != "fred-dewhurst-1863"})
                     for sq in d])
-    edit(pack / "core" / "text" / "en" / "history.json", lambda d: d["person"].pop("fred-dewhurst-1863", None))
-    edit(pack / "core" / "text" / "es" / "history.json", lambda d: d["person"].pop("fred-dewhurst-1863", None))
+    for lang in ("en", "es"):
+        edit(pack / "core" / "text" / lang / "history.json", lambda d: d["person"].pop("fred-dewhurst-1863", None))
     assert "person `fred-dewhurst-1863` (" in errors(pack) and "has no record" in errors(pack)
     edit(pack / "core" / "ids.json", lambda d: d["retired"].setdefault("person", []).append("fred-dewhurst-1863"))
     assert errors(pack) == ""
@@ -305,6 +309,32 @@ def test_contract_band_typos_and_bad_ranges_are_errors(pack):
     assert "only the `amateur` band lists clubs" in out
     assert "unknown club `atlantis-fc`" in out
     assert "standing `league` has 2 bands" in out
+
+
+# ---------------------------------------------------------------------------------------------- G-12a club economy
+ECONOMY = ("core", "seasons", "1888-89", "economy.json")
+
+
+def test_shipped_economy_covers_every_standing_with_the_sourced_league_admission():
+    rows = {e["standing"]: e for e in json.loads(ROOT.joinpath(*ECONOMY).read_text(encoding="utf-8"))}
+    assert set(rows) == {"league", "other", "amateur"}
+    # Burnley charged 4d in 1888-89, Bolton 3d and 6d (docs/data/history/GROUNDS_1888-89.md)
+    assert 3 <= rows["league"]["leagueAdmissionPence"] <= 6
+    assert rows["amateur"]["overheads"] < rows["other"]["overheads"] < rows["league"]["overheads"]
+
+
+def test_economy_typos_and_bad_values_are_errors(pack):
+    def bad(d):
+        d[0]["gatePence"] = 4
+        d[0]["friendlyCrowd"] = 1.5
+        d[1]["subscriptions"] = -5
+        d.append(dict(d[0]))
+    edit(pack.joinpath(*ECONOMY), bad)
+    out = errors(pack)
+    assert "unknown field `gatePence`" in out
+    assert "`friendlyCrowd` 1.5 is outside 0-1" in out
+    assert "`subscriptions` -5 is negative" in out
+    assert "standing `league` has 2 economies" in out
 # ---- H-06: era events -------------------------------------------------------------------------------------------
 
 def era(pack_root, name):
@@ -336,9 +366,13 @@ def test_era_effect_param_must_exist_in_baseline(pack):
     assert "unknown parameter `rules.penaltyKik`" in errors(pack)
 
 
+def event(d, eid):
+    return next(e for e in d if e["id"] == eid)
+
+
 def test_era_effect_value_type_and_op(pack):
     edit(era(pack, "events.json"),
-         lambda d: d[1]["effects"].extend([{"param": "rules.penaltyKick", "op": "set", "value": 3},
+         lambda d: event(d, "ifab-1889-ball-weight")["effects"].extend([{"param": "rules.penaltyKick", "op": "set", "value": 3},
                                            {"param": "rules.officials", "op": "scale", "value": 2},
                                            {"param": "ball.massMinG", "op": "mul", "value": 2}]))
     e = errors(pack)
@@ -390,6 +424,16 @@ def test_era_message_key_must_match_id_and_exist_in_every_bundle(pack):
     assert "`era.ifab-1925-offside-two.body` missing or empty in BaseBundle_sp_la.properties" in e
 
 
+def test_era_message_placeholders_need_args(pack):
+    lang = pack.parent / "mods" / "language" / "BaseBundle_en_us.properties"
+    text = lang.read_text(encoding="utf-8")
+    lang.write_text(text.replace("era.ifab-1925-offside-two.body=", "era.ifab-1925-offside-two.body=From {0}, ", 1),
+                    encoding="utf-8")
+    assert "`era.ifab-1925-offside-two.body` in BaseBundle_en_us.properties uses {0} but the event gives 0 args"         in errors(pack)
+    edit(era(pack, "events.json"), lambda d: event(d, "ifab-1925-offside-two")["message"].update({"args": ["1925"]}))
+    assert "uses {0}" not in errors(pack)
+
+
 def test_era_scope_refs_and_sources(pack):
     edit(era(pack, "events.json"), lambda d: first_event(d, scope={"competitions": ["no-such-cup"]}, sources=["not a link"]))
     e = errors(pack)
@@ -417,8 +461,12 @@ SQUADS = ("core", "seasons", "1888-89", "squads.json")
 def add_lang(pack, lang="es", club_keys=("stoke",)):
     src = json.loads((pack / "core" / "text" / "en" / "history.json").read_text(encoding="utf-8"))
     out = {"club": {k: src["club"][k] for k in club_keys if k in src["club"]}, "person": {}}
+    # the shipped pack may already hold this language: start from a clean slate
+    shutil.rmtree(pack / "core" / "text" / lang, ignore_errors=True)
     (pack / "core" / "text" / lang).mkdir(parents=True)
     (pack / "core" / "text" / lang / "history.json").write_text(json.dumps(out), encoding="utf-8")
+    edit(pack / "core" / "pack.json", lambda d: d["files"].remove(f"text/{lang}/history.json")
+         if f"text/{lang}/history.json" in d["files"] else None)
     edit(pack / "core" / "pack.json", lambda d: d["files"].append(f"text/{lang}/history.json"))
     return out
 
@@ -756,3 +804,112 @@ def test_fan_rule_typos_are_errors(pack):
     assert "must be from 0 to 1" in out
     assert "`hysteresis` must be from 0 to below band / 2" in out
     assert "no source" in out
+# ---------------------------------------------------------------------------------------------- R-03 pools
+def test_shipped_pools_cover_the_league_clubs_and_name_real_men_once():
+    pools = json.loads(ROOT.joinpath(*REC, "pools.json").read_text(encoding="utf-8"))
+    clubs = [c for r in pools for c in r["clubs"]]
+    assert len(clubs) == len(set(clubs))
+    assert {"preston-north-end", "everton", "aston-villa", "stoke", "derby-county", "notts-county"} <= set(clubs)
+    assert any(r["country"] == "scotland" and r["sourceKinds"] == ["scottish-import"] for r in pools)
+    assert all(r["size"] > 0 and "upbringing" in r for r in pools)
+    people = [p["person"] for r in pools for p in r.get("people", [])]
+    assert people and len(people) == len(set(people))
+
+
+def test_pool_checks(pack):
+    def bad(d):
+        with_people = [r for r in d if r.get("people")]
+        d[0]["size"] = 0
+        d[0]["foreignBorn"] = {"ireland": 0.7, "germany": 0.4}
+        d[0]["upbringing"]["chance"] = 1.5
+        d[0]["upbringing"]["tendencies"]["teamwork"] = 3
+        d[1]["clubs"].append(d[0]["clubs"][0])
+        with_people[0]["people"][0]["until"] = 1880
+        with_people[1]["people"].append(dict(with_people[0]["people"][0], person="atlantis-1866"))
+        d[4]["sourceKinds"].append("academy")
+    edit(pack.joinpath(*REC, "pools.json"), bad)
+    out = errors(pack)
+    assert "size: must be at least 1" in out
+    assert "the shares must add up to less than 1" in out
+    assert "upbringing.chance: must be from 0 to 1" in out
+    assert "a tendency is a whole number from -2 to 2" in out
+    assert "is already in pool region `lancashire`" in out
+    assert "`until` 1880 is before `from` 1888" in out
+    assert "unknown person `atlantis-1866`" in out
+    assert "`academy` is not one of" in out
+
+
+# ---------------------------------------------------------------------------------------------- R-05 sources
+def test_shipped_newspapers_and_agents_point_at_pools():
+    pools = {r["id"] for r in json.loads(ROOT.joinpath(*REC, "pools.json").read_text(encoding="utf-8"))}
+    papers = json.loads(ROOT.joinpath(*REC, "newspapers.json").read_text(encoding="utf-8"))
+    agents = json.loads(ROOT.joinpath(*REC, "agents.json").read_text(encoding="utf-8"))
+    assert papers and agents
+    assert all(p["region"] in pools and p["founded"] <= 1888 for p in papers)
+    assert any(p["region"].startswith("scotland") for p in papers), "adverts in Scottish papers (design 3.3)"
+    assert all(a["region"].startswith("scotland") for a in agents), "the agents of D28 Q3 are Scottish"
+
+
+def test_newspaper_and_agent_checks(pack):
+    def bad_papers(d):
+        d[0]["costPence"] = 0
+        d[1]["replyMinDays"] = 6
+        d[1]["replyMaxDays"] = 2
+        d[2]["region"] = "atlantis"
+
+    def bad_agents(d):
+        d[0]["inflate"] = 5
+        d[1]["names"] = 0
+    edit(pack.joinpath(*REC, "newspapers.json"), bad_papers)
+    edit(pack.joinpath(*REC, "agents.json"), bad_agents)
+    out = errors(pack)
+    assert "costPence: must be at least 1" in out
+    assert "`replyMaxDays` 2 is before `replyMinDays` 6" in out
+    assert "`atlantis`" in out
+    assert "inflate: must be from 0 to 2" in out
+    assert "names: must be at least 1" in out
+
+
+# ---------------------------------------------------------------------------------------------- G-09 training
+TRAIN = ("core", "training")
+
+
+def test_shipped_training_data():
+    acts = json.loads(ROOT.joinpath(*TRAIN, "activities.json").read_text(encoding="utf-8"))
+    ids = {a["id"] for a in acts}
+    assert {"walking", "sprints", "skipping", "ball-practice", "rest"} <= ids, "the 1888 week (6.6)"
+    assert all(a["sources"] for a in acts), "every session kind cites the training findings"
+    plans = json.loads(ROOT.joinpath(*TRAIN, "plans.json").read_text(encoding="utf-8"))
+    assert any(p["from"] <= 1888 <= p.get("until", 9999) for p in plans), "an era plan for 1888"
+    weeks = json.loads(ROOT.joinpath(*TRAIN, "weeks.json").read_text(encoding="utf-8"))
+    assert weeks and all(w["sources"] and w["example"] for w in weeks), "weeks away have sourced examples"
+
+
+def test_training_checks(pack):
+    def bad_acts(d):
+        d[0]["attributes"] = ["passing"]     # walking is physical
+        d[4]["attributes"] = ["stamina"]     # rest trains nothing
+        d[1]["injury"] = 2
+
+    def bad_intensities(d):
+        d[0]["up"] = 0.8
+        d[0]["down"] = 0.5
+
+    def bad_plans(d):
+        d[0]["tuesday"] = "swimming"
+
+    def bad_weeks(d):
+        d[0]["days"] = 9
+        d[1]["costPence"] = 0
+    edit(pack.joinpath(*TRAIN, "activities.json"), bad_acts)
+    edit(pack.joinpath(*TRAIN, "intensities.json"), bad_intensities)
+    edit(pack.joinpath(*TRAIN, "plans.json"), bad_plans)
+    edit(pack.joinpath(*TRAIN, "weeks.json"), bad_weeks)
+    out = errors(pack)
+    assert "`passing` is not a physical attribute" in out
+    assert "a rest day trains nothing" in out
+    assert "injury: must be from 0 to 1" in out
+    assert "up + down is above 1" in out
+    assert "`swimming`" in out
+    assert "days: must be from 1 to 7" in out
+    assert "costPence: must be at least 1" in out

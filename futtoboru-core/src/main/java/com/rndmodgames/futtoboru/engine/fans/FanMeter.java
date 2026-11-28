@@ -67,7 +67,7 @@ public final class FanMeter {
         if (p != null && p.getFans() != null) {
             return p.getFans().getTier();
         }
-        return startTier(DatabaseLoader.getGameData(), p, club);
+        return startTier(DatabaseLoader.getInstance().getGameData(), p, club);
     }
 
     /**
@@ -107,7 +107,7 @@ public final class FanMeter {
     /** The player's meter, created at his start tier the first time. */
     public static FanStanding standingOf(Player p, Club club, FanRules r) {
         if (p.getFans() == null) {
-            int tier = startTier(DatabaseLoader.getGameData(), p, club);
+            int tier = startTier(DatabaseLoader.getInstance().getGameData(), p, club);
             p.setFans(new FanStanding(startPoints(tier, r), tier));
         }
         return p.getFans();
@@ -169,7 +169,7 @@ public final class FanMeter {
 
     /** True when the opponent is among the club's {@code rivals} in the data (either way round). */
     static boolean isRival(Club club, Club opponent) {
-        GameData data = DatabaseLoader.getGameData();
+        GameData data = DatabaseLoader.getInstance().getGameData();
         if (data == null || club == null || opponent == null || club.getDataId() == null
                 || opponent.getDataId() == null) {
             return false;

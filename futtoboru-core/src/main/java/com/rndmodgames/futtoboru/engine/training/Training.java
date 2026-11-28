@@ -1,0 +1,600 @@
+package com.rndmodgames.futtoboru.engine.training;
+
+import java.math.BigDecimal;
+import java.time.DayOfWeek;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.temporal.ChronoUnit;
+import java.time.temporal.TemporalAdjusters;
+import java.util.ArrayList;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubExpenses;
+import com.rndmodgames.futtoboru.data.ClubTraining;
+import com.rndmodgames.futtoboru.data.InjuryKind;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerInjury;
+import com.rndmodgames.futtoboru.data.SpecialTrainingWeek;
+import com.rndmodgames.futtoboru.data.StaffJudgement;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.data.TrainingWeekReport;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * G-09: every club's week of training (D31: AI clubs the same path, to their era's plan). Each day, for every club:
+ * <ul>
+ * <li>Mondays close last week's report (kept {@code history-weeks}) and open a new one;</li>
+ * <li>an AI club may book a special week away before a cup tie it can afford (era plan {@code cupWeek});</li>
+ * <li>every man loses {@code condition-decay}; a fit man gains from the day's session (its condition x the
+ * intensity x the trainer's scale x what he lacks of 100 / 100), from a rest day (Sunday always; no session on a
+ * match day), or from a week away (its boost spread over its days);</li>
+ * <li>each fit man may be hurt at training (the session's injury chance x the intensity; a week away its own),
+ * {@code fork("training-day:<club>:<day>")}, one draw per fit man in squad order.</li>
+ * </ul>
+ * The attribute drift is shifted by {@link #driftFor} in the engine's daily attribute step; a match costs every man
+ * on the sheets {@code condition-match} ({@link #afterMatch}); the instant result reads {@link #sideFactor}; the
+ * trainer shortens a man's days out a little ({@link #recoveryDays}, G-02).
+ */
+public final class Training {
+
+    public static final String MSG_TRAINING_INJURY = "TRAINING_INJURY";
+    public static final int SKILL_MIN = StaffJudgement.MIN;
+    public static final int SKILL_SPAN = StaffJudgement.MAX - StaffJudgement.MIN;
+
+    /** What a booking of a special week came to. */
+    public enum Booking {
+        BOOKED, UNKNOWN, NO_TIE, ALREADY, TOO_LATE, NO_MONEY
+    }
+
+    private Training() {
+    }
+
+    // ---------------------------------------------------------------------------------------------------- plan
+
+    /** @return the club's training, created on first use */
+    public static ClubTraining of(Club club) {
+        if (club.getTraining() == null) {
+            club.setTraining(new ClubTraining());
+        }
+        return club.getTraining();
+    }
+
+    /** @return the week's activities Monday to Saturday: the player's own plan, else the era plan of that year */
+    public static List<String> planDays(Club club, int year, TrainingRules rules) {
+        ClubTraining t = club.getTraining();
+        if (t != null && t.isChosen()) {
+            return new ArrayList<>(t.getDays());
+        }
+        return new ArrayList<>(rules.planFor(year).days());
+    }
+
+    /** @return the week's intensity id: the player's own, else the era plan's */
+    public static String intensityOf(Club club, int year, TrainingRules rules) {
+        ClubTraining t = club.getTraining();
+        if (t != null && t.isChosen() && t.getIntensity() != null) {
+            return t.getIntensity();
+        }
+        return rules.planFor(year).intensity();
+    }
+
+    /** The player sets his club's week (six activity ids, Monday first) and intensity. */
+    public static void setPlan(Club club, List<String> days, String intensity) {
+        if (days == null || days.size() != ClubTraining.DAYS) {
+            throw new IllegalArgumentException("a plan has " + ClubTraining.DAYS + " days");
+        }
+        ClubTraining t = of(club);
+        t.setDays(days);
+        t.setIntensity(intensity);
+        t.setChosen(true);
+    }
+
+    /** The player hands the week back to the trainer's era plan. */
+    public static void useEraPlan(Club club) {
+        ClubTraining t = of(club);
+        t.setChosen(false);
+        t.setDays(null);
+        t.setIntensity(null);
+    }
+
+    /** @return the special week away covering that day, or null */
+    public static SpecialTrainingWeek weekOn(Club club, LocalDate day) {
+        ClubTraining t = club.getTraining();
+        if (t == null) {
+            return null;
+        }
+        for (SpecialTrainingWeek w : t.getWeeks()) {
+            if (w.covers(day)) {
+                return w;
+            }
+        }
+        return null;
+    }
+
+    /** @return true when the club has a match that day (no session then) */
+    public static boolean hasMatchOn(Club club, LocalDate day) {
+        if (club.getScheduledMatches() == null) {
+            return false;
+        }
+        for (Match m : club.getScheduledMatches()) {
+            if (m != null && m.getMatchDateTime() != null && !Boolean.TRUE.equals(m.getIsPlayed())
+                    && m.getMatchDateTime().toLocalDate().equals(day) && in(m, club)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * @return the activity id of the club's session that day ({@link TrainingRules#REST_DAY} on Sundays), or null on a
+     *         match day or a day of a week away
+     */
+    public static String sessionOn(Club club, LocalDate day, TrainingRules rules) {
+        if (weekOn(club, day) != null || hasMatchOn(club, day)) {
+            return null;
+        }
+        if (day.getDayOfWeek() == DayOfWeek.SUNDAY) {
+            return TrainingRules.REST_DAY;
+        }
+        return planDays(club, day.getYear(), rules).get(day.getDayOfWeek().getValue() - 1);
+    }
+
+    // --------------------------------------------------------------------------------------- condition, trainer
+
+    /** @return the man's condition 0..100 (the start value before training first counted it) */
+    public static double conditionOf(Player p) {
+        return conditionOf(p, TrainingRules.current());
+    }
+
+    static double conditionOf(Player p, TrainingRules rules) {
+        return p.getCondition() != null ? p.getCondition() : rules.value("condition-start");
+    }
+
+    static void setCondition(Player p, double c) {
+        double clamped = Math.max(0, Math.min(100, c));
+        p.setCondition(Math.round(clamped * 100) / 100.0);
+    }
+
+    /** @return the club's squad mean condition (the start value for an empty squad) */
+    public static double meanCondition(Club club) {
+        TrainingRules rules = TrainingRules.current();
+        double sum = 0;
+        int n = 0;
+        for (Player p : club.getPlayers()) {
+            if (p != null) {
+                sum += conditionOf(p, rules);
+                n++;
+            }
+        }
+        return n > 0 ? sum / n : rules.value("condition-start");
+    }
+
+    /**
+     * The instant result: a side's strength x (1 + weight x (mean condition of the men on the field - pivot) / 100);
+     * 1 with nobody on the field.
+     */
+    public static double sideFactor(List<Player> onField) {
+        if (onField == null || onField.isEmpty()) {
+            return 1.0;
+        }
+        TrainingRules rules = TrainingRules.current();
+        double sum = 0;
+        for (Player p : onField) {
+            sum += conditionOf(p, rules);
+        }
+        double mean = sum / onField.size();
+        return 1.0 + rules.value("condition-result-weight") * (mean - rules.value("condition-pivot")) / 100.0;
+    }
+
+    /** @return the trainer's judging skill for that kind of work (physical or technical), or -1 without a trainer */
+    public static int trainerSkill(SaveGame game, Club club, String group) {
+        Person trainer = StaffRoles.trainerOf(game, club);
+        if (trainer == null) {
+            return -1;
+        }
+        StaffJudgement j = trainer.getJudgement();
+        if (j == null) {
+            return (StaffJudgement.MIN + StaffJudgement.MAX) / 2;
+        }
+        return TrainingRules.TECHNICAL.equals(group) ? j.getTechnical() : j.getPhysical();
+    }
+
+    /** @return what the trainer makes of training: trainer-scale-min..max by his skill, no-trainer-scale without one */
+    public static double trainerScale(SaveGame game, Club club, String group, TrainingRules rules) {
+        int skill = trainerSkill(game, club, group);
+        return scaleFor(skill, rules);
+    }
+
+    static double scaleFor(int skill, TrainingRules rules) {
+        if (skill < 0) {
+            return rules.value("no-trainer-scale");
+        }
+        double f = Math.max(0, Math.min(1, (skill - SKILL_MIN) / (double) SKILL_SPAN));
+        double lo = rules.value("trainer-scale-min");
+        return lo + (rules.value("trainer-scale-max") - lo) * f;
+    }
+
+    /**
+     * G-02 hook: the man's days out with this club's trainer: up to {@code trainer-recovery-cut} fewer for the best
+     * (nothing off at the lowest skill or without a trainer); a man out at least a day stays out at least a day.
+     */
+    public static int recoveryDays(SaveGame game, Club club, int days) {
+        if (days <= 1 || game == null || club == null) {
+            return days;
+        }
+        int skill = trainerSkill(game, club, TrainingRules.PHYSICAL);
+        if (skill < 0) {
+            return days;
+        }
+        double f = Math.max(0, Math.min(1, (skill - SKILL_MIN) / (double) SKILL_SPAN));
+        int off = (int) Math.floor(days * TrainingRules.current().value("trainer-recovery-cut") * f);
+        return Math.max(1, days - off);
+    }
+
+    // ------------------------------------------------------------------------------------------------- drift
+
+    /**
+     * @return how today's training shifts the man's attribute drift, or null (no session, a rest or match day, he is
+     *         out): the session's (or the week away's) attributes, the intensity's share x the trainer's scale
+     */
+    public static TrainingDrift driftFor(SaveGame game, Club club, Player p, LocalDate day) {
+        if (p == null || !Availability.isAvailable(p)) {
+            return null;
+        }
+        TrainingRules rules = TrainingRules.current();
+        SpecialTrainingWeek away = weekOn(club, day);
+        List<TrainingRules.Activity> sessions = new ArrayList<>();
+        TrainingRules.Intensity intensity;
+        if (away != null && rules.week(away.getWeek()) != null) {
+            TrainingRules.Week w = rules.week(away.getWeek());
+            for (String a : w.activities()) {
+                sessions.add(rules.activity(a));
+            }
+            intensity = rules.intensity(w.intensity());
+        } else {
+            String s = sessionOn(club, day, rules);
+            if (s == null) {
+                return null;
+            }
+            sessions.add(rules.activity(s));
+            intensity = rules.intensity(intensityOf(club, day.getYear(), rules));
+        }
+        Set<String> physical = new LinkedHashSet<>();
+        Set<String> technical = new LinkedHashSet<>();
+        for (TrainingRules.Activity a : sessions) {
+            if (TrainingRules.PHYSICAL.equals(a.group())) {
+                physical.addAll(a.attributes());
+            } else if (TrainingRules.TECHNICAL.equals(a.group())) {
+                technical.addAll(a.attributes());
+            }
+        }
+        if (physical.isEmpty() && technical.isEmpty()) {
+            return null;
+        }
+        String group = physical.isEmpty() ? TrainingRules.TECHNICAL : TrainingRules.PHYSICAL;
+        double share = Math.min(1, intensity.trainedShare() * trainerScale(game, club, group, rules));
+        return new TrainingDrift(share, intensity.up(), intensity.down(), new ArrayList<>(physical),
+                new ArrayList<>(technical));
+    }
+
+    /** The engine's attribute step reports a trained change (+1, -1 or 0) into this week's report. */
+    public static void noteDrift(Club club, int change) {
+        ClubTraining t = club.getTraining();
+        if (t != null && t.getCurrent() != null) {
+            t.getCurrent().addChange(change);
+        }
+    }
+
+    // -------------------------------------------------------------------------------------------------- daily
+
+    /** The day's training for every club (engine day loop, after the recruitment steps). */
+    public static void daily(SaveGame game, LocalDateTime today, RandomSource root, MessageManager messages) {
+        if (game == null || today == null || root == null || game.getAllClubs() == null) {
+            return;
+        }
+        TrainingRules rules = TrainingRules.current();
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club == null || club.getPlayers() == null) {
+                continue;
+            }
+            ClubTraining t = of(club);
+            rollWeek(club, t, today, rules);
+            if (club != game.getCurrentClub()) {
+                aiWeekAway(game, club, today, root, rules);
+            }
+            train(game, club, t, today, root, rules, messages);
+        }
+    }
+
+    static LocalDateTime weekStartOf(LocalDateTime day) {
+        return day.toLocalDate().with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY)).atStartOfDay();
+    }
+
+    private static void rollWeek(Club club, ClubTraining t, LocalDateTime today, TrainingRules rules) {
+        LocalDateTime start = weekStartOf(today);
+        TrainingWeekReport cur = t.getCurrent();
+        if (cur != null && cur.getWeekStart() != null && cur.getWeekStart().equals(start)) {
+            return;
+        }
+        if (cur != null) {
+            cur.setCondition((float) meanCondition(club));
+            t.getReports().add(cur);
+            int keep = (int) rules.value("history-weeks");
+            while (t.getReports().size() > Math.max(1, keep)) {
+                t.getReports().remove(0);
+            }
+        }
+        t.setCurrent(new TrainingWeekReport(start, intensityOf(club, today.getYear(), rules)));
+    }
+
+    private static void train(SaveGame game, Club club, ClubTraining t, LocalDateTime today, RandomSource root,
+            TrainingRules rules, MessageManager messages) {
+        LocalDate day = today.toLocalDate();
+        TrainingWeekReport report = t.getCurrent();
+        SpecialTrainingWeek away = weekOn(club, day);
+        TrainingRules.Week week = away != null ? rules.week(away.getWeek()) : null;
+        String session = week == null ? sessionOn(club, day, rules) : null;
+        TrainingRules.Activity activity = session != null ? rules.activity(session) : null;
+        boolean matchDay = week == null && session == null;
+        double decay = rules.value("condition-decay");
+
+        double gain = 0; // per point lacking of 100 (session, rest), or flat (week away)
+        double flat = 0;
+        double chance = 0;
+        if (week != null) {
+            long span = Math.max(1, ChronoUnit.DAYS.between(away.getStart().toLocalDate(), away.getEnd().toLocalDate())
+                    + 1);
+            flat = decay + week.condition() * trainerScale(game, club, TrainingRules.PHYSICAL, rules) / span;
+            chance = week.injury() / span;
+            report.addSession();
+            report.setSpecial(away.getWeek());
+        } else if (activity != null) {
+            TrainingRules.Intensity in = rules.intensity(intensityOf(club, day.getYear(), rules));
+            boolean rest = TrainingRules.REST.equals(activity.group());
+            gain = activity.condition() / 100.0
+                    * (rest ? 1.0 : in.condition() * trainerScale(game, club, activity.group(), rules));
+            chance = rest ? 0 : activity.injury() * in.injury();
+            if (rest) {
+                report.addRest();
+            } else {
+                report.addSession();
+            }
+        }
+
+        RandomSource rng = chance > 0 ? root.fork("training-day:" + club.getId() + ":" + day) : null;
+        List<String> hurt = new ArrayList<>();
+        for (Player p : club.getPlayers()) {
+            if (p == null) {
+                continue;
+            }
+            double c = conditionOf(p, rules) - decay;
+            boolean fit = Availability.isAvailable(p);
+            if (fit && !matchDay) {
+                c += flat + gain * Math.max(0, 100 - c);
+            }
+            setCondition(p, c);
+            if (fit && rng != null && rng.nextDouble() < chance) {
+                int lo = (int) rules.value("injury-min-days");
+                int hi = Math.max(lo, (int) rules.value("injury-max-days"));
+                int days = recoveryDays(game, club, lo + rng.nextInt(hi - lo + 1));
+                p.setInjury(new PlayerInjury(InjuryKind.KNOCK, day.atStartOfDay(), days, null));
+                report.addInjury();
+                hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
+                        GameFormat.mediumDate(day.plusDays(days))));
+            }
+        }
+        if (messages != null && club == game.getCurrentClub() && !hurt.isEmpty()) {
+            StringBuilder text = new StringBuilder(LanguageModLoader.format("msg_training_injury_text",
+                    GameFormat.mediumDate(day)));
+            text.append("\n\n");
+            for (String line : hurt) {
+                text.append(line).append("\n");
+            }
+            Message m = new Message();
+            m.setCategory(MessageCategory.MATCH);
+            m.setMessageType(MSG_TRAINING_INJURY);
+            m.setPriority(MessagePriority.NORMAL);
+            m.setTitle(LanguageModLoader.format("msg_training_injury_title", GameFormat.mediumDate(day)));
+            m.setPlainTextMessage(text.toString());
+            m.setIsRead(false);
+            m.setIsDeleted(false);
+            messages.deliverMessage(m);
+        }
+    }
+
+    /** Every man on either sheet loses {@code condition-match} (recorder, once per match). */
+    public static void afterMatch(SaveGame game, Match match) {
+        if (game == null || match == null) {
+            return;
+        }
+        TrainingRules rules = TrainingRules.current();
+        side(game.getClubById(match.getHomeClubId()), match.getHomeSheet(), rules);
+        side(game.getClubById(match.getAwayClubId()), match.getAwaySheet(), rules);
+    }
+
+    private static void side(Club club, TeamSheet sheet, TrainingRules rules) {
+        if (club == null || sheet == null) {
+            return;
+        }
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Player p = sheet.getPlayerId(s) != null ? squad.get(sheet.getPlayerId(s)) : null;
+            if (p != null) {
+                setCondition(p, conditionOf(p, rules) - rules.value("condition-match"));
+            }
+        }
+    }
+
+    // ------------------------------------------------------------------------------------------ special weeks
+
+    /** @return the club's next cup tie with both sides known within {@code window} days after today, or null */
+    public static Match nextCupTie(Club club, LocalDate today, int window) {
+        Match best = null;
+        if (club.getScheduledMatches() == null) {
+            return null;
+        }
+        for (Match m : club.getScheduledMatches()) {
+            if (m == null || m.getMatchType() == null || m.getMatchType() != Match.CUP_MATCH
+                    || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchDateTime() == null || !in(m, club)
+                    || m.getHomeClubId() == null || m.getAwayClubId() == null) {
+                continue;
+            }
+            LocalDate d = m.getMatchDateTime().toLocalDate();
+            if (d.isAfter(today) && !d.isAfter(today.plusDays(window))
+                    && (best == null || d.isBefore(best.getMatchDateTime().toLocalDate()))) {
+                best = m;
+            }
+        }
+        return best;
+    }
+
+    /** @return the tie a week away may be booked for now, or null */
+    public static Match bookableTie(Club club, LocalDate today) {
+        return nextCupTie(club, today, (int) TrainingRules.current().value("week-window-days"));
+    }
+
+    /** @return the special week booked for that tie, or null */
+    public static SpecialTrainingWeek bookedFor(Club club, Match tie) {
+        ClubTraining t = club.getTraining();
+        if (t == null || tie == null || tie.getId() == null) {
+            return null;
+        }
+        for (SpecialTrainingWeek w : t.getWeeks()) {
+            if (tie.getId().equals(w.getMatchId())) {
+                return w;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Books a week away of that kind before the club's next cup tie: the men go tomorrow and stay until the eve of the
+     * tie (at most the week's days); its cost is booked once, today. Refused without a tie in the window, when one is
+     * already booked for it, when the tie is tomorrow, or when the club cannot pay.
+     */
+    public static Booking bookSpecialWeek(SaveGame game, Club club, String weekId, LocalDateTime today) {
+        TrainingRules rules = TrainingRules.current();
+        TrainingRules.Week w = rules.week(weekId);
+        if (w == null || club == null || today == null) {
+            return Booking.UNKNOWN;
+        }
+        Match tie = bookableTie(club, today.toLocalDate());
+        if (tie == null) {
+            return Booking.NO_TIE;
+        }
+        if (bookedFor(club, tie) != null) {
+            return Booking.ALREADY;
+        }
+        LocalDate start = today.toLocalDate().plusDays(1);
+        LocalDate eve = tie.getMatchDateTime().toLocalDate().minusDays(1);
+        LocalDate end = start.plusDays(w.days() - 1L).isBefore(eve) ? start.plusDays(w.days() - 1L) : eve;
+        if (end.isBefore(start)) {
+            return Booking.TOO_LATE;
+        }
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        if (balance.compareTo(Shortlists.pounds(w.costPence())) < 0) {
+            return Booking.NO_MONEY;
+        }
+        of(club).getWeeks().add(new SpecialTrainingWeek(w.id(), tie.getId(), today, start.atStartOfDay(),
+                end.atStartOfDay(), w.costPence()));
+        bookCost(club, w.costPence(), today);
+        return Booking.BOOKED;
+    }
+
+    /** An AI club: decided once per tie ({@code fork("training-week:<club>:<match>")}), booked when the week fits. */
+    private static void aiWeekAway(SaveGame game, Club club, LocalDateTime today, RandomSource root,
+            TrainingRules rules) {
+        if (!rules.planFor(today.getYear()).cupWeek() || rules.weeks().isEmpty()) {
+            return;
+        }
+        LocalDate day = today.toLocalDate();
+        Match tie = nextCupTie(club, day, (int) rules.value("week-window-days"));
+        if (tie == null || bookedFor(club, tie) != null) {
+            return;
+        }
+        RandomSource rng = root.fork("training-week:" + club.getId() + ":" + tie.getId());
+        boolean wants = rng.nextDouble() < rules.value("ai-week-chance");
+        TrainingRules.Week w = rules.weeks().get(rng.nextInt(rules.weeks().size()));
+        long until = ChronoUnit.DAYS.between(day, tie.getMatchDateTime().toLocalDate());
+        if (!wants || until > w.days() + 1L) {
+            return;
+        }
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        if (balance.compareTo(Shortlists.pounds(w.costPence()).multiply(
+                BigDecimal.valueOf(rules.value("ai-week-balance")))) < 0) {
+            return;
+        }
+        bookSpecialWeek(game, club, w.id(), today);
+    }
+
+    /**
+     * Books a week away's cost once: off the balance, into the season's and month's expenditure, and as a one-off
+     * record in the expense history (other expenses: training), marked {@link Shortlists#ONE_OFF}.
+     */
+    static void bookCost(Club club, int pence, LocalDateTime now) {
+        BigDecimal cost = Shortlists.pounds(pence);
+        ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
+        e.setOtherExpenses(cost);
+        e.calculateTotal();
+        club.addExpense(e);
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        club.setClubBalance(balance.subtract(cost));
+        club.setSeasonExpenditure(club.getSeasonExpenditure().add(cost));
+        club.setMonthExpenditure(club.getMonthExpenditure().add(cost));
+    }
+
+    // -------------------------------------------------------------------------------------------------- words
+
+    /** @return the bundle key of a condition in period words */
+    public static String conditionKey(double c) {
+        return c >= 85 ? "training_condition_5" : c >= 72 ? "training_condition_4" : c >= 58 ? "training_condition_3"
+                : c >= 40 ? "training_condition_2" : "training_condition_1";
+    }
+
+    /** @return the bundle key of a week's effect on the men in period words */
+    public static String effectKey(TrainingWeekReport r) {
+        int net = r.getGains() - r.getLosses();
+        if (r.getSessions() == 0) {
+            return "training_effect_idle";
+        }
+        return net >= 5 ? "training_effect_good" : net >= 1 ? "training_effect_some"
+                : net >= -1 ? "training_effect_none" : "training_effect_poor";
+    }
+
+    /** @return the bundle key of a trainer's skill in period words */
+    public static String trainerKey(int skill) {
+        return skill < 0 ? "training_trainer_none" : skill >= 18 ? "training_trainer_4"
+                : skill >= 14 ? "training_trainer_3" : skill >= 9 ? "training_trainer_2" : "training_trainer_1";
+    }
+
+    private static boolean in(Match m, Club club) {
+        return club.getId() != null && (club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()));
+    }
+
+    static String nameOf(Player p) {
+        if (p.getPerson() == null) {
+            return "?";
+        }
+        String first = p.getPerson().getName() != null ? p.getPerson().getName() : "";
+        String last = p.getPerson().getLastname() != null ? p.getPerson().getLastname() : "";
+        return (first + " " + last).trim();
+    }
+}

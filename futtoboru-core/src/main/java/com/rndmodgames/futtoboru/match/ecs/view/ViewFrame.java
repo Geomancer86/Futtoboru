@@ -4,7 +4,9 @@ import java.util.Random;
 
 import com.badlogic.gdx.graphics.Camera;
 import com.badlogic.gdx.graphics.g2d.Batch;
+import com.rndmodgames.futtoboru.match.ecs.CrowdSystem;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
+import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
@@ -42,9 +44,16 @@ public final class ViewFrame implements FrameContext {
     private double matchSpeed = 1;
     private boolean paused;
     private double wetness;
+    private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
     private int crowdSize = DEFAULT_CROWD;
     private double crowdMood;
+    private CrowdSystem crowd;
+    private final GoalMoment moment = new GoalMoment();
+    private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
+    private ActorLabels.Names names;
+    private double pointerX = Double.NaN;
+    private double pointerY = Double.NaN;
 
     public ViewFrame(GraphicsQuality quality) {
         if (quality == null) {
@@ -108,6 +117,15 @@ public final class ViewFrame implements FrameContext {
         this.wetness = wetness;
     }
 
+    /** Ground surface this frame (the match's {@code PitchConditions} at the centre spot; picks snow vs rain). */
+    public Surface surface() {
+        return surface;
+    }
+
+    public void setSurface(Surface surface) {
+        this.surface = surface == null ? Surface.DRY : surface;
+    }
+
     /** Length of one simulation tick (velocities from two captured positions). */
     public double tickSeconds() {
         return tickSeconds;
@@ -134,8 +152,58 @@ public final class ViewFrame implements FrameContext {
         return crowdMood;
     }
 
+    /**
+     * The simulation's crowd (E-18): when set and the world has crowd sections, {@link CrowdPass} takes each figure's
+     * mood from the section nearest to him and {@link #crowdMood()} is only the fallback.
+     */
+    public CrowdSystem crowd() {
+        return crowd;
+    }
+
+    public void setCrowd(CrowdSystem crowd) {
+        this.crowd = crowd;
+    }
+
     public void setCrowdMood(double mood) {
         this.crowdMood = mood < -1 ? -1 : (mood > 1 ? 1 : mood);
+    }
+
+    /** The last goal's look: celebration, crowd cheer, banner (view state fed from the match's events). */
+    public GoalMoment moment() {
+        return moment;
+    }
+
+    /** The camera shake of goals and big charges. */
+    public CameraShake shake() {
+        return shake;
+    }
+
+    /** Where the name labels get their words; null (the default) draws none. */
+    public ActorLabels.Names names() {
+        return names;
+    }
+
+    public void setNames(ActorLabels.Names names) {
+        this.names = names;
+    }
+
+    /** The pointer over the view, art pixels (origin bottom left); NaN when it is not over it. */
+    public double pointerX() {
+        return pointerX;
+    }
+
+    public double pointerY() {
+        return pointerY;
+    }
+
+    public void setPointer(double artX, double artY) {
+        pointerX = artX;
+        pointerY = artY;
+    }
+
+    public void clearPointer() {
+        pointerX = Double.NaN;
+        pointerY = Double.NaN;
     }
 
     public GraphicsQuality quality() {
@@ -187,6 +255,11 @@ public final class ViewFrame implements FrameContext {
         this.viewCamera = new ViewCamera(pitch);
         viewCamera.resizeView(w, h);
         disposeArt();
+    }
+
+    /** Seed of the ground's look (mud patches repeat from it). */
+    public long groundSeed() {
+        return groundSeed;
     }
 
     public PitchArt.Style pitchStyle() {

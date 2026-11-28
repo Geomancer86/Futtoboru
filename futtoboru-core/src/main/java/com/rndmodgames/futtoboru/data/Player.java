@@ -106,9 +106,39 @@ public class Player implements Serializable {
         this.fans = fans;
     }
 
+    /**
+     * R-07: the day his registration with his new club is approved, or null when he is registered (every man of a
+     * squad before R-07). Read through {@link com.rndmodgames.futtoboru.engine.injuries.Availability}; cleared by
+     * the daily registration round ({@code engine.recruitment.Registrations}).
+     */
+    private java.time.LocalDateTime registrationDue;
+    
     //
     public Player() {
         
+    }
+
+    /**
+     * G-09: his condition, 0..100 (training wins it, every day and every match costs some); null until training first
+     * counts it ({@code engine.training.Training#conditionOf} reads the start value then). Optional in saves. A
+     * Double, not a Float: the Float getters are the 3..23 attributes.
+     */
+    private Double condition;
+
+    public Double getCondition() {
+        return condition;
+    }
+
+    public void setCondition(Double condition) {
+        this.condition = condition;
+    }
+
+    public java.time.LocalDateTime getRegistrationDue() {
+        return registrationDue;
+    }
+
+    public void setRegistrationDue(java.time.LocalDateTime registrationDue) {
+        this.registrationDue = registrationDue;
     }
 
     public PlayerInjury getInjury() {

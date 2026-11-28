@@ -12,7 +12,8 @@ import com.rndmodgames.futtoboru.data.PlayerInjury;
 /**
  * G-02: whether a man can be picked on a day, and why not. The one availability API: the instant result, the AI and
  * the player's team sheet (G-01 {@code TeamSheets.isAvailable}) all ask here, for every club alike. Today the only
- * reason is an injury; a later reason (suspension, unregistered, away at work...) is one more {@link Reason}.
+ * reasons are an injury and (R-07) a registration not yet approved; a later reason (suspension, away at work...) is
+ * one more {@link Reason}.
  */
 public final class Availability {
 
@@ -21,7 +22,9 @@ public final class Availability {
 
     public enum Reason {
         AVAILABLE("availability_available"),
-        INJURED("availability_injured");
+        INJURED("availability_injured"),
+        /** R-07: signed, his registration not yet approved */
+        UNREGISTERED("availability_unregistered");
 
         private final String labelKey;
 
@@ -78,6 +81,12 @@ public final class Availability {
     /** @return the man's availability on that day (by date: the time of day does not matter) */
     public static Status of(Player player, LocalDateTime date) {
         PlayerInjury injury = player != null ? player.getInjury() : null;
+        if (player != null && player.getRegistrationDue() != null && (date == null
+                || date.toLocalDate().isBefore(player.getRegistrationDue().toLocalDate()))) {
+            long left = date == null ? 1 : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(),
+                    player.getRegistrationDue().toLocalDate());
+            return new Status(Reason.UNREGISTERED, null, (int) Math.max(1, left));
+        }
         if (injury == null || injury.getUntil() == null || date == null) {
             return AVAILABLE;
         }
@@ -91,10 +100,11 @@ public final class Availability {
 
     /**
      * Today's availability without a date: he is out while he has an injury record (the daily recovery clears it on
-     * the day he is fit, before that day's matches). Used by G-01 {@code TeamSheets.isAvailable}.
+     * the day he is fit, before that day's matches) or his registration is pending (R-07: approved on the day, before
+     * that day's matches). Used by G-01 {@code TeamSheets.isAvailable}.
      */
     public static boolean isAvailable(Player player) {
-        return player != null && player.getInjury() == null;
+        return player != null && player.getInjury() == null && player.getRegistrationDue() == null;
     }
 
     /** @return the club's men available on that day, in squad order */

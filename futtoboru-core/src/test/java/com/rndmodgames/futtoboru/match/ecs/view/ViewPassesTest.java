@@ -72,7 +72,24 @@ class ViewPassesTest {
         MatchViewer v = viewer(viewed);
         viewed.setDrawGuard(true);
         ArtGuard.forbid(true); // headless (no batch): no pass may ask for art
+        // F-02: the goal moment, camera shake, name labels and a pointer over the view are all on, and still read-only
+        v.view().setNames(new ActorLabels.Names() {
+            public String surname(int team, int slot) {
+                return "Name" + slot;
+            }
+
+            public String position(int team, int slot) {
+                return "Half Back";
+            }
+        });
+        v.view().setPointer(300, 200);
         while (viewed.tickCount() < 300) {
+            if (viewed.tickCount() == 120) {
+                v.view().moment().onEvent(new com.rndmodgames.futtoboru.match.ecs.events.MatchEvent(120, 4,
+                        com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.GOAL,
+                        com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME, 5, -1, 55, 0, 0), v.view().viewSeconds(),
+                        v.view().shake());
+            }
             v.frame(1.0 / 60);
         }
         assertEquals(300, viewed.tickCount());
@@ -92,7 +109,7 @@ class ViewPassesTest {
         }
         BallComponent b = ball(w);
         assertTrue(b.x > 5, "the ball travelled: " + b.x);
-        assertTrue(cam.x() > 2 && cam.x() <= b.x + 0.5, "camera moved toward the ball: " + cam.x() + " vs " + b.x);
+        assertTrue(cam.x() > 2 && cam.x() <= b.x + CameraDirector.LEAD_M + 0.5, "camera moved toward the ball: " + cam.x() + " vs " + b.x);
     }
 
     @Test
@@ -174,6 +191,45 @@ class ViewPassesTest {
         }
         assertTrue(differed, "another cosmetic seed, other gusts");
         assertEquals(a.stateHash(), b.stateHash(), "the match does not care");
+    }
+
+    private static MatchWorld wetWorld(Surface surface, double wetness) {
+        MatchWorld w = new MatchWorld(new PhysicsParams(), new UniformPitch(surface, wetness),
+                RandomSource.seeded(1888L).fork("match:view"));
+        MatchSystems.installSimulation(w);
+        w.spawn(SpawnRole.BALL).add(BallComponent.atRest(0, 0, w.params().ballDryMassKg));
+        return w;
+    }
+
+    @Test
+    void weatherFollowsTheMatchInputAndNeverTouchesTheState() {
+        MatchWorld headless = wetWorld(Surface.MUDDY, PitchConditions.WATERLOGGED);
+        headless.runTicks(200);
+        MatchWorld wet = wetWorld(Surface.MUDDY, PitchConditions.WATERLOGGED);
+        MatchViewer v = viewer(wet);
+        v.view().reseedCosmetic(7);
+        wet.setDrawGuard(true);
+        ArtGuard.forbid(true);
+        while (wet.tickCount() < 200) {
+            v.frame(1.0 / 60);
+        }
+        WeatherPass rain = wet.engine().getSystem(WeatherPass.class);
+        FogPass fog = wet.engine().getSystem(FogPass.class);
+        assertEquals(ViewWeather.Kind.HEAVY, rain.kind());
+        assertTrue(rain.particles() > 100, "heavy rain falls: " + rain.particles());
+        assertTrue(fog.tintAlpha() > 0.2f && fog.fog() > 0, "overcast and misty");
+        assertEquals(headless.stateHash(), wet.stateHash(), "weather is drawing only");
+
+        MatchWorld dry = wetWorld(Surface.DRY, PitchConditions.DRY);
+        MatchViewer vd = viewer(dry);
+        for (int i = 0; i < 60; i++) {
+            vd.frame(1.0 / 60);
+        }
+        assertEquals(0, dry.engine().getSystem(WeatherPass.class).particles());
+        assertEquals(0f, dry.engine().getSystem(FogPass.class).tintAlpha());
+        assertEquals(ViewWeather.Kind.SNOW, ViewWeather.of(0, Surface.FROZEN));
+        assertTrue(ViewWeather.mud(0.8, 5400) > ViewWeather.mud(0.8, 0), "mud builds over the match");
+        assertEquals(0, ViewWeather.mud(0, 5400));
     }
 
     @Test

@@ -25,17 +25,26 @@
     "occupations.json",
     "people.json",
     "professions.json",
+    "recruitment/agents.json",
+    "recruitment/newspapers.json",
     "recruitment/origin_clubs.json",
     "recruitment/origins.json",
+    "recruitment/pools.json",
     "recruitment/rules.json",
     "recruitment/wages.json",
     "seasons/1888-89/contracts.json",
+    "seasons/1888-89/economy.json",
     "seasons/1888-89/nationality_modifiers.json",
     "seasons/1888-89/region_modifiers.json",
     "seasons/1888-89/results.json",
     "seasons/1888-89/season.json",
     "seasons/1888-89/squads.json",
     "text/en/history.json",
-    "text/es/history.json"
+    "text/es/history.json",
+    "training/activities.json",
+    "training/intensities.json",
+    "training/plans.json",
+    "training/rules.json",
+    "training/weeks.json"
   ]
 }

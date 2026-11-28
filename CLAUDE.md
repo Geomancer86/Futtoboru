@@ -1,5 +1,7 @@
 # Futtoboru: rules for every session (WORKSTATION and BOOK3PRO)
 
+Read docs/CODE_GUIDE.md first; ROADMAP only for decisions.
+
 Futtoboru is a football manager that starts with the 1888-89 Football League.
 Java 17, Maven (`futtoboru-core`, `futtoboru-desktop`), libGDX 1.12 + VisUI.
 Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, see `docs/DATA_MODEL.md`).
@@ -11,16 +13,10 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
 
 ## Git rules (both machines are equals, decision D8)
 - One item = one branch from `origin/develop`: `ws/<item>` on WORKSTATION, `b3/<item>` on BOOK3PRO.
-- Tests (D27, `docs/BUILD.md` "Test tiers"): while coding only the affected tests (`tools/test-changed.ps1`, no lock);
-  the level gate once at the end: `git fetch origin && git merge origin/develop`, then `python tools/test_level.py --run`
-  (same as `tools/dev/check`). It runs only what changed since the last green run, so a merge that brought only docs
-  re-runs nothing; if develop did not move since the tested SHA, merge into develop without running anything.
-  The full tier (`-Pfull`) runs on WORKSTATION's Jenkins for develop, not locally; releases: `-Pfull,smoke`.
-  **GitHub is git storage only (D32):** no Actions, PRs, Releases or API. A branch's full tier: `python tools/ci_jenkins.py
-  run --branch <branch>` on the home LAN; off it, a local `-Pfull` through `suite_lock.py` when the change needs it.
-  Never wrap `test_level.py` in `suite_lock.py` by hand (it takes the lock itself; nested runs are now safe anyway).
-- Every heavy Maven run goes through `python tools/suite_lock.py run -- <command>` (one suite per machine; it waits
+- Tests (producer 2026-11-28: build features, don't over-test): write small unit tests for the NEW code you add and run only those (`tools/test-changed.ps1` or `-Dtest=...`). No local gates, no full suites, no season/soak runs, no UI playthrough per change. The PM merges without waiting. Jenkins: develop commits = fast tier only. Full + smoke + playthrough + season soak run ONLY as one complete pass before each 0.x.0 release (or by hand). Push features even if a few easy bugs slip; fix them when found.
+- Every heavy Maven run goes through `python tools/suite_lock.py run -- <command>` (`FUTTOBORU_SUITE_SLOTS` concurrent runs per machine: WORKSTATION 4, default 1; it waits
   inside and expires by itself): never your own wait loop. Long builds in the background. Push only green.
+- **Never run the UI playthrough or launch the game on the WORKSTATION desktop** (it pops a window while the producer works): `PlaythroughIT` runs on Jenkins (EXECUTOR_BACKUP, xvfb) for every develop commit and nightly; for a branch that touches screens/flow, trigger the "Futtoboru DEV" job with `BUILD_BRANCH=<branch>` and `TEST_TIER=smoke`. Passed on Jenkins = merge, no re-run.
 - A test class over 2 s gets `@Tag("slow")`; `python tools/test_tiers.py` fails on an untagged class over 5 s.
 - Each machine merges its own green branches into `develop` (no waiting on the other machine).
 - Never force-push. Never rewrite `develop` or `main`. `main` only gets tagged releases (fast-forward from a green `develop`); agents may do them (D25).

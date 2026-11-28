@@ -1,0 +1,306 @@
+// Pattern of DarkBlade's GroundMarks / FootprintSystem (fixed parallel arrays, oldest recycled, cap from quality), ported under D23/D24.
+package com.rndmodgames.futtoboru.match.ecs.view;
+
+import java.util.Arrays;
+
+import com.badlogic.ashley.core.ComponentMapper;
+import com.badlogic.ashley.core.EntitySystem;
+import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.graphics.g2d.TextureRegion;
+import com.rndmodgames.futtoboru.match.ecs.DrawPass;
+import com.rndmodgames.futtoboru.match.ecs.FrameContext;
+import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
+import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
+import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.ui.gfx.TickGate;
+
+/**
+ * Where the play wore the pitch (E-21h). A one-metre grid of wear is built up from the interpolated player positions
+ * (view side only, never hashed): a body standing or running in a cell adds to it, more in the goalmouths and the
+ * centre. Wet ground shows the wear as dark mud, dry ground as lighter scuffs. On wet ground short studmark skids are
+ * left where a body brakes or turns sharply, and mud splashes where it charges; a fixed ring of decals recycles the
+ * oldest ({@code GroundMarks}). Drawn over the pitch and under the shadows.
+ *
+ * <p>Module {@code marks}: off draws and records nothing; {@code ticks} gates the work ({@link TickGate}); {@code cap}
+ * is the decal ring size (0 = wear only). {@link #update(double)} also works headless (tests).
+ */
+public final class MarksPass extends EntitySystem implements DrawPass {
+
+    public static final String MODULE = "marks";
+
+    /** Wear a body adds per second standing in a cell, before the goalmouth weight. */
+    static final double WEAR_PER_SECOND = 0.012;
+    /** Speed (m/s) above which a body counts as charging. */
+    static final double CHARGE_SPEED = 6.0;
+    /** Speed lost (m/s, over one simulation tick) that counts as braking. */
+    static final double BRAKE_DROP = 1.2;
+    /** Heading change (radians, over one simulation tick) that counts as a sharp turn. */
+    static final double TURN_ANGLE = 0.5;
+    /** Lowest speed at which a turn is read (below it the heading is noise). */
+    static final double TURN_MIN_SPEED = 2.0;
+    /** Match seconds a decal lasts. */
+    static final double DECAL_LIFE = 600;
+    /** Margin of the grid outside the touchlines and goal lines, metres. */
+    static final int MARGIN = 3;
+
+    public static final int SKID = 0;
+    public static final int SPLASH = 1;
+
+    private static final int MUD = 0x3A2C1A;
+    private static final int SCUFF = 0xC2B48E;
+    private static final int STUD = 0x2B2014;
+
+    private final ViewFrame view;
+    private final InterpolationPass interpolation;
+    private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
+    private final TickGate gate = new TickGate(1);
+
+    private float[] wear = new float[0];
+    private int cols;
+    private int rows;
+    private double minX;
+    private double minY;
+
+    // last seen simulation velocity per transform slot (first-capture order)
+    private double[] lastVx = new double[32];
+    private double[] lastVy = new double[32];
+    private long[] lastTick = newTicks(32, 0);
+
+    // decal ring
+    private float[] dx = new float[0];
+    private float[] dy = new float[0];
+    private float[] dAngle = new float[0];
+    private float[] dSize = new float[0];
+    private byte[] dKind = new byte[0];
+    private double[] dBorn = new double[0];
+    private int decalHead;
+    private int decalCount;
+    private double matchSeconds;
+    private int cellsDrawn;
+
+    public MarksPass(ViewFrame view, InterpolationPass interpolation) {
+        super(SystemPriority.DRAW_MARKS);
+        this.view = view;
+        this.interpolation = interpolation;
+    }
+
+    private static long[] newTicks(int size, int from) {
+        long[] a = new long[size];
+        Arrays.fill(a, from, size, -1L);
+        return a;
+    }
+
+    @Override
+    public void draw(FrameContext frame) {
+        cellsDrawn = 0;
+        if (!view.quality().on(MODULE)) {
+            return;
+        }
+        gate.setTicks(view.quality().ticks(MODULE));
+        if (!view.paused() && gate.open((float) frame.frameSeconds())) {
+            update(gate.period());
+        }
+        if (view.draws()) {
+            render();
+        }
+    }
+
+    /** Adds {@code dt} seconds of wear from the current view transforms and leaves decals where bodies brake or turn. */
+    public void update(double dt) {
+        ensureGrid();
+        matchSeconds = view.tick() * view.tickSeconds();
+        double hl = view.pitch().halfLength();
+        boolean wet = wet();
+        ensureSlots(interpolation.size());
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            IdentityComponent id = ids.get(t.entity);
+            if (id == null || id.role == SpawnRole.BALL || id.role == SpawnRole.CROWD_SECTION) {
+                continue;
+            }
+            int c = (int) Math.floor(t.x - minX);
+            int r = (int) Math.floor(t.y - minY);
+            if (c >= 0 && c < cols && r >= 0 && r < rows) {
+                double w = WEAR_PER_SECOND * dt * (1 + 2.5 * ViewWeather.playWeight(t.x, t.y, hl));
+                wear[r * cols + c] = (float) Math.min(1, wear[r * cols + c] + w);
+            }
+            if (wet) {
+                readMotion(i, t);
+            }
+        }
+    }
+
+    private void readMotion(int i, ViewTransform t) {
+        if (t.tick() == lastTick[i] || t.tick() < 0) {
+            return;
+        }
+        double ts = view.tickSeconds();
+        double vx = (t.currX() - t.prevX()) / ts;
+        double vy = (t.currY() - t.prevY()) / ts;
+        double speed = Math.hypot(vx, vy);
+        double oldSpeed = Math.hypot(lastVx[i], lastVy[i]);
+        boolean known = lastTick[i] >= 0 && t.tick() - lastTick[i] == 1;
+        if (known) {
+            double turn = 0;
+            if (speed > TURN_MIN_SPEED && oldSpeed > TURN_MIN_SPEED) {
+                turn = Math.abs(Math.atan2(vx * lastVy[i] - vy * lastVx[i], vx * lastVx[i] + vy * lastVy[i]));
+            }
+            if (oldSpeed - speed > BRAKE_DROP && oldSpeed > TURN_MIN_SPEED) {
+                addDecal(SKID, t.currX(), t.currY(), Math.atan2(lastVy[i], lastVx[i]), 0.8 + 0.1 * oldSpeed);
+            } else if (turn > TURN_ANGLE) {
+                addDecal(SKID, t.currX(), t.currY(), Math.atan2(vy, vx) + Math.PI / 2, 0.7);
+            } else if (speed > CHARGE_SPEED && speed >= oldSpeed) {
+                addDecal(SPLASH, t.currX(), t.currY(), Math.atan2(vy, vx), 0.5);
+            }
+        }
+        lastVx[i] = vx;
+        lastVy[i] = vy;
+        lastTick[i] = t.tick();
+    }
+
+    private void addDecal(int kind, double x, double y, double angle, double size) {
+        int cap = (int) view.quality().knob(MODULE, "cap");
+        if (cap <= 0) {
+            return;
+        }
+        if (dx.length != cap) {
+            resizeDecals(cap);
+        }
+        int slot = (decalHead + decalCount) % cap;
+        if (decalCount == cap) {
+            decalHead = (decalHead + 1) % cap;
+        } else {
+            decalCount++;
+        }
+        dx[slot] = (float) x;
+        dy[slot] = (float) y;
+        dAngle[slot] = (float) angle;
+        dSize[slot] = (float) size;
+        dKind[slot] = (byte) kind;
+        dBorn[slot] = matchSeconds;
+    }
+
+    private void resizeDecals(int cap) {
+        dx = new float[cap];
+        dy = new float[cap];
+        dAngle = new float[cap];
+        dSize = new float[cap];
+        dKind = new byte[cap];
+        dBorn = new double[cap];
+        decalHead = 0;
+        decalCount = 0;
+    }
+
+    private boolean wet() {
+        return view.surface() != Surface.FROZEN && view.wetness() >= PitchConditions.DAMP;
+    }
+
+    private void ensureSlots(int n) {
+        if (n > lastTick.length) {
+            int old = lastTick.length;
+            int size = Math.max(n, old * 2);
+            lastVx = Arrays.copyOf(lastVx, size);
+            lastVy = Arrays.copyOf(lastVy, size);
+            lastTick = Arrays.copyOf(lastTick, size);
+            Arrays.fill(lastTick, old, size, -1L);
+        }
+    }
+
+    private void ensureGrid() {
+        if (wear.length == 0) {
+            double hl = view.pitch().halfLength();
+            double hw = view.pitch().halfWidth();
+            minX = Math.floor(-hl) - MARGIN;
+            minY = Math.floor(-hw) - MARGIN;
+            cols = (int) Math.ceil(2 * hl) + 2 * MARGIN + 1;
+            rows = (int) Math.ceil(2 * hw) + 2 * MARGIN + 1;
+            wear = new float[cols * rows];
+        }
+    }
+
+    private void render() {
+        if (wear.length == 0) {
+            return;
+        }
+        ViewCamera cam = view.viewCamera();
+        TextureRegion white = view.art().white();
+        Batch batch = view.batch();
+        boolean wet = wet();
+        int base = wet ? MUD : SCUFF;
+        float red = (base >> 16 & 0xFF) / 255f;
+        float green = (base >> 8 & 0xFF) / 255f;
+        float blue = (base & 0xFF) / 255f;
+        double mudLevel = ViewWeather.mud(view.wetness(), matchSeconds);
+        float gain = wet ? (float) (0.35 + 0.25 * mudLevel) : 0.22f;
+        batch.begin();
+        for (int r = 0; r < rows; r++) {
+            double y0 = minY + r;
+            float s0 = (float) cam.screenY(y0, 0);
+            float h = (float) cam.screenY(y0 + 1, 0) - s0;
+            if (s0 + h < 0 || s0 > cam.viewHeight()) {
+                continue;
+            }
+            for (int c = 0; c < cols; c++) {
+                float w = wear[r * cols + c];
+                if (w < 0.05f) {
+                    continue;
+                }
+                double x0 = minX + c;
+                float sx = (float) cam.screenX(x0, y0 + 0.5);
+                float sw = (float) (cam.screenX(x0 + 1, y0 + 0.5) - sx);
+                batch.setColor(red, green, blue, Math.min(0.6f, w * gain));
+                batch.draw(white, sx, s0, sw + 1, Math.max(1, h + 1));
+                cellsDrawn++;
+            }
+        }
+        for (int k = 0; k < decalCount; k++) {
+            int i = (decalHead + k) % dx.length;
+            double age = matchSeconds - dBorn[i];
+            if (age > DECAL_LIFE) {
+                continue;
+            }
+            float fade = (float) (1 - age / DECAL_LIFE);
+            float len = (float) Math.max(1, dSize[i] * cam.scale(dy[i]));
+            float sx = (float) cam.screenX(dx[i], dy[i]);
+            float sy = (float) cam.screenY(dy[i], 0);
+            if (dKind[i] == SKID) {
+                ViewColors.set(batch, STUD, 0.5f * fade);
+                float squash = (float) (cam.height() / cam.depth(dy[i]));
+                float ang = (float) Math.toDegrees(Math.atan2(Math.sin(dAngle[i]) * squash, Math.cos(dAngle[i])));
+                batch.draw(white, sx - len / 2, sy, len / 2, 0.5f, len, 1, 1, 1, ang);
+            } else {
+                ViewColors.set(batch, MUD, 0.55f * fade);
+                batch.draw(white, sx - len / 2, sy - len / 4, len, Math.max(1, len / 2));
+            }
+        }
+        ViewColors.white(batch);
+        batch.end();
+    }
+
+    /** Wear 0..1 of the cell holding ground point (x, y); 0 outside the grid. */
+    public float wearAt(double x, double y) {
+        if (wear.length == 0) {
+            return 0;
+        }
+        int c = (int) Math.floor(x - minX);
+        int r = (int) Math.floor(y - minY);
+        return c < 0 || c >= cols || r < 0 || r >= rows ? 0 : wear[r * cols + c];
+    }
+
+    /** Decals alive in the ring. */
+    public int decals() {
+        return decalCount;
+    }
+
+    /** Kind ({@link #SKID} or {@link #SPLASH}) of decal {@code k} (0 = oldest). */
+    public int decalKind(int k) {
+        return dKind[(decalHead + k) % dx.length];
+    }
+
+    /** Wear cells drawn in the last frame (0 headless). */
+    public int cellsDrawn() {
+        return cellsDrawn;
+    }
+}

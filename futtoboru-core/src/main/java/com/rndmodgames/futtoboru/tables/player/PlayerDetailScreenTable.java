@@ -60,8 +60,8 @@ public class PlayerDetailScreenTable extends VisTable {
         this.futtoboru = (Futtoboru) parent;
         
         // Initialize change calculator
-        if (futtoboru != null && futtoboru.getCurrentGame() != null) {
-            this.changeCalculator = new AttributeChangeCalculator(futtoboru.getCurrentGame());
+        if (futtoboru != null && futtoboru.getSession().getGame() != null) {
+            this.changeCalculator = new AttributeChangeCalculator(futtoboru.getSession().getGame());
         }
         
         
@@ -101,8 +101,8 @@ public class PlayerDetailScreenTable extends VisTable {
         this.currentPlayer = player;
         
         // Update change calculator if game changed
-        if (changeCalculator == null && futtoboru != null && futtoboru.getCurrentGame() != null) {
-            this.changeCalculator = new AttributeChangeCalculator(futtoboru.getCurrentGame());
+        if (changeCalculator == null && futtoboru != null && futtoboru.getSession().getGame() != null) {
+            this.changeCalculator = new AttributeChangeCalculator(futtoboru.getSession().getGame());
         }
         
         // Clear content table (not the main table - that has the scroll pane)
@@ -136,7 +136,19 @@ public class PlayerDetailScreenTable extends VisTable {
         contentTable.row();
         contentTable.addSeparator().colspan(2).pad(UiTheme.space("sm"));
         contentTable.row();
-        
+
+        // R-04: another club's man is seen only through our observers (words or ranges); ours are fully known
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        if (save != null && !com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer)) {
+            com.rndmodgames.futtoboru.engine.recruitment.Perception.ensure(save);
+            Player shown = currentPlayer;
+            contentTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.card(futtoboru.getSession(),
+                    shown.getPerson().getName() + " " + shown.getPerson().getLastname(), shown,
+                    com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save, shown, futtoboru.random()),
+                    () -> updateDynamicComponents(shown))).left().pad(UiTheme.space("sm"));
+            return;
+        }
+
         // Physical Attributes Section
         buildPhysicalAttributesSection();
         contentTable.row();
@@ -170,8 +182,21 @@ public class PlayerDetailScreenTable extends VisTable {
         playerNameLabel.setText(currentPlayer.getPerson().getName() + " " + currentPlayer.getPerson().getLastname());
         
         long age = ChronoUnit.YEARS.between(currentPlayer.getPerson().getBirthDate(), 
-            futtoboru.getCurrentGame().getGameDate());
+            futtoboru.getSession().getGame().getGameDate());
         
+        // F-10: pixel portrait from his id and club kit
+        String portraitClub = null;
+        if (currentPlayer.getPerson().getCurrentClubId() != null && futtoboru.getSession().getGame() != null) {
+            com.rndmodgames.futtoboru.data.Club pc = futtoboru.getSession().getGame().getClubById(
+                currentPlayer.getPerson().getCurrentClubId());
+            portraitClub = pc == null ? null : pc.getDataId();
+        }
+        int portraitScale = (int) UiTheme.size("portrait.detail.scale");
+        infoTable.row();
+        infoTable.add(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(currentPlayer.getPerson().getId(),
+                currentPlayer.getPerson().getDataId(), portraitClub, portraitScale))
+            .colspan(2).left().size(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.W * portraitScale,
+                com.rndmodgames.futtoboru.ui.gfx.PortraitArt.H * portraitScale).padBottom(UiTheme.space("xs"));
         infoTable.row();
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_name"))).left().width(UiTheme.size("col.label"));
         infoTable.add(new VisLabel(currentPlayer.getPerson().getName() + " " + currentPlayer.getPerson().getLastname())).left();
@@ -194,7 +219,7 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_current_club"))).left().width(UiTheme.size("col.label"));
         String clubName = LanguageModLoader.getValue("not_available");
         if (currentPlayer.getPerson().getCurrentClubId() != null) {
-            com.rndmodgames.futtoboru.data.Club club = futtoboru.getCurrentGame().getClubById(
+            com.rndmodgames.futtoboru.data.Club club = futtoboru.getSession().getGame().getClubById(
                 currentPlayer.getPerson().getCurrentClubId());
             if (club != null) {
                 clubName = club.getName();
@@ -206,10 +231,14 @@ public class PlayerDetailScreenTable extends VisTable {
         // G-02: fit, or the injury with the days left and the day he is back
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_fitness"))).left().width(UiTheme.size("col.label"));
         com.rndmodgames.futtoboru.engine.injuries.Availability.Status fitness =
-                com.rndmodgames.futtoboru.engine.injuries.Availability.of(currentPlayer, futtoboru.getCurrentGame().getGameDate());
+                com.rndmodgames.futtoboru.engine.injuries.Availability.of(currentPlayer, futtoboru.getSession().getGame().getGameDate());
         VisLabel fitnessLabel;
         if (fitness.isAvailable()) {
             fitnessLabel = new VisLabel(LanguageModLoader.getValue("player_fit"));
+        } else if (fitness.getInjury() == null) {
+            // R-07: signed, waiting for his registration
+            fitnessLabel = new VisLabel(LanguageModLoader.format("player_unregistered_days", fitness.getDaysLeft()));
+            fitnessLabel.setColor(UiTheme.color("state.injured"));
         } else {
             com.rndmodgames.futtoboru.data.InjuryKind kind = fitness.getInjury().getKindEnum();
             fitnessLabel = new VisLabel(LanguageModLoader.format("player_injured_days",
@@ -242,6 +271,14 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.row();
         }
 
+        // F-06: his average match rating this season
+        infoTable.add(new VisLabel(LanguageModLoader.getValue("player_season_rating"))).left().width(UiTheme.size("col.label"));
+        double seasonRating = com.rndmodgames.futtoboru.engine.report.MatchRatings.seasonAverage(sheetClub,
+                currentPlayer.getId(), futtoboru.getSession().getGame().getGameDate().toLocalDate());
+        infoTable.add(new VisLabel(seasonRating > 0 ? GameFormat.decimal(seasonRating, 1)
+                : LanguageModLoader.getValue("player_season_rating_none"))).left();
+        infoTable.row();
+
         // Player Profession (day job for amateur/semi-pro)
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_profession"))).left().width(UiTheme.size("col.label"));
         String professionName = LanguageModLoader.getValue("player_profession_none");
@@ -264,8 +301,8 @@ public class PlayerDetailScreenTable extends VisTable {
         // Contract Information (v1.0)
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_contract"))).left().width(UiTheme.size("col.label"));
         String contractInfo = LanguageModLoader.getValue("player_no_contract");
-        if (currentPlayer.getPerson().getCurrentClubId() != null && futtoboru.getCurrentGame() != null) {
-            com.rndmodgames.futtoboru.data.Club playerClub = futtoboru.getCurrentGame().getClubById(
+        if (currentPlayer.getPerson().getCurrentClubId() != null && futtoboru.getSession().getGame() != null) {
+            com.rndmodgames.futtoboru.data.Club playerClub = futtoboru.getSession().getGame().getClubById(
                 currentPlayer.getPerson().getCurrentClubId());
             if (playerClub != null) {
                 com.rndmodgames.futtoboru.data.PlayerContract contract = playerClub.getContractForPlayer(
@@ -334,8 +371,8 @@ public class PlayerDetailScreenTable extends VisTable {
         
         // Get contract
         com.rndmodgames.futtoboru.data.PlayerContract contract = null;
-        if (currentPlayer.getPerson().getCurrentClubId() != null && futtoboru.getCurrentGame() != null) {
-            com.rndmodgames.futtoboru.data.Club playerClub = futtoboru.getCurrentGame().getClubById(
+        if (currentPlayer.getPerson().getCurrentClubId() != null && futtoboru.getSession().getGame() != null) {
+            com.rndmodgames.futtoboru.data.Club playerClub = futtoboru.getSession().getGame().getClubById(
                 currentPlayer.getPerson().getCurrentClubId());
             
             Log.debug(Log.UI_CLUB, "PlayerDetailScreenTable", "Looking for contract - Player ID: " + 
@@ -365,7 +402,7 @@ public class PlayerDetailScreenTable extends VisTable {
         } else {
             Log.error(Log.UI_CLUB, "PlayerDetailScreenTable", "Cannot lookup contract: currentClubId=" + 
                 (currentPlayer.getPerson() != null ? currentPlayer.getPerson().getCurrentClubId() : "null") + 
-                ", currentGame=" + (futtoboru.getCurrentGame() != null ? "not null" : "null"));
+                ", currentGame=" + (futtoboru.getSession().getGame() != null ? "not null" : "null"));
         }
         
         if (contract != null) {
@@ -428,7 +465,7 @@ public class PlayerDetailScreenTable extends VisTable {
                 
                 // Days remaining
                 long daysRemaining = java.time.temporal.ChronoUnit.DAYS.between(
-                    futtoboru.getCurrentGame().getGameDate(), contract.getEndDate());
+                    futtoboru.getSession().getGame().getGameDate(), contract.getEndDate());
                 contractTable.add(new VisLabel(LanguageModLoader.getValue("player_days_remaining"))).left().width(UiTheme.size("col.label"));
                 VisLabel daysLabel = new VisLabel(String.valueOf(daysRemaining));
                 if (daysRemaining < 90) {
@@ -467,7 +504,7 @@ public class PlayerDetailScreenTable extends VisTable {
         if (currentPlayer.getPerson().getCountry() != null && 
             currentPlayer.getPerson().getCountry().getId() != null) {
             Long countryId = currentPlayer.getPerson().getCountry().getId();
-            natMod = com.rndmodgames.futtoboru.system.DatabaseLoader.getNationalityModifier(countryId);
+            natMod = futtoboru.getSession().database().getNationalityModifier(countryId);
             
             // Debug logging
             if (natMod == null) {
@@ -486,7 +523,7 @@ public class PlayerDetailScreenTable extends VisTable {
             currentPlayer.getPerson().getCountry().getId() != null) {
             String stateName = currentPlayer.getPerson().getState().getName();
             Long countryId = currentPlayer.getPerson().getCountry().getId();
-            regMod = com.rndmodgames.futtoboru.system.DatabaseLoader.getRegionModifier(stateName, countryId);
+            regMod = futtoboru.getSession().database().getRegionModifier(stateName, countryId);
             
             // Debug logging
             if (regMod == null) {
@@ -795,7 +832,7 @@ public class PlayerDetailScreenTable extends VisTable {
             return;
         }
         com.rndmodgames.futtoboru.history.HistoryFacts facts = new com.rndmodgames.futtoboru.history.HistoryFacts(
-                com.rndmodgames.futtoboru.system.DatabaseLoader.getGameData(),
+                futtoboru.getSession().database().getGameData(),
                 com.rndmodgames.futtoboru.history.HistoryFacts.dataLanguage(LanguageModLoader.getCurrentLanguage().getId()));
         com.rndmodgames.futtoboru.history.HistoryFacts.PersonHistory h =
                 facts.person(person.getDataId(), club == null ? null : club.getDataId());
@@ -856,10 +893,10 @@ public class PlayerDetailScreenTable extends VisTable {
 
     /** G-01: the club whose squad holds this very player (a person listed twice has a copy per squad). */
     private com.rndmodgames.futtoboru.data.Club squadOf(Player player) {
-        if (futtoboru.getCurrentGame() == null || futtoboru.getCurrentGame().getAllClubs() == null) {
+        if (futtoboru.getSession().getGame() == null || futtoboru.getSession().getGame().getAllClubs() == null) {
             return null;
         }
-        for (com.rndmodgames.futtoboru.data.Club club : futtoboru.getCurrentGame().getAllClubs()) {
+        for (com.rndmodgames.futtoboru.data.Club club : futtoboru.getSession().getGame().getAllClubs()) {
             if (club != null && club.getPlayers() != null) {
                 for (Player p : club.getPlayers()) {
                     if (p == player) {
