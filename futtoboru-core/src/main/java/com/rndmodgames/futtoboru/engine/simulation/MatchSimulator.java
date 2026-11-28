@@ -137,7 +137,7 @@ public class MatchSimulator {
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(), weather,
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
-                InjuryRules.current());
+                InjuryRules.current(), match.getEngineSnapshot());
         return new Replay(new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture),
                 new EcsMatchEngineAdapter(), root.fork("match:" + matchKey), match);
     }
@@ -348,6 +348,8 @@ public class MatchSimulator {
         // F-07: what a "watch again" needs to rebuild the match: the engine version and the manager's orders
         match.setEngineVersion(outcome.eventLog() != null ? com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine.ENGINE_VERSION : null);
         match.setOrders(outcome.orders());
+        // F-07b: the exact engine inputs, so "watch again" never reads today's ratings
+        match.setEngineSnapshot(outcome.engineSnapshot());
 
         // Calculate attendance (simple: based on the capacity of the ground played at, P2-14: a neutral venue)
         Stadium ground = neutral ? DatabaseLoader.getInstance().getGroundByDataId(match.getVenue()) : null;
