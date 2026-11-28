@@ -513,18 +513,17 @@ public final class PlaythroughTour extends Futtoboru {
         return null;
     }
 
-    /** Options, Settings, Match engine, Back to the game */
+    /** Options, Settings, the Gameplay tab, Match engine, Apply, Back to the game (U-20d) */
     private void chooseEngine(String engine) {
         act("options settings", () -> selectInBox(String.class, LanguageModLoader.getValue("settings")::equals));
         waitFor("settings screen", () -> getScreen() instanceof SettingsScreen);
         settle();
-        act("match engine " + engine, () -> {
-            String label = LanguageModLoader.getValue(MatchEngine.ECS.equals(engine) ? "match_engine_new"
-                    : "match_engine_classic");
-            selectInBox(String.class, label::equals);
-            expect(engine.equals(MatchEngines.selectedId()), "the match engine is " + MatchEngines.selectedId()
-                    + ", wanted " + engine);
-        });
+        click("settings_tab_gameplay");
+        // the segment of the engine (pressing the one already checked changes nothing; Apply is then off), Apply
+        click(MatchEngine.ECS.equals(engine) ? "match_engine_new" : "match_engine_classic");
+        click("settings_apply");
+        act("match engine " + engine, () -> expect(engine.equals(MatchEngines.selectedId()),
+                "the match engine is " + MatchEngines.selectedId() + ", wanted " + engine));
         click("back");
         waitFor("back in game", () -> getScreen() instanceof MainGameScreen);
         settle();

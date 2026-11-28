@@ -251,7 +251,7 @@ public final class ScreenshotTour extends Futtoboru {
         // main menu and its screens
         once("menu", () -> changeScreen(MENU_SCREEN));
         once("menu-load-dialog", () -> UiDialogs.show(stage(), new LoadGameDialog(this)));
-        once("menu-load-delete-confirm", () -> click(LanguageModLoader.getValue("delete")));
+        once("menu-load-delete-confirm", () -> click(LanguageModLoader.getValue("load_delete")));
         // U-12: Esc on "Delete save?" is Cancel (the list comes back); Esc on the list closes it
         once(null, this::pressEscape);
         waitFrames(SETTLE_FRAMES);
@@ -264,6 +264,13 @@ public final class ScreenshotTour extends Futtoboru {
             UiDialogs.closeOpen();
             changeScreen(SETTINGS_SCREEN);
         });
+        // U-20d: the other tabs (a tab is built on the frame after the press)
+        for (String tab : new String[] { "look", "gameplay", "language" }) {
+            String tabKey = "settings_tab_" + tab;
+            once(null, () -> click(LanguageModLoader.getValue(tabKey)));
+            waitFrames(SETTLE_FRAMES);
+            once("settings-" + tab, () -> { });
+        }
         once("new-game-season", () -> {
             prepareNewGame();
             changeScreen(NEW_GAME_SCREEN);

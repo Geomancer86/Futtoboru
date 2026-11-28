@@ -2,27 +2,30 @@ package com.rndmodgames.futtoboru.dialogs;
 
 import java.io.IOException;
 
+import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
-import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.Button;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
 import com.kotcrab.vis.ui.widget.VisDialog;
-import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisTextField;
-import com.rndmodgames.futtoboru.menu.UnsavedProgress;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.save.SaveSlots;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
+import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.system.Log;
-import com.rndmodgames.futtoboru.ui.UiTheme;
-import com.rndmodgames.futtoboru.ui.UiDialogs;
 
 /**
- * Save Game Dialog v2 (P2-5)
+ * Save Game Dialog v3 (P2-5, U-06; U-20c: the window frame of the load window)
  *
  * A name for the save slot: a new save, or an existing one picked from the list to overwrite it.
  *
@@ -32,12 +35,18 @@ public class SaveGameDialog extends VisDialog {
 
     private final SaveGame saveGame;
 
-    private final VisTextField nameField = new VisTextField();
-    private final VisTable savesTable = new VisTable();
-    private final VisTextButton saveGameButton = new VisTextButton(LanguageModLoader.getValue("save_game"));
+    private final VisTable body = new VisTable();
+
+    /** the skin while the dialog is on a stage (acquired on show, given back when it is removed) */
+    private ShellSkin skin;
+
+    // made again on every show, in the skin of the theme in use
+    private VisTextField nameField;
+    private VisTable savesTable;
+    private VisTextButton saveGameButton;
 
     /** Why the typed name was refused (an empty name, U-06); empty otherwise. */
-    private final VisLabel problemLabel = new VisLabel("", UiTheme.color("state.negative"));
+    private Label problemLabel;
     private final VisTextButton continueGameButton;
 
     /** Run once after the next successful save (U-04d "save first, then quit"); cleared on every show. */
@@ -54,62 +63,10 @@ public class SaveGameDialog extends VisDialog {
         this.progress = session.progress();
         this.continueGameButton = continueGameButton;
 
-        final VisTextButton cancelButton = new VisTextButton(LanguageModLoader.getValue("cancel"));
-
-        nameField.setTextFieldListener((field, c) -> updateSaveButton());
-
-        saveGameButton.addCaptureListener(new InputListener() {
-
-            @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
-            }
-
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-
-                if (saveGame != null) {
-                    attemptSave();
-                }
-            }
-        });
-
-        // Hide screen on Cancel
-        cancelButton.addCaptureListener(new InputListener() {
-
-            @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
-            }
-
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                hide();
-            }
-        });
-
-        VisScrollPane scrollPane = new VisScrollPane(savesTable);
-        scrollPane.setOverscroll(false, true);
-        scrollPane.setScrollingDisabled(true, false);
-        scrollPane.setFadeScrollBars(false);
-
-        VisTable nameRow = new VisTable();
-        nameRow.add(new VisLabel(LanguageModLoader.getValue("save_name"))).pad(UiTheme.space("xs"));
-        nameRow.add(nameField).pad(UiTheme.space("xs")).growX();
-
-        this.add(nameRow).colspan(2).growX();
-        this.row();
-        this.add(problemLabel).colspan(2).pad(UiTheme.space("xs"));
-        this.row();
-        this.add(scrollPane).colspan(2).grow();
-        this.row();
-        this.add(cancelButton);
-        this.add(saveGameButton);
+        getContentTable().add(body).grow();
 
         // Esc = Cancel (U-12), also while typing the name
         UiDialogs.closeOnEscape(this, this::hide);
-
-        refresh();
     }
 
     /** The list of saves and the suggested name are read again every time the dialog opens. */
@@ -121,9 +78,86 @@ public class SaveGameDialog extends VisDialog {
     /** Shows the dialog; {@code afterSave} runs once if the player saves (not on Cancel). */
     public VisDialog showThen(Stage stage, Runnable afterSave) {
         onSaved = afterSave;
+        if (skin == null) {
+            skin = ShellSkin.acquire();
+        } else if (!ShellSkin.isCurrent(skin)) {
+            ShellSkin old = skin;
+            skin = ShellSkin.acquire();
+            ShellSkin.release(old);
+        }
+        build();
         refresh();
         UiDialogs.track(this);
-        return super.show(stage);
+        super.show(stage);
+        skin.dialog(this);
+        stage.setKeyboardFocus(nameField);
+        nameField.selectAll();
+        return this;
+    }
+
+    /** gives the skin back once the dialog left the stage */
+    @Override
+    public boolean remove() {
+        boolean removed = super.remove();
+        if (skin != null && !hasParent()) {
+            ShellSkin.release(skin);
+            skin = null;
+        }
+        return removed;
+    }
+
+    private void build() {
+
+        body.clearChildren();
+
+        nameField = new VisTextField();
+        nameField.setTextFieldListener((field, c) -> updateSaveButton());
+        savesTable = new VisTable();
+        savesTable.top();
+        savesTable.defaults().growX().padBottom(UiTheme.space("xxs"));
+        saveGameButton = skin.primary(new VisTextButton(t("save_game")));
+        problemLabel = new Label("", skin.smallDangerStyle);
+        VisTextButton cancelButton = new VisTextButton(t("cancel"));
+
+        saveGameButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (saveGame != null) {
+                    attemptSave();
+                }
+            }
+        });
+        cancelButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                hide();
+            }
+        });
+
+        VisScrollPane scrollPane = new VisScrollPane(savesTable);
+        scrollPane.setStyle(skin.scrollBareStyle);
+        scrollPane.setOverscroll(false, false);
+        scrollPane.setScrollingDisabled(true, false);
+        scrollPane.setFadeScrollBars(false);
+
+        float width = UiTheme.size("save.w");
+        VisTable nameRow = new VisTable();
+        nameRow.add(new Label(t("save_name"), skin.textStyle)).padRight(UiTheme.space("sm"));
+        nameRow.add(nameField).growX();
+
+        body.add(nameRow).width(width).row();
+        body.add(problemLabel).left().padTop(UiTheme.space("xxs")).padBottom(UiTheme.space("xs")).row();
+        body.add(skin.divider()).growX().height(skin.hairline).row();
+        body.add(scrollPane).width(width).height(UiTheme.size("save.list.h")).padTop(UiTheme.space("xs")).row();
+        body.add(skin.divider()).growX().height(skin.hairline).row();
+
+        VisTable footer = new VisTable();
+        footer.add().expandX();
+        footer.add(cancelButton).padRight(UiTheme.space("sm"));
+        footer.add(saveGameButton);
+        body.add(footer).growX().padTop(UiTheme.space("md"));
+
+        skin.shell(body);
     }
 
     /**
@@ -137,22 +171,29 @@ public class SaveGameDialog extends VisDialog {
 
         switch (SaveSlots.check(name)) {
         case EMPTY:
-            problemLabel.setText(LanguageModLoader.getValue("save_name_empty"));
+            problemLabel.setText(t("save_name_empty"));
             return;
         case OVERWRITE:
-            UiDialogs.confirm(stage,
-                    LanguageModLoader.getValue("overwrite_save"),
-                    LanguageModLoader.getValue("overwrite_save_text") + "\n\n" + name.trim(),
-                    new String[] { LanguageModLoader.getValue("overwrite"), LanguageModLoader.getValue("cancel") },
+            // keeps the skin alive while the question replaces this dialog
+            final ShellSkin hold = ShellSkin.acquire();
+            VisDialog question = UiDialogs.confirm(stage,
+                    t("overwrite_save"),
+                    t("overwrite_save_text") + "\n\n" + name.trim(),
+                    new String[] { t("overwrite"), t("cancel") },
                     new Boolean[] { Boolean.TRUE, Boolean.FALSE },
                     Boolean.FALSE, // Esc = Cancel: back to the save dialog with the typed name
                     confirmed -> {
-                        if (Boolean.TRUE.equals(confirmed)) {
-                            write(stage, name, after);
-                        } else {
-                            reopen(stage, name, after);
+                        try {
+                            if (Boolean.TRUE.equals(confirmed)) {
+                                write(stage, name, after);
+                            } else {
+                                reopen(stage, name, after);
+                            }
+                        } finally {
+                            ShellSkin.release(hold);
                         }
                     });
+            hold.dialog(question);
             return;
         default:
             write(stage, name, after);
@@ -180,8 +221,7 @@ public class SaveGameDialog extends VisDialog {
         } catch (IOException | RuntimeException e) {
             Log.error(Log.SYSTEM_INIT, "SaveGameDialog", "save failed: " + name, e);
             if (stage != null) {
-                UiDialogs.info(stage, LanguageModLoader.getValue("save_game"),
-                        LanguageModLoader.getValue("save_failed"));
+                UiDialogs.info(stage, t("save_game"), t("save_failed"));
             }
         }
     }
@@ -206,22 +246,22 @@ public class SaveGameDialog extends VisDialog {
                 continue;
             }
             final String name = save.getName();
-            final VisTextButton pick = new VisTextButton(name);
-            pick.addCaptureListener(new InputListener() {
+            Button pick = new Button(skin.rowStyle);
+            pick.setProgrammaticChangeEvents(false);
+            Label title = new Label(name, skin.textStyle);
+            title.setEllipsis(true);
+            pick.add(title).left().growX().minWidth(UiTheme.space("none")).row();
+            Label line = new Label(LoadGameDialog.describe(save), skin.smallDimStyle);
+            line.setEllipsis(true);
+            pick.add(line).left().growX().minWidth(UiTheme.space("none"));
+            pick.addListener(new ClickListener() {
                 @Override
-                public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                    return true;
-                }
-
-                @Override
-                public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+                public void clicked(InputEvent event, float x, float y) {
                     nameField.setText(name);
                     updateSaveButton();
                 }
             });
-            savesTable.row();
-            savesTable.add(pick).pad(UiTheme.space("xs")).growX();
-            savesTable.add(new VisLabel(LoadGameDialog.describe(save))).pad(UiTheme.space("xs"));
+            savesTable.add(pick).row();
         }
         updateSaveButton();
     }
@@ -233,7 +273,7 @@ public class SaveGameDialog extends VisDialog {
             problemLabel.setText("");
         }
         boolean exists = check == SaveSlots.NameCheck.OVERWRITE;
-        saveGameButton.setText(exists ? LanguageModLoader.getValue("overwrite") : LanguageModLoader.getValue("save_game"));
+        saveGameButton.setText(exists ? t("overwrite") : t("save_game"));
     }
 
     /** @return the manager's name and the in-game date, e.g. "Test Manager 1888-05-30" */
@@ -252,5 +292,9 @@ public class SaveGameDialog extends VisDialog {
         }
         String name = sb.toString().trim();
         return name.isEmpty() ? "save" : name;
+    }
+
+    private static String t(String key) {
+        return LanguageModLoader.getValue(key);
     }
 }

@@ -17,9 +17,17 @@ public class SaveSummary {
     private final LocalDateTime gameDate;
     private final LocalDateTime savedAt;
     private final LoadResult.Status status;
+    /** U-20c: the version of the game that wrote it ("gameVersion" in the save), null when unknown */
+    private final String gameVersion;
 
     public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
             LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status) {
+        this(file, saveVersion, name, manager, club, gameDate, savedAt, status, null);
+    }
+
+    public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
+            LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status, String gameVersion) {
+        this.gameVersion = gameVersion;
         this.file = file;
         this.saveVersion = saveVersion;
         this.name = name;
@@ -64,6 +72,11 @@ public class SaveSummary {
     /** @return {@code OK} when it can be loaded, else why not */
     public LoadResult.Status getStatus() {
         return status;
+    }
+
+    /** @return the version of the game that wrote the save, or null (an old save, a damaged file) */
+    public String getGameVersion() {
+        return gameVersion;
     }
 
     public boolean isLoadable() {

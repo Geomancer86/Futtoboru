@@ -158,7 +158,20 @@
     "menu.rule.h": 1,
     "menu.group.gap": 22,
     "menu.button.gap": 8,
-    "credits.w": 720
+    "credits.w": 720,
+    "load.w": 860,
+    "load.h": 470,
+    "load.list.w": 320,
+    "load.badge": 52,
+    "settings.w": 960,
+    "settings.h": 610,
+    "settings.dot": 14,
+    "settings.label.w": 220,
+    "settings.select.w": 240,
+    "settings.help.w": 600,
+    "settings.dialog.w": 460,
+    "save.w": 560,
+    "save.list.h": 240
   },
   "styles": {
     "button.primary": "blue",

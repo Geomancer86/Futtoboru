@@ -106,6 +106,9 @@ public class Futtoboru extends Game {
     public static boolean isDevMode() {
         return DEBUG_MODE;
     }
+
+    /** U-20d: Settings' Developer tab "Table outlines": every screen's tables drawn with their layout lines (session only) */
+    public static boolean DEBUG_TABLES = false;
     public static int LIBGDX_LOG_LEVEL = Application.LOG_DEBUG;
     
     /**
@@ -520,6 +523,10 @@ public class Futtoboru extends Game {
         fadeColor = theme.background;
         fade.start(ScreenFade.seconds(theme.motionFast, ShellOptions.reducedMotion()));
         fadeInput();
+        if (DEBUG_TABLES && Gdx.input != null
+                && ScreenFade.unwrap(Gdx.input.getInputProcessor()) instanceof com.badlogic.gdx.scenes.scene2d.Stage) {
+            ((com.badlogic.gdx.scenes.scene2d.Stage) ScreenFade.unwrap(Gdx.input.getInputProcessor())).setDebugAll(true);
+        }
     }
 
     @Override

@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.ui.shell;
 
 import java.util.IdentityHashMap;
 import java.util.Map;
+import java.util.function.IntConsumer;
 
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.Pixmap;
@@ -134,6 +135,29 @@ public final class ShellSkin implements Disposable {
     public final LabelStyle headingTextStyle;
     /** the tint a picture (the ground art) is drawn with behind the veil, so it reads as dusk; null: no picture */
     public final Color pictureTint;
+
+    // U-20c / U-20d: the pieces of the load and settings windows
+    /** an option of a segmented control: the accent fill when checked */
+    public final VisTextButtonStyle segmentStyle;
+    /** a tab of a tab bar: the accent text and underline when checked */
+    public final VisTextButtonStyle tabStyle;
+    /** a destructive action (Delete...): the danger colour */
+    public final VisTextButtonStyle dangerStyle;
+    /** a selectable row (a save of the load list): a faint fill under the mouse, the accent rim when checked */
+    public final Button.ButtonStyle rowStyle;
+    public final LabelStyle smallTextStyle;
+    public final LabelStyle smallAccentStyle;
+    public final LabelStyle dangerTextStyle;
+    public final LabelStyle smallDangerStyle;
+    /** a box around a warning (a damaged save): the danger rim */
+    public final Drawable dangerBox;
+    /** the thickness of a {@link #divider()} */
+    public final float hairline = 1f;
+    private final Drawable dotDrawable;
+    private final Drawable dividerDrawable;
+    private final Drawable segmentFrame;
+    private final Drawable tagFrame;
+    private final Drawable tagDangerFrame;
 
     // ------------------------------------------------------------------ sharing
 
@@ -292,6 +316,77 @@ public final class ShellSkin implements Disposable {
         onAccentSmallStyle = new LabelStyle(smallFont, stock ? textDim : alpha(theme.onAccent, 0.78f));
         headingDimStyle = new LabelStyle(headingFont, textDim);
         headingTextStyle = new LabelStyle(headingFont, text);
+        smallTextStyle = new LabelStyle(smallFont, text);
+        smallAccentStyle = new LabelStyle(smallFont, accent);
+        dangerTextStyle = new LabelStyle(font, new Color(theme.danger));
+        smallDangerStyle = new LabelStyle(smallFont, new Color(theme.danger));
+        if (stock) {
+            VisTextButtonStyle toggle = vis.get("toggle", VisTextButtonStyle.class);
+            segmentStyle = new VisTextButtonStyle(toggle);
+            tabStyle = new VisTextButtonStyle(toggle);
+            rowStyle = new VisTextButtonStyle(toggle);
+            dangerStyle = new VisTextButtonStyle(buttonStyle);
+            dangerStyle.fontColor = new Color(theme.danger);
+            dangerBox = card;
+            Drawable dot = vis.newDrawable("white", accent);
+            dot.setMinWidth(6);
+            dot.setMinHeight(6);
+            dotDrawable = dot;
+            dividerDrawable = rule;
+            segmentFrame = null;
+            tagFrame = null;
+            tagDangerFrame = null;
+        } else {
+            segmentStyle = new VisTextButtonStyle();
+            segmentStyle.font = font;
+            segmentStyle.up = flat(alpha(theme.accent, 0f), 14, 6);
+            segmentStyle.over = flat(alpha(theme.accent, 0.10f), 14, 6);
+            segmentStyle.down = flat(alpha(theme.accent, 0.22f), 14, 6);
+            segmentStyle.checked = flat(theme.accent, 14, 6);
+            segmentStyle.checkedOver = flat(mix(theme.accent, Color.WHITE, 0.12f), 14, 6);
+            segmentStyle.disabled = segmentStyle.up;
+            segmentStyle.fontColor = textDim;
+            segmentStyle.overFontColor = text;
+            segmentStyle.downFontColor = text;
+            segmentStyle.checkedFontColor = new Color(theme.onAccent);
+            segmentStyle.checkedOverFontColor = new Color(theme.onAccent);
+            segmentStyle.disabledFontColor = alpha(theme.textDim, 0.5f);
+
+            tabStyle = new VisTextButtonStyle();
+            tabStyle.font = font;
+            tabStyle.up = flat(alpha(theme.accent, 0f), 2, 10);
+            tabStyle.checked = underline();
+            tabStyle.fontColor = textDim;
+            tabStyle.overFontColor = text;
+            tabStyle.checkedFontColor = accent;
+            tabStyle.checkedOverFontColor = accent;
+
+            dangerStyle = new VisTextButtonStyle(buttonStyle);
+            dangerStyle.up = rimmed(theme.danger, 0f, 0.45f, 14, 7);
+            dangerStyle.over = rimmed(theme.danger, 0.10f, 0.8f, 14, 7);
+            dangerStyle.down = rimmed(theme.danger, 0.2f, 0.9f, 14, 7);
+            dangerStyle.fontColor = new Color(theme.danger);
+            dangerStyle.overFontColor = new Color(theme.danger);
+            dangerStyle.downFontColor = new Color(theme.danger);
+
+            Button.ButtonStyle row = new Button.ButtonStyle();
+            row.up = flat(alpha(theme.accent, 0f), 14, 10);
+            row.over = flat(alpha(theme.accent, 0.07f), 14, 10);
+            row.down = flat(alpha(theme.accent, 0.14f), 14, 10);
+            row.checked = rimmed(theme.accent, 0.10f, 0.9f, 14, 10);
+            row.checkedOver = row.checked;
+            rowStyle = row;
+
+            dangerBox = rimmed(theme.danger, 0.06f, 0.9f, 16, 12);
+            Pixmap dot = pixmap(6, 6);
+            paint(dot, circle(3, 3, 3), theme.accent);
+            dotDrawable = new TextureRegionDrawable(new TextureRegion(texture(dot, true)));
+            dividerDrawable = tint(alpha(theme.border, Math.max(0.25f, theme.borderAlpha)));
+            segmentFrame = rimmed(theme.accent, 0f, 0.38f, 1, 1);
+            tagFrame = rimmed(theme.accent, 0f, 0.9f, 6, 1);
+            tagDangerFrame = rimmed(theme.danger, 0f, 0.9f, 6, 1);
+        }
+
         // dark themes: the picture in the glow colour, dim (dusk); the light theme: a faded sepia print
         pictureTint = stock ? null
                 : light() ? alpha(mix(theme.background, Color.WHITE, 0.2f), 0.30f)
@@ -415,6 +510,8 @@ public final class ShellSkin implements Disposable {
      */
     public void dialog(Window dialog) {
         if (stock) {
+            // a dialog shown in another theme before keeps no drawable of that (disposed) skin
+            dialog.setStyle(windowStyle);
             return;
         }
         dialog.setStyle(windowStyle);
@@ -448,6 +545,70 @@ public final class ShellSkin implements Disposable {
             table.add(new Label(String.valueOf(word.charAt(i)), style)).padRight(i < word.length() - 1 ? gap : 0);
         }
         return table;
+    }
+
+    /**
+     * U-20d: a segmented control: one button per label side by side in a thin frame, {@code selected} checked;
+     * {@code onPick} gets the index of an option the player presses.
+     */
+    public ShellChoice segmented(String[] labels, int selected, IntConsumer onPick) {
+        ShellChoice choice = new ShellChoice();
+        if (segmentFrame != null) {
+            choice.setBackground(segmentFrame);
+        }
+        for (int i = 0; i < labels.length; i++) {
+            if (i > 0 && !stock) {
+                choice.add(new Image(dividerDrawable, Scaling.stretch)).width(hairline).growY();
+            }
+            VisTextButton button = new VisTextButton(labels[i], segmentStyle);
+            button.setFocusBorderEnabled(false);
+            choice.add(button).growY();
+            choice.addOption(button);
+        }
+        choice.select(selected);
+        choice.onPick(onPick);
+        return choice;
+    }
+
+    /** U-20d: a tab bar: the labels in a row, {@code selected} underlined in the accent; {@code onPick} on a press */
+    public ShellChoice tabs(String[] labels, int selected, IntConsumer onPick) {
+        ShellChoice choice = new ShellChoice();
+        choice.left();
+        for (int i = 0; i < labels.length; i++) {
+            VisTextButton button = new VisTextButton(labels[i], tabStyle);
+            button.setFocusBorderEnabled(false);
+            choice.add(button).padRight(i < labels.length - 1 ? 28 : 0);
+            choice.addOption(button);
+        }
+        choice.select(selected);
+        choice.onPick(onPick);
+        return choice;
+    }
+
+    /** U-20c: a small badge (AUTO, DAMAGED): the word in capitals in a thin frame, the accent or the danger colour */
+    public Table tag(String word, boolean danger) {
+        Table tag = new Table();
+        Drawable frame = danger ? tagDangerFrame : tagFrame;
+        if (frame != null) {
+            tag.setBackground(frame);
+        }
+        tag.add(new Label(word, danger ? smallDangerStyle : smallAccentStyle));
+        return tag;
+    }
+
+    /** U-20d: the changed-from-default dot of a settings row (hide it, the space stays) */
+    public Image dot() {
+        return new Image(dotDrawable, Scaling.none);
+    }
+
+    /** a hairline in the border colour; give its cell {@link #hairline} as height (or width) */
+    public Image divider() {
+        return new Image(dividerDrawable, Scaling.stretch);
+    }
+
+    /** a destructive action (Delete...): the text and the rim in the danger colour */
+    public <T extends TextButton> T danger(T button) {
+        return rank(button, dangerStyle);
     }
 
     /** a plain rule in the accent fading to the right, {@code width} pixels long */
@@ -530,7 +691,8 @@ public final class ShellSkin implements Disposable {
     private boolean ranked(TextButton button) {
         Button.ButtonStyle style = button.getStyle();
         return style == buttonStyle || style == buttonFocusStyle || style == primaryStyle || style == primaryFocusStyle
-                || style == quietStyle || style == quietFocusStyle;
+                || style == quietStyle || style == quietFocusStyle || style == segmentStyle || style == tabStyle
+                || style == dangerStyle;
     }
 
     /** the focus variant of a style: the focus face as its up face, the hover text colour */
@@ -759,6 +921,40 @@ public final class ShellSkin implements Disposable {
         }
         NinePatchDrawable drawable = smoothPatch(p, 7, 7, 7, 7);
         pads(drawable, 14, 14, 7, 7);
+        return drawable;
+    }
+
+    /** a flat face in one colour with the given side and top/bottom padding */
+    private NinePatchDrawable flat(Color color, float padX, float padY) {
+        Pixmap p = pixmap(8, 8);
+        if (color.a > 0f) {
+            paint(p, rounded(0, 0, 8, 8, Math.min(3, smallRadius())), color);
+        }
+        NinePatchDrawable drawable = smoothPatch(p, 3, 3, 3, 3);
+        pads(drawable, padX, padX, padY, padY);
+        return drawable;
+    }
+
+    /** a face washed in {@code color} at {@code fill} with a 1 px rim of it at {@code rim} */
+    private NinePatchDrawable rimmed(Color color, float fill, float rim, float padX, float padY) {
+        final float size = 16;
+        final float r = smallRadius();
+        Pixmap p = pixmap((int) size, (int) size);
+        if (fill > 0f) {
+            paint(p, rounded(0, 0, size, size, r), alpha(color, fill));
+        }
+        paint(p, ring(0, 0, size, size, r, 1), alpha(color, rim));
+        NinePatchDrawable drawable = smoothPatch(p, 5, 5, 5, 5);
+        pads(drawable, padX, padX, padY, padY);
+        return drawable;
+    }
+
+    /** the checked tab: a 2 px accent line along the bottom */
+    private NinePatchDrawable underline() {
+        Pixmap p = pixmap(8, 8);
+        paint(p, rect(0, 6, 8, 2), theme.accent);
+        NinePatchDrawable drawable = smoothPatch(p, 1, 1, 1, 3);
+        pads(drawable, 2, 2, 10, 10);
         return drawable;
     }
 

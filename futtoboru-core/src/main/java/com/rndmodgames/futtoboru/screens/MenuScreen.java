@@ -420,7 +420,7 @@ public class MenuScreen implements Screen {
     }
 
     /** "PNE" for Preston North End: the first letters of up to three words */
-    static String initials(String name) {
+    public static String initials(String name) {
         if (name == null || name.isBlank()) {
             return "";
         }
