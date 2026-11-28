@@ -27,6 +27,7 @@ import com.kotcrab.vis.ui.widget.VisTextField;
 import com.badlogic.gdx.utils.I18NBundle;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Profession;
+import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -79,7 +80,7 @@ public final class PlaythroughTour extends Futtoboru {
     /** frames after a click before the next look at the screen (dialog fades take 0.4 s) */
     private static final int SETTLE = 30;
     /** the whole run (a watchdog halts a run that hangs outside the render loop) */
-    private static final long TIMEOUT_MILLIS = 25 * 60 * 1000L;
+    private static final long TIMEOUT_MILLIS = 45 * 60 * 1000L;
 
     private final List<Step> steps = new ArrayList<>();
     private final List<String> problems = new ArrayList<>();
@@ -319,33 +320,7 @@ public final class PlaythroughTour extends Futtoboru {
         openDrillDowns();
         openEveryMenuEntry(true);
         waitFor("match day button", () -> visible(topButton("matchPreviewButton")));
-        step("match preview", () -> pressButton(topButton("matchPreviewButton")));
-        expectScreen(GameScreenId.MATCH_PREVIEW);
-        click("watch_match");
-        waitFor("the match viewer", () -> watchView() != null);
-        settle();
-        watchGoalReplay();
-        step("skip to result", () -> {
-            TextButton skip = findButton("watch_skip");
-            if (skip != null && !skip.isDisabled()) {
-                pressButton(skip);
-            }
-            return true;
-        });
-        settle();
-        // Skip plays the rest and opens the result (or leaves Continue at full time)
-        step("full time", () -> {
-            if (watchView() == null) {
-                return true;
-            }
-            TextButton cont = findButton("watch_continue");
-            if (cont != null && visible(cont)) {
-                pressButton(cont);
-            }
-            return false;
-        }, 60 * 60);
-        waitFor("the match result", () -> current() == GameScreenId.MATCH_RESULT && watchView() == null);
-        settle();
+        watchTheMatch();
         advanceDays(5);
 
         // 2. a manager picks his club on the new game screens
@@ -383,6 +358,7 @@ public final class PlaythroughTour extends Futtoboru {
         step("match result", () -> pressButton(topButton("matchResultButton")));
         expectScreen(GameScreenId.MATCH_RESULT);
         advanceDays(5);
+        seasonRoute();
 
         // 3. a second new game in the same session, without a club: the job screens with the new game's data
         act("route 3", () -> route = "[second game, unemployed] ");
@@ -410,6 +386,253 @@ public final class PlaythroughTour extends Futtoboru {
         advanceDays(3);
         expectScreen(GameScreenId.MY_APPLICATIONS);
         act("done", this::abort);
+    }
+
+    // ------------------------------------------------------------------------------------------------ Q-03: the season
+
+    /** frames without the date moving on before the season route calls the screen stuck (90 s) */
+    private static final int SEASON_STUCK_FRAMES = 90 * 60;
+
+    private final java.util.IdentityHashMap<Object, String> seenMessages = new java.util.IdentityHashMap<>();
+    private final java.util.IdentityHashMap<Object, String> playedKinds = new java.util.IdentityHashMap<>();
+    private final java.util.Map<String, java.time.LocalDateTime> firstDrawStop = new java.util.TreeMap<>();
+
+    private static final class SeasonRun {
+        java.time.LocalDateTime from;
+        java.time.LocalDateTime lastDate;
+        long frames;
+        long lastProgress;
+    }
+
+    /**
+     * Q-03: the whole 1888-89 season as the manager of Preston, on "Continue to next event": the league draw, every
+     * league match day (Match preview, Match result; the first one watched on the New engine with a goal replay),
+     * the FA Cup draws (January) and ties with their replays, the letters, the league's end, the re-election and the
+     * 1 May rollover into 1889-90, up to Preston's first 1889-90 league match.
+     */
+    private void seasonRoute() {
+        act("season route", () -> {
+            route = "[season] ";
+            System.out.println("[playthrough] season starts " + game().getGameDate());
+        });
+        playSeason("the first league match day", () -> visible(topButton("matchPreviewButton")) && leagueMatchToday(), 260);
+        act("New engine for one match", () -> MatchEngines.select(MatchEngine.ECS));
+        watchTheMatch();
+        act("Instant result again", () -> MatchEngines.select(MatchEngine.INSTANT));
+        playSeason("the 1 May rollover", () -> game().getContractsSeason() != null && game().getContractsSeason() >= 1889, 450);
+        act("1888-89 checks", this::checkSeasonPlayed);
+        playSeason("Preston's first 1889-90 league match", this::playedNextSeasonLeagueMatch, 260);
+        act("1889-90 checks", () -> {
+            noteMessages();
+            System.out.println("[playthrough] season ends " + game().getGameDate());
+        });
+    }
+
+    private void playSeason(String goal, BooleanSupplier reached, int maxDays) {
+        SeasonRun run = new SeasonRun();
+        step("play until " + goal, () -> seasonTick(run, goal, reached, maxDays), 60 * 60 * 40);
+    }
+
+    /** one frame of the season: Continue to next event, draws, match days, dialogs; true when {@code reached} */
+    private boolean seasonTick(SeasonRun run, String goal, BooleanSupplier reached, int maxDays) {
+        java.time.LocalDateTime now = game().getGameDate();
+        if (run.from == null) {
+            run.from = now;
+            run.lastDate = now;
+        }
+        run.frames++;
+        if (run.frames % 120 == 0) {
+            noteMessages();
+        }
+        if (reached.getAsBoolean()) {
+            noteMessages();
+            return true;
+        }
+        if (java.time.Duration.between(run.from, now).toDays() > maxDays) {
+            problems.add(route + "not reached in " + maxDays + " days: " + goal + " (" + now + ")");
+            abort();
+            return false;
+        }
+        if (!now.equals(run.lastDate)) {
+            run.lastDate = now;
+            run.lastProgress = run.frames;
+        } else if (run.frames - run.lastProgress > SEASON_STUCK_FRAMES) {
+            problems.add(route + "stuck for 90 s on " + now + " on " + screenName() + " (dialog " + UiDialogs.isOpen()
+                    + ", processing " + field(topMenu(), "isProcessing") + ", next action "
+                    + getGameEngine().getNextGameAction() + ", last click " + lastClick + ") going for " + goal);
+            abort();
+            return false;
+        }
+        if (Boolean.TRUE.equals(field(topMenu(), "isProcessing"))) {
+            return false;
+        }
+        if (UiDialogs.isOpen()) {
+            pressEscape();
+            cooldown = SETTLE;
+            return false;
+        }
+        int action = getGameEngine().getNextGameAction();
+        if (action == FuttoboruGameEngine.DRAW_ACTION) {
+            noteDrawStop(now);
+        }
+        GameScreenId screen = current();
+        Button more = topButton("continueToEventButton");
+        if (action == FuttoboruGameEngine.CONTINUE_GAME_ACTION && screen != GameScreenId.LEAGUE_DRAW
+                && screen != GameScreenId.CUP_DRAW && !(getScreen() instanceof MainGameScreen && watchView() != null)
+                && visible(more) && !more.isDisabled()) {
+            pressButton(more);
+            cooldown = 10;
+            return false;
+        }
+        playOneClick();
+        return false;
+    }
+
+    /** the player's club has a league match today (its preview is on) */
+    private boolean leagueMatchToday() {
+        Club club = game().getCurrentClub();
+        if (club == null || club.getScheduledMatches() == null) {
+            return false;
+        }
+        java.util.Set<Long> leagues = leagueIds();
+        for (com.rndmodgames.futtoboru.data.Match m : club.getScheduledMatches()) {
+            if (m.getMatchDateTime() != null && m.getMatchDateTime().toLocalDate().equals(game().getGameDate().toLocalDate())
+                    && leagues.contains(m.getCompetitionId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private java.util.Set<Long> leagueIds() {
+        java.util.Set<Long> ids = new java.util.HashSet<>();
+        for (com.rndmodgames.futtoboru.data.League l : game().getMainAuthority().getLeagues()) {
+            ids.add(l.getId());
+        }
+        return ids;
+    }
+
+    private boolean playedNextSeasonLeagueMatch() {
+        Club club = game().getCurrentClub();
+        if (club == null || club.getPlayedMatches() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.League l : game().getMainAuthority().getLeagues()) {
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition e : l.getEditions()) {
+                if (e.getName() == null || !e.getName().contains("1889-90")) {
+                    continue;
+                }
+                for (com.rndmodgames.futtoboru.data.Match m : club.getPlayedMatches()) {
+                    if (e.getId() != null && e.getId().equals(m.getCompetitionEditionId())) {
+                        return true;
+                    }
+                }
+            }
+        }
+        return false;
+    }
+
+    /** remembers the letters and the player's played matches seen so far (the lists are pruned and rolled over) */
+    private void noteMessages() {
+        if (game().getAllMessages() != null) {
+            for (com.rndmodgames.futtoboru.data.Message m : new ArrayList<>(game().getAllMessages())) {
+                if (m != null) {
+                    seenMessages.putIfAbsent(m, String.valueOf(m.getMessageType()));
+                }
+            }
+        }
+        Club club = game().getCurrentClub();
+        if (club != null && club.getPlayedMatches() != null) {
+            java.util.Set<Long> leagues = leagueIds();
+            for (com.rndmodgames.futtoboru.data.Match m : new ArrayList<>(club.getPlayedMatches())) {
+                String kind = leagues.contains(m.getCompetitionId()) ? "league"
+                        : m.getMatchType() != null && m.getMatchType() == com.rndmodgames.futtoboru.data.Match.CUP_MATCH ? "cup"
+                        : "other";
+                playedKinds.putIfAbsent(m, kind + (m.getRound() != null ? "#" + m.getRound() : ""));
+            }
+        }
+    }
+
+    /** the first day each kind of draw stopped Continue */
+    private void noteDrawStop(java.time.LocalDateTime now) {
+        if (game().getAllMessages() == null) {
+            return;
+        }
+        for (com.rndmodgames.futtoboru.data.Message m : game().getAllMessages()) {
+            if (m != null && Boolean.TRUE.equals(m.getIsMandatory()) && !Boolean.TRUE.equals(m.getIsRead())
+                    && !Boolean.TRUE.equals(m.getIsDeleted()) && m.getMessageType() != null) {
+                if (firstDrawStop.putIfAbsent(m.getMessageType(), now) == null) {
+                    System.out.println("[playthrough] " + route + m.getMessageType() + " stopped Continue on " + now);
+                }
+            }
+        }
+    }
+
+    /** the 1888-89 season is over: league matches, cup draw in January, the letters of the end of the season */
+    private void checkSeasonPlayed() {
+        noteMessages();
+        java.util.Map<String, Integer> letters = new java.util.TreeMap<>();
+        for (String type : seenMessages.values()) {
+            letters.merge(type, 1, Integer::sum);
+        }
+        java.util.Map<String, Integer> played = new java.util.TreeMap<>();
+        java.util.Map<String, Integer> cupRounds = new java.util.TreeMap<>();
+        int league = 0;
+        int cup = 0;
+        for (String kind : playedKinds.values()) {
+            league += kind.startsWith("league") ? 1 : 0;
+            if (kind.startsWith("cup")) {
+                cup++;
+                cupRounds.merge(kind, 1, Integer::sum);
+            }
+            played.merge(kind.replaceAll("#.*", ""), 1, Integer::sum);
+        }
+        int replays = 0;
+        for (int n : cupRounds.values()) {
+            replays += n > 1 ? n - 1 : 0;
+        }
+        System.out.println("[playthrough] " + route + "1888-89: " + played + ", cup replays " + replays + ", letters "
+                + letters + ", draws stopped Continue " + firstDrawStop);
+        expect(league >= 20, "Preston played " + league + " league matches in 1888-89, wanted 20 or more");
+        expect(firstDrawStop.containsKey("LEAGUE_DRAW"), "the league draw never stopped Continue");
+        java.time.LocalDateTime cupDraw = firstDrawStop.get("CUP_DRAW");
+        expect(cupDraw != null, "no cup draw stopped Continue in the whole season");
+        expect(cupDraw == null || (cupDraw.getYear() == 1889 && cupDraw.getMonthValue() == 1),
+                "the first cup draw was on " + cupDraw + ", not in January 1889 (P2-14)");
+        for (String type : new String[] { "REELECTION_CALL", "REELECTION_MEETING", "SEASON_SUMMARY" }) {
+            expect(letters.containsKey(type), "no " + type + " letter reached the inbox in 1888-89");
+        }
+    }
+
+    /** on the match day's top bar: Match preview, Watch match, a goal replay, Skip, Continue to the result */
+    private void watchTheMatch() {
+        step("match preview", () -> pressButton(topButton("matchPreviewButton")));
+        expectScreen(GameScreenId.MATCH_PREVIEW);
+        click("watch_match");
+        waitFor("the match viewer", () -> watchView() != null);
+        settle();
+        watchGoalReplay();
+        step("skip to result", () -> {
+            TextButton skip = findButton("watch_skip");
+            if (skip != null && !skip.isDisabled()) {
+                pressButton(skip);
+            }
+            return true;
+        });
+        settle();
+        // Skip plays the rest and opens the result (or leaves Continue at full time)
+        step("full time", () -> {
+            if (watchView() == null) {
+                return true;
+            }
+            TextButton cont = findButton("watch_continue");
+            if (cont != null && visible(cont)) {
+                pressButton(cont);
+            }
+            return false;
+        }, 60 * 60);
+        waitFor("the match result", () -> current() == GameScreenId.MATCH_RESULT && watchView() == null);
+        settle();
     }
 
     /** clicks every left menu button of the job-seeker ({@code false}) or club ({@code true}) menu */

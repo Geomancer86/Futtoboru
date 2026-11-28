@@ -24,7 +24,7 @@ import org.junit.jupiter.api.Test;
 @Tag("smoke")
 class PlaythroughIT {
 
-    private static final long TIMEOUT_MINUTES = 20;
+    private static final long TIMEOUT_MINUTES = 50;
 
     @Test
     void aPlayerStartsBothWaysGetsAJobAndWatchesTheFirstMatch() throws IOException, InterruptedException {

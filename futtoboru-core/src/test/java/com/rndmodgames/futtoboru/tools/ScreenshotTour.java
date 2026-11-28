@@ -244,10 +244,10 @@ public final class ScreenshotTour extends Futtoboru {
         once("game-league-draw-done", () -> click(LanguageModLoader.getValue("draw_all")));
         once("game-cup-draw", () -> {
             finishDraws();
-            if (playUntilCupDraw(120)) {
+            if (playUntilCupDraw(330)) {
                 openDraw();
             } else {
-                problems.add(passName + ": no cup draw within 120 days");
+                problems.add(passName + ": no cup draw within 330 days (P2-14: the first draw is on the first Monday of January)");
             }
         });
         once("game-cup-draw-done", () -> click(LanguageModLoader.getValue("draw_all")));
