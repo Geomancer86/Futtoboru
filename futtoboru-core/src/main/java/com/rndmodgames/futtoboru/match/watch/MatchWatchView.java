@@ -593,6 +593,7 @@ public final class MatchWatchView {
     /** Prints the events the match has made since the last frame and refreshes the score. */
     private void syncTicker() {
         MatchEventLog log = live.events();
+        text.ground(log.surface(), log.wetness());
         boolean added = false;
         for (; eventsRead < log.size(); eventsRead++) {
             MatchEvent e = log.get(eventsRead);
