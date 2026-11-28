@@ -209,7 +209,9 @@ class UiThemeTest {
      * {@code UiTheme} itself is the one place that turns tokens into GL/libGDX values.
      */
     private static final java.util.Map<String, String> LITERAL_ALLOW_LIST = java.util.Map.of(
-            "com/rndmodgames/futtoboru/ui/UiTheme.java", "the token accessor itself");
+            "com/rndmodgames/futtoboru/ui/UiTheme.java", "the token accessor itself",
+            "com/rndmodgames/futtoboru/screens/ErrorScreen.java",
+            "crash screen (L-01): must draw even when the skin or UiTheme failed to load");
 
     /** Literal patterns the UI must take from {@code UiTheme} instead (docs/design/UI_AUDIT.md 2.6). */
     static final java.util.Map<String, Pattern> STYLE_LITERALS = java.util.Map.of(
