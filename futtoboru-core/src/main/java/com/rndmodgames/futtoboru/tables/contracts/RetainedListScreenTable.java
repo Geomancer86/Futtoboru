@@ -75,6 +75,8 @@ public class RetainedListScreenTable extends VisTable {
                 ContractCalendar.seasonName(season + 1)));
         title.setFontScale(UiTheme.fontScale("heading"));
         this.add(title).left().row();
+        this.addSeparator(); // U-20: a hairline under the title, as the other screens
+        this.row();
 
         String state;
         if (open) {
@@ -127,9 +129,8 @@ public class RetainedListScreenTable extends VisTable {
                 "contracts_col_now", "contracts_col_decision", "contracts_col_offer", "contracts_col_summer",
                 "contracts_col_reply" };
         for (String h : headers) {
-            VisLabel l = new VisLabel(text(h));
-            l.setColor(UiTheme.color("text.heading"));
-            rows.add(l).left();
+            // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
+            rows.add(new VisLabel(text(h))).left();
         }
         rows.row();
         List<PlayerContract> ending = manager.endingContracts(currentClub);

@@ -156,9 +156,8 @@ public class CandidatesScreenTable extends VisTable {
         String[] headers = { "candidates_col_name", "candidates_col_age", "candidates_col_origin",
                 "candidates_col_position", "candidates_col_plays_for", "candidates_col_view", "shortlist_col_action" };
         for (String h : headers) {
-            VisLabel l = new VisLabel(text(h));
-            l.setColor(UiTheme.color("text.heading"));
-            rows.add(l).left();
+            // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
+            rows.add(new VisLabel(text(h))).left();
         }
         rows.row();
         if (men.isEmpty()) {
@@ -183,10 +182,10 @@ public class CandidatesScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            rows.add(name).left().width(UiTheme.size("col.label"));
+            rows.add(name).left().minWidth(UiTheme.size("col.label"));
             rows.add(new VisLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today)) : "-"))
                     .left();
-            rows.add(new VisLabel(origin(c, person))).left().width(UiTheme.size("col.long"));
+            rows.add(new VisLabel(origin(c, person))).left().minWidth(UiTheme.size("col.long"));
             rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
                     .left();
             VisLabel club = new VisLabel(c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club"));
@@ -198,7 +197,8 @@ public class CandidatesScreenTable extends VisTable {
             VisLabel view = new VisLabel(PerceptionCard.summary(Perception.report(save, p, c, game.random())
                     .consensus(), p, game.getSession().isPerceptionNumbers()));
             view.setColor(UiTheme.color("text.secondary"));
-            rows.add(view).left();
+            view.setWrap(true); // U-20: wrapped, so the Add button stays on screen
+            rows.add(view).left().width(UiTheme.size("col.xwide"));
             // R-05: on the shortlist, or Add
             ShortlistEntry entry = Shortlists.entry(save, currentClub.getId(), p.getId());
             if (entry != null && entry.isListed()) {
