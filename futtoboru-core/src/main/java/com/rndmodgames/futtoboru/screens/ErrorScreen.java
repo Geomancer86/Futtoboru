@@ -3,8 +3,8 @@ package com.rndmodgames.futtoboru.screens;
 import java.io.File;
 
 import com.badlogic.gdx.Gdx;
+import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.badlogic.gdx.ScreenAdapter;
-import com.badlogic.gdx.graphics.GL20;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -42,9 +42,9 @@ public class ErrorScreen extends ScreenAdapter {
         message.setAlignment(Align.center);
         file.setWrap(true);
         file.setAlignment(Align.center);
-        table.add(new VisLabel(text("error_title"))).padBottom(10).row();
-        table.add(message).width(600).row();
-        table.add(file).width(600).padBottom(10).row();
+        table.add(new VisLabel(text("error_title"))).padBottom(UiTheme.space("sm")).row();
+        table.add(message).width(UiTheme.size("error.text.w")).row();
+        table.add(file).width(UiTheme.size("error.text.w")).padBottom(UiTheme.space("sm")).row();
 
         VisTable buttons = new VisTable(true);
         buttons.add(button("error_copy", () -> Gdx.app.getClipboard().setContents(path)));
@@ -126,8 +126,7 @@ public class ErrorScreen extends ScreenAdapter {
 
     @Override
     public void render(float delta) {
-        Gdx.gl.glClearColor(0.08f, 0.08f, 0.1f, 1f);
-        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+        UiTheme.clearScreen();
         stage.act(delta);
         stage.draw();
     }
