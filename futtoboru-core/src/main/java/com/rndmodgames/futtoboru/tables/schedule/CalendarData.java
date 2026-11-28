@@ -1,0 +1,179 @@
+package com.rndmodgames.futtoboru.tables.schedule;
+
+import java.time.DayOfWeek;
+import java.time.LocalDate;
+import java.time.YearMonth;
+import java.time.temporal.TemporalAdjusters;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+import java.util.Locale;
+import java.util.function.Function;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.SpecialTrainingWeek;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * F-15: the month grid of the Calendar screen, headless. A month is whole weeks Monday to Sunday ({@link Cell}s of
+ * the days around the month included, flagged {@code inMonth = false}); a cell lists the club's fixtures, the days of
+ * a training week away and the scheduled authority messages (AGM, circulars) of that day.
+ */
+public final class CalendarData {
+
+    /** What an entry is. */
+    public enum Kind { LEAGUE, FA_CUP, COUNTY_CUP, FRIENDLY, TRAINING, MESSAGE }
+
+    /** The colour class of a played fixture, from the club's side. */
+    public enum Outcome { WIN, DRAW, LOSS }
+
+    /**
+     * One chip.
+     *
+     * @param kind     what it is
+     * @param match    the fixture ({@code null} for training and messages)
+     * @param home     true when the club plays at home
+     * @param opponent the opponent's short name ({@code null} when not decided), the week's id for training, or the
+     *                 title of a message
+     * @param played   true for a played fixture
+     * @param outcome  win/draw/loss of a played fixture, else {@code null}
+     * @param own      the club's goals (played fixtures)
+     * @param other    the opponent's goals (played fixtures)
+     */
+    public record Entry(Kind kind, Match match, boolean home, String opponent, boolean played, Outcome outcome,
+            int own, int other) {
+    }
+
+    /** One day of the grid. */
+    public record Cell(LocalDate date, boolean inMonth, boolean today, List<Entry> entries) {
+    }
+
+    private CalendarData() {
+    }
+
+    /** @return the Monday-first cells of {@code month} for the game's current club (empty without a club) */
+    public static List<Cell> forGame(SaveGame game, YearMonth month) {
+        if (game == null || game.getCurrentClub() == null || game.getGameDate() == null) {
+            return Collections.emptyList();
+        }
+        List<Competition> competitions = new ArrayList<>();
+        if (game.getAllLeagues() != null) {
+            competitions.addAll(game.getAllLeagues());
+        }
+        if (game.getAllCups() != null) {
+            competitions.addAll(game.getAllCups());
+        }
+        return cells(month, game.getGameDate().toLocalDate(), game.getCurrentClub(), competitions, id -> {
+            Club c = game.getClubById(id);
+            return c == null ? null : c.getShortName() != null ? c.getShortName() : c.getName();
+        }, game.getScheduledMessages());
+    }
+
+    /**
+     * @param month        the month to show
+     * @param today        the game's current date
+     * @param club         the club whose calendar it is
+     * @param competitions leagues and cups, to tell a county cup from the FA Cup
+     * @param clubName     opponent id to short name
+     * @param scheduled    scheduled (not yet delivered) messages, may be null
+     */
+    public static List<Cell> cells(YearMonth month, LocalDate today, Club club, List<Competition> competitions,
+            Function<Long, String> clubName, List<Message> scheduled) {
+        LocalDate first = month.atDay(1).with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY));
+        LocalDate last = month.atEndOfMonth().with(TemporalAdjusters.nextOrSame(DayOfWeek.SUNDAY));
+        List<Match> fixtures = fixtures(club);
+        List<Cell> cells = new ArrayList<>();
+        for (LocalDate day = first; !day.isAfter(last); day = day.plusDays(1)) {
+            List<Entry> entries = new ArrayList<>();
+            for (Match m : fixtures) {
+                if (m.getMatchDateTime().toLocalDate().equals(day)) {
+                    entries.add(fixtureEntry(m, club, competitions, clubName));
+                }
+            }
+            if (club.getTraining() != null) {
+                for (SpecialTrainingWeek week : club.getTraining().getWeeks()) {
+                    if (week != null && week.covers(day)) {
+                        entries.add(new Entry(Kind.TRAINING, null, false, week.getWeek(), false, null, 0, 0));
+                    }
+                }
+            }
+            if (scheduled != null) {
+                for (Message message : scheduled) {
+                    if (isOfficial(message) && message.getScheduledDate().toLocalDate().equals(day)) {
+                        entries.add(new Entry(Kind.MESSAGE, null, false, message.getTitle(), false, null, 0, 0));
+                    }
+                }
+            }
+            cells.add(new Cell(day, YearMonth.from(day).equals(month), day.equals(today), entries));
+        }
+        return cells;
+    }
+
+    private static boolean isOfficial(Message m) {
+        return m != null && m.getScheduledDate() != null
+                && (m.getCategory() == MessageCategory.AUTHORITY || m.getSender() != null
+                        || (m.getMessageType() != null && m.getMessageType().toUpperCase(Locale.ROOT).contains("AGM")));
+    }
+
+    private static List<Match> fixtures(Club club) {
+        List<Match> found = new ArrayList<>();
+        for (List<Match> list : Arrays.asList(club.getPlayedMatches(), club.getScheduledMatches(),
+                club.getProposedMatches())) {
+            if (list == null) {
+                continue;
+            }
+            for (Match m : list) {
+                if (m != null && m.getMatchDateTime() != null && FriendlyArranger.isClubFixture(club, m)
+                        && !found.contains(m)) {
+                    found.add(m);
+                }
+            }
+        }
+        return found;
+    }
+
+    private static Entry fixtureEntry(Match m, Club club, List<Competition> competitions,
+            Function<Long, String> clubName) {
+        boolean home = club.getId().equals(m.getHomeClubId());
+        boolean away = club.getId().equals(m.getAwayClubId());
+        Long opponentId = home ? m.getAwayClubId() : away ? m.getHomeClubId() : null;
+        String opponent = opponentId != null ? clubName.apply(opponentId) : null;
+        boolean played = Boolean.TRUE.equals(m.getIsPlayed());
+        int own = 0;
+        int other = 0;
+        Outcome outcome = null;
+        if (played) {
+            own = value(home ? m.getHomeGoals() : m.getAwayGoals());
+            other = value(home ? m.getAwayGoals() : m.getHomeGoals());
+            outcome = own > other ? Outcome.WIN : own < other ? Outcome.LOSS : Outcome.DRAW;
+        }
+        return new Entry(kindOf(m, competitions), m, home, opponent, played, outcome, own, other);
+    }
+
+    private static int value(Integer goals) {
+        return goals != null ? goals : 0;
+    }
+
+    static Kind kindOf(Match m, List<Competition> competitions) {
+        Integer type = m.getMatchType();
+        if (type != null && type == Match.LEAGUE_MATCH) {
+            return Kind.LEAGUE;
+        }
+        if (type != null && type == Match.CUP_MATCH) {
+            for (Competition c : competitions) {
+                if (c != null && c.getId() != null && c.getId().equals(m.getCompetitionId())
+                        && c.getName() != null && c.getName().toLowerCase(Locale.ROOT).contains("county")) {
+                    return Kind.COUNTY_CUP;
+                }
+            }
+            return Kind.FA_CUP;
+        }
+        return Kind.FRIENDLY;
+    }
+}
