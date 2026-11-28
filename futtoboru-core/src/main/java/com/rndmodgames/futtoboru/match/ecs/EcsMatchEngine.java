@@ -11,6 +11,7 @@ import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.AiSetup;
 import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamTalk;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodySpawner;
@@ -130,6 +131,9 @@ public final class EcsMatchEngine {
         private double halfTimeMass;
         private final List<MatchCommand> commands = new ArrayList<>();
         private final List<MatchCommand> queued = new ArrayList<>();
+        /** F-16: these sides' AI talks are given by the engine itself at the break (headless AI matches). */
+        private final java.util.Set<Team> autoTalks = java.util.EnumSet.noneOf(Team.class);
+        private boolean talked;
         /** F-12b: ball-control time, corners and free kicks, counted every tick played (watched or not). */
         private final com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally;
 
@@ -166,6 +170,30 @@ public final class EcsMatchEngine {
             MatchCommand c = new MatchCommand(done, side, kind, arg);
             command(c);
             return c;
+        }
+
+        /** F-16: the engine gives these sides' half-time talks by {@link TeamTalk#aiChoice} (headless matches). */
+        public void autoTalks(Team... sides) {
+            autoTalks.addAll(java.util.Arrays.asList(sides));
+        }
+
+        /** True once the break has come (second half). */
+        public boolean inSecondHalf() {
+            return s.play().half == 2;
+        }
+
+        /**
+         * F-16 (D31): the talk an AI side gives at the break, chosen from the score and the two sheets' strength and
+         * ordered now, so it is logged and replays. Nothing for NONE.
+         */
+        public void aiTalk(Team side) {
+            int diff = side == Team.HOME ? homeGoals() - awayGoals() : awayGoals() - homeGoals();
+            double mine = TeamTalk.strength((side == Team.HOME ? input.home() : input.away()).sheet());
+            double theirs = TeamTalk.strength((side == Team.HOME ? input.away() : input.home()).sheet());
+            TeamTalk talk = TeamTalk.aiChoice(diff, mine - theirs);
+            if (talk != TeamTalk.NONE) {
+                order(side, MatchCommand.Kind.TALK, talk.ordinal());
+            }
         }
 
         /** Every order given so far, in the order given: what the recorded result keeps. */
@@ -233,6 +261,12 @@ public final class EcsMatchEngine {
             s.events().afterTick();
             tally.afterTick();
             done++;
+            if (!autoTalks.isEmpty() && !talked && s.play().half == 2) {
+                talked = true;
+                for (Team t : autoTalks) {
+                    aiTalk(t);
+                }
+            }
             if (done == halfTicks) {
                 halfTimeMass = s.ball().massKg;
             }

@@ -28,6 +28,7 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchFixture;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
 import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamTalk;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
@@ -185,6 +186,9 @@ public final class MatchWatchView {
                         : LanguageModLoader.getValue(p.getPosition().labelKey());
             }
         });
+        if (!session.readOnly()) { // F-16 (D31): the other club's manager gives his own half-time talk
+            live.autoTalks(managerSide == Team.HOME ? Team.AWAY : Team.HOME);
+        }
         if (session.readOnly()) { // F-07: a match shown again keeps its saved orders; none can be given
             for (VisTextButton b : ordersButtons) {
                 b.setDisabled(true);
@@ -675,6 +679,9 @@ public final class MatchWatchView {
                 awayClub.getName(), year, "ticker.ink", "ticker.ink.soft")).row();
         statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).padTop(UiTheme.space("xs"))
                 .padBottom(UiTheme.space("xs")).row();
+        if (!fullTime && !session.readOnly()) {
+            statsPanel.add(teamTalks()).growX().padBottom(UiTheme.space("xs")).row();
+        }
         VisTextButton go = new VisTextButton(LanguageModLoader.getValue(fullTime ? "watch_continue" : "watch_second_half"));
         go.addListener(new ChangeListener() {
             @Override
@@ -689,6 +696,52 @@ public final class MatchWatchView {
         statsPanel.setVisible(true);
         statsPanel.pack();
         Log.info(Log.UI_MATCH, "MatchWatchView", (fullTime ? "full time" : "half time") + " stats shown");
+    }
+
+    /** F-16: the half-time team talk, one choice (default: say nothing); it bites from the second half. */
+    private VisTable teamTalks() {
+        VisTable t = new VisTable(true);
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_talk"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        t.add(title).colspan(3).left().row();
+        VisLabel note = new VisLabel(LanguageModLoader.getValue("watch_talk_none_note"));
+        note.setWrap(true);
+        note.setColor(UiTheme.color("ticker.ink.soft"));
+        ButtonGroup<VisTextButton> group = new ButtonGroup<>();
+        TeamTalk[] talks = { TeamTalk.PRAISE, TeamTalk.DEMAND_MORE, TeamTalk.CALM, TeamTalk.ROUSE, TeamTalk.NONE };
+        int n = 0;
+        for (TeamTalk talk : talks) {
+            String key = "watch_talk_" + talk.name().toLowerCase();
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(key), UiTheme.style("button.toggle"));
+            b.setProgrammaticChangeEvents(false);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (b.isChecked()) {
+                        giveTalk(talk);
+                        note.setText(LanguageModLoader.getValue(key + "_note"));
+                    }
+                }
+            });
+            group.add(b);
+            t.add(b).growX();
+            if (++n % 3 == 0) {
+                t.row();
+            }
+        }
+        group.getButtons().get(talks.length - 1).setChecked(true);
+        t.row();
+        t.add(note).colspan(3).growX().width(UiTheme.size("ticker.w"));
+        return t;
+    }
+
+    /** The manager's talk now (the break); logged on the match as a TALK order, effective from the second half. */
+    void giveTalk(TeamTalk talk) {
+        if (live.finished() || session.readOnly()) {
+            return;
+        }
+        live.order(managerSide, MatchCommand.Kind.TALK, talk.ordinal());
+        Log.info(Log.UI_MATCH, "MatchWatchView", "team talk " + talk);
     }
 
     private void closeStats() {

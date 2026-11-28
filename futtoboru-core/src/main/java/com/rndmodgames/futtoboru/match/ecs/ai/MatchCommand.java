@@ -12,11 +12,11 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * play the same match; an unwatched match has none. The change is held by the side's {@link TeamTacticsComponent} and
  * takes effect at the next dead ball (a restart, half-time).
  *
- * @param arg ordinal of the {@link Shape}, {@link TeamStyle} or {@link TeamInstruction} chosen
+ * @param arg ordinal of the {@link Shape}, {@link TeamStyle} or {@link TeamInstruction} or {@link TeamTalk} chosen
  */
 public record MatchCommand(long tick, Team side, Kind kind, int arg) {
 
-    public enum Kind { SHAPE, STYLE, INSTRUCTION }
+    public enum Kind { SHAPE, STYLE, INSTRUCTION, TALK }
 
     public MatchCommand {
         if (tick < 0 || side == null || kind == null || arg < 0) {
@@ -26,6 +26,7 @@ public record MatchCommand(long tick, Team side, Kind kind, int arg) {
             case SHAPE -> Shape.values().length;
             case STYLE -> TeamStyle.values().length;
             case INSTRUCTION -> TeamInstruction.values().length;
+            case TALK -> TeamTalk.values().length;
         };
         if (arg >= max) {
             throw new IllegalArgumentException(kind + " has no choice " + arg);
@@ -42,6 +43,11 @@ public record MatchCommand(long tick, Team side, Kind kind, int arg) {
 
     public static MatchCommand instruction(long tick, Team side, TeamInstruction instruction) {
         return new MatchCommand(tick, side, Kind.INSTRUCTION, instruction.ordinal());
+    }
+
+    /** F-16: the half-time team talk; takes hold at the first dead ball of the second half. */
+    public static MatchCommand talk(long tick, Team side, TeamTalk talk) {
+        return new MatchCommand(tick, side, Kind.TALK, talk.ordinal());
     }
 
     /** Compact saved form: {@code tick:side:kind:arg}, commands joined by {@code ;}. */
