@@ -354,7 +354,7 @@ public class MatchPreviewScreenTable extends VisTable {
     }
 
     /** Colour of the club's shirt: the most frequent colour of its kit sheet; the neutral theme grey when none. */
-    private static Color kitColour(Club club, LocalDate date) {
+    public static Color kitColour(Club club, LocalDate date) {
         String path = MatchPreviewData.kitPath(club, date);
         if (path != null && Gdx.files != null) {
             Color cached = KIT_COLOURS.get(path);
