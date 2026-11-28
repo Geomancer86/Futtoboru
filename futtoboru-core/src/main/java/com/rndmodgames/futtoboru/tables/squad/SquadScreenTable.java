@@ -117,21 +117,15 @@ public class SquadScreenTable extends VisTable{
         VisLabel playersAtClubLabel = new VisLabel(LanguageModLoader.getValue("players_at_club"));
         VisLabel averageAgeLabel = new VisLabel(LanguageModLoader.getValue("average_player_age"));
         
-        // Name
-        this.add(nameLabel);
-        this.add(clubNameValueLabel);
+        // U-20: the summary as one compact row of label: value pairs on the left (it was a two-column grid
+        // whose value column the wide players list pushed out of sight)
+        VisTable summary = new VisTable();
+        summaryPair(summary, nameLabel, clubNameValueLabel);
+        summaryPair(summary, playersAtClubLabel, playersCountValueLabel);
+        summaryPair(summary, averageAgeLabel, averagePlayerAgeValueLabel);
+        this.add(summary).left().padBottom(UiTheme.space("xs"));
         this.row();
-        
-        // Players at Club Count
-        this.add(playersAtClubLabel);
-        this.add(playersCountValueLabel);
-        this.row();
-        
-        // Average Players Age
-        this.add(averageAgeLabel);
-        this.add(averagePlayerAgeValueLabel);
-        this.row();
-        
+
         // G-01: Players | Team Sheet
         ButtonGroup<VisTextButton> tabs = new ButtonGroup<>(playersTab, teamSheetTab);
         tabs.setMinCheckCount(1);
@@ -148,7 +142,7 @@ public class SquadScreenTable extends VisTable{
         VisTable tabRow = new VisTable(true);
         tabRow.add(playersTab);
         tabRow.add(teamSheetTab);
-        this.add(tabRow).colspan(2).left();
+        this.add(tabRow).left();
         this.row();
         teamSheetScrollPane.setFadeScrollBars(false);
         teamSheetScrollPane.setScrollingDisabled(false, false);
@@ -167,9 +161,17 @@ public class SquadScreenTable extends VisTable{
         tabRow.add(retainedListButton);
 
         // Players List Component (wrapped in scroll pane for horizontal scrolling)
-        this.addSeparator().colspan(2);
+        this.addSeparator();
         this.row();
-        contentCell = this.add((Actor) playersScrollPane).colspan(2).grow().fill();
+        contentCell = this.add((Actor) playersScrollPane).grow().fill();
+    }
+
+    /** a dim "Label:" and its value, the pairs spaced apart in one row */
+    private static void summaryPair(VisTable summary, VisLabel label, VisLabel value) {
+        label.setText(LanguageModLoader.format("label_with_colon", label.getText().toString()));
+        label.setColor(UiTheme.color("text.secondary"));
+        summary.add(label).left().padRight(UiTheme.space("xs"));
+        summary.add(value).left().padRight(UiTheme.space("lg"));
     }
 
     /** G-01: shows the team sheet tab. */

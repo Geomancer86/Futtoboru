@@ -123,55 +123,56 @@ public class PlayersListTable extends VisTable {
          * Header Row with Sortable Columns
          */
         this.row();
-        this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_name"), "name")).width(UiTheme.size("table.squad.name"));
+        this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_name"), "name")).left().width(UiTheme.size("table.squad.name"));
         this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_age"), "age")).width(UiTheme.size("table.squad.age"));
-        this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_country"), "country")).width(UiTheme.size("table.squad.country"));
-        this.add(new VisLabel(LanguageModLoader.getValue("squad_col_fan"))).width(UiTheme.size("table.squad.fan")); // G-10
+        this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_country"), "country")).left().width(UiTheme.size("table.squad.country"));
+        // U-20: injury then fans, the order of the cells in the rows (the headers were swapped)
         this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_injury"), "injury")).width(UiTheme.size("table.squad.injury"));
+        this.add(new VisLabel(LanguageModLoader.getValue("squad_col_fan"))).width(UiTheme.size("table.squad.fan")); // G-10
         
         // Physical attribute columns
         if (showAcceleration) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_acceleration"), "acceleration")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_acceleration", "acceleration");
         }
         if (showSpeed) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_speed"), "speed")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_speed", "speed");
         }
         if (showStrength) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_strength"), "strength")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_strength", "strength");
         }
         if (showStamina) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_stamina"), "stamina")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_stamina", "stamina");
         }
         if (showJumping) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_jumping"), "jumping")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_jumping", "jumping");
         }
         
         // Technical attribute columns
         if (showPassing) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_passing"), "passing")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_passing", "passing");
         }
         if (showLongShots) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_long_shots"), "longShots")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_long_shots", "longShots");
         }
         if (showHeading) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_heading"), "heading")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_heading", "heading");
         }
         if (showTackling) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_tackling"), "tackling")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_tackling", "tackling");
         }
         if (showMarking) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_marking"), "marking")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_marking", "marking");
         }
         
         // Mental attribute columns
         if (showDetermination) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_determination"), "determination")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_determination", "determination");
         }
         if (showPositioning) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_positioning"), "positioning")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_positioning", "positioning");
         }
         if (showTeamwork) {
-            this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_teamwork"), "teamwork")).width(UiTheme.size("table.squad.attr"));
+            addAttributeHeader("squad_col_teamwork", "teamwork");
         }
         
         // Add separator with correct column span
@@ -365,7 +366,7 @@ public class PlayersListTable extends VisTable {
             case "jumping":
                 comparator = Comparator.comparing(p -> p.getJumping() != null ? p.getJumping() : 0.0f);
                 break;
-            case "longshots":
+            case "longShots": // U-20: the header's column name (sorting by it did nothing)
                 comparator = Comparator.comparing(p -> p.getLongShots() != null ? p.getLongShots() : 0.0f);
                 break;
             case "heading":
@@ -426,6 +427,7 @@ public class PlayersListTable extends VisTable {
 
     private int getColumnCount() {
         int count = 5; // Name, Age, Country, Fans (G-10), Injury (always shown)
+        int fixed = count;
         
         // Physical
         if (showAcceleration) count++;
@@ -445,39 +447,44 @@ public class PlayersListTable extends VisTable {
         if (showDetermination) count++;
         if (showPositioning) count++;
         if (showTeamwork) count++;
-        
-        return count;
+
+        // U-20: an attribute is two columns, its value and its change
+        return fixed + (count - fixed) * 2;
     }
     
     /**
-     * Add an attribute cell with value and change indicator
+     * U-20: an attribute header over two columns: the sortable name over the value (numbers and their header are set
+     * right by the in-game dress) and an empty header over the change.
+     */
+    private void addAttributeHeader(String key, String columnName) {
+        this.add(createSortableHeader(LanguageModLoader.getValue(key), columnName))
+                .minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
+        this.add(new VisLabel(""));
+    }
+
+    /**
+     * Add an attribute cell with value and change indicator. U-20: two cells, the value in the body font and the
+     * change beside it smaller and coloured ("+1.5" up, "-2.0" down, nothing when it did not move), so a wide change no
+     * longer runs into the next column.
      */
     private void addAttributeCell(Player player, String attributeName, Float value) {
         String valueText = value != null ? GameFormat.decimal(value, 1) : LanguageModLoader.getValue("not_available");
-        
+
         // Get change indicator
         String changeText = "";
         if (changeCalculator != null && value != null) {
-            AttributeChangeCalculator.AttributeChangeResult result = 
+            AttributeChangeCalculator.AttributeChangeResult result =
                 changeCalculator.calculateAttributeChange(player, attributeName);
-            if (result != null && !result.getDisplayText().isEmpty() && 
+            if (result != null && !result.getDisplayText().isEmpty() &&
                 !result.getDisplayText().equals("No historical data")) {
-                changeText = " " + result.getDisplayText();
+                changeText = result.getDisplayText();
             }
         }
-        
-        VisLabel label = new VisLabel(valueText + changeText);
-        
-        // Color coding based on change
-        if (changeText.contains("[+")) { // U-12: the font has no arrows; the sign and the colour say it
-            label.setColor(UiTheme.color("trend.up")); // Green for improvement
-        } else if (changeText.contains("[-")) {
-            label.setColor(UiTheme.color("trend.down")); // Red for decline
-        }
-        
-        this.add(label).width(UiTheme.size("table.squad.attr"));
+
+        this.add(new VisLabel(valueText)).minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
+        this.add(com.rndmodgames.futtoboru.tables.player.Cards.changeLabel(changeText)).left();
     }
-    
+
     public List<Player> getCurrentPlayers() {
         return currentPlayers;
     }

@@ -96,9 +96,13 @@ public final class UiTheme {
         current = parse(themeJson.readString("UTF-8"), skinJson.readString("UTF-8"));
     }
 
-    /** Installs an already parsed theme (tests). */
+    /**
+     * Installs an already parsed theme (tests). Also clears the colour override (U-20h), so an override installed
+     * by an earlier game boot or test does not leak into this theme; the game sets its override after loading.
+     */
     public static void install(UiTheme theme) {
         current = theme;
+        colorOverride = null;
     }
 
     public static boolean isLoaded() {

@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -77,7 +78,7 @@ public class TrainingScreenTable extends VisTable {
         VisLabel header = new VisLabel(LanguageModLoader.format("training_title", club.getName()));
         header.setFontScale(UiTheme.fontScale("heading"));
         header.setColor(UiTheme.color("text.heading"));
-        body.add(header).colspan(4).left().pad(UiTheme.space("sm"));
+        body.add(header).colspan(4).left().padBottom(UiTheme.space("xs"));
         body.row();
         body.addSeparator().colspan(4).pad(UiTheme.space("xs"));
         body.row();
@@ -116,7 +117,7 @@ public class TrainingScreenTable extends VisTable {
         List<String> days = Training.planDays(club, year, rules);
         List<VisSelectBox<String>> boxes = new ArrayList<>();
         for (int d = 0; d < ClubTraining.DAYS; d++) {
-            body.add(new VisLabel(text(DAY_KEYS[d]))).left().minWidth(UiTheme.size("col.wide"));
+            body.add(Cards.dim(text(DAY_KEYS[d]))).left().minWidth(UiTheme.size("col.wide"));
             VisSelectBox<String> box = new VisSelectBox<>();
             box.setItems(labels);
             box.setSelectedIndex(Math.max(0, indexOf(activities, days.get(d))));
@@ -124,7 +125,7 @@ public class TrainingScreenTable extends VisTable {
             body.add(box).colspan(3).left();
             body.row();
         }
-        body.add(new VisLabel(text("training_day_sun"))).left().minWidth(UiTheme.size("col.wide"));
+        body.add(Cards.dim(text("training_day_sun"))).left().minWidth(UiTheme.size("col.wide"));
         body.add(new VisLabel(text("training_activity_rest"))).colspan(3).left();
         body.row();
 
@@ -138,7 +139,7 @@ public class TrainingScreenTable extends VisTable {
                 chosen = i;
             }
         }
-        body.add(new VisLabel(text("training_intensity"))).left().minWidth(UiTheme.size("col.wide"));
+        body.add(Cards.dim(text("training_intensity"))).left().minWidth(UiTheme.size("col.wide"));
         VisSelectBox<String> intensity = new VisSelectBox<>();
         intensity.setItems(levels);
         intensity.setSelectedIndex(chosen);
@@ -275,7 +276,7 @@ public class TrainingScreenTable extends VisTable {
     // ------------------------------------------------------------------------------------------------ layout
 
     private static void row(VisTable body, String label, String value) {
-        body.add(new VisLabel(label)).left().minWidth(UiTheme.size("col.wide"));
+        body.add(Cards.dim(label)).left().minWidth(UiTheme.size("col.wide"));
         body.add(new VisLabel(value)).colspan(3).left().expandX();
         body.row();
     }
@@ -292,6 +293,7 @@ public class TrainingScreenTable extends VisTable {
         body.row();
         VisLabel header = new VisLabel(title);
         header.setFontScale(UiTheme.fontScale("subheading"));
+        header.setColor(UiTheme.color("text.heading"));
         body.add(header).colspan(4).left();
         body.row();
     }
