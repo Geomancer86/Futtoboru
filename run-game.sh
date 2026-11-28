@@ -12,7 +12,8 @@ echo "========================================"
 echo "Futtoboru Game Launcher"
 echo "========================================"
 echo
-echo "Starting game..."
+echo "Log and crash reports: $HOME/Documents/RndModGames/Futtoboru/logs/futtoboru.log"
+echo "Starting game (use run-game-debug.sh to see the console output)..."
 echo
 
 # shellcheck disable=SC2086

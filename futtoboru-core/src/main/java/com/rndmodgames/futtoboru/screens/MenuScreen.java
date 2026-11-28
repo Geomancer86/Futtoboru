@@ -31,8 +31,10 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.ArchiveLine;
 import com.rndmodgames.futtoboru.history.HistoryFacts;
 import com.rndmodgames.futtoboru.system.BuildInfo;
+import com.rndmodgames.futtoboru.system.CrashReport;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.LogFile;
 import com.rndmodgames.futtoboru.system.save.SaveSlots;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
@@ -311,6 +313,17 @@ public class MenuScreen implements Screen {
             line.setWrap(true);
             from.add(line).width(UiTheme.size("menu.card.w")).row();
             column.add(from).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs")).row();
+        }
+
+        // L-01: a crash file from an earlier session is announced once
+        java.io.File crashFolder = LogFile.folder();
+        java.io.File crash = CrashReport.pending(crashFolder);
+        if (crash != null) {
+            Label crashLabel = new Label(LanguageModLoader.getValue("last_session_crashed").replace("{0}", crash.getAbsolutePath()),
+                    skin.smallDimStyle);
+            crashLabel.setWrap(true);
+            column.add(crashLabel).width(UiTheme.size("menu.card.w")).padTop(UiTheme.space("lg")).row();
+            CrashReport.markSeen(crashFolder, crash);
         }
 
         return column;

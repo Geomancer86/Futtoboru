@@ -73,6 +73,17 @@ class CandidatePoolsTests extends BaseTest {
         assertEquals(Integer.valueOf(1888), game.getCandidatePoolSeason());
     }
 
+    /** FIX-02: sheets key men by player id, scorers are recorded by person id, so a pool man must share both. */
+    @Test
+    void aCandidateSharesHisPersonsIdSoASheetAndAScorerNameTheSameMan() {
+        SaveGame game = build(1888L, 1888, START);
+        assertFalse(game.getCandidates().isEmpty());
+        for (Candidate c : game.getCandidates()) {
+            assertEquals(c.getPlayer().getPerson().getId(), c.getPlayer().getId(),
+                    c.getPlayer().getPerson().getLastname());
+        }
+    }
+
     @Test
     void realMenComeFirstWhenListedOldEnoughAndInNoSquad() {
         SaveGame game = build(1888L, 1888, START);

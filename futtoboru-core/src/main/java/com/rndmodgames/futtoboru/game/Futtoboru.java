@@ -38,6 +38,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.generators.PersonGenerator;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.system.CrashGuard;
+import com.rndmodgames.futtoboru.system.CrashReport;
 import com.rndmodgames.futtoboru.system.Log;
 
 /**
@@ -203,9 +205,49 @@ public class Futtoboru extends Game {
         return DatabaseLoader.getRandom();
     }
     
+    /** L-01: a crash of a frame shows the error screen instead of closing the window. The launcher turns it on; tests leave it off. */
+    public static boolean showErrorScreen;
+    private final CrashGuard crashGuard = new CrashGuard();
+
+    @Override
+    public void render() {
+        if (showErrorScreen) {
+            crashGuard.run(super::render, this::crashed);
+        } else {
+            super.render();
+        }
+    }
+
+    private void crashed(Throwable crash) {
+        setScreen(com.rndmodgames.futtoboru.screens.ErrorScreen.after(crash));
+    }
+
+    /** @return the context a crash report states: build, seed, game date, current in-game screen */
+    public CrashReport.Context crashContext() {
+        String version = "unknown";
+        String date = "no game";
+        String screen = "unknown";
+        try {
+            version = com.rndmodgames.futtoboru.system.BuildInfo.getBuildInfoString();
+        } catch (RuntimeException ignored) {
+            // keep unknown
+        }
+        try {
+            if (session.getGame() != null && session.getGame().getGameDate() != null) {
+                date = String.valueOf(session.getGame().getGameDate());
+            }
+            screen = String.valueOf(session.navigation().current());
+        } catch (RuntimeException ignored) {
+            // keep what was read
+        }
+        return new CrashReport.Context(version, String.valueOf(getSeed()), date, screen);
+    }
+
     // create
     @Override
     public void create() {
+
+        CrashReport.setContextSupplier(this::crashContext);
         
         // Game initialization logging
         Log.info(Log.SYSTEM_INIT, "========================================");
