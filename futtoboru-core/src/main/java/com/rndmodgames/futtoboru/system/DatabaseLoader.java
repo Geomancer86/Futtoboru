@@ -135,6 +135,9 @@ public class DatabaseLoader {
     /** True while {@link #reload} runs: the generators it calls look the database up and get it as it is so far. */
     private boolean loading;
 
+    /** True after {@link #bindGame} until the next build: the lookups hold a game's objects, not fresh data ones (T-06). */
+    private boolean bound;
+
     /**
      * RF-01: the game's database. The only static field of the class: the one place the engine, screens and tools
      * look the database up ({@link #getInstance()}); all data is instance state. It is created once and rebuilt in
@@ -213,6 +216,7 @@ public class DatabaseLoader {
     public void bindGame(List<Club> gameClubs, List<Person> gamePersons,
             List<Competition> gameCompetitions, Authority gameAuthority) {
         synchronized (DatabaseLoader.class) {
+            bound = true;
             for (Club club : gameClubs) {
                 Club byId = clubsById.get(club.getId());
                 final Club fresh = byId == null && club.getDataId() != null
@@ -293,6 +297,14 @@ public class DatabaseLoader {
     }
 
     /**
+     * True when a loaded game was bound into the lookups ({@link #bindGame}) since the last build; tests use it to
+     * give the next test class a fresh database (T-06).
+     */
+    public static synchronized boolean isBoundToGame() {
+        return current != null && current.bound;
+    }
+
+    /**
      * Used between some unit tests to avoid issues with missing data
      */
     public static synchronized void resetDatabaseLoaderInstance() {
@@ -309,6 +321,7 @@ public class DatabaseLoader {
         loading = true;
         try {
             build(data, rng);
+            bound = false;
         } finally {
             loading = false;
         }

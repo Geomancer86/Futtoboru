@@ -14,7 +14,6 @@ import java.util.List;
 import java.util.Set;
 import java.util.function.Predicate;
 
-import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -37,7 +36,6 @@ import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
-import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
@@ -54,15 +52,6 @@ class SigningsTests extends BaseTest {
     private static final LocalDateTime AUG = LocalDateTime.of(1888, 8, 1, 0, 0);
     private static final String[] CLUBS = { "preston-north-end", "bolton-wanderers", "everton", "aston-villa",
             "stoke" };
-
-    /**
-     * A save of a hand-built game binds the database's lookups to its five clubs (SaveLinks): rebuild it so a later
-     * test class in this JVM gets the shipped clubs again.
-     */
-    @AfterAll
-    static void freshDatabase() {
-        DatabaseLoader.rebuild();
-    }
 
     /** five clubs (the first the player's) and their pools on {@code day} */
     private static SaveGame world(long seed, LocalDateTime day) {
