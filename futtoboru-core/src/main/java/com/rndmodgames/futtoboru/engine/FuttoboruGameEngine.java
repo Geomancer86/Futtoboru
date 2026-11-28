@@ -173,6 +173,58 @@ public class FuttoboruGameEngine {
     }
     
     /**
+     * Q-02: what "Continue to next event" must not run past: unread, undeleted messages that are mandatory, urgent or
+     * a job offer, and answered job applications (anything but pending). Taken when a run starts.
+     */
+    public java.util.Set<Object> attentionSnapshot() {
+        java.util.Set<Object> keys = new java.util.HashSet<>();
+        SaveGame save = gameInstance.getCurrentGame();
+        if (save == null) {
+            return keys;
+        }
+        if (save.getAllMessages() != null) {
+            for (com.rndmodgames.futtoboru.data.Message m : save.getAllMessages()) {
+                if (m == null || Boolean.TRUE.equals(m.getIsRead()) || Boolean.TRUE.equals(m.getIsDeleted())) {
+                    continue;
+                }
+                if (Boolean.TRUE.equals(m.getIsMandatory())
+                        || m.getPriority() == com.rndmodgames.futtoboru.data.MessagePriority.URGENT
+                        || "JOB_OFFER".equals(m.getMessageType())) {
+                    keys.add(m);
+                }
+            }
+        }
+        if (gameInstance.getJobManager() != null && save.getOwner() != null) {
+            for (com.rndmodgames.futtoboru.data.jobs.JobApplication a : gameInstance.getJobManager().getPlayerApplications(save.getOwner())) {
+                if (a.getStatus() != com.rndmodgames.futtoboru.data.jobs.ApplicationStatus.PENDING) {
+                    keys.add("application:" + a.getId() + ":" + a.getStatus());
+                }
+            }
+        }
+        return keys;
+    }
+
+    /**
+     * Q-02: why "Continue to next event" must stop now, or null to go on: the next action is no longer Continue (a
+     * mandatory draw, or the player's match day) or something in {@link #attentionSnapshot()} is new since {@code baseline}.
+     */
+    public String autoAdvanceStopReason(java.util.Set<Object> baseline) {
+        int action = getNextGameAction();
+        if (action == DRAW_ACTION) {
+            return "draw";
+        }
+        if (action != CONTINUE_GAME_ACTION) {
+            return "match day";
+        }
+        for (Object key : attentionSnapshot()) {
+            if (!baseline.contains(key)) {
+                return "new important item";
+            }
+        }
+        return null;
+    }
+
+    /**
      * Check if the Game can CONTINUE or MATCH PREVIEW or DRAW
      * 
      * 1: CONTINUE GAME
