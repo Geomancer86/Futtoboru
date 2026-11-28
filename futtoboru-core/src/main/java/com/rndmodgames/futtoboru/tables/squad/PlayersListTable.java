@@ -203,7 +203,10 @@ public class PlayersListTable extends VisTable {
                     }
                 }
             });
-            this.add(playerDetailLink).width(UiTheme.size("table.squad.name"));
+            VisTable nameCell = new VisTable();
+            nameCell.add(thumbnail(player)).size(UiTheme.size("portrait.thumb.w"), UiTheme.size("portrait.thumb.h")).padRight(4);
+            nameCell.add(playerDetailLink).left().expandX();
+            this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
             
             // Age
             long yearsOld = ChronoUnit.YEARS.between(player.getPerson().getBirthDate(), game.getSession().getGame().getGameDate());
@@ -396,6 +399,20 @@ public class PlayersListTable extends VisTable {
     /**
      * Calculates the total number of columns currently displayed.
      */
+    /** F-10: the player's pixel portrait, tiny; an empty image when anything is missing. */
+    private com.badlogic.gdx.scenes.scene2d.ui.Image thumbnail(Player player) {
+        try {
+            com.rndmodgames.futtoboru.data.Person person = player.getPerson();
+            com.rndmodgames.futtoboru.data.Club club = person.getCurrentClubId() == null || game.getSession().getGame() == null ? null
+                    : game.getSession().getGame().getClubById(person.getCurrentClubId());
+            return com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(person.getId(), person.getDataId(),
+                    club == null ? null : club.getDataId(), 1);
+        } catch (RuntimeException e) {
+            Log.warn(Log.UI_CLUB, "PlayersListTable", "no portrait: " + e);
+            return new com.badlogic.gdx.scenes.scene2d.ui.Image();
+        }
+    }
+
     /** G-10: the tier of a player at his club as a small coloured number; empty when he has no data id. */
     private VisLabel fanMarker(Player player, com.rndmodgames.futtoboru.history.HistoryFacts facts) {
         com.rndmodgames.futtoboru.data.Person person = player.getPerson();
