@@ -15,7 +15,7 @@ import com.rndmodgames.futtoboru.menu.UnsavedProgress;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.save.SaveSlots;
-import com.rndmodgames.futtoboru.system.save.SaveSummary;
+import com.rndmodgames.futtoboru.system.save.SaveSlotsData;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -101,7 +101,7 @@ public class SaveGameDialog extends VisDialog {
         this.row();
         this.add(problemLabel).colspan(2).pad(UiTheme.space("xs"));
         this.row();
-        this.add(scrollPane).colspan(2).grow();
+        this.add(scrollPane).colspan(2).grow().height(UiTheme.size("save.list.height"));
         this.row();
         this.add(cancelButton);
         this.add(saveGameButton);
@@ -201,12 +201,14 @@ public class SaveGameDialog extends VisDialog {
         nameField.setText(saveGame != null && saveGame.getSaveName() != null ? saveGame.getSaveName() : defaultName());
 
         savesTable.clearChildren();
-        for (SaveSummary save : SaveLoadSystem.listSaves()) {
-            if (!save.isLoadable()) {
-                continue;
-            }
-            final String name = save.getName();
-            final VisTextButton pick = new VisTextButton(name);
+        java.util.List<SaveSlotsData.Slot> slots = SaveSlotsData.overwritable();
+        if (slots.isEmpty()) {
+            savesTable.add(new VisLabel(LanguageModLoader.getValue("no_saves"), UiTheme.color("text.muted")))
+                    .pad(UiTheme.space("lg"));
+        }
+        for (SaveSlotsData.Slot slot : slots) {
+            final String name = slot.summary().getName();
+            final VisTextButton pick = new VisTextButton(LanguageModLoader.getValue("overwrite"));
             pick.addCaptureListener(new InputListener() {
                 @Override
                 public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
@@ -220,8 +222,9 @@ public class SaveGameDialog extends VisDialog {
                 }
             });
             savesTable.row();
-            savesTable.add(pick).pad(UiTheme.space("xs")).growX();
-            savesTable.add(new VisLabel(LoadGameDialog.describe(save))).pad(UiTheme.space("xs"));
+            savesTable.add(SaveSlotRow.info(slot)).pad(UiTheme.space("xs")).growX()
+                    .minWidth(UiTheme.size("save.slot.width"));
+            savesTable.add(pick).pad(UiTheme.space("xs"));
         }
         updateSaveButton();
     }
