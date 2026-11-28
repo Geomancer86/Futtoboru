@@ -250,4 +250,23 @@ public final class Shortlists {
         club.setSeasonExpenditure(club.getSeasonExpenditure().add(cost));
         club.setMonthExpenditure(club.getMonthExpenditure().add(cost));
     }
+
+    /**
+     * S-02: books a one-off income (retaining fees repaid) once: onto the balance, into the season's and month's
+     * income, and as a {@link #ONE_OFF} record in the expense history ({@code otherIncome}), so the books explain it.
+     */
+    public static void receive(Club club, int pence, LocalDateTime now) {
+        if (club == null || pence <= 0) {
+            return;
+        }
+        BigDecimal money = pounds(pence);
+        ClubExpenses e = new ClubExpenses(club.getId(), now, now, ONE_OFF);
+        e.setOtherIncome(money);
+        e.calculateTotal();
+        club.addExpense(e);
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        club.setClubBalance(balance.add(money));
+        club.setSeasonIncome(club.getSeasonIncome().add(money));
+        club.setMonthIncome(club.getMonthIncome().add(money));
+    }
 }

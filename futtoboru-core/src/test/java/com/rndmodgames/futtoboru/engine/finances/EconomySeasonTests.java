@@ -186,6 +186,8 @@ class EconomySeasonTests extends BaseTest {
         BigDecimal subscriptions = BigDecimal.ZERO;
         BigDecimal prizes = BigDecimal.ZERO;
         BigDecimal weekTotals = BigDecimal.ZERO;
+        /** S-02: one-off income (retaining fees repaid, R-07) */
+        BigDecimal otherIncome = BigDecimal.ZERO;
         Map<String, BigDecimal> expense = new LinkedHashMap<>();
 
         BigDecimal change() {
@@ -193,7 +195,7 @@ class EconomySeasonTests extends BaseTest {
         }
 
         BigDecimal income() {
-            return gates.add(subscriptions).add(prizes);
+            return gates.add(subscriptions).add(prizes).add(otherIncome);
         }
 
         BigDecimal expenses() {
@@ -325,6 +327,7 @@ class EconomySeasonTests extends BaseTest {
                 for (ClubExpenses w : weeks.subList(expensesAtStart.get(c.getId()), weeks.size())) {
                     r.weekTotals = r.weekTotals.add(w.getTotalExpenses());
                     r.subscriptions = r.subscriptions.add(w.getSubscriptions());
+                    r.otherIncome = r.otherIncome.add(w.getOtherIncome());
                     add(r, "player wages", w.getPlayerWages());
                     add(r, "staff wages", w.getStaffWages());
                     add(r, "ground upkeep", w.getStadiumMaintenance().add(w.getPitchMaintenance()));

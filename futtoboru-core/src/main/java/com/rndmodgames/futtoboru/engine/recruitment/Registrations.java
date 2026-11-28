@@ -150,7 +150,7 @@ public final class Registrations {
     public static Registration register(SaveGame game, Club club, Player p, boolean professional, Long fromClub,
             LocalDateTime now) {
         LocalDate day = now.toLocalDate();
-        int season = ContractCalendar.seasonOf(day);
+        int season = CandidatePools.poolSeason(game, day);
         Registration r = new Registration(p.getId(), club.getId(), season, now);
         r.setProfessional(professional);
         int days = 0;
