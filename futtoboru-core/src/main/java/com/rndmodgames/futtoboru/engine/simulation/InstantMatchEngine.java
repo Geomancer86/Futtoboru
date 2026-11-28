@@ -24,18 +24,23 @@ import com.rndmodgames.futtoboru.engine.training.Training;
  * - home side x 1.15 (not at a neutral ground, P2-14)
  * - each side x a random 0.7..1.3, x its hurt factor (G-02: men hurt in the match), x its condition factor (G-09:
  *   {@link Training#sideFactor}, a few per cent either way)
- * - goals from a base distribution (30 % 0, 30 % 1, 25 % 2, 10 % 3, 5 % 4-5), each side's attack against the other's
- *   defence, shifted by the strength ratio, cap 5
+ * - goals Poisson-distributed (CAL-00), the mean from each side's attack against the other's defence, cap 9
  * - each goal's scorer is one of the eleven, weighted by place and finishing ({@link TeamStrength#pickScorer})
  *
  * @author Geomancer86
  */
 public final class InstantMatchEngine implements MatchEngine {
 
-    private static final double HOME_ADVANTAGE_MULTIPLIER = 1.15; // 15% home advantage
-    private static final double RANDOMNESS_MIN = 0.7;
-    private static final double RANDOMNESS_MAX = 1.3;
-    private static final int MAX_GOALS = 5; // Cap goals at 5 for v1.0
+    // CAL-00 (D36-3): calibrated against the E-20 bands of the real 1888-89 season (4.45 goals a game, home / draw /
+    // away 59 / 17 / 24) by MatchEngineCalibrationContractTest; change them only with that test's numbers.
+    private static final double HOME_ADVANTAGE_MULTIPLIER = 1.18;
+    private static final double RANDOMNESS_MIN = 0.8;
+    private static final double RANDOMNESS_MAX = 1.2;
+    /** Goals a side scores against a level opponent away from home. */
+    private static final double BASE_MEAN_GOALS = 2.1;
+    /** How hard the attack-against-defence share moves the mean (higher: the stronger side wins more). */
+    private static final double STRENGTH_EXPONENT = 3.0;
+    private static final int MAX_GOALS = 9;
 
     @Override
     public String id() {
@@ -127,38 +132,23 @@ public final class InstantMatchEngine implements MatchEngine {
         return MatchInjuries.effectiveMen(menOnField, injuries, rules) / menOnField;
     }
 
-    /** Goals for one side from the base distribution, shifted by its share of the combined strength. */
-    private static int generateScore(double teamStrength, double opponentStrength, RandomSource random) {
+    /**
+     * Goals for one side (CAL-00): a Poisson draw (one dice roll, inversion) whose mean is the calibrated base mean
+     * times the side's attack share of the two strengths (1 when level) to the strength exponent.
+     */
+    static int generateScore(double teamStrength, double opponentStrength, RandomSource random) {
         double totalStrength = teamStrength + opponentStrength;
-        double strengthRatio = totalStrength > 0 ? teamStrength / totalStrength : 0.5;
-
+        double share = totalStrength > 0 ? teamStrength / totalStrength : 0.5;
+        double mean = BASE_MEAN_GOALS * Math.pow(2 * share, STRENGTH_EXPONENT);
         double r = random.nextDouble();
-        int baseGoals;
-        if (r < 0.3) {
-            baseGoals = 0;
-        } else if (r < 0.6) {
-            baseGoals = 1;
-        } else if (r < 0.85) {
-            baseGoals = 2;
-        } else if (r < 0.95) {
-            baseGoals = 3;
-        } else {
-            baseGoals = 4 + random.nextInt(2);
+        double p = Math.exp(-mean);
+        double cumulative = p;
+        int goals = 0;
+        while (r > cumulative && goals < MAX_GOALS) {
+            goals++;
+            p *= mean / goals;
+            cumulative += p;
         }
-
-        if (strengthRatio > 0.6) {
-            baseGoals += 1;
-        } else if (strengthRatio > 0.55) {
-            if (random.nextDouble() < 0.5) {
-                baseGoals += 1;
-            }
-        } else if (strengthRatio < 0.4) {
-            baseGoals = Math.max(0, baseGoals - 1);
-        } else if (strengthRatio < 0.45) {
-            if (random.nextDouble() < 0.5) {
-                baseGoals = Math.max(0, baseGoals - 1);
-            }
-        }
-        return Math.min(MAX_GOALS, baseGoals);
+        return goals;
     }
 }
