@@ -336,7 +336,7 @@ public class LeagueDetailScreenTable extends VisTable {
     }
 
     /** The last results as W/D/L chips (same look as the Match Preview). */
-    private static VisTable formChips(List<Character> form) {
+    public static VisTable formChips(List<Character> form) {
         VisTable chips = new VisTable(true);
         for (Character r : form) {
             String token = r == 'W' ? "state.positive" : r == 'L' ? "state.negative" : "state.warning";

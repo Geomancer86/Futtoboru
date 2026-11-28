@@ -1,0 +1,172 @@
+package com.rndmodgames.futtoboru.tables.club;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.scenes.scene2d.InputEvent;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
+import com.kotcrab.vis.ui.VisUI;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.fans.FanMeter;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.history.HistoryFacts;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.competitions.LeagueDetailScreenTable;
+import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
+import com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.gfx.PortraitArt;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * F-18: the club's front page, the top of Club Detail: header (ground picture, name, founded/origin, ground, shirt,
+ * secretary), squad strip, latest results with the league position, and legends. Facts from {@link ClubDetailData}.
+ */
+public final class ClubFrontPage {
+
+    private ClubFrontPage() {
+    }
+
+    public static VisTable build(Club club, Futtoboru game, MainMenuManager menu) {
+        SaveGame save = game.getSession().getGame();
+        ClubDetailData data = ClubDetailData.of(club, p -> FanMeter.tierOf(p, club), save::getClubById,
+                id -> id == null ? null : save.getAllPersons().stream().filter(p -> p != null && id.equals(p.getId()))
+                        .findFirst().orElse(null),
+                game.getSession().database().getGameData());
+        VisTable page = new VisTable(true);
+        page.add(header(club, data, game, save)).left().row();
+        if (!data.strip.isEmpty()) {
+            page.add(heading(LanguageModLoader.getValue("club_front_squad"))).left().row();
+            page.add(strip(data, club, menu)).left().row();
+        }
+        page.add(heading(LanguageModLoader.getValue("club_front_results"))).left().row();
+        page.add(results(data)).left().row();
+        if (!data.legends.isEmpty()) {
+            page.add(heading(LanguageModLoader.getValue("club_front_legends"))).left().row();
+            page.add(legends(data)).left().row();
+        }
+        return page;
+    }
+
+    private static VisTable header(Club club, ClubDetailData data, Futtoboru game, SaveGame save) {
+        VisTable header = new VisTable(true);
+        header.add(game.getGroundArt().panel(club.getStadium(), UiTheme.size("art.ground.panel.w"),
+                UiTheme.size("art.ground.panel.h"))).top().left().padRight(UiTheme.space("md"));
+        VisTable info = new VisTable(true);
+        VisLabel name = new VisLabel(club.getName());
+        name.setFontScale(UiTheme.fontScale("heading"));
+        name.setColor(UiTheme.color("text.heading"));
+        info.add(name).left().colspan(2).row();
+        if (club.getYear() != null) {
+            line(info, "club_founded", club.getYear().toString());
+        }
+        HistoryFacts facts = new HistoryFacts(game.getSession().database().getGameData(),
+                HistoryFacts.dataLanguage(LanguageModLoader.getCurrentLanguage().getId()));
+        String origin = club.getDataId() == null ? null : facts.club(club.getDataId()).origin;
+        if (origin != null) {
+            line(info, "history_origin", LanguageModLoader.getValue(HistoryFacts.originKey(origin)));
+        }
+        if (club.getStadium() != null) {
+            String ground = club.getStadium().getName() == null ? "" : club.getStadium().getName();
+            if (club.getStadium().getCapacity() != null) {
+                ground += " (" + GameFormat.integer(club.getStadium().getCapacity()) + ")";
+            }
+            line(info, "club_stadium", ground);
+        }
+        info.add(new VisLabel(LanguageModLoader.getValue("club_front_kit"))).left();
+        LocalDate today = save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
+        Color shirt = MatchPreviewScreenTable.kitColour(club, today);
+        info.add(new Image(VisUI.getSkin().newDrawable("white", shirt))).size(UiTheme.size("preview.chip")).left().row();
+        if (data.secretary != null) {
+            line(info, "club_secretary", data.secretary);
+        }
+        if (data.position > 0) {
+            VisLabel pos = new VisLabel(LanguageModLoader.format("club_front_position", data.position, data.leagueSize));
+            pos.setColor(UiTheme.color("text.secondary"));
+            info.add(pos).left().colspan(2).row();
+        }
+        header.add(info).top().left();
+        return header;
+    }
+
+    private static void line(VisTable t, String labelKey, String value) {
+        VisLabel k = new VisLabel(LanguageModLoader.getValue(labelKey));
+        k.setColor(UiTheme.color("text.secondary"));
+        t.add(k).left();
+        t.add(new VisLabel(value)).left().row();
+    }
+
+    private static VisTable strip(ClubDetailData data, Club club, MainMenuManager menu) {
+        VisTable strip = new VisTable(true);
+        for (Player p : data.strip) {
+            Person person = p.getPerson();
+            VisTable cell = new VisTable();
+            cell.add(PortraitArt.image(person.getId(), person.getDataId(), club.getDataId(), 2)).row();
+            VisLabel last = new VisLabel(person.getLastname() == null ? "" : person.getLastname());
+            last.setFontScale(UiTheme.fontScale("small"));
+            cell.add(last).row();
+            cell.addListener(new ClickListener() {
+                @Override
+                public void clicked(InputEvent event, float x, float y) {
+                    Log.info(Log.UI_CLUB, "ClubFrontPage", "Open player " + p.getId());
+                    if (menu != null) {
+                        menu.setSelectedPlayer(p);
+                        menu.setActiveMainScreen(GameScreenId.PLAYER_DETAIL);
+                    }
+                }
+            });
+            strip.add(cell).top();
+        }
+        return strip;
+    }
+
+    private static VisTable results(ClubDetailData data) {
+        VisTable t = new VisTable(true);
+        if (data.results.isEmpty()) {
+            VisLabel none = new VisLabel(LanguageModLoader.getValue("club_front_no_results"));
+            none.setColor(UiTheme.color("text.muted"));
+            t.add(none).left();
+            return t;
+        }
+        List<Character> form = new ArrayList<>();
+        for (ClubDetailData.Result r : data.results) {
+            form.add(r.outcome());
+        }
+        t.add(LeagueDetailScreenTable.formChips(form)).left().row();
+        for (ClubDetailData.Result r : data.results) {
+            t.add(new VisLabel(r.opponent() + "  " + r.goalsFor() + "-" + r.goalsAgainst())).left().row();
+        }
+        return t;
+    }
+
+    private static VisTable legends(ClubDetailData data) {
+        VisTable t = new VisTable(true);
+        for (ClubDetailData.Legend l : data.legends) {
+            VisLabel tier = new VisLabel(LanguageModLoader.getValue(HistoryFacts.tierKey(l.tier())));
+            tier.setColor(UiTheme.color(PlayerDetailScreenTable.fanTierColor(l.tier())));
+            t.add(tier).left().width(UiTheme.size("col.long"));
+            String text = l.nickname() == null ? l.name()
+                    : LanguageModLoader.format("history_nickname_line", l.name(), l.nickname());
+            t.add(new VisLabel(text)).left().row();
+        }
+        return t;
+    }
+
+    private static VisLabel heading(String text) {
+        VisLabel label = new VisLabel(text);
+        label.setFontScale(UiTheme.fontScale("subheading"));
+        label.setColor(UiTheme.color("text.heading"));
+        return label;
+    }
+}
