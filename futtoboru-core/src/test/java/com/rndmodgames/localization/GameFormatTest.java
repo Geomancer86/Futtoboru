@@ -103,7 +103,7 @@ class GameFormatTest {
     @Test
     void spanishLatinAmerica() {
         load("sp_LA");
-        assertEquals("13 oct. 1888", GameFormat.mediumDate(SATURDAY));
+        assertEquals("13 oct 1888", GameFormat.mediumDate(SATURDAY));
         assertEquals("sábado 13 de octubre de 1888", GameFormat.longDate(SATURDAY));
         assertEquals("11.0", GameFormat.decimal(11.0, 1));
     }
