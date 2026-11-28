@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.body;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
@@ -56,8 +58,8 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
 
     /** The bodies this system moves: body, athlete, kit, injury and command. */
     public static Family family() {
-        return Family.all(BodyComponent.class, AthleteComponent.class, KitComponent.class, InjuryComponent.class,
-                MoveCommand.class).get();
+        return Families.all(BodyComponent.class, AthleteComponent.class, KitComponent.class, InjuryComponent.class,
+                MoveCommand.class);
     }
 
     @Override

@@ -4,7 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 import com.badlogic.ashley.core.Entity;
-import com.badlogic.ashley.core.Family;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
@@ -101,7 +100,7 @@ public final class EcsMatchEngine {
             live.tick();
         }
         if (atFullTime != null) {
-            synchronized (ASHLEY_STATICS) {
+            synchronized (Families.LOCK) {
                 atFullTime.accept(live.world());
             }
         }
@@ -115,7 +114,7 @@ public final class EcsMatchEngine {
      */
     public Live start(EcsMatchInput input, RandomSource rng) {
         Setup s;
-        synchronized (ASHLEY_STATICS) {
+        synchronized (Families.LOCK) {
             s = setUp(input, rng);
         }
         return new Live(s, input, rng);
@@ -228,7 +227,7 @@ public final class EcsMatchEngine {
         }
 
         private void give(MatchCommand c) {
-            for (Entity e : s.world().engine().getEntitiesFor(Family.all(TeamTacticsComponent.class).get())) {
+            for (Entity e : s.world().engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
                 TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
                 if (tc.team == c.side()) {
                     tc.order(c);
@@ -322,14 +321,6 @@ public final class EcsMatchEngine {
         }
     }
 
-    /**
-     * Ashley keeps its {@code Family} builder and component-type registry in unsynchronized statics, so building a world
-     * (systems, entities, family lookups) on two threads at once can hand a system the wrong family. Matches played on
-     * a thread pool (E-19, the E-20 calibration harness) build their worlds under this lock; ticking only reads those
-     * statics once every component type is registered, which the world's setup does.
-     */
-    private static final Object ASHLEY_STATICS = new Object();
-
     /** The world at kick-off and what {@link #runHalf} needs. */
     private record Setup(MatchWorld world, Entity ballEntity, BallComponent ball, PlayStateComponent play,
             int[] teamOf, int[] slotOf, MatchEventDetector events) {
@@ -361,7 +352,7 @@ public final class EcsMatchEngine {
         int[] teamOf = new int[world.engine().getEntities().size()];
         int[] slotOf = new int[teamOf.length];
         java.util.Arrays.fill(teamOf, -1);
-        for (Entity e : world.engine().getEntitiesFor(Family.all(BodyComponent.class, IdentityComponent.class).get())) {
+        for (Entity e : world.engine().getEntitiesFor(Families.all(BodyComponent.class, IdentityComponent.class))) {
             int index = e.getComponent(IdentityComponent.class).index;
             BodyComponent body = e.getComponent(BodyComponent.class);
             teamOf[index] = body.team.ordinal();
