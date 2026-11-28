@@ -135,6 +135,23 @@ public class MessageManager {
     }
     
     /**
+     * F-09: on a Monday of the season, the period newspaper of the week gone ({@link WeeklyPaper}) reaches the inbox.
+     *
+     * @return the paper delivered, or null when none is due
+     */
+    public Message deliverWeeklyPaper(LocalDateTime currentDate) {
+        SaveGame current = getCurrentGame();
+        if (current == null || currentDate == null) {
+            return null;
+        }
+        Message paper = WeeklyPaper.build(current, currentDate.toLocalDate());
+        if (paper != null) {
+            deliverMessage(paper);
+        }
+        return paper;
+    }
+
+    /**
      * Schedule a message for future delivery
      */
     public void scheduleMessage(Message message) {
