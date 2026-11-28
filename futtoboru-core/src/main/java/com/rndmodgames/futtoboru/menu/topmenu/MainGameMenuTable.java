@@ -357,7 +357,9 @@ public class MainGameMenuTable extends VisTable {
             drawButton.setDisabled(false);  // Enable button
             
             // Set up draw button listener if not already set
-            if (drawButton.getListeners().size == 0) {
+            // Q-01: the capture listeners (a Button always has its ClickListener in getListeners(), so the old
+            // getListeners().size == 0 check never added this one and the button did nothing)
+            if (drawButton.getCaptureListeners().size == 0) {
                 drawButton.addCaptureListener(new InputListener() {
                     @Override
                     public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {

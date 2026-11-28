@@ -80,7 +80,7 @@ runs what the merge brought).
 | fast | `./mvnw -B verify` (default) | every test without a tag (~300 tests, ~15 s of tests) |
 | slow | `-Pslow` | `@Tag("slow")` (and the old `season`): full seasons, save round trips, seeded databases |
 | full | `-Pfull` | fast + slow |
-| smoke | `-Pfull,smoke` | + `DesktopSmokeIT`: the real desktop jar opens, loads the data, shows the main menu, exits 0 (failsafe, after `package`; skipped without a display) |
+| smoke | `-Pfull,smoke` | + `DesktopSmokeIT`: the real desktop jar opens, loads the data, shows the main menu, exits 0; and `PlaythroughIT` (Q-01): `PlaythroughTour` plays the jar by clicking (new game both ways, every menu entry, job applied/accepted, draws, first match watched on the new engine), fails on an exception, a `Log.error` or a stuck screen; log `futtoboru-desktop/target/playthrough.log`; locally `tools/ui/playthrough.sh` (failsafe, after `package`; skipped without a display) |
 
 - `-Dtest=SomeTests` runs that class whatever its tier. `-Pcoverage` adds JaCoCo (T-02; Jenkins only).
 - **Rule:** a test class over 2 s gets `@Tag("slow")` (on the class, or on its slow methods); `python tools/test_tiers.py`

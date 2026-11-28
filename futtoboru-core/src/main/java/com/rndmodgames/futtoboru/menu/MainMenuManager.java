@@ -800,9 +800,6 @@ public class MainMenuManager {
             break;
             
         case JOB_BOARD:
-            Log.error(Log.UI_MENU, "[MainMenuManager] ===== Switching to GameScreenId.JOB_BOARD =====");
-            Log.error(Log.UI_MENU, "[MainMenuManager] jobBoardScreenTable: " + (jobBoardScreenTable != null ? "OK" : "NULL"));
-            System.err.flush();
             Log.info(Log.UI_MENU, "[MainMenuManager] ===== Switching to GameScreenId.JOB_BOARD =====");
             System.out.flush();
             Log.info(Log.UI_MENU, "MainMenuManager", "=== Switching to GameScreenId.JOB_BOARD ===");
