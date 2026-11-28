@@ -117,3 +117,4 @@
 - 2026-11-28 · NOTE · producer · Longer dev cycles: lanes add unit tests for new code and run only those; PM merges without waiting; Jenkins develop commits = fast tier only; full + smoke + playthrough + soak nightly and before releases. Q-03 (season playthrough) cancelled.
 - 2026-11-28 · DONE · E-19b · ECS ~20 % faster per match (Contact 4.6→2.3, Locomotion 4.7→3.8, Decision 6.1→5.3, Perception 4.1→3.6 µs/tick), results bit-identical (goldens unchanged); `EcsPerfBenchTest` (slow). Sonnet, ~25 min.
 - 2026-11-28 · CLAIM · F-01, F-02, F-03 (features; unit tests for new code only).
+- 2026-11-28 · NOTE · producer · Long tests (full suite, smoke, playthrough, season soak) only before each 0.x.0 release or by hand — no nightly. Jenkinsfile nightly cron and Jenkinsfile.soak cron removed; develop commits keep the fast tier. Push features; fix slipped bugs when found.
