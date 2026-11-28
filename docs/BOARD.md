@@ -6,8 +6,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| F-18 Club Detail polish: big ground art header, kit, honours, squad strip with portraits, recent results/form, legends by fan tier | WORKSTATION | `ws/F-18-club-detail` | 2026-11-28 |
-| F-19 inbox polish: category tabs + unread counts, period letter/telegram/newspaper styling, mark all read, jump-to links | WORKSTATION | `ws/F-19-inbox` | 2026-11-28 |
 | F-20 match view poses: keeper dive/catch/punch, header jump, throw-in, kick wind-up, fall after charge | WORKSTATION | `ws/F-20-poses` | 2026-11-28 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
