@@ -37,6 +37,11 @@ public final class SaveSlotsData {
     private SaveSlotsData() {
     }
 
+    /** @return the slot of one save already read (the Load window keeps its own newest-first list, U-20c) */
+    public static Slot of(SaveSummary summary) {
+        return new Slot(summary);
+    }
+
     /** @return every save of the saves folder as a slot, newest first (unloadable ones included, marked) */
     public static List<Slot> list() {
         List<Slot> out = new ArrayList<>();

@@ -33,7 +33,6 @@ import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Profession;
-import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.jobs.JobOffer;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
 import com.rndmodgames.futtoboru.dialogs.LoadGameDialog;
@@ -46,12 +45,15 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.menu.MenuEntries;
 import com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable;
 import com.rndmodgames.futtoboru.screens.MainGameScreen;
-import com.rndmodgames.futtoboru.screens.NewGameOverviewScreen;
+import com.rndmodgames.futtoboru.screens.NewCareerScreen;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
+import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -136,6 +138,9 @@ public final class ScreenshotTour extends Futtoboru {
             throw new IllegalStateException(e);
         }
         super.create();
+        // the default front-end theme with motion, not the saved preferences
+        ShellOptions.setThemeId(ShellTheme.DEFAULT_ID);
+        ShellOptions.setReducedMotion(false);
         // the tour's language, not the saved preference
         LanguageModLoader.setBundle(I18NBundle.createBundle(Gdx.files.internal("mods/language/BaseBundle"),
                 new Locale(locale)));
@@ -209,10 +214,44 @@ public final class ScreenshotTour extends Futtoboru {
             changeScreen(MENU_SCREEN);
         });
 
+        // U-20b: the splash, the main menu in every front-end theme, its keys, the quit question and the credits
+        once("splash", () -> changeScreen(SPLASH_SCREEN));
+        for (String theme : ShellTheme.IDS) {
+            once("menu-" + theme, () -> {
+                ShellOptions.setThemeId(theme);
+                changeScreen(MENU_SCREEN);
+            });
+        }
+        once(null, () -> {
+            ShellOptions.setThemeId(ShellTheme.DEFAULT_ID);
+            changeScreen(MENU_SCREEN);
+        });
+        waitFrames(SETTLE_FRAMES);
+        once("menu-focus-down", () -> pressKey(Keys.DOWN));
+        once("menu-quit-confirm", this::pressEscape);
+        once(null, () -> expect(UiDialogs.isOpen(), "Esc on the main menu did not ask to quit"));
+        once(null, this::pressEscape);
+        waitFrames(SETTLE_FRAMES);
+        once(null, () -> expect(!UiDialogs.isOpen(), "Esc did not cancel the quit question"));
+        once("credits", () -> changeScreen(CREDITS_SCREEN));
+        if (!twoX) {
+            // U-20b: the menu at 2560x1440 with UI scale 200%, drawn off screen (a monitor may not hold that window)
+            once(null, () -> {
+                UiScale.setSetting(2f);
+                changeScreen(MENU_SCREEN);
+            });
+            waitFrames(SETTLE_FRAMES);
+            once(null, () -> captureOffscreen("menu-pavilion-2560x1440", 2560, 1440));
+            once(null, () -> {
+                UiScale.setSetting(1f);
+                changeScreen(MENU_SCREEN);
+            });
+        }
+
         // main menu and its screens
         once("menu", () -> changeScreen(MENU_SCREEN));
         once("menu-load-dialog", () -> UiDialogs.show(stage(), new LoadGameDialog(this)));
-        once("menu-load-delete-confirm", () -> click(LanguageModLoader.getValue("delete")));
+        once("menu-load-delete-confirm", () -> click(LanguageModLoader.getValue("load_delete")));
         // U-12: Esc on "Delete save?" is Cancel (the list comes back); Esc on the list closes it
         once(null, this::pressEscape);
         waitFrames(SETTLE_FRAMES);
@@ -225,13 +264,24 @@ public final class ScreenshotTour extends Futtoboru {
             UiDialogs.closeOpen();
             changeScreen(SETTINGS_SCREEN);
         });
-        once("new-game-season", () -> {
+        // U-20d: the other tabs (a tab is built on the frame after the press)
+        for (String tab : new String[] { "look", "gameplay", "language" }) {
+            String tabKey = "settings_tab_" + tab;
+            once(null, () -> click(LanguageModLoader.getValue(tabKey)));
+            waitFrames(SETTLE_FRAMES);
+            once("settings-" + tab, () -> { });
+        }
+        // U-20f: the New career wizard, one step after the other (a step is built on the frame after the call)
+        once("new-career-season", () -> {
             prepareNewGame();
             changeScreen(NEW_GAME_SCREEN);
         });
-        once("new-manager", () -> changeScreen(NEW_MANAGER_SCREEN));
-        once("new-game-setup", () -> changeScreen(NEW_GAME_SETUP_SCREEN, season(), england()));
-        once("new-game-overview", () -> changeScreen(NEW_GAME_OVERVIEW_SCREEN, season(), england()));
+        for (int step = 1; step < 4; step++) {
+            final int index = step;
+            once(null, () -> ((NewCareerScreen) getScreen()).showStep(index));
+            waitFrames(SETTLE_FRAMES);
+            once("new-career-" + new String[] { "season", "manager", "world", "start" }[index], () -> { });
+        }
         once("match-engine-debug", () -> changeScreen(MATCH_ENGINE_DEBUG_SCREEN));
 
         // in game, manager at Preston
@@ -413,11 +463,9 @@ public final class ScreenshotTour extends Futtoboru {
             game.getOwner().setPrimaryProfession(DatabaseLoader.getInstance().getProfessionByDataId(Profession.RETIRED_PLAYER));
             game.getOwner().setCurrentClubId(null);
         }
-        // what NewGameOverviewScreen's Start does after the fixture's part
-        NewGameOverviewScreen overview = new NewGameOverviewScreen(this, season(), england());
-        invoke(overview, "generateAttributesForAllPlayers", game);
-        invoke(overview, "createInitialAttributeSnapshots", game);
-        overview.dispose();
+        // what NewCareerBuilder.start does after the fixture's part
+        NewCareerBuilder.generateAttributesForAllPlayers(this, game);
+        NewCareerBuilder.createInitialAttributeSnapshots(game);
         Message welcome = getGameEngine().getMessageManager().createWelcomeMessage(game.getOwner(),
                 game.getOwner().getPrimaryProfession(), england().get(0), game.getCurrentClub(),
                 game.getGameStartDate());
@@ -574,8 +622,32 @@ public final class ScreenshotTour extends Futtoboru {
         System.out.println("[tour] " + file.getPath());
     }
 
-    private Season season() {
-        return DatabaseLoader.getInstance().getSeasonByDataId("1888-89");
+    /** the current screen drawn at {@code w} x {@code h} into a frame buffer and written like a capture */
+    private void captureOffscreen(String name, int w, int h) {
+        com.badlogic.gdx.graphics.glutils.FrameBuffer fbo = new com.badlogic.gdx.graphics.glutils.FrameBuffer(
+                Pixmap.Format.RGBA8888, w, h, false);
+        Screen screen = getScreen();
+        try {
+            fbo.begin();
+            screen.resize(w, h);
+            screen.render(0f);
+            byte[] pixels = ScreenUtils.getFrameBufferPixels(0, 0, w, h, true);
+            fbo.end();
+            for (int i = 3; i < pixels.length; i += 4) {
+                pixels[i] = (byte) 255;
+            }
+            Pixmap pixmap = new Pixmap(w, h, Pixmap.Format.RGBA8888);
+            BufferUtils.copy(pixels, 0, pixmap.getPixels(), pixels.length);
+            shotNumber++;
+            File file = new File(new File(outDir, passName), String.format("%02d-%s.png", shotNumber, name));
+            PixmapIO.writePNG(Gdx.files.absolute(file.getAbsolutePath()), pixmap, Deflater.BEST_COMPRESSION, false);
+            pixmap.dispose();
+            shots++;
+            System.out.println("[tour] " + file.getPath());
+        } finally {
+            fbo.dispose();
+            screen.resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+        }
     }
 
     private List<Country> england() {
@@ -629,8 +701,13 @@ public final class ScreenshotTour extends Futtoboru {
 
     /** Esc through the screen's real input processor (stage first, then the screen's own keys) */
     private void pressEscape() {
-        Gdx.input.getInputProcessor().keyDown(Keys.ESCAPE);
-        Gdx.input.getInputProcessor().keyUp(Keys.ESCAPE);
+        pressKey(Keys.ESCAPE);
+    }
+
+    /** a key through the screen's real input processor */
+    private void pressKey(int key) {
+        Gdx.input.getInputProcessor().keyDown(key);
+        Gdx.input.getInputProcessor().keyUp(key);
     }
 
     /** a tour check: {@code problem} is reported (exit code 1) unless {@code ok} */

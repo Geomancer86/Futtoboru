@@ -1,257 +1,508 @@
 package com.rndmodgames.futtoboru.screens;
 
-import com.badlogic.gdx.Game;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+
 import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.Input.Keys;
 import com.badlogic.gdx.Screen;
 import com.badlogic.gdx.graphics.Texture;
-import com.badlogic.gdx.graphics.g2d.SpriteBatch;
+import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.badlogic.gdx.scenes.scene2d.Stage;
-import com.rndmodgames.futtoboru.ui.UiScale;
-import com.kotcrab.vis.ui.widget.VisLabel;
+import com.badlogic.gdx.scenes.scene2d.Touchable;
+import com.badlogic.gdx.scenes.scene2d.ui.Button;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.utils.Align;
+import com.badlogic.gdx.utils.Scaling;
+import com.kotcrab.vis.ui.widget.LinkLabel;
+import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
-import com.rndmodgames.components.QuitGameButton;
-import com.rndmodgames.components.SettingsButton;
 import com.rndmodgames.components.SocialNetworkLinksComponent;
 import com.rndmodgames.futtoboru.dialogs.LoadGameDialog;
 import com.rndmodgames.futtoboru.game.Futtoboru;
-import com.rndmodgames.futtoboru.match.engine.MatchEngineVersion;
-import com.rndmodgames.localization.LanguageModLoader;
-import com.rndmodgames.futtoboru.ui.UiTheme;
-import com.rndmodgames.futtoboru.system.CrashReport;
-import com.rndmodgames.futtoboru.system.LogFile;
+import com.rndmodgames.futtoboru.history.ArchiveLine;
+import com.rndmodgames.futtoboru.history.HistoryFacts;
+import com.rndmodgames.futtoboru.system.BuildInfo;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.save.SaveSlots;
+import com.rndmodgames.futtoboru.system.save.SaveSummary;
+import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
 
+/**
+ * U-20b: the main menu (docs/design/FRONTEND_MENUS.md section 3.2), drawn by the front-end {@link ShellSkin}.
+ *
+ * <ul>
+ * <li>Backdrop: the theme backdrop, a ground picture (H-02 art, tinted to dusk) behind a side veil and a vignette.</li>
+ * <li>Left: the FUTTOBORU wordmark, an accent rule, the subtitle, and one button column grouped by spacing:
+ * Continue (the latest save, hidden without one) / New career / Load game | Settings / Credits | Quit to desktop;
+ * dev mode adds Match engine debug in its own group.</li>
+ * <li>Right: the "Last career" card of the latest save and a "From the archive" line from the club histories.</li>
+ * <li>Footer: game version and build ({@link BuildInfo}), key hints, three quiet links.</li>
+ * <li>Keys: Up/Down move the focus (shown on the button), Enter opens, Esc asks to quit.</li>
+ * </ul>
+ */
 public class MenuScreen implements Screen {
 
-	Game game;
-	Stage stage;
-	SpriteBatch batch;
-	Texture img;
-	
-	/**
-	 * Load Game Dialog
-	 */
-	LoadGameDialog loadGameDialog = null;
-	
-	/**
-	 * Main Menu Screen
-	 * 
-	 * 		- This will be the first Screen Loaded
-	 * 
-	 * @param parent
-	 */
-	public MenuScreen(Game parent) {
-		
-		this.game = parent;
-		
-		stage = new Stage(UiScale.newViewport());
+    /** the ground behind the menu: Deepdale, Preston North End's (the first champions) */
+    static final String GROUND_ID = "deepdale";
 
-		final VisTable mainTable = new VisTable(true);
-        // root of UiScale.addOverflowScroll below: scrolls when it does not fit (200%)
-		
-		final VisTable table = new VisTable();
-		
-		/**
-		 * New Game: 
-		 * 	- New Game Screen
-		 */
-		final VisTextButton newGameButton = new VisTextButton(LanguageModLoader.getValue("new_game"));
-		
-		newGameButton.addCaptureListener(new InputListener() {
-			
-		    @Override
-			public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-				return true;
-			}
+    /** picks the archive line: one per launch of the game */
+    private static final long LAUNCH = System.currentTimeMillis() / 1000L;
 
-			@Override
-			public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-				
-			    if (newGameButton.isPressed()) {
+    private final Futtoboru game;
+    private final Stage stage;
+    private ShellSkin skin;
 
-					// P2-10: fresh database objects, not the ones a game played or loaded before changed
-					((Futtoboru)game).prepareNewGame();
-					((Futtoboru)game).changeScreen(Futtoboru.NEW_GAME_SCREEN);
-				}
-			}
-		});
-		
-		/**
-		 * Load Game:
-		 * 	- Load Game Screen
-		 */
-		final VisTextButton loadGameButton = new VisTextButton(LanguageModLoader.getValue("load_game"));
-		
-		loadGameButton.addCaptureListener(new InputListener() {
-			
-		    @Override
-			public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-				return true;
-			}
+    /** Load Game Dialog */
+    private LoadGameDialog loadGameDialog = null;
 
-			@Override
-			public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-				
-			    if (loadGameButton.isPressed()) {
-					
-			        if (loadGameDialog == null) {
-			            
-			            loadGameDialog = new LoadGameDialog(game);
-			            
-			        }
-			        
-			        loadGameDialog.show(stage);
-				}
-			}
-		});
-		
-		/**
-		 * Settings Button
-		 */
-		final VisTextButton settingsButton = new SettingsButton(game);
-		
-		/**
-		 * Match Engine Debug Button
-		 * Development/Testing screen for match engine
-		 */
-		final VisTextButton matchEngineDebugButton = new VisTextButton(LanguageModLoader.getValue("menu_match_engine_debug"));
-		
-		matchEngineDebugButton.addCaptureListener(new InputListener() {
-			
-		    @Override
-			public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-				return true;
-			}
+    /** the buttons of the column in focus order, and what each one does */
+    private final List<Button> buttons = new ArrayList<>();
+    private final List<Runnable> actions = new ArrayList<>();
+    private int focused = -1;
 
-			@Override
-			public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-				
-			    if (matchEngineDebugButton.isPressed()) {
-					((Futtoboru)game).changeScreen(Futtoboru.MATCH_ENGINE_DEBUG_SCREEN);
-				}
-			}
-		});
+    private final SaveSummary latest;
+    private final ArchiveLine archive;
 
-		/**
-		 * Exit Button
-		 */
-		final VisTextButton exitButton = new QuitGameButton(game);
-		
-		// 
-		table.row();
-		table.add(newGameButton).fill();
-		
-		//
-		table.row();
-		table.add(loadGameButton).fill();
-		
-		//
-		table.row();
-		table.add(settingsButton).fill();
-		
-		// dev tool only (U-04a): -Dfuttoboru.dev=true, set by the run-game-debug scripts
-		if (Futtoboru.isDevMode()) {
-			table.row();
-			table.add(matchEngineDebugButton).fill();
-		}
-		
-		//
-		table.row();
-		table.add(exitButton).fill();
-		
-		/**
-         * Patreon Link / Clickable Label
-         * 
-         * TODO: i18n
-         */
-//        
-		
-        // L-01: a crash file from an earlier session is announced once
-        java.io.File crashFolder = LogFile.folder();
-        java.io.File crash = CrashReport.pending(crashFolder);
-        if (crash != null) {
-            VisLabel crashLabel = new VisLabel(LanguageModLoader.getValue("last_session_crashed").replace("{0}", crash.getAbsolutePath()));
-            crashLabel.setColor(UiTheme.color("text.secondary"));
-            mainTable.add(crashLabel).padTop(UiTheme.space("sm"));
-            mainTable.row();
-            CrashReport.markSeen(crashFolder, crash);
+    /**
+     * Main Menu Screen
+     *
+     * @param parent the game
+     */
+    public MenuScreen(com.badlogic.gdx.Game parent) {
+
+        this.game = (Futtoboru) parent;
+        this.stage = new Stage(UiScale.newViewport());
+        this.latest = SaveSlots.latest();
+        this.archive = archiveLine();
+        this.skin = ShellSkin.acquire();
+
+        // Up/Down move the focus, Enter opens, Esc asks to quit (not while a dialog is open: it has its own keys)
+        stage.addListener(new InputListener() {
+            @Override
+            public boolean keyDown(InputEvent event, int keycode) {
+                if (UiDialogs.isOpen() || hasDialog()) {
+                    return false;
+                }
+                switch (keycode) {
+                case Keys.UP:
+                    moveFocus(-1);
+                    return true;
+                case Keys.DOWN:
+                case Keys.TAB:
+                    moveFocus(1);
+                    return true;
+                case Keys.ENTER:
+                case Keys.NUMPAD_ENTER:
+                case Keys.SPACE:
+                    activate(focused);
+                    return true;
+                case Keys.ESCAPE:
+                    confirmQuit();
+                    return true;
+                default:
+                    return false;
+                }
+            }
+        });
+
+        build();
+    }
+
+    /** builds the whole menu with the current skin (again after a theme or UI scale change) */
+    private void build() {
+
+        // keep the key listener (the first listener of the stage) and the dialog, if one is open
+        stage.getRoot().clearChildren();
+        buttons.clear();
+        actions.clear();
+        focused = -1;
+
+        skin.backdrop(stage);
+        addGround();
+
+        VisTable root = new VisTable();
+        root.add(leftColumn()).top().left().expandY().padLeft(UiTheme.size("menu.margin.x"))
+                .padTop(UiTheme.size("menu.margin.top"));
+        root.add().expandX();
+        root.add(rightColumn()).top().right().width(UiTheme.size("menu.card.w"))
+                .padRight(UiTheme.size("menu.margin.x")).padTop(UiTheme.size("menu.margin.top"));
+        root.row();
+        root.add(footer()).colspan(3).growX().bottom();
+
+        VisScrollPane scroll = UiScale.addOverflowScroll(stage, root);
+        scroll.setStyle(skin.scrollBareStyle);
+
+        skin.shell(root);
+        skin.fadeIn(root, com.rndmodgames.futtoboru.ui.shell.Motion.FADE_MAX);
+        setFocus(0);
+    }
+
+    // ------------------------------------------------------------------ the pieces
+
+    /** the ground picture tinted to dusk, the veil that keeps the left column readable and the vignette */
+    private void addGround() {
+        if (skin.pictureTint != null) {
+            Texture ground = game.getGroundArt().texture(GROUND_ID, false);
+            if (ground != null) {
+                Image picture = new Image(ground);
+                picture.setScaling(Scaling.fill);
+                picture.setColor(skin.pictureTint);
+                fill(picture);
+            }
+            fill(new Image(skin.sideVeil, Scaling.stretch));
+            fill(new Image(skin.vignette, Scaling.stretch));
+        }
+    }
+
+    private void fill(Image image) {
+        image.setFillParent(true);
+        image.setTouchable(Touchable.disabled);
+        stage.addActor(image);
+    }
+
+    private Table leftColumn() {
+
+        VisTable column = new VisTable();
+        column.defaults().left();
+
+        // the wordmark, the accent rule and the subtitle
+        column.add(skin.spaced(text("menu_wordmark"), skin.displayStyle, UiTheme.size("menu.wordmark.gap"))).row();
+        column.add(skin.rule()).width(UiTheme.size("menu.column.w")).height(UiTheme.size("menu.rule.h"))
+                .padTop(UiTheme.space("xs")).row();
+        column.add(new Label(text("menu_subtitle"), skin.headingDimStyle)).padTop(UiTheme.space("sm"))
+                .padBottom(UiTheme.space("xl")).row();
+
+        float width = UiTheme.size("menu.column.w");
+        float gap = UiTheme.size("menu.button.gap");
+        float group = UiTheme.size("menu.group.gap");
+
+        // group 1: Continue (the latest save), New career, Load game
+        if (latest != null) {
+            column.add(item(continueButton(), this::continueGame)).width(width).padBottom(gap).row();
+        }
+        TextButton newCareer = new VisTextButton(text("menu_new_career"));
+        if (latest == null) {
+            skin.primary(newCareer); // no save: starting a career is the main action
+        }
+        column.add(item(newCareer, this::newCareer)).width(width).padBottom(gap).row();
+        column.add(item(new VisTextButton(text("menu_load_game")), this::openLoad)).width(width).padBottom(group).row();
+
+        // group 2: Settings, Credits
+        column.add(item(new VisTextButton(text("settings")), () -> game.changeScreen(Futtoboru.SETTINGS_SCREEN)))
+                .width(width).padBottom(gap).row();
+        column.add(item(new VisTextButton(text("menu_credits")), () -> game.changeScreen(Futtoboru.CREDITS_SCREEN)))
+                .width(width).padBottom(group).row();
+
+        // dev tool only (U-04a): -Dfuttoboru.dev=true, set by the run-game-debug scripts
+        if (Futtoboru.isDevMode()) {
+            column.add(item(skin.quiet(new VisTextButton(text("menu_match_engine_debug"))),
+                    () -> game.changeScreen(Futtoboru.MATCH_ENGINE_DEBUG_SCREEN))).width(width).padBottom(group).row();
         }
 
-        mainTable.add(table).grow();
-        
-        // Bottom row: Match Engine Build Info on left, Social links (Patreon) on right
-        mainTable.row();
-        VisTable bottomRow = new VisTable();
-        bottomRow.setFillParent(false);
-        
-        // Match Engine Build Info (bottom left) - aligned to bottom of cell
-        VisLabel buildInfoLabel = new VisLabel(MatchEngineVersion.getBuildInfoString());
-        buildInfoLabel.setColor(UiTheme.color("text.secondary")); // Gray color for less prominence
-        bottomRow.add(buildInfoLabel).left().bottom().padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("sm"));
-        
-        bottomRow.add().expandX(); // Spacer to push social links to the right
-        
-        // Social links (Patreon, etc.) - bottom right
-        bottomRow.add(new SocialNetworkLinksComponent()).right().top().pad(UiTheme.space("sm"));
-        
-        mainTable.add(bottomRow).growX().fillX().padBottom(UiTheme.space("sm"));
-        
-        //
-        UiScale.addOverflowScroll(stage, mainTable);
-	}
-	
-	@Override
-	public void show() {
-		
-		// Add input capabilities
-		Gdx.input.setInputProcessor(stage);
-	}
+        // group 3: Quit to desktop (asks first)
+        column.add(item(skin.quiet(new VisTextButton(text("menu_quit"))), this::confirmQuit)).width(width).row();
 
-	@Override
-	public void render(float delta) {
-		
-		// Clear blit
-		UiTheme.clearScreen();
-        
-        // Draw
-        stage.act();
-        stage.draw();   
-	}
+        // L-01: a crash file from an earlier session is announced once (kept through the U-20 rework)
+        java.io.File crashFolder = com.rndmodgames.futtoboru.system.LogFile.folder();
+        java.io.File crash = com.rndmodgames.futtoboru.system.CrashReport.pending(crashFolder);
+        if (crash != null) {
+            com.kotcrab.vis.ui.widget.VisLabel crashLabel = new com.kotcrab.vis.ui.widget.VisLabel(
+                    text("last_session_crashed").replace("{0}", crash.getAbsolutePath()));
+            crashLabel.setWrap(true);
+            crashLabel.setColor(UiTheme.color("text.secondary"));
+            column.add(crashLabel).width(width).padTop(UiTheme.space("sm")).row();
+            com.rndmodgames.futtoboru.system.CrashReport.markSeen(crashFolder, crash);
+        }
 
-	@Override
-	public void resize(int width, int height) {
-	    
-		// Update viewport on resize to keep event coordinate for buttons/widgets
-		UiScale.updateStageViewport(stage, width, height);
-	}
+        return column;
+    }
 
-	@Override
-	public void pause() {
-		// TODO Auto-generated method stub
-		
-	}
+    /** Continue: the primary button with the latest save's name and game date under it */
+    private Button continueButton() {
 
-	@Override
-	public void resume() {
-		// TODO Auto-generated method stub
-		
-	}
+        Button button = new Button(skin.primaryStyle);
+        Label title = new Label(text("menu_continue"), skin.onAccentStyle);
+        StringBuilder detail = new StringBuilder(latest.getName());
+        if (latest.getGameDate() != null) {
+            detail.append(" · ").append(GameFormat.mediumDate(latest.getGameDate()));
+        }
+        Label sub = new Label(detail.toString(), skin.onAccentSmallStyle);
+        sub.setEllipsis(true);
 
-	@Override
-	public void hide() {
-        
-	    Log.info(Log.UI_MENU, "HIDE WAS CALLED ON MENU SCREEN - DISPOSE");
-	    
+        button.add(title).left().growX().row();
+        button.add(sub).left().growX().minWidth(UiTheme.space("none"));
+        return button;
+    }
+
+    /** a column button: left-aligned text, hover moves the focus to it */
+    private Button item(final Button button, Runnable action) {
+
+        if (button instanceof TextButton) {
+            ((TextButton) button).getLabel().setAlignment(Align.left);
+        }
+        final int index = buttons.size();
+        buttons.add(button);
+        actions.add(action);
+
+        button.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                activate(index);
+            }
+        });
+        button.addListener(new InputListener() {
+            @Override
+            public void enter(InputEvent event, float x, float y, int pointer, Actor fromActor) {
+                if (pointer == -1) {
+                    setFocus(index);
+                }
+            }
+        });
+        return button;
+    }
+
+    private Table rightColumn() {
+
+        VisTable column = new VisTable();
+        column.defaults().growX().left();
+
+        if (latest != null) {
+            VisTable card = new VisTable();
+            card.setBackground(skin.card);
+            card.defaults().left();
+            card.add(skin.heading(text("menu_last_career"))).growX().colspan(2).padBottom(UiTheme.space("md")).row();
+
+            String club = latest.getClub();
+            float size = UiTheme.size("menu.badge");
+            Table badge = skin.badge(initials(club != null ? club : latest.getManager()), skin.headingStyle, size);
+            card.add(badge).size(size).padRight(UiTheme.space("md"));
+
+            VisTable who = new VisTable();
+            who.defaults().left();
+            Label clubLabel = new Label(club != null && !club.isEmpty() ? club : text("menu_no_club"), skin.headingTextStyle);
+            clubLabel.setWrap(true);
+            who.add(clubLabel).growX().row();
+            if (latest.getManager() != null) {
+                who.add(new Label(latest.getManager(), skin.dimStyle)).row();
+            }
+            card.add(who).growX().row();
+
+            if (latest.getGameDate() != null) {
+                card.add(new Label(GameFormat.longDate(latest.getGameDate()), skin.textStyle)).colspan(2)
+                        .padTop(UiTheme.space("md")).row();
+            }
+            Label slot = new Label(LanguageModLoader.format("menu_saved_slot", latest.getName()), skin.smallDimStyle);
+            slot.setEllipsis(true);
+            card.add(slot).colspan(2).growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs")).row();
+
+            column.add(card).padBottom(UiTheme.space("lg")).row();
+        }
+
+        if (archive != null) {
+            VisTable from = new VisTable();
+            from.defaults().left().growX();
+            from.add(skin.heading(text("menu_archive"))).padBottom(UiTheme.space("sm")).row();
+            from.add(new Label(archive.club + " · " + archive.year, skin.accentStyle)).padBottom(UiTheme.space("xxs"))
+                    .row();
+            Label line = new Label(archive.text, skin.dimStyle);
+            line.setWrap(true);
+            from.add(line).width(UiTheme.size("menu.card.w")).row();
+            column.add(from).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs")).row();
+        }
+
+        return column;
+    }
+
+    private Table footer() {
+
+        VisTable footer = new VisTable();
+        footer.pad(UiTheme.space("md"), UiTheme.size("menu.margin.x"), UiTheme.space("md"), UiTheme.size("menu.margin.x"));
+
+        footer.add(new Label(versionLine(), skin.smallDimStyle)).left();
+        footer.add(new Label(text("menu_keys"), skin.smallDimStyle)).expandX().center();
+
+        VisTable links = new VisTable();
+        for (LinkLabel link : SocialNetworkLinksComponent.quietLinks()) {
+            links.add(link).padLeft(UiTheme.space("md"));
+        }
+        footer.add(links).right();
+        return footer;
+    }
+
+    // ------------------------------------------------------------------ focus and actions
+
+    private void moveFocus(int step) {
+        if (buttons.isEmpty()) {
+            return;
+        }
+        int next = focused < 0 ? 0 : Math.floorMod(focused + step, buttons.size());
+        setFocus(next);
+    }
+
+    private void setFocus(int index) {
+        if (index < 0 || index >= buttons.size()) {
+            return;
+        }
+        if (focused >= 0 && focused < buttons.size()) {
+            skin.focus(buttons.get(focused), false);
+        }
+        focused = index;
+        skin.focus(buttons.get(focused), true);
+    }
+
+    private void activate(int index) {
+        if (index >= 0 && index < actions.size()) {
+            actions.get(index).run();
+        }
+    }
+
+    private void continueGame() {
+        if (latest != null) {
+            LoadGameDialog.loadAndStart(game, stage, latest);
+        }
+    }
+
+    private void newCareer() {
+        // P2-10: fresh database objects, not the ones a game played or loaded before changed
+        game.prepareNewGame();
+        game.changeScreen(Futtoboru.NEW_GAME_SCREEN);
+    }
+
+    private void openLoad() {
+        if (loadGameDialog == null) {
+            loadGameDialog = new LoadGameDialog(game);
+        }
+        loadGameDialog.show(stage);
+    }
+
+    /** Quit to desktop asks first; Esc on the question is Cancel */
+    private void confirmQuit() {
+        skin.dialog(UiDialogs.confirm(stage, text("quit_confirm_title"), text("quit_confirm_text"),
+                new String[] { text("menu_quit"), text("cancel") },
+                new Boolean[] { Boolean.TRUE, Boolean.FALSE }, Boolean.FALSE, quit -> {
+                    if (Boolean.TRUE.equals(quit)) {
+                        Gdx.app.exit();
+                    }
+                }));
+    }
+
+    /** a dialog shown on the stage without UiDialogs (the load list) */
+    private boolean hasDialog() {
+        for (Actor actor : stage.getRoot().getChildren()) {
+            if (actor instanceof com.kotcrab.vis.ui.widget.VisDialog && actor.isVisible()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    // ------------------------------------------------------------------ helpers
+
+    private static String text(String key) {
+        return LanguageModLoader.getValue(key);
+    }
+
+    /**
+     * The game version and build ({@link BuildInfo}, from build.properties written by the build scripts); a run
+     * without build.properties (an IDE or a test run) shows the version only, never "build 0 / unknown".
+     */
+    static String versionLine() {
+        String build = BuildInfo.getBuildNumber();
+        String commit = BuildInfo.getCommitHash();
+        boolean known = build != null && !"0".equals(build) && commit != null && !"unknown".equals(commit);
+        return known ? LanguageModLoader.format("menu_version", BuildInfo.getVersion(), build, commit)
+                : LanguageModLoader.format("menu_version_short", BuildInfo.getVersion());
+    }
+
+    /** "PNE" for Preston North End: the first letters of up to three words */
+    public static String initials(String name) {
+        if (name == null || name.isBlank()) {
+            return "";
+        }
+        StringBuilder sb = new StringBuilder();
+        for (String word : name.trim().split("\\s+")) {
+            if (!word.isEmpty() && Character.isLetter(word.charAt(0)) && sb.length() < 3) {
+                sb.append(word.charAt(0));
+            }
+        }
+        return sb.toString().toUpperCase(Locale.ROOT);
+    }
+
+    /** the archive line of this launch, in the game language; null when the data has none */
+    private static ArchiveLine archiveLine() {
+        try {
+            String lang = HistoryFacts.dataLanguage(LanguageModLoader.getCurrentLanguage().getId());
+            return ArchiveLine.pick(DatabaseLoader.getInstance().getGameData(), lang, LAUNCH);
+        } catch (RuntimeException e) {
+            Log.warn(Log.UI_MENU, "no archive line: " + e.getMessage());
+            return null;
+        }
+    }
+
+    // ------------------------------------------------------------------ Screen
+
+    @Override
+    public void show() {
+        // Add input capabilities
+        Gdx.input.setInputProcessor(stage);
+    }
+
+    @Override
+    public void render(float delta) {
+        UiTheme.clearScreen();
+        stage.act(delta);
+        stage.draw();
+    }
+
+    @Override
+    public void resize(int width, int height) {
+        // Update viewport on resize to keep event coordinate for buttons/widgets
+        UiScale.updateStageViewport(stage, width, height);
+        // U-20a: a new UI scale (Auto follows the window) or theme needs fonts and drawables made for it
+        if (!ShellSkin.isCurrent(skin)) {
+            ShellSkin old = skin;
+            skin = ShellSkin.acquire();
+            ShellSkin.release(old);
+            build();
+        }
+    }
+
+    @Override
+    public void pause() {
+        // nothing to pause
+    }
+
+    @Override
+    public void resume() {
+        // nothing to resume
+    }
+
+    @Override
+    public void hide() {
+        Log.info(Log.UI_MENU, "HIDE WAS CALLED ON MENU SCREEN - DISPOSE");
         // Hide will be called after switching to a separate screen
         dispose();
-	}
+    }
 
-	@Override
-	public void dispose() {
-
-		stage.dispose();
-	}
+    @Override
+    public void dispose() {
+        stage.dispose();
+        ShellSkin.release(skin);
+        skin = null;
+    }
 }

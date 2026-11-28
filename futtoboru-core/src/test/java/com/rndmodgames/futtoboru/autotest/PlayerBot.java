@@ -17,7 +17,6 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
-import com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
@@ -35,17 +34,18 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
-import com.rndmodgames.futtoboru.system.NewGameClubs;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
-import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
 
 /**
  * A-01: plays a game as the human does, through the calls the screens make (never a shortcut into the engine's
  * internals), with a simple seeded strategy so a run is the same every time:
  * <ul>
- * <li>New Game: MenuScreen's {@code prepareNewGame}, then the steps of NewGameOverviewScreen's Start button;</li>
+ * <li>New Game: MenuScreen's {@code prepareNewGame}, then the New career screen's Start career
+ * ({@link NewCareerBuilder});</li>
  * <li>each day: the inbox (every letter opened, as a click on its title does), the draws (the DRAW button and the
  * draw screen's Continue), the Match Preview with a checked team sheet (G-01 TeamSheetEditor: Auto-pick when a man
  * is out or a place is empty, a captain named, now and then a bench man moved in), Match Result, Continue;</li>
@@ -145,8 +145,8 @@ public final class PlayerBot {
     // ------------------------------------------------------------------------------------------------ new game
 
     /**
-     * MenuScreen's New Game ({@code prepareNewGame}), NewManagerScreen's manager, NewGameSeasonScreen's game and
-     * NewGameOverviewScreen's Start button, for England and {@code strategy.clubDataId}.
+     * MenuScreen's New career ({@code prepareNewGame}), then the New career screen's Start career
+     * ({@link NewCareerBuilder}) for a new manager, England and {@code strategy.clubDataId}.
      */
     public static PlayerBot newGame(long seed, Strategy strategy) {
         Futtoboru app = new Futtoboru(seed);
@@ -160,58 +160,17 @@ public final class PlayerBot {
         owner.setLastname("Secretary");
         owner.setBirthDate(LocalDateTime.of(1855, 3, 1, 0, 0));
         owner.setCountry(england);
-        SaveGame game = new SaveGame();
-        app.setCurrentGame(game);
-        game.setOwner(owner);
-
-        // NewGameOverviewScreen, Start
-        game.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority());
-        List<Country> selected = new ArrayList<>();
-        selected.add(england);
-        game.setSelectedCountries(selected);
-        owner.setId(null);
-        game.assignId(owner);
-        game.getAllPersons().add(owner);
-        owner.setPrimaryProfession(secretary);
-        owner.setCurrentCountry(england);
-        game.setGameStartDate(season.getStartDate());
-        game.setGameDate(season.getStartDate());
-        game.setAllClubs(new ArrayList<>());
-        NewGameClubs.addTo(game, DatabaseLoader.getInstance().getCompetitions(), selected);
-        Club start = null;
-        for (Club c : game.getAllClubs()) {
-            if (strategy.clubDataId.equals(c.getDataId())) {
-                start = c;
-            }
-        }
+        Club start = DatabaseLoader.getInstance().getClubByDataId(strategy.clubDataId);
         if (start == null) {
             throw new IllegalArgumentException("no club " + strategy.clubDataId + " in the new game");
         }
-        owner.setCurrentClubId(start.getId());
-        game.getGameScripts().addAll(season.getSeasonScripts());
-        app.initializeJobSystem();
-        app.getJobManager().initializeJobOpenings();
-        PlayerAttributeGenerator attributes = new PlayerAttributeGenerator();
-        for (Club club : game.getAllClubs()) {
-            for (Player p : club.getPlayers()) {
-                if (p != null && p.getPerson() != null && p.getAcceleration() == null) {
-                    attributes.generatePlayerAttributes(p, p.getPerson(), game.getGameDate(),
-                            app.random().fork("attributes:" + p.getPerson().getId()));
-                }
-            }
+        List<Country> selected = new ArrayList<>();
+        selected.add(england);
+        SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
+                .countries(selected).startingCountry(england).profession(secretary).club(start));
+        if (game.getCurrentClub() == null) {
+            throw new IllegalArgumentException("no club " + strategy.clubDataId + " in the new game");
         }
-        for (Club club : game.getAllClubs()) {
-            for (Player p : club.getPlayers()) {
-                if (p != null && p.getPerson() != null && p.getPerson().getId() != null && p.getAcceleration() != null) {
-                    PlayerAttributeSnapshot s = PlayerAttributeSnapshot.fromPlayer(p, game.getGameDate(), "INITIAL");
-                    if (s != null) {
-                        game.getPlayerAttributeSnapshots().add(s);
-                    }
-                }
-            }
-        }
-        app.getGameEngine().getMessageManager().deliverMessage(app.getGameEngine().getMessageManager()
-                .createWelcomeMessage(owner, secretary, england, start, game.getGameStartDate()));
         return new PlayerBot(app, seed, strategy);
     }
 

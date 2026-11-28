@@ -1,0 +1,954 @@
+package com.rndmodgames.futtoboru.screens;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.Input.Keys;
+import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.InputEvent;
+import com.badlogic.gdx.scenes.scene2d.InputListener;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.Touchable;
+import com.badlogic.gdx.scenes.scene2d.ui.Button;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.utils.Align;
+import com.kotcrab.vis.ui.widget.VisCheckBox;
+import com.kotcrab.vis.ui.widget.VisScrollPane;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.kotcrab.vis.ui.widget.VisTextField;
+import com.rndmodgames.components.CountryAndCitySelectBox;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Profession;
+import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.CountryOption;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SavedManager;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
+import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
+import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.shell.Motion;
+import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * U-20f: the New career wizard (docs/design/FRONTEND_MENUS.md section 3.3), one screen in four steps that replaces the
+ * old season, new manager, countries and overview screens.
+ *
+ * <ul>
+ * <li>Top: the "New career" kicker, the step's title and the stepper (1 Season, 2 Manager, 3 World, 4 Your start;
+ * a finished step can be clicked).</li>
+ * <li>Left: the step. Season: a card per season. Manager: the saved managers and "Create a new manager" with the form
+ * inline (saved as before). World: a card per country with what it adds; countries without data are off. Your start:
+ * the background as chips with a one-line meaning, the starting country (with more than one), the starting club as a
+ * grid of cards (by background and country) or "start unattached".</li>
+ * <li>Right: the summary of the career so far.</li>
+ * <li>Footer: Main menu, key hints, Back, Next / Start career. Esc is Back (the main menu from the first step), Enter
+ * is Next.</li>
+ * </ul>
+ * Start career hands the choices to {@link NewCareerBuilder} and opens the game screen.
+ */
+public class NewCareerScreen implements Screen {
+
+    static final int SEASON = 0;
+    static final int MANAGER = 1;
+    static final int WORLD = 2;
+    static final int START = 3;
+    static final int STEPS = 4;
+
+    private static final String[] STEP_KEYS = { "season", "manager", "world", "start" };
+
+    private final Futtoboru game;
+    private final Stage stage;
+    private final NewCareerBuilder builder;
+    private final NewCareerChoices choices = new NewCareerChoices();
+    private ShellSkin skin;
+
+    private int step = SEASON;
+    private boolean leaving = false;
+
+    // what the steps offer
+    private final List<SeasonOption> seasons;
+    private List<SavedManager> managers;
+    private List<CountryOption> countries = new ArrayList<>();
+    private SavedManager selectedManager;
+    private boolean creatingManager;
+    private boolean unattached;
+    /** the furthest step shown: the summary's background and club appear once "Your start" was reached */
+    private int reached = SEASON;
+    private VisCheckBox unattachedBox;
+
+    // the manager form (kept across rebuilds so typed text stays)
+    private final VisTextField firstNameField = new VisTextField();
+    private final VisTextField lastNameField = new VisTextField();
+    private final VisTextField birthDateField = new VisTextField();
+    private final CountryAndCitySelectBox placeOfBirth;
+    /** the country of birth the form last defaulted to (it follows the career's countries until the player picks) */
+    private Country birthDefault;
+    private Label formErrors;
+
+    // the widgets of the last build
+    private VisTable summary;
+    private Label footerError;
+    private final List<Button> cards = new ArrayList<>();
+    private final List<Object> cardItems = new ArrayList<>();
+
+    public NewCareerScreen(com.badlogic.gdx.Game parent) {
+
+        this.game = (Futtoboru) parent;
+        this.stage = new Stage(UiScale.newViewport());
+        this.skin = ShellSkin.acquire();
+        this.builder = new NewCareerBuilder(game);
+        this.placeOfBirth = new CountryAndCitySelectBox(game.getSession().database().getCountries(), builder::towns);
+
+        seasons = builder.seasons();
+        managers = builder.savedManagers();
+        if (!seasons.isEmpty()) {
+            pickSeason(seasons.get(0).season());
+        }
+        // the newest profile (the one just made), as the old season screen picked it
+        if (!managers.isEmpty()) {
+            selectedManager = managers.get(0);
+        }
+        creatingManager = managers.isEmpty();
+        List<Profession> professions = builder.professions();
+        for (Profession p : professions) {
+            if (p.is(Profession.MANAGER)) {
+                choices.profession(p);
+            }
+        }
+        if (choices.profession() == null && !professions.isEmpty()) {
+            choices.profession(professions.get(0));
+        }
+        fitClub();
+
+        // Esc = Back, Enter = Next (not while a dialog is open: it has its own keys)
+        stage.addListener(new InputListener() {
+            @Override
+            public boolean keyDown(InputEvent event, int keycode) {
+                if (UiDialogs.isOpen()) {
+                    return false;
+                }
+                switch (keycode) {
+                case Keys.ESCAPE:
+                    back();
+                    return true;
+                case Keys.ENTER:
+                case Keys.NUMPAD_ENTER:
+                    next();
+                    return true;
+                default:
+                    return false;
+                }
+            }
+        });
+
+        build();
+    }
+
+    // ------------------------------------------------------------------ choices
+
+    /** a season: its countries with clubs are all selected (as the old countries screen ticked them) */
+    private void pickSeason(Season season) {
+        choices.season(season);
+        countries = builder.countries(season);
+        List<Country> selected = new ArrayList<>();
+        for (CountryOption option : countries) {
+            if (option.available()) {
+                selected.add(option.country());
+            }
+        }
+        choices.countries(selected);
+        fitClub();
+    }
+
+    /** the club stays when the background and country can still start there, else the first one (or none) */
+    private void fitClub() {
+        List<Club> clubs = builder.clubsFor(choices.profession(), choices.startingCountry());
+        if (clubs.isEmpty()) {
+            choices.club(null);
+        } else if (!unattached && (choices.club() == null || !clubs.contains(choices.club()))) {
+            choices.club(clubs.get(0));
+        }
+    }
+
+    // ------------------------------------------------------------------ building
+
+    /** builds the whole screen for the current step with the current skin */
+    private void build() {
+
+        stage.getRoot().clearChildren();
+        cards.clear();
+        cardItems.clear();
+        skin.backdrop(stage);
+
+        VisTable root = new VisTable();
+        root.top();
+        float marginX = UiTheme.size("newcareer.margin.x");
+
+        // kicker + title on the left, the stepper on the right
+        VisTable header = new VisTable();
+        VisTable titles = new VisTable();
+        titles.defaults().left();
+        titles.add(new Label(text("newcareer_kicker"), skin.smallAccentStyle)).row();
+        String titleKey = "newcareer_title_" + STEP_KEYS[step]; // newcareer_title_season ... newcareer_title_start
+        titles.add(new Label(LanguageModLoader.getValue(titleKey), skin.titleStyle)).padTop(UiTheme.space("xxs"));
+        header.add(titles).left().bottom().expandX();
+        String[] labels = new String[STEPS];
+        for (int i = 0; i < STEPS; i++) {
+            String stepKey = "newcareer_step_" + STEP_KEYS[i]; // newcareer_step_season ... newcareer_step_start
+            labels[i] = LanguageModLoader.getValue(stepKey);
+        }
+        header.add(skin.stepper(labels, step, this::stepPicked)).right().bottom();
+        root.add(header).growX().padTop(UiTheme.size("newcareer.margin.top")).padLeft(marginX).padRight(marginX).row();
+        root.add(skin.divider()).growX().height(skin.hairline).padLeft(marginX).padRight(marginX).row();
+
+        // the step on the left, the summary on the right
+        VisTable content = new VisTable();
+        content.setName("step-" + step); // the UI playthrough waits for the step's build
+        content.top().left();
+        content.defaults().left();
+        buildStep(content);
+        VisScrollPane scroll = new VisScrollPane(content);
+        scroll.setStyle(skin.scrollBareStyle);
+        scroll.setFadeScrollBars(false);
+        scroll.setScrollingDisabled(true, false);
+        scroll.setOverscroll(false, false);
+
+        summary = new VisTable();
+        summary.setBackground(skin.card);
+        summary.top().left();
+        fillSummary();
+
+        VisTable body = new VisTable();
+        body.add(scroll).grow().top().left().padRight(UiTheme.space("lg"));
+        body.add(summary).width(UiTheme.size("newcareer.summary.w")).top();
+        // no height of its own: the body takes what the header and footer leave and the step scrolls inside it
+        root.add(body).grow().prefHeight(UiTheme.space("none")).padTop(UiTheme.space("lg")).padLeft(marginX)
+                .padRight(marginX).row();
+
+        root.add(skin.divider()).growX().height(skin.hairline).padLeft(marginX).padRight(marginX).row();
+        root.add(footer()).growX().padLeft(marginX).padRight(marginX).padTop(UiTheme.space("md"))
+                .padBottom(UiTheme.space("md"));
+
+        VisScrollPane overflow = UiScale.addOverflowScroll(stage, root);
+        overflow.setStyle(skin.scrollBareStyle);
+
+        skin.shell(root);
+        skin.fadeIn(content, Motion.FADE_MAX);
+        refreshCards();
+        stage.setDebugAll(Futtoboru.DEBUG_TABLES);
+    }
+
+    private Table footer() {
+        VisTable footer = new VisTable();
+        TextButton menu = skin.quiet(new VisTextButton(text("newcareer_main_menu")));
+        menu.addListener(changed(() -> leave(Futtoboru.MENU_SCREEN)));
+        footerError = new Label("", skin.smallDangerStyle);
+        footerError.setEllipsis(true);
+        TextButton backButton = new VisTextButton(text("back"));
+        backButton.addListener(changed(this::back));
+        String nextKey = step == START ? "newcareer_start" : "next";
+        TextButton nextButton = skin.primary(new VisTextButton(LanguageModLoader.getValue(nextKey)));
+        nextButton.addListener(changed(this::next));
+
+        footer.add(menu).left();
+        footer.add(footerError).expandX().fillX().minWidth(UiTheme.space("none")).padLeft(UiTheme.space("md"))
+                .padRight(UiTheme.space("md"));
+        footer.add(new Label(text("newcareer_keys"), skin.smallDimStyle)).padRight(UiTheme.space("md"));
+        footer.add(backButton).padRight(UiTheme.space("sm"));
+        footer.add(nextButton);
+        return footer;
+    }
+
+    private void buildStep(Table content) {
+        switch (step) {
+        case SEASON:
+            buildSeason(content);
+            break;
+        case MANAGER:
+            buildManager(content);
+            break;
+        case WORLD:
+            buildWorld(content);
+            break;
+        default:
+            buildStart(content);
+            break;
+        }
+    }
+
+    private void intro(Table content, String key) {
+        Label intro = new Label(text(key), skin.dimStyle);
+        intro.setWrap(true);
+        content.add(intro).width(UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
+    }
+
+    private Label caption(String key) {
+        return new Label(text(key), skin.smallAccentStyle);
+    }
+
+    // step 1: a card per season
+    private void buildSeason(Table content) {
+        intro(content, "newcareer_intro_season");
+        VisTable grid = new VisTable();
+        grid.top().left();
+        int column = 0;
+        for (SeasonOption option : seasons) {
+            Button card = card(option.season(), () -> {
+                if (option.season() != choices.season()) {
+                    pickSeason(option.season()); // a new season: its countries again
+                }
+                refresh();
+            });
+            card.top().left();
+            VisTable head = new VisTable();
+            head.add(new Label(option.name(), skin.headingTextStyle)).left().expandX();
+            Label selected = new Label(text("newcareer_selected"), skin.smallAccentStyle);
+            selected.setName("selected-mark");
+            head.add(selected).right();
+            card.add(head).growX().row();
+            if (option.description() != null) {
+                Label description = new Label(option.description(), skin.dimStyle);
+                description.setWrap(true);
+                card.add(description).growX().left().padTop(UiTheme.space("xs")).row();
+            }
+            StringBuilder line = new StringBuilder();
+            if (option.startDate() != null) {
+                line.append(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
+            }
+            if (option.urlSource() != null && !option.urlSource().isEmpty()) {
+                line.append(line.length() > 0 ? " · " : "")
+                        .append(LanguageModLoader.format("newcareer_season_sources", text("newgame_source_wikipedia")));
+            }
+            card.add().expandY().row();
+            card.add(new Label(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm"));
+            grid.add(card).width(UiTheme.size("newcareer.season.w")).minHeight(UiTheme.size("newcareer.season.h"))
+                    .padRight(UiTheme.space("md")).padBottom(UiTheme.space("md")).top();
+            if (++column % 2 == 0) {
+                grid.row();
+            }
+        }
+        content.add(grid).left();
+    }
+
+    // step 2: saved managers on the left, the form on the right
+    private void buildManager(Table content) {
+        intro(content, "newcareer_intro_manager");
+        VisTable row = new VisTable();
+        row.top().left();
+
+        VisTable list = new VisTable();
+        list.top().left();
+        list.defaults().left().growX().padBottom(UiTheme.space("xs"));
+        list.add(caption("newcareer_saved_managers")).row();
+        if (managers.isEmpty()) {
+            list.add(new Label(text("newcareer_no_saved_managers"), skin.smallDimStyle)).row();
+        }
+        for (SavedManager saved : managers) {
+            Button card = card(saved, () -> {
+                selectedManager = saved;
+                creatingManager = false;
+                choices.manager(saved.person());
+                rebuildLater();
+            });
+            Person person = saved.person();
+            Label name = new Label(fullName(person), skin.textStyle);
+            name.setEllipsis(true);
+            card.add(name).left().growX().minWidth(UiTheme.space("none")).row();
+            Label sub = new Label(managerLine(person), skin.smallDimStyle);
+            sub.setEllipsis(true);
+            card.add(sub).left().growX().minWidth(UiTheme.space("none"));
+            list.add(card).row();
+        }
+        Button create = card(Boolean.TRUE, () -> {
+            creatingManager = true;
+            rebuildLater();
+        });
+        create.setName("new-manager");
+        create.add(new Label(text("newcareer_new_manager"), skin.accentStyle)).left().growX();
+        list.add(create).row();
+        row.add(list).width(UiTheme.size("newcareer.list.w")).top().padRight(UiTheme.space("lg"));
+
+        if (creatingManager) {
+            row.add(managerForm()).top().left().growX();
+        }
+        content.add(row).left().growX();
+    }
+
+    private Table managerForm() {
+        VisTable form = new VisTable();
+        form.top().left();
+        form.defaults().left().padBottom(UiTheme.space("xs"));
+        float fieldWidth = UiTheme.size("newcareer.field.w");
+
+        form.add(new Label(text("newcareer_first_name"), skin.smallDimStyle)).padRight(UiTheme.space("md"));
+        form.add(new Label(text("last_name"), skin.smallDimStyle)).row();
+        form.add(firstNameField).width(fieldWidth).padRight(UiTheme.space("md")).padBottom(UiTheme.space("md"));
+        form.add(lastNameField).width(fieldWidth).padBottom(UiTheme.space("md")).row();
+        form.add(new Label(text("newcareer_birth_date"), skin.smallDimStyle)).colspan(2).row();
+        form.add(birthDateField).width(fieldWidth).colspan(2).padBottom(UiTheme.space("md")).row();
+        Country home = NewCareerBuilder.birthCountry(choices.countries(), choices.season(),
+                game.getSession().database().getCountries());
+        if (home != null && home != birthDefault
+                && (birthDefault == null || placeOfBirth.getSelectedCountry() == birthDefault)) {
+            placeOfBirth.selectCountry(home);
+            birthDefault = home;
+        }
+        form.add(new Label(text("place_of_birth"), skin.smallDimStyle)).colspan(2).row();
+        form.add(placeOfBirth).colspan(2).padBottom(UiTheme.space("md")).row();
+
+        TextButton create = new VisTextButton(text("create_manager"));
+        create.addListener(changed(this::createManager));
+        VisTable actions = new VisTable();
+        actions.add(create).left().padRight(UiTheme.space("md"));
+        actions.add(new Label(text("newcareer_manager_saved_note"), skin.smallDimStyle)).left();
+        form.add(actions).colspan(2).row();
+
+        formErrors = new Label("", skin.dangerTextStyle);
+        formErrors.setWrap(true);
+        form.add(formErrors).colspan(2).width(fieldWidth * 2).padTop(UiTheme.space("sm")).row();
+        return form;
+    }
+
+    // step 3: a card per country, with what it adds
+    private void buildWorld(Table content) {
+        intro(content, "newcareer_intro_world");
+        VisTable grid = new VisTable();
+        grid.top().left();
+        int column = 0;
+        for (CountryOption option : countries) {
+            Button card = card(option.country(), () -> {
+                toggleCountry(option.country());
+                refresh();
+            });
+            card.setDisabled(!option.available());
+            VisCheckBox tick = new VisCheckBox("");
+            tick.setName("tick");
+            tick.setTouchable(Touchable.disabled);
+            tick.setDisabled(!option.available());
+            card.add(tick).padRight(UiTheme.space("md"));
+            VisTable words = new VisTable();
+            words.defaults().left();
+            words.add(new Label(option.country().getCommonName(), skin.textStyle)).row();
+            Label adds = new Label(countryLine(option), skin.smallDimStyle);
+            adds.setWrap(true);
+            words.add(adds).growX();
+            card.add(words).growX().left();
+            grid.add(card).width(UiTheme.size("newcareer.country.w")).padRight(UiTheme.space("md"))
+                    .padBottom(UiTheme.space("sm")).growY();
+            if (++column % 2 == 0) {
+                grid.row();
+            }
+        }
+        content.add(grid).left();
+    }
+
+    private void toggleCountry(Country country) {
+        if (choices.countries().contains(country)) {
+            choices.countries().remove(country);
+        } else {
+            choices.countries().add(country);
+            // keep the data order (the first selected country is the default start)
+            List<Country> ordered = new ArrayList<>();
+            for (CountryOption option : countries) {
+                if (choices.countries().contains(option.country())) {
+                    ordered.add(option.country());
+                }
+            }
+            choices.countries(ordered);
+        }
+        fitClub();
+    }
+
+    // step 4: background, starting country, starting club
+    private void buildStart(Table content) {
+        content.add(caption("newcareer_background")).padBottom(UiTheme.space("xs")).row();
+        // left-aligned rows filled up to the content width, the same gap across and down
+        float gap = UiTheme.space("xs");
+        float room = UiTheme.size("newcareer.content.w");
+        VisTable chips = new VisTable();
+        chips.left();
+        VisTable line = null;
+        float used = 0f;
+        List<Profession> professions = builder.professions();
+        for (int i = 0; i < professions.size(); i++) {
+            final Profession profession = professions.get(i);
+            TextButton chip = skin.chip(new VisTextButton(backgroundName(profession)));
+            chip.setName("profession:" + profession.getDataId());
+            chip.setProgrammaticChangeEvents(false);
+            chip.setChecked(profession == choices.profession());
+            chip.addListener(changed(() -> {
+                choices.profession(profession);
+                unattached = false;
+                fitClub();
+                rebuildLater();
+            }));
+            float width = chip.getPrefWidth();
+            if (line == null || used + gap + width > room) {
+                line = new VisTable();
+                line.left();
+                chips.add(line).left().padBottom(gap).row();
+                used = 0f;
+            }
+            line.add(chip).left().padLeft(used > 0f ? gap : 0f);
+            used += (used > 0f ? gap : 0f) + width;
+        }
+        content.add(chips).left().row();
+        if (choices.profession() != null) {
+            String hintKey = NewCareerBuilder.backgroundKey(choices.profession()) + "_hint";
+            Label hint = new Label(LanguageModLoader.getValue(hintKey), skin.smallDimStyle);
+            hint.setWrap(true);
+            content.add(hint).width(UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
+        }
+
+        List<Country> selected = choices.countries();
+        if (selected.size() > 1) {
+            content.add(caption("newcareer_starting_country")).padBottom(UiTheme.space("xs")).row();
+            String[] names = new String[selected.size()];
+            for (int i = 0; i < names.length; i++) {
+                names[i] = selected.get(i).getCommonName();
+            }
+            content.add(skin.segmented(names, Math.max(0, selected.indexOf(choices.startingCountry())), i -> {
+                choices.startingCountry(selected.get(i));
+                fitClub();
+                rebuildLater();
+            })).left().padBottom(UiTheme.space("md")).row();
+        }
+
+        content.add(caption("newcareer_starting_club")).padBottom(UiTheme.space("xs")).row();
+        List<Club> clubs = builder.clubsFor(choices.profession(), choices.startingCountry());
+        if (clubs.isEmpty()) {
+            Label none = new Label(text("newcareer_no_club_background"), skin.dimStyle);
+            none.setWrap(true);
+            content.add(none).width(UiTheme.size("newcareer.content.w")).row();
+            return;
+        }
+
+        // J-01: a background with a club may also start without one and apply for posts on the job board
+        final VisCheckBox alone = new VisCheckBox(text("newcareer_unattached"));
+        alone.setName("unattached");
+        alone.setProgrammaticChangeEvents(false);
+        alone.setChecked(unattached);
+        alone.addListener(changed(() -> {
+            unattached = alone.isChecked();
+            if (unattached) {
+                choices.club(null);
+            } else {
+                fitClub();
+            }
+            refresh();
+        }));
+        unattachedBox = alone;
+        content.add(alone).left().padBottom(UiTheme.space("sm")).row();
+
+        VisTable grid = new VisTable();
+        grid.top().left();
+        float badgeSize = UiTheme.size("newcareer.badge");
+        for (int i = 0; i < clubs.size(); i++) {
+            final Club club = clubs.get(i);
+            Button card = card(club, () -> {
+                choices.club(club);
+                unattached = false;
+                if (unattachedBox != null) {
+                    unattachedBox.setChecked(false);
+                }
+                fillSummary();
+            });
+            card.setName("club:" + club.getDataId());
+            Table badge = skin.badge(MenuScreen.initials(club.getName()), skin.smallAccentStyle, badgeSize);
+            card.add(badge).size(badgeSize).padRight(UiTheme.space("sm"));
+            Label name = new Label(club.getName(), skin.smallTextStyle);
+            name.setWrap(true);
+            card.add(name).growX().left().minWidth(UiTheme.space("none"));
+            grid.add(card).width(UiTheme.size("newcareer.club.w")).padRight(UiTheme.space("xs"))
+                    .padBottom(UiTheme.space("xs")).growY();
+            if (i % 4 == 3) {
+                grid.row();
+            }
+        }
+        content.add(grid).left().row();
+    }
+
+    /** a selectable card: {@code onPick} on a click (the checks follow the choices afterwards) */
+    private Button card(Object item, Runnable onPick) {
+        Button card = new Button(skin.cardStyle);
+        card.setProgrammaticChangeEvents(false);
+        card.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (actor == card) {
+                    onPick.run();
+                    refreshCards();
+                }
+            }
+        });
+        cards.add(card);
+        cardItems.add(item);
+        return card;
+    }
+
+    /** every card checked as the choices say (a click toggled the one clicked) */
+    private void refreshCards() {
+        for (int i = 0; i < cards.size(); i++) {
+            Button card = cards.get(i);
+            boolean on = isChosen(cardItems.get(i));
+            card.setChecked(on);
+            Actor mark = card.findActor("selected-mark");
+            if (mark != null) {
+                mark.setVisible(on);
+            }
+            Actor tick = card.findActor("tick");
+            if (tick instanceof VisCheckBox) {
+                ((VisCheckBox) tick).setProgrammaticChangeEvents(false);
+                ((VisCheckBox) tick).setChecked(on);
+            }
+        }
+    }
+
+    private boolean isChosen(Object item) {
+        if (item instanceof Season) {
+            return item == choices.season();
+        }
+        if (item instanceof SavedManager) {
+            return !creatingManager && item == selectedManager;
+        }
+        if (Boolean.TRUE.equals(item)) {
+            return creatingManager;
+        }
+        if (item instanceof Country) {
+            return choices.countries().contains(item);
+        }
+        if (item instanceof Club) {
+            return item == choices.club();
+        }
+        return false;
+    }
+
+    // ------------------------------------------------------------------ the summary
+
+    private void fillSummary() {
+        summary.clearChildren();
+        summary.defaults().left().padBottom(UiTheme.space("xs"));
+        summary.add(skin.heading(text("newcareer_summary"))).growX().colspan(2).padBottom(UiTheme.space("md")).row();
+
+        Season season = choices.season();
+        summaryRow("newcareer_sum_season", season != null ? season.getName() : null);
+        summaryRow("newcareer_sum_start", season != null && season.getStartDate() != null
+                ? GameFormat.longDate(season.getStartDate()) : null);
+        summaryRow("newcareer_sum_manager", managerName());
+        List<String> names = new ArrayList<>();
+        for (Country country : choices.countries()) {
+            names.add(country.getCommonName());
+        }
+        summaryRow("newcareer_sum_world", names.isEmpty() ? null : String.join(", ", names));
+        List<String> competitions = new ArrayList<>();
+        for (Competition competition : builder.competitionsOf(choices.countries())) {
+            competitions.add(competition.getName());
+        }
+        summaryRow("newcareer_sum_competitions", competitions.isEmpty() ? null : String.join(" · ", competitions));
+        summaryRow("newcareer_sum_clubs", choices.countries().isEmpty() ? null
+                : LanguageModLoader.format("newcareer_clubs_players", builder.clubCount(choices.countries()),
+                        builder.estimatePlayers(choices.countries())));
+        summary.add(skin.divider()).growX().height(skin.hairline).colspan(2).padTop(UiTheme.space("xs"))
+                .padBottom(UiTheme.space("sm")).row();
+        boolean started = reached >= START;
+        summaryRow("newcareer_sum_background", started && choices.profession() != null
+                ? backgroundName(choices.profession()) : null);
+        summaryRow("newcareer_sum_club", !started ? null : choices.club() != null ? choices.club().getName()
+                : text("newcareer_sum_unattached"));
+        skin.shell(summary);
+    }
+
+    private void summaryRow(String key, String value) {
+        summary.add(new Label(text(key), skin.smallDimStyle)).width(UiTheme.size("newcareer.summary.label.w")).top();
+        Label v = new Label(value != null ? value : "-", skin.smallTextStyle);
+        v.setWrap(true);
+        v.setAlignment(Align.right);
+        summary.add(v).growX().minWidth(UiTheme.space("none")).row();
+    }
+
+    private String managerName() {
+        if (creatingManager) {
+            String typed = (firstNameField.getText() + " " + lastNameField.getText()).trim();
+            return typed.isEmpty() ? null : typed;
+        }
+        return selectedManager != null ? fullName(selectedManager.person()) : null;
+    }
+
+    // ------------------------------------------------------------------ steps
+
+    private void stepPicked(int index) {
+        if (index < step) {
+            showStep(index);
+        }
+    }
+
+    /** shows a step as it is (no checks): the stepper's finished steps and the screenshot tour */
+    public void showStep(int index) {
+        if (index < 0 || index >= STEPS || leaving) {
+            return;
+        }
+        step = index;
+        reached = Math.max(reached, index);
+        rebuildLater();
+    }
+
+    /** the current step (0 = season ... 3 = your start) */
+    public int step() {
+        return step;
+    }
+
+    /** Next: the step's choice is checked, then the next step; Start career on the last one */
+    void next() {
+        if (leaving) {
+            return;
+        }
+        footerError.setText("");
+        switch (step) {
+        case SEASON:
+            if (choices.season() == null) {
+                return;
+            }
+            break;
+        case MANAGER:
+            if (creatingManager && !createManager()) {
+                return;
+            }
+            if (selectedManager == null) {
+                footerError.setText(text("newcareer_manager_required"));
+                return;
+            }
+            choices.manager(selectedManager.person());
+            break;
+        case WORLD:
+            if (choices.countries().isEmpty()) {
+                footerError.setText(text("newcareer_world_required"));
+                return;
+            }
+            fitClub();
+            break;
+        default:
+            startCareer();
+            return;
+        }
+        showStep(step + 1);
+    }
+
+    /** Back: the step before; the main menu from the first */
+    void back() {
+        if (step == SEASON) {
+            leave(Futtoboru.MENU_SCREEN);
+        } else {
+            showStep(step - 1);
+        }
+    }
+
+    /** Create manager: checked, saved as a profile (as before) and selected; false with the mistakes shown */
+    private boolean createManager() {
+        NewManagerForm form = new NewManagerForm(firstNameField.getText(), lastNameField.getText(),
+                birthDateField.getText(), placeOfBirth.getSelectedCountry(), placeOfBirth.getSelectedState());
+        Season season = choices.season();
+        List<String> errors = NewCareerBuilder.validateManager(form, season != null ? season.getStartDate() : null);
+        if (!errors.isEmpty()) {
+            List<String> lines = new ArrayList<>();
+            for (String key : errors) {
+                lines.add(LanguageModLoader.getValue(key));
+            }
+            if (formErrors != null) {
+                formErrors.setText(String.join("\n", lines));
+            }
+            return false;
+        }
+        Person manager = NewCareerBuilder.buildManager(form, season != null ? season.getStartDate() : null);
+        SavedManager saved = builder.saveManager(manager);
+        managers = builder.savedManagers();
+        selectedManager = saved;
+        for (SavedManager m : managers) {
+            if (saved.file() != null && saved.file().equals(m.file())) {
+                selectedManager = m;
+            }
+        }
+        creatingManager = false;
+        firstNameField.setText("");
+        lastNameField.setText("");
+        birthDateField.setText("");
+        choices.manager(selectedManager.person());
+        rebuildLater();
+        return true;
+    }
+
+    private void startCareer() {
+        if (choices.manager() == null) {
+            footerError.setText(text("newcareer_manager_required"));
+            return;
+        }
+        if (NewCareerBuilder.hasClub(choices.profession()) && choices.club() == null && !unattached) {
+            footerError.setText(text("newcareer_pick_club"));
+            return;
+        }
+        if (!NewCareerBuilder.hasClub(choices.profession()) || unattached) {
+            choices.club(null);
+        }
+        Log.info(Log.UI_MENU, "NewCareerScreen", "=== START CAREER ===");
+        try {
+            builder.start(choices);
+        } catch (RuntimeException e) {
+            // the window stays open; the log has the details
+            Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", e);
+            footerError.setText(text("newcareer_start_failed"));
+            return;
+        }
+        leaving = true;
+        game.getSession().navigation().reset();
+        game.changeScreen(Futtoboru.GAME_SCREEN);
+    }
+
+    private void leave(final int screen) {
+        if (leaving) {
+            return;
+        }
+        leaving = true;
+        Gdx.app.postRunnable(() -> game.changeScreen(screen));
+    }
+
+    /** the cards and the summary follow the choices (no rebuild: typed text and focus stay) */
+    private void refresh() {
+        refreshCards();
+        fillSummary();
+    }
+
+    /** builds again after the current input is handled (the press came from a widget of this build) */
+    private void rebuildLater() {
+        Gdx.app.postRunnable(() -> {
+            if (!leaving && skin != null) {
+                build();
+            }
+        });
+    }
+
+    // ------------------------------------------------------------------ helpers
+
+    private String countryLine(CountryOption option) {
+        if (!option.available()) {
+            return text("newcareer_no_data");
+        }
+        List<String> parts = new ArrayList<>(option.leagues());
+        parts.addAll(option.cups());
+        parts.add(LanguageModLoader.format("newcareer_country_clubs", option.clubs()));
+        parts.add(LanguageModLoader.format("newcareer_country_players", option.estimatedPlayers()));
+        return String.join(" · ", parts);
+    }
+
+    private static String fullName(Person person) {
+        if (person == null) {
+            return "";
+        }
+        String first = person.getName() != null ? person.getName() : "";
+        String last = person.getLastname() != null ? person.getLastname() : "";
+        return (first + " " + last).trim();
+    }
+
+    private static String managerLine(Person person) {
+        List<String> parts = new ArrayList<>();
+        if (person.getBirthDate() != null) {
+            parts.add(LanguageModLoader.format("newcareer_manager_born", Integer.toString(person.getBirthDate().getYear())));
+        }
+        List<String> place = new ArrayList<>();
+        if (person.getState() != null && person.getState().getName() != null) {
+            place.add(person.getState().getName());
+        }
+        if (person.getCountry() != null && person.getCountry().getCommonName() != null) {
+            place.add(person.getCountry().getCommonName());
+        }
+        if (!place.isEmpty()) {
+            parts.add(String.join(", ", place));
+        }
+        return String.join(" · ", parts);
+    }
+
+    /** the background's name in the game language (the data name when the bundles have none) */
+    static String backgroundName(Profession profession) {
+        String key = NewCareerBuilder.backgroundKey(profession);
+        String value = LanguageModLoader.getValue(key);
+        return value == null || value.equals(key) ? profession.getName() : value;
+    }
+
+    private static ChangeListener changed(final Runnable action) {
+        return new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                action.run();
+            }
+        };
+    }
+
+    private static String text(String key) {
+        return LanguageModLoader.getValue(key);
+    }
+
+    // ------------------------------------------------------------------ Screen
+
+    @Override
+    public void show() {
+        Gdx.input.setInputProcessor(stage);
+    }
+
+    @Override
+    public void render(float delta) {
+        UiTheme.clearScreen();
+        stage.act(delta);
+        stage.draw();
+    }
+
+    @Override
+    public void resize(int width, int height) {
+        UiScale.updateStageViewport(stage, width, height);
+        // a new UI scale (Auto follows the window) or theme needs fonts and drawables made for it
+        if (!ShellSkin.isCurrent(skin)) {
+            ShellSkin old = skin;
+            skin = ShellSkin.acquire();
+            ShellSkin.release(old);
+            build();
+        }
+    }
+
+    @Override
+    public void pause() {
+        // nothing to pause
+    }
+
+    @Override
+    public void resume() {
+        // nothing to resume
+    }
+
+    @Override
+    public void hide() {
+        Log.info(Log.UI_MENU, "HIDE WAS CALLED ON NEW CAREER SCREEN - DISPOSE");
+        dispose();
+    }
+
+    @Override
+    public void dispose() {
+        stage.dispose();
+        if (skin != null) {
+            ShellSkin.release(skin);
+            skin = null;
+        }
+    }
+}

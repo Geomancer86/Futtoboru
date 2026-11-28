@@ -4,7 +4,10 @@ Futtoboru third-party notices
 Futtoboru is licensed under the GNU GPL v3 (see LICENSE). It bundles or depends on:
 
 libGDX 1.12 - Apache License 2.0 - https://www.apache.org/licenses/LICENSE-2.0
-  com.badlogicgames.gdx:* (core, backends, box2d, ai, ashley)
+  com.badlogicgames.gdx:* (core, backends, box2d, ai, ashley, freetype)
+
+FreeType (bundled in gdx-freetype's natives) - The FreeType Project License (FTL)
+  - https://freetype.org/license.html
 
 VisUI - Apache License 2.0 - https://www.apache.org/licenses/LICENSE-2.0
   com.kotcrab.vis:vis-ui
@@ -14,6 +17,15 @@ Tixel skin for VisUI (resources/skin/tixel.*) - the license of VisUI, Apache Lic
 
 Droid Sans (the UI font, resources/skin/droid-sans-13.fnt, packed in tixel.atlas)
   - Apache License 2.0 - https://www.apache.org/licenses/LICENSE-2.0
+
+Inter (resources/fonts/inter/Inter-Variable.ttf) - SIL Open Font License 1.1
+  Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter); licence text next to the font (OFL.txt).
+
+Cinzel (resources/fonts/cinzel/Cinzel-Variable.ttf) - SIL Open Font License 1.1
+  Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel); licence text next to the font (OFL.txt).
+
+Front-end UI toolkit (com.rndmodgames.futtoboru.ui.shell) - ported from the DarkBlade project (same author),
+  with an origin line in each class.
 
 Game data
 ---------

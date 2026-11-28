@@ -104,6 +104,22 @@ class SaveSlotsDataTests {
     }
 
     @Test
+    void oneSummaryReadCarriesTheHeaderAndTheGameVersion() throws Exception {
+        put("both", "{\"saveVersion\":" + SaveCodec.SAVE_VERSION + ",\"gameVersion\":\"0.9.1\",\"summary\":{"
+                + "\"name\":\"both\",\"manager\":\"A B\",\"managerId\":7,\"club\":\"C\",\"clubDataId\":\"c\","
+                + "\"position\":3,\"leagueSize\":12,\"season\":\"1888-89\"}}", System.currentTimeMillis());
+        SaveSummary s = SaveLoadSystem.listSaves().get(0);
+        assertEquals("0.9.1", s.getGameVersion());
+        assertEquals(3, s.getPosition());
+        assertEquals(12, s.getLeagueSize());
+        assertEquals("1888-89", s.getSeason());
+        assertEquals("c", s.getClubDataId());
+        SaveSlotsData.Slot slot = SaveSlotsData.of(s);
+        assertFalse(slot.olderSave());
+        assertFalse(slot.unemployed());
+    }
+
+    @Test
     void aManagerWithoutAClubIsUnemployedAndDeleteRemovesTheFile() throws Exception {
         put("idle", "{\"saveVersion\":3,\"summary\":{\"name\":\"idle\",\"manager\":\"A B\",\"managerId\":7,"
                 + "\"season\":\"1889-90\"}}", System.currentTimeMillis());

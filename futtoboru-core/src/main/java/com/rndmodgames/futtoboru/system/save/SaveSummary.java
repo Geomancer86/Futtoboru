@@ -23,6 +23,8 @@ public class SaveSummary {
     private final Integer position;
     private final Integer leagueSize;
     private final String season;
+    /** U-20c: the version of the game that wrote it ("gameVersion" in the save), null when unknown */
+    private final String gameVersion;
 
     public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
             LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status) {
@@ -33,6 +35,16 @@ public class SaveSummary {
     public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
             LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status, Long managerId,
             String managerDataId, String clubDataId, Integer position, Integer leagueSize, String season) {
+        this(file, saveVersion, name, manager, club, gameDate, savedAt, status, managerId, managerDataId, clubDataId,
+                position, leagueSize, season, null);
+    }
+
+    /** F-22 header fields plus U-20c's game version (all optional). The one constructor the save list reads with. */
+    public SaveSummary(File file, Integer saveVersion, String name, String manager, String club,
+            LocalDateTime gameDate, LocalDateTime savedAt, LoadResult.Status status, Long managerId,
+            String managerDataId, String clubDataId, Integer position, Integer leagueSize, String season,
+            String gameVersion) {
+        this.gameVersion = gameVersion;
         this.managerId = managerId;
         this.clubDataId = clubDataId;
         this.managerDataId = managerDataId;
@@ -111,6 +123,11 @@ public class SaveSummary {
     /** @return {@code OK} when it can be loaded, else why not */
     public LoadResult.Status getStatus() {
         return status;
+    }
+
+    /** @return the version of the game that wrote the save, or null (an old save, a damaged file) */
+    public String getGameVersion() {
+        return gameVersion;
     }
 
     public boolean isLoadable() {

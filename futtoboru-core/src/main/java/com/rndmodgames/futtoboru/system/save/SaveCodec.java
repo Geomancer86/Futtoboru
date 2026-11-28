@@ -200,7 +200,7 @@ public final class SaveCodec {
             json.writeValue("gameDate", game.getGameDate().toString());
             LocalDateTime d = game.getGameDate();
             int start = d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
-            json.writeValue("season", start + "-" + String.format("%02d", (start + 1) % 100));
+            json.writeValue("season", com.rndmodgames.futtoboru.data.Season.label(start)); // same text, no machine locale
         }
         writePosition(json, club);
         json.writeObjectEnd();

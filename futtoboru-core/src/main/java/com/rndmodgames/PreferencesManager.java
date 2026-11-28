@@ -8,20 +8,14 @@ import com.rndmodgames.darkblade.screens.tables.SoundSettingsTable;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
+import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
 
 /**
  * Preferences Manager v1
  * 
- * Graphic Settings:
- * 		- FULLSCREEN 					[DONE]
- * 		- RESOLUTION 					[DONE]
- * 		- DAY NIGHT CYCLE			 	[DONE]
- * 		- SHADOWS 						[DONE-TODO MIGRATE]
- * 		- DAMAGE COUNTERS				[WIP]
- * 		- DEBUG PHYSICS 				[DONE-TODO MIGRATE]
- * 		- DEBUG PATH FINDING 			[DONE-TODO MIGRATE]
- * 		- DEBUG SIGHT RENDERING 		[DONE]
- * 		- DEBUG TABLE RENDERING 		[DONE-TODO MIGRATE]
+ * Graphic Settings: fullscreen, resolution, UI scale, front-end theme and reduce motion. (U-20d: the DarkBlade
+ * RPG switches - day/night tint, damage counters, debug sight - are gone with their keys.)
  * 
  * @author Geomancer86
  */
@@ -37,10 +31,12 @@ public class PreferencesManager {
 	public static final String SETTINGS_RESOLUTION_PREF = "settings.resolution";
 	/** U-03a: "0" = Auto (UiScale.AUTO), "1.0" = 100%, "2.0" = 200%; global, not per save game */
 	public static final String SETTINGS_UI_SCALE_PREF = "settings.ui_scale";
-	public static final String SETTINGS_DAY_NIGHT_RENDERING_PREF = "settings.day_night_cycle_rendering";
-	public static final String SETTINGS_DAMAGE_COUNTERS_RENDERING_PREF = "settings.damage_counters_rendering";
-	public static final String SETTINGS_DEBUG_SIGHT_PREF = "settings.debug_sight_rendering";
 	
+	/** U-20a: the front-end theme id (ui/themes/<id>.json); the default is ShellTheme.DEFAULT_ID */
+	public static final String UI_THEME_PREF = "ui.theme";
+	/** U-20a: "enabled" turns the screen fade and the pops off */
+	public static final String UI_REDUCE_MOTION_PREF = "ui.reduce_motion";
+
 	/** U-13: "instant" (Classic, default) or "ecs" (New, beta) */
 	public static final String SETTINGS_MATCH_ENGINE_PREF = "settings.match_engine";
 
@@ -78,91 +74,6 @@ public class PreferencesManager {
 		// (DebugLogManager may not be initialized yet, and DebugLogManager uses PreferencesManager)
 		// This will be migrated to DebugLogManager later if needed, but must be done carefully
 		Log.info(Log.SYSTEM_CONFIG, "[PreferencesManager] Preferences file is: " + PREFERENCES_NAME);
-	}
-	
-	/**
-	 * Toggles the Damage Counters Rendering Preference
-	 */
-	public void toggleDamageCountersRendering(boolean damageCounterRender) {
-		
-		updateUserPreference(SETTINGS_DAMAGE_COUNTERS_RENDERING_PREF, damageCounterRender ? ENABLED : DISABLED);
-	}
-	
-	/**
-	 * Returns the Damage Counters Rendering Preference
-	 */
-	public boolean getDamageCountersRendering() {
-		
-		boolean damageCountersRendering = false;
-		
-		if (prefs.getString(SETTINGS_DAMAGE_COUNTERS_RENDERING_PREF) != null) {
-		
-			if (prefs.getString(SETTINGS_DAMAGE_COUNTERS_RENDERING_PREF).equals(ENABLED)) {
-				damageCountersRendering = true;
-			} else if (prefs.getString(SETTINGS_DAMAGE_COUNTERS_RENDERING_PREF).equals(DISABLED)) {
-				damageCountersRendering = false;
-			}
-		} else {
-			// Sight Debug Rendering Disabled By Default
-			damageCountersRendering = false;
-			prefs.putString(SETTINGS_DAMAGE_COUNTERS_RENDERING_PREF, DISABLED);
-		}
-		
-		return damageCountersRendering;
-	}
-	
-	/**
-	 * Toggles the DEBUG_SIGHT preference
-	 */
-	public void toggleDebugSight(boolean debugSight) {
-		
-		updateUserPreference(SETTINGS_DEBUG_SIGHT_PREF, debugSight ? ENABLED : DISABLED);
-	}
-	
-	/**
-	 * Returns the DEBUG_SIGHT preference
-	 */
-	public boolean getDebugSight() {
-		
-		boolean debugSight = false;
-		
-		if (prefs.getString(SETTINGS_DEBUG_SIGHT_PREF) != null) {
-		
-			if (prefs.getString(SETTINGS_DEBUG_SIGHT_PREF).equals(ENABLED)) {
-				debugSight = true;
-			} else if (prefs.getString(SETTINGS_DEBUG_SIGHT_PREF).equals(DISABLED)) {
-				debugSight = false;
-			}
-		} else {
-			// Sight Debug Rendering Disabled By Default
-			debugSight = false;
-			prefs.putString(SETTINGS_DEBUG_SIGHT_PREF, DISABLED);
-		}
-		
-		return debugSight;
-	}
-	
-	/**
-	 * Returns the DAY_NIGHT_RENDERING preference
-	 */
-	public boolean getDayNightRendering() {
-		
-		boolean dayNightRendering = false;
-		
-		if (prefs.getString(SETTINGS_DAY_NIGHT_RENDERING_PREF) != null) {
-		
-			if (prefs.getString(SETTINGS_DAY_NIGHT_RENDERING_PREF).equals(ENABLED)) {
-				dayNightRendering = true;
-			} else if (prefs.getString(SETTINGS_DAY_NIGHT_RENDERING_PREF).equals(DISABLED)) {
-				dayNightRendering = false;
-			}
-		} else {
-			// Day-Night Rendering Disabled By Default
-			dayNightRendering = false;
-			prefs.putString(SETTINGS_DAY_NIGHT_RENDERING_PREF, DISABLED);
-		}
-		
-		return dayNightRendering;
 	}
 	
 	/**
@@ -259,6 +170,41 @@ public class PreferencesManager {
 		String engine = "ecs".equals(id) ? "ecs" : "instant";
 		updateUserPreference(SETTINGS_MATCH_ENGINE_PREF, engine);
 		MatchEngines.applyPreference(engine);
+	}
+
+	/**
+	 * Returns the front-end theme id (U-20a); {@link ShellTheme#DEFAULT_ID} when none or unknown
+	 */
+	public String getUiTheme() {
+
+		return ShellOptions.normalize(prefs.getString(UI_THEME_PREF, null));
+	}
+
+	/**
+	 * Saves the front-end theme id (U-20a) and makes it the current one
+	 */
+	public void updateUiTheme(String id) {
+
+		String theme = ShellOptions.normalize(id);
+		ShellOptions.setThemeId(theme);
+		updateUserPreference(UI_THEME_PREF, theme);
+	}
+
+	/**
+	 * Returns the reduce motion setting (U-20a): no screen fade, no pops; off by default
+	 */
+	public boolean getReducedMotion() {
+
+		return ENABLED.equals(prefs.getString(UI_REDUCE_MOTION_PREF, null));
+	}
+
+	/**
+	 * Saves the reduce motion setting (U-20a) and applies it at once
+	 */
+	public void updateReducedMotion(boolean reduced) {
+
+		ShellOptions.setReducedMotion(reduced);
+		updateUserPreference(UI_REDUCE_MOTION_PREF, reduced ? ENABLED : DISABLED);
 	}
 
 	/**

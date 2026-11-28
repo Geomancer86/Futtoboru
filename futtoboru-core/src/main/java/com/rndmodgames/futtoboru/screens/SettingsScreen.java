@@ -3,444 +3,707 @@ package com.rndmodgames.futtoboru.screens;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Input.Keys;
 import com.badlogic.gdx.Screen;
 import com.badlogic.gdx.files.FileHandle;
-import com.badlogic.gdx.graphics.Texture;
-import com.badlogic.gdx.graphics.g2d.SpriteBatch;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
-import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisCheckBox;
-import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisDialog;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
-import com.rndmodgames.components.MainMenuButton;
-import com.rndmodgames.darkblade.screens.tables.ModsSettingsTable;
+import com.rndmodgames.PreferencesManager;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.tables.settings.DebugLoggingSettingsTable;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
-import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.ui.shell.Motion;
+import com.rndmodgames.futtoboru.ui.shell.PendingSettings;
+import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
+import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
+import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
+import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
+import com.rndmodgames.localization.Language;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * Settings Screen v1
- * 
- * - Window & Resolution
- * - Language & Regional Settings
- * - Autosave Options
- * 
+ * Settings Screen v2 (U-20d)
+ *
+ * One window in the front-end theme with tabs: Display (window mode, resolution, interface size), Look &amp; sound
+ * (theme, shown at once; reduce motion), Gameplay (match engine), Language and, only in dev mode
+ * ({@link Futtoboru#isDevMode()}), Developer (debug logging, table outlines, the match engine debug screen). Each row:
+ * the changed-from-default dot, the label, the control and a help line.
+ *
+ * <p>The controls change pending values only ({@link PendingSettings}); Apply puts them in use. A new window mode or
+ * resolution asks "Keep this display mode?" and goes back to the previous one after {@link #KEEP_SECONDS} s unless
+ * kept. Restore this tab shows the defaults of the tab (pending). Esc is Back and asks before dropping unapplied
+ * changes; Q / E and Ctrl+Tab change the tab.
+ *
+ * <p>The main menu's Settings and the in-game Options (U-04d, Back returns to the game) open it.
+ *
  * @author Geomancer86
  */
 public class SettingsScreen implements Screen {
 
-	Game game;
-	Stage stage;
-	SpriteBatch batch;
-	Texture img;
-	
-	// Debug Logging Settings Table (stored for refresh)
-	private DebugLoggingSettingsTable debugLoggingSettings;
+    /** seconds before a new display mode that was not kept is undone */
+    static final int KEEP_SECONDS = 15;
 
-	// UI scale select box (its Auto entry shows the scale Auto picks, refreshed on resize)
-	private VisSelectBox<String> uiScaleSelectBox;
+    static final String TAB_DISPLAY = "display";
+    static final String TAB_LOOK = "look";
+    static final String TAB_GAMEPLAY = "gameplay";
+    static final String TAB_LANGUAGE = "language";
+    static final String TAB_DEVELOPER = "developer";
 
-	/**
-	 * Settings Screen
-	 * 
-	 * @param parent
-	 */
-	public SettingsScreen(Game game) {
-		this(game, Futtoboru.MENU_SCREEN);
-	}
+    static final String WINDOW = "window_mode";
+    static final String RESOLUTION = "resolution";
+    static final String UI_SCALE = "ui_scale";
+    static final String THEME = "theme";
+    static final String REDUCE_MOTION = "reduce_motion";
+    static final String MATCH_ENGINE = "match_engine";
+    static final String LANGUAGE = "language";
+    static final String TABLE_OUTLINES = "table_outlines";
 
-	/**
-	 * Screen that Back (and Esc) returns to: the main menu, or {@link Futtoboru#GAME_SCREEN} when opened from the
-	 * in-game Options (U-04d).
-	 */
-	private final int returnScreen;
+    static final String WINDOWED = "windowed";
+    static final String FULLSCREEN = "fullscreen";
 
-	/** Set once Back was taken, so a second click or Esc in the same frame does not open two screens. */
-	private boolean leaving = false;
+    private final Futtoboru game;
+    private final Stage stage;
+    private ShellSkin skin;
 
-	/**
-	 * Settings Screen opened from somewhere else than the main menu
-	 *
-	 * @param returnScreen a {@link Futtoboru} screen id
-	 */
-	public SettingsScreen(Game game, int returnScreen) {
+    /**
+     * Screen that Back (and Esc) returns to: the main menu, or {@link Futtoboru#GAME_SCREEN} when opened from the
+     * in-game Options (U-04d).
+     */
+    private final int returnScreen;
 
-        this.game = game;
+    /** Set once Back was taken, so a second click or Esc in the same frame does not open two screens. */
+    private boolean leaving = false;
+
+    private final PendingSettings model = new PendingSettings();
+    private final List<String> tabs = new ArrayList<>();
+    private int tab = 0;
+    private final List<String> resolutions;
+
+    // the widgets of the last build
+    private final List<Actor> built = new ArrayList<>();
+    private final Map<String, Image> dots = new HashMap<>();
+    private Label unsavedLabel;
+    private TextButton applyButton;
+    private TextButton restoreButton;
+    private VisSelectBox<String> resolutionBox;
+    private ShellChoice uiScaleChoice;
+    private DebugLoggingSettingsTable debugLoggingSettings;
+
+    // "Keep this display mode?"
+    private PendingSettings.Countdown countdown;
+    private VisDialog keepDialog;
+    private Label keepText;
+    private ShellSkin keepSkin;
+    private String[] previousDisplay;
+
+    /**
+     * Settings Screen
+     *
+     * @param game the game
+     */
+    public SettingsScreen(Game game) {
+        this(game, Futtoboru.MENU_SCREEN);
+    }
+
+    /**
+     * Settings Screen opened from somewhere else than the main menu
+     *
+     * @param returnScreen a {@link Futtoboru} screen id
+     */
+    public SettingsScreen(Game game, int returnScreen) {
+
+        this.game = (Futtoboru) game;
         this.returnScreen = returnScreen;
-        
-        stage = new Stage(UiScale.newViewport());
+        this.stage = new Stage(UiScale.newViewport());
+        this.skin = ShellSkin.acquire();
+        this.resolutions = availableResolutions();
 
-        VisTable mainContainer = new VisTable();
-
-        // TODO: padding relative to resolution so stays relatively centered
-        mainContainer.pad(UiTheme.space("xl")).setFillParent(true);
-
-        VisTable graphicsSettings = new VisTable();
-        VisTable gameplaySettings = new VisTable();
-        VisTable modSettings = new ModsSettingsTable(this.game, this::reopenInNewLanguage);
-        this.debugLoggingSettings = new DebugLoggingSettingsTable(this.game);
-        
-        VisLabel graphicsSettingsLabel = new VisLabel(LanguageModLoader.getValue("graphic_settings"));
-        VisLabel resolutionLabel = new VisLabel(LanguageModLoader.getValue("resolution"));
-        VisLabel fullScreenLabel = new VisLabel(LanguageModLoader.getValue("fullscreen"));
-        VisLabel dayNightTintLabel = new VisLabel(LanguageModLoader.getValue("day_night_tint"));
-        VisLabel damageCountersLabel = new VisLabel(LanguageModLoader.getValue("damage_counters"));
-        VisLabel debugPhysicsLabel = new VisLabel(LanguageModLoader.getValue("debug_physics"));
-        VisLabel debugPathFindingLabel = new VisLabel(LanguageModLoader.getValue("debug_pathfinding"));
-        VisLabel debugSightLabel = new VisLabel(LanguageModLoader.getValue("debug_sight"));
-        VisLabel shadowsLabel = new VisLabel(LanguageModLoader.getValue("shadows"));
-        
-        VisLabel uiScaleLabel = new VisLabel(LanguageModLoader.getValue("ui_scale"));
-
-        VisLabel gameplaySettingsLabel = new VisLabel(LanguageModLoader.getValue("gameplay_settings"));
-
-        /**
-         * Resolution Select Box:
-         * 
-         * - Available resolutions loaded from filesystem resolutions.txt
-         * 
-         * TODO: move to mod loader
-         */
-        FileHandle resolutionsTxt = Gdx.files.internal("mods/resolutions.txt");
-        List<String> availableResolutions = new ArrayList<>();
-
-        if (resolutionsTxt.exists()) {
-            
-            BufferedReader reader = new BufferedReader(resolutionsTxt.reader());
-            
-            String line;
-            
-            try {
-                line = reader.readLine();
-
-                // Use # symbol as starting for comment (to enable or disable available resolutions)
-                // Use x as separator, ie: 640x480 (to add resolutions)
-                while (line != null) {
-                    
-                    // entries below the 1280x720 minimum (D18) are not offered
-                    String entry = line.trim();
-                    if (!entry.isEmpty() && !entry.startsWith("#") && UiScale.sanitizeResolution(entry).equals(entry)) {
-                        availableResolutions.add(entry);
-                    }
-                    
-                    line = reader.readLine();
-                }
-                
-            } catch (IOException e) {
-                // TODO: If error, restore default resolutions.txt file
-            }
-        } else {
-            // TODO: If file doesn't exist, restore from default
+        tabs.add(TAB_DISPLAY);
+        tabs.add(TAB_LOOK);
+        tabs.add(TAB_GAMEPLAY);
+        tabs.add(TAB_LANGUAGE);
+        if (Futtoboru.isDevMode()) {
+            tabs.add(TAB_DEVELOPER);
         }
-        
-        // Resolutions Select Box
-        final VisSelectBox<String> availableResolutionsSelectBox = new VisSelectBox<String>();
-        availableResolutionsSelectBox.setItems(availableResolutions.toArray(new String[availableResolutions.size()]));
-        
-        // Set resolution from saved settings (or default)
-        availableResolutionsSelectBox.setSelected(Futtoboru.RESOLUTION);
-        
-        /**
-         * FullScreen Mode Checkbox
-         */
-        final VisCheckBox fullScreenCheckBox = new VisCheckBox("");
-        
-        availableResolutionsSelectBox.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                
-                // The selected resolution
-                String res = availableResolutionsSelectBox.getSelected();
-                
-                // Update Game Resolution
-                Futtoboru.RESOLUTION = res;
-                
-                // Update User Preferences
-                ((Futtoboru) game).updateScreenResolution(res);
-                
-                // Set to Windowed
-                fullScreenCheckBox.setChecked(false);
-                
-                if (Futtoboru.FULLSCREEN) {
-                    ((Futtoboru) game).toggleFullscreen();
-                } else {
-                    ((Futtoboru) game).setScreen();
-                }
-            }
-        });
-        
-        /**
-         * UI scale (U-03a): Auto (shows the scale it picks now), 100%, 200%. Integer steps only: the atlas is Nearest.
-         */
-        uiScaleSelectBox = new VisSelectBox<>();
-        final String[] uiScaleItems = new String[UiScale.PRESET_SCALES.length + 1];
-        uiScaleItems[0] = autoScaleItem();
-        for (int i = 0; i < UiScale.PRESET_SCALES.length; i++) {
-            uiScaleItems[i + 1] = UiScale.formatPercent(UiScale.PRESET_SCALES[i]);
-        }
-        uiScaleSelectBox.setItems(uiScaleItems);
-        uiScaleSelectBox.setSelectedIndex(uiScaleIndex(UiScale.getSetting()));
-        uiScaleSelectBox.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
+        loadModel();
 
-                int index = uiScaleSelectBox.getSelectedIndex();
-                float scale = index <= 0 ? UiScale.AUTO : UiScale.PRESET_SCALES[index - 1];
-                if (scale == UiScale.getSetting()) {
-                    return;
-                }
-                ((Futtoboru) game).updateUiScale(scale);
-            }
-        });
-
-        /**
-         * Match engine (U-13): Classic (instant result) or New (beta, ECS; enables Watch match)
-         */
-        final VisSelectBox<String> matchEngineSelectBox = new VisSelectBox<>();
-        matchEngineSelectBox.setItems(LanguageModLoader.getValue("match_engine_classic"),
-                LanguageModLoader.getValue("match_engine_new"));
-        matchEngineSelectBox.setSelectedIndex(MatchEngine.ECS.equals(MatchEngines.selectedId()) ? 1 : 0);
-        matchEngineSelectBox.setDisabled(MatchEngines.flagGiven());
-        matchEngineSelectBox.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-
-                String id = matchEngineSelectBox.getSelectedIndex() == 1 ? MatchEngine.ECS : MatchEngine.INSTANT;
-                ((Futtoboru) game).preferences.updateMatchEngine(id);
-                Log.info(Log.SYSTEM_CONFIG, "Match engine setting " + id + " -> " + MatchEngines.selectedId());
-            }
-        });
-        VisLabel matchEngineLabel = new VisLabel(LanguageModLoader.getValue("match_engine"));
-        VisLabel matchEngineNote = new VisLabel(LanguageModLoader.getValue("match_engine_note"));
-        matchEngineNote.setWrap(true);
-
-        // Set FullScreen to Saved Value
-//        fullScreenCheckBox.setChecked(DarkBlade.FULLSCREEN);
-        fullScreenCheckBox.addListener(new ChangeListener() {
-            @Override
-            public void changed (ChangeEvent event, Actor actor) {
-                
-                ((Futtoboru) game).toggleFullscreen();
-            }
-        });
-        
-        /**
-         * Day-Night Rendering Checkbox
-         */
-        final VisCheckBox dayNightTintCheckBox = new VisCheckBox("");
-//        dayNightTintCheckBox.setChecked(DarkBlade.DAY_NIGHT_RENDERING);
-        
-        dayNightTintCheckBox.addListener(new ChangeListener() {
-            @Override
-            public void changed (ChangeEvent event, Actor actor) {
-                
-//                ((DarkBlade) game).toggleDayNightCycleRendering();
-            }
-        });
-        
-        /**
-         *  Shadow Rendering Checkbox
-         */
-        final VisCheckBox shadowsCheckBox = new VisCheckBox("");
-//        shadowsCheckBox.setChecked(DarkBlade.SHADOWS_RENDERING);
-        
-        shadowsCheckBox.addListener(new ChangeListener() {
-            @Override
-            public void changed (ChangeEvent event, Actor actor) {
-                
-//                ((DarkBlade) game).toggleShadowRendering();
-            }
-        });
-        
-        /**
-         *  Damage Counters Rendering
-         */
-        final VisCheckBox damageCountersCheckBox = new VisCheckBox("");
-//        damageCountersCheckBox.setChecked(DarkBlade.DAMAGE_COUNTERS_RENDERING);
-        
-        damageCountersCheckBox.addListener(new ChangeListener() {
-            @Override
-            public void changed (ChangeEvent event, Actor actor) {
-                
-//                ((DarkBlade) game).toggleDamageCountersRendering();
-            }
-        });
-        
-        /**
-         * Debug Physics Checkbox
-         */
-        final VisCheckBox debugPhysicsCheckBox = new VisCheckBox("");
-//        debugPhysicsCheckBox.setChecked(DarkBlade.DEBUG_PHYSICS_RENDERING);
-        
-        debugPhysicsCheckBox.addListener(new ChangeListener() {
-            @Override
-            public void changed (ChangeEvent event, Actor actor) {
-                
-//                ((DarkBlade) game).togglePhysicsDebugRendering();
-            }
-        });
-        
-        /**
-         * Debug Path Finding Checkbox
-         */
-        final VisCheckBox debugPathFindingCheckBox = new VisCheckBox("");
-//        debugPathFindingCheckBox.setChecked(DarkBlade.DEBUG_PATH_FINDING);
-        
-        debugPathFindingCheckBox.addListener(new ChangeListener() {
-            @Override
-            public void changed (ChangeEvent event, Actor actor) {
-                
-//                ((DarkBlade) game).togglePathFindingDebug();
-            }
-        });
-        
-        /**
-         * Debug Sight Checkbox
-         */
-        final VisCheckBox debugSightCheckBox = new VisCheckBox("");
-//        debugSightCheckBox.setChecked(DarkBlade.DEBUG_SIGHT);
-        
-        debugSightCheckBox.addListener(new ChangeListener() {
-            @Override
-            public void changed (ChangeEvent event, Actor actor) {
-                
-//                ((DarkBlade) game).toggleDebugSight();
-            }
-        });
-        
-        /**
-         * Table Debug Checkbox
-         */
-        final VisCheckBox tableDebugCheckBox = new VisCheckBox("");
-//        tableDebugCheckBox.setChecked(DarkBlade.DEBUG_TABLES_ENABLED);
-        
-        final VisLabel tableDebugLabel = new VisLabel(LanguageModLoader.getValue("debug_tables"));
-        
-        tableDebugCheckBox.addListener(new ChangeListener() {
-            @Override
-            public void changed (ChangeEvent event, Actor actor) {
-                
-                // Toggle Debug User Preference
-//                ((DarkBlade) game).toggleSettingsTableDebug();
-
-                // Update Debug State
-//                stage.setDebugAll(DarkBlade.DEBUG_TABLES_ENABLED);
-            }
-        });
-        
-        /**
-         * Add Components to Graphic Settings Panel
-         */
-        graphicsSettings.add(graphicsSettingsLabel).pad(UiTheme.space("xs")).colspan(10).expandX().align(Align.center);
-        
-        graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
-        
-        // Resolution
-        graphicsSettings.add(resolutionLabel).pad(UiTheme.space("xs")).fill().align(Align.center);
-        graphicsSettings.add(availableResolutionsSelectBox).pad(UiTheme.space("xs")).fill();
-        graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
-        
-        // Full Screen
-        graphicsSettings.add(fullScreenLabel).pad(UiTheme.space("xs")).fill().align(Align.center);
-        graphicsSettings.add(fullScreenCheckBox).pad(UiTheme.space("none")).align(Align.right);
-        graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
-
-        // UI scale
-        graphicsSettings.add(uiScaleLabel).pad(UiTheme.space("xs")).fill().align(Align.center);
-        graphicsSettings.add(uiScaleSelectBox).pad(UiTheme.space("xs")).fill();
-        graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
-
-        // Match engine + its note
-        graphicsSettings.add(matchEngineLabel).pad(UiTheme.space("xs")).fill().align(Align.center);
-        graphicsSettings.add(matchEngineSelectBox).pad(UiTheme.space("xs")).fill();
-        graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
-        graphicsSettings.add(matchEngineNote).pad(UiTheme.space("xs")).colspan(2).growX();
-        graphicsSettings.row().pad(UiTheme.space("xs")).expandX().align(Align.center);
-
-        // V-01: the DarkBlade rows (day-night tint, shadows, damage counters, debug physics / path finding / sight /
-        // tables) are not shown: none of them does anything in Futtoboru (their toggles are commented out above)
-
-        
-        graphicsSettings.row().fill();
-
-        // Gameplay Settings Panel
-        gameplaySettings.add(gameplaySettingsLabel).pad(UiTheme.space("xs"));
-        
-        // 5 Panel Layout (added Debug Logging)
-        // the panels scroll (the logging list is taller than 720 px; at 200% they are also wider than the window)
-        // so the Back button below stays on screen (D18)
-        VisTable panels = new VisTable();
-        panels.add(graphicsSettings).pad(UiTheme.space("sm")).align(Align.top);
-        // U-08 / D18: no sound panel until the game has audio, no gameplay panel until it has a setting
-        panels.add(modSettings).pad(UiTheme.space("sm")).align(Align.top);
-        panels.add(debugLoggingSettings).pad(UiTheme.space("sm")).align(Align.top);
-        VisScrollPane panelsScroll = new com.rndmodgames.components.AutoFocusScrollPane(panels);
-        panelsScroll.setFadeScrollBars(false);
-        panelsScroll.setScrollingDisabled(false, false);
-        panelsScroll.setOverscroll(false, false);
-        mainContainer.add(panelsScroll).grow();
-
-        // Back: to the main menu, or back to the game when opened in-game
-        final VisTextButton exitButton = returnScreen == Futtoboru.MENU_SCREEN
-                ? new MainMenuButton(game)
-                : new VisTextButton(LanguageModLoader.getValue("back"));
-        if (returnScreen != Futtoboru.MENU_SCREEN) {
-            exitButton.addListener(new ChangeListener() {
-                @Override
-                public void changed(ChangeEvent event, Actor actor) {
-                    goBack();
-                }
-            });
-        }
-
-        // Esc does the same as the Back / Main Menu button
+        // Esc = Back, Q / E and Ctrl+Tab change the tab (not while a dialog is open: it has its own keys)
         stage.addListener(new InputListener() {
             @Override
             public boolean keyDown(InputEvent event, int keycode) {
-                if (keycode == Keys.ESCAPE) {
+                if (UiDialogs.isOpen()) {
+                    return false;
+                }
+                boolean ctrl = Gdx.input != null
+                        && (Gdx.input.isKeyPressed(Keys.CONTROL_LEFT) || Gdx.input.isKeyPressed(Keys.CONTROL_RIGHT));
+                boolean shift = Gdx.input != null
+                        && (Gdx.input.isKeyPressed(Keys.SHIFT_LEFT) || Gdx.input.isKeyPressed(Keys.SHIFT_RIGHT));
+                switch (keycode) {
+                case Keys.ESCAPE:
                     goBack();
                     return true;
+                case Keys.Q:
+                    selectTab(PendingSettings.nextTab(tab, -1, tabs.size()));
+                    return true;
+                case Keys.E:
+                    selectTab(PendingSettings.nextTab(tab, 1, tabs.size()));
+                    return true;
+                case Keys.TAB:
+                    if (ctrl) {
+                        selectTab(PendingSettings.nextTab(tab, shift ? -1 : 1, tabs.size()));
+                        return true;
+                    }
+                    return false;
+                default:
+                    return false;
                 }
-                return false;
             }
         });
-        
-        //
-        mainContainer.row();
-        
-        // Add the Quit to Main Menu button NOTE: weird colspan needed to center, might be easy to fix
-        mainContainer.add(exitButton).pad(UiTheme.space("xs"));
 
-        // Set debug for Stage and recursive
-//        stage.setDebugAll(DarkBlade.DEBUG_TABLES_ENABLED);
-        
-        // Add Settings Screen Main Container to Stage
-        stage.addActor(mainContainer);
+        build();
     }
-    
+
+    /** the values in use now, and their defaults */
+    private void loadModel() {
+        PreferencesManager prefs = game.preferences;
+        model.add(TAB_DISPLAY, WINDOW, WINDOWED, Futtoboru.FULLSCREEN ? FULLSCREEN : WINDOWED);
+        model.add(TAB_DISPLAY, RESOLUTION, PreferencesManager.DEFAULT_RESOLUTION, Futtoboru.RESOLUTION);
+        model.add(TAB_DISPLAY, UI_SCALE, scaleValue(UiScale.AUTO), scaleValue(UiScale.getSetting()));
+        model.add(TAB_LOOK, THEME, ShellTheme.DEFAULT_ID, prefs != null ? prefs.getUiTheme() : ShellOptions.themeId());
+        model.add(TAB_LOOK, REDUCE_MOTION, Boolean.toString(false), Boolean.toString(ShellOptions.reducedMotion()));
+        model.add(TAB_GAMEPLAY, MATCH_ENGINE, MatchEngine.INSTANT, MatchEngines.selectedId());
+        model.add(TAB_LANGUAGE, LANGUAGE, LanguageModLoader.ENGLISH_US.getId(),
+                LanguageModLoader.getCurrentLanguage().getId());
+        if (Futtoboru.isDevMode()) {
+            model.add(TAB_DEVELOPER, TABLE_OUTLINES, Boolean.toString(false), Boolean.toString(Futtoboru.DEBUG_TABLES));
+        }
+    }
+
+    // ------------------------------------------------------------------ the window
+
+    /** builds the window with the current skin and the model (again after a tab, theme, scale or language change) */
+    private void build() {
+
+        for (Actor actor : built) {
+            actor.remove();
+        }
+        built.clear();
+        dots.clear();
+        resolutionBox = null;
+        uiScaleChoice = null;
+        debugLoggingSettings = null;
+
+        built.add(skin.backdrop(stage));
+
+        VisTable window = new VisTable();
+        window.setBackground(skin.panel);
+        window.top();
+
+        // title and key hints
+        VisTable header = new VisTable();
+        header.add(new Label(text("settings"), skin.titleStyle)).left().expandX();
+        header.add(new Label(text("settings_keys"), skin.smallDimStyle)).right().bottom();
+        window.add(header).growX().padLeft(UiTheme.space("md")).padRight(UiTheme.space("md")).row();
+
+        // tabs
+        String[] tabLabels = new String[tabs.size()];
+        for (int i = 0; i < tabLabels.length; i++) {
+            String tabKey = "settings_tab_" + tabs.get(i); // settings_tab_display ... settings_tab_developer
+            tabLabels[i] = LanguageModLoader.getValue(tabKey);
+        }
+        window.add(skin.tabs(tabLabels, tab, this::selectTab)).growX().padLeft(UiTheme.space("md"))
+                .padTop(UiTheme.space("xs")).row();
+        window.add(skin.divider()).growX().height(skin.hairline).row();
+
+        // the rows of the tab
+        VisTable pane = new VisTable();
+        pane.top().left();
+        pane.defaults().left().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs"));
+        buildTab(pane, tabs.get(tab));
+        VisScrollPane scroll = new VisScrollPane(pane);
+        scroll.setStyle(skin.scrollBareStyle);
+        scroll.setFadeScrollBars(false);
+        scroll.setScrollingDisabled(true, false);
+        scroll.setOverscroll(false, false);
+        window.add(scroll).grow().pad(UiTheme.space("sm"), UiTheme.space("md"), UiTheme.space("sm"), UiTheme.space("md"))
+                .row();
+        window.add(skin.divider()).growX().height(skin.hairline).row();
+
+        // Restore this tab · N unsaved changes · Back · Apply
+        restoreButton = skin.quiet(new VisTextButton(text("settings_restore_tab")));
+        unsavedLabel = new Label("", skin.smallAccentStyle);
+        VisTextButton back = new VisTextButton(text("back"));
+        applyButton = skin.primary(new VisTextButton(text("settings_apply")));
+        restoreButton.addListener(changed(this::restoreTab));
+        back.addListener(changed(this::goBack));
+        applyButton.addListener(changed(() -> Gdx.app.postRunnable(this::apply)));
+
+        VisTable footer = new VisTable();
+        footer.add(restoreButton).left();
+        footer.add().expandX();
+        footer.add(unsavedLabel).padRight(UiTheme.space("md"));
+        footer.add(back).padRight(UiTheme.space("sm"));
+        footer.add(applyButton);
+        window.add(footer).growX().pad(UiTheme.space("sm"), UiTheme.space("md"), UiTheme.space("none"),
+                UiTheme.space("md"));
+
+        VisTable root = new VisTable();
+        root.add(window).width(UiTheme.size("settings.w")).height(UiTheme.size("settings.h"));
+        VisScrollPane overflow = UiScale.addOverflowScroll(stage, root);
+        overflow.setStyle(skin.scrollBareStyle);
+        built.add(overflow);
+        // dialogs stay over the window
+        overflow.setZIndex(1);
+
+        skin.shell(root);
+        skin.fadeIn(pane, Motion.FADE_MAX);
+        refreshState();
+        stage.setDebugAll(Futtoboru.DEBUG_TABLES);
+    }
+
+    private void buildTab(Table pane, String name) {
+        switch (name) {
+        case TAB_DISPLAY:
+            buildDisplay(pane);
+            break;
+        case TAB_LOOK:
+            buildLook(pane);
+            break;
+        case TAB_GAMEPLAY:
+            buildGameplay(pane);
+            break;
+        case TAB_LANGUAGE:
+            buildLanguage(pane);
+            break;
+        default:
+            buildDeveloper(pane);
+            break;
+        }
+    }
+
+    private void buildDisplay(Table pane) {
+
+        ShellChoice window = skin.segmented(new String[] { text("window_mode_windowed"), text("fullscreen") },
+                FULLSCREEN.equals(model.get(WINDOW)) ? 1 : 0, i -> change(WINDOW, i == 1 ? FULLSCREEN : WINDOWED));
+        row(pane, WINDOW, text("window_mode"), window, text("window_mode_help"));
+
+        resolutionBox = new VisSelectBox<>();
+        List<String> items = new ArrayList<>(resolutions);
+        if (!items.contains(model.get(RESOLUTION))) {
+            items.add(model.get(RESOLUTION));
+        }
+        resolutionBox.setItems(items.toArray(new String[0]));
+        resolutionBox.setSelected(model.get(RESOLUTION));
+        final VisSelectBox<String> box = resolutionBox;
+        box.addListener(changed(() -> change(RESOLUTION, box.getSelected())));
+        row(pane, RESOLUTION, text("resolution"), box, text("resolution_help"));
+        pane.getCell(box).width(UiTheme.size("settings.select.w"));
+
+        String[] scales = new String[UiScale.PRESET_SCALES.length + 1];
+        scales[0] = autoScaleItem();
+        for (int i = 0; i < UiScale.PRESET_SCALES.length; i++) {
+            scales[i + 1] = UiScale.formatPercent(UiScale.PRESET_SCALES[i]);
+        }
+        uiScaleChoice = skin.segmented(scales, uiScaleIndex(Float.parseFloat(model.get(UI_SCALE))),
+                i -> change(UI_SCALE, scaleValue(i <= 0 ? UiScale.AUTO : UiScale.PRESET_SCALES[i - 1])));
+        row(pane, UI_SCALE, text("ui_scale"), uiScaleChoice, text("ui_scale_help"));
+    }
+
+    private void buildLook(Table pane) {
+
+        String[] themes = new String[ShellTheme.IDS.size()];
+        for (int i = 0; i < themes.length; i++) {
+            String themeKey = "ui_theme_" + ShellTheme.IDS.get(i); // ui_theme_pavilion ... ui_theme_classic
+            themes[i] = LanguageModLoader.getValue(themeKey);
+        }
+        ShellChoice theme = skin.segmented(themes, Math.max(0, ShellTheme.IDS.indexOf(model.get(THEME))),
+                i -> change(THEME, ShellTheme.IDS.get(i)));
+        row(pane, THEME, text("ui_theme"), theme, text("ui_theme_help"));
+
+        row(pane, REDUCE_MOTION, text("reduce_motion"), toggle(REDUCE_MOTION), text("reduce_motion_help"));
+    }
+
+    private void buildGameplay(Table pane) {
+
+        ShellChoice engine = skin.segmented(new String[] { text("match_engine_classic"), text("match_engine_new") },
+                MatchEngine.ECS.equals(model.get(MATCH_ENGINE)) ? 1 : 0,
+                i -> change(MATCH_ENGINE, i == 1 ? MatchEngine.ECS : MatchEngine.INSTANT));
+        // -Dfuttoboru.match.engine set: the command line decides
+        engine.setDisabled(MatchEngines.flagGiven());
+        row(pane, MATCH_ENGINE, text("match_engine"), engine,
+                MatchEngines.flagGiven() ? text("match_engine_locked") : text("match_engine_note"));
+    }
+
+    private void buildLanguage(Table pane) {
+
+        final VisSelectBox<Language> box = new VisSelectBox<>();
+        box.setItems(LanguageModLoader.getAllAvailableLanguages());
+        for (Language language : LanguageModLoader.getAllAvailableLanguages()) {
+            if (language.getId().equals(model.get(LANGUAGE))) {
+                box.setSelected(language);
+            }
+        }
+        box.addListener(changed(() -> {
+            if (box.getSelected() != null) {
+                change(LANGUAGE, box.getSelected().getId());
+            }
+        }));
+        row(pane, LANGUAGE, text("language"), box, text("language_help"));
+        pane.getCell(box).width(UiTheme.size("settings.select.w"));
+    }
+
+    private void buildDeveloper(Table pane) {
+
+        row(pane, TABLE_OUTLINES, text("settings_table_outlines"), toggle(TABLE_OUTLINES),
+                text("settings_table_outlines_help"));
+
+        // the match engine test bench (from the main menu only: it leaves the game in memory behind)
+        if (returnScreen == Futtoboru.MENU_SCREEN) {
+            VisTextButton open = new VisTextButton(text("settings_open"));
+            open.addListener(changed(() -> leaveTo(Futtoboru.MATCH_ENGINE_DEBUG_SCREEN)));
+            row(pane, null, text("menu_match_engine_debug"), open, null);
+        }
+
+        // debug logging: each switch is in use at once (a developer tool, not part of Apply)
+        debugLoggingSettings = new DebugLoggingSettingsTable(game);
+        pane.add();
+        pane.add(debugLoggingSettings).colspan(2).left().padTop(UiTheme.space("md"));
+        pane.row();
+    }
+
+    /** a row: the changed-from-default dot, the label, the control, and the help line under the control */
+    private void row(Table pane, String key, String label, Actor control, String help) {
+        Image dot = skin.dot();
+        if (key != null) {
+            dots.put(key, dot);
+        } else {
+            dot.setVisible(false);
+        }
+        pane.add(dot).width(UiTheme.size("settings.dot"));
+        pane.add(new Label(label, skin.textStyle)).width(UiTheme.size("settings.label.w"));
+        pane.add(control).expandX();
+        pane.row();
+        if (help != null) {
+            Label line = new Label(help, skin.smallDimStyle);
+            line.setWrap(true);
+            pane.add();
+            pane.add();
+            pane.add(line).width(UiTheme.size("settings.help.w")).padTop(UiTheme.space("none"))
+                    .padBottom(UiTheme.space("sm"));
+            pane.row();
+        }
+    }
+
+    /** a switch for a true / false setting */
+    private VisCheckBox toggle(final String key) {
+        final VisCheckBox box = new VisCheckBox("");
+        box.setProgrammaticChangeEvents(false);
+        box.setChecked(Boolean.parseBoolean(model.get(key)));
+        box.addListener(changed(() -> change(key, Boolean.toString(box.isChecked()))));
+        return box;
+    }
+
+    // ------------------------------------------------------------------ pending values
+
+    /** a control changed: pending until Apply (the theme is shown at once) */
+    private void change(String key, String value) {
+        model.set(key, value);
+        if (THEME.equals(key)) {
+            previewTheme();
+            return;
+        }
+        refreshState();
+    }
+
+    /** the theme shown is the pending one; the window is built again in it */
+    private void previewTheme() {
+        ShellOptions.setThemeId(model.get(THEME));
+        if (!ShellSkin.isCurrent(skin)) {
+            // after the press that asked for it is handled (it is a widget of the window built again)
+            Gdx.app.postRunnable(this::reskin);
+        } else {
+            refreshState();
+        }
+    }
+
+    private void reskin() {
+        if (leaving || skin == null) {
+            return;
+        }
+        if (!ShellSkin.isCurrent(skin)) {
+            ShellSkin old = skin;
+            skin = ShellSkin.acquire();
+            ShellSkin.release(old);
+        }
+        build();
+    }
+
+    /** the dots, the unsaved count, Apply and Restore this tab follow the model */
+    private void refreshState() {
+        for (Map.Entry<String, Image> e : dots.entrySet()) {
+            e.getValue().setVisible(model.isChanged(e.getKey()));
+        }
+        int pending = model.pendingCount();
+        unsavedLabel.setText(pending == 0 ? "" : pending == 1 ? text("settings_unsaved_one")
+                : LanguageModLoader.format("settings_unsaved", pending));
+        applyButton.setDisabled(pending == 0);
+        restoreButton.setDisabled(!model.tabChanged(tabs.get(tab)));
+        if (resolutionBox != null) {
+            // the resolution is the size of the window: no use in fullscreen
+            resolutionBox.setDisabled(FULLSCREEN.equals(model.get(WINDOW)));
+        }
+    }
+
+    private void selectTab(int index) {
+        if (index == tab || index < 0 || index >= tabs.size()) {
+            return;
+        }
+        tab = index;
+        Gdx.app.postRunnable(() -> {
+            if (!leaving) {
+                build();
+            }
+        });
+    }
+
+    /** Restore this tab: its defaults are shown (pending, Apply puts them in use) */
+    private void restoreTab() {
+        model.restoreTab(tabs.get(tab));
+        ShellOptions.setThemeId(model.get(THEME));
+        // the controls show the defaults: the window is built again (in the default theme, if that changed)
+        Gdx.app.postRunnable(() -> {
+            if (!leaving) {
+                reskin();
+            }
+        });
+    }
+
+    /** Apply: every pending value is put in use; a new display mode asks to be kept */
+    private void apply() {
+
+        List<String> keys = model.pendingKeys();
+        if (keys.isEmpty()) {
+            return;
+        }
+        boolean display = keys.contains(WINDOW) || keys.contains(RESOLUTION);
+        String[] previous = { model.saved(WINDOW), model.saved(RESOLUTION) };
+
+        for (String key : keys) {
+            if (!WINDOW.equals(key) && !RESOLUTION.equals(key)) {
+                applySetting(key, model.get(key));
+                model.commit(key);
+            }
+        }
+        if (display) {
+            applyDisplay(model.get(WINDOW), model.get(RESOLUTION));
+            model.commit(WINDOW);
+            model.commit(RESOLUTION);
+        }
+        Log.info(Log.SYSTEM_CONFIG, "Settings applied: " + keys);
+
+        // labels in a new language, a new skin for a new scale or theme
+        Gdx.app.postRunnable(() -> {
+            if (leaving) {
+                return;
+            }
+            reskin();
+            if (display) {
+                askKeepDisplay(previous);
+            }
+        });
+    }
+
+    private void applySetting(String key, String value) {
+        switch (key) {
+        case UI_SCALE:
+            game.updateUiScale(Float.parseFloat(value));
+            break;
+        case THEME:
+            game.preferences.updateUiTheme(value);
+            break;
+        case REDUCE_MOTION:
+            game.preferences.updateReducedMotion(Boolean.parseBoolean(value));
+            break;
+        case MATCH_ENGINE:
+            game.preferences.updateMatchEngine(value);
+            Log.info(Log.SYSTEM_CONFIG, "Match engine setting " + value + " -> " + MatchEngines.selectedId());
+            break;
+        case LANGUAGE:
+            game.updateLanguage(value);
+            break;
+        case TABLE_OUTLINES:
+            Futtoboru.DEBUG_TABLES = Boolean.parseBoolean(value);
+            break;
+        default:
+            break;
+        }
+    }
+
+    /** the window mode and resolution in use and saved (the resolution is the window size when windowed) */
+    private void applyDisplay(String windowMode, String resolution) {
+        Futtoboru.RESOLUTION = resolution;
+        game.updateScreenResolution(resolution);
+        Futtoboru.FULLSCREEN = FULLSCREEN.equals(windowMode);
+        game.setScreen();
+    }
+
+    /** "Keep this display mode?": Keep, or Revert (also Esc and the end of the countdown) */
+    private void askKeepDisplay(String[] previous) {
+
+        previousDisplay = previous;
+        countdown = new PendingSettings.Countdown(KEEP_SECONDS);
+        keepSkin = ShellSkin.acquire(); // its own: a new window size may change the screen's skin meanwhile
+
+        keepDialog = new VisDialog(text("settings_keep_title"));
+        keepText = new Label(LanguageModLoader.format("settings_keep_text", countdown.secondsLeft()), keepSkin.textStyle);
+        keepText.setWrap(true);
+        VisTextButton revert = new VisTextButton(text("settings_revert"));
+        VisTextButton keep = keepSkin.primary(new VisTextButton(text("settings_keep")));
+        revert.addListener(changed(this::revertDisplay));
+        keep.addListener(changed(this::keepDisplay));
+
+        VisTable content = new VisTable();
+        content.add(keepText).width(UiTheme.size("settings.dialog.w")).colspan(3).padBottom(UiTheme.space("md")).row();
+        content.add().expandX();
+        content.add(revert).padRight(UiTheme.space("sm"));
+        content.add(keep);
+        keepDialog.getContentTable().add(content).grow();
+
+        UiDialogs.closeOnEscape(keepDialog, this::revertDisplay);
+        UiDialogs.show(stage, keepDialog);
+        keepSkin.dialog(keepDialog);
+    }
+
+    private void keepDisplay() {
+        closeKeepDialog();
+    }
+
+    private void revertDisplay() {
+        if (previousDisplay == null) {
+            return;
+        }
+        String[] previous = previousDisplay;
+        closeKeepDialog();
+        applyDisplay(previous[0], previous[1]);
+        model.revert(WINDOW, previous[0]);
+        model.revert(RESOLUTION, previous[1]);
+        Gdx.app.postRunnable(() -> {
+            if (!leaving) {
+                reskin();
+            }
+        });
+    }
+
+    private void closeKeepDialog() {
+        countdown = null;
+        previousDisplay = null;
+        if (keepDialog != null) {
+            keepDialog.remove();
+            keepDialog = null;
+        }
+        if (keepSkin != null) {
+            ShellSkin.release(keepSkin);
+            keepSkin = null;
+        }
+    }
+
+    // ------------------------------------------------------------------ leaving
+
+    /** Back (and Esc): asks first when changes were not applied */
+    private void goBack() {
+        leaveTo(returnScreen);
+    }
+
+    private void leaveTo(final int screen) {
+        if (leaving) {
+            return;
+        }
+        if (model.pendingCount() == 0) {
+            leave(screen);
+            return;
+        }
+        skin.dialog(UiDialogs.confirm(stage, text("settings_discard_title"),
+                LanguageModLoader.format("settings_discard_text", model.pendingCount()),
+                new String[] { text("settings_discard"), text("cancel") },
+                new Boolean[] { Boolean.TRUE, Boolean.FALSE }, Boolean.FALSE, discard -> {
+                    if (Boolean.TRUE.equals(discard)) {
+                        model.discard();
+                        leave(screen);
+                    }
+                }));
+    }
+
+    /** Leaves Settings for {@code screen} (after the current frame's input is handled); the theme in use is shown */
+    private void leave(final int screen) {
+        if (leaving) {
+            return;
+        }
+        leaving = true;
+        ShellOptions.setThemeId(model.saved(THEME));
+        Gdx.app.postRunnable(() -> game.changeScreen(screen));
+    }
+
+    // ------------------------------------------------------------------ helpers
+
+    /** the resolutions offered: mods/resolutions.txt, # for a comment, at least 1280x720 (D18) */
+    private static List<String> availableResolutions() {
+        List<String> out = new ArrayList<>();
+        FileHandle resolutionsTxt = Gdx.files != null ? Gdx.files.internal("mods/resolutions.txt") : null;
+        if (resolutionsTxt == null || !resolutionsTxt.exists()) {
+            out.add(UiScale.DEFAULT_RESOLUTION);
+            return out;
+        }
+        try (BufferedReader reader = new BufferedReader(resolutionsTxt.reader())) {
+            for (String line = reader.readLine(); line != null; line = reader.readLine()) {
+                String entry = line.trim();
+                if (!entry.isEmpty() && !entry.startsWith("#") && UiScale.sanitizeResolution(entry).equals(entry)) {
+                    out.add(entry);
+                }
+            }
+        } catch (IOException e) {
+            Log.warn(Log.SYSTEM_CONFIG, "resolutions.txt: " + e.getMessage());
+        }
+        if (out.isEmpty()) {
+            out.add(UiScale.DEFAULT_RESOLUTION);
+        }
+        return out;
+    }
+
+    /** the model value of a UI scale setting: "0.0" (Auto), "1.0", "2.0" */
+    static String scaleValue(float setting) {
+        return Float.toString(UiScale.isAuto(setting) ? UiScale.AUTO : UiScale.normalize(setting));
+    }
+
     /** "Auto (200%)": the Auto entry with the scale Auto picks for this monitor and window now */
     static String autoScaleItem() {
         return LanguageModLoader.getValue("ui_scale_auto") + " (" + UiScale.formatPercent(UiScale.currentAutoScale()) + ")";
     }
 
-    /** the select box row of a stored setting: 0 = Auto, then {@link UiScale#PRESET_SCALES} */
+    /** the option of a stored setting: 0 = Auto, then {@link UiScale#PRESET_SCALES} */
     static int uiScaleIndex(float setting) {
         if (UiScale.isAuto(setting)) {
             return 0;
@@ -453,30 +716,27 @@ public class SettingsScreen implements Screen {
         return 0;
     }
 
-    /** U-12: a new language was picked: Settings is built again in it (same screen to go back to). */
-    private void reopenInNewLanguage() {
-        if (leaving) {
-            return;
-        }
-        leaving = true;
-        Gdx.app.postRunnable(() -> ((Futtoboru) game).setScreen(new SettingsScreen(game, returnScreen)));
+    private static ChangeListener changed(final Runnable action) {
+        return new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                action.run();
+            }
+        };
     }
 
-    /** Leaves Settings for the screen it was opened from (after the current frame's input is handled). */
-    private void goBack() {
-        if (leaving) {
-            return;
-        }
-        leaving = true;
-        Gdx.app.postRunnable(() -> ((Futtoboru) game).changeScreen(returnScreen));
+    private static String text(String key) {
+        return LanguageModLoader.getValue(key);
     }
+
+    // ------------------------------------------------------------------ Screen
 
     @Override
     public void show() {
-        
+
         // Add input capabilities
         Gdx.input.setInputProcessor(stage);
-        
+
         // Refresh debug logging settings to ensure UI matches current preferences
         if (debugLoggingSettings != null) {
             debugLoggingSettings.refreshSettings();
@@ -485,56 +745,63 @@ public class SettingsScreen implements Screen {
 
     @Override
     public void render(float delta) {
-        
-        // Clear blit
+
         UiTheme.clearScreen();
-        
-        // Draw
-        stage.act();
-        stage.draw();   
+
+        if (countdown != null) {
+            if (countdown.advance(delta)) {
+                revertDisplay();
+            } else if (keepText != null) {
+                keepText.setText(LanguageModLoader.format("settings_keep_text", countdown.secondsLeft()));
+            }
+        }
+
+        stage.act(delta);
+        stage.draw();
     }
 
     @Override
     public void resize(int width, int height) {
-        
+
         // Update viewport on resize to keep event coordinate for buttons/widgets (and the UI scale, U-03a)
         UiScale.updateStageViewport(stage, width, height);
 
-        // the window changed: Auto may pick another scale
-        if (uiScaleSelectBox != null && !autoScaleItem().equals(uiScaleSelectBox.getItems().first())) {
-            String[] items = uiScaleSelectBox.getItems().toArray(String.class);
-            int selected = uiScaleSelectBox.getSelectedIndex();
-            items[0] = autoScaleItem();
-            uiScaleSelectBox.setItems(items);
-            uiScaleSelectBox.setSelectedIndex(selected);
+        // a new UI scale (Auto follows the window) or theme needs fonts and drawables made for it
+        if (!ShellSkin.isCurrent(skin)) {
+            reskin();
+        } else if (uiScaleChoice != null) {
+            // the window changed: Auto may pick another scale
+            uiScaleChoice.setText(0, autoScaleItem());
+        }
+        if (keepDialog != null && keepDialog.hasParent()) {
+            keepDialog.centerWindow();
         }
     }
 
     @Override
     public void pause() {
-        // TODO Auto-generated method stub
-        
+        // nothing to pause
     }
 
     @Override
     public void resume() {
-        // TODO Auto-generated method stub
-        
+        // nothing to resume
     }
 
     @Override
     public void hide() {
 
         Log.info(Log.SYSTEM_CONFIG, "HIDE WAS CALLED ON SETTINGS SCREEN - DISPOSE");
-        
+
         // Hide will be called after switching to a separate screen
         this.dispose();
     }
 
     @Override
     public void dispose() {
-        
-        // TODO: required?
+        closeKeepDialog();
         stage.dispose();
+        ShellSkin.release(skin);
+        skin = null;
     }
 }

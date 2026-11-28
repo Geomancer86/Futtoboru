@@ -1,70 +1,86 @@
 package com.rndmodgames.futtoboru.dialogs;
 
-import com.kotcrab.vis.ui.widget.VisLabel;
-import com.kotcrab.vis.ui.widget.VisTable;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
+import com.rndmodgames.futtoboru.system.save.SaveList;
 import com.rndmodgames.futtoboru.system.save.SaveSlotsData;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
-import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.gfx.PortraitArt;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
-/** F-22: the info part of a save slot (portrait with the club's kit, manager, club, dates), shared by Load and Save. */
+/**
+ * F-22: what a save slot tells about itself (portrait with the club's kit, club, date, league position, season, saved
+ * time), shared by Load and Save. The U-20 dialogs draw it in the front-end theme; this class only gives the words and
+ * the portrait.
+ */
 final class SaveSlotRow {
 
     private SaveSlotRow() {
     }
 
-    /** @return the slot's info block: portrait on the left, name and two lines on the right */
-    static VisTable info(SaveSlotsData.Slot slot) {
-        SaveSummary s = slot.summary();
-        VisTable t = new VisTable();
-        if (s.isLoadable() && s.getManager() != null) {
-            t.add(PortraitArt.image(s.getManagerId(), s.getManagerDataId(), s.getClubDataId(), 1))
-                    .size(PortraitArt.W, PortraitArt.H).pad(UiTheme.space("xs"));
+    /** @return the manager's portrait in the club's kit, or null when the save has no manager to draw */
+    static Image portrait(SaveSummary s, int scale) {
+        if (!s.isLoadable() || s.getManager() == null) {
+            return null;
         }
-        VisTable text = new VisTable();
-        VisLabel title = s.isAutosave() ? new VisLabel(s.getName(), UiTheme.color("text.heading"))
-                : new VisLabel(s.getName());
-        text.add(title).left();
-        text.row();
-        if (!s.isLoadable()) {
-            text.add(new VisLabel(reason(s.getStatus()), UiTheme.color("state.negative"))).left();
-        } else {
-            text.add(new VisLabel(who(slot))).left();
-            text.row();
-            text.add(new VisLabel(when(slot), UiTheme.color("text.muted"))).left();
-        }
-        t.add(text).left().growX();
-        return t;
+        return PortraitArt.image(s.getManagerId(), s.getManagerDataId(), s.getClubDataId(), scale);
     }
 
-    private static String who(SaveSlotsData.Slot slot) {
+    /** @return the club, "Unemployed" for a manager without one, else null */
+    static String club(SaveSlotsData.Slot slot) {
         SaveSummary s = slot.summary();
-        String club = s.getClub() != null ? s.getClub()
-                : slot.unemployed() ? LanguageModLoader.getValue("unemployed") : null;
-        return join(s.getManager(), club);
+        if (s.getClub() != null && !s.getClub().isEmpty()) {
+            return s.getClub();
+        }
+        return slot.unemployed() ? LanguageModLoader.getValue("unemployed") : null;
     }
 
-    private static String when(SaveSlotsData.Slot slot) {
+    /** @return the compact line of a list row: club · in-game date · position ("Older save" first for old headers) */
+    static String compact(SaveSlotsData.Slot slot) {
         SaveSummary s = slot.summary();
-        String date = s.getGameDate() != null ? GameFormat.mediumDate(s.getGameDate()) : null;
-        String position = s.getPosition() != null
-                ? LanguageModLoader.getValue("save_position").replace("{0}", String.valueOf(s.getPosition())) : null;
-        String saved = s.getSavedAt() != null
-                ? LanguageModLoader.getValue("save_saved_at")
-                        .replace("{0}", GameFormat.mediumDate(s.getSavedAt()) + " " + GameFormat.time(s.getSavedAt()))
-                : null;
-        String line = join(date, position, s.getSeason(), saved);
+        String club = club(slot);
+        String line = join(club != null ? club : s.getManager(),
+                s.getGameDate() != null ? GameFormat.mediumDate(s.getGameDate()) : null, position(s));
         return slot.olderSave() ? join(LanguageModLoader.getValue("save_older_header"), line) : line;
     }
 
-    private static String join(String... parts) {
+    /** @return "Position 3", or null when the save does not know it */
+    static String position(SaveSummary s) {
+        return s.getPosition() != null ? LanguageModLoader.format("save_position", s.getPosition()) : null;
+    }
+
+    /** @return "3 of 12" (or "3" without the league size), or null */
+    static String positionOf(SaveSummary s) {
+        if (s.getPosition() == null) {
+            return null;
+        }
+        return s.getLeagueSize() != null ? LanguageModLoader.format("load_position_value", s.getPosition(),
+                s.getLeagueSize()) : String.valueOf(s.getPosition());
+    }
+
+    /** @return the season label from the header, else worked out from the in-game date */
+    static String season(SaveSummary s) {
+        return s.getSeason() != null ? s.getSeason() : SaveList.season(s.getGameDate());
+    }
+
+    /** @return the real date and time it was saved, or null */
+    static String savedAt(SaveSummary s) {
+        return s.getSavedAt() != null ? GameFormat.mediumDate(s.getSavedAt()) + " " + GameFormat.time(s.getSavedAt())
+                : null;
+    }
+
+    /** @return "Saved 28 Nov 2026 14:00", or null */
+    static String savedLine(SaveSummary s) {
+        String at = savedAt(s);
+        return at != null ? LanguageModLoader.format("save_saved_at", at) : null;
+    }
+
+    static String join(String... parts) {
         StringBuilder sb = new StringBuilder();
         for (String p : parts) {
             if (p != null && !p.isEmpty()) {
-                sb.append(sb.length() > 0 ? "  |  " : "").append(p);
+                sb.append(sb.length() > 0 ? " · " : "").append(p);
             }
         }
         return sb.toString();

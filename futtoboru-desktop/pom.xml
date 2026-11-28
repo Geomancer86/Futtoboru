@@ -142,6 +142,14 @@
             <classifier>natives-desktop</classifier>
         </dependency>
         
+        <!-- U-20a: FreeType natives (the shell fonts) next to the gdx natives -->
+        <dependency>
+            <groupId>com.badlogicgames.gdx</groupId>
+            <artifactId>gdx-freetype-platform</artifactId>
+            <version>${libgdx.version}</version>
+            <classifier>natives-desktop</classifier>
+        </dependency>
+
         <dependency>
               <groupId>com.rndmodgames</groupId>
               <artifactId>futtoboru-core</artifactId>

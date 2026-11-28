@@ -275,9 +275,7 @@ public class SaveLoadSystem {
                 out.add(new SaveSummary(f, null, f.getName(), null, null, null, fileTime(f), LoadResult.Status.UNREADABLE));
             }
         }
-        out.sort(Comparator.comparing(SaveSummary::getSavedAt, Comparator.nullsLast(Comparator.reverseOrder()))
-                .thenComparing(s -> s.getFile().getName()));
-        return out;
+        return com.rndmodgames.futtoboru.system.save.SaveList.newestFirst(out);
     }
 
     /** @return the summary fields of a save's text (a row that can't be loaded says why) */
@@ -314,7 +312,7 @@ public class SaveLoadSystem {
         return new SaveSummary(file, version, name, manager, club, gameDate, savedAt != null ? savedAt : fileTime(file),
                 status, managerId, s != null ? s.getString("managerDataId", null) : null,
                 s != null ? s.getString("clubDataId", null) : null, position, leagueSize,
-                s != null ? s.getString("season", null) : null);
+                s != null ? s.getString("season", null) : null, root.getString("gameVersion", null));
     }
 
     private static LocalDateTime parse(String s) {

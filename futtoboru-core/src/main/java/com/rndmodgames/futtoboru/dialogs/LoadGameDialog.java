@@ -1,38 +1,74 @@
 package com.rndmodgames.futtoboru.dialogs;
 
+import java.io.File;
+import java.util.ArrayList;
+import java.util.List;
+
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.Input.Keys;
+import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.badlogic.gdx.scenes.scene2d.Stage;
-import com.badlogic.gdx.utils.Align;
+import com.badlogic.gdx.scenes.scene2d.ui.Button;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
 import com.kotcrab.vis.ui.widget.VisDialog;
-import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.game.Futtoboru;
-import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.screens.MenuScreen;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
+import com.rndmodgames.futtoboru.system.save.SaveList;
 import com.rndmodgames.futtoboru.system.save.SaveSlots;
 import com.rndmodgames.futtoboru.system.save.SaveSlotsData;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
-import com.rndmodgames.localization.LanguageModLoader;
-import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.gfx.PortraitArt;
+import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * Load Game Dialog v2 (P2-5)
+ * Load Game Dialog v3 (U-20c; P2-5, U-06)
  *
- * Lists the saves, newest first, with their manager, club and in-game date. A save made with another version of
- * the game is listed with the reason it can't be loaded.
+ * A window over a scrim, in the front-end theme ({@link ShellSkin}): the saves newest first on the left (badges AUTO,
+ * DAMAGED, old / newer version; club, date and league position, F-22), the selected save's details on the right (the
+ * manager's portrait in the club's kit, club, manager, game date, season, league position, saved on, game and save
+ * version) and one Load and one Delete... for the selected save. A save that cannot be loaded says
+ * why and keeps Load off. Keys: Up / Down choose, Enter loads, Delete asks to delete, Esc closes. The main menu's
+ * Load game and the in-game Options both open it; Continue loads through {@link #loadAndStart} too.
  *
  * @author Geomancer86
  */
 public class LoadGameDialog extends VisDialog {
 
+    /** the portrait in the details is drawn at twice its pixel size (F-22 art, 64 x 80) */
+    private static final int PORTRAIT_SCALE = 2;
+
     private final Game game;
-    private final VisTable table = new VisTable();
+    private final VisTable body = new VisTable();
+
+    /** the skin while the dialog is on a stage (acquired on show, given back when it is removed) */
+    private ShellSkin skin;
+
+    private List<SaveSummary> saves = new ArrayList<>();
+    private final List<Button> rows = new ArrayList<>();
+    private int selected = -1;
+    /** the row of the save just deleted: the selection stays there when the list comes back */
+    private int deletedAt = -1;
+
+    private VisScrollPane listScroll;
+    private VisTable details;
+    private TextButton loadButton;
+    private TextButton deleteButton;
 
     //
     public LoadGameDialog(Game game) {
@@ -40,160 +76,394 @@ public class LoadGameDialog extends VisDialog {
         super(LanguageModLoader.getValue("load_game"));
 
         this.game = game;
+        getContentTable().add(body).grow();
 
-        VisScrollPane scrollPane = new VisScrollPane(table);
-
-        scrollPane.setOverscroll(false, true);
-        scrollPane.setScrollingDisabled(true, false);
-        scrollPane.setFadeScrollBars(false);
-
-        final VisTextButton closeButton = new VisTextButton(LanguageModLoader.getValue("close"));
-
-        closeButton.addCaptureListener(new InputListener() {
+        addListener(new InputListener() {
             @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
-            }
-
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-
-                if (closeButton.isPressed()) {
-
-                    hide();
+            public boolean keyDown(InputEvent event, int keycode) {
+                switch (keycode) {
+                case Keys.UP:
+                    select(SaveList.move(selected, -1, saves.size()));
+                    return true;
+                case Keys.DOWN:
+                    select(SaveList.move(selected, 1, saves.size()));
+                    return true;
+                case Keys.ENTER:
+                case Keys.NUMPAD_ENTER:
+                    loadSelected();
+                    return true;
+                case Keys.FORWARD_DEL:
+                    confirmDelete();
+                    return true;
+                default:
+                    return false;
                 }
             }
         });
-
-        this.add(scrollPane).grow().height(UiTheme.size("save.list.height"));
-
-        this.row();
-        this.add(closeButton).pad(UiTheme.space("xs")).align(Align.bottom);
 
         // Esc = Close (U-12)
         UiDialogs.closeOnEscape(this, this::hide);
-
-        refresh();
     }
 
-    /** The list is read again every time the dialog opens. */
+    /** The list is read again every time the dialog opens, in the skin of the theme in use now. */
     @Override
     public VisDialog show(Stage stage) {
-        refresh();
+        if (skin == null) {
+            skin = ShellSkin.acquire();
+        } else if (!ShellSkin.isCurrent(skin)) {
+            ShellSkin old = skin;
+            skin = ShellSkin.acquire();
+            ShellSkin.release(old);
+        }
+
+        File keep = current() != null ? current().getFile() : null;
+        saves = SaveLoadSystem.listSaves();
+        if (deletedAt >= 0) {
+            selected = SaveList.afterDelete(deletedAt, saves.size());
+            deletedAt = -1;
+        } else {
+            selected = SaveList.indexOf(saves, keep);
+        }
+
+        build();
         UiDialogs.track(this);
-        return super.show(stage);
+        super.show(stage);
+        skin.dialog(this);
+        select(selected);
+        return this;
     }
 
-    /**
-     * Iterate Saved Games and Show List
-     */
-    private void refresh() {
-
-        table.clearChildren();
-
-        java.util.List<SaveSlotsData.Slot> slots = SaveSlotsData.list();
-        if (slots.isEmpty()) {
-            table.add(new VisLabel(LanguageModLoader.getValue("no_saves"), UiTheme.color("text.muted")))
-                    .pad(UiTheme.space("lg"));
-            return;
+    /** gives the skin back once the dialog left the stage */
+    @Override
+    public boolean remove() {
+        boolean removed = super.remove();
+        if (skin != null && !hasParent()) {
+            ShellSkin.release(skin);
+            skin = null;
         }
-        for (final SaveSlotsData.Slot slot : slots) {
-            final SaveSummary save = slot.summary();
-
-            table.row().growX();
-            table.add(SaveSlotRow.info(slot)).pad(UiTheme.space("xs")).growX().minWidth(UiTheme.size("save.slot.width"));
-
-            if (!save.isLoadable()) {
-                table.add(deleteButton(save)).pad(UiTheme.space("xs"));
-                continue;
-            }
-
-            final VisTextButton loadGame = new VisTextButton(LanguageModLoader.getValue("load"));
-
-            loadGame.addCaptureListener(new InputListener() {
-
-                @Override
-                public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                    return true;
-                }
-
-                @Override
-                public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-
-                    /**
-                     * Load Saved Game From File (after the running autosave, if any, is on disk)
-                     */
-                    ((Futtoboru) game).awaitAutosave();
-                    LoadResult result = SaveLoadSystem.loadGame(save.getFile());
-
-                    if (!result.isLoaded()) {
-                        UiDialogs.info(getStage(), LanguageModLoader.getValue("load_game"), reason(result.getStatus()));
-                        return;
-                    }
-
-                    ((Futtoboru) game).startLoadedGame(result.getGame());
-                    ((Futtoboru) game).getSession().progress().markSaved(result.getGame());
-                    ((Futtoboru) game).getSession().navigation().reset();
-
-                    /**
-                     * Redirect to Main Game Screen with Game Loaded
-                     */
-                    ((Futtoboru) game).changeScreen(Futtoboru.GAME_SCREEN);
-
-                    // hide if needed
-                    hide();
-                }
-            });
-
-            table.add(loadGame).pad(UiTheme.space("xs"));
-            table.add(deleteButton(save)).pad(UiTheme.space("xs"));
-        }
+        return removed;
     }
 
-    /**
-     * Delete button of a row (U-06): asks first (the question replaces this dialog, one modal at a time), deletes
-     * on Delete, then this dialog opens again with the list read anew. Cancel just brings the list back.
-     */
-    private VisTextButton deleteButton(final SaveSummary save) {
+    // ------------------------------------------------------------------ the window
 
-        final VisTextButton delete = new VisTextButton(LanguageModLoader.getValue("delete"));
+    private void build() {
 
-        delete.addCaptureListener(new InputListener() {
+        body.clearChildren();
+        rows.clear();
 
+        VisTable top = new VisTable();
+        top.add(new Label(t("load_keys"), skin.smallDimStyle)).expandX().right();
+        body.add(top).growX().padBottom(UiTheme.space("sm")).row();
+        body.add(skin.divider()).growX().height(skin.hairline).row();
+
+        // the saves, newest first
+        VisTable list = new VisTable();
+        list.top();
+        list.defaults().growX().padBottom(UiTheme.space("xxs"));
+        if (saves.isEmpty()) {
+            list.add(new Label(t("load_empty"), skin.dimStyle)).pad(UiTheme.space("md"));
+        }
+        for (int i = 0; i < saves.size(); i++) {
+            list.add(row(i)).row();
+        }
+        listScroll = new VisScrollPane(list);
+        listScroll.setStyle(skin.scrollBareStyle);
+        listScroll.setScrollingDisabled(true, false);
+        listScroll.setFadeScrollBars(false);
+        listScroll.setOverscroll(false, false);
+
+        details = new VisTable();
+        details.top().left();
+
+        VisTable main = new VisTable();
+        main.add(listScroll).width(UiTheme.size("load.list.w")).growY().padTop(UiTheme.space("sm"))
+                .padRight(UiTheme.space("sm"));
+        main.add(skin.divider()).width(skin.hairline).growY();
+        main.add(details).grow().padTop(UiTheme.space("md")).padLeft(UiTheme.space("lg"));
+        body.add(main).width(UiTheme.size("load.w")).height(UiTheme.size("load.h")).row();
+
+        // one Delete... and one Load for the selected save
+        deleteButton = skin.danger(new VisTextButton(t("load_delete")));
+        VisTextButton close = new VisTextButton(t("close"));
+        loadButton = skin.primary(new VisTextButton(t("load")));
+        deleteButton.addListener(changed(this::confirmDelete));
+        close.addListener(changed(this::hide));
+        loadButton.addListener(changed(this::loadSelected));
+
+        VisTable footer = new VisTable();
+        footer.add(deleteButton);
+        footer.add().expandX();
+        footer.add(close).padRight(UiTheme.space("sm"));
+        footer.add(loadButton);
+        body.add(footer).growX().padTop(UiTheme.space("md"));
+
+        skin.shell(body);
+    }
+
+    /** a row of the list: the name with its badges, and who, where and when (or why it cannot be loaded) */
+    private Button row(final int index) {
+
+        SaveSummary save = saves.get(index);
+        Button row = new Button(skin.rowStyle);
+        row.setProgrammaticChangeEvents(false);
+        row.left();
+
+        VisTable title = new VisTable();
+        Label name = new Label(save.getName(), skin.textStyle);
+        name.setEllipsis(true);
+        title.add(name).left().growX().minWidth(UiTheme.space("none"));
+        for (SaveList.Badge badge : SaveList.badges(save)) {
+            title.add(skin.tag(t(badgeKey(badge)), badge != SaveList.Badge.AUTO)).padLeft(UiTheme.space("xs"));
+        }
+        row.add(title).growX().minWidth(UiTheme.space("none")).row();
+
+        // F-22: club · date · position in the row; the rest is in the details
+        String line = save.isLoadable() ? SaveSlotRow.compact(SaveSlotsData.of(save)) : reason(save.getStatus());
+        Label sub = new Label(line, save.isLoadable() ? skin.smallDimStyle : skin.smallDangerStyle);
+        sub.setEllipsis(true);
+        row.add(sub).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs"));
+
+        row.addListener(new ClickListener() {
             @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
-            }
-
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-
-                final Stage stage = getStage();
-                if (stage == null) {
-                    return;
+            public void clicked(InputEvent event, float x, float y) {
+                select(index);
+                if (getTapCount() >= 2) {
+                    loadSelected();
                 }
-                ((Futtoboru) game).awaitAutosave(); // the autosave row's file is not deleted mid-write
-                UiDialogs.confirm(stage,
-                        LanguageModLoader.getValue("delete_save"),
-                        LanguageModLoader.getValue("delete_save_text") + "\n\n" + save.getName(),
-                        new String[] { LanguageModLoader.getValue("delete"), LanguageModLoader.getValue("cancel") },
-                        new Boolean[] { Boolean.TRUE, Boolean.FALSE },
-                        Boolean.FALSE, // Esc = Cancel: the list comes back
-                        confirmed -> {
-                            if (Boolean.TRUE.equals(confirmed) && !SaveSlots.delete(save)) {
-                                UiDialogs.info(stage, LanguageModLoader.getValue("delete_save"),
-                                        LanguageModLoader.getValue("delete_failed"));
-                                return;
-                            }
-                            show(stage);
-                        });
             }
         });
+        rows.add(row);
+        return row;
+    }
 
-        return delete;
+    private void select(int index) {
+        selected = index;
+        for (int i = 0; i < rows.size(); i++) {
+            rows.get(i).setChecked(i == selected);
+        }
+        showDetails();
+        if (selected >= 0 && selected < rows.size() && listScroll != null) {
+            Button row = rows.get(selected);
+            listScroll.layout();
+            listScroll.scrollTo(row.getX(), row.getY(), row.getWidth(), row.getHeight());
+        }
+    }
+
+    /** the right side: the selected save's details, or why it cannot be opened */
+    private void showDetails() {
+
+        details.clearChildren();
+        details.defaults().left();
+        SaveSummary save = current();
+        loadButton.setDisabled(save == null || !save.isLoadable());
+        deleteButton.setDisabled(save == null);
+        if (save == null) {
+            return;
+        }
+
+        if (save.isLoadable()) {
+            VisTable head = new VisTable();
+            SaveSlotsData.Slot slot = SaveSlotsData.of(save);
+            String club = SaveSlotRow.club(slot);
+            // F-22: the manager's portrait in the club's kit; the club badge when there is no manager to draw
+            Image portrait = SaveSlotRow.portrait(save, PORTRAIT_SCALE);
+            if (portrait != null) {
+                head.add(portrait).size(PortraitArt.W * PORTRAIT_SCALE, PortraitArt.H * PORTRAIT_SCALE)
+                        .padRight(UiTheme.space("md"));
+            } else {
+                Table badge = skin.badge(MenuScreen.initials(club != null ? club : save.getManager()),
+                        skin.headingStyle, UiTheme.size("load.badge"));
+                head.add(badge).size(UiTheme.size("load.badge")).padRight(UiTheme.space("md"));
+            }
+            VisTable who = new VisTable();
+            who.defaults().left();
+            Label clubLabel = new Label(club != null && !club.isEmpty() ? club : t("menu_no_club"),
+                    skin.headingTextStyle);
+            clubLabel.setWrap(true);
+            who.add(clubLabel).growX().row();
+            String sub = join(save.getManager(), save.getGameDate() != null ? GameFormat.longDate(save.getGameDate()) : null);
+            if (!sub.isEmpty()) {
+                who.add(new Label(sub, skin.dimStyle)).padTop(UiTheme.space("xxs")).row();
+            }
+            if (slot.olderSave()) {
+                who.add(new Label(t("save_older_header"), skin.smallDimStyle)).padTop(UiTheme.space("xxs")).row();
+            }
+            head.add(who).growX();
+            details.add(head).growX().row();
+        } else {
+            Label name = new Label(save.getName(), skin.headingTextStyle);
+            name.setEllipsis(true);
+            details.add(name).growX().minWidth(UiTheme.space("none")).row();
+
+            VisTable box = new VisTable();
+            box.setBackground(skin.dangerBox);
+            box.defaults().left().growX();
+            box.add(new Label(t("load_cannot_open"), skin.dangerTextStyle)).row();
+            String help = save.getStatus() == LoadResult.Status.UNREADABLE ? t("load_damaged_help")
+                    : t("load_version_help");
+            Label why = new Label(reason(save.getStatus()) + " " + help, skin.dimStyle);
+            why.setWrap(true);
+            box.add(why).padTop(UiTheme.space("xs"));
+            details.add(box).growX().padTop(UiTheme.space("md")).row();
+        }
+
+        VisTable facts = new VisTable();
+        facts.defaults().left().top().growX().padBottom(UiTheme.space("md"));
+        fact(facts, "load_slot", save.getName());
+        fact(facts, "load_saved_on", SaveSlotRow.savedAt(save));
+        facts.row();
+        if (save.isLoadable()) {
+            fact(facts, "load_season", SaveSlotRow.season(save));
+            fact(facts, "load_position", SaveSlotRow.positionOf(save)); // F-22
+            facts.row();
+            fact(facts, "load_version", version(save));
+            facts.add().uniformX();
+            facts.row();
+        }
+        details.add(facts).growX().padTop(UiTheme.space("lg")).row();
+    }
+
+    private void fact(Table facts, String key, String value) {
+        VisTable cell = new VisTable();
+        cell.defaults().left();
+        cell.add(new Label(t(key), skin.smallDimStyle)).row();
+        Label label = new Label(value != null && !value.isEmpty() ? value : t("load_unknown"), skin.textStyle);
+        label.setEllipsis(true);
+        cell.add(label).growX().minWidth(UiTheme.space("none"));
+        facts.add(cell).minWidth(UiTheme.space("none")).uniformX();
+    }
+
+    // ------------------------------------------------------------------ actions
+
+    private SaveSummary current() {
+        return selected >= 0 && selected < saves.size() ? saves.get(selected) : null;
+    }
+
+    private void loadSelected() {
+        SaveSummary save = current();
+        Stage stage = getStage();
+        if (save == null || !save.isLoadable() || stage == null) {
+            return;
+        }
+        // at once, no fade: the next screen (or a message why it did not load) replaces the list
+        remove();
+        loadAndStart((Futtoboru) game, stage, save);
+    }
+
+    /**
+     * Delete... (U-06): asks first (the question replaces this dialog, one modal at a time), deletes on Delete, then
+     * this dialog opens again with the list read anew and the selection where the save was. Cancel just brings the
+     * list back.
+     */
+    private void confirmDelete() {
+
+        final SaveSummary save = current();
+        final Stage stage = getStage();
+        if (save == null || stage == null) {
+            return;
+        }
+        ((Futtoboru) game).awaitAutosave(); // the autosave row's file is not deleted mid-write
+        final int at = selected;
+        // keeps the skin alive while the question replaces this dialog (it gives its own back on removal)
+        final ShellSkin hold = ShellSkin.acquire();
+        VisDialog question = UiDialogs.confirm(stage,
+                t("delete_save"),
+                t("delete_save_text") + "\n\n" + save.getName(),
+                new String[] { t("delete"), t("cancel") },
+                new Boolean[] { Boolean.TRUE, Boolean.FALSE },
+                Boolean.FALSE, // Esc = Cancel: the list comes back
+                confirmed -> {
+                    try {
+                        if (Boolean.TRUE.equals(confirmed)) {
+                            if (!SaveSlots.delete(save)) {
+                                UiDialogs.info(stage, t("delete_save"), t("delete_failed"));
+                                return;
+                            }
+                            deletedAt = at;
+                        }
+                        show(stage);
+                    } finally {
+                        ShellSkin.release(hold);
+                    }
+                });
+        hold.dialog(question);
+    }
+
+    private static ChangeListener changed(final Runnable action) {
+        return new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                action.run();
+            }
+        };
+    }
+
+    /**
+     * Loads a save and opens the game screen with it (Load of this dialog and the main menu's Continue, U-20b),
+     * after the running autosave, if any, is on disk. A save that cannot be loaded says why in a message on
+     * {@code stage}.
+     *
+     * @return true when the game was loaded and its screen opened
+     */
+    public static boolean loadAndStart(Futtoboru game, Stage stage, SaveSummary save) {
+        game.awaitAutosave();
+        LoadResult result = SaveLoadSystem.loadGame(save.getFile());
+
+        if (!result.isLoaded()) {
+            if (stage != null) {
+                UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), reason(result.getStatus()));
+            }
+            return false;
+        }
+
+        game.startLoadedGame(result.getGame());
+        game.getSession().progress().markSaved(result.getGame());
+        game.getSession().navigation().reset();
+
+        // Redirect to Main Game Screen with Game Loaded
+        game.changeScreen(Futtoboru.GAME_SCREEN);
+        return true;
+    }
+
+    /** "v0.5.0 · save format 3" (the parts known) */
+    private static String version(SaveSummary save) {
+        if (save.getGameVersion() != null && save.getSaveVersion() != null) {
+            return LanguageModLoader.format("load_version_value", save.getGameVersion(), save.getSaveVersion());
+        }
+        if (save.getSaveVersion() != null) {
+            return LanguageModLoader.format("load_version_format", save.getSaveVersion());
+        }
+        return null;
+    }
+
+    private static String join(String a, String b) {
+        StringBuilder sb = new StringBuilder();
+        for (String part : new String[] { a, b }) {
+            if (part != null && !part.isEmpty()) {
+                sb.append(sb.length() > 0 ? " · " : "").append(part);
+            }
+        }
+        return sb.toString();
+    }
+
+    private static String badgeKey(SaveList.Badge badge) {
+        switch (badge) {
+        case AUTO:
+            return "load_badge_auto";
+        case OLDER:
+            return "load_badge_older";
+        case NEWER:
+            return "load_badge_newer";
+        default:
+            return "load_badge_damaged";
+        }
     }
 
     private static String reason(LoadResult.Status status) {
         return SaveSlotRow.reason(status);
+    }
+
+    private static String t(String key) {
+        return LanguageModLoader.getValue(key);
     }
 }
