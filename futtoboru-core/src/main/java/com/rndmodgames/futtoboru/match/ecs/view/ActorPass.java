@@ -9,11 +9,17 @@ import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.MoveCommand;
+import com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem;
+import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
+import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 import com.rndmodgames.futtoboru.ui.gfx.DepthSort;
 
 /**
@@ -45,6 +51,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private static final double PERSON_HEIGHT_M = 1.75;
     private static final double PERSON_WIDTH_M = 0.45;
     private static final double FLAG_POLE_M = 1.6;
+    /** The thrower of a throw-in is the nearest man of the side, within this distance of the spot. */
+    private static final double THROW_TAKER_REACH_M = 4.0;
     /** BA2: the ball drawn at almost three times its size so it reads at 5 px/m. */
     private static final double BALL_DRAWN_M = 0.6;
 
@@ -55,6 +63,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private final ComponentMapper<InjuryComponent> injuries = ComponentMapper.getFor(InjuryComponent.class);
     private final ComponentMapper<MoveCommand> commands = ComponentMapper.getFor(MoveCommand.class);
     private final ComponentMapper<BallComponent> balls = ComponentMapper.getFor(BallComponent.class);
+    private final ComponentMapper<ActionCommand> actionCommands = ComponentMapper.getFor(ActionCommand.class);
+    private final ComponentMapper<PlayStateComponent> playStates = ComponentMapper.getFor(PlayStateComponent.class);
     private final ActorSprites.Pose pose = new ActorSprites.Pose();
     private ViewTransform ballView;
     private final DepthSort sort = new DepthSort();
@@ -118,12 +128,79 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             };
             entry(id.role == SpawnRole.BALL ? BALL : ACTOR, i, kit, -t.y, id.index);
         }
+        feedCues();
         PitchGeometry pitch = view.pitch();
         for (int k = 0; k < 4; k++) {
             entry(POST, k, 0, -postY(pitch, k), 100_000 + k);
             entry(FLAG, k, 0, -flagY(pitch, k), 200_000 + k);
         }
         sort.sort();
+    }
+
+    /**
+     * F-20: hands this tick's action and law records to {@link PoseCues} (read only; each tick once) and names the man
+     * waiting to throw in. The simulation keeps a tick's records until the next tick, so a frame without a tick sees
+     * the same ones (skipped by tick number); ticks run inside one frame (fast-forward) show only the last one.
+     */
+    private void feedCues() {
+        if (getEngine() == null) {
+            return;
+        }
+        PoseCues cues = view.cues();
+        double now = view.viewSeconds();
+        ActionSystem actions = getEngine().getSystem(ActionSystem.class);
+        if (actions != null && cues.newActions(view.tick())) {
+            for (int k = 0; k < actions.recordCount(); k++) {
+                ActionRecord r = actions.record(k);
+                BodyComponent b = bodyOf(r.actor);
+                boolean keeper = b != null && b.slot == 0;
+                double lateral = 0;
+                if (keeper) {
+                    lateral = -Math.sin(b.facing) * (r.beforeX - b.x) + Math.cos(b.facing) * (r.beforeY - b.y);
+                }
+                cues.onAction(r, keeper, lateral, b == null ? 0 : b.facing, now);
+            }
+        }
+        LawsSystem laws = getEngine().getSystem(LawsSystem.class);
+        if (laws != null && cues.newLaws(view.tick())) {
+            for (int k = 0; k < laws.recordCount(); k++) {
+                cues.onLaw(laws.record(k), now);
+            }
+        }
+        cues.setThrowReady(throwTaker());
+    }
+
+    private BodyComponent bodyOf(int index) {
+        for (int i = 0; i < interpolation.size(); i++) {
+            IdentityComponent id = ids.get(interpolation.get(i).entity);
+            if (id != null && id.index == index) {
+                return bodies.get(interpolation.get(i).entity);
+            }
+        }
+        return null;
+    }
+
+    /** The man of the throw-in side nearest the spot while a throw-in awaits, else -1. */
+    private int throwTaker() {
+        PlayStateComponent state = ballView == null ? null : playStates.get(ballView.entity);
+        if (state == null || !state.stopped() || state.restartType() != RestartType.THROW_IN) {
+            return -1;
+        }
+        int best = -1;
+        double bestD = THROW_TAKER_REACH_M * THROW_TAKER_REACH_M;
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            BodyComponent b = bodies.get(t.entity);
+            if (b == null || b.team != state.restartTeam() || b.slot == 0) {
+                continue;
+            }
+            double d = (b.x - state.restartX) * (b.x - state.restartX) + (b.y - state.restartY) * (b.y - state.restartY);
+            if (d < bestD) {
+                bestD = d;
+                best = ids.get(t.entity).index;
+            }
+        }
+        return best;
     }
 
     private void entry(int kind, int ref, int kit, double depth, int tie) {
@@ -199,6 +276,18 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             p.injury = injury == null ? 0 : injury.state;
             MoveCommand cmd = commands.get(t.entity);
             p.charge = cmd != null && cmd.charge;
+            PoseCues cues = view.cues();
+            p.cue = cues.cue(id.index, view.viewSeconds());
+            p.cueAge = cues.age(id.index, view.viewSeconds());
+            p.cueHeading = cues.heading(id.index);
+            p.stumble = !p.down && body.stumbleTicks > 0;
+            ActionCommand armed = actionCommands.get(t.entity);
+            if (armed != null && ballView != null) {
+                double dx = ballView.x - t.x;
+                double dy = ballView.y - t.y;
+                p.windup = PoseCues.windup(armed.intent, armed.result == ActionCommand.RESULT_PENDING,
+                        Math.sqrt(dx * dx + dy * dy));
+            }
             p.celebrate = view.moment().celebrating(body.team, body.slot, view.viewSeconds());
         } else if (ball != null) {
             p.vx = ball.vx;

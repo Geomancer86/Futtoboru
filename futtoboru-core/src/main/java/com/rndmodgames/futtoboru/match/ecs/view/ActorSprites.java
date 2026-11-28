@@ -106,6 +106,12 @@ public interface ActorSprites {
         public boolean charge;
         /** Celebrating a goal (a view-side moment, never the simulation). */
         public boolean celebrate;
+        /** F-20: the short action pose being played (or NONE), its age in s, and the keeper's dive heading (NaN = none). */
+        public PoseCues.Cue cue = PoseCues.Cue.NONE;
+        public double cueAge;
+        public double cueHeading = Double.NaN;
+        /** A kick is armed with the ball at his feet (wind-up), and he is stumbling (not yet down). */
+        public boolean windup, stumble;
         /** Ball: spin about the vertical, rad/s; water share 0..1. */
         public double spin, saturation;
         /** Where the ball is (idle actors face it). */
@@ -125,7 +131,10 @@ public interface ActorSprites {
             role = null;
             index = 0;
             x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = 0;
-            hasFacing = down = charge = celebrate = false;
+            hasFacing = down = charge = celebrate = windup = stumble = false;
+            cue = PoseCues.Cue.NONE;
+            cueAge = 0;
+            cueHeading = Double.NaN;
             injury = 0;
             pixelsPerMetre = ViewCamera.PIXELS_PER_METRE;
             magnification = 1;
