@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.preseason;
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 import java.util.List;
+import java.util.Map;
 import java.util.function.Predicate;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -43,6 +44,9 @@ public final class Preseason {
 
     /** One item: its id, the day it is sent (days after the plan began; negative: days before the first match), the screen its button opens, the done test. */
     record Item(String id, int dayOffset, GameScreenId screen, Predicate<Context> done) {
+        String type() {
+            return MSG_PREFIX + id.toUpperCase();
+        }
     }
 
     /** What an item's test looks at. */
@@ -62,6 +66,22 @@ public final class Preseason {
                     c -> c.visited(GameScreenId.CANDIDATES) || c.visited(GameScreenId.SHORTLIST)),
             new Item("teamsheet", -10, GameScreenId.MAIN_SQUAD, c -> c.visited(GameScreenId.MAIN_SQUAD)),
             new Item("reminder", -REMINDER_DAYS, GameScreenId.SCHEDULE, c -> false));
+
+
+    /** Bundle keys by item id: title, text (first match date, club), button. */
+    private static final Map<String, String[]> KEYS = Map.of(
+            "register", new String[] { "msg_preseason_register_title", "msg_preseason_register_text",
+                    "preseason_button_register" },
+            "training", new String[] { "msg_preseason_training_title", "msg_preseason_training_text",
+                    "preseason_button_training" },
+            "friendlies", new String[] { "msg_preseason_friendlies_title", "msg_preseason_friendlies_text",
+                    "preseason_button_friendlies" },
+            "candidates", new String[] { "msg_preseason_candidates_title", "msg_preseason_candidates_text",
+                    "preseason_button_candidates" },
+            "teamsheet", new String[] { "msg_preseason_teamsheet_title", "msg_preseason_teamsheet_text",
+                    "preseason_button_teamsheet" },
+            "reminder", new String[] { "msg_preseason_reminder_title", "msg_preseason_reminder_text",
+                    "preseason_button_reminder" });
 
     private Preseason() {
     }
@@ -149,20 +169,20 @@ public final class Preseason {
     private static void clear(SaveGame game, Item item) {
         game.getPreseason().getCleared().add(item.id());
         for (Message m : game.getAllMessages()) {
-            if ((MSG_PREFIX + item.id().toUpperCase()).equals(m.getMessageType())) {
+            if (item.type().equals(m.getMessageType())) {
                 m.setIsRead(true);
             }
         }
     }
 
     private static Message item(SaveGame game, Club club, Item item, LocalDateTime today, LocalDateTime firstMatch) {
-        String type = MSG_PREFIX + item.id().toUpperCase();
+        String type = item.type();
         Message m = new Message();
         m.setCategory(MessageCategory.SYSTEM);
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.getValue("msg_preseason_" + item.id() + "_title"));
-        m.setPlainTextMessage(LanguageModLoader.format("msg_preseason_" + item.id() + "_text",
+        m.setTitle(LanguageModLoader.getValue(KEYS.get(item.id())[0]));
+        m.setPlainTextMessage(LanguageModLoader.format(KEYS.get(item.id())[1],
                 GameFormat.mediumDate(firstMatch.toLocalDate()), club.getName()));
         m.setActionScreen(item.screen());
         m.setActionData(club.getId());
@@ -173,8 +193,15 @@ public final class Preseason {
 
     /** @return the bundle key of the action button of a pre-season letter, or null for any other message */
     public static String buttonKey(String messageType) {
-        return messageType != null && messageType.startsWith(MSG_PREFIX)
-                ? "preseason_button_" + messageType.substring(MSG_PREFIX.length()).toLowerCase() : null;
+        if (MSG_WELCOME.equals(messageType)) {
+            return "preseason_button_welcome";
+        }
+        for (Item item : ITEMS) {
+            if (item.type().equals(messageType)) {
+                return KEYS.get(item.id())[2];
+            }
+        }
+        return null;
     }
 
     // ------------------------------------------------------------------------------------------ what happened
