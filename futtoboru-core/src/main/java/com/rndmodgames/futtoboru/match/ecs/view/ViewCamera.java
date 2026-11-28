@@ -48,6 +48,8 @@ public final class ViewCamera {
     public static final double FOLLOW_RATE = 2.2;
     /** How far past the goal line the near edge of the view may go. */
     public static final double END_MARGIN_M = 6.0;
+    /** The most the director may zoom in (a lens factor on top of the integer magnification). */
+    public static final double MAX_LENS = 1.12;
 
     private final double halfLength;
     private final double halfWidth;
@@ -55,6 +57,7 @@ public final class ViewCamera {
     private final double height;
     private double focal;
     private double pixelsPerMetre = PIXELS_PER_METRE;
+    private double lens = 1;
 
     private int magnification = 1;
     private boolean fixedMagnification;
@@ -99,9 +102,23 @@ public final class ViewCamera {
     /** The wide view (5 px/m, 1x sheets) or the default (10 px/m); same magnification, takes effect at once. */
     public void setWide(boolean wide) {
         pixelsPerMetre = wide ? WIDE_PIXELS_PER_METRE : PIXELS_PER_METRE;
-        focal = pixelsPerMetre * distance;
-        horizonY = NEAR_TOUCHLINE_SHARE * viewHeight + height * focal / (distance - halfWidth);
+        refocus();
         x = clampX(x);
+    }
+
+    /** The camera director's gentle zoom (1 = none), clamped to 1..{@link #MAX_LENS}; the lens only, never the sim. */
+    public void setLens(double lens) {
+        this.lens = lens < 1 ? 1 : (lens > MAX_LENS ? MAX_LENS : lens);
+        refocus();
+    }
+
+    public double lens() {
+        return lens;
+    }
+
+    private void refocus() {
+        focal = pixelsPerMetre * distance * lens;
+        horizonY = NEAR_TOUCHLINE_SHARE * viewHeight + height * focal / (distance - halfWidth);
     }
 
     public boolean wide() {

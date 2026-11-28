@@ -49,6 +49,11 @@ public final class ViewFrame implements FrameContext {
     private int crowdSize = DEFAULT_CROWD;
     private double crowdMood;
     private CrowdSystem crowd;
+    private final GoalMoment moment = new GoalMoment();
+    private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
+    private ActorLabels.Names names;
+    private double pointerX = Double.NaN;
+    private double pointerY = Double.NaN;
 
     public ViewFrame(GraphicsQuality quality) {
         if (quality == null) {
@@ -161,6 +166,44 @@ public final class ViewFrame implements FrameContext {
 
     public void setCrowdMood(double mood) {
         this.crowdMood = mood < -1 ? -1 : (mood > 1 ? 1 : mood);
+    }
+
+    /** The last goal's look: celebration, crowd cheer, banner (view state fed from the match's events). */
+    public GoalMoment moment() {
+        return moment;
+    }
+
+    /** The camera shake of goals and big charges. */
+    public CameraShake shake() {
+        return shake;
+    }
+
+    /** Where the name labels get their words; null (the default) draws none. */
+    public ActorLabels.Names names() {
+        return names;
+    }
+
+    public void setNames(ActorLabels.Names names) {
+        this.names = names;
+    }
+
+    /** The pointer over the view, art pixels (origin bottom left); NaN when it is not over it. */
+    public double pointerX() {
+        return pointerX;
+    }
+
+    public double pointerY() {
+        return pointerY;
+    }
+
+    public void setPointer(double artX, double artY) {
+        pointerX = artX;
+        pointerY = artY;
+    }
+
+    public void clearPointer() {
+        pointerX = Double.NaN;
+        pointerY = Double.NaN;
     }
 
     public GraphicsQuality quality() {

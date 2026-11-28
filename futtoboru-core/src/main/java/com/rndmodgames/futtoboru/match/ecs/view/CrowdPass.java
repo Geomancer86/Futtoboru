@@ -146,12 +146,16 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             ViewColors.white(batch);
         }
         double width = cam.orthoWidth();
+        GoalMoment moment = view.moment();
+        double now = frame.viewSeconds();
         for (int i = 0; i < count; i++) {
             double sx = cam.screenX(xs[i], ys[i]);
             if (sx < -24 || sx > width + 24) {
                 continue;
             }
-            int m = mood(simulated ? sim.moodAt(xs[i], ys[i]) : mood, thresholds[i]);
+            double cheer = moment.cheer(xs[i], now);
+            double base = simulated ? sim.moodAt(xs[i], ys[i]) : mood;
+            int m = mood(cheer > base ? cheer : base, thresholds[i]);
             moodCounts[m]++;
             drawn++;
             if (batch == null) {
@@ -165,7 +169,8 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             }
             int f = 0;
             if (rolls[i] < animated) {
-                f = Math.floorMod((int) Math.floor(clock * MOOD_FPS[m] + phases[i] * frames.length), frames.length);
+                f = Math.floorMod((int) Math.floor(clock * MOOD_FPS[m] * (cheer > 0.3 ? 1.5 : 1) + phases[i] * frames.length),
+                        frames.length);
             }
             SpriteScale.draw(batch, frames[f], sx, sy, SpriteScale.texel(choices[i]), mag);
         }
