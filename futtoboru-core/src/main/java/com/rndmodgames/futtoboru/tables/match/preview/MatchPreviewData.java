@@ -1,0 +1,140 @@
+package com.rndmodgames.futtoboru.tables.match.preview;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
+import com.rndmodgames.futtoboru.engine.team.TeamRatings;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+
+/**
+ * F-08: the data lookups of the Match Preview, headless (no libGDX) so they are unit tested: the expected eleven in
+ * its shape with a rating each, the last results of a side, the kick-off forecast and the kit sprite path.
+ */
+public final class MatchPreviewData {
+
+    /** Results shown per side. */
+    public static final int FORM_LENGTH = 5;
+
+    private MatchPreviewData() {
+    }
+
+    /** One place of the expected eleven. {@code player} is null for an empty place. */
+    public record Line(Position slot, Player player, double rating) {
+    }
+
+    /** Bundle keys of the kick-off forecast: sky ("Heavy rain") and ground ("ground soft"). */
+    public record Forecast(String skyKey, String groundKey) {
+    }
+
+    /** The eleven of {@code sheet} in shape order (keeper first) with the rating each has in his place. */
+    public static List<Line> eleven(TeamSheet sheet, Club club) {
+        List<Line> out = new ArrayList<>();
+        if (sheet == null) {
+            return out;
+        }
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        for (int slot = 0; slot < sheet.getShape().slots().size(); slot++) {
+            Position pos = sheet.position(slot);
+            Player p = squad.get(sheet.getPlayerId(slot));
+            out.add(new Line(pos, p, p == null ? 0 : TeamRatings.inSlot(p, pos)));
+        }
+        return out;
+    }
+
+    /** The forecast keys for a kick-off weather. */
+    public static Forecast forecast(MatchWeather w) {
+        String sky;
+        if (w.wetness() >= 0.7) {
+            sky = "weather_heavy_rain";
+        } else if (w.wetness() >= 0.3) {
+            sky = "weather_rain";
+        } else if (w.wetness() >= 0.1) {
+            sky = "weather_drizzle";
+        } else if (w.wetness() >= 0.03) {
+            sky = "weather_overcast";
+        } else {
+            sky = "weather_fair";
+        }
+        String ground = switch (w.surface()) {
+            case DRY -> "weather_ground_firm";
+            case WET -> "weather_ground_soft";
+            case MUDDY -> "weather_ground_heavy";
+            case FROZEN -> "weather_ground_frozen";
+        };
+        return new Forecast(sky, ground);
+    }
+
+    /**
+     * The last {@link #FORM_LENGTH} played results of {@code club}, oldest first, as 'W', 'D' or 'L' (played matches
+     * with a score only).
+     */
+    public static List<Character> recentForm(Club club) {
+        List<Character> out = new ArrayList<>();
+        if (club == null || club.getPlayedMatches() == null || club.getId() == null) {
+            return out;
+        }
+        List<Match> played = new ArrayList<>();
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && m.getHomeGoals() != null && m.getAwayGoals() != null && m.getMatchDateTime() != null
+                    && (club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()))) {
+                played.add(m);
+            }
+        }
+        played.sort(Comparator.comparing(Match::getMatchDateTime));
+        for (Match m : played.subList(Math.max(0, played.size() - FORM_LENGTH), played.size())) {
+            boolean home = club.getId().equals(m.getHomeClubId());
+            int mine = home ? m.getHomeGoals() : m.getAwayGoals();
+            int theirs = home ? m.getAwayGoals() : m.getHomeGoals();
+            out.add(mine > theirs ? 'W' : mine == theirs ? 'D' : 'L');
+        }
+        return out;
+    }
+
+    /** "1888-89" for a date (the season starts in July). */
+    public static String seasonOf(LocalDate date) {
+        if (date == null) {
+            return null;
+        }
+        int start = date.getMonthValue() >= 7 ? date.getYear() : date.getYear() - 1;
+        return start + "-" + String.format("%02d", (start + 1) % 100);
+    }
+
+    /** Asset path of the club's kit sheet for the date's season, or null for a club without a data id. */
+    public static String kitPath(Club club, LocalDate date) {
+        if (club == null || club.getDataId() == null || club.getDataId().isBlank() || date == null) {
+            return null;
+        }
+        return "art/match/kits/" + seasonOf(date) + "/" + club.getDataId() + "_1x.png";
+    }
+
+    /**
+     * The most frequent opaque colour of RGBA8888 pixels (the shirt is the biggest area of a kit sheet), as
+     * 0xRRGGBBAA; 0 when there is none.
+     */
+    public static int dominantColour(int[] rgba8888) {
+        Map<Integer, Integer> counts = new HashMap<>();
+        int best = 0;
+        int bestCount = 0;
+        for (int px : rgba8888) {
+            if ((px & 0xff) < 0xff) {
+                continue;
+            }
+            int n = counts.merge(px, 1, Integer::sum);
+            if (n > bestCount) {
+                bestCount = n;
+                best = px;
+            }
+        }
+        return best;
+    }
+}
