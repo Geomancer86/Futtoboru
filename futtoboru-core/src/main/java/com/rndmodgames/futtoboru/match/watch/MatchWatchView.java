@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.report.MatchEvents;
+import com.rndmodgames.futtoboru.engine.report.MatchStats;
 import com.rndmodgames.futtoboru.engine.simulation.MatchFixture;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
@@ -95,6 +96,12 @@ public final class MatchWatchView {
     private final VisTextButton skipButton;
     private final VisTextButton resultButton;
     private final VisTextButton replayButton;
+    private final MatchStats.Tally tally;
+    /** F-12: the half-time / full-time stats panel over the pitch. */
+    private final VisTable statsPanel = new VisTable();
+    private boolean statsFullTime;
+    private boolean halfTimeShown;
+    private boolean fullTimeShown;
     private final java.util.ArrayDeque<MatchEvent> printed = new java.util.ArrayDeque<>();
 
     /** The last ~20 s up to a goal, copied from the viewer's ring when the replay starts (E-21j). */
@@ -117,6 +124,7 @@ public final class MatchWatchView {
         this.session = session;
         this.onDone = onDone;
         this.live = session.watched().live();
+        this.tally = new MatchStats.Tally(live.world());
         this.match = session.prepared().match();
         this.homeClub = session.prepared().homeClub();
         this.awayClub = session.prepared().awayClub();
@@ -146,6 +154,7 @@ public final class MatchWatchView {
         scroll = new VisScrollPane(lines);
         stage.addActor(buildLayout());
         buildBanner();
+        statsPanel.setVisible(false);
         frame.setNames(new ActorLabels.Names() {
             private final String[] surnames = new String[32];
             private final String[] positions = new String[32];
@@ -190,6 +199,7 @@ public final class MatchWatchView {
     private void step() {
         if (!live.finished()) {
             live.tick();
+            tally.afterTick();
         }
     }
 
@@ -465,6 +475,12 @@ public final class MatchWatchView {
                 if (live.finished()) {
                     return false;
                 }
+                if (statsPanel.isVisible()) {
+                    if (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER) {
+                        closeStats();
+                    }
+                    return true;
+                }
                 switch (keycode) {
                 case Input.Keys.SPACE:
                     if (!skipping) {
@@ -529,11 +545,11 @@ public final class MatchWatchView {
             long start = System.nanoTime();
             while (!live.finished() && (System.nanoTime() - start) / 1e9 < SKIP_BUDGET_SECONDS) {
                 live.tick();
+                tally.afterTick();
             }
             if (live.finished()) {
-                syncTicker();
-                finish();
-                return;
+                skipping = false;
+                syncTicker(); // F-12: the full-time stats come up, their button goes to the result
             }
         } else {
             if (autoReplayTick >= 0 && !viewer.replaying()
@@ -549,6 +565,7 @@ public final class MatchWatchView {
         }
         syncTicker();
         updateBanner();
+        layoutStats();
         stage.getViewport().apply(true);
         stage.act(delta);
         stage.draw();
@@ -603,6 +620,10 @@ public final class MatchWatchView {
             if (e.type() == MatchEventType.GOAL) {
                 lastGoalTick = e.tick();
             }
+            if (e.type() == MatchEventType.HALF_TIME && !halfTimeShown && !skipping) {
+                halfTimeShown = true;
+                showStats(false);
+            }
             if (e.type() == MatchEventType.GOAL || e.type() == MatchEventType.DISPUTED_GOAL) {
                 autoReplayTick = e.tick() + 2L * 30;
             }
@@ -623,6 +644,73 @@ public final class MatchWatchView {
             skipButton.setVisible(false);
             pauseButton.setDisabled(true);
         }
+        if (live.finished() && !fullTimeShown) {
+            fullTimeShown = true;
+            showStats(true);
+        }
+    }
+
+    // ---- F-12: stats at half-time and full time ---------------------------------------------------------------------
+
+    private void showStats(boolean fullTime) {
+        statsFullTime = fullTime;
+        if (!fullTime) {
+            setPaused(true);
+        }
+        statsPanel.clear();
+        statsPanel.setBackground(tinted("ticker.paper"));
+        statsPanel.pad(UiTheme.space("md"));
+        VisLabel title = new VisLabel(LanguageModLoader.getValue(fullTime ? "watch_full_time" : "watch_half_time"));
+        title.setFontScale(UiTheme.fontScale("heading"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        VisLabel score = new VisLabel(homeClub.getName() + " " + live.homeGoals() + " - " + live.awayGoals() + " "
+                + awayClub.getName());
+        score.setColor(UiTheme.color("ticker.ink"));
+        score.setFontScale(UiTheme.fontScale("subheading"));
+        statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+        statsPanel.add(title).center().padTop(UiTheme.space("xs")).row();
+        statsPanel.add(score).center().padBottom(UiTheme.space("xs")).row();
+        statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
+        int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
+        statsPanel.add(new MatchStatsTable(MatchStats.fromEvents(live.events(), tally), homeClub.getName(),
+                awayClub.getName(), year, "ticker.ink", "ticker.ink.soft")).row();
+        statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).padTop(UiTheme.space("xs"))
+                .padBottom(UiTheme.space("xs")).row();
+        VisTextButton go = new VisTextButton(LanguageModLoader.getValue(fullTime ? "watch_continue" : "watch_second_half"));
+        go.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                closeStats();
+            }
+        });
+        statsPanel.add(go).growX();
+        if (statsPanel.getStage() == null) {
+            stage.addActor(statsPanel);
+        }
+        statsPanel.setVisible(true);
+        statsPanel.pack();
+        Log.info(Log.UI_MATCH, "MatchWatchView", (fullTime ? "full time" : "half time") + " stats shown");
+    }
+
+    private void closeStats() {
+        statsPanel.setVisible(false);
+        if (statsFullTime) {
+            finish();
+        } else {
+            setPaused(false);
+        }
+    }
+
+    /** Keeps the panel centred over the pitch (left of the ticker column). */
+    private void layoutStats() {
+        if (!statsPanel.isVisible()) {
+            return;
+        }
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        statsPanel.pack();
+        statsPanel.setPosition((worldW - UiTheme.size("ticker.w")) / 2f - statsPanel.getWidth() / 2f,
+                worldH / 2f - statsPanel.getHeight() / 2f);
     }
 
     private void refreshScore() {
