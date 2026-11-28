@@ -15,6 +15,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
+import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -47,6 +48,12 @@ class CandidateSourcesTests extends BaseTest {
     private static final LocalDateTime MAY = LocalDateTime.of(1888, 5, 1, 0, 0);
     private static final String[] CLUBS = { "preston-north-end", "bolton-wanderers", "everton", "aston-villa",
             "stoke" };
+
+    /** the save test binds the database to the hand-built clubs (SaveLinks): later classes get the shipped ones */
+    @AfterAll
+    static void freshDatabase() {
+        DatabaseLoader.rebuild();
+    }
 
     /** a game with five clubs (the first the player's) and its pools, on 1 May 1888 */
     private static SaveGame world(long seed) {
