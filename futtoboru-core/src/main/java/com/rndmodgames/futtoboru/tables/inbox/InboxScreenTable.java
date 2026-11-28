@@ -43,8 +43,7 @@ public class InboxScreenTable extends VisTable {
     private Message selectedMessage = null;
     
     // Current filter
-    private MessageCategory currentFilter = null; // null = all messages
-    private boolean unreadFilter = false; // true = only unread messages
+    private InboxData.Tab tab = InboxData.Tab.ALL; // F-19: the open tab
     
     // Layout components
     private VisTable filtersTable = null;
@@ -144,83 +143,42 @@ public class InboxScreenTable extends VisTable {
         filtersTable.add(new VisLabel(LanguageModLoader.getValue("inbox_filters"))).row();
         filtersTable.add().height(UiTheme.space("sm")).row(); // Spacing
         
-        // All messages button
-        VisTextButton allButton = new VisTextButton(LanguageModLoader.getValue("inbox_all"));
-        if (currentFilter == null && !unreadFilter) {
-            // Highlight selected
-            allButton.setColor(UiTheme.color("selection")); // Light blue for selected
-        }
-        allButton.addListener(new InputListener() {
-            @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
+        // F-19: the tabs, each with its unread count, then "Mark all read"
+        java.util.Map<InboxData.Tab, Integer> unread = InboxData.unreadCounts(relevantMessages());
+        for (InboxData.Tab t : InboxData.Tab.values()) {
+            int n = unread.get(t);
+            String text = n > 0 ? LanguageModLoader.format("inbox_tab_count", LanguageModLoader.getValue(t.key), n)
+                    : LanguageModLoader.getValue(t.key);
+            VisTextButton tabButton = new VisTextButton(text);
+            if (tab == t) {
+                tabButton.setColor(UiTheme.color("selection"));
             }
-            
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                currentFilter = null;
-                unreadFilter = false;
-                Log.info(Log.UI_INBOX, "InboxScreenTable: Filter changed to ALL");
-                updateDynamicComponents();
-            }
-        });
-        filtersTable.add(allButton).width(UiTheme.size("col.long")).pad(UiTheme.space("xxs")).row();
-        
-        // Unread filter button
-        VisTextButton unreadButton = new VisTextButton(LanguageModLoader.getValue("inbox_unread"));
-        if (unreadFilter) {
-            // Highlight selected
-            unreadButton.setColor(UiTheme.color("selection")); // Light blue for selected
-        }
-        unreadButton.addListener(new InputListener() {
-            @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
-            }
-            
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                unreadFilter = true;
-                currentFilter = null; // Clear category filter when using unread filter
-                Log.info(Log.UI_INBOX, "InboxScreenTable: Filter changed to UNREAD");
-                updateDynamicComponents();
-            }
-        });
-        filtersTable.add(unreadButton).width(UiTheme.size("col.long")).pad(UiTheme.space("xxs")).row();
-        
-        filtersTable.add().height(UiTheme.space("sm")).row(); // Spacing
-        
-        // Category filter buttons
-        for (MessageCategory category : MessageCategory.values()) {
-            VisTextButton categoryButton = new VisTextButton(categoryName(category));
-            if (currentFilter == category) {
-                // Highlight selected by changing color
-                categoryButton.setColor(UiTheme.color("selection")); // Light blue for selected
-            }
-            categoryButton.addListener(new InputListener() {
+            tabButton.getLabel().setEllipsis(true);
+            tabButton.getLabelCell().minWidth(UiTheme.space("none"));
+            tabButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
-                public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                    return true;
-                }
-                
-                @Override
-                public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                    currentFilter = category;
-                    unreadFilter = false; // Clear unread filter when using category filter
-                    Log.info(Log.UI_INBOX, "InboxScreenTable: Filter changed to " + category.name());
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    tab = t;
+                    Log.info(Log.UI_INBOX, "InboxScreenTable: Tab changed to " + t.name());
                     updateDynamicComponents();
                 }
             });
-            filtersTable.add(categoryButton).width(UiTheme.size("col.long")).pad(UiTheme.space("xxs")).row();
+            filtersTable.add(tabButton).width(UiTheme.size("col.label")).pad(UiTheme.space("xxs")).row();
         }
-        
-        // Unread count
-        int unreadCount = getUnreadCount();
-        if (unreadCount > 0) {
-            filtersTable.add().height(UiTheme.space("sm")).row();
-            filtersTable.add(new VisLabel(LanguageModLoader.format("inbox_unread_count", unreadCount))).row();
-        }
-        
+        filtersTable.add().height(UiTheme.space("sm")).row();
+        VisTextButton markAll = new VisTextButton(LanguageModLoader.getValue("inbox_mark_all_read"));
+        markAll.getLabel().setEllipsis(true);
+        markAll.getLabelCell().minWidth(UiTheme.space("none"));
+        markAll.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                int n = InboxData.markAllRead(relevantMessages(), tab);
+                Log.info(Log.UI_INBOX, "InboxScreenTable: Marked " + n + " messages read in " + tab.name());
+                updateDynamicComponents();
+            }
+        });
+        filtersTable.add(markAll).width(UiTheme.size("col.label")).pad(UiTheme.space("xxs")).row();
+
         // ========================================
         // MIDDLE PANEL: Message List
         // ========================================
@@ -230,24 +188,11 @@ public class InboxScreenTable extends VisTable {
         if (messagesToDisplay.isEmpty()) {
             messagesListTable.add(new VisLabel(LanguageModLoader.getValue("inbox_no_messages"))).row();
         } else {
-            // Sort messages by date (newest first)
-            List<Message> sortedMessages = new ArrayList<>(messagesToDisplay);
-            Collections.sort(sortedMessages, new Comparator<Message>() {
-                @Override
-                public int compare(Message m1, Message m2) {
-                    if (m1.getMessageTime() == null && m2.getMessageTime() == null) return 0;
-                    if (m1.getMessageTime() == null) return 1;
-                    if (m2.getMessageTime() == null) return -1;
-                    return m2.getMessageTime().compareTo(m1.getMessageTime()); // Descending (newest first)
-                }
-            });
-            
-            // Display each message
-            for (Message message : sortedMessages) {
+            for (Message message : messagesToDisplay) { // already in InboxData order
                 addMessageToList(message);
             }
         }
-        
+
         // ========================================
         // RIGHT PANEL: Message Detail
         // ========================================
@@ -282,6 +227,13 @@ public class InboxScreenTable extends VisTable {
             indicatorLabel.setColor(UiTheme.color("text.muted")); // Gray for read
         }
         messageRow.add(indicatorLabel).width(UiTheme.size("indicator"));
+
+        // Priority marker
+        VisLabel priorityLabel = new VisLabel(
+                message.getPriority() == com.rndmodgames.futtoboru.data.MessagePriority.URGENT
+                        ? LanguageModLoader.getValue("inbox_priority_marker") : "");
+        priorityLabel.setColor(UiTheme.color("state.critical"));
+        messageRow.add(priorityLabel).width(UiTheme.size("indicator"));
         
         // Title (clickable)
         String titleText = message.getTitle() != null ? message.getTitle() : LanguageModLoader.getValue("inbox_no_title");
@@ -323,12 +275,11 @@ public class InboxScreenTable extends VisTable {
         }
         messageRow.add(new VisLabel(dateStr)).width(UiTheme.size("col.number"));
         
-        // Category badge
-        if (message.getCategory() != null) {
-            VisLabel categoryLabel = new VisLabel(categoryName(message.getCategory()));
-            categoryLabel.setColor(getCategoryColor(message.getCategory()));
-            messageRow.add(categoryLabel).width(UiTheme.size("col.number"));
-        }
+        // Sender
+        VisLabel senderLabel = new VisLabel(MessageView.senderName(message));
+        senderLabel.setEllipsis(true);
+        senderLabel.setColor(getCategoryColor(message.getCategory()));
+        messageRow.add(senderLabel).width(UiTheme.size("col.number"));
         
         messagesListTable.add(messageRow).growX().pad(UiTheme.space("xxs")).row();
     }
@@ -537,9 +488,9 @@ public class InboxScreenTable extends VisTable {
         if (NewspaperView.isPaper(message)) {
             messageDetailTable.add(NewspaperView.of(message)).growX().pad(UiTheme.space("xs")).row(); // F-09
         } else {
-            VisLabel contentLabel = new VisLabel(message.getPlainTextMessage() != null ? message.getPlainTextMessage() : LanguageModLoader.getValue("inbox_no_content"));
-            contentLabel.setWrap(true);
-            messageDetailTable.add(contentLabel).growX().pad(UiTheme.space("xs")).row();
+            String dateText = message.getMessageTime() != null ? message.getMessageTime().format(dateFormatter) : "";
+            messageDetailTable.add(MessageView.of(message, InboxData.kindOf(message), dateText)).growX()
+                    .pad(UiTheme.space("xs")).row(); // F-19: letter, telegram or circular
         }
 
         // R-05: a recruitment letter's men (Add to shortlist / Ignore, an agent's Pay / Ignore)
@@ -664,6 +615,11 @@ public class InboxScreenTable extends VisTable {
      * Get filtered messages based on current filter
      */
     private List<Message> getFilteredMessages() {
+        return InboxData.filter(relevantMessages(), tab);
+    }
+
+    /** Every live message that concerns the player (all tabs). */
+    private List<Message> relevantMessages() {
         if (currentGame == null) {
             Log.info(Log.UI_INBOX, "InboxScreenTable: currentGame is null");
             return new ArrayList<>();
@@ -693,50 +649,11 @@ public class InboxScreenTable extends VisTable {
                 continue; // Skip messages not relevant to player
             }
             
-            // Apply category filter
-            if (currentFilter != null) {
-                if (message.getCategory() == null) {
-                    // Message has no category, skip if filtering
-                    Log.info(Log.UI_INBOX, "InboxScreenTable: Message '" + message.getTitle() + "' has no category, skipping (filter: " + currentFilter.name() + ")");
-                    continue;
-                }
-                if (message.getCategory() != currentFilter) {
-                    // Category doesn't match filter
-                    continue;
-                }
-            }
-            
-            // Apply unread filter
-            if (unreadFilter) {
-                if (message.getIsRead() != null && message.getIsRead()) {
-                    continue; // Skip read messages when unread filter is active
-                }
-            }
-            
             filtered.add(message);
         }
         
         Log.info(Log.UI_INBOX, "InboxScreenTable: Filtered messages count: " + filtered.size());
         return filtered;
-    }
-    
-    /**
-     * Get unread message count
-     */
-    private int getUnreadCount() {
-        if (currentGame == null || currentGame.getAllMessages() == null) {
-            return 0;
-        }
-        
-        int count = 0;
-        for (Message message : currentGame.getAllMessages()) {
-            if (message != null && 
-                (message.getIsRead() == null || !message.getIsRead()) &&
-                (message.getIsDeleted() == null || !message.getIsDeleted())) {
-                count++;
-            }
-        }
-        return count;
     }
     
     /**
