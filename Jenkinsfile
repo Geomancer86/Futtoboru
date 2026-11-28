@@ -2,7 +2,7 @@
 // Mirrors .github/workflows/ci.yml so a ws/ or b3/ branch can be checked here before it is merged into develop.
 // Jenkins setup (once): a Pipeline job "Futtoboru DEV" with "Pipeline script from SCM" -> this repo, script path "Jenkinsfile".
 // T-01 test tiers (D27, docs/BUILD.md "Test tiers"): TEST_TIER=auto runs
-//   a develop commit (pollSCM)  -> full + smoke (-Pfull,smoke, D33); green -> archive playable-latest, move the tag green/develop
+//   a develop commit (pollSCM)  -> fast tier only (producer 2026-11-28: no full suites per change); green -> archive playable-latest, move green/develop
 //   the nightly (cron, develop) -> full + smoke + coverage (-Pfull,smoke,coverage); red -> bisect the day's merges
 //   main                        -> full + smoke
 //   any other branch            -> fast tier (ask for TEST_TIER=full to verify a branch before merging it)
@@ -46,7 +46,7 @@ pipeline {
     // GitHub webhooks can't reach the LAN Jenkins: poll develop instead (cheap, no build when nothing changed)
     triggers {
         pollSCM(env.BRANCH_NAME ? '' : 'H/15 * * * *')
-        cron(env.BRANCH_NAME ? '' : 'H 3 * * *')   // T-01: the nightly full tier of develop
+        // no nightly: producer 2026-11-28 — full/smoke/season tests only before a 0.x.0 release (TEST_TIER=smoke by hand or main)
     }
 
     options {
@@ -92,7 +92,7 @@ pipeline {
                     if (tier == 'auto') {
                         if (env.NIGHTLY == 'true') {
                             tier = 'nightly'
-                        } else if (env.BRANCH == 'develop' || env.BRANCH == 'main') {
+                        } else if (env.BRANCH == 'main') {
                             tier = 'smoke'
                         } else {
                             tier = 'fast'

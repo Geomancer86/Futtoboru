@@ -110,8 +110,12 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
 
         long back = Math.min(p.reactionTicks, recorded - 1);
         int from = (int) ((tick - back) % history);
+        int phase = (int) (tick % think);
+        int stagger = 0;
         for (int i = 0; i < n; i++) {
-            if ((tick + i) % think != 0 || injury[i] != null && injury[i].isOff()) {
+            int sum = phase + stagger; // (tick + i) % think == 0: both terms are below think
+            stagger = stagger + 1 == think ? 0 : stagger + 1;
+            if (sum != 0 && sum != think || injury[i] != null && injury[i].isOff()) {
                 continue;
             }
             refresh(i, past[from], pastBall[from], tick - back);

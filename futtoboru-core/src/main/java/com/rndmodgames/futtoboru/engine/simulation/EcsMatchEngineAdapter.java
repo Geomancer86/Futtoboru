@@ -72,7 +72,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     public MatchOutcome play(MatchFixture fixture, RandomSource rng) {
         Eleven home = Eleven.of(fixture.homeSheet(), fixture.home(), fixture);
         Eleven away = Eleven.of(fixture.awaySheet(), fixture.away(), fixture);
-        return outcome(home, away, engine.play(input(fixture, home, away), rng));
+        return outcome(home, away, engine.play(input(fixture, home, away), rng), List.of());
     }
 
     @Override
@@ -80,10 +80,11 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven home = Eleven.of(fixture.homeSheet(), fixture.home(), fixture);
         Eleven away = Eleven.of(fixture.awaySheet(), fixture.away(), fixture);
         EcsMatchEngine.Live live = engine.start(input(fixture, home, away), rng);
-        return new WatchedMatch(live, () -> outcome(home, away, live.result()));
+        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands()));
     }
 
-    private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r) {
+    private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r,
+            List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands) {
         List<Integer> homeMinutes = new ArrayList<>();
         List<Integer> awayMinutes = new ArrayList<>();
         for (MatchEvent e : r.events().of(MatchEventType.GOAL)) {
@@ -106,7 +107,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             }
         }
         return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
-                r.events().encode());
+                r.events().encode(),
+                commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands));
     }
 
     /** The engine's input for the fixture with these two sides (also the calibration harness's, E-20). */

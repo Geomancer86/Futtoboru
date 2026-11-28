@@ -13,16 +13,7 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
 
 ## Git rules (both machines are equals, decision D8)
 - One item = one branch from `origin/develop`: `ws/<item>` on WORKSTATION, `b3/<item>` on BOOK3PRO.
-- Tests (D27, `docs/BUILD.md` "Test tiers"): while coding only the affected tests (`tools/test-changed.ps1`, through the lock like every Maven run);
-  the level gate once at the end: `git fetch origin && git merge origin/develop`, then `python tools/test_level.py --run`
-  (same as `tools/dev/check`). It runs only what changed since the last green run, so a merge that brought only docs
-  re-runs nothing; if develop did not move since the tested SHA, merge into develop without running anything.
-  **Before merging, a lane runs only that fast gate (D35).** No slow classes, bot seasons or `-Pfull` on the laptop
-  before a merge: slow and soak tiers run on WORKSTATION's Jenkins after each develop push and nightly; a red Jenkins
-  run is fixed first (D31). Releases only: `-Pfull,smoke` once.
-  **GitHub is git storage only (D32):** no Actions, PRs, Releases or API. Jenkins: `python tools/ci_jenkins.py
-  run|status` on the home LAN.
-  Never wrap `test_level.py` in `suite_lock.py` by hand (it takes the lock itself; nested runs are now safe anyway).
+- Tests (producer 2026-11-28: build features, don't over-test): write small unit tests for the NEW code you add and run only those (`tools/test-changed.ps1` or `-Dtest=...`). No local gates, no full suites, no season/soak runs, no UI playthrough per change. The PM merges without waiting. Jenkins: develop commits = fast tier only. Full + smoke + playthrough + season soak run ONLY as one complete pass before each 0.x.0 release (or by hand). Push features even if a few easy bugs slip; fix them when found.
 - Every heavy Maven run goes through `python tools/suite_lock.py run -- <command>` (`FUTTOBORU_SUITE_SLOTS` concurrent runs per machine: WORKSTATION 4, default 1; it waits
   inside and expires by itself): never your own wait loop. Long builds in the background. Push only green.
 - **Never run the UI playthrough or launch the game on the WORKSTATION desktop** (it pops a window while the producer works): `PlaythroughIT` runs on Jenkins (EXECUTOR_BACKUP, xvfb) for every develop commit and nightly; for a branch that touches screens/flow, trigger the "Futtoboru DEV" job with `BUILD_BRANCH=<branch>` and `TEST_TIER=smoke`. Passed on Jenkins = merge, no re-run.

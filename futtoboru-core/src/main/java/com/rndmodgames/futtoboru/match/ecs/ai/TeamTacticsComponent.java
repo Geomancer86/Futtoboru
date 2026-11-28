@@ -22,8 +22,14 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     public static final int NO_SLOT = -1;
 
     public final Team team;
-    public final Shape shape;
-    public final TeamStyle style;
+    /** Shape and style change only through {@link #applyPending()} (F-01), at a dead ball. */
+    public Shape shape;
+    public TeamStyle style;
+    /** The side's half-time instruction. */
+    public TeamInstruction instruction = TeamInstruction.NONE;
+    private Shape pendingShape;
+    private TeamStyle pendingStyle;
+    private TeamInstruction pendingInstruction;
     /** +1 when attacking the EAST goal (+x), -1 when attacking WEST. Follows the laws' ends (half-time). */
     public int attackSign;
     /** Shape slot played now by the player of original slot k, or {@link #NO_SLOT} when he is off. */
@@ -46,6 +52,55 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         for (int k = 0; k < 11; k++) {
             slotOf[k] = k;
         }
+    }
+
+    /** A manager's order (F-01), held until the next dead ball. */
+    public void order(MatchCommand c) {
+        switch (c.kind()) {
+            case SHAPE -> pendingShape = Shape.values()[c.arg()];
+            case STYLE -> pendingStyle = TeamStyle.values()[c.arg()];
+            case INSTRUCTION -> pendingInstruction = TeamInstruction.values()[c.arg()];
+        }
+    }
+
+    /** Puts the held orders in force (called at a dead ball). A new shape keeps who is off and who is a passenger. */
+    public void applyPending() {
+        if (pendingStyle != null) {
+            style = pendingStyle;
+            pendingStyle = null;
+        }
+        if (pendingInstruction != null) {
+            instruction = pendingInstruction;
+            pendingInstruction = null;
+        }
+        if (pendingShape == null) {
+            return;
+        }
+        Shape next = pendingShape;
+        pendingShape = null;
+        if (next == shape) {
+            return;
+        }
+        int off = offMask;
+        int passengers = passengerMask;
+        shape = next;
+        offMask = 0;
+        passengerMask = 0;
+        for (int k = 0; k < 11; k++) {
+            slotOf[k] = k;
+        }
+        for (int k = 0; k < 11; k++) {
+            if ((off & (1 << k)) != 0) {
+                goneOff(k, -1);
+            }
+        }
+        for (int k = 0; k < 11; k++) {
+            if ((passengers & (1 << k)) != 0 && (off & (1 << k)) == 0) {
+                passenger(k);
+            }
+        }
+        offMask = off;
+        passengerMask = passengers;
     }
 
     public void setEnds(MatchEnds ends) {
@@ -160,5 +215,8 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         h.mix("tac.passenger", passengerMask);
         h.mix("tac.taker", restartTaker);
         h.mix("tac.takerTick", takerForRestart);
+        if (instruction != TeamInstruction.NONE) { // a match with no orders hashes as before
+            h.mix("tac.instruction", instruction.ordinal());
+        }
     }
 }

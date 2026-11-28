@@ -24,7 +24,7 @@ pipeline {
     }
 
     triggers {
-        cron('H 1 * * *')
+        // no cron: run by hand before each 0.x.0 release (producer 2026-11-28)
     }
 
     options {
