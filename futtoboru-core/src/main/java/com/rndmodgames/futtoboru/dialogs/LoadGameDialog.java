@@ -15,8 +15,8 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveSlots;
+import com.rndmodgames.futtoboru.system.save.SaveSlotsData;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
-import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
@@ -65,7 +65,7 @@ public class LoadGameDialog extends VisDialog {
             }
         });
 
-        this.add(scrollPane).grow();
+        this.add(scrollPane).grow().height(UiTheme.size("save.list.height"));
 
         this.row();
         this.add(closeButton).pad(UiTheme.space("xs")).align(Align.bottom);
@@ -91,18 +91,19 @@ public class LoadGameDialog extends VisDialog {
 
         table.clearChildren();
 
-        for (final SaveSummary save : SaveLoadSystem.listSaves()) {
+        java.util.List<SaveSlotsData.Slot> slots = SaveSlotsData.list();
+        if (slots.isEmpty()) {
+            table.add(new VisLabel(LanguageModLoader.getValue("no_saves"), UiTheme.color("text.muted")))
+                    .pad(UiTheme.space("lg"));
+            return;
+        }
+        for (final SaveSlotsData.Slot slot : slots) {
+            final SaveSummary save = slot.summary();
 
-            table.row().grow();
-            // the autosave row is marked: its localized label in the heading colour (U-06)
-            VisLabel name = save.isAutosave()
-                    ? new VisLabel(save.getName(), UiTheme.color("text.heading"))
-                    : new VisLabel(save.getName());
-            table.add(name).pad(UiTheme.space("xs"));
-            table.add(new VisLabel(save.isLoadable() ? describe(save) : reason(save.getStatus()))).pad(UiTheme.space("xs"));
+            table.row().growX();
+            table.add(SaveSlotRow.info(slot)).pad(UiTheme.space("xs")).growX().minWidth(UiTheme.size("save.slot.width"));
 
             if (!save.isLoadable()) {
-                table.add().pad(UiTheme.space("xs"));
                 table.add(deleteButton(save)).pad(UiTheme.space("xs"));
                 continue;
             }
@@ -192,26 +193,7 @@ public class LoadGameDialog extends VisDialog {
         return delete;
     }
 
-    /** @return "manager, club, in-game date" of a save */
-    static String describe(SaveSummary save) {
-        StringBuilder sb = new StringBuilder();
-        for (Object part : new Object[] { save.getManager(), save.getClub(),
-                save.getGameDate() != null ? GameFormat.mediumDate(save.getGameDate()) : null }) { // U-12: game language
-            if (part != null && !part.toString().isEmpty()) {
-                sb.append(sb.length() > 0 ? ", " : "").append(part);
-            }
-        }
-        return sb.toString();
-    }
-
     private static String reason(LoadResult.Status status) {
-        switch (status) {
-        case OLDER_VERSION:
-            return LanguageModLoader.getValue("save_older_version");
-        case NEWER_VERSION:
-            return LanguageModLoader.getValue("save_newer_version");
-        default:
-            return LanguageModLoader.getValue("save_unreadable");
-        }
+        return SaveSlotRow.reason(status);
     }
 }

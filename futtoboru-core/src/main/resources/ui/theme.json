@@ -126,6 +126,8 @@
     "col.xwide": 300,
     "col.score": 60,
     "panel.list": 560,
+    "save.slot.width": 520,
+    "save.list.height": 400,
     "text.wrap.narrow": 500,
     "text.wrap": 600,
     "history.panel.h": 240,
