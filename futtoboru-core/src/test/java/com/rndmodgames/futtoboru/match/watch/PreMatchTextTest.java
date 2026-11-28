@@ -29,7 +29,7 @@ class PreMatchTextTest {
         assertEquals(4200, live.input().attendance());
         PreMatchScene scene = new PreMatchScene(new PitchGeometry(PitchParams.defaults1888()), live.firstHalfEnds(),
                 live.kickingOff());
-        assertEquals("Aston Villa won the toss and chose to defend the right-hand goal; Preston kick off.",
+        assertEquals("Aston Villa won the toss and chose to defend the left-hand goal; Preston kick off.",
                 PreMatchText.toss(scene, "Preston", "Aston Villa"));
     }
 

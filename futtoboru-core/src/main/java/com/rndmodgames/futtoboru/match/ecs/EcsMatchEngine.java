@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.MatchEnds;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
+import com.rndmodgames.futtoboru.match.ecs.pitch.PitchEnd;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
@@ -40,7 +41,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.10";
+    public static final String ENGINE_VERSION = "ecs-0.11";
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -157,6 +158,16 @@ public final class EcsMatchEngine {
         /** The side that kicked off the first half (the engine's decision; the pre-match toss is phrased from it). */
         public Team kickingOff() {
             return Team.values()[s.play().kickedOffFirst];
+        }
+
+        /** E-23: the side that won the toss (the other kicks off). */
+        public Team tossWinner() {
+            return kickingOff().other();
+        }
+
+        /** E-23: the end the toss winner chose to defend. */
+        public PitchEnd tossWinnerDefends() {
+            return firstHalfEnds().endDefendedBy(tossWinner());
         }
 
         /** The ends of the first half as the engine set them (valid before the first tick). */
@@ -328,15 +339,21 @@ public final class EcsMatchEngine {
         PitchGeometry pitch = new PitchGeometry(pitchParams);
         MatchWorld world = new MatchWorld(params, input.pitch(), rng);
         MatchSystems.installSimulation(world, pitch);
-        MatchEnds ends = new MatchEnds(Team.HOME);
+        // E-23: the captains toss, from its own sub-stream so no other draw moves. The winner chooses ends (no wind or
+        // slope in the input to weigh, so the choice is a coin), the loser kicks off (1888 laws).
+        RandomSource tossRng = rng.fork("toss");
+        Team tossWinner = tossRng.nextBoolean() ? Team.HOME : Team.AWAY;
+        PitchEnd winnerDefends = tossRng.nextBoolean() ? PitchEnd.WEST : PitchEnd.EAST;
+        Team kickingOff = tossWinner.other();
+        MatchEnds ends = new MatchEnds(winnerDefends == PitchEnd.WEST ? tossWinner : kickingOff);
         BodySpawner.spawnTeams(world, pitch, input.home().sheet(), input.away().sheet(), kit, ends,
-                Team.HOME);
+                kickingOff);
         Entity ballEntity = world.spawn(SpawnRole.BALL);
         BallComponent ball = BallComponent.atRest(0, 0, params.ballDryMassKg * (1.0 + input.ballCarryShare()));
         ballEntity.add(ball);
         Officials.spawn(world, pitch, ends);
         CrowdSystem.spawn(world, pitch, input.attendance(), input.neutral());
-        PlayStateComponent play = PlayStateComponent.attach(ballEntity, ends, Team.HOME, input.halfMinutes(),
+        PlayStateComponent play = PlayStateComponent.attach(ballEntity, ends, kickingOff, input.halfMinutes(),
                 params.tickHz);
         AiSetup.install(world, side(input.home()), side(input.away()), ends);
         world.engine().getSystem(ActionSystem.class).setHomeGround(!input.neutral());
@@ -353,6 +370,7 @@ public final class EcsMatchEngine {
 
         MatchEventDetector events = new MatchEventDetector(world, pitch, ballEntity, play, input.pitch(),
                 input.halfMinutes(), params.ballDryMassKg);
+        events.logToss(tossWinner, winnerDefends);
         return new Setup(world, ballEntity, ball, play, teamOf, slotOf, events);
     }
 
