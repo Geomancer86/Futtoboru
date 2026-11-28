@@ -468,6 +468,7 @@ public class ContractManager {
     private static void leave(SaveGame g, Club club, Player p, PlayerContract c) {
         removeSame(club.getPlayers(), p);
         club.getPlayerContracts().remove(c);
+        com.rndmodgames.futtoboru.engine.recruitment.Registrations.cancelPending(g, club, p); // none waits on a man gone
         if (p.getPerson() != null && club.getId() != null && club.getId().equals(p.getPerson().getCurrentClubId())) {
             p.getPerson().setCurrentClubId(null);
         }
