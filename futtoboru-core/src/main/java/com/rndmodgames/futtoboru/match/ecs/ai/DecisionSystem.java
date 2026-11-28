@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
  * Decisions (E-15, §4.1): each player, at the think rate (10 Hz, staggered by player like perception), turns his
@@ -186,6 +187,17 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             tactics[t].attackSign = play.attackSign(tactics[t].team);
             if (play.stopped()) {
                 tactics[t].applyPending(); // the manager's orders (F-01) take effect at a dead ball
+                if (play.half == 2) { // F-16: the half-time talk
+                    Team other = tactics[t].team == Team.HOME ? Team.AWAY : Team.HOME;
+                    TeamTalk.Effect talk = tactics[t].applyTalk(play.goals(tactics[t].team) - play.goals(other));
+                    if (talk != null && talk.reserveDelta() != 0) {
+                        for (int i = 0; i < cached; i++) {
+                            if (side[i] == t) {
+                                athlete[i].reserve = Math.max(0, Math.min(1, athlete[i].reserve + talk.reserveDelta()));
+                            }
+                        }
+                    }
+                }
             }
         }
         if (play.fullTime()) {
@@ -429,7 +441,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             return;
         }
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
-                + tc.instruction.extraChasers();
+                + tc.instruction.extraChasers() + tc.talkEffect.extraChasers();
         if (!ourBall && rank < chasers && !passenger) {
             press(i);
             return;
@@ -571,7 +583,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
         boolean behind = fv > 1e-6 && d > 1e-6
                 && ((b.x - pc.x[carrier]) * fx + (b.y - pc.y[carrier]) * fy) / (fv * d) < p.chargeBehindCos;
-        if (d < p.chargeRangeM && !behind) { // charging from behind is a foul (1869)
+        if (d < p.chargeRangeM * tactics[side[i]].talkEffect.chargeRange() && !behind) { // charging from behind is a foul (1869)
             move[i].charge = true;
             move[i].toward(b.x, b.y, pc.x[carrier], pc.y[carrier], sprint(i));
         }
@@ -622,9 +634,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         double gx = s * hl;
         double dg = dist(bx, by, gx, 0);
         double aimZ = 0.2 + 1.2 * r.nextDouble();
-        if (dg < p.shotRangeM) {
+        if (dg < (p.shotRangeM + tc.talkEffect.shotRangeM())) {
             double angle = clamp01(Math.abs(gx - bx) / (dg + 1e-9) * 1.2);
-            double u = p.wShot * (1 - dg / p.shotRangeM) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
+            double u = p.wShot * (1 - dg / (p.shotRangeM + tc.talkEffect.shotRangeM())) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
                     * angle + (dg < 14 ? 0.4 : 0);
             consider(u + wShot, ActionIntent.SHOT, gx, keeperSideAim(i), aimZ, 0.85 + 0.15 * sk.kicking);
         }
@@ -634,7 +646,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         double wLofted = r.nextDouble() * p.whim;
         double style = tc.style == TeamStyle.COMBINATION ? p.passStyleCombination : p.passStyleDribbling;
         double shortM = (tc.style == TeamStyle.COMBINATION ? p.shortPassCombinationM : p.shortPassDribblingM)
-                + tc.instruction.shortPassBiasM();
+                + tc.instruction.shortPassBiasM() + tc.talkEffect.shortPassM();
         for (int j = 0; j < cached; j++) {
             if (j == i || side[j] != side[i] || !onField(j)) {
                 continue;
@@ -650,7 +662,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                 continue;
             }
             // progress: upfield, or in shooting range nearer the goal
-            double gain = dg < p.shotRangeM + 8 ? dg - dist(mx, my, gx, 0) : s * (mx - bx);
+            double gain = dg < (p.shotRangeM + tc.talkEffect.shotRangeM()) + 8 ? dg - dist(mx, my, gx, 0) : s * (mx - bx);
             double progress = clamp(0.5 + gain / 30, 0.1, 1.5);
             double open = clamp01(nearestOpponent(pc, side[i], mx, my) / 8);
             double tech = 0.6 + 0.4 * sk.technique;
@@ -671,7 +683,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                 double ly = pc.y[j] + pc.vy[j] * p.throughLeadS;
                 double dl = dist(bx, by, lx, ly);
                 if (dl >= 8 && dl <= 45 && Math.abs(lx) < hl - 3 && Math.abs(ly) < hw - 1) {
-                    double gainT = dg < p.shotRangeM + 8 ? dg - dist(lx, ly, gx, 0) : s * (lx - bx);
+                    double gainT = dg < (p.shotRangeM + tc.talkEffect.shotRangeM()) + 8 ? dg - dist(lx, ly, gx, 0) : s * (lx - bx);
                     double ut = p.wThrough * style * clamp(0.5 + gainT / 30, 0.1, 1.5)
                             * clamp01(nearestOpponent(pc, side[i], lx, ly) / 8)
                             * clamp01(laneClearance(pc, side[i], bx, by, lx, ly) / 3) * tech

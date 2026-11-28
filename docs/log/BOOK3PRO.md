@@ -94,3 +94,4 @@
 - 2026-11-28 · DONE · G-13b · 7bc342c4: Finances screen rows "Friendly guarantees received/paid" (season, month); `FriendlyGuaranteeTotalsTests`.
 - 2026-11-28 · CLAIM · D36 queue (single-thread, Sonnet, unit tests only): PT-01 docs/PLAYTEST.md -> LP-01 -> FS-01 -> CAL-00.
 - 2026-11-28 · DONE · PT-01 · 10e96c9b: `docs/PLAYTEST.md`, four 1888-89 sittings with Do / Pass / Report-if steps, how to report, checklist.
+- 2026-11-28 · DONE · LP-01 · 83196dcd: `autotest/LoopProbe` (pure over bot events): decisions/week, dead-day share, longest dead run, busiest/emptiest week, decisions by type, flags (dead run > 14 d, month < 2 decisions, week > 25); lines `AUTOTEST <scenario> - loop ...`; `LoopProbeTest`.
