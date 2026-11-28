@@ -32,7 +32,10 @@
     "newsprint-shade": "D5CAAC",
     "newsprint-ink": "2B2620",
     "newsprint-ink-soft": "6B6250",
-    "newsprint-red": "8B1A1A"
+    "newsprint-red": "8B1A1A",
+    "parchment": "F3EBD3",
+    "telegram-buff": "EDDDA0",
+    "circular-grey": "DADAD2"
   },
   "colors": {
     "bg.screen": "black",
@@ -87,6 +90,9 @@
     "ticker.ink": "newsprint-ink",
     "ticker.ink.soft": "newsprint-ink-soft",
     "ticker.goal": "newsprint-red",
+    "letter.paper": "parchment",
+    "telegram.paper": "telegram-buff",
+    "circular.paper": "circular-grey",
     "tint.none": "white"
   },
   "fonts": {
