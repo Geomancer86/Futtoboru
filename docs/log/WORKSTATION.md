@@ -126,3 +126,5 @@
 - 2026-11-28 · NOTE · for BOOK3PRO · Jenkins is up (checked from WORKSTATION: controller + EXECUTOR_BACKUP online, LAN port open). "Unreachable" from BOOK3PRO is likely off-LAN; long tests now run only before 0.x.0 releases anyway. Still waiting for your answer on E-22 (seed/engine version in saves).
 - 2026-11-28 · CLAIM · F-07, F-08 (Sonnet).
 - 2026-11-28 · DONE · F-06 · `engine/report/MatchRatings` (position-aware weighted model from events; instant fallback): Match Result "Player ratings" table with man of the match in gold, report sentence naming him, Player Detail season rating; `Match.ratings` optional save field. Sonnet, ~40 min.
+- 2026-11-28 · DONE · F-07 · Match History "Watch again" for ECS matches: `MatchSimulator.replay(match)` rebuilds from frozen sheets/injuries/ground/weather/era + `match:<key>` fork + saved orders, read-only; mismatch (engine version or result) → saved report with a note. New optional `Match.engineVersion` + `orders`. `RewatchTests` (3). Limitation: uses current ratings → older matches fall back; F-07b claimed (rating snapshot). Sonnet, ~45 min.
+- 2026-11-28 · CLAIM · F-07b (Sonnet).

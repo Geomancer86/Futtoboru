@@ -176,6 +176,11 @@ public final class MatchWatchView {
                         : LanguageModLoader.getValue(p.getPosition().labelKey());
             }
         });
+        if (session.readOnly()) { // F-07: a match shown again keeps its saved orders; none can be given
+            for (VisTextButton b : ordersButtons) {
+                b.setDisabled(true);
+            }
+        }
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         refreshScore();
         Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
@@ -272,7 +277,7 @@ public final class MatchWatchView {
 
     /** Gives an order to the manager's side now; it is logged on the match and takes effect at the next restart. */
     void order(MatchCommand.Kind kind, int arg) {
-        if (live.finished() || skipping) {
+        if (live.finished() || skipping || session.readOnly()) {
             return;
         }
         live.order(managerSide, kind, arg);
