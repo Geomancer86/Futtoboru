@@ -188,7 +188,21 @@ public class NewGameSeasonScreen implements Screen {
                 }
             });
             
-            // automatically select first manager on the list
+            // Q-01: the newest profile first (the one just made with Create manager; it was the first by name, so a
+            // new manager was not the one the game started with), and picking one in the box selects it
+            String newest = savedManagers.get(0);
+            for (String file : savedManagers) {
+                if (new java.io.File(file).lastModified() > new java.io.File(newest).lastModified()) {
+                    newest = file;
+                }
+            }
+            savedManagersSelectBox.setSelected(newest);
+            savedManagersSelectBox.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    selectedManager = SaveLoadSystem.loadPersonFromFile(savedManagersSelectBox.getSelected());
+                }
+            });
             selectedManager = SaveLoadSystem.loadPersonFromFile(savedManagersSelectBox.getSelected());
             
             table.add(savedManagersSelectBox);

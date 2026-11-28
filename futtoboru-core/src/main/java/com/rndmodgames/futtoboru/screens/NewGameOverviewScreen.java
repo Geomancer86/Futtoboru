@@ -868,42 +868,21 @@ public class NewGameOverviewScreen implements Screen {
          * 7, Investor,true
          * 8, Club Owner,true
          */
-        switch (primaryProfession.getId().intValue()) {
-
-        // No Selectable club
-        case 1:
-        case 2:
-        case 6:
-        case 7:
-            // set starting club to UNAVAILABLE and DISABLE
+        // Q-01: by data id; the runtime numbers (ids.json, 900+) are not the old 1..8, so the switch on them never
+        // matched and the club box stayed empty: Manager started without a club
+        if (primaryProfession.is(Profession.MANAGER) || primaryProfession.is(Profession.DIRECTOR)
+                || primaryProfession.is(Profession.SCOUT) || primaryProfession.is(Profession.CLUB_OWNER)) {
+            // every club of the starting country (TODO: depend on the lowest selected league too)
+            List<Club> clubs = ((Futtoboru) game).getSession().database().getClubsByCountry(startingCountry);
+            startingClubSelectBox.setItems(clubs.toArray(new Club[clubs.size()]));
+            startingClubSelectBox.setDisabled(false);
+        } else {
+            // player, retired player, agent, investor: no club, UNAVAILABLE and disabled
             startingClubSelectBox.setItems(new Club(LanguageModLoader.getValue("newgame_club_unavailable")));
             startingClubSelectBox.setDisabled(true);
-            updateStartingClubThumb();
-            break;
-            
-        // Selectable Clubs
-        case 3:
-        case 4:
-        case 5:
-        case 8:
-            
-            /**
-             * Set All Clubs By Country as Selectable
-             * 
-             *  - TODO: this needs to depend on the Lowest Selected League too
-             */
-            
-            startingClubSelectBox.setItems(((Futtoboru) game).getSession().database().getClubsByCountry(startingCountry)
-                    .toArray(new Club[((Futtoboru) game).getSession().database().getClubsByCountry(startingCountry).size()]));
-            
-            startingClubSelectBox.setDisabled(false);
-            updateStartingClubThumb();
-            break;
-        
-        // deault to No Selectable club
-        default:
-            break;
         }
+        startingClub = startingClubSelectBox.getSelected();
+        updateStartingClubThumb();
     }
     
     @Override
