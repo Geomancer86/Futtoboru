@@ -7,6 +7,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | FIX-02 REL-0.6 smoke finds: FullSeasonTests scorer not on the sheet; Burnley weekly expenses booked twice (week of 1888-07-30); EconomySeasonTests balance ≠ income − expenses | WORKSTATION | `ws/FIX-02-season-bugs` | 2026-11-28 |
+| DOC-03 council docs pass (D36, docs only): VISION, PLAYTEST, design notes for FS-01/CAL-00/PH-01/D36-8/9/11, RF-02/ORD-01, NP/AN, GATE-01 text, STATUS truth pass | BOOK3PRO | `b3/DOC-03-council-docs` | 2026-11-28 |
 | REL-0.6 pre-release long pass on Jenkins (DEV smoke + playthrough, Soak) — PM | WORKSTATION | `—` | 2026-11-28 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
