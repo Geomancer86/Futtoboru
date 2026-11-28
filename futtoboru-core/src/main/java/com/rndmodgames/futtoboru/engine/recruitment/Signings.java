@@ -159,7 +159,7 @@ public final class Signings {
 
     /** @return the weekly wage (whole shillings) he wants from this club for the season */
     public static int wantedShillings(SaveGame game, Club club, Player p, LocalDate day, RandomSource root) {
-        int season = ContractCalendar.seasonOf(day);
+        int season = CandidatePools.poolSeason(game, day);
         ContractBand band = ContractManager.bandOf(game, club, season);
         int asking = Math.max(MIN_ASK_SHILLINGS, ContractBand.shillings(ContractTerms.askingWage(p, band, day)));
         Wants w = wants(p, root);
@@ -171,7 +171,7 @@ public final class Signings {
     /** Default terms for the form: professional at the middle of the club's band (if it pays), else amateur. */
     public static Offer draft(SaveGame game, Club club, Player p, LocalDateTime now) {
         LocalDate day = now.toLocalDate();
-        ContractBand band = ContractManager.bandOf(game, club, ContractCalendar.seasonOf(day));
+        ContractBand band = ContractManager.bandOf(game, club, CandidatePools.poolSeason(game, day));
         boolean pro = Registrations.professionalsAllowed(day) && band.getSeasonWageMax().signum() > 0;
         Offer o = new Offer(club.getId(), p.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
         int mid = (ContractBand.shillings(band.getSeasonWageMin()) + ContractBand.shillings(band.getSeasonWageMax())) / 2;
@@ -327,7 +327,7 @@ public final class Signings {
         double u = rng.nextDouble();
         double fear = rng.nextDouble();
         Wants w = wants(p, root);
-        int season = ContractCalendar.seasonOf(day);
+        int season = CandidatePools.poolSeason(game, day);
         double dist = distance(game, club, p, w);
         double stand = standing(game, club, season);
         boolean gentleman = gentleman(game, p);
@@ -430,7 +430,7 @@ public final class Signings {
      */
     static Registration sign(SaveGame game, Club club, Offer o, Player p, LocalDateTime now, RandomSource root) {
         LocalDate day = now.toLocalDate();
-        int season = ContractCalendar.seasonOf(day);
+        int season = CandidatePools.poolSeason(game, day);
         Long from = Registrations.registeredElsewhere(game, p, club, season);
         PlayerContract c = new PlayerContract();
         c.setId(game.getIdAllocator().nextId());
@@ -505,7 +505,7 @@ public final class Signings {
      */
     static void aiOffers(SaveGame game, LocalDateTime now, RandomSource root) {
         LocalDate day = now.toLocalDate();
-        int season = ContractCalendar.seasonOf(day);
+        int season = CandidatePools.poolSeason(game, day);
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getId() == null || Shortlists.isHuman(game, club)) {
                 continue;
@@ -553,6 +553,13 @@ public final class Signings {
                     game.getOffers().add(no);
                     continue;
                 }
+                if (!affords(club, s * 12)) {
+                    // S-02: a wage it cannot pay from money in hand: it asks him as an amateur instead
+                    o.setKind(Offer.AMATEUR);
+                    o.setExpensesPence(pence(band.getAmateurExpenses()));
+                    send(game, club, o, now, root);
+                    continue;
+                }
                 o.setWeeklyPence(s * 12);
                 if (rng.nextDouble() < band.getSummerPayShare()) {
                     o.setSummerPence(pence(ContractTerms.summerFor(Shortlists.pounds(s * 12), band)));
@@ -568,6 +575,22 @@ public final class Signings {
             send(game, club, o, now, root);
         }
     }
+
+    /**
+     * S-02: an AI club takes on a professional only with his season's wage in hand
+     * ({@link ContractCalendar#SEASON_WEEKS} weeks of it) on top of {@link #RESERVE_WEEKS} weeks of the wage bill it
+     * already pays; without it the AI signings put most clubs outside the League in debt (G-12a: they roughly break
+     * even). Placeholder rule (D30 A3).
+     */
+    static boolean affords(Club club, int weeklyPence) {
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal needed = Shortlists.pounds(weeklyPence).multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS))
+                .add(ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(RESERVE_WEEKS)));
+        return balance.compareTo(needed) >= 0;
+    }
+
+    /** weeks of its current wage bill an AI club keeps in hand before it takes on a professional (placeholder) */
+    static final int RESERVE_WEEKS = 4;
 
     static boolean hasOpenOffer(SaveGame game, Club club) {
         for (Offer o : game.getOffers()) {

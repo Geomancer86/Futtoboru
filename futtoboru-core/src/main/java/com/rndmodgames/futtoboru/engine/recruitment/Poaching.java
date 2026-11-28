@@ -124,9 +124,23 @@ public final class Poaching {
             Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
             int wage = ContractBand.shillings(mine.getContractForPlayer(p.getId()).getWeeklyWage());
             int offered = (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble()));
+            if (!canPay(game, club, offered, day)) {
+                continue; // S-02: a club that could never pay him does not ask
+            }
             make(game, club, mine, p, offered * 12, now);
             return; // one approach at a time
         }
+    }
+
+    /**
+     * S-02: a rival approaches only with a wage its band would pay (up to {@link Signings#AI_STRETCH} over its top)
+     * and a season of it in hand ({@link Signings#affords}); before, small clubs took the player's League men at League
+     * wages and fell into debt (G-12a: clubs outside the League roughly break even).
+     */
+    static boolean canPay(SaveGame game, Club club, int weeklyShillings, LocalDate day) {
+        ContractBand band = ContractManager.bandOf(game, club, CandidatePools.poolSeason(game, day));
+        int cap = (int) Math.floor(ContractBand.shillings(band.getSeasonWageMax()) * Signings.AI_STRETCH);
+        return weeklyShillings <= cap && Signings.affords(club, weeklyShillings * 12);
     }
 
     /** A rival's approach to one of the player's men, with its news letter. */
@@ -221,7 +235,7 @@ public final class Poaching {
                 body = LanguageModLoader.format("poach_stayed_body", name, rival.getName(), terms(c));
             } else {
                 a.setStatus(Approach.LEFT);
-                int season = ContractCalendar.seasonOf(today);
+                int season = CandidatePools.poolSeason(game, today);
                 boolean consent = Registrations.rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, today,
                         true) != null;
                 Registration r = new Registration(p.getId(), rival.getId(), season, now);
@@ -289,11 +303,7 @@ public final class Poaching {
         int fee = Registrations.retainingFeePence(now.toLocalDate());
         if (fee > 0) {
             Shortlists.book(to, fee, now);
-            BigDecimal pounds = Shortlists.pounds(fee);
-            BigDecimal balance = from.getClubBalance() != null ? from.getClubBalance() : BigDecimal.ZERO;
-            from.setClubBalance(balance.add(pounds));
-            from.setSeasonIncome(from.getSeasonIncome().add(pounds));
-            from.setMonthIncome(from.getMonthIncome().add(pounds));
+            Shortlists.receive(from, fee, now);
         }
     }
 

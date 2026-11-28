@@ -67,6 +67,12 @@ public class ClubExpenses implements Serializable {
      * {@link #calculateTotal()}; absent (zero) in older saves.
      */
     private BigDecimal subscriptions = BigDecimal.ZERO;
+
+    /**
+     * S-02: a one-off income booked with a {@code ONE_OFF} record (retaining fees repaid when a man is let go to a
+     * rival). Income, so not part of {@link #calculateTotal()}; absent (zero) in older saves.
+     */
+    private BigDecimal otherIncome = BigDecimal.ZERO;
     
     /**
      * Metadata for calculation context
@@ -227,6 +233,14 @@ public class ClubExpenses implements Serializable {
     }
 
     /** G-12a: the week's subscriptions income (never an expense) */
+    public BigDecimal getOtherIncome() {
+        return otherIncome != null ? otherIncome : BigDecimal.ZERO;
+    }
+
+    public void setOtherIncome(BigDecimal otherIncome) {
+        this.otherIncome = otherIncome;
+    }
+
     public BigDecimal getSubscriptions() {
         return subscriptions != null ? subscriptions : BigDecimal.ZERO;
     }

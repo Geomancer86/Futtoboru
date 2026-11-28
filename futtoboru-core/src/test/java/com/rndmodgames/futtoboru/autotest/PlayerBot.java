@@ -52,6 +52,9 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
  * <li>a friendly a fortnight when the calendar is empty (U-08 ArrangeFriendlyTable);</li>
  * <li>the Retained List (G-04): keeps the younger and better men, releases veterans and the worst, sends the terms,
  * raises a refused offer twice;</li>
+ * <li>signings (R-07): from the Shortlist (the longest listed first), one man a week while the squad is short,
+ * else one a month, on the form's default terms; asked for more, the bot meets his price up to the third round;
+ * refused or voted down, he is removed; a rival's approach to a man in the side is countered once, others let go;</li>
  * <li>injury letters (G-02): the sheet is re-picked; committee (G-05) and re-election (G-08) letters are read;</li>
  * <li>dismissed (J-01): applies for every open secretary's post on the Job Board, accepts the first offer;</li>
  * <li>saves and reloads (SaveGameDialog, LoadGameDialog) on the days it is told to, the manual slot or the
@@ -72,6 +75,10 @@ public final class PlayerBot {
         public int keepAtLeast = 16;
         /** a friendly when there is no fixture this many days ahead */
         public int friendlyGapDays = 14;
+        /** a new offer a week while the squad is under the band's squad size, else one every this many days */
+        public int signEveryDays = 30;
+        /** offers a man at most this many rounds (meeting his asking wage), then gives him up */
+        public int maxOfferRounds = 3;
     }
 
     /** What the bot did, for the run report. */
@@ -98,6 +105,14 @@ public final class PlayerBot {
         public int unemployedDays;
         public int trainingPlans;
         public int weeksAway;
+        public int offersMade;
+        public int asksMet;
+        public int signed;
+        public int refusals;
+        public int votedDown;
+        public int registrations;
+        public int counters;
+        public int letGo;
     }
 
     /** One reload: the fingerprints before and after (equal when the save is the game). */
@@ -114,6 +129,9 @@ public final class PlayerBot {
     private final Set<Long> appliedTo = new HashSet<>();
     private LocalDate lastFriendlyTry;
     private LocalDate lastTinker;
+    private LocalDate lastOfferDay;
+    private final Set<Long> answeredOffers = new HashSet<>();
+    private final Set<Long> registeredMen = new HashSet<>();
 
     private PlayerBot(Futtoboru app, long seed, Strategy strategy) {
         this.app = app;
@@ -289,6 +307,9 @@ public final class PlayerBot {
                 }
             } else if (type.startsWith("REELECTION_")) {
                 actions.reElectionLetters++;
+            } else if (type.equals(com.rndmodgames.futtoboru.engine.recruitment.Poaching.MSG_APPROACH)) {
+                actions.recruitmentLetters++;
+                answerApproach(g, m);
             } else if (type.startsWith("RECRUIT_")) {
                 actions.recruitmentLetters++;
                 answerRecruitment(g, m);
@@ -361,6 +382,103 @@ public final class PlayerBot {
         retainedList(club);
         friendly(club);
         train(club);
+        sign(club);
+    }
+
+    /**
+     * R-07, the Shortlist screen and its SigningForm. Each answer is read off the club's offers (the answer letter's
+     * news): accepted, he is in the squad and registered by the rules (the sheet's Auto-pick leaves him out until
+     * then); asked for more, the form's terms are his asking ones ({@code Signings.redraft}) and sent again, up to
+     * {@link Strategy#maxOfferRounds}; refused or voted down, the Shortlist's Remove. A new offer (one open at a
+     * time) goes to the man listed longest: a week apart while the squad is under its band's size, else every
+     * {@link Strategy#signEveryDays} (a better man than the reserves, as a secretary hopes).
+     */
+    void sign(Club club) {
+        SaveGame g = game();
+        LocalDateTime now = g.getGameDate();
+        Long clubId = club.getId();
+        if (clubId == null) {
+            return;
+        }
+        boolean waiting = false;
+        for (com.rndmodgames.futtoboru.data.recruitment.Offer o : g.getOffers()) {
+            if (!clubId.equals(o.getClub()) || o.getId() == null) {
+                continue;
+            }
+            if (o.isOpen()) {
+                waiting = true;
+                continue;
+            }
+            if (!answeredOffers.add(o.getId())) {
+                continue;
+            }
+            String st = o.getStatus();
+            if (com.rndmodgames.futtoboru.data.recruitment.Offer.ACCEPTED.equals(st)) {
+                actions.signed++;
+            } else if (com.rndmodgames.futtoboru.data.recruitment.Offer.VOTED_DOWN.equals(st)) {
+                actions.votedDown++;
+            } else if (com.rndmodgames.futtoboru.data.recruitment.Offer.REFUSED.equals(st)) {
+                actions.refusals++;
+            }
+        }
+        for (com.rndmodgames.futtoboru.data.recruitment.Registration r : g.getRegistrations()) {
+            if (clubId.equals(r.getClub()) && com.rndmodgames.futtoboru.data.recruitment.Registration.APPROVED.equals(r.getStatus()) && r.getPlayer() != null
+                    && registeredMen.add(r.getPlayer())) {
+                actions.registrations++;
+            }
+        }
+        if (waiting) {
+            return; // one offer at a time: wait for his answer
+        }
+        com.rndmodgames.futtoboru.data.ContractBand band = ContractManager.bandOf(g, club,
+                com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(today()));
+        boolean shortOfMen = club.getPlayers().size() < band.getSquadSize();
+        boolean due = lastOfferDay == null
+                || !today().isBefore(lastOfferDay.plusDays(shortOfMen ? 7 : strategy.signEveryDays));
+        for (com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry e : new ArrayList<>(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.listed(g, club))) {
+            Player p = com.rndmodgames.futtoboru.engine.recruitment.Shortlists.man(g, e.getPlayer());
+            if (p == null || p.getPerson() == null) {
+                continue;
+            }
+            com.rndmodgames.futtoboru.data.recruitment.Offer last = com.rndmodgames.futtoboru.engine.recruitment.Signings.lastOffer(g, clubId, p.getId());
+            boolean asked = last != null && com.rndmodgames.futtoboru.data.recruitment.Offer.ASKED.equals(last.getStatus());
+            if (last != null && (!asked || last.getRound() >= strategy.maxOfferRounds)) {
+                com.rndmodgames.futtoboru.engine.recruitment.Shortlists.remove(g, club, p.getId()); // refused, voted down, or asking too often
+                continue;
+            }
+            if (!asked && !due) {
+                continue;
+            }
+            String result = com.rndmodgames.futtoboru.engine.recruitment.Signings.send(g, club, com.rndmodgames.futtoboru.engine.recruitment.Signings.redraft(g, club, p, last, now), now, app.random());
+            if (com.rndmodgames.futtoboru.engine.recruitment.Signings.SENT.equals(result)) {
+                actions.offersMade++;
+                if (asked) {
+                    actions.asksMet++;
+                }
+                lastOfferDay = today();
+                return;
+            }
+            if (com.rndmodgames.futtoboru.engine.recruitment.Signings.VOTED_DOWN.equals(result)) {
+                return; // counted with the answers, removed on the next look
+            }
+            com.rndmodgames.futtoboru.engine.recruitment.Shortlists.remove(g, club, p.getId()); // gone, too young, or no professionals yet
+        }
+    }
+
+    /** R-07, the approach letter's buttons: a man in the standing side is countered once, any other is let go. */
+    void answerApproach(SaveGame g, Message m) {
+        Club club = g.getCurrentClub();
+        com.rndmodgames.futtoboru.data.recruitment.Approach a = com.rndmodgames.futtoboru.engine.recruitment.Poaching.ofLetter(g, m.getId());
+        if (club == null || a == null || !a.isOpen()) {
+            return;
+        }
+        if (TeamSheets.standing(club).isSelected(a.getPlayer()) && a.getCounterPence() == null) {
+            com.rndmodgames.futtoboru.engine.recruitment.Poaching.counter(g, a, a.getOfferedPence() + 2 * 12, g.getGameDate());
+            actions.counters++;
+        } else {
+            com.rndmodgames.futtoboru.engine.recruitment.Poaching.letGo(a);
+            actions.letGo++;
+        }
     }
 
     /**

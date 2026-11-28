@@ -518,6 +518,9 @@ public final class GameplayRun {
                 + "%d days unemployed", a.lettersRead, a.injuryLetters, a.committeeLetters, a.reElectionLetters,
                 a.drawsOpened, a.matchesPrepared, a.autoPicks, a.tinkers, a.termsSent, a.offersRaised, a.jobsAccepted,
                 a.unemployedDays));
+        out.add(String.format(Locale.ROOT, "- signings: %d recruitment letters, %d offers (%d meeting his ask), %d signed, "
+                + "%d registered, %d refused, %d voted down; approaches %d countered, %d let go", a.recruitmentLetters,
+                a.offersMade, a.asksMet, a.signed, a.registrations, a.refusals, a.votedDown, a.counters, a.letGo));
         out.add("- dismissals by season: " + dismissalsBySeason + ", running season "
                 + bot.app.getGameEngine().getContractManager().runningSeason(bot.game()) + ", next action "
                 + bot.app.getGameEngine().getNextGameAction() + ", contracts season " + bot.game().getContractsSeason()

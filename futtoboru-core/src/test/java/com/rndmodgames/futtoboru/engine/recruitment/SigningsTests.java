@@ -451,11 +451,75 @@ class SigningsTests extends BaseTest {
                     .compareTo(Shortlists.pounds(45 * 12)));
             assertEquals(0, mine.getClubBalance().subtract(balance).compareTo(Shortlists.pounds(
                     Registrations.retainingFeePence(LocalDate.of(1888, 6, 1)))), "the retaining fees repaid");
+            assertTrue(mine.getExpensesHistory().stream().anyMatch(e -> Shortlists.ONE_OFF.equals(e.getPeriodType())
+                    && e.getOtherIncome().signum() > 0), "the fees are in the books");
         } else {
             assertTrue(mine.getPlayers().contains(lost));
         }
         assertFalse(letters(g, Registrations.MSG_COUNCIL).isEmpty());
         assertEquals(2, letters(g, Poaching.MSG_OUTCOME).size());
+    }
+
+    /**
+     * S-02 regression: a man signed in the game's first month (1888-89 starts on 1 April 1888 with 1888 engagements,
+     * before the engagements' calendar turns on 1 May) is engaged and registered for the game's season, not 1887 (the
+     * bot seasons found AI squad men with no running engagement, and 1887 engagements left after the rollover).
+     */
+    @Test
+    void aManSignedInTheFirstMonthIsEngagedForTheGamesSeason() {
+        RandomSource root = RandomSource.seeded(41L);
+        LocalDateTime april = LocalDateTime.of(1888, 4, 2, 0, 0);
+        SaveGame g = world(41L, april);
+        g.setContractsSeason(1888);
+        Club mine = mine(g, root, 2400);
+        Player p = men(g, mine, c -> true, 1).get(0);
+        Offer o = Signings.draft(g, mine, p, april);
+        assertEquals(Signings.SENT, Signings.send(g, mine, o, april, root));
+        Signings.sign(g, mine, o, p, april, root);
+        PlayerContract c = mine.getContractForPlayer(p.getId());
+        assertEquals(1888, c.getSeason());
+        assertEquals(ContractCalendar.seasonEnd(1888), c.getEndDate());
+        for (Registration r : g.getRegistrations()) {
+            if (p.getId().equals(r.getPlayer())) {
+                assertEquals(1888, r.getSeason().intValue());
+            }
+        }
+    }
+
+    /**
+     * S-02 regression: an AI club offers a professional wage, or approaches the player's man, only within its band
+     * and with a season of the wage in hand (small clubs took League men at League wages and fell into debt).
+     */
+    @Test
+    void aiClubsOnlyOfferWagesTheyCanPay() {
+        SaveGame g = world(47L, AUG);
+        Club rival = g.getAllClubs().get(1);
+        com.rndmodgames.futtoboru.data.ContractBand band =
+                com.rndmodgames.futtoboru.engine.contracts.ContractManager.bandOf(g, rival, 1888);
+        int cap = (int) Math.floor(com.rndmodgames.futtoboru.data.ContractBand.shillings(band.getSeasonWageMax())
+                * Signings.AI_STRETCH);
+        rival.setClubBalance(new BigDecimal("300"));
+        assertTrue(Signings.affords(rival, 10 * 12));
+        assertTrue(Poaching.canPay(g, rival, Math.min(10, cap), AUG.toLocalDate()));
+        assertFalse(Poaching.canPay(g, rival, cap + 1, AUG.toLocalDate()), "over its band");
+        rival.setClubBalance(new BigDecimal("5"));
+        assertFalse(Signings.affords(rival, 10 * 12), "10s a week for a season is more than £5");
+        assertFalse(Poaching.canPay(g, rival, Math.min(10, cap), AUG.toLocalDate()), "no money in hand");
+    }
+
+    /** S-02: a one-off income is booked once and explained by its record (not an expense). */
+    @Test
+    void aOneOffIncomeIsInTheBooks() {
+        SaveGame g = world(43L, AUG);
+        Club mine = g.getCurrentClub();
+        BigDecimal before = mine.getClubBalance();
+        Shortlists.receive(mine, 420, AUG);
+        assertEquals(0, mine.getClubBalance().subtract(before).compareTo(new BigDecimal("1.75")));
+        com.rndmodgames.futtoboru.data.ClubExpenses e = mine.getExpensesHistory()
+                .get(mine.getExpensesHistory().size() - 1);
+        assertEquals(Shortlists.ONE_OFF, e.getPeriodType());
+        assertEquals(0, e.getOtherIncome().compareTo(new BigDecimal("1.75")));
+        assertEquals(0, e.getTotalExpenses().signum(), "income, not an expense");
     }
 
     /** a short scenario: offers to three men, an approach; its trace */

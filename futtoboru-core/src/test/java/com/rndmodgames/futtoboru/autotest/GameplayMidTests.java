@@ -40,5 +40,8 @@ class GameplayMidTests extends BaseTest {
         p.onFailure = r -> GameplayRun.writeReport("mid", "mid: one season (FAILED)", r.report());
         GameplayRun run = GameplayRun.play(p);
         GameplayRun.writeReport("mid", "mid: one season", run.report());
+        // S-02: the bot recruits as the player does (R-07): a season of Shortlist letters ends in offers and a signing
+        org.junit.jupiter.api.Assertions.assertTrue(run.bot.actions.offersMade > 0, "the bot made no offer");
+        org.junit.jupiter.api.Assertions.assertTrue(run.bot.actions.signed > 0, "the bot signed nobody");
     }
 }
