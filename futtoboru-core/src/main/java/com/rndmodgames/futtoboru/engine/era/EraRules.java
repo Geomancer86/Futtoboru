@@ -22,7 +22,7 @@ public final class EraRules {
 
     /** The era profile of the loaded data, or the shipped core one when nothing (valid) is loaded. */
     public static EraProfile profile() {
-        GameData data = DatabaseLoader.getGameData();
+        GameData data = DatabaseLoader.getInstance().getGameData();
         if (data != null && data.era() != null) {
             return data.era();
         }

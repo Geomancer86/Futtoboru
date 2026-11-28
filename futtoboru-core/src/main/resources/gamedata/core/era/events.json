@@ -466,7 +466,7 @@
         "value": 0.9,
         "adoption": {
           "seasons": 15,
-          "from": 0.6
+          "from": 0.65
         }
       }
     ],
