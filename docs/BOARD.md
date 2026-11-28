@@ -6,6 +6,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| F-14 League table polish: kit swatches, last-5 form chips, position movement, goal average (1888 rule), click → club | WORKSTATION | `ws/F-14-league-table` | 2026-11-28 |
 | F-12 match stats: possession, shots, charges, fouls — half-time + full-time panels (watch) and result screen | WORKSTATION | `ws/F-12-match-stats` | 2026-11-28 |
 | F-13 period-style live commentary lines in the watch ticker | WORKSTATION | `ws/F-13-commentary` | 2026-11-28 |
 | R-02 + R-11a recruitment data (rules, wages, origins under `recruitment/`) + languages/literacy data and person language attributes (saves v3) | BOOK3PRO (parked) | `b3/R-02-recruitment-data` | 2026-11-28 |
