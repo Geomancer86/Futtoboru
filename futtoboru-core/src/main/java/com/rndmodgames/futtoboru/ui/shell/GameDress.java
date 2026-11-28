@@ -337,8 +337,8 @@ final class GameDress {
 
     /** a column of one-row tables of the same shape (a league table): each row its band, the header styled */
     private void rowTables(Table parent) {
-        List<Table> rows = new ArrayList<>();
-        int width = -1;
+        // grouped by their number of cells (a screen can hold a fixtures list and a league table)
+        Map<Integer, List<Table>> groups = new java.util.LinkedHashMap<>();
         for (Actor child : parent.getChildren()) {
             if (!(child instanceof Table) || child instanceof Button || child instanceof Window) {
                 continue;
@@ -348,16 +348,16 @@ final class GameDress {
             if (t.getRows() != 1 || cells < MIN_COLUMNS) {
                 continue;
             }
-            if (width < 0) {
-                width = cells;
-            }
-            if (cells == width) {
-                rows.add(t);
+            groups.computeIfAbsent(cells, k -> new ArrayList<>()).add(t);
+        }
+        for (List<Table> rows : groups.values()) {
+            if (rows.size() >= MIN_ROWS) {
+                rowGroup(rows);
             }
         }
-        if (rows.size() < MIN_ROWS) {
-            return;
-        }
+    }
+
+    private void rowGroup(List<Table> rows) {
         // the header: the first row if all its labels are words (no numbers)
         Table header = null;
         List<Cell<?>> first = new ArrayList<>();
