@@ -24,8 +24,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  *
  * A dashboard of what needs attention: next fixture, unread messages, league position, balance and the last result
  * (a job seeker sees job applications instead of the club cards). Each card has a button to the screen with the
- * details. The data comes from {@link HomeDashboard}; this class only lays it out. Two columns of
- * {@code dashboard.card.w} fit the content area at the 1280x720 minimum (D18).
+ * details. The data comes from {@link HomeDashboard}; this class only lays it out. Two equal columns that share the
+ * content panel's width (U-20 polish), so they fit at the 1280x720 minimum (D18) and grow with the window.
  *
  * @author Geomancer86
  */
@@ -33,6 +33,8 @@ public class HomeScreenTable extends VisTable {
 
     private final Game game;
     private MainMenuManager menuManager;
+    /** U-20 polish: the theme the cards are drawn in (null: plain VisUI) */
+    private com.rndmodgames.futtoboru.ui.shell.ShellSkin skin;
 
     /**
      *
@@ -45,6 +47,11 @@ public class HomeScreenTable extends VisTable {
 
     public void setMenuManager(MainMenuManager menuManager) {
         this.menuManager = menuManager;
+    }
+
+    /** U-20 polish: the cards on the theme's card panels */
+    public void setSkin(com.rndmodgames.futtoboru.ui.shell.ShellSkin skin) {
+        this.skin = skin;
     }
 
     /** Reads the current game again and rebuilds the cards (called each time Home is shown). */
@@ -70,28 +77,27 @@ public class HomeScreenTable extends VisTable {
         add(subtitleLabel).left().colspan(2).padBottom(UiTheme.space("md"));
         row();
 
-        // cards: two columns packed to the left, whatever the window width
-        VisTable cards = new VisTable(true);
+        // U-20 polish: cards in a two-column grid that fills the panel's width (two equal columns, the cards of a row
+        // as tall as each other), so it never overflows into a sideways scroll bar
+        VisTable cards = new VisTable();
+        cards.defaults().uniformX().growX().fillY().top().pad(UiTheme.space("xs"));
         if (dashboard.hasClub()) {
-            addCard(cards, fixtureCard(dashboard));
-            addCard(cards, leagueCard(dashboard));
+            cards.add(fixtureCard(dashboard));
+            cards.add(leagueCard(dashboard));
             cards.row();
-            addCard(cards, messagesCard(dashboard));
-            addCard(cards, balanceCard(dashboard));
+            cards.add(messagesCard(dashboard));
+            cards.add(balanceCard(dashboard));
             cards.row();
-            addCard(cards, lastResultCard(dashboard));
+            cards.add(lastResultCard(dashboard));
+            cards.add();
         } else {
-            addCard(cards, messagesCard(dashboard));
-            addCard(cards, jobsCard(dashboard));
+            cards.add(messagesCard(dashboard));
+            cards.add(jobsCard(dashboard));
         }
-        add(cards).left().top().colspan(2);
+        add(cards).growX().top().colspan(2);
         row();
         add().colspan(2).grow();
         top().left();
-    }
-
-    private static void addCard(VisTable cards, VisTable card) {
-        cards.add(card).width(UiTheme.size("dashboard.card.w")).top().left().pad(UiTheme.space("xs"));
     }
 
     // ------------------------------------------------------------------ cards
@@ -188,14 +194,27 @@ public class HomeScreenTable extends VisTable {
 
     // ------------------------------------------------------------------ helpers
 
-    private static VisTable card(String titleKey) {
-        VisTable card = new VisTable(true);
+    /** a card: the theme's card panel, the heading and a hairline under it, then the value lines and the button */
+    private VisTable card(String titleKey) {
+        VisTable card = new VisTable();
+        if (skin != null && !skin.isStock()) {
+            card.setBackground(skin.card);
+        }
+        card.pad(UiTheme.space("md"));
+        card.top().left();
+        card.defaults().left();
         VisLabel title = new VisLabel(text(titleKey));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setColor(UiTheme.color("text.heading"));
         card.add(title).left().growX();
         card.row();
-        card.addSeparator();
+        if (skin != null && !skin.isStock()) {
+            card.add(skin.divider()).growX().height(skin.hairline).padTop(UiTheme.space("xs"))
+                    .padBottom(UiTheme.space("sm"));
+            card.row();
+        } else {
+            card.addSeparator();
+        }
         return card;
     }
 
@@ -204,7 +223,7 @@ public class HomeScreenTable extends VisTable {
         label.setColor(UiTheme.color(colorToken));
         label.setWrap(true);
         label.setAlignment(Align.left);
-        card.add(label).left().growX();
+        card.add(label).left().growX().padBottom(UiTheme.space("xxs"));
         card.row();
     }
 
@@ -219,7 +238,10 @@ public class HomeScreenTable extends VisTable {
                 }
             }
         });
-        card.add(button).left().padTop(UiTheme.space("xs"));
+        // the button at the bottom left, under a spacer, so the buttons of a row of cards line up
+        card.add().expandY();
+        card.row();
+        card.add(button).left().bottom().padTop(UiTheme.space("sm"));
         card.row();
     }
 

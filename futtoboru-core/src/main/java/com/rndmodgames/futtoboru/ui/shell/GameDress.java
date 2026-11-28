@@ -42,7 +42,7 @@ import com.kotcrab.vis.ui.widget.VisTextField;
  * <li>labels in the skin's bitmap font get the theme font of their UiTheme font role, read from the font scale the
  * screen set ({@code display} 1.5 ... {@code small} 0.9); plain white text gets the theme's text colour;</li>
  * <li>buttons: VisUI's toggle style becomes the theme toggle, "blue" the primary, the rest the plain button; check
- * boxes become switches; select boxes, lists, fields and scroll panes the theme's; separators a hairline; tooltips a
+ * boxes become switches; select boxes, lists, fields and scroll panes the theme's; separators a 1 px hairline; tooltips a
  * small panel; the old dark "button" box a thin rimmed box;</li>
  * <li>data tables (four columns or more, several rows): the header row in the small dim font, every other row a faint
  * band, the row under the mouse in the accent wash, columns of numbers aligned right. Both shapes the screens use are
@@ -176,6 +176,11 @@ final class GameDress {
             return;
         }
         if (actor instanceof Separator) {
+            Separator separator = (Separator) actor;
+            if (skin.separatorStyle != null && separator.getStyle() != skin.separatorStyle
+                    && restyle(separator, skin.separatorStyle)) {
+                separator.invalidateHierarchy();
+            }
             Color tint = skin.dividerTint;
             if (tint != null && !actor.getColor().equals(tint)) {
                 actor.setColor(tint);
@@ -203,6 +208,29 @@ final class GameDress {
                 walk(items[i], button);
             }
             children.end();
+        }
+    }
+
+    /** VisUI's Separator has no setStyle: its style field is set directly (VisUI's own is 4 px thick, a bar) */
+    private static java.lang.reflect.Field separatorStyleField;
+    private static boolean separatorStyleMissing;
+
+    /** gives {@code separator} {@code style} (the 1 px hairline); false when the field cannot be reached */
+    static boolean restyle(Separator separator, Separator.SeparatorStyle style) {
+        if (separatorStyleMissing) {
+            return false;
+        }
+        try {
+            if (separatorStyleField == null) {
+                java.lang.reflect.Field f = Separator.class.getDeclaredField("style");
+                f.setAccessible(true);
+                separatorStyleField = f;
+            }
+            separatorStyleField.set(separator, style);
+            return true;
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            separatorStyleMissing = true; // keep VisUI's separator, tinted
+            return false;
         }
     }
 

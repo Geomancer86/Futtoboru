@@ -46,6 +46,13 @@ public class CalendarScreenTable extends VisTable {
         this.menuManager = menuManager;
     }
 
+    /** U-20 polish: the theme (each day on a faint rimmed box); null: plain VisUI */
+    private com.rndmodgames.futtoboru.ui.shell.ShellSkin skin;
+
+    public void setSkin(com.rndmodgames.futtoboru.ui.shell.ShellSkin skin) {
+        this.skin = skin;
+    }
+
     /** Rebuilds the grid; shows the month of the current date the first time. */
     public void updateDynamicComponents() {
         clear();
@@ -57,22 +64,25 @@ public class CalendarScreenTable extends VisTable {
         if (month == null) {
             month = thisMonth;
         }
-        add(navigation(thisMonth)).growX().pad(UiTheme.space("sm"));
+        top();
+        add(navigation(thisMonth)).growX().padBottom(UiTheme.space("sm"));
         row();
-        VisTable grid = new VisTable(true);
+        // U-20 polish: seven equal columns across the panel, the day names left over their days
+        VisTable grid = new VisTable();
+        grid.defaults().uniformX().expandX().fill().minWidth(UiTheme.space("none")).pad(UiTheme.space("xxs"));
         for (String key : DAY_KEYS) {
-            grid.add(new VisLabel(LanguageModLoader.getValue(key), UiTheme.style("label.small"))).width(
-                    UiTheme.size("col.long"));
+            VisLabel name = new VisLabel(LanguageModLoader.getValue(key), UiTheme.style("label.small"));
+            name.setColor(UiTheme.color("text.secondary"));
+            grid.add(name).left();
         }
         List<CalendarData.Cell> cells = CalendarData.forGame(save, month);
         for (int i = 0; i < cells.size(); i++) {
             if (i % 7 == 0) {
                 grid.row();
             }
-            grid.add(dayCell(cells.get(i))).top().left().width(UiTheme.size("col.long"))
-                    .minHeight(UiTheme.size("col.mid"));
+            grid.add(dayCell(cells.get(i))).top().left().minHeight(UiTheme.size("col.mid"));
         }
-        add(grid).top().left().expand();
+        add(grid).top().growX();
         Log.debug(Log.UI_SCHEDULE, "CalendarScreenTable", "Calendar " + month + ", " + cells.size() + " days");
     }
 
@@ -103,29 +113,39 @@ public class CalendarScreenTable extends VisTable {
             }
         });
         VisLabel title = new VisLabel(GameFormat.date(month, GameFormat.MONTH));
-        bar.add(previous);
-        bar.add(title).width(UiTheme.size("col.wide")).center();
-        bar.add(next);
-        bar.add(today).padLeft(UiTheme.space("lg"));
+        title.setFontScale(UiTheme.fontScale("subheading"));
+        title.setAlignment(Align.center);
+        // U-20 polish: the month between its arrows on the left, Today on the right
+        bar.add(previous).left();
+        bar.add(title).width(UiTheme.size("col.wide"));
+        bar.add(next).left();
+        bar.add().expandX();
+        bar.add(today).right();
         return bar;
     }
 
     private VisTable dayCell(CalendarData.Cell cell) {
-        VisTable table = new VisTable(true);
+        VisTable table = new VisTable();
         table.align(Align.topLeft);
+        table.pad(UiTheme.space("xs"));
+        if (skin != null && !skin.isStock() && skin.box != null && cell.inMonth()) {
+            table.setBackground(skin.box); // a faint rimmed box per day of the month
+        }
         VisLabel number = new VisLabel(String.valueOf(cell.date().getDayOfMonth()), UiTheme.style("label.small"));
         if (cell.today()) {
             number.setColor(UiTheme.color("accent"));
             table.add(number).left();
-            table.add(new VisLabel(LanguageModLoader.getValue("schedule_today"), UiTheme.style("label.small")))
-                    .left();
+            VisLabel todayLabel = new VisLabel(LanguageModLoader.getValue("schedule_today"), UiTheme.style("label.small"));
+            todayLabel.setColor(UiTheme.color("accent"));
+            table.add(todayLabel).left().padLeft(UiTheme.space("xs")).expandX();
         } else {
             number.setColor(UiTheme.color(cell.inMonth() ? "text.secondary" : "text.muted"));
             table.add(number).left();
+            table.add().expandX();
         }
         for (CalendarData.Entry entry : cell.entries()) {
             table.row();
-            table.add(chip(entry)).left().colspan(2);
+            table.add(chip(entry)).left().colspan(2).growX().padTop(UiTheme.space("xxs"));
         }
         return table;
     }
@@ -133,6 +153,8 @@ public class CalendarScreenTable extends VisTable {
     private VisLabel chip(CalendarData.Entry entry) {
         VisLabel chip = new VisLabel(chipText(entry), UiTheme.style("label.small"));
         chip.setColor(chipColor(entry));
+        chip.setWrap(true); // a long club name wraps inside its day
+        chip.setAlignment(Align.left);
         if (entry.match() != null) {
             chip.setTouchable(Touchable.enabled);
             chip.addListener(new ClickListener() {

@@ -232,8 +232,10 @@ public class MainGameMenuTable extends VisTable {
                 }
             }
         });
-        dynamicMainGameMenuTable.add(backButton).left().minWidth(backButton.getPrefWidth());
-        dynamicMainGameMenuTable.add(clubIdentity()).left().padLeft(UiTheme.space("sm"));
+        // U-20 polish: the club block first, so its left edge stays put; Back comes after it when there is a screen to
+        // go back to (it used to sit in front, its space kept while hidden, which indented the club)
+        dynamicMainGameMenuTable.add(clubIdentity()).left();
+        dynamicMainGameMenuTable.add(backButton).left().padLeft(UiTheme.space("md"));
 
         add(dynamicMainGameMenuTable).expandX().left();
         
@@ -246,6 +248,9 @@ public class MainGameMenuTable extends VisTable {
         buttonAndProgressContainer.row();
         
         // Add BusyBar directly below button (hidden by default)
+        if (!skin.isStock()) {
+            processingBusyBar = new BusyBar(skin.busyBarStyle); // U-20 polish: a thin accent segment
+        }
         processingBusyBar.setVisible(false);
         processingBusyBar.setWidth(UiTheme.size("busybar.w"));
         buttonAndProgressContainer.add(processingBusyBar).width(UiTheme.size("busybar.w")).height(UiTheme.size("busybar.h")).padTop(UiTheme.space("xxs"));
@@ -280,7 +285,7 @@ public class MainGameMenuTable extends VisTable {
         identity.clearChildren();
         com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
         com.rndmodgames.futtoboru.data.Club club = save != null ? save.getCurrentClub() : null;
-        String owner = save != null && save.getOwner() != null ? save.getOwner().getName() : null;
+        String owner = save != null ? fullName(save.getOwner()) : null; // U-20 polish: "Test Manager", not "Test"
         String title = club != null && club.getName() != null ? club.getName() : owner;
         if (title == null) {
             return;
@@ -295,6 +300,16 @@ public class MainGameMenuTable extends VisTable {
             names.add(new Label(owner, skin.smallDimStyle)).row();
         }
         identity.add(names).left();
+    }
+
+    /** the person's first and last name, or null */
+    static String fullName(com.rndmodgames.futtoboru.data.Person person) {
+        if (person == null) {
+            return null;
+        }
+        String name = ((person.getName() != null ? person.getName() : "") + " "
+                + (person.getLastname() != null ? person.getLastname() : "")).trim();
+        return name.isEmpty() ? null : name;
     }
 
     /** U-20h: true while a day is processed (the screen is not rebuilt meanwhile) */
