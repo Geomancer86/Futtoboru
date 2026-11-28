@@ -124,6 +124,8 @@ public final class PlayerBot {
     public final Strategy strategy;
     public final Actions actions = new Actions();
     public final List<Reload> reloads = new ArrayList<>();
+    /** LP-01: what reached the human, for {@link LoopProbe}. */
+    public final List<LoopProbe.Event> loop = new ArrayList<>();
     private final RandomSource dice;
     private final Set<Long> readMessages = new HashSet<>();
     private final Set<Long> appliedTo = new HashSet<>();
@@ -213,6 +215,17 @@ public final class PlayerBot {
         return new PlayerBot(app, seed, strategy);
     }
 
+    /** A choice the human is offered (the bot takes it). */
+    private void decide(String type) {
+        loop.add(new LoopProbe.Event(today(), LoopProbe.Kind.OFFERED, type));
+        loop.add(new LoopProbe.Event(today(), LoopProbe.Kind.TAKEN, type));
+    }
+
+    /** A letter that asks for nothing. */
+    private void info(String type) {
+        loop.add(new LoopProbe.Event(today(), LoopProbe.Kind.INFO, type));
+    }
+
     public SaveGame game() {
         return app.getCurrentGame();
     }
@@ -294,25 +307,34 @@ public final class PlayerBot {
             }
             m.setIsRead(true);
             actions.lettersRead++;
+            int eventsBefore = loop.size();
             String type = m.getMessageType() != null ? m.getMessageType() : "";
             if (type.equals(InjuryManager.MSG_INJURY) || type.equals(InjuryManager.MSG_FIT_AGAIN)) {
                 actions.injuryLetters++;
+                info("injury-letter");
                 if (g.getCurrentClub() != null) {
                     pick(g.getCurrentClub());
                 }
             } else if (type.startsWith("COMMITTEE_")) {
                 actions.committeeLetters++;
+                decide("committee");
                 if (type.equals("COMMITTEE_DISMISSAL")) {
                     actions.dismissals++;
                 }
             } else if (type.startsWith("REELECTION_")) {
                 actions.reElectionLetters++;
+                decide("reelection");
             } else if (type.equals(com.rndmodgames.futtoboru.engine.recruitment.Poaching.MSG_APPROACH)) {
                 actions.recruitmentLetters++;
+                decide("recruitment");
                 answerApproach(g, m);
             } else if (type.startsWith("RECRUIT_")) {
                 actions.recruitmentLetters++;
+                decide("recruitment");
                 answerRecruitment(g, m);
+            }
+            if (loop.size() == eventsBefore) {
+                info("letter"); // asks for nothing
             }
         }
     }
@@ -365,6 +387,7 @@ public final class PlayerBot {
                 m.setIsRead(true);
                 m.setIsMandatory(false);
                 actions.drawsOpened++;
+                decide("draw");
             }
         }
     }
@@ -415,16 +438,20 @@ public final class PlayerBot {
             String st = o.getStatus();
             if (com.rndmodgames.futtoboru.data.recruitment.Offer.ACCEPTED.equals(st)) {
                 actions.signed++;
+                decide("offer-answer");
             } else if (com.rndmodgames.futtoboru.data.recruitment.Offer.VOTED_DOWN.equals(st)) {
                 actions.votedDown++;
+                decide("offer-answer");
             } else if (com.rndmodgames.futtoboru.data.recruitment.Offer.REFUSED.equals(st)) {
                 actions.refusals++;
+                decide("offer-answer");
             }
         }
         for (com.rndmodgames.futtoboru.data.recruitment.Registration r : g.getRegistrations()) {
             if (clubId.equals(r.getClub()) && com.rndmodgames.futtoboru.data.recruitment.Registration.APPROVED.equals(r.getStatus()) && r.getPlayer() != null
                     && registeredMen.add(r.getPlayer())) {
                 actions.registrations++;
+                decide("registration");
             }
         }
         if (waiting) {
@@ -452,6 +479,7 @@ public final class PlayerBot {
             String result = com.rndmodgames.futtoboru.engine.recruitment.Signings.send(g, club, com.rndmodgames.futtoboru.engine.recruitment.Signings.redraft(g, club, p, last, now), now, app.random());
             if (com.rndmodgames.futtoboru.engine.recruitment.Signings.SENT.equals(result)) {
                 actions.offersMade++;
+                decide("offer");
                 if (asked) {
                     actions.asksMet++;
                 }
@@ -475,9 +503,11 @@ public final class PlayerBot {
         if (TeamSheets.standing(club).isSelected(a.getPlayer()) && a.getCounterPence() == null) {
             com.rndmodgames.futtoboru.engine.recruitment.Poaching.counter(g, a, a.getOfferedPence() + 2 * 12, g.getGameDate());
             actions.counters++;
+            decide("approach");
         } else {
             com.rndmodgames.futtoboru.engine.recruitment.Poaching.letGo(a);
             actions.letGo++;
+            decide("approach");
         }
     }
 
@@ -491,6 +521,7 @@ public final class PlayerBot {
             com.rndmodgames.futtoboru.engine.training.Training.setPlan(club,
                     List.of("rest", "walking", "sprints", "ball-practice", "walking", "rest"), "normal");
             actions.trainingPlans++;
+            decide("training");
         }
         Match tie = com.rndmodgames.futtoboru.engine.training.Training.bookableTie(club, today());
         if (tie != null && com.rndmodgames.futtoboru.engine.training.Training.bookedFor(club, tie) == null
@@ -498,6 +529,7 @@ public final class PlayerBot {
                 && com.rndmodgames.futtoboru.engine.training.Training.bookSpecialWeek(game(), club, "country-retreat",
                         game().getGameDate()) == com.rndmodgames.futtoboru.engine.training.Training.Booking.BOOKED) {
             actions.weeksAway++;
+            decide("training");
         }
     }
 
@@ -526,6 +558,7 @@ public final class PlayerBot {
             TeamSheets.autoPick(club);
             sheet = TeamSheets.standing(club);
             actions.autoPicks++;
+            decide("teamsheet");
             check = TeamSheets.check(sheet, club);
         }
         if (check.noCaptain() && !sheet.selectedIds().isEmpty()) {
@@ -596,10 +629,12 @@ public final class PlayerBot {
                 if (keep > strategy.keepAtLeast && (age >= strategy.releaseAge || worst)) {
                     cm.release(c);
                     actions.released++;
+                    decide("retained-list");
                     keep--;
                 } else {
                     cm.retain(c);
                     actions.retained++;
+                    decide("retained-list");
                 }
             }
         }
@@ -609,6 +644,7 @@ public final class PlayerBot {
                     && c.getOffers() < 3) {
                 cm.changeOfferedWage(club, c, 2);
                 actions.offersRaised++;
+                decide("retained-list");
             }
         }
         actions.termsSent += cm.sendTerms(club);
@@ -650,6 +686,7 @@ public final class PlayerBot {
             if (arranger.check(club, opponent, day) == FriendlyArranger.Reason.NONE) {
                 if (arranger.propose(club, opponent, day, r.nextBoolean()) != null) {
                     actions.friendliesProposed++;
+                    decide("friendly");
                 }
                 return;
             }
@@ -670,6 +707,7 @@ public final class PlayerBot {
         for (JobOffer offer : new ArrayList<>(jobs.getPlayerOffers(owner))) {
             if (offer.getStatus() == OfferStatus.PENDING && jobs.acceptOffer(offer)) {
                 actions.jobsAccepted++;
+                decide("job");
                 return;
             }
         }
@@ -682,6 +720,7 @@ public final class PlayerBot {
             JobApplication a = jobs.getApplicationFor(owner, job);
             if (a == null && jobs.applyForJob(owner, job) != null) {
                 actions.applications++;
+                decide("job");
             }
         }
     }

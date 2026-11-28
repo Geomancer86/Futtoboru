@@ -91,6 +91,9 @@ public final class GameplayRun {
     public String fingerprint;
     public String failure;
     private long startedAt;
+    /** LP-01: the first day played and the milliseconds of each day, for the loop probe. */
+    private LocalDate firstDay;
+    private final Map<LocalDate, Long> dayMillis = new java.util.TreeMap<>();
 
     private final Set<String> injuriesSeen = new HashSet<>();
     private Map<Long, Long> clubOfPlayer;
@@ -204,6 +207,10 @@ public final class GameplayRun {
         long t0 = System.nanoTime();
         Map<String, Integer> fit = bot.playDay();
         long ms = (System.nanoTime() - t0) / 1_000_000;
+        if (firstDay == null) {
+            firstDay = today;
+        }
+        dayMillis.put(today, ms);
         days++;
         if (ms > slowestDay) {
             slowestDay = ms;
@@ -527,6 +534,23 @@ public final class GameplayRun {
                 + " (" + ContractManager.MESSAGE_CLOSE_SEASON + " letters "
                 + bot.game().getAllMessages().stream().filter(m -> ContractManager.MESSAGE_CLOSE_SEASON
                         .equals(m.getMessageType())).count() + ")");
+        out.addAll(loopLines().stream().map(l -> "- " + l).toList());
+        return out;
+    }
+
+    /** LP-01: the loop probe of each report season (July to June) the run played, as {@code loop ...} lines. */
+    public List<String> loopLines() {
+        List<String> out = new ArrayList<>();
+        if (firstDay == null) {
+            return out;
+        }
+        LocalDate last = bot.today().minusDays(1);
+        for (int y = reportYear(firstDay); y <= reportYear(last); y++) {
+            LocalDate from = firstDay.isAfter(LocalDate.of(y, 7, 1)) ? firstDay : LocalDate.of(y, 7, 1);
+            LocalDate to = last.isBefore(LocalDate.of(y + 1, 6, 30)) ? last : LocalDate.of(y + 1, 6, 30);
+            String title = y + "-" + String.valueOf(y + 1).substring(2);
+            out.addAll(LoopProbe.analyse(title, bot.loop, from, to, dayMillis).lines());
+        }
         return out;
     }
 
