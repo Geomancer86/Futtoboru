@@ -68,4 +68,21 @@ public class RewatchTests extends BaseTest {
         assertFalse(MatchSimulator.canWatchAgain(match));
         assertNull(sim.replay(match));
     }
+
+    @Test
+    void theMatchSeedIsStoredAndReplayUsesIt() {
+        EngineTestWorld world = new EngineTestWorld(application, 4);
+        RandomSource root = RandomSource.seeded(7);
+        MatchSimulator sim = new MatchSimulator(application, root, new EcsMatchEngineAdapter());
+        Match match = played(world, sim);
+        assertNotNull(match.getSeed());
+        assertEquals(root.fork("match:" + MatchSimulator.matchKeyOf(match)).getSeed(), match.getSeed().longValue());
+
+        assertTrue(sim.replay(match).matchesRecord());
+        long real = match.getSeed();
+        match.setSeed(real + 1);
+        assertFalse(sim.replay(match).matchesRecord(), "the stored seed, not the root's fork, drives the replay");
+        match.setSeed(null);
+        assertTrue(sim.replay(match).matchesRecord(), "an old match falls back to the root's fork");
+    }
 }

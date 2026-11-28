@@ -117,6 +117,12 @@ public class Match implements Serializable {
      */
     private String engineSnapshot;
 
+    /**
+     * E-22: the exact seed of the match's own random stream ({@code root.fork("match:" + key).getSeed()}), so a replay
+     * never depends on how the stream is named or the root seeded later. Null: a save made before E-22.
+     */
+    private Long seed;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -428,6 +434,14 @@ public class Match implements Serializable {
 
     public void setEngineSnapshot(String engineSnapshot) {
         this.engineSnapshot = engineSnapshot;
+    }
+
+    public Long getSeed() {
+        return seed;
+    }
+
+    public void setSeed(Long seed) {
+        this.seed = seed;
     }
 
     public void setOrders(String orders) {
