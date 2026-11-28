@@ -98,6 +98,11 @@ public final class PlaythroughTour extends Futtoboru {
     }
 
     public static void main(String[] args) {
+        // the real launcher reads the monitor's OS scale (200% on a HiDPI laptop = UI x2); the tour can do the same
+        String scale = System.getProperty("futtoboru.playthrough.systemScale");
+        if (scale != null) {
+            com.rndmodgames.futtoboru.ui.UiScale.setSystemScale(Float.parseFloat(scale));
+        }
         Thread watchdog = new Thread(() -> {
             try {
                 Thread.sleep(TIMEOUT_MILLIS);
@@ -359,6 +364,7 @@ public final class PlaythroughTour extends Futtoboru {
         act("at Preston", () -> expect(game().getCurrentClub() != null
                 && "preston-north-end".equals(game().getCurrentClub().getDataId()),
                 "the manager is not at Preston: " + game().getCurrentClub()));
+        openHomeCards();
         openEveryMenuEntry(true);
         chooseEngine(MatchEngine.INSTANT);
         continueToEvent();
@@ -401,6 +407,74 @@ public final class PlaythroughTour extends Futtoboru {
         for (MenuEntries.MenuEntry entry : MenuEntries.forProfession(manager)) {
             click(entry.labelKey());
             expectScreen(entry.screen());
+        }
+    }
+
+    /**
+     * Every button on the Home dashboard cards, pressed first thing in a new game (the producer's crash, 2026-11-28:
+     * a new game, then the first card button on Home). Each one must open its screen; then back to Home.
+     */
+    private void openHomeCards() {
+        click("home");
+        expectScreen(GameScreenId.HOME);
+        act("home cards", () -> expect(!homeCardButtons().isEmpty(), "the Home dashboard has no buttons on " + screenName()));
+        // the buttons are looked up when each step runs (steps run later, on the game's thread)
+        for (int i = 0; i < MAX_HOME_CARDS; i++) {
+            final int index = i;
+            final boolean[] pressed = { false };
+            step("home card " + (i + 1), () -> {
+                java.util.List<TextButton> now = homeCardButtons();
+                if (index >= now.size()) {
+                    return true; // fewer cards: nothing to press
+                }
+                lastHomeCard = now.get(index).getText().toString();
+                pressed[0] = true;
+                return pressButton(now.get(index));
+            });
+            settle();
+            act("home card " + (i + 1) + " opened", () -> expect(!pressed[0] || current() != GameScreenId.HOME,
+                    "the Home card \"" + lastHomeCard + "\" did not open its screen"));
+            click("home");
+            expectScreen(GameScreenId.HOME);
+        }
+    }
+
+    private static final int MAX_HOME_CARDS = 8;
+    private String lastHomeCard = "";
+
+    private java.util.List<TextButton> homeCardButtons() {
+        java.util.List<TextButton> buttons = new java.util.ArrayList<>();
+        collectButtons(findActor(stage().getRoot(), com.rndmodgames.futtoboru.tables.main.HomeScreenTable.class), buttons);
+        return buttons;
+    }
+
+    private static Actor findActor(Actor actor, Class<?> type) {
+        if (type.isInstance(actor)) {
+            return actor;
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                Actor found = findActor(child, type);
+                if (found != null) {
+                    return found;
+                }
+            }
+        }
+        return null;
+    }
+
+    private static void collectButtons(Actor actor, java.util.List<TextButton> into) {
+        if (actor == null || !actor.isVisible()) {
+            return;
+        }
+        if (actor instanceof TextButton) {
+            into.add((TextButton) actor);
+            return;
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                collectButtons(child, into);
+            }
         }
     }
 
@@ -900,6 +974,9 @@ public final class PlaythroughTour extends Futtoboru {
         Actor hit = stage.hit(at.x, at.y, true);
         if (hit != null && hit.isDescendantOf(button)) {
             Vector2 screen = stage.stageToScreenCoordinates(new Vector2(at));
+            // as a real mouse: it moves onto the button first (hover, enter events, tooltips), then presses
+            stage.mouseMoved((int) screen.x - 3, (int) screen.y);
+            stage.mouseMoved((int) screen.x, (int) screen.y);
             stage.touchDown((int) screen.x, (int) screen.y, 0, 0);
             stage.touchUp((int) screen.x, (int) screen.y, 0, 0);
         } else {
