@@ -128,7 +128,7 @@ public final class WeeklyPaper {
         m.setCategory(MessageCategory.LEAGUE);
         m.setMessageType(MSG_TYPE);
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(fmt("paper_title", fmt0("paper_name"), dateLine(monday)));
+        m.setTitle(t("paper_title", t("paper_name"), dateLine(monday)));
         m.setPlainTextMessage(out.toString().trim());
         m.setMessageTime(monday.atStartOfDay());
         m.setIsRead(false);
@@ -188,14 +188,14 @@ public final class WeeklyPaper {
 
     private String resultLine(MatchFacts f) {
         StringBuilder sb = new StringBuilder(
-                fmt("paper_result_line", f.home(), f.homeGoals(), f.away(), f.awayGoals()));
+                t("paper_result_line", f.home(), f.homeGoals(), f.away(), f.awayGoals()));
         List<String> names = new ArrayList<>();
         for (MatchFacts.Goal g : f.goals()) {
-            String who = g.scorer() == null ? fmt0("paper_own_goal") : g.scorer();
-            names.add(g.minute() > 0 ? fmt("paper_scorer_minute", who, g.minute()) : who);
+            String who = g.scorer() == null ? t("paper_own_goal") : g.scorer();
+            names.add(g.minute() > 0 ? t("paper_scorer_minute", who, g.minute()) : who);
         }
         if (!names.isEmpty()) {
-            sb.append(' ').append(fmt("paper_scorers", String.join(", ", names)));
+            sb.append(' ').append(t("paper_scorers", String.join(", ", names)));
         }
         return sb.toString();
     }
@@ -213,14 +213,14 @@ public final class WeeklyPaper {
         int at = standings.indexOf(own);
         if (at >= TABLE_TOP) {
             if (at > TABLE_TOP) {
-                out.append(fmt0("paper_table_gap")).append('\n');
+                out.append(t("paper_table_gap")).append('\n');
             }
             out.append(tableRow(at + 1, own)).append('\n');
         }
     }
 
     private String tableRow(int position, Club c) {
-        return fmt("paper_table_row", position, c.getName(), c.getMatchesPlayed(), c.getPoints(),
+        return t("paper_table_row", position, c.getName(), c.getMatchesPlayed(), c.getPoints(),
                 c.getGoalDifference());
     }
 
@@ -276,7 +276,7 @@ public final class WeeklyPaper {
         section(out, "paper_leading");
         for (int i = 0; i < ranked.size() && i < TOP_SCORERS; i++) {
             Long id = ranked.get(i);
-            out.append(fmt("paper_leading_row", nameOf.get(id), clubOf.get(id).getName(), goals.get(id))).append('\n');
+            out.append(t("paper_leading_row", nameOf.get(id), clubOf.get(id).getName(), goals.get(id))).append('\n');
         }
     }
 
@@ -298,13 +298,13 @@ public final class WeeklyPaper {
             if (margin > bigMargin) {
                 bigMargin = margin;
                 boolean homeWon = f.homeGoals() > f.awayGoals();
-                big = fmt("paper_tp_big_win", homeWon ? f.home() : f.away(), homeWon ? f.away() : f.home(),
+                big = t("paper_tp_big_win", homeWon ? f.home() : f.away(), homeWon ? f.away() : f.home(),
                         Math.max(f.homeGoals(), f.awayGoals()), Math.min(f.homeGoals(), f.awayGoals()));
             }
             MatchRatings r = MatchRatings.of(week.get(i));
             if (r != null && r.motm() >= 0 && f.motm() != null && r.tenths(r.motm()) > bestTenths) {
                 bestTenths = r.tenths(r.motm());
-                best = fmt("paper_tp_best", f.motm(), r.motm() < TeamShape.SLOTS ? f.home() : f.away(),
+                best = t("paper_tp_best", f.motm(), r.motm() < TeamShape.SLOTS ? f.home() : f.away(),
                         String.format(java.util.Locale.ROOT, "%.1f", bestTenths / 10.0));
             }
             if (f.play() == null) {
@@ -314,14 +314,14 @@ public final class WeeklyPaper {
                 String club = inc.home() ? f.home() : f.away();
                 String other = inc.home() ? f.away() : f.home();
                 if (inc.type() == MatchEventType.SENDING_OFF && inc.name() != null) {
-                    sentOff.add(fmt("paper_tp_sent_off", inc.name(), club, inc.minute()));
+                    sentOff.add(t("paper_tp_sent_off", inc.name(), club, inc.minute()));
                 } else if (inc.type() == MatchEventType.DISPUTED_GOAL) {
-                    disputed.add(fmt(inc.detail() == 1 ? "paper_tp_disputed_stood" : "paper_tp_disputed_off", club,
+                    disputed.add(t(inc.detail() == 1 ? "paper_tp_disputed_stood" : "paper_tp_disputed_off", club,
                             other, inc.minute()));
                 } else if (inc.type() == MatchEventType.LACE_CUT && inc.name() != null) {
-                    lace.add(fmt("paper_tp_lace", inc.name(), club));
+                    lace.add(t("paper_tp_lace", inc.name(), club));
                 } else if (inc.type() == MatchEventType.HEAVY_BALL) {
-                    heavy.add(fmt("paper_tp_heavy", f.home(), f.away(), inc.detail()));
+                    heavy.add(t("paper_tp_heavy", f.home(), f.away(), inc.detail()));
                 }
             }
         }
@@ -375,29 +375,29 @@ public final class WeeklyPaper {
         out.append('\n');
         section(out, "paper_authority");
         for (String t : titles) {
-            out.append(fmt("paper_authority_row", t)).append('\n');
+            out.append(t("paper_authority_row", t)).append('\n');
         }
     }
 
     // --------------------------------------------------------------------------------------------------- wording
 
     private void section(StringBuilder out, String key, Object... args) {
-        out.append(HEADING).append(fmt(key, args)).append('\n');
+        out.append(HEADING).append(t(key, args)).append('\n');
     }
 
     /** "Monday 10 September 1888" */
     private String dateLine(LocalDate d) {
-        String weekday = fmt0("report_weekday_" + d.getDayOfWeek().getValue());
-        String day = fmt("msg_date", d.getDayOfMonth(), fmt0("msg_month_" + MONTHS[d.getMonthValue() - 1]),
+        String weekday = t("report_weekday_" + d.getDayOfWeek().getValue());
+        String day = t("msg_date", d.getDayOfMonth(), t("msg_month_" + MONTHS[d.getMonthValue() - 1]),
                 d.getYear());
         return weekday + " " + day;
     }
 
-    private String fmt0(String key) {
+    private String t(String key) {
         return text.apply(key);
     }
 
-    private String fmt(String key, Object... args) {
+    private String t(String key, Object... args) {
         String result = text.apply(key);
         for (int i = 0; i < args.length; i++) {
             result = result.replace("{" + i + "}", String.valueOf(args[i]));
