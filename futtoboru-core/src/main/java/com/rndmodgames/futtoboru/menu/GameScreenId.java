@@ -22,6 +22,7 @@ public enum GameScreenId {
 
     MAIN_SQUAD(1000),
     SCHEDULE(2000),
+    CALENDAR(2001),    // F-15 month grid
     CLUB_INFO(3000),
     COMMITTEE(3001),   // G-05
     CANDIDATES(3002),  // R-03
