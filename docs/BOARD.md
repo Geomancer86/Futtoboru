@@ -6,7 +6,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-04 ECS crashes when matches run in parallel ("match failed on the pool": entities leak between MatchWorlds) — Soak #5 14/16 seeds | WORKSTATION | `ws/FIX-04-ecs-pool` | 2026-11-28 |
 | U-20 UI rework (front end done; U-20h in-game baseline + per-screen polish running) — other lanes keep off menu/**, screens/**, tables/**, dialogs/**, ui/** until it lands | WORKSTATION | `ws/U-20-menus` | 2026-11-28 |
 | CAL-01 retune ECS to the E-20 bands after E-23 + F-16 (4.21 goals/game, edge of 4.45±0.25) | WORKSTATION | `ws/CAL-01-ecs-goals` | 2026-11-28 |
 | REL-0.6 pre-release long pass on Jenkins (DEV smoke + playthrough, Soak) — PM | WORKSTATION | `—` | 2026-11-28 |
