@@ -246,8 +246,10 @@ public class InboxScreenTable extends VisTable {
 
         this.row();
         this.add(filtersTable).width(UiTheme.size("inbox.filters.w")).fillY().top();
-        this.add(listColumn).width(UiTheme.size("panel.list")).fillY().top();
-        this.add(messageDetailScrollPane).grow().fill();
+        // U-20 final: filters + list + detail must fit the ~990 px content area at 1280x720 (they overflowed sideways):
+        // the list takes what is left, the detail pane has a fixed width
+        this.add(listColumn).grow().fillY().top().minWidth(UiTheme.space("none"));
+        this.add(messageDetailScrollPane).width(UiTheme.size("inbox.detail.w")).fill();
 
         messagesScrollPane.layout();
         messagesScrollPane.setScrollY(keptScrollY);
@@ -290,11 +292,7 @@ public class InboxScreenTable extends VisTable {
         date.setAlignment(com.badlogic.gdx.utils.Align.right);
         messageRow.add(date).width(UiTheme.size("inbox.date.w")).padLeft(UiTheme.space("xs"));
 
-        // Sender, coloured by the category
-        VisLabel senderLabel = new VisLabel(MessageView.senderName(message), UiTheme.style("label.small"));
-        senderLabel.setEllipsis(true);
-        senderLabel.setColor(getCategoryColor(message.getCategory()));
-        messageRow.add(senderLabel).width(UiTheme.size("inbox.sender.w")).padLeft(UiTheme.space("sm"));
+        // U-20 final: no sender column in the list (it did not fit at 1280x720; the letter shows its sender)
 
         messageRow.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override

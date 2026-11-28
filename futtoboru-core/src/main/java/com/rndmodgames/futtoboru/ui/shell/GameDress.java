@@ -322,7 +322,7 @@ final class GameDress {
             return;
         }
         seen.put(table, shape);
-        if (table.getBackground() == null && isGrid(table)) {
+        if (table.getBackground() == null && table.getUserObject() != ShellSkin.KEEP_FONT && isGrid(table)) {
             grid(table);
         }
         rowTables(table);
@@ -372,6 +372,9 @@ final class GameDress {
                 continue;
             }
             Table t = (Table) child;
+            if (t.getUserObject() == ShellSkin.KEEP_FONT) {
+                continue; // the screen says this row is not a data-table row (e.g. a fixture line)
+            }
             int cells = t.getCells().size;
             if (t.getRows() != 1 || cells < MIN_COLUMNS) {
                 continue;
