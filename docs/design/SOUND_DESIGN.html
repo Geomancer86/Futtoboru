@@ -94,7 +94,7 @@
   <p>SND-00 · BOOK3PRO · 2026-11-28 · design only, nothing built · public-safe (no assets, no secrets)</p>
 </header>
 <nav>
-  <a href="#summary">Summary</a><a href="#listen">Listen</a><a href="#have">What we have</a><a href="#era">1888-89 sound</a>
+  <a href="#summary">Summary</a><a href="#decided">Decisions</a><a href="#listen">Listen</a><a href="#samples">Sample pipeline</a><a href="#have">What we have</a><a href="#era">1888-89 sound</a>
   <a href="#darkblade">DarkBlade reuse</a><a href="#arch">Architecture</a><a href="#rules">Dynamic rules</a><a href="#options">Options to pick</a><a href="#plan">Build plan</a>
 </nav>
 <main>
@@ -106,7 +106,7 @@
     <code>CrowdSystem</code>'s 100 sections (density, home share, mood) heard from where the camera is. The sound side only
     reads the simulation, never writes to it, so seeds, replays and the state hash stay unchanged.</p>
   <ul class="tight">
-    <li><b>Four layers:</b> one-shots (kick, header, bounce, post, charge, whistle), a <b>crowd in 8 zones</b> (murmur,
+    <li><b>Real recorded samples</b> (SNES quality or better), shaped live by the engine. <b>Four layers:</b> one-shots (kick, header, bounce, post, charge, whistle), a <b>crowd in 8 zones</b> (murmur,
       excitement, cheer, groan, applause), ambience (wind, rain, mill town) and diegetic music (a band before kick-off).</li>
     <li><b>A cue tap</b> copies each tick's records into a small ring stored beside the replay buffer, so a replay sounds the same as the live play.</li>
     <li><b>Period-correct:</b> wooden posts knock instead of clanging, there are no nets until 1891 so there is no net swish,
@@ -116,64 +116,24 @@
   </ul>
 </section>
 
+<section id="decided">
+  <h2>Producer decisions (2026-11-28)</h2>
+  <table>
+    <tr><th>Question</th><th>Decision</th></tr>
+    <tr><td>Sound source</td><td><b>Real recorded samples, SNES quality or better.</b> Pure code synthesis is rejected. Every sound is A/B-checked against a real reference.</td></tr>
+    <tr><td>When</td><td><b>Audio core and sample bank now</b> (BOOK3PRO, no locked paths). Match cues and crowd come after E-06 (WORKSTATION, <code>match/ecs</code>). Settings sliders after U-20.</td></tr>
+    <tr><td>Audio core</td><td><b>Copy-port DarkBlade's core</b> (<code>SoundMix</code>, <code>Sounds</code>, <code>SoundEvents</code>, <code>SoundLog</code>, import/licence tool), with an origin line per class (D24). No DarkBlade assets.</td></tr>
+    <tr><td>Music</td><td><b>Diegetic band only</b>: a brass band before kick-off and at half-time on big days. No score during play.</td></tr>
+  </table>
+</section>
+
 <section id="listen">
-  <h2>Listen: the proposed recipes, live in this page</h2>
-  <p>Everything here is synthesized from code in your browser, the same way the recommended option renders the game's
-    sound bank. Click anything to start audio. Headphones help with the left/right crowd ends.</p>
-  <div class="grid2">
-    <div class="panel">
-      <h3 style="margin-top:0">One-shots</h3>
-      <div class="slider"><span>Foot speed</span><input id="power" type="range" min="0" max="1" step="0.01" value="0.6"><output id="powerO"></output></div>
-      <div class="slider"><span>Ball wetness</span><input id="wet" type="range" min="0" max="1" step="0.01" value="0.1"><output id="wetO"></output></div>
-      <div class="btns">
-        <button data-sfx="kick">Kick</button><button data-sfx="header">Header</button><button data-sfx="lace">Header, lace strike</button>
-        <button data-sfx="toe">Toe-poke</button>
-      </div>
-      <div class="btns">
-        <button data-sfx="bounceDry">Bounce: dry</button><button data-sfx="bounceWet">Bounce: wet</button><button data-sfx="bounceMud">Bounce: mud</button>
-      </div>
-      <div class="btns">
-        <button data-sfx="post">Wooden post</button><button data-sfx="bar">Crossbar</button><button data-sfx="behind">Goal: ball into the crowd (no nets)</button>
-      </div>
-      <div class="btns">
-        <button data-sfx="charge">Shoulder charge</button><button data-sfx="chargeDown">Charge, man down</button>
-      </div>
-      <div class="btns">
-        <button data-sfx="whistle1">Whistle: kick-off</button><button data-sfx="whistle2">Half-time</button><button data-sfx="whistle3">Full time</button>
-      </div>
-      <div class="btns">
-        <button data-sfx="train">Distant train</button><button data-sfx="hooter">Mill hooter</button>
-      </div>
-    </div>
-    <div class="panel">
-      <h3 style="margin-top:0">Crowd and weather (continuous)</h3>
-      <div class="btns"><button id="crowdToggle" class="primary">Start crowd</button>
-        <button data-crowd="roarHome">Home goal</button><button data-crowd="roarAway">Away goal</button>
-        <button data-crowd="ooh">Near miss "ooh"</button><button data-crowd="groan">Groan</button></div>
-      <div class="slider"><span>Attendance</span><input id="att" type="range" min="500" max="15000" step="100" value="4000"><output id="attO"></output></div>
-      <div class="slider"><span>Home-end mood</span><input id="moodH" type="range" min="-1" max="1" step="0.01" value="0.1"><output id="moodHO"></output></div>
-      <div class="slider"><span>Away-end mood</span><input id="moodA" type="range" min="-1" max="1" step="0.01" value="0"><output id="moodAO"></output></div>
-      <div class="slider"><span>Anticipation</span><input id="antic" type="range" min="0" max="1" step="0.01" value="0"><output id="anticO"></output></div>
-      <div class="slider"><span>Camera x</span><input id="cam" type="range" min="-1" max="1" step="0.01" value="0"><output id="camO"></output></div>
-      <div class="slider"><span>Rain</span><input id="rain" type="range" min="0" max="1" step="0.01" value="0"><output id="rainO"></output></div>
-      <div class="slider"><span>Wind</span><input id="wind" type="range" min="0" max="1" step="0.01" value="0.2"><output id="windO"></output></div>
-      <div class="zones">
-        <div>Home end (left) <div class="meter"><i id="mH"></i></div></div>
-        <div>Away end (right) <div class="meter"><i id="mA"></i></div></div>
-      </div>
-      <p style="font-size:13px;color:var(--muted);margin:8px 0 0">Mood above +0.4 turns the murmur into cheering, below
-        −0.4 into jeering. Anticipation is the "ball in the final third" swell. Camera x pans both ends and brings the nearer one forward.</p>
-    </div>
-  </div>
-  <div class="panel" style="margin-top:14px">
-    <h3 style="margin-top:0">A scripted passage of play: the whole system driving itself</h3>
-    <p style="margin:0 0 6px;color:var(--muted);font-size:13.5px">About 40 seconds: kick-off, passing, a charge, a shot
-      that hits the wooden post, a groan, then a goal, a roar and applause. The crowd follows the ball the way it would follow
-      <code>CrowdSystem</code> mood and the ball's distance to goal.</p>
-    <div class="btns"><button id="playScript" class="primary">Play the passage</button><button id="stopScript">Stop</button></div>
-    <div class="pitch" id="pitch"><span class="post" style="left:1%"></span><span class="post" style="right:1%"></span><span class="ball" id="ball" style="left:50%"></span></div>
-    <div class="ticker" id="ticker"></div>
-  </div>
+  <h2>Listen: real samples, shaped live</h2>
+  <p>The first demo (pure code synthesis) was <b>rejected by the producer</b> as sounding worse than a NES game. The bar is
+    <b>SNES quality or better, from real recordings</b>. The new demo plays real reference recordings next to the same
+    recordings shaped by the engine's rules (strength, wetness, distance, mood, crowd intensity layers).</p>
+  <p class="panel">Open the local demo: <a href="file:///C:/git/futtoboru-sound-ref/listen.html"><code>C:\git\futtoboru-sound-ref\listen.html</code></a>.
+    It stays local because the reference recordings carry their own licences (see Q1). Nothing from that folder goes into this public repo until Q1 is decided and each file passes the licence check.</p>
 </section>
 
 <section id="have">
@@ -214,6 +174,23 @@
     <tr><td>Music</td><td>Diegetic only: a works or town brass band before kick-off or at half-time on big days, per club when sourced.</td><td><span class="tag warn">to source per club</span></td></tr>
     <tr><td>Town</td><td>Mill-town skyline (D26 K1): an occasional train whistle, a mill hooter, church bells at the hour, wind and rain.</td><td><span class="tag">ambience, low level</span></td></tr>
   </table>
+</section>
+
+<section id="samples">
+  <h2>Sample pipeline (the "SNES or better" approach)</h2>
+  <p>SNES games sounded good because they played <b>short, well-chosen real recordings</b>, then pitched, layered and
+    enveloped them live, rather than synthesizing them. We do the same at CD quality (44.1 kHz OGG):</p>
+  <ul class="tight">
+    <li><b>Variants, not repeats:</b> 4-8 recordings per cue (8 kicks, 6 bounces, ...). A random pick plus ±5 % pitch means no two kicks sound the same.</li>
+    <li><b>Layers chosen by strength:</b> a pass is a soft kick; a shot adds a hard leather crack. A heavy charge adds a ground thump after a fall.</li>
+    <li><b>Crowd as intensity layers per zone:</b> real loops for murmur, anticipation, cheer, ooh/groan, jeer and applause, all running in sync.
+      Each zone crossfades its layers every frame from <code>CrowdSystem</code> mood, density and the ball's danger. One-shot reactions (roar, "ooh", groan) go on top.</li>
+    <li><b>Baked variants for filters:</b> libGDX <code>Sound</code> offers only volume, pitch and pan at runtime (no filters or reverb through OpenAL).
+      The bank tool therefore renders each one-shot as <i>near</i> and <i>far</i> (low-passed, with a touch of open-air reflection) and each wet variant (duller),
+      and the director crossfades between them by camera distance and wetness.</li>
+    <li><b>Mastering:</b> one-shots normalised to a common loudness, loops cut on zero crossings with a crossfade, and silence trimmed so the latency is one frame.</li>
+    <li><b>Provenance like game data:</b> <code>audio/sources.json</code> lists file, author, source URL and licence for every sample. The ported DarkBlade <code>import.py check</code> refuses NC/SA/ND/GPL/unknown licences.</li>
+  </ul>
 </section>
 
 <section id="darkblade">
@@ -331,25 +308,24 @@
 
 <section id="options">
   <h2>Options to pick</h2>
-  <p>Pick one per question (several in Q4). The recommended one is preselected. Copy your picks with the button at the bottom and paste them back to me.</p>
+  <p>Still open: Q1 (after listening) and three technical defaults (Q2-Q4) that you can leave as recommended. The recommended one is preselected. Copy your picks with the button at the bottom and paste them back to me.</p>
 
-  <div class="q" data-q="Q1 Sound source">
-    <h3>Q1 · Where the sounds come from</h3>
-    <p>D21/D26 say art is code-generated in this repo. The same question for audio.</p>
+  <div class="q" data-q="Q1 Sample licence route">
+    <h3>Q1 · Where the real samples come from (licence route)</h3>
+    <p>Listen to the local demo first. The repo is public, so this decides which files may live in it.</p>
     <div class="opts">
-      <label class="opt"><input type="radio" name="q1" value="B code-generated sample bank" checked><span class="rec">Recommended</span>
-        <span class="t">B · Code-generated sample bank</span>
-        <span class="d"><code>tools/audio/gen_sfx.py</code> renders seeded, reproducible variants from recipes like this page's (8 kicks × 3 surfaces,
-          bounces, posts, whistles, crowd layer loops) into <code>resources/audio/</code>. The game varies volume, pitch and pan per play. Fits D21, is safe for a public repo, and is cheap on CPU.</span></label>
-      <label class="opt"><input type="radio" name="q1" value="A runtime synthesis in Java">
-        <span class="t">A · Synthesize live in Java</span>
-        <span class="d">Our own mixer on libGDX <code>AudioDevice</code>: no files and the most dynamic option. We would own a mixer thread, OpenAL latency tuning and more CPU, and the crowd would sound no better than B.</span></label>
-      <label class="opt"><input type="radio" name="q1" value="C CC0 recordings">
-        <span class="t">C · CC0 recordings</span>
-        <span class="d">The most realistic crowd. Needs a licence check per file (D23) and a manifest, and modern crowds must be cleaned of chants and horns. It also makes the repo bigger.</span></label>
-      <label class="opt"><input type="radio" name="q1" value="D hybrid B + CC0 crowd pack later">
-        <span class="t">D · B now, CC0 crowd pack later</span>
-        <span class="d">Ship B. The catalog lets a licence-checked recorded crowd replace the generated crowd layers later, as a pure data swap.</span></label>
+      <label class="opt"><input type="radio" name="q1" value="A CC0 in the public repo" checked><span class="rec">Recommended</span>
+        <span class="t">A · CC0 / public domain only</span>
+        <span class="d">Freesound CC0, Wikimedia PD and similar, all in the public repo with a source per file. Simplest and moddable. The risk is that some categories (an 1888 crowd, a wooden post) have few good CC0 takes.</span></label>
+      <label class="opt"><input type="radio" name="q1" value="B private pack from futtoboru-private">
+        <span class="t">B · Private pack + CC0 fallback</span>
+        <span class="d">Better commercial libraries (e.g. Sonniss GDC: royalty-free in games, but no loose redistribution) live in <code>futtoboru-private</code>. The release build pulls them in, and the public repo keeps the CC0 fallbacks.</span></label>
+      <label class="opt"><input type="radio" name="q1" value="C own foley recordings + CC0 crowd">
+        <span class="t">C · Record our own foley</span>
+        <span class="d">Kick a real laced leather ball on grass and mud, knock a wooden post, blow a pea whistle: a phone or a cheap recorder is enough, and it's the most authentic for 1888. The crowd stays CC0. Costs an afternoon of the producer's time.</span></label>
+      <label class="opt"><input type="radio" name="q1" value="D CC-BY allowed with credits">
+        <span class="t">D · CC0 + CC-BY with credits</span>
+        <span class="d">A wider pool, with an in-game credits list for the authors.</span></label>
     </div>
   </div>
 
@@ -397,49 +373,6 @@
     </div>
   </div>
 
-  <div class="q" data-q="Q5 Music">
-    <h3>Q5 · Music</h3>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="q5" value="A diegetic band only" checked><span class="rec">Recommended</span>
-        <span class="t">A · Diegetic only</span>
-        <span class="d">A brass band before kick-off and at half-time on big days (sourced per club later). No score during play; the crowd is the music.</span></label>
-      <label class="opt"><input type="radio" name="q5" value="B menu theme + diegetic band">
-        <span class="t">B · Menu theme + band</span>
-        <span class="d">Adds a short code-generated or public-domain period theme (music hall or brass) for the menus. The tunes would need sourcing.</span></label>
-      <label class="opt"><input type="radio" name="q5" value="C no music">
-        <span class="t">C · No music</span>
-        <span class="d">Sound effects and ambience only. The Music slider stays hidden.</span></label>
-    </div>
-  </div>
-
-  <div class="q" data-q="Q6 When">
-    <h3>Q6 · When to build it</h3>
-    <p>D36-4: no new match-view features until E-06. <code>match/ecs/**</code> is WORKSTATION's lock. U-20 locks <code>screens/**</code> and <code>tables/**</code> (the Settings panel).</p>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="q6" value="A core + generator now, match after E-06" checked><span class="rec">Recommended</span>
-        <span class="t">A · Core now, match sound after E-06</span>
-        <span class="d">SND-01 (mixer, bank) and SND-02 (generator) need no locked paths and are not match-view features, so BOOK3PRO can build them now. The Settings sliders follow when U-20 lands. SND-03/04 go to WORKSTATION after E-06.</span></label>
-      <label class="opt"><input type="radio" name="q6" value="B everything after E-06">
-        <span class="t">B · All after E-06</span>
-        <span class="d">Keeps the D36 play-first queue completely clear. Sound arrives with the engine as the default.</span></label>
-      <label class="opt"><input type="radio" name="q6" value="C everything now (D36-4 exception)">
-        <span class="t">C · All now</span>
-        <span class="d">An exception to D36-4 for sound, with WORKSTATION's OK on <code>match/ecs/view</code>. This is the fastest route to hearing a match.</span></label>
-    </div>
-  </div>
-
-  <div class="q" data-q="Q7 Audio core">
-    <h3>Q7 · The audio core itself</h3>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="q7" value="A copy-port DarkBlade audio core" checked><span class="rec">Recommended</span>
-        <span class="t">A · Copy-port DarkBlade's core</span>
-        <span class="d"><code>SoundMix</code>, <code>Sounds</code>, <code>SoundEvents</code>, <code>SoundLog</code> and the synth and licence tools, with an origin line per class (D24). Already proven, so this is the fastest. No DarkBlade assets.</span></label>
-      <label class="opt"><input type="radio" name="q7" value="B write a fresh core">
-        <span class="t">B · Write it fresh</span>
-        <span class="d">A smaller mixer made only for football. Slower to build, and it would re-solve voice stealing, ducking and falloff.</span></label>
-    </div>
-  </div>
-
   <div class="picks">
     <pre id="picksOut"></pre>
     <button id="copyPicks" class="primary">Copy my picks</button>
@@ -447,11 +380,11 @@
 </section>
 
 <section id="plan">
-  <h2>Build plan (after the picks; small slices, one or two unit tests each)</h2>
+  <h2>Build plan (small slices, one or two unit tests each)</h2>
   <table>
     <tr><th>Slice</th><th>What</th><th>Paths / owner</th><th>Size</th><th>Tests</th></tr>
     <tr><td><b>SND-01</b> audio core</td><td>Copy-port DarkBlade's <code>SoundMix</code> / <code>Sounds</code> / <code>SoundEvents</code> / <code>SoundLog</code> into <code>futtoboru/audio</code> (buses, settings volumes, a no-op without <code>Gdx.audio</code>, voice stealing, ducking), with <code>audio/sounds.json</code> and 32 OpenAL sources in the desktop launcher</td><td><code>futtoboru/audio/**</code>, desktop launcher · BOOK3PRO</td><td>S</td><td>catalog ids resolve; bus gain math</td></tr>
-    <tr><td><b>SND-02</b> generator</td><td>Port DarkBlade's <code>tools/sound/synth_*.py</code> + <code>import.py</code> as <code>tools/audio/gen_sfx.py</code> (numpy, seeded): kicks, headers, bounces ×3 surfaces, wooden post and bar, charges, whistles, crowd layer loops, rain and wind, train, hooter, UI clicks → OGG</td><td><code>tools/audio</code>, <code>resources/audio</code> · BOOK3PRO</td><td>M</td><td>pytest: same seed gives the same bytes</td></tr>
+    <tr><td><b>SND-02</b> sample bank</td><td>Port DarkBlade's <code>import.py</code> as <code>tools/audio/build_bank.py</code> (ffmpeg): from <code>audio/sources.json</code> it trims, normalises and renders near/far/wet variants, writes the crowd layer loops, encodes OGG and runs the licence check</td><td><code>tools/audio</code>, <code>resources/audio</code> · BOOK3PRO</td><td>M</td><td>pytest: licence check refuses NC/SA; every catalog cue has a file</td></tr>
     <tr><td><b>SND-03</b> cue tap + ring</td><td><code>view/SoundCueTap</code> in the viewer's step, a <code>SoundCueRing</code> beside <code>ReplayBuffer</code>, and one getter for ground bounces and frame contacts</td><td><code>match/ecs/view</code>, <code>ball/BallSystem</code> · WORKSTATION lock</td><td>S</td><td>a kick record gives one KICK cue scaled by foot speed</td></tr>
     <tr><td><b>SND-04</b> match director</td><td>One-shots, the 8-zone crowd, weather ambience, goal duck, and the speed, pause and replay rules</td><td><code>match/ecs/view</code> · WORKSTATION lock</td><td>M</td><td>zone loudness from crowd arrays</td></tr>
     <tr><td><b>SND-05</b> ticker, UI, settings</td><td>Ticker crowd and goal reveals, UI sounds, and Settings sliders shown and wired (Master/Effects/Crowd/Music/UI)</td><td><code>screens/**</code>, <code>tables/**</code> · after U-20</td><td>S</td><td>slider saves and reloads its volume</td></tr>
@@ -463,341 +396,6 @@
 
 <script>
 (() => {
-  // ---------- tiny audio engine (the recipes the generator would render) ----------
-  let ctx, master, sfxBus, crowdBus, ambBus, noiseBuf, clapBuf;
-  function audio() {
-    if (ctx) { if (ctx.state === 'suspended') ctx.resume(); return ctx; }
-    ctx = new (window.AudioContext || window.webkitAudioContext)();
-    const comp = ctx.createDynamicsCompressor();
-    comp.threshold.value = -14; comp.ratio.value = 4;
-    master = ctx.createGain(); master.gain.value = 0.9;
-    master.connect(comp); comp.connect(ctx.destination);
-    sfxBus = ctx.createGain(); crowdBus = ctx.createGain(); ambBus = ctx.createGain();
-    [sfxBus, crowdBus, ambBus].forEach(b => b.connect(master));
-    noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
-    const d = noiseBuf.getChannelData(0);
-    for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
-    clapBuf = makeApplause();
-    return ctx;
-  }
-  const now = () => ctx.currentTime;
-  function panner(p) { const s = ctx.createStereoPanner(); s.pan.value = Math.max(-1, Math.min(1, p || 0)); return s; }
-  function env(g, t, a, peak, dec) {
-    g.gain.setValueAtTime(0.0001, t);
-    g.gain.exponentialRampToValueAtTime(Math.max(peak, 0.0002), t + a);
-    g.gain.exponentialRampToValueAtTime(0.0001, t + a + dec);
-  }
-  function noise(t, dur, type, freq, q, peak, dec, out, att = 0.002, sweepTo) {
-    const src = ctx.createBufferSource(); src.buffer = noiseBuf;
-    src.playbackRate.value = 0.8 + Math.random() * 0.4;
-    const f = ctx.createBiquadFilter(); f.type = type; f.frequency.value = freq; f.Q.value = q;
-    if (sweepTo) f.frequency.exponentialRampToValueAtTime(sweepTo, t + dec);
-    const g = ctx.createGain(); env(g, t, att, peak, dec);
-    src.connect(f); f.connect(g); g.connect(out);
-    src.start(t, Math.random()); src.stop(t + dur + 0.05);
-  }
-  function tone(t, type, f0, f1, peak, dec, out, att = 0.002) {
-    const o = ctx.createOscillator(); o.type = type;
-    o.frequency.setValueAtTime(f0, t); if (f1) o.frequency.exponentialRampToValueAtTime(f1, t + dec);
-    const g = ctx.createGain(); env(g, t, att, peak, dec);
-    o.connect(g); g.connect(out); o.start(t); o.stop(t + att + dec + 0.05);
-  }
-  const vary = (x, p = 0.06) => x * (1 + (Math.random() * 2 - 1) * p);
-
-  const SFX = {
-    kick(p = 0.6, wet = 0.1, pan = 0) {
-      const t = now(), o = panner(pan); o.connect(sfxBus);
-      const pk = 0.25 + 0.75 * p;
-      tone(t, 'sine', vary(150 - 50 * wet), 50, 0.8 * pk, 0.11 + 0.1 * wet, o);
-      noise(t, 0.08, 'bandpass', vary(1900 - 1000 * wet), 1.1, 0.5 * pk * (1 - 0.55 * wet), 0.03 + 0.02 * wet, o);
-    },
-    toe(p, wet, pan) { const t = now(), o = panner(pan); o.connect(sfxBus);
-      tone(t, 'sine', vary(230), 120, 0.5 * (0.3 + p), 0.06, o);
-      noise(t, 0.05, 'bandpass', vary(2600), 2, 0.35 * (0.3 + p), 0.018, o); },
-    header(p = 0.6, wet = 0, pan = 0, lace = false) {
-      const t = now(), o = panner(pan); o.connect(sfxBus);
-      noise(t, 0.08, 'bandpass', vary(1200 - 300 * wet), 2, 0.55 * (0.3 + p), 0.045, o);
-      tone(t, 'sine', vary(210), 120, 0.35 * (0.3 + p), 0.07, o);
-      if (lace) noise(t + 0.004, 0.03, 'highpass', 4200, 0.7, 0.6, 0.012, o);
-    },
-    bounce(surface = 'dry', p = 0.5, pan = 0) {
-      const t = now(), o = panner(pan); o.connect(sfxBus); const pk = 0.2 + 0.8 * p;
-      if (surface === 'mud') {
-        tone(t, 'sine', 90, 55, 0.6 * pk, 0.09, o);
-        noise(t, 0.25, 'bandpass', 700, 3, 0.5 * pk, 0.2, o, 0.01, 260);
-      } else {
-        tone(t, 'sine', vary(115), 68, 0.65 * pk, surface === 'wet' ? 0.08 : 0.06, o);
-        noise(t, 0.06, 'lowpass', 500, 0.7, 0.3 * pk, 0.04, o);
-        if (surface === 'wet') noise(t + 0.005, 0.2, 'bandpass', vary(2600), 1.3, 0.35 * pk, 0.16, o, 0.004);
-      }
-    },
-    wood(isBar = false, p = 0.7, pan = 0) {
-      const t = now(), o = panner(pan); o.connect(sfxBus);
-      const k = isBar ? 0.85 : 1, len = isBar ? 1.5 : 1;
-      [[420, 0.12, 0.7], [1130, 0.06, 0.4], [2210, 0.03, 0.25], [3100, 0.02, 0.12]].forEach(([f, dec, a]) =>
-        tone(t, 'sine', vary(f * k, 0.02), null, a * (0.3 + p), dec * len, o));
-      noise(t, 0.04, 'bandpass', 2500, 1, 0.35 * (0.3 + p), 0.01, o);
-      SFX.bounce('dry', 0.3, pan * 0.8);
-    },
-    behind(pan = 0) { // no nets: the ball thuds into the standing crowd behind the line
-      const t = now(), o = panner(pan); o.connect(sfxBus);
-      tone(t + 0.25, 'sine', 130, 60, 0.35, 0.12, o);
-      noise(t + 0.25, 0.2, 'lowpass', 900, 0.7, 0.25, 0.15, o);
-    },
-    charge(p = 0.6, down = false, pan = 0) {
-      const t = now(), o = panner(pan); o.connect(sfxBus);
-      noise(t, 0.2, 'lowpass', 320, 0.8, 0.8 * (0.3 + p), 0.15, o);
-      tone(t, 'sine', 80, 50, 0.6 * (0.3 + p), 0.14, o);
-      if (down) {
-        const t2 = t + 0.25;
-        noise(t2, 0.25, 'lowpass', 260, 0.8, 0.7, 0.18, o, 0.004);
-        noise(t2 + 0.02, 0.2, 'bandpass', 3200, 0.8, 0.18, 0.15, o, 0.01);
-      }
-    },
-    whistle(blasts = [0.3], pan = -0.6) {
-      let t = now() + 0.02; const o = panner(pan); o.connect(sfxBus);
-      blasts.forEach(len => {
-        const osc = ctx.createOscillator(); osc.type = 'sine'; osc.frequency.value = vary(2900, 0.02);
-        const lfo = ctx.createOscillator(); lfo.frequency.value = 28 + Math.random() * 6;
-        const lg = ctx.createGain(); lg.gain.value = 160; lfo.connect(lg); lg.connect(osc.frequency);
-        const am = ctx.createGain(); am.gain.value = 0.25; const amg = ctx.createGain(); amg.gain.value = 0.75;
-        lfo.connect(am); am.connect(amg.gain);
-        const g = ctx.createGain();
-        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.22, t + 0.02);
-        g.gain.setValueAtTime(0.22, t + len - 0.05); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
-        osc.connect(amg); amg.connect(g); g.connect(o);
-        noise(t, len, 'bandpass', 3000, 2, 0.05, len, o, 0.02);
-        osc.start(t); lfo.start(t); osc.stop(t + len + 0.05); lfo.stop(t + len + 0.05);
-        t += len + 0.22;
-      });
-    },
-    train() { const t = now(), o = panner(0.7); o.connect(ambBus);
-      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1400; lp.connect(o);
-      [[523, 0], [660, 0.03]].forEach(([f]) => { const x = ctx.createOscillator(); x.type = 'triangle'; x.frequency.value = f;
-        const g = ctx.createGain(); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.05, t + 0.4);
-        g.gain.setValueAtTime(0.05, t + 1.4); g.gain.exponentialRampToValueAtTime(0.0001, t + 2.4);
-        x.connect(g); g.connect(lp); x.start(t); x.stop(t + 2.5); }); },
-    hooter() { const t = now(), o = panner(-0.7); o.connect(ambBus);
-      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 700; lp.connect(o);
-      const x = ctx.createOscillator(); x.type = 'sawtooth'; x.frequency.setValueAtTime(170, t);
-      x.frequency.linearRampToValueAtTime(182, t + 0.6);
-      const g = ctx.createGain(); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.07, t + 0.5);
-      g.gain.setValueAtTime(0.07, t + 2.2); g.gain.exponentialRampToValueAtTime(0.0001, t + 3.2);
-      x.connect(g); g.connect(lp); x.start(t); x.stop(t + 3.3); }
-  };
-
-  // ---------- applause buffer (individual claps summed, loopable) ----------
-  function makeApplause() {
-    const sr = ctx.sampleRate, len = sr * 3, b = ctx.createBuffer(2, len, sr);
-    for (let ch = 0; ch < 2; ch++) {
-      const d = b.getChannelData(ch);
-      for (let c = 0; c < 900; c++) {
-        const start = Math.floor(Math.random() * len), dec = 0.004 + Math.random() * 0.006, amp = 0.2 + Math.random() * 0.5;
-        let lp = 0;
-        for (let i = 0; i < sr * 0.04; i++) {
-          const k = (start + i) % len; const n = Math.random() * 2 - 1; lp += 0.5 * (n - lp);
-          d[k] += (n - lp) * amp * Math.exp(-i / sr / dec);
-        }
-      }
-      let m = 0; for (let i = 0; i < len; i++) m = Math.max(m, Math.abs(d[i]));
-      for (let i = 0; i < len; i++) d[i] /= m;
-    }
-    return b;
-  }
-
-  // ---------- crowd: zones of babbling male voices + mass bed + applause ----------
-  const VOWELS = { a: [730, 1090], e: [530, 1840], o: [570, 840], u: [300, 870], i: [390, 1990], er: [490, 1350] };
-  const state = { att: 4000, moodH: 0.1, moodA: 0, antic: 0, cam: 0, rain: 0, wind: 0.2 };
-  const bursts = { H: 0, A: 0 }; // one-shot excitement added on top of mood (roar/groan), decays
-  const burstKind = { H: 0, A: 0 }; // +1 cheer, -1 groan
-  let zones = null, rainG, windG, windF, crowdTimer;
-
-  function makeZone(side) {
-    const out = ctx.createGain(); const pan = panner(side === 'H' ? -0.7 : 0.7);
-    const bright = ctx.createBiquadFilter(); bright.type = 'lowpass'; bright.frequency.value = 2600;
-    out.connect(bright); bright.connect(pan); pan.connect(crowdBus);
-    const voices = [];
-    for (let i = 0; i < 9; i++) {
-      const o = ctx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = 95 + Math.random() * 70;
-      const f1 = ctx.createBiquadFilter(); f1.type = 'bandpass'; f1.Q.value = 6;
-      const f2 = ctx.createBiquadFilter(); f2.type = 'bandpass'; f2.Q.value = 8;
-      const g1 = ctx.createGain(); g1.gain.value = 1; const g2 = ctx.createGain(); g2.gain.value = 0.5;
-      const g = ctx.createGain(); g.gain.value = 0;
-      o.connect(f1); o.connect(f2); f1.connect(g1); f2.connect(g2); g1.connect(g); g2.connect(g);
-      const vp = panner((Math.random() * 2 - 1) * 0.35); g.connect(vp); vp.connect(out);
-      o.start(); voices.push({ o, f1, f2, g, base: o.frequency.value });
-    }
-    const mass = ctx.createBufferSource(); mass.buffer = noiseBuf; mass.loop = true;
-    const mf = ctx.createBiquadFilter(); mf.type = 'bandpass'; mf.frequency.value = 650; mf.Q.value = 0.8;
-    const mf2 = ctx.createBiquadFilter(); mf2.type = 'peaking'; mf2.frequency.value = 1100; mf2.gain.value = 6;
-    const mg = ctx.createGain(); mg.gain.value = 0;
-    mass.connect(mf); mf.connect(mf2); mf2.connect(mg); mg.connect(out); mass.start();
-    const clap = ctx.createBufferSource(); clap.buffer = clapBuf; clap.loop = true;
-    const ch = ctx.createBiquadFilter(); ch.type = 'highpass'; ch.frequency.value = 700;
-    const cg = ctx.createGain(); cg.gain.value = 0; clap.connect(ch); ch.connect(cg); cg.connect(out); clap.start();
-    return { side, out, pan, bright, voices, mg, mf, cg, level: 0 };
-  }
-
-  function startCrowd() {
-    audio();
-    if (zones) return;
-    zones = { H: makeZone('H'), A: makeZone('A') };
-    const r = ctx.createBufferSource(); r.buffer = noiseBuf; r.loop = true;
-    const rf = ctx.createBiquadFilter(); rf.type = 'highpass'; rf.frequency.value = 2500;
-    rainG = ctx.createGain(); rainG.gain.value = 0; r.connect(rf); rf.connect(rainG); rainG.connect(ambBus); r.start();
-    const w = ctx.createBufferSource(); w.buffer = noiseBuf; w.loop = true; w.playbackRate.value = 0.5;
-    windF = ctx.createBiquadFilter(); windF.type = 'lowpass'; windF.frequency.value = 400; windF.Q.value = 3;
-    windG = ctx.createGain(); windG.gain.value = 0; w.connect(windF); windF.connect(windG); windG.connect(ambBus); w.start();
-    crowdBus.gain.setValueAtTime(0.0001, now()); crowdBus.gain.exponentialRampToValueAtTime(1, now() + 1.5);
-    crowdTimer = setInterval(tickCrowd, 90);
-    document.getElementById('crowdToggle').textContent = 'Stop crowd';
-  }
-  function stopCrowd() {
-    if (!zones) return;
-    clearInterval(crowdTimer);
-    const t = now(); crowdBus.gain.setTargetAtTime(0.0001, t, 0.3); ambBus.gain.setTargetAtTime(0.0001, t, 0.3);
-    const z = zones; zones = null;
-    setTimeout(() => { [z.H, z.A].forEach(q => q.out.disconnect()); rainG.disconnect(); windG.disconnect(); ambBus.gain.value = 1; }, 1500);
-    document.getElementById('crowdToggle').textContent = 'Start crowd';
-  }
-
-  function tickCrowd() {
-    const t = now();
-    const loud = Math.sqrt(state.att / 10000);           // sqrt: 10k is louder, not 3x louder
-    const camL = 1 - Math.max(0, state.cam) * 0.6, camR = 1 + Math.min(0, state.cam) * 0.6;
-    ['H', 'A'].forEach(k => {
-      const z = zones[k];
-      bursts[k] *= 0.955;                                 // one-shot reactions settle (~2 s)
-      const mood = Math.max(-1, Math.min(1, (k === 'H' ? state.moodH : state.moodA) + bursts[k] * burstKind[k]));
-      const exc = Math.min(1, Math.abs(mood) * 0.8 + state.antic * 0.6 + bursts[k] * 0.8);
-      const cheer = mood > 0.35, jeer = mood < -0.4 || (burstKind[k] < 0 && bursts[k] > 0.25);
-      const near = k === 'H' ? camL : camR;
-      const level = loud * (0.35 + 0.65 * exc) * near * (1 - state.rain * 0.25);
-      z.level = level;
-      z.pan.pan.setTargetAtTime((k === 'H' ? -0.7 : 0.7) - state.cam * 0.5, t, 0.2);
-      z.bright.frequency.setTargetAtTime(1800 + 2200 * near * (0.5 + exc * 0.5) * (1 - state.rain * 0.3), t, 0.2);
-      z.mg.gain.setTargetAtTime(0.12 * loud * near * (0.6 + exc), t, 0.25);
-      z.mf.frequency.setTargetAtTime(550 + 500 * exc, t, 0.3);
-      const clapAmt = cheer ? Math.max(0, mood - 0.3) * 1.2 + bursts[k] * (burstKind[k] > 0 ? 0.8 : 0) : 0;
-      z.cg.gain.setTargetAtTime(0.35 * loud * near * Math.min(1, clapAmt), t, 0.3);
-      z.voices.forEach(v => {
-        const active = Math.random() < 0.25 + 0.7 * exc;
-        if (!active && Math.random() < 0.5) { v.g.gain.setTargetAtTime(0, t, 0.05); return; }
-        let vw;
-        if (cheer) vw = Math.random() < 0.7 ? VOWELS.a : VOWELS.e;
-        else if (jeer) vw = Math.random() < 0.7 ? VOWELS.u : VOWELS.o;
-        else vw = Object.values(VOWELS)[Math.floor(Math.random() * 6)];
-        const shift = 1 + exc * 0.15;
-        v.f1.frequency.setTargetAtTime(vw[0] * shift * vary(1, 0.08), t, 0.025);
-        v.f2.frequency.setTargetAtTime(vw[1] * shift * vary(1, 0.08), t, 0.025);
-        const pitch = v.base * (jeer ? 0.92 : 1 + exc * 0.55) * vary(1, 0.04);
-        v.o.frequency.setTargetAtTime(pitch, t, cheer || jeer ? 0.15 : 0.04);
-        const g = (0.012 + 0.03 * exc) * loud * near * (cheer || jeer ? 1.3 : 1) * (0.4 + Math.random() * 0.6);
-        v.g.gain.setTargetAtTime(g, t, cheer || jeer ? 0.08 : 0.02);
-      });
-    });
-    rainG.gain.setTargetAtTime(0.18 * state.rain, t, 0.4);
-    const gust = 0.5 + 0.5 * Math.sin(t * 0.7) * Math.sin(t * 0.23 + 1);
-    windG.gain.setTargetAtTime(0.25 * state.wind * (0.4 + 0.6 * gust), t, 0.3);
-    windF.frequency.setTargetAtTime(250 + 500 * gust * state.wind, t, 0.3);
-    document.getElementById('mH').style.width = Math.min(100, zones.H.level * 110) + '%';
-    document.getElementById('mA').style.width = Math.min(100, zones.A.level * 110) + '%';
-  }
-
-  function react(kind) {
-    startCrowd();
-    if (kind === 'roarHome') { bursts.H = 1; burstKind.H = 1; bursts.A = 0.6; burstKind.A = -1; }
-    if (kind === 'roarAway') { bursts.A = 1; burstKind.A = 1; bursts.H = 0.6; burstKind.H = -1; }
-    if (kind === 'ooh') { ['H', 'A'].forEach(k => { bursts[k] = 0.55; burstKind[k] = 1; }); }
-    if (kind === 'groan') { ['H', 'A'].forEach(k => { bursts[k] = 0.5; burstKind[k] = -1; }); }
-  }
-
-  // ---------- controls ----------
-  const val = id => parseFloat(document.getElementById(id).value);
-  const fmt = { power: v => Math.round(v * 30) + ' m/s', wet: v => Math.round(v * 100) + '%', att: v => Math.round(v).toLocaleString(),
-    moodH: v => v.toFixed(2), moodA: v => v.toFixed(2), antic: v => v.toFixed(2), cam: v => v.toFixed(2),
-    rain: v => Math.round(v * 100) + '%', wind: v => Math.round(v * 100) + '%' };
-  Object.keys(fmt).forEach(id => {
-    const el = document.getElementById(id), o = document.getElementById(id + 'O');
-    const upd = () => { o.textContent = fmt[id](val(id)); if (id in state) state[id] = val(id); };
-    el.addEventListener('input', upd); upd();
-  });
-  document.querySelectorAll('[data-sfx]').forEach(b => b.addEventListener('click', () => {
-    audio(); const p = val('power'), w = val('wet');
-    ({
-      kick: () => SFX.kick(p, w), toe: () => SFX.toe(p, w, 0), header: () => SFX.header(p, w), lace: () => SFX.header(p, w, 0, true),
-      bounceDry: () => SFX.bounce('dry', p), bounceWet: () => SFX.bounce('wet', p), bounceMud: () => SFX.bounce('mud', p),
-      post: () => SFX.wood(false, p), bar: () => SFX.wood(true, p), behind: () => SFX.behind(0.6),
-      charge: () => SFX.charge(p, false), chargeDown: () => SFX.charge(p, true),
-      whistle1: () => SFX.whistle([0.35]), whistle2: () => SFX.whistle([1.1]), whistle3: () => SFX.whistle([0.9, 0.9, 1.3]),
-      train: () => SFX.train(), hooter: () => SFX.hooter()
-    })[b.dataset.sfx]();
-  }));
-  document.querySelectorAll('[data-crowd]').forEach(b => b.addEventListener('click', () => react(b.dataset.crowd)));
-  document.getElementById('crowdToggle').addEventListener('click', () => zones ? stopCrowd() : startCrowd());
-
-  // ---------- scripted passage ----------
-  let timers = [];
-  const ballEl = document.getElementById('ball'), tick = document.getElementById('ticker');
-  function say(s) { const d = document.createElement('div'); d.textContent = s; tick.prepend(d); }
-  function ballAt(x) { ballEl.style.left = (50 + x * 48) + '%'; } // x: -1 home goal (left) .. +1 away goal (right)
-  function at(sec, fn) { timers.push(setTimeout(fn, sec * 1000)); }
-  function anticipate(x, attackingHome) {
-    // the attacking side's supporters swell as the ball nears the goal they attack; the defenders' end tenses
-    const d = attackingHome ? Math.max(0, x) : Math.max(0, -x);
-    document.getElementById('antic').value = d; state.antic = d; document.getElementById('anticO').textContent = d.toFixed(2);
-  }
-  function setMood(h, a) {
-    state.moodH = h; state.moodA = a;
-    document.getElementById('moodH').value = h; document.getElementById('moodA').value = a;
-    document.getElementById('moodHO').textContent = h.toFixed(2); document.getElementById('moodAO').textContent = a.toFixed(2);
-  }
-  function stopScript() { timers.forEach(clearTimeout); timers = []; }
-  document.getElementById('stopScript').addEventListener('click', () => { stopScript(); stopCrowd(); });
-  document.getElementById('playScript').addEventListener('click', () => {
-    stopScript(); tick.innerHTML = ''; startCrowd(); setMood(0.05, 0); anticipate(0, true); ballAt(0);
-    // Home attacks right (+x). Each step: [time, ball x, sound, text]
-    const pan = x => x * 0.8;
-    const steps = [
-      [1.0, 0, () => SFX.whistle([0.4]), "Kick-off: the referee's whistle from the touchline."],
-      [1.6, 0.05, () => SFX.kick(0.35, 0.1, pan(0.05)), 'Short pass from the centre.'],
-      [3.0, 0.22, () => SFX.kick(0.45, 0.1, pan(0.22)), 'Dribble and pass to the right wing.'],
-      [3.7, 0.3, () => SFX.bounce('dry', 0.5, pan(0.3)), ''],
-      [4.1, 0.34, () => SFX.bounce('dry', 0.25, pan(0.34)), ''],
-      [5.2, 0.4, () => SFX.charge(0.7, false, pan(0.4)), 'A fair shoulder charge on the winger, who keeps his feet.'],
-      [6.4, 0.5, () => SFX.kick(0.5, 0.1, pan(0.5)), 'Cross-field ball inside.'],
-      [7.6, 0.66, () => SFX.header(0.6, 0.1, pan(0.66)), 'Headed on.'],
-      [8.4, 0.72, () => SFX.bounce('dry', 0.55, pan(0.72)), ''],
-      [9.4, 0.8, () => SFX.kick(1.0, 0.1, pan(0.8)), 'SHOT!'],
-      [9.65, 0.97, () => { SFX.wood(false, 0.9, pan(0.97)); react('ooh'); }, 'Off the wooden post. "Ooh!" all round the ground.'],
-      [10.6, 0.85, () => { SFX.bounce('dry', 0.4, pan(0.85)); }, ''],
-      [11.4, 0.6, () => { SFX.kick(0.85, 0.1, pan(0.6)); setMood(0.15, 0.05); react('groan'); }, 'Cleared upfield by the back. The home end groans.'],
-      [13.2, 0.2, () => SFX.bounce('dry', 0.6, pan(0.2)), ''],
-      [14.8, -0.1, () => SFX.kick(0.5, 0.1, pan(-0.1)), 'The visitors push forward.'],
-      [16.5, -0.35, () => SFX.charge(0.85, true, pan(-0.35)), 'Heavy charge from behind: their man goes down.'],
-      [17.0, -0.35, () => setMood(-0.55, 0.3), 'The away end jeers; the umpire raises his flag.'],
-      [18.4, -0.35, () => SFX.whistle([0.5]), 'Appeal upheld: the referee whistles.'],
-      [19.4, -0.35, () => setMood(0.1, 0.05), ''],
-      [20.2, -0.2, () => SFX.kick(0.6, 0.1, pan(-0.2)), 'Free kick taken.'],
-      [22.0, 0.1, () => SFX.kick(0.4, 0.1, pan(0.1)), 'Won back by the home half-back.'],
-      [23.4, 0.35, () => SFX.kick(0.45, 0.1, pan(0.35)), 'Combination play down the left.'],
-      [24.6, 0.55, () => SFX.kick(0.4, 0.1, pan(0.55)), ''],
-      [25.6, 0.7, () => SFX.toe(0.5, 0.1, pan(0.7)), 'A quick toe-poke past the back.'],
-      [26.6, 0.84, () => SFX.kick(1.0, 0.1, pan(0.84)), 'SHOT!'],
-      [26.95, 1.0, () => { SFX.behind(pan(1)); react('roarHome'); setMood(0.7, -0.4); }, 'GOAL! Between the posts, under the bar, and into the crowd behind.'],
-      [31.0, 1.0, () => setMood(0.45, -0.25), 'Applause goes on as the men walk back.'],
-      [34.0, 0, () => { SFX.whistle([0.4]); setMood(0.25, -0.1); }, 'Restart from the centre.'],
-      [36.0, 0.05, () => SFX.kick(0.35, 0.1, pan(0.05)), ''],
-      [39.0, 0, () => { SFX.train(); }, 'A train whistles past the far end of the ground.'],
-      [44.0, 0, () => stopCrowd(), '(end)']
-    ];
-    steps.forEach(([sec, x, fn, text]) => at(sec, () => {
-      ballAt(x); anticipate(x, x >= -0.05 ? sec < 14 || sec > 21 : false);
-      if (x < -0.05) anticipate(-x, true); // visitors attacking: their end's anticipation stands in for both in this 2-zone demo
-      fn(); if (text) say(text);
-    }));
-  });
-
   // ---------- picks ----------
   function readPicks() {
     const lines = [];
