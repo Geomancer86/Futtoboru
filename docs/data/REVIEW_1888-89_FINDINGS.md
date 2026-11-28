@@ -261,3 +261,22 @@ George's, Notts Rangers, Long Eaton). Fill them in this order: (1) players sourc
 Tony Onslow, *The Forgotten Rivals* (Bootle); Marco Crisp, *Crewe Alexandra Match by Match*; the Football
 Alliance/Combination match-by-match book cited on the Long Eaton Rangers article; Sheffield and Birmingham
 newspaper reports of the FA Cup ties (British Newspaper Archive).
+
+## Applied (D-02, 2026-11-28)
+Leftovers after H-04 (positions) and H-01b. Validator: before 0 errors / 10 warnings, after 0 errors / 10 warnings (no
+change: only squad positions and notes moved).
+
+- **League positions (4 of 4 sourced)**, `squads.json`, source code in brackets; the reasoning is in each person's
+  `notes`/`sources`: `bob-thomas-1867` (Villa) full-back, the Aston Villa club history
+  (https://avdb.co.uk/player/bob-thomas, 1 app 2 Mar 1889; single site) [`wp-player`, closest code];
+  `james-duerden-1866` (Blackburn) left-wing, his Wikipedia article: selected outside-left at Accrington 19 Jan 1889
+  [`wp-player`]; `thomas-midgley-1860` (Burnley) inside-left, Wikipedia: inside forward, side not stated, assigned
+  [`wp-player-line`]; `robert-duckworth-1865` (Burnley) inside-right, Wikipedia infobox inside forward plus the
+  22 Sep 1888 line-up order (Brady, Duckworth, Poland, Gallocher, Yates)
+  (https://wolvescompletehistory.co.uk/burnley-h-188889/) [`wp-player`]. The Villa and Burnley sources are not
+  Wikipedia season articles; the `positions` source enum has no club-history code (adding one needs a Java change).
+- **FA Cup rosters**: no replacements. Searches for 1888-89 first-round line-ups (Witton, Linfield, Notts Rangers,
+  Birmingham St George's, Long Eaton, Sunderland Albion, etc.) found results only, no player names; 11v11 and
+  englishfootballleaguetables refuse automated access. The 82 `confidence: placeholder` people and the copied
+  rosters stay as D30 A3 allows; each placeholder person already says so in its `notes`. Still needs offline
+  sources (see "Offline sources for the gaps").

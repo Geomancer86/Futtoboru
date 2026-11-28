@@ -61,6 +61,8 @@ public class MainGameMenuTable extends VisTable {
      */
     VisTable mainButtonContainer = new VisTable(true);
     VisTextButton continueGameButton = new VisTextButton(LanguageModLoader.getValue("continue_game"));
+    /** Q-02: advances day by day until something needs the player; shows Stop while it runs */
+    VisTextButton continueToEventButton = new VisTextButton(LanguageModLoader.getValue("continue_to_event"));
     VisTextButton matchPreviewButton = new VisTextButton(LanguageModLoader.getValue("match_preview"));
     VisTextButton matchResultButton = new VisTextButton(LanguageModLoader.getValue("match_result"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
@@ -89,6 +91,16 @@ public class MainGameMenuTable extends VisTable {
      * The continue button's click listener (attached once, for the lifetime of the table)
      */
     private ContinueClickListener continueButtonListener = null;
+
+    /** Q-02: "Continue to next event" is running (render thread only) */
+    private boolean autoAdvancing = false;
+    /** Q-02: Stop was pressed; the run ends after the day in progress */
+    private boolean autoStopRequested = false;
+    /** Q-02: important unread items and application answers present when the run started */
+    private java.util.Set<Object> autoBaseline = null;
+    private int autoDays = 0;
+    /** Q-02: safety cap, a season is far shorter */
+    private static final int AUTO_MAX_DAYS = 400;
     
     CurrentDateAndTimeWidget dateTimeWidget = null;
     
@@ -144,6 +156,18 @@ public class MainGameMenuTable extends VisTable {
                 () -> isProcessing || continueGameButton.isDisabled(),
                 this::startContinueGame);
         continueGameButton.addListener(continueButtonListener);
+        continueToEventButton.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                if (autoAdvancing) {
+                    autoStopRequested = true;
+                    continueToEventButton.setDisabled(true);
+                    Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: Stop requested");
+                } else if (!isProcessing && !continueToEventButton.isDisabled() && !continueGameButton.isDisabled()) {
+                    startAutoAdvance();
+                }
+            }
+        });
         
         /**
          * Match Preview Button
@@ -340,9 +364,12 @@ public class MainGameMenuTable extends VisTable {
                 continueGameButton.setDisabled(false);
             }
             mainButtonContainer.add(continueGameButton);
-            
+            continueToEventButton.setText(autoAdvancing ? LanguageModLoader.getValue("continue_to_event_stop") : LanguageModLoader.getValue("continue_to_event"));
+            continueToEventButton.setDisabled(autoAdvancing ? autoStopRequested : isProcessing);
+            mainButtonContainer.add(continueToEventButton);
+
             break;
-            
+
         case FuttoboruGameEngine.MATCH_PREVIEW_ACTION:
 
             // Set match preview button
@@ -585,6 +612,14 @@ public class MainGameMenuTable extends VisTable {
      * Shows the progress indicator during processing; isProcessing is set by startContinueGame().
      */
     private void continueGame() {
+        continueGame(null);
+    }
+
+    /**
+     * @param afterDay runs on the render thread after the day and the date widget are done; returns true when it
+     *                 took over (the next day started), false to finish normally
+     */
+    private void continueGame(java.util.function.BooleanSupplier afterDay) {
 
         // Show BusyBar (animates automatically when visible)
         processingBusyBar.setVisible(true);
@@ -610,16 +645,21 @@ public class MainGameMenuTable extends VisTable {
                         public void run() {
                             // Update the dynamic date widget
                             dateTimeWidget.updateDynamicComponents();
-                            
-                            // Reset state
-                            resetProcessingState("Processing complete");
-                            
+
                             // Handle screen transitions
                             com.rndmodgames.futtoboru.menu.ScreenNavigation navigation =
                                     ((Futtoboru) game).getSession().navigation();
                             if (navigation.current() == GameScreenId.MATCH_RESULT) {
                                 mainMenuManager.setActiveMainScreen(navigation.beforeMatch());
                             }
+
+                            // Q-02: the next day of a "Continue to next event" run
+                            if (afterDay != null && afterDay.getAsBoolean()) {
+                                return;
+                            }
+
+                            // Reset state
+                            resetProcessingState("Processing complete");
                         }
                     });
                     
@@ -629,6 +669,43 @@ public class MainGameMenuTable extends VisTable {
                 }
             }
         }, 0.05f);
+    }
+
+    /** Q-02: starts a "Continue to next event" run: the same one-day Continue path, repeated until something needs the player. */
+    private void startAutoAdvance() {
+        autoAdvancing = true;
+        autoStopRequested = false;
+        autoDays = 0;
+        autoBaseline = ((Futtoboru) game).getGameEngine().attentionSnapshot();
+        isProcessing = true;
+        continueGameButton.setDisabled(true);
+        Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: started");
+        setMainContainerButton();
+        startFailsafeTimer();
+        continueGame(this::nextAutoDay);
+    }
+
+    /** Q-02: after each day of a run; true when another day was started. */
+    private boolean nextAutoDay() {
+        autoDays++;
+        String stop;
+        if (autoStopRequested) {
+            stop = "stopped by the player";
+        } else if (autoDays >= AUTO_MAX_DAYS) {
+            stop = "day cap";
+        } else {
+            stop = ((Futtoboru) game).getGameEngine().autoAdvanceStopReason(autoBaseline);
+        }
+        if (stop != null) {
+            Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: stopped after " + autoDays + " days (" + stop + ")");
+            autoAdvancing = false;
+            autoStopRequested = false;
+            autoBaseline = null;
+            return false;
+        }
+        startFailsafeTimer(); // each day gets the full fail-safe window
+        continueGame(this::nextAutoDay);
+        return true;
     }
 
     /**
@@ -662,6 +739,8 @@ public class MainGameMenuTable extends VisTable {
         Log.info(Log.UI_MENU, "MainGameMenuTable", "Resetting processing state. Reason: " + reason);
 
         isProcessing = false;
+        autoAdvancing = false;
+        autoStopRequested = false;
 
         if (failsafeTask != null) {
             failsafeTask.cancel();

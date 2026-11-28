@@ -34,6 +34,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
+import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewerClock;
 import com.rndmodgames.futtoboru.system.Log;
@@ -79,8 +80,14 @@ public final class MatchWatchView {
     private final VisTextButton pauseButton;
     private final VisTextButton skipButton;
     private final VisTextButton resultButton;
+    private final VisTextButton replayButton;
     private final java.util.ArrayDeque<MatchEvent> printed = new java.util.ArrayDeque<>();
 
+    /** The last ~20 s up to a goal, copied from the viewer's ring when the replay starts (E-21j). */
+    private final ReplayBuffer clip = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
+    /** Tick from which the automatic replay of the last goal starts (the goal plus 2 s), or -1. */
+    private long autoReplayTick = -1;
+    private boolean hasClip;
     private int eventsRead;
     private boolean skipping;
     private boolean done;
@@ -88,6 +95,9 @@ public final class MatchWatchView {
     private double mood;
     private int viewWidth = -1;
     private int viewHeight = -1;
+    /** the window size the stage was last laid out for (U-21) */
+    private int laidOutWidth = -1;
+    private int laidOutHeight = -1;
 
     public MatchWatchView(Futtoboru game, FuttoboruGameEngine.WatchSession session, Runnable onDone) {
         this.session = session;
@@ -115,6 +125,8 @@ public final class MatchWatchView {
         pauseButton = new VisTextButton(LanguageModLoader.getValue("watch_pause"), UiTheme.style("button.toggle"));
         skipButton = new VisTextButton(LanguageModLoader.getValue("watch_skip"));
         resultButton = new VisTextButton(LanguageModLoader.getValue("watch_continue"));
+        replayButton = new VisTextButton(LanguageModLoader.getValue("watch_replay"));
+        replayButton.setDisabled(true);
         scroll = new VisScrollPane(lines);
         stage.addActor(buildLayout());
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
@@ -202,6 +214,13 @@ public final class MatchWatchView {
                 skip();
             }
         });
+        replayButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                toggleReplay();
+            }
+        });
+        controls.add(replayButton).colspan(4).growX().row();
         controls.add(skipButton).colspan(4).growX().row();
         resultButton.setVisible(false);
         resultButton.addListener(new ChangeListener() {
@@ -242,9 +261,43 @@ public final class MatchWatchView {
             return;
         }
         skipping = true;
+        stopReplay();
         viewer.setPaused(false);
         skipButton.setDisabled(true);
         pauseButton.setDisabled(true);
+    }
+
+    /** Shows the clip of the last goal (the button, key R); while it plays, ends it. */
+    public void toggleReplay() {
+        autoReplayTick = -1;
+        if (viewer.replaying()) {
+            stopReplay();
+        } else if (hasClip && !skipping && !done) {
+            startReplay(false);
+        }
+    }
+
+    public boolean replaying() {
+        return viewer.replaying();
+    }
+
+    private void startReplay(boolean fresh) {
+        if (fresh) {
+            clip.copyFrom(viewer.recorder());
+            hasClip = true;
+        }
+        viewer.startReplay(clip);
+        refreshReplayButton();
+    }
+
+    private void stopReplay() {
+        viewer.stopReplay();
+        refreshReplayButton();
+    }
+
+    private void refreshReplayButton() {
+        replayButton.setDisabled(!hasClip);
+        replayButton.setText(LanguageModLoader.getValue(viewer.replaying() ? "watch_replay_skip" : "watch_replay"));
     }
 
     public boolean skipping() {
@@ -293,7 +346,14 @@ public final class MatchWatchView {
                 case Input.Keys.NUM_4:
                     setSpeed(4);
                     return true;
+                case Input.Keys.R:
+                    toggleReplay();
+                    return true;
                 case Input.Keys.ESCAPE:
+                    if (viewer.replaying()) {
+                        stopReplay();
+                        return true;
+                    }
                     skip();
                     return true;
                 default:
@@ -308,12 +368,27 @@ public final class MatchWatchView {
 
     public void resize(int width, int height) {
         UiScale.updateStageViewport(stage, width, height);
+        laidOutWidth = width;
+        laidOutHeight = height;
         viewWidth = -1; // refit the viewer
+    }
+
+    /**
+     * U-21: true when the window is no longer the size the stage was laid out for (maximized, restored or dragged
+     * without the host passing the resize on); a zero size (minimized) never counts.
+     */
+    static boolean needsRefit(int laidOutWidth, int laidOutHeight, int width, int height) {
+        return width > 0 && height > 0 && (width != laidOutWidth || height != laidOutHeight);
     }
 
     public void render(float delta) {
         if (disposed) {
             return;
+        }
+        int width = Gdx.graphics.getWidth();
+        int height = Gdx.graphics.getHeight();
+        if (needsRefit(laidOutWidth, laidOutHeight, width, height)) {
+            resize(width, height); // the ticker column stays on the right edge, the pitch fills the rest
         }
         UiTheme.clearScreen();
         if (skipping && !live.finished()) {
@@ -327,7 +402,16 @@ public final class MatchWatchView {
                 return;
             }
         } else {
+            if (autoReplayTick >= 0 && !viewer.replaying()
+                    && (live.world().tickCount() >= autoReplayTick || live.finished())) {
+                autoReplayTick = -1;
+                startReplay(true);
+            }
+            boolean was = viewer.replaying();
             drawViewer(Math.min(0.1f, delta));
+            if (was && !viewer.replaying()) {
+                refreshReplayButton();
+            }
         }
         syncTicker();
         stage.getViewport().apply(true);
@@ -367,6 +451,9 @@ public final class MatchWatchView {
             if (e.type() == MatchEventType.GOAL) {
                 lastGoalTick = e.tick();
             }
+            if (e.type() == MatchEventType.GOAL || e.type() == MatchEventType.DISPUTED_GOAL) {
+                autoReplayTick = e.tick() + 2L * 30;
+            }
             if (text.shows(e)) {
                 printed.addFirst(e);
                 added = true;
@@ -390,7 +477,7 @@ public final class MatchWatchView {
         scoreLabel.setText(homeClub.getName() + " " + live.homeGoals() + " - " + live.awayGoals() + " "
                 + awayClub.getName());
         MatchEventLog log = live.events();
-        minuteLabel.setText(live.finished() ? LanguageModLoader.getValue("watch_full_time")
+        minuteLabel.setText(viewer.replaying() ? LanguageModLoader.getValue("watch_replay_tag") : live.finished() ? LanguageModLoader.getValue("watch_full_time")
                 : LanguageModLoader.format("match_goal_minute", log.minuteOf(live.world().tickCount())));
     }
 
