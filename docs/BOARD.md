@@ -7,7 +7,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | U-20 UI rework (front end done; U-20h in-game baseline + per-screen polish running) — other lanes keep off menu/**, screens/**, tables/**, dialogs/**, ui/** until it lands | WORKSTATION | `ws/U-20-menus` | 2026-11-28 |
-| CAL-01 retune ECS to the E-20 bands after E-23 + F-16 (4.21 goals/game, edge of 4.45±0.25) | WORKSTATION | `ws/CAL-01-ecs-goals` | 2026-11-28 |
 | REL-0.6 pre-release long pass on Jenkins (DEV smoke + playthrough, Soak) — PM | WORKSTATION | `—` | 2026-11-28 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
