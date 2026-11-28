@@ -229,6 +229,27 @@ class TrainingTests extends BaseTest {
         assertEquals(20, Training.recoveryDays(game, preston, 20));
     }
 
+    /**
+     * S-02 regression: the match's injury record says the days the man is really out after the trainer's cut (the
+     * slow FullSeasonTests saw a man "play while injured" by the record when the trainer had healed him sooner).
+     */
+    @Test
+    void theMatchRecordKeepsTheDaysOutAfterTheTrainersCut() {
+        setTrainer(game, preston, StaffJudgement.MAX);
+        Player p = preston.getPlayers().get(0);
+        p.setInjury(null);
+        com.rndmodgames.futtoboru.data.Match m = new com.rndmodgames.futtoboru.data.Match();
+        m.setId(987654L);
+        m.setHomeClubId(preston.getId());
+        m.setMatchDateTime(game.getGameDate());
+        com.rndmodgames.futtoboru.data.MatchInjury hurt = new com.rndmodgames.futtoboru.data.MatchInjury(
+                p.getPerson().getId(), com.rndmodgames.futtoboru.data.InjuryKind.values()[0], 30, null, 20);
+        m.getHomeInjuries().add(hurt);
+        com.rndmodgames.futtoboru.engine.injuries.InjuryManager.applyAfterMatch(game, m, null);
+        assertEquals(17, hurt.getDaysOut().intValue(), "the record keeps the trainer's cut");
+        assertEquals(17, (int) p.getInjury().getDaysOut(), "the man is out as long as the record says");
+    }
+
     private double walkOnce(int skill) {
         setTrainer(game, preston, skill);
         LocalDateTime day = game.getGameDate();

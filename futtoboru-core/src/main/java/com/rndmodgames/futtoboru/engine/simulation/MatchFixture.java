@@ -24,10 +24,12 @@ import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
  *                      stream before the result), empty when none
  * @param awayInjuries  away side's
  * @param injuryRules   rules the injuries were rolled with
+ * @param engineSnapshot F-07b: engine inputs of a match already played ({@link EngineSnapshot}), null to build them
+ *                      from the clubs as they are now
  */
 public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
         boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
-        List<MatchInjury> awayInjuries, InjuryRules injuryRules) {
+        List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot) {
 
     public MatchFixture {
         if (matchKey == null || home == null || away == null || weather == null || homeSheet == null
@@ -36,6 +38,14 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
         }
         homeInjuries = homeInjuries == null ? List.of() : homeInjuries;
         awayInjuries = awayInjuries == null ? List.of() : awayInjuries;
+    }
+
+    /** Without a snapshot. */
+    public MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
+            boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
+            List<MatchInjury> awayInjuries, InjuryRules injuryRules) {
+        this(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries, awayInjuries,
+                injuryRules, null);
     }
 
     /** A match nobody is hurt in. */

@@ -11,12 +11,21 @@ import java.util.List;
  * saved form ({@code MatchEventLog.encode()}, null when it has none). Both are stored on the match.
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
-        List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders) {
+        List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+        String engineSnapshot) {
+
+    /** F-07b: without a snapshot of the engine inputs. */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                null);
+    }
 
     /** A match with no manager orders (F-01: {@code orders} is the encoded {@code MatchCommand} list, replayable from the seed). */
     public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
             List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog) {
-        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, null);
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, null,
+                null);
     }
 
     public MatchOutcome {

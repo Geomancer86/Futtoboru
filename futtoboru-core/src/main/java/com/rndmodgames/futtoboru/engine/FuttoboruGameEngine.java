@@ -322,11 +322,23 @@ public class FuttoboruGameEngine {
         private final MatchSimulator simulator;
         private final MatchSimulator.Prepared prepared;
         private final WatchedMatch watched;
+        private final boolean readOnly;
 
         private WatchSession(MatchSimulator simulator, MatchSimulator.Prepared prepared, WatchedMatch watched) {
+            this(simulator, prepared, watched, false);
+        }
+
+        private WatchSession(MatchSimulator simulator, MatchSimulator.Prepared prepared, WatchedMatch watched,
+                boolean readOnly) {
             this.simulator = simulator;
             this.prepared = prepared;
             this.watched = watched;
+            this.readOnly = readOnly;
+        }
+
+        /** F-07: a played match shown again; it is never applied or recorded. */
+        public boolean readOnly() {
+            return readOnly;
         }
 
         public MatchSimulator.Prepared prepared() {
@@ -339,6 +351,9 @@ public class FuttoboruGameEngine {
 
         /** Writes the finished match's outcome on the match, the same step the unwatched result takes. */
         public void apply() {
+            if (readOnly) {
+                return;
+            }
             simulator.apply(prepared, watched.outcome());
         }
     }
@@ -374,8 +389,29 @@ public class FuttoboruGameEngine {
         return new WatchSession(simulator, prepared, watched);
     }
 
+    /** F-07: true when this played match can be rebuilt and watched again (ECS-played, sheets and version saved). */
+    public static boolean canWatchAgain(Match match) {
+        return MatchSimulator.canWatchAgain(match);
+    }
+
+    /**
+     * F-07: the played match rebuilt to be watched again, read-only; null when it cannot be rebuilt or the rebuild no
+     * longer plays to the saved result (an older engine or changed data): then only the saved report can be shown.
+     */
+    public WatchSession startRewatch(Match match) {
+        MatchSimulator simulator = new MatchSimulator(gameInstance);
+        MatchSimulator.Replay replay = simulator.replay(match);
+        if (replay == null || !replay.matchesRecord()) {
+            return null;
+        }
+        return new WatchSession(simulator, replay.prepared(), replay.start(), true);
+    }
+
     /** Records the watched (finished) match through the single result path and refreshes the screens. */
     public void finishWatch(WatchSession session) {
+        if (session.readOnly()) {
+            return; // F-07: a match watched again records nothing
+        }
         session.apply();
         resultRecorder().record(session.prepared().match());
         if (mainMenuManager != null) {
@@ -585,7 +621,9 @@ public class FuttoboruGameEngine {
          */
         Log.info(Log.ENGINE_GAME, "STEP 5: Delivering scheduled messages for new date: " + newDate);
         messageManager.deliverScheduledMessages(newDate);
-        
+        // F-09: Mondays of the season, the newspaper of the week gone (after the day's authority news arrived)
+        messageManager.deliverWeeklyPaper(newDate);
+
         int finalScheduledCount = (gameInstance.getCurrentGame().getScheduledMessages() != null) ? 
             gameInstance.getCurrentGame().getScheduledMessages().size() : 0;
         int finalAllMessagesCount = (gameInstance.getCurrentGame().getAllMessages() != null) ? 

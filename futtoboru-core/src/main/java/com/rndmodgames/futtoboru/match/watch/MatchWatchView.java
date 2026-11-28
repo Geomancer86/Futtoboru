@@ -36,6 +36,7 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
+import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
@@ -72,6 +73,7 @@ public final class MatchWatchView {
     private final Club homeClub;
     private final Club awayClub;
     private final MatchTickerText text;
+    private final java.util.function.IntFunction<String> surnameOf;
 
     private final Stage stage;
     private final SpriteBatch batch;
@@ -83,6 +85,10 @@ public final class MatchWatchView {
     private final VisLabel orderNote = new VisLabel();
     private final java.util.List<VisTextButton> ordersButtons = new java.util.ArrayList<>();
     private final Team managerSide;
+    /** The newspaper "GOAL!" banner over the pitch (a view of the last goal event, never the simulation). */
+    private final VisTable banner = new VisTable();
+    private final VisLabel bannerTitle = new VisLabel(LanguageModLoader.getValue("watch_goal_banner"));
+    private final VisLabel bannerSub = new VisLabel();
     private final VisTable lines = new VisTable();
     private final VisScrollPane scroll;
     private final VisTextButton pauseButton;
@@ -116,6 +122,7 @@ public final class MatchWatchView {
         this.awayClub = session.prepared().awayClub();
         this.managerSide = game.getCurrentGame().getCurrentClub() == awayClub ? Team.AWAY : Team.HOME;
         MatchFixture fixture = session.prepared().fixture();
+        this.surnameOf = ref -> MatchEvents.surname(game.getCurrentGame(), match, ref);
         this.text = new MatchTickerText(homeClub.getName(), awayClub.getName(),
                 ref -> MatchEvents.surname(game.getCurrentGame(), match, ref));
 
@@ -138,6 +145,42 @@ public final class MatchWatchView {
         replayButton.setDisabled(true);
         scroll = new VisScrollPane(lines);
         stage.addActor(buildLayout());
+        buildBanner();
+        frame.setNames(new ActorLabels.Names() {
+            private final String[] surnames = new String[32];
+            private final String[] positions = new String[32];
+            private final boolean[] known = new boolean[32];
+
+            @Override
+            public String surname(int team, int slot) {
+                load(team, slot);
+                return surnames[team * 16 + slot];
+            }
+
+            @Override
+            public String position(int team, int slot) {
+                load(team, slot);
+                return positions[team * 16 + slot];
+            }
+
+            private void load(int team, int slot) {
+                int i = team * 16 + slot;
+                if (known[i]) {
+                    return;
+                }
+                known[i] = true;
+                int ref = MatchEvent.ref(team, slot);
+                surnames[i] = MatchEvents.surname(game.getCurrentGame(), match, ref);
+                var p = MatchEvents.player(game.getCurrentGame(), match, ref);
+                positions[i] = p == null || p.getPosition() == null ? null
+                        : LanguageModLoader.getValue(p.getPosition().labelKey());
+            }
+        });
+        if (session.readOnly()) { // F-07: a match shown again keeps its saved orders; none can be given
+            for (VisTextButton b : ordersButtons) {
+                b.setDisabled(true);
+            }
+        }
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         refreshScore();
         Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
@@ -234,7 +277,7 @@ public final class MatchWatchView {
 
     /** Gives an order to the manager's side now; it is logged on the match and takes effect at the next restart. */
     void order(MatchCommand.Kind kind, int arg) {
-        if (live.finished() || skipping) {
+        if (live.finished() || skipping || session.readOnly()) {
             return;
         }
         live.order(managerSide, kind, arg);
@@ -289,6 +332,39 @@ public final class MatchWatchView {
         });
         controls.add(resultButton).colspan(4).growX();
         return controls;
+    }
+
+    private void buildBanner() {
+        banner.setBackground(tinted("ticker.paper"));
+        banner.pad(UiTheme.space("md"));
+        bannerTitle.setFontScale(UiTheme.fontScale("display") * 1.6f);
+        bannerTitle.setColor(UiTheme.color("ticker.goal"));
+        bannerSub.setColor(UiTheme.color("ticker.ink"));
+        bannerSub.setFontScale(UiTheme.fontScale("subheading"));
+        banner.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+        banner.add(bannerTitle).center().padTop(UiTheme.space("xs")).row();
+        banner.add(bannerSub).center().padBottom(UiTheme.space("xs")).row();
+        banner.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy"));
+        banner.setVisible(false);
+        banner.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        stage.addActor(banner);
+    }
+
+    /** Fades the banner with the goal moment and keeps it centred over the pitch, a little crooked like a handbill. */
+    private void updateBanner() {
+        double alpha = frame.moment().bannerAlpha(frame.viewSeconds());
+        banner.setVisible(alpha > 0);
+        if (alpha <= 0) {
+            return;
+        }
+        banner.getColor().a = (float) alpha;
+        banner.pack();
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        banner.setOrigin(Align.center);
+        banner.setRotation(-3f);
+        banner.setPosition((worldW - UiTheme.size("ticker.w")) / 2f - banner.getWidth() / 2f,
+                worldH * 0.62f - banner.getHeight() / 2f);
     }
 
     private Drawable tinted(String colorToken) {
@@ -472,6 +548,7 @@ public final class MatchWatchView {
             }
         }
         syncTicker();
+        updateBanner();
         stage.getViewport().apply(true);
         stage.act(delta);
         stage.draw();
@@ -489,9 +566,22 @@ public final class MatchWatchView {
             viewer.view().viewCamera().resize(vw, bh);
         }
         Gdx.gl.glViewport(0, 0, vw, bh);
+        updatePointer(vw, bh);
         mood += ((recentGoal() ? 0.9 : 0.0) - mood) * Math.min(1, dt * 1.5);
         frame.setCrowdMood(mood);
         viewer.frame(dt);
+    }
+
+    /** The mouse over the viewer, in art pixels (the hover label); cleared over the ticker column. */
+    private void updatePointer(int vw, int bh) {
+        int mag = frame.viewCamera().magnification();
+        double px = Gdx.input.getX() * (double) Gdx.graphics.getBackBufferWidth() / Math.max(1, Gdx.graphics.getWidth());
+        double py = bh - Gdx.input.getY() * (double) bh / Math.max(1, Gdx.graphics.getHeight());
+        if (px < 0 || px >= vw || py < 0 || py >= bh) {
+            frame.clearPointer();
+        } else {
+            frame.setPointer(px / mag, py / mag);
+        }
     }
 
     private long lastGoalTick = Long.MIN_VALUE;
@@ -506,6 +596,10 @@ public final class MatchWatchView {
         boolean added = false;
         for (; eventsRead < log.size(); eventsRead++) {
             MatchEvent e = log.get(eventsRead);
+            if (frame.moment().onEvent(e, frame.viewSeconds(), frame.shake())) {
+                String who = e.ownGoal() ? null : surnameOf.apply(e.actor());
+                bannerSub.setText(who == null ? e.minute() + "'" : who + "  " + e.minute() + "'");
+            }
             if (e.type() == MatchEventType.GOAL) {
                 lastGoalTick = e.tick();
             }

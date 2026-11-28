@@ -32,10 +32,11 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * @param attendance 0 when unknown
  * @param date null when unknown
  * @param play what the match's stored events add (E-17): weather, shots, saves, incidents; null when it has none
+ * @param motm surname of the man of the match (F-06), null when unrated or unknown
  */
 public record MatchFacts(String matchKey, long seed, String home, String away, int homeGoals, int awayGoals,
         List<Goal> goals, boolean minutesKnown, int matchType, String competition, int round, int roundTies,
-        boolean replay, boolean cupFinal, String ground, int attendance, LocalDate date, Play play) {
+        boolean replay, boolean cupFinal, String ground, int attendance, LocalDate date, Play play, String motm) {
 
     /** One goal: its minute (0 when unknown), its side and its scorer (null when not recorded). */
     public record Goal(int minute, boolean home, String scorer) {
@@ -130,7 +131,17 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
         long seed = game.getSeed() != null ? game.getSeed() : 0L;
         return new MatchFacts(key(match), seed, home, away, hg, ag, Collections.unmodifiableList(goals), known, type,
                 competition, round, roundTies, replay, cupFinal, ground, attendance, date,
-                events != null ? play(events, game, match) : null);
+                events != null ? play(events, game, match) : null, motm(game, match));
+    }
+
+    /** F-06: the surname of the man of the match, null when the match has no ratings or he is unknown. */
+    static String motm(SaveGame game, Match match) {
+        MatchRatings r = MatchRatings.of(match);
+        if (r == null || r.motm() < 0) {
+            return null;
+        }
+        int n = com.rndmodgames.futtoboru.data.TeamShape.SLOTS;
+        return MatchEvents.surname(game, match, MatchEvent.ref(r.motm() / n, r.motm() % n));
     }
 
     /**

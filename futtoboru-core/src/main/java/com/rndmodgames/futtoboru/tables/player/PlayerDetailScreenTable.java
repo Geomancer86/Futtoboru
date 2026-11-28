@@ -184,6 +184,19 @@ public class PlayerDetailScreenTable extends VisTable {
         long age = ChronoUnit.YEARS.between(currentPlayer.getPerson().getBirthDate(), 
             futtoboru.getSession().getGame().getGameDate());
         
+        // F-10: pixel portrait from his id and club kit
+        String portraitClub = null;
+        if (currentPlayer.getPerson().getCurrentClubId() != null && futtoboru.getSession().getGame() != null) {
+            com.rndmodgames.futtoboru.data.Club pc = futtoboru.getSession().getGame().getClubById(
+                currentPlayer.getPerson().getCurrentClubId());
+            portraitClub = pc == null ? null : pc.getDataId();
+        }
+        int portraitScale = (int) UiTheme.size("portrait.detail.scale");
+        infoTable.row();
+        infoTable.add(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(currentPlayer.getPerson().getId(),
+                currentPlayer.getPerson().getDataId(), portraitClub, portraitScale))
+            .colspan(2).left().size(com.rndmodgames.futtoboru.ui.gfx.PortraitArt.W * portraitScale,
+                com.rndmodgames.futtoboru.ui.gfx.PortraitArt.H * portraitScale).padBottom(UiTheme.space("xs"));
         infoTable.row();
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_name"))).left().width(UiTheme.size("col.label"));
         infoTable.add(new VisLabel(currentPlayer.getPerson().getName() + " " + currentPlayer.getPerson().getLastname())).left();
@@ -257,6 +270,14 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.add(new VisLabel(place)).left();
             infoTable.row();
         }
+
+        // F-06: his average match rating this season
+        infoTable.add(new VisLabel(LanguageModLoader.getValue("player_season_rating"))).left().width(UiTheme.size("col.label"));
+        double seasonRating = com.rndmodgames.futtoboru.engine.report.MatchRatings.seasonAverage(sheetClub,
+                currentPlayer.getId(), futtoboru.getSession().getGame().getGameDate().toLocalDate());
+        infoTable.add(new VisLabel(seasonRating > 0 ? GameFormat.decimal(seasonRating, 1)
+                : LanguageModLoader.getValue("player_season_rating_none"))).left();
+        infoTable.row();
 
         // Player Profession (day job for amateur/semi-pro)
         infoTable.add(new VisLabel(LanguageModLoader.getValue("player_profession"))).left().width(UiTheme.size("col.label"));

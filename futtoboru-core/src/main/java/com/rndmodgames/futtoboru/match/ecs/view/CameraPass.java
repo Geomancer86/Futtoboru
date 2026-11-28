@@ -11,9 +11,10 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 
 /**
  * FRAME band, after interpolation: the side-on camera follows the interpolated ball ({@link ViewCamera#follow}, real
- * frame time, so the path is the same at any frame rate) and, when there is a batch, sets its projection to the art
- * pixel view (every later pass draws in art pixels, origin bottom left). The first frame snaps to the ball. Writes
- * only view state.
+ * frame time, so the path is the same at any frame rate) under the {@link CameraDirector} (leads the play, eases a
+ * slight zoom in near goal, snaps back after a restart) and, when there is a batch, sets its projection to the art
+ * pixel view (every later pass draws in art pixels, origin bottom left), shifted by the {@link CameraShake} in whole
+ * pixels. The first frame snaps to the ball. Writes only view state.
  */
 public final class CameraPass extends EntitySystem implements DrawPass {
 
@@ -21,6 +22,7 @@ public final class CameraPass extends EntitySystem implements DrawPass {
     private final InterpolationPass interpolation;
     private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
     private final Matrix4 projection = new Matrix4();
+    private final CameraDirector director = new CameraDirector();
     private ViewTransform ball;
     private boolean placed;
 
@@ -36,16 +38,23 @@ public final class CameraPass extends EntitySystem implements DrawPass {
         if (ball == null) {
             ball = findBall();
         }
+        double viewDt = view.paused() ? 0 : frame.frameSeconds();
         if (ball != null) {
-            if (!placed) {
+            double vx = (ball.currX() - ball.prevX()) / view.tickSeconds();
+            double target = director.update(ball.x, vx, viewDt, camera.halfLength());
+            camera.setLens(director.zoom());
+            if (!placed || director.restarted()) {
                 camera.snapTo(ball.x);
                 placed = true;
             } else {
-                camera.follow(ball.x, frame.frameSeconds());
+                camera.follow(target, frame.frameSeconds());
             }
         }
+        CameraShake shake = view.shake();
+        shake.update(viewDt);
         if (view.draws()) {
-            projection.setToOrtho2D(0, 0, (float) camera.orthoWidth(), (float) camera.orthoHeight());
+            projection.setToOrtho2D(shake.pixelX(), shake.pixelY(), (float) camera.orthoWidth(),
+                    (float) camera.orthoHeight());
             view.batch().setProjectionMatrix(projection);
         }
     }

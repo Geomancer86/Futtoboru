@@ -504,9 +504,13 @@ public class InboxScreenTable extends VisTable {
         
         // Content
         messageDetailTable.add(new VisLabel(LanguageModLoader.getValue("inbox_message"))).row();
-        VisLabel contentLabel = new VisLabel(message.getPlainTextMessage() != null ? message.getPlainTextMessage() : LanguageModLoader.getValue("inbox_no_content"));
-        contentLabel.setWrap(true);
-        messageDetailTable.add(contentLabel).growX().pad(UiTheme.space("xs")).row();
+        if (NewspaperView.isPaper(message)) {
+            messageDetailTable.add(NewspaperView.of(message)).growX().pad(UiTheme.space("xs")).row(); // F-09
+        } else {
+            VisLabel contentLabel = new VisLabel(message.getPlainTextMessage() != null ? message.getPlainTextMessage() : LanguageModLoader.getValue("inbox_no_content"));
+            contentLabel.setWrap(true);
+            messageDetailTable.add(contentLabel).growX().pad(UiTheme.space("xs")).row();
+        }
 
         // R-05: a recruitment letter's men (Add to shortlist / Ignore, an agent's Pay / Ignore)
         if (message.getCategory() == MessageCategory.RECRUITMENT) {

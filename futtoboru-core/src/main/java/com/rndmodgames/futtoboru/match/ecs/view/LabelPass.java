@@ -1,0 +1,157 @@
+package com.rndmodgames.futtoboru.match.ecs.view;
+
+import java.util.Arrays;
+
+import com.badlogic.ashley.core.ComponentMapper;
+import com.badlogic.ashley.core.EntitySystem;
+import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.graphics.g2d.TextureRegion;
+import com.rndmodgames.futtoboru.match.ecs.DrawPass;
+import com.rndmodgames.futtoboru.match.ecs.FrameContext;
+import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
+import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+
+/**
+ * LABELS band, after the actors: the ball carrier's surname as a small pixel label above him, and, for the man under
+ * the pointer ({@link ViewFrame#setPointer}), his name and position. Names come from {@link ViewFrame#names()}; with
+ * none set (headless, the debug viewer) the pass does nothing. Reads interpolated positions and the body's team and
+ * slot, writes nothing in the simulation. {@link #carrierLabel()} and {@link #hoverLabel()} expose the choice.
+ */
+public final class LabelPass extends EntitySystem implements DrawPass {
+
+    private static final double PERSON_HEIGHT_M = 1.75;
+    private static final double HIT_HALF_WIDTH_M = 0.7;
+    private static final int INK = 0x1A1612;
+    private static final int PAPER = 0xF2ECDC;
+    private static final int GAP = 3;
+
+    private final ViewFrame view;
+    private final InterpolationPass interpolation;
+    private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
+    private final ComponentMapper<BodyComponent> bodies = ComponentMapper.getFor(BodyComponent.class);
+    private double[] wx = new double[32];
+    private double[] wy = new double[32];
+    private double[] sx = new double[32];
+    private double[] sy = new double[32];
+    private double[] halfW = new double[32];
+    private double[] high = new double[32];
+    private int[] teams = new int[32];
+    private int[] slots = new int[32];
+    private int count;
+    private String carrierLabel;
+    private String hoverLabel;
+    private int carrier = -1;
+    private int hover = -1;
+
+    public LabelPass(ViewFrame view, InterpolationPass interpolation) {
+        super(SystemPriority.DRAW_LABELS);
+        this.view = view;
+        this.interpolation = interpolation;
+    }
+
+    @Override
+    public void draw(FrameContext frame) {
+        carrierLabel = null;
+        hoverLabel = null;
+        carrier = -1;
+        hover = -1;
+        ActorLabels.Names names = view.names();
+        if (names == null) {
+            return;
+        }
+        collect();
+        ViewTransform ball = ball();
+        if (ball != null) {
+            carrier = ActorLabels.carrier(wx, wy, count, ball.x, ball.y, ball.z);
+        }
+        hover = ActorLabels.hover(sx, sy, halfW, high, count, view.pointerX(), view.pointerY());
+        if (carrier >= 0) {
+            carrierLabel = ActorLabels.text(names, teams[carrier], slots[carrier], false);
+        }
+        if (hover >= 0) {
+            hoverLabel = ActorLabels.text(names, teams[hover], slots[hover], true);
+        }
+        if (!view.draws() || (carrierLabel == null && hoverLabel == null)) {
+            return;
+        }
+        Batch batch = view.batch();
+        TextureRegion white = view.art().white();
+        batch.begin();
+        if (carrierLabel != null && carrier != hover) {
+            label(batch, white, carrier, carrierLabel);
+        }
+        if (hoverLabel != null) {
+            label(batch, white, hover, hoverLabel);
+        }
+        ViewColors.white(batch);
+        batch.end();
+    }
+
+    private void label(Batch batch, TextureRegion white, int i, String text) {
+        double w = PixelFont.width(text);
+        float x = Math.round(sx[i] - w / 2);
+        float y = Math.round(sy[i] + high[i]) + GAP;
+        ViewColors.set(batch, INK, 0.7f);
+        batch.draw(white, x - 2, y - 2, (float) w + 4, PixelFont.GLYPH_H + 4);
+        ViewColors.set(batch, PAPER, 1f);
+        PixelFont.draw(batch, white, text, x, y);
+    }
+
+    private void collect() {
+        ViewCamera cam = view.viewCamera();
+        count = 0;
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            IdentityComponent id = ids.get(t.entity);
+            BodyComponent body = bodies.get(t.entity);
+            if (id == null || body == null || id.role == SpawnRole.OFFICIAL || id.role == SpawnRole.BALL
+                    || id.role == SpawnRole.CROWD_SECTION) {
+                continue;
+            }
+            if (count == wx.length) {
+                int n = count * 2;
+                wx = Arrays.copyOf(wx, n);
+                wy = Arrays.copyOf(wy, n);
+                sx = Arrays.copyOf(sx, n);
+                sy = Arrays.copyOf(sy, n);
+                halfW = Arrays.copyOf(halfW, n);
+                high = Arrays.copyOf(high, n);
+                teams = Arrays.copyOf(teams, n);
+                slots = Arrays.copyOf(slots, n);
+            }
+            double scale = cam.scale(t.y);
+            wx[count] = t.x;
+            wy[count] = t.y;
+            sx[count] = cam.screenX(t.x, t.y);
+            sy[count] = cam.screenY(t.y, 0);
+            halfW[count] = HIT_HALF_WIDTH_M * scale;
+            high[count] = PERSON_HEIGHT_M * scale;
+            teams[count] = body.team.ordinal();
+            slots[count] = body.slot;
+            count++;
+        }
+    }
+
+    private ViewTransform ball() {
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            IdentityComponent id = ids.get(t.entity);
+            if (id != null && id.role == SpawnRole.BALL) {
+                return t;
+            }
+        }
+        return null;
+    }
+
+    /** The carrier's label in the last frame, or null. */
+    public String carrierLabel() {
+        return carrierLabel;
+    }
+
+    /** The label of the man under the pointer in the last frame, or null. */
+    public String hoverLabel() {
+        return hoverLabel;
+    }
+}
