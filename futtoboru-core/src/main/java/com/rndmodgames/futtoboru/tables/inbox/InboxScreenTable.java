@@ -283,7 +283,9 @@ public class InboxScreenTable extends VisTable {
         VisLabel subject = label(titleText, message == selectedMessage ? "selection"
                 : unread ? "text.unread" : "text.read", false);
         subject.setEllipsis(true);
-        messageRow.add(subject).left().growX().minWidth(UiTheme.space("none")); // a Label's min width is its whole text
+        // min AND pref width 0: the row then asks for no more than the list's width (a Label's widths are its whole
+        // text, which pushed the date off the row); growX hands the subject what is left, cut with "..."
+        messageRow.add(subject).left().growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
 
         // Date
         String dateStr = LanguageModLoader.getValue("inbox_no_date");
