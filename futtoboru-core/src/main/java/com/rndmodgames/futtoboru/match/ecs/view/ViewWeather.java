@@ -91,6 +91,12 @@ public final class ViewWeather {
         return (float) Math.min(0.6, a * 0.6);
     }
 
+    /** 0..1 how hard the play falls on a ground point: 1 in the goalmouths and the centre circle, fading outward. */
+    public static double playWeight(double wx, double wy, double halfLength) {
+        return Math.max(Math.exp(-sq((Math.abs(wx) - halfLength) / 12)) * Math.exp(-sq(wy / 8)),
+                Math.exp(-sq(wx / 9)) * Math.exp(-sq(wy / 9)));
+    }
+
     private static double sq(double v) {
         return v * v;
     }
