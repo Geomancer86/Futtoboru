@@ -140,3 +140,5 @@
 - 2026-11-28 · DONE · F-13 · `match/watch/Commentary`: period-reporter ticker lines for every ECS event (3-5 deterministic variants, no back-to-back repeat, mud/frost/rain/wind flavour, umpires' appeal + referee verdict), `watch_cm_*` in 4 bundles (es translated); `MatchTickerText.line` delegates. `CommentaryTest`. Sonnet, ~25 min.
 - 2026-11-28 · CLAIM · F-12b (Sonnet).
 - 2026-11-28 · CLAIM · F-15 (Sonnet).
+- 2026-11-28 · DONE · F-14 · League table (Standings in `LeagueDetailScreenTable`): movement since last matchday, kit swatch, P W D L GF GA GD, goal average (display; sort stays `LeagueStandingsManager` tie-break), Pts, last-5 chips, own club highlighted, row → Club Detail; `LeagueTableData` + 4 tests. Sonnet, ~25 min.
+- 2026-11-28 · DONE · F-12b · live tally runs in `EcsMatchEngine.Live.tick()` (watched and headless), carried by `EcsMatchResult`/`MatchOutcome`, stored as `Match.stats` ("T1:" 22 values); `MatchStats.of` prefers stored → event estimate → goals. Result screen = full-time panel. Goldens/determinism green. Sonnet, ~15 min.
