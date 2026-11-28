@@ -489,17 +489,22 @@ public class ClubDetailScreenTable extends VisTable {
         }
         
 
-        this.add(details).top().left().expandX().fillX();
-        // G-10: the ground picture with the club's History panel under it
+        // F-18: the club's front page on top; below it the existing details (left) and the G-10 History panel (right)
+        VisTable lower = new VisTable(true);
+        lower.add(details).top().left().expandX().fillX();
         VisTable side = new VisTable(true);
-        side.add(game.getGroundArt().panel(club.getStadium(), UiTheme.size("art.ground.panel.w"),
-                UiTheme.size("art.ground.panel.h"))).top().right();
         VisTable historyPanel = ClubHistoryPanel.build(club, game.getSession(), menuManager);
         if (historyPanel != null) {
-            side.row();
             side.add(historyPanel).top().left();
         }
-        this.add(side).top().right().pad(UiTheme.space("sm"));
+        lower.add(side).top().right().pad(UiTheme.space("sm"));
+        VisTable page = new VisTable(true);
+        page.add(ClubFrontPage.build(club, game, menuManager)).top().left().pad(UiTheme.space("sm")).row();
+        page.add(lower).top().left().growX();
+        com.kotcrab.vis.ui.widget.VisScrollPane scroll = new com.kotcrab.vis.ui.widget.VisScrollPane(page);
+        scroll.setFadeScrollBars(false);
+        scroll.setScrollingDisabled(true, false);
+        this.add(scroll).grow();
         Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "=== updateDynamicComponents COMPLETE ===");
         Log.info(Log.UI_CLUB, "[ClubDetailScreenTable] ===== updateDynamicComponents COMPLETE =====");
         
