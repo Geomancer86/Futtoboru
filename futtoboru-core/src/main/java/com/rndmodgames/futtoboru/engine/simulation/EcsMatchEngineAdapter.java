@@ -160,7 +160,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
                 r.events().encode(),
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
-                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style));
+                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats());
     }
 
     /** The engine's input for the fixture with these two sides (also the calibration harness's, E-20). */

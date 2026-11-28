@@ -130,12 +130,15 @@ public final class EcsMatchEngine {
         private double halfTimeMass;
         private final List<MatchCommand> commands = new ArrayList<>();
         private final List<MatchCommand> queued = new ArrayList<>();
+        /** F-12b: ball-control time, corners and free kicks, counted every tick played (watched or not). */
+        private final com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally;
 
         private Live(Setup s, EcsMatchInput input, RandomSource rng) {
             this.s = s;
             this.input = input;
             this.rng = rng;
             this.halfTicks = (long) input.halfMinutes() * 60L * params.tickHz;
+            this.tally = new com.rndmodgames.futtoboru.engine.report.MatchStats.Tally(s.world());
         }
 
         public MatchWorld world() {
@@ -201,6 +204,11 @@ public final class EcsMatchEngine {
             return s.play().awayGoals;
         }
 
+        /** F-12b: the live tally behind the team stats. */
+        public com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally() {
+            return tally;
+        }
+
         /** The events so far (grows while the match is played). */
         public MatchEventLog events() {
             return s.events().log();
@@ -223,6 +231,7 @@ public final class EcsMatchEngine {
             int away = play.awayGoals;
             s.world().tick();
             s.events().afterTick();
+            tally.afterTick();
             done++;
             if (done == halfTicks) {
                 halfTimeMass = s.ball().massKg;
@@ -248,7 +257,8 @@ public final class EcsMatchEngine {
             long actions = s.world().engine().getSystem(ActionSystem.class).totalActions();
             return new EcsMatchResult(input.matchKey(), ENGINE_VERSION, rng.getSeed(), s.world().tickCount(),
                     s.world().stateHash(), halfTimeMass, s.ball().massKg, play.homeGoals, play.awayGoals, actions,
-                    play.offsidesGiven, play.foulsGiven, goals, s.events().log());
+                    play.offsidesGiven, play.foulsGiven, goals, s.events().log(),
+                    com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), tally).encode());
         }
     }
 

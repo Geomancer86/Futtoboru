@@ -16,10 +16,19 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * @param fouls       fouls given on appeal
  * @param goals       each goal with the side and slot of the last touch (E-17a)
  * @param events      every event of the match in tick order (E-17), never null
+ * @param stats       F-12b: the team stats in their saved form ({@code MatchStats.encode()}), null when not kept
  */
 public record EcsMatchResult(String matchKey, String engineVersion, long seed, long ticks, long finalStateHash,
         double halfTimeBallMassKg, double fullTimeBallMassKg, int homeGoals, int awayGoals, long ballActions,
-        int offsides, int fouls, List<Goal> goals, MatchEventLog events) {
+        int offsides, int fouls, List<Goal> goals, MatchEventLog events, String stats) {
+
+    /** Without the stored team stats (F-12b). */
+    public EcsMatchResult(String matchKey, String engineVersion, long seed, long ticks, long finalStateHash,
+            double halfTimeBallMassKg, double fullTimeBallMassKg, int homeGoals, int awayGoals, long ballActions,
+            int offsides, int fouls, List<Goal> goals, MatchEventLog events) {
+        this(matchKey, engineVersion, seed, ticks, finalStateHash, halfTimeBallMassKg, fullTimeBallMassKg, homeGoals,
+                awayGoals, ballActions, offsides, fouls, goals, events, null);
+    }
 
     public EcsMatchResult {
         goals = goals == null ? List.of() : List.copyOf(goals);

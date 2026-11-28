@@ -124,7 +124,7 @@ public final class MatchWatchView {
         this.session = session;
         this.onDone = onDone;
         this.live = session.watched().live();
-        this.tally = new MatchStats.Tally(live.world());
+        this.tally = live.tally();
         this.match = session.prepared().match();
         this.homeClub = session.prepared().homeClub();
         this.awayClub = session.prepared().awayClub();
@@ -199,7 +199,6 @@ public final class MatchWatchView {
     private void step() {
         if (!live.finished()) {
             live.tick();
-            tally.afterTick();
         }
     }
 
@@ -545,7 +544,6 @@ public final class MatchWatchView {
             long start = System.nanoTime();
             while (!live.finished() && (System.nanoTime() - start) / 1e9 < SKIP_BUDGET_SECONDS) {
                 live.tick();
-                tally.afterTick();
             }
             if (live.finished()) {
                 skipping = false;

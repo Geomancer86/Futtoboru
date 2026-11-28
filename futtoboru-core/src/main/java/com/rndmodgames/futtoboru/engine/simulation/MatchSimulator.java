@@ -344,6 +344,8 @@ public class MatchSimulator {
         }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());
+        // F-12b: the team stats counted live (ball control, corners), so the result screen shows what was played
+        match.setStats(outcome.stats());
         // F-06: ratings and the man of the match, from the events (or the result for an instant match)
         com.rndmodgames.futtoboru.engine.report.MatchRatings.apply(match, homeClub, awayClub);
         // F-07: what a "watch again" needs to rebuild the match: the engine version and the manager's orders

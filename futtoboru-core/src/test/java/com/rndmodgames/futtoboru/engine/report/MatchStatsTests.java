@@ -69,6 +69,24 @@ class MatchStatsTests {
     }
 
     @Test
+    void savedFormRoundTripsAndTheStoredStatsWin() {
+        MatchStats live = MatchStats.fromEvents(script(), null);
+        MatchStats back = MatchStats.decode(live.encode());
+        for (Row r : Row.values()) {
+            assertEquals(live.value(r, true), back.value(r, true));
+            assertEquals(live.value(r, false), back.value(r, false));
+        }
+        assertEquals(null, MatchStats.decode("junk"));
+        assertEquals(null, MatchStats.decode("T1:1,2"));
+        com.rndmodgames.futtoboru.data.Match m = new com.rndmodgames.futtoboru.data.Match();
+        m.setHomeGoals(0);
+        m.setAwayGoals(0);
+        assertTrue(MatchStats.of(m).goalsOnly(), "no stats, no events: the instant fallback");
+        m.setStats(live.encode());
+        assertEquals(live.value(Row.SHOTS, true), MatchStats.of(m).value(Row.SHOTS, true));
+    }
+
+    @Test
     void rowsAreEraAware() {
         assertTrue(MatchStats.rows(1888).contains(Row.CORNERS));
         assertFalse(MatchStats.rows(1860).contains(Row.CORNERS));
