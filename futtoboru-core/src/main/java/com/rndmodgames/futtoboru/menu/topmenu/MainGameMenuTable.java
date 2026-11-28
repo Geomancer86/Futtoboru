@@ -364,7 +364,7 @@ public class MainGameMenuTable extends VisTable {
                 continueGameButton.setDisabled(false);
             }
             mainButtonContainer.add(continueGameButton);
-            continueToEventButton.setText(LanguageModLoader.getValue(autoAdvancing ? "continue_to_event_stop" : "continue_to_event"));
+            continueToEventButton.setText(autoAdvancing ? LanguageModLoader.getValue("continue_to_event_stop") : LanguageModLoader.getValue("continue_to_event"));
             continueToEventButton.setDisabled(autoAdvancing ? autoStopRequested : isProcessing);
             mainButtonContainer.add(continueToEventButton);
 
