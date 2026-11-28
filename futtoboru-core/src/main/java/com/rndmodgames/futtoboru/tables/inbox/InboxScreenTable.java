@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 import java.time.format.DateTimeFormatter;
@@ -60,7 +62,7 @@ public class InboxScreenTable extends VisTable {
         
         //
         this.game = parent;
-        this.currentGame = ((Futtoboru)game).getCurrentGame();
+        this.currentGame = ((Futtoboru)game).getSession().getGame();
         
         // Initialize layout components
         filtersTable = new VisTable(true);
@@ -124,7 +126,7 @@ public class InboxScreenTable extends VisTable {
     public void updateDynamicComponents() {
         
         // Refresh currentGame reference to avoid stale references
-        this.currentGame = ((Futtoboru)game).getCurrentGame();
+        this.currentGame = ((Futtoboru)game).getSession().getGame();
         
         // Clear all tables
         this.clear();
@@ -341,7 +343,7 @@ public class InboxScreenTable extends VisTable {
         
         // Check if navigating to draw screen
         if (message.getActionScreen() != null && 
-            message.getActionScreen() == com.rndmodgames.futtoboru.menu.MainMenuManager.LEAGUE_DRAW_SCREEN) {
+            message.getActionScreen() == GameScreenId.LEAGUE_DRAW) {
             
             com.rndmodgames.futtoboru.data.League league = null;
             
@@ -452,6 +454,8 @@ public class InboxScreenTable extends VisTable {
             return LanguageModLoader.getValue("inbox_category_match");
         case JOB:
             return LanguageModLoader.getValue("inbox_category_job");
+        case RECRUITMENT:
+            return LanguageModLoader.getValue("inbox_category_recruitment");
         default:
             return LanguageModLoader.getValue("inbox_category_system");
         }
@@ -503,7 +507,16 @@ public class InboxScreenTable extends VisTable {
         VisLabel contentLabel = new VisLabel(message.getPlainTextMessage() != null ? message.getPlainTextMessage() : LanguageModLoader.getValue("inbox_no_content"));
         contentLabel.setWrap(true);
         messageDetailTable.add(contentLabel).growX().pad(UiTheme.space("xs")).row();
-        
+
+        // R-05: a recruitment letter's men (Add to shortlist / Ignore, an agent's Pay / Ignore)
+        if (message.getCategory() == MessageCategory.RECRUITMENT) {
+            VisTable actions = com.rndmodgames.futtoboru.tables.recruitment.RecruitmentLetterActions.of(currentGame,
+                    message, ((Futtoboru) game).random(), () -> displayMessageDetail(message));
+            if (actions != null) {
+                messageDetailTable.add(actions).left().pad(UiTheme.space("xs")).row();
+            }
+        }
+
         // Action button (if applicable)
         if (message.getActionScreen() != null) {
             messageDetailTable.add().height(UiTheme.space("sm")).row();
@@ -782,6 +795,8 @@ public class InboxScreenTable extends VisTable {
                 return UiTheme.color("category.match");
             case JOB:
                 return UiTheme.color("category.job");
+            case RECRUITMENT:
+                return UiTheme.color("category.recruitment");
             case SYSTEM:
             default:
                 return UiTheme.color("category.system");

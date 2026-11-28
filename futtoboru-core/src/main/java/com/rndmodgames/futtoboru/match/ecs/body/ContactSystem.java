@@ -122,9 +122,18 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         BodyComponent b = body[j];
         double r = a.radius + b.radius;
         double dx0 = b.prevX - a.prevX;
-        double dy0 = b.prevY - a.prevY;
         double dx1 = b.x - a.x;
+        // broad phase: the relative path is a straight segment; both ends clear of r on the same side of an axis
+        // (with a margin for rounding) means it never comes within r
+        double far = r * 1.0001;
+        if (dx0 > far && dx1 > far || dx0 < -far && dx1 < -far) {
+            return;
+        }
+        double dy0 = b.prevY - a.prevY;
         double dy1 = b.y - a.y;
+        if (dy0 > far && dy1 > far || dy0 < -far && dy1 < -far) {
+            return;
+        }
         double ex = dx1 - dx0;
         double ey = dy1 - dy0;
         double rr = r * r;

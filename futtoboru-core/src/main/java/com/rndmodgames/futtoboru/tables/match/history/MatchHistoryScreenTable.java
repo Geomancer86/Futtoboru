@@ -4,8 +4,11 @@ import java.time.format.DateTimeFormatter;
 import java.util.Collections;
 
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.LinkLabel;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
@@ -59,8 +62,8 @@ public class MatchHistoryScreenTable extends VisTable {
     public void updateDynamicComponents() {
         
         // Refresh current club reference from game state
-        if (game != null && game.getCurrentGame() != null) {
-            Club refreshedClub = game.getCurrentGame().getCurrentClub();
+        if (game != null && game.getSession().getGame() != null) {
+            Club refreshedClub = game.getSession().getGame().getCurrentClub();
             if (refreshedClub != null && (currentClub == null || !refreshedClub.getId().equals(currentClub.getId()))) {
                 currentClub = refreshedClub;
             }
@@ -95,7 +98,7 @@ public class MatchHistoryScreenTable extends VisTable {
         this.row().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("sm"));
         VisLabel headerLabel = new VisLabel(LanguageModLoader.getValue("match_history_title"));
         headerLabel.setFontScale(UiTheme.fontScale("title"));
-        this.add(headerLabel).colspan(4).padBottom(UiTheme.space("md"));
+        this.add(headerLabel).colspan(5).padBottom(UiTheme.space("md"));
         
         // Column headers
         this.row().padBottom(UiTheme.space("xs"));
@@ -103,10 +106,11 @@ public class MatchHistoryScreenTable extends VisTable {
         this.add(new VisLabel(LanguageModLoader.getValue("history_home"))).expandX().left();
         this.add(new VisLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.value"));
         this.add(new VisLabel(LanguageModLoader.getValue("history_away"))).expandX().left();
+        this.add(new VisLabel("")).width(UiTheme.size("col.value"));
         
         // Separator
         this.row();
-        this.addSeparator().colspan(4);
+        this.addSeparator().colspan(5);
         
         // Date formatter
         DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language, not the machine's
@@ -115,8 +119,8 @@ public class MatchHistoryScreenTable extends VisTable {
         for (Match match : sortedMatches) {
             
             // Get clubs (use SaveGame, not DatabaseLoader for current game state)
-            Club homeClub = game.getCurrentGame().getClubById(match.getHomeClubId());
-            Club awayClub = game.getCurrentGame().getClubById(match.getAwayClubId());
+            Club homeClub = game.getSession().getGame().getClubById(match.getHomeClubId());
+            Club awayClub = game.getSession().getGame().getClubById(match.getAwayClubId());
             
             if (homeClub == null || awayClub == null) {
                 Log.error(Log.UI_MATCH, "MatchHistoryScreenTable", "Could not find clubs for match");
@@ -136,6 +140,21 @@ public class MatchHistoryScreenTable extends VisTable {
             int awayGoals = match.getAwayGoals() != null ? match.getAwayGoals() : 0;
             this.add(matchLink(homeGoals + " - " + awayGoals, match)).width(UiTheme.size("col.value"));
             this.add(matchLink(awayClub.getName(), match)).expandX().left();
+            // F-07: a match the ECS engine played can be watched again
+            if (com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.canWatchAgain(match)) {
+                VisTextButton again = new VisTextButton(LanguageModLoader.getValue("history_watch_again"));
+                again.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        if (mainMenuManager != null) {
+                            mainMenuManager.watchAgain(match);
+                        }
+                    }
+                });
+                this.add(again).width(UiTheme.size("col.value"));
+            } else {
+                this.add();
+            }
         }
     }
     

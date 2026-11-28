@@ -48,6 +48,8 @@ public final class SystemPriority {
     public static final int DRAW_ACTORS = 1200;
     /** The ball in the air above heads. */
     public static final int DRAW_OVERHEAD = 1250;
+    /** Name labels over the players (F-02). */
+    public static final int DRAW_LABELS = 1260;
     public static final int DRAW_LIGHT = 1300;
     public static final int DRAW_PARTICLES = 1350;
     /** Crowd along the near touchline (in front of the players). */

@@ -80,7 +80,7 @@ runs what the merge brought).
 | fast | `./mvnw -B verify` (default) | every test without a tag (~300 tests, ~15 s of tests) |
 | slow | `-Pslow` | `@Tag("slow")` (and the old `season`): full seasons, save round trips, seeded databases |
 | full | `-Pfull` | fast + slow |
-| smoke | `-Pfull,smoke` | + `DesktopSmokeIT`: the real desktop jar opens, loads the data, shows the main menu, exits 0 (failsafe, after `package`; skipped without a display) |
+| smoke | `-Pfull,smoke` | + `DesktopSmokeIT`: the real desktop jar opens, loads the data, shows the main menu, exits 0; and `PlaythroughIT` (Q-01): `PlaythroughTour` plays the jar by clicking (new game both ways, every menu entry, job applied/accepted, draws, first match watched on the new engine), fails on an exception, a `Log.error` or a stuck screen; log `futtoboru-desktop/target/playthrough.log`; locally `tools/ui/playthrough.sh` (failsafe, after `package`; skipped without a display) |
 
 - `-Dtest=SomeTests` runs that class whatever its tier. `-Pcoverage` adds JaCoCo (T-02; Jenkins only).
 - **Rule:** a test class over 2 s gets `@Tag("slow")` (on the class, or on its slow methods); `python tools/test_tiers.py`
@@ -96,6 +96,10 @@ runs what the merge brought).
 - **`python tools/suite_lock.py run -- <command>`**: one heavy run per machine (lock folder `%TEMP%/futtoboru-locks`,
   `FUTTOBORU_LOCK_DIR`); waits inside, a dead or 20-minute-silent holder loses it; `status`, `release`. Re-entrant: a
   run inside a locked command (`suite_lock.py run -- python tools/test_level.py --run`) does not wait for its parent.
+- **Gameplay autotests (A-01, `autotest/`: `PlayerBot` plays as the human, invariants every day/week, report in `target/autotest/<scenario>.md`):**
+  short `-Dtest=GameplayShortTests` (6 weeks, 3 seeds; two seeds fast tier, determinism/reload run slow);
+  mid `python tools/suite_lock.py run -- ./mvnw -B test -pl futtoboru-core -Dtest=GameplayMidTests` (one season to the 1889-90 rollover, slow; `-Dautotest.seed=`, `-Dautotest.club=`);
+  long `-Psoak` or `-Dtest=GameplayLongTests` (5 seasons x 3 seeds, tag `soak`, Jenkins "Futtoboru Soak" nightly; `-Dautotest.long.seeds=`, `-Dautotest.long.seasons=`).
 - `SeasonMemo` (test code) plays the seeded season once per test JVM and hands copies (save codec) to AutosaveTests
   and SaveGameTests.
 - No `clean` locally (a deleted test resource can survive in `target/` until you clean). One surefire fork: measured

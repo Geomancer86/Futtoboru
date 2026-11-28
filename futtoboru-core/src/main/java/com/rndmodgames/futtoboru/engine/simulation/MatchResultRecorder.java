@@ -144,6 +144,14 @@ public class MatchResultRecorder {
 
         moveToPlayed(match, homeClub);
         moveToPlayed(match, awayClub);
+        // A-01: a later cup round is listed by every entrant until its clubs are known (AuthorityManager
+        // generateCupDraw); once played it leaves every list, not only its two clubs'
+        for (Club other : game.getAllClubs()) {
+            if (other != null && other != homeClub && other != awayClub && other.getScheduledMatches() != null) {
+                other.getScheduledMatches().removeIf(m -> m == match
+                        || (m != null && m.getId() != null && m.getId().equals(match.getId())));
+            }
+        }
 
         if (messageManager != null) {
             Message resultMessage = messageManager.createMatchResultMessage(match, homeClub, awayClub);
@@ -154,6 +162,12 @@ public class MatchResultRecorder {
 
         // G-02: the men hurt in the match get their days out (every club), the player's club its injury letter
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.applyAfterMatch(game, match, messageManager);
+
+        // G-09: the match costs every man on the sheets some condition
+        com.rndmodgames.futtoboru.engine.training.Training.afterMatch(game, match);
+
+        // R-04: the player's club's observers who were there saw the other side
+        com.rndmodgames.futtoboru.engine.recruitment.Perception.afterMatch(game, match);
 
         Log.info(Log.ENGINE_MATCH, "MatchResultRecorder",
             "Recorded " + homeClub.getName() + " " + match.getHomeGoals() + " - " + match.getAwayGoals()

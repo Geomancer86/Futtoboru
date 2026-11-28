@@ -144,6 +144,45 @@ public final class PhysicsParams {
         }
     }
 
+    /** A copy whose top-level fields are those of this one; nested parameter objects are shared (do not mutate). */
+    public PhysicsParams copy() {
+        return shallow(this, new PhysicsParams());
+    }
+
+    private static <T> T shallow(T from, T to) {
+        try {
+            for (java.lang.reflect.Field f : from.getClass().getFields()) {
+                if (!java.lang.reflect.Modifier.isStatic(f.getModifiers())) {
+                    f.set(to, f.get(from));
+                }
+            }
+        } catch (IllegalAccessException e) {
+            throw new IllegalStateException(e);
+        }
+        return to;
+    }
+
+    /**
+     * A copy with the era's Laws and ball (F-05): rules from {@link RulesProfile#fromEra}, ball dry mass (g to kg),
+     * radius, soak, restitution and lace, and the shin pad injury scale. Nested objects changed are copied first.
+     */
+    public PhysicsParams withEra(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era, int seasonStartYear) {
+        PhysicsParams p = copy();
+        p.rules = RulesProfile.fromEra(era, seasonStartYear);
+        p.ballRadiusM = era.getDouble("ball.radiusM");
+        p.ballDryMassKg = era.getDouble("ball.massDryG") / 1000.0;
+        p.ballWaterUptakeMax = era.getDouble("ball.waterUptakeMax");
+        p.ballUptakeTauMin = era.getDouble("ball.uptakeTauMin");
+        p.ballRestitutionRigid = era.getDouble("ball.restitution");
+        p.ballWetRestitutionScale = era.getDouble("ball.wetRestitutionScale");
+        p.action = shallow(action, new ActionParams());
+        p.action.laced = era.getBoolean("ball.laced");
+        p.action.laceStrikeShare = era.getDouble("ball.laceStrikeShare");
+        p.body = shallow(body, new BodyParams());
+        p.body.shinPadInjuryScale = era.getDouble("kit.shinPadInjuryScale");
+        return p.validate();
+    }
+
     /** Seconds per simulation tick. */
     public double tickSeconds() {
         return 1.0 / tickHz;

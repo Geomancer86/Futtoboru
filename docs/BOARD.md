@@ -6,52 +6,28 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| E-20 ECS calibration vs 1888-89 (goals/game, H/D/A, home advantage, injury rate) | WORKSTATION | `ws/E-20-calibration` | 2026-11-28 |
-| E-17 match events: event list (key/extended/full), minute ticker data, period report; injuries weaken ECS players | WORKSTATION | `ws/E-17-events` | 2026-11-28 |
-| G-12 club budget and debt | WORKSTATION | `ws/G-12-budget` | 2026-11-28 |
+| F-07b snapshot each XI's match-day ratings on the Match so "Watch again" reproduces old matches | WORKSTATION | `ws/F-07b-rating-snapshot` | 2026-11-28 |
 | R-02 + R-11a recruitment data (rules, wages, origins under `recruitment/`) + languages/literacy data and person language attributes (saves v3) | BOOK3PRO (parked) | `b3/R-02-recruitment-data` | 2026-11-28 |
-| R-09 staff roles + R-03 candidate pools | BOOK3PRO | `b3/R-03-pools` | 2026-11-28 |
-| G-12a economy: non-League clubs fall into debt | BOOK3PRO | `b3/G-12a-economy` | 2026-11-28 |
-| G-11 follow-up: era via `GameData`, instant-result rules read `EraProfile`, more 1888-1900 events | BOOK3PRO | `b3/G-11-era-events` | 2026-11-28 |
-| G-10 history and fan tiers on screen (club facts, prose en+es, fan-tier meter) | BOOK3PRO | `b3/G-10-history-ui` | 2026-11-28 |
-| G-13 AI-to-AI friendlies and away guarantees | BOOK3PRO | `b3/G-13-ai-friendlies` | 2026-11-28 |
+| G-10 history and fan tiers on screen (club facts, prose en+es, fan-tier meter) | BOOK3PRO (parked) | `b3/G-10-history-ui` | 2026-11-28 |
+| G-13 AI-to-AI friendlies and away guarantees | BOOK3PRO (parked) | `b3/G-13-ai-friendlies` | 2026-11-28 |
+| G-11 follow-up: era via `GameData`, instant-result rules read `EraProfile`, more 1888-1900 events | BOOK3PRO (parked) | `b3/G-11-era-events` | 2026-11-28 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
 | WORKSTATION | Engine (E-10..E-22) | `match/ecs/**` (new ECS engine; BOOK3PRO: E-01 `Position`/`dribbling` data is yours, ask before editing `match/ecs`) |
 
-## Ready to take (2026-11-28, DOC-01)
-**Released:** v0.5.0-alpha (`main` = 7d7727f). **v0.5.0** is tagged when P2-13 (done), J-01 (done), U-12 and P2-14 are merged.
-Model tier per D33: Sonnet for docs/data/research/art tools/merges, Opus for core sim, saves, determinism, hard bugs.
+## Ready to take (2026-11-28, PM refresh after D33 lanes)
+Done since DOC-01 (do not take): E-15, E-16b, E-17a, E-17, E-18, E-19a, E-20, E-20b, E-20c, E-DET, E-21f, E-21g, G-10, G-11, G-12, H-05, H-06, INF-01, INF-02, U-13, Q-01 (WORKSTATION). Front-end menus + new-career wizard: U-20 (WORKSTATION, other session, `ws/U-20-menus`).
 
-## Unblocked, unclaimed
-| Item | Suggested owner | Tier | Notes |
-|---|---|---|---|
-| G-05 committee and the secretary's job (sacking, job seeker) | BOOK3PRO | Opus | J-01 job system is merged |
-| R-03..R-07 recruitment without trials | BOOK3PRO | Opus | after R-02 data merges (D28 answered) |
-| G-09 training, G-11 era events in the inbox, G-12 budget and debt | WORKSTATION (D33-7) | Sonnet/Opus | G-11 has data proposal `docs/design/ERA_EVENTS_PROPOSAL.md` |
-| R-08 AI recruitment/poaching | BOOK3PRO | Opus | after R-02..R-07 |
-| E-17 events + `MatchResult` stats (after E-17a) | WORKSTATION | Opus | `match/ecs/**` is WORKSTATION's lock |
-| E-18 crowd sections, E-19 performance (zero-alloc, spatial grid, benchmark) | WORKSTATION | Opus | E-19 needed: ~1.5-2.5 s a match estimated |
-| P2-4 data review of the copied cup rosters | WORKSTATION | Sonnet | `docs/data/REVIEW_1888-89.md`; ~204 placeholder cup positions; placeholders allowed (D30 A3) |
-| Source the 4 placeholder League positions (Villa, Blackburn, Burnley x2) | WORKSTATION | Sonnet | H-04 leftovers |
-| E-01 follow-up: sourced positions for generated players beyond `PositionAssigner` | BOOK3PRO | Sonnet | queued in D25 |
-| Weekly 10-minute producer play session on `playable-latest` | PM / producer | - | needs INF-01 `playable-latest` |
+**Short term (WORKSTATION, claimed below):** Q-02 "Continue to next match/event" (no 140 clicks before the first match) · D-02 data leftovers (4 placeholder League positions, copied cup rosters review) · E-21j instant goal replay in the watch screen (D24 view buffer).
+**Mid term (v0.6.0):** E-22 saves keep seed + engine version + events and replay from seed (touches saves: BOOK3PRO review) · E-19b ECS per-tick cost (AI share) so a season on ECS < 2 min · E-21h pitch wear/marks · E-21e camera director + goal moment · E-06 ECS as default after 7 green nightly soaks (~5 Dec), flipped by the producer (D33-8) · Spanish history texts (`text/es/history.json`).
+**Long term (v0.7+):** Phase 5 season 2 (1889-90) as a release, era rules applied in both engines (1891 penalties/nets/referee), trial scenes on ECS (R-09), in-match commands (shape/style changes), more competitions; marketing only after a full season plays end to end on the shipped build.
+**BOOK3PRO (their claims/plan D34):** G-09 training (claimed), G-05, R-03..R-08, G-11 follow-up, G-13, R-02 + R-11a (parked), G1 path-aware gate.
 
 ## Blocked
 | Item | Blocker |
 |---|---|
-| E-20 calibration (= E-05) | E-17 events, E-19 performance; calibration data pack needs BOOK3PRO (1888-89 results already in `seasons/1888-89/results.json`) |
-| E-22 saves with events/seed/engine version | E-17; touches saves (BOOK3PRO owns) |
-| E-06 switch the game to ECS | E-20 + 7 green nightly soaks (INF-01), flipped by the producer (D33-8) |
-| Trial scenes (R-09 and later) | ECS engine in the game (D28 Q4) |
-| New viewer/art lanes (E-21f..m, extra art) | D33-1: a seeded season must first complete on ECS behind the engine flag |
-| G-01 gate run, G-04, R-02 + R-11a merge | parked by the producer (max two code lanes on BOOK3PRO); G-04 waits for G-01 |
-| AGM date for G-08 | unsourced (placeholder: one week after the league ends) |
-| G1 path-aware gate, G3 nightly soak, G4 red-develop rule | INF-01 (WORKSTATION, claimed) + `test_level.py` (BOOK3PRO) |
-| Phase 5 (season 2, 1889-90 as a release) | G-05 |
-| Marketing | a full season playing end to end on the shipped build (ROADMAP Phase 5 rule) |
-
-## Already claimed (do not take)
-E-17a, INF-01, E-16b, H-05, DOC-01 (WORKSTATION); U-12, P2-14, G-01, R-02 + R-11a (BOOK3PRO).
+| E-06 switch the game to ECS | 7 green nightly ECS soaks, producer flips (D33-8) |
+| Trial scenes (R-09+) | ECS default in the game |
+| Phase 5 (season 2) | G-05 + a clean season-1 playthrough on the shipped build |

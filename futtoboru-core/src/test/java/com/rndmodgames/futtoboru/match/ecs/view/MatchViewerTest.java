@@ -169,7 +169,7 @@ class MatchViewerTest {
         MatchViewer viewer = new MatchViewer(w, frame(), clock(w));
         class Nudger extends EntitySystem implements DrawPass {
             Nudger() {
-                super(SystemPriority.DRAW_PARTICLES);
+                super(SystemPriority.DRAW_OVERHEAD);
             }
 
             @Override
@@ -400,7 +400,7 @@ class MatchViewerTest {
         int frames;
 
         TexturePass() {
-            super(SystemPriority.DRAW_MARKS);
+            super(SystemPriority.DRAW_OVERHEAD + 1);
             Pixmap pixmap = new Pixmap(8, 4, Pixmap.Format.RGBA8888);
             pixmap.setColor(0.2f, 0.6f, 0.2f, 1f);
             pixmap.fill();

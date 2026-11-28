@@ -181,7 +181,43 @@ public class SaveGame implements Serializable {
 
     /** G-04: the season whose retained list has been opened (its letter sent) */
     private Integer retainedListSeason;
-    
+
+    /**
+     * R-03: the men of the candidate pools, every region (engine/recruitment/CandidatePools). Optional in saves: a
+     * save without them gets this season's pools on load.
+     */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Candidate> candidates = new ArrayList<>();
+
+    /** R-03: the season (start year) the pools were last built for, and the month (yyyy-mm) of the last arrivals */
+    private Integer candidatePoolSeason;
+    private String candidateArrivalsMonth;
+
+    /**
+     * R-04: what the player's club's observers have seen of other men (minutes per observer and man,
+     * engine/recruitment/Perception). Optional in saves: a save without it gets the club's played matches on load.
+     */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Knowledge> knowledge = new ArrayList<>();
+    /** R-04: true once the club's matches played before R-04 have been counted (Perception.ensure) */
+    private Boolean knowledgeCounted;
+    /** R-04: lookup of {@link #knowledge} by (observer, man); rebuilt when missing (never saved) */
+    private transient java.util.Map<String, com.rndmodgames.futtoboru.data.recruitment.Knowledge> knowledgeIndex;
+
+    /**
+     * R-05: the men who reached each club (letters, adverts, tips, agents, "not retained" lists) and its shortlist
+     * (engine/recruitment/Shortlists). Optional in saves.
+     */
+    private List<com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry> shortlist = new ArrayList<>();
+    /** R-05: the adverts clubs placed (engine/recruitment/CandidateSources). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Advert> adverts = new ArrayList<>();
+    /** R-05: the season (start year) whose May "not retained" lists went out */
+    private Integer notRetainedListSeason;
+    /** R-07: the terms clubs put to men (engine/recruitment/Signings). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Offer> offers = new ArrayList<>();
+    /** R-07: the registrations of men signed by R-07 (engine/recruitment/Registrations). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Registration> registrations = new ArrayList<>();
+    /** R-07: close-season approaches to the player's men (engine/recruitment/Poaching). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
+
     /**
      * Proposed Matches
      */
@@ -351,6 +387,119 @@ public class SaveGame implements Serializable {
 
     public Integer getRetainedListSeason() {
         return retainedListSeason;
+    }
+
+    /** @return the candidate pools, every region (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Candidate> getCandidates() {
+        if (candidates == null) {
+            candidates = new ArrayList<>();
+        }
+        return candidates;
+    }
+
+    public void setCandidates(List<com.rndmodgames.futtoboru.data.recruitment.Candidate> candidates) {
+        this.candidates = candidates;
+    }
+
+    public Integer getCandidatePoolSeason() {
+        return candidatePoolSeason;
+    }
+
+    public void setCandidatePoolSeason(Integer candidatePoolSeason) {
+        this.candidatePoolSeason = candidatePoolSeason;
+    }
+
+    /** @return R-04's exposure records (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Knowledge> getKnowledge() {
+        if (knowledge == null) {
+            knowledge = new ArrayList<>();
+        }
+        return knowledge;
+    }
+
+    /** @return the record of (observer, man), made (with 0 minutes) when {@code create}, else null when none */
+    public com.rndmodgames.futtoboru.data.recruitment.Knowledge knowledgeOf(String observer, Long player,
+            boolean create) {
+        List<com.rndmodgames.futtoboru.data.recruitment.Knowledge> all = getKnowledge();
+        if (knowledgeIndex == null || knowledgeIndex.size() != all.size()) {
+            knowledgeIndex = new java.util.HashMap<>();
+            for (com.rndmodgames.futtoboru.data.recruitment.Knowledge k : all) {
+                knowledgeIndex.put(com.rndmodgames.futtoboru.data.recruitment.Knowledge.key(k.getObserver(),
+                        k.getPlayer()), k);
+            }
+        }
+        String key = com.rndmodgames.futtoboru.data.recruitment.Knowledge.key(observer, player);
+        com.rndmodgames.futtoboru.data.recruitment.Knowledge k = knowledgeIndex.get(key);
+        if (k == null && create) {
+            k = new com.rndmodgames.futtoboru.data.recruitment.Knowledge(observer, player, 0f);
+            all.add(k);
+            knowledgeIndex.put(key, k);
+        }
+        return k;
+    }
+
+    public boolean isKnowledgeCounted() {
+        return Boolean.TRUE.equals(knowledgeCounted);
+    }
+
+    public void setKnowledgeCounted(boolean knowledgeCounted) {
+        this.knowledgeCounted = knowledgeCounted;
+    }
+
+    /** @return the offers made (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Offer> getOffers() {
+        if (offers == null) {
+            offers = new ArrayList<>();
+        }
+        return offers;
+    }
+
+    /** @return the R-07 registrations (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Registration> getRegistrations() {
+        if (registrations == null) {
+            registrations = new ArrayList<>();
+        }
+        return registrations;
+    }
+
+    /** @return the close-season approaches (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Approach> getApproaches() {
+        if (approaches == null) {
+            approaches = new ArrayList<>();
+        }
+        return approaches;
+    }
+
+    /** @return every club's shortlist entries (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry> getShortlist() {
+        if (shortlist == null) {
+            shortlist = new ArrayList<>();
+        }
+        return shortlist;
+    }
+
+    /** @return the adverts placed (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Advert> getAdverts() {
+        if (adverts == null) {
+            adverts = new ArrayList<>();
+        }
+        return adverts;
+    }
+
+    public Integer getNotRetainedListSeason() {
+        return notRetainedListSeason;
+    }
+
+    public void setNotRetainedListSeason(Integer notRetainedListSeason) {
+        this.notRetainedListSeason = notRetainedListSeason;
+    }
+
+    public String getCandidateArrivalsMonth() {
+        return candidateArrivalsMonth;
+    }
+
+    public void setCandidateArrivalsMonth(String candidateArrivalsMonth) {
+        this.candidateArrivalsMonth = candidateArrivalsMonth;
     }
 
     public void setRetainedListSeason(Integer retainedListSeason) {

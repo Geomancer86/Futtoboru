@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 999,
+  "next": 1062,
   "ids": {
     "continent": {
       "africa": 38,
@@ -223,7 +223,10 @@
       "scout": 904,
       "agent": 905,
       "investor": 906,
-      "club-owner": 907
+      "club-owner": 907,
+      "trainer": 1002,
+      "secretary": 1003,
+      "committee-member": 1004
     },
     "occupation": {
       "spinner": 281,
@@ -943,7 +946,10 @@
       "edgar-phillips-1864": 926,
       "timothy-king-1862": 927,
       "noah-carter-1865": 928,
-      "tom-jones-1866": 929
+      "tom-jones-1866": 929,
+      "arthur-wharton-1865": 999,
+      "john-devey-1866": 1000,
+      "ernest-needham-1873": 1001
     },
     "region": {
       "lancashire": 908,
@@ -1038,6 +1044,79 @@
       "knock": 996,
       "passenger": 997,
       "carried-off": 998
+    },
+    "pool-region": {
+      "lancashire": 1005,
+      "liverpool": 1006,
+      "birmingham": 1007,
+      "derby-nottingham": 1008,
+      "stoke": 1009,
+      "sheffield": 1010,
+      "lincolnshire": 1011,
+      "north-east": 1012,
+      "london": 1013,
+      "scotland-west": 1014,
+      "scotland-east": 1015,
+      "north-wales": 1016,
+      "ulster": 1017
+    },
+    "newspaper": {
+      "athletic-news": 1022,
+      "lancashire-evening-post": 1023,
+      "liverpool-mercury": 1024,
+      "birmingham-daily-post": 1025,
+      "nottingham-evening-post": 1026,
+      "staffordshire-sentinel": 1027,
+      "sheffield-daily-telegraph": 1028,
+      "lincolnshire-chronicle": 1029,
+      "northern-echo": 1030,
+      "sporting-life": 1031,
+      "scottish-referee": 1032,
+      "glasgow-herald": 1033,
+      "the-scotsman": 1034,
+      "belfast-news-letter": 1035
+    },
+    "agent": {
+      "agent-glasgow-mcintyre": 1018,
+      "agent-glasgow-rankin": 1019,
+      "agent-dumbarton-gillies": 1020,
+      "agent-edinburgh-forbes": 1021
+    },
+    "training-activity": {
+      "walking": 1036,
+      "sprints": 1037,
+      "skipping": 1038,
+      "ball-practice": 1039,
+      "rest": 1040
+    },
+    "training-intensity": {
+      "light": 1041,
+      "normal": 1042,
+      "hard": 1043
+    },
+    "training-plan": {
+      "era-1880s": 1044
+    },
+    "training-week": {
+      "country-retreat": 1060,
+      "seaside": 1061
+    },
+    "training-rule": {
+      "condition-start": 1045,
+      "condition-decay": 1046,
+      "condition-match": 1047,
+      "condition-pivot": 1048,
+      "condition-result-weight": 1049,
+      "trainer-scale-min": 1050,
+      "trainer-scale-max": 1051,
+      "no-trainer-scale": 1052,
+      "trainer-recovery-cut": 1053,
+      "injury-min-days": 1054,
+      "injury-max-days": 1055,
+      "week-window-days": 1056,
+      "ai-week-chance": 1057,
+      "ai-week-balance": 1058,
+      "history-weeks": 1059
     }
   },
   "retired": {

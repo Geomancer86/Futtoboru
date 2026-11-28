@@ -1,0 +1,704 @@
+package com.rndmodgames.futtoboru.engine.recruitment;
+
+import java.math.BigDecimal;
+import java.time.DayOfWeek;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.temporal.ChronoUnit;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ContractBand;
+import com.rndmodgames.futtoboru.data.ContractType;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.data.recruitment.Candidate;
+import com.rndmodgames.futtoboru.data.recruitment.Offer;
+import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
+import com.rndmodgames.futtoboru.data.recruitment.Registration;
+import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
+import com.rndmodgames.futtoboru.engine.committee.Committee;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.generators.PlayerProfessionAssigner;
+import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * R-07 (docs/design/RECRUITMENT_AND_TRIALS.md §6): offers and signings, for every club (D31). A club puts terms to a
+ * man of its shortlist ({@link #send}): amateur (expenses) or professional (a weekly wage, summer pay or none, a job
+ * found, a signing-on present). A wage above the committee's band goes to the committee's vote first (G-05
+ * {@link Committee#approveWage}; the player gets the vote by letter). The man answers by letter in 1-3 days: he
+ * accepts, refuses with a reason, or asks for more. His wants are seeded per man ({@link #wants}); the club's standing
+ * and the distance from home raise what he asks. A man who accepts joins the squad with a G-04 engagement, leaves the
+ * pools and the shortlists, and is registered by the season's rules ({@link Registrations}). AI clubs short of men
+ * offer to the best man of their list each Monday by the same path; the player's men are approached in the close
+ * season before 1893 ({@link Poaching}).
+ *
+ * <p>Randomness: {@code fork("recruit:wants:<man>")}, {@code fork("recruit:offer:<club>:<man>:<round>")} (answer day
+ * and answer), {@code fork("recruit:ai-sign:<club>:<day>")}. All numbers are placeholders (D30 A3).
+ */
+public final class Signings {
+
+    public static final String MSG_OFFER = "RECRUIT_OFFER_ANSWER";
+    public static final String MSG_VOTE = "RECRUIT_COMMITTEE_VOTE";
+
+    // results of send()
+    public static final String SENT = "sent";
+    public static final String GONE = "gone";
+    public static final String TOO_YOUNG = "too_young";
+    public static final String WAITING = "waiting";
+    public static final String NO_PROFESSIONALS = "no_professionals";
+    public static final String VOTED_DOWN = "voted_down";
+
+    // refusal reasons (bundle keys signing_reason_<id>)
+    public static final String REASON_WAGE = "wage";
+    public static final String REASON_FAR = "far";
+    public static final String REASON_SMALL_CLUB = "small_club";
+    public static final String REASON_HAGGLED = "haggled";
+    public static final String REASON_GENTLEMAN = "gentleman";
+    public static final String REASON_WANTS_WAGE = "wants_wage";
+    public static final String REASON_SFA_BAN = "sfa_ban";
+    public static final String REASON_ENGAGED = "engaged";
+
+    /** Jobs a club can find a man (bundle keys signing_job_<id>) and their weekly wage in pence (placeholders). */
+    public static final List<String> JOBS = List.of("mill", "works", "pub", "shop");
+    static final int[] JOB_PENCE = { 216, 240, 180, 168 };
+
+    /** D28 Q9: the youngest a man may sign */
+    public static final int MIN_AGE = CandidatePools.MIN_AGE;
+    static final int ANSWER_MIN_DAYS = 1;
+    static final int ANSWER_MAX_DAYS = 3;
+    /** a man's wish for a job found, and what a found job is worth to him (a share of its year's wage) */
+    static final double JOB_WISH = 0.5;
+    static final double JOB_WORTH_WISHED = 0.6;
+    static final double JOB_WORTH = 0.15;
+    /** a Scot offered professional terms before 1893 fears the SFA's ban this often */
+    static final double SFA_FEAR = 0.3;
+    /** an offer this far below what he wants gets "ask for more", lower a refusal */
+    static final double ASK_FLOOR = 0.75;
+    /** an amateur at heart takes amateur terms near home this often; any other man this often (young and local) */
+    static final double GENTLEMAN_ACCEPTS = 0.85;
+    static final double AMATEUR_TERMS_ACCEPTED = 0.3;
+    /** the least a professional asks a week in shillings (a club with no wage band) */
+    static final int MIN_ASK_SHILLINGS = 10;
+    /** what the club's standing adds to what he asks: a League club nothing, another club, an amateur club */
+    static final double STANDING_OTHER = 1.1;
+    static final double STANDING_AMATEUR = 1.25;
+    /** what a move adds: from another region (times how much he minds), a Scot coming south */
+    static final double MOVE = 0.15;
+    static final double SCOT_SOUTH = 0.1;
+    /** an AI club over its band offers up to this much more when a man asks */
+    static final double AI_STRETCH = 1.25;
+    /** an AI club signs from its list while it has fewer men than its band's minimum squad plus this (placeholder) */
+    static final int AI_OVER_MINIMUM = 2;
+
+    private Signings() {
+    }
+
+    // ------------------------------------------------------------------------------------------------ wants
+
+    /** A man's seeded wants: greed (times his asking wage), a job found, how he minds a move, rounds he haggles. */
+    public record Wants(double greed, boolean job, double home, int patience) {
+    }
+
+    public static Wants wants(Player p, RandomSource root) {
+        RandomSource r = root.fork("recruit:wants:" + p.getId());
+        double greed = 0.9 + 0.4 * r.nextDouble();
+        boolean job = r.nextDouble() < JOB_WISH;
+        double home = r.nextDouble();
+        int patience = 1 + r.nextInt(3);
+        return new Wants(greed, job, home, patience);
+    }
+
+    /** @return true for a man who plays for the love of it (an amateur of the pools): he signs no professional form */
+    static boolean gentleman(SaveGame game, Player p) {
+        Candidate c = Perception.candidateOf(game, p);
+        return c != null && "amateur".equals(c.getSourceKind());
+    }
+
+    /** 1.0 for a man of the club's region; more for one who must move (and a Scot coming south) */
+    static double distance(SaveGame game, Club club, Player p, Wants w) {
+        PoolRegion own = CandidatePools.regionOf(club);
+        Candidate c = Perception.candidateOf(game, p);
+        String region = c != null ? c.getRegion() : null;
+        if (region == null && p.getPerson() != null && p.getPerson().getPreviousClubId() != null) {
+            Club late = game.getClubById(p.getPerson().getPreviousClubId());
+            PoolRegion r = late != null ? CandidatePools.regionOf(late) : null;
+            region = r != null ? r.dataId() : null;
+        }
+        if (own != null && own.dataId().equals(region)) {
+            return 1.0;
+        }
+        double d = 1.0 + MOVE * w.home();
+        if (Registrations.isScottish(game, p) && (own == null || !"scotland".equals(own.country()))) {
+            d += SCOT_SOUTH;
+        }
+        return d;
+    }
+
+    static double standing(SaveGame game, Club club, int season) {
+        String s = ContractManager.standingOf(game, club, season);
+        if (ContractBand.AMATEUR.equals(s)) {
+            return STANDING_AMATEUR;
+        }
+        return ContractBand.OTHER.equals(s) ? STANDING_OTHER : 1.0;
+    }
+
+    /** @return the weekly wage (whole shillings) he wants from this club for the season */
+    public static int wantedShillings(SaveGame game, Club club, Player p, LocalDate day, RandomSource root) {
+        int season = CandidatePools.poolSeason(game, day);
+        ContractBand band = ContractManager.bandOf(game, club, season);
+        int asking = Math.max(MIN_ASK_SHILLINGS, ContractBand.shillings(ContractTerms.askingWage(p, band, day)));
+        Wants w = wants(p, root);
+        return (int) Math.ceil(asking * w.greed() * standing(game, club, season) * distance(game, club, p, w));
+    }
+
+    // ------------------------------------------------------------------------------------------------ offers
+
+    /** Default terms for the form: professional at the middle of the club's band (if it pays), else amateur. */
+    public static Offer draft(SaveGame game, Club club, Player p, LocalDateTime now) {
+        LocalDate day = now.toLocalDate();
+        ContractBand band = ContractManager.bandOf(game, club, CandidatePools.poolSeason(game, day));
+        boolean pro = Registrations.professionalsAllowed(day) && band.getSeasonWageMax().signum() > 0;
+        Offer o = new Offer(club.getId(), p.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
+        int mid = (ContractBand.shillings(band.getSeasonWageMin()) + ContractBand.shillings(band.getSeasonWageMax())) / 2;
+        o.setWeeklyPence(Math.max(MIN_ASK_SHILLINGS, mid) * 12);
+        o.setExpensesPence(pence(band.getAmateurExpenses()));
+        return o;
+    }
+
+    /** The form's terms after a last offer: what he asked for on the same terms, else {@link #draft}. */
+    public static Offer redraft(SaveGame game, Club club, Player p, Offer last, LocalDateTime now) {
+        Offer o = draft(game, club, p, now);
+        if (last != null && Offer.ASKED.equals(last.getStatus()) && last.getAskedPence() != null) {
+            o.setKind(last.getKind());
+            o.setWeeklyPence(last.getAskedPence());
+            o.setSummerPence(last.getSummerPence());
+            o.setJob(last.getJob());
+            o.setJobPence(last.getJobPence());
+            o.setSigningOnPence(last.getSigningOnPence());
+        }
+        return o;
+    }
+
+    /** Steps the form's terms: the kind, a wage (whole shillings), summer pay on/off, a job found, signing-on. */
+    public static void setKind(Offer o, boolean professional) {
+        o.setKind(professional ? Offer.PROFESSIONAL : Offer.AMATEUR);
+    }
+
+    public static void stepWage(Offer o, int shillings) {
+        o.setWeeklyPence(Math.max(12, o.getWeeklyPence() + shillings * 12));
+        if (o.getSummerPence() > 0) {
+            o.setSummerPence(summerOf(o.getWeeklyPence()));
+        }
+    }
+
+    public static void stepExpenses(Offer o, int pence) {
+        o.setExpensesPence(Math.max(0, o.getExpensesPence() + pence));
+    }
+
+    public static void stepSigningOn(Offer o, int shillings) {
+        o.setSigningOnPence(Math.max(0, o.getSigningOnPence() + shillings * 12));
+    }
+
+    public static void toggleSummer(Offer o) {
+        o.setSummerPence(o.getSummerPence() > 0 ? 0 : summerOf(o.getWeeklyPence()));
+    }
+
+    /** No job, then each of {@link #JOBS} in turn. */
+    public static void nextJob(Offer o) {
+        int i = o.getJob() == null ? 0 : JOBS.indexOf(o.getJob()) + 1;
+        if (i >= JOBS.size()) {
+            o.setJob(null);
+            o.setJobPence(0);
+        } else {
+            o.setJob(JOBS.get(i));
+            o.setJobPence(JOB_PENCE[i]);
+        }
+    }
+
+    /** summer pay: about 45% of the season wage, whole shillings (Holt 1888: 20s on 45s) */
+    static int summerOf(int weeklyPence) {
+        return Math.max(12, (int) Math.round(weeklyPence / 12.0 * SUMMER_SHARE) * 12);
+    }
+
+    static final double SUMMER_SHARE = 0.45;
+
+    /** @return the club's open offer to the man, or null */
+    public static Offer openOffer(SaveGame game, Long club, Long player) {
+        for (Offer o : game.getOffers()) {
+            if (o.isOpen() && club != null && club.equals(o.getClub()) && player != null && player.equals(o.getPlayer())) {
+                return o;
+            }
+        }
+        return null;
+    }
+
+    /** @return the club's last offer to the man (any status), or null */
+    public static Offer lastOffer(SaveGame game, Long club, Long player) {
+        Offer last = null;
+        for (Offer o : game.getOffers()) {
+            if (club != null && club.equals(o.getClub()) && player != null && player.equals(o.getPlayer())) {
+                last = o;
+            }
+        }
+        return last;
+    }
+
+    /**
+     * Puts the terms to the man. A professional wage above the committee's band is voted on first (the player's club
+     * gets the vote by letter); voted down, the offer is not sent.
+     *
+     * @return {@link #SENT}, or why not ({@link #GONE}, {@link #TOO_YOUNG}, {@link #WAITING},
+     *         {@link #NO_PROFESSIONALS}, {@link #VOTED_DOWN})
+     */
+    public static String send(SaveGame game, Club club, Offer offer, LocalDateTime now, RandomSource root) {
+        Player p = Shortlists.man(game, offer.getPlayer());
+        if (p == null || p.getPerson() == null) {
+            return GONE;
+        }
+        LocalDate day = now.toLocalDate();
+        if (p.getPerson().getBirthDate() != null && CandidatePools.age(p.getPerson(), now) < MIN_AGE) {
+            return TOO_YOUNG;
+        }
+        if (openOffer(game, club.getId(), p.getId()) != null) {
+            return WAITING;
+        }
+        if (offer.isProfessional() && !Registrations.professionalsAllowed(day)) {
+            return NO_PROFESSIONALS;
+        }
+        Offer last = lastOffer(game, club.getId(), p.getId());
+        offer.setClub(club.getId());
+        offer.setId(game.getIdAllocator().nextId());
+        offer.setRound(last != null ? last.getRound() + 1 : 1);
+        offer.setMade(now);
+        if (!offer.isProfessional()) {
+            offer.setWeeklyPence(0);
+            offer.setSummerPence(0);
+            offer.setJob(null);
+            offer.setJobPence(0);
+            offer.setSigningOnPence(0);
+        } else {
+            offer.setExpensesPence(0);
+            Committee.WageDecision vote = Committee.approveWage(club, Shortlists.pounds(offer.getWeeklyPence()));
+            if (vote.voted() && Shortlists.isHuman(game, club)) {
+                post(game, club, now, MSG_VOTE, LanguageModLoader.format("signing_vote_title",
+                        CandidateSources.name(p.getPerson())),
+                        LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
+                                CandidateSources.name(p.getPerson()), money(offer.getWeeklyPence()),
+                                Money.format(vote.bandWeekly()), vote.yes(), vote.no()));
+            }
+            if (!vote.approved()) {
+                offer.setStatus(Offer.VOTED_DOWN);
+                game.getOffers().add(offer);
+                return VOTED_DOWN;
+            }
+        }
+        RandomSource rng = root.fork("recruit:offer:" + club.getId() + ":" + p.getId() + ":" + offer.getRound());
+        offer.setDue(day.plusDays(rng.nextInt(ANSWER_MIN_DAYS, ANSWER_MAX_DAYS + 1)).atStartOfDay());
+        offer.setStatus(Offer.SENT);
+        game.getOffers().add(offer);
+        return SENT;
+    }
+
+    /** His answer to an offer (status, reason, the wage he asks). */
+    public record Answer(String status, String reason, Integer askedPence) {
+    }
+
+    /**
+     * What he answers (no state changed): see the class comment. Same seed, same terms, same round: same answer.
+     */
+    public static Answer decide(SaveGame game, Club club, Offer o, Player p, LocalDate day, RandomSource root) {
+        RandomSource rng = root.fork("recruit:offer:" + club.getId() + ":" + p.getId() + ":" + o.getRound());
+        rng.nextInt(ANSWER_MIN_DAYS, ANSWER_MAX_DAYS + 1); // the answer day (drawn at send)
+        double u = rng.nextDouble();
+        double fear = rng.nextDouble();
+        Wants w = wants(p, root);
+        int season = CandidatePools.poolSeason(game, day);
+        double dist = distance(game, club, p, w);
+        double stand = standing(game, club, season);
+        boolean gentleman = gentleman(game, p);
+        if (!o.isProfessional()) {
+            ContractBand band = ContractManager.bandOf(game, club, season);
+            double chance;
+            if (gentleman) {
+                chance = GENTLEMAN_ACCEPTS - (dist - 1) * 2;
+                int usual = pence(band.getAmateurExpenses());
+                if (usual > 0 && o.getExpensesPence() < usual) {
+                    chance -= 0.3 * (usual - o.getExpensesPence()) / (double) usual;
+                }
+            } else {
+                chance = dist <= 1.0 && ContractTerms.age(p, day) < 21 ? AMATEUR_TERMS_ACCEPTED : 0.05;
+            }
+            if (u < chance) {
+                return new Answer(Offer.ACCEPTED, null, null);
+            }
+            return new Answer(Offer.REFUSED, gentleman ? REASON_FAR : REASON_WANTS_WAGE, null);
+        }
+        if (gentleman) {
+            return new Answer(Offer.REFUSED, REASON_GENTLEMAN, null);
+        }
+        if (Registrations.scottishBan(day) && Registrations.isScottish(game, p) && fear < SFA_FEAR) {
+            return new Answer(Offer.REFUSED, REASON_SFA_BAN, null);
+        }
+        int want = wantedShillings(game, club, p, day, root);
+        double jobYear = o.getJob() != null ? o.getJobPence() / 12.0 * 52 * (w.job() ? JOB_WORTH_WISHED : JOB_WORTH) : 0;
+        double extras = o.getSummerPence() / 12.0 * ContractCalendar.SUMMER_WEEKS + jobYear + o.getSigningOnPence() / 12.0;
+        double worth = o.getWeeklyPence() / 12.0 * ContractCalendar.SEASON_WEEKS + extras;
+        double wanted = want * (double) ContractCalendar.SEASON_WEEKS;
+        double r = worth / wanted;
+        if (r >= 1 - 0.1 * u) {
+            return new Answer(Offer.ACCEPTED, null, null);
+        }
+        if (r >= ASK_FLOOR && o.getRound() <= w.patience()) {
+            int asked = (int) Math.ceil((wanted - extras) / ContractCalendar.SEASON_WEEKS);
+            asked = Math.max(asked, o.getWeeklyPence() / 12 + 1);
+            return new Answer(Offer.ASKED, null, asked * 12);
+        }
+        String reason = o.getRound() > w.patience() ? REASON_HAGGLED
+                : dist > 1.1 ? REASON_FAR : stand > 1.05 ? REASON_SMALL_CLUB : REASON_WAGE;
+        return new Answer(Offer.REFUSED, reason, null);
+    }
+
+    // ------------------------------------------------------------------------------------------------ the day
+
+    /**
+     * R-07's day for every club, after R-05's sources: registrations due today (so a man approved today plays today),
+     * offers answered, close-season approaches, and on Mondays the AI clubs' offers.
+     */
+    public static void daily(SaveGame game, LocalDateTime now, RandomSource root) {
+        if (game == null || now == null || root == null) {
+            return;
+        }
+        Registrations.daily(game, now, root);
+        answerDue(game, now, root);
+        Poaching.daily(game, now, root);
+        if (now.getDayOfWeek() == DayOfWeek.MONDAY) {
+            aiOffers(game, now, root);
+        }
+    }
+
+    /** Every offer due today is answered, in (due, id) order: the first acceptance wins the man. */
+    static void answerDue(SaveGame game, LocalDateTime now, RandomSource root) {
+        LocalDate today = now.toLocalDate();
+        List<Offer> due = new ArrayList<>();
+        for (Offer o : game.getOffers()) {
+            if (o.isOpen() && o.getDue() != null && !o.getDue().toLocalDate().isAfter(today)) {
+                due.add(o);
+            }
+        }
+        due.sort(Comparator.comparing(Offer::getDue).thenComparing(Offer::getId,
+                Comparator.nullsLast(Comparator.naturalOrder())));
+        for (Offer o : due) {
+            Club club = game.getClubById(o.getClub());
+            Player p = Shortlists.man(game, o.getPlayer());
+            if (club == null) {
+                o.setStatus(Offer.REFUSED);
+                continue;
+            }
+            Answer a = p == null ? new Answer(Offer.REFUSED, REASON_ENGAGED, null)
+                    : decide(game, club, o, p, today, root);
+            o.setStatus(a.status());
+            o.setReason(a.reason());
+            o.setAskedPence(a.askedPence());
+            Registration reg = null;
+            if (Offer.ACCEPTED.equals(a.status())) {
+                reg = sign(game, club, o, p, now, root);
+            }
+            if (Shortlists.isHuman(game, club)) {
+                answerLetter(game, club, o, p, reg, now);
+            }
+        }
+    }
+
+    /**
+     * He signs: a G-04 engagement for the season (to 30 April), off the pools and the free agents into the squad, the
+     * signing-on present booked, registered by the rules.
+     */
+    static Registration sign(SaveGame game, Club club, Offer o, Player p, LocalDateTime now, RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        int season = CandidatePools.poolSeason(game, day);
+        Long from = Registrations.registeredElsewhere(game, p, club, season);
+        PlayerContract c = new PlayerContract();
+        c.setId(game.getIdAllocator().nextId());
+        c.setPlayerId(p.getId());
+        c.setClubId(club.getId());
+        c.setSeason(season);
+        c.setStartDate(now);
+        c.setEndDate(ContractCalendar.seasonEnd(season));
+        c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(now, c.getEndDate())));
+        if (o.isProfessional()) {
+            c.setContractType(ContractType.PROFESSIONAL);
+            c.setWeeklyWage(Shortlists.pounds(o.getWeeklyPence()));
+            c.setSummerWage(Shortlists.pounds(o.getSummerPence()));
+            c.setSigningBonus(Shortlists.pounds(o.getSigningOnPence()));
+            c.setJobFound(o.getJob());
+            c.setJobWage(Shortlists.pounds(o.getJobPence()));
+        } else {
+            c.setContractType(ContractType.AMATEUR);
+            c.setWeeklyWage(BigDecimal.ZERO);
+            c.setSummerWage(BigDecimal.ZERO);
+            c.setWeeklyExpenses(Shortlists.pounds(o.getExpensesPence()));
+        }
+        c.setIsActive(true);
+        club.getPlayers().add(p);
+        club.addPlayerContract(c);
+        if (p.getPerson() != null) {
+            p.getPerson().setCurrentClubId(club.getId());
+        }
+        PlayerProfessionAssigner.assignProfession(p, club, c.getContractType(),
+                root.fork("recruit:profession:" + club.getId() + ":" + p.getId()));
+        if (p.getPosition() == null) {
+            PositionAssigner.fillMissing(club.getPlayers());
+        }
+        Shortlists.book(club, o.getSigningOnPence(), now);
+        // registered while still a candidate (the residence rule asks where he is from)
+        Registration reg = Registrations.register(game, club, p, o.isProfessional(), from, now);
+        // R-04: what the club knew of him is kept; he leaves the pools and the free agents
+        Candidate cand = Perception.candidateOf(game, p);
+        if (cand != null) {
+            game.getCandidates().remove(cand);
+        }
+        game.getFreeAgents().removeIf(x -> x == p || (x != null && p.getId().equals(x.getId())));
+        Shortlists.prune(game);
+        return reg;
+    }
+
+    /** A signing the FA Council would not register: off the squad and the books, back to the free agents. */
+    static void release(SaveGame game, Club club, Player p) {
+        club.getPlayers().remove(p);
+        PlayerContract c = club.getContractForPlayer(p.getId());
+        if (c != null) {
+            club.getPlayerContracts().remove(c);
+        }
+        if (p.getPerson() != null) {
+            p.getPerson().setCurrentClubId(null);
+            p.getPerson().setPreviousClubId(club.getId());
+        }
+        if (!game.getFreeAgents().contains(p)) {
+            game.getFreeAgents().add(p);
+        }
+        if (club.getTeamSheet() != null) {
+            TeamSheets.standing(club);
+        }
+    }
+
+    /**
+     * Each Monday an AI club below its band's minimum squad plus {@link #AI_OVER_MINIMUM} (at most its squad size)
+     * and with no offer out puts terms to the best man of its list
+     * (by ability; one who asked for more gets what he asked, within {@link #AI_STRETCH} of the band): professional
+     * at what he would want (by the band's share of professionals, summer pay by its share, a job found at a club
+     * outside the League), else amateur.
+     */
+    static void aiOffers(SaveGame game, LocalDateTime now, RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        int season = CandidatePools.poolSeason(game, day);
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club.getId() == null || Shortlists.isHuman(game, club)) {
+                continue;
+            }
+            ContractBand band = ContractManager.bandOf(game, club, season);
+            int target = Math.min(band.getSquadSize(), band.getMinimumSquad() + AI_OVER_MINIMUM);
+            if (club.getPlayers().size() >= target || hasOpenOffer(game, club)) {
+                continue;
+            }
+            Player best = null;
+            for (ShortlistEntry e : Shortlists.listed(game, club)) {
+                Player p = Shortlists.man(game, e.getPlayer());
+                if (p == null || p.getPerson() == null || (p.getPerson().getBirthDate() != null
+                        && CandidatePools.age(p.getPerson(), now) < MIN_AGE)) {
+                    continue;
+                }
+                Offer last = lastOffer(game, club.getId(), p.getId());
+                if (last != null && !Offer.ASKED.equals(last.getStatus())) {
+                    continue; // he refused, or the committee would not pay him
+                }
+                if (best == null || ContractTerms.ability(p) > ContractTerms.ability(best)
+                        || (ContractTerms.ability(p) == ContractTerms.ability(best) && p.getId() < best.getId())) {
+                    best = p;
+                }
+            }
+            if (best == null) {
+                continue;
+            }
+            RandomSource rng = root.fork("recruit:ai-sign:" + club.getId() + ":" + day);
+            Offer last = lastOffer(game, club.getId(), best.getId());
+            boolean pro = Registrations.professionalsAllowed(day) && band.getSeasonWageMax().signum() > 0
+                    && (last != null ? last.isProfessional() : rng.nextDouble() < band.getProfessionalShare())
+                    && !gentleman(game, best);
+            Offer o = new Offer(club.getId(), best.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
+            if (pro) {
+                int s = last != null && last.getAskedPence() != null ? last.getAskedPence() / 12
+                        : wantedShillings(game, club, best, day, root);
+                int cap = (int) Math.floor(ContractBand.shillings(band.getSeasonWageMax()) * AI_STRETCH);
+                if (s > cap) {
+                    // more than the club will ever pay: it gives him up
+                    Offer no = new Offer(club.getId(), best.getId(), Offer.PROFESSIONAL);
+                    no.setStatus(Offer.REFUSED);
+                    no.setReason(REASON_WAGE);
+                    no.setRound(last != null ? last.getRound() + 1 : 1);
+                    game.getOffers().add(no);
+                    continue;
+                }
+                if (!affords(club, s * 12)) {
+                    // S-02: a wage it cannot pay from money in hand: it asks him as an amateur instead
+                    o.setKind(Offer.AMATEUR);
+                    o.setExpensesPence(pence(band.getAmateurExpenses()));
+                    send(game, club, o, now, root);
+                    continue;
+                }
+                o.setWeeklyPence(s * 12);
+                if (rng.nextDouble() < band.getSummerPayShare()) {
+                    o.setSummerPence(pence(ContractTerms.summerFor(Shortlists.pounds(s * 12), band)));
+                }
+                if (!ContractBand.LEAGUE.equals(band.getStanding())) {
+                    int j = rng.nextInt(JOBS.size());
+                    o.setJob(JOBS.get(j));
+                    o.setJobPence(JOB_PENCE[j]);
+                }
+            } else {
+                o.setExpensesPence(pence(band.getAmateurExpenses()));
+            }
+            send(game, club, o, now, root);
+        }
+    }
+
+    /**
+     * S-02: an AI club takes on a professional only with his season's wage in hand
+     * ({@link ContractCalendar#SEASON_WEEKS} weeks of it) on top of {@link #RESERVE_WEEKS} weeks of the wage bill it
+     * already pays; without it the AI signings put most clubs outside the League in debt (G-12a: they roughly break
+     * even). Placeholder rule (D30 A3).
+     */
+    static boolean affords(Club club, int weeklyPence) {
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal needed = Shortlists.pounds(weeklyPence).multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS))
+                .add(ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(RESERVE_WEEKS)));
+        return balance.compareTo(needed) >= 0;
+    }
+
+    /** weeks of its current wage bill an AI club keeps in hand before it takes on a professional (placeholder) */
+    static final int RESERVE_WEEKS = 4;
+
+    static boolean hasOpenOffer(SaveGame game, Club club) {
+        for (Offer o : game.getOffers()) {
+            if (o.isOpen() && club.getId().equals(o.getClub())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    // ------------------------------------------------------------------------------------------------ letters
+
+    private static void answerLetter(SaveGame game, Club club, Offer o, Player p, Registration reg, LocalDateTime now) {
+        String name = p != null ? CandidateSources.name(p.getPerson()) : "?";
+        String title = LanguageModLoader.format("signing_answer_title", name);
+        String body;
+        if (Offer.ACCEPTED.equals(o.getStatus())) {
+            body = LanguageModLoader.format("signing_answer_accepted_body", name, club.getName(), terms(o),
+                    Registrations.whenText(reg));
+        } else if (Offer.ASKED.equals(o.getStatus())) {
+            body = LanguageModLoader.format("signing_answer_asked_body", name, money(o.getAskedPence()), terms(o));
+        } else {
+            body = LanguageModLoader.format("signing_answer_refused_body", name,
+                    LanguageModLoader.getValue(reasonKey(o.getReason())));
+        }
+        post(game, club, now, MSG_OFFER, title, body);
+    }
+
+    /** "45s a week, 20s in summer, a job at the mill, £2 on signing" style text of an offer */
+    public static String terms(Offer o) {
+        if (!o.isProfessional()) {
+            return LanguageModLoader.format("signing_terms_amateur", money(o.getExpensesPence()));
+        }
+        StringBuilder b = new StringBuilder(LanguageModLoader.format("signing_terms_wage", money(o.getWeeklyPence())));
+        if (o.getSummerPence() > 0) {
+            b.append(LanguageModLoader.format("signing_terms_summer", money(o.getSummerPence())));
+        }
+        if (o.getJob() != null) {
+            b.append(LanguageModLoader.format("signing_terms_job", LanguageModLoader.getValue(jobKey(o.getJob())),
+                    money(o.getJobPence())));
+        }
+        if (o.getSigningOnPence() > 0) {
+            b.append(LanguageModLoader.format("signing_terms_signing_on", money(o.getSigningOnPence())));
+        }
+        return b.toString();
+    }
+
+    /** What the offer's status reads on the Shortlist ("answer by 3 Sep", "asks 45s", "refused: ...") */
+    public static String status(Offer o) {
+        if (o == null) {
+            return "";
+        }
+        switch (o.getStatus()) {
+            case Offer.SENT:
+                return LanguageModLoader.format("signing_status_sent", GameFormat.mediumDate(o.getDue().toLocalDate()));
+            case Offer.ASKED:
+                return LanguageModLoader.format("signing_status_asked", money(o.getAskedPence()));
+            case Offer.VOTED_DOWN:
+                return LanguageModLoader.getValue("signing_status_voted_down");
+            case Offer.REFUSED:
+                return LanguageModLoader.format("signing_status_refused",
+                        LanguageModLoader.getValue(reasonKey(o.getReason())));
+            default:
+                return LanguageModLoader.getValue("signing_status_accepted");
+        }
+    }
+
+    /** bundle key prefixes: a refusal reason, a job found, a send result */
+    static final String REASON_KEY = "signing_reason_";
+    static final String JOB_KEY = "signing_job_";
+    static final String RESULT_KEY = "signing_result_";
+
+    public static String reasonKey(String reason) {
+        return REASON_KEY + reason;
+    }
+
+    public static String jobKey(String job) {
+        return JOB_KEY + job;
+    }
+
+    public static String resultKey(String result) {
+        return RESULT_KEY + result;
+    }
+
+    static String money(Integer pence) {
+        return Money.format(Shortlists.pounds(pence != null ? pence : 0));
+    }
+
+    static int pence(BigDecimal pounds) {
+        return pounds == null ? 0 : pounds.multiply(BigDecimal.valueOf(240)).setScale(0, java.math.RoundingMode.HALF_UP)
+                .intValue();
+    }
+
+    /** an inbox letter (recruitment) for the player's club, opening the Shortlist */
+    static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body) {
+        Message m = new Message();
+        m.setId(game.getIdAllocator().nextId());
+        m.setCategory(MessageCategory.RECRUITMENT);
+        m.setMessageType(type);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setTitle(title);
+        m.setPlainTextMessage(body);
+        m.setMessageTime(now);
+        m.setActionData(club.getId());
+        m.setActionScreen(GameScreenId.SHORTLIST);
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        game.getAllMessages().add(m);
+        return m;
+    }
+}

@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.menu.topmenu;
 
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -59,6 +61,8 @@ public class MainGameMenuTable extends VisTable {
      */
     VisTable mainButtonContainer = new VisTable(true);
     VisTextButton continueGameButton = new VisTextButton(LanguageModLoader.getValue("continue_game"));
+    /** Q-02: advances day by day until something needs the player; shows Stop while it runs */
+    VisTextButton continueToEventButton = new VisTextButton(LanguageModLoader.getValue("continue_to_event"));
     VisTextButton matchPreviewButton = new VisTextButton(LanguageModLoader.getValue("match_preview"));
     VisTextButton matchResultButton = new VisTextButton(LanguageModLoader.getValue("match_result"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
@@ -87,6 +91,16 @@ public class MainGameMenuTable extends VisTable {
      * The continue button's click listener (attached once, for the lifetime of the table)
      */
     private ContinueClickListener continueButtonListener = null;
+
+    /** Q-02: "Continue to next event" is running (render thread only) */
+    private boolean autoAdvancing = false;
+    /** Q-02: Stop was pressed; the run ends after the day in progress */
+    private boolean autoStopRequested = false;
+    /** Q-02: important unread items and application answers present when the run started */
+    private java.util.Set<Object> autoBaseline = null;
+    private int autoDays = 0;
+    /** Q-02: safety cap, a season is far shorter */
+    private static final int AUTO_MAX_DAYS = 400;
     
     CurrentDateAndTimeWidget dateTimeWidget = null;
     
@@ -142,6 +156,18 @@ public class MainGameMenuTable extends VisTable {
                 () -> isProcessing || continueGameButton.isDisabled(),
                 this::startContinueGame);
         continueGameButton.addListener(continueButtonListener);
+        continueToEventButton.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                if (autoAdvancing) {
+                    autoStopRequested = true;
+                    continueToEventButton.setDisabled(true);
+                    Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: Stop requested");
+                } else if (!isProcessing && !continueToEventButton.isDisabled() && !continueGameButton.isDisabled()) {
+                    startAutoAdvance();
+                }
+            }
+        });
         
         /**
          * Match Preview Button
@@ -276,7 +302,7 @@ public class MainGameMenuTable extends VisTable {
             /**
              * Pass the reference to the Continue Game button so we can enable that after saving the game once
              */
-            saveGameDialog = new SaveGameDialog(((Futtoboru) (game)).getCurrentGame(), continueGameButton);
+            saveGameDialog = new SaveGameDialog(((Futtoboru) (game)).getSession(), continueGameButton);
         }
         saveGameDialog.showThen(stage, afterSave);
     }
@@ -287,7 +313,7 @@ public class MainGameMenuTable extends VisTable {
      */
     private void confirmUnsavedProgress(Stage stage, Runnable action) {
 
-        if (!UnsavedProgress.isUnsaved(((Futtoboru) game).getCurrentGame())) {
+        if (!((Futtoboru) game).getSession().progress().isUnsaved(((Futtoboru) game).getSession().getGame())) {
             action.run();
             return;
         }
@@ -338,9 +364,12 @@ public class MainGameMenuTable extends VisTable {
                 continueGameButton.setDisabled(false);
             }
             mainButtonContainer.add(continueGameButton);
-            
+            continueToEventButton.setText(autoAdvancing ? LanguageModLoader.getValue("continue_to_event_stop") : LanguageModLoader.getValue("continue_to_event"));
+            continueToEventButton.setDisabled(autoAdvancing ? autoStopRequested : isProcessing);
+            mainButtonContainer.add(continueToEventButton);
+
             break;
-            
+
         case FuttoboruGameEngine.MATCH_PREVIEW_ACTION:
 
             // Set match preview button
@@ -355,7 +384,9 @@ public class MainGameMenuTable extends VisTable {
             drawButton.setDisabled(false);  // Enable button
             
             // Set up draw button listener if not already set
-            if (drawButton.getListeners().size == 0) {
+            // Q-01: the capture listeners (a Button always has its ClickListener in getListeners(), so the old
+            // getListeners().size == 0 check never added this one and the button did nothing)
+            if (drawButton.getCaptureListeners().size == 0) {
                 drawButton.addCaptureListener(new InputListener() {
                     @Override
                     public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
@@ -370,7 +401,7 @@ public class MainGameMenuTable extends VisTable {
                             // Find the mandatory draw message and navigate to draw screen
                             // Check both getAllMessages() (already delivered) and scheduledMessages (not yet delivered)
                             com.rndmodgames.futtoboru.system.SaveGame currentGame = 
-                                ((Futtoboru)(game)).getCurrentGame();
+                                ((Futtoboru)(game)).getSession().getGame();
                             
                             com.rndmodgames.futtoboru.data.Message messageToProcess = null;
                             java.time.LocalDateTime currentDate = currentGame != null ? currentGame.getGameDate() : null;
@@ -435,7 +466,7 @@ public class MainGameMenuTable extends VisTable {
                                 // Handle CUP_DRAW separately
                                 if ("CUP_DRAW".equals(messageType)) {
                                     Log.info(Log.UI_MENU, "MainGameMenuTable: Found mandatory cup draw message");
-                                    mainMenuManager.setActiveMainScreen(MainMenuManager.CUP_DRAW_SCREEN);
+                                    mainMenuManager.setActiveMainScreen(GameScreenId.CUP_DRAW);
                                     return;
                                 }
                                 
@@ -463,13 +494,13 @@ public class MainGameMenuTable extends VisTable {
                                         if (league != null) {
                                             // Set selected league and navigate directly to draw screen
                                             mainMenuManager.setSelectedLeague(league);
-                                            mainMenuManager.setActiveMainScreen(MainMenuManager.LEAGUE_DRAW_SCREEN);
+                                            mainMenuManager.setActiveMainScreen(GameScreenId.LEAGUE_DRAW);
                                             Log.info(Log.UI_MENU, "MainGameMenuTable: Navigating directly to league draw screen");
                                             return;
                                         } else {
                                             Log.warn(Log.UI_MENU, "MainGameMenuTable: ERROR - League not found, falling back to inbox");
                                             // Fallback: navigate to inbox and select message
-                                            mainMenuManager.setActiveMainScreen(MainMenuManager.INBOX_SCREEN);
+                                            mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
                                             com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() {
                                                 @Override
                                                 public void run() {
@@ -485,7 +516,7 @@ public class MainGameMenuTable extends VisTable {
                                     } else {
                                         Log.warn(Log.UI_MENU, "MainGameMenuTable: ERROR - actionData is not a Long, falling back to inbox");
                                         // Fallback: navigate to inbox and select message
-                                        mainMenuManager.setActiveMainScreen(MainMenuManager.INBOX_SCREEN);
+                                        mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
                                         com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() {
                                             @Override
                                             public void run() {
@@ -503,7 +534,7 @@ public class MainGameMenuTable extends VisTable {
                             
                             // No mandatory draw message found
                             Log.warn(Log.UI_MENU, "MainGameMenuTable: WARNING - No mandatory draw message found, navigating to inbox");
-                            mainMenuManager.setActiveMainScreen(MainMenuManager.INBOX_SCREEN);
+                            mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
                         } else {
                             Log.error(Log.UI_MENU, "MainGameMenuTable: ERROR - mainMenuManager is null");
                         }
@@ -531,6 +562,12 @@ public class MainGameMenuTable extends VisTable {
         // Simulate Match and Advance Time
         ((Futtoboru)(game)).getGameEngine().getMatchResult();
 
+        matchResultShown();
+    }
+
+    /** Shows the result of the match just played (simulated or watched, E-21f) and offers Continue. */
+    public void matchResultShown() {
+
         // the match just played (not one opened earlier from Match History, G-03)
         mainMenuManager.showLatestMatchResult();
         
@@ -548,7 +585,7 @@ public class MainGameMenuTable extends VisTable {
         //
         Log.info(Log.UI_MENU, "LOADING MATCH PREVIEW SCREEN!");
         
-        mainMenuManager.setActiveMainScreen(MainMenuManager.MATCH_PREVIEW_SCREEN);
+        mainMenuManager.setActiveMainScreen(GameScreenId.MATCH_PREVIEW);
         
         /**
          * TODO: RESET BUTTON TO MATCH RESULT
@@ -575,6 +612,14 @@ public class MainGameMenuTable extends VisTable {
      * Shows the progress indicator during processing; isProcessing is set by startContinueGame().
      */
     private void continueGame() {
+        continueGame(null);
+    }
+
+    /**
+     * @param afterDay runs on the render thread after the day and the date widget are done; returns true when it
+     *                 took over (the next day started), false to finish normally
+     */
+    private void continueGame(java.util.function.BooleanSupplier afterDay) {
 
         // Show BusyBar (animates automatically when visible)
         processingBusyBar.setVisible(true);
@@ -600,14 +645,21 @@ public class MainGameMenuTable extends VisTable {
                         public void run() {
                             // Update the dynamic date widget
                             dateTimeWidget.updateDynamicComponents();
-                            
+
+                            // Handle screen transitions
+                            com.rndmodgames.futtoboru.menu.ScreenNavigation navigation =
+                                    ((Futtoboru) game).getSession().navigation();
+                            if (navigation.current() == GameScreenId.MATCH_RESULT) {
+                                mainMenuManager.setActiveMainScreen(navigation.beforeMatch());
+                            }
+
+                            // Q-02: the next day of a "Continue to next event" run
+                            if (afterDay != null && afterDay.getAsBoolean()) {
+                                return;
+                            }
+
                             // Reset state
                             resetProcessingState("Processing complete");
-                            
-                            // Handle screen transitions
-                            if (MainMenuManager.CURRENT_SCREEN == MainMenuManager.MATCH_RESULT_SCREEN) {
-                                mainMenuManager.setActiveMainScreen(MainMenuManager.BEFORE_MATCH_SCREEN);
-                            }
                         }
                     });
                     
@@ -617,6 +669,43 @@ public class MainGameMenuTable extends VisTable {
                 }
             }
         }, 0.05f);
+    }
+
+    /** Q-02: starts a "Continue to next event" run: the same one-day Continue path, repeated until something needs the player. */
+    private void startAutoAdvance() {
+        autoAdvancing = true;
+        autoStopRequested = false;
+        autoDays = 0;
+        autoBaseline = ((Futtoboru) game).getGameEngine().attentionSnapshot();
+        isProcessing = true;
+        continueGameButton.setDisabled(true);
+        Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: started");
+        setMainContainerButton();
+        startFailsafeTimer();
+        continueGame(this::nextAutoDay);
+    }
+
+    /** Q-02: after each day of a run; true when another day was started. */
+    private boolean nextAutoDay() {
+        autoDays++;
+        String stop;
+        if (autoStopRequested) {
+            stop = "stopped by the player";
+        } else if (autoDays >= AUTO_MAX_DAYS) {
+            stop = "day cap";
+        } else {
+            stop = ((Futtoboru) game).getGameEngine().autoAdvanceStopReason(autoBaseline);
+        }
+        if (stop != null) {
+            Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: stopped after " + autoDays + " days (" + stop + ")");
+            autoAdvancing = false;
+            autoStopRequested = false;
+            autoBaseline = null;
+            return false;
+        }
+        startFailsafeTimer(); // each day gets the full fail-safe window
+        continueGame(this::nextAutoDay);
+        return true;
     }
 
     /**
@@ -650,6 +739,8 @@ public class MainGameMenuTable extends VisTable {
         Log.info(Log.UI_MENU, "MainGameMenuTable", "Resetting processing state. Reason: " + reason);
 
         isProcessing = false;
+        autoAdvancing = false;
+        autoStopRequested = false;
 
         if (failsafeTask != null) {
             failsafeTask.cancel();
