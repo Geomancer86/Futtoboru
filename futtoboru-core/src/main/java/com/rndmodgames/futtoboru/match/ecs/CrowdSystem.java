@@ -4,7 +4,6 @@ import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
-import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
@@ -88,8 +87,8 @@ public final class CrowdSystem extends EntitySystem implements SimSystem {
 
     @Override
     public void addedToEngine(Engine engine) {
-        crowds = engine.getEntitiesFor(Family.all(CrowdComponent.class).get());
-        bodies = engine.getEntitiesFor(Family.all(BodyComponent.class, IdentityComponent.class).get());
+        crowds = engine.getEntitiesFor(Families.all(CrowdComponent.class));
+        bodies = engine.getEntitiesFor(Families.all(BodyComponent.class, IdentityComponent.class));
     }
 
     /**

@@ -150,7 +150,7 @@ public final class MatchSystems {
      * larger than the capped near crowd row; a near-actor scale cap may be needed in ActorPass.
      */
     public static final class OfficialPose implements PoseSource {
-        private static final Family FAMILY = Family.all(OfficialComponent.class).get();
+        private static final Family FAMILY = Families.all(OfficialComponent.class);
         private final ComponentMapper<OfficialComponent> officials = ComponentMapper.getFor(OfficialComponent.class);
 
         @Override

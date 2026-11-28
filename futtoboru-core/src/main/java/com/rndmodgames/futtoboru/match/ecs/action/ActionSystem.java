@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.action;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
@@ -135,13 +137,13 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
 
     /** Players that can act: body, athlete and an action command. */
     public static Family family() {
-        return Family.all(BodyComponent.class, AthleteComponent.class, ActionCommand.class).get();
+        return Families.all(BodyComponent.class, AthleteComponent.class, ActionCommand.class);
     }
 
     @Override
     public void addedToEngine(Engine engine) {
         players = engine.getEntitiesFor(family());
-        balls = engine.getEntitiesFor(Family.all(BallComponent.class).get());
+        balls = engine.getEntitiesFor(Families.all(BallComponent.class));
     }
 
     /**

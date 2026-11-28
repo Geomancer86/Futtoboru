@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.ai;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
@@ -70,13 +72,13 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
 
     /** Players that perceive: a body and a perception component. */
     public static Family family() {
-        return Family.all(BodyComponent.class, PerceptionComponent.class).get();
+        return Families.all(BodyComponent.class, PerceptionComponent.class);
     }
 
     @Override
     public void addedToEngine(Engine engine) {
         players = engine.getEntitiesFor(family());
-        balls = engine.getEntitiesFor(Family.all(BallComponent.class).get());
+        balls = engine.getEntitiesFor(Families.all(BallComponent.class));
     }
 
     @Override

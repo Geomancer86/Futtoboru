@@ -1,10 +1,11 @@
 package com.rndmodgames.futtoboru.match.ecs.ball;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
-import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
@@ -64,7 +65,7 @@ public final class BallSystem extends EntitySystem implements SimSystem {
 
     @Override
     public void addedToEngine(Engine engine) {
-        entities = engine.getEntitiesFor(Family.all(BallComponent.class).get());
+        entities = engine.getEntitiesFor(Families.all(BallComponent.class));
     }
 
     @Override
