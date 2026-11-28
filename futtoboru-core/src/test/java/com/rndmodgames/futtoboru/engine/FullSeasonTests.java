@@ -725,6 +725,9 @@ class FullSeasonTests extends BaseTest {
         for (Club c : clubs) {
             Set<LocalDateTime> periods = new HashSet<>();
             for (com.rndmodgames.futtoboru.data.ClubExpenses e : c.getExpensesHistory()) {
+                if (com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(e.getPeriodType())) {
+                    continue; // a one-off cost (advert, week away) is booked on the day it happens, not a weekly entry
+                }
                 assertTrue(periods.add(e.getPeriodStart()), c.getName() + ": one expense entry for the week of "
                         + e.getPeriodStart());
             }

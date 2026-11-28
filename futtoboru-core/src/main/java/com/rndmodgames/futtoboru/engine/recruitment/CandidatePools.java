@@ -263,7 +263,8 @@ public final class CandidatePools {
     static Candidate real(SaveGame game, PoolRegion region, PoolRegion.PoolPerson pp, Person person, int season,
             LocalDateTime now, RandomSource rng) {
         Player player = new Player();
-        player.setId(game.getIdAllocator().nextId());
+        // a Player is the football role of a Person and shares his id (sheets key men by player id, scorers by person id)
+        player.setId(person.getId() != null ? person.getId() : game.getIdAllocator().nextId());
         player.setPerson(person);
         ATTRIBUTES.generatePlayerAttributes(player, person, now, rng.fork("attributes"));
         Position position = Position.fromDataId(pp.position());
@@ -332,7 +333,7 @@ public final class CandidatePools {
         game.assignId(person);
 
         Player player = new Player();
-        player.setId(game.getIdAllocator().nextId());
+        player.setId(person.getId()); // shares the person's id, see real()
         player.setPerson(person);
         player.setPlayerProfession(occupation);
         ATTRIBUTES.generatePlayerAttributes(player, person, now, rng.fork("attributes"));
