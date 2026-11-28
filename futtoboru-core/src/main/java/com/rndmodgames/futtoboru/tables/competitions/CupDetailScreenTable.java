@@ -8,6 +8,7 @@ import java.util.List;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
+import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -98,65 +99,27 @@ public class CupDetailScreenTable extends VisTable {
         }
         
         contentTable.clear();
-        
+        contentTable.top().left();
+        contentTable.defaults().left().growX();
+
         if (selectedCup == null) {
             contentTable.add(new VisLabel(LanguageModLoader.getValue("cup_none_selected"))).pad(UiTheme.space("lg")).row();
             return;
         }
-        
-        // Title
-        VisLabel titleLabel = new VisLabel(selectedCup.getName() != null ? selectedCup.getName() : LanguageModLoader.getValue("competitions_unnamed_cup"));
-        titleLabel.setFontScale(UiTheme.fontScale("title"));
-        contentTable.add(titleLabel).pad(UiTheme.space("sm")).row();
-        
-        contentTable.addSeparator().pad(UiTheme.space("xs")).row();
-        
-        // Cup Info Section
-        contentTable.add(new VisLabel(LanguageModLoader.getValue("cup_information"))).pad(UiTheme.space("xs")).row();
-        
+        float gap = UiTheme.space("md");
+        float pad = UiTheme.space("sm");
+        float tight = UiTheme.space("xxs");
+
+        // U-20 lane C: title, an info line, the bracket button, then the schedule round by round
+        contentTable.add(CompetitionUi.title(selectedCup.getName() != null ? selectedCup.getName() : LanguageModLoader.getValue("competitions_unnamed_cup")))
+            .padLeft(pad).padTop(pad).row();
         if (currentEdition != null) {
-            contentTable.add(new VisLabel(LanguageModLoader.format("cup_season", currentEdition.getName()))).left().pad(UiTheme.space("xxs")).row();
             Integer participants = currentEdition.getParticipantClubs();
             String participantsText = participants != null ? String.valueOf(participants) : "0";
-            contentTable.add(new VisLabel(LanguageModLoader.format("cup_participants", participantsText))).left().pad(UiTheme.space("xxs")).row();
+            contentTable.add(CompetitionUi.dim(LanguageModLoader.format("cup_season", currentEdition.getName()) + "   ·   "
+                + LanguageModLoader.format("cup_participants", participantsText))).padLeft(pad).padTop(tight).row();
         }
-        
-        contentTable.add().height(UiTheme.space("sm")).row();
-        
-        // Past Champions Section
-        if (selectedCup.getEditions() != null && !selectedCup.getEditions().isEmpty()) {
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("competitions_past_champions"))).pad(UiTheme.space("xs")).row();
-            contentTable.addSeparator().pad(UiTheme.space("xxs")).row();
-            
-            // Show completed editions (those with champions)
-            int completedCount = 0;
-            for (CompetitionEdition edition : selectedCup.getEditions()) {
-                if (edition.getChampionsId() != null) {
-                    completedCount++;
-                    Club champion = currentGame.getClubById(edition.getChampionsId());
-                    Club runnerUp = edition.getRunnersUpId() != null ? currentGame.getClubById(edition.getRunnersUpId()) : null;
-                    
-                    String seasonInfo = edition.getName() != null ? edition.getName() : LanguageModLoader.format("competitions_edition_n", completedCount);
-                    String championName = champion != null ? champion.getName() : LanguageModLoader.getValue("unknown");
-                    String runnerUpName = runnerUp != null ? runnerUp.getName() : LanguageModLoader.getValue("not_available");
-                    
-                    VisTable historyRow = new VisTable(true);
-                    historyRow.add(new VisLabel(seasonInfo)).width(UiTheme.size("col.label")).left();
-                    historyRow.add(new VisLabel(LanguageModLoader.format("competitions_champion", championName))).expandX().left();
-                    if (runnerUp != null) {
-                        historyRow.add(new VisLabel(LanguageModLoader.format("competitions_runner_up", runnerUpName))).expandX().left();
-                    }
-                    contentTable.add(historyRow).pad(UiTheme.space("xxs")).row();
-                }
-            }
-            
-            if (completedCount == 0) {
-                contentTable.add(new VisLabel(LanguageModLoader.getValue("cup_no_completed"))).left().pad(UiTheme.space("xxs")).row();
-            }
-            
-            contentTable.add().height(UiTheme.space("sm")).row();
-        }
-        
+
         // View Bracket Button
         VisTextButton bracketButton = new VisTextButton(LanguageModLoader.getValue("cup_view_bracket"));
         bracketButton.addListener(new InputListener() {
@@ -164,7 +127,7 @@ public class CupDetailScreenTable extends VisTable {
             public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
                 return true;
             }
-            
+
             @Override
             public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
                 if (menuManager != null) {
@@ -172,16 +135,12 @@ public class CupDetailScreenTable extends VisTable {
                 }
             }
         });
-        contentTable.add(bracketButton).pad(UiTheme.space("sm")).row();
-        
-        contentTable.addSeparator().pad(UiTheme.space("xs")).row();
-        
+        contentTable.add(bracketButton).padLeft(pad).padTop(UiTheme.space("sm")).fill(false, false).row();
+
         // Fixtures and Results - Show ALL rounds (complete schedule)
+        contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("cup_schedule"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
         List<Match> matches = getEditionMatches();
         if (!matches.isEmpty()) {
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("cup_schedule"))).pad(UiTheme.space("xs")).row();
-            contentTable.addSeparator().pad(UiTheme.space("xxs")).row();
-            
             // Group matches by round
             java.util.Map<Integer, List<Match>> matchesByRound = new java.util.HashMap<>();
             int maxRound = 0;
@@ -191,7 +150,7 @@ public class CupDetailScreenTable extends VisTable {
                 matchesByRound.computeIfAbsent(r, k -> new java.util.ArrayList<>()).add(m);
                 if (r > maxRound) maxRound = r;
             }
-            
+
             // Sort matches within each round by bracket position
             for (List<Match> roundMatches : matchesByRound.values()) {
                 roundMatches.sort((m1, m2) -> {
@@ -203,61 +162,112 @@ public class CupDetailScreenTable extends VisTable {
                     return pos1.compareTo(pos2);
                 });
             }
-            
+
             // Display rounds in order
             for (int round = 1; round <= maxRound; round++) {
                 List<Match> roundMatches = matchesByRound.get(round);
                 if (roundMatches == null || roundMatches.isEmpty()) continue;
-                
+
                 // Round header
                 String roundName = getRoundName(round, roundMatches.size() * 2);
                 VisLabel roundLabel = new VisLabel(LanguageModLoader.format("cup_round_heading", roundName, round));
                 roundLabel.setColor(UiTheme.color("text.heading"));
-                contentTable.add(roundLabel).padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
-                
+                contentTable.add(roundLabel).padLeft(pad).padTop(UiTheme.space("sm")).padBottom(tight).row();
+
                 // Matches in this round
                 for (Match match : roundMatches) {
-                    VisTable row = new VisTable(true);
-                    
+                    VisTable row = new VisTable();
+                    boolean played = match.getIsPlayed() != null && match.getIsPlayed()
+                        && match.getHomeGoals() != null && match.getAwayGoals() != null;
+
                     // Date
                     String dateStr = match.getMatchDateTime() != null ? match.getMatchDateTime().format(dateFormatter) : LanguageModLoader.getValue("competitions_tbd");
-                    row.add(new VisLabel(dateStr)).width(UiTheme.size("col.number"));
-                    
+                    row.add(CompetitionUi.dim(dateStr)).width(UiTheme.size("col.label")).left();
+
                     // Home team or "Winner of X"
-                    String homeName = getTeamNameOrWinner(match, true);
-                    row.add(new VisLabel(homeName)).width(UiTheme.size("col.label")).right();
-                    
+                    row.add(teamLabel(match, true, played, Align.right)).width(UiTheme.size("col.wide")).right();
+
                     // Score or vs
-                    String score = " " + LanguageModLoader.getValue("match_vs") + " ";
-                    if (match.getIsPlayed() != null && match.getIsPlayed() &&
-                        match.getHomeGoals() != null && match.getAwayGoals() != null) {
+                    if (played) {
                         // G-03: a played tie opens its result and report
-                        final Match played = match;
+                        final Match playedMatch = match;
                         com.kotcrab.vis.ui.widget.LinkLabel scoreLink = new com.kotcrab.vis.ui.widget.LinkLabel(
                             match.getHomeGoals() + " - " + match.getAwayGoals());
                         scoreLink.setListener(url -> {
                             if (menuManager != null) {
-                                menuManager.showMatchResult(played);
+                                menuManager.showMatchResult(playedMatch);
                             }
                         });
                         row.add(scoreLink).width(UiTheme.size("col.score")).center();
                     } else {
-                        row.add(new VisLabel(score)).width(UiTheme.size("col.score")).center();
+                        row.add(CompetitionUi.dim(LanguageModLoader.getValue("match_vs"))).width(UiTheme.size("col.score")).center();
                     }
-                    
+
                     // Away team or "Winner of X"
-                    String awayName = getTeamNameOrWinner(match, false);
-                    row.add(new VisLabel(awayName)).width(UiTheme.size("col.label")).left();
-                    
-                    contentTable.add(row).pad(UiTheme.space("xxs")).row();
+                    row.add(teamLabel(match, false, played, Align.left)).width(UiTheme.size("col.wide")).left();
+
+                    contentTable.add(row).padLeft(pad).padTop(tight).fill(false, false).row();
                 }
             }
         } else {
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("cup_no_matches"))).pad(UiTheme.space("lg")).row();
+            contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("cup_no_matches"))).padLeft(pad).row();
         }
-        
+
+        // Past Champions Section
+        if (selectedCup.getEditions() != null && !selectedCup.getEditions().isEmpty()) {
+            contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("competitions_past_champions"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
+            int completedCount = 0;
+            for (CompetitionEdition edition : selectedCup.getEditions()) {
+                if (edition.getChampionsId() != null) {
+                    completedCount++;
+                    Club champion = currentGame.getClubById(edition.getChampionsId());
+                    Club runnerUp = edition.getRunnersUpId() != null ? currentGame.getClubById(edition.getRunnersUpId()) : null;
+                    String seasonInfo = edition.getName() != null ? edition.getName() : LanguageModLoader.format("competitions_edition_n", completedCount);
+                    String championName = champion != null ? champion.getName() : LanguageModLoader.getValue("unknown");
+                    VisTable historyRow = new VisTable();
+                    historyRow.add(CompetitionUi.dim(seasonInfo)).width(UiTheme.size("col.label")).left();
+                    VisLabel champ = new VisLabel(LanguageModLoader.format("competitions_champion", championName));
+                    champ.setColor(UiTheme.color("state.winner"));
+                    historyRow.add(champ).width(UiTheme.size("col.club")).left();
+                    if (runnerUp != null) {
+                        historyRow.add(new VisLabel(LanguageModLoader.format("competitions_runner_up", runnerUp.getName()))).left();
+                    }
+                    contentTable.add(historyRow).padLeft(pad).padTop(tight).fill(false, false).row();
+                }
+            }
+            if (completedCount == 0) {
+                contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("cup_no_completed"))).padLeft(pad).row();
+            }
+        }
+
         contentTable.add().height(UiTheme.space("lg")).row();
-        
+
+    }
+
+    /** a side of a tie: the winner of a played tie in the winner colour, the player's club in the accent */
+    private VisLabel teamLabel(Match match, boolean home, boolean played, int align) {
+        VisLabel label = new VisLabel(getTeamNameOrWinner(match, home), align);
+        label.setEllipsis(true);
+        Long id = home ? match.getHomeClubId() : match.getAwayClubId();
+        Club own = currentGame.getCurrentClub();
+        if (played && id != null && id.equals(winnerId(match))) {
+            label.setColor(UiTheme.color("state.winner"));
+        } else if (id != null && own != null && id.equals(own.getId())) {
+            label.setColor(UiTheme.color("accent"));
+        } else if (id == null) {
+            label.setColor(UiTheme.color("text.secondary"));
+        }
+        return label;
+    }
+
+    /** the club that went through a played tie: the higher score (null for a draw that is replayed) */
+    static Long winnerId(Match match) {
+        if (match.getHomeGoals() == null || match.getAwayGoals() == null) {
+            return null;
+        }
+        int h = match.getHomeGoals();
+        int a = match.getAwayGoals();
+        return h > a ? match.getHomeClubId() : a > h ? match.getAwayClubId() : null;
     }
     
     private List<Match> getEditionMatches() {

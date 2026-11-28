@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.HistoryProvider;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.system.Log;
 
@@ -76,41 +77,30 @@ public class AuthorityScreenTable extends VisTable {
         this.currentGame = ((Futtoboru)game).getSession().getGame();
 
         /**
-         * Main Authority
+         * Main Authority (U-20 lane C: the name as the title, aligned label/value rows, left headings with a hairline)
          */
-        VisLabel nameLabel = new VisLabel(LanguageModLoader.getValue("name"));
-        VisLabel nameValueLabel = new VisLabel(currentGame.getMainAuthority().getName());
+        float pad = com.rndmodgames.futtoboru.ui.UiTheme.space("sm");
+        float gap = com.rndmodgames.futtoboru.ui.UiTheme.space("md");
+        this.top().left();
+        this.defaults().left();
+        this.add(CompetitionUi.title(currentGame.getMainAuthority().getName())).padLeft(pad).padTop(pad).row();
 
-        // Name
-        this.add(nameLabel);
-        this.add(nameValueLabel);
-        this.row();
-
+        VisTable facts = new VisTable();
+        facts.add(CompetitionUi.dim(LanguageModLoader.getValue("name"))).width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.label")).left();
+        facts.add(new VisLabel(currentGame.getMainAuthority().getName())).left().row();
         // Season (U-12): the one the league is in; 1889-90 from the rollover on
-        this.add(new VisLabel(LanguageModLoader.getValue("authority_season")));
-        this.add(seasonValueLabel);
-        this.row();
-
-        /**
-         * Authority Leagues
-         */
-        VisLabel leaguesLabel = new VisLabel(LanguageModLoader.getValue("leagues"));
+        facts.add(CompetitionUi.dim(LanguageModLoader.getValue("authority_season"))).width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.label")).left()
+            .padTop(com.rndmodgames.futtoboru.ui.UiTheme.space("xxs"));
+        facts.add(seasonValueLabel).left().padTop(com.rndmodgames.futtoboru.ui.UiTheme.space("xxs")).row();
+        this.add(facts).padLeft(pad).padTop(com.rndmodgames.futtoboru.ui.UiTheme.space("xs")).row();
 
         // Leagues
-        this.row();
-        this.addSeparator().colspan(2);
-        this.add(leaguesLabel).colspan(2);
-        this.row();
-        this.add(leaguesListTable).colspan(2);
+        this.add(CompetitionUi.heading(LanguageModLoader.getValue("leagues"))).growX().pad(gap, pad, com.rndmodgames.futtoboru.ui.UiTheme.space("xs"), pad).row();
+        this.add(leaguesListTable).padLeft(pad).row();
 
-        VisLabel teamsLabel = new VisLabel(LanguageModLoader.getValue("teams"));
-
-        this.row();
-        this.addSeparator().colspan(2);
-        this.add(teamsLabel).colspan(2);
-
-        this.row();
-        this.add(teamsListTable).colspan(2);
+        // Teams
+        this.add(CompetitionUi.heading(LanguageModLoader.getValue("teams"))).growX().pad(gap, pad, com.rndmodgames.futtoboru.ui.UiTheme.space("xs"), pad).row();
+        this.add(teamsListTable).padLeft(pad).padBottom(com.rndmodgames.futtoboru.ui.UiTheme.space("lg")).row();
 
         //
         updateDynamicComponents();
@@ -125,28 +115,23 @@ public class AuthorityScreenTable extends VisTable {
         listActiveTeams();
     }
 
-    /**
-     * TODO WIP:
-     *
-     *
-     */
+    /** the authority's leagues: a label/value row (the top-level league) */
     public void listActiveLeagues() {
 
         Authority main = currentGame.getMainAuthority();
 
         leaguesListTable.clear();
-
-        leaguesListTable.row();
+        leaguesListTable.defaults().left();
 
         // No existing Leagues
         if (main.getLeagues().isEmpty()) {
 
-            leaguesListTable.add(new VisLabel(LanguageModLoader.getValue("authority_no_leagues")));
+            leaguesListTable.add(CompetitionUi.dim(LanguageModLoader.getValue("authority_no_leagues")));
 
         } else {
 
             // Add Leagues Component
-            leaguesListTable.add(new VisLabel(LanguageModLoader.getValue("top_level_league")));
+            leaguesListTable.add(CompetitionUi.dim(LanguageModLoader.getValue("top_level_league"))).width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.label"));
             leaguesListTable.add(new VisLabel(main.getLeagues().get(0).getName()));
         }
     }
@@ -160,12 +145,15 @@ public class AuthorityScreenTable extends VisTable {
 
         //
         teamsListTable.clear();
+        float gap = com.rndmodgames.futtoboru.ui.UiTheme.space("xxs");
 
         for (Club club : clubs) {
 
-            teamsListTable.add(new VisLabel(club.getFullName()));
-            teamsListTable.add(new VisLabel(club.getYear() != null ? club.getYear().toString() : "-"));
-            teamsListTable.add(new LinkLabel(LanguageModLoader.getValue("authority_wikipedia"), club.getUrlSource()));
+            teamsListTable.add(new VisLabel(club.getFullName())).width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.xwide")).left().padTop(gap);
+            teamsListTable.add(new VisLabel(club.getYear() != null ? club.getYear().toString() : "-", com.badlogic.gdx.utils.Align.right))
+                .width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.mid")).right().padTop(gap);
+            teamsListTable.add(new LinkLabel(LanguageModLoader.getValue("authority_wikipedia"), club.getUrlSource())).left()
+                .padLeft(com.rndmodgames.futtoboru.ui.UiTheme.space("lg")).padTop(gap);
             teamsListTable.row();
         }
     }

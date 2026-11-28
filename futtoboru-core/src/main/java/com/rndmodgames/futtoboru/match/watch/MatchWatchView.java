@@ -88,6 +88,12 @@ public final class MatchWatchView {
     private final VisLabel scoreLabel = new VisLabel();
     private final VisLabel minuteLabel = new VisLabel();
     private final VisLabel orderNote = new VisLabel();
+    private final VisLabel ordersTitle = new VisLabel(LanguageModLoader.getValue("watch_orders"));
+    /** U-20 lane C: the orders and the controls, dressed in the front-end theme ({@link #dressDock}) */
+    private final VisTable dock = new VisTable();
+    /** the theme skin that dresses the dock; taken on the first frame (GL thread), given back in dispose */
+    private com.rndmodgames.futtoboru.ui.shell.ShellSkin shellSkin;
+    private boolean shellSkinTried;
     private final java.util.List<VisTextButton> ordersButtons = new java.util.ArrayList<>();
     private final Team managerSide;
     /** The newspaper "GOAL!" banner over the pitch (a view of the last goal event, never the simulation). */
@@ -309,18 +315,42 @@ public final class MatchWatchView {
         column.add(scroll).grow().row();
 
         column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
-        column.add(orders()).growX().row();
-        column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
-        column.add(controls()).growX();
+        // U-20 lane C: the orders and the controls sit in a dock; on a front-end theme it takes the theme's panel and
+        // the theme's buttons and fonts (dressed every frame in render), the newsprint ticker above stays as it is
+        dock.add(orders()).growX().row();
+        boolean themed = themedDock();
+        if (themed) {
+            dock.add(com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.hairline()).growX().height(com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.HAIRLINE)
+                .padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
+        } else {
+            dock.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
+        }
+        dock.add(controls()).growX();
+        if (themed) {
+            dock.setBackground(VisUI.getSkin().newDrawable("white",
+                    com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.panel()));
+            dock.pad(UiTheme.space("xs"));
+            ordersTitle.setColor(UiTheme.color("text.secondary"));
+            orderNote.setColor(UiTheme.color("text.secondary"));
+        }
+        column.add(dock).growX();
         return column;
+    }
+
+    /** whether the controls dock takes the front-end theme (any theme but the classic one) */
+    private static boolean themedDock() {
+        try {
+            return !com.rndmodgames.futtoboru.ui.shell.ShellTheme.current().isStock();
+        } catch (RuntimeException noTheme) {
+            return false;
+        }
     }
 
     /** F-01: the manager's orders for his side: shape, style and an instruction; they bite at the next dead ball. */
     private VisTable orders() {
         VisTable t = new VisTable(true);
-        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_orders"));
-        title.setColor(UiTheme.color("ticker.ink"));
-        t.add(title).colspan(3).left().row();
+        ordersTitle.setColor(UiTheme.color("ticker.ink"));
+        t.add(ordersTitle).colspan(3).left().row();
         for (Shape shape : Shape.values()) {
             t.add(orderButton(shape.label(), () -> order(MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
         }
@@ -648,6 +678,7 @@ public final class MatchWatchView {
         updateBanner();
         layoutIntro();
         layoutStats();
+        dressDock();
         stage.getViewport().apply(true);
         stage.act(delta);
         stage.draw();
@@ -881,5 +912,29 @@ public final class MatchWatchView {
         viewer.dispose();
         batch.dispose();
         stage.dispose();
+        if (shellSkin != null) {
+            com.rndmodgames.futtoboru.ui.shell.ShellSkin.release(shellSkin);
+            shellSkin = null;
+        }
+    }
+
+    /**
+     * U-20 lane C: the theme's buttons and fonts on the controls dock (the same walker the game screen runs on its
+     * stage; cheap when nothing changed). The ticker paper, its ink and the pitch are not touched.
+     */
+    private void dressDock() {
+        if (!shellSkinTried) {
+            shellSkinTried = true;
+            if (themedDock()) {
+                try {
+                    shellSkin = com.rndmodgames.futtoboru.ui.shell.ShellSkin.acquire();
+                } catch (RuntimeException | LinkageError noSkin) {
+                    Log.warn(Log.UI_MATCH, "MatchWatchView", "theme skin unavailable, controls stay plain: " + noSkin);
+                }
+            }
+        }
+        if (shellSkin != null) {
+            shellSkin.dressGame(dock);
+        }
     }
 }

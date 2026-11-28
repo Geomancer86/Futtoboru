@@ -20,6 +20,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.system.Log;
 
@@ -66,6 +67,7 @@ public class CupDrawScreenTable extends VisTable {
         contentTable.top(); // V-01: the draw starts under the top bar, not mid-screen
         contentScrollPane = new VisScrollPane(contentTable);
         contentScrollPane.setFadeScrollBars(false);
+        contentScrollPane.setScrollingDisabled(true, false); // U-20 lane C: no sideways scroll, the list is narrow
         
         this.add(contentScrollPane).grow().fill();
     }
@@ -398,70 +400,31 @@ public class CupDrawScreenTable extends VisTable {
     
     public void updateDynamicComponents() {
         contentTable.clear();
-        
+        contentTable.top().left();
+        contentTable.defaults().left();
+        float pad = UiTheme.space("sm");
+
         if (currentCup == null || currentEdition == null) {
             contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_no_cup_selected"))).pad(UiTheme.space("lg")).row();
             return;
         }
-        
-        // Title
-        VisLabel titleLabel = new VisLabel(LanguageModLoader.format("draw_cup_title", currentCup.getName(), roundName));
-        titleLabel.setFontScale(UiTheme.fontScale("title"));
-        contentTable.add(titleLabel).pad(UiTheme.space("sm")).row();
-        
-        contentTable.addSeparator().pad(UiTheme.space("xs")).row();
-        
-        // Instructions
-        contentTable.add(new VisLabel(LanguageModLoader.format("draw_cup_revealing", roundName))).pad(UiTheme.space("xs")).row();
-        contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_cup_hint"))).pad(UiTheme.space("xs")).row();
-        
-        contentTable.add().height(UiTheme.space("sm")).row();
-        
-        // Draw table - shows teams being drawn one by one
-        fixturesTable = new VisTable(true);
-        fixturesTable.add(new VisLabel(LanguageModLoader.getValue("draw_team"))).width(UiTheme.size("col.wide")).row();
-        fixturesTable.addSeparator().row();
-        
-        // Show revealed teams
-        int revealedCount = allRevealed ? (drawOrder != null ? drawOrder.size() : 0) : currentRevealedIndex;
-        if (drawOrder != null) {
-            for (int i = 0; i < revealedCount && i < drawOrder.size(); i++) {
-                Long teamId = drawOrder.get(i);
-                Club club = currentGame.getClubById(teamId);
-                
-                if (club != null) {
-                    VisLabel teamLabel = new VisLabel((i + 1) + ". " + club.getName());
-                    // If this is the second team in a pair, show it as opponent
-                    if (i > 0 && i % 2 == 1) {
-                        teamLabel.setColor(UiTheme.color("draw.opponent")); // Light green for opponent
-                        fixturesTable.add(teamLabel).width(UiTheme.size("col.wide")).pad(UiTheme.space("xxs")).row();
-                        // Add separator line for completed matchup
-                        fixturesTable.addSeparator().row();
-                    } else {
-                        fixturesTable.add(teamLabel).width(UiTheme.size("col.wide")).pad(UiTheme.space("xxs")).row();
-                    }
-                }
-            }
-            
-            // Show "???" for unrevealed teams
-            if (!allRevealed && currentRevealedIndex < drawOrder.size()) {
-                fixturesTable.add(new VisLabel("???")).width(UiTheme.size("col.wide")).pad(UiTheme.space("xxs")).row();
-                fixturesTable.add(new VisLabel(LanguageModLoader.format("draw_more_teams", drawOrder.size() - currentRevealedIndex))).pad(UiTheme.space("xs")).row();
-            }
+
+        // Title, the hint, then the actions (U-20 lane C: above the list, so they never sit off screen)
+        contentTable.add(CompetitionUi.title(LanguageModLoader.format("draw_cup_title", currentCup.getName(), roundName)))
+            .padLeft(pad).padTop(pad).row();
+        contentTable.add(CompetitionUi.dim(LanguageModLoader.format("draw_cup_revealing", roundName))).padLeft(pad).padTop(UiTheme.space("xxs")).row();
+        if (!allRevealed) {
+            contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("draw_cup_hint"))).padLeft(pad).row();
         }
-        
-        contentTable.add(fixturesTable).growX().pad(UiTheme.space("sm")).row();
-        
-        contentTable.add().height(UiTheme.space("lg")).row();
-        
+
         // Buttons
-        VisTable buttonTable = new VisTable(true);
-        
+        VisTable buttonTable = new VisTable();
+
         // Debug: Log button state
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Button state - allRevealed: " + allRevealed + 
-            ", drawOrder: " + (drawOrder != null ? drawOrder.size() + " teams" : "null") + 
+        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Button state - allRevealed: " + allRevealed +
+            ", drawOrder: " + (drawOrder != null ? drawOrder.size() + " teams" : "null") +
             ", currentRevealedIndex: " + currentRevealedIndex);
-        
+
         // Show draw buttons if draw is not complete and we have teams to reveal
         if (!allRevealed && drawOrder != null && drawOrder.size() > 0 && currentRevealedIndex < drawOrder.size()) {
             nextButton = new VisTextButton(LanguageModLoader.getValue("draw_next"));
@@ -475,9 +438,9 @@ public class CupDrawScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            buttonTable.add(nextButton).pad(UiTheme.space("xs"));
-            
-            drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"));
+            buttonTable.add(nextButton).padRight(UiTheme.space("xs"));
+
+            drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"), CompetitionUi.PRIMARY);
             drawAllButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
@@ -486,11 +449,11 @@ public class CupDrawScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            buttonTable.add(drawAllButton).pad(UiTheme.space("xs"));
+            buttonTable.add(drawAllButton).padRight(UiTheme.space("xs"));
         } else if (drawOrder == null || drawOrder.isEmpty()) {
             // If no draw order, show a message and allow manual generation
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_generating"))).pad(UiTheme.space("sm")).row();
-            VisTextButton generateButton = new VisTextButton(LanguageModLoader.getValue("draw_generate"));
+            contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("draw_generating"))).padLeft(pad).padTop(pad).row();
+            VisTextButton generateButton = new VisTextButton(LanguageModLoader.getValue("draw_generate"), CompetitionUi.PRIMARY);
             generateButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
@@ -499,11 +462,11 @@ public class CupDrawScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            buttonTable.add(generateButton).pad(UiTheme.space("xs"));
+            buttonTable.add(generateButton).padRight(UiTheme.space("xs"));
         }
-        
+
         if (allRevealed || (drawOrder != null && drawOrder.size() > 0 && currentRevealedIndex >= drawOrder.size())) {
-            continueButton = new VisTextButton(LanguageModLoader.getValue("continue_game"));
+            continueButton = new VisTextButton(LanguageModLoader.getValue("continue_game"), CompetitionUi.PRIMARY);
             continueButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
@@ -516,10 +479,29 @@ public class CupDrawScreenTable extends VisTable {
                     }
                 }
             });
-            buttonTable.add(continueButton).pad(UiTheme.space("xs"));
+            buttonTable.add(continueButton);
         }
-        
-        contentTable.add(buttonTable).pad(UiTheme.space("sm")).row();
+        contentTable.add(buttonTable).padLeft(pad).padTop(UiTheme.space("sm")).row();
+
+        // The ties: the teams come out of the hat in pairs (home, away), shown as a two-column fixture list
+        contentTable.add(CompetitionUi.heading(roundName)).growX().pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
+        fixturesTable = new VisTable();
+        fixturesTable.top().left();
+        Club own = currentGame.getCurrentClub();
+        int revealedCount = allRevealed ? (drawOrder != null ? drawOrder.size() : 0) : currentRevealedIndex;
+        if (drawOrder != null) {
+            for (int i = 0; i < revealedCount && i < drawOrder.size(); i += 2) {
+                Club home = currentGame.getClubById(drawOrder.get(i));
+                Club away = i + 1 < revealedCount && i + 1 < drawOrder.size() ? currentGame.getClubById(drawOrder.get(i + 1)) : null;
+                CompetitionUi.fixture(fixturesTable, home, away, away == null ? "– ?" : "–", own);
+            }
+            if (!allRevealed && currentRevealedIndex < drawOrder.size()) {
+                fixturesTable.add(CompetitionUi.dim(LanguageModLoader.format("draw_more_teams", drawOrder.size() - currentRevealedIndex)))
+                    .colspan(3).left().padTop(UiTheme.space("sm")).row();
+            }
+        }
+        contentTable.add(fixturesTable).padLeft(pad).row();
+        contentTable.add().height(UiTheme.space("lg")).row();
     }
     
     private void markDrawMessageAsComplete() {

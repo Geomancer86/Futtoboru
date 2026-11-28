@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.ui.GroundArt;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
@@ -161,27 +162,32 @@ public class MatchPreviewScreenTable extends VisTable {
         }
 
 
+        this.top();
         buildHeader(match, homeClub, awayClub);
+        // U-20 lane C: the actions right under the header card, never below the fold
+        buildButtons();
 
         // G-01 / F-08: both expected elevens side by side in their shape, each with kit swatch, position, rating
         VisTable sheets = new VisTable(true);
         addSheet(sheets, match, homeClub, true);
         addSheet(sheets, match, awayClub, false);
         this.row();
-        this.add(sheets).center().top();
-
-        buildButtons();
+        this.add(sheets).center().top().padTop(UiTheme.space("sm"));
     }
 
     /** Competition, round, date, the ground picture, the venue and the kick-off forecast. */
     private void buildHeader(Match match, Club homeClub, Club awayClub) {
         SaveGame save = game.getSession().getGame();
 
-        VisLabel fixture = new VisLabel(homeClub.getName() + " " + LanguageModLoader.getValue("match_vs") + " "
-                + awayClub.getName());
-        fixture.setFontScale(UiTheme.fontScale("heading"));
-        this.row();
-        this.add(fixture).center();
+        // U-20 lane C: a header card: both clubs (kit swatch, name) in the title role, then the ground and the details
+        LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        VisTable fixture = new VisTable();
+        fixture.add(swatch(kitColour(homeClub, day))).size(UiTheme.size("preview.chip")).padRight(UiTheme.space("xs"));
+        fixture.add(CompetitionUi.title(homeClub.getName()));
+        VisLabel vs = CompetitionUi.dim(LanguageModLoader.getValue("match_vs"));
+        fixture.add(vs).padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm"));
+        fixture.add(CompetitionUi.title(awayClub.getName()));
+        fixture.add(swatch(kitColour(awayClub, day))).size(UiTheme.size("preview.chip")).padLeft(UiTheme.space("xs"));
 
         // P2-14: the match's neutral ground (a cup semi-final or final), else the home club's season ground
         Stadium venue = NeutralVenues.stadiumOf(match, save);
@@ -223,7 +229,10 @@ public class MatchPreviewScreenTable extends VisTable {
         forecastLabel.setColor(UiTheme.color("state.warning"));
         info.add(forecastLabel).left();
 
-        VisTable header = new VisTable(true);
+        VisTable header = new VisTable();
+        header.setBackground(CompetitionUi.card());
+        header.pad(UiTheme.space("sm"));
+        header.add(fixture).colspan(2).center().padBottom(UiTheme.space("sm")).row();
         header.add(game.getGroundArt().picture(GroundArt.groundId(venue), false, UiTheme.size("art.ground.panel.w"),
                 UiTheme.size("art.ground.panel.h"))).top();
         header.add(info).top().left().padLeft(UiTheme.space("md"));
@@ -336,16 +345,8 @@ public class MatchPreviewScreenTable extends VisTable {
         VisLabel caption = new VisLabel(LanguageModLoader.getValue("preview_form"));
         caption.setColor(UiTheme.color("text.secondary"));
         chips.add(caption).left().padRight(UiTheme.space("sm"));
-        for (Character r : MatchPreviewData.recentForm(club)) {
-            String token = r == 'W' ? "state.positive" : r == 'L' ? "state.negative" : "state.warning";
-            VisLabel chip = new VisLabel(String.valueOf(r), Align.center);
-            chip.setColor(UiTheme.color("text.primary"));
-            VisTable box = new VisTable();
-            box.setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color(token)));
-            box.add(chip).center();
-            chips.add(box).size(UiTheme.size("preview.chip"));
-        }
-        column.add(chips).left().colspan(4);
+        chips.add(CompetitionUi.formChips(MatchPreviewData.recentForm(club))).left();
+        column.add(chips).left().colspan(4).padBottom(UiTheme.space("xs"));
         column.row();
     }
 
