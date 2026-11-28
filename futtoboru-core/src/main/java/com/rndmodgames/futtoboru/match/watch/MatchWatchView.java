@@ -95,6 +95,9 @@ public final class MatchWatchView {
     private double mood;
     private int viewWidth = -1;
     private int viewHeight = -1;
+    /** the window size the stage was last laid out for (U-21) */
+    private int laidOutWidth = -1;
+    private int laidOutHeight = -1;
 
     public MatchWatchView(Futtoboru game, FuttoboruGameEngine.WatchSession session, Runnable onDone) {
         this.session = session;
@@ -365,12 +368,27 @@ public final class MatchWatchView {
 
     public void resize(int width, int height) {
         UiScale.updateStageViewport(stage, width, height);
+        laidOutWidth = width;
+        laidOutHeight = height;
         viewWidth = -1; // refit the viewer
+    }
+
+    /**
+     * U-21: true when the window is no longer the size the stage was laid out for (maximized, restored or dragged
+     * without the host passing the resize on); a zero size (minimized) never counts.
+     */
+    static boolean needsRefit(int laidOutWidth, int laidOutHeight, int width, int height) {
+        return width > 0 && height > 0 && (width != laidOutWidth || height != laidOutHeight);
     }
 
     public void render(float delta) {
         if (disposed) {
             return;
+        }
+        int width = Gdx.graphics.getWidth();
+        int height = Gdx.graphics.getHeight();
+        if (needsRefit(laidOutWidth, laidOutHeight, width, height)) {
+            resize(width, height); // the ticker column stays on the right edge, the pitch fills the rest
         }
         UiTheme.clearScreen();
         if (skipping && !live.finished()) {
