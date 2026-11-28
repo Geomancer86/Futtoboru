@@ -6,9 +6,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| Q-02 "Continue to next match/event" (top bar; stops on mandatory messages, offers, match day) | WORKSTATION | `ws/Q-02-continue-to-match` | 2026-11-28 |
-| D-02 data leftovers: 4 placeholder League positions + copied cup rosters review | WORKSTATION | `ws/D-02-data-leftovers` | 2026-11-28 |
-| E-21j instant goal replay in the watch screen (~20 s view buffer, D24) | WORKSTATION | `ws/E-21j-replay` | 2026-11-28 |
 | R-02 + R-11a recruitment data (rules, wages, origins under `recruitment/`) + languages/literacy data and person language attributes (saves v3) | BOOK3PRO (parked) | `b3/R-02-recruitment-data` | 2026-11-28 |
 | G-10 history and fan tiers on screen (club facts, prose en+es, fan-tier meter) | BOOK3PRO (parked) | `b3/G-10-history-ui` | 2026-11-28 |
 | G-13 AI-to-AI friendlies and away guarantees | BOOK3PRO (parked) | `b3/G-13-ai-friendlies` | 2026-11-28 |
