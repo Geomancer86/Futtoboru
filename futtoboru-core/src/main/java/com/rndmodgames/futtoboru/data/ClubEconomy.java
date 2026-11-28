@@ -28,6 +28,8 @@ public class ClubEconomy {
     private BigDecimal subscriptions = BigDecimal.ZERO;
     private double overheads = 1.0;
     private double friendlyChance;
+    private double friendlyGuarantee;
+    private double friendlyGateShare;
     private String confidence;
 
     /**
@@ -157,6 +159,33 @@ public class ClubEconomy {
 
     public void setFriendlyChance(double friendlyChance) {
         this.friendlyChance = friendlyChance;
+    }
+
+    /** G-13: the guarantee in shillings this club takes when it visits for a friendly (0: none) */
+    public double getFriendlyGuarantee() {
+        return friendlyGuarantee;
+    }
+
+    public void setFriendlyGuarantee(double friendlyGuarantee) {
+        this.friendlyGuarantee = friendlyGuarantee;
+    }
+
+    /** G-13: the share (0-1) of the gate this club takes as visitors when that is more than its guarantee */
+    public double getFriendlyGateShare() {
+        return friendlyGateShare;
+    }
+
+    public void setFriendlyGateShare(double friendlyGateShare) {
+        this.friendlyGateShare = friendlyGateShare;
+    }
+
+    /** G-13: what the visitors take from a gate of {@code gate} pounds: the larger of guarantee and share, in pounds */
+    public BigDecimal visitorsTake(BigDecimal gate) {
+        BigDecimal guarantee = BigDecimal.valueOf(friendlyGuarantee).divide(BigDecimal.valueOf(20), 2,
+                RoundingMode.HALF_UP);
+        BigDecimal share = (gate != null ? gate : BigDecimal.ZERO).multiply(BigDecimal.valueOf(friendlyGateShare))
+                .setScale(2, RoundingMode.HALF_UP);
+        return guarantee.max(share);
     }
 
     public String getConfidence() {
