@@ -25,6 +25,7 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
   Never wrap `test_level.py` in `suite_lock.py` by hand (it takes the lock itself; nested runs are now safe anyway).
 - Every heavy Maven run goes through `python tools/suite_lock.py run -- <command>` (`FUTTOBORU_SUITE_SLOTS` concurrent runs per machine: WORKSTATION 4, default 1; it waits
   inside and expires by itself): never your own wait loop. Long builds in the background. Push only green.
+- **Never run the UI playthrough or launch the game on the WORKSTATION desktop** (it pops a window while the producer works): `PlaythroughIT` runs on Jenkins (EXECUTOR_BACKUP, xvfb) for every develop commit and nightly; for a branch that touches screens/flow, trigger the "Futtoboru DEV" job with `BUILD_BRANCH=<branch>` and `TEST_TIER=smoke`. Passed on Jenkins = merge, no re-run.
 - A test class over 2 s gets `@Tag("slow")`; `python tools/test_tiers.py` fails on an untagged class over 5 s.
 - Each machine merges its own green branches into `develop` (no waiting on the other machine).
 - Never force-push. Never rewrite `develop` or `main`. `main` only gets tagged releases (fast-forward from a green `develop`); agents may do them (D25).
