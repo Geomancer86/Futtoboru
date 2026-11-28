@@ -557,6 +557,8 @@
       "joe-davies-1870"
     ],
     "fanTiers": {
+      "joe-davies-1870": 1,
+      "frank-sugg-1862": 2,
       "edgar-chadwick-1869": 1,
       "johnny-holt-1865": 1,
       "george-dobson-1862": 3,
@@ -821,6 +823,9 @@
       "tom-widdowson-1863"
     ],
     "fanTiers": {
+      "fred-weightman-1865": 1,
+      "hugh-owen-1864": 1,
+      "charles-dobson-1865": 2,
       "thomas-allin-1865": 1,
       "george-brown-1863": 1,
       "john-clements-1864": 1,
@@ -922,6 +927,7 @@
       "bill-smalley-1865"
     ],
     "fanTiers": {
+      "charlie-hassall-1864": 1,
       "bill-rowley-1863": 3,
       "wilf-merritt-1865": 1,
       "tommy-clare-1865": 3,
