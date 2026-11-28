@@ -523,6 +523,9 @@ public class FuttoboruGameEngine {
         // R-07: registrations due, answers to offers, close-season approaches, AI clubs' offers
         com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(gameInstance.getCurrentGame(), newDate,
                 gameInstance.random());
+        // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
+        com.rndmodgames.futtoboru.engine.training.Training.daily(gameInstance.getCurrentGame(), newDate,
+                gameInstance.random(), messageManager);
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
@@ -637,8 +640,14 @@ public class FuttoboruGameEngine {
         for (Club club : gameInstance.getCurrentGame().getAllClubs()) {
             for (Player player : club.getPlayers()) {
                 if (player != null && player.getPerson() != null) {
-                    attributeGenerator.applyDailyAttributeChanges(player, currentDate,
-                            gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()));
+                    // G-09: the day's session shifts part of the random drift toward what was trained
+                    com.rndmodgames.futtoboru.engine.training.TrainingDrift drift =
+                            com.rndmodgames.futtoboru.engine.training.Training.driftFor(
+                                    gameInstance.getCurrentGame(), club, player, currentDate.toLocalDate());
+                    int trained = attributeGenerator.applyDailyAttributeChanges(player, currentDate,
+                            gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()),
+                            drift);
+                    com.rndmodgames.futtoboru.engine.training.Training.noteDrift(club, trained);
                     playersUpdated++;
                 }
             }

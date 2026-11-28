@@ -84,6 +84,7 @@ public class MainMenuManager {
     private ClubInfoScreenTable clubInfoScreenTable = null;
     private FinancesScreenTable financesScreenTable = null;
     private com.rndmodgames.futtoboru.tables.club.CommitteeScreenTable committeeScreenTable = null;
+    private com.rndmodgames.futtoboru.tables.club.TrainingScreenTable trainingScreenTable = null;
     private CompetitionsScreenTable competitionsScreenTable = null;
     private LeagueDetailScreenTable leagueDetailScreenTable = null;
     private CupDetailScreenTable cupDetailScreenTable = null;
@@ -153,6 +154,7 @@ public class MainMenuManager {
         clubInfoScreenTable = new ClubInfoScreenTable(game);
         financesScreenTable = new FinancesScreenTable(game);
         committeeScreenTable = new com.rndmodgames.futtoboru.tables.club.CommitteeScreenTable(game);
+        trainingScreenTable = new com.rndmodgames.futtoboru.tables.club.TrainingScreenTable(game);
         competitionsScreenTable = new CompetitionsScreenTable(game);
         competitionsScreenTable.setMenuManager(this);
         leagueDetailScreenTable = new LeagueDetailScreenTable(game);
@@ -753,6 +755,16 @@ public class MainMenuManager {
             parentTable.add(committeeScreenTable).grow();
             break;
 
+        case TRAINING:
+            // G-09: the club's week of training, the trainer, a week away before a cup tie, the last weeks
+            if (currentClub == null) {
+                redirectTo(GameScreenId.HOME);
+                return;
+            }
+            trainingScreenTable.updateDynamicComponents();
+            parentTable.add(trainingScreenTable).grow();
+            break;
+
         case FINANCES:
             
             // Update dynamic components
@@ -956,6 +968,10 @@ public class MainMenuManager {
 
         case COMMITTEE:
             committeeScreenTable.updateDynamicComponents();
+            break;
+
+        case TRAINING:
+            trainingScreenTable.updateDynamicComponents();
             break;
             
         case PLAYER_DETAIL:

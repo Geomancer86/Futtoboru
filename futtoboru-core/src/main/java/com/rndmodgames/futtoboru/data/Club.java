@@ -79,6 +79,9 @@ public class Club implements Serializable {
      * the first game day ({@code engine.committee.CommitteeManager}); optional in saves.
      */
     private ClubCommittee committee;
+
+    /** G-09: the club's training ({@code engine.training.Training#of}); optional in saves. */
+    private ClubTraining training;
     
     /**
      * Proposed Matches (this will be almost always clean/empty)
@@ -331,6 +334,15 @@ public class Club implements Serializable {
 
     public void setCommittee(ClubCommittee committee) {
         this.committee = committee;
+    }
+
+    /** G-09: the training (week plan, intensity, special weeks, reports), or null before the first game day. */
+    public ClubTraining getTraining() {
+        return training;
+    }
+
+    public void setTraining(ClubTraining training) {
+        this.training = training;
     }
 
     public BigDecimal getClubBalance() {

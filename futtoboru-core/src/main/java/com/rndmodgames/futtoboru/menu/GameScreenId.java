@@ -26,6 +26,7 @@ public enum GameScreenId {
     COMMITTEE(3001),   // G-05
     CANDIDATES(3002),  // R-03
     SHORTLIST(3003),   // R-05 (from Candidates)
+    TRAINING(3004),    // G-09
     FINANCES(4000),
     COMPETITIONS(5000),
 

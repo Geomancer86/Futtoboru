@@ -819,3 +819,48 @@ def test_newspaper_and_agent_checks(pack):
     assert "`atlantis`" in out
     assert "inflate: must be from 0 to 2" in out
     assert "names: must be at least 1" in out
+
+
+# ---------------------------------------------------------------------------------------------- G-09 training
+TRAIN = ("core", "training")
+
+
+def test_shipped_training_data():
+    acts = json.loads(ROOT.joinpath(*TRAIN, "activities.json").read_text(encoding="utf-8"))
+    ids = {a["id"] for a in acts}
+    assert {"walking", "sprints", "skipping", "ball-practice", "rest"} <= ids, "the 1888 week (6.6)"
+    assert all(a["sources"] for a in acts), "every session kind cites the training findings"
+    plans = json.loads(ROOT.joinpath(*TRAIN, "plans.json").read_text(encoding="utf-8"))
+    assert any(p["from"] <= 1888 <= p.get("until", 9999) for p in plans), "an era plan for 1888"
+    weeks = json.loads(ROOT.joinpath(*TRAIN, "weeks.json").read_text(encoding="utf-8"))
+    assert weeks and all(w["sources"] and w["example"] for w in weeks), "weeks away have sourced examples"
+
+
+def test_training_checks(pack):
+    def bad_acts(d):
+        d[0]["attributes"] = ["passing"]     # walking is physical
+        d[4]["attributes"] = ["stamina"]     # rest trains nothing
+        d[1]["injury"] = 2
+
+    def bad_intensities(d):
+        d[0]["up"] = 0.8
+        d[0]["down"] = 0.5
+
+    def bad_plans(d):
+        d[0]["tuesday"] = "swimming"
+
+    def bad_weeks(d):
+        d[0]["days"] = 9
+        d[1]["costPence"] = 0
+    edit(pack.joinpath(*TRAIN, "activities.json"), bad_acts)
+    edit(pack.joinpath(*TRAIN, "intensities.json"), bad_intensities)
+    edit(pack.joinpath(*TRAIN, "plans.json"), bad_plans)
+    edit(pack.joinpath(*TRAIN, "weeks.json"), bad_weeks)
+    out = errors(pack)
+    assert "`passing` is not a physical attribute" in out
+    assert "a rest day trains nothing" in out
+    assert "injury: must be from 0 to 1" in out
+    assert "up + down is above 1" in out
+    assert "`swimming`" in out
+    assert "days: must be from 1 to 7" in out
+    assert "costPence: must be at least 1" in out

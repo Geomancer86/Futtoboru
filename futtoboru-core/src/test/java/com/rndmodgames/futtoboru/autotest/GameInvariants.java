@@ -530,6 +530,40 @@ public final class GameInvariants {
         }
     }
 
+    /**
+     * G-09: every man's condition is within 0..100; every special week away was paid once (one one-off training
+     * expense per booked week, at its cost) and a tie has at most one week booked.
+     */
+    public static void training(String where, SaveGame game) {
+        for (Club c : game.getAllClubs()) {
+            String w = where + " " + c.getName();
+            for (Player p : c.getPlayers()) {
+                Double cond = p.getCondition();
+                check(cond == null || (!cond.isNaN() && cond >= 0 && cond <= 100), w,
+                        "player " + p.getId() + " condition " + cond);
+            }
+            com.rndmodgames.futtoboru.data.ClubTraining t = c.getTraining();
+            List<com.rndmodgames.futtoboru.data.SpecialTrainingWeek> weeks = t != null ? t.getWeeks() : List.of();
+            BigDecimal booked = BigDecimal.ZERO;
+            java.util.Set<Long> ties = new HashSet<>();
+            for (com.rndmodgames.futtoboru.data.SpecialTrainingWeek wk : weeks) {
+                check(ties.add(wk.getMatchId()), w, "two weeks away booked for match " + wk.getMatchId());
+                booked = booked.add(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(wk.getCostPence()));
+            }
+            BigDecimal paid = BigDecimal.ZERO;
+            int records = 0;
+            for (com.rndmodgames.futtoboru.data.ClubExpenses e : c.getExpensesHistory()) {
+                if (e != null && com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(e.getPeriodType())
+                        && e.getOtherExpenses() != null && e.getOtherExpenses().signum() > 0) {
+                    paid = paid.add(e.getOtherExpenses());
+                    records++;
+                }
+            }
+            check(records == weeks.size() && paid.compareTo(booked) == 0, w, weeks.size() + " weeks away cost "
+                    + booked + ", " + records + " training payments of " + paid);
+        }
+    }
+
     /** No man at a club is still out after his last day. */
     static void injuriesHeal(String where, SaveGame game, LocalDate today) {
         for (Club c : game.getAllClubs()) {

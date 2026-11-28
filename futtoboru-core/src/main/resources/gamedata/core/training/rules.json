@@ -1,0 +1,17 @@
+[
+  {"id": "condition-start", "value": 70, "confidence": "placeholder", "sources": [], "notes": "G-09: a man's condition (0..100) before any training is counted."},
+  {"id": "condition-decay", "value": 1.5, "confidence": "placeholder", "sources": [], "notes": "G-09: condition lost every day (sessions win it back: a session gives its condition x what he lacks of 100 / 100, so a club settles where gains meet this loss)."},
+  {"id": "condition-match", "value": 10, "confidence": "placeholder", "sources": [], "notes": "G-09: condition a man loses playing a match."},
+  {"id": "condition-pivot", "value": 70, "confidence": "placeholder", "sources": [], "notes": "G-09: the eleven's mean condition at which the instant result is unchanged."},
+  {"id": "condition-result-weight", "value": 0.1, "confidence": "placeholder", "sources": [], "notes": "G-09: the instant result's strength x (1 + weight x (mean condition - pivot) / 100): a side 30 points fitter is 3% stronger."},
+  {"id": "trainer-scale-min", "value": 0.75, "confidence": "placeholder", "sources": [], "notes": "G-09: what training gives (trained share, condition) with a trainer of the lowest judgement (3)."},
+  {"id": "trainer-scale-max", "value": 1.25, "confidence": "placeholder", "sources": [], "notes": "G-09: the same with a trainer of the highest judgement (23); in between by his skill."},
+  {"id": "no-trainer-scale", "value": 0.6, "confidence": "placeholder", "sources": [], "notes": "G-09: a club without a trainer (R-09 gives every club one; kept for safety)."},
+  {"id": "trainer-recovery-cut", "value": 0.15, "confidence": "estimate", "sources": ["https://spartacus-educational.com/Fcoaching.htm"], "notes": "G-09 -> G-02: the best trainer takes this share off a man's days out (rubbing down and care: RECRUITMENT_1888-1900.md 6.3); scaled by his skill, nothing at the lowest. The share is an estimate."},
+  {"id": "injury-min-days", "value": 2, "confidence": "placeholder", "sources": [], "notes": "G-09: days out after a training injury, at least."},
+  {"id": "injury-max-days", "value": 10, "confidence": "placeholder", "sources": [], "notes": "G-09: days out after a training injury, at most."},
+  {"id": "week-window-days", "value": 14, "confidence": "placeholder", "sources": [], "notes": "G-09: a special week can be booked when a cup tie is at most this many days away."},
+  {"id": "ai-week-chance", "value": 0.4, "confidence": "placeholder", "sources": [], "notes": "G-09: chance an AI club whose era plan allows it takes a week away before a cup tie it can afford."},
+  {"id": "ai-week-balance", "value": 4, "confidence": "placeholder", "sources": [], "notes": "G-09: an AI club books a week only with at least this many times its cost in hand."},
+  {"id": "history-weeks", "value": 8, "confidence": "placeholder", "sources": [], "notes": "G-09: weeks of training reports the club keeps (the Training screen)."}
+]

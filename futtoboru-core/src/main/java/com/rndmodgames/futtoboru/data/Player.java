@@ -107,6 +107,21 @@ public class Player implements Serializable {
         
     }
 
+    /**
+     * G-09: his condition, 0..100 (training wins it, every day and every match costs some); null until training first
+     * counts it ({@code engine.training.Training#conditionOf} reads the start value then). Optional in saves. A
+     * Double, not a Float: the Float getters are the 3..23 attributes.
+     */
+    private Double condition;
+
+    public Double getCondition() {
+        return condition;
+    }
+
+    public void setCondition(Double condition) {
+        this.condition = condition;
+    }
+
     public java.time.LocalDateTime getRegistrationDue() {
         return registrationDue;
     }
