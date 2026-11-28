@@ -81,23 +81,41 @@ class PreseasonTests extends BaseTest {
     }
 
     @Test
-    void theFirstDayLetterIsSentOnceWithTheExpectationsAndTheBand() {
-        for (int i = 0; i < 40 && letters(Preseason.MSG_WELCOME).isEmpty(); i++) {
-            
-            passDay();
-        }
+    void theFirstDayLetterIsSentOnceOnTheStartDateAndTheExpectationsFollowLater() {
+        passDay();
         List<Message> welcome = letters(Preseason.MSG_WELCOME);
-        assertEquals(1, welcome.size());
-        assertTrue(letters("COMMITTEE_EXPECTATIONS").isEmpty() || !welcome.isEmpty());
+        assertEquals(1, welcome.size(), "the welcome comes on the game's first day");
+        assertTrue(letters("COMMITTEE_EXPECTATIONS").isEmpty(), "the League is not settled yet");
         String text = welcome.get(0).getPlainTextMessage();
         assertTrue(text.contains(Money.format(Committee.bandWeekly(club))), text);
-        assertTrue(text.contains(club.getCommittee().member(com.rndmodgames.futtoboru.data.CommitteeMember.PRESIDENT).getFullName()), text);
-        for (String line : CommitteeManager.expectationLines(game, club.getCommittee(), club)) {
-            assertTrue(text.contains(line), line);
+        for (com.rndmodgames.futtoboru.data.CommitteeMember m : club.getCommittee().getMembers()) {
+            assertTrue(text.contains(m.getFullName()), m.getFullName());
         }
+        assertTrue(game.getPreseason().isIntroduced());
         assertEquals(GameScreenId.COMMITTEE, welcome.get(0).getActionScreen());
         passUntil(start.toLocalDate().plusDays(60));
         assertEquals(1, letters(Preseason.MSG_WELCOME).size(), "never sent twice");
+        List<Message> expectations = letters("COMMITTEE_EXPECTATIONS");
+        assertEquals(1, expectations.size());
+        for (String line : CommitteeManager.expectationLines(game, club.getCommittee(), club)) {
+            assertTrue(expectations.get(0).getPlainTextMessage().contains(line), line);
+            assertFalse(text.contains(line), "no duplicate content: " + line);
+        }
+    }
+
+    @Test
+    void theFirstDayLetterIsNotResentAfterALoadNorToALongRunningSave() {
+        passDay();
+        LoadResult result = SaveCodec.decode(SaveCodec.encode(game, "Day one", LocalDateTime.of(2000, 1, 1, 0, 0)));
+        SaveGame again = result.getGame();
+        assertNotNull(again);
+        assertTrue(again.getPreseason().isIntroduced());
+        int before = letters(Preseason.MSG_WELCOME).size();
+        Preseason.firstDay(again, start.plusDays(1), application.getGameEngine().getMessageManager());
+        assertEquals(before, letters(Preseason.MSG_WELCOME).size());
+        game.getPreseason().setIntroduced(false);
+        Preseason.firstDay(game, start.plusDays(40), application.getGameEngine().getMessageManager());
+        assertEquals(before, letters(Preseason.MSG_WELCOME).size(), "an older save is not welcomed late");
     }
 
     @Test

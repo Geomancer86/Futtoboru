@@ -141,10 +141,8 @@ public final class CommitteeManager {
             setExpectations(game, club, c, year, today);
             c.setLastReview(today);
             if (ours && messages != null) {
-                // FS-01: the new game's first letter is the welcome to the new secretary, with these expectations in it
-                messages.deliverMessage(com.rndmodgames.futtoboru.engine.preseason.Preseason.welcomeDue(game, year)
-                        ? com.rndmodgames.futtoboru.engine.preseason.Preseason.welcome(game, club, c, today)
-                        : expectationsLetter(game, club, c, today));
+                // FS-01b: the new game's first letter was the day-one welcome; this one carries the expectations
+                messages.deliverMessage(expectationsLetter(game, club, c, today));
             }
         } else if (!newSeason && !Objects.equals(c.getReviewedYear(), c.getSeasonYear())
                 && leagueSeasonOver(league, c.getSeasonYear())) {
