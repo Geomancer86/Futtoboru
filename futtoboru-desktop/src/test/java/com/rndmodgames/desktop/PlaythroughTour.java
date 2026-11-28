@@ -233,7 +233,7 @@ public final class PlaythroughTour extends Futtoboru {
         act("route 1", () -> route = "[unemployed] ");
         waitFor("main menu", () -> getScreen() instanceof MenuScreen);
         settle();
-        click("new_game");
+        click("menu_new_career"); // U-20b: the main menu button
         waitFor("new game screen", () -> getScreen() instanceof NewGameSeasonScreen);
         click("create_manager");
         waitFor("create manager screen", () -> getScreen() instanceof NewManagerScreen);
@@ -355,7 +355,7 @@ public final class PlaythroughTour extends Futtoboru {
         click("discard_progress");
         waitFor("main menu", () -> getScreen() instanceof MenuScreen);
         settle();
-        click("new_game");
+        click("menu_new_career"); // U-20b: the main menu button
         waitFor("new game screen", () -> getScreen() instanceof NewGameSeasonScreen);
         click("start");
         waitFor("countries screen", () -> getScreen() instanceof NewGameSetupScreen);
@@ -391,7 +391,7 @@ public final class PlaythroughTour extends Futtoboru {
         click("discard_progress");
         waitFor("main menu", () -> getScreen() instanceof MenuScreen);
         settle();
-        click("new_game");
+        click("menu_new_career"); // U-20b: the main menu button
         waitFor("new game screen", () -> getScreen() instanceof NewGameSeasonScreen);
         click("start");
         waitFor("countries screen", () -> getScreen() instanceof NewGameSetupScreen);
