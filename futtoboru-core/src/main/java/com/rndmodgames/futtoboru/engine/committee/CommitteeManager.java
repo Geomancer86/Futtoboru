@@ -141,7 +141,10 @@ public final class CommitteeManager {
             setExpectations(game, club, c, year, today);
             c.setLastReview(today);
             if (ours && messages != null) {
-                messages.deliverMessage(expectationsLetter(game, club, c, today));
+                // FS-01: the new game's first letter is the welcome to the new secretary, with these expectations in it
+                messages.deliverMessage(com.rndmodgames.futtoboru.engine.preseason.Preseason.welcomeDue(game, year)
+                        ? com.rndmodgames.futtoboru.engine.preseason.Preseason.welcome(game, club, c, today)
+                        : expectationsLetter(game, club, c, today));
             }
         } else if (!newSeason && !Objects.equals(c.getReviewedYear(), c.getSeasonYear())
                 && leagueSeasonOver(league, c.getSeasonYear())) {
@@ -547,7 +550,7 @@ public final class CommitteeManager {
      * A committee letter: title ({0} club, {1} date) and text ({0} club, {1} president,
      * then {@code args} from {2}).
      */
-    static Message letter(SaveGame game, Club club, ClubCommittee c, String type, LocalDateTime today,
+    public static Message letter(SaveGame game, Club club, ClubCommittee c, String type, LocalDateTime today,
             String titleKey, String textKey, Object... args) {
         CommitteeMember president = c.member(CommitteeMember.PRESIDENT);
         Object[] all = new Object[args.length + 2];

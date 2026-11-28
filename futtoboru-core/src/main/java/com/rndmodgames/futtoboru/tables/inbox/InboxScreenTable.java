@@ -566,6 +566,9 @@ public class InboxScreenTable extends VisTable {
                 buttonText = LanguageModLoader.getValue("inbox_view_league_draw");
             } else if ("MATCH_RESULT".equals(message.getMessageType())) {
                 buttonText = LanguageModLoader.getValue("inbox_read_report"); // G-03
+            } else if (com.rndmodgames.futtoboru.engine.preseason.Preseason.buttonKey(message.getMessageType()) != null) {
+                buttonText = LanguageModLoader.getValue(
+                        com.rndmodgames.futtoboru.engine.preseason.Preseason.buttonKey(message.getMessageType())); // FS-01
             } else {
                 buttonText = LanguageModLoader.getValue("inbox_view_related");
             }
@@ -618,6 +621,20 @@ public class InboxScreenTable extends VisTable {
                 }
             });
             messageDetailTable.add(actionButton).pad(UiTheme.space("xs")).row();
+
+            // FS-01: the first-day letter has a second button, to the club's information
+            if (com.rndmodgames.futtoboru.engine.preseason.Preseason.MSG_WELCOME.equals(message.getMessageType())) {
+                VisTextButton clubButton = new VisTextButton(LanguageModLoader.getValue("preseason_button_welcome_club"));
+                clubButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                        if (menuManager != null) {
+                            menuManager.setActiveMainScreen(GameScreenId.CLUB_INFO);
+                        }
+                    }
+                });
+                messageDetailTable.add(clubButton).pad(UiTheme.space("xs")).row();
+            }
         }
         
         // Mark as read/unread button

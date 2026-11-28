@@ -87,4 +87,20 @@ class LoopProbeTest {
         assertEquals(1, r.weeks.size());
         assertTrue(r.flags.isEmpty()); // a short run and no whole month
     }
+
+    @Test
+    void aPresentedAugustHasNoDeadRunOverTwoWeeks() {
+        // FS-01: the pre-season items (register, training, friendlies, candidates, team sheet, reminder) are decisions
+        LocalDate from = LocalDate.of(1888, 8, 1);
+        LocalDate to = LocalDate.of(1888, 9, 1);
+        List<Event> ev = new ArrayList<>();
+        int[] days = { 1, 3, 5, 8, 11, 18, 24 };
+        String[] types = { "register", "training", "friendlies", "candidates", "teamsheet", "friendlies", "reminder" };
+        for (int i = 0; i < days.length; i++) {
+            decide(ev, from.plusDays(days[i]), types[i]);
+        }
+        LoopProbe.Result r = LoopProbe.analyse("august", ev, from, to, Map.of());
+        assertTrue(r.longestDeadRun.days() <= LoopProbe.MAX_DEAD_RUN_DAYS, r.longestDeadRun.toString());
+        assertTrue(r.flags.stream().noneMatch(f -> f.contains("dead run")), r.flags.toString());
+    }
 }

@@ -324,6 +324,9 @@ public class MainMenuManager {
         // Set/Change the active screen (the shown one becomes the previous one)
         navigation.show(screen);
         history.visit(screen);
+        if (currentGame != null) {
+            currentGame.getPreseason().visit(screen.id()); // FS-01: "done" for the screens the August items point to
+        }
 
         /**
          * Get the Current Club Instance

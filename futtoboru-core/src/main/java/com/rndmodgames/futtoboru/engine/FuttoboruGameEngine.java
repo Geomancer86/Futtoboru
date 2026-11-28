@@ -589,6 +589,10 @@ public class FuttoboruGameEngine {
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(gameInstance.getCurrentGame(),
                 Futtoboru.randomOf(gameInstance), gameInstance.getClubStaffManager(), messageManager);
 
+        // FS-01: the presented August (the items of the pre-season month, cleared when done)
+        com.rndmodgames.futtoboru.engine.preseason.Preseason.daily(gameInstance.getCurrentGame(), newDate,
+                messageManager);
+
         // Update Job Openings (v1.0)
         if (gameInstance.getJobManager() != null) {
             gameInstance.getJobManager().updateJobOpenings();
