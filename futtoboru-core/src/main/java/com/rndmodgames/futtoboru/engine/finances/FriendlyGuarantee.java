@@ -64,4 +64,33 @@ public final class FriendlyGuarantee {
         club.addMatchIncome(income);
         return income;
     }
+
+    /** What the club took as visitors from matches on or after {@code from} (the Finances screen's "received"). */
+    public static BigDecimal received(Club club, LocalDateTime from) {
+        return sum(club, from, true);
+    }
+
+    /** What the club paid as home club for matches on or after {@code from}, as a positive amount ("paid"). */
+    public static BigDecimal paid(Club club, LocalDateTime from) {
+        return sum(club, from, false);
+    }
+
+    private static BigDecimal sum(Club club, LocalDateTime from, boolean received) {
+        BigDecimal total = BigDecimal.ZERO;
+        if (club == null || club.getMatchIncomes() == null) {
+            return total;
+        }
+        for (MatchIncome income : club.getMatchIncomes()) {
+            if (income == null || income.getMatchDate() == null || income.getMatchDate().isBefore(from)) {
+                continue;
+            }
+            BigDecimal g = income.getGuarantee();
+            if (received && g.signum() > 0) {
+                total = total.add(g);
+            } else if (!received && g.signum() < 0) {
+                total = total.add(g.negate());
+            }
+        }
+        return total;
+    }
 }
