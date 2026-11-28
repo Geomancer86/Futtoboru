@@ -1,12 +1,16 @@
 package com.rndmodgames.desktop;
 
+import java.io.File;
+
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Preferences;
 import com.rndmodgames.PreferencesManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.BuildInfo;
+import com.rndmodgames.futtoboru.system.CrashReport;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.LogFile;
 import com.rndmodgames.futtoboru.ui.UiScale;
 
 /**
@@ -17,50 +21,59 @@ import com.rndmodgames.futtoboru.ui.UiScale;
 public class DesktopLauncher {
     
     public static void main(String[] args) {
-        
-        // Set up global exception handler to prevent window from closing on uncaught exceptions
-        Thread.setDefaultUncaughtExceptionHandler(new Thread.UncaughtExceptionHandler() {
-            @Override
-            public void uncaughtException(Thread t, Throwable e) {
-                System.err.println("========================================");
-                System.err.println("UNCAUGHT EXCEPTION IN THREAD: " + t.getName());
-                System.err.println("========================================");
-                System.err.println("Exception: " + e.getClass().getName());
-                System.err.println("Message: " + e.getMessage());
-                System.err.println("========================================");
-                e.printStackTrace();
-                System.err.println("========================================");
-                System.err.println("Window will remain open for debugging.");
-                System.err.println("Check the console output above for details.");
-                System.err.println("========================================");
+
+        // L-01: the packaged game has no console: the log goes to <game folder>/logs/futtoboru.log
+        LogFile.enableGame();
+        Log.info(Log.SYSTEM_INIT, "DesktopLauncher", "log file " + LogFile.game().file().getAbsolutePath());
+
+        // a thread that dies (an asynchronous load) leaves its crash file too
+        Thread.setDefaultUncaughtExceptionHandler((thread, crash) -> {
+            File file = CrashReport.record("thread " + thread.getName(), crash);
+            if (file != null) {
+                nativeDialog(file);
             }
         });
-        
+
         try {
             createApplication();
             if (SmokeRun.enabled()) {
                 // T-01: the window closed; end the JVM (engine threads included) with the smoke result
                 System.exit(SmokeRun.passed() ? 0 : SmokeRun.EXIT_FAILED);
             }
-        } catch (Exception e) {
+        } catch (RuntimeException | Error e) {
             if (SmokeRun.enabled()) {
                 e.printStackTrace();
                 System.exit(SmokeRun.exitCodeFor(e));
             }
-            System.err.println("========================================");
-            System.err.println("CRITICAL ERROR DURING APPLICATION STARTUP");
-            System.err.println("========================================");
-            System.err.println("Exception: " + e.getClass().getName());
-            System.err.println("Message: " + e.getMessage());
-            System.err.println("========================================");
-            e.printStackTrace();
-            System.err.println("========================================");
-            System.err.println("Press Enter to exit...");
-            try {
-                System.in.read();
-            } catch (Exception ex) {
-                // Ignore
+            // the application is gone, its log with it: the stack trace goes to the log file and a crash file
+            File crash = CrashReport.record("game", e);
+            if (crash == null) {
+                crash = CrashReport.lastFile();
             }
+            nativeDialog(crash);
+            System.exit(1);
+        }
+    }
+
+    /** The last word before closing, when the game's own window cannot say it (a plain Swing dialog). */
+    private static void nativeDialog(File crash) {
+        if (java.awt.GraphicsEnvironment.isHeadless()) {
+            return;
+        }
+        File folder = crash != null && crash.getAbsoluteFile().getParentFile() != null
+                ? crash.getAbsoluteFile().getParentFile() : LogFile.folder();
+        String where = crash != null ? crash.getAbsolutePath() : folder.getAbsolutePath();
+        try {
+            Object[] options = { "Open the folder / Abrir la carpeta", "OK" };
+            int choice = javax.swing.JOptionPane.showOptionDialog(null,
+                    "Something went wrong and Futtoboru has to close.\nAlgo sali\u00f3 mal y Futtoboru tiene que cerrarse.\n\n" + where,
+                    "Futtoboru", javax.swing.JOptionPane.DEFAULT_OPTION, javax.swing.JOptionPane.ERROR_MESSAGE, null,
+                    options, options[1]);
+            if (choice == 0 && java.awt.Desktop.isDesktopSupported()) {
+                java.awt.Desktop.getDesktop().open(folder);
+            }
+        } catch (Exception | Error ignored) {
+            // no dialog either: the crash file is still there
         }
     }
 
@@ -68,6 +81,7 @@ public class DesktopLauncher {
         
         // getDefaultConfiguration() starts GLFW: no display fails here, before the game exists
         Lwjgl3ApplicationConfiguration configuration = getDefaultConfiguration();
+        Futtoboru.showErrorScreen = !SmokeRun.enabled();
         return new Lwjgl3Application(SmokeRun.enabled() ? SmokeRun.game() : new Futtoboru(), configuration);
     }
 

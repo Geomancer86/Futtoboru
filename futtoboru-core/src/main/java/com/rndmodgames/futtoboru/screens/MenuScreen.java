@@ -20,6 +20,8 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.match.engine.MatchEngineVersion;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.system.CrashReport;
+import com.rndmodgames.futtoboru.system.LogFile;
 import com.rndmodgames.futtoboru.system.Log;
 
 public class MenuScreen implements Screen {
@@ -167,6 +169,17 @@ public class MenuScreen implements Screen {
          */
 //        
 		
+        // L-01: a crash file from an earlier session is announced once
+        java.io.File crashFolder = LogFile.folder();
+        java.io.File crash = CrashReport.pending(crashFolder);
+        if (crash != null) {
+            VisLabel crashLabel = new VisLabel(LanguageModLoader.getValue("last_session_crashed").replace("{0}", crash.getAbsolutePath()));
+            crashLabel.setColor(UiTheme.color("text.secondary"));
+            mainTable.add(crashLabel).padTop(UiTheme.space("sm"));
+            mainTable.row();
+            CrashReport.markSeen(crashFolder, crash);
+        }
+
         mainTable.add(table).grow();
         
         // Bottom row: Match Engine Build Info on left, Social links (Patreon) on right

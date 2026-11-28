@@ -131,6 +131,7 @@ public final class Log {
 
     public static void error(String category, String tag, String message, Throwable error) {
         String fullTag = tag(category, tag);
+        toFile("ERROR", fullTag, message, error);
         if (Gdx.app != null) {
             if (error != null) {
                 Gdx.app.error(fullTag, message, error);
@@ -160,10 +161,18 @@ public final class Log {
 
     private static void out(String category, String tag, String message) {
         String fullTag = tag(category, tag);
+        toFile(message.startsWith("[WARN]") ? "WARN" : message.startsWith("[DEBUG]") ? "DEBUG" : "INFO", fullTag, message, null);
         if (Gdx.app != null) {
             Gdx.app.log(fullTag, message);
         } else {
             System.out.println(fullTag + ": " + message);
+        }
+    }
+
+    /** L-01: the game's log file gets every line too (once the launcher turned it on; the packaged game has no console). */
+    private static void toFile(String level, String tag, String message, Throwable error) {
+        if (LogFile.isGameEnabled()) {
+            LogFile.game().write(level, tag, message, error);
         }
     }
 
