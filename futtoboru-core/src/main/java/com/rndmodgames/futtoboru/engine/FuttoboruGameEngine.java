@@ -585,7 +585,9 @@ public class FuttoboruGameEngine {
          */
         Log.info(Log.ENGINE_GAME, "STEP 5: Delivering scheduled messages for new date: " + newDate);
         messageManager.deliverScheduledMessages(newDate);
-        
+        // F-09: Mondays of the season, the newspaper of the week gone (after the day's authority news arrived)
+        messageManager.deliverWeeklyPaper(newDate);
+
         int finalScheduledCount = (gameInstance.getCurrentGame().getScheduledMessages() != null) ? 
             gameInstance.getCurrentGame().getScheduledMessages().size() : 0;
         int finalAllMessagesCount = (gameInstance.getCurrentGame().getAllMessages() != null) ? 
