@@ -6,8 +6,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-01 develop fast tier red (Jenkins #130–#135): HistoryFactsTests (es text over en), InjuryGameTests (recovery date −1), TeamSheetGameTests (5→4) | WORKSTATION | `ws/FIX-01-red-develop` | 2026-11-28 |
-| F-16 half-time team talk (3–4 period choices → morale/condition/aggression for the 2nd half in ECS; AI clubs talk too) | WORKSTATION | `ws/F-16-team-talk` | 2026-11-28 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
