@@ -18,6 +18,7 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -332,6 +333,35 @@ public class InboxScreenTable extends VisTable {
         messagesListTable.add(messageRow).growX().pad(UiTheme.space("xxs")).row();
     }
     
+    /** G-13: Accept / Decline buttons of a friendly invitation, or a line saying it is no longer open. */
+    private VisTable invitationActions(Message message) {
+        VisTable actions = new VisTable();
+        FriendlyArranger arranger = new FriendlyArranger((Futtoboru) game);
+        Long matchId = ((Number) message.getActionData()).longValue();
+        if (!arranger.isOpenInvitation(matchId)) {
+            actions.add(new VisLabel(LanguageModLoader.getValue("friendly_invitation_closed"))).left();
+            return actions;
+        }
+        for (boolean accept : new boolean[] { true, false }) {
+            VisTextButton button = new VisTextButton(LanguageModLoader.getValue(
+                    accept ? "friendly_invitation_accept" : "friendly_invitation_decline"));
+            button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    FriendlyArranger.Reason reason = arranger.answerInvitation(matchId, accept);
+                    message.setIsRead(true);
+                    actions.clearChildren();
+                    String text = reason != FriendlyArranger.Reason.NONE ? LanguageModLoader.getValue(reason.key)
+                            : LanguageModLoader.getValue(accept ? "friendly_invitation_accepted"
+                                    : "friendly_invitation_declined");
+                    actions.add(new VisLabel(text)).left();
+                }
+            });
+            actions.add(button).padRight(UiTheme.space("xs"));
+        }
+        return actions;
+    }
+
     /**
      * Helper method to set selected league from message actionData if navigating to draw screen
      * Tries multiple methods: actionData (Long ID), title extraction, content extraction
@@ -519,6 +549,12 @@ public class InboxScreenTable extends VisTable {
             if (actions != null) {
                 messageDetailTable.add(actions).left().pad(UiTheme.space("xs")).row();
             }
+        }
+
+        // G-13: an AI club's invitation to a friendly (Accept / Decline)
+        if (FriendlyArranger.MESSAGE_INVITATION.equals(message.getMessageType())
+                && message.getActionData() instanceof Number) {
+            messageDetailTable.add(invitationActions(message)).left().pad(UiTheme.space("xs")).row();
         }
 
         // Action button (if applicable)
