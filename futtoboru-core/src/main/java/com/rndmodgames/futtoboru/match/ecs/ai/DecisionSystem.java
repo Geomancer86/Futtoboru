@@ -197,10 +197,15 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             cancelNonTakers();
         }
         keeperHolding(tick);
+        // (tick + i) % think == 0 without a long modulo per player: both terms are below think, so the sum is 0 or think
+        int phase = (int) (tick % think);
+        int stagger = 0;
         for (int i = 0; i < cached; i++) {
-            if ((tick + i) % think == 0) {
+            int sum = phase + stagger;
+            if (sum == 0 || sum == think) {
                 think(i, tick);
             }
+            stagger = stagger + 1 == think ? 0 : stagger + 1;
         }
     }
 
@@ -434,7 +439,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
 
     /**
      * Quick time-to-ball for every player from i's beliefs: sets {@link #rank} (team-mates quicker than him, keeper
-     * left out of the outfield ranking), {@link #tMateBest} and {@link #tOppBest}; his own run target in ix, iy.
+     * left out of the outfield ranking), and for the keeper only {@link #tMateBest} and {@link #tOppBest}; his own run
+     * target in ix, iy.
      */
     private void ranking(int i, boolean keeper) {
         PerceptionComponent pc = perception[i];
@@ -447,6 +453,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         for (int j = 0; j < cached; j++) {
             if (j == i || !onField(j)) {
                 continue;
+            }
+            if (!keeper && side[j] != side[i]) {
+                continue; // only the keeper reads tOppBest: skip the opponents' times for everyone else
             }
             double t = quickTime(pc, pc.x[j], pc.y[j], sprint(j));
             if (side[j] == side[i]) {
