@@ -93,7 +93,7 @@ BODY = {"thigh": .43, "shin": .43, "ankle": .07, "torso": .5, "neck": .06, "head
 
 # frames per animation
 FRAMES = {"idle": 4, "run": 8, "kick": 4, "header": 3, "charge": 8, "fall": 4, "injured": 4, "celebrate": 4,
-          "throwin": 2, "catch": 3, "punch": 3, "walk": 8}
+          "throwin": 2, "catch": 3, "punch": 3, "dive": 3, "walk": 8}
 
 
 def pose(state: str, t: float) -> dict:
@@ -192,6 +192,15 @@ def pose(state: str, t: float) -> dict:
         else:
             P.update(armL=(2.2, 0.3, 0.3), armR=(2.2, 0.3, 0.3), jump=0.12, ground=False, legL=(0.0, 0.4),
                      legR=(0.1, 0.3), lean=0.05)
+    elif state == "dive":  # keeper: spring, fly arms first along the heading, land flat
+        k = f(3)
+        if k == 0:
+            P.update(armL=(2.3, 0.2, 0.3), armR=(2.3, 0.2, 0.3), legL=(0.3, 0.6), legR=(-0.4, 0.5), lean=0.3)
+        elif k == 1:
+            P.update(pitch=1.25, jump=0.55, ground=False, armL=(2.85, 0.1, 0.15), armR=(2.85, 0.1, 0.15),
+                     legL=(0.1, 0.2), legR=(-0.1, 0.3))
+        else:
+            P.update(pitch=1.52, armL=(2.85, 0.1, 0.18), armR=(2.85, 0.1, 0.18), legL=(0.1, 0.1), legR=(-0.05, 0.15))
     return P
 
 
