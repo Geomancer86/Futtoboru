@@ -51,6 +51,14 @@ public final class MatchEngines {
         return MatchEngine.ECS.equals(parse(id)) ? new EcsMatchEngineAdapter() : new InstantMatchEngine();
     }
 
+    /**
+     * PT-C03: the engine that plays a match the player chose to watch: always the ECS engine, whatever the Settings
+     * choice (the instant engine has nothing to show).
+     */
+    public static MatchEngine watchEngine() {
+        return create(MatchEngine.ECS);
+    }
+
     /** Settings hook: use {@code id} for the matches played from now on. */
     public static void select(String id) {
         selected = parse(id);

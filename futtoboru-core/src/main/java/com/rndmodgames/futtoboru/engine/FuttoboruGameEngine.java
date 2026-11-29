@@ -378,11 +378,11 @@ public class FuttoboruGameEngine {
         }
     }
 
-    /** True when the selected engine can show the match (the ECS engine) and the player has a match to play. */
+    /**
+     * True when the player has a match to play. PT-C03: watching always plays that one match on the ECS engine, even
+     * when Settings says instant (see {@link MatchEngines#watchEngine()}).
+     */
     public boolean canWatchMatch() {
-        if (!MatchEngine.ECS.equals(MatchEngines.selectedId())) {
-            return false;
-        }
         Club club = gameInstance.getCurrentGame().getCurrentClub();
         return club != null && club.getScheduledMatches() != null && !club.getScheduledMatches().isEmpty();
     }
@@ -399,7 +399,8 @@ public class FuttoboruGameEngine {
         if (match == null || !resultRecorder().isPlayable(match)) {
             return null;
         }
-        MatchSimulator simulator = new MatchSimulator(gameInstance);
+        MatchSimulator simulator = new MatchSimulator(gameInstance,
+                com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance), MatchEngines.watchEngine());
         MatchSimulator.Prepared prepared = simulator.prepare(match);
         WatchedMatch watched = prepared != null ? simulator.watch(prepared) : null;
         if (watched == null) {
