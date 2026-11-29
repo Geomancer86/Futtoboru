@@ -157,6 +157,12 @@ public final class PlaythroughTour extends Futtoboru {
             folder.deleteOnExit();
             SaveLoadSystem.setGameFolder(folder);
             String extra = System.getProperty("futtoboru.playthrough.managerFile");
+            String loadSave = System.getProperty("futtoboru.playthrough.loadSave");
+            if (loadSave != null) { // PT-E01: an older real save, loaded from the Load screen (it is the only one listed)
+                File saves = SaveLoadSystem.getSavesFolder();
+                saves.mkdirs();
+                Files.copy(new File(loadSave).toPath(), new File(saves, "tour-save" + SaveLoadSystem.SAVE_EXTENSION).toPath());
+            }
             if (extra != null) {
                 File managers = new File(folder, "managers");
                 managers.mkdirs();
@@ -230,6 +236,10 @@ public final class PlaythroughTour extends Futtoboru {
     // ------------------------------------------------------------------------------------------------ the playthrough
 
     private void buildSteps() {
+        if (System.getProperty("futtoboru.playthrough.loadSave") != null) {
+            buildLoadSaveSteps();
+            return;
+        }
         // 1. a retired player without a club finds a manager's job
         act("route 1", () -> route = "[unemployed] ");
         waitFor("main menu", () -> getScreen() instanceof MenuScreen);
@@ -394,6 +404,27 @@ public final class PlaythroughTour extends Futtoboru {
         expectScreen(GameScreenId.MY_APPLICATIONS);
         advanceDays(3);
         expectScreen(GameScreenId.MY_APPLICATIONS);
+        act("done", this::abort);
+    }
+
+    /**
+     * PT-E01 (-Dfuttoboru.playthrough.loadSave=file): load that save from the Load screen, then open every menu entry
+     * and every Home card, as the producer did with a save from an earlier version.
+     */
+    private void buildLoadSaveSteps() {
+        act("route load", () -> route = "[load save] ");
+        waitFor("main menu", () -> getScreen() instanceof MenuScreen);
+        settle();
+        java.util.List<com.rndmodgames.futtoboru.system.save.SaveSummary> listed = SaveLoadSystem.listSaves();
+        boolean manager = !listed.isEmpty() && listed.get(0).getClubDataId() != null;
+        click("menu_load_game");
+        click("load"); // the first (only) save is selected
+        waitFor("in game", () -> getScreen() instanceof MainGameScreen);
+        settle();
+        openEveryMenuEntry(manager);
+        if (manager) {
+            openHomeCards();
+        }
         act("done", this::abort);
     }
 

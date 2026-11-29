@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.data.RegionModifier;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.AttributeChangeCalculator;
+import com.rndmodgames.futtoboru.tables.person.PersonDisplay;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -182,8 +183,7 @@ public class PlayerDetailScreenTable extends VisTable {
         
         playerNameLabel.setText(currentPlayer.getPerson().getName() + " " + currentPlayer.getPerson().getLastname());
         
-        long age = ChronoUnit.YEARS.between(currentPlayer.getPerson().getBirthDate(), 
-            futtoboru.getSession().getGame().getGameDate());
+        String age = PersonDisplay.ageText(currentPlayer.getPerson(), futtoboru.getSession().getGame().getGameDate());
         
         infoTable.row();
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_name"))).left().width(UiTheme.size("col.label"));
@@ -201,7 +201,7 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.row();
         
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_birth_date"))).left().width(UiTheme.size("col.label"));
-        infoTable.add(new VisLabel(dateFormatter.format(currentPlayer.getPerson().getBirthDate()))).left();
+        infoTable.add(new VisLabel(PersonDisplay.date(currentPlayer.getPerson().getBirthDate(), dateFormatter))).left();
         infoTable.row();
         
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_current_club"))).left().width(UiTheme.size("col.label"));
@@ -881,7 +881,7 @@ public class PlayerDetailScreenTable extends VisTable {
         name.setColor(UiTheme.color("text.heading"));
         text.add(name).left();
         text.row();
-        long age = ChronoUnit.YEARS.between(person.getBirthDate(), save.getGameDate());
+        String age = PersonDisplay.ageText(person, save.getGameDate());
         String position = currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")
                 : LanguageModLoader.getValue(currentPlayer.getPosition().labelKey());
         text.add(new VisLabel(LanguageModLoader.format("player_age_years", age) + "  /  " + position)).left();

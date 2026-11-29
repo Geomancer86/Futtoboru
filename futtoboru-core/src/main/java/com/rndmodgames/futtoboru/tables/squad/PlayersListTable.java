@@ -3,7 +3,6 @@ package com.rndmodgames.futtoboru.tables.squad;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.time.format.DateTimeFormatter;
-import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
@@ -21,6 +20,7 @@ import com.rndmodgames.futtoboru.system.AttributeChangeCalculator;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.tables.person.PersonDisplay;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.system.Log;
@@ -210,8 +210,8 @@ public class PlayersListTable extends VisTable {
             this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
             
             // Age
-            long yearsOld = ChronoUnit.YEARS.between(player.getPerson().getBirthDate(), game.getSession().getGame().getGameDate());
-            this.add(new VisLabel(String.valueOf(yearsOld))).width(UiTheme.size("table.squad.age"));
+            String yearsOld = PersonDisplay.ageText(player.getPerson(), game.getSession().getGame().getGameDate());
+            this.add(new VisLabel(yearsOld)).width(UiTheme.size("table.squad.age"));
             
             // Country
             String countryName = player.getPerson().getCountry() != null ? 
@@ -339,7 +339,7 @@ public class PlayersListTable extends VisTable {
                 break;
             case "age":
                 comparator = Comparator.comparing(p -> 
-                    ChronoUnit.YEARS.between(p.getPerson().getBirthDate(), game.getSession().getGame().getGameDate()));
+                    PersonDisplay.age(p.getPerson(), game.getSession().getGame().getGameDate()));
                 break;
             case "country":
                 comparator = Comparator.comparing(p -> 

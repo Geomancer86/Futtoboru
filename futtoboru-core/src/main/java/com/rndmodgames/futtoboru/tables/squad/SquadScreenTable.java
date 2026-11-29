@@ -2,7 +2,6 @@ package com.rndmodgames.futtoboru.tables.squad;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
-import java.time.temporal.ChronoUnit;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -18,6 +17,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.person.PersonDisplay;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -230,7 +230,7 @@ public class SquadScreenTable extends VisTable{
             
             for (Player player : displayedClub.getPlayers()) {
                 
-                long yearsOld = ChronoUnit.YEARS.between(player.getPerson().getBirthDate(), game.getSession().getGame().getGameDate());
+                long yearsOld = Math.max(0, PersonDisplay.age(player.getPerson(), game.getSession().getGame().getGameDate()));
                 
                 // add up players age
                 accumulatedAge += yearsOld;

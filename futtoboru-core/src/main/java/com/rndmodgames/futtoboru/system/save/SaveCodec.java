@@ -334,6 +334,10 @@ public final class SaveCodec {
                 com.rndmodgames.futtoboru.system.generators.LanguageGenerator.fillMissing(
                         result.getGame().getAllPersons(), DatabaseLoader.getInstance().getLanguageData(),
                         DatabaseLoader.getInstance().getGameData(), DatabaseLoader.getRandom());
+                // PT-E01: a person an older save gave no country gets his club's (else england)
+                SaveDefaults.fillMissingCountry(result.getGame().getAllPersons(),
+                        id -> DatabaseLoader.getInstance().getClubById(id),
+                        DatabaseLoader.getInstance().getCountryByDataId("england"));
                 // R-09 + R-03: a save made before them gets its trainers, secretaries and pools as on its day
                 // (optional fields, no format change), from the game's own root source
                 SaveGame loaded = result.getGame();

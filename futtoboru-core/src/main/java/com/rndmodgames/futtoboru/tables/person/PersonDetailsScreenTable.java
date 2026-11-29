@@ -87,14 +87,14 @@ public class PersonDetailsScreenTable extends VisTable {
             //
             nameValueLabel.setText(person.getName());
             lastNameValueLabel.setText(person.getLastname());
-            nationalityValueLabel.setText(person.getCountry().getCommonName());
+            nationalityValueLabel.setText(PersonDisplay.country(person.getCountry())); // PT-E01
             
             //
-            ageValueLabel.setText(person.getBirthDate() != null ? dateFormatter.format(person.getBirthDate()) : "-"); // V-01: no NPE without a birth date
+            ageValueLabel.setText(PersonDisplay.date(person.getBirthDate(), dateFormatter)); // V-01 / PT-E01
             
             //
-            currentCountryValueLabel.setText(person.getCurrentCountry().getCommonName());
-            currentJobValueLabel.setText(person.getPrimaryProfession().getName());
+            currentCountryValueLabel.setText(PersonDisplay.country(person.getCurrentCountry()));
+            currentJobValueLabel.setText(PersonDisplay.orUnknown(person.getPrimaryProfession() == null ? null : person.getPrimaryProfession().getName()));
             
             //
             if (person.getCurrentClubId() == null) {
@@ -105,7 +105,7 @@ public class PersonDetailsScreenTable extends VisTable {
                 
                 Club currentClub = ((Futtoboru)game).getSession().getGame().getCurrentClub();
                 
-                currentClubValueLabel.setText(currentClub.getName());
+                currentClubValueLabel.setText(PersonDisplay.orUnknown(currentClub == null ? null : currentClub.getName()));
             }
         }
     }
