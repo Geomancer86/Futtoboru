@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.player;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import java.time.format.DateTimeFormatter;
 import java.time.temporal.ChronoUnit;
 import java.util.Locale;
@@ -85,7 +86,7 @@ public class PlayerDetailScreenTable extends VisTable {
         goalkeeperAttributesTable = new VisTable(true);
         
         // Create scroll pane for content
-        scrollPane = new VisScrollPane(contentTable);
+        scrollPane = UiScroll.vertical(contentTable);
         scrollPane.setFadeScrollBars(false);
         
         // Add scroll pane to main table (this will stay, only contentTable will be cleared/updated)

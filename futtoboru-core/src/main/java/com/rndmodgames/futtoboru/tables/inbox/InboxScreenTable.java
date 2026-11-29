@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import com.rndmodgames.localization.GameFormat;
@@ -71,11 +72,11 @@ public class InboxScreenTable extends VisTable {
         messageDetailTable = new VisTable(true);
         
         // Wrap in scroll panes
-        messagesScrollPane = new VisScrollPane(messagesListTable);
+        messagesScrollPane = UiScroll.vertical(messagesListTable);
         messagesScrollPane.setFadeScrollBars(false);
         messagesScrollPane.setScrollingDisabled(true, false); // U-12: rows fit the column (long titles end in "..."), dates stay visible
         
-        messageDetailScrollPane = new VisScrollPane(messageDetailTable);
+        messageDetailScrollPane = UiScroll.vertical(messageDetailTable);
         messageDetailScrollPane.setFadeScrollBars(false);
         
         // Load screen

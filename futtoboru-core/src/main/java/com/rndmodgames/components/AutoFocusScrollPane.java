@@ -4,6 +4,7 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.ScrollPane.ScrollPaneStyle;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 
@@ -22,6 +23,17 @@ public class AutoFocusScrollPane extends VisScrollPane {
     public AutoFocusScrollPane(VisTable table) {
 
         super(table);
+        addFocusListener();
+    }
+
+    /** Any content, an explicit style (the vertical helper in {@code ui.UiScroll}; also lets tests build one without VisUI). */
+    public AutoFocusScrollPane(Actor content, ScrollPaneStyle style) {
+
+        super(content, style);
+        addFocusListener();
+    }
+
+    private void addFocusListener() {
 
         addListener(new InputListener() {
 
@@ -39,14 +51,14 @@ public class AutoFocusScrollPane extends VisScrollPane {
      * The mouse entered the pane. A pane already taken off the screen (the screen changed under the mouse) has no
      * stage: nothing to do (the producer's crash, 2026-11-28: a Home card button, then the mouse moved).
      */
-    static void takeScrollFocus(Stage stage, Actor pane) {
+    public static void takeScrollFocus(Stage stage, Actor pane) {
         if (stage != null) {
             stage.setScrollFocus(pane);
         }
     }
 
     /** The mouse left the pane: give the scroll focus back only if this pane still has it. */
-    static void releaseScrollFocus(Stage stage, Actor pane) {
+    public static void releaseScrollFocus(Stage stage, Actor pane) {
         if (stage != null && stage.getScrollFocus() == pane) {
             stage.setScrollFocus(null);
         }

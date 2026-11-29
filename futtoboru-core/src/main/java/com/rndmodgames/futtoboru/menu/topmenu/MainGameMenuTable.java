@@ -244,8 +244,10 @@ public class MainGameMenuTable extends VisTable {
         
         // Container for button and progress bar (stacked vertically)
         VisTable buttonAndProgressContainer = new VisTable(true);
-        buttonAndProgressContainer.add(mainButtonContainer);
-        buttonAndProgressContainer.row();
+        // PT-E06: the busy bar overlays the bottom edge of the buttons, so it adds no height: the row stays level
+        com.badlogic.gdx.scenes.scene2d.ui.Stack buttonStack = new com.badlogic.gdx.scenes.scene2d.ui.Stack();
+        buttonStack.add(mainButtonContainer);
+        buttonAndProgressContainer.add(buttonStack).center();
         
         // Add BusyBar directly below button (hidden by default)
         if (!skin.isStock()) {
@@ -253,11 +255,14 @@ public class MainGameMenuTable extends VisTable {
         }
         processingBusyBar.setVisible(false);
         processingBusyBar.setWidth(UiTheme.size("busybar.w"));
-        buttonAndProgressContainer.add(processingBusyBar).width(UiTheme.size("busybar.w")).height(UiTheme.size("busybar.h")).padTop(UiTheme.space("xxs"));
+        com.badlogic.gdx.scenes.scene2d.ui.Container<BusyBar> busyBarBox = new com.badlogic.gdx.scenes.scene2d.ui.Container<>(processingBusyBar);
+        busyBarBox.bottom().fillX().height(UiTheme.size("busybar.h"));
+        busyBarBox.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        buttonStack.add(busyBarBox);
         
-        rightMenu.add(dateTimeWidget).right().padRight(UiTheme.space("md"));
-        rightMenu.add(gameSettingsSelectBox).right();
-        rightMenu.add(buttonAndProgressContainer).right();
+        rightMenu.add(dateTimeWidget).right().center().padRight(UiTheme.space("md"));
+        rightMenu.add(gameSettingsSelectBox).right().center();
+        rightMenu.add(buttonAndProgressContainer).right().center();
 
         //
         add(rightMenu).expandX().right();
@@ -434,10 +439,10 @@ public class MainGameMenuTable extends VisTable {
             } else {
                 continueGameButton.setDisabled(false);
             }
-            mainButtonContainer.add(continueGameButton);
+            mainButtonContainer.add(continueGameButton).growY();
             continueToEventButton.setText(autoAdvancing ? LanguageModLoader.getValue("continue_to_event_stop") : LanguageModLoader.getValue("continue_to_event"));
             continueToEventButton.setDisabled(autoAdvancing ? autoStopRequested : isProcessing);
-            mainButtonContainer.add(continueToEventButton);
+            mainButtonContainer.add(continueToEventButton).growY();
 
             break;
 

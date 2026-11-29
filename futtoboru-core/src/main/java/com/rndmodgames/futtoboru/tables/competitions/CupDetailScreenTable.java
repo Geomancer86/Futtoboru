@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.time.format.DateTimeFormatter;
@@ -56,7 +57,7 @@ public class CupDetailScreenTable extends VisTable {
         
         // Create scrollable content table
         contentTable = new VisTable(true);
-        contentScrollPane = new VisScrollPane(contentTable);
+        contentScrollPane = UiScroll.vertical(contentTable);
         contentScrollPane.setFadeScrollBars(false);
         
         // Add scroll pane to main table

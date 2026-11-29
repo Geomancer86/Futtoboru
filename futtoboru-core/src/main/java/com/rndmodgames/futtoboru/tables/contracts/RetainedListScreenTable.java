@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.contracts;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.util.List;
@@ -100,7 +101,7 @@ public class RetainedListScreenTable extends VisTable {
                 Money.format(ContractTerms.wageBill(currentClub, true))))).left().row();
 
         buildRows(manager, open);
-        VisScrollPane scroll = new VisScrollPane(rows);
+        VisScrollPane scroll = UiScroll.vertical(rows);
         scroll.setFadeScrollBars(false);
         this.add(scroll).grow().row();
 

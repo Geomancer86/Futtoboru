@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -145,9 +146,10 @@ public class CandidatesScreenTable extends VisTable {
         }
         buildRows(save, men);
         content.add(rows).left().top();
-        VisScrollPane scroll = new VisScrollPane(content);
-        scroll.setFadeScrollBars(false);
+        VisScrollPane scroll = UiScroll.vertical(content);
         this.add(scroll).grow().row();
+        scroll.invalidateHierarchy(); // PT-E05: the content was refilled, the pane measures it again
+        scroll.layout();
         this.align(Align.top);
     }
 

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -67,7 +68,7 @@ public class JobBoardScreenTable extends VisTable {
         jobsListTable = new VisTable(true);
         jobsListTable.top();
 
-        jobsScrollPane = new VisScrollPane(jobsListTable);
+        jobsScrollPane = UiScroll.vertical(jobsListTable);
         jobsScrollPane.setFadeScrollBars(false);
 
         this.row();

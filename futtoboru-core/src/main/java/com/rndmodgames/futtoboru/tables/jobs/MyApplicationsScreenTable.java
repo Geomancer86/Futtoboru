@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import com.rndmodgames.localization.LanguageModLoader;
@@ -58,7 +59,7 @@ public class MyApplicationsScreenTable extends VisTable {
         applicationsListTable = new VisTable(true);
         applicationsListTable.top(); // V-01: rows start under the title, not mid-screen
         
-        applicationsScrollPane = new VisScrollPane(applicationsListTable);
+        applicationsScrollPane = UiScroll.vertical(applicationsListTable);
         applicationsScrollPane.setFadeScrollBars(false);
         
         this.row();

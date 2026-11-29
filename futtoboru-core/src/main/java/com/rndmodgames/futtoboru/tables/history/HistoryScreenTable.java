@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.history;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -32,7 +33,7 @@ public class HistoryScreenTable extends VisTable {
     public HistoryScreenTable(Game parent) {
         super(true);
         this.game = (Futtoboru) parent;
-        VisScrollPane scroll = new VisScrollPane(content);
+        VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         add(scroll).grow().fill();
     }

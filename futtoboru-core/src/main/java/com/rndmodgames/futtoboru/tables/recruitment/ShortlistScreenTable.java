@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import java.time.LocalDateTime;
 import java.util.List;
 
@@ -142,7 +143,7 @@ public class ShortlistScreenTable extends VisTable {
         content.add(SigningForm.approaches(save, currentClub, today, this::updateDynamicComponents)).left().top()
                 .padTop(UiTheme.space("lg")).row();
         content.add(adverts(save, today)).left().top().padTop(UiTheme.space("lg")).row();
-        VisScrollPane scroll = new VisScrollPane(content);
+        VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         this.add(scroll).grow().row();
         this.align(Align.top);

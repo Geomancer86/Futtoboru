@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.draw;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import com.rndmodgames.localization.GameFormat;
@@ -71,7 +72,7 @@ public class LeagueDrawScreenTable extends VisTable {
         // Create scrollable content table
         contentTable = new VisTable(true);
         contentTable.top(); // V-01: the draw starts under the top bar, not mid-screen
-        contentScrollPane = new VisScrollPane(contentTable);
+        contentScrollPane = UiScroll.vertical(contentTable);
         contentScrollPane.setFadeScrollBars(false);
         contentScrollPane.setScrollingDisabled(true, false); // U-20 lane C: no sideways scroll, the list is narrow
         

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 
@@ -61,7 +62,7 @@ public class SquadScreenTable extends VisTable{
     private final VisTextButton teamSheetTab = new VisTextButton(LanguageModLoader.getValue("team_sheet"),
             UiTheme.style("button.toggle"));
     private final TeamSheetEditor teamSheetEditor = new TeamSheetEditor();
-    private final VisScrollPane teamSheetScrollPane = new VisScrollPane(teamSheetEditor);
+    private final VisScrollPane teamSheetScrollPane = UiScroll.vertical(teamSheetEditor);
     private Cell<Actor> contentCell;
     
     //
@@ -80,9 +81,8 @@ public class SquadScreenTable extends VisTable{
         playersList = new PlayersListTable(game);
         
         // Wrap players list in scroll pane for horizontal scrolling (v1.0)
-        playersScrollPane = new VisScrollPane(playersList);
+        playersScrollPane = UiScroll.vertical(playersList);
         playersScrollPane.setFadeScrollBars(false);
-        playersScrollPane.setScrollingDisabled(false, false); // Enable both horizontal and vertical scrolling
         
         /**
          * SQUAD SCREEN:
@@ -145,7 +145,6 @@ public class SquadScreenTable extends VisTable{
         this.add(tabRow).left();
         this.row();
         teamSheetScrollPane.setFadeScrollBars(false);
-        teamSheetScrollPane.setScrollingDisabled(false, false);
 
         // G-04: the retained list (engagements for next season; open from 16 April), beside the tabs
         VisTextButton retainedListButton = new VisTextButton(LanguageModLoader.getValue("contracts_retained_list"));

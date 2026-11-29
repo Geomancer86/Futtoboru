@@ -6,7 +6,6 @@ import java.util.List;
 
 import com.kotcrab.vis.ui.widget.LinkLabel;
 import com.kotcrab.vis.ui.widget.VisLabel;
-import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.history.HistoryFacts;
@@ -86,13 +85,11 @@ public final class ClubHistoryPanel {
             }
         }
 
-        VisScrollPane scroll = new VisScrollPane(body);
-        scroll.setFadeScrollBars(false);
-        scroll.setScrollingDisabled(true, false);
+        // PT-A02: no pane of its own, the screen scrolls (one scroll per screen)
         VisTable panel = new VisTable(true);
         panel.top().left();
         panel.add(heading(LanguageModLoader.getValue("history_header"))).left().row();
-        panel.add(scroll).left().width(wrap + 2 * UiTheme.space("lg")).height(UiTheme.size("history.panel.h"));
+        panel.add(body).left().width(wrap + 2 * UiTheme.space("lg"));
         return panel;
     }
 

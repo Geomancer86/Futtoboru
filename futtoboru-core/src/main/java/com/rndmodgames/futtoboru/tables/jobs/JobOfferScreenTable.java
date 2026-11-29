@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.time.LocalDateTime;
@@ -70,7 +71,7 @@ public class JobOfferScreenTable extends VisTable {
         offersListTable = new VisTable(true);
         offersListTable.top().left(); // V-01: rows start under the title, not mid-screen
 
-        offersScrollPane = new VisScrollPane(offersListTable);
+        offersScrollPane = UiScroll.vertical(offersListTable);
         offersScrollPane.setFadeScrollBars(false);
 
         this.row();

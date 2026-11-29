@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.club;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 import java.math.BigDecimal;
@@ -385,7 +386,7 @@ public class ClubDetailScreenTable extends VisTable {
             historyCard.add(historyPanel).left().growX();
             page.add(historyCard).colspan(2).top().left().growX().pad(gap).row();
         }
-        com.kotcrab.vis.ui.widget.VisScrollPane scroll = new com.kotcrab.vis.ui.widget.VisScrollPane(page);
+        com.kotcrab.vis.ui.widget.VisScrollPane scroll = UiScroll.vertical(page);
         scroll.setFadeScrollBars(false);
         scroll.setScrollingDisabled(true, false);
         this.add(scroll).grow();

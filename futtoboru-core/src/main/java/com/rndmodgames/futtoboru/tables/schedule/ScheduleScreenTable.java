@@ -1,8 +1,8 @@
 package com.rndmodgames.futtoboru.tables.schedule;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.badlogic.gdx.Game;
 import com.kotcrab.vis.ui.widget.VisTable;
-import com.rndmodgames.components.AutoFocusScrollPane;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -22,7 +22,7 @@ public class ScheduleScreenTable extends VisTable {
         Futtoboru game = (Futtoboru) parent;
 
         fixturesTable = new FixturesTable(game, this);
-        AutoFocusScrollPane fixturesScrollPane = new AutoFocusScrollPane(fixturesTable);
+        com.kotcrab.vis.ui.widget.VisScrollPane fixturesScrollPane = UiScroll.vertical(fixturesTable);
         fixturesScrollPane.setScrollingDisabled(true, false); // U-20 polish: the weeks fit the width, they scroll down
         fixturesScrollPane.setFadeScrollBars(false);
         arrangeFriendlyTable = new ArrangeFriendlyTable(game, this);

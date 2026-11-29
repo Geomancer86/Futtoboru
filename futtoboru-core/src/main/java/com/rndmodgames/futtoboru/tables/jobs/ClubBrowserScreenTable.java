@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
+import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import com.rndmodgames.localization.LanguageModLoader;
@@ -61,7 +62,7 @@ public class ClubBrowserScreenTable extends VisTable {
         // Clubs list
         clubsListTable = new VisTable(true);
         
-        clubsScrollPane = new VisScrollPane(clubsListTable);
+        clubsScrollPane = UiScroll.vertical(clubsListTable);
         clubsScrollPane.setFadeScrollBars(false);
         
         this.row();
