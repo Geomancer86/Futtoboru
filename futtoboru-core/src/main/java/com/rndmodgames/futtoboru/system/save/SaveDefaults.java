@@ -5,6 +5,7 @@ import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
 
 /** PT-E01: load fix-ups for optional fields an older save left empty (additive, no save version bump). */
@@ -39,6 +40,28 @@ public final class SaveDefaults {
                 changed = true;
             }
             if (changed) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /**
+     * PT-B01: a draw message read in the inbox (not through the draw screen) kept its mandatory flag; the engine
+     * no longer waited for it but the top bar still showed INBOX -> DRAW. A read draw is no longer mandatory.
+     *
+     * @return how many messages were changed
+     */
+    public static int clearReadMandatoryDraws(Collection<Message> messages) {
+        int n = 0;
+        if (messages == null) {
+            return 0;
+        }
+        for (Message m : messages) {
+            if (m != null && Boolean.TRUE.equals(m.getIsMandatory()) && Boolean.TRUE.equals(m.getIsRead())
+                    && ("LEAGUE_DRAW".equals(m.getMessageType()) || "CUP_DRAW".equals(m.getMessageType())
+                            || "FIXTURE_DRAW".equals(m.getMessageType()))) {
+                m.setIsMandatory(false);
                 n++;
             }
         }

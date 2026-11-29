@@ -603,9 +603,10 @@ public class MainGameMenuTable extends VisTable {
                                 }
                             }
                             
-                            // No mandatory draw message found
-                            Log.warn(Log.UI_MENU, "MainGameMenuTable: WARNING - No mandatory draw message found, navigating to inbox");
-                            mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
+                            // No mandatory draw message found: the button was stale (PT-B01); show the real action
+                            Log.warn(Log.UI_MENU, "MainGameMenuTable: No mandatory draw message found, refreshing the button");
+                            ((Futtoboru)(game)).getGameEngine().drawStillPending();
+                            setMainContainerButton();
                         } else {
                             Log.error(Log.UI_MENU, "MainGameMenuTable: ERROR - mainMenuManager is null");
                         }

@@ -338,6 +338,8 @@ public final class SaveCodec {
                 SaveDefaults.fillMissingCountry(result.getGame().getAllPersons(),
                         id -> DatabaseLoader.getInstance().getClubById(id),
                         DatabaseLoader.getInstance().getCountryByDataId("england"));
+                // PT-B01: a draw message read in the inbox is no longer mandatory
+                SaveDefaults.clearReadMandatoryDraws(result.getGame().getAllMessages());
                 // R-09 + R-03: a save made before them gets its trainers, secretaries and pools as on its day
                 // (optional fields, no format change), from the game's own root source
                 SaveGame loaded = result.getGame();

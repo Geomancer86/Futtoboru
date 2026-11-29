@@ -224,6 +224,26 @@ public class FuttoboruGameEngine {
         return null;
     }
 
+    private boolean staleDrawWarned;
+
+    /**
+     * PT-B01 safety net for the INBOX -> DRAW button: true when a draw is really pending. When none is (the button
+     * was stale, e.g. the draw message was read in the inbox), the read draw messages stop being mandatory, a
+     * warning is logged once, and the caller refreshes the top bar instead of looping on the inbox.
+     */
+    public boolean drawStillPending() {
+        SaveGame g = gameInstance.getCurrentGame();
+        if (g != null) {
+            com.rndmodgames.futtoboru.system.save.SaveDefaults.clearReadMandatoryDraws(g.getAllMessages());
+        }
+        boolean pending = getNextGameAction() == DRAW_ACTION;
+        if (!pending && !staleDrawWarned) {
+            staleDrawWarned = true;
+            Log.warn(Log.ENGINE_GAME, "FuttoboruGameEngine", "Draw button shown but no draw message is pending; button refreshed");
+        }
+        return pending;
+    }
+
     /**
      * Check if the Game can CONTINUE or MATCH PREVIEW or DRAW
      * 
