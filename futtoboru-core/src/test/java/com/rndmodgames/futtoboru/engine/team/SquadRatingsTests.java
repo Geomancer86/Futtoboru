@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.generators.RatingProfile;
 
@@ -82,6 +83,8 @@ class SquadRatingsTests extends BaseTest {
 
     @Test
     void sourcedRatingsReachThePlayersAndPrestonRanksTopThree() {
+        DatabaseLoader.resetDatabaseLoaderInstance();
+        DatabaseLoader.setRandom(RandomSource.seeded(1888)); // CAL-01: fixed seed, reproducible ranking
         SaveGame game = NewGameFixture.newGame(application);
         Map<String, Double> strength = new HashMap<>();
         for (Club club : game.getAllClubs()) {
@@ -103,7 +106,7 @@ class SquadRatingsTests extends BaseTest {
         assumeFalse("off".equals(System.getProperty("futtoboru.ratings")), "ratings switched off: ranking printed only");
         int preston = ranking.indexOf("preston-north-end");
         // RAT-02: Stoke is no longer asserted in the lower half. With the placeholders lifted to the tier 2-3 band the
-        // sourced men put Stoke 4th-7th (random seed per run); nothing in the sources can place a club lower, and the
+        // sourced men put Stoke 4th-7th (seed fixed per run, CAL-01); nothing in the sources can place a club lower, and the
         // real table must not become a tuning target (D17). The ranking above is printed for the record.
         assertTrue(preston < 3, "Preston ranks " + (preston + 1) + ": " + ranking);
     }

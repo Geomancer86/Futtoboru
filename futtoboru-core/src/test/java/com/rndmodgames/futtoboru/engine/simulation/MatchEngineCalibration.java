@@ -20,8 +20,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
 
 /**
- * CAL-00 reusable calibration harness (test code only, D17): plays the 1888-89 League pairings (real clubs, generated
- * squads and best sheets, seeded weather, G-02 injuries) through any {@link MatchEngine}, {@code repeats} times each on
+ * CAL-00 reusable calibration harness (test code only, D17): plays the 1888-89 League pairings (real clubs with their real data
+ * squads and RAT-01/02 ratings as the game loads them (D39), each club's sheet picked per match as the AI does, seeded weather, G-02 injuries) through any {@link MatchEngine}, {@code repeats} times each on
  * distinct seeded streams, and reports goals per game, home / draw / away %, the goal distribution and the biggest
  * wins. The real scores are never fed in; the E-20 bands below are the reference.
  */
@@ -104,11 +104,6 @@ final class MatchEngineCalibration {
                 });
             }
         }
-        Map<String, TeamSheet> sheets = new HashMap<>();
-        for (Map.Entry<String, Club> e : clubs.entrySet()) {
-            sheets.put(e.getKey(),
-                    TeamSelector.bestSheet(e.getValue().getId(), TeamSheets.available(e.getValue()), null));
-        }
         InjuryRules rules = InjuryRules.current();
         List<int[]> scores = new ArrayList<>();
         int strongerWins = 0;
@@ -118,13 +113,16 @@ final class MatchEngineCalibration {
                 Club home = clubs.get(p.home());
                 Club away = clubs.get(p.away());
                 String key = "cal:" + rep + ":" + p.date() + ":" + p.home() + "-" + p.away();
+                // CAL-01: the sheet an AI club picks for each match (TeamSheets.aiPick: best eleven on seeded form)
+                TeamSheet homeSheet = pick(home, root.fork("teamsheet:" + key + ":" + home.getId()));
+                TeamSheet awaySheet = pick(away, root.fork("teamsheet:" + key + ":" + away.getId()));
                 MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
                 RandomSource hurt = root.fork("injuries:" + key);
                 MatchFixture f = new MatchFixture(key, home, away, p.date().atTime(15, 30), weather, false,
-                        sheets.get(p.home()), sheets.get(p.away()),
-                        MatchInjuries.roll(InstantMatchEngine.onField(sheets.get(p.home()), home), rules,
+                        homeSheet, awaySheet,
+                        MatchInjuries.roll(InstantMatchEngine.onField(homeSheet, home), rules,
                                 hurt.fork("home")),
-                        MatchInjuries.roll(InstantMatchEngine.onField(sheets.get(p.away()), away), rules,
+                        MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, away), rules,
                                 hurt.fork("away")),
                         rules);
                 MatchOutcome o = engine.play(f, root.fork("match:" + key));
@@ -140,6 +138,11 @@ final class MatchEngineCalibration {
             }
         }
         return summarise(scores, decided == 0 ? 0 : 100.0 * strongerWins / decided);
+    }
+
+    private static TeamSheet pick(Club club, RandomSource rng) {
+        List<Player> fit = TeamSheets.available(club);
+        return TeamSelector.bestSheet(club.getId(), fit, TeamSelector.form(fit, rng));
     }
 
     private static double strength(TeamSheet sheet, Club club) {
