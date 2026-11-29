@@ -120,6 +120,11 @@ R2r2, SF, F...), `date`, `home`, `away`, `homeGoals`, `awayGoals`, `attendance`,
 the table from it. **Decision D17: reference data only.** Read by the history screens (`history/`, seasons before the
 game's start season) and by calibration tests; never to schedule or decide a match (`ReferenceDataGuardTest`).
 
+## Ratings (RAT-01, D39)
+An optional `ratings` object on a squad entry, keyed like `positions`: `{ "<person id>": { "tier": 1-5, "roles": [...],
+"source": "..." } }`. Tier and roles set the man's attributes at load from his own seed fork; no entry = the generated
+attributes. Method, tier rules and tables: [data/history/RATINGS_1888-89.md](data/history/RATINGS_1888-89.md).
+
 ## Positions and dribbling (E-01)
 Two optional objects on a **squad entry** (`seasons/<id>/squads.json`), keyed by a person id of that squad's `players`:
 ```

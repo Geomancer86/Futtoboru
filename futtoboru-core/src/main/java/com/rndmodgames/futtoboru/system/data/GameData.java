@@ -135,6 +135,9 @@ public class GameData {
         ENUMS.put("position_source", new TreeSet<>(Arrays.asList("players-1888-89", "players-1888-89-line",
                 "placeholder", "wp-season-1888-89", "wp-season-1888-89-line", "wp-player", "wp-player-line",
                 "fa-cup-final-1889")));
+        // RAT-01: the role notes of a squad's `ratings` (same list as tools/data/validate.py; the attributes they lift
+        // are in RatingProfile)
+        ENUMS.put("rating_role", new TreeSet<>(com.rndmodgames.futtoboru.system.generators.RatingProfile.ROLES.keySet()));
         // G-04: the wage band a club's men are engaged on (same list as tools/data/validate.py)
         ENUMS.put("club_standing", new TreeSet<>(Arrays.asList("league", "other", "amateur")));
         // R-02 / R-11a (same lists as tools/data/validate.py)
@@ -259,7 +262,9 @@ public class GameData {
                 "notes", "str");
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "players", "refs:person!",
-                "notes", "str", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person");
+                "notes", "str", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
+                "ratings", "map:squad_rating");
+        spec("squad_rating", "tier", "int!", "roles", "enums:rating_role!", "source", "str!");
         spec("squad_position", "position", "enum:position!", "source", "enum:position_source!");
         spec("squad_dribbling", "value", "int!", "source", "str!");
         spec("nationality_modifier", "country", "ref:country!", "modifiers", "attrs!", "notes", "str",
@@ -499,6 +504,29 @@ public class GameData {
             }
         }
         return out;
+    }
+
+    /** RAT-01: a squad's sourced ratings (tier 1-5 and role notes) by canonical person id; a man without one has none. */
+    public Map<String, SquadRating> squadRatings(DataRecord squad) {
+        Map<String, SquadRating> out = new LinkedHashMap<>();
+        for (Map.Entry<String, JsonValue> e : squadTable(squad, "ratings").entrySet()) {
+            String person = resolve(PERSON, e.getKey());
+            JsonValue tier = e.getValue().get("tier");
+            if (person == null || tier == null || !tier.isLong()) {
+                continue;
+            }
+            List<String> roles = new ArrayList<>();
+            JsonValue r = e.getValue().get("roles");
+            for (JsonValue x = r == null ? null : r.child; x != null; x = x.next) {
+                roles.add(x.asString());
+            }
+            out.put(person, new SquadRating(tier.asInt(), roles));
+        }
+        return out;
+    }
+
+    /** RAT-01: one man's rating tier (1-5) and role notes, see docs/data/history/RATINGS_1888-89.md. */
+    public record SquadRating(int tier, List<String> roles) {
     }
 
     /** E-01: a squad's sourced dribbling values by canonical person id (most players have none: derived). */
@@ -1284,7 +1312,7 @@ public class GameData {
                 players.add(x.asString());
             }
         }
-        for (String field : new String[] { "positions", "dribbling", "fanTiers" }) {
+        for (String field : new String[] { "positions", "dribbling", "fanTiers", "ratings" }) {
             JsonValue table = sq.get(field);
             if (table == null || !table.isObject()) {
                 continue;
@@ -1292,6 +1320,16 @@ public class GameData {
             for (JsonValue x = table.child; x != null; x = x.next) {
                 if (!players.contains(x.name)) {
                     report.error(where + "." + field, "`" + x.name + "` is not a player of this squad");
+                }
+                if ("ratings".equals(field) && x.isObject()) {
+                    JsonValue tier = x.get("tier");
+                    JsonValue src = x.get("source");
+                    if (tier != null && tier.isLong() && (tier.asLong() < 1 || tier.asLong() > 5)) {
+                        report.error(where + ".ratings." + x.name, "tier " + tier.asLong() + " is outside 1-5");
+                    }
+                    if (src != null && src.isString() && src.asString().trim().isEmpty()) {
+                        report.error(where + ".ratings." + x.name, "empty source (a rating needs its source)");
+                    }
                 }
                 if ("dribbling".equals(field) && x.isObject()) {
                     JsonValue val = x.get("value");

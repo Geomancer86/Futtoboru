@@ -132,7 +132,8 @@ def test_removed_record_keeps_its_number_reserved(pack):
     edit(pack / "core" / "seasons" / "1888-89" / "squads.json",
          lambda d: [sq.update(players=[p for p in sq["players"] if p != "fred-dewhurst-1863"],
                               positions={k: v for k, v in sq["positions"].items() if k != "fred-dewhurst-1863"},
-                              fanTiers={k: v for k, v in sq.get("fanTiers", {}).items() if k != "fred-dewhurst-1863"})
+                              fanTiers={k: v for k, v in sq.get("fanTiers", {}).items() if k != "fred-dewhurst-1863"},
+                              ratings={k: v for k, v in sq.get("ratings", {}).items() if k != "fred-dewhurst-1863"})
                     for sq in d])
     for lang in ("en", "es"):
         edit(pack / "core" / "text" / lang / "history.json", lambda d: d["person"].pop("fred-dewhurst-1863", None))
@@ -275,6 +276,44 @@ def test_player_without_position_is_a_warning(pack):
     rep = validate.validate(pack)
     assert rep.errors == []
     assert any("no position" in w for w in rep.warnings)
+
+
+# ---------------------------------------------------------------------------------------------- RAT-01 ratings
+def test_shipped_ratings_are_sourced_and_cover_the_league_clubs():
+    squads = {s["club"]: s for s in json.loads(ROOT.joinpath(*SQUADS).read_text(encoding="utf-8"))}
+    league = ["preston-north-end", "aston-villa", "wolverhampton-wanderers", "blackburn-rovers", "bolton-wanderers",
+              "west-bromwich-albion", "accrington", "everton", "burnley", "derby-county", "notts-county", "stoke"]
+    for club in league:
+        r = squads[club]["ratings"]
+        assert set(r) <= set(squads[club]["players"]), club
+        assert len(r) >= 0.65 * len(squads[club]["players"]), club
+        for pid, x in r.items():
+            assert 1 <= x["tier"] <= 5 and x["source"].strip(), (club, pid)
+            assert set(x["roles"]) <= validate.RATING_ROLES, (club, pid)
+    # Preston, the first club: every man has a sourced rating
+    assert set(squads["preston-north-end"]["ratings"]) == set(squads["preston-north-end"]["players"])
+
+
+def test_rating_roles_match_the_java_table():
+    java = (ROOT.parents[1] / "java" / "com" / "rndmodgames" / "futtoboru" / "system" / "generators"
+            / "RatingProfile.java").read_text(encoding="utf-8")
+    import re
+    assert set(re.findall(r'ROLES\.put\("([a-z-]+)"', java)) == validate.RATING_ROLES
+
+
+def test_rating_typos_are_errors(pack):
+    def bad(d):
+        first, second = d[0]["players"][0], d[0]["players"][1]
+        d[0]["ratings"] = {first: {"tier": 7, "roles": ["striker"], "source": " "},
+                           second: {"tier": 3, "roles": [], "source": "x", "foot": "left"},
+                           "someone-else-1860": {"tier": 2, "roles": [], "source": "x"}}
+    edit(pack.joinpath(*SQUADS), bad)
+    out = errors(pack)
+    assert "tier 7 is outside 1-5" in out
+    assert "empty source" in out
+    assert "striker" in out
+    assert "unknown field `foot`" in out
+    assert "`someone-else-1860` is not a player of this squad" in out
 
 
 # ---------------------------------------------------------------------------------------------- G-04 contract bands

@@ -800,6 +800,10 @@ public class DatabaseLoader {
             // Players (E-01: this season's position and any sourced dribbling come from the squad entry)
             Map<String, Position> positions = data.squadPositions(sq);
             Map<String, Integer> dribbling = data.squadDribbling(sq);
+            // RAT-01 (D39): a sourced rating tier and role notes set the man's attributes; no entry = generated ones.
+            // -Dfuttoboru.ratings=off ignores them (to compare with the generated squads)
+            Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
+                    ? java.util.Collections.emptyMap() : data.squadRatings(sq);
             com.rndmodgames.futtoboru.data.ContractBand band = com.rndmodgames.futtoboru.data.ContractBand.forClub(
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
             for (String personId : sq.refs("players")) {
@@ -810,6 +814,11 @@ public class DatabaseLoader {
                 }
                 Player player = createPlayer(person, club, season, dataIds, rng, startYear, band);
                 player.setPosition(positions.get(personId));
+                GameData.SquadRating rating = ratings.get(personId);
+                if (rating != null) {
+                    com.rndmodgames.futtoboru.system.generators.RatingProfile.apply(player, player.getPosition(),
+                            rating.tier(), rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
+                }
                 if (dribbling.containsKey(personId)) {
                     player.setDribbling(dribbling.get(personId).floatValue());
                 }

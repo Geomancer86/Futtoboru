@@ -42,6 +42,11 @@ POSITION_SOURCES = {"players-1888-89", "players-1888-89-line", "placeholder", "w
 # H-05 (HISTORY_DATA_PROPOSAL.md, D30): what kind of body a club grew out of, and the fan-love scale of a squad entry
 CLUB_ORIGINS = {"church", "cricket", "works", "school", "old-boys", "rugby", "merger", "other"}
 FAN_TIER_MIN, FAN_TIER_MAX = 0, 5
+# RAT-01 (D39): the role notes of a squad's `ratings`; same ids as RatingProfile.ROLES (a test keeps them equal)
+RATING_ROLES = {"fast-winger", "skilful-dribbler", "prolific-scorer", "clever-passer", "tough-tackler",
+                "tireless-runner", "commanding-centre-half", "long-kicker", "safe-goalkeeper", "tall-goalkeeper",
+                "captain-leader"}
+RATING_TIER_MIN, RATING_TIER_MAX = 1, 5
 LANG_RE = re.compile(r"^[a-z]{2,3}(-[A-Z]{2})?$")
 ATTR_MIN, ATTR_MAX = 3, 23  # the attribute scale (3d6 plus modifiers, PlayerAttributeGenerator)
 # G-04: the wage band a club's men are engaged on (seasons/<id>/contracts.json): a Football League club, any other
@@ -119,7 +124,7 @@ ENUMS = {"era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidenc
          "rule_kind": RULE_KINDS, "rule_body": RULE_BODIES, "applies_to": APPLIES_TO, "wage_type": WAGE_TYPES,
          "standing": STANDINGS, "source_kind": SOURCE_KINDS, "origin_club_kind": ORIGIN_CLUB_KINDS,
          "weekday": WEEKDAYS, "cup_round": CUP_ROUNDS, "neutral_gate": NEUTRAL_GATES, "later_draws": LATER_DRAWS,
-         "club_origin": CLUB_ORIGINS, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
+         "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS}
 SPECS = {
     "era_event": {"id": ("str", True), "kind": ("enum:era_kind", True), "authority": ("enum:era_authority", True),
@@ -205,7 +210,10 @@ SPECS = {
               # E-01, keyed by a person id of `players`: this season's position, and a sourced dribbling value
               "positions": ("map:squad_position", False), "dribbling": ("map:squad_dribbling", False),
               # H-05: the club's fans' tier (0-5) of a player at the start of the season; missing = derived default
-              "fanTiers": ("tiers:person", False)},
+              "fanTiers": ("tiers:person", False),
+              # RAT-01: a sourced rating tier (1-5) and role notes per man; no entry = the generated attributes
+              "ratings": ("map:squad_rating", False)},
+    "squad_rating": {"tier": ("int", True), "roles": ("enums:rating_role", True), "source": ("str", True)},
     "squad_position": {"position": ("enum:position", True), "source": ("enum:position_source", True)},
     "squad_dribbling": {"value": ("int", True), "source": ("str", True)},
     "nationality_modifier": {"country": ("ref:country", True), "modifiers": ("attrs", True), "notes": ("str", False),
@@ -596,13 +604,19 @@ def check_squad_roles(sq, where: str, rep: Report):
     if not isinstance(sq, dict):
         return
     players = sq.get("players") if isinstance(sq.get("players"), list) else []
-    for field in ("positions", "dribbling", "fanTiers"):
+    for field in ("positions", "dribbling", "fanTiers", "ratings"):
         table = sq.get(field)
         if not isinstance(table, dict):
             continue
         for pid, x in table.items():
             if pid not in players:
                 rep.error(f"{where}.{field}", f"`{pid}` is not a player of this squad")
+            if field == "ratings" and isinstance(x, dict):
+                tier, src = x.get("tier"), x.get("source")
+                if isinstance(tier, int) and not isinstance(tier, bool) and not RATING_TIER_MIN <= tier <= RATING_TIER_MAX:
+                    rep.error(f"{where}.ratings.{pid}", f"tier {tier} is outside {RATING_TIER_MIN}-{RATING_TIER_MAX}")
+                if isinstance(src, str) and not src.strip():
+                    rep.error(f"{where}.ratings.{pid}", "empty source (a rating needs its source)")
             if field == "dribbling" and isinstance(x, dict):
                 val, src = x.get("value"), x.get("source")
                 if isinstance(val, int) and not isinstance(val, bool) and not ATTR_MIN <= val <= ATTR_MAX:
