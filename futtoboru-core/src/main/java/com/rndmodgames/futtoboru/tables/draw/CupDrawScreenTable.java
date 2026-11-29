@@ -344,7 +344,7 @@ public class CupDrawScreenTable extends VisTable {
             contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("draw_generating"))).padLeft(pad).padTop(pad).row();
             // PT-B02: once drawn the button stays, disabled, as "Drawn" (also after leaving the screen or a load)
             boolean drawn = com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition);
-            VisTextButton generateButton = new VisTextButton(LanguageModLoader.getValue(drawn ? "draw_done" : "draw_generate"), CompetitionUi.PRIMARY);
+            VisTextButton generateButton = new VisTextButton(drawn ? LanguageModLoader.getValue("draw_done") : LanguageModLoader.getValue("draw_generate"), CompetitionUi.PRIMARY);
             generateButton.setDisabled(drawn);
             generateButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
