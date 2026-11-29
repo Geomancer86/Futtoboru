@@ -66,12 +66,12 @@ public final class TrainingRules {
 
     private static TrainingRules defaults() {
         Map<String, Activity> a = new LinkedHashMap<>();
-        a.put("walking", new Activity("walking", PHYSICAL, List.of("stamina", "endurance"), 6, 0.0005));
-        a.put("sprints", new Activity("sprints", PHYSICAL, List.of("speed", "acceleration"), 5, 0.003));
-        a.put("skipping", new Activity("skipping", PHYSICAL, List.of("dexterity", "jumping", "stamina"), 4, 0.001));
+        a.put("walking", new Activity("walking", PHYSICAL, List.of("stamina", "endurance"), 8, 0.0005));
+        a.put("sprints", new Activity("sprints", PHYSICAL, List.of("speed", "acceleration"), 6, 0.003));
+        a.put("skipping", new Activity("skipping", PHYSICAL, List.of("dexterity", "jumping", "stamina"), 5, 0.001));
         a.put("ball-practice", new Activity("ball-practice", TECHNICAL,
-                List.of("passing", "dribbling", "kicking", "trickShots", "oneTwos", "heading"), 3, 0.002));
-        a.put(REST_DAY, new Activity(REST_DAY, REST, List.of(), 2, 0));
+                List.of("passing", "dribbling", "kicking", "trickShots", "oneTwos", "heading"), 4, 0.002));
+        a.put(REST_DAY, new Activity(REST_DAY, REST, List.of(), 40, 0));
         Map<String, Intensity> i = new LinkedHashMap<>();
         i.put("light", new Intensity("light", 0.35, 0.36, 0.30, 0.7, 0.5));
         i.put("normal", new Intensity("normal", 0.5, 0.38, 0.30, 1.0, 1.0));
@@ -84,9 +84,10 @@ public final class TrainingRules {
         w.put("seaside", new Week("seaside", "Liverpool at St Anne's, 1899", 6, List.of("walking", "sprints", REST_DAY),
                 "normal", 3600, 22, 0.008));
         Map<String, Double> v = new LinkedHashMap<>();
-        v.put("condition-start", 70.0);
-        v.put("condition-decay", 1.5);
-        v.put("condition-match", 10.0);
+        v.put("condition-start", 80.0);
+        v.put("condition-decay", 0.5);
+        v.put("condition-match", 4.0);
+        v.put("condition-session-drain", 3.5);
         v.put("condition-pivot", 70.0);
         v.put("condition-result-weight", 0.1);
         v.put("trainer-scale-min", 0.75);

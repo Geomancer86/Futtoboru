@@ -188,8 +188,8 @@ public final class Training {
     }
 
     /**
-     * The instant result: a side's strength x (1 + weight x (mean condition of the men on the field - pivot) / 100);
-     * 1 with nobody on the field.
+     * The instant result: a side's strength x (1 + weight x (mean condition of the men on the field - pivot) / 100),
+     * only below the pivot (at or above it the side is unchanged); 1 with nobody on the field.
      */
     public static double sideFactor(List<Player> onField) {
         if (onField == null || onField.isEmpty()) {
@@ -201,7 +201,20 @@ public final class Training {
             sum += conditionOf(p, rules);
         }
         double mean = sum / onField.size();
-        return 1.0 + rules.value("condition-result-weight") * (mean - rules.value("condition-pivot")) / 100.0;
+        return 1.0 + rules.value("condition-result-weight") * Math.min(0, mean - rules.value("condition-pivot")) / 100.0;
+    }
+
+    /** @return true when the mean condition of these men is below {@code condition-pivot} (the Match Preview warns) */
+    public static boolean isJaded(List<Player> men) {
+        if (men == null || men.isEmpty()) {
+            return false;
+        }
+        TrainingRules rules = TrainingRules.current();
+        double sum = 0;
+        for (Player p : men) {
+            sum += conditionOf(p, rules);
+        }
+        return sum / men.size() < rules.value("condition-pivot");
     }
 
     /** @return the trainer's judging skill for that kind of work (physical or technical), or -1 without a trainer */
@@ -356,6 +369,7 @@ public final class Training {
         boolean matchDay = week == null && session == null;
         double decay = rules.value("condition-decay");
 
+        double drain = 0; // points a session costs a man (condition-session-drain x the intensity's strain)
         double gain = 0; // per point lacking of 100 (session, rest), or flat (week away)
         double flat = 0;
         double chance = 0;
@@ -372,6 +386,7 @@ public final class Training {
             gain = activity.condition() / 100.0
                     * (rest ? 1.0 : in.condition() * trainerScale(game, club, activity.group(), rules));
             chance = rest ? 0 : activity.injury() * in.injury();
+            drain = rest ? 0 : rules.value("condition-session-drain") * in.injury();
             if (rest) {
                 report.addRest();
             } else {
@@ -387,6 +402,9 @@ public final class Training {
             }
             double c = conditionOf(p, rules) - decay;
             boolean fit = Availability.isAvailable(p);
+            if (fit && drain > 0) {
+                c -= drain; // a session tires him; the day's gain below wins some back
+            }
             if (fit && !matchDay) {
                 c += flat + gain * Math.max(0, 100 - c);
             }

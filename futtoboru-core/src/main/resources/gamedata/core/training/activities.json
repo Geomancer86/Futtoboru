@@ -3,50 +3,50 @@
     "id": "walking",
     "group": "physical",
     "attributes": ["stamina", "endurance"],
-    "condition": 6,
+    "condition": 8,
     "injury": 0.0005,
     "confidence": "estimate",
     "sources": ["https://spartacus-educational.com/Fcoaching.htm"],
-    "notes": "G-09: the long walk, the backbone of the week (Villa's 1887 cup week: 8-10 mile walks, Hunter 1890; Needham 1901: walking a month before the season; RECRUITMENT_1888-1900.md 6.6). Committee men walked with the players (6.1). condition = points of condition a session gives a man at normal intensity (times what he lacks of 100, / 100); injury = chance per man per session. Both numbers are gameplay estimates."
+    "notes": "G-09: the long walk, the backbone of the week (Villa's 1887 cup week: 8-10 mile walks, Hunter 1890; Needham 1901: walking a month before the season; RECRUITMENT_1888-1900.md 6.6). Committee men walked with the players (6.1). condition = points of condition a session gives a man at normal intensity (times what he lacks of 100, / 100); injury = chance per man per session. Both numbers are gameplay estimates. CON-01 calibrated (estimate): condition raised (was walking 6, sprints 5, skipping 4, ball 3, rest 2; now 8, 6, 5, 4, 40) so the era plan settles near 80."
   },
   {
     "id": "sprints",
     "group": "physical",
     "attributes": ["speed", "acceleration"],
-    "condition": 5,
+    "condition": 6,
     "injury": 0.003,
     "confidence": "estimate",
     "sources": ["https://spartacus-educational.com/Fcoaching.htm", "https://lfchistory.net/articles/2845"],
-    "notes": "G-09: sprints and short runs (Villa 1887; Liverpool's 1899 week at St Anne's: walks, baths and sprinting; 6.3: the trainer was often a former sprinter). Pulled muscles make it the riskiest session. Numbers are gameplay estimates."
+    "notes": "G-09: sprints and short runs (Villa 1887; Liverpool's 1899 week at St Anne's: walks, baths and sprinting; 6.3: the trainer was often a former sprinter). Pulled muscles make it the riskiest session. Numbers are gameplay estimates. CON-01 calibrated (estimate): condition raised (was walking 6, sprints 5, skipping 4, ball 3, rest 2; now 8, 6, 5, 4, 40) so the era plan settles near 80."
   },
   {
     "id": "skipping",
     "group": "physical",
     "attributes": ["dexterity", "jumping", "stamina"],
-    "condition": 4,
+    "condition": 5,
     "injury": 0.001,
     "confidence": "estimate",
     "sources": ["https://spartacus-educational.com/Fcoaching.htm"],
-    "notes": "G-09: skipping, mile runs, sometimes Indian clubs and dumb-bells (Needham 1901, 6.6). Footwork and wind. Numbers are gameplay estimates."
+    "notes": "G-09: skipping, mile runs, sometimes Indian clubs and dumb-bells (Needham 1901, 6.6). Footwork and wind. Numbers are gameplay estimates. CON-01 calibrated (estimate): condition raised (was walking 6, sprints 5, skipping 4, ball 3, rest 2; now 8, 6, 5, 4, 40) so the era plan settles near 80."
   },
   {
     "id": "ball-practice",
     "group": "technical",
     "attributes": ["passing", "dribbling", "kicking", "trickShots", "oneTwos", "heading"],
-    "condition": 3,
+    "condition": 4,
     "injury": 0.002,
     "confidence": "estimate",
     "sources": ["https://spartacus-educational.com/Fcoaching.htm", "https://lfchistory.net/articles/2845"],
-    "notes": "G-09: practice with the ball: about 1.5 hours of football in Villa's 1887 week; ball work light in Needham's 1901 routine; Watson let Liverpool see no ball all week in 1899. Everton practised on weekday evenings at Belmont Road (1888). Numbers are gameplay estimates."
+    "notes": "G-09: practice with the ball: about 1.5 hours of football in Villa's 1887 week; ball work light in Needham's 1901 routine; Watson let Liverpool see no ball all week in 1899. Everton practised on weekday evenings at Belmont Road (1888). Numbers are gameplay estimates. CON-01 calibrated (estimate): condition raised (was walking 6, sprints 5, skipping 4, ball 3, rest 2; now 8, 6, 5, 4, 40) so the era plan settles near 80."
   },
   {
     "id": "rest",
     "group": "rest",
     "attributes": [],
-    "condition": 2,
+    "condition": 40,
     "injury": 0,
     "confidence": "estimate",
     "sources": ["https://spartacus-educational.com/Fcoaching.htm"],
-    "notes": "G-09: a day off: rubbing down and baths 'according to condition' (6.3, 1899). No trained drift, no training injury, a little condition back. Numbers are gameplay estimates; Turkish and brine baths in 1880s football are not sourced (6.6 gap)."
+    "notes": "G-09: a day off: rubbing down and baths 'according to condition' (6.3, 1899). No trained drift, no training injury, a little condition back. Numbers are gameplay estimates; Turkish and brine baths in 1880s football are not sourced (6.6 gap). CON-01 calibrated (estimate): condition raised (was walking 6, sprints 5, skipping 4, ball 3, rest 2; now 8, 6, 5, 4, 40) so the era plan settles near 80."
   }
 ]

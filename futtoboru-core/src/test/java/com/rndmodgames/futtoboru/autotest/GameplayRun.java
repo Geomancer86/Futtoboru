@@ -281,6 +281,7 @@ public final class GameplayRun {
         GameInvariants.shortlistsAreSound(w, g);
         GameInvariants.signingsAreSound(w, g);
         GameInvariants.training(w, g);
+        GameInvariants.leagueCondition(w, g, days);
         GameInvariants.contracts(w, g, bot.app.getGameEngine().getContractManager().runningSeason(g));
     }
 

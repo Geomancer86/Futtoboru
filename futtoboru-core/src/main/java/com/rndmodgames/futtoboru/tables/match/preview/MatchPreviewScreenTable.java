@@ -325,7 +325,14 @@ public class MatchPreviewScreenTable extends VisTable {
         column.add(title).left().colspan(4);
         column.row();
         addForm(column, club);
-        for (MatchPreviewData.Line line : MatchPreviewData.eleven(sheet, club)) {
+        List<MatchPreviewData.Line> eleven = MatchPreviewData.eleven(sheet, club);
+        if (club == save.getCurrentClub() && MatchPreviewData.jaded(eleven)) {
+            VisLabel jaded = new VisLabel(LanguageModLoader.getValue("preview_jaded"));
+            jaded.setColor(UiTheme.color("state.warning"));
+            column.add(jaded).left().colspan(4);
+            column.row();
+        }
+        for (MatchPreviewData.Line line : eleven) {
             column.add(swatch(shirt)).size(UiTheme.size("preview.swatch")).left();
             column.add(new VisLabel(line.player() != null ? name(line.player())
                     : LanguageModLoader.getValue("preview_empty_place"))).left().width(UiTheme.size("preview.col.name"));

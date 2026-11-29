@@ -564,6 +564,38 @@ public final class GameInvariants {
         }
     }
 
+    /** CON-01: the league-average condition must sit in this band once the first month has passed. */
+    public static final double LEAGUE_CONDITION_MIN = 55;
+    public static final double LEAGUE_CONDITION_MAX = 95;
+
+    /**
+     * CON-01 (warn level: prints, never fails): the mean condition of every man at every club, 55..95 after the first
+     * month (PT-C01: the league used to sit near 25, so every side played below strength).
+     *
+     * @return the warning text, or null when the mean is in the band (or the first month is not over)
+     */
+    public static String leagueCondition(String where, SaveGame game, long daysIn) {
+        if (daysIn <= 30) {
+            return null;
+        }
+        double sum = 0;
+        int n = 0;
+        for (Club c : game.getAllClubs()) {
+            for (Player p : c.getPlayers()) {
+                sum += com.rndmodgames.futtoboru.engine.training.Training.conditionOf(p);
+                n++;
+            }
+        }
+        double mean = n == 0 ? 0 : sum / n;
+        if (n > 0 && (mean < LEAGUE_CONDITION_MIN || mean > LEAGUE_CONDITION_MAX)) {
+            String w = where + ": league mean condition " + Math.round(mean * 10) / 10.0 + " outside "
+                    + LEAGUE_CONDITION_MIN + ".." + LEAGUE_CONDITION_MAX;
+            System.err.println("WARN " + w);
+            return w;
+        }
+        return null;
+    }
+
     /** No man at a club is still out after his last day. */
     static void injuriesHeal(String where, SaveGame game, LocalDate today) {
         for (Club c : game.getAllClubs()) {

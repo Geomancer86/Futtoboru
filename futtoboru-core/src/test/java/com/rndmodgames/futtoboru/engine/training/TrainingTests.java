@@ -397,11 +397,11 @@ class TrainingTests extends BaseTest {
             p.setCondition(40.0);
         }
         double stale = Training.sideFactor(eleven);
-        assertTrue(fit > 1.0 && fit <= 1.05 && stale < 1.0 && stale >= 0.95, fit + " " + stale);
+        assertTrue(fit == 1.0 && stale < 1.0 && stale >= 0.95, fit + " " + stale); // CON-01: only below the pivot
         for (Player p : eleven) {
             p.setCondition(null);
         }
-        assertEquals(1.0, Training.sideFactor(eleven), 1e-9, "the start condition is the pivot");
+        assertEquals(1.0, Training.sideFactor(eleven), 1e-9, "the start condition is above the pivot");
 
         for (TrainingRules.Activity a : TrainingRules.current().activities()) {
             LanguageBundleKeysTest.assertKeyInAllBundles("training_activity_" + a.id().replace('-', '_'));

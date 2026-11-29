@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1072,
+  "next": 1073,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1128,7 +1128,8 @@
       "week-window-days": 1056,
       "ai-week-chance": 1057,
       "ai-week-balance": 1058,
-      "history-weeks": 1059
+      "history-weeks": 1059,
+      "condition-session-drain": 1072
     }
   },
   "retired": {
