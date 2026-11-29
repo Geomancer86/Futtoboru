@@ -71,8 +71,29 @@ public class BuildInfo {
             initialize();
         }
         
-        return String.format("Futtoboru v%s | Build #%s | Commit: %s | %s", 
-            version, buildNumber, commitHash, buildTimestamp);
+        return format(version, buildNumber, commitHash, buildTimestamp);
+    }
+
+    /**
+     * PT-B03: "Futtoboru &lt;version&gt;", plus build number, commit and timestamp only for the parts that are known
+     * (a jar built without build properties has none).
+     */
+    static String format(String version, String buildNumber, String commitHash, String buildTimestamp) {
+        StringBuilder title = new StringBuilder("Futtoboru ").append(known(version) ? version : "");
+        if (known(buildNumber) && !"0".equals(buildNumber.trim())) {
+            title.append(" | Build #").append(buildNumber.trim());
+        }
+        if (known(commitHash)) {
+            title.append(" | Commit: ").append(commitHash.trim());
+        }
+        if (known(buildTimestamp)) {
+            title.append(" | ").append(buildTimestamp.trim());
+        }
+        return title.toString().trim();
+    }
+
+    private static boolean known(String value) {
+        return value != null && !value.isBlank() && !"unknown".equalsIgnoreCase(value.trim());
     }
     
     /**
