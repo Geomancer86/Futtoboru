@@ -36,7 +36,7 @@ the fetch failed (reason given). Confidence: **H** = the site's own terms/robots
 | **worldfootball.net** [22] | early player pages exist (S) | wide | robots **disallows Claude bots** site-wide; "ai-train=no, use=reference"; HTTP 402 (F) | not read | unknown | **do not fetch** |
 | **national-football-teams.com** [23] | per-year national squads, some club births (used once in R-01) | wide | robots disallows ClaudeBot, GPTBot, CCBot; leaves user-triggered fetchers (F) | not read | middling | humans only |
 | **11v11 (AFS)** [24] | player pages incl. early Wales caps (S) | wide | 403 to us; robots blocks only forum paths (F) | not read | AFS statisticians | humans only |
-| **England Football Online** | England players (Wikidata P6331 links) | England | X: connection reset | not read | good reputation (L) | humans only |
+| **England Football Online** | England players (Wikidata P6331 links) | England | RAT-02: no robots.txt (404); 7 single match pages (nos. 29-37) read | no terms read | good reputation (L) | single checked facts only (cap counts after a match, cited as `EFO match N`); no bulk harvest; humans re-check |
 | **Transfermarkt** | stub pages for some 1880s men (via Wikidata) | | X: our fetch tool refuses it | not read | weak for the era (L) | skip |
 | **British Newspaper Archive** | full period press: line-ups, "not retained" lists, trials, occupations | UK | paid; X: 403 | not read | primary | **see choice 1** |
 | **Welsh Newspapers Online** (National Library of Wales) | ~120 Welsh titles to about 1910-1919 (S) | Wales | free; X: 403 | S: copyright page cites reuse under the PSI Regulations 2015; **no CC0 seen** (L) | primary | manual reading, cite page URLs |

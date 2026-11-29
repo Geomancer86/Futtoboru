@@ -806,6 +806,7 @@ public class DatabaseLoader {
                     ? java.util.Collections.emptyMap() : data.squadRatings(sq);
             com.rndmodgames.futtoboru.data.ContractBand band = com.rndmodgames.futtoboru.data.ContractBand.forClub(
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
+            Map<Player, String> placeholders = new LinkedHashMap<>();
             for (String personId : sq.refs("players")) {
                 Person person = personsByDataId.get(personId);
                 if (!listed.add(personId)) {
@@ -819,6 +820,10 @@ public class DatabaseLoader {
                     com.rndmodgames.futtoboru.system.generators.RatingProfile.apply(player, player.getPosition(),
                             rating.tier(), rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
                 }
+                if (rating == null && leagueClubs.contains(club.getDataId())
+                        && !"off".equals(System.getProperty("futtoboru.ratings"))) {
+                    placeholders.put(player, personId);
+                }
                 if (dribbling.containsKey(personId)) {
                     player.setDribbling(dribbling.get(personId).floatValue());
                 }
@@ -827,6 +832,15 @@ public class DatabaseLoader {
             // E-01b: a squad player without a positions entry (a validator warning) gets the slot the squad is
             // shortest of, so every squad can field a 2-3-5
             int filled = com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(club.getPlayers());
+            // RAT-02: an unrated man of a League squad takes the tier 2-3 band of his own line (his position is known now)
+            for (Map.Entry<Player, String> e : placeholders.entrySet()) {
+                Player p = e.getKey();
+                com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
+                        rng.fork("player:" + p.getId()).fork("placeholder"));
+                if (dribbling.containsKey(e.getValue())) {
+                    p.setDribbling(dribbling.get(e.getValue()).floatValue());
+                }
+            }
             if (filled > 0) {
                 Log.warn(Log.DATA_LOADING, "GameData", "season " + season.getDataId() + ": " + filled
                         + " players of " + club.getDataId() + " have no position in the data; assigned a 2-3-5 slot");

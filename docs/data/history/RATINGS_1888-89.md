@@ -19,10 +19,17 @@ D39: squads are re-rated by hand, man by man, from sources; no club-level factor
 | 3 | solid first-teamer | 1-2 caps; or Cup winner or finalist; or ever-present, captain or first-choice keeper; or 10+ goals |
 | 2 | squad player | regular starter (about 10+ apps), nothing more |
 | 1 | reserve | bit-part player (a handful of apps), sourced only by the season page |
-| none | **placeholder** | no evidence beyond a squad place: keeps the generated attributes (mean about 10.5, like a tier 1) |
+| none | **placeholder** | no evidence beyond a squad place (1-2 apps): in a League squad he is generated in the **tier 2-3 band** of his own line (RAT-02, below); in a cup-only squad he keeps the 3d6 attributes (mean about 10.5) |
 
-   Caps are the career totals the bios cite with the first-cap year; the per-year count (RSSSF, with credit) was not
-   re-checked for each man: that is the follow-up (RAT-02) and the reason a tier 4/5 on caps may be one step high.
+   Caps count **by the end of 1888-89** (April 1889), not the career total. RAT-02 checked every tier 4-5 man against
+   the England line-ups (England Football Online match pages 32-37 give the cap count after each match; Wikipedia for
+   Wales caps, Trainer and B. Roberts). Tier 5 held: Dewhurst 9, P. Walters 11, Lindley 10, Forrest 10, Bambridge 18
+   (Hunter on his Cup record). Five were one step high and went to 3: Brodie (2 caps by April 1889; the third later),
+   Mason (2; the third in 1890), Clare (1: debut 2 Mar 1889; the other three 1892-94), Holmes (1: Apr 1888 only),
+   B. Roberts WBA (2; the third in 1890). Unchanged on caps: Howarth 3, A. Walters 7, Moon 4, J. Goodall 4, H. Allen 4,
+   Haworth 4, Hodgetts 3, Lofthouse 7, Arthur 7, Beverley 3 (1884), Cursham 8, Trainer 3, Bob Roberts (Bolton) 3+,
+   Bassett 3, Watson 3, Bell 5; Southworth, A. Allen, Ross and Green stay 4 on goals (15+), not caps. Not re-verified
+   by year (humans, RSSSF): Peden (Ireland), Forbes (Scotland), Bell and Watson (bios only).
 3. **Role notes** only where a source says it ("hard-tackling", "6 ft 4 in", "quick, tricky", "prolific", a nickname
    such as Greyhound or Prince of Dribblers). The positions come from `positions` (E-01), not from the roles.
 4. **Tier and role to attributes** (`RatingProfile`, scale 3-23): the **key** attributes of his line (the ones
@@ -59,21 +66,34 @@ The tables are in `RatingProfile` (`TIERS`, `ROLES`); `tools/data/validate.py` k
 them). A man without a `ratings` entry is unchanged (fallback: the 3d6 generation). `-Dfuttoboru.ratings=off` ignores
 all ratings (to compare).
 
+## Placeholders in League squads (RAT-02)
+A man with no `ratings` entry in one of the twelve League squads gets tier 2 or 3 (a seeded coin from his own fork
+`player:<id>` then `placeholder`), no roles, key attributes of his line as in the table above (tier 2: 10-14, tier 3:
+12-16, mean about 13). Reason: the generated mean (about 10.5) is far below a rated tier 3 (about 14), so a club with
+gaps in the sources was dragged down for lack of evidence, not lack of ability. It is a documented default, not a
+claim about the man (`RatingProfile.applyPlaceholder`, `DatabaseLoader`; `-Dfuttoboru.ratings=off` disables it too).
+Cup-only squads are unchanged. A sourced `dribbling` value still wins.
+
+RAT-02 newly rated (3): Frank Sugg (Everton, tier 1: 9 apps, no goal), Joe Davies (Everton, tier 3: first Wales cap 15 Apr
+1889), Haydn Morley (Notts County copy, tier 2, same as his Derby entry). The rest are men with 1-2 apps and no source
+beyond the season page (Derby 7, Notts 10, Stoke 10, Villa's Bob Thomas: 1 app on 2 Mar 1889): they stay placeholders.
+FA Cup clubs: no season page gives apps for their men, so nothing more was rated.
+
 ## Counts (rated = sourced entry; placeholder = none)
 | Club | Rated | Placeholder | Tiers 1 / 2 / 3 / 4 / 5 |
 |---|---|---|---|
-| Preston North End | 18 | 0 | 5 / 1 / 6 / 5 / 1 |
+| Preston North End | 18 | 0 | 5 / 1 / 7 / 4 / 1 |
 | Aston Villa | 18 | 1 | 6 / 1 / 7 / 3 / 1 |
-| Wolverhampton Wanderers | 19 | 0 | 7 / 3 / 6 / 3 / 0 |
+| Wolverhampton Wanderers | 19 | 0 | 7 / 3 / 8 / 1 / 0 |
 | Blackburn Rovers | 23 | 0 | 9 / 5 / 4 / 4 / 1 |
 | Bolton Wanderers | 24 | 0 | 14 / 4 / 5 / 1 / 0 |
-| West Bromwich Albion | 20 | 0 | 6 / 5 / 7 / 2 / 0 |
+| West Bromwich Albion | 20 | 0 | 6 / 5 / 8 / 1 / 0 |
 | Accrington | 22 | 0 | 11 / 4 / 5 / 2 / 0 |
-| Everton | 33 | 2 | 23 / 5 / 4 / 1 / 0 |
+| Everton | 35 | 0 | 24 / 5 / 5 / 1 / 0 |
 | Burnley | 19 | 0 | 6 / 8 / 5 / 0 / 0 |
 | Derby County | 20 | 7 | 7 / 10 / 3 / 0 / 0 |
-| Notts County | 24 | 11 | 8 / 10 / 5 / 1 / 0 |
-| Stoke | 22 | 10 | 10 / 6 / 5 / 1 / 0 |
+| Notts County | 25 | 10 | 8 / 11 / 5 / 1 / 0 |
+| Stoke | 22 | 10 | 10 / 6 / 6 / 0 / 0 |
 
 FA Cup clubs: only the notable men of PLAYERS_1888-89.md are rated (Old Carthusians 3: Wreford-Brown, P. and A. Walters;
 Old Westminsters 1: Moon; Swifts: Bambridge; Nottingham Forest: Lindley; Linfield: Peden; Bootle: Watson; Crewe: Bell;
@@ -100,10 +120,11 @@ The real table is not an input; the test only compares the outcome with it.
 | 11 | Accrington | 10.45 | Bolton Wanderers | 13.35 |
 | 12 | Preston North End | 10.39 | Derby County | 12.75 |
 
-Preston goes from 12th to 1st. Stoke goes from 2nd to 7th, **not** the bottom four: the sources rate Stoke's regulars
-(Clare, Rowley, Shutt, Sayer, Underwood, McSkimming) like other clubs' regulars, and individual tiers cannot see what made
-Stoke concede 97 (no defensive system, no partnership data). The test therefore asserts "lower half"; moving Stoke further
-needs new evidence per man (RAT-02: RSSSF caps by year, period match reports via the British Newspaper Archive read by a
-human), not a club factor. Rated men now average well above placeholders (a tier 3 key attribute averages 14 against 10.5),
-so a club with many placeholders in its eleven (Derby, Notts County) is held down: the second pass should rate its
-regulars first.
+The RAT-01 ranking above is one seed; the test uses a random seed per run, so places move by one or two. RAT-02 (tier
+corrections plus the placeholder band), two runs: Preston 16.3 / 16.8 (1st), Villa 15.9 / 16.1 (2nd), Blackburn 15.9 / 15.9
+(3rd), then WBA, Wolves, Notts County, Stoke and Accrington at 14.4-15.4 in changing order, Everton 13.9 / 14.1, Burnley
+13.7-14.0, Derby 13.6-13.9, Bolton 13.0-13.5 (last in both runs: its eleven is mostly tier 1 on 14 reserves). Stoke is
+4th-7th, **not** the lower half: individual tiers cannot see what made Stoke concede 97 (no defensive system, no
+partnership data), so `SquadRatingsTests` no longer asserts Stoke in the lower half (RAT-02: it would be tuning to the real
+table, D17). It still asserts Preston in the top three. Further movement needs new evidence per man (period match
+reports read by a human), not a club factor.

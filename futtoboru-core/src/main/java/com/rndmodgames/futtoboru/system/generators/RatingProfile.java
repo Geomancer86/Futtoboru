@@ -67,6 +67,15 @@ public final class RatingProfile {
     private RatingProfile() {
     }
 
+    /**
+     * RAT-02: the tier of an unrated man (a "placeholder") in a League squad is 2 or 3, drawn from his own fork, so a gap
+     * in the sources does not drag his club's line down to the generated mean of about 10.5 (RATINGS_1888-89.md).
+     * No role notes: nothing is known about him.
+     */
+    public static void applyPlaceholder(Player player, Position position, RandomSource rng) {
+        apply(player, position, 2 + rng.nextInt(2), java.util.Collections.emptyList(), rng);
+    }
+
     /** @return the key attributes of a line (the ones the strength formula reads); empty for an unknown place */
     static List<String> keyAttributes(Position position) {
         if (position == null) {

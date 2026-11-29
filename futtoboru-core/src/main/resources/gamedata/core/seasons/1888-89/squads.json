@@ -71,7 +71,7 @@
       "jack-gordon-1861": { "tier": 3, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Gordon_(footballer,_born_1863); 10 League goals incl. a hat-trick at Notts County; winger" },
       "johnny-graham-1857": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Johnny_Graham_(footballer,_born_1857); Scotland cap 1884; ever-present in the Double season" },
       "willie-graham-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Willie_Graham_(footballer,_born_1866), W:Jack_Edwards_(footballer,_born_1867), W:Jock_Inglis, W:Richard_Whittle; bit-part or minor appearances (rated 1)" },
-      "robert-holmes-1867": { "tier": 4, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Holmes_(footballer); England caps from 1888 (7 by 1895); ever-present, 22 League games" },
+      "robert-holmes-1867": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Holmes_(footballer); England caps from 1888 (7 by 1895); ever-present, 22 League games; RAT-02 caps check: 1 England cap by 1889 (debut 7 Apr 1888, EFO match 34; not capped in 1889) (tier 4 to 3)" },
       "bob-howarth-1865": { "tier": 4, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Howarth; 4 England caps from 1886; 18 League and 5 Cup apps at back" },
       "jock-inglis-1859": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Willie_Graham_(footballer,_born_1866), W:Jack_Edwards_(footballer,_born_1867), W:Jock_Inglis, W:Richard_Whittle; bit-part or minor appearances (rated 1)" },
       "robert-mills-roberts-1862": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Robert_Mills-Roberts; Wales amateur keeper (8 caps); kept goal in all five Cup ties without conceding" },
@@ -243,11 +243,11 @@
     },
     "ratings": {
       "harry-wood-1868": { "tier": 3, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Wood_(footballer,_born_1868); top scorer with 13 goals" },
-      "john-brodie-1862": { "tier": 4, "roles": ["captain-leader"], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Brodie_(footballer,_born_1862); England captain on his 1889 debut (3 caps), Wolves captain in the 1889 Final; 11 League goals" },
+      "john-brodie-1862": { "tier": 3, "roles": ["captain-leader"], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Brodie_(footballer,_born_1862); England captain on his 1889 debut (3 caps), Wolves captain in the 1889 Final; 11 League goals; RAT-02 caps check: 2 England caps by April 1889 (debut Feb 1889, EFO matches 36-37), the third came later (tier 4 to 3)" },
       "tommy-knight-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tommy_Knight_(footballer); inside-right, 7 League and 5 Cup goals" },
       "dickie-baugh-1864": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Dickie_Baugh; right-back, England caps from 1886 (2), ever-present" },
       "harry-allen-1866": { "tier": 4, "roles": ["commanding-centre-half"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Allen_(footballer,_born_1866); centre-half, England caps from 1888 (5 by 1890), ever-present" },
-      "charlie-mason-1863": { "tier": 4, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Charlie_Mason_(footballer,_born_1863); full-back and founder member, England caps from 1887 (3), nearly 300 games" },
+      "charlie-mason-1863": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Charlie_Mason_(footballer,_born_1863); full-back and founder member, England caps from 1887 (3), nearly 300 games; RAT-02 caps check: 2 England caps by 1889 (1887 and Feb 1888, EFO match 32; the third in 1890) (tier 4 to 3)" },
       "david-wykes-1867": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:David_Wykes; 4 League and 3 Cup goals after joining Aug 1888" },
       "jack-baynton-1859": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Baynton; goalkeeper, 18 apps, played in the 1889 Final" },
       "albert-fletcher-1867": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Albert_Fletcher_(footballer,_born_1867); right-half; England cap 1889" },
@@ -566,7 +566,7 @@
       "charlie-perry-1864": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Charlie_Perry_(footballer,_born_1866); centre-half, 1888 Cup winner" },
       "walter-perry-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Walter_Perry_(footballer); 4 League and 6 Cup goals" },
       "alexander-ramsey-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
-      "bob-roberts-1859": { "tier": 4, "roles": ["tall-goalkeeper", "safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Roberts_(footballer,_born_1859); 6 ft 4 in keeper, England 1887, 1888, 1890, 1888 Cup winner, ever-present" },
+      "bob-roberts-1859": { "tier": 3, "roles": ["tall-goalkeeper", "safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Roberts_(footballer,_born_1859); 6 ft 4 in keeper, England 1887, 1888, 1890, 1888 Cup winner, ever-present; RAT-02 caps check: 2 England caps by 1889 (1887 and 7 Apr 1888, EFO match 34); the third was 1890 (tier 4 to 3)" },
       "charlie-shaw-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
       "george-timmins-1863": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Timmins_(footballer); left-half, three Finals, ever-present, called a hard, fearless man" },
       "luther-walker-1862": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; full-back, 12 apps" },
@@ -789,6 +789,8 @@
       "joe-davies-1870": { "position": "right-wing", "source": "wp-season-1888-89" }
     },
     "ratings": {
+      "joe-davies-1870": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Joe_Davies_(footballer,_born_1870); 8 apps and 2 goals; first of 11 Wales caps on 15 Apr 1889 (1 cap by the end of 1888-89, tier 3 rule 1-2 caps) (RAT-02)" },
+      "frank-sugg-1862": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Frank_Sugg; 9 of 22 League games at centre forward, no League goal; Burnley and Wednesday captain earlier; no football caps (RAT-02)" },
       "edgar-chadwick-1869": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Edgar_Chadwick; inside left, ever-present top scorer (6)" },
       "johnny-holt-1865": { "tier": 2, "roles": ["commanding-centre-half"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Johnny_Holt; 5 ft 5 in centre-half signed from Bootle in 1888, known for crafty fouls" },
       "george-dobson-1862": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Dobson_(footballer,_born_1862); right-back, about 130 pre-League games" },
@@ -1125,6 +1127,7 @@
       "tom-widdowson-1863": { "position": "goalkeeper", "source": "players-1888-89" }
     },
     "ratings": {
+      "haydn-morley-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Haydn_Morley; left-back, 2 League apps for Notts County and 4 League apps and 2 Cup ties for Derby in 1888-89, same man and tier as his Derby entry; no caps (RAT-02)" },
       "thomas-allin-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
       "george-brown-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_H._Brown_(footballer); wing half, 19 apps" },
       "john-clements-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Clements_(footballer); full-back, 12 League apps plus Cup" },
@@ -1250,7 +1253,7 @@
     "ratings": {
       "bill-rowley-1863": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bill_Rowley; keeper, England cap 1889, 21 apps" },
       "wilf-merritt-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
-      "tommy-clare-1865": { "tier": 4, "roles": ["captain-leader", "tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tommy_Clare; right-back and captain 1888, England caps from 1889 (4)" },
+      "tommy-clare-1865": { "tier": 3, "roles": ["captain-leader", "tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tommy_Clare; right-back and captain 1888, England caps from 1889 (4); RAT-02 caps check: 1 England cap by 1889 (debut 2 Mar 1889, EFO match 36); the other 3 are 1892-94 (tier 4 to 3)" },
       "alf-underwood-1869": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Alf_Underwood; left-back at 19, ever-present" },
       "bob-ramsay-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Ramsay_(footballer); full-back/half-back, 21 apps" },
       "george-shutt-1864": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Shutt; half-back, England cap 1886, 21 apps" },
