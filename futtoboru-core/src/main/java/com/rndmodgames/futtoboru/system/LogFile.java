@@ -69,6 +69,20 @@ public final class LogFile {
         return gameEnabled;
     }
 
+    /**
+     * PT-B06: the level the game's file takes. Players get WARN and above (INFO/DEBUG filled four 2 MB files in minutes);
+     * INFO and DEBUG only in a dev run ({@code -Dfuttoboru.dev=true}) or with {@code -Dfuttoboru.log.level=info|debug}.
+     */
+    public static boolean accepts(String level, boolean verbose) {
+        return verbose || "WARN".equals(level) || "ERROR".equals(level);
+    }
+
+    /** True for a dev run or an explicit {@code -Dfuttoboru.log.level=info|debug}. */
+    public static boolean verbose() {
+        String level = System.getProperty("futtoboru.log.level", "");
+        return Boolean.getBoolean("futtoboru.dev") || "info".equalsIgnoreCase(level) || "debug".equalsIgnoreCase(level);
+    }
+
     /** The game's log, {@code <game folder>/logs/futtoboru.log}, opened on first use. */
     public static synchronized LogFile game() {
         if (game == null) {

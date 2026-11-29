@@ -171,7 +171,7 @@ public final class Log {
 
     /** L-01: the game's log file gets every line too (once the launcher turned it on; the packaged game has no console). */
     private static void toFile(String level, String tag, String message, Throwable error) {
-        if (LogFile.isGameEnabled()) {
+        if (LogFile.isGameEnabled() && LogFile.accepts(level, LogFile.verbose())) {
             LogFile.game().write(level, tag, message, error);
         }
     }
