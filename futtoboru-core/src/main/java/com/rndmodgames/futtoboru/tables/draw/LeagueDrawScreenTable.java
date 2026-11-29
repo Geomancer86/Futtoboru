@@ -54,6 +54,8 @@ public class LeagueDrawScreenTable extends VisTable {
     private VisScrollPane contentScrollPane;
     private VisTable contentTable;
     private VisTable fixturesTable;
+    /** PT-B02: the actions sit in a fixed bar above the list, visible at 1280x720 without scrolling */
+    private final VisTable actionBar = new VisTable();
     private VisTextButton nextButton;
     private VisTextButton drawAllButton;
     private VisTextButton continueButton;
@@ -74,6 +76,7 @@ public class LeagueDrawScreenTable extends VisTable {
         contentScrollPane.setScrollingDisabled(true, false); // U-20 lane C: no sideways scroll, the list is narrow
         
         // Add scroll pane to main table
+        this.add(actionBar).growX().left().padLeft(UiTheme.space("sm")).padTop(UiTheme.space("sm")).row();
         this.add(contentScrollPane).grow().fill();
     }
     
@@ -170,6 +173,7 @@ public class LeagueDrawScreenTable extends VisTable {
     }
     
     public void updateDynamicComponents() {
+        actionBar.clear();
         contentTable.clear();
         contentTable.top().left();
         contentTable.defaults().left();
@@ -261,7 +265,7 @@ public class LeagueDrawScreenTable extends VisTable {
             });
             buttonTable.add(continueButton);
         }
-        contentTable.add(buttonTable).padLeft(pad).padTop(UiTheme.space("sm")).row();
+        actionBar.add(buttonTable).left();
 
         // The fixtures: two columns (home - away) under a heading per match day, the player's club in the accent
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("draw_fixture_draw"))).growX()
