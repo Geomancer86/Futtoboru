@@ -214,3 +214,5 @@
 - 2026-12-01 · CLAIM · WS lane C `ws/HIST-03`: 1891-92 research into staging/incoming/1891-92.
 - 2026-12-01 · MERGE · HIST-01b @ 0b76dac0 · 1889-90 staging squads: 11 of 16 empty filled (Wednesday full XI), +83 people (34 unverified, 49 placeholder 1865); still empty: Bootle, Darwen, Sunderland Albion, Long Eaton Rangers, Birmingham St George's. Core discrepancies (robert-jones, Woodhall, Seth Powell birth years) listed in RESEARCH_1889-90.md for review after 15 Dec. Sonnet, ~45 min.
 - 2026-12-01 · CLAIM · WS lane D `ws/FOLD-01`: fold 1890-91 + PLACES-01.
+- 2026-12-01 · MERGE · HIST-03 @ 6ed14159 → 55b2b6fe · 1891-92 staging in incoming/1891-92: 3 clubs (Ardwick, Burton Swifts, Lincoln City), 3 grounds, 50 people (11 sourced, 39 placeholder), 11 news events (first League penalty 14 Sep 1891), 6 squads; Scottish League founding fixed to 30 Apr 1890 (verified). Sonnet, ~45 min.
+- 2026-12-01 · CLAIM · WS lane C `ws/HIST-04`: Scottish + Irish leagues 1890-92 into staging/incoming/scotland-ireland.
