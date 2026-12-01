@@ -40,6 +40,7 @@ public class TrainingScreenTable extends VisTable {
     /** Bundle key prefixes of the data ids (keys in all four bundles, checked by TrainingTests). */
     private static final String ACTIVITY = "training_activity_";
     private static final String INTENSITY = "training_intensity_";
+    private static final String TEMPLATE = "training_template_";
     private static final String BOOKING = "training_booking_";
     private static final String WEEK_NAME = "training_week_name_";
     private static final String WEEK_EXAMPLE = "training_week_example_";
@@ -171,6 +172,24 @@ public class TrainingScreenTable extends VisTable {
         buttons.add(save).left();
         buttons.add(era).left();
         body.add(buttons).colspan(4).left().padTop(UiTheme.space("xs"));
+        body.row();
+
+        // TR-2t: a week in one press
+        body.add(Cards.dim(text("training_template_title"))).left().minWidth(UiTheme.size("col.wide"));
+        VisTable templates = new VisTable(true);
+        for (TrainingRules.Template tpl : rules.templates()) {
+            VisTextButton button = new VisTextButton(text(TEMPLATE + keyOf(tpl.id())));
+            button.setDisabled(tpl.id().equals(training.getTemplate()));
+            button.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    Training.applyTemplate(club, tpl.id(), rules);
+                    updateDynamicComponents();
+                }
+            });
+            templates.add(button).left();
+        }
+        body.add(templates).colspan(3).left();
         body.row();
     }
 

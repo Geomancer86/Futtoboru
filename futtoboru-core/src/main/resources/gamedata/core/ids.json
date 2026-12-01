@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1073,
+  "next": 1077,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1130,6 +1130,12 @@
       "ai-week-balance": 1058,
       "history-weeks": 1059,
       "condition-session-drain": 1072
+    },
+    "training-template": {
+      "era-week": 1073,
+      "cup-week": 1074,
+      "recovery": 1075,
+      "pre-season": 1076
     }
   },
   "retired": {

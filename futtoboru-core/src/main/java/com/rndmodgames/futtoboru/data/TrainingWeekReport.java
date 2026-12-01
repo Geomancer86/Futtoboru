@@ -22,6 +22,8 @@ public class TrainingWeekReport implements Serializable {
     private String intensity;
     /** {@code training/weeks.json} id of a week away trained in this week, or null. */
     private String special;
+    /** TR-2t: the plan template id the week was trained to, or null. */
+    private String template;
 
     public TrainingWeekReport() {
     }
@@ -73,6 +75,14 @@ public class TrainingWeekReport implements Serializable {
 
     public String getSpecial() {
         return special;
+    }
+
+    public String getTemplate() {
+        return template;
+    }
+
+    public void setTemplate(String template) {
+        this.template = template;
     }
 
     public void setSpecial(String special) {

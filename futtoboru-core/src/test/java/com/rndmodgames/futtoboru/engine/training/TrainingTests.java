@@ -323,7 +323,7 @@ class TrainingTests extends BaseTest {
         for (Club c : ai) {
             ClubTraining t = c.getTraining();
             assertNotNull(t, c.getName());
-            assertFalse(t.isChosen(), "an AI club trains to the era plan");
+            assertTrue(!t.isChosen() || t.getTemplate() != null, "an AI club trains to the era plan or a template");
             assertFalse(t.getReports().isEmpty(), c.getName() + " has a week's report");
             assertTrue(t.getReports().get(0).getSessions() > 0, c.getName() + " trained");
             assertNotNull(c.getPlayers().get(0).getCondition(), c.getName() + " condition counted");

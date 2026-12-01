@@ -25,6 +25,8 @@ public class ClubTraining implements Serializable {
     private String intensity;
     /** True once the player set this club's plan (AI clubs never do). */
     private Boolean chosen;
+    /** TR-2t: the plan template id the week came from (null = set by hand or the era plan untouched). */
+    private String template;
     private List<SpecialTrainingWeek> weeks = new ArrayList<>();
     /** The week being trained (closed every Monday into {@link #reports}). */
     private TrainingWeekReport current;
@@ -59,6 +61,14 @@ public class ClubTraining implements Serializable {
 
     public void setChosen(boolean chosen) {
         this.chosen = chosen;
+    }
+
+    public String getTemplate() {
+        return template;
+    }
+
+    public void setTemplate(String template) {
+        this.template = template;
     }
 
     public List<SpecialTrainingWeek> getWeeks() {

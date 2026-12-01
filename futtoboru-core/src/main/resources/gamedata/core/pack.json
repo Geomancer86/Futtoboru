@@ -45,6 +45,7 @@
     "training/intensities.json",
     "training/plans.json",
     "training/rules.json",
+    "training/templates.json",
     "training/weeks.json"
   ]
 }
