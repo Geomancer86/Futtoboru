@@ -48,6 +48,14 @@ public final class SpendConfirm {
                 LanguageModLoader.getValue("confirm_release_yes"), action);
     }
 
+    /** SQD-01: "Release X? He is paid 15s to the end of the month. Balance after: ..." then {@code action} on Yes. */
+    public static void releaseMidSeason(Stage stage, Club club, String man, int pence, Runnable action) {
+        ask(stage, LanguageModLoader.getValue("release_title"),
+                LanguageModLoader.format("release_text", man, Money.format(Shortlists.pounds(pence)),
+                        Money.format(CandidateSources.balanceAfter(club, pence))),
+                LanguageModLoader.getValue("release_yes"), action);
+    }
+
     /** "Withdraw the offer to X?" then {@code action} on Yes (R-07w). */
     public static void withdraw(Stage stage, String man, Runnable action) {
         ask(stage, LanguageModLoader.getValue("offer_withdraw_title"),
