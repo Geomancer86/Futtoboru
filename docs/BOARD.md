@@ -7,8 +7,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| WS lane A: DESK-01d → PT-C01-3 → PT-C02b → CMP-01 (+ inbox badge refresh) (chunks 1 end + 3) | WORKSTATION | `ws/LANE-A2` | 2026-12-02 |
-| WS lane B: BUG-05 → BUG-06 → INV-01 → PT-C02c → SHEET-01 → QOL-04 (chunk 2 rest + chunk 4) | WORKSTATION | `ws/LANE-B2` | 2026-12-02 |
+| WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
+| WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
+| WS lane E: QOL-12 → QOL-11 (chunk 14, pencil note + Find) | WORKSTATION | `ws/LANE-E1` | 2026-12-02 |
 | WS lane C (D42, data): HIST-02 1890-91 League + Alliance research into `docs/data/staging/incoming/1890-91/` (folded in after HIST-01) | WORKSTATION | `ws/HIST-02` | 2026-12-01 |
 | WS lane D (D42, data): HIST-01b fill the 16 empty 1889-90 staging squads + the ~60 men without a birth year (placeholder year, Burnley precedent) | WORKSTATION | `ws/HIST-01b` | 2026-12-01 |
 | FIX-STOKE Stoke falls to about -£1,500 by May 1889 in-season (5,000 ground, £200 rent, 32 contracts), AI and bot alike | BOOK3PRO | `b3/FIX-STOKE` | 2026-12-01 |
