@@ -1,0 +1,268 @@
+[
+ {
+  "id": "kidderminster",
+  "name": "Kidderminster",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kidderminster"
+  ],
+  "notes": "Kidderminster Harriers, Aggborough. No census figure read.",
+  "lat": 52.3885,
+  "lon": -2.249
+ },
+ {
+  "id": "luton",
+  "name": "Luton",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luton"
+  ],
+  "notes": "Luton Town, Dallow Lane. No census figure read.",
+  "lat": 51.8783,
+  "lon": -0.4147
+ },
+ {
+  "id": "watford",
+  "name": "Watford",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Watford"
+  ],
+  "notes": "Watford Rovers, Cassio Road. No census figure read.",
+  "lat": 51.655,
+  "lon": -0.3957
+ },
+ {
+  "id": "swindon",
+  "name": "Swindon",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Swindon"
+  ],
+  "notes": "Swindon Town, The Croft. No census figure read.",
+  "lat": 51.56,
+  "lon": -1.78
+ },
+ {
+  "id": "ipswich",
+  "name": "Ipswich",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ipswich"
+  ],
+  "notes": "Ipswich Town, Portman Road. No census figure read.",
+  "lat": 52.0594,
+  "lon": 1.1556
+ },
+ {
+  "id": "aldershot",
+  "name": "Aldershot",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aldershot"
+  ],
+  "notes": "Army garrison town; the 93rd Highland Regiment's base in 1890-91. No census figure read.",
+  "lat": 51.2483,
+  "lon": -0.7614
+ },
+ {
+  "id": "darlington",
+  "name": "Darlington",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darlington"
+  ],
+  "notes": "Darlington and Darlington St Augustine's, Feethams. No census figure read.",
+  "lat": 54.527,
+  "lon": -1.5526
+ },
+ {
+  "id": "stockton-on-tees",
+  "name": "Stockton-on-Tees",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stockton-on-Tees"
+  ],
+  "notes": "Stockton FC, Victoria Ground. No census figure read.",
+  "lat": 54.57,
+  "lon": -1.32
+ },
+ {
+  "id": "middlesbrough",
+  "name": "Middlesbrough",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Middlesbrough"
+  ],
+  "notes": "Middlesbrough and Ironopolis (Paradise Ground); South Bank nearby. No census figure read.",
+  "lat": 54.5761,
+  "lon": -1.2347
+ },
+ {
+  "id": "south-bank",
+  "name": "South Bank",
+  "kind": "district",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_Bank_F.C."
+  ],
+  "notes": "Teesside district near Middlesbrough; South Bank FC, Normanby Road. Coordinates and population not read."
+ },
+ {
+  "id": "bishop-auckland",
+  "name": "Bishop Auckland",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bishop_Auckland"
+  ],
+  "notes": "Auckland Town / Bishop Auckland. No census figure read.",
+  "lat": 54.663,
+  "lon": -1.676
+ },
+ {
+  "id": "rotherham",
+  "name": "Rotherham",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)"
+  ],
+  "notes": "Rotherham Town, Clifton Grove. Coordinates and census not read."
+ },
+ {
+  "id": "gainsborough",
+  "name": "Gainsborough",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C."
+  ],
+  "notes": "Gainsborough Trinity, the Northolme. Coordinates and census not read."
+ },
+ {
+  "id": "burslem",
+  "name": "Burslem",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+  ],
+  "notes": "Burslem Port Vale, Moorland Road. Coordinates and census not read."
+ },
+ {
+  "id": "higher-walton",
+  "name": "Higher Walton",
+  "kind": "village",
+  "area": "lancashire",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Higher_Walton_F.C."
+  ],
+  "notes": "Higher Walton FC, Lancashire League champions 1889-90. Coordinates and census not read."
+ },
+ {
+  "id": "bury",
+  "name": "Bury",
+  "kind": "town",
+  "area": "lancashire",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bury_F.C."
+  ],
+  "notes": "Bury FC, Gigg Lane. Coordinates and census not read."
+ },
+ {
+  "id": "doncaster",
+  "name": "Doncaster",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doncaster"
+  ],
+  "notes": "Doncaster Rovers, Intake Ground. No census figure read.",
+  "lat": 53.5228,
+  "lon": -1.1325
+ },
+ {
+  "id": "leicester",
+  "name": "Leicester",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leicester"
+  ],
+  "notes": "Leicester Fosse, Filbert Street from 1891. No census figure read.",
+  "lat": 52.6361,
+  "lon": -1.1331
+ },
+ {
+  "id": "leek",
+  "name": "Leek",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leek,_Staffordshire"
+  ],
+  "notes": "Leek FC. No census figure read.",
+  "lat": 53.107,
+  "lon": -2.021
+ },
+ {
+  "id": "birtley",
+  "name": "Birtley",
+  "kind": "village",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+  ],
+  "notes": "Birtley, Durham: Northern League 1889-90 only. Coordinates not read."
+ }
+]
