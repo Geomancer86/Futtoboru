@@ -1,0 +1,50 @@
+[
+  {
+    "club": "fluminense-football-club",
+    "ground": "campo-da-rua-guanabara-laranjeiras",
+    "players": [
+      "oswaldo-gomes-1865",
+      "joao-leal-1865",
+      "reidy-1865",
+      "emilio-etchegaray-1865",
+      "felix-frias-1865",
+      "edwin-cox-1865",
+      "octavio-simonsen-1865",
+      "hermano-simonsen-1865"
+    ],
+    "notes": "Scorers only, 1907 Liga Metropolitana (10 played matches; 15-5, 10 points, tied with Botafogo). No line-up on the page."
+  },
+  {
+    "club": "botafogo-football-club",
+    "ground": "campo-da-rua-guanabara-laranjeiras",
+    "players": [
+      "emmanuel-sodre-1865",
+      "flavio-ramos-1865",
+      "raul-rodrigues-1865",
+      "ataliba-sampaio-1865",
+      "canto-1865",
+      "gilbert-hime-1865"
+    ],
+    "notes": "Scorers only, 1907 (14-9, 10 points). Flávio Ramos top scorer 6, Emmanuel Sodré 3 on 16 Jun."
+  },
+  {
+    "club": "paysandu-cricket-club",
+    "ground": "campo-da-rua-guanabara-laranjeiras",
+    "players": [
+      "noble-1865",
+      "leigh-1865",
+      "james-calvert-1865",
+      "leo-yeats-1865"
+    ],
+    "notes": "Scorers only, 1907 (7-15, 2 points)."
+  },
+  {
+    "club": "internacional-rio-de-janeiro",
+    "ground": "campo-da-rua-guanabara-laranjeiras",
+    "players": [
+      "ernesto-paranhos-1865",
+      "rocha-gomes-1865"
+    ],
+    "notes": "Scorers only, 1907 (2-9, 2 points)."
+  }
+]

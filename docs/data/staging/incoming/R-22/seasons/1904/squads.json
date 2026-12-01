@@ -1,0 +1,34 @@
+[
+  {
+    "club": "sao-paulo-athletic-club",
+    "ground": "velodromo-paulistano-sao-paulo",
+    "players": [
+      "william-holland-1865",
+      "jeffery-1865",
+      "hodgkiss-1865",
+      "mac-ewan-1865",
+      "john-robinson-1865",
+      "duff-1865",
+      "herbert-boyes-1865",
+      "sadler-1865",
+      "charles-miller-1874",
+      "wright-spac-1865",
+      "robottom-1865"
+    ],
+    "notes": "Decider XI, 30 Oct 1904 (SPAC 1-0 Paulistano, Velódromo; Miller scored). Boyes and Miller 9 goals each in the season."
+  },
+  {
+    "club": "clube-athletico-paulistano",
+    "ground": "velodromo-paulistano-sao-paulo",
+    "players": [
+      "tutu-1865",
+      "jose-rubiao-1865",
+      "guilherme-rubiao-1865",
+      "mesquita-1865",
+      "alvaro-rocha-1865",
+      "ibanez-salles-1865",
+      "sampaio-paulistano-1865"
+    ],
+    "notes": "Decider XI, 30 Oct 1904, seven of eleven named with a surname or full name; the others are given only as Raul, Áureo, Joaquim and Plínio (no surname, not staged)."
+  }
+]
