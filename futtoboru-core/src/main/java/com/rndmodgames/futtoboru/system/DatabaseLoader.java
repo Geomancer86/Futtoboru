@@ -845,6 +845,11 @@ public class DatabaseLoader {
                 Log.warn(Log.DATA_LOADING, "GameData", "season " + season.getDataId() + ": " + filled
                         + " players of " + club.getDataId() + " have no position in the data; assigned a 2-3-5 slot");
             }
+            // FIX-STOKE: reserves on expenses, a League club's wages within what its ground takes (no draw)
+            boolean league = leagueClubs.contains(club.getDataId());
+            com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
+                    com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear), band.getStanding()),
+                    league ? leagueClubs.size() - 1 : 0);
 
             season.getClubs().add(club);
             clubs.add(club);
