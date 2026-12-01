@@ -130,7 +130,7 @@ public class MainGameScreen implements Screen {
         sidebar.add(menuManager.getButtonsMenu()).top().growX().minWidth(skin.isStock() ? 0 : UiTheme.size("game.nav.w"));
         gameWindowTable.add(sidebar).top().fillY().padRight(UiTheme.size("game.gap"));
 
-        VisScrollPane contentScroll = UiScale.newWideOverflowScrollPane(mainTable); // U-03a: a too-wide panel scrolls, the top bar stays
+        VisScrollPane contentScroll = UiScale.newFitPane(mainTable); // U-21: the screen fits the panel, no sideways scroll (PT-A02)
         VisTable contentPanel = new VisTable();
         if (!skin.isStock()) {
             contentPanel.setBackground(skin.panel);

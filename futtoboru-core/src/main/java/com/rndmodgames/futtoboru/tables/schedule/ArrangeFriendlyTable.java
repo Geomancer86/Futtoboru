@@ -20,7 +20,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * Arrange a friendly (U-08): the day comes from a click on the calendar ({@link FixturesTable}), then the ground
+ * Arrange a friendly (U-08): the day comes from a click on the calendar ({@link MonthView} on the Schedule screen), then the ground
  * and the opponent. "Send the invitation" puts the friendly in the club's proposed list
  * ({@link FriendlyArranger#propose}); the other club answers by letter the next day.
  */
@@ -47,21 +47,24 @@ public class ArrangeFriendlyTable extends VisTable {
         this.game = parent;
         this.parentTable = scheduleScreenTable;
 
+        // U-21: a card: the title, then label | field rows with one label column, the hint, the buttons
+        this.pad(UiTheme.space("sm"));
         VisLabel title = new VisLabel(text("arrange_friendly"));
         title.setFontScale(UiTheme.fontScale("subheading"));
-        this.add(title).colspan(2).left();
+        this.add(title).colspan(2).left().padBottom(UiTheme.space("xs"));
 
         this.row();
-        this.add(text("friendly_date")).left();
-        this.add(selectedDateLabel).left();
+        this.add(fieldLabel("friendly_date")).left().width(UiTheme.size("col.number"));
+        selectedDateLabel.setWrap(true);
+        this.add(selectedDateLabel).left().growX().minWidth(UiTheme.space("none"));
 
         groundSelectBox.setItems(text("friendly_ground_home"), text("friendly_ground_away"));
         this.row();
-        this.add(text("friendly_ground")).left();
+        this.add(fieldLabel("friendly_ground")).left().width(UiTheme.size("col.number"));
         this.add(groundSelectBox).growX().minWidth(UiTheme.space("none"));
 
         this.row();
-        this.add(text("friendly_opponent")).left();
+        this.add(fieldLabel("friendly_opponent")).left().width(UiTheme.size("col.number"));
         this.add(opponentSelectBox).growX().minWidth(UiTheme.space("none"));
 
         ChangeListener validate = new ChangeListener() {
@@ -72,7 +75,7 @@ public class ArrangeFriendlyTable extends VisTable {
         };
         opponentSelectBox.addListener(validate);
 
-        VisLabel hint = new VisLabel(text("friendly_hint"));
+        VisLabel hint = new VisLabel(text("friendly_hint"), UiTheme.style("label.small"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.row();
@@ -103,6 +106,17 @@ public class ArrangeFriendlyTable extends VisTable {
         this.align(Align.top);
 
         updateDynamicComponents();
+    }
+
+    /** U-21: the card on the theme's box; null or the classic theme: plain */
+    void setSkin(com.rndmodgames.futtoboru.ui.shell.ShellSkin skin) {
+        setBackground(skin != null && !skin.isStock() ? skin.box : null);
+    }
+
+    private static VisLabel fieldLabel(String key) {
+        VisLabel label = new VisLabel(text(key));
+        label.setColor(UiTheme.color("text.secondary"));
+        return label;
     }
 
     private Club selectedOpponent() {
@@ -141,8 +155,7 @@ public class ArrangeFriendlyTable extends VisTable {
     /** Clears the day and the opponent, here and on the calendar. */
     public void clearForm() {
         selectedDate = null;
-        parentTable.fixturesTable.setSelectedDate(null);
-        parentTable.fixturesTable.updateDynamicComponents();
+        parentTable.clearSelectedDate();
         updateDynamicComponents();
         opponentSelectBox.setSelectedIndex(0);
         updateSendButton();

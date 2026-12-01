@@ -43,6 +43,8 @@ public class InboxScreenTable extends VisTable {
     
     // Selected message
     private Message selectedMessage = null;
+    /** U-21: true while the selected letter is open full width (the list and filters hidden, Back to list on top) */
+    private boolean reading = false;
     
     // Current filter
     private InboxData.Tab tab = InboxData.Tab.ALL; // F-19: the open tab
@@ -76,7 +78,12 @@ public class InboxScreenTable extends VisTable {
         messagesScrollPane.setFadeScrollBars(false);
         messagesScrollPane.setScrollingDisabled(true, false); // U-12: rows fit the column (long titles end in "..."), dates stay visible
         
-        messageDetailScrollPane = UiScroll.vertical(messageDetailTable);
+        // U-21: the letter on a page of a readable width, centred in the content area (its one scroll)
+        VisTable letterPage = new VisTable();
+        letterPage.top();
+        letterPage.add(messageDetailTable).growX().top().maxWidth(UiTheme.size("inbox.letter.w"))
+                .pad(UiTheme.space("xs"));
+        messageDetailScrollPane = UiScroll.vertical(letterPage);
         messageDetailScrollPane.setFadeScrollBars(false);
         
         // Load screen
@@ -85,6 +92,27 @@ public class InboxScreenTable extends VisTable {
     
     public void setMenuManager(com.rndmodgames.futtoboru.menu.MainMenuManager menuManager) {
         this.menuManager = menuManager;
+    }
+
+    /** U-21: back to the message list (the menu's Inbox entry); the last letter stays highlighted in the list */
+    public void showList() {
+        reading = false;
+    }
+
+    /** U-21: true while a letter is open full width */
+    public boolean isReading() {
+        return reading && selectedMessage != null;
+    }
+
+    /** U-21: opens {@code message} full width and marks it read */
+    void open(Message message) {
+        selectedMessage = message;
+        reading = message != null;
+        if (message != null && (message.getIsRead() == null || !message.getIsRead())) {
+            message.setIsRead(true);
+        }
+        messageDetailScrollPane.setScrollY(0f);
+        updateDynamicComponents();
     }
 
     /** U-20 polish: the theme of the rows (null: VisUI's toggle buttons) */
@@ -135,10 +163,12 @@ public class InboxScreenTable extends VisTable {
                 (message.getIsDeleted() == null || !message.getIsDeleted()) &&
                 isMessageRelevantToPlayer(message)) {
                 
-                selectedMessage = message;
                 Log.info(Log.UI_INBOX, "InboxScreenTable: Selected message: " + message.getTitle() + " (ID: " + message.getId() + ")");
-                
-                // Refresh display to show selected message
+
+                // U-21: the letter opens full width (it is not marked read until the player opens it)
+                selectedMessage = message;
+                reading = true;
+                messageDetailScrollPane.setScrollY(0f);
                 updateDynamicComponents();
                 return;
             }
@@ -222,21 +252,21 @@ public class InboxScreenTable extends VisTable {
             }
         }
 
-        // ========================================
-        // RIGHT PANEL: Message Detail
-        // ========================================
-        if (selectedMessage != null) {
+        // U-21: a selected letter opens full width in the content area, with Back to list (the side-by-side pane was
+        // too narrow to read); the list and its filters come back with Back to list or the menu's Inbox
+        if (isReading()) {
             messageDetailTable.top().left();
             messageDetailTable.defaults().left();
             displayMessageDetail(selectedMessage);
-        } else {
-            messageDetailTable.center();
-            messageDetailTable.defaults().center();
-            messageDetailTable.add(label(LanguageModLoader.getValue("inbox_select_message"), "text.muted", false)).row();
+            this.row();
+            this.add(readingBar(messagesToDisplay)).growX().padBottom(UiTheme.space("xs"));
+            this.row();
+            this.add(messageDetailScrollPane).grow();
+            return;
         }
 
         // ========================================
-        // LAYOUT: Three-column layout
+        // LAYOUT: filters | list (the list takes the rest of the width)
         // ========================================
         // U-20 polish: the list's title over its scroll pane (it stays when the list scrolls)
         VisTable listColumn = new VisTable();
@@ -247,18 +277,58 @@ public class InboxScreenTable extends VisTable {
 
         this.row();
         this.add(filtersTable).width(UiTheme.size("inbox.filters.w")).fillY().top();
-        // U-20 final: filters + list + detail must fit the ~990 px content area at 1280x720 (they overflowed sideways):
-        // the list takes what is left, the detail pane has a fixed width
         // pref width 0: the list asks for no width of its own (its rows' full titles made the screen wider than the
-        // content area), grow then gives it exactly what the filters and the detail pane leave
+        // content area), grow then gives it exactly what the filters leave
         this.add(listColumn).grow().fillY().top().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
-        this.add(messageDetailScrollPane).width(UiTheme.size("inbox.detail.w")).fill();
 
         messagesScrollPane.layout();
         messagesScrollPane.setScrollY(keptScrollY);
         messagesScrollPane.updateVisualScroll();
     }
     
+    /** U-21: Back to list, the letter's place in the list, Previous / Next */
+    private VisTable readingBar(List<Message> shown) {
+        VisTable bar = new VisTable(true);
+        VisTextButton back = new VisTextButton(LanguageModLoader.getValue("inbox_back_to_list"));
+        back.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                showList();
+                updateDynamicComponents();
+            }
+        });
+        bar.add(back).left();
+        bar.add().expandX();
+        int at = shown.indexOf(selectedMessage);
+        if (at >= 0) {
+            bar.add(label(LanguageModLoader.format("inbox_position", at + 1, shown.size()), "text.secondary", true))
+                    .right().padRight(UiTheme.space("sm"));
+        }
+        bar.add(stepButton("inbox_previous_letter", neighbour(shown, at, -1))).right();
+        bar.add(stepButton("inbox_next_letter", neighbour(shown, at, 1))).right();
+        return bar;
+    }
+
+    /** the message {@code step} rows from {@code at} in the shown list, or null at either end (or when not in it) */
+    static Message neighbour(List<Message> shown, int at, int step) {
+        int to = at + step;
+        return at >= 0 && to >= 0 && to < shown.size() ? shown.get(to) : null;
+    }
+
+    private VisTextButton stepButton(String key, Message target) {
+        VisTextButton button = new VisTextButton(LanguageModLoader.getValue(key));
+        button.setDisabled(target == null);
+        button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                if (target != null) {
+                    open(target);
+                }
+            }
+        });
+        return button;
+    }
+
     /**
      * Add a message to the message list
      */
@@ -302,12 +372,7 @@ public class InboxScreenTable extends VisTable {
         messageRow.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
-                selectedMessage = message;
-                // Mark as read when clicked
-                if (message.getIsRead() == null || !message.getIsRead()) {
-                    message.setIsRead(true);
-                }
-                updateDynamicComponents();
+                open(message); // U-21: full width, marked read
             }
         });
 
@@ -486,35 +551,31 @@ public class InboxScreenTable extends VisTable {
     private void displayMessageDetail(Message message) {
         messageDetailTable.clear();
         
-        // Title
-        messageDetailTable.add(new VisLabel(LanguageModLoader.getValue("inbox_title"))).row();
-        VisLabel titleLabel = new VisLabel(message.getTitle() != null ? message.getTitle() : LanguageModLoader.getValue("inbox_no_title"));
-        titleLabel.setWrap(true);
-        messageDetailTable.add(titleLabel).growX().pad(UiTheme.space("xs")).row();
-        
-        messageDetailTable.add().height(UiTheme.space("sm")).row();
-        
-        // Date
-        if (message.getMessageTime() != null) {
-            messageDetailTable.add(new VisLabel(LanguageModLoader.format("inbox_date", message.getMessageTime().format(dateFormatter)))).row();
-        }
-        
-        // Category
+        // U-21: one small line of facts over the letter (category in its colour, date, priority), then the title
+        // (a newspaper's title is its masthead), then the letter on its paper
+        VisTable facts = new VisTable();
         if (message.getCategory() != null) {
-            VisLabel categoryLabel = new VisLabel(LanguageModLoader.format("inbox_category", categoryName(message.getCategory())));
+            VisLabel categoryLabel = label(categoryName(message.getCategory()), "text.secondary", true);
             categoryLabel.setColor(getCategoryColor(message.getCategory()));
-            messageDetailTable.add(categoryLabel).row();
+            facts.add(categoryLabel).left().padRight(UiTheme.space("md"));
         }
-        
-        // Priority
+        if (message.getMessageTime() != null) {
+            facts.add(label(message.getMessageTime().format(dateFormatter), "text.secondary", true)).left()
+                    .padRight(UiTheme.space("md"));
+        }
         if (message.getPriority() != null) {
-            messageDetailTable.add(new VisLabel(LanguageModLoader.format("inbox_priority", priorityName(message.getPriority())))).row();
+            facts.add(label(LanguageModLoader.format("inbox_priority", priorityName(message.getPriority())),
+                    "text.secondary", true)).left();
         }
-        
-        messageDetailTable.add().height(UiTheme.space("sm")).row();
-        
-        // Content
-        messageDetailTable.add(new VisLabel(LanguageModLoader.getValue("inbox_message"))).row();
+        messageDetailTable.add(facts).left().row();
+        if (!NewspaperView.isPaper(message)) {
+            VisLabel titleLabel = new VisLabel(message.getTitle() != null ? message.getTitle()
+                    : LanguageModLoader.getValue("inbox_no_title"));
+            titleLabel.setFontScale(UiTheme.fontScale("subheading"));
+            titleLabel.setWrap(true);
+            messageDetailTable.add(titleLabel).growX().padTop(UiTheme.space("xs")).row();
+        }
+        messageDetailTable.add().height(UiTheme.space("xs")).row();
         if (NewspaperView.isPaper(message)) {
             messageDetailTable.add(NewspaperView.of(message)).growX().pad(UiTheme.space("xs")).row(); // F-09
         } else {

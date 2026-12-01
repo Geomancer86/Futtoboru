@@ -154,4 +154,52 @@ class CalendarDataTest {
                 id -> null, null);
         assertEquals(0, nov.stream().filter(Cell::today).count());
     }
+
+    /** U-21: the upcoming card lists the fixtures not played yet, soonest first, up to the limit */
+    @Test
+    void upcomingIsSoonestFirstAndSkipsPlayedAndPast() {
+        Club club = new Club();
+        club.setId(1L);
+        club.getPlayedMatches().add(match(20, Match.LEAGUE_MATCH, 1, 2, LocalDate.of(1888, 10, 6), true, 2, 0));
+        club.getScheduledMatches().add(match(21, Match.LEAGUE_MATCH, 3, 1, LocalDate.of(1888, 10, 27), false, 0, 0));
+        club.getScheduledMatches().add(match(22, Match.LEAGUE_MATCH, 1, 2, LocalDate.of(1888, 10, 20), false, 0, 0));
+        club.getScheduledMatches().add(match(23, Match.LEAGUE_MATCH, 1, 3, LocalDate.of(1888, 10, 1), false, 0, 0));
+        club.getProposedMatches().add(match(24, Match.FRIENDLY_MATCH, 1, 3, LocalDate.of(1888, 11, 3), false, 0, 0));
+
+        List<CalendarData.Dated> next = CalendarData.upcoming(LocalDate.of(1888, 10, 16), club, List.of(),
+                NAMES::get, 6);
+        assertEquals(List.of(LocalDate.of(1888, 10, 20), LocalDate.of(1888, 10, 27), LocalDate.of(1888, 11, 3)),
+                next.stream().map(CalendarData.Dated::date).toList());
+        assertEquals("Bury", next.get(0).entry().opponent());
+        assertTrue(next.get(0).entry().home());
+        assertFalse(next.get(1).entry().home());
+        assertEquals(Kind.FRIENDLY, next.get(2).entry().kind());
+        assertEquals(1, CalendarData.upcoming(LocalDate.of(1888, 10, 16), club, List.of(), NAMES::get, 1).size());
+    }
+
+    @Test
+    void everyKindHasAColour() {
+        for (Kind kind : Kind.values()) {
+            assertTrue(CalendarData.colorToken(kind) != null);
+        }
+        assertEquals("category.league", CalendarData.colorToken(Kind.LEAGUE));
+        assertEquals("category.cup", CalendarData.colorToken(Kind.FA_CUP));
+    }
+
+    /** U-21: a friendly waits for an answer until accepted; league and cup fixtures are fixed */
+    @Test
+    void fixtureStates() {
+        Match friendly = match(30, Match.FRIENDLY_MATCH, 1, 2, LocalDate.of(1888, 10, 20), false, 0, 0);
+        assertEquals("schedule_awaiting_answer", MonthView.state(friendly));
+        friendly.setIsAccepted(true);
+        assertEquals("schedule_fixed", MonthView.state(friendly));
+        assertEquals("schedule_fixed",
+                MonthView.state(match(31, Match.LEAGUE_MATCH, 1, 2, LocalDate.of(1888, 10, 20), false, 0, 0)));
+        Match played = match(32, Match.LEAGUE_MATCH, 1, 2, LocalDate.of(1888, 10, 20), true, 1, 0);
+        assertEquals("schedule_played", MonthView.state(played));
+        assertTrue(MonthView.hasFixture(new Cell(LocalDate.of(1888, 10, 20), true, false,
+                List.of(new CalendarData.Entry(Kind.LEAGUE, played, true, "Bury", true, Outcome.WIN, 1, 0)))));
+        assertFalse(MonthView.hasFixture(new Cell(LocalDate.of(1888, 10, 21), true, false,
+                List.of(new CalendarData.Entry(Kind.TRAINING, null, false, "seaside", false, null, 0, 0)))));
+    }
 }

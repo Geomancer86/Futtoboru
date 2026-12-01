@@ -81,7 +81,7 @@ public class SquadScreenTable extends VisTable{
         playersList = new PlayersListTable(game);
         
         // Wrap players list in scroll pane for horizontal scrolling (v1.0)
-        playersScrollPane = UiScroll.vertical(playersList);
+        playersScrollPane = UiScroll.both(playersList); // U-21: the wide table scrolls sideways inside itself, the screen does not
         playersScrollPane.setFadeScrollBars(false);
         
         /**
