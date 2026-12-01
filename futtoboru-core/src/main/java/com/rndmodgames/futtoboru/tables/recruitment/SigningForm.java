@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
 import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
+import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
@@ -66,8 +67,8 @@ public final class SigningForm {
         t.add(band).left().colspan(4).row();
 
         t.add(new VisLabel(text("signing_form_kind"))).left();
-        t.add(button(text("signing_kind_amateur"), () -> Signings.setKind(draft, false), refresh)).left();
-        t.add(button(text("signing_kind_professional"), () -> Signings.setKind(draft, true), refresh)).left();
+        t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_amateur"), () -> Signings.setKind(draft, false), refresh), "signing_kind_amateur")).left();
+        t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_professional"), () -> Signings.setKind(draft, true), refresh), "signing_kind_professional")).left();
         String kindKey = draft.isProfessional() ? "signing_kind_professional" : "signing_kind_amateur";
         VisLabel kind = new VisLabel(text(kindKey));
         kind.setColor(UiTheme.color("accent"));
@@ -78,6 +79,11 @@ public final class SigningForm {
             t.add(button(text("signing_less"), () -> Signings.stepWage(draft, -STEP), refresh)).left();
             t.add(button(text("signing_more"), () -> Signings.stepWage(draft, STEP), refresh)).left();
             t.add(button(text("signing_much_more"), () -> Signings.stepWage(draft, BIG_STEP), refresh)).left().row();
+            // R-07f: the vote risk and his likely answer before the terms go
+            VisLabel forecast = new VisLabel(forecastText(save, club, man, draft, today));
+            forecast.setWrap(true);
+            forecast.setColor(UiTheme.color("text.secondary"));
+            t.add(forecast).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
             t.add(new VisLabel(draft.getSummerPence() > 0
                     ? LanguageModLoader.format("signing_form_summer", money(draft.getSummerPence()))
                     : text("signing_form_no_summer"))).left();
@@ -87,8 +93,9 @@ public final class SigningForm {
                             money(draft.getJobPence()))
                     : text("signing_form_no_job"))).left();
             t.add(button(text("signing_change"), () -> Signings.nextJob(draft), refresh)).left().colspan(3).row();
-            t.add(new VisLabel(LanguageModLoader.format("signing_form_signing_on", money(draft.getSigningOnPence()))))
-                    .left();
+            VisLabel signingOn = new VisLabel(LanguageModLoader.format("signing_form_signing_on", money(draft.getSigningOnPence())));
+            com.rndmodgames.futtoboru.ui.UiTooltips.term(signingOn, "signing_form_signing_on"); // QOL-06
+            t.add(signingOn).left();
             t.add(button(text("signing_less"), () -> Signings.stepSigningOn(draft, -SIGNING_ON_STEP), refresh)).left();
             t.add(button(text("signing_more"), () -> Signings.stepSigningOn(draft, SIGNING_ON_STEP), refresh)).left()
                     .colspan(2).row();
@@ -207,6 +214,20 @@ public final class SigningForm {
                 }, refresh)).left();
         t.add(button(text("poach_let_go"), () -> Poaching.letGo(a), refresh)).left();
         return t;
+    }
+
+    /** R-07f: "He asks about 35s a week. Above the band: a vote, likely refused. He would likely ask for more." */
+    static String forecastText(SaveGame save, Club club, Player man, Offer draft, LocalDateTime today) {
+        SigningForecast.Forecast f = SigningForecast.of(save, club, man, draft.getWeeklyPence(), today.toLocalDate());
+        StringBuilder line = new StringBuilder(LanguageModLoader.format("signing_likely_asks",
+                money(f.aboutShillings() * 12)));
+        line.append(' ').append(text(f.voteKey()));
+        if (GameOptions.showFigures() && (f.yes() + f.no()) > 0) {
+            line.append(' ').append(LanguageModLoader.format("signing_band_votes", GameFormat.integer(f.yes()),
+                    GameFormat.integer(f.no())));
+        }
+        line.append(' ').append(text(f.likelyKey()));
+        return line.toString();
     }
 
     private static Offer copy(Offer d) {

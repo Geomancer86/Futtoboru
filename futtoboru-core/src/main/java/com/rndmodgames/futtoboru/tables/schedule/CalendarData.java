@@ -28,7 +28,14 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 public final class CalendarData {
 
     /** What an entry is. */
-    public enum Kind { LEAGUE, FA_CUP, COUNTY_CUP, FRIENDLY, TRAINING, MESSAGE }
+    public enum Kind {
+        LEAGUE, FA_CUP, COUNTY_CUP, FRIENDLY, TRAINING, MESSAGE,
+        /** QOL-05: deadlines: the retained list opens / closes, a draw, a letter's reply-by day */
+        RETAINED_OPENS, RETAINED_CLOSES, DRAW, REPLY_DUE
+    }
+
+    /** QOL-05: the mandatory draw letters (their day is a draw day on the calendar). */
+    static final java.util.Set<String> DRAW_TYPES = java.util.Set.of("LEAGUE_DRAW", "CUP_DRAW", "FIXTURE_DRAW");
 
     /** The colour class of a played fixture, from the club's side. */
     public enum Outcome { WIN, DRAW, LOSS }
@@ -62,8 +69,80 @@ public final class CalendarData {
         if (game == null || game.getCurrentClub() == null || game.getGameDate() == null) {
             return Collections.emptyList();
         }
-        return cells(month, game.getGameDate().toLocalDate(), game.getCurrentClub(), competitionsOf(game),
-                clubNames(game), game.getScheduledMessages());
+        LocalDate today = game.getGameDate().toLocalDate();
+        List<Dated> deadlines = deadlines(game.getContractsSeason(), today, game.getAllMessages(),
+                game.getScheduledMessages(),
+                m -> com.rndmodgames.futtoboru.engine.messages.ReplyMarks.awaiting(game, m, today));
+        return cells(month, today, game.getCurrentClub(), competitionsOf(game), clubNames(game),
+                game.getScheduledMessages(), deadlines);
+    }
+
+    /**
+     * QOL-05: the obligations with a date: the retained list's opening and closing days (this season and the next),
+     * the days of the scheduled mandatory draws, and the reply-by day of each letter still awaiting an answer.
+     *
+     * @param contractsSeason the season of the engagements running (null: the season of {@code today})
+     * @param delivered       the letters in the inbox, may be null
+     * @param scheduled       the letters not delivered yet, may be null
+     * @param awaiting        whether a marked letter still waits for its answer
+     */
+    public static List<Dated> deadlines(Integer contractsSeason, LocalDate today, List<Message> delivered,
+            List<Message> scheduled, java.util.function.Predicate<Message> awaiting) {
+        List<Dated> out = new ArrayList<>();
+        int season = contractsSeason != null ? contractsSeason
+                : com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(today);
+        for (int s = season; s <= season + 1; s++) {
+            out.add(new Dated(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.retainedListOpens(s),
+                    deadline(Kind.RETAINED_OPENS, null)));
+            out.add(new Dated(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(s).toLocalDate(),
+                    deadline(Kind.RETAINED_CLOSES, null)));
+        }
+        if (scheduled != null) {
+            for (Message m : scheduled) {
+                if (isDraw(m) && m.getScheduledDate() != null) {
+                    out.add(new Dated(m.getScheduledDate().toLocalDate(), deadline(Kind.DRAW, m.getTitle())));
+                }
+            }
+        }
+        if (delivered != null) {
+            for (Message m : delivered) {
+                if (m != null && m.getReplyBy() != null && awaiting.test(m)) {
+                    out.add(new Dated(m.getReplyBy().toLocalDate(), deadline(Kind.REPLY_DUE, m.getTitle())));
+                }
+            }
+        }
+        return out;
+    }
+
+    private static Entry deadline(Kind kind, String subject) {
+        return new Entry(kind, null, false, subject, false, null, 0, 0);
+    }
+
+    static boolean isDraw(Message m) {
+        return m != null && Boolean.TRUE.equals(m.getIsMandatory()) && m.getMessageType() != null
+                && DRAW_TYPES.contains(m.getMessageType());
+    }
+
+    /** @return true for a deadline entry (QOL-05) */
+    public static boolean isDeadline(Kind kind) {
+        return kind == Kind.RETAINED_OPENS || kind == Kind.RETAINED_CLOSES || kind == Kind.DRAW
+                || kind == Kind.REPLY_DUE;
+    }
+
+    /**
+     * QOL-05: a day a friendly may be arranged for from the calendar: far enough ahead for an invitation
+     * ({@link FriendlyArranger#MIN_NOTICE_DAYS}) and without a fixture of the club (FriendlyArranger.check decides).
+     */
+    public static boolean isFreeDay(Cell cell, LocalDate today) {
+        if (cell == null || today == null || cell.date().isBefore(today.plusDays(FriendlyArranger.MIN_NOTICE_DAYS))) {
+            return false;
+        }
+        for (Entry e : cell.entries()) {
+            if (e.match() != null) {
+                return false;
+            }
+        }
+        return true;
     }
 
     /**
@@ -76,6 +155,12 @@ public final class CalendarData {
      */
     public static List<Cell> cells(YearMonth month, LocalDate today, Club club, List<Competition> competitions,
             Function<Long, String> clubName, List<Message> scheduled) {
+        return cells(month, today, club, competitions, clubName, scheduled, List.of());
+    }
+
+    /** As {@link #cells(YearMonth, LocalDate, Club, List, Function, List)}, with the deadlines on their days (QOL-05). */
+    public static List<Cell> cells(YearMonth month, LocalDate today, Club club, List<Competition> competitions,
+            Function<Long, String> clubName, List<Message> scheduled, List<Dated> deadlines) {
         LocalDate first = month.atDay(1).with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY));
         LocalDate last = month.atEndOfMonth().with(TemporalAdjusters.nextOrSame(DayOfWeek.SUNDAY));
         List<Match> fixtures = fixtures(club);
@@ -96,9 +181,14 @@ public final class CalendarData {
             }
             if (scheduled != null) {
                 for (Message message : scheduled) {
-                    if (isOfficial(message) && message.getScheduledDate().toLocalDate().equals(day)) {
+                    if (isOfficial(message) && !isDraw(message) && message.getScheduledDate().toLocalDate().equals(day)) {
                         entries.add(new Entry(Kind.MESSAGE, null, false, message.getTitle(), false, null, 0, 0));
                     }
+                }
+            }
+            for (Dated d : deadlines) {
+                if (d.date().equals(day)) {
+                    entries.add(d.entry());
                 }
             }
             cells.add(new Cell(day, YearMonth.from(day).equals(month), day.equals(today), entries));
@@ -154,7 +244,12 @@ public final class CalendarData {
         case TRAINING:
             return "state.warning";
         case MESSAGE:
+        case DRAW:
             return "category.authority";
+        case RETAINED_OPENS:
+        case RETAINED_CLOSES:
+        case REPLY_DUE:
+            return "state.critical";
         default:
             return "text.secondary";
         }

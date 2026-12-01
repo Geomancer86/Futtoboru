@@ -126,7 +126,7 @@ public final class HomeDashboard {
         return name.isEmpty() ? null : name;
     }
 
-    static Fixture nextFixture(SaveGame game, Club club, LocalDateTime today) {
+    public static Fixture nextFixture(SaveGame game, Club club, LocalDateTime today) {
         Match next = null;
         for (Match match : nonNull(club.getScheduledMatches())) {
             if (match == null || match.getMatchDateTime() == null || Boolean.TRUE.equals(match.getIsPlayed())) {

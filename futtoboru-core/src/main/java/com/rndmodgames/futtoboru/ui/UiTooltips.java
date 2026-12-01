@@ -32,7 +32,31 @@ public final class UiTooltips {
             "stamina", "jumping", "passing", "longShots", "heading", "tackling", "marking", "determination",
             "positioning", "teamwork");
 
+    /**
+     * QOL-06: the glossary of period terms: the label key of a heading that shows the term, and the key of its one
+     * plain sentence. {@link #term} attaches it where the heading is built.
+     */
+    public static final java.util.Map<String, String> GLOSSARY = java.util.Map.ofEntries(
+            java.util.Map.entry("contracts_retained_list_title", "term_retained_list"),
+            java.util.Map.entry("contracts_summer_short", "term_summer_pay"),
+            java.util.Map.entry("finances_guarantees_received", "term_guarantee"),
+            java.util.Map.entry("finances_guarantees_paid", "term_guarantee"),
+            java.util.Map.entry("finances_income_subscriptions", "term_subscriptions"),
+            java.util.Map.entry("match_report_heading", "term_umpire"),
+            java.util.Map.entry("league_rules", "term_reelection"),
+            java.util.Map.entry("agm_heading", "term_annual_meeting"),
+            java.util.Map.entry("committee_title", "term_committee"),
+            java.util.Map.entry("signing_kind_professional", "term_professional"),
+            java.util.Map.entry("signing_kind_amateur", "term_amateur"),
+            java.util.Map.entry("signing_form_signing_on", "term_signing_on"),
+            java.util.Map.entry("player_amateur_expenses", "term_expenses"));
+
     private UiTooltips() {
+    }
+
+    /** QOL-06: the glossary sentence of the heading {@code labelKey} on hover; nothing when it has none. */
+    public static <T extends Actor> T term(T target, String labelKey) {
+        return tip(target, GLOSSARY.get(labelKey));
     }
 
     /** Attaches the tooltip text of {@code tipKey} to {@code target}; a null key leaves it without one. */

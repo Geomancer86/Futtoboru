@@ -349,7 +349,7 @@ public class MatchResultScreenTable extends VisTable {
             "text.primary", "text.secondary")).padTop(UiTheme.space("xs")).row();
 
         // Report (G-03): the headline and the paragraph left-aligned at a readable width
-        this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_report_heading"))).width(column).padTop(UiTheme.space("md")).row();
+        this.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(CompetitionUi.heading(LanguageModLoader.getValue("match_report_heading")), "match_report_heading")).width(column).padTop(UiTheme.space("md")).row();
         VisTable reportTable = new VisTable();
         reportTable.top().left();
         if (olderEngineNote) {
