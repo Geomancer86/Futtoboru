@@ -189,3 +189,5 @@
 - 2026-12-01 · NOTE · stale claims REL-0.6, E-21n, U-21 released (merged with v0.6.1-alpha).
 - 2026-12-01 · CLAIM · WS lane A `ws/BUG-01` (LP-01b, BUG-01) and lane B `ws/BUG-02-04` (SAVE-01, BUG-02, BUG-03, BUG-04), Opus, D31 bug fixes; feature lanes wait for the producer's D10.
 - 2026-12-01 · NOTE · D41 · producer answered both sheets: R-FUT-D10..D31 all A, and the WORKSTATION PM runs the season as delegated PM. ROADMAP D41, CLAUDE.md "Now" updated. Lane A widened to chunk 1 (`ws/DESK-01`).
+- 2026-12-02 · MERGE · BUG-02-04 squashed @ 42e08ee3 → f6a8152a · SAVE-01 v0.6.1 fixture (gz 1 MB, `SaveFixtureTests` slow), BUG-02 unavailable man marked + kick-off swap letter, BUG-03 calendar/upcoming lists open the clicked fixture, Back from Team sheet keeps it (`PreviewSelection`), BUG-04 Watch only with New (beta), labelled. Squashed so the 15 MB plain fixture stays out of develop history. Opus, ~35 min.
+- 2026-12-02 · CLAIM · WS lane B `ws/LANE-B2`: BUG-05, BUG-06 (BOOK3PRO R-07w waits on it), INV-01, PT-C02c, SHEET-01, QOL-04.
