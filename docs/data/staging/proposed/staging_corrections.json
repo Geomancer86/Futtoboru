@@ -1,0 +1,2666 @@
+[
+  {
+    "kind": "place",
+    "id": "preston",
+    "field": "lat",
+    "old": null,
+    "new": 53.759,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston,_Lancashire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "preston",
+    "field": "lon",
+    "old": null,
+    "new": -2.699,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston,_Lancashire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "blackburn",
+    "field": "lat",
+    "old": null,
+    "new": 53.748,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "blackburn",
+    "field": "lon",
+    "old": null,
+    "new": -2.482,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bolton",
+    "field": "lat",
+    "old": null,
+    "new": 53.5783,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bolton",
+    "field": "lon",
+    "old": null,
+    "new": -2.43,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "accrington",
+    "field": "lat",
+    "old": null,
+    "new": 53.7534,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "accrington",
+    "field": "lon",
+    "old": null,
+    "new": -2.3638,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "accrington",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 38603,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10101098/cube/TOT_POP"
+    ],
+    "notes": "Accrington Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "burnley",
+    "field": "lat",
+    "old": null,
+    "new": 53.789,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "burnley",
+    "field": "lon",
+    "old": null,
+    "new": -2.248,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "darwen",
+    "field": "lat",
+    "old": null,
+    "new": 53.698,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "darwen",
+    "field": "lon",
+    "old": null,
+    "new": -2.461,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "darwen",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 34192,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10055647/cube/TOT_POP"
+    ],
+    "notes": "Darwen Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "newton-heath",
+    "field": "lat",
+    "old": null,
+    "new": 53.5,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton_Heath"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "newton-heath",
+    "field": "lon",
+    "old": null,
+    "new": -2.1833,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton_Heath"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "liverpool",
+    "field": "lat",
+    "old": null,
+    "new": 53.4072,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "liverpool",
+    "field": "lon",
+    "old": null,
+    "new": -2.9917,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bootle",
+    "field": "lat",
+    "old": null,
+    "new": 53.4457,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bootle",
+    "field": "lon",
+    "old": null,
+    "new": -2.9891,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bootle",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 49888,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "birmingham",
+    "field": "lat",
+    "old": null,
+    "new": 52.48,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "birmingham",
+    "field": "lon",
+    "old": null,
+    "new": -1.9025,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "wolverhampton",
+    "field": "lat",
+    "old": null,
+    "new": 52.5833,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "wolverhampton",
+    "field": "lon",
+    "old": null,
+    "new": -2.1333,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "west-bromwich",
+    "field": "lat",
+    "old": null,
+    "new": 52.519,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "west-bromwich",
+    "field": "lon",
+    "old": null,
+    "new": -1.995,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "walsall",
+    "field": "lat",
+    "old": null,
+    "new": 52.58,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "walsall",
+    "field": "lon",
+    "old": null,
+    "new": -1.98,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "walsall",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 71789,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "derby",
+    "field": "lat",
+    "old": null,
+    "new": 52.9247,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "derby",
+    "field": "lon",
+    "old": null,
+    "new": -1.478,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "nottingham",
+    "field": "lat",
+    "old": null,
+    "new": 52.96,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "nottingham",
+    "field": "lon",
+    "old": null,
+    "new": -1.15,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "long-eaton",
+    "field": "lat",
+    "old": null,
+    "new": 52.898,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "long-eaton",
+    "field": "lon",
+    "old": null,
+    "new": -1.271,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "long-eaton",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 9636,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10167346/cube/TOT_POP"
+    ],
+    "notes": "Long Eaton Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "stoke-upon-trent",
+    "field": "lat",
+    "old": null,
+    "new": 53.0255,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoke-on-Trent"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "stoke-upon-trent",
+    "field": "lon",
+    "old": null,
+    "new": -2.1761,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoke-on-Trent"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "sheffield",
+    "field": "lat",
+    "old": null,
+    "new": 53.3808,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "sheffield",
+    "field": "lon",
+    "old": null,
+    "new": -1.4703,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "sunderland",
+    "field": "lat",
+    "old": null,
+    "new": 54.9044,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "sunderland",
+    "field": "lon",
+    "old": null,
+    "new": -1.3811,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "crewe",
+    "field": "lat",
+    "old": null,
+    "new": 53.099,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "crewe",
+    "field": "lon",
+    "old": null,
+    "new": -2.44,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "crewe",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 28761,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10029788/cube/TOT_POP"
+    ],
+    "notes": "Crewe Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "grimsby",
+    "field": "lat",
+    "old": null,
+    "new": 53.5675,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "grimsby",
+    "field": "lon",
+    "old": null,
+    "new": -0.08,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "grimsby",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 51934,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "manchester",
+    "field": "lat",
+    "old": null,
+    "new": 53.4794,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "manchester",
+    "field": "lon",
+    "old": null,
+    "new": -2.2453,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "manchester",
+    "field": "country",
+    "old": null,
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester"
+    ],
+    "notes": "Country derived from the core area id lancashire",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "aston",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 68639,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Aston Manor urban district (the local-government unit for Aston), 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "aston",
+    "field": "country",
+    "old": null,
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aston,_Birmingham"
+    ],
+    "notes": "Country derived from the core area id england-other",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "small-heath",
+    "field": "lat",
+    "old": null,
+    "new": 52.4629,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Small_Heath"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "small-heath",
+    "field": "lon",
+    "old": null,
+    "new": -1.8542,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Small_Heath"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "small-heath",
+    "field": "country",
+    "old": null,
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Small_Heath,_Birmingham"
+    ],
+    "notes": "Country derived from the core area id england-other",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "london",
+    "field": "lat",
+    "old": null,
+    "new": 51.5072,
+    "sources": [
+      "https://en.wikipedia.org/wiki/London"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "london",
+    "field": "lon",
+    "old": null,
+    "new": -0.1275,
+    "sources": [
+      "https://en.wikipedia.org/wiki/London"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "kennington",
+    "field": "lat",
+    "old": null,
+    "new": 51.48,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kennington"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "kennington",
+    "field": "lon",
+    "old": null,
+    "new": -0.12,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kennington"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "brighton",
+    "field": "lat",
+    "old": null,
+    "new": 50.8208,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brighton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "brighton",
+    "field": "lon",
+    "old": null,
+    "new": -0.1375,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brighton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "slough",
+    "field": "lat",
+    "old": null,
+    "new": 51.5084,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Slough"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "slough",
+    "field": "lon",
+    "old": null,
+    "new": -0.5881,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Slough"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "slough",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 5426,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10004238/cube/TOT_POP"
+    ],
+    "notes": "Slough Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "godalming",
+    "field": "lat",
+    "old": null,
+    "new": 51.1855,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Godalming"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "godalming",
+    "field": "lon",
+    "old": null,
+    "new": -0.6155,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Godalming"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "godalming",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 2797,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10074861/cube/TOT_POP"
+    ],
+    "notes": "Godalming Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "chatham",
+    "field": "lat",
+    "old": null,
+    "new": 51.37,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chatham,_Kent"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "chatham",
+    "field": "lon",
+    "old": null,
+    "new": 0.52,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chatham,_Kent"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "chatham",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 31657,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10179373/cube/TOT_POP"
+    ],
+    "notes": "Chatham Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "blackpool",
+    "field": "lat",
+    "old": null,
+    "new": 53.8142,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackpool"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "blackpool",
+    "field": "lon",
+    "old": null,
+    "new": -3.0503,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackpool"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "blackpool",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 23846,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "south-shore",
+    "field": "lat",
+    "old": null,
+    "new": 53.789,
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Shore,_Blackpool"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "south-shore",
+    "field": "lon",
+    "old": null,
+    "new": -3.043,
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Shore,_Blackpool"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "northwich",
+    "field": "lat",
+    "old": null,
+    "new": 53.259,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "northwich",
+    "field": "lon",
+    "old": null,
+    "new": -2.518,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "northwich",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 14914,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10199943/cube/TOT_POP"
+    ],
+    "notes": "Northwich Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "witton",
+    "field": "lat",
+    "old": null,
+    "new": 53.2618,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Witton,_Northwich"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "witton",
+    "field": "lon",
+    "old": null,
+    "new": -2.4989,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Witton,_Northwich"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "heeley",
+    "field": "lat",
+    "old": null,
+    "new": 53.36,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heeley"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "heeley",
+    "field": "lon",
+    "old": null,
+    "new": -1.46,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heeley"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "hendon",
+    "field": "lat",
+    "old": null,
+    "new": 51.5837,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hendon"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "hendon",
+    "field": "lon",
+    "old": null,
+    "new": -0.2252,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hendon"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lenton",
+    "field": "lat",
+    "old": null,
+    "new": 52.949,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lenton,_Nottingham"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lenton",
+    "field": "lon",
+    "old": null,
+    "new": -1.175,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lenton,_Nottingham"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "coventry",
+    "field": "lat",
+    "old": null,
+    "new": 52.4081,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coventry"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "coventry",
+    "field": "lon",
+    "old": null,
+    "new": -1.5106,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coventry"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "coventry",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 58503,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "smethwick",
+    "field": "lat",
+    "old": null,
+    "new": 52.4931,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smethwick"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "smethwick",
+    "field": "lon",
+    "old": null,
+    "new": -1.9686,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smethwick"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "smethwick",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 36106,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bilston",
+    "field": "lat",
+    "old": null,
+    "new": 52.566,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bilston"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bilston",
+    "field": "lon",
+    "old": null,
+    "new": -2.073,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bilston"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bilston",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 23453,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10028905/cube/TOT_POP"
+    ],
+    "notes": "Bilston Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "staveley",
+    "field": "lat",
+    "old": null,
+    "new": 53.2694,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staveley,_Derbyshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "staveley",
+    "field": "lon",
+    "old": null,
+    "new": -1.3484,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staveley,_Derbyshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "staveley",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 9363,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10022265/cube/TOT_POP"
+    ],
+    "notes": "Staveley parish (wider than the village), 1891 census; 1881 was 8,194",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "newcastle-upon-tyne",
+    "field": "lat",
+    "old": null,
+    "new": 54.9739,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "newcastle-upon-tyne",
+    "field": "lon",
+    "old": null,
+    "new": -1.6133,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "newcastle-upon-tyne",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 208194,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "oswestry",
+    "field": "lat",
+    "old": null,
+    "new": 52.8598,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "oswestry",
+    "field": "lon",
+    "old": null,
+    "new": -3.0538,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "oswestry",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 8496,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10364838/cube/TOT_POP"
+    ],
+    "notes": "Oswestry parish, 1891 census; 1881 was 7,847",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "wrexham",
+    "field": "lat",
+    "old": null,
+    "new": 53.0467,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wrexham"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "wrexham",
+    "field": "lon",
+    "old": null,
+    "new": -2.9936,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wrexham"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "wrexham",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 12552,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/12828214/cube/TOT_POP"
+    ],
+    "notes": "Wrexham Urban Sanitary District, 1891 census",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "chirk",
+    "field": "lat",
+    "old": null,
+    "new": 52.93,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chirk"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "chirk",
+    "field": "lon",
+    "old": null,
+    "new": -3.05,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chirk"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "cefn-mawr",
+    "field": "lat",
+    "old": null,
+    "new": 52.973,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cefn_Mawr"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "cefn-mawr",
+    "field": "lon",
+    "old": null,
+    "new": -3.076,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cefn_Mawr"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "belfast",
+    "field": "lat",
+    "old": null,
+    "new": 54.5967,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belfast"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "belfast",
+    "field": "lon",
+    "old": null,
+    "new": -5.93,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belfast"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "belfast",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 255950,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/12850165/cube/TOT_POP"
+    ],
+    "notes": "Belfast Corporate Town, 1891 census (1881: 208,122); other sources quote 266,185 or 273,184 for 1891 on different boundaries",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "killyleagh",
+    "field": "lat",
+    "old": null,
+    "new": 54.4,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Killyleagh"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "killyleagh",
+    "field": "lon",
+    "old": null,
+    "new": -5.65,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Killyleagh"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "glasgow",
+    "field": "lat",
+    "old": null,
+    "new": 55.8611,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "glasgow",
+    "field": "lon",
+    "old": null,
+    "new": -4.25,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "glasgow",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 658198,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10359752/cube/TOT_POP"
+    ],
+    "notes": "Glasgow Burgh, 1891 census (1881: 511,415)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "govan",
+    "field": "lat",
+    "old": null,
+    "new": 55.8615,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Govan"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "govan",
+    "field": "lon",
+    "old": null,
+    "new": -4.3083,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Govan"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "govan",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 61589,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10359806/cube/TOT_POP"
+    ],
+    "notes": "Govan Burgh (police burgh 1864-1912), 1891 census (1881: 49,560)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "calton",
+    "field": "lat",
+    "old": null,
+    "new": 55.8534,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calton,_Glasgow"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "calton",
+    "field": "lon",
+    "old": null,
+    "new": -4.2332,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calton,_Glasgow"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "pollokshields",
+    "field": "lat",
+    "old": null,
+    "new": 55.8423,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pollokshields"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "pollokshields",
+    "field": "lon",
+    "old": null,
+    "new": -4.285,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pollokshields"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "edinburgh",
+    "field": "lat",
+    "old": null,
+    "new": 55.9533,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edinburgh"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "edinburgh",
+    "field": "lon",
+    "old": null,
+    "new": -3.1892,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edinburgh"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "edinburgh",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 261225,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10359340/cube/TOT_POP"
+    ],
+    "notes": "Edinburgh Burgh, 1891 census (1881: 228,357)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "dundee",
+    "field": "lat",
+    "old": null,
+    "new": 56.4606,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dundee"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "dundee",
+    "field": "lon",
+    "old": null,
+    "new": -2.97,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dundee"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "dundee",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 153587,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10359156/cube/TOT_POP"
+    ],
+    "notes": "Dundee Burgh, 1891 census (1881: 140,239)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lochee",
+    "field": "lat",
+    "old": null,
+    "new": 56.4733,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lochee"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lochee",
+    "field": "lon",
+    "old": null,
+    "new": -3.0113,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lochee"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "newport-on-tay",
+    "field": "lat",
+    "old": null,
+    "new": 56.4402,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport-on-Tay"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "newport-on-tay",
+    "field": "lon",
+    "old": null,
+    "new": -2.941,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport-on-Tay"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "kilmarnock",
+    "field": "lat",
+    "old": null,
+    "new": 55.6111,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilmarnock"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "kilmarnock",
+    "field": "lon",
+    "old": null,
+    "new": -4.4957,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilmarnock"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "kilmarnock",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 28447,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10360304/cube/TOT_POP"
+    ],
+    "notes": "Kilmarnock Burgh, 1891 census (1881: 25,844)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "hurlford",
+    "field": "lat",
+    "old": null,
+    "new": 55.5985,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hurlford"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "hurlford",
+    "field": "lon",
+    "old": null,
+    "new": -4.452,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hurlford"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "mauchline",
+    "field": "lat",
+    "old": null,
+    "new": 55.516,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauchline"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "mauchline",
+    "field": "lon",
+    "old": null,
+    "new": -4.379,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauchline"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "paisley",
+    "field": "lat",
+    "old": null,
+    "new": 55.8456,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paisley,_Renfrewshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "paisley",
+    "field": "lon",
+    "old": null,
+    "new": -4.4239,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paisley,_Renfrewshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "paisley",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 66425,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10361436/cube/TOT_POP"
+    ],
+    "notes": "Paisley Burgh, 1891 census (1881: 55,638)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bridge-of-weir",
+    "field": "lat",
+    "old": null,
+    "new": 55.8565,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridge_of_Weir"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bridge-of-weir",
+    "field": "lon",
+    "old": null,
+    "new": -4.5777,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridge_of_Weir"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "dumbarton",
+    "field": "lat",
+    "old": null,
+    "new": 55.95,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumbarton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "dumbarton",
+    "field": "lon",
+    "old": null,
+    "new": -4.5667,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumbarton"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "dumbarton",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 16927,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10359089/cube/TOT_POP"
+    ],
+    "notes": "Dumbarton Burgh, 1891 census (1881: 13,786)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "renton",
+    "field": "lat",
+    "old": null,
+    "new": 55.971,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton,_West_Dunbartonshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "renton",
+    "field": "lon",
+    "old": null,
+    "new": -4.584,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton,_West_Dunbartonshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "jamestown",
+    "field": "lat",
+    "old": null,
+    "new": 55.997,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jamestown,_West_Dunbartonshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "jamestown",
+    "field": "lon",
+    "old": null,
+    "new": -4.572,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jamestown,_West_Dunbartonshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "falkirk",
+    "field": "lat",
+    "old": null,
+    "new": 55.9994,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Falkirk"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "falkirk",
+    "field": "lon",
+    "old": null,
+    "new": -3.7848,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Falkirk"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "falkirk",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 17312,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10359442/cube/TOT_POP"
+    ],
+    "notes": "Falkirk Burgh, 1891 census (1881: 13,170)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "forfar",
+    "field": "lat",
+    "old": null,
+    "new": 56.6442,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Forfar"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "forfar",
+    "field": "lon",
+    "old": null,
+    "new": -2.8884,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Forfar"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "forfar",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 12057,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10359557/cube/TOT_POP"
+    ],
+    "notes": "Forfar Burgh, 1891 census (1881: 12,817)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "letham",
+    "field": "lat",
+    "old": null,
+    "new": 56.6287,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Letham,_Angus"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "letham",
+    "field": "lon",
+    "old": null,
+    "new": -2.7709,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Letham,_Angus"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "coupar-angus",
+    "field": "lat",
+    "old": null,
+    "new": 56.547,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coupar_Angus"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "coupar-angus",
+    "field": "lon",
+    "old": null,
+    "new": -3.267,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coupar_Angus"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "coupar-angus",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 2760,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10146367/cube/TOT_POP"
+    ],
+    "notes": "Coupar Angus parish, 1891 census (1881: 2,816)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "burton-upon-trent",
+    "field": "lat",
+    "old": null,
+    "new": 52.8019,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_upon_Trent"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "burton-upon-trent",
+    "field": "lon",
+    "old": null,
+    "new": -1.6367,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_upon_Trent"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "burton-upon-trent",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 46047,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "burton-upon-trent",
+    "field": "country",
+    "old": null,
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_upon_Trent"
+    ],
+    "notes": "Country derived from the core area id england-other",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lincoln",
+    "field": "lat",
+    "old": null,
+    "new": 53.2283,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln,_England"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lincoln",
+    "field": "lon",
+    "old": null,
+    "new": -0.5389,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln,_England"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lincoln",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 41491,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lincoln",
+    "field": "country",
+    "old": null,
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln,_England"
+    ],
+    "notes": "Country derived from the core area id england-other",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "alexandria",
+    "field": "lat",
+    "old": null,
+    "new": 55.98,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandria,_West_Dunbartonshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "alexandria",
+    "field": "lon",
+    "old": null,
+    "new": -4.58,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandria,_West_Dunbartonshire"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "alexandria",
+    "field": "country",
+    "old": null,
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandria,_West_Dunbartonshire"
+    ],
+    "notes": "Country derived from the core area id scotland-lowlands",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "cambuslang",
+    "field": "lat",
+    "old": null,
+    "new": 55.819,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "cambuslang",
+    "field": "lon",
+    "old": null,
+    "new": -4.1671,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "cambuslang",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 15364,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10016903/cube/TOT_POP"
+    ],
+    "notes": "Cambuslang parish (not a burgh), 1891 census (1881: 9,447)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "cambuslang",
+    "field": "country",
+    "old": null,
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang"
+    ],
+    "notes": "Country derived from the core area id scotland-lowlands",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "parkhead",
+    "field": "lat",
+    "old": null,
+    "new": 55.8486,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parkhead"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "parkhead",
+    "field": "lon",
+    "old": null,
+    "new": -4.1978,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parkhead"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "parkhead",
+    "field": "country",
+    "old": null,
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parkhead"
+    ],
+    "notes": "Country derived from the core area id scotland-lowlands",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "springburn",
+    "field": "lat",
+    "old": null,
+    "new": 55.8831,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Springburn"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "springburn",
+    "field": "lon",
+    "old": null,
+    "new": -4.2285,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Springburn"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "springburn",
+    "field": "country",
+    "old": null,
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Springburn"
+    ],
+    "notes": "Country derived from the core area id scotland-lowlands",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bridgeton",
+    "field": "lat",
+    "old": null,
+    "new": 55.85,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridgeton,_Glasgow"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bridgeton",
+    "field": "lon",
+    "old": null,
+    "new": -4.2218,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridgeton,_Glasgow"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bridgeton",
+    "field": "country",
+    "old": null,
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridgeton,_Glasgow"
+    ],
+    "notes": "Country derived from the core area id scotland-lowlands",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "gorgie",
+    "field": "lat",
+    "old": null,
+    "new": 55.9333,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorgie"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "gorgie",
+    "field": "lon",
+    "old": null,
+    "new": -3.2333,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorgie"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "gorgie",
+    "field": "country",
+    "old": null,
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorgie"
+    ],
+    "notes": "Country derived from the core area id scotland-lowlands",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "leith",
+    "field": "lat",
+    "old": null,
+    "new": 55.98,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "leith",
+    "field": "lon",
+    "old": null,
+    "new": -3.17,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "leith",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 68707,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10360705/cube/TOT_POP"
+    ],
+    "notes": "Leith Burgh, 1891 census (1881: 59,485)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "leith",
+    "field": "country",
+    "old": null,
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith"
+    ],
+    "notes": "Country derived from the core area id scotland-lowlands",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "ballynafeigh",
+    "field": "country",
+    "old": null,
+    "new": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballynafeigh"
+    ],
+    "notes": "Country derived from the core area id ulster",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "ligoniel",
+    "field": "lat",
+    "old": null,
+    "new": 54.6275,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ligoniel"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "ligoniel",
+    "field": "lon",
+    "old": null,
+    "new": -5.9861,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ligoniel"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "ligoniel",
+    "field": "country",
+    "old": null,
+    "new": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ligoniel"
+    ],
+    "notes": "Country derived from the core area id ulster",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "milford-armagh",
+    "field": "lat",
+    "old": null,
+    "new": 54.334,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milford,_County_Armagh"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "milford-armagh",
+    "field": "lon",
+    "old": null,
+    "new": -6.684,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milford,_County_Armagh"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "milford-armagh",
+    "field": "country",
+    "old": null,
+    "new": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milford,_County_Armagh"
+    ],
+    "notes": "Country derived from the core area id ulster",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "buenos-aires",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 663854,
+      "year": 1895
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires"
+    ],
+    "notes": "1895 Argentine national census as quoted in the Wikipedia historical-population table (cites INDEC); boundary not stated, apparently the city proper",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "flores-buenos-aires",
+    "field": "lat",
+    "old": null,
+    "new": -34.6333,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores,_Buenos_Aires"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "flores-buenos-aires",
+    "field": "lon",
+    "old": null,
+    "new": -58.4667,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores,_Buenos_Aires"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "belgrano-buenos-aires",
+    "field": "lat",
+    "old": null,
+    "new": -34.5625,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgrano,_Buenos_Aires"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "belgrano-buenos-aires",
+    "field": "lon",
+    "old": null,
+    "new": -58.4583,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgrano,_Buenos_Aires"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "barracas-buenos-aires",
+    "field": "lat",
+    "old": null,
+    "new": -34.65,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barracas,_Buenos_Aires"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "barracas-buenos-aires",
+    "field": "lon",
+    "old": null,
+    "new": -58.3833,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barracas,_Buenos_Aires"
+    ],
+    "notes": "Wikipedia infobox/header coordinates",
+    "applied": true
+  }
+]

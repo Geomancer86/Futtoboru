@@ -31,6 +31,13 @@ def dump(data) -> str:
 
 
 def key_of(rec):
+    # A correction row is one field of one record: (kind, id, field) is its identity, so two fixes of the same
+    # man (born + country) both survive the fold.
+    if "field" in rec and "new" in rec:
+        return (rec.get("kind", "person"), rec.get("id"), rec.get("field"))
+    # An official row is one role of one person at one body/club.
+    if "person" in rec and "role" in rec:
+        return (rec.get("person"), rec.get("club") or rec.get("body"), rec.get("role"), rec.get("from"))
     return rec.get("id") or rec.get("club")
 
 

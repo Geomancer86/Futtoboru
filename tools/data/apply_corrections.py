@@ -27,6 +27,10 @@ def apply(staging: Path, dry_run: bool = False) -> tuple[int, list[str]]:
     if not cpath.exists():
         return 0, []
     corrections = read(cpath)
+    if isinstance(corrections, dict):  # {note, corrections: [...]} from a lane: normalise to a plain list
+        corrections = list(corrections.get("corrections", []))
+        if not dry_run:
+            cpath.write_text(dump(corrections), encoding="utf-8", newline="\n")
     cache: dict[str, list] = {}
     applied, missing = 0, []
     for c in corrections:

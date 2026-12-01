@@ -32,6 +32,14 @@ def test_applies_once_and_reports_missing(tmp_path):
     assert ac.apply(tmp_path)[0] == 0
 
 
+def test_accepts_note_and_corrections_object(tmp_path):
+    put(tmp_path, "places.json", [{"id": "bolton"}])
+    put(tmp_path, "proposed/staging_corrections.json",
+        {"note": "x", "corrections": [{"kind": "place", "id": "bolton", "field": "lon", "new": -2.43}]})
+    assert ac.apply(tmp_path)[0] == 1
+    assert isinstance(get(tmp_path, "proposed/staging_corrections.json"), list)
+
+
 def test_dry_run_writes_nothing(tmp_path):
     put(tmp_path, "people.json", [{"id": "a-1865", "born": "1865"}])
     put(tmp_path, "proposed/staging_corrections.json", [{"id": "a-1865", "field": "born", "new": "1866"}])

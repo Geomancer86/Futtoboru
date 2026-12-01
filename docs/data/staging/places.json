@@ -14,7 +14,9 @@
     "population": {
       "count": 96500,
       "year": 1881
-    }
+    },
+    "lat": 53.759,
+    "lon": -2.699
   },
   {
     "id": "blackburn",
@@ -31,7 +33,9 @@
     "population": {
       "count": 104000,
       "year": 1881
-    }
+    },
+    "lat": 53.748,
+    "lon": -2.482
   },
   {
     "id": "bolton",
@@ -48,7 +52,9 @@
       "https://en.wikipedia.org/wiki/Bolton",
       "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
     ],
-    "notes": "Bolton Wanderers, Pikes Lane. The 1891 figure is the one the Wikipedia article gives first in its population table; its boundary (county borough or town) is not stated, 1881 not found. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md)."
+    "notes": "Bolton Wanderers, Pikes Lane. The 1891 figure is the one the Wikipedia article gives first in its population table; its boundary (county borough or town) is not stated, 1881 not found. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md).",
+    "lat": 53.5783,
+    "lon": -2.43
   },
   {
     "id": "accrington",
@@ -58,9 +64,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Accrington"
+      "https://en.wikipedia.org/wiki/Accrington",
+      "https://test.visionofbritain.org.uk/unit/10101098/cube/TOT_POP"
     ],
-    "notes": "Accrington, Thorneyholme Road; the smallest town of the 1888 League."
+    "notes": "Accrington, Thorneyholme Road; the smallest town of the 1888 League. Accrington, Thorneyholme Road; the smallest town of the 1888 League. | R-06 population: Accrington Urban Sanitary District, 1891 census.",
+    "lat": 53.7534,
+    "lon": -2.3638,
+    "population": {
+      "count": 38603,
+      "year": 1891
+    }
   },
   {
     "id": "burnley",
@@ -76,7 +89,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burnley"
     ],
-    "notes": "Burnley, Turf Moor. 1891 figure from the article text; boundary not stated, 1881 not found."
+    "notes": "Burnley, Turf Moor. 1891 figure from the article text; boundary not stated, 1881 not found.",
+    "lat": 53.789,
+    "lon": -2.248
   },
   {
     "id": "darwen",
@@ -86,9 +101,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Darwen"
+      "https://en.wikipedia.org/wiki/Darwen",
+      "https://test.visionofbritain.org.uk/unit/10055647/cube/TOT_POP"
     ],
-    "notes": "Darwen, Barley Bank; a cotton town."
+    "notes": "Darwen, Barley Bank; a cotton town. Darwen, Barley Bank; a cotton town. | R-06 population: Darwen Urban Sanitary District, 1891 census.",
+    "lat": 53.698,
+    "lon": -2.461,
+    "population": {
+      "count": 34192,
+      "year": 1891
+    }
   },
   {
     "id": "newton-heath",
@@ -100,7 +122,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newton_Heath"
     ],
-    "notes": "Newton Heath LYR, North Road. A district of Manchester, incorporated into the city in 1890; historically Lancashire. No census figure found. | 1890-91 lane: District of Manchester (home of Newton Heath, Football Alliance)."
+    "notes": "Newton Heath LYR, North Road. A district of Manchester, incorporated into the city in 1890; historically Lancashire. No census figure found. | 1890-91 lane: District of Manchester (home of Newton Heath, Football Alliance).",
+    "lat": 53.5,
+    "lon": -2.1833
   },
   {
     "id": "liverpool",
@@ -117,7 +141,9 @@
     "population": {
       "count": 552500,
       "year": 1881
-    }
+    },
+    "lat": 53.4072,
+    "lon": -2.9917
   },
   {
     "id": "bootle",
@@ -127,9 +153,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Bootle"
+      "https://en.wikipedia.org/wiki/Bootle",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Bootle, Hawthorne Road; a dock town, with heavy Irish immigration. No census figure found."
+    "notes": "Bootle, Hawthorne Road; a dock town, with heavy Irish immigration. No census figure found. Bootle, Hawthorne Road; a dock town, with heavy Irish immigration. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 53.4457,
+    "lon": -2.9891,
+    "population": {
+      "count": 49888,
+      "year": 1891
+    }
   },
   {
     "id": "birmingham",
@@ -146,7 +179,9 @@
     "population": {
       "count": 400800,
       "year": 1881
-    }
+    },
+    "lat": 52.48,
+    "lon": -1.9025
   },
   {
     "id": "wolverhampton",
@@ -163,7 +198,9 @@
     "population": {
       "count": 75800,
       "year": 1881
-    }
+    },
+    "lat": 52.5833,
+    "lon": -2.1333
   },
   {
     "id": "west-bromwich",
@@ -179,7 +216,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/West_Bromwich"
     ],
-    "notes": "West Bromwich Albion, Stoney Lane. 1881 census figure from the Wikipedia article's historical table (1891: 59,538); boundary not stated."
+    "notes": "West Bromwich Albion, Stoney Lane. 1881 census figure from the Wikipedia article's historical table (1891: 59,538); boundary not stated.",
+    "lat": 52.519,
+    "lon": -1.995
   },
   {
     "id": "walsall",
@@ -189,9 +228,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Walsall"
+      "https://en.wikipedia.org/wiki/Walsall",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Walsall Town Swifts, The Chuckery. No census figure found."
+    "notes": "Walsall Town Swifts, The Chuckery. No census figure found. Walsall Town Swifts, The Chuckery. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 52.58,
+    "lon": -1.98,
+    "population": {
+      "count": 71789,
+      "year": 1891
+    }
   },
   {
     "id": "derby",
@@ -208,7 +254,9 @@
     "population": {
       "count": 81200,
       "year": 1881
-    }
+    },
+    "lat": 52.9247,
+    "lon": -1.478
   },
   {
     "id": "nottingham",
@@ -225,7 +273,9 @@
       "https://en.wikipedia.org/wiki/Nottingham",
       "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
     ],
-    "notes": "Notts County (Trent Bridge) and Nottingham Forest (Gregory Ground, Lenton). The Wikipedia article's table gives about 159,000 for 1881, rounded, boundary not stated (the city was extended in 1877). | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md). City status 1897; a town in 1890-91 (kind shown as the modern place)."
+    "notes": "Notts County (Trent Bridge) and Nottingham Forest (Gregory Ground, Lenton). The Wikipedia article's table gives about 159,000 for 1881, rounded, boundary not stated (the city was extended in 1877). | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md). City status 1897; a town in 1890-91 (kind shown as the modern place).",
+    "lat": 52.96,
+    "lon": -1.15
   },
   {
     "id": "long-eaton",
@@ -235,9 +285,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Long_Eaton"
+      "https://en.wikipedia.org/wiki/Long_Eaton",
+      "https://test.visionofbritain.org.uk/unit/10167346/cube/TOT_POP"
     ],
-    "notes": "Long Eaton Rangers, Recreation Ground (Derbyshire). Exceeded 10,000 people only by 1900. No 1881/1891 figure found."
+    "notes": "Long Eaton Rangers, Recreation Ground (Derbyshire). Exceeded 10,000 people only by 1900. No 1881/1891 figure found. Long Eaton Rangers, Recreation Ground (Derbyshire). Exceeded 10,000 people only by 1900. No 1881/1891 figure found. | R-06 population: Long Eaton Urban Sanitary District, 1891 census.",
+    "lat": 52.898,
+    "lon": -1.271,
+    "population": {
+      "count": 9636,
+      "year": 1891
+    }
   },
   {
     "id": "stoke-upon-trent",
@@ -254,7 +311,9 @@
     "population": {
       "count": 152400,
       "year": 1881
-    }
+    },
+    "lat": 53.0255,
+    "lon": -2.1761
   },
   {
     "id": "sheffield",
@@ -271,7 +330,9 @@
     "population": {
       "count": 284500,
       "year": 1881
-    }
+    },
+    "lat": 53.3808,
+    "lon": -1.4703
   },
   {
     "id": "sunderland",
@@ -289,7 +350,9 @@
     "population": {
       "count": 116500,
       "year": 1881
-    }
+    },
+    "lat": 54.9044,
+    "lon": -1.3811
   },
   {
     "id": "crewe",
@@ -299,9 +362,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Crewe"
+      "https://en.wikipedia.org/wiki/Crewe",
+      "https://test.visionofbritain.org.uk/unit/10029788/cube/TOT_POP"
     ],
-    "notes": "Crewe Alexandra, Alexandra Recreation Ground; a railway-works town. About 40,000 by 1871 per the article (approximate, not a census figure given), so left unstated."
+    "notes": "Crewe Alexandra, Alexandra Recreation Ground; a railway-works town. About 40,000 by 1871 per the article (approximate, not a census figure given), so left unstated. Crewe Alexandra, Alexandra Recreation Ground; a railway-works town. About 40,000 by 1871 per the article (approximate, not a census figure given), so left unstated. | R-06 population: Crewe Urban Sanitary District, 1891 census.",
+    "lat": 53.099,
+    "lon": -2.44,
+    "population": {
+      "count": 28761,
+      "year": 1891
+    }
   },
   {
     "id": "grimsby",
@@ -311,9 +381,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Grimsby"
+      "https://en.wikipedia.org/wiki/Grimsby",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Grimsby Town, Abbey Park. No 1881/1891 figure found."
+    "notes": "Grimsby Town, Abbey Park. No 1881/1891 figure found. Grimsby Town, Abbey Park. No 1881/1891 figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 53.5675,
+    "lon": -0.08,
+    "population": {
+      "count": 51934,
+      "year": 1891
+    }
   },
   {
     "id": "manchester",
@@ -329,7 +406,10 @@
       "https://en.wikipedia.org/wiki/Manchester",
       "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
     ],
-    "notes": "Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md). Manchester became a city in 1853."
+    "notes": "Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md). Manchester became a city in 1853.",
+    "lat": 53.4794,
+    "lon": -2.2453,
+    "country": "england"
   },
   {
     "id": "aston",
@@ -338,9 +418,15 @@
     "area": "england-other",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Aston,_Birmingham"
+      "https://en.wikipedia.org/wiki/Aston,_Birmingham",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Aston Villa's district of Birmingham."
+    "notes": "Aston Villa's district of Birmingham. Aston Villa's district of Birmingham. | R-06 population: Aston Manor urban district (the local-government unit for Aston), 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "population": {
+      "count": 68639,
+      "year": 1891
+    },
+    "country": "england"
   },
   {
     "id": "small-heath",
@@ -349,9 +435,13 @@
     "area": "england-other",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Small_Heath,_Birmingham"
+      "https://en.wikipedia.org/wiki/Small_Heath,_Birmingham",
+      "https://en.wikipedia.org/wiki/Small_Heath"
     ],
-    "notes": "Small Heath's district of Birmingham."
+    "notes": "Small Heath's district of Birmingham.",
+    "lat": 52.4629,
+    "lon": -1.8542,
+    "country": "england"
   },
   {
     "id": "london",
@@ -367,7 +457,9 @@
     "population": {
       "count": 3814600,
       "year": 1881
-    }
+    },
+    "lat": 51.5072,
+    "lon": -0.1275
   },
   {
     "id": "kennington",
@@ -379,7 +471,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Kennington"
     ],
-    "notes": "Kennington Oval, in south London. No census figure found."
+    "notes": "Kennington Oval, in south London. No census figure found.",
+    "lat": 51.48,
+    "lon": -0.12
   },
   {
     "id": "brighton",
@@ -395,7 +489,9 @@
     "population": {
       "count": 107500,
       "year": 1881
-    }
+    },
+    "lat": 50.8208,
+    "lon": -0.1375
   },
   {
     "id": "slough",
@@ -405,9 +501,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Slough"
+      "https://en.wikipedia.org/wiki/Slough",
+      "https://test.visionofbritain.org.uk/unit/10004238/cube/TOT_POP"
     ],
-    "notes": "Swifts, Dolphin Ground. No census figure found."
+    "notes": "Swifts, Dolphin Ground. No census figure found. Swifts, Dolphin Ground. No census figure found. | R-06 population: Slough Urban Sanitary District, 1891 census.",
+    "lat": 51.5084,
+    "lon": -0.5881,
+    "population": {
+      "count": 5426,
+      "year": 1891
+    }
   },
   {
     "id": "godalming",
@@ -417,9 +520,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Godalming"
+      "https://en.wikipedia.org/wiki/Godalming",
+      "https://test.visionofbritain.org.uk/unit/10074861/cube/TOT_POP"
     ],
-    "notes": "Old Carthusians, Charterhouse School grounds. No census figure found."
+    "notes": "Old Carthusians, Charterhouse School grounds. No census figure found. Old Carthusians, Charterhouse School grounds. No census figure found. | R-06 population: Godalming Urban Sanitary District, 1891 census.",
+    "lat": 51.1855,
+    "lon": -0.6155,
+    "population": {
+      "count": 2797,
+      "year": 1891
+    }
   },
   {
     "id": "chatham",
@@ -429,9 +539,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Chatham,_Kent"
+      "https://en.wikipedia.org/wiki/Chatham,_Kent",
+      "https://test.visionofbritain.org.uk/unit/10179373/cube/TOT_POP"
     ],
-    "notes": "Chatham Town; Great Lines and Maidstone Road ground. No census figure found."
+    "notes": "Chatham Town; Great Lines and Maidstone Road ground. No census figure found. Chatham Town; Great Lines and Maidstone Road ground. No census figure found. | R-06 population: Chatham Urban Sanitary District, 1891 census.",
+    "lat": 51.37,
+    "lon": 0.52,
+    "population": {
+      "count": 31657,
+      "year": 1891
+    }
   },
   {
     "id": "blackpool",
@@ -441,9 +558,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Blackpool"
+      "https://en.wikipedia.org/wiki/Blackpool",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Seaside resort; South Shore FC. No census figure found."
+    "notes": "Seaside resort; South Shore FC. No census figure found. Seaside resort; South Shore FC. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 53.8142,
+    "lon": -3.0503,
+    "population": {
+      "count": 23846,
+      "year": 1891
+    }
   },
   {
     "id": "south-shore",
@@ -455,7 +579,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/South_Shore,_Blackpool"
     ],
-    "notes": "South Shore FC, South Shore Ground (district of Blackpool). No census figure found."
+    "notes": "South Shore FC, South Shore Ground (district of Blackpool). No census figure found.",
+    "lat": 53.789,
+    "lon": -3.043
   },
   {
     "id": "northwich",
@@ -465,9 +591,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Northwich"
+      "https://en.wikipedia.org/wiki/Northwich",
+      "https://test.visionofbritain.org.uk/unit/10199943/cube/TOT_POP"
     ],
-    "notes": "Witton Albion, Archway Ground (Cheshire); not the Blackburn Witton. No census figure found."
+    "notes": "Witton Albion, Archway Ground (Cheshire); not the Blackburn Witton. No census figure found. Witton Albion, Archway Ground (Cheshire); not the Blackburn Witton. No census figure found. | R-06 population: Northwich Urban Sanitary District, 1891 census.",
+    "lat": 53.259,
+    "lon": -2.518,
+    "population": {
+      "count": 14914,
+      "year": 1891
+    }
   },
   {
     "id": "witton",
@@ -477,9 +610,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Witton,_Blackburn"
+      "https://en.wikipedia.org/wiki/Witton,_Blackburn",
+      "https://en.wikipedia.org/wiki/Witton,_Northwich"
     ],
-    "notes": "Witton FC, Redlam Brow (district of Blackburn). No census figure found."
+    "notes": "Witton FC, Redlam Brow (district of Blackburn). No census figure found.",
+    "lat": 53.2618,
+    "lon": -2.4989
   },
   {
     "id": "halliwell",
@@ -503,7 +639,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Heeley"
     ],
-    "notes": "Heeley FC (district of Sheffield). No census figure found."
+    "notes": "Heeley FC (district of Sheffield). No census figure found.",
+    "lat": 53.36,
+    "lon": -1.46
   },
   {
     "id": "hendon",
@@ -513,9 +651,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Hendon,_Sunderland"
+      "https://en.wikipedia.org/wiki/Hendon,_Sunderland",
+      "https://en.wikipedia.org/wiki/Hendon"
     ],
-    "notes": "Sunderland Albion, Blue House Field (district of Sunderland). No census figure found."
+    "notes": "Sunderland Albion, Blue House Field (district of Sunderland). No census figure found.",
+    "lat": 51.5837,
+    "lon": -0.2252
   },
   {
     "id": "lenton",
@@ -527,7 +668,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lenton,_Nottingham"
     ],
-    "notes": "Gregory Ground, Nottingham Forest 1882-90 (district of Nottingham). No census figure found."
+    "notes": "Gregory Ground, Nottingham Forest 1882-90 (district of Nottingham). No census figure found.",
+    "lat": 52.949,
+    "lon": -1.175
   },
   {
     "id": "coventry",
@@ -537,9 +680,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Coventry"
+      "https://en.wikipedia.org/wiki/Coventry",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Birthplace of a core man. No census figure found."
+    "notes": "Birthplace of a core man. No census figure found. Birthplace of a core man. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 52.4081,
+    "lon": -1.5106,
+    "population": {
+      "count": 58503,
+      "year": 1891
+    }
   },
   {
     "id": "smethwick",
@@ -549,9 +699,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Smethwick"
+      "https://en.wikipedia.org/wiki/Smethwick",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Birthplace of staged men. No census figure found."
+    "notes": "Birthplace of staged men. No census figure found. Birthplace of staged men. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 52.4931,
+    "lon": -1.9686,
+    "population": {
+      "count": 36106,
+      "year": 1891
+    }
   },
   {
     "id": "bilston",
@@ -561,9 +718,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Bilston"
+      "https://en.wikipedia.org/wiki/Bilston",
+      "https://test.visionofbritain.org.uk/unit/10028905/cube/TOT_POP"
     ],
-    "notes": "Birthplace of a staged man. No census figure found."
+    "notes": "Birthplace of a staged man. No census figure found. Birthplace of a staged man. No census figure found. | R-06 population: Bilston Urban Sanitary District, 1891 census.",
+    "lat": 52.566,
+    "lon": -2.073,
+    "population": {
+      "count": 23453,
+      "year": 1891
+    }
   },
   {
     "id": "staveley",
@@ -573,9 +737,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Staveley,_Derbyshire"
+      "https://en.wikipedia.org/wiki/Staveley,_Derbyshire",
+      "https://test.visionofbritain.org.uk/unit/10022265/cube/TOT_POP"
     ],
-    "notes": "Birthplace of a staged man. No census figure found."
+    "notes": "Birthplace of a staged man. No census figure found. Birthplace of a staged man. No census figure found. | R-06 population: Staveley parish (wider than the village), 1891 census; 1881 was 8,194.",
+    "lat": 53.2694,
+    "lon": -1.3484,
+    "population": {
+      "count": 9363,
+      "year": 1891
+    }
   },
   {
     "id": "newcastle-upon-tyne",
@@ -585,9 +756,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne"
+      "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Birthplace of a staged man. No census figure found."
+    "notes": "Birthplace of a staged man. No census figure found. Birthplace of a staged man. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 54.9739,
+    "lon": -1.6133,
+    "population": {
+      "count": 208194,
+      "year": 1891
+    }
   },
   {
     "id": "oswestry",
@@ -597,9 +775,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Oswestry"
+      "https://en.wikipedia.org/wiki/Oswestry",
+      "https://test.visionofbritain.org.uk/unit/10364838/cube/TOT_POP"
     ],
-    "notes": "Shropshire border town; birthplace of Welsh internationals. No census figure found."
+    "notes": "Shropshire border town; birthplace of Welsh internationals. No census figure found. Shropshire border town; birthplace of Welsh internationals. No census figure found. | R-06 population: Oswestry parish, 1891 census; 1881 was 7,847.",
+    "lat": 52.8598,
+    "lon": -3.0538,
+    "population": {
+      "count": 8496,
+      "year": 1891
+    }
   },
   {
     "id": "wrexham",
@@ -609,9 +794,16 @@
     "country": "wales",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Wrexham"
+      "https://en.wikipedia.org/wiki/Wrexham",
+      "https://test.visionofbritain.org.uk/unit/12828214/cube/TOT_POP"
     ],
-    "notes": "Wrexham FC, Racecourse Ground. No census figure found."
+    "notes": "Wrexham FC, Racecourse Ground. No census figure found. Wrexham FC, Racecourse Ground. No census figure found. | R-06 population: Wrexham Urban Sanitary District, 1891 census.",
+    "lat": 53.0467,
+    "lon": -2.9936,
+    "population": {
+      "count": 12552,
+      "year": 1891
+    }
   },
   {
     "id": "chirk",
@@ -623,7 +815,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Chirk"
     ],
-    "notes": "Birthplace of staged men. No census figure found."
+    "notes": "Birthplace of staged men. No census figure found.",
+    "lat": 52.93,
+    "lon": -3.05
   },
   {
     "id": "cefn-mawr",
@@ -635,7 +829,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cefn_Mawr"
     ],
-    "notes": "Mining and ironworks village; birthplace of staged men. No census figure found."
+    "notes": "Mining and ironworks village; birthplace of staged men. No census figure found.",
+    "lat": 52.973,
+    "lon": -3.076
   },
   {
     "id": "belfast",
@@ -645,9 +841,16 @@
     "country": "ireland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Belfast"
+      "https://en.wikipedia.org/wiki/Belfast",
+      "https://test.visionofbritain.org.uk/unit/12850165/cube/TOT_POP"
     ],
-    "notes": "Linfield, The Meadow and Ulsterville Avenue. No census figure found."
+    "notes": "Linfield, The Meadow and Ulsterville Avenue. No census figure found. Linfield, The Meadow and Ulsterville Avenue. No census figure found. | R-06 population: Belfast Corporate Town, 1891 census (1881: 208,122); other sources quote 266,185 or 273,184 for 1891 on different boundaries.",
+    "lat": 54.5967,
+    "lon": -5.93,
+    "population": {
+      "count": 255950,
+      "year": 1891
+    }
   },
   {
     "id": "killyleagh",
@@ -659,7 +862,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Killyleagh"
     ],
-    "notes": "Birthplace of a staged man. No census figure found."
+    "notes": "Birthplace of a staged man. No census figure found.",
+    "lat": 54.4,
+    "lon": -5.65
   },
   {
     "id": "glasgow",
@@ -669,9 +874,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Glasgow"
+      "https://en.wikipedia.org/wiki/Glasgow",
+      "https://test.visionofbritain.org.uk/unit/10359752/cube/TOT_POP"
     ],
-    "notes": "Birthplace of core men. No census figure found."
+    "notes": "Birthplace of core men. No census figure found. Birthplace of core men. No census figure found. | R-06 population: Glasgow Burgh, 1891 census (1881: 511,415).",
+    "lat": 55.8611,
+    "lon": -4.25,
+    "population": {
+      "count": 658198,
+      "year": 1891
+    }
   },
   {
     "id": "govan",
@@ -681,9 +893,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Govan"
+      "https://en.wikipedia.org/wiki/Govan",
+      "https://test.visionofbritain.org.uk/unit/10359806/cube/TOT_POP"
     ],
-    "notes": "Burgh annexed to Glasgow in 1912; birthplace of core men. No census figure found."
+    "notes": "Burgh annexed to Glasgow in 1912; birthplace of core men. No census figure found. Burgh annexed to Glasgow in 1912; birthplace of core men. No census figure found. | R-06 population: Govan Burgh (police burgh 1864-1912), 1891 census (1881: 49,560).",
+    "lat": 55.8615,
+    "lon": -4.3083,
+    "population": {
+      "count": 61589,
+      "year": 1891
+    }
   },
   {
     "id": "calton",
@@ -695,7 +914,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Calton,_Glasgow"
     ],
-    "notes": "District of Glasgow; birthplace of a core man. No census figure found."
+    "notes": "District of Glasgow; birthplace of a core man. No census figure found.",
+    "lat": 55.8534,
+    "lon": -4.2332
   },
   {
     "id": "pollokshields",
@@ -707,7 +928,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Pollokshields"
     ],
-    "notes": "District of Glasgow; birthplace of a core man. No census figure found."
+    "notes": "District of Glasgow; birthplace of a core man. No census figure found.",
+    "lat": 55.8423,
+    "lon": -4.285
   },
   {
     "id": "edinburgh",
@@ -717,9 +940,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Edinburgh"
+      "https://en.wikipedia.org/wiki/Edinburgh",
+      "https://test.visionofbritain.org.uk/unit/10359340/cube/TOT_POP"
     ],
-    "notes": "Birthplace of core and staged men. No census figure found."
+    "notes": "Birthplace of core and staged men. No census figure found. Birthplace of core and staged men. No census figure found. | R-06 population: Edinburgh Burgh, 1891 census (1881: 228,357).",
+    "lat": 55.9533,
+    "lon": -3.1892,
+    "population": {
+      "count": 261225,
+      "year": 1891
+    }
   },
   {
     "id": "dundee",
@@ -729,9 +959,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Dundee"
+      "https://en.wikipedia.org/wiki/Dundee",
+      "https://test.visionofbritain.org.uk/unit/10359156/cube/TOT_POP"
     ],
-    "notes": "Birthplace of a core man. No census figure found."
+    "notes": "Birthplace of a core man. No census figure found. Birthplace of a core man. No census figure found. | R-06 population: Dundee Burgh, 1891 census (1881: 140,239).",
+    "lat": 56.4606,
+    "lon": -2.97,
+    "population": {
+      "count": 153587,
+      "year": 1891
+    }
   },
   {
     "id": "lochee",
@@ -743,7 +980,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lochee"
     ],
-    "notes": "District of Dundee; birthplace of a staged man. No census figure found."
+    "notes": "District of Dundee; birthplace of a staged man. No census figure found.",
+    "lat": 56.4733,
+    "lon": -3.0113
   },
   {
     "id": "newport-on-tay",
@@ -755,7 +994,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Newport-on-Tay"
     ],
-    "notes": "Fife; birthplace of a core man. No census figure found."
+    "notes": "Fife; birthplace of a core man. No census figure found.",
+    "lat": 56.4402,
+    "lon": -2.941
   },
   {
     "id": "kilmarnock",
@@ -765,9 +1006,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Kilmarnock"
+      "https://en.wikipedia.org/wiki/Kilmarnock",
+      "https://test.visionofbritain.org.uk/unit/10360304/cube/TOT_POP"
     ],
-    "notes": "Ayrshire; birthplace of core men. No census figure found."
+    "notes": "Ayrshire; birthplace of core men. No census figure found. Ayrshire; birthplace of core men. No census figure found. | R-06 population: Kilmarnock Burgh, 1891 census (1881: 25,844).",
+    "lat": 55.6111,
+    "lon": -4.4957,
+    "population": {
+      "count": 28447,
+      "year": 1891
+    }
   },
   {
     "id": "hurlford",
@@ -779,7 +1027,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Hurlford"
     ],
-    "notes": "Ayrshire; birthplace of a staged man. No census figure found."
+    "notes": "Ayrshire; birthplace of a staged man. No census figure found.",
+    "lat": 55.5985,
+    "lon": -4.452
   },
   {
     "id": "mauchline",
@@ -791,7 +1041,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Mauchline"
     ],
-    "notes": "Ayrshire; birthplace of a staged man. No census figure found."
+    "notes": "Ayrshire; birthplace of a staged man. No census figure found.",
+    "lat": 55.516,
+    "lon": -4.379
   },
   {
     "id": "paisley",
@@ -801,9 +1053,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Paisley,_Renfrewshire"
+      "https://en.wikipedia.org/wiki/Paisley,_Renfrewshire",
+      "https://test.visionofbritain.org.uk/unit/10361436/cube/TOT_POP"
     ],
-    "notes": "Renfrewshire; birthplace of staged men. No census figure found."
+    "notes": "Renfrewshire; birthplace of staged men. No census figure found. Renfrewshire; birthplace of staged men. No census figure found. | R-06 population: Paisley Burgh, 1891 census (1881: 55,638).",
+    "lat": 55.8456,
+    "lon": -4.4239,
+    "population": {
+      "count": 66425,
+      "year": 1891
+    }
   },
   {
     "id": "bridge-of-weir",
@@ -815,7 +1074,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bridge_of_Weir"
     ],
-    "notes": "Renfrewshire; birthplace of a core man. No census figure found."
+    "notes": "Renfrewshire; birthplace of a core man. No census figure found.",
+    "lat": 55.8565,
+    "lon": -4.5777
   },
   {
     "id": "dumbarton",
@@ -825,9 +1086,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Dumbarton"
+      "https://en.wikipedia.org/wiki/Dumbarton",
+      "https://test.visionofbritain.org.uk/unit/10359089/cube/TOT_POP"
     ],
-    "notes": "Dunbartonshire; birthplace of staged men. No census figure found."
+    "notes": "Dunbartonshire; birthplace of staged men. No census figure found. Dunbartonshire; birthplace of staged men. No census figure found. | R-06 population: Dumbarton Burgh, 1891 census (1881: 13,786).",
+    "lat": 55.95,
+    "lon": -4.5667,
+    "population": {
+      "count": 16927,
+      "year": 1891
+    }
   },
   {
     "id": "renton",
@@ -839,7 +1107,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Renton,_West_Dunbartonshire"
     ],
-    "notes": "Dunbartonshire; Renton FC, birthplace of staged men. No census figure found."
+    "notes": "Dunbartonshire; Renton FC, birthplace of staged men. No census figure found.",
+    "lat": 55.971,
+    "lon": -4.584
   },
   {
     "id": "jamestown",
@@ -851,7 +1121,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Jamestown,_West_Dunbartonshire"
     ],
-    "notes": "Dunbartonshire; birthplace of a core man. No census figure found."
+    "notes": "Dunbartonshire; birthplace of a core man. No census figure found.",
+    "lat": 55.997,
+    "lon": -4.572
   },
   {
     "id": "falkirk",
@@ -861,9 +1133,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Falkirk"
+      "https://en.wikipedia.org/wiki/Falkirk",
+      "https://test.visionofbritain.org.uk/unit/10359442/cube/TOT_POP"
     ],
-    "notes": "Stirlingshire; birthplace of a staged man. No census figure found."
+    "notes": "Stirlingshire; birthplace of a staged man. No census figure found. Stirlingshire; birthplace of a staged man. No census figure found. | R-06 population: Falkirk Burgh, 1891 census (1881: 13,170).",
+    "lat": 55.9994,
+    "lon": -3.7848,
+    "population": {
+      "count": 17312,
+      "year": 1891
+    }
   },
   {
     "id": "forfar",
@@ -873,9 +1152,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Forfar"
+      "https://en.wikipedia.org/wiki/Forfar",
+      "https://test.visionofbritain.org.uk/unit/10359557/cube/TOT_POP"
     ],
-    "notes": "Angus; birthplace of a staged man. No census figure found."
+    "notes": "Angus; birthplace of a staged man. No census figure found. Angus; birthplace of a staged man. No census figure found. | R-06 population: Forfar Burgh, 1891 census (1881: 12,817).",
+    "lat": 56.6442,
+    "lon": -2.8884,
+    "population": {
+      "count": 12057,
+      "year": 1891
+    }
   },
   {
     "id": "letham",
@@ -887,7 +1173,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Letham,_Angus"
     ],
-    "notes": "Angus; birthplace of a staged man. No census figure found."
+    "notes": "Angus; birthplace of a staged man. No census figure found.",
+    "lat": 56.6287,
+    "lon": -2.7709
   },
   {
     "id": "coupar-angus",
@@ -897,9 +1185,16 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Coupar_Angus"
+      "https://en.wikipedia.org/wiki/Coupar_Angus",
+      "https://test.visionofbritain.org.uk/unit/10146367/cube/TOT_POP"
     ],
-    "notes": "Perthshire; birthplace of a staged man. No census figure found."
+    "notes": "Perthshire; birthplace of a staged man. No census figure found. Perthshire; birthplace of a staged man. No census figure found. | R-06 population: Coupar Angus parish, 1891 census (1881: 2,816).",
+    "lat": 56.547,
+    "lon": -3.267,
+    "population": {
+      "count": 2760,
+      "year": 1891
+    }
   },
   {
     "id": "burton-upon-trent",
@@ -908,9 +1203,17 @@
     "area": "england-other",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Burton_upon_Trent"
+      "https://en.wikipedia.org/wiki/Burton_upon_Trent",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Home of Burton Swifts. No population given (1891 census not reached); catch-all area england-other, no lat/lon."
+    "notes": "Home of Burton Swifts. No population given (1891 census not reached); catch-all area england-other, no lat/lon. Home of Burton Swifts. No population given (1891 census not reached); catch-all area england-other, no lat/lon. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 52.8019,
+    "lon": -1.6367,
+    "population": {
+      "count": 46047,
+      "year": 1891
+    },
+    "country": "england"
   },
   {
     "id": "lincoln",
@@ -919,9 +1222,17 @@
     "area": "england-other",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Lincoln,_England"
+      "https://en.wikipedia.org/wiki/Lincoln,_England",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
-    "notes": "Home of Lincoln City. No population given (1891 census not reached); catch-all area england-other, no lat/lon."
+    "notes": "Home of Lincoln City. No population given (1891 census not reached); catch-all area england-other, no lat/lon. Home of Lincoln City. No population given (1891 census not reached); catch-all area england-other, no lat/lon. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 53.2283,
+    "lon": -0.5389,
+    "population": {
+      "count": 41491,
+      "year": 1891
+    },
+    "country": "england"
   },
   {
     "id": "alexandria",
@@ -932,7 +1243,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Alexandria,_West_Dunbartonshire"
     ],
-    "notes": "Vale of Leven town; home of Vale of Leven FC, backed by the Orr-Ewing dye works. No population (1881/1891 census not reached); no lat/lon."
+    "notes": "Vale of Leven town; home of Vale of Leven FC, backed by the Orr-Ewing dye works. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.98,
+    "lon": -4.58,
+    "country": "scotland"
   },
   {
     "id": "cambuslang",
@@ -941,9 +1255,17 @@
     "area": "scotland-lowlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Cambuslang"
+      "https://en.wikipedia.org/wiki/Cambuslang",
+      "https://test.visionofbritain.org.uk/unit/10016903/cube/TOT_POP"
     ],
-    "notes": "Lanarkshire town; home of Cambuslang FC (Whitefield Park). No population (1881/1891 census not reached); no lat/lon."
+    "notes": "Lanarkshire town; home of Cambuslang FC (Whitefield Park). No population (1881/1891 census not reached); no lat/lon. Lanarkshire town; home of Cambuslang FC (Whitefield Park). No population (1881/1891 census not reached); no lat/lon. | R-06 population: Cambuslang parish (not a burgh), 1891 census (1881: 9,447).",
+    "lat": 55.819,
+    "lon": -4.1671,
+    "population": {
+      "count": 15364,
+      "year": 1891
+    },
+    "country": "scotland"
   },
   {
     "id": "parkhead",
@@ -954,7 +1276,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Parkhead"
     ],
-    "notes": "East Glasgow; site of the first Celtic Park (1888-92). No population (1881/1891 census not reached); no lat/lon."
+    "notes": "East Glasgow; site of the first Celtic Park (1888-92). No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.8486,
+    "lon": -4.1978,
+    "country": "scotland"
   },
   {
     "id": "springburn",
@@ -965,7 +1290,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Springburn"
     ],
-    "notes": "North Glasgow railway-works district; home of Cowlairs FC. No population (1881/1891 census not reached); no lat/lon."
+    "notes": "North Glasgow railway-works district; home of Cowlairs FC. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.8831,
+    "lon": -4.2285,
+    "country": "scotland"
   },
   {
     "id": "bridgeton",
@@ -976,7 +1304,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bridgeton,_Glasgow"
     ],
-    "notes": "East Glasgow; Clyde's Barrowfield Park was on its edge. No population (1881/1891 census not reached); no lat/lon."
+    "notes": "East Glasgow; Clyde's Barrowfield Park was on its edge. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.85,
+    "lon": -4.2218,
+    "country": "scotland"
   },
   {
     "id": "gorgie",
@@ -987,7 +1318,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Gorgie"
     ],
-    "notes": "West Edinburgh; Tynecastle Park, Hearts' ground. No population (1881/1891 census not reached); no lat/lon."
+    "notes": "West Edinburgh; Tynecastle Park, Hearts' ground. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.9333,
+    "lon": -3.2333,
+    "country": "scotland"
   },
   {
     "id": "leith",
@@ -996,9 +1330,17 @@
     "area": "scotland-lowlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Leith"
+      "https://en.wikipedia.org/wiki/Leith",
+      "https://test.visionofbritain.org.uk/unit/10360705/cube/TOT_POP"
     ],
-    "notes": "Port of Edinburgh; home of Leith Athletic. No population (1881/1891 census not reached); no lat/lon."
+    "notes": "Port of Edinburgh; home of Leith Athletic. No population (1881/1891 census not reached); no lat/lon. Port of Edinburgh; home of Leith Athletic. No population (1881/1891 census not reached); no lat/lon. | R-06 population: Leith Burgh, 1891 census (1881: 59,485).",
+    "lat": 55.98,
+    "lon": -3.17,
+    "population": {
+      "count": 68707,
+      "year": 1891
+    },
+    "country": "scotland"
   },
   {
     "id": "ballynafeigh",
@@ -1009,7 +1351,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ballynafeigh"
     ],
-    "notes": "South Belfast district; Ulster FC. No population (1881/1891 census not reached); no lat/lon."
+    "notes": "South Belfast district; Ulster FC. No population (1881/1891 census not reached); no lat/lon.",
+    "country": "ireland"
   },
   {
     "id": "ligoniel",
@@ -1020,7 +1363,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ligoniel"
     ],
-    "notes": "Village on the outskirts of Belfast in 1881; Ligoniel FC. No population (1881/1891 census not reached); no lat/lon."
+    "notes": "Village on the outskirts of Belfast in 1881; Ligoniel FC. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 54.6275,
+    "lon": -5.9861,
+    "country": "ireland"
   },
   {
     "id": "milford-armagh",
@@ -1031,7 +1377,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Milford,_County_Armagh"
     ],
-    "notes": "Co. Armagh village; Milford FC, the only non-Belfast Irish League club of 1890-91 (the page fetched was the club's, so the place page is unread). No population (1881/1891 census not reached); no lat/lon."
+    "notes": "Co. Armagh village; Milford FC, the only non-Belfast Irish League club of 1890-91 (the page fetched was the club's, so the place page is unread). No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 54.334,
+    "lon": -6.684,
+    "country": "ireland"
   },
   {
     "id": "buenos-aires",
@@ -1044,7 +1393,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Buenos_Aires"
     ],
-    "notes": "Capital; the league's home. 1895 census population not on a reachable cited page (national 1895 total 4,044,911 per https://en.wikipedia.org/wiki/Demographics_of_Argentina)."
+    "notes": "Capital; the league's home. 1895 census population not on a reachable cited page (national 1895 total 4,044,911 per https://en.wikipedia.org/wiki/Demographics_of_Argentina). Capital; the league's home. 1895 census population not on a reachable cited page (national 1895 total 4,044,911 per https://en.wikipedia.org/wiki/Demographics_of_Argentina). | R-06 population: 1895 Argentine national census as quoted in the Wikipedia historical-population table (cites INDEC); boundary not stated, apparently the city proper.",
+    "population": {
+      "count": 663854,
+      "year": 1895
+    }
   },
   {
     "id": "flores-buenos-aires",
@@ -1054,9 +1407,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Buenos_Aires",
-      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+      "https://en.wikipedia.org/wiki/Flores,_Buenos_Aires"
     ],
-    "notes": "Town annexed to Buenos Aires city in 1888 (Law 2089); Flores Athletic and the Flores Old Ground (Caballito)."
+    "notes": "Town annexed to Buenos Aires city in 1888 (Law 2089); Flores Athletic and the Flores Old Ground (Caballito).",
+    "lat": -34.6333,
+    "lon": -58.4667
   },
   {
     "id": "belgrano-buenos-aires",
@@ -1066,9 +1422,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Buenos_Aires",
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Belgrano,_Buenos_Aires"
     ],
-    "notes": "Town annexed to Buenos Aires in 1888; Belgrano F.C. (1891)."
+    "notes": "Town annexed to Buenos Aires in 1888; Belgrano F.C. (1891).",
+    "lat": -34.5625,
+    "lon": -58.4583
   },
   {
     "id": "barracas-buenos-aires",
@@ -1078,9 +1437,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
-      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club"
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club",
+      "https://en.wikipedia.org/wiki/Barracas,_Buenos_Aires"
     ],
-    "notes": "Southern Buenos Aires barrio; St. Andrew's and Old Caledonians played here."
+    "notes": "Southern Buenos Aires barrio; St. Andrew's and Old Caledonians played here.",
+    "lat": -34.65,
+    "lon": -58.3833
   },
   {
     "id": "lomas-de-zamora",
