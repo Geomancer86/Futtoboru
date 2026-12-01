@@ -31,3 +31,14 @@ player pages: Edge, Milarvie, McFarlane, Ramsay, Hood, Hands, Ollis, Cain, Hanna
 1. Sheffield Wednesday 1889-92 (club history sites; Wikipedia has no season pages for 1890-92).
 2. Walsall/Lincoln/Burton/Grimsby/Crewe via club-history sites and Wikipedia player categories.
 3. Newton Heath 1889-92 births for the placeholder men (englandstats / MUFC player databases).
+
+## Fold (R-03, 2026-12-01)
+- `incoming/R-03/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `people.json`: 50 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 0 new, 0 identical, 3 differing, 3 squads unioned
+- `seasons/1890-91/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1891-92/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1889-90/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `sunderland-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)

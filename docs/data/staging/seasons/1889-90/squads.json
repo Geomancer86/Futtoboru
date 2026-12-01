@@ -302,8 +302,10 @@
   {
     "club": "bootle",
     "ground": "hawthorne-road",
-    "players": [],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "players": [
+      "bob-mcfarlane-1866"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Bob McFarlane: Bootle 1888-90 (Wikipedia Bob_McFarlane_(footballer,_died_1898)). Thin: source ceiling."
   },
   {
     "club": "crewe-alexandra",
@@ -352,9 +354,11 @@
       "james-pedley-1865",
       "andrew-mitchell-1865",
       "charlie-harrison-1865",
-      "edgar-wilson-1865"
+      "edgar-wilson-1865",
+      "tom-craig-1865",
+      "charles-felton-1865"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. mufcinfo 1889/90 squad page (Craig; Felton printed as George, Wikipedia list gives Charles). Other men already staged."
   },
   {
     "club": "nottingham-forest",
@@ -369,8 +373,10 @@
   {
     "club": "sunderland-albion",
     "ground": "blue-house-field",
-    "players": [],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "players": [
+      "jimmy-hannah-1868"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Jimmy Hannah: Sunderland Albion 1889-91 (Wikipedia Jimmy_Hannah). Thin: source ceiling."
   },
   {
     "club": "walsall",

@@ -237,3 +237,4 @@
 - 2026-12-01 · MERGE · R T-01 @ da3cd9db · fold_incoming.py + validate_staging --incoming (102 data tests). Sonnet ~15 min. CLAIM R-02 `ws/R-R-02` FA Cup line-ups.
 - 2026-12-01 · MERGE · R-02 @ 46a5d93c, folded · FA Cup finals 1889-92: 11 men, +15 squad entries, 6 events; validate_staging 0 errors. Sonnet ~25 min. CLAIM R-03 `ws/R-R-03` Alliance squads.
 - 2026-12-01 · NOTE · D43 (producer): 1.1 = Argentina 1893 pack (Uruguay 1900, Brazil 1902 later 1.x); third research lane for South America. CLAIM R-16 `ws/R-R-16` Argentina 1891/1893.
+- 2026-12-01 · MERGE · R-03 @ af139aa0, folded · 50 men, Newton Heath/Small Heath/Ardwick squads; validate_staging 0 errors. Sonnet ~45 min. CLAIM R-04 `ws/R-R-04` club officials.
