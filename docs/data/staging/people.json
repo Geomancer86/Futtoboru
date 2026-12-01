@@ -167,5 +167,1029 @@
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
     ],
     "notes": "Born Smethwick; month only. Forward, one appearance for Aston Villa in 1889-90."
+  },
+  {
+    "id": "geordie-dewar-1867",
+    "firstName": "Geordie",
+    "lastName": "Dewar",
+    "born": "1867-07-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/661/1889/Blackburn_Rovers.html",
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ],
+    "notes": "Named in the 1890 FA Cup final line-up and/or the national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "harry-campbell-1867",
+    "firstName": "Harry",
+    "lastName": "Campbell",
+    "born": "1867-06-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/661/1889/Blackburn_Rovers.html",
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ],
+    "notes": "Named in the 1890 FA Cup final line-up and/or the national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "billy-townley-1866",
+    "firstName": "Billy",
+    "lastName": "Townley",
+    "born": "1866-02-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/661/1889/Blackburn_Rovers.html",
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ],
+    "notes": "Named in the 1890 FA Cup final line-up and/or the national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "ned-doig-1866",
+    "firstName": "Ned",
+    "lastName": "Doig",
+    "born": "1866-10-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/661/1889/Blackburn_Rovers.html",
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ],
+    "notes": "Named in the 1890 FA Cup final line-up and/or the national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "tom-brandon-1867",
+    "firstName": "Tom",
+    "lastName": "Brandon",
+    "born": "1867-10-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/661/1889/Blackburn_Rovers.html",
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ],
+    "notes": "Named in the 1890 FA Cup final line-up and/or the national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "jim-smith-1863",
+    "firstName": "Jim",
+    "lastName": "Smith",
+    "born": "1863",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Jim_Smith_(footballer,_born_1863)"
+    ],
+    "notes": "Goalkeeper; real surname Clarke per Wikipedia."
+  },
+  {
+    "id": "billy-ingram-1865",
+    "firstName": "Billy",
+    "lastName": "Ingram",
+    "born": "1865-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Billy_Ingram"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "micky-bennett-1862",
+    "firstName": "Micky",
+    "lastName": "Bennett",
+    "born": "1862",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Micky_Bennett"
+    ],
+    "notes": "Birth year given as c.1862."
+  },
+  {
+    "id": "tom-cawley-1865",
+    "firstName": "Tom",
+    "lastName": "Cawley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ],
+    "notes": "Named in the 1890 Cup final line-up; no birth year found, estimated."
+  },
+  {
+    "id": "william-rose-1861",
+    "firstName": "William",
+    "lastName": "Rose",
+    "born": "1861-03-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/677/1889/Wolverhampton_Wanderers.html"
+    ],
+    "notes": "national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "john-sutcliffe-1868",
+    "firstName": "John",
+    "lastName": "Sutcliffe",
+    "born": "1868-04-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/662/1889/Bolton_Wanderers.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Bolton_Wanderers_F.C._season"
+    ],
+    "notes": "national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "john-lindsay-1862",
+    "firstName": "John",
+    "lastName": "Lindsay",
+    "born": "1862-01-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/18974/1889_1/Accrington_Fc.html"
+    ],
+    "notes": "national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "henry-chippendale-1870",
+    "firstName": "Henry",
+    "lastName": "Chippendale",
+    "born": "1870-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/18974/1889_1/Accrington_Fc.html"
+    ],
+    "notes": "national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "edwin-williams-1868",
+    "firstName": "Edwin",
+    "lastName": "Williams",
+    "born": "1868-11-05",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/681/1889/Crewe_Alexandra.html"
+    ],
+    "notes": "national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "jimmy-lundie-1861",
+    "firstName": "Jimmy",
+    "lastName": "Lundie",
+    "born": "1861-09-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/712/1889/Grimsby_Town.html"
+    ],
+    "notes": "national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "david-black-1870",
+    "firstName": "David",
+    "lastName": "Black",
+    "born": "1870-01-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/712/1889/Grimsby_Town.html"
+    ],
+    "notes": "national-football-teams.com 1889/90 squad."
+  },
+  {
+    "id": "sammy-holmes-1865",
+    "firstName": "Sammy",
+    "lastName": "Holmes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._seasons"
+    ],
+    "notes": "Named as 1889-90 top scorer (12 goals); no birth year found, estimated."
+  },
+  {
+    "id": "tom-hay-1858",
+    "firstName": "Tom",
+    "lastName": "Hay",
+    "born": "1858",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://en.wikipedia.org/wiki/Tom_Hay"
+    ],
+    "notes": "Born Staveley, July 1858."
+  },
+  {
+    "id": "tom-burke-1863",
+    "firstName": "Tom",
+    "lastName": "Burke",
+    "born": "1863",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://en.wikipedia.org/wiki/Tom_Burke_(footballer,_born_1862)"
+    ],
+    "notes": "Wikipedia title says 1862, infobox 1863."
+  },
+  {
+    "id": "joe-davies-1864",
+    "firstName": "Joe",
+    "lastName": "Davies",
+    "born": "1864-07-12",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://en.wikipedia.org/wiki/Joe_Davies_(footballer_born_1864)"
+    ],
+    "notes": "Born Cefn Mawr."
+  },
+  {
+    "id": "jack-owen-1866",
+    "firstName": "Jack",
+    "lastName": "Owen",
+    "born": "1866",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://en.wikipedia.org/wiki/Jack_Owen_(footballer_born_1866)"
+    ],
+    "notes": "Born Chirk."
+  },
+  {
+    "id": "jack-doughty-1865",
+    "firstName": "Jack",
+    "lastName": "Doughty",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://en.wikipedia.org/wiki/Jack_Doughty"
+    ],
+    "notes": "Born Bilston, Oct 1865; played for Wales."
+  },
+  {
+    "id": "roger-doughty-1868",
+    "firstName": "Roger",
+    "lastName": "Doughty",
+    "born": "1868",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://en.wikipedia.org/wiki/Roger_Doughty"
+    ],
+    "notes": "Born Cannock Chase; played for Wales."
+  },
+  {
+    "id": "alf-farman-1869",
+    "firstName": "Alf",
+    "lastName": "Farman",
+    "born": "1869",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://en.wikipedia.org/wiki/Alf_Farman"
+    ],
+    "notes": "Born Kings Norton, April 1869."
+  },
+  {
+    "id": "james-gotheridge-1863",
+    "firstName": "James",
+    "lastName": "Gotheridge",
+    "born": "1863",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://en.wikipedia.org/wiki/James_Gotheridge"
+    ],
+    "notes": "Born Derby; may have left in the autumn of 1889."
+  },
+  {
+    "id": "willie-stewart-1870",
+    "firstName": "Willie",
+    "lastName": "Stewart",
+    "born": "1870",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://en.wikipedia.org/wiki/Willie_Stewart"
+    ],
+    "notes": "Born Coupar Angus; Wikipedia gives 1870 (infobox) and 1872 (text)."
+  },
+  {
+    "id": "james-pedley-1865",
+    "firstName": "James",
+    "lastName": "Pedley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. Reserve goalkeeper, 1 appearance."
+  },
+  {
+    "id": "andrew-mitchell-1865",
+    "firstName": "Andrew",
+    "lastName": "Mitchell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. Scottish full-back; Wikipedia gives only \"before 1875\"."
+  },
+  {
+    "id": "charlie-harrison-1865",
+    "firstName": "Charlie",
+    "lastName": "Harrison",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. Not the Bolton Charlie Harrison (b. 1861)."
+  },
+  {
+    "id": "edgar-wilson-1865",
+    "firstName": "Edgar",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. 19 Alliance appearances."
+  },
+  {
+    "id": "jimmy-cowan-1868",
+    "firstName": "Jimmy",
+    "lastName": "Cowan",
+    "born": "1868-10-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/659/1889/Aston_Villa_Fc.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
+    ],
+    "notes": "Centre back."
+  },
+  {
+    "id": "billy-dickson-1866",
+    "firstName": "Billy",
+    "lastName": "Dickson",
+    "born": "1866-07-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/659/1889/Aston_Villa_Fc.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
+    ],
+    "notes": "Striker."
+  },
+  {
+    "id": "lewis-campbell-1864",
+    "firstName": "Lewis",
+    "lastName": "Campbell",
+    "born": "1864",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Lewis_Campbell_(footballer)"
+    ],
+    "notes": "Born Edinburgh, April 1864."
+  },
+  {
+    "id": "tom-clarkson-1865",
+    "firstName": "Tom",
+    "lastName": "Clarkson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Tom_Clarkson"
+    ],
+    "notes": "Wikipedia disambiguation gives 1865-1915; identity unchecked."
+  },
+  {
+    "id": "james-connor-1867",
+    "firstName": "James",
+    "lastName": "Connor",
+    "born": "1867",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/James_Connor_(footballer)"
+    ],
+    "notes": "Identified with the English Villa/Forest man (1867-1929); year only."
+  },
+  {
+    "id": "ike-moore-1867",
+    "firstName": "Ike",
+    "lastName": "Moore",
+    "born": "1867",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Ike_Moore"
+    ],
+    "notes": "Identified with Isaac Moore (footballer, born 1867); unchecked."
+  },
+  {
+    "id": "arthur-hickton-1865",
+    "firstName": "Arthur",
+    "lastName": "Hickton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. One appearance, 30 Nov 1889."
+  },
+  {
+    "id": "george-davis-1865",
+    "firstName": "George",
+    "lastName": "Davis",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. One appearance, 5 Oct 1889."
+  },
+  {
+    "id": "bill-dickie-1865",
+    "firstName": "Bill",
+    "lastName": "Dickie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. "
+  },
+  {
+    "id": "sammy-gray-1865",
+    "firstName": "Sammy",
+    "lastName": "Gray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. "
+  },
+  {
+    "id": "jim-paton-1865",
+    "firstName": "Jim",
+    "lastName": "Paton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. "
+  },
+  {
+    "id": "tom-mcknight-1865",
+    "firstName": "Tom",
+    "lastName": "McKnight",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated. Played in a friendly."
+  },
+  {
+    "id": "charlie-parry-1869",
+    "firstName": "Charlie",
+    "lastName": "Parry",
+    "born": "1869-12-25",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/665/1889/Everton_Fc.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Born 25 Dec 1869."
+  },
+  {
+    "id": "bob-cain-1865",
+    "firstName": "Bob",
+    "lastName": "Cain",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "harry-hammond-1865",
+    "firstName": "Harry",
+    "lastName": "Hammond",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "jimmy-jamieson-1865",
+    "firstName": "Jimmy",
+    "lastName": "Jamieson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "daniel-kirkwood-1865",
+    "firstName": "Daniel",
+    "lastName": "Kirkwood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "willie-orr-1865",
+    "firstName": "Willie",
+    "lastName": "Orr",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "james-weir-1865",
+    "firstName": "James",
+    "lastName": "Weir",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "james-pittaway-1865",
+    "firstName": "James",
+    "lastName": "Pittaway",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "sammy-nicholls-1865",
+    "firstName": "Sammy",
+    "lastName": "Nicholls",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "charles-donnachie-1865",
+    "firstName": "Charles",
+    "lastName": "Donnachie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "george-evans-1865",
+    "firstName": "George",
+    "lastName": "Evans",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "john-ashworth-1865",
+    "firstName": "John",
+    "lastName": "Ashworth",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "jimmy-hill-1865",
+    "firstName": "Jimmy",
+    "lastName": "Hill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "archibald-kaye-1865",
+    "firstName": "Archibald",
+    "lastName": "Kaye",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "claude-lambie-1865",
+    "firstName": "Claude",
+    "lastName": "Lambie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "william-mccoll-1865",
+    "firstName": "William",
+    "lastName": "McColl",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "james-mcconnell-1865",
+    "firstName": "James",
+    "lastName": "McConnell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "alexander-mclardie-1865",
+    "firstName": "Alexander",
+    "lastName": "McLardie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "daniel-spiers-1865",
+    "firstName": "Daniel",
+    "lastName": "Spiers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "alec-stewart-1865",
+    "firstName": "Alec",
+    "lastName": "Stewart",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "thomas-white-1865",
+    "firstName": "Thomas",
+    "lastName": "White",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "jimmy-oswald-1868",
+    "firstName": "Jimmy",
+    "lastName": "Oswald",
+    "born": "1868-01-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/715/1889/Notts_County.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+    ],
+    "notes": "Striker, 15 goals in 1889-90."
+  },
+  {
+    "id": "arthur-locker-1865",
+    "firstName": "Arthur",
+    "lastName": "Locker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "james-logan-1865",
+    "firstName": "James",
+    "lastName": "Logan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "bob-mccormick-1864",
+    "firstName": "Bob",
+    "lastName": "McCormick",
+    "born": "1864-11-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/13251/1889/Stoke_Fc.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Right winger."
+  },
+  {
+    "id": "jack-eccles-1865",
+    "firstName": "Jack",
+    "lastName": "Eccles",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "billy-dunn-1865",
+    "firstName": "Billy",
+    "lastName": "Dunn",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "william-locker-1865",
+    "firstName": "William",
+    "lastName": "Locker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "len-mudie-1865",
+    "firstName": "Len",
+    "lastName": "Mudie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "jimmy-owen-1865",
+    "firstName": "Jimmy",
+    "lastName": "Owen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "frederick-heath-1865",
+    "firstName": "Frederick",
+    "lastName": "Heath",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frederick_Heath_(footballer)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Born Smethwick; debut 7 Sep 1889."
+  },
+  {
+    "id": "francis-banks-1865",
+    "firstName": "Francis",
+    "lastName": "Banks",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "archibald-barton-1865",
+    "firstName": "Archibald",
+    "lastName": "Barton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "edward-clarke-1865",
+    "firstName": "Edward",
+    "lastName": "Clarke",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "thomas-davenport-1865",
+    "firstName": "Thomas",
+    "lastName": "Davenport",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "jack-hallam-1865",
+    "firstName": "Jack",
+    "lastName": "Hallam",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "wilton-lines-1865",
+    "firstName": "Wilton",
+    "lastName": "Lines",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "billy-pratt-1865",
+    "firstName": "Billy",
+    "lastName": "Pratt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "billy-walton-1865",
+    "firstName": "Billy",
+    "lastName": "Walton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "ernie-watts-1865",
+    "firstName": "Ernie",
+    "lastName": "Watts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
+  },
+  {
+    "id": "dick-wilcock-1865",
+    "firstName": "Dick",
+    "lastName": "Wilcock",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Named on the season page; no birth year found, estimated."
   }
 ]

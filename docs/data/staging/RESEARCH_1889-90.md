@@ -8,9 +8,9 @@ beats a guessed one.
 |---|---|
 | clubs.json | 2 (Darwen, Newton Heath) |
 | grounds.json | 2 (Barley Bank, North Road) |
-| people.json | 13 new men (birth year sourced on the player's own page) |
+| people.json | 96 new men: 13 HIST-01, 83 HIST-01b (34 unverified with a sourced birth, 49 placeholder with an estimated 1865) |
 | places.json | 21 (4 with a census figure) |
-| seasons/1889-90/squads.json | 24 clubs: 8 with players (96 player entries), 16 ground only |
+| seasons/1889-90/squads.json | 24 clubs: 19 with players (232 player entries), 5 ground only (Bootle, Darwen, Sunderland Albion, Long Eaton Rangers, Birmingham St George's) |
 | era/events.json | 6 |
 | text/en/history.json | 2 clubs (the 1889-90 season text is the last `history` paragraph: core's validator knows no season 1889-90 yet) |
 
@@ -60,3 +60,31 @@ for birth data. Not reached: englandfootballonline, enfa, 11v11 (not fetched thi
    forms for the left-out clubs" (Alliance), "The League keeps Burnley and Notts County, drops Stoke", "Blackburn
    Rovers win the Cup at the Oval", "A League for Scotland", "A League for Ireland", "The League re-elects its bottom four".
 4. Sunderland A.F.C. (League club from 1890-91) is not staged; it belongs to the 1890-91 batch.
+
+## HIST-01b (second batch)
+New sources that worked: national-football-teams.com club-season pages (`/club/<id>/1889/<Name>.html`, birth dates,
+sparse squads: Blackburn 661, Bolton 662, Everton 665, Wolves 677, Crewe 681, Derby 683, Forest 694, Preston 695,
+West Brom 699, Notts 715, Grimsby 712, Stoke 13251, Villa 659, Accrington 18974); Wikipedia 1890 FA Cup final line-ups
+(Blackburn XI and The Wednesday XI); the 1889-90 Newton Heath LYR season page (18 rows, 3 skipped); player pages for birth
+years. Failed: englandfootballonline, 11v11 and wolvescompletehistory (blocked or refused), avfchistory/avdb (404), no season
+pages for the other clubs.
+
+Squad sizes now: Preston 12, Everton 20, West Brom 20, Burnley 21, Notts 17, Stoke 25, Villa 18, Small Heath 22, Wolves 8,
+Blackburn 14, Bolton 7, Accrington 3, Derby 3, Wednesday 11, Crewe 6, Grimsby 2, Newton Heath 16, Forest 3, Walsall 3.
+Clubs with fewer than 11 hold only the men a source names (NFT lists are partial), not a squad.
+
+Rules applied: a man the season page names with no findable birth year is staged `placeholder`, born "1865" (id year 1865),
+the naming page in `sources`. A man already in core keeps his core id (Blackburn, Wolves, Bolton, Wednesday, Crewe etc.
+were already in core from 1888-89). Short was left out: Wikipedia puts him at Birmingham Excelsior in 1889-90.
+
+Remaining gaps and flags:
+- No names at all: Bootle, Darwen, Sunderland Albion, Long Eaton Rangers, Birmingham St George's.
+- Initial-only names, not staged: G. Felton, T. Craig (Newton Heath), W. Flitcroft (Bolton), Sawers (Sunderland Albion).
+- Blackburn, Wolves, Bolton, Derby, Forest, Accrington, Crewe, Grimsby, Walsall rely on partial secondary lists; the full
+  1889-90 squads need Joyce's Football League Players' Records or the Football Alliance Match by Match book.
+- Possible identity or date conflicts (not changed): Everton `robert-jones-1864` vs NFT Bob Jones b. 1868 (Wales);
+  `james-weir-1865` placeholder vs NFT "John Weir" b. 1865-01-10; West Brom Woodhall 1864 vs NFT 5 Sep 1863; Seth Powell is
+  the core man (b. 1862 in core vs NFT 1861-11-30); Newton Heath Stewart 1870 vs 1872, Burke 1863 vs 1862 (Wikipedia
+  conflicts); Jim Smith (Wednesday goalkeeper) is `jim-smith-1863`, real surname Clarke; Woolhouse is in the Cup final XI
+  though his Wikipedia career table starts 1891.
+- Everton (20), West Brom (20), Burnley (21) and Small Heath (22) count the placeholders, so they overstate the real squad.
