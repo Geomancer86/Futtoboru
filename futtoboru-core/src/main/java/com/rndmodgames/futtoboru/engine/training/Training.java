@@ -57,6 +57,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 public final class Training {
 
     public static final String MSG_TRAINING_INJURY = "TRAINING_INJURY";
+    public static final String MSG_TRAINER_NOTE = "TRAINER_NOTE";
     public static final int SKILL_MIN = StaffJudgement.MIN;
     public static final int SKILL_SPAN = StaffJudgement.MAX - StaffJudgement.MIN;
 
@@ -329,7 +330,7 @@ public final class Training {
                 continue;
             }
             ClubTraining t = of(club);
-            rollWeek(club, t, today, rules);
+            rollWeek(game, club, t, today, rules, messages);
             if (club != game.getCurrentClub()) {
                 aiWeekAway(game, club, today, root, rules);
             }
@@ -341,7 +342,8 @@ public final class Training {
         return day.toLocalDate().with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY)).atStartOfDay();
     }
 
-    private static void rollWeek(Club club, ClubTraining t, LocalDateTime today, TrainingRules rules) {
+    private static void rollWeek(SaveGame game, Club club, ClubTraining t, LocalDateTime today, TrainingRules rules,
+            MessageManager messages) {
         LocalDateTime start = weekStartOf(today);
         TrainingWeekReport cur = t.getCurrent();
         if (cur != null && cur.getWeekStart() != null && cur.getWeekStart().equals(start)) {
@@ -349,7 +351,12 @@ public final class Training {
         }
         if (cur != null) {
             cur.setCondition((float) meanCondition(club));
+            TrainingWeekReport before = t.getReports().isEmpty() ? null
+                    : t.getReports().get(t.getReports().size() - 1);
             t.getReports().add(cur);
+            if (messages != null && club == game.getCurrentClub()) {
+                deliverNote(game, club, cur, before, messages);
+            }
             int keep = (int) rules.value("history-weeks");
             while (t.getReports().size() > Math.max(1, keep)) {
                 t.getReports().remove(0);
@@ -577,6 +584,84 @@ public final class Training {
         club.setClubBalance(balance.subtract(cost));
         club.setSeasonExpenditure(club.getSeasonExpenditure().add(cost));
         club.setMonthExpenditure(club.getMonthExpenditure().add(cost));
+    }
+
+    // ---------------------------------------------------------------------------------------- trainer's note
+
+    /** PT-C02a: the Monday letter (the report exists for every club; only the player's club gets the letter). */
+    private static void deliverNote(SaveGame game, Club club, TrainingWeekReport report, TrainingWeekReport before,
+            MessageManager messages) {
+        Message m = new Message();
+        m.setCategory(MessageCategory.MATCH);
+        m.setMessageType(MSG_TRAINER_NOTE);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setTitle(LanguageModLoader.format("trainer_note_title",
+                GameFormat.mediumDate(report.getWeekStart().toLocalDate())));
+        m.setPlainTextMessage(trainerNote(game, club, report, before));
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        messages.deliverMessage(m);
+    }
+
+    /**
+     * PT-C02a: the trainer's Monday note in period words: what the week's work did, whether the men's condition
+     * fell or rose against the week before, the two most jaded men and who is sharp (D30 placeholder bands).
+     *
+     * @param before the week before this report, or null
+     */
+    public static String trainerNote(SaveGame game, Club club, TrainingWeekReport report, TrainingWeekReport before) {
+        TrainingRules rules = TrainingRules.current();
+        Person trainer = game != null ? StaffRoles.trainerOf(game, club) : null;
+        String who = trainer != null && trainer.getLastname() != null ? trainer.getLastname()
+                : LanguageModLoader.getValue("trainer_note_the_trainer");
+        StringBuilder out = new StringBuilder(LanguageModLoader.format("trainer_note_open", who,
+                LanguageModLoader.getValue(effectKey(report))));
+        if (report.getSpecial() != null) {
+            out.append(' ').append(LanguageModLoader.getValue("trainer_note_away"));
+        }
+        if (before != null && before.getCondition() != null && report.getCondition() != null) {
+            float d = report.getCondition() - before.getCondition();
+            out.append(' ').append(LanguageModLoader.getValue(d <= -2 ? "trainer_note_fell"
+                    : d >= 2 ? "trainer_note_rose" : "trainer_note_held"));
+        }
+        List<Player> men = new ArrayList<>();
+        for (Player p : club.getPlayers()) {
+            if (p != null) {
+                men.add(p);
+            }
+        }
+        men.sort((a, b) -> {
+            int c = Double.compare(conditionOf(a, rules), conditionOf(b, rules));
+            return c != 0 ? c : nameOf(a).compareTo(nameOf(b));
+        });
+        double pivot = rules.value("condition-pivot");
+        List<String> jaded = new ArrayList<>();
+        for (int i = 0; i < men.size() && jaded.size() < 2; i++) {
+            if (conditionOf(men.get(i), rules) < pivot) {
+                jaded.add(nameOf(men.get(i)));
+            }
+        }
+        if (jaded.size() == 2) {
+            out.append(' ').append(LanguageModLoader.format("trainer_note_jaded_two", jaded.get(0), jaded.get(1)));
+        } else if (jaded.size() == 1) {
+            out.append(' ').append(LanguageModLoader.format("trainer_note_jaded_one", jaded.get(0)));
+        }
+        if (!men.isEmpty() && conditionOf(men.get(men.size() - 1), rules) >= 85) {
+            out.append(' ').append(LanguageModLoader.format("trainer_note_sharp", nameOf(men.get(men.size() - 1))));
+        }
+        if (report.getInjuries() > 0) {
+            out.append(' ').append(LanguageModLoader.format("trainer_note_hurt", report.getInjuries()));
+        }
+        return out.toString();
+    }
+
+    /** @return the note for the latest closed week of this club, or null before a week has closed */
+    public static String latestNote(SaveGame game, Club club) {
+        List<TrainingWeekReport> r = of(club).getReports();
+        if (r.isEmpty()) {
+            return null;
+        }
+        return trainerNote(game, club, r.get(r.size() - 1), r.size() > 1 ? r.get(r.size() - 2) : null);
     }
 
     // -------------------------------------------------------------------------------------------------- words
