@@ -11,7 +11,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
 | WS lane E: PT-C02d player page last five marks in words (chunk 4 end) | WORKSTATION | `ws/LANE-E2` | 2026-12-02 |
 | WS lane C (D42, data): HIST-04 Scottish League + Irish League 1890-92 (clubs, grounds, places, squads, events) into `docs/data/staging/incoming/scotland-ireland/` | WORKSTATION | `ws/HIST-04` | 2026-12-01 |
-| WS lane D (D42, data): FOLD-01 fold incoming/1890-91 into staging → PLACES-01 towns/cities for every 1888-89 club, ground and birthplace; Scotland/Wales/Ireland areas draft | WORKSTATION | `ws/FOLD-01` | 2026-12-01 |
+| WS lane D (D42, data): FOLD-02 fold incoming/1891-92 into staging → SQUADS-02 fill 1890-91 / 1891-92 squads, upgrade 1865 placeholders | WORKSTATION | `ws/FOLD-02` | 2026-12-01 |
 | FIX-STOKE Stoke falls to about -£1,500 by May 1889 in-season (5,000 ground, £200 rent, 32 contracts), AI and bot alike | BOOK3PRO | `b3/FIX-STOKE` | 2026-12-01 |
 | D36-9b job board secretary-only (SEASON-DEC card; D36-9a + SAVE-01 on develop) | BOOK3PRO | `b3/D36-9b` | 2026-12-01 |
 

@@ -218,3 +218,5 @@
 - 2026-12-01 · CLAIM · WS lane C `ws/HIST-04`: Scottish + Irish leagues 1890-92 into staging/incoming/scotland-ireland.
 - 2026-12-02 · MERGE · LANE-E1 @ 6caaee7f → 56a4c862 · QOL-12 pencil note (`SaveGame.playerNotes` optional), QOL-11 Find box (/, Enter, Esc). Guards + SaveFixtureTests green. Spanish accents restored as escapes on two keys. Sonnet ~9 min.
 - 2026-12-02 · CLAIM · WS lane E `ws/LANE-E2`: PT-C02d.
+- 2026-12-01 · MERGE · FOLD-01 @ c1519591 · incoming/1890-91 folded into staging (seasons/1890-91/squads.json, RESEARCH_1890-91.md); 3 staged men merged to core ids (townley, ingram, cawley); PLACES-01: 69 places (populations still thin), RESEARCH_PLACES.md. Sonnet, ~40 min.
+- 2026-12-01 · CLAIM · WS lane D `ws/FOLD-02`: fold 1891-92 + SQUADS-02.
