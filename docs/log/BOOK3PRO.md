@@ -122,3 +122,4 @@
 - 2026-12-01 · CLAIM · FS-01c practice matches (Sonnet).
 - 2026-12-01 · MERGE · PT-C04b @ 4a5b6320 · Compare button on Candidates/Shortlist: candidate beside the first-eleven man of his place (else same line), trainer's words, read-only; `CompareData` + tests. Bundle append conflict resolved; guards green. Chunk 7 done except R-07w (needs WS BUG-06).
 - 2026-12-01 · CLAIM · D36-9a secretary-only New Game (Sonnet), then BUG-10/BUG-11.
+- 2026-12-01 · MERGE · FS-01c @ 11ccd231 · every club (AI too) gets 2-4 dated practice matches (Saturdays, Wednesdays if needed) before its first League match; welcome letter lists date/opponent/ground. PreseasonTests re-pinned (friendlies pre-season item no longer sent: met on day one). Not yet verified: Continue to next event stops on the first practice match → follow-up FS-01c-2 (same lane). Slow/soak may need a re-pin on the next daily verdict.
