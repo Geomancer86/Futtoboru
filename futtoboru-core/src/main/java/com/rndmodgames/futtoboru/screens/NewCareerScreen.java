@@ -127,7 +127,7 @@ public class NewCareerScreen implements Screen {
         creatingManager = managers.isEmpty();
         List<Profession> professions = builder.professions();
         for (Profession p : professions) {
-            if (p.is(Profession.MANAGER)) {
+            if (p.is(Profession.SECRETARY)) {
                 choices.profession(p);
             }
         }
@@ -486,6 +486,15 @@ public class NewCareerScreen implements Screen {
         VisTable line = null;
         float used = 0f;
         List<Profession> professions = builder.professions();
+        if (professions.size() == 1) {
+            // D36-9a: one role, no choice to make: the player is the club secretary
+            Label role = new Label(backgroundName(professions.get(0)), skin.smallDimStyle);
+            content.add(role).left().padBottom(UiTheme.space("xs")).row();
+            Label only = new Label(LanguageModLoader.getValue("new_game_role_secretary_only"), skin.smallDimStyle);
+            only.setWrap(true);
+            content.add(only).width(UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
+            professions = java.util.Collections.emptyList();
+        }
         for (int i = 0; i < professions.size(); i++) {
             final Profession profession = professions.get(i);
             TextButton chip = skin.chip(new VisTextButton(backgroundName(profession)));
