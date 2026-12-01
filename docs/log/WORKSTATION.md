@@ -236,3 +236,4 @@
 - 2026-12-01 · NOTE · log dates fixed (entries were written as 12-02 by mistake). Sitting-1 build: jar from develop 4fdd58f6 kept in the private playable folder (not committed here).
 - 2026-12-01 · MERGE · R T-01 @ da3cd9db · fold_incoming.py + validate_staging --incoming (102 data tests). Sonnet ~15 min. CLAIM R-02 `ws/R-R-02` FA Cup line-ups.
 - 2026-12-01 · MERGE · R-02 @ 46a5d93c, folded · FA Cup finals 1889-92: 11 men, +15 squad entries, 6 events; validate_staging 0 errors. Sonnet ~25 min. CLAIM R-03 `ws/R-R-03` Alliance squads.
+- 2026-12-01 · NOTE · D43 (producer): 1.1 = Argentina 1893 pack (Uruguay 1900, Brazil 1902 later 1.x); third research lane for South America. CLAIM R-16 `ws/R-R-16` Argentina 1891/1893.

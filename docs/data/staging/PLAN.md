@@ -6,7 +6,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 
 ## The loop (PM)
 1. Pick the first `todo` batch; set it `running` with branch `ws/R-<id>` and today's date; push.
-2. Launch a Sonnet lane in a worktree with the **lane brief** below (prompt = brief + the batch row). Two at a time,
+2. Launch a Sonnet lane in a worktree with the **lane brief** below (prompt = brief + the batch row). Three at a time,
    never two batches that write the same `incoming/` folder.
 3. On hand-back: `git merge --no-ff origin/ws/R-<id>` on develop → `python tools/data/fold_incoming.py <id>` →
    `python tools/data/validate_staging.py --quiet` (0 errors) → `python tools/data/staging_status.py` →
@@ -55,6 +55,6 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-13 | Football beyond Britain 1888-92: Argentina 1891 league, USA AFA, Netherlands, Denmark, Switzerland, Belgium early clubs (countries/places/clubs) | todo | |
 | R-14 | Spanish history texts (`text/es/history.json` shape) for every staged club with English history | todo | |
 | R-15 | Season 1892-93 (First + Second Division): clubs, grounds, squads, events — first post-1.0 pack research | todo | |
-| R-16 | Argentina 1891 + 1893-95: the 1891 Argentine Association Football League and Watson Hutton's 1893 league — clubs, grounds, Buenos Aires/Rosario/Lomas places, squads, officials, league rules (calendar-year season, Apr-Sep), events; Spanish club histories too | todo | |
+| R-16 | Argentina 1891 + 1893-95: the 1891 Argentine Association Football League and Watson Hutton's 1893 league — clubs, grounds, Buenos Aires/Rosario/Lomas places, squads, officials, league rules (calendar-year season, Apr-Sep), events; Spanish club histories too | running | `ws/R-R-16` 2026-12-01 (lane 3) |
 | R-17 | Uruguay 1891-1900: Albion, CURCC, Nacional and others, the 1900 Uruguay Association Football League (first season) — clubs, grounds, Montevideo places, squads, events | todo | |
 | R-18 | Brazil 1894-1906: Charles Miller, the 1902 São Paulo league, the 1906 Rio league — clubs, grounds, places, squads, events (Portuguese names kept as sourced) | todo | |

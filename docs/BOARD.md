@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
-| WS research track (D42): two Sonnet lanes run continuously from the queue in `docs/data/staging/PLAN.md` (now T-01 fold tool, R-01 placeholder sweep) | WORKSTATION | `ws/R-*` | 2026-12-01 |
+| WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | SCT-01 send a man to watch him (SEASON-DEC card; R-FUT-D25 = A) | BOOK3PRO | `b3/SCT-01` | 2026-12-01 |
 | SQD-01 release a man in mid-season (SEASON-DEC card; R-FUT-D26 = A) | BOOK3PRO | `b3/SQD-01` | 2026-12-01 |
 
