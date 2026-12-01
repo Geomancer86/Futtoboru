@@ -1,0 +1,37 @@
+[
+  {
+    "club": "lomas-academy",
+    "ground": "lomas-athletic-field",
+    "players": [
+      "juan-mckechnie-1865",
+      "joseph-edgar-wright-1865",
+      "walter-buchanan-1865",
+      "lawrence-jacobs-1865",
+      "rn-clark-1865",
+      "italo-nobili-1865",
+      "john-j-bridge-1865",
+      "nobili-lomas-1865",
+      "william-leslie-1865",
+      "william-newton-stirling-1865",
+      "leslie-lomas-1865"
+    ],
+    "notes": "Announced line-up of the 11 Jul 1896 title-clinching match v Retiro (4-0), RSSSF https://www.rsssf.org/tablesa/arg1896.html. Luis Nobili (or Walter Stirling) shown as one place."
+  },
+  {
+    "club": "retiro-athletic-club",
+    "players": [
+      "w-brown-retiro-1865",
+      "j-murphy-retiro-1865",
+      "j-pendergast-1865",
+      "j-dunn-retiro-1865",
+      "j-holmes-1865",
+      "jh-talbot-1865",
+      "f-clark-retiro-1865",
+      "w-tracey-1865",
+      "h-monroe-1865",
+      "w-brunt-1865",
+      "j-grindrod-1865"
+    ],
+    "notes": "Announced line-up of 11 Jul 1896 (lost 0-4 to Lomas Academy), RSSSF https://www.rsssf.org/tablesa/arg1896.html"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "club": {
+    "lanus-athletic-club": {
+      "hook": "Un club de los talleres ferroviarios del sur que igualó a Lomas en el campeonato de 1897.",
+      "history": [
+        "El Lanús Athletic Club nació a fines de 1887 como Barracas Instituto Cricket Club, fundado por empleados del Buenos Aires Great Southern Railway. En 1888 pasó a llamarse Lanús Cricket Club y en junio de 1895 Lanús Athletic Club, y ese año se afilió a la asociación de fútbol. Jugaba en los talleres del ferrocarril.",
+        "En 1897 terminó con 20 puntos, igual que Lomas Athletic, y disputó tres desempates; Lomas ganó el tercero por 1 a 0 con un gol de William Stirling. Tras una mala campaña en 1899 jugó solo dos partidos y se desafilió. No tiene relación con el actual Club Atlético Lanús."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lan%C3%BAs_Athletic_Club",
+        "https://www.rsssf.org/tablesa/arg1897.html"
+      ]
+    },
+    "banfield-athletic-club": {
+      "hook": "Un club de pueblo ferroviario nacido para el cricket que llegó al fútbol por la Segunda División.",
+      "history": [
+        "El Banfield Athletic Club se fundó el 21 de enero de 1896 por residentes británicos de Banfield; Daniel Kingsland fue el primer presidente y George Burton el vicepresidente. Jugaba en un potrero junto a la estación y el cricket era el deporte principal.",
+        "En la Primera División de 1897 y 1898 terminó último, con goleadas como el 0-10 ante Flores. En 1899, con Alfredo Goode como presidente, ganó la nueva Segunda División y la repitió en 1900 sin perder ningún partido."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield",
+        "https://www.rsssf.org/tablesa/arg1897.html",
+        "https://www.rsssf.org/tablesa/arg1898.html"
+      ]
+    },
+    "palermo-athletic-club": {
+      "hook": "Un club porteño de vida breve en la Primera de 1897-98.",
+      "history": [
+        "El Palermo Athletic Club ingresó a la Primera División en 1897 y fue quinto de siete con 8 puntos; en 1898 fue sexto con 4 y perdió 0-8 ante Lanús. Dejó la asociación antes del campeonato de cuatro clubes de 1899. Se sabe poco más de él."
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1897.html",
+        "https://www.rsssf.org/tablesa/arg1898.html",
+        "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "united-banks": {
+      "hook": "Un club de una sola temporada, la de 1898.",
+      "history": [
+        "United Banks entró a la Primera División en 1898 y fue quinto de siete con 10 puntos en 12 partidos. Dejó la asociación antes de 1899; no se conocen sus socios ni su cancha."
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1898.html",
+        "https://en.wikipedia.org/wiki/1898_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "belgrano-athletic-club": {
+      "hook": "El club nacido de una fusión ferroviaria que ganó el título de 1899 y tuvo una larga carrera en Primera.",
+      "history": [
+        "El Belgrano Athletic Club se fundó el 17 de agosto de 1896 con la fusión del Buenos Aires and Rosario Railway Athletic Club y el St. Lawrence Club, en terrenos alquilados al ferrocarril en las calles Virrey del Pino y Superí. Jugó en Primera desde su primera temporada.",
+        "Tras dos terceros puestos en 1897 y 1898, Belgrano ganó su primer campeonato en 1899 con un 0-0 en Lobos el 9 de septiembre; su capitán Charles Dickinson convertiría después el primer gol oficial de la Selección. El club fue además fundador del campeonato rioplatense de rugby en 1899."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club",
+        "https://www.rsssf.org/tablesa/arg1899.html"
+      ]
+    }
+  }
+}
