@@ -24,8 +24,10 @@ import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.ui.ShowFigures;
+import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -131,7 +133,28 @@ public class TeamSheetEditor extends VisTable {
                     TeamSheetEditor.this.changed();
                 }
             });
-            tactics.add(auto).left().padTop(UiTheme.space("xs"));
+            // SHEET-01: the committee's search and a one-press repeat, each shown before it is accepted
+            VisTextButton best = new VisTextButton(LanguageModLoader.getValue("team_sheet_best"));
+            UiTooltips.tip(best, "tip_team_sheet_best");
+            best.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    askBest();
+                }
+            });
+            VisTextButton same = new VisTextButton(LanguageModLoader.getValue("team_sheet_same_eleven"));
+            UiTooltips.tip(same, "tip_team_sheet_same_eleven");
+            same.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    askSameEleven();
+                }
+            });
+            VisTable helpers = new VisTable(true);
+            helpers.add(auto).left();
+            helpers.add(best).left();
+            helpers.add(same).left();
+            tactics.add(helpers).left().padTop(UiTheme.space("xs"));
             tactics.row();
         }
 
@@ -230,6 +253,99 @@ public class TeamSheetEditor extends VisTable {
 
         add(eleven).top().left();
         add(side).top().left().padLeft(UiTheme.space("sm"));
+    }
+
+    /** SHEET-01: "Best shape and style": what it would change, then Accept / Cancel. */
+    private void askBest() {
+        TeamSheet suggestion = TeamSheets.bestSuggestion(club);
+        TeamSheets.Change change = TeamSheets.change(sheet, suggestion, club);
+        if (change.none()) {
+            info(LanguageModLoader.getValue("team_sheet_best_title"), LanguageModLoader.getValue("team_sheet_best_none"));
+            return;
+        }
+        ask(LanguageModLoader.getValue("team_sheet_best_title"), describe(change), suggestion);
+    }
+
+    /** SHEET-01: "Same eleven as last match": the men it skips and why, then Accept / Cancel. */
+    private void askSameEleven() {
+        TeamSheets.SameEleven same = TeamSheets.sameEleven(club);
+        if (same.sheet() == null) {
+            info(LanguageModLoader.getValue("team_sheet_same_eleven"),
+                    LanguageModLoader.getValue("team_sheet_same_eleven_none"));
+            return;
+        }
+        ask(LanguageModLoader.getValue("team_sheet_same_eleven"), describe(same), same.sheet());
+    }
+
+    private void ask(String title, String text, TeamSheet proposal) {
+        if (getStage() == null) {
+            return;
+        }
+        UiDialogs.confirm(getStage(), title, text,
+                new String[] { LanguageModLoader.getValue("team_sheet_accept"), LanguageModLoader.getValue("cancel") },
+                new Boolean[] { Boolean.TRUE, Boolean.FALSE }, Boolean.FALSE, yes -> {
+                    if (Boolean.TRUE.equals(yes)) {
+                        sheet = TeamSheets.accept(club, proposal);
+                        changed();
+                    }
+                });
+    }
+
+    private void info(String title, String text) {
+        if (getStage() != null) {
+            UiDialogs.info(getStage(), title, text);
+        }
+    }
+
+    /** SHEET-01: "Shape: 2-3-5 to 2-2-6", style, "In: A, B", "Out: C, D", "2 men change places", one per line. */
+    static String describe(TeamSheets.Change c) {
+        List<String> lines = new ArrayList<>();
+        if (c.shapeChanges()) {
+            lines.add(LanguageModLoader.format("team_sheet_best_shape", c.shapeFrom().label(), c.shapeTo().label()));
+        }
+        if (c.styleChanges()) {
+            lines.add(LanguageModLoader.format("team_sheet_best_style",
+                    LanguageModLoader.getValue(c.styleFrom().labelKey()),
+                    LanguageModLoader.getValue(c.styleTo().labelKey())));
+        }
+        if (!c.in().isEmpty()) {
+            lines.add(LanguageModLoader.format("team_sheet_best_in", names(c.in())));
+        }
+        if (!c.out().isEmpty()) {
+            lines.add(LanguageModLoader.format("team_sheet_best_out", names(c.out())));
+        }
+        if (c.moved() > 0) {
+            lines.add(LanguageModLoader.format("team_sheet_best_moved", c.moved()));
+        }
+        return String.join("\n", lines);
+    }
+
+    /** SHEET-01: "The eleven of 12 Jan 1889." then one line per man left out, with why. */
+    static String describe(TeamSheets.SameEleven same) {
+        List<String> lines = new ArrayList<>();
+        lines.add(LanguageModLoader.format("team_sheet_same_eleven_text",
+                GameFormat.mediumDate(same.matchDay().toLocalDate())));
+        int gone = 0;
+        for (TeamSheets.Unavailable u : same.skipped()) {
+            if (u.player() == null) {
+                gone++;
+            } else {
+                lines.add(LanguageModLoader.format("team_sheet_same_eleven_skipped", name(u.player()),
+                        LanguageModLoader.getValue(u.reason().labelKey())));
+            }
+        }
+        if (gone > 0) {
+            lines.add(LanguageModLoader.format("team_sheet_same_eleven_left", gone));
+        }
+        return String.join("\n", lines);
+    }
+
+    private static String names(List<Player> men) {
+        List<String> out = new ArrayList<>();
+        for (Player p : men) {
+            out.add(name(p));
+        }
+        return String.join(", ", out);
     }
 
     /** a card: the old dark box (the in-game dress rims it), a heading and a hairline */

@@ -352,4 +352,123 @@ public final class TeamSheets {
         return new Check(filled, available(club).size(), Collections.unmodifiableList(out), noCaptain,
                 Collections.unmodifiableList(unavailable));
     }
+
+    // ------------------------------------------------------------------------------------------ SHEET-01 helpers
+
+    /**
+     * SHEET-01: what changing to {@code suggestion} would do to {@code current}: the shape and style if they differ,
+     * the men who would come in and go out of the eleven, and the men kept who would change place.
+     */
+    public record Change(TeamShape shapeFrom, TeamShape shapeTo, com.rndmodgames.futtoboru.data.ClubStyle styleFrom,
+            com.rndmodgames.futtoboru.data.ClubStyle styleTo, List<Player> in, List<Player> out, int moved) {
+
+        public boolean shapeChanges() {
+            return shapeFrom != shapeTo;
+        }
+
+        public boolean styleChanges() {
+            return styleFrom != styleTo;
+        }
+
+        /** @return true when accepting would change nothing */
+        public boolean none() {
+            return !shapeChanges() && !styleChanges() && in.isEmpty() && out.isEmpty() && moved == 0;
+        }
+    }
+
+    /**
+     * SHEET-01: the committee's best shape, style and eleven for the club's fit men: the very pick an AI club makes
+     * ({@link TeamSelector#bestSheet}, without the day's form). Nothing is changed until {@link #accept}.
+     */
+    public static TeamSheet bestSuggestion(Club club) {
+        return TeamSelector.bestSheet(club.getId(), available(club), null);
+    }
+
+    /** SHEET-01: what {@code suggestion} would change in {@code current} (men of {@code club}'s squad). */
+    public static Change change(TeamSheet current, TeamSheet suggestion, Club club) {
+        Map<Long, Player> squad = squadById(club);
+        List<Player> in = new ArrayList<>();
+        List<Player> out = new ArrayList<>();
+        int moved = 0;
+        for (Long id : suggestion.selectedIds()) {
+            if (!current.isSelected(id)) {
+                if (squad.get(id) != null) {
+                    in.add(squad.get(id));
+                }
+            } else if (current.position(current.slotOf(id)) != suggestion.position(suggestion.slotOf(id))) {
+                moved++;
+            }
+        }
+        for (Long id : current.selectedIds()) {
+            if (!suggestion.isSelected(id) && squad.get(id) != null) {
+                out.add(squad.get(id));
+            }
+        }
+        return new Change(current.getShape(), suggestion.getShape(), current.getStyle(), suggestion.getStyle(),
+                Collections.unmodifiableList(in), Collections.unmodifiableList(out), moved);
+    }
+
+    /** SHEET-01: makes {@code sheet} (a suggestion) the club's standing sheet. */
+    public static TeamSheet accept(Club club, TeamSheet sheet) {
+        TeamSheet standing = sheet.copy();
+        standing.setClubId(club.getId());
+        club.setTeamSheet(standing);
+        return standing;
+    }
+
+    /**
+     * SHEET-01: the eleven of the club's last played match, ready to accept, and the men of it who cannot play now
+     * (left the club, hurt, unregistered): their places are left empty and the screen names them.
+     *
+     * @param sheet   the last match's sheet (shape, style, places, captain) without the men who cannot play; null
+     *                when the club has played no match with a sheet yet
+     * @param matchDay the day of that match
+     * @param skipped the men left out, with why ({@link Availability.Reason#AVAILABLE} for a man who left the club)
+     */
+    public record SameEleven(TeamSheet sheet, LocalDateTime matchDay, List<Unavailable> skipped) {
+    }
+
+    /** SHEET-01: "Same eleven as last match" for {@code club}; nothing is changed until {@link #accept}. */
+    public static SameEleven sameEleven(Club club) {
+        Match last = null;
+        TeamSheet played = null;
+        if (club != null && club.getPlayedMatches() != null) {
+            for (Match m : club.getPlayedMatches()) {
+                TeamSheet side = club.getId().equals(m.getHomeClubId()) ? m.getHomeSheet()
+                        : club.getId().equals(m.getAwayClubId()) ? m.getAwaySheet() : null;
+                if (side == null || m.getMatchDateTime() == null) {
+                    continue;
+                }
+                if (last == null || m.getMatchDateTime().isAfter(last.getMatchDateTime())) {
+                    last = m;
+                    played = side;
+                }
+            }
+        }
+        if (played == null) {
+            return new SameEleven(null, null, List.of());
+        }
+        TeamSheet sheet = played.copy();
+        sheet.setClubId(club.getId());
+        Map<Long, Player> squad = squadById(club);
+        List<Unavailable> skipped = new ArrayList<>();
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            if (id == null) {
+                continue;
+            }
+            Player p = squad.get(id);
+            if (p == null) {
+                sheet.setPlayerId(s, null);
+                skipped.add(new Unavailable(s, null, Availability.Reason.AVAILABLE));
+            } else if (!isAvailable(p)) {
+                sheet.setPlayerId(s, null);
+                skipped.add(new Unavailable(s, p, reasonOut(p)));
+            }
+        }
+        if (sheet.getCaptainId() != null && !sheet.isSelected(sheet.getCaptainId())) {
+            sheet.setCaptainId(null);
+        }
+        return new SameEleven(sheet, last.getMatchDateTime(), Collections.unmodifiableList(skipped));
+    }
 }
