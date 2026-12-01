@@ -394,6 +394,108 @@ public class FriendlyArranger {
         return fixed;
     }
 
+    /** FS-01c: practice matches a club gets before its first League match, at least and at most (placeholder, D30). */
+    public static final int PRACTICE_MIN = 2;
+    public static final int PRACTICE_MAX = 4;
+
+    /**
+     * FS-01c (D31): the dated practice matches before the first League match, for every club through this one
+     * function (the player's too). Candidate days are the Saturdays strictly between {@code today + 1} and the first
+     * match (Wednesdays are added when there are fewer than three), thinned evenly to {@link #PRACTICE_MAX}. Each
+     * club wants {@link #PRACTICE_MIN} to {@link #PRACTICE_MAX} matches; each day the clubs short of matches pair
+     * off in a seeded order, a pair not meeting twice when it can be helped, a coin deciding the ground. A club
+     * never gets two matches on a day nor a day it already has a match.
+     *
+     * @return the matches fixed (in both clubs' scheduled lists, accepted)
+     */
+    public static List<Match> arrangePractice(SaveGame g, RandomSource random, LocalDate today,
+            LocalDateTime firstMatch) {
+        List<Match> fixed = new ArrayList<>();
+        if (g == null || random == null || today == null || firstMatch == null) {
+            return fixed;
+        }
+        List<LocalDate> days = new ArrayList<>();
+        for (java.time.DayOfWeek dow : new java.time.DayOfWeek[] { java.time.DayOfWeek.SATURDAY,
+                java.time.DayOfWeek.WEDNESDAY }) {
+            for (LocalDate d = today.plusDays(2); d.isBefore(firstMatch.toLocalDate()); d = d.plusDays(1)) {
+                if (d.getDayOfWeek() == dow) {
+                    days.add(d);
+                }
+            }
+            if (days.size() >= 3) {
+                break;
+            }
+        }
+        java.util.Collections.sort(days);
+        List<LocalDate> chosen = new ArrayList<>();
+        if (days.size() <= PRACTICE_MAX) {
+            chosen.addAll(days);
+        } else {
+            for (int i = 0; i < PRACTICE_MAX; i++) {
+                chosen.add(days.get(i * (days.size() - 1) / (PRACTICE_MAX - 1)));
+            }
+        }
+        List<Club> clubs = new ArrayList<>();
+        Map<Club, Integer> target = new java.util.IdentityHashMap<>();
+        Map<Club, Integer> count = new java.util.IdentityHashMap<>();
+        for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(g)) {
+            if (club.getId() != null && club.getStadium() != null && club.getStadium().getCapacity() != null
+                    && club.getPlayers() != null && club.getPlayers().size() >= 11) {
+                clubs.add(club);
+                target.put(club, random.nextInt(PRACTICE_MIN, PRACTICE_MAX + 1));
+                count.put(club, 0);
+            }
+        }
+        java.util.Set<String> met = new java.util.HashSet<>();
+        for (LocalDate day : chosen) {
+            RandomSource dayRandom = random.fork("day:" + day);
+            List<Club> free = new ArrayList<>();
+            for (Club club : clubs) {
+                if (count.get(club) < target.get(club) && !hasMatchOn(club, day, null)) {
+                    free.add(club);
+                }
+            }
+            java.util.Collections.shuffle(free, dayRandom.asRandom());
+            free.sort(Comparator.comparingInt(count::get)); // stable: the clubs with fewest matches pair first
+            if (free.size() % 2 == 1) {
+                free.remove(free.size() - 1); // the club with most matches sits out
+            }
+            while (free.size() >= 2) {
+                Club own = free.remove(0);
+                int pick = 0;
+                for (int i = 0; i < free.size(); i++) {
+                    if (!met.contains(own.getId() + "|" + free.get(i).getId())) {
+                        pick = i;
+                        break;
+                    }
+                }
+                Club opponent = free.remove(pick);
+                met.add(own.getId() + "|" + opponent.getId());
+                met.add(opponent.getId() + "|" + own.getId());
+                boolean atHome = dayRandom.nextBoolean();
+                Match match = new Match();
+                match.setId(g.getIdAllocator().nextId());
+                match.setMatchType(Match.FRIENDLY_MATCH);
+                match.setHomeClubId(atHome ? own.getId() : opponent.getId());
+                match.setAwayClubId(atHome ? opponent.getId() : own.getId());
+                match.setProposeDateTime(g.getGameDate());
+                match.setMatchDateTime(day.atTime(KICK_OFF_HOUR, 0));
+                match.setIsProposed(false);
+                match.setIsAccepted(true);
+                own.getScheduledMatches().add(match);
+                opponent.getScheduledMatches().add(match);
+                count.merge(own, 1, Integer::sum);
+                count.merge(opponent, 1, Integer::sum);
+                fixed.add(match);
+            }
+        }
+        if (!fixed.isEmpty()) {
+            Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", fixed.size() + " practice matches fixed before "
+                    + firstMatch.toLocalDate());
+        }
+        return fixed;
+    }
+
     /**
      * G-13: the first seeker in the shuffled order writes to the manager's club instead of pairing with an AI club,
      * when the manager has nothing fixed or invited for {@code day} and the manager's standing's
