@@ -1,0 +1,24 @@
+[
+  {
+    "id": "burton-upon-trent",
+    "name": "Burton upon Trent",
+    "kind": "town",
+    "area": "england-other",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_upon_Trent"
+    ],
+    "notes": "Home of Burton Swifts. No population given (1891 census not reached); catch-all area england-other, no lat/lon."
+  },
+  {
+    "id": "lincoln",
+    "name": "Lincoln",
+    "kind": "city",
+    "area": "england-other",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln,_England"
+    ],
+    "notes": "Home of Lincoln City. No population given (1891 census not reached); catch-all area england-other, no lat/lon."
+  }
+]

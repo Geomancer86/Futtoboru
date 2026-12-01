@@ -1,0 +1,218 @@
+[
+  {
+    "id": "press-1891-first-penalty-airdrie-charity-cup",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-06-06",
+    "effective": "1891-06-06",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-first-penalty-airdrie-charity-cup",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "The first penalty kick ever awarded, five days after the IFAB approved the law (2 June 1891): the Airdrie Charity Cup final, Airdrieonians v Royal Albert at Mavisbank Park, 15 minutes in, scored. Not yet in force in England (effective 1891-92, core ifab-1891-penalty-kick)."
+  },
+  {
+    "id": "league-1891-stoke-darwen-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1891-06-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1891-stoke-darwen-elected",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://en.wikipedia.org/wiki/Football_Alliance"
+    ],
+    "notes": "Stoke (Alliance champions) and Darwen were elected to the League, which grew to 14 clubs (core league-1891-fourteen-clubs has the rule effect; this is the news of who). Annual-meeting day not given by the pages (month only)."
+  },
+  {
+    "id": "press-1891-first-league-penalty-molineux",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-09-14",
+    "effective": "1891-09-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-first-league-penalty-molineux",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "The first penalty awarded in the Football League: Wolverhampton Wanderers v Accrington at Molineux, scored by Billy Heath; Wolves won 5-0."
+  },
+  {
+    "id": "press-1892-everton-anfield-dispute",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-25",
+    "effective": "1892-01-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-everton-anfield-dispute",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "notes": "Everton members at a special general meeting on 25 January 1892 defeated John Houlding's proposal (a limited company to buy his and Orrell's land); George Mahon revealed a lease on Mere Green Field, Walton. The rent dispute (about 100 pounds in 1889 up to a demand of 370 pounds) ended with Everton leaving Anfield; Goodison Park opened 24 August 1892, after the 1891-92 season."
+  },
+  {
+    "id": "press-1892-liverpool-fc-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-03-01",
+    "effective": "1892-03-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-liverpool-fc-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_F.C."
+    ],
+    "notes": "Houlding kept Anfield and formed a new club, first named Everton F.C. and Athletic Grounds Ltd, which became Liverpool F.C. in March 1892; the page gives 3 June 1892 as the founding date (after the window). The March day is not stated."
+  },
+  {
+    "id": "press-1892-villa-12-2-accrington",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-03-12",
+    "effective": "1892-03-12",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-villa-12-2-accrington",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "Aston Villa 12-2 Accrington on 12 March 1892, the highest-scoring League match of the season (Accrington finished 11th and were re-elected)."
+  },
+  {
+    "id": "fa-1892-cup-final-wba-villa",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1892-03-19",
+    "effective": "1892-03-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1892-cup-final-wba-villa",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892_FA_Cup_final"
+    ],
+    "notes": "West Bromwich Albion 3-0 Aston Villa at Kennington Oval before 32,710 (Reynolds, Nicholls, Geddes; referee Charles Clegg)."
+  },
+  {
+    "id": "press-1892-wba-12-0-darwen",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-04-04",
+    "effective": "1892-04-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-wba-12-0-darwen",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "West Bromwich Albion 12-0 Darwen on 4 April 1892, the biggest home win of the season; Darwen finished last with 11 points (and lost 7-1 at Sunderland on 23 April)."
+  },
+  {
+    "id": "press-1892-alliance-disbanded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-05-01",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-alliance-disbanded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "At the end of 1891-92 the Football Alliance was disbanded and merged with the League (core league-1892-second-division carries the rule). The meeting day is not given by the page. Sunderland Albion had left earlier for the Northern League (undated). Birmingham St George's disbanded for money troubles."
+  },
+  {
+    "id": "league-1892-alliance-clubs-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-01",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1892-alliance-clubs-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "Alliance champions Nottingham Forest, runners-up Newton Heath and fourth-placed The Wednesday were elected to the enlarged First Division; Small Heath, Burton Swifts, Crewe, Ardwick, Bootle, Lincoln, Grimsby and Walsall went to the new Second Division with Northwich Victoria, Burslem Port Vale and Sheffield United. Votes (Wednesday 10, Forest 9, Newton Heath 6; Sheffield United 5) are from the League season page. Meeting day not given (month only)."
+  },
+  {
+    "id": "league-1892-darwen-demoted",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-01",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1892-darwen-demoted",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "Darwen finished last (11 points) and failed re-election, so went to the Second Division; Accrington (7 votes) and Stoke (6) were re-elected; West Bromwich Albion, 12th, were spared the vote as FA Cup holders. Meeting day not given (month only)."
+  }
+]

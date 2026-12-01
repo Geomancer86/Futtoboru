@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ardwick",
+    "name": "Ardwick",
+    "fullName": "Ardwick Association Football Club",
+    "founded": 1880,
+    "country": "england",
+    "origin": "church",
+    "nameHistory": [
+      {
+        "name": "St. Mark's (West Gorton)",
+        "from": 1880,
+        "to": 1887,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ardwick_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ardwick_A.F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "Founded 1880 as St. Mark's (West Gorton), Ardwick AFC from 1887, Manchester City from 16 April 1894. Joined the Football Alliance for 1891-92 (7th) and the League's new Second Division in 1892. Origin 'church' follows the St. Mark's church name (the page fetched states the name, not the origin in words)."
+  },
+  {
+    "id": "burton-swifts",
+    "name": "Burton Swifts",
+    "fullName": "Burton Swifts Football Club",
+    "founded": 1871,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "Founded 1871; founder member of the Combination in 1890, then in the Football Alliance (5th in 1891-92); founder member of the League's Second Division in 1892; merged with Burton Wanderers in 1901 to form Burton United. Origin not given by the source."
+  },
+  {
+    "id": "lincoln-city",
+    "name": "Lincoln City",
+    "fullName": "Lincoln City Football Club",
+    "founded": 1884,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln_City_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "Founded 1884 after Lincoln Rovers disbanded, as an amateur club; turned professional in 1891-92, the year they joined the Football Alliance (9th); founder member of the League's Second Division in 1892. Origin not given by the source."
+  }
+]
