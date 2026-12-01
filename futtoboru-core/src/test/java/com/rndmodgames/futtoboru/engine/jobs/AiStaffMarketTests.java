@@ -53,7 +53,7 @@ class AiStaffMarketTests extends JobGameTestBase {
         assertEquals(appointed, job.getSelectedCandidateId());
         Person person = game.getAllPersons().stream().filter(p -> appointed.equals(p.getId())).findFirst().orElseThrow();
         assertEquals(bolton.getId(), person.getCurrentClubId());
-        assertTrue(person.getPrimaryProfession().is(Profession.MANAGER));
+        assertTrue(person.getPrimaryProfession().is(Profession.SECRETARY));
         assertNotNull(person.getName());
         assertNotNull(person.getBirthDate());
         assertTrue(openOpenings(bolton, manager).isEmpty());
@@ -82,7 +82,7 @@ class AiStaffMarketTests extends JobGameTestBase {
         Club preston = game.getCurrentClub();
         jobs.setStaffDeparturePerDay(1.0);
         passDays(1);
-        assertEquals(owner.getId(), preston.getStaffId(manager.getId()), "the player never leaves on his own");
+        assertEquals(preston.getId(), owner.getCurrentClubId(), "the player never leaves on his own");
         assertNull(bolton.getStaffId(manager.getId()), "the AI manager left");
         Person left = game.getAllPersons().stream().filter(p -> first.equals(p.getId())).findFirst().orElseThrow();
         assertNull(left.getCurrentClubId());
@@ -156,7 +156,7 @@ class AiStaffMarketTests extends JobGameTestBase {
         Person again = loaded.getAllPersons().stream().filter(p -> heldId.equals(p.getId())).findFirst().orElseThrow();
         assertEquals(held.getName() + " " + held.getLastname(), again.getName() + " " + again.getLastname());
         assertEquals(bolton.getId(), again.getCurrentClubId());
-        assertTrue(again.getPrimaryProfession().is(Profession.MANAGER));
+        assertTrue(again.getPrimaryProfession().is(Profession.SECRETARY));
     }
 
     /** Days of real play (the engine's daily loop): the board lists only open adverts for vacant posts. */

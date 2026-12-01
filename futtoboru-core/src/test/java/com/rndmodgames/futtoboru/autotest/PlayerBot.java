@@ -156,7 +156,7 @@ public final class PlayerBot {
 
         Season season = DatabaseLoader.getInstance().getSeasonByDataId("1888-89");
         Country england = DatabaseLoader.getInstance().getCountryByDataId("england");
-        Profession secretary = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
+        Profession secretary = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
         Person owner = new Person();
         owner.setName("Bot");
         owner.setLastname("Secretary");

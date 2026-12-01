@@ -62,6 +62,9 @@ public class JobBoardScreenTable extends VisTable {
         this.add(Cards.heading(LanguageModLoader.getValue("job_board"), "heading")).colspan(2).left()
                 .padLeft(UiTheme.space("sm"));
         this.row();
+        this.add(Cards.prose(LanguageModLoader.getValue("jobs_secretary_only_note"), "text.secondary")).colspan(2)
+                .left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("sm"));
+        this.row();
         this.addSeparator();
 
         // Jobs list

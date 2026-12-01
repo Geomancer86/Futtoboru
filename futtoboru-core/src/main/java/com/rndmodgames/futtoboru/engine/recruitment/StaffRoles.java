@@ -86,19 +86,27 @@ public final class StaffRoles {
             if (club == mine) {
                 // the player is his club's secretary: a man left in the post (a club the player just joined) goes
                 Person previous = holder(game, club, secretary);
-                if (previous != null) {
+                if (previous != null && previous != owner) {
                     club.setStaffId(secretary.getId(), null);
                     if (club.getId().equals(previous.getCurrentClubId())) {
                         previous.setCurrentClubId(null);
                     }
                 }
-            } else if (holder(game, club, secretary) == null) {
+            } else if (holder(game, club, secretary) == null && !advertised(game, club, secretary)) {
                 appoint(game, club, secretary, day, root);
                 appointed++;
             }
         }
         Profession manager = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
         for (Club club : ContractManager.uniqueClubs(game)) {
+            // D36-9b: a secretary the job board appointed has no judgement yet (he would recruit blind): he gets his own
+            Person boardSecretary = holder(game, club, secretary);
+            if (boardSecretary != null && boardSecretary != owner && boardSecretary.getJudgement() == null) {
+                boardSecretary.setJudgement(judgementFor(Profession.SECRETARY, networkOf(club),
+                        root.fork("judge:" + boardSecretary.getId())));
+                RandomSource languages = DatabaseLoader.getRandom() != null ? DatabaseLoader.getRandom() : root;
+                LanguageGenerator.assign(boardSecretary, DatabaseLoader.getInstance().getLanguageData(), null, languages);
+            }
             // a secretary-manager the job market appointed (old saves; the fallback of secretaryOf) judges too
             Person secretaryManager = holder(game, club, manager);
             if (secretaryManager != null && secretaryManager != owner && secretaryManager.getJudgement() == null) {
@@ -114,6 +122,22 @@ public final class StaffRoles {
             Log.info(Log.ENGINE_JOBS, "StaffRoles", appointed + " trainers and secretaries appointed");
         }
         return appointed;
+    }
+
+    /** D36-9b: a secretary who left of his own accord: the club appoints at the advert's deadline (JobManager), not here.
+     * A dismissed secretary is replaced the next day as before (his post may be on the board meanwhile). */
+    private static boolean advertised(SaveGame game, Club club, Profession post) {
+        if (game.getActiveJobOpenings() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.jobs.JobOpening job : game.getActiveJobOpenings()) {
+            if (job != null && job.getStatus() == com.rndmodgames.futtoboru.data.jobs.JobStatus.OPEN
+                    && job.isHeldOpen() && club.getId().equals(job.getClubId())
+                    && post.getId().equals(job.getProfessionId())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** @return the club's trainer, or null */
