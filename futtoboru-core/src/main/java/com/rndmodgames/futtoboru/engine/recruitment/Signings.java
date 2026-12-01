@@ -406,6 +406,7 @@ public final class Signings {
         Poaching.daily(game, now, root);
         if (now.getDayOfWeek() == DayOfWeek.MONDAY) {
             withdrawStale(game, now);
+            WatchTrips.daily(game, now, root);
             aiOffers(game, now, root);
         }
     }
@@ -569,6 +570,9 @@ public final class Signings {
             }
             if (best == null) {
                 continue;
+            }
+            if (WatchTrips.trainerWatches(game, club, best, now, root)) {
+                continue; // SCT-01 (D31): the trainer goes to see his first choice; the offer follows his report
             }
             RandomSource rng = root.fork("recruit:ai-sign:" + club.getId() + ":" + day);
             Offer last = lastOffer(game, club.getId(), best.getId());

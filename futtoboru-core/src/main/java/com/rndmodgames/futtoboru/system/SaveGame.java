@@ -545,6 +545,17 @@ public class SaveGame implements Serializable {
         return shortlist;
     }
 
+    /** SCT-01: the men clubs sent to watch a candidate. Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.WatchTrip> watchTrips = new ArrayList<>();
+
+    /** @return the watching trips (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.WatchTrip> getWatchTrips() {
+        if (watchTrips == null) {
+            watchTrips = new ArrayList<>();
+        }
+        return watchTrips;
+    }
+
     /** @return the adverts placed (never null) */
     public List<com.rndmodgames.futtoboru.data.recruitment.Advert> getAdverts() {
         if (adverts == null) {

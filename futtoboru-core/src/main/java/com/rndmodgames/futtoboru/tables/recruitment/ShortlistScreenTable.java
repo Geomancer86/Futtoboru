@@ -31,13 +31,16 @@ import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateListData;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
+import com.rndmodgames.futtoboru.engine.recruitment.Observers;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
+import com.rndmodgames.futtoboru.engine.recruitment.WatchTrips;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -271,6 +274,7 @@ public class ShortlistScreenTable extends VisTable {
             });
             VisTable end = new VisTable(true);
             end.add(remove).left();
+            end.add(watchControl(p, today)).left();
             end.add(CompareCard.button(() -> {
                 comparing = e.getPlayer().equals(comparing) ? null : e.getPlayer();
                 updateDynamicComponents();
@@ -279,6 +283,64 @@ public class ShortlistScreenTable extends VisTable {
             rows.row();
         }
         return rows;
+    }
+
+    /** SCT-01: "Send a man to watch him" (who goes, the fare), or where the man on his way is. Read-only until yes. */
+    private VisTable watchControl(Player p, LocalDateTime today) {
+        VisTable cell = new VisTable(true);
+        com.rndmodgames.futtoboru.data.recruitment.WatchTrip trip = WatchTrips.pending(game.getSession().getGame(),
+                currentClub.getId(), p.getId());
+        if (trip != null) {
+            VisLabel on = new VisLabel(LanguageModLoader.format("watch_trip_on_way",
+                    text(PerceptionCard.roleKey(trip.getRole())), trip.getName(),
+                    GameFormat.mediumDate(trip.getDue().toLocalDate())));
+            on.setColor(UiTheme.color("text.secondary"));
+            cell.add(on).left();
+            return cell;
+        }
+        SaveGame save = game.getSession().getGame();
+        int fare = WatchTrips.farePence(save, currentClub, p);
+        List<Observers.Observer> who = WatchTrips.watchers(save, currentClub, game.random());
+        VisTextButton send = new VisTextButton(text("watch_trip_button"));
+        String why = SpendConfirm.whyNot(currentClub, fare);
+        send.setDisabled(why != null || who.isEmpty());
+        send.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (send.isDisabled()) {
+                    return;
+                }
+                String[] names = new String[who.size() + 1];
+                Integer[] picks = new Integer[who.size() + 1];
+                for (int i = 0; i < who.size(); i++) {
+                    Observers.Observer o = who.get(i);
+                    names[i] = LanguageModLoader.format("watch_trip_choice", text(PerceptionCard.roleKey(o.role())),
+                            o.name(), Money.format(Shortlists.pounds(fare)));
+                    picks[i] = i + 1;
+                }
+                names[who.size()] = text("cancel");
+                picks[who.size()] = 0;
+                UiDialogs.confirm(send.getStage(),
+                        LanguageModLoader.format("watch_trip_choose_title",
+                                CandidateSourcesText.name(p.getPerson())),
+                        text("watch_trip_choose_text"), names, picks, 0, result -> {
+                            if (result != null && result > 0 && result <= who.size()) {
+                                Observers.Observer o = who.get(result - 1);
+                                SpendConfirm.spend(send.getStage(), currentClub, fare, () -> {
+                                    WatchTrips.send(save, currentClub, p, o.key(), today, game.random());
+                                    updateDynamicComponents();
+                                });
+                            }
+                        });
+            }
+        });
+        cell.add(send).left();
+        if (why != null) {
+            VisLabel whyLabel = new VisLabel(why);
+            whyLabel.setColor(UiTheme.color("state.negative"));
+            cell.add(whyLabel).left();
+        }
+        return cell;
     }
 
     /** PT-C04s: the listed men after the sort and filter; "the committee favours" is judged among the listed men. */

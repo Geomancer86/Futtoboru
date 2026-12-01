@@ -489,7 +489,7 @@ public final class Perception {
         return m;
     }
 
-    private static String regionOfPlayer(SaveGame game, Player p) {
+    public static String regionOfPlayer(SaveGame game, Player p) {
         if (p.getPerson() == null || p.getPerson().getCurrentClubId() == null) {
             return null;
         }
