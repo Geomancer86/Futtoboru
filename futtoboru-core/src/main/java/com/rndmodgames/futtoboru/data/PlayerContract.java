@@ -140,6 +140,8 @@ public class PlayerContract implements Serializable {
     private Answer answer;
     /** How many times terms were sent (each answer is its own seeded draw) */
     private Integer offers = 0;
+    /** RET-01: why he declined the terms ({@code ContractTerms.REFUSED_*}; null otherwise; optional in saves) */
+    private String refusalReason;
 
     // ========================================
     // CONSTRUCTORS
@@ -708,6 +710,14 @@ public class PlayerContract implements Serializable {
         this.answer = answer;
     }
 
+    public String getRefusalReason() {
+        return refusalReason;
+    }
+
+    public void setRefusalReason(String refusalReason) {
+        this.refusalReason = refusalReason;
+    }
+
     public int getOffers() {
         return offers != null ? offers : 0;
     }
@@ -724,5 +734,6 @@ public class PlayerContract implements Serializable {
         offerSentDate = null;
         answer = null;
         offers = 0;
+        refusalReason = null;
     }
 }

@@ -191,6 +191,37 @@ public final class ContractTerms {
         return Math.max(MIN_CHANCE, Math.min(MAX_CHANCE, p));
     }
 
+    /** RET-01: a refusal of terms below what he asks: he wants more ({@link #wantsMore}) */
+    public static final String REFUSED_WAGE = "wage";
+    /** RET-01: a refusal of fair terms: he has terms elsewhere */
+    public static final String REFUSED_ELSEWHERE = "elsewhere";
+
+    /**
+     * RET-01: why a man refused the terms: below what he asks ({@link #REFUSED_WAGE}), or fair terms turned down all
+     * the same ({@link #REFUSED_ELSEWHERE}; an amateur asked to stay on expenses too).
+     */
+    public static String refusalReason(PlayerContract current, BigDecimal offeredWage, BigDecimal offeredSummer,
+            BigDecimal asking) {
+        return wantsMore(current, offeredWage, offeredSummer, asking) > 0 ? REFUSED_WAGE : REFUSED_ELSEWHERE;
+    }
+
+    /**
+     * RET-01: how much more a week (whole shillings, rounded up) the offer needs to reach his ask over the year
+     * (the season wage and summer pay, as {@link #acceptChance} weighs them); 0 when it reaches it or he is an amateur.
+     */
+    public static int wantsMore(PlayerContract current, BigDecimal offeredWage, BigDecimal offeredSummer,
+            BigDecimal asking) {
+        if (current != null && current.isAmateur()) {
+            return 0;
+        }
+        double askAnnual = value(asking) * ContractCalendar.SEASON_WEEKS
+                + value(current != null ? current.getSummerWage() : null) * ContractCalendar.SUMMER_WEEKS;
+        double offerAnnual = value(offeredWage) * ContractCalendar.SEASON_WEEKS
+                + value(offeredSummer) * ContractCalendar.SUMMER_WEEKS;
+        double shortPounds = (askAnnual - offerAnnual) / ContractCalendar.SEASON_WEEKS;
+        return shortPounds <= 1e-9 ? 0 : (int) Math.ceil(shortPounds * 20 - 1e-9);
+    }
+
     /** One seeded answer: true when he accepts ({@code rng} is the fork of this offer) */
     public static boolean accepts(double chance, RandomSource rng) {
         return rng.nextDouble() < chance;

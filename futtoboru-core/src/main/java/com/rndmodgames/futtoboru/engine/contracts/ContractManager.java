@@ -282,6 +282,9 @@ public class ContractManager {
         double chance = ContractTerms.acceptChance(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking, age);
         RandomSource rng = random().fork("contracts:answer:" + season + ":" + c.getPlayerId());
         c.setAnswer(ContractTerms.accepts(chance, rng) ? PlayerContract.Answer.ACCEPTED : PlayerContract.Answer.DECLINED);
+        // RET-01: why he said no, for the retained list
+        c.setRefusalReason(c.getAnswer() == PlayerContract.Answer.DECLINED
+                ? ContractTerms.refusalReason(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking) : null);
     }
 
     // ------------------------------------------------------------------------------------------- the rollover
