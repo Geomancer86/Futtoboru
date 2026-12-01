@@ -919,6 +919,7 @@ class FullSeasonTests extends BaseTest {
                     }
                 }
                 if (isRolledOver()) {
+                    engine.getContractManager().answerProposal(null, false); // BUG-12: the manager signs the men proposed (re-pinned)
                     days = (int) java.time.temporal.ChronoUnit.DAYS.between(start, save.getGameDate());
                     return;
                 }

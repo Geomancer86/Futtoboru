@@ -295,6 +295,9 @@ public final class PlayerBot {
                 actions.recruitmentLetters++;
                 decide("recruitment");
                 answerApproach(g, m);
+            } else if (type.equals(com.rndmodgames.futtoboru.engine.contracts.ContractManager.MESSAGE_SIGNING_PROPOSAL)) {
+                decide("signings");
+                engine().getContractManager().answerProposal(null, false); // BUG-12: sign the men proposed
             } else if (type.startsWith("RECRUIT_")) {
                 actions.recruitmentLetters++;
                 decide("recruitment");

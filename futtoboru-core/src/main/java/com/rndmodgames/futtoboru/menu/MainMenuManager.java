@@ -117,6 +117,7 @@ public class MainMenuManager {
 
     // AGM-01b the annual meeting
     private com.rndmodgames.futtoboru.tables.season.AnnualMeetingScreenTable annualMeetingScreenTable = null;
+    private com.rndmodgames.futtoboru.tables.contracts.SigningProposalScreenTable signingProposalScreenTable = null;
 
     // R-03 candidate pools
     private com.rndmodgames.futtoboru.tables.recruitment.CandidatesScreenTable candidatesScreenTable = null;
@@ -206,6 +207,10 @@ public class MainMenuManager {
         // G-04 retained list
         retainedListScreenTable = new com.rndmodgames.futtoboru.tables.contracts.RetainedListScreenTable(game);
         retainedListScreenTable.setMenuManager(this);
+
+        // BUG-12 the committee's proposed signings
+        signingProposalScreenTable = new com.rndmodgames.futtoboru.tables.contracts.SigningProposalScreenTable(game);
+        signingProposalScreenTable.setMenuManager(this);
 
         // AGM-01b the annual meeting
         annualMeetingScreenTable = new com.rndmodgames.futtoboru.tables.season.AnnualMeetingScreenTable(game);
@@ -638,6 +643,12 @@ public class MainMenuManager {
             parentTable.add(retainedListScreenTable).grow();
             break;
 
+        case SIGNING_PROPOSAL:
+            // BUG-12: the men the committee would sign on 1 May (from its letter)
+            signingProposalScreenTable.updateDynamicComponents();
+            parentTable.add(signingProposalScreenTable).grow();
+            break;
+
         case ANNUAL_MEETING:
             // AGM-01b: the annual meeting (from the League's letter); kept open after the player leaves the club
             if (currentClub != null) {
@@ -1036,6 +1047,10 @@ public class MainMenuManager {
 
         case RETAINED_LIST:
             retainedListScreenTable.updateDynamicComponents();
+            break;
+
+        case SIGNING_PROPOSAL:
+            signingProposalScreenTable.updateDynamicComponents();
             break;
 
         case ANNUAL_MEETING:
