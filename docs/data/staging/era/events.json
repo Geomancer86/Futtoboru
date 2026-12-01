@@ -1807,5 +1807,220 @@
       "https://en.wikipedia.org/wiki/Charles_William_Miller"
     ],
     "notes": "English page: after a 9-1 loss to Internacional SPAC left the league (back in 1907) and Miller left its directorate. Date of the match not given and the Portuguese pages read do not confirm it."
+  },
+  {
+    "id": "press-1895-argentine-national-census",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-05-10",
+    "effective": "1895-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-argentine-national-census",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Partido_de_Lomas_de_Zamora",
+      "https://es.wikipedia.org/wiki/Partido_de_Quilmes",
+      "https://es.wikipedia.org/wiki/Partido_de_Lobos"
+    ],
+    "notes": "Second national census, taken on 10 May 1895 (date from the Santa Fe provincial statistics page via search; not confirmed on a page read). Partido totals: Lomas de Zamora 17,232, Quilmes 15,232, Lobos 12,562 (INDEC via Spanish Wikipedia)."
+  },
+  {
+    "id": "press-1896-belgrano-athletic-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-08-17",
+    "effective": "1896-08-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-belgrano-athletic-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club"
+    ],
+    "notes": "Belgrano Athletic Club formed by the merger of the Buenos Aires and Rosario Railway AC and the St. Lawrence Club, in the First Division 1896-1916."
+  },
+  {
+    "id": "press-1896-lomas-academy-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-07-11",
+    "effective": "1896-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-lomas-academy-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1896.html"
+    ],
+    "notes": "Lomas Academy, the second side of Lomas Athletic, clinched the 1896 title in round 11 (4-0 v Retiro) with 12 points from 8 games; the Academy dissolved afterwards and its players returned to Lomas in 1897."
+  },
+  {
+    "id": "press-1897-lomas-lanus-playoffs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-09-19",
+    "effective": "1897-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-lomas-lanus-playoffs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1897.html"
+    ],
+    "notes": "Lomas and Lanus finished level on 20 points; playoffs 8 Sep 1-1 a.e.t., 12 Sep 0-0 a.e.t. and 19 Sep 1-0 (W. Stirling), the title going to Lomas (fourth title, referee B. B. Syer)."
+  },
+  {
+    "id": "press-1898-lomas-beat-lobos-playoff",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-09-11",
+    "effective": "1898-09-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-lomas-beat-lobos-playoff",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "notes": "Lomas and Lobos level on 20 points; the first playoff (28 Aug, Lomas 1-0) was annulled at Lobos' request and the 11 Sep replay at Barker Memorial School went to Lomas 2-1 (J. Anderson 2, Jordan)."
+  },
+  {
+    "id": "press-1899-segunda-division-created",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-05-14",
+    "effective": "1899-05-14",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-segunda-division-created",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+    ],
+    "notes": "A Second Division was created for 1899; Banfield won it (beating Espanol High School) and again in 1900. The First Division shrank to four clubs (Belgrano Athletic, Lobos, Lomas, Lanus); Palermo, United Banks and Banfield left it."
+  },
+  {
+    "id": "press-1899-belgrano-athletic-first-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-09-09",
+    "effective": "1899-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-belgrano-athletic-first-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1899.html"
+    ],
+    "notes": "Belgrano Athletic won its first title (11 points, 5W 1D) with a 0-0 draw v Lobos on 9 Sep 1899, ending Lomas' run of titles (1893-98 in the Spanish page's count)."
+  },
+  {
+    "id": "press-1899-lobos-play-in-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-07-30",
+    "effective": "1899-07-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-lobos-play-in-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lobos_Athletic_Club"
+    ],
+    "notes": "Lobos Athletic travelled to Montevideo, beating Albion 2-1 (30 Jul) and Central Uruguay Railway Cricket Club 2-0 (31 Jul): first Argentine club to play abroad per the Spanish page. A 1899 rule that clubs play within 30 km of the capital pushed Lobos out of official football; Coste, Buchanan and the Jordans left for English High School in 1900."
+  },
+  {
+    "id": "press-1900-english-high-school-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-09-08",
+    "effective": "1900-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-english-high-school-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1900.html"
+    ],
+    "notes": "English High School Athletic Club (later Alumni) won its first title (11 points from 6 games, 18-3 goals; top scorer S. Leonard 8) with Quilmes returning after a lapse; the Association barred school names from clubs in 1901."
   }
 ]

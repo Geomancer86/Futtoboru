@@ -30,3 +30,24 @@ Partido totals (not towns): Lomas de Zamora 17,232, Quilmes 15,232 (incl. Beraza
 1. Spanish Wikipedia/Historia y Futbol season pages 1894-96 (line-ups, scorers), Iwanczuk-based club pages for Flores and Retiro.
 2. Segunda Division 1899-1900 (Banfield, Espanol High School) and the 1900 Tie Cup / Copa de Competencia.
 3. Barrios (Flores, Belgrano) population via the 1895 census Tomo II (Capital sections).
+
+## Fold (R-20, 2026-12-01)
+- `incoming/R-20/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 98 new, 0 identical, 1 differing, 0 squads unioned
+- `places.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1891/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1896/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1897/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1898/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1899/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `james-buchanan-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891/squads.json: `st-andrews-athletic-ar` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891/squads.json: `old-caledonians` differs from the top-level record (top-level kept, sources/notes merged)

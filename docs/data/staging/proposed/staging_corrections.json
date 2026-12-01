@@ -3379,5 +3379,227 @@
       "https://en.wikipedia.org/wiki/Ibrox_Stadium"
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bridge-lomas-1865",
+    "field": "firstName",
+    "old": "T.",
+    "new": "Thomas",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1897.html"
+    ],
+    "notes": "Thomas Bridge, Lanus captain 1897; assumed the 'T. Bridge' of the 1893 Spanish Lomas list.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bridger-lomas-1865",
+    "field": "firstName",
+    "old": "P.",
+    "new": "Percy Louis Grey",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1897.html"
+    ],
+    "notes": "Percy Louis Grey Bridger, Lomas 1897 (RSSSF).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jacobs-lomas-1865",
+    "field": "firstName",
+    "old": "F.",
+    "new": "Frederick Henry",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1897.html",
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "notes": "Frederick Henry Jacobs of Lomas 1897-98; assumed the 'F. Jacobs' of 1893 (a separate id frederick-henry-jacobs-1865 is staged: merge in review).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "reynolds-lomas-1865",
+    "field": "firstName",
+    "old": "C.",
+    "new": "Charles Williams",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "notes": "Charles Williams Reynolds, Lomas captain 1898.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "anderson-lomas-1865",
+    "field": "firstName",
+    "old": "H.",
+    "new": "Henry B.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "notes": "Henry B. Anderson, Lomas 1898.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "nobili-lomas-1865",
+    "field": "firstName",
+    "old": "L.",
+    "new": "Luis",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1896.html",
+      "https://www.rsssf.org/tablesa/arg1897.html"
+    ],
+    "notes": "Luis Nobili, Lomas Academy 1896 and Lanus 1897.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rath-lomas-1865",
+    "field": "firstName",
+    "old": "P.",
+    "new": "Patrick M.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "notes": "Patrick M. Rath, Lobos 1898; assumed the 'P. Rath' of the 1893 Lomas list.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alec-lamont-1865",
+    "field": "firstName",
+    "old": "Alec",
+    "new": "Alexander",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "RSSSF 13 Sep 1891 line-up prints 'Alexander Lamont'.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "e-wilson-old-caledonians-1865",
+    "field": "firstName",
+    "old": "E.",
+    "new": "E. L.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "RSSSF prints 'E. L. Wilson' for Old Caledonians.",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lomas-de-zamora",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 17232,
+      "year": 1895
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Partido_de_Lomas_de_Zamora"
+    ],
+    "notes": "1895 census total of the whole partido (INDEC via Spanish Wikipedia), not the town.",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "quilmes",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 15232,
+      "year": 1895
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Partido_de_Quilmes"
+    ],
+    "notes": "1895 census total of the whole partido (then incl. Berazategui), not the town.",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "lobos-buenos-aires",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 12562,
+      "year": 1895
+    },
+    "sources": [
+      "https://es.wikipedia.org/wiki/Partido_de_Lobos"
+    ],
+    "notes": "1895 census total of the whole partido (INDEC / Buenos Aires provincial statistics via Spanish Wikipedia).",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "rosario",
+    "field": "population",
+    "old": {
+      "count": 50914,
+      "year": 1887
+    },
+    "new": {
+      "count": 91000,
+      "year": 1895
+    },
+    "sources": [
+      "https://www.lacapital.com.ar/la-ciudad/rosario-fue-declarada-ciudad-hace-172-anos-cuantos-habitantes-tenia-1852-y-cual-era-su-extension-n10146476.html"
+    ],
+    "notes": "'91 mil almas' in 1895 per La Capital (rounded, exact census figure not reached; it replaces the 1887 count).",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "buenos-aires-english-high-school",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "English High School Athletic Club",
+        "from": 1898,
+        "to": 1900,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
+          "https://en.wikipedia.org/wiki/1900_Argentine_Primera_Divisi%C3%B3n"
+        ]
+      },
+      {
+        "name": "Alumni Athletic Club",
+        "from": 1901,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Club formally founded 3 Oct 1898 as English High School Athletic Club; renamed Alumni in 1901 when the Association barred school names (Carlos Rowers suggested it). 1900 champion.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "quilmes-rovers",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Quilmes Athletic Club",
+        "from": 1901,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+        ]
+      }
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+    ],
+    "notes": "Quilmes Rover's team played 1893-95; football lapsed 1896-97, Quilmes Cricket Club 5 Nov 1897 absorbed the Rovers; back in the League in 1900 (fourth) and renamed Quilmes Athletic Club on 14 Oct 1901.",
+    "applied": true
   }
 ]

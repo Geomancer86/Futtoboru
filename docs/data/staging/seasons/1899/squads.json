@@ -15,5 +15,40 @@
       "meliton-romero-1865"
     ],
     "notes": "First-match XI, 25 June 1899 v Uruguay Athletic (2-0)."
+  },
+  {
+    "club": "belgrano-athletic-club",
+    "ground": "belgrano-polo-ground",
+    "players": [
+      "rd-barker-1865",
+      "ac-addecott-1865",
+      "gl-macfarlane-1865",
+      "jw-baldock-1865",
+      "el-duggan-1865",
+      "e-roy-1865",
+      "gn-dickinson-1865",
+      "charles-edgard-dickinson-1865",
+      "fc-wibberley-1865",
+      "percy-hooton-1865",
+      "g-stalker-1865"
+    ],
+    "notes": "Line-up of the 9 Sep 1899 title-clinching 0-0 v Lobos, RSSSF https://www.rsssf.org/tablesa/arg1899.html"
+  },
+  {
+    "club": "lobos-athletic-club",
+    "players": [
+      "juan-mckechnie-1865",
+      "tomas-patricio-moore-1865",
+      "walter-buchanan-1865",
+      "t-cavanagh-1865",
+      "william-leslie-1865",
+      "j-mccarthy-1865",
+      "r-levy-1865",
+      "juan-jose-moore-1865",
+      "carlos-buchanan-1865",
+      "eugenio-francisco-moore-1865",
+      "leslie-lomas-1865"
+    ],
+    "notes": "Line-up of the 9 Sep 1899 match v Belgrano Athletic, RSSSF https://www.rsssf.org/tablesa/arg1899.html"
   }
 ]

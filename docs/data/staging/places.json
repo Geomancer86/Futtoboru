@@ -1454,9 +1454,14 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Lomas_de_Zamora",
-      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Partido_de_Lomas_de_Zamora"
     ],
-    "notes": "Founded 1864 as Ciudad de La Paz; British settlers from c.1860 (Buenos Aires Great Southern Railway); Lomas Athletic and Lomas Academy."
+    "notes": "Founded 1864 as Ciudad de La Paz; British settlers from c.1860 (Buenos Aires Great Southern Railway); Lomas Athletic and Lomas Academy.",
+    "population": {
+      "count": 17232,
+      "year": 1895
+    }
   },
   {
     "id": "quilmes",
@@ -1468,9 +1473,14 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Quilmes",
-      "https://es.wikipedia.org/wiki/Quilmes_Athletic_Club"
+      "https://es.wikipedia.org/wiki/Quilmes_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Partido_de_Quilmes"
     ],
-    "notes": "Railway station 1872 (club page); brewery 1888; Quilmes Rovers."
+    "notes": "Railway station 1872 (club page); brewery 1888; Quilmes Rovers.",
+    "population": {
+      "count": 15232,
+      "year": 1895
+    }
   },
   {
     "id": "rosario",
@@ -1478,15 +1488,16 @@
     "kind": "city",
     "country": "argentina",
     "population": {
-      "count": 50914,
-      "year": 1887
+      "count": 91000,
+      "year": 1895
     },
     "lat": -32.9575,
     "lon": -60.63944,
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Rosario,_Argentina",
-      "https://en.wikipedia.org/wiki/Rosario_Athletic_Club"
+      "https://en.wikipedia.org/wiki/Rosario_Athletic_Club",
+      "https://www.lacapital.com.ar/la-ciudad/rosario-fue-declarada-ciudad-hace-172-anos-cuantos-habitantes-tenia-1852-y-cual-era-su-extension-n10146476.html"
     ],
     "notes": "Santa Fe province. Population is the 1887 figure of the Wikipedia table (no 1895 figure there; about 92,000 in 1896). Rosario Athletic."
   },
@@ -1500,9 +1511,14 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Lobos,_Buenos_Aires",
-      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club"
+      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Partido_de_Lobos"
     ],
-    "notes": "Founded 2 June 1802 as Pago de Los Lobos; Lobos Athletic (1892)."
+    "notes": "Founded 2 June 1802 as Pago de Los Lobos; Lobos Athletic (1892).",
+    "population": {
+      "count": 12562,
+      "year": 1895
+    }
   },
   {
     "id": "montevideo",
@@ -1697,5 +1713,27 @@
       "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
     ],
     "notes": "City across Guanabara Bay (Praia Grande), home of Rio Cricket. Population not read."
+  },
+  {
+    "id": "banfield",
+    "name": "Banfield",
+    "kind": "town",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+    ],
+    "notes": "Railway village named after the Buenos Aires Great Southern Railway's first manager Edward Banfield (station opened 1873); home of Banfield Athletic Club. Population and coordinates not found."
+  },
+  {
+    "id": "lanus",
+    "name": "Lanus",
+    "kind": "town",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lan%C3%BAs_Athletic_Club"
+    ],
+    "notes": "Suburb of the Buenos Aires Great Southern Railway workshops (Remedios de Escalada), home of Lanus Athletic Club. Population and coordinates not found."
   }
 ]
