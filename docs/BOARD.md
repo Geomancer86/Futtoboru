@@ -10,7 +10,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
 | WS research track (D42): two Sonnet lanes run continuously from the queue in `docs/data/staging/PLAN.md` (now T-01 fold tool, R-01 placeholder sweep) | WORKSTATION | `ws/R-*` | 2026-12-01 |
-| BUG-12 on 1 May the game signs men for the player without asking (SEASON-DEC card; BUG-01 merged) | BOOK3PRO | `b3/BUG-12` | 2026-12-01 |
+| SCT-01 send a man to watch him (SEASON-DEC card; R-FUT-D25 = A) | BOOK3PRO | `b3/SCT-01` | 2026-12-01 |
+| SQD-01 release a man in mid-season (SEASON-DEC card; R-FUT-D26 = A) | BOOK3PRO | `b3/SQD-01` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
