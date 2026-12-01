@@ -345,6 +345,7 @@ public final class SaveCodec {
                 // R-09 + R-03: a save made before them gets its trainers, secretaries and pools as on its day
                 // (optional fields, no format change), from the game's own root source
                 SaveGame loaded = result.getGame();
+                com.rndmodgames.futtoboru.engine.recruitment.Perception.ensure(loaded);
                 if (loaded.getCandidatePoolSeason() == null && loaded.getSeed() != null
                         && loaded.getGameDate() != null) {
                     com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(loaded, loaded.getGameDate(),

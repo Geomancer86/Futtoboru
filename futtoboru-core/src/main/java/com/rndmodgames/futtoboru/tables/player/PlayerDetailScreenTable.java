@@ -145,7 +145,6 @@ public class PlayerDetailScreenTable extends VisTable {
         // R-04: another club's man is seen only through our observers (words or ranges); ours are fully known
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
         if (save != null && !com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer)) {
-            com.rndmodgames.futtoboru.engine.recruitment.Perception.ensure(save);
             Player shown = currentPlayer;
             contentTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.card(futtoboru.getSession(),
                     shown.getPerson().getName() + " " + shown.getPerson().getLastname(), shown,
