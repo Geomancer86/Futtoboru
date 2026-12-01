@@ -1,0 +1,78 @@
+[
+  {
+    "id": "cricket-field-oswestry",
+    "name": "Oswestry Cricket Field",
+    "description": "The Oswestry Cricket Ground, home of Oswestry FC from 1875 and a Welsh Cup final venue: 1879 (Newtown White Stars 1-0 Wrexham, 2,500) and Easter Monday 30 March 1891 (Shrewsbury Town 5-2 Wrexham, 3,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "The Wikipedia club page calls it the Oswestry Cricket Ground; the final list calls it the Cricket Field. Capacity not given."
+  },
+  {
+    "id": "stansty-park-wrexham",
+    "name": "Stansty Park",
+    "description": "Westminster Rovers' ground in Wrexham; used for Welsh Cup replays (Westminster v Wrexham, 19 January 1891; Brymbo v Gresford, 15 November 1890).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Westminster_Rovers_F.C.",
+      "https://www.rsssf.org/tablesw/wal1891.html"
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "wynnstay-park",
+    "name": "Wynnstay Park",
+    "description": "Druids' home near Ruabon from 1878, on part of the Williams-Wynn estate, about forty years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Druids_F.C."
+    ],
+    "notes": "Capacity not given. Druids first played at Plasmadoc Park by permission of the MP George Hammond Whalley and lost it on his death in 1878."
+  },
+  {
+    "id": "plasmadoc-park",
+    "name": "Plasmadoc Park",
+    "description": "Druids' first ground at Ruabon, lent by the MP George Hammond Whalley; lost on his death in 1878.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Druids_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "maes-y-dref-bangor",
+    "name": "Maes-y-Dref",
+    "description": "Bangor FC's small field in the Hirael area until 1919; visiting teams complained of its condition. The 1889 Welsh Cup final was not played here but at the Racecourse.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangor_City_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "racecourse-shrewsbury",
+    "name": "The Racecourse, Monkmoor",
+    "description": "Shrewsbury Town's first ground 1886-89 (first match 16 October 1886, 5-2 v Wellington Town). The Old Racecourse, Shrewsbury, hosted Wales 5-2 Ireland on 8 February 1890 (3,000), chosen by the FAW to draw a bigger crowd.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "amblers-field-shrewsbury",
+    "name": "Ambler's Field",
+    "description": "Shrewsbury Town's ground at Copthorne 1889-93, before the move to Gay Meadow in 1910.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "penrhyn-park-bangor",
+    "name": "Penrhyn Park, Bangor",
+    "description": "Venue of Wales 1-1 Ireland on 27 February 1892 (4,000), the first full international in Bangor.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41"
+    ],
+    "notes": "Wikipedia calls it Penrhyn Park, the Welsh Soccer Archive \"Penrhyn, Bangor\". Capacity not given."
+  }
+]

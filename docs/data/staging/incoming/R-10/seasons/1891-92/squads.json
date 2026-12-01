@@ -1,0 +1,37 @@
+[
+  {
+    "club": "wrexham",
+    "ground": "racecourse-ground-wrexham",
+    "players": [
+      "robert-davies-1869",
+      "ben-lewis-1865",
+      "william-turner-1866",
+      "job-wilding-1862"
+    ],
+    "notes": "Partial: Wrexham men in the 1892 Wales line-ups (archive ids 40-42; Wilding at Wrexham 26 March 1892, \"Joseph H Turner\" on 5 March taken as William Turner, unsure). Welsh Cup semi-finalists 1891-92 (lost 2-1 to Chirk in a replay); Combination 6th. Not a full squad."
+  },
+  {
+    "club": "chirk",
+    "players": [
+      "billy-owen-1865",
+      "william-egan-1872"
+    ],
+    "notes": "Partial: Chirk men in the 1892 Wales line-ups (archive ids 41, 42). Welsh Cup winners 1891-92 (2-1 v Westminster Rovers, 18 April 1892). Not a full squad."
+  },
+  {
+    "club": "shrewsbury-town",
+    "ground": "amblers-field-shrewsbury",
+    "players": [
+      "archie-bastock-1869",
+      "jack-bowdler-1869"
+    ],
+    "notes": "Partial: Shrewsbury Town men in the Wales line-up v Ireland, 27 February 1892 (archive id 40). Welsh Cup semi-finalists 1891-92."
+  },
+  {
+    "club": "oswestry",
+    "players": [
+      "seth-powell-1862"
+    ],
+    "notes": "Partial: Seth Powell at Oswestry for Wales v England, 5 March 1892 (archive id 41); at West Bromwich Albion on 26 March 1892."
+  }
+]
