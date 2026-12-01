@@ -78,6 +78,7 @@ public class RetainedListScreenTable extends VisTable {
         VisLabel title = new VisLabel(LanguageModLoader.format("contracts_retained_list_title",
                 ContractCalendar.seasonName(season + 1)));
         title.setFontScale(UiTheme.fontScale("heading"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.term(title, "contracts_retained_list_title"); // QOL-06
         this.add(title).left().row();
         this.addSeparator(); // U-20: a hairline under the title, as the other screens
         this.row();
@@ -244,6 +245,7 @@ public class RetainedListScreenTable extends VisTable {
         rows.add(offer).left();
 
         VisCheckBox summer = new VisCheckBox(text("contracts_summer_short"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.term(summer, "contracts_summer_short"); // QOL-06
         summer.setChecked(retained && c.getOfferedSummerWage() != null && c.getOfferedSummerWage().signum() > 0);
         summer.setDisabled(!canOffer);
         summer.addListener(new ChangeListener() {

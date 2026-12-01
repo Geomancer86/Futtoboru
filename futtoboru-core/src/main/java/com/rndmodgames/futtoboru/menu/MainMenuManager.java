@@ -1277,6 +1277,35 @@ public class MainMenuManager {
         showLatestMatchResult();
     }
 
+    /**
+     * DESK-02: keys 1-9 open the left menu's entries in their order (1 = the first).
+     *
+     * @return true when there is an entry {@code number}
+     */
+    public boolean openMenuEntryAt(int number) {
+        java.util.List<MenuEntry> entries = MenuEntries.forProfession(isManager());
+        if (number < 1 || number > entries.size()) {
+            return false;
+        }
+        openMenuEntry(entries.get(number - 1).screen());
+        return true;
+    }
+
+    /** QOL-05: the Schedule with {@code day} picked in Arrange a friendly (Back returns to the Calendar). */
+    public void arrangeFriendlyOn(java.time.LocalDate day) {
+        scheduleScreenTable.pickForFriendly(day);
+        setActiveMainScreen(GameScreenId.SCHEDULE);
+    }
+
+    /** KEYS: Space skips the result's minute ticker; @return true when a ticker was running */
+    public boolean skipMatchTicker() {
+        if (navigation.current() == GameScreenId.MATCH_RESULT && matchResultScreenTable.tickerRunning()) {
+            matchResultScreenTable.skipTicker();
+            return true;
+        }
+        return false;
+    }
+
     public void showLatestMatchResult() {
         matchResultScreenTable.setSelectedMatch(null);
         setActiveMainScreen(GameScreenId.MATCH_RESULT);

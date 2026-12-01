@@ -67,8 +67,8 @@ public final class SigningForm {
         t.add(band).left().colspan(4).row();
 
         t.add(new VisLabel(text("signing_form_kind"))).left();
-        t.add(button(text("signing_kind_amateur"), () -> Signings.setKind(draft, false), refresh)).left();
-        t.add(button(text("signing_kind_professional"), () -> Signings.setKind(draft, true), refresh)).left();
+        t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_amateur"), () -> Signings.setKind(draft, false), refresh), "signing_kind_amateur")).left();
+        t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_professional"), () -> Signings.setKind(draft, true), refresh), "signing_kind_professional")).left();
         String kindKey = draft.isProfessional() ? "signing_kind_professional" : "signing_kind_amateur";
         VisLabel kind = new VisLabel(text(kindKey));
         kind.setColor(UiTheme.color("accent"));
@@ -93,8 +93,9 @@ public final class SigningForm {
                             money(draft.getJobPence()))
                     : text("signing_form_no_job"))).left();
             t.add(button(text("signing_change"), () -> Signings.nextJob(draft), refresh)).left().colspan(3).row();
-            t.add(new VisLabel(LanguageModLoader.format("signing_form_signing_on", money(draft.getSigningOnPence()))))
-                    .left();
+            VisLabel signingOn = new VisLabel(LanguageModLoader.format("signing_form_signing_on", money(draft.getSigningOnPence())));
+            com.rndmodgames.futtoboru.ui.UiTooltips.term(signingOn, "signing_form_signing_on"); // QOL-06
+            t.add(signingOn).left();
             t.add(button(text("signing_less"), () -> Signings.stepSigningOn(draft, -SIGNING_ON_STEP), refresh)).left();
             t.add(button(text("signing_more"), () -> Signings.stepSigningOn(draft, SIGNING_ON_STEP), refresh)).left()
                     .colspan(2).row();

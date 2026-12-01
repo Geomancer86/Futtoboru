@@ -183,7 +183,7 @@ public class LeagueDetailScreenTable extends VisTable {
 
         // Competition Rules Section
         com.rndmodgames.futtoboru.data.CompetitionRules rules = selectedLeague.getRulesOrDefault();
-        contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("league_rules"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
+        contentTable.add(UiTooltips.term(CompetitionUi.heading(LanguageModLoader.getValue("league_rules")), "league_rules")).pad(gap, pad, UiTheme.space("xs"), pad).row();
         String pointsSystem = LanguageModLoader.format("league_points_system", rules.getPointsForWin(),
                 rules.getPointsForDraw(), rules.getPointsForLoss());
         contentTable.add(new VisLabel(pointsSystem)).padLeft(pad).padTop(UiTheme.space("xxs")).row();

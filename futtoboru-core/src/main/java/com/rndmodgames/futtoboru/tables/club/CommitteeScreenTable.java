@@ -53,7 +53,7 @@ public class CommitteeScreenTable extends VisTable {
         ClubCommittee c = club.getCommittee();
         float gap = UiTheme.space("sm");
 
-        add(Cards.heading(LanguageModLoader.format("committee_title", club.getName()), "title")).colspan(2).left()
+        add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.heading(LanguageModLoader.format("committee_title", club.getName()), "title"), "committee_title")).colspan(2).left()
                 .pad(gap).row();
 
         if (c == null || c.getSeasonYear() == null) {

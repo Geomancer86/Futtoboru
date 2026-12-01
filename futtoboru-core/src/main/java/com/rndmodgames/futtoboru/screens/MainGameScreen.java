@@ -226,6 +226,37 @@ public class MainGameScreen implements Screen {
                  * ESC - BACK (U-04b), unless a dialog is open: the dialog takes Esc as its Cancel / Close and stops it
                  * (UiDialogs, U-12), so it only gets here while a closing dialog fades out
                  */
+                /**
+                 * SPACE - the bar's main action (KEYS, DESK-01d): skips the result's minute ticker first, else
+                 * Continue / Play match and continue / Match Result / the draw. Never while a text field has the
+                 * keyboard or a dialog is open.
+                 */
+                case Keys.SPACE:
+                    if (isDialogOpen() || isTyping()) {
+                        return false;
+                    }
+                    if (menuManager.skipMatchTicker()) {
+                        return true;
+                    }
+                    return mainGameMenu.pressPrimary();
+
+                /**
+                 * 1-9 - the left menu's entries in order (DESK-02), with the same guards as Space
+                 */
+                case Keys.NUM_1: case Keys.NUM_2: case Keys.NUM_3: case Keys.NUM_4: case Keys.NUM_5:
+                case Keys.NUM_6: case Keys.NUM_7: case Keys.NUM_8: case Keys.NUM_9:
+                    if (isDialogOpen() || isTyping() || mainGameMenu.isBusy()) {
+                        return false;
+                    }
+                    return menuManager.openMenuEntryAt(keycode - Keys.NUM_0);
+
+                case Keys.NUMPAD_1: case Keys.NUMPAD_2: case Keys.NUMPAD_3: case Keys.NUMPAD_4: case Keys.NUMPAD_5:
+                case Keys.NUMPAD_6: case Keys.NUMPAD_7: case Keys.NUMPAD_8: case Keys.NUMPAD_9:
+                    if (isDialogOpen() || isTyping() || mainGameMenu.isBusy()) {
+                        return false;
+                    }
+                    return menuManager.openMenuEntryAt(keycode - Keys.NUMPAD_0);
+
                 case Keys.ESCAPE:
                     if (isDialogOpen()) {
                         return false;
@@ -366,6 +397,13 @@ public class MainGameScreen implements Screen {
             }
         }
         return false;
+    }
+
+    /** @return true while a text field has the keyboard (Space is a character there) */
+    private boolean isTyping() {
+        Actor focus = stage.getKeyboardFocus();
+        return focus instanceof com.badlogic.gdx.scenes.scene2d.ui.TextField
+                || focus instanceof com.kotcrab.vis.ui.widget.VisTextField;
     }
 
     // Toasts
