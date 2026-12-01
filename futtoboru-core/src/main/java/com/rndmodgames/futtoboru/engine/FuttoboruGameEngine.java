@@ -890,6 +890,8 @@ public class FuttoboruGameEngine {
             if (budgetManager != null) {
                 budgetManager.afterBooking(club, expenses, currentDate);
             }
+            // BUG-09: one snapshot a week for every club
+            com.rndmodgames.futtoboru.engine.finances.FinancialSnapshots.weekly(club, expenses, currentDate);
         }
         
         if (expensesCalculated > 0) {

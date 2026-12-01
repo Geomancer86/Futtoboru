@@ -135,6 +135,8 @@ public class Club implements Serializable {
      */
     private BigDecimal seasonIncome = BigDecimal.ZERO;
     private BigDecimal seasonExpenditure = BigDecimal.ZERO;
+    /** BUG-09: the season's prize money, part of seasonIncome (optional in saves) */
+    private BigDecimal seasonPrizeIncome = BigDecimal.ZERO;
     private BigDecimal monthIncome = BigDecimal.ZERO;
     private BigDecimal monthExpenditure = BigDecimal.ZERO;
 
@@ -635,6 +637,14 @@ public class Club implements Serializable {
 
     public void setSeasonIncome(BigDecimal seasonIncome) {
         this.seasonIncome = seasonIncome != null ? seasonIncome : BigDecimal.ZERO;
+    }
+
+    public BigDecimal getSeasonPrizeIncome() {
+        return seasonPrizeIncome != null ? seasonPrizeIncome : BigDecimal.ZERO;
+    }
+
+    public void setSeasonPrizeIncome(BigDecimal seasonPrizeIncome) {
+        this.seasonPrizeIncome = seasonPrizeIncome != null ? seasonPrizeIncome : BigDecimal.ZERO;
     }
 
     public BigDecimal getSeasonExpenditure() {

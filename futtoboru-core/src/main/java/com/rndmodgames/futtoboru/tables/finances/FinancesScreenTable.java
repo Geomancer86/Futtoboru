@@ -103,6 +103,9 @@ public class FinancesScreenTable extends VisTable {
                 FriendlyGuarantee.received(club, monthStart), "state.positive");
         guaranteeRow(ledger, "finances_guarantees_paid", FriendlyGuarantee.paid(club, getCurrentSeasonStart()),
                 FriendlyGuarantee.paid(club, monthStart), "state.negative");
+        // BUG-09: the prize money and the members' subscriptions (season)
+        plainRow(ledger, "finances_income_prize", club.getSeasonPrizeIncome());
+        plainRow(ledger, "finances_income_subscriptions", seasonSubscriptions(club));
         totalRow(ledger, LanguageModLoader.getValue("finances_total_income"), Money.format(club.getSeasonIncome()),
                 null, 3);
         this.add(ledger).left().pad(gap).row();
@@ -244,6 +247,25 @@ public class FinancesScreenTable extends VisTable {
         category(t, category);
         amount(t, Money.format(amount), amount.signum() == 0 ? "text.muted" : null);
         t.row();
+    }
+
+    /** BUG-09: a season-income row: label and amount */
+    private static void plainRow(VisTable t, String key, BigDecimal season) {
+        t.add(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary")).left().minWidth(UiTheme.size("col.xwide"));
+        amount(t, Money.format(season), season.signum() != 0 ? "state.positive" : null);
+        t.row();
+    }
+
+    /** BUG-09: the season's members' subscriptions, from the weekly books */
+    private BigDecimal seasonSubscriptions(Club club) {
+        LocalDateTime seasonStart = getCurrentSeasonStart();
+        BigDecimal sum = BigDecimal.ZERO;
+        for (ClubExpenses e : club.getExpensesHistory()) {
+            if (e != null && e.getPeriodStart() != null && !e.getPeriodStart().isBefore(seasonStart)) {
+                sum = sum.add(e.getSubscriptions());
+            }
+        }
+        return sum;
     }
 
     /** G-13: one guarantee row: label, season amount, month amount. */
