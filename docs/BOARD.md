@@ -10,7 +10,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | E-21n viewer bugs: Skip to result black screen; player scale vs depth (producer 2026-12-01: fix now) | WORKSTATION | `ws/E-21n-viewer-bugs` | 2026-12-01 |
 | U-21 UI leftovers: MainGameScreen sideways overflow, Inbox panes, Schedule/Calendar usable (PT-D03/D04) | WORKSTATION | `ws/U-21-ui-leftovers` | 2026-12-01 |
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| TR-2t training plan templates (SEASON-DEC card) | BOOK3PRO | `b3/TR-2t` | 2026-12-01 |
+| FS-01c dated practice matches before the first League Saturday (SEASON-DEC card) | BOOK3PRO | `b3/FS-01c` | 2026-12-01 |
 | PT-C04b Compare a candidate with the man he would replace (SEASON-DEC card) | BOOK3PRO | `b3/PT-C04b` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
