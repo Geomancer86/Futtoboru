@@ -10,8 +10,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | E-21n viewer bugs: Skip to result black screen; player scale vs depth (producer 2026-12-01: fix now) | WORKSTATION | `ws/E-21n-viewer-bugs` | 2026-12-01 |
 | U-21 UI leftovers: MainGameScreen sideways overflow, Inbox panes, Schedule/Calendar usable (PT-D03/D04) | WORKSTATION | `ws/U-21-ui-leftovers` | 2026-12-01 |
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| BUG-07b Club detail, AI team sheet, Cup draw screen read-only (SEASON-DEC card, taken over from WS: twin of BUG-07a) | BOOK3PRO | `b3/BUG-07b` | 2026-12-01 |
-| BUG-05 counter-offer button uses its result (SEASON-DEC card, taken over from WS: recruitment tables) | BOOK3PRO | `b3/BUG-05` | 2026-12-01 |
+| BUG-09 prize money is income + finance snapshot (SEASON-DEC card, taken over from WS; unblocks AGM-01a) | BOOK3PRO | `b3/BUG-09` | 2026-12-01 |
+| BUG-08 debt reaches the committee confidence (SEASON-DEC card, taken over from WS: engine/committee is BOOK3PRO) | BOOK3PRO | `b3/BUG-08` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
