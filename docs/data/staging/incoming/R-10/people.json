@@ -1,0 +1,435 @@
+[
+  {
+    "id": "billy-owen-1865",
+    "firstName": "Billy",
+    "lastName": "Owen",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Billy (William) Owen of Chirk: Wales forward in 1889 (v England, Scotland, Ireland), 1890 (Ireland, Scotland), 1891 (Ireland, England) and 1892 (England, Scotland); scored v England 1889. Not the Everton/Wolves Billy Owen (1872-1906) and not Billy Meredith."
+  },
+  {
+    "id": "peter-griffiths-1862",
+    "firstName": "Peter",
+    "lastName": "Griffiths",
+    "born": "1862-09",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Griffiths_(footballer,_born_1862)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37"
+    ],
+    "notes": "Born September 1862 (Wikipedia). Chirk; six Wales caps 1884-91, here at Chirk in 1890 and 1891."
+  },
+  {
+    "id": "jack-mates-1870",
+    "firstName": "Jack",
+    "lastName": "Mates",
+    "born": "1870-02-28",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Mates",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37"
+    ],
+    "notes": "Born 28 February 1870. Chirk; Welsh Cup winner 1889-90; three Wales caps 1891-97, first v Ireland 7 February 1891."
+  },
+  {
+    "id": "william-egan-1872",
+    "firstName": "William",
+    "lastName": "Egan",
+    "born": "1872",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Egan_(footballer)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
+    ],
+    "notes": "Thomas William Egan (1872-1946). Chirk from 1891 (one Wales cap, v Scotland 26 March 1892), then Fairfield, Ardwick, Burnley, Sheffield United, Lincoln."
+  },
+  {
+    "id": "arthur-lea-1866",
+    "firstName": "Arthur",
+    "lastName": "Lea",
+    "born": "1866-11-23",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Lea_(footballer)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39"
+    ],
+    "notes": "Born 23 November 1866, died 23 March 1945. One-armed inside forward of Wrexham; four Wales caps. Scored Wrexham's only goal in the first Combination match, 6 September 1890."
+  },
+  {
+    "id": "abel-hayes-1865",
+    "firstName": "Abel",
+    "lastName": "Hayes",
+    "born": "1865-12-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abel_Hayes",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34"
+    ],
+    "notes": "Born 21 December 1865, died 20 July 1941. Wrexham half-back 1884-95; Wales caps 1890 and 1894."
+  },
+  {
+    "id": "oswald-davies-1865",
+    "firstName": "Oswald",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswald_Davies",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Wrexham 1889-92; one Wales cap, v Scotland 22 March 1890."
+  },
+  {
+    "id": "robert-davies-1869",
+    "firstName": "Robert",
+    "lastName": "Davies",
+    "born": "1869",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Davies_(footballer,_born_1869)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40"
+    ],
+    "notes": "Born 1869. Forward for Chester and Wrexham; two Wales caps in 1892."
+  },
+  {
+    "id": "dick-turner-1866",
+    "firstName": "Dick",
+    "lastName": "Turner",
+    "born": "1866",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Turner_(footballer)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ],
+    "notes": "Born 1866. Wrexham goalkeeper; two Wales caps 7 February and 7 March 1891."
+  },
+  {
+    "id": "ben-lewis-1865",
+    "firstName": "Ben",
+    "lastName": "Lewis",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Benjamin Lewis, Chester in February 1891, Wrexham in 1892; scored for Wales v Ireland (27 February 1892, per the Wikipedia results table) and v Scotland 1892."
+  },
+  {
+    "id": "david-lewis-1865",
+    "firstName": "David",
+    "lastName": "Lewis",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). David M. Lewis of Bangor, Wales v Ireland 8 February 1890 (two goals per the archive) and v Scotland 22 March 1890."
+  },
+  {
+    "id": "humphrey-jones-1862",
+    "firstName": "Humphrey",
+    "lastName": "Jones",
+    "born": "1862-12-07",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Humphrey_Jones",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
+    ],
+    "notes": "Born 7 December 1862, died 10 June 1946, Bangor; Friars School, Bangor FC, Swifts, East Stirlingshire, Queen's Park. Wales half-back 1889-91 (listed at East Stirlingshire to 1890, Queen's Park in 1891)."
+  },
+  {
+    "id": "archie-bastock-1869",
+    "firstName": "Archie",
+    "lastName": "Bastock",
+    "born": "1869-03-19",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Bastock",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40"
+    ],
+    "notes": "Born 19 March 1869, died 13 October 1954. Shrewsbury Town, West Bromwich Albion, Burton Swifts; one Wales cap, v Ireland 27 February 1892."
+  },
+  {
+    "id": "richard-jarrett-1870",
+    "firstName": "Richard",
+    "lastName": "Jarrett",
+    "born": "1870-10-09",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Jarrett",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
+    ],
+    "notes": "Born 9 October 1870. Ruthin forward; two Wales caps 1889-90; hat-trick v Ireland 27 April 1889 (3-1 or 3-0, the page conflicts)."
+  },
+  {
+    "id": "bob-lee-roberts-1868",
+    "firstName": "Bob",
+    "lastName": "Roberts",
+    "born": "1868",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Lee_Roberts",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34"
+    ],
+    "notes": "Robert Humphrey Lee \"Bob Lee\" Roberts, born 1868, died 2 March 1943. Chester full-back; one Wales cap, v Ireland 8 February 1890."
+  },
+  {
+    "id": "edmund-howell-1867",
+    "firstName": "Edmund",
+    "lastName": "Howell",
+    "born": "1867",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edmund_Howell",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ],
+    "notes": "Born 1867. Welsh forward \"E. Gwynne Howell\" of Builth in the 1890 and 1891 line-ups; three caps 1888-91 (3 goals)."
+  },
+  {
+    "id": "john-challen-1863",
+    "firstName": "John",
+    "lastName": "Challen",
+    "born": "1863-03-23",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Challen",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ],
+    "notes": "Born 23 March 1863, died 5 June 1937. Corinthian and Wellingborough Grammar School master (archive: \"staff\"); four Wales caps 1887-90, v England 15 March 1890."
+  },
+  {
+    "id": "smart-arridge-1872",
+    "firstName": "Smart",
+    "lastName": "Arridge",
+    "born": "1872-06-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smart_Arridge",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
+    ],
+    "notes": "Born 21 June 1872, died 19 October 1947. Bootle (then Everton, New Brighton Tower, Stockport); Wales 1892."
+  },
+  {
+    "id": "william-pryce-jones-1867",
+    "firstName": "William",
+    "lastName": "Pryce-Jones",
+    "born": "1867-12-29",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Pryce-Jones",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34"
+    ],
+    "notes": "Born 29 December 1867 at Newtown, died 14 March 1949 at Tywyn. Shrewsbury School and Cambridge University; son of Sir Pryce Pryce-Jones. Scored twice v Ireland 8 February 1890."
+  },
+  {
+    "id": "patrick-leary-1864",
+    "firstName": "Patrick",
+    "lastName": "Leary",
+    "born": "1864",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patrick_Leary",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup"
+    ],
+    "notes": "Born 1864. Bangor; one Wales cap v Ireland 27 April 1889; scored in Bangor's 3-2 Welsh Cup semi-final over Wrexham."
+  },
+  {
+    "id": "tom-mccarthy-1868",
+    "firstName": "Tom",
+    "lastName": "McCarthy",
+    "born": "1868",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_McCarthy_(footballer)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33"
+    ],
+    "notes": "Thomas Patrick McCarthy, born 1868. Wrexham; one Wales cap v Ireland 27 April 1889."
+  },
+  {
+    "id": "allen-pugh-1865",
+    "firstName": "Allen",
+    "lastName": "Pugh",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Rhostyllen goalkeeper, Wales v Scotland 15 April 1889."
+  },
+  {
+    "id": "edward-hughes-1865",
+    "firstName": "Edward",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Edward P. W. Hughes of Bangor, Wales 1889 (England, Ireland). Possibly the \"E P Whitley-Hughes\" who scored Bangor's winner in the 1889 Welsh Cup final; unsure."
+  },
+  {
+    "id": "richard-o-jones-1865",
+    "firstName": "Richard",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Richard O. Jones of Bangor, Wales v England 23/28 February 1889 and 15 March 1890 (not the staged richard-jones-1867 of Crewe)."
+  },
+  {
+    "id": "william-p-jones-1865",
+    "firstName": "William",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). William P. Jones, Druids (listed Wynnstay in March 1890); Wales full-back 1889-90."
+  },
+  {
+    "id": "sam-jones-1865",
+    "firstName": "Sam",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Chester, Wales v Scotland 22 March 1890."
+  },
+  {
+    "id": "albert-davies-1865",
+    "firstName": "Albert",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Albert T. Davies, Shrewsbury Town, Wales v Ireland 7 February 1891 (scored per the Wikipedia results table)."
+  },
+  {
+    "id": "robert-lloyd-1865",
+    "firstName": "Robert",
+    "lastName": "Lloyd",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Robert A. Lloyd of Ruthin, Wales v Ireland 7 February 1891."
+  },
+  {
+    "id": "william-hughes-1865",
+    "firstName": "William",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Bootle, Wales 1891-92 (the 7 March 1891 England match and three more)."
+  },
+  {
+    "id": "samuel-llewelyn-kenrick-1847",
+    "firstName": "Llewelyn",
+    "lastName": "Kenrick",
+    "born": "1847-06-09",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llewelyn_Kenrick"
+    ],
+    "notes": "Born 9 June 1847 at Ruabon (Dictionary of Welsh Biography: 1848), died 29 May 1933. Solicitor, \"father of Welsh football\": founded the FAW at Wrexham on 2 February 1876, chairman and honorary secretary until 1884. Played for Druids (captain 1879), Shropshire Wanderers and Oswestry; five Wales caps 1876-81. Returned to the FAW in 1897."
+  },
+  {
+    "id": "john-hawley-edwards-1850",
+    "firstName": "John",
+    "lastName": "Hawley Edwards",
+    "born": "1850-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hawley_Edwards"
+    ],
+    "notes": "Born 21 March 1850 at Shrewsbury, died 14 January 1893 at Old Colwyn. Solicitor, Wanderers (1876 FA Cup), Shropshire Wanderers; first treasurer of the Welsh FA 1876. Nationality set to england (born Shrewsbury); he played for Wales (see his page)."
+  },
+  {
+    "id": "j-n-whittaker-1865",
+    "firstName": "J. N.",
+    "lastName": "Whittaker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Secretary of Oswestry FC (date not given)."
+  }
+]

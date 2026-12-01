@@ -1,0 +1,52 @@
+[
+  {
+    "id": "samuel-llewelyn-kenrick-1847-football-association-of-wales-chairman",
+    "person": "samuel-llewelyn-kenrick-1847",
+    "club": "football-association-of-wales",
+    "role": "chairman and honorary secretary",
+    "from": "1876-02",
+    "until": "1884",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llewelyn_Kenrick",
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ]
+  },
+  {
+    "id": "john-hawley-edwards-1850-football-association-of-wales-treasurer",
+    "person": "john-hawley-edwards-1850",
+    "club": "football-association-of-wales",
+    "role": "treasurer",
+    "from": "1876",
+    "until": "",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hawley_Edwards",
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ]
+  },
+  {
+    "id": "samuel-llewelyn-kenrick-1847-druids-captain",
+    "person": "samuel-llewelyn-kenrick-1847",
+    "club": "druids",
+    "role": "captain",
+    "from": "1879",
+    "until": "1879",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llewelyn_Kenrick"
+    ]
+  },
+  {
+    "id": "j-n-whittaker-1865-oswestry-secretary",
+    "person": "j-n-whittaker-1865",
+    "club": "oswestry",
+    "role": "secretary",
+    "from": "",
+    "until": "",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)"
+    ]
+  }
+]
