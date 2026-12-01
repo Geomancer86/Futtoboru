@@ -10,7 +10,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | E-21n viewer bugs: Skip to result black screen; player scale vs depth (producer 2026-12-01: fix now) | WORKSTATION | `ws/E-21n-viewer-bugs` | 2026-12-01 |
 | U-21 UI leftovers: MainGameScreen sideways overflow, Inbox panes, Schedule/Calendar usable (PT-D03/D04) | WORKSTATION | `ws/U-21-ui-leftovers` | 2026-12-01 |
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| D36-9a + BUG-10 + BUG-11 secretary-only start; job applications/secretary wage; committee judges the secretary (merge together) | BOOK3PRO | `b3/D36-9a` → `b3/BUG-10-11` | 2026-12-01 |
+| BUG-07b Club detail, AI team sheet, Cup draw screen read-only (SEASON-DEC card, taken over from WS: twin of BUG-07a) | BOOK3PRO | `b3/BUG-07b` | 2026-12-01 |
 | R-07w withdraw an offer; AI secretaries face the committee wage vote too (SEASON-DEC card) | BOOK3PRO | `b3/R-07w` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)

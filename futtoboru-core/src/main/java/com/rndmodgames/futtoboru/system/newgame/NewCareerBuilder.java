@@ -270,7 +270,7 @@ public final class NewCareerBuilder {
      * player, retired player, agent or investor has no club.
      */
     public static boolean hasClub(Profession profession) {
-        return profession != null && (profession.is(Profession.MANAGER) || profession.is(Profession.DIRECTOR)
+        return profession != null && (profession.is(Profession.SECRETARY) || profession.is(Profession.MANAGER) || profession.is(Profession.DIRECTOR)
                 || profession.is(Profession.SCOUT) || profession.is(Profession.CLUB_OWNER));
     }
 
@@ -279,6 +279,9 @@ public final class NewCareerBuilder {
      * {@code _hint}.
      */
     public static String backgroundKey(Profession profession) {
+        if (profession.is(Profession.SECRETARY)) {
+            return "new_game_role_secretary";
+        }
         return "newcareer_bg_" + profession.getDataId().replace('-', '_');
     }
 

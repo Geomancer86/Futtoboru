@@ -332,6 +332,7 @@ class EconomySeasonTests extends BaseTest {
                     r.otherIncome = r.otherIncome.add(w.getOtherIncome());
                     add(r, "player wages", w.getPlayerWages());
                     add(r, "staff wages", w.getStaffWages());
+                    add(r, "secretary", w.getSecretaryWage()); // BUG-10
                     add(r, "ground upkeep", w.getStadiumMaintenance().add(w.getPitchMaintenance()));
                     add(r, "kit and balls", w.getMaterialsEquipment());
                     add(r, "travel", w.getTravelExpenses());

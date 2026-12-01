@@ -54,9 +54,10 @@ import com.rndmodgames.localization.LanguageModLoader;
  * <li>Each week the confidence in the secretary(-manager) moves with the week's results, the League place against
  * the target, the gates and the balance (a little seeded mood, {@code fork("committee-week:<club>:<day>")}). When
  * the League season is over (a club outside the League: when the calendar turns) the expectations are judged.</li>
- * <li>Low confidence brings a warning, then a final warning, then dismissal: the secretary leaves his post (the
- * J-01 job market advertises it and an AI club appoints at the advert's deadline); the player becomes a job
- * seeker.</li>
+ * <li>Low confidence brings a warning, then a final warning, then dismissal: the secretary leaves the club (an AI
+ * club has a new secretary the next day); the player becomes a job seeker.</li>
+ * <li>BUG-11: the judged man is the club's secretary ({@link #judgedId}): the player at his own club whatever his
+ * post is called, an AI club's secretary.</li>
  * </ul>
  * All thresholds and weights are placeholders (D30): nothing about committee tempers is sourced yet.
  */
@@ -101,24 +102,23 @@ public final class CommitteeManager {
         if (game == null || game.getGameDate() == null || game.getAllClubs() == null || root == null) {
             return;
         }
-        Profession secretaryPost = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
         Map<Long, List<Club>> tables = new HashMap<>();
         for (Club club : new ArrayList<>(game.getAllClubs())) {
             if (club != null && club.getId() != null) {
-                day(game, club, root, staff, secretaryPost, messages, tables);
+                day(game, club, root, staff, messages, tables);
             }
         }
     }
 
-    static void day(SaveGame game, Club club, RandomSource root, ClubStaffManager staff, Profession secretaryPost,
-            MessageManager messages, Map<Long, List<Club>> tables) {
+    static void day(SaveGame game, Club club, RandomSource root, ClubStaffManager staff, MessageManager messages,
+            Map<Long, List<Club>> tables) {
         LocalDateTime today = game.getGameDate();
         ClubCommittee c = ensure(game, club, root);
         boolean ours = club == game.getCurrentClub();
         int year = footballYear(today);
         League league = leagueOf(game, club);
 
-        Long holder = secretaryPost != null ? club.getStaffId(secretaryPost.getId()) : null;
+        Long holder = judgedId(game, club);
         if (!Objects.equals(holder, c.getSecretaryId())) {
             // a new secretary starts afresh
             c.setSecretaryId(holder);
@@ -167,7 +167,23 @@ public final class CommitteeManager {
         // a quiet week: the committee drifts back towards an even temper
         int drift = (int) Math.round((NEUTRAL_CONFIDENCE - c.getConfidence()) / (double) DRIFT_DIVISOR);
         c.setConfidence(clamp(c.getConfidence() + delta + mood + drift));
-        judge(game, club, c, today, ours, staff, secretaryPost, messages);
+        judge(game, club, c, today, ours, staff, messages);
+    }
+
+    /**
+     * BUG-11: the man the committee judges, the club's secretary: the player at his own club, whatever his post is
+     * called (a new career's secretary; an old save's manager or director); an AI club's secretary (R-09: every club
+     * has one; a job-market manager is not judged).
+     *
+     * @return his id, or null (nobody to judge: the day after a dismissal)
+     */
+    static Long judgedId(SaveGame game, Club club) {
+        Person owner = game.getOwner();
+        if (owner != null && owner.getId() != null && club == game.getCurrentClub()) {
+            return owner.getId();
+        }
+        Profession post = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
+        return post != null && post.getId() != null ? club.getStaffId(post.getId()) : null;
     }
 
     // ------------------------------------------------------------------------------------------ the committee
@@ -226,18 +242,12 @@ public final class CommitteeManager {
             c.setCupTiesExpected(0);
         } else {
             int n = members.size();
-            int sizeRank = 1;
-            double size = size(club);
-            for (Club other : members) {
-                if (other != null && !club.getId().equals(other.getId()) && size(other) > size) {
-                    sizeRank++;
-                }
-            }
+            int sizeRank = sizeRank(club, members);
             Integer last = lastPosition(league, club, year - 1);
             int base = last != null ? (int) Math.round((sizeRank + last) / 2.0) : sizeRank;
             c.setTargetPosition(Math.max(1, Math.min(n, base + 2)));
             c.setLeagueSize(n);
-            c.setStanding(sizeRank * 3 <= n ? "leading" : sizeRank * 3 <= 2 * n ? "middling" : "small");
+            c.setStanding(standing(sizeRank, n));
             c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
         }
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
@@ -271,6 +281,41 @@ public final class CommitteeManager {
     static boolean readyForExpectations(League league, int year, LocalDateTime today) {
         return edition(league, year) != null
                 || !today.toLocalDate().isBefore(java.time.LocalDate.of(year, MEETING_MONTH_OUTSIDE_LEAGUE, 1));
+    }
+
+    /** @return 1 for the biggest club of {@code members} by {@link #size}, and so on */
+    static int sizeRank(Club club, List<Club> members) {
+        int sizeRank = 1;
+        double size = size(club);
+        for (Club other : members) {
+            if (other != null && !club.getId().equals(other.getId()) && size(other) > size) {
+                sizeRank++;
+            }
+        }
+        return sizeRank;
+    }
+
+    /** The top third of a League "leading", the middle third "middling", the rest "small". */
+    static String standing(int sizeRank, int leagueSize) {
+        return sizeRank * 3 <= leagueSize ? "leading" : sizeRank * 3 <= 2 * leagueSize ? "middling" : "small";
+    }
+
+    /**
+     * BUG-10: the club's standing ("leading", "middling" or "small"): the one its committee set for the season, else
+     * its size in its League today; a club outside the League (or before the League is formed) is "small".
+     */
+    public static String standingOf(SaveGame game, Club club) {
+        if (club == null || club.getId() == null) {
+            return "small";
+        }
+        if (club.getCommittee() != null && club.getCommittee().getStanding() != null) {
+            return club.getCommittee().getStanding();
+        }
+        League league = leagueOf(game, club);
+        if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
+            return "small";
+        }
+        return standing(sizeRank(club, league.getLeagueClubs()), league.getLeagueClubs().size());
     }
 
     /** The club's size for its expectations: its ground and its balance (placeholder weights, D30). */
@@ -389,7 +434,7 @@ public final class CommitteeManager {
 
     /** Praise, warnings and dismissal after the week's confidence. */
     static void judge(SaveGame game, Club club, ClubCommittee c, LocalDateTime today, boolean ours,
-            ClubStaffManager staff, Profession secretaryPost, MessageManager messages) {
+            ClubStaffManager staff, MessageManager messages) {
         int confidence = c.getConfidence();
         int warnings = c.getWarnings();
         long sinceWarning = c.getLastWarning() != null ? ChronoUnit.DAYS.between(c.getLastWarning(), today)
@@ -398,7 +443,7 @@ public final class CommitteeManager {
         String name = secretary != null ? fullName(secretary) : "";
 
         if (warnings >= 2 && confidence < DISMISS_BELOW && sinceWarning >= DISMISS_AFTER_DAYS) {
-            dismiss(game, club, c, today, ours, staff, secretaryPost, secretary, messages);
+            dismiss(game, club, c, today, ours, staff, secretary, messages);
             return;
         }
         if (warnings == 1 && confidence < FINAL_WARNING_BELOW && sinceWarning >= FINAL_WARNING_AFTER_DAYS) {
@@ -426,21 +471,30 @@ public final class CommitteeManager {
         }
     }
 
-    /** The secretary leaves his post: out of work, a candidate for other clubs; the post goes to the job market. */
+    /**
+     * The secretary leaves the club: every post he holds there is vacant and he is out of work, a candidate for other
+     * clubs (the player a job seeker). An AI club's secretary post is filled again the next day ({@code StaffRoles}); a
+     * vacant job-market post (an old save's manager) goes to the job market.
+     */
     static void dismiss(SaveGame game, Club club, ClubCommittee c, LocalDateTime today, boolean ours,
-            ClubStaffManager staff, Profession secretaryPost, Person secretary, MessageManager messages) {
+            ClubStaffManager staff, Person secretary, MessageManager messages) {
         Message letter = ours && messages != null ? letter(game, club, c, MSG_DISMISSAL, today,
                 "msg_committee_dismissal_title", "msg_committee_dismissal_text", secretary != null ? fullName(secretary) : "") : null;
         if (letter != null) {
             letter.setPriority(MessagePriority.URGENT);
         }
-        if (staff != null && secretaryPost != null) {
-            staff.fireStaff(club, secretaryPost);
-        } else {
-            club.setStaffId(secretaryPost != null ? secretaryPost.getId() : null, null);
-            if (secretary != null) {
-                secretary.setCurrentClubId(null);
+        Long id = c.getSecretaryId();
+        if (staff != null && secretary != null) {
+            staff.vacatePostsOf(club, secretary);
+        } else if (id != null) {
+            for (Long post : new ArrayList<>(club.getStaff().keySet())) {
+                if (id.equals(club.getStaffId(post))) {
+                    club.setStaffId(post, null);
+                }
             }
+        }
+        if (secretary != null && club.getId().equals(secretary.getCurrentClubId())) {
+            secretary.setCurrentClubId(null);
         }
         if (c.getSecretaryId() != null && !c.getDismissedIds().contains(c.getSecretaryId())) {
             c.getDismissedIds().add(c.getSecretaryId());

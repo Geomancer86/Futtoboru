@@ -7,37 +7,37 @@
   {
     "id": "retired-player",
     "name": "Retired Player",
-    "playerSelectable": true
+    "playerSelectable": false
   },
   {
     "id": "manager",
     "name": "Manager",
-    "playerSelectable": true
+    "playerSelectable": false
   },
   {
     "id": "director",
     "name": "Director",
-    "playerSelectable": true
+    "playerSelectable": false
   },
   {
     "id": "scout",
     "name": "Scout",
-    "playerSelectable": true
+    "playerSelectable": false
   },
   {
     "id": "agent",
     "name": "Agent",
-    "playerSelectable": true
+    "playerSelectable": false
   },
   {
     "id": "investor",
     "name": "Investor",
-    "playerSelectable": true
+    "playerSelectable": false
   },
   {
     "id": "club-owner",
     "name": "Club Owner",
-    "playerSelectable": true
+    "playerSelectable": false
   },
   {
     "id": "trainer",
@@ -47,7 +47,7 @@
   {
     "id": "secretary",
     "name": "Secretary",
-    "playerSelectable": false
+    "playerSelectable": true
   },
   {
     "id": "committee-member",

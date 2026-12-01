@@ -119,6 +119,8 @@ public class FinancesScreenTable extends VisTable {
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_pitch_maintenance"), breakdown.pitchMaintenance);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_materials"), breakdown.materialsEquipment);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_staff_wages"), breakdown.staffWages);
+        // BUG-10: the secretary's salary, every week
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_secretary"), breakdown.secretaryWage);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_administrative"), breakdown.administrativeExpenses);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_stadium_rent"), breakdown.stadiumRent);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_other"), breakdown.otherExpenses);
@@ -383,6 +385,7 @@ public class FinancesScreenTable extends VisTable {
     private static class ExpenseBreakdown {
         BigDecimal playerWages = BigDecimal.ZERO;
         BigDecimal staffWages = BigDecimal.ZERO;
+        BigDecimal secretaryWage = BigDecimal.ZERO;
         BigDecimal stadiumMaintenance = BigDecimal.ZERO;
         BigDecimal pitchMaintenance = BigDecimal.ZERO;
         BigDecimal materialsEquipment = BigDecimal.ZERO;
@@ -393,6 +396,7 @@ public class FinancesScreenTable extends VisTable {
         
         BigDecimal getTotal() {
             return playerWages.add(staffWages)
+                             .add(secretaryWage)
                              .add(stadiumMaintenance)
                              .add(pitchMaintenance)
                              .add(materialsEquipment)
@@ -423,6 +427,7 @@ public class FinancesScreenTable extends VisTable {
                 
                 breakdown.playerWages = breakdown.playerWages.add(expense.getPlayerWages());
                 breakdown.staffWages = breakdown.staffWages.add(expense.getStaffWages());
+                breakdown.secretaryWage = breakdown.secretaryWage.add(expense.getSecretaryWage());
                 breakdown.stadiumMaintenance = breakdown.stadiumMaintenance.add(expense.getStadiumMaintenance());
                 breakdown.pitchMaintenance = breakdown.pitchMaintenance.add(expense.getPitchMaintenance());
                 breakdown.materialsEquipment = breakdown.materialsEquipment.add(expense.getMaterialsEquipment());

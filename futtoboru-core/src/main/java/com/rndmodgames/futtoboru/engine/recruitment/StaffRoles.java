@@ -27,8 +27,8 @@ import com.rndmodgames.futtoboru.system.generators.NameGenerator;
  * <p>The posts are kept in {@code Club.staff} (profession id -> person id) like the job-market posts, but they are not
  * on the job market ({@code ClubStaffManager.STAFF_POSITIONS}): an AI club's trainer and secretary are made here, and
  * the player's club's secretary post is never stored (it is the player, {@link #secretaryOf}), so the player never
- * "holds two posts". G-05 judges the holder of the manager post as the secretary(-manager): an AI club's secretary is
- * that man once the job market has appointed one, else the club's own {@code secretary} (so there always is one).
+ * "holds two posts". G-05's committee judges the club's secretary ({@link #secretaryOf}, BUG-11): the player at his
+ * own club, an AI club's own {@code secretary} (so there always is one; a dismissed one is replaced the next day).
  * G-05's committee men (inside {@code Club.committee}, not persons) get a {@code committee-member} judgement too.
  *
  * <p>Profiles, ages and the bias draws are placeholders (D30 A3), listed for review.
@@ -99,7 +99,7 @@ public final class StaffRoles {
         }
         Profession manager = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
         for (Club club : ContractManager.uniqueClubs(game)) {
-            // the secretary-manager the committee judges (G-05), appointed by the job market
+            // a secretary-manager the job market appointed (old saves; the fallback of secretaryOf) judges too
             Person secretaryManager = holder(game, club, manager);
             if (secretaryManager != null && secretaryManager != owner && secretaryManager.getJudgement() == null) {
                 secretaryManager.setJudgement(judgementFor(Profession.SECRETARY, networkOf(club),
@@ -122,18 +122,19 @@ public final class StaffRoles {
     }
 
     /**
-     * @return the club's secretary: the player at his own club; else the secretary-manager (the manager post, whom
-     *         G-05's committee judges) when the job market has appointed one; else the club's secretary (or null)
+     * @return the club's secretary, the man G-05's committee judges (BUG-11): the player at his own club, whatever
+     *         his post is called (an old save's manager or director too); else the club's secretary; else, while that
+     *         post is empty, a secretary-manager the job market appointed (or null)
      */
     public static Person secretaryOf(SaveGame game, Club club) {
         if (game != null && club != null && club == game.getCurrentClub() && game.getOwner() != null) {
             return game.getOwner();
         }
-        Person secretaryManager = holder(game, club, DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER));
-        if (secretaryManager != null) {
-            return secretaryManager;
+        Person secretary = holder(game, club, DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY));
+        if (secretary != null) {
+            return secretary;
         }
-        return holder(game, club, DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY));
+        return holder(game, club, DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER));
     }
 
     /** G-05's committee men get their judgement once their committee exists ({@code fork("judge:committee:...")}). */
