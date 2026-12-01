@@ -59,3 +59,22 @@ Wikipedia season, club, ground and law pages (URLs on each record). Verified = c
 - Staged `charlie-parry-1869` (Everton, Wales) is not core `charlie-perry-1864` (WBA).
 - Lane D (HIST-01) was not pushed when this was written, so its ids were not checked: please run the validator on a merge of
   both. Place ids here (`preston`, `sunderland`, ...) and club ids `sunderland`, `darwen` are the likeliest to collide with lane D.
+
+## FOLD-01 (lane D, 2026-12-01): folded into the top-level staging files
+- `incoming/1890-91/` merged by id into `clubs/grounds/people/places.json`, `era/events.json`, `text/en/history.json`;
+  squads moved to `seasons/1890-91/squads.json`. The folder is gone.
+- Differing duplicates (merged, top-level record kept, sources unioned, both notes kept): clubs `newton-heath`, `darwen`;
+  grounds `north-road`, `barley-bank`; people `andrew-hannah-1864`, `dan-doyle-1864`, `alex-latta-1867`,
+  `charlie-parry-1869`, `ned-doig-1866`; 17 places (population filled from the 1890-91 lane where the top-level had none).
+  Place conflicts: `bolton` keeps the 1891 figure 146,487 (the 1881 105,400 is in the lane's note); `nottingham` keeps ~159,000
+  (extended boundary; the 1890-91 lane's 111,600 is the older borough figure). History text for `newton-heath` and `darwen`:
+  the top-level (fuller) text kept; the 1890-91 lane's 3 other clubs added. Darwen finished 6th in the Alliance 1889-90
+  (top text) and 6th in 1890-91 per the lane text: not contradictory.
+- One man, one id (checked over core + staging people, same surname, birth year +-1): merged to the core id and the staged id
+  dropped, squads rewritten: `billy-townley-1866` -> core `william-townley-1866` (same birth date), `billy-ingram-1865` ->
+  core `william-ingram-1867-2` (same birth date, The Wednesday), `tom-cawley-1865` -> core `tom-cawley-1866` (same name, club).
+- Unsure pairs, left as separate ids: `jim-smith-1863` (Blackburn GK, real surname Clarke) vs core `j-smith-1864` (Derby 1888-89);
+  `james-weir-1865` (staged) vs core `john-weir-1865` (Everton); `jimmy-owen-1865`/`jack-owen-1866` (staged) vs core `g-owen-1865`,
+  `george-owen-1865`, `hugh-owen-1864`; `jimmy-hill-1865` vs core `ted-hill-1865`; `joe-davies-1864` (Cefn Mawr) vs core
+  `bob-davies-1863`/`alfred-davies-1863`; `arthur-locker-1865` vs `william-locker-1865` (both staged, 1889-90 placeholders).
+  Core placeholder men (`seth-wilson`, `amos-wilson`, `dennis-hill`, `paul-williams`, ...) are generated names, not clashes.
