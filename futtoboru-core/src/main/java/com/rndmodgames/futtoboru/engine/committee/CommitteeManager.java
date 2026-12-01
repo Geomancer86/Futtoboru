@@ -10,6 +10,7 @@ import java.util.Map;
 import java.util.Objects;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
@@ -240,10 +242,26 @@ public final class CommitteeManager {
         }
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
                 ? DatabaseLoader.getInstance().getRecruitmentData().band(c.getStanding(), today.toLocalDate()) : null;
-        c.setWageBandPence(band != null && band.getMaxWeeklyPence() != null ? band.getMaxWeeklyPence()
-                : Committee.DEFAULT_BAND_PENCE);
+        c.setWageBandPence(wageBandPence(band, ContractManager.bandOf(game, club, year)));
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + ": top "
                 + c.getTargetPosition() + ", balance " + balance + ", cup " + c.getCupTiesExpected());
+    }
+
+    /**
+     * The weekly wage (pence) the secretary may agree alone: the R-02 band maximum for the committee's standing, but
+     * never below the middle of the club's G-12a contract band (the wage the SigningForm starts at). The bottom third
+     * of the League is "small", whose R-02 band (25s in 1888) is the non-League one and below most League men's asks
+     * (20-50s): without the floor the committee voted down every ordinary League signing (FIX-07).
+     */
+    static int wageBandPence(WageRecord band, ContractBand contract) {
+        int pence = band != null && band.getMaxWeeklyPence() != null ? band.getMaxWeeklyPence()
+                : Committee.DEFAULT_BAND_PENCE;
+        if (contract != null && contract.getSeasonWageMax().signum() > 0) {
+            int mid = (ContractBand.shillings(contract.getSeasonWageMin())
+                    + ContractBand.shillings(contract.getSeasonWageMax())) / 2;
+            pence = Math.max(pence, mid * 12);
+        }
+        return pence;
     }
 
     /**
