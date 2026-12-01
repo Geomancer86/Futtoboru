@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.preseason;
 
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Predicate;
@@ -19,6 +20,8 @@ import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
@@ -122,8 +125,43 @@ public final class Preseason {
                 "msg_preseason_welcome_text", owner(game), members.toString().trim(), ground,
                 Money.format(club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO),
                 Money.format(Committee.bandWeekly(club)));
+        m.setPlainTextMessage(m.getPlainTextMessage() + practiceParagraph(game, club, today));
         m.setActionScreen(GameScreenId.COMMITTEE);
         return m;
+    }
+
+    /**
+     * FS-01c: fixes every club's practice matches before the first League match (the player's too, one arranger) and
+     * names the player's, dated, for the welcome letter.
+     */
+    static String practiceParagraph(SaveGame game, Club club, LocalDateTime today) {
+        LocalDateTime firstMatch = firstLeagueMatch(game, club);
+        if (firstMatch == null) {
+            return "";
+        }
+        FriendlyArranger.arrangePractice(game,
+                RandomSource.seeded(game.getSeed() != null ? game.getSeed() : 0L).fork("preseason-practice"),
+                today.toLocalDate(), firstMatch);
+        List<Match> mine = new ArrayList<>();
+        for (Match f : club.getScheduledMatches()) {
+            if (FriendlyArranger.isFriendly(f) && f.getMatchDateTime() != null
+                    && f.getMatchDateTime().isBefore(firstMatch)) {
+                mine.add(f);
+            }
+        }
+        if (mine.isEmpty()) {
+            return "";
+        }
+        mine.sort(java.util.Comparator.comparing(Match::getMatchDateTime));
+        StringBuilder lines = new StringBuilder();
+        for (Match f : mine) {
+            boolean home = club.getId().equals(f.getHomeClubId());
+            Club other = game.getClubById(home ? f.getAwayClubId() : f.getHomeClubId());
+            lines.append("\n- ").append(LanguageModLoader.format("preseason_practice_line",
+                    GameFormat.mediumDate(f.getMatchDateTime().toLocalDate()), other != null ? other.getName() : "",
+                    LanguageModLoader.getValue(home ? "friendly_letter_home" : "friendly_letter_away")));
+        }
+        return "\n\n" + LanguageModLoader.format("preseason_practice_intro", lines.toString());
     }
 
     private static String owner(SaveGame game) {
