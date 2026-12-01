@@ -78,8 +78,10 @@ public class MainMenuManager {
     private SquadScreenTable squadScreenTable = null;
     private ScheduleScreenTable scheduleScreenTable = null;
     private MatchPreviewScreenTable matchPreviewScreenTable = null;
-    /** BUG-03: the match the next Match Preview shows (set by {@link #showMatchPreview}, used once) */
-    private com.rndmodgames.futtoboru.data.Match previewChoice;
+    /** BUG-03: the match the Match Preview shows (a clicked fixture; kept for Back from its Team sheet) */
+    private final PreviewSelection previewSelection = new PreviewSelection();
+    /** BUG-03: true while Back is showing a screen */
+    private boolean goingBack;
     private MatchResultScreenTable matchResultScreenTable = null;
     private MatchHistoryScreenTable matchHistoryScreenTable = null;
     private com.rndmodgames.futtoboru.tables.history.HistoryScreenTable historyScreenTable = null;
@@ -302,6 +304,14 @@ public class MainMenuManager {
 
     /** G-01: the Squad screen on its Team Sheet tab. */
     public void openTeamSheet() {
+        if (navigation.current() == GameScreenId.MATCH_PREVIEW) {
+            // BUG-03: from a preview the Team sheet is a step forward, so Back returns to that same preview
+            setActiveMainScreen(GameScreenId.MAIN_SQUAD);
+            if (navigation.current() == GameScreenId.MAIN_SQUAD) {
+                squadScreenTable.showTeamSheet();
+            }
+            return;
+        }
         openMenuEntry(GameScreenId.MAIN_SQUAD);
         if (navigation.current() == GameScreenId.MAIN_SQUAD) {
             squadScreenTable.showTeamSheet();
@@ -318,7 +328,12 @@ public class MainMenuManager {
         if (previous == GameScreenId.NONE) {
             return false;
         }
-        setActiveMainScreen(previous);
+        goingBack = true;
+        try {
+            setActiveMainScreen(previous);
+        } finally {
+            goingBack = false;
+        }
         return true;
     }
 
@@ -674,9 +689,9 @@ public class MainMenuManager {
 
         case MATCH_PREVIEW:
 
-            // BUG-03: the match chosen in the Calendar for this showing only; any other way here shows the next one
-            matchPreviewScreenTable.setSelectedMatch(previewChoice);
-            previewChoice = null;
+            // BUG-03: the fixture clicked in the Calendar (again on Back from its Team sheet); any other way here
+            // shows the next playable match
+            matchPreviewScreenTable.setSelectedMatch(previewSelection.take(goingBack));
             // Update dynamic components
             matchPreviewScreenTable.updateDynamicComponents();
             
@@ -1223,7 +1238,7 @@ public class MainMenuManager {
             showMatchResult(match);
             return;
         }
-        previewChoice = match;
+        previewSelection.choose(match);
         setActiveMainScreen(GameScreenId.MATCH_PREVIEW);
     }
 
