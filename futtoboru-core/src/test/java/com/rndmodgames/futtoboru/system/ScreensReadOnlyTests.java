@@ -16,6 +16,9 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
+import com.rndmodgames.futtoboru.engine.season.AnnualMeeting;
+import com.rndmodgames.futtoboru.engine.season.AnnualMeetingPage;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
@@ -84,6 +87,20 @@ class ScreensReadOnlyTests extends BaseTest {
         }
         assertFalse(checked == 0, "some AI club had no standing sheet yet");
         // jobs, fixtures and editions stay as they were
+        assertEquals(before, GameFingerprint.of(game).toString());
+    }
+
+    /** AGM-01b: the annual meeting screen reads its page (and the committee's view of next season) and stores nothing. */
+    @Test
+    void annualMeetingPage() {
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        Club club = game.getCurrentClub();
+        game.getAnnualMeetings().add(AnnualMeeting.build(club,
+                CommitteeManager.ensure(game, club, application.random()), null, 3, 8, 1888,
+                game.getGameDate().minusDays(300), game.getGameDate()));
+        String before = GameFingerprint.of(game).toString();
+        assertNotNull(AnnualMeetingPage.of(game, club));
         assertEquals(before, GameFingerprint.of(game).toString());
     }
 }

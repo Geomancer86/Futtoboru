@@ -19,6 +19,7 @@ class GameScreenIdTests {
         assertEquals(10009, GameScreenId.CUP_DRAW.id());
         assertEquals(20000, GameScreenId.MATCH_RESULT.id());
         assertEquals(10010, GameScreenId.RETAINED_LIST.id());
+        assertEquals(10011, GameScreenId.ANNUAL_MEETING.id());
     }
 
     @Test

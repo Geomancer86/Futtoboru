@@ -17,16 +17,24 @@ import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.MatchIncome;
 import com.rndmodgames.futtoboru.data.ReElection;
+import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
 import com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * AGM-01a: the annual meeting at the end of the season, built from the year's real accounts, the committee's review
@@ -59,6 +67,13 @@ public final class AnnualMeeting {
     static final int DEBT_LEVEL_2_EXTRA = 5;
     static final int DEBT_LEVEL_3_EXTRA = 10;
     static final int VOTED_OUT_EXTRA = 10;
+
+    /** AGM-01b: the options for each question (bundle {@code agm_screen_answer_<n>}). */
+    public static final int ANSWERS = 3;
+    /** Placeholder (D30): what each answer does to the committee's confidence once the terms are accepted. */
+    static final int[] ANSWER_CONFIDENCE = { 3, 1, -3 };
+    /** The letter that calls the player to the meeting. */
+    public static final String MSG_MEETING = "AGM_MEETING";
 
     private AnnualMeeting() {
     }
@@ -270,9 +285,90 @@ public final class AnnualMeeting {
             }
             game.getAnnualMeetings().add(r);
             made.add(r);
+            if (ours) {
+                callToMeeting(app, club, r, now);
+            }
         }
         Log.info(Log.ENGINE_GAME, "AnnualMeeting", league.getName() + " " + year + ": " + made.size() + " clubs held their meeting");
         return made;
+    }
+
+    // --------------------------------------------------------------------------------------- the player's scene
+
+    /** AGM-01b: the urgent letter that calls the player to his meeting (the run stops on it; it opens the screen). */
+    private static void callToMeeting(Futtoboru app, Club club, AnnualMeetingRecord r, LocalDateTime now) {
+        MessageManager messages = app.getGameEngine() != null ? app.getGameEngine().getMessageManager() : null;
+        if (messages == null) {
+            return;
+        }
+        Message m = new Message();
+        m.setCategory(MessageCategory.JOB);
+        m.setMessageType(MSG_MEETING);
+        m.setPriority(MessagePriority.URGENT);
+        m.setTitle(LanguageModLoader.format("agm_letter_title", Season.label(r.getSeasonYear())));
+        m.setPlainTextMessage(LanguageModLoader.format("agm_letter_text", club.getName(),
+                GameFormat.mediumDate(now.toLocalDate())));
+        m.setActionData(club.getId());
+        m.setActionScreen(GameScreenId.ANNUAL_MEETING);
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        messages.deliverMessage(m);
+    }
+
+    /** The player's latest meeting, settled or not (the scene shows it), or null before the first one. */
+    public static AnnualMeetingRecord latestOf(SaveGame game, Club club) {
+        AnnualMeetingRecord best = null;
+        if (game != null && club != null) {
+            for (AnnualMeetingRecord r : game.getAnnualMeetings()) {
+                if (r != null && club.getId() != null && club.getId().equals(r.getClubId()) && r.getSeasonYear() != null
+                        && (best == null || r.getSeasonYear() > best.getSeasonYear())) {
+                    best = r;
+                }
+            }
+        }
+        return best;
+    }
+
+    /**
+     * The player's answer to his meeting, in one call: the three answers (one option each) and the terms accepted or
+     * refused. Accepting needs the committee's offer ({@link AnnualMeetingRecord#isReengaged}); the answers then move
+     * the committee's confidence a little (placeholder). Leaving makes the secretary resign like a dismissed man, so
+     * the player is out of work and looks elsewhere. A meeting settles once.
+     *
+     * @return false when nothing was done: already settled, answers missing or out of range, or terms not on offer
+     */
+    public static boolean settle(Futtoboru app, AnnualMeetingRecord r, List<Integer> answers, boolean accept) {
+        SaveGame game = app != null ? app.getCurrentGame() : null;
+        if (game == null || r == null || r.isDecided() || answers == null || answers.size() != QUESTIONS
+                || (accept && !r.isReengaged())) {
+            return false;
+        }
+        for (Integer a : answers) {
+            if (a == null || a < 0 || a >= ANSWERS) {
+                return false;
+            }
+        }
+        Club club = game.getClubById(r.getClubId());
+        ClubCommittee committee = club != null ? club.getCommittee() : null;
+        if (club == null || committee == null) {
+            return false;
+        }
+        r.getAnswers().clear();
+        r.getAnswers().addAll(answers);
+        r.setAccepted(accept);
+        r.setDecided(true);
+        if (accept) {
+            int delta = 0;
+            for (Integer a : answers) {
+                delta += ANSWER_CONFIDENCE[a];
+            }
+            committee.setConfidence(Math.max(0, Math.min(100, committee.getConfidence() + delta)));
+        } else if (committee.getSecretaryId() != null) {
+            CommitteeManager.dismissAtMeeting(game, club, committee, game.getGameDate(), app.getClubStaffManager());
+        }
+        Log.info(Log.ENGINE_GAME, "AnnualMeeting", club.getName() + " " + r.getSeasonYear() + ": the secretary "
+                + (accept ? "accepted the terms" : "looked elsewhere"));
+        return true;
     }
 
     /** The day the club's books for the season begin: the last 1 May rollover, or the game's start in its first season. */

@@ -1,0 +1,267 @@
+package com.rndmodgames.futtoboru.tables.season;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.badlogic.gdx.Game;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.utils.Align;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisScrollPane;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord;
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord.Line;
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord.Question;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.season.AnnualMeeting;
+import com.rndmodgames.futtoboru.engine.season.AnnualMeetingPage;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * AGM-01b: the annual meeting at the end of the season, on one page: the year's accounts, the three members'
+ * questions, the League's vote, the place against the target, next season's expectations and the secretary's
+ * re-engagement. The player picks an answer to each question, then accepts the committee's terms or looks elsewhere
+ * ({@link AnnualMeeting#settle}). A settled meeting shows what he answered. The page itself is
+ * {@link AnnualMeetingPage}; this table only draws it.
+ */
+public class AnnualMeetingScreenTable extends VisTable {
+
+    private final Futtoboru game;
+    private MainMenuManager menuManager;
+    /** The club the meeting belongs to, kept after the player leaves it (he has no club then). */
+    private Club club;
+    private final List<ButtonGroup<VisTextButton>> pickers = new ArrayList<>();
+    private final VisLabel statusLabel = new VisLabel();
+
+    public AnnualMeetingScreenTable(Game parent) {
+        super(true);
+        this.game = (Futtoboru) parent;
+    }
+
+    public void setMenuManager(MainMenuManager menuManager) {
+        this.menuManager = menuManager;
+    }
+
+    public void setCurrentClub(Club club) {
+        this.club = club;
+    }
+
+    public void updateDynamicComponents() {
+        this.clear();
+        pickers.clear();
+        SaveGame save = game.getSession().getGame();
+        AnnualMeetingPage page = save != null && club != null ? AnnualMeetingPage.of(save, club) : null;
+        if (page == null) {
+            this.add(new VisLabel(text("agm_screen_none"))).pad(UiTheme.space("lg"));
+            return;
+        }
+
+        VisLabel title = new VisLabel(LanguageModLoader.format("agm_heading", Season.label(page.seasonYear)));
+        title.setFontScale(UiTheme.fontScale("heading"));
+        this.add(title).left().row();
+        this.addSeparator();
+        this.row();
+
+        VisTable body = new VisTable(true);
+        body.defaults().left();
+        body.align(Align.topLeft);
+        addAccounts(body, page);
+        addResult(body, page);
+        addQuestions(body, page);
+        addNext(body, page);
+        VisScrollPane scroll = UiScroll.vertical(body);
+        scroll.setFadeScrollBars(false);
+        this.add(scroll).grow().row();
+        addButtons(page);
+        this.align(Align.top);
+    }
+
+    private void heading(VisTable into, String key) {
+        VisLabel h = new VisLabel(text(key));
+        h.setFontScale(UiTheme.fontScale("subheading"));
+        h.setColor(UiTheme.color("text.heading"));
+        into.add(h).left().padTop(UiTheme.space("sm")).row();
+    }
+
+    private void addAccounts(VisTable body, AnnualMeetingPage page) {
+        heading(body, "agm_screen_accounts");
+        VisTable columns = new VisTable(true);
+        columns.defaults().top();
+        columns.add(side("agm_screen_income", page.income)).left().padRight(UiTheme.space("xl"));
+        columns.add(side("agm_screen_spending", page.spending)).left();
+        body.add(columns).left().row();
+        if (page.balanceStart != null && page.balanceEnd != null) {
+            body.add(new VisLabel(LanguageModLoader.format("agm_screen_balance", Money.format(page.balanceStart),
+                    Money.format(page.balanceEnd)))).left().row();
+        }
+    }
+
+    private VisTable side(String titleKey, List<Line> lines) {
+        VisTable t = new VisTable(true);
+        VisLabel head = new VisLabel(text(titleKey));
+        head.setColor(UiTheme.color("text.secondary"));
+        t.add(head).left().colspan(2).row();
+        for (Line l : lines) {
+            t.add(new VisLabel(text(AnnualMeetingPage.lineKey(l)))).left().width(UiTheme.size("col.label"));
+            t.add(new VisLabel(Money.format(l.getAmount()))).right().width(UiTheme.size("col.number")).row();
+        }
+        return t;
+    }
+
+    private void addResult(VisTable body, AnnualMeetingPage page) {
+        heading(body, "agm_screen_result");
+        if (page.place != null) {
+            String line = page.targetPosition != null
+                    ? LanguageModLoader.format("agm_screen_place_target", page.place, page.leagueSize != null ? page.leagueSize : page.place,
+                            page.targetPosition)
+                    : LanguageModLoader.format("agm_screen_place", page.place, page.leagueSize != null ? page.leagueSize : page.place);
+            boolean met = page.targetPosition != null && page.place <= page.targetPosition;
+            VisLabel l = new VisLabel(line);
+            l.setColor(UiTheme.color(page.targetPosition == null ? "text.primary" : met ? "state.positive" : "state.negative"));
+            body.add(l).left().row();
+        }
+        VisLabel vote = new VisLabel(text(page.voteKey())
+                + (page.votesFor != null && !AnnualMeetingRecord.VOTE_NONE.equals(page.vote)
+                        ? " " + LanguageModLoader.format("agm_screen_votes", page.votesFor) : ""));
+        vote.setWrap(true);
+        vote.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_OUT.equals(page.vote) ? "state.negative" : "text.primary"));
+        body.add(vote).left().width(UiTheme.size("text.wrap")).row();
+    }
+
+    private void addQuestions(VisTable body, AnnualMeetingPage page) {
+        heading(body, "agm_screen_questions");
+        if (!page.settled) {
+            VisLabel hint = new VisLabel(text("agm_screen_hint"));
+            hint.setColor(UiTheme.color("text.muted"));
+            hint.setWrap(true);
+            body.add(hint).left().width(UiTheme.size("text.wrap")).row();
+        }
+        for (int q = 0; q < page.questions.size(); q++) {
+            Question question = page.questions.get(q);
+            VisLabel ask = new VisLabel(LanguageModLoader.format(AnnualMeetingPage.questionKey(question),
+                    question.getMember().isEmpty() ? text("agm_screen_a_member") : question.getMember(),
+                    Money.format(question.getAmount())));
+            ask.setWrap(true);
+            body.add(ask).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+            VisTable options = new VisTable(true);
+            ButtonGroup<VisTextButton> group = new ButtonGroup<>();
+            group.setMinCheckCount(0);
+            group.setMaxCheckCount(1);
+            for (int a = 0; a < AnnualMeeting.ANSWERS; a++) {
+                VisTextButton b = new VisTextButton(text(AnnualMeetingPage.answerKey(a)), UiTheme.style("button.toggle"));
+                group.add(b);
+                if (page.settled) {
+                    b.setDisabled(true);
+                    b.setChecked(q < page.answers.size() && page.answers.get(q) == a);
+                } else {
+                    b.addListener(new ChangeListener() {
+                        @Override
+                        public void changed(ChangeEvent event, Actor actor) {
+                            updateButtons();
+                        }
+                    });
+                }
+                options.add(b).left();
+            }
+            pickers.add(group);
+            body.add(options).left().row();
+        }
+    }
+
+    private void addNext(VisTable body, AnnualMeetingPage page) {
+        heading(body, "agm_screen_next");
+        VisLabel next = new VisLabel(page.nextTarget != null
+                ? LanguageModLoader.format("agm_screen_next_target", page.nextTarget) : text("agm_screen_next_none"));
+        next.setWrap(true);
+        body.add(next).left().width(UiTheme.size("text.wrap")).row();
+        VisLabel terms = new VisLabel(text(page.termsKey()));
+        terms.setWrap(true);
+        terms.setColor(UiTheme.color(page.termsOffered ? "state.positive" : "state.negative"));
+        body.add(terms).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+    }
+
+    private VisTextButton accept;
+    private VisTextButton leave;
+
+    private void addButtons(AnnualMeetingPage page) {
+        VisTable bottom = new VisTable(true);
+        if (page.settled) {
+            bottom.add(new VisLabel(text(page.settledKey()))).left();
+            this.add(bottom).left().row();
+            return;
+        }
+        accept = new VisTextButton(text("agm_screen_accept"), UiTheme.style("button.primary"));
+        accept.setDisabled(true);
+        accept.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                answer(true);
+            }
+        });
+        leave = new VisTextButton(text(page.leaveKey()));
+        leave.setDisabled(true);
+        leave.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                answer(false);
+            }
+        });
+        if (page.termsOffered) {
+            bottom.add(accept).left();
+        }
+        bottom.add(leave).left();
+        bottom.add(statusLabel).left();
+        this.add(bottom).left().row();
+    }
+
+    private List<Integer> picked() {
+        List<Integer> out = new ArrayList<>();
+        for (ButtonGroup<VisTextButton> g : pickers) {
+            int at = g.getChecked() == null ? -1 : g.getButtons().indexOf(g.getChecked(), true);
+            if (at < 0) {
+                return null;
+            }
+            out.add(at);
+        }
+        return out;
+    }
+
+    private void updateButtons() {
+        boolean ready = picked() != null;
+        if (accept != null) {
+            accept.setDisabled(!ready);
+        }
+        if (leave != null) {
+            leave.setDisabled(!ready);
+        }
+    }
+
+    private void answer(boolean accepted) {
+        SaveGame save = game.getSession().getGame();
+        List<Integer> answers = picked();
+        AnnualMeetingRecord record = AnnualMeeting.latestOf(save, club);
+        if (answers == null || record == null || !AnnualMeeting.settle(game, record, answers, accepted)) {
+            statusLabel.setColor(UiTheme.color("state.negative"));
+            statusLabel.setText(text("agm_screen_not_settled"));
+            return;
+        }
+        updateDynamicComponents();
+        if (menuManager != null) {
+            menuManager.updateDynamicComponents();
+        }
+    }
+
+    private static String text(String key) {
+        return LanguageModLoader.getValue(key);
+    }
+}

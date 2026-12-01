@@ -111,6 +111,9 @@ public class MainMenuManager {
     // G-04 retained list
     private com.rndmodgames.futtoboru.tables.contracts.RetainedListScreenTable retainedListScreenTable = null;
 
+    // AGM-01b the annual meeting
+    private com.rndmodgames.futtoboru.tables.season.AnnualMeetingScreenTable annualMeetingScreenTable = null;
+
     // R-03 candidate pools
     private com.rndmodgames.futtoboru.tables.recruitment.CandidatesScreenTable candidatesScreenTable = null;
     // R-05 shortlist
@@ -199,6 +202,10 @@ public class MainMenuManager {
         // G-04 retained list
         retainedListScreenTable = new com.rndmodgames.futtoboru.tables.contracts.RetainedListScreenTable(game);
         retainedListScreenTable.setMenuManager(this);
+
+        // AGM-01b the annual meeting
+        annualMeetingScreenTable = new com.rndmodgames.futtoboru.tables.season.AnnualMeetingScreenTable(game);
+        annualMeetingScreenTable.setMenuManager(this);
 
         // R-03 candidate pools
         candidatesScreenTable = new com.rndmodgames.futtoboru.tables.recruitment.CandidatesScreenTable(game);
@@ -598,6 +605,15 @@ public class MainMenuManager {
             parentTable.add(retainedListScreenTable).grow();
             break;
 
+        case ANNUAL_MEETING:
+            // AGM-01b: the annual meeting (from the League's letter); kept open after the player leaves the club
+            if (currentClub != null) {
+                annualMeetingScreenTable.setCurrentClub(currentClub);
+            }
+            annualMeetingScreenTable.updateDynamicComponents();
+            parentTable.add(annualMeetingScreenTable).grow();
+            break;
+
         case CANDIDATES:
             // R-03: the candidate pools of the club's region (read-only until R-05/R-07)
             if (currentClub == null) {
@@ -983,6 +999,10 @@ public class MainMenuManager {
 
         case RETAINED_LIST:
             retainedListScreenTable.updateDynamicComponents();
+            break;
+
+        case ANNUAL_MEETING:
+            annualMeetingScreenTable.updateDynamicComponents();
             break;
 
         case CANDIDATES:

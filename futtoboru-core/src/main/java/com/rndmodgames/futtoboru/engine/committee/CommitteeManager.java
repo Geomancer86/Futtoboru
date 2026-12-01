@@ -284,6 +284,24 @@ public final class CommitteeManager {
                 || !today.toLocalDate().isBefore(java.time.LocalDate.of(year, MEETING_MONTH_OUTSIDE_LEAGUE, 1));
     }
 
+    /**
+     * AGM-01b: the League place the committee would ask of the club next season, from its size and the place it just
+     * finished in: the rule {@link #setExpectations} uses, read without changing anything (the real expectations are
+     * set when the next season is drawn up).
+     *
+     * @return the target place, or null when the club is in no League
+     */
+    public static Integer nextTargetPosition(SaveGame game, Club club, Integer place) {
+        League league = leagueOf(game, club);
+        if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
+            return null;
+        }
+        int n = league.getLeagueClubs().size();
+        int sizeRank = sizeRank(club, league.getLeagueClubs());
+        int base = place != null ? (int) Math.round((sizeRank + place) / 2.0) : sizeRank;
+        return Math.max(1, Math.min(n, base + 2));
+    }
+
     /** @return 1 for the biggest club of {@code members} by {@link #size}, and so on */
     static int sizeRank(Club club, List<Club> members) {
         int sizeRank = 1;
