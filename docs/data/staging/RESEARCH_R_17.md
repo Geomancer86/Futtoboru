@@ -21,3 +21,16 @@ Authority: Uruguay Association Football League (later Liga Uruguaya de Football 
 1. RSSSF Uruguay 1900-02 plus Spanish club histories (Penarol, Nacional, Wanderers) for line-ups, match results and the 1901 first international line-ups; Montevideo census 1889/1908 (INE).
 2. Uruguay 1901-1905 (Nacional's 1902 title, Wanderers, Cousenier Cup, Liga Uruguaya).
 3. Montevideo British sport before 1891 (Montevideo Cricket Club, Rowing Club 1881 first match).
+
+## Fold (R-17, 2026-12-01)
+- `incoming/R-17/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1899/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

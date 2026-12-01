@@ -449,6 +449,71 @@
         "https://en.wikipedia.org/wiki/Lobos_Athletic_Club",
         "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
       ]
+    },
+    "albion-uruguay": {
+      "hook": "The English High School club that founded the Uruguayan league and was beaten only by the railwaymen.",
+      "history": [
+        "Albion began on 1 June 1891 as the Football Association, formed by pupils of the English High School in Montevideo. Henry Lichtenberger, 18, a pupil of the teacher William Leslie Poole, was its driving force. It played its first match, a 3-1 win over Montevideo Cricket, on 2 August 1891, and later moved from Punta Carretas to Paso Molino.",
+        "In March 1900 Albion sent invitations to CURCC, Uruguay Athletic and Deutscher, and the four founded the Uruguay Association Football League. Albion finished second in the first season behind CURCC. The club declined after 1901 as players left to found Wanderers (1902)."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Albion_Football_Club",
+        "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "curcc": {
+      "hook": "The railway workers' club of Peñarol that won the first Uruguayan championship with six wins out of six.",
+      "history": [
+        "The Central Uruguay Railway Cricket Club was founded on 28 September 1891 by employees of the English-owned railway company, around the workshops that had moved to Peñarol. Frank Henderson was the first president. Cricket came first; football began in 1892.",
+        "In 1900 CURCC was a founder of the league and won every one of its six matches, 36 goals to 2, for 12 points, with James Buchanan top scorer on 6. The club took the name Peñarol in 1914."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Central_Uruguay_Railway_Cricket_Club",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol",
+        "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "deutscher-fussball-klub-montevideo": {
+      "hook": "The German community's club, last in the first league.",
+      "history": [
+        "The Deutscher Fussball Klub was formed in 1896 and officially founded on 23 May 1897 by the German community of Montevideo. It was one of the four founders of the 1900 league and finished last that year with 2 points. It played beside the Parque Central.",
+        "It later became Sport Club Teutonia (1905) and Centro Atlético Montevideo (1906) and disappeared in 1909."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deutscher_Fussball_Klub",
+        "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "uruguay-athletic-club": {
+      "hook": "The Punta Carretas club of the first league, in brown and blue.",
+      "history": [
+        "Uruguay Athletic was founded on 10 August 1898 at Punta Carretas by the fusion of American and National F.C., and took over the district's field when Albion left for Paso Molino in 1899. The Sardeson brothers, later founders of Wanderers, played in its debut side.",
+        "It was a founder of the 1900 league and finished third with 2 points. It played four seasons and left the league after 1903."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Uruguay_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "nacional-uruguay": {
+      "hook": "The first Uruguayan-born club, kept out of the first league by the British clubs.",
+      "history": [
+        "Nacional was formed on 14 May 1899 at Ernesto Caprario's house by students and players of the Montevideo Football Club and the Uruguay Athletic Club of La Unión, so that Uruguayan-born players had a club of their own. It beat Uruguay Athletic 2-0 in its first match on 25 June 1899 and took Artigas's colours.",
+        "The foreign clubs blocked its entry in 1900; it opened the Parque Central on 25 May 1900 and was admitted to the league on 22 March 1901, finishing runner-up and winning the title in 1902."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Nacional_de_Football",
+        "https://es.wikipedia.org/wiki/Club_Nacional_de_Football"
+      ]
+    },
+    "montevideo-wanderers-uruguay": {
+      "hook": "The 1902 breakaway from Albion.",
+      "history": [
+        "Montevideo Wanderers was founded on 15 August 1902 in a bar at 19 de Abril and Adolfo Berro by the Sardeson brothers of El Prado, led by Juan Sardeson as first president, after sporting differences at Albion. Before a league place it played only friendlies, in blue and white stripes."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montevideo_Wanderers_F.C."
+      ]
     }
   },
   "person": {
@@ -456,6 +521,12 @@
       "bio": "Born in Glasgow on 10 June 1853, Watson Hutton came to Buenos Aires in 1882, founded the Buenos Aires English High School in 1884 and on 21 February 1893 founded the Argentine Association Football League, becoming its first president. He died in Buenos Aires on 9 March 1936.",
       "sources": [
         "https://en.wikipedia.org/wiki/Alexander_Watson_Hutton"
+      ]
+    },
+    "william-leslie-poole-1866": {
+      "bio": "Born in Bromley on 7 November 1866, Poole came to Montevideo in 1885 to teach English at the English High School. He taught his pupils football, among them Henry Lichtenberger who founded Albion, and later played for Albion, was league president in 1901 and scored in the first match against an Argentine side. He died in Montevideo on 22 August 1931.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/William_Leslie_Poole"
       ]
     }
   }
