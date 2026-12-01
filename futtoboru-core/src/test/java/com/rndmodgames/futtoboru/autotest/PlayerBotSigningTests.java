@@ -66,4 +66,33 @@ class PlayerBotSigningTests extends BaseTest {
                 "refused, he is removed");
         assertNull(Signings.openOffer(g, club.getId(), second.getId()), "the next offer waits for its day");
     }
+
+    /** AGM-01c: the bot settles its annual meeting the turn it reads the letter: terms accepted when offered. */
+    @Test
+    void theBotSettlesItsAnnualMeeting() {
+        PlayerBot bot = PlayerBot.newGame(1888L, new PlayerBot.Strategy());
+        SaveGame g = bot.game();
+        Club club = g.getCurrentClub();
+        if (club.getCommittee() == null) {
+            club.setCommittee(new com.rndmodgames.futtoboru.data.ClubCommittee());
+        }
+        club.getCommittee().setSecretaryId(g.getOwner().getId());
+        club.getCommittee().setConfidence(60);
+        var r = com.rndmodgames.futtoboru.engine.season.AnnualMeeting.build(club, club.getCommittee(), null, null, null,
+                1888, g.getGameDate().minusDays(300), g.getGameDate());
+        org.junit.jupiter.api.Assertions.assertTrue(r.isReengaged());
+        g.getAnnualMeetings().add(r);
+        com.rndmodgames.futtoboru.data.Message m = new com.rndmodgames.futtoboru.data.Message();
+        m.setMessageType(com.rndmodgames.futtoboru.engine.season.AnnualMeeting.MSG_MEETING);
+        m.setTitle("AGM");
+        m.setPlainTextMessage("AGM");
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        bot.engine().getMessageManager().deliverMessage(m);
+
+        bot.readInbox();
+        org.junit.jupiter.api.Assertions.assertTrue(r.isDecided());
+        org.junit.jupiter.api.Assertions.assertTrue(r.isAccepted());
+        org.junit.jupiter.api.Assertions.assertTrue(m.getIsRead());
+    }
 }
