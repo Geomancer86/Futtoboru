@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
 import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -417,7 +418,14 @@ public final class CommitteeManager {
         if (c.isKeepBalancePositive() && balance.signum() < 0) {
             down += 1; // a club in debt from the start is judged on the debt at the season's end only
         }
+        down += debtWeight(club);
         return (int) Math.round(up - down * severity(c));
+    }
+
+    /** BUG-08: what the club's debt level costs in a week's confidence (0 to 2), read directly, for every club. */
+    static int debtWeight(Club club) {
+        int level = BudgetManager.debtLevel(club);
+        return level >= 3 ? 2 : level == 2 ? 1 : 0;
     }
 
     /** Impatient committees take bad news harder: 0.75 (all patient) to 1.25. */
