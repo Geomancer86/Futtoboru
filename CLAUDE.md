@@ -6,13 +6,14 @@ Futtoboru is a football manager that starts with the 1888-89 Football League.
 Java 17, Maven (`futtoboru-core`, `futtoboru-desktop`), libGDX 1.12 + VisUI.
 Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, see `docs/DATA_MODEL.md`).
 
-## Now (D40, producer 2026-11-28): UI and game-breaking bugs, nothing else
-1. **Game-breaking bugs** first: anything that crashes, blocks New Game → pick a club → play a match → next match, or loses a save.
-2. **The new UI** (U-20 menus/new-career wizard and its follow-ups): the old UI is unplayable, so every screen the player
-   touches gets the new look and works with the mouse at 1280×720.
-3. **The match engine is done for now.** No work on `match/ecs/**`, calibration (CAL-*), E-* items or the viewer, except a
-   crash fix. The game plays on the instant result (`MatchSimulator`), which is good enough.
-If an item is not 1 or 2, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
+## Now (D41, producer 2026-12-01): the December season "The secretary's desk"
+1. **Game-breaking bugs** first, then the bug cards of `docs/design/SEASON_DEC_2026.md` (BUG-01..12).
+2. **Gameplay and QoL lanes** from `docs/design/SEASON_DEC_2026.md` and the short horizon of `docs/design/PARITY_GAPS_PLAN.md`,
+   in the planned order: each serves a VISION pillar and gives the secretary a visible choice or a "why" line. New UI on the
+   screens those features touch.
+3. **The match engine stays frozen** (D40-2): no `match/ecs/**`, calibration (CAL-*), E-* items or viewer work except a
+   crash fix; no `InstantMatchEngine` changes before January (R-FUT-D24). New gameplay numbers are `placeholder` (D30).
+If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)
 Never run again what already ran on the same commit. Tests check the code you wrote, not the whole game.
