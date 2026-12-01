@@ -212,3 +212,5 @@
 - 2026-12-02 · CLAIM · D42 3 code lanes: `ws/LANE-A3` chunk 5 (WHY-01a touches engine/committee for one item), `ws/LANE-B3` chunk 8 + keyboard leftovers, `ws/LANE-E1` chunk 14.
 - 2026-12-01 · MERGE · HIST-02 @ e716b416 → d6a67e22 · 1890-91 staging in incoming/1890-91: 3 clubs, 5 grounds (Town Ground, Molineux), 10 people, 23 places, 9 events, 6 short squads; fold into top-level staging after HIST-01b. Sonnet, ~45 min.
 - 2026-12-01 · CLAIM · WS lane C `ws/HIST-03`: 1891-92 research into staging/incoming/1891-92.
+- 2026-12-01 · MERGE · HIST-01b @ 0b76dac0 · 1889-90 staging squads: 11 of 16 empty filled (Wednesday full XI), +83 people (34 unverified, 49 placeholder 1865); still empty: Bootle, Darwen, Sunderland Albion, Long Eaton Rangers, Birmingham St George's. Core discrepancies (robert-jones, Woodhall, Seth Powell birth years) listed in RESEARCH_1889-90.md for review after 15 Dec. Sonnet, ~45 min.
+- 2026-12-01 · CLAIM · WS lane D `ws/FOLD-01`: fold 1890-91 + PLACES-01.
