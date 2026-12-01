@@ -54,5 +54,32 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)"
     ]
+  },
+  {
+    "id": "hyde-road",
+    "name": "Hyde Road",
+    "opened": 1887,
+    "capacity": 40000,
+    "description": "Built for the club and opened 17 September 1887; home of Ardwick, then Manchester City, until 1923 (the main stand burnt down in 1920). The 40,000 capacity is the figure by 1904, not for 1891-92.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)"
+    ]
+  },
+  {
+    "id": "john-o-gaunts",
+    "name": "John O'Gaunt's",
+    "opened": 1884,
+    "description": "Lincoln City's first ground, provided by the local brewer Robert Dawber, used 1884 to 1895 before the move to Sincil Bank. Capacity not given by the source.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln_City_F.C."
+    ]
+  },
+  {
+    "id": "peel-croft",
+    "name": "Peel Croft",
+    "description": "Burton Swifts' ground in Burton upon Trent (later Burton United's). The years Swifts used it, the opening date and the capacity are not given by the page fetched.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
+    ]
   }
 ]

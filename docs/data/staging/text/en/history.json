@@ -38,6 +38,40 @@
         "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
       ]
+    },
+    "ardwick": {
+      "hook": "A Gorton church team turned Alliance side, on the road to the Second Division.",
+      "history": [
+        "Ardwick began in 1880 as St. Mark's (West Gorton) and took the name Ardwick in 1887, the year they moved to the new Hyde Road ground, opened on 17 September 1887.",
+        "They joined the Football Alliance for 1891-92 and finished seventh of twelve with 18 points. The Alliance then broke up, and in 1892 Ardwick entered the League's new Second Division."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+        "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+      ]
+    },
+    "burton-swifts": {
+      "hook": "A Staffordshire brewing town's club, fifth in the Alliance.",
+      "history": [
+        "Burton Swifts were formed in 1871, played at Peel Croft and were founder members of the Combination in 1890.",
+        "They switched to the Football Alliance after one season and finished fifth in 1891-92 with 26 points. In 1892 they were founder members of the League's Second Division."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+      ]
+    },
+    "lincoln-city": {
+      "hook": "Lincoln's amateurs turned professional, then took the Alliance step.",
+      "history": [
+        "Lincoln City were formed in 1884 after Lincoln Rovers disbanded, and played at John O'Gaunt's, a field lent by the brewer Robert Dawber.",
+        "They turned professional in 1891-92 and joined the Football Alliance, finishing ninth with 17 points. In 1892 they became founder members of the League's Second Division."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_City_F.C.",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+      ]
     }
   },
   "person": {}
