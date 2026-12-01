@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
-| WS lane D (D42, data): FOLD-03 fold incoming/scotland-ireland into staging + staging status table in README | WORKSTATION | `ws/FOLD-03` | 2026-12-01 |
 | FIX-STOKE-2 contract renewals and committee wage decisions respect the clubs means (StartingTerms cap) so season 2 does not slide back into debt | BOOK3PRO | `b3/FIX-STOKE-2` | 2026-12-01 |
 | FIX-DRAW develop red: GameplayMidTests seed 1888 dead end 1889-01-07, Continue waits on a draw but no draw letter can be opened (INV-01) | BOOK3PRO | `b3/FIX-DRAW` | 2026-12-01 |
 | D36-9b job board secretary-only (SEASON-DEC card; D36-9a + SAVE-01 on develop) | BOOK3PRO | `b3/D36-9b` | 2026-12-01 |
