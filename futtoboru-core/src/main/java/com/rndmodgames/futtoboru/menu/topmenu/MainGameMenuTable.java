@@ -641,7 +641,10 @@ public class MainGameMenuTable extends VisTable {
         // Simulate Match and Advance Time
         ((Futtoboru)(game)).getGameEngine().getMatchResult();
 
-        matchResultShown();
+        // CMP-01: the instant result is told minute by minute first (one press skips to the report)
+        mainMenuManager.showLatestMatchResultWithTicker();
+        mainButtonContainer.clear();
+        mainButtonContainer.add(continueGameButton);
     }
 
     /** Shows the result of the match just played (simulated or watched, E-21f) and offers Continue. */

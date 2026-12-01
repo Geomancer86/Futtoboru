@@ -281,6 +281,7 @@ public class Futtoboru extends Game {
 
         // U-20a: the front-end theme and reduced motion
         ShellOptions.load(preferences);
+        com.rndmodgames.futtoboru.system.GameOptions.load(preferences); // DESK-01d
         // U-20h: the semantic colours (UiTheme.color) in the shade of the front-end theme (none for classic)
         com.rndmodgames.futtoboru.ui.UiTheme.setColorOverride(com.rndmodgames.futtoboru.ui.shell.ThemeTokens::current);
 

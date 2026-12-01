@@ -360,8 +360,11 @@ public class MainMenuManager {
         refreshInboxBadge();
     }
 
-    /** DESK-01b: the Inbox entry shows how many letters wait for an answer, from any screen. */
-    private void refreshInboxBadge() {
+    /**
+     * DESK-01b: the Inbox entry shows how many letters wait for an answer, from any screen. D31: MainGameScreen also
+     * calls it after every click or key, so answering a letter updates the count at once.
+     */
+    public void refreshInboxBadge() {
         VisTextButton inbox = entryButtons.get(GameScreenId.INBOX);
         if (inbox == null || currentGame == null) {
             return;
@@ -1268,6 +1271,12 @@ public class MainMenuManager {
     }
 
     /** The result screen shows the current club's latest played match again (the top bar's Match Result). */
+    /** CMP-01: the result of the match just played starts with the minute ticker (Play match, not Watch). */
+    public void showLatestMatchResultWithTicker() {
+        matchResultScreenTable.playTickerNext();
+        showLatestMatchResult();
+    }
+
     public void showLatestMatchResult() {
         matchResultScreenTable.setSelectedMatch(null);
         setActiveMainScreen(GameScreenId.MATCH_RESULT);

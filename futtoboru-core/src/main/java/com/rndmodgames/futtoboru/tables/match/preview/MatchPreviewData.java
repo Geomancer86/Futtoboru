@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 
 /**
  * F-08: the data lookups of the Match Preview, headless (no libGDX) so they are unit tested: the expected eleven in
@@ -44,6 +45,39 @@ public final class MatchPreviewData {
         public boolean unavailable() {
             return player != null && out != Availability.Reason.AVAILABLE;
         }
+    }
+
+    /** PT-C01-3: which side the committee thinks the stronger, from the two elevens' strength. */
+    public enum Favourite {
+        HOME, AWAY, EVEN
+    }
+
+    /** PT-C01-3: within this share of the stronger side's overall the sides are "evenly matched" (D30: placeholder). */
+    public static final double EVEN_MARGIN = 0.03;
+
+    /** PT-C01-3: overall strength bands (attribute scale, pivot 11) for the words (D30: placeholder). */
+    private static final double[] STRENGTH_BANDS = { 8.5, 10.5, 12.5 };
+    private static final String[] STRENGTH_KEYS = { "preview_strength_weak", "preview_strength_ordinary",
+            "preview_strength_good", "preview_strength_strong" };
+
+    /** PT-C01-3: the word for a side's overall strength ("a weak side" ... "a strong side"), as a bundle key. */
+    public static String strengthKey(double overall) {
+        int band = 0;
+        while (band < STRENGTH_BANDS.length && overall >= STRENGTH_BANDS[band]) {
+            band++;
+        }
+        return STRENGTH_KEYS[band];
+    }
+
+    /** PT-C01-3: the committee's view of who is stronger: EVEN when the overalls are within {@link #EVEN_MARGIN}. */
+    public static Favourite favourite(TeamStrength home, TeamStrength away) {
+        double h = home != null ? home.overall() : 0;
+        double a = away != null ? away.overall() : 0;
+        double top = Math.max(h, a);
+        if (top <= 0 || Math.abs(h - a) <= top * EVEN_MARGIN) {
+            return Favourite.EVEN;
+        }
+        return h > a ? Favourite.HOME : Favourite.AWAY;
     }
 
     /** Bundle keys of the kick-off forecast: sky ("Heavy rain") and ground ("ground soft"). */

@@ -1,13 +1,17 @@
 package com.rndmodgames.futtoboru.tables.match.result;
 
 import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
+import java.util.List;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.data.TeamShape;
@@ -15,6 +19,7 @@ import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.report.MatchReport;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
+import com.rndmodgames.futtoboru.engine.report.MatchWhy;
 import com.rndmodgames.futtoboru.match.watch.MatchStatsTable;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
@@ -59,6 +64,122 @@ public class MatchResultScreenTable extends VisTable {
     public void setSelectedMatch(Match match) {
         this.selectedMatch = match;
         this.olderEngineNote = false;
+        this.ticker = null;
+    }
+
+    // ------------------------------------------------------------------ CMP-01: the minute ticker
+
+    /** Set by Play match: the next build tells the result minute by minute before the report. */
+    private boolean tickerNext;
+    private MinuteTicker ticker;
+    private VisLabel tickerScore;
+    private VisLabel tickerMinute;
+    private VisTable tickerLines;
+    private int tickerLinesShown;
+
+    /** CMP-01: the next build (the match just played) starts with the minute ticker. */
+    public void playTickerNext() {
+        this.tickerNext = true;
+    }
+
+    /** @return true while the ticker runs (tests and the top bar) */
+    public boolean tickerRunning() {
+        return ticker != null && !ticker.finished();
+    }
+
+    /** CMP-01: one press: the final score and the report. */
+    public void skipTicker() {
+        if (ticker != null) {
+            ticker.skip();
+            ticker = null;
+            updateDynamicComponents();
+        }
+    }
+
+    private static List<MinuteTicker.Goal> tickerGoals(MatchReport report) {
+        List<MinuteTicker.Goal> out = new ArrayList<>();
+        for (MatchReport.GoalLine g : report.getGoals()) {
+            out.add(new MinuteTicker.Goal(g.minute(), g.home(), g.scorer()));
+        }
+        return out;
+    }
+
+    private void buildTicker(Club homeClub, Club awayClub) {
+        float column = CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * 4;
+        VisTable card = new VisTable();
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("md"));
+        VisTable scoreTable = new VisTable();
+        VisLabel homeLabel = CompetitionUi.title(homeClub.getName());
+        homeLabel.setAlignment(Align.right);
+        homeLabel.setEllipsis(true);
+        scoreTable.add(homeLabel).width(UiTheme.size("col.club")).right();
+        tickerScore = new VisLabel("", Align.center);
+        tickerScore.setFontScale(UiTheme.fontScale("display"));
+        scoreTable.add(tickerScore).width(UiTheme.size("col.long")).center();
+        VisLabel awayLabel = CompetitionUi.title(awayClub.getName());
+        awayLabel.setEllipsis(true);
+        scoreTable.add(awayLabel).width(UiTheme.size("col.club")).left();
+        card.add(scoreTable).center().row();
+        tickerMinute = new VisLabel("");
+        tickerMinute.setColor(UiTheme.color("text.heading"));
+        card.add(tickerMinute).center().padTop(UiTheme.space("xs")).row();
+        tickerLines = new VisTable(true);
+        tickerLinesShown = 0;
+        card.add(tickerLines).center().padTop(UiTheme.space("sm")).row();
+        VisTextButton skip = new VisTextButton(LanguageModLoader.getValue("ticker_skip"), UiTheme.style("button.primary"));
+        skip.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                skipTicker();
+            }
+        });
+        card.add(skip).center().padTop(UiTheme.space("md")).row();
+        this.row().padTop(UiTheme.space("md"));
+        this.add(card).width(column).row();
+        refreshTicker();
+    }
+
+    private void refreshTicker() {
+        if (ticker == null || tickerScore == null) {
+            return;
+        }
+        tickerScore.setText(ticker.homeScore() + " - " + ticker.awayScore());
+        int minute = ticker.minute();
+        tickerMinute.setText(minute >= ticker.length() ? LanguageModLoader.getValue("ticker_full_time")
+                : minute == MinuteTicker.HALF ? LanguageModLoader.getValue("ticker_half_time")
+                : LanguageModLoader.format("ticker_minute", minute));
+        List<MinuteTicker.Goal> shown = ticker.shown();
+        for (int i = tickerLinesShown; i < shown.size(); i++) {
+            MinuteTicker.Goal g = shown.get(i);
+            String scorer = g.scorer() != null ? g.scorer() : LanguageModLoader.getValue("match_scorer_unknown");
+            String minuteText = LanguageModLoader.format("match_goal_minute", g.minute());
+            tickerLines.add(new VisLabel(g.home() ? scorer + "  " + minuteText : "")).width(UiTheme.size("col.club")).right();
+            tickerLines.add(new VisLabel(g.home() ? "" : minuteText + "  " + scorer)).width(UiTheme.size("col.club")).left().row();
+        }
+        tickerLinesShown = shown.size();
+    }
+
+    @Override
+    public void act(float delta) {
+        super.act(delta);
+        if (ticker != null) {
+            ticker.advance(delta);
+            if (ticker.finished()) {
+                ticker = null;
+                updateDynamicComponents(); // the final score is the report's header
+            } else {
+                refreshTicker();
+            }
+        }
+    }
+
+    @Override
+    protected void setStage(com.badlogic.gdx.scenes.scene2d.Stage stage) {
+        super.setStage(stage);
+        if (stage == null) {
+            ticker = null; // left the screen: the next visit shows the report
+        }
     }
 
     /** F-07: show "played with an older engine" over the report; cleared by the next {@link #setSelectedMatch}. */
@@ -109,6 +230,17 @@ public class MatchResultScreenTable extends VisTable {
         }
 
         MatchReport report = MatchReport.of(game.getSession().getGame(), match);
+
+        // CMP-01: right after Play match the score builds minute by minute first (stored goal minutes only)
+        if (tickerNext) {
+            tickerNext = false;
+            ticker = report.isMinutesKnown() ? new MinuteTicker(tickerGoals(report)) : null;
+        }
+        if (ticker != null && !ticker.finished()) {
+            buildTicker(homeClub, awayClub);
+            return;
+        }
+        ticker = null;
 
         // Format date
         DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language, not the machine's
@@ -195,6 +327,13 @@ public class MatchResultScreenTable extends VisTable {
         details.add(facts).top().left().growX();
         this.add(details).width(column).padTop(UiTheme.space("sm")).row();
 
+        // PT-C02b: why it went so (both sides, when the match stored its causes) and the men hurt
+        VisTable why = whyTable(match, homeClub, awayClub);
+        if (why != null) {
+            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_why_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            this.add(why).width(column).padTop(UiTheme.space("xs")).row();
+        }
+
         // Goals (G-03): both sides in minute order, the half-time line between the halves
         this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_goals_heading"))).width(column).padTop(UiTheme.space("md")).row();
         this.add(goalsTable(report)).padTop(UiTheme.space("xs")).row();
@@ -226,6 +365,81 @@ public class MatchResultScreenTable extends VisTable {
         paragraph.setAlignment(Align.left);
         reportTable.add(paragraph).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
         this.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
+    }
+
+    /** PT-C02b: "Preston North End: three men out of their places; a tired eleven" per side, then the men hurt. */
+    private VisTable whyTable(Match match, Club homeClub, Club awayClub) {
+        VisTable table = new VisTable();
+        table.top().left();
+        boolean any = false;
+        any |= addWhy(table, homeClub, match.getHomeWhy());
+        any |= addWhy(table, awayClub, match.getAwayWhy());
+        any |= addHurt(table, homeClub, match.getHomeInjuries());
+        any |= addHurt(table, awayClub, match.getAwayInjuries());
+        return any ? table : null;
+    }
+
+    private boolean addWhy(VisTable table, Club club, java.util.List<String> codes) {
+        String line = MatchWhy.line(codes, id -> playerName(club, id));
+        if (line == null) {
+            return false;
+        }
+        VisLabel label = new VisLabel(LanguageModLoader.format("match_why_line", club.getName(), line));
+        label.setWrap(true);
+        table.add(label).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xxs")).row();
+        return true;
+    }
+
+    private boolean addHurt(VisTable table, Club club, java.util.List<com.rndmodgames.futtoboru.data.MatchInjury> hurt) {
+        if (hurt == null || hurt.isEmpty()) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.MatchInjury injury : hurt) {
+            String name = personName(club, injury.getPersonId());
+            String kind = injury.getKindEnum() != null ? LanguageModLoader.getValue(injury.getKindEnum().labelKey()) : "";
+            int days = injury.getDaysOut() != null ? injury.getDaysOut() : 0;
+            String out = days > 0 ? LanguageModLoader.format("match_hurt_days", GameFormat.integer(days))
+                    : LanguageModLoader.getValue("match_hurt_fit");
+            VisLabel label = new VisLabel(LanguageModLoader.format("match_hurt_line", club.getName(),
+                    name != null ? name : "?", kind, out));
+            label.setColor(UiTheme.color("state.warning"));
+            label.setWrap(true);
+            table.add(label).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xxs")).row();
+        }
+        return true;
+    }
+
+    private static String playerName(Club club, Long playerId) {
+        if (club == null || club.getPlayers() == null || playerId == null) {
+            return null;
+        }
+        for (Player p : club.getPlayers()) {
+            if (p != null && playerId.equals(p.getId())) {
+                return fullName(p);
+            }
+        }
+        return null;
+    }
+
+    private static String personName(Club club, Long personId) {
+        if (club == null || club.getPlayers() == null || personId == null) {
+            return null;
+        }
+        for (Player p : club.getPlayers()) {
+            if (p != null && p.getPerson() != null && personId.equals(p.getPerson().getId())) {
+                return fullName(p);
+            }
+        }
+        return null;
+    }
+
+    private static String fullName(Player p) {
+        if (p.getPerson() == null) {
+            return String.valueOf(p.getId());
+        }
+        String first = p.getPerson().getName() == null ? "" : p.getPerson().getName();
+        String last = p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname();
+        return (first + " " + last).trim();
     }
 
     /** a label/value line of the match facts */

@@ -40,6 +40,11 @@ public class PreferencesManager {
 	/** U-13: "instant" (Classic, default) or "ecs" (New, beta) */
 	public static final String SETTINGS_MATCH_ENGINE_PREF = "settings.match_engine";
 
+	/** DESK-01d: "enabled" shows figures beside the words (R-FUT-D19); off by default */
+	public static final String GAME_SHOW_FIGURES_PREF = "game.show_figures";
+	/** DESK-01d: prefix of the stop rules, "game.stop.fixtures" ...; "disabled" lets that kind of letter pass a run */
+	public static final String GAME_STOP_PREF = "game.stop.";
+
 	// SOUND SETTINGS
 	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
 	
@@ -205,6 +210,32 @@ public class PreferencesManager {
 
 		ShellOptions.setReducedMotion(reduced);
 		updateUserPreference(UI_REDUCE_MOTION_PREF, reduced ? ENABLED : DISABLED);
+	}
+
+	/** DESK-01d: the "Show figures" setting; off by default */
+	public boolean getShowFigures() {
+
+		return ENABLED.equals(prefs.getString(GAME_SHOW_FIGURES_PREF, null));
+	}
+
+	/** DESK-01d: saves "Show figures" and applies it at once */
+	public void updateShowFigures(boolean show) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setShowFigures(show);
+		updateUserPreference(GAME_SHOW_FIGURES_PREF, show ? ENABLED : DISABLED);
+	}
+
+	/** DESK-01d: true unless the stop rule {@code id} was switched off */
+	public boolean getStopRule(String id) {
+
+		return !DISABLED.equals(prefs.getString(GAME_STOP_PREF + id, null));
+	}
+
+	/** DESK-01d: saves a stop rule and applies it at once */
+	public void updateStopRule(com.rndmodgames.futtoboru.system.GameOptions.StopRule rule, boolean stop) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setStop(rule, stop);
+		updateUserPreference(GAME_STOP_PREF + rule.id(), stop ? ENABLED : DISABLED);
 	}
 
 	/**

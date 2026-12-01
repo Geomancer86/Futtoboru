@@ -173,7 +173,8 @@ public final class HomeDashboard {
                 matchType(last));
     }
 
-    static LeaguePosition leaguePosition(SaveGame game, Club club) {
+    /** The club's place in its league table, or null when it is in none (PT-C01-3: the preview reads it too). */
+    public static LeaguePosition leaguePosition(SaveGame game, Club club) {
         League league = club.getCurrentLeague();
         if (league == null || !contains(league, club)) {
             league = null;

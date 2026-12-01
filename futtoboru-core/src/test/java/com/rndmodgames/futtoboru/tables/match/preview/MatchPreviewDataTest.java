@@ -130,4 +130,24 @@ class MatchPreviewDataTest {
         assertEquals(red, MatchPreviewData.dominantColour(new int[] {0, 0, 0, blue, red, red, 0x12345600}));
         assertEquals(0, MatchPreviewData.dominantColour(new int[] {0, 0}));
     }
+
+    /** PT-C01-3: the strength in words and the committee's view of who is stronger. */
+    @Test
+    void strengthLine() {
+        assertEquals("preview_strength_weak", MatchPreviewData.strengthKey(7.0));
+        assertEquals("preview_strength_ordinary", MatchPreviewData.strengthKey(10.0));
+        assertEquals("preview_strength_good", MatchPreviewData.strengthKey(11.0));
+        assertEquals("preview_strength_strong", MatchPreviewData.strengthKey(14.0));
+
+        com.rndmodgames.futtoboru.engine.team.TeamStrength strong =
+                new com.rndmodgames.futtoboru.engine.team.TeamStrength(13, 13, 11, 0);
+        com.rndmodgames.futtoboru.engine.team.TeamStrength weak =
+                new com.rndmodgames.futtoboru.engine.team.TeamStrength(10, 10, 11, 0);
+        com.rndmodgames.futtoboru.engine.team.TeamStrength close =
+                new com.rndmodgames.futtoboru.engine.team.TeamStrength(12.9, 12.8, 11, 0);
+        assertEquals(MatchPreviewData.Favourite.HOME, MatchPreviewData.favourite(strong, weak));
+        assertEquals(MatchPreviewData.Favourite.AWAY, MatchPreviewData.favourite(weak, strong));
+        assertEquals(MatchPreviewData.Favourite.EVEN, MatchPreviewData.favourite(strong, close));
+        assertEquals(MatchPreviewData.Favourite.EVEN, MatchPreviewData.favourite(null, null));
+    }
 }
