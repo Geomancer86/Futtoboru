@@ -42,6 +42,7 @@ import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
 import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
+import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.localization.Language;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -79,6 +80,10 @@ public class SettingsScreen implements Screen {
     static final String THEME = "theme";
     static final String REDUCE_MOTION = "reduce_motion";
     static final String MATCH_ENGINE = "match_engine";
+    /** DESK-01d: "Show figures" and the stop rules ("stop_fixtures" ...) */
+    static final String SHOW_FIGURES = "show_figures";
+    static final String STOP_PREFIX = "stop_";
+    private static final String SETTINGS_KEY_PREFIX = "settings_";
     static final String LANGUAGE = "language";
     static final String TABLE_OUTLINES = "table_outlines";
 
@@ -196,6 +201,11 @@ public class SettingsScreen implements Screen {
         model.add(TAB_LOOK, THEME, ShellTheme.DEFAULT_ID, prefs != null ? prefs.getUiTheme() : ShellOptions.themeId());
         model.add(TAB_LOOK, REDUCE_MOTION, Boolean.toString(false), Boolean.toString(ShellOptions.reducedMotion()));
         model.add(TAB_GAMEPLAY, MATCH_ENGINE, MatchEngine.INSTANT, MatchEngines.selectedId());
+        model.add(TAB_GAMEPLAY, SHOW_FIGURES, Boolean.toString(false), Boolean.toString(GameOptions.showFigures()));
+        for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
+            model.add(TAB_GAMEPLAY, STOP_PREFIX + rule.id(), Boolean.toString(true),
+                    Boolean.toString(GameOptions.stopsFor(rule)));
+        }
         model.add(TAB_LANGUAGE, LANGUAGE, LanguageModLoader.ENGLISH_US.getId(),
                 LanguageModLoader.getCurrentLanguage().getId());
         if (Futtoboru.isDevMode()) {
@@ -356,6 +366,18 @@ public class SettingsScreen implements Screen {
         engine.setDisabled(MatchEngines.flagGiven());
         row(pane, MATCH_ENGINE, text("match_engine"), engine,
                 MatchEngines.flagGiven() ? text("match_engine_locked") : text("match_engine_note"));
+
+        // DESK-01d: words by default, figures beside them when on (R-FUT-D19)
+        row(pane, SHOW_FIGURES, text("settings_show_figures"), toggle(SHOW_FIGURES), text("settings_show_figures_help"));
+
+        // DESK-01d: which new letters stop "Continue to next event"
+        GameOptions.StopRule[] rules = GameOptions.StopRule.values();
+        for (int i = 0; i < rules.length; i++) {
+            String key = STOP_PREFIX + rules[i].id();
+            String labelKey = SETTINGS_KEY_PREFIX + key; // settings_stop_fixtures ... settings_stop_injuries
+            row(pane, key, i == 0 ? text("settings_stop_title") : "", toggleLabelled(key, text(labelKey)),
+                    i == rules.length - 1 ? text("settings_stop_help") : null);
+        }
     }
 
     private void buildLanguage(Table pane) {
@@ -419,6 +441,13 @@ public class SettingsScreen implements Screen {
     }
 
     /** a switch for a true / false setting */
+    /** DESK-01d: a toggle with its text beside the box (the stop rules share one label) */
+    private VisCheckBox toggleLabelled(final String key, String label) {
+        VisCheckBox box = toggle(key);
+        box.setText(label);
+        return box;
+    }
+
     private VisCheckBox toggle(final String key) {
         final VisCheckBox box = new VisCheckBox("");
         box.setProgrammaticChangeEvents(false);
@@ -558,7 +587,15 @@ public class SettingsScreen implements Screen {
         case TABLE_OUTLINES:
             Futtoboru.DEBUG_TABLES = Boolean.parseBoolean(value);
             break;
+        case SHOW_FIGURES:
+            game.preferences.updateShowFigures(Boolean.parseBoolean(value));
+            break;
         default:
+            for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
+                if ((STOP_PREFIX + rule.id()).equals(key)) {
+                    game.preferences.updateStopRule(rule, Boolean.parseBoolean(value));
+                }
+            }
             break;
         }
     }

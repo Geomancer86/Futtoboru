@@ -229,6 +229,9 @@ public class FuttoboruGameEngine {
             }
             com.rndmodgames.futtoboru.data.Message letter = key instanceof com.rndmodgames.futtoboru.data.Message m ? m
                     : null;
+            if (letter != null && !com.rndmodgames.futtoboru.system.GameOptions.stops(letter)) {
+                continue; // DESK-01d: the player let this kind of letter pass a run
+            }
             if (letter != null && Boolean.TRUE.equals(letter.getNeedsReply())) {
                 if (reply == null || REPLY_ORDER.compare(letter, reply) < 0) {
                     reply = letter; // the answer due first
