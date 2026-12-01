@@ -284,6 +284,7 @@ public final class AnnualMeeting {
             }
             AnnualMeetingRecord r = build(club, committee, vote, place, table.isEmpty() ? null : table.size(), year, from, now);
             boolean ours = club == own;
+            r.setSeasonFacts(SeasonPage.facts(club, table, from, now, game)); // AN-01: kept as it was, never recomputed
             if (!ours) {
                 r.setDecided(true);
                 if (!r.isReengaged() && committee.getSecretaryId() != null) {

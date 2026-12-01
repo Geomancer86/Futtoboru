@@ -117,6 +117,7 @@ public class MainMenuManager {
 
     // AGM-01b the annual meeting
     private com.rndmodgames.futtoboru.tables.season.AnnualMeetingScreenTable annualMeetingScreenTable = null;
+    private com.rndmodgames.futtoboru.tables.season.SeasonPageScreenTable seasonPageScreenTable = null;
 
     // R-03 candidate pools
     private com.rndmodgames.futtoboru.tables.recruitment.CandidatesScreenTable candidatesScreenTable = null;
@@ -166,6 +167,7 @@ public class MainMenuManager {
         matchResultScreenTable = new MatchResultScreenTable(game);
         matchHistoryScreenTable = new MatchHistoryScreenTable(game);
         historyScreenTable = new com.rndmodgames.futtoboru.tables.history.HistoryScreenTable(game);
+        historyScreenTable.setMenuManager(this);
         clubInfoScreenTable = new ClubInfoScreenTable(game);
         financesScreenTable = new FinancesScreenTable(game);
         committeeScreenTable = new com.rndmodgames.futtoboru.tables.club.CommitteeScreenTable(game);
@@ -209,6 +211,8 @@ public class MainMenuManager {
 
         // AGM-01b the annual meeting
         annualMeetingScreenTable = new com.rndmodgames.futtoboru.tables.season.AnnualMeetingScreenTable(game);
+        seasonPageScreenTable = new com.rndmodgames.futtoboru.tables.season.SeasonPageScreenTable(game);
+        seasonPageScreenTable.setMenuManager(this);
         annualMeetingScreenTable.setMenuManager(this);
 
         // R-03 candidate pools
@@ -291,6 +295,12 @@ public class MainMenuManager {
     /** @return true if the owner works at a club (the club menu), false for the job-seeker menu (J-01) */
     private boolean isManager() {
         return MenuEntries.hasClub(currentGame);
+    }
+
+    /** AN-01: opens the season page of a football year (null: the latest), from History or the annual meeting. */
+    public void openSeasonPage(Integer year) {
+        seasonPageScreenTable.setSeason(year);
+        setActiveMainScreen(GameScreenId.SEASON_PAGE);
     }
 
     /** A menu entry was picked: its screen starts a new Back history. */
@@ -645,6 +655,15 @@ public class MainMenuManager {
             }
             annualMeetingScreenTable.updateDynamicComponents();
             parentTable.add(annualMeetingScreenTable).grow();
+            break;
+
+        case SEASON_PAGE:
+            // AN-01: the season page (from History, or at the end of the annual meeting)
+            if (currentClub != null) {
+                seasonPageScreenTable.setCurrentClub(currentClub);
+            }
+            seasonPageScreenTable.updateDynamicComponents();
+            parentTable.add(seasonPageScreenTable).grow();
             break;
 
         case CANDIDATES:
@@ -1040,6 +1059,10 @@ public class MainMenuManager {
 
         case ANNUAL_MEETING:
             annualMeetingScreenTable.updateDynamicComponents();
+            break;
+
+        case SEASON_PAGE:
+            seasonPageScreenTable.updateDynamicComponents();
             break;
 
         case CANDIDATES:

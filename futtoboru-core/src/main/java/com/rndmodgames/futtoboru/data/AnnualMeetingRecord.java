@@ -58,6 +58,8 @@ public class AnnualMeetingRecord implements Serializable {
     private List<Integer> answers = new ArrayList<>();
     /** AGM-01b: the player accepted the terms (true) or looked elsewhere (false); null while he has not answered. */
     private Boolean accepted;
+    /** AN-01: what the season was (table, best gate, top scorer, the eleven most picked), stored once, never recomputed. */
+    private SeasonFacts seasonFacts;
 
     public AnnualMeetingRecord() {
     }
@@ -124,6 +126,170 @@ public class AnnualMeetingRecord implements Serializable {
         public BigDecimal getAmount() {
             return amount != null ? amount : BigDecimal.ZERO;
         }
+    }
+
+    /** AN-01: one row of the season's final table (the club's name is kept, so a later page needs no lookup). */
+    public static class TableRow implements Serializable {
+        private static final long serialVersionUID = 1L;
+        private Integer position;
+        private Long clubId;
+        private String club;
+        private Integer played;
+        private Integer won;
+        private Integer drawn;
+        private Integer lost;
+        private Integer goalsFor;
+        private Integer goalsAgainst;
+        private Integer points;
+
+        public TableRow() {
+        }
+
+        public TableRow(int position, Long clubId, String club, int played, int won, int drawn, int lost, int goalsFor,
+                int goalsAgainst, int points) {
+            this.position = position;
+            this.clubId = clubId;
+            this.club = club;
+            this.played = played;
+            this.won = won;
+            this.drawn = drawn;
+            this.lost = lost;
+            this.goalsFor = goalsFor;
+            this.goalsAgainst = goalsAgainst;
+            this.points = points;
+        }
+
+        public int getPosition() {
+            return position != null ? position : 0;
+        }
+
+        public Long getClubId() {
+            return clubId;
+        }
+
+        public String getClub() {
+            return club != null ? club : "";
+        }
+
+        public int getPlayed() {
+            return played != null ? played : 0;
+        }
+
+        public int getWon() {
+            return won != null ? won : 0;
+        }
+
+        public int getDrawn() {
+            return drawn != null ? drawn : 0;
+        }
+
+        public int getLost() {
+            return lost != null ? lost : 0;
+        }
+
+        public int getGoalsFor() {
+            return goalsFor != null ? goalsFor : 0;
+        }
+
+        public int getGoalsAgainst() {
+            return goalsAgainst != null ? goalsAgainst : 0;
+        }
+
+        public int getPoints() {
+            return points != null ? points : 0;
+        }
+    }
+
+    /** AN-01: one man of the eleven most picked, with the matches he was picked for. */
+    public static class Pick implements Serializable {
+        private static final long serialVersionUID = 1L;
+        private String name;
+        private Integer games;
+
+        public Pick() {
+        }
+
+        public Pick(String name, int games) {
+            this.name = name;
+            this.games = games;
+        }
+
+        public String getName() {
+            return name != null ? name : "";
+        }
+
+        public int getGames() {
+            return games != null ? games : 0;
+        }
+    }
+
+    /** AN-01: the facts of the season page, every part optional (an old save, or a club with no match, has none). */
+    public static class SeasonFacts implements Serializable {
+        private static final long serialVersionUID = 1L;
+        private List<TableRow> table = new ArrayList<>();
+        private Integer bestGate;
+        private LocalDateTime bestGateDate;
+        private String bestGateAgainst;
+        private String topScorer;
+        private Integer topScorerGoals;
+        private List<Pick> eleven = new ArrayList<>();
+
+        public SeasonFacts() {
+        }
+
+        public List<TableRow> getTable() {
+            if (table == null) {
+                table = new ArrayList<>();
+            }
+            return table;
+        }
+
+        /** @return the best home attendance of the season, or null when the club had no gate */
+        public Integer getBestGate() {
+            return bestGate;
+        }
+
+        public LocalDateTime getBestGateDate() {
+            return bestGateDate;
+        }
+
+        public String getBestGateAgainst() {
+            return bestGateAgainst;
+        }
+
+        public void setBestGate(Integer bestGate, LocalDateTime date, String against) {
+            this.bestGate = bestGate;
+            this.bestGateDate = date;
+            this.bestGateAgainst = against;
+        }
+
+        public String getTopScorer() {
+            return topScorer;
+        }
+
+        public int getTopScorerGoals() {
+            return topScorerGoals != null ? topScorerGoals : 0;
+        }
+
+        public void setTopScorer(String name, int goals) {
+            this.topScorer = name;
+            this.topScorerGoals = goals;
+        }
+
+        public List<Pick> getEleven() {
+            if (eleven == null) {
+                eleven = new ArrayList<>();
+            }
+            return eleven;
+        }
+    }
+
+    public SeasonFacts getSeasonFacts() {
+        return seasonFacts;
+    }
+
+    public void setSeasonFacts(SeasonFacts seasonFacts) {
+        this.seasonFacts = seasonFacts;
     }
 
     public Long getClubId() {

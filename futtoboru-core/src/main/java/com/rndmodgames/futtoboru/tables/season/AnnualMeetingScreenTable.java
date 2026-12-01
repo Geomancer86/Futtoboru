@@ -198,6 +198,16 @@ public class AnnualMeetingScreenTable extends VisTable {
         VisTable bottom = new VisTable(true);
         if (page.settled) {
             bottom.add(new VisLabel(text(page.settledKey()))).left();
+            if (menuManager != null) { // AN-01: the season page, at the end of the meeting
+                VisTextButton pageButton = new VisTextButton(text("season_page_open"));
+                pageButton.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        menuManager.openSeasonPage(page.seasonYear);
+                    }
+                });
+                bottom.add(pageButton).left();
+            }
             this.add(bottom).left().row();
             return;
         }

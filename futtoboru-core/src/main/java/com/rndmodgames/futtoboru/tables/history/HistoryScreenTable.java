@@ -13,6 +13,11 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.HistoryEntry;
 import com.rndmodgames.futtoboru.history.HistoryProvider;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.season.SeasonPage;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -29,6 +34,7 @@ public class HistoryScreenTable extends VisTable {
     private final VisTable content = new VisTable(true);
     private List<HistoryEntry> entries;
     private HistoryEntry selected;
+    private MainMenuManager menuManager;
 
     public HistoryScreenTable(Game parent) {
         super(true);
@@ -36,6 +42,10 @@ public class HistoryScreenTable extends VisTable {
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         add(scroll).grow().fill();
+    }
+
+    public void setMenuManager(MainMenuManager menuManager) {
+        this.menuManager = menuManager;
     }
 
     /** Reads the history again (a season may have finished) and shows it. */
@@ -80,6 +90,7 @@ public class HistoryScreenTable extends VisTable {
             return;
         }
 
+        addSeasonPages();
         heading(LanguageModLoader.getValue("history_honours"));
         VisTable honours = new VisTable(true);
         honours.add(new VisLabel(LanguageModLoader.getValue("history_season"))).width(UiTheme.size("col.mid")).left();
@@ -121,6 +132,29 @@ public class HistoryScreenTable extends VisTable {
                     + t(selected.cup ? "history_results" : "history_final_table") + " (" + sourceLabel(selected) + ")");
             content.add(selected.cup ? ties(selected) : table(selected)).left().pad(UiTheme.space("xs")).row();
         }
+    }
+
+    /** AN-01: one line a season the club has a page for: "1888-89: the season page". */
+    private void addSeasonPages() {
+        SaveGame save = game.getSession().getGame();
+        Club club = save != null ? save.getCurrentClub() : null;
+        List<Integer> years = SeasonPage.years(save, club);
+        if (years.isEmpty() || menuManager == null) {
+            return;
+        }
+        heading(t("season_page_history"));
+        VisTable lines = new VisTable(true);
+        for (Integer year : years) {
+            VisTextButton open = new VisTextButton(LanguageModLoader.format("season_page_link", Season.label(year)));
+            open.addListener(new ClickListener() {
+                @Override
+                public void clicked(InputEvent event, float x, float y) {
+                    menuManager.openSeasonPage(year);
+                }
+            });
+            lines.add(open).left().row();
+        }
+        content.add(lines).left().pad(UiTheme.space("xs")).row();
     }
 
     private void heading(String text) {
