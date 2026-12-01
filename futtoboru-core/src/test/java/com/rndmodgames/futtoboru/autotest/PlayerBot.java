@@ -283,6 +283,9 @@ public final class PlayerBot {
             } else if (type.startsWith("REELECTION_")) {
                 actions.reElectionLetters++;
                 decide("reelection");
+            } else if (type.equals(com.rndmodgames.futtoboru.engine.season.AnnualMeeting.MSG_MEETING)) {
+                decide("annual-meeting");
+                answerMeeting(g);
             } else if (type.equals(com.rndmodgames.futtoboru.engine.recruitment.Poaching.MSG_APPROACH)) {
                 actions.recruitmentLetters++;
                 decide("recruitment");
@@ -295,6 +298,17 @@ public final class PlayerBot {
             if (loop.size() == eventsBefore) {
                 info("letter"); // asks for nothing
             }
+        }
+    }
+
+    /**
+     * AGM-01c, the Annual meeting screen: "Explain the figures" to each question, then Accept the terms when the
+     * committee offers them, else Look elsewhere (he is out of work and {@link #seekWork} takes over).
+     */
+    void answerMeeting(SaveGame g) {
+        var record = com.rndmodgames.futtoboru.engine.season.AnnualMeeting.latestOf(g, g.getCurrentClub());
+        if (record != null && !record.isDecided()) {
+            com.rndmodgames.futtoboru.engine.season.AnnualMeeting.settle(app, record, List.of(1, 1, 1), record.isReengaged());
         }
     }
 

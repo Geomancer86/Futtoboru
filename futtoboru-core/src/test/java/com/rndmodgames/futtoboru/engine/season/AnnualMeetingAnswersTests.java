@@ -123,4 +123,34 @@ public class AnnualMeetingAnswersTests extends BaseTest {
         assertEquals(10011, GameScreenId.ANNUAL_MEETING.id());
         assertEquals(GameScreenId.ANNUAL_MEETING, GameScreenId.fromId(10011));
     }
+
+    @Test
+    void silenceAtTheRolloverIsConsentWhenTermsWereOffered() {
+        EngineTestWorld world = meetingWorld(0);
+        Club mine = world.club(0);
+        mine.getCommittee().setConfidence(60);
+        Long secretary = mine.getCommittee().getSecretaryId();
+        AnnualMeetingRecord r = held(world, mine);
+        assertEquals(1, AnnualMeeting.settleUndecided(world.app, NOW));
+        assertTrue(r.isDecided());
+        assertTrue(r.isAccepted());
+        assertEquals(60, mine.getCommittee().getConfidence(), "neutral answers: no confidence change");
+        assertEquals(secretary, mine.getCommittee().getSecretaryId());
+        assertEquals(0, AnnualMeeting.settleUndecided(world.app, NOW), "settled once");
+    }
+
+    @Test
+    void silenceAtTheRolloverIsResignationWhenNoTermsWereOffered() {
+        EngineTestWorld world = meetingWorld(0);
+        Club mine = world.club(0);
+        mine.getCommittee().setConfidence(5);
+        mine.getCommittee().setSecretaryId(world.game.getOwner().getId());
+        world.game.getAllPersons().add(world.game.getOwner());
+        AnnualMeetingRecord r = held(world, mine);
+        assertFalse(r.isReengaged());
+        assertEquals(1, AnnualMeeting.settleUndecided(world.app, NOW));
+        assertTrue(r.isDecided());
+        assertFalse(r.isAccepted());
+        assertNull(mine.getCommittee().getSecretaryId());
+    }
 }

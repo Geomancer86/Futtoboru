@@ -302,6 +302,7 @@ public class ContractManager {
         if (g == null) {
             return;
         }
+        com.rndmodgames.futtoboru.engine.season.AnnualMeeting.settleUndecided(app, now); // AGM-01c: silence settles it
         int next = season + 1;
         LocalDateTime start = ContractCalendar.nextSeasonStart(season);
         LocalDate day = now != null ? now.toLocalDate() : start.toLocalDate();

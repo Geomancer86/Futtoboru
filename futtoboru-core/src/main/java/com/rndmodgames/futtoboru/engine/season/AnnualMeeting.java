@@ -74,6 +74,8 @@ public final class AnnualMeeting {
     static final int[] ANSWER_CONFIDENCE = { 3, 1, -3 };
     /** The letter that calls the player to the meeting. */
     public static final String MSG_MEETING = "AGM_MEETING";
+    /** AGM-01c: the letter that says the committee took the player's silence as consent or as resignation. */
+    public static final String MSG_SILENCE = "AGM_SILENCE";
 
     private AnnualMeeting() {
     }
@@ -369,6 +371,53 @@ public final class AnnualMeeting {
         Log.info(Log.ENGINE_GAME, "AnnualMeeting", club.getName() + " " + r.getSeasonYear() + ": the secretary "
                 + (accept ? "accepted the terms" : "looked elsewhere"));
         return true;
+    }
+
+    /**
+     * AGM-01c: at the 1 May rollover a meeting the player never answered is settled by silence. With terms on offer
+     * the committee takes it as consent (neutral answers, no confidence change); without, as resignation (the secretary
+     * leaves as in {@link #settle}). A short letter says which.
+     *
+     * @return the meetings settled this way
+     */
+    public static int settleUndecided(Futtoboru app, LocalDateTime now) {
+        SaveGame game = app != null ? app.getCurrentGame() : null;
+        int settled = 0;
+        if (game == null) {
+            return settled;
+        }
+        for (AnnualMeetingRecord r : new ArrayList<>(game.getAnnualMeetings())) {
+            if (r == null || r.isDecided()) {
+                continue;
+            }
+            Club club = game.getClubById(r.getClubId());
+            ClubCommittee committee = club != null ? club.getCommittee() : null;
+            boolean accept = r.isReengaged();
+            r.setAccepted(accept);
+            r.setDecided(true);
+            if (!accept && committee != null && committee.getSecretaryId() != null) {
+                CommitteeManager.dismissAtMeeting(game, club, committee, now != null ? now : game.getGameDate(),
+                        app.getClubStaffManager());
+            }
+            settled++;
+            Log.info(Log.ENGINE_GAME, "AnnualMeeting", (club != null ? club.getName() : r.getClubId()) + " "
+                    + r.getSeasonYear() + ": silence taken as " + (accept ? "consent" : "resignation"));
+            MessageManager messages = app.getGameEngine() != null ? app.getGameEngine().getMessageManager() : null;
+            if (messages != null) {
+                Message m = new Message();
+                m.setCategory(MessageCategory.JOB);
+                m.setMessageType(MSG_SILENCE);
+                m.setPriority(MessagePriority.NORMAL);
+                m.setTitle(LanguageModLoader.format("agm_silence_title", Season.label(r.getSeasonYear())));
+                m.setPlainTextMessage(accept ? LanguageModLoader.format("agm_silence_consent", club != null ? club.getName() : "")
+                        : LanguageModLoader.format("agm_silence_resigned", club != null ? club.getName() : ""));
+                m.setActionData(r.getClubId());
+                m.setIsRead(false);
+                m.setIsDeleted(false);
+                messages.deliverMessage(m);
+            }
+        }
+        return settled;
     }
 
     /** The day the club's books for the season begin: the last 1 May rollover, or the game's start in its first season. */
