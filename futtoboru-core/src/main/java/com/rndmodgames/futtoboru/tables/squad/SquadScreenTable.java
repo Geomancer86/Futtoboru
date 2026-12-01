@@ -191,7 +191,7 @@ public class SquadScreenTable extends VisTable{
         if (teamSheetTab.isChecked()) {
             if (displayedClub != null) {
                 boolean own = TeamSheets.isManaged(displayedClub, game.getSession().getGame());
-                teamSheetEditor.show(displayedClub, TeamSheets.standing(displayedClub), own, null);
+                teamSheetEditor.show(displayedClub, own ? TeamSheets.standing(displayedClub) : TeamSheets.peek(displayedClub), own, null);
             }
             contentCell.setActor(teamSheetScrollPane);
         } else {

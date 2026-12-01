@@ -247,7 +247,7 @@ public class PlayerDetailScreenTable extends VisTable {
         com.rndmodgames.futtoboru.data.Club sheetClub = squadOf(currentPlayer);
         if (sheetClub != null) {
             com.rndmodgames.futtoboru.data.TeamSheet sheet =
-                    com.rndmodgames.futtoboru.engine.team.TeamSheets.standing(sheetClub);
+                    com.rndmodgames.futtoboru.engine.team.TeamSheets.peek(sheetClub);
             int slot = sheet.slotOf(currentPlayer.getId());
             String place = slot < 0 ? LanguageModLoader.getValue("team_sheet_not_selected")
                     : LanguageModLoader.getValue(sheet.position(slot).labelKey());

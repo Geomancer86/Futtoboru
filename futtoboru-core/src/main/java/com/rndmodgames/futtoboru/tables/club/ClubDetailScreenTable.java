@@ -249,25 +249,17 @@ public class ClubDetailScreenTable extends VisTable {
                                         Log.error(Log.UI_CLUB, e);
                                     }
                                     
+                                    // BUG-07b: a screen never creates an opening; JobManager.updateJobOpenings does, daily
                                     if (jobOpening == null) {
-                                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "No existing job opening found, creating new one...");
-                                        // Create job opening if it doesn't exist
-                                        try {
-                                            jobOpening = jobManager.createJobOpening(finalClub, finalProfession);
-                                            if (jobOpening == null) {
-                                                Log.error(Log.UI_CLUB, "ClubDetailScreenTable", "createJobOpening returned NULL!");
-                                                Log.error(Log.UI_CLUB, "[ClubDetailScreenTable] ERROR: createJobOpening returned NULL!");
-                                                return;
+                                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "No open job opening for this post");
+                                        Gdx.app.postRunnable(new Runnable() {
+                                            @Override
+                                            public void run() {
+                                                ClubDetailScreenTable.this.showMessage(LanguageModLoader.getValue("club_application_failed"),
+                                                        LanguageModLoader.getValue("club_application_failed_text"));
                                             }
-                                            Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Job opening created: " + jobOpening.getId());
-                                        } catch (Exception e) {
-                                            Log.error(Log.UI_CLUB, "ClubDetailScreenTable", "ERROR creating job opening!", e);
-                                            Log.error(Log.UI_CLUB, "[ClubDetailScreenTable] ERROR creating job opening:");
-                                            Log.error(Log.UI_CLUB, e);
-                                            return;
-                                        }
-                                    } else {
-                                        Log.info(Log.UI_CLUB, "ClubDetailScreenTable", "Found existing job opening: " + jobOpening.getId());
+                                        });
+                                        return;
                                     }
                                     
                                     if (jobOpening != null) {
