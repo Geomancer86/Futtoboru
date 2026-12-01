@@ -253,8 +253,10 @@ public class MatchPreviewScreenTable extends VisTable {
     /** Watch (new engine), Play match, Team sheet. */
     private void buildButtons(boolean future) {
         VisTable buttons = new VisTable(true);
-        // E-21f: with the ECS engine the match can be watched (the instant engine has nothing to show)
-        if (!future && game.getGameEngine() != null && game.getGameEngine().canWatchMatch()) {
+        // E-21f, BUG-04: only with "New (beta)" selected in Settings can the match be watched (on that engine); with
+        // the instant engine there is no Watch button
+        boolean watchable = !future && game.getGameEngine() != null && game.getGameEngine().canWatchMatch();
+        if (watchable) {
             VisTextButton watch = new VisTextButton(LanguageModLoader.getValue("watch_match"),
                     UiTheme.style("button.primary"));
             watch.addListener(new ChangeListener() {
@@ -298,6 +300,10 @@ public class MatchPreviewScreenTable extends VisTable {
         buttons.add(sheet).pad(UiTheme.space("sm"));
         this.row();
         this.add(buttons).center();
+        if (watchable) {
+            this.row();
+            this.add(CompetitionUi.dim(LanguageModLoader.getValue("watch_match_beta_note"))).center();
+        }
     }
 
     private void addSheet(VisTable sheets, Match match, Club fallback, boolean home) {
