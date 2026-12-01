@@ -170,6 +170,13 @@ def fold(staging: Path, fid: str) -> Result:
                     res.conflicts.append(f"{rel}: differs from the top-level file (top-level kept)")
         if top is None or new != top:
             res.outputs[rel] = new
+    # Any other non-JSON file (notes, proposals) is kept: copied to the same path with the batch id
+    # in its name, so nothing a lane wrote is lost when the folder is deleted.
+    for f in sorted(p for p in inc.rglob("*") if p.is_file() and p.suffix != ".json"):
+        rel = f.relative_to(inc)
+        if rel.as_posix() == "RESEARCH.md":
+            continue
+        res.texts[(rel.parent / f"{rel.stem}_{fid}{rel.suffix}").as_posix()] = f.read_text(encoding="utf-8")
     rm = inc / "RESEARCH.md"
     if rm.exists():
         target = staging / research_name(fid)
@@ -202,6 +209,7 @@ def apply(staging: Path, res: Result) -> None:
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(dump(data), encoding="utf-8", newline="\n")
     for name, text in res.texts.items():
+        (staging / name).parent.mkdir(parents=True, exist_ok=True)
         (staging / name).write_text(text, encoding="utf-8", newline="\n")
 
 

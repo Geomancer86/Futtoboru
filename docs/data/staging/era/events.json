@@ -951,5 +951,195 @@
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
     ],
     "notes": "Stoke, voted out of the Football League that summer, beat Preston North End 3-0 in the first round and Aston Villa 3-0 in the second, reaching the third round. Exact dates not captured; season placeholder."
+  },
+  {
+    "id": "press-1891-argentine-association-football-league-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-03-07",
+    "effective": "1891-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-argentine-association-football-league-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Founding act of the first Argentine Association Football League signed at Buenos Aires, 7 March 1891; president F. L. Wooley, board Rovenscraf, Arcels, Mc Ewen, Hughes, Mc Intoch, Alec Lamont (spellings as sourced). Aims: a regular championship, a governing body, a code of rules. Authority 'press' because core has no Argentine authority."
+  },
+  {
+    "id": "press-1891-first-argentine-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-04-12",
+    "effective": "1891-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-first-argentine-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "First championship, 12 April to 13 September 1891: Old Caledonians, St. Andrew's, Buenos Aires and Rosario Railway, Buenos Aires F.C., Belgrano F.C. (Hurlingham registered, did not play), each twice. St. Andrew's and Old Caledonians level on 13 points."
+  },
+  {
+    "id": "press-1891-st-andrews-beat-old-caledonians-playoff",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-09-13",
+    "effective": "1891-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-st-andrews-beat-old-caledonians-playoff",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club"
+    ],
+    "notes": "Playoff at Flores Old Ground, 13 September 1891; St. Andrew's won 3-1 after extra time (1-1 first, per the Spanish page); referee J. Wilson. The AFA lists only St. Andrew's as champion."
+  },
+  {
+    "id": "press-1891-argentine-league-dissolved",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-09-30",
+    "effective": "1891-09-30",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-argentine-league-dissolved",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "The 1891 association dissolved after its one championship; no 1892 championship was held. Exact date not found (month placeholder)."
+  },
+  {
+    "id": "press-1893-argentine-association-football-league-refounded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-02-21",
+    "effective": "1893-02-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-argentine-association-football-league-refounded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://en.wikipedia.org/wiki/Alexander_Watson_Hutton",
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "21 February 1893: Alexander Watson Hutton founds a new Argentine Association Football League (forerunner of the AFA) with Quilmes Rovers, Buenos Aires Railway, Buenos Aires English High School, Lomas Athletic and Flores Athletic. Board: Watson Hutton president, B. Guy vice-president, F. Webb treasurer, A. Lamont secretary; members F. Syngleton, W. Reynolds, E. Morgan, G. Bridges, W. Rudd, B. Syers. Seat Venezuela 1230. Sources give no rulebook."
+  },
+  {
+    "id": "press-1893-lomas-athletic-first-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-08-20",
+    "effective": "1893-08-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-lomas-athletic-first-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Lomas Athletic win the 1893 championship (23 April to 20 August): 15 points from 8 matches, then Flores 10, Quilmes Rovers 9, English High School 4 (retired), Buenos Aires and Rosario Railway 2. Third round dropped after B&AR and English High School retired. No relegation. W. Leslie top scorer; Lomas 11-0 English High School the biggest win."
+  },
+  {
+    "id": "press-1894-lomas-retain-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-09-09",
+    "effective": "1894-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-lomas-retain-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Lomas win again (18 points from 10), ahead of Rosario Athletic (14), Flores, Lobos, St. Andrew's, Retiro; the first side to retain the title. B&AR withdrew early, English High School absent. James Gifford (Flores) top scorer. 15 April to 9 September 1894; table tagged citation needed."
+  },
+  {
+    "id": "press-1895-lomas-third-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-08-30",
+    "effective": "1895-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-lomas-third-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Lomas win a third title (18 points), ahead of Lomas Academy (13), Flores, Retiro, English High School and Quilmes Rovers; 10 May to 30 August 1895; table tagged citation needed."
   }
 ]

@@ -1,0 +1,38 @@
+[
+  {
+    "club": "lomas-athletic",
+    "players": [
+      "bridge-lomas-1865",
+      "bridger-lomas-1865",
+      "buchanan-lomas-1865",
+      "rath-lomas-1865",
+      "cowes-lomas-1865",
+      "jacobs-lomas-1865",
+      "reynolds-lomas-1865",
+      "carter-lomas-1865",
+      "leslie-lomas-1865",
+      "william-leslie-1865",
+      "anderson-lomas-1865",
+      "nobili-lomas-1865"
+    ],
+    "notes": "The 1893 champion squad as given in the Spanish Lomas Athletic article (12 names incl. W. Leslie, top scorer; coach A. Leslie not entered), https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+  },
+  {
+    "club": "flores-athletic",
+    "ground": "flores-old-ground",
+    "players": [
+      "brown-flores-1865",
+      "gordon-flores-1865",
+      "syer-flores-1865",
+      "gahan-flores-1865",
+      "goddard-flores-1865",
+      "murphy-flores-1865",
+      "fothergill-flores-1865",
+      "jordan-flores-1865",
+      "allen-flores-1865",
+      "bartman-flores-1865",
+      "wilson-flores-1865"
+    ],
+    "notes": "The eleven of the 22 April 1893 debut (surnames only), https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+  }
+]

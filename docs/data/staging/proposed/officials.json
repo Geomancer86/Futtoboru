@@ -1,0 +1,339 @@
+[
+  {
+    "id": "william-mcgregor-1846-aston-villa",
+    "person": "william-mcgregor-1846",
+    "club": "aston-villa",
+    "role": "president/director/vice-chairman/chairman",
+    "from": "c.1880",
+    "until": "1911",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McGregor_(football)"
+    ]
+  },
+  {
+    "id": "george-ramsay-1855-aston-villa",
+    "person": "george-ramsay-1855",
+    "club": "aston-villa",
+    "role": "secretary (secretary-manager)",
+    "from": "1884-08",
+    "until": "1926-05",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Ramsay_(footballer,_born_1855)",
+      "https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._managers"
+    ]
+  },
+  {
+    "id": "dick-molyneux-1858-everton",
+    "person": "dick-molyneux-1858",
+    "club": "everton",
+    "role": "secretary (secretary-manager)",
+    "from": "1889-08-23",
+    "until": "1901-09-11",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Molyneux",
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers"
+    ]
+  },
+  {
+    "id": "alexander-nisbet-1865-everton",
+    "person": "alexander-nisbet-1865",
+    "club": "everton",
+    "role": "secretary",
+    "from": "1886-08",
+    "until": "1888-06-12",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers"
+    ]
+  },
+  {
+    "id": "william-edward-barclay-1865-everton",
+    "person": "william-edward-barclay-1865",
+    "club": "everton",
+    "role": "secretary",
+    "from": "1888-06-12",
+    "until": "1889-08-23",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers"
+    ]
+  },
+  {
+    "id": "john-houlding-1833-everton",
+    "person": "john-houlding-1833",
+    "club": "everton",
+    "role": "president and chairman; ground landlord (Anfield, Sandon Hotel)",
+    "from": "1884",
+    "until": "1892",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Houlding"
+    ]
+  },
+  {
+    "id": "william-sudell-1850-preston-north-end",
+    "person": "william-sudell-1850",
+    "club": "preston-north-end",
+    "role": "chairman and manager",
+    "from": "1874/75",
+    "until": "1893",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Sudell",
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._managers"
+    ]
+  },
+  {
+    "id": "e-h-bahr-1865-preston-north-end",
+    "person": "e-h-bahr-1865",
+    "club": "preston-north-end",
+    "role": "manager",
+    "from": "1889",
+    "until": "1906",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._managers"
+    ]
+  },
+  {
+    "id": "john-james-bentley-1860-bolton-wanderers",
+    "person": "john-james-bentley-1860",
+    "club": "bolton-wanderers",
+    "role": "secretary (secretary-manager)",
+    "from": "1885 / 1887-12",
+    "until": "1895",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_James_Bentley",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._managers"
+    ]
+  },
+  {
+    "id": "thomas-mitchell-1843-blackburn-rovers",
+    "person": "thomas-mitchell-1843",
+    "club": "blackburn-rovers",
+    "role": "secretary-manager",
+    "from": "1887-08-01",
+    "until": "1896-05-31",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Mitchell_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._managers"
+    ]
+  },
+  {
+    "id": "harry-bradshaw-1853-burnley",
+    "person": "harry-bradshaw-1853",
+    "club": "burnley",
+    "role": "committee man, then first team manager",
+    "from": "1887",
+    "until": "1899",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Bradshaw_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._managers"
+    ]
+  },
+  {
+    "id": "harry-lockett-1855-stoke",
+    "person": "harry-lockett-1855",
+    "club": "stoke",
+    "role": "secretary-manager",
+    "from": "1884-04",
+    "until": "1890-08",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Lockett",
+      "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers"
+    ]
+  },
+  {
+    "id": "joseph-bradshaw-1865-stoke",
+    "person": "joseph-bradshaw-1865",
+    "club": "stoke",
+    "role": "secretary-manager",
+    "from": "1890",
+    "until": "1892",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers"
+    ]
+  },
+  {
+    "id": "arthur-reeves-1865-stoke",
+    "person": "arthur-reeves-1865",
+    "club": "stoke",
+    "role": "secretary-manager",
+    "from": "1892",
+    "until": "1895",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers"
+    ]
+  },
+  {
+    "id": "tom-watson-1859-sunderland",
+    "person": "tom-watson-1859",
+    "club": "sunderland",
+    "role": "manager (secretary-manager)",
+    "from": "1889-08",
+    "until": "1896-08-17",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Watson_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._managers"
+    ]
+  },
+  {
+    "id": "jack-addenbrooke-1865-wolverhampton-wanderers",
+    "person": "jack-addenbrooke-1865",
+    "club": "wolverhampton-wanderers",
+    "role": "secretary (secretary-manager)",
+    "from": "1885-08",
+    "until": "1922-06",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Addenbrooke",
+      "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._managers"
+    ]
+  },
+  {
+    "id": "louis-ford-1845-west-bromwich-albion",
+    "person": "louis-ford-1845",
+    "club": "west-bromwich-albion",
+    "role": "honorary financial secretary, then general secretary (secretary-manager)",
+    "from": "1887",
+    "until": "1892",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Ford",
+      "https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._managers"
+    ]
+  },
+  {
+    "id": "henry-jackson-1865-west-bromwich-albion",
+    "person": "henry-jackson-1865",
+    "club": "west-bromwich-albion",
+    "role": "secretary-manager",
+    "from": "1892-08-01",
+    "until": "1894-05-31",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._managers"
+    ]
+  },
+  {
+    "id": "a-h-albut-1865-newton-heath",
+    "person": "a-h-albut-1865",
+    "club": "newton-heath",
+    "role": "secretary",
+    "from": "1889",
+    "until": "1900-05-26",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._managers"
+    ]
+  },
+  {
+    "id": "arthur-dickinson-1865-sheffield-wednesday",
+    "person": "arthur-dickinson-1865",
+    "club": "sheffield-wednesday",
+    "role": "manager and honorary secretary",
+    "from": "1891",
+    "until": "1920",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Dickinson_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._managers"
+    ]
+  },
+  {
+    "id": "lawrence-furniss-1862-ardwick",
+    "person": "lawrence-furniss-1862",
+    "club": "ardwick",
+    "role": "secretary-manager, later chairman",
+    "from": "1889-08",
+    "until": "1893-05",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Furniss",
+      "https://en.wikipedia.org/wiki/List_of_Manchester_City_F.C._managers"
+    ]
+  },
+  {
+    "id": "walter-chew-1865-ardwick",
+    "person": "walter-chew-1865",
+    "club": "ardwick",
+    "role": "manager (secretarial duties)",
+    "from": "1887",
+    "until": "1889",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Manchester_City_F.C._managers"
+    ]
+  },
+  {
+    "id": "alfred-jones-1865-small-heath",
+    "person": "alfred-jones-1865",
+    "club": "small-heath",
+    "role": "secretary, later paid secretary-manager",
+    "from": "1885",
+    "until": "1908",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Jones_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Birmingham_City_F.C._managers"
+    ]
+  },
+  {
+    "id": "w-c-mcneill-1865-crewe-alexandra",
+    "person": "w-c-mcneill-1865",
+    "club": "crewe-alexandra",
+    "role": "secretary-manager",
+    "from": "1892-08",
+    "until": "1894-05",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._managers"
+    ]
+  },
+  {
+    "id": "john-strawson-1865-lincoln-city",
+    "person": "john-strawson-1865",
+    "club": "lincoln-city",
+    "role": "secretary-manager",
+    "from": "1892-09",
+    "until": "1896-02",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._managers"
+    ]
+  },
+  {
+    "id": "henry-smallwood-1865-walsall",
+    "person": "henry-smallwood-1865",
+    "club": "walsall",
+    "role": "secretary",
+    "from": "1888-08-01",
+    "until": "1891-08-01",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers"
+    ]
+  },
+  {
+    "id": "a-g-burton-1865-walsall",
+    "person": "a-g-burton-1865",
+    "club": "walsall",
+    "role": "secretary",
+    "from": "1891-08-01",
+    "until": "1893-08-01",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers"
+    ]
+  }
+]

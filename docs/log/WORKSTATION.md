@@ -238,3 +238,6 @@
 - 2026-12-01 · MERGE · R-02 @ 46a5d93c, folded · FA Cup finals 1889-92: 11 men, +15 squad entries, 6 events; validate_staging 0 errors. Sonnet ~25 min. CLAIM R-03 `ws/R-R-03` Alliance squads.
 - 2026-12-01 · NOTE · D43 (producer): 1.1 = Argentina 1893 pack (Uruguay 1900, Brazil 1902 later 1.x); third research lane for South America. CLAIM R-16 `ws/R-R-16` Argentina 1891/1893.
 - 2026-12-01 · MERGE · R-03 @ af139aa0, folded · 50 men, Newton Heath/Small Heath/Ardwick squads; validate_staging 0 errors. Sonnet ~45 min. CLAIM R-04 `ws/R-R-04` club officials.
+- 2026-12-01 · MERGE · R-04 @ d9b6bec5, folded · 27 club officials; `proposed/officials.json`. fold_incoming.py fix: non-JSON files in a batch (notes) are kept as <name>_<id>.ext (R-04 schema notes were dropped; restored). 103 data tests. CLAIM R-05 `ws/R-R-05`.
+- 2026-12-01 · NOTE · for BOOK3PRO · core has no way to give a person a role (secretary/chairman/trainer); R-04 proposes an optional `profession` on people + an `officials.json` kind: `docs/data/staging/proposed/schema_notes_R-04.md`. Answer when you can (with the places proposal).
+- 2026-12-01 · MERGE · R-16 @ dcbc3da5, folded · Argentina 1891 + 1893-95: 13 clubs, 6 grounds, 45 people, 8 places, 8 events, en+es histories, league format in RESEARCH_R_16.md. Sonnet ~35 min. CLAIM R-17 `ws/R-R-17` Uruguay (lane 3).
