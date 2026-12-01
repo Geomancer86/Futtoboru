@@ -172,7 +172,7 @@ public final class Poaching {
         if (a == null || !a.isOpen() || own == null || p == null) {
             return Signings.GONE;
         }
-        Committee.WageDecision vote = Committee.approveWage(own, Shortlists.pounds(weeklyPence));
+        Committee.WageDecision vote = Committee.approveWage(game, own, Shortlists.pounds(weeklyPence));
         if (vote.voted() && Shortlists.isHuman(game, own)) {
             Signings.post(game, own, now, Signings.MSG_VOTE,
                     LanguageModLoader.format("signing_vote_title", CandidateSources.name(p.getPerson())),
