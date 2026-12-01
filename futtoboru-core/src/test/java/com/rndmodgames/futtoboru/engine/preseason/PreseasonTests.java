@@ -124,8 +124,7 @@ class PreseasonTests extends BaseTest {
         passUntil(start.toLocalDate().plusDays(3));
         assertEquals(List.of("PRESEASON_REGISTER"), types(items()));
         passUntil(start.toLocalDate().plusDays(10));
-        assertEquals(List.of("PRESEASON_REGISTER", "PRESEASON_TRAINING", "PRESEASON_FRIENDLIES",
-                "PRESEASON_CANDIDATES"), types(items()));
+        assertEquals(List.of("PRESEASON_REGISTER", "PRESEASON_TRAINING", "PRESEASON_CANDIDATES"), types(items()));
         assertEquals(GameScreenId.TRAINING, items().get(1).getActionScreen());
         passUntil(firstMatch.toLocalDate().minusDays(9));
         assertTrue(types(items()).contains("PRESEASON_TEAMSHEET"));
@@ -133,7 +132,7 @@ class PreseasonTests extends BaseTest {
         passUntil(firstMatch.toLocalDate().minusDays(Preseason.REMINDER_DAYS - 1));
         assertTrue(types(items()).contains("PRESEASON_REMINDER"));
         int n = items().size();
-        assertEquals(6, n);
+        assertEquals(5, n); // FS-01c: the practice matches are fixed on day one, so the friendlies item is moot
         passUntil(firstMatch.toLocalDate().plusDays(20));
         assertEquals(n, items().size(), "none after the first match, none repeated");
     }
@@ -152,8 +151,8 @@ class PreseasonTests extends BaseTest {
         assertTrue(register.getIsRead(), "the retained list was opened");
         assertTrue(game.getPreseason().getCleared().contains("register"));
         passUntil(start.toLocalDate().plusDays(8));
-        assertEquals(List.of("PRESEASON_REGISTER", "PRESEASON_FRIENDLIES"), types(items()),
-                "training was done before its day");
+        assertEquals(List.of("PRESEASON_REGISTER"), types(items()),
+                "training was done before its day, the friendlies were fixed on day one");
     }
 
     @Test
