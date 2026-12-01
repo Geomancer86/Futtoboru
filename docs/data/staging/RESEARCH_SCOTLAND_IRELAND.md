@@ -74,3 +74,14 @@ site by hand (URL form `/old/club/3914/1890_1/Dumbarton_Fc.html`, 3914 = Dumbart
   `jimmy-hannah-1868` / `david-hannah-1867`: different men.
 - Lane-D top-level people (60 Scottish/Irish men) were not name-matched against these 41.
 - Donald Gow is referenced by `donald-gow-1868` (staged in `incoming/1891-92`), not repeated here.
+
+## FOLD-03 (lane D, 2026-12-01): folded into the top-level staging files
+- `incoming/scotland-ireland/` merged by id into `clubs/grounds/people/places.json`, `era/events.json`, `text/en/history.json`;
+  squads appended to `seasons/1890-91/squads.json` and `seasons/1891-92/squads.json` (the validator accepts them, so no
+  `proposed/` folder). The folder is gone. This file was its RESEARCH.md (the competitions note above is kept as written).
+- Added: clubs 25, grounds 17, people 41, events 16, history 25 clubs, squads 4, places 10 new. Seven places were already staged
+  (dumbarton, renton, paisley, glasgow, govan, edinburgh, belfast): the top-level record was kept. No other id clashed.
+- Name match of the 41 men against core + staged people (same surname, birth year +-1): no pair with the same first name, so
+  no merge and no squad rewrite. Unsure, left separate: `alex-lang-1865` (Dumbarton, placeholder) vs core `sandy-lang-1865`
+  (Burnley 1888-89, Scotland, born 1864; Sandy is short for Alexander); `john-hannah-1865` (Dumbarton, placeholder) vs staged
+  `andrew-hannah-1864` (Everton, Scotland): surname only, not merged.

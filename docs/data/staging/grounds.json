@@ -81,5 +81,155 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Swifts_F.C."
     ]
+  },
+  {
+    "id": "boghead-park",
+    "name": "Boghead Park",
+    "opened": 1879,
+    "description": "Dumbarton's ground from 1879 to 2000, in Dumbarton. Capacity in the 1890s not stated by the source.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boghead_Park"
+    ]
+  },
+  {
+    "id": "ibrox-park-1887",
+    "name": "Ibrox Park (first)",
+    "opened": 1887,
+    "description": "Rangers' first Ibrox ground, just east of the present stadium; first match 20 August 1887 (an 8-1 defeat to Preston North End, abandoned after 70 minutes by a pitch invasion; over 15,000 attended). Last match 9 December 1899. Capacity not given.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    ]
+  },
+  {
+    "id": "celtic-park-1888",
+    "name": "Celtic Park (first)",
+    "opened": 1888,
+    "description": "The original Celtic Park, north-east junction of Springfield Road and London Road, Parkhead; first match 28 May 1888 (5-2 v Rangers). Left in 1892 when the rent rose from GBP 50 to GBP 450. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_Park"
+    ]
+  },
+  {
+    "id": "tynecastle-park",
+    "name": "Tynecastle Park",
+    "opened": 1886,
+    "description": "Hearts' ground in Gorgie, Edinburgh, opened 10 April 1886 with a friendly v Bolton Wanderers, across Gorgie Road from Old Tynecastle. Capacity in the 1890s not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    ]
+  },
+  {
+    "id": "whitefield-park",
+    "name": "Whitefield Park",
+    "opened": 1887,
+    "description": "Cambuslang's ground 1887-97, opened August 1887 with a match v Dumbarton Athletic. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang_F.C."
+    ]
+  },
+  {
+    "id": "gourlay-park",
+    "name": "Gourlay Park",
+    "description": "Cowlairs' ground on Cowlairs Road, Springburn, used from at least 1880 (the press sometimes called it Springvale Park). Opening year and capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cowlairs_F.C."
+    ]
+  },
+  {
+    "id": "barrowfield-park",
+    "name": "Barrowfield Park",
+    "description": "Clyde's only ground 1877-98 (Shawfield from 1898), at Barrowfield near Bridgeton and Dalmarnock, with a grandstand, pavilion, tennis courts and a running and cycling track. Opening year and capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clyde_F.C."
+    ]
+  },
+  {
+    "id": "tontine-park",
+    "name": "Tontine Park",
+    "opened": 1878,
+    "description": "Renton's ground from 1878 to the end of the club (built over in 1928). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton_F.C."
+    ]
+  },
+  {
+    "id": "underwood-park",
+    "name": "Underwood Park",
+    "opened": 1889,
+    "description": "Abercorn's ground in Paisley 1889-99 (Blackstoun Park before it). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abercorn_F.C."
+    ]
+  },
+  {
+    "id": "west-march",
+    "name": "West March",
+    "opened": 1883,
+    "description": "St Mirren's ground in Paisley 1883-94 (Love Street from 1894); first game a win over Queen's Park. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Mirren_F.C."
+    ]
+  },
+  {
+    "id": "millburn-park",
+    "name": "Millburn Park",
+    "opened": 1888,
+    "description": "Vale of Leven's ground at Alexandria, laid out 1888 (sod cut 28 June 1888). The page's 3,000 capacity is today's, not staged. North Street Park was the older ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
+    ]
+  },
+  {
+    "id": "bank-park",
+    "name": "Bank Park",
+    "description": "Leith Athletic's ground at its 1891 election to the League (renamed Beechwood Park in 1895). Opening year and capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
+    ]
+  },
+  {
+    "id": "grosvenor-park",
+    "name": "Grosvenor Park",
+    "opened": 1887,
+    "description": "Distillery's ground in Belfast from 1887 (Distillery Street off Grosvenor Road); earlier Daisy Hill 1880-82 and Broadway 1882-87. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+    ]
+  },
+  {
+    "id": "ulster-cricket-ground",
+    "name": "Ulster Cricket Ground",
+    "opened": 1879,
+    "description": "Ulster's ground from 1879 into the 1930s, Ballynafeigh, Belfast (Prospect 1877-79). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ulster_F.C."
+    ]
+  },
+  {
+    "id": "solitude",
+    "name": "Solitude",
+    "opened": 1890,
+    "description": "Cliftonville's home in north Belfast from 1890 (earlier games on the Cliftonville Cricket Ground from 29 September 1879). Year is the page's move date, not an opening date; capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cliftonville_F.C."
+    ]
+  },
+  {
+    "id": "strandmillis-park",
+    "name": "Strandmillis Park",
+    "opened": 1886,
+    "description": "Clarence's ground 1886-92 (Colin View 1882-86). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clarence_F.C."
+    ]
+  },
+  {
+    "id": "milltown-ground",
+    "name": "Milltown ground",
+    "opened": 1888,
+    "description": "Milltown's ground 1888-97 (Falls Park 1886-88). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milltown_F.C."
+    ]
   }
 ]

@@ -276,5 +276,52 @@
       "frank-burton-1865"
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1891/Nottingham_Forest.html (only the players that page lists)."
+  },
+  {
+    "club": "rangers",
+    "ground": "ibrox-park-1887",
+    "players": [
+      "david-haddow-1869",
+      "william-hodge-1865",
+      "robert-marshall-1865",
+      "james-mcintyre-1865",
+      "david-mitchell-1866",
+      "hugh-mccreadie-1874",
+      "james-henderson-1865",
+      "neil-kerr-1871",
+      "john-muir-1865",
+      "john-mcpherson-1865",
+      "andrew-mccreadie-1863",
+      "archibald-mckenzie-1865",
+      "bob-blyth-1865",
+      "tom-dunbar-1865",
+      "john-barker-1865",
+      "frank-watt-1865",
+      "jock-drummond-1870",
+      "peter-turnbull-1865"
+    ],
+    "notes": "5th in 1891-92. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season. Surname-only entries on the page (Hay, Scott, Cullen, Tait, Fraser, Fleming, Glass, McGowan, McBain, Allan, J. Steel, J. Law, D. McPherson) were not staged."
+  },
+  {
+    "club": "dumbarton",
+    "ground": "boghead-park",
+    "players": [
+      "john-barr-1865",
+      "john-mcleod-1866",
+      "alex-miller-1865",
+      "alf-smith-1865",
+      "daniel-watson-1865",
+      "dickie-boyle-1869",
+      "leitch-keir-1861",
+      "alex-lang-1865",
+      "alex-mcdonald-1865",
+      "jack-bell-1868",
+      "james-mcnaught-1870",
+      "john-miller-1870",
+      "james-galbraith-1865",
+      "jack-taylor-1872",
+      "william-thomson-1865"
+    ],
+    "notes": "Champions 1891-92 (37 points). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season. The fetch cut the table after John Taylor/Willie Thomson; surname-only entries (Richmond, Black, Buchan, Hodge, W. Bell) and Richard Hunter, John Gillan were not staged."
   }
 ]
