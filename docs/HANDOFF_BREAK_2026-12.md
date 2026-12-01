@@ -18,19 +18,29 @@ clones, JDK 17, xvfb, each run with its own HOME:
 
 | Run | Commit | Profile | Result |
 |---|---|---|---|
-| dev-smoke | e4c131dd | `clean verify -Pfull,smoke` (incl. DesktopSmokeIT, PlaythroughIT) | _pending_ |
-| dev-soak | e4c131dd | `-Psoak` 16 seeds × 3 seasons + GameplayLongTests 3 × 5 + EcsSeasonSoakTests | _pending_ |
-| e21n-smoke | f42daefd | `-Pfull,smoke` | _pending_ |
-| u21-smoke | 49766589 | `-Pfull,smoke` | _pending_ |
-| final | _develop after E-21n + U-21_ | smoke + soak | _pending_ |
+| dev-smoke | e4c131dd | `clean verify -Pfull,smoke` | 956 unit tests, 6 red (below); ITs skipped by the red units |
+| dev-soak | e4c131dd | `-Psoak` 16 seeds × 3 seasons + GameplayLongTests 3 × 5 + EcsSeasonSoakTests | green |
+| e21n / u21 smoke | f42daefd / 49766589 | `-Pfull,smoke` | the same 6 red as develop: the branches add none |
+| e21n / u21 ITs | f42daefd / 49766589 | DesktopSmokeIT + PlaythroughIT | green (176 s playthrough each) |
+| final | _develop after E-21n + U-21_ | smoke (failure-ignore, ITs run) + soak | _pending_ |
 
-Re-run by hand: `~/rel06.sh <name> <sha> smoke|soak` on the VM (`executor2@<vm ip>`, key `id_ed25519_darkblade`); status
-in `~/rel06/<name>.status`, log in `~/rel06/<name>.log`. Script copy: `tools/dev/rel_pass_vm.sh`.
+The 6 reds on develop, all handled: BudgetTests, ContractSeasonTests and RecruitmentGameTests (save → load → save
+differed by `currentCountry`, FIX-06); MatchEventsPlayTest (stale since the E-23 toss, FIX-06b); GameplayMidTests
+"the bot signed nobody" (**game-breaking**: a small League club's committee band was 25s against 35s offers, every
+signing voted down, FIX-07); MatchEngineCalibrationContractTest for ECS (advisory, see Known issues).
 
-**Tag name, decide before tagging:** BUILD.md says a 0.x.0 tag needs the four hand-played PLAYTEST sittings (D36-1)
-and ROADMAP D22-4 defines v0.6.0 as "the physics engine is the default". Neither is true yet. Recommended:
-**`v0.6.1-alpha`** (or `v0.6.0-beta` once the producer has played four sittings). Tagging plain `v0.6.0` needs a
-ROADMAP decision row that amends D22-4/D36-1.
+Re-run by hand: `tools/dev/rel_pass_vm.sh <name> <sha> smoke|it|soak` copied to the VM home (`executor2@<vm ip>`, key
+`id_ed25519_darkblade`); status in `~/rel06/<name>.status`, log in `~/rel06/<name>.log`. Never overwrite the script
+while a run is using it (bash reads it lazily), and copy it with LF line endings.
+
+**Tag:** the producer chose **`v0.6.1-alpha`** (2026-12-01): a plain 0.x.0 needs the four hand-played PLAYTEST
+sittings (D36-1), and ROADMAP D22-4 makes v0.6.0 the release where the physics engine is the default.
+
+## Known issues
+- ECS engine (opt-in "New (beta)", frozen by D40): 7.41 goals a game over 132 calibration matches (band 4.45), biggest
+  win 14-3. It was 4.21 on 28 Nov, so the cause is likely the hand re-rated squads (RAT-01/02). The default instant
+  engine is inside its band. Tune only when playtesters complain about it (no early calibration).
+- An existing save keeps the old committee wage band until its next season starts (FIX-07).
 
 ## Machines and CI
 - **WORKSTATION:** main dev box. Maven needs JDK 17 (`JAVA_HOME` set by hand; the default JDK 25
