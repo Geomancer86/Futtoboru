@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS lane A: LP-01b → BUG-01 → DESK-01b → DESK-01c (chunk 1, letter tray and Continue) | WORKSTATION | `ws/DESK-01` | 2026-12-01 |
 | WS lane B: BUG-05 → BUG-06 → INV-01 → PT-C02c → SHEET-01 → QOL-04 (chunk 2 rest + chunk 4) | WORKSTATION | `ws/LANE-B2` | 2026-12-02 |
-| FIX-AGM AI secretaries mass-dismissed at the annual meeting (11/season vs bound 3; D31 fix) | BOOK3PRO | `b3/FIX-AGM` | 2026-12-01 |
+| FIX-ECO close-season running costs push clubs deep into debt before a match (Derby +£100 → −£326 May-Sep; drives repeat secretary dismissals) | BOOK3PRO | `b3/FIX-ECO` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
