@@ -31,8 +31,8 @@ import com.rndmodgames.futtoboru.ui.gfx.DepthSort;
  * <p>Pictures come from {@link ActorSprites} ({@link IndexActorSprites}: the baked sheets of D26): the pass fills an
  * {@link ActorSprites.Pose} per actor from its view transform and, read only, its body (team slot, facing, velocity,
  * down, injury, charge) or ball (velocity, spin, water), and draws the chosen frame with its feet pivot on the
- * projected ground point (the ball lifted by its height), at the sheet scale and whole-screen-pixel texel size
- * {@link SpriteScale} picked from the perspective scale, then the mud overlay. Without a sprite an actor is a
+ * projected ground point (the ball lifted by its height), at the sheet scale {@link SpriteScale} picked and the texel
+ * size of the perspective scale at its depth ({@link SpriteScale#size}: the same for every man at one depth), then the mud overlay. Without a sprite an actor is a
  * placeholder figure in the team's colours (shirt, knickers, socks, head; the keeper with a cap), sized by its depth.
  * {@link #collect()} sorts also headless (tests read the order).
  */

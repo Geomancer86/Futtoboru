@@ -58,7 +58,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * The match screen (E-21f): the manager's own match, played on the ECS world, watched in the side-on viewer with a
  * newspaper-column ticker (H2, D26) of its events beside it. The match is the one the engine records: the world is
  * the {@link FuttoboruGameEngine.WatchSession}'s, ticked by the engine's own step ({@code Live.tick}); the draw passes
- * only read it. Controls: pause, 1x/2x/4x, "Skip to result" (the rest is played at once, not drawn) and, at full time,
+ * only read it. Controls: pause, 1x/2x/4x, "Skip to result" (the rest is played at once over the frozen pitch, with
+ * a "playing the rest" line) and, at full time,
  * "Match result". Keys: {@code SPACE} pause, {@code 1}/{@code 2}/{@code 4} speed, {@code ESC} skip.
  *
  * <p>Owned by the game screen, which draws it in place of its own stage while it is {@link #active()}; call every
@@ -100,6 +101,9 @@ public final class MatchWatchView {
     private final VisTable banner = new VisTable();
     private final VisLabel bannerTitle = new VisLabel(LanguageModLoader.getValue("watch_goal_banner"));
     private final VisLabel bannerSub = new VisLabel();
+    /** E-21n: "Playing the rest of the match..." over the frozen pitch while skipping. */
+    private final VisTable skipBox = new VisTable();
+    private final VisLabel skipLine = new VisLabel(LanguageModLoader.getValue("watch_skip_playing"));
     /** F-21: the pre-match scene (card, walk-out, toss), view only; shown again on "Watch again". */
     private final PreMatchScene intro;
     private PreMatchCard introCard;
@@ -456,6 +460,42 @@ public final class MatchWatchView {
         banner.setVisible(false);
         banner.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
         stage.addActor(banner);
+        // E-21n: the "playing the rest" line over the frozen pitch while skipping
+        skipLine.setFontScale(UiTheme.fontScale("subheading"));
+        skipLine.setColor(UiTheme.color("ticker.ink"));
+        skipBox.setBackground(tinted("ticker.paper"));
+        skipBox.pad(UiTheme.space("sm"));
+        skipBox.add(skipLine);
+        skipBox.setVisible(false);
+        skipBox.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        stage.addActor(skipBox);
+    }
+
+    /** E-21n: shows the skip line, centred over the pitch, while the rest of the match is being played. */
+    private void layoutSkipLine() {
+        boolean on = showsSkipLine(skipping, live.finished());
+        skipBox.setVisible(on);
+        if (!on) {
+            return;
+        }
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        skipBox.pack();
+        skipBox.setPosition((worldW - UiTheme.size("ticker.w")) / 2f - skipBox.getWidth() / 2f,
+                worldH * 0.5f - skipBox.getHeight() / 2f);
+    }
+
+    /** E-21n: the skip line shows from "Skip to result" until the match is over (then the result panel comes up). */
+    static boolean showsSkipLine(boolean skipping, boolean finished) {
+        return skipping && !finished;
+    }
+
+    /**
+     * E-21n: seconds the viewer advances this frame: none while skipping (the pitch is redrawn frozen, the clock and
+     * animations stand still while the rest is played), else the frame time capped at 0.1 s.
+     */
+    static double viewerFrameSeconds(boolean skipping, float delta) {
+        return skipping ? 0.0 : Math.min(0.1f, delta);
     }
 
     /** Fades the banner with the goal moment and keeps it centred over the pitch, a little crooked like a handbill. */
@@ -662,6 +702,11 @@ public final class MatchWatchView {
                 skipping = false;
                 syncTicker(); // F-12: the full-time stats come up, their button goes to the result
             }
+            // E-21n: keep the pitch on screen (frozen: paused, no time) instead of a black window
+            boolean wasPaused = viewer.paused();
+            viewer.setPaused(true);
+            drawViewer(viewerFrameSeconds(true, delta));
+            viewer.setPaused(wasPaused);
         } else {
             if (autoReplayTick >= 0 && !viewer.replaying()
                     && (live.world().tickCount() >= autoReplayTick || live.finished())) {
@@ -669,13 +714,14 @@ public final class MatchWatchView {
                 startReplay(true);
             }
             boolean was = viewer.replaying();
-            drawViewer(Math.min(0.1f, delta));
+            drawViewer(viewerFrameSeconds(false, delta));
             if (was && !viewer.replaying()) {
                 refreshReplayButton();
             }
         }
         syncTicker();
         updateBanner();
+        layoutSkipLine();
         layoutIntro();
         layoutStats();
         dressDock();

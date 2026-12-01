@@ -18,8 +18,8 @@ import com.rndmodgames.futtoboru.ui.gfx.atlas.RuntimeAtlas;
  *
  * <ul>
  * <li><b>Scale</b>: {@link SpriteScale#choose} from the perspective scale, magnification and the view's scale: 2x
- * everywhere in the default 10 px/m view (D28), the closest of 1x/2x in the wide view; texels always whole screen
- * pixels.</li>
+ * everywhere in the default 10 px/m view (D28), the closest of 1x/2x in the wide view; drawn at {@link SpriteScale#size} (E-21n:
+ * continuous in depth, so every man at one depth is the same size).</li>
  * <li><b>Animation</b> ({@link #motion}): down -> {@code fall} (once, from the moment he went down), then
  * {@code injured} (lying, looped) if he is hurt; injury "off" -> {@code injured}; moving -> {@code run} (or
  * {@code charge} while charging), its frame rate from the speed ({@link #RUN_REFERENCE_MPS} = the baked rate);
@@ -252,7 +252,7 @@ public final class IndexActorSprites implements ActorSprites {
             }
         }
         frame.sprite = anim.frames[anim.frames.length == 1 ? 0 : dir][Math.max(0, f)];
-        frame.texel = SpriteScale.texel(choice);
+        frame.texel = SpriteScale.size(p.pixelsPerMetre, p.magnification, SpriteScale.sheet(choice));
         frame.animation = name;
         frame.direction = dir;
         frame.frame = f;
@@ -288,7 +288,7 @@ public final class IndexActorSprites implements ActorSprites {
         int frames = anim.info.frames();
         int f = Math.floorMod((int) Math.floor(ballPhase), frames);
         frame.sprite = anim.frames[0][f];
-        frame.texel = SpriteScale.texel(choice);
+        frame.texel = SpriteScale.ballSize(p.pixelsPerMetre, p.magnification, p.viewPixelsPerMetre);
         frame.overlay = null;
         frame.overlayAlpha = 0;
         frame.animation = name;

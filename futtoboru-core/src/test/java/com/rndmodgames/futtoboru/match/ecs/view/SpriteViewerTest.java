@@ -154,7 +154,7 @@ class SpriteViewerTest {
             assertEquals("player/run", f.animation);
             assertEquals(2, f.direction);
             assertEquals(2, f.sprite.scale);
-            assertEquals(1, f.texel);
+            assertEquals(1.03, f.texel, 1e-5, "E-21n: the exact perspective size, 10.3 px/m on a 10 px/m sheet");
             assertNotNull(f.overlay, "mud on a wet pitch");
             assertEquals(IndexActorSprites.MUD_MAX_ALPHA, f.overlayAlpha, 1e-6);
             int before = f.frame;
@@ -174,7 +174,7 @@ class SpriteViewerTest {
             assertEquals("keeper/idle", f.animation);
             assertEquals(6, f.direction);
             assertEquals(2, f.sprite.scale);
-            assertEquals(1, f.texel);
+            assertEquals(0.66, f.texel, 1e-5, "E-21n: far side smaller, by depth only");
             p.viewPixelsPerMetre = ViewCamera.WIDE_PIXELS_PER_METRE;
             p.pixelsPerMetre = 3.3;
             assertEquals(1, sprites.actor(p).sprite.scale, "wide view: 1x");
@@ -212,7 +212,7 @@ class SpriteViewerTest {
             f = sprites.ball(p);
             assertEquals("ball/high/soaked", f.animation);
             assertEquals(1, f.sprite.scale, "the small 1x ball frame, in proportion with the players (E-21e)");
-            assertEquals(1, f.texel, "one screen pixel per texel, as a 2x player beside it");
+            assertEquals(1.0, f.texel, 1e-5, "one screen pixel per texel, as a 2x player beside it");
         } finally {
             atlas.dispose();
             NoGl.uninstall();
