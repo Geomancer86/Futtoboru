@@ -90,4 +90,20 @@ class PreseasonPracticeTests extends BaseTest {
             assertTrue(welcome.getPlainTextMessage().contains(other.getName()), other.getName());
         }
     }
+
+    /** FS-01c-2: "Continue to next event" stops on the day of the player's first practice match, not before. */
+    @Test
+    void continueStopsOnTheFirstPracticeMatchDay() {
+        LocalDate first = practice(club, firstMatch).stream().map(m -> m.getMatchDateTime().toLocalDate())
+                .min(LocalDate::compareTo).orElseThrow();
+        var engine = application.getGameEngine();
+        Set<Object> baseline = engine.attentionSnapshot();
+        String stop = null;
+        for (int i = 0; i < 60 && stop == null; i++) {
+            engine.continueGame();
+            stop = engine.autoAdvanceStopReason(baseline);
+        }
+        assertEquals("match day", stop);
+        assertEquals(first, game.getGameDate().toLocalDate());
+    }
 }
