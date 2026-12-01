@@ -9,6 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS lane A: DESK-01d → PT-C01-3 → PT-C02b → CMP-01 (+ inbox badge refresh) (chunks 1 end + 3) | WORKSTATION | `ws/LANE-A2` | 2026-12-02 |
 | WS lane B: BUG-05 → BUG-06 → INV-01 → PT-C02c → SHEET-01 → QOL-04 (chunk 2 rest + chunk 4) | WORKSTATION | `ws/LANE-B2` | 2026-12-02 |
+| WS lane C (D42): DATA-00 staging pack + `tools/data/validate_staging.py` → DATA-01 `places` schema proposal (country > region > town) for BOOK3PRO → flake fix if develop stays red (headless create 60 s on the VM) | WORKSTATION | `ws/LANE-C1` | 2026-12-01 |
+| WS lane D (D42, data): HIST-01 research batch 1 — Football League + Football Alliance 1889-90: clubs, grounds, people (squads), towns, era events 1889-90, into `docs/data/staging/` | WORKSTATION | `ws/HIST-01` | 2026-12-01 |
 | FIX-ECO close-season running costs push clubs deep into debt before a match (Derby +£100 → −£326 May-Sep; drives repeat secretary dismissals) | BOOK3PRO | `b3/FIX-ECO` | 2026-12-01 |
 | D36-9b job board secretary-only (SEASON-DEC card; D36-9a + SAVE-01 on develop) | BOOK3PRO | `b3/D36-9b` | 2026-12-01 |
 

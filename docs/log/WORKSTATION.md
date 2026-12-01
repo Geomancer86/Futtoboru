@@ -195,3 +195,8 @@
 - 2026-12-02 · NOTE · for BOOK3PRO · DESK-01 set the reply mark in `ContractManager` (retained list), `FriendlyArranger` (invitations) and `Preseason`; recruitment letters (Poaching, CandidateSources) are marked daily by `engine/messages/ReplyMarks` (14-day placeholder window). Set the mark at source in your packages if you prefer, then drop them from ReplyMarks.
 - 2026-12-02 · NOTE · LP-01b "before" figure: needs one unattended short-scenario bot run on 6d5032c4 (Jenkins/VM), not run locally.
 - 2026-12-02 · CLAIM · WS lane A `ws/LANE-A2`: DESK-01d, PT-C01-3, PT-C02b, CMP-01, inbox badge refresh after answering (D31).
+- 2026-12-01 · NOTE · D42 (producer): WS = 3 code lanes + 1 data lane; Toshiba not added as executor; historical content track 1888-92 via a staging pack (`docs/data/staging/`), core data untouched before 15 Dec.
+- 2026-12-01 · NOTE · develop red #175 (workspace git lock after the migration) + #176 (docs-only commit; `BaseTest.awaitHeadlessCreate` 60 s timeout on the VM = load flake). Re-queued develop build; lane C takes it if it repeats.
+- 2026-12-01 · CLAIM · WS lane C `ws/LANE-C1`: DATA-00 staging pack + validate_staging, DATA-01 places proposal.
+- 2026-12-01 · CLAIM · WS lane D `ws/HIST-01`: 1889-90 Football League + Football Alliance research into staging.
+- 2026-12-01 · NOTE · for BOOK3PRO · D42-4: lane C will post a `places` kind proposal (towns/cities under `areas`) for your validator/loader; no core schema change without your OK.
