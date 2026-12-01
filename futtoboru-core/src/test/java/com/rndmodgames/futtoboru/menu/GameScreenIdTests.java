@@ -20,6 +20,7 @@ class GameScreenIdTests {
         assertEquals(20000, GameScreenId.MATCH_RESULT.id());
         assertEquals(10010, GameScreenId.RETAINED_LIST.id());
         assertEquals(10011, GameScreenId.ANNUAL_MEETING.id());
+        assertEquals(10012, GameScreenId.SEASON_PAGE.id());
     }
 
     @Test

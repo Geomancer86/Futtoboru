@@ -53,7 +53,10 @@ public enum GameScreenId {
     RETAINED_LIST(10010),
 
     // AGM-01b: the annual meeting at the end of the season (from the League's letter)
-    ANNUAL_MEETING(10011);
+    ANNUAL_MEETING(10011),
+
+    // AN-01: the season page (from History and at the end of the annual meeting)
+    SEASON_PAGE(10012);
 
     private final int id;
 
