@@ -40,6 +40,9 @@ public class PreferencesManager {
 	/** U-13: "instant" (Classic, default) or "ecs" (New, beta) */
 	public static final String SETTINGS_MATCH_ENGINE_PREF = "settings.match_engine";
 
+	/** PT-C02c / R-FUT-D19: "enabled" shows figures beside the words (condition...); words only by default */
+	public static final String SETTINGS_SHOW_FIGURES_PREF = "settings.show_figures";
+
 	// SOUND SETTINGS
 	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
 	
@@ -170,6 +173,23 @@ public class PreferencesManager {
 		String engine = "ecs".equals(id) ? "ecs" : "instant";
 		updateUserPreference(SETTINGS_MATCH_ENGINE_PREF, engine);
 		MatchEngines.applyPreference(engine);
+	}
+
+	/**
+	 * Returns the "Show figures" setting (R-FUT-D19): false (words only) unless saved as enabled
+	 */
+	public boolean getShowFigures() {
+
+		return ENABLED.equals(prefs.getString(SETTINGS_SHOW_FIGURES_PREF, null));
+	}
+
+	/**
+	 * Saves the "Show figures" setting and applies it to the screens drawn from now on
+	 */
+	public void updateShowFigures(boolean show) {
+
+		updateUserPreference(SETTINGS_SHOW_FIGURES_PREF, show ? ENABLED : DISABLED);
+		com.rndmodgames.futtoboru.ui.ShowFigures.set(show);
 	}
 
 	/**

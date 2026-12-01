@@ -19,8 +19,11 @@ import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.team.ConditionWords;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.ui.ShowFigures;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -162,6 +165,8 @@ public class TeamSheetEditor extends VisTable {
         places.add(new VisLabel(LanguageModLoader.getValue("team_sheet_place"))).left().width(UiTheme.size("col.long"));
         places.add(new VisLabel(LanguageModLoader.getValue("team_sheet_man"))).left().width(UiTheme.size("col.wide"));
         places.add(UiTooltips.header("team_sheet_pos", "tip_team_sheet_pos")).left().width(UiTheme.size("col.short"));
+        places.add(UiTooltips.header("team_sheet_condition", "tip_team_sheet_condition")).left()
+                .width(UiTheme.size("col.number"));
         places.add(UiTooltips.header("team_sheet_captain_mark", "tip_team_sheet_captain_mark")).left()
                 .width(UiTheme.size("col.short"));
         places.row();
@@ -179,6 +184,7 @@ public class TeamSheetEditor extends VisTable {
                 places.add(man).left();
             }
             places.add(ownPosition(p, slot)).left();
+            places.add(condition(p)).left();
             boolean isCaptain = p != null && p.getId().equals(sheet.getCaptainId());
             places.add(isCaptain ? UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_captain_mark")),
                     "tip_team_sheet_captain_mark") : new VisLabel("")).left();
@@ -207,6 +213,7 @@ public class TeamSheetEditor extends VisTable {
         for (Player p : rest) {
             restRows.add(new VisLabel(name(p))).left().width(UiTheme.size("col.wide"));
             restRows.add(ownPosition(p, null)).left().width(UiTheme.size("col.short"));
+            restRows.add(condition(p)).left().width(UiTheme.size("col.number"));
             restRows.row();
         }
         if (rest.isEmpty()) {
@@ -279,6 +286,29 @@ public class TeamSheetEditor extends VisTable {
             UiTooltips.tipText(label, own);
         }
         return label;
+    }
+
+    /** PT-C02c: his condition in a word (the figure beside it when "Show figures" is on); tired orange, jaded red. */
+    static Actor condition(Player p) {
+        if (p == null) {
+            return new VisLabel("");
+        }
+        VisLabel label = new VisLabel(conditionText(p, ShowFigures.isOn()));
+        ConditionWords.Word word = ConditionWords.of(p);
+        if (word == ConditionWords.Word.TIRED) {
+            label.setColor(UiTheme.color("state.warning"));
+        } else if (word == ConditionWords.Word.JADED) {
+            label.setColor(UiTheme.color("state.critical"));
+        }
+        UiTooltips.tip(label, "tip_team_sheet_condition");
+        return label;
+    }
+
+    /** "Tired", or "Tired 62" with figures on */
+    static String conditionText(Player p, boolean figures) {
+        double c = Training.conditionOf(p);
+        String word = LanguageModLoader.getValue(ConditionWords.of(c).key());
+        return figures ? word + " " + ConditionWords.figure(c) : word;
     }
 
     /** {@code position_abbr_centre_forward} */
