@@ -1,0 +1,904 @@
+[
+ {
+  "id": "press-1876-kb-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1876-04-26",
+  "effective": "1876-04-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1876-kb-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kj%C3%B8benhavns_Boldklub"
+  ],
+  "notes": "Kjobenhavns Boldklub founded; football added 24 Oct 1878."
+ },
+ {
+  "id": "press-1879-st-gallen-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1879-04-19",
+  "effective": "1879-04-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1879-st-gallen-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_St._Gallen"
+  ],
+  "notes": "FC St. Gallen founded after an invitation in the St. Galler Tagblatt."
+ },
+ {
+  "id": "press-1880-antwerp-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1880-01-01",
+  "effective": "1880-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1880-antwerp-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Royal_Antwerp_F.C."
+  ],
+  "notes": "Antwerp Football and Cricket Club founded by British workers (day unknown)."
+ },
+ {
+  "id": "press-1880-wfa-ontario",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1880-01-01",
+  "effective": "1880-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1880-wfa-ontario",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Soccer_in_Canada"
+  ],
+  "notes": "Western Football Association formed at Berlin (Kitchener), Ontario; a Dominion Football Association had formed at Toronto in 1877."
+ },
+ {
+  "id": "press-1884-afa-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1884-01-01",
+  "effective": "1884-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1884-afa-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/American_Football_Association_(1884%E2%80%931924)"
+  ],
+  "notes": "American Football Association formed at a meeting at the Clark Thread Company, East Newark, NJ (president James Grant; vice-president Thomas B. Hood; treasurer Robert L. Craig). First American Cup in 1885 with six teams from New Jersey and New York. Infobox gives 1894 (conflict; body text used)."
+ },
+ {
+  "id": "press-1885-canada-usa-first-match",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1885-01-01",
+  "effective": "1885-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1885-canada-usa-first-match",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Soccer_in_Canada"
+  ],
+  "notes": "Western FA teams played in New Jersey against American Football Association teams; Canada won the first unofficial international 1-0; the US won the return 3-2 in 1886."
+ },
+ {
+  "id": "press-1886-grasshoppers-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1886-09-01",
+  "effective": "1886-09-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1886-grasshoppers-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich"
+  ],
+  "notes": "Grasshopper Club Zurich founded by the English student Tom E. Griffith."
+ },
+ {
+  "id": "press-1887-rap-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1887-11-14",
+  "effective": "1887-11-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1887-rap-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RAP_Amsterdam"
+  ],
+  "notes": "RAP founded by members of three cricket clubs."
+ },
+ {
+  "id": "press-1888-sparta-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1888-04-01",
+  "effective": "1888-04-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1888-sparta-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sparta_Rotterdam"
+  ],
+  "notes": "Sparta founded as a cricket club by eight schoolboys; football branch July 1888."
+ },
+ {
+  "id": "press-1888-germania-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1888-04-15",
+  "effective": "1888-04-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1888-germania-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BFC_Germania_1888"
+  ],
+  "notes": "BFC Germania founded by Paul Jestram, 17, his brothers and schoolmates."
+ },
+ {
+  "id": "press-1888-durand-cup-first",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1888-01-01",
+  "effective": "1888-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "india"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1888-durand-cup-first",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Durand_Cup"
+  ],
+  "notes": "First Durand Cup at Annadale, Shimla, founded by Henry Mortimer Durand; Royal Scots Fusiliers beat Highland Light Infantry 2-1. 1889: HLI beat Shimla Rifles 8-1; 1891: KOSB 2-1 East Lancashire; 1895: Somerset Light Infantry 1-0 (other years' finalists unclear on the page)."
+ },
+ {
+  "id": "press-1888-kb-fifteen-club-tournament",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1888-01-01",
+  "effective": "1888-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1888-kb-fifteen-club-tournament",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kj%C3%B8benhavns_Boldklub"
+  ],
+  "notes": "KB organised a 15-club tournament and won the final 14-0 against BK Haabet."
+ },
+ {
+  "id": "press-1889-dbu-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1889-05-18",
+  "effective": "1889-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1889-dbu-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danish_Football_Union"
+  ],
+  "notes": "Dansk Boldspil-Union founded: the first national football association outside Great Britain and Ireland (en). Presidents: Markmann 1889-90, Hilarius-Kalkau 1890-94, Forchhammer 1894-97, Albertsen 1897-1911."
+ },
+ {
+  "id": "press-1889-mohun-bagan-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1889-08-15",
+  "effective": "1889-08-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1889-mohun-bagan-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohun_Bagan_AC"
+  ],
+  "notes": "Mohun Bagan Sporting Club founded in Calcutta."
+ },
+ {
+  "id": "press-1889-hfc-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1889-10-01",
+  "effective": "1889-10-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1889-hfc-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HFC_Haarlem",
+   "https://en.wikipedia.org/wiki/Pim_Mulier"
+  ],
+  "notes": "HFC Haarlem founded per en Wikipedia 1 Oct 1889 (Mulier page: 1879; others: Dec 1882)."
+ },
+ {
+  "id": "press-1889-dutch-bond-meeting",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1889-11-17",
+  "effective": "1889-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1889-dutch-bond-meeting",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association"
+  ],
+  "notes": "Fifteen men met in cafe Neuf, Haarlem on 17 Nov 1889 (RSSSF, https://www.rsssf.org/tablesn/ned1890.html) about a Nederlandsche Voetbalbond: laws, fees, a board of seven."
+ },
+ {
+  "id": "press-1889-nvab-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1889-12-08",
+  "effective": "1889-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1889-nvab-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association",
+   "https://en.wikipedia.org/wiki/Pim_Mulier"
+  ],
+  "notes": "Meeting at The Hague elected the board of the Nederlandsche Voetbal en Athletiek Bond (NVAB); eleven founding clubs; Pim Mulier first chairman to 1892. The bond split in Sept 1895: football continued as the NVB (KNVB, royal in 1929)."
+ },
+ {
+  "id": "press-1890-dutch-first-class-chosen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1890-02-09",
+  "effective": "1890-02-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1890-dutch-first-class-chosen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association"
+  ],
+  "notes": "Board chose six Eerste Klasse clubs: R.A.P., V.V.A., H.F.C., Excelsior (Haarlem), H.V.V., Concordia (RSSSF). Olympia Rotterdam promoted on 9 Mar 1890 by beating RAP 2-1."
+ },
+ {
+  "id": "press-1890-standard-ac-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1890-03-01",
+  "effective": "1890-03-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1890-standard-ac-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Athletic_Club"
+  ],
+  "notes": "Standard Athletic Club founded in a Paris bar."
+ },
+ {
+  "id": "press-1890-concordia-antwerp",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1890-03-30",
+  "effective": "1890-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1890-concordia-antwerp",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Royal_Antwerp_F.C."
+  ],
+  "notes": "First match of a foreign club in the Netherlands: Concordia 1-0 Antwerp FC at Breda (Antwerp fielded eight men). RSSSF."
+ },
+ {
+  "id": "press-1890-hfc-first-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1890-04-26",
+  "effective": "1890-04-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1890-hfc-first-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HFC_Haarlem"
+  ],
+  "notes": "Final table of the first bond season published: HFC 11 points, RAP 10, HVV 9; HFC proclaimed champions unofficially by H.E.P. Coops (RSSSF)."
+ },
+ {
+  "id": "press-1890-bdf-formed",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1890-11-01",
+  "effective": "1890-11-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1890-bdf-formed",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BFC_Germania_1888"
+  ],
+  "notes": "Bund Deutscher Fussballspieler formed in Berlin; ended Feb 1892 over foreign players and transfers."
+ },
+ {
+  "id": "press-1890-usfsa-formed",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1890-11-01",
+  "effective": "1890-11-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1890-usfsa-formed",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Union_des_soci%C3%A9t%C3%A9s_fran%C3%A7aises_de_sports_athl%C3%A9tiques"
+  ],
+  "notes": "USFSA formed by merger of two groups (Course a Pied union of 29 Dec 1885 and Coubertin's Comite of 1 June 1888); the brief's 1887 is not on the page."
+ },
+ {
+  "id": "press-1891-bcfa-formed",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1891-01-01",
+  "effective": "1891-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1891-bcfa-formed",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Soccer_in_Canada"
+  ],
+  "notes": "British Columbia Football Association formed, first provincial association in Canada."
+ },
+ {
+  "id": "press-1892-fasa-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1892-01-01",
+  "effective": "1892-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1892-fasa-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/South_African_Football_Association"
+  ],
+  "notes": "Football Association of South Africa founded (white-only body; en). Month and place not found."
+ },
+ {
+  "id": "press-1892-sparta-17-0",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1892-12-18",
+  "effective": "1892-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1892-sparta-17-0",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sparta_Rotterdam"
+  ],
+  "notes": "Sparta beat Amersfoortsche FC 17-0."
+ },
+ {
+  "id": "press-1893-genoa-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-09-07",
+  "effective": "1893-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-genoa-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+  ],
+  "notes": "Genoa Cricket and Athletic Club founded."
+ },
+ {
+  "id": "press-1893-ifa-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-01-01",
+  "effective": "1893-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "india"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-ifa-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Calcutta_Football_Club"
+  ],
+  "notes": "Indian Football Association founded, Calcutta FC a founder member (headed by British administrators)."
+ },
+ {
+  "id": "press-1893-sparta-harwich",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-03-01",
+  "effective": "1893-03-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-sparta-harwich",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sparta_Rotterdam"
+  ],
+  "notes": "Sparta beat Harwich & Parkeston 8-0, first foreign opponent."
+ },
+ {
+  "id": "press-1894-french-first-championship",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-01-01",
+  "effective": "1894-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-french-first-championship",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Union_des_soci%C3%A9t%C3%A9s_fran%C3%A7aises_de_sports_athl%C3%A9tiques"
+  ],
+  "notes": "First French football championship: knockout of four Paris teams; Standard AC beat White Rovers 2-0 after a replay."
+ },
+ {
+  "id": "press-1894-first-vienna-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-08-22",
+  "effective": "1894-08-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-first-vienna-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Vienna_FC"
+  ],
+  "notes": "First Vienna FC founded in Dobling; first official match 15 Nov 1894, 0-4 v Vienna Cricket and Football Club."
+ },
+ {
+  "id": "press-1894-alpf",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-01-01",
+  "effective": "1894-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-alpf",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_soccer_in_the_United_States"
+  ],
+  "notes": "American League of Professional Football, founded by owners of National League baseball clubs for winter revenue, folded after 17 days; the AFA banned players who signed with it."
+ },
+ {
+  "id": "press-1895-sfv-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-04-07",
+  "effective": "1895-04-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-sfv-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Swiss_Football_Association"
+  ],
+  "notes": "Swiss football association founded; Lausanne FCC, St. Gallen and Grasshoppers among the members."
+ },
+ {
+  "id": "press-1895-ubssa-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-09-01",
+  "effective": "1895-09-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-ubssa-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Royal_Belgian_Football_Association"
+  ],
+  "notes": "Belgian football association founded; chairman Baron Edouard de Laveleye 1895-1924 (en chairman list). Antwerp FC registered first."
+ },
+ {
+  "id": "press-1895-chile-federation",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-01-01",
+  "effective": "1895-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-chile-federation",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_in_Chile"
+  ],
+  "notes": "Football federation of Chile established (en); date within the year not given."
+ },
+ {
+  "id": "press-1896-belgian-first-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-01-01",
+  "effective": "1896-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-belgian-first-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division"
+  ],
+  "notes": "FC Liegeois won the first Belgian league (1895-96): 7 clubs, 12 games each, 20 points; Antwerp 14."
+ },
+ {
+  "id": "press-1898-swiss-first-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-01-01",
+  "effective": "1898-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-swiss-first-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich"
+  ],
+  "notes": "Grasshoppers won the first Swiss championship, 1897-98 (Serie A)."
+ },
+ {
+  "id": "press-1898-genoa-first-italian-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-01-01",
+  "effective": "1898-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-genoa-first-italian-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+  ],
+  "notes": "Genoa won the first Italian championship at the Velodromo Umberto I, Turin, 3-1 a.e.t. v Internazionale Torino."
+ },
+ {
+  "id": "press-1900-dfb-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-01-28",
+  "effective": "1900-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-dfb-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deutscher_Fu%C3%9Fball-Bund"
+  ],
+  "notes": "DFB founded at Leipzig by delegates of 86 clubs (vote 62:22); first president Ferdinand Hueppe."
+ }
+]

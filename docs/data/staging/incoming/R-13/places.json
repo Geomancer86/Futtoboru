@@ -1,0 +1,200 @@
+[
+ {
+  "id": "haarlem",
+  "name": "Haarlem",
+  "kind": "city",
+  "country": "netherlands",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HFC_Haarlem"
+  ],
+  "notes": "HFC Haarlem; 17 Nov 1889 meeting at cafe Neuf. Coordinates and population not read."
+ },
+ {
+  "id": "rotterdam",
+  "name": "Rotterdam",
+  "kind": "city",
+  "country": "netherlands",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sparta_Rotterdam"
+  ],
+  "notes": "Sparta (Noordereiland, Delfshavensedijk, Binnenweg, Schuttersveld). Coordinates and population not read."
+ },
+ {
+  "id": "amsterdam",
+  "name": "Amsterdam",
+  "kind": "city",
+  "country": "netherlands",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RAP_Amsterdam"
+  ],
+  "notes": "RAP, founded 14 Nov 1887. Coordinates and population not read."
+ },
+ {
+  "id": "the-hague",
+  "name": "The Hague",
+  "kind": "city",
+  "country": "netherlands",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+  ],
+  "notes": "HVV; 8 Dec 1889 meeting founding the bond. Coordinates and population not read."
+ },
+ {
+  "id": "copenhagen",
+  "name": "Copenhagen",
+  "kind": "city",
+  "country": "denmark",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kj%C3%B8benhavns_Boldklub"
+  ],
+  "notes": "KB, Akademisk Boldklub; Faelledparken area, Frederiksberg. Coordinates and population not read."
+ },
+ {
+  "id": "antwerp",
+  "name": "Antwerp",
+  "kind": "city",
+  "country": "belgium",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Royal_Antwerp_F.C."
+  ],
+  "notes": "Antwerp FC. Coordinates and population not read."
+ },
+ {
+  "id": "liege",
+  "name": "Liege",
+  "kind": "city",
+  "country": "belgium",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division"
+  ],
+  "notes": "FC Liegeois, first Belgian champion. Coordinates and population not read."
+ },
+ {
+  "id": "brussels",
+  "name": "Brussels",
+  "kind": "city",
+  "country": "belgium",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division"
+  ],
+  "notes": "Sporting, Leopold, Racing; Union Ixelles. Coordinates and population not read."
+ },
+ {
+  "id": "zurich",
+  "name": "Zurich",
+  "kind": "city",
+  "country": "switzerland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich"
+  ],
+  "notes": "Grasshoppers. Coordinates and population not read."
+ },
+ {
+  "id": "st-gallen",
+  "name": "St. Gallen",
+  "kind": "city",
+  "country": "switzerland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_St._Gallen"
+  ],
+  "notes": "FC St. Gallen, Restaurant Hornli on Neugasse. Coordinates and population not read."
+ },
+ {
+  "id": "berlin",
+  "name": "Berlin",
+  "kind": "city",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BFC_Germania_1888"
+  ],
+  "notes": "Germania; Tempelhofer Feld; Bund Deutscher Fussballspieler 1890-92. Coordinates and population not read."
+ },
+ {
+  "id": "paris",
+  "name": "Paris",
+  "kind": "city",
+  "country": "france",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Athletic_Club"
+  ],
+  "notes": "Standard AC (Horse Shoe bar, rue Copernic; Bois de Boulogne); USFSA. Coordinates and population not read."
+ },
+ {
+  "id": "genoa",
+  "name": "Genoa",
+  "kind": "city",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+  ],
+  "notes": "Genoa CFC: Piazza d'Armi (Campasso), Ponte Carrega. Coordinates and population not read."
+ },
+ {
+  "id": "vienna",
+  "name": "Vienna",
+  "kind": "city",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/First_Vienna_FC"
+  ],
+  "notes": "First Vienna (Dobling), Vienna Cricket and Football Club. Coordinates and population not read."
+ },
+ {
+  "id": "calcutta",
+  "name": "Calcutta",
+  "kind": "city",
+  "country": "india",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Calcutta_Football_Club"
+  ],
+  "notes": "Calcutta FC, Mohun Bagan, IFA 1893. Coordinates and population not read."
+ },
+ {
+  "id": "shimla",
+  "name": "Shimla",
+  "kind": "town",
+  "country": "india",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Durand_Cup"
+  ],
+  "notes": "Durand Cup 1888 at Annadale; Dagshai nearby. Coordinates and population not read."
+ },
+ {
+  "id": "east-newark",
+  "name": "East Newark",
+  "kind": "town",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/American_Football_Association_(1884%E2%80%931924)"
+  ],
+  "notes": "AFA founding meeting 1884 at the Clark Thread Company. Coordinates and population not read."
+ },
+ {
+  "id": "kitchener-berlin-ontario",
+  "name": "Berlin (Kitchener)",
+  "kind": "town",
+  "country": "canada",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Soccer_in_Canada"
+  ],
+  "notes": "Western Football Association formed here in 1880 (then Berlin, Ontario). Coordinates and population not read."
+ }
+]
