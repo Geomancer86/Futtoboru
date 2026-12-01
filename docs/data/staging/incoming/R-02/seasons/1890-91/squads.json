@@ -1,0 +1,24 @@
+[
+  {
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "players": [
+      "rowland-pennington-1870",
+      "coombe-hall-1865"
+    ],
+    "notes": "Added from the 1890-91 final line-up (https://en.wikipedia.org/wiki/1891_FA_Cup_final)."
+  },
+  {
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "players": [
+      "james-thraves-1869",
+      "sandy-ferguson-1865",
+      "jack-hendry-1865",
+      "archie-osborne-1869",
+      "andrew-mcgregor-1865",
+      "william-locker-1865-2"
+    ],
+    "notes": "Added from the 1890-91 final line-up (https://en.wikipedia.org/wiki/1891_FA_Cup_final)."
+  }
+]
