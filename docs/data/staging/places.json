@@ -922,5 +922,115 @@
       "https://en.wikipedia.org/wiki/Lincoln,_England"
     ],
     "notes": "Home of Lincoln City. No population given (1891 census not reached); catch-all area england-other, no lat/lon."
+  },
+  {
+    "id": "alexandria",
+    "name": "Alexandria",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandria,_West_Dunbartonshire"
+    ],
+    "notes": "Vale of Leven town; home of Vale of Leven FC, backed by the Orr-Ewing dye works. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "cambuslang",
+    "name": "Cambuslang",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang"
+    ],
+    "notes": "Lanarkshire town; home of Cambuslang FC (Whitefield Park). No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "parkhead",
+    "name": "Parkhead",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parkhead"
+    ],
+    "notes": "East Glasgow; site of the first Celtic Park (1888-92). No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "springburn",
+    "name": "Springburn",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Springburn"
+    ],
+    "notes": "North Glasgow railway-works district; home of Cowlairs FC. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "bridgeton",
+    "name": "Bridgeton",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridgeton,_Glasgow"
+    ],
+    "notes": "East Glasgow; Clyde's Barrowfield Park was on its edge. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "gorgie",
+    "name": "Gorgie",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorgie"
+    ],
+    "notes": "West Edinburgh; Tynecastle Park, Hearts' ground. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "leith",
+    "name": "Leith",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith"
+    ],
+    "notes": "Port of Edinburgh; home of Leith Athletic. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "ballynafeigh",
+    "name": "Ballynafeigh",
+    "kind": "district",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballynafeigh"
+    ],
+    "notes": "South Belfast district; Ulster FC. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "ligoniel",
+    "name": "Ligoniel",
+    "kind": "village",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ligoniel"
+    ],
+    "notes": "Village on the outskirts of Belfast in 1881; Ligoniel FC. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "milford-armagh",
+    "name": "Milford",
+    "kind": "village",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milford,_County_Armagh"
+    ],
+    "notes": "Co. Armagh village; Milford FC, the only non-Belfast Irish League club of 1890-91 (the page fetched was the club's, so the place page is unread). No population (1881/1891 census not reached); no lat/lon."
   }
 ]
