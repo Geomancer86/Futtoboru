@@ -27,11 +27,14 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.ui.GroundArt;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
@@ -159,9 +162,18 @@ public class MatchPreviewScreenTable extends VisTable {
         buildButtons(future);
 
         // G-01 / F-08: both expected elevens side by side in their shape, each with kit swatch, position, rating
+        SaveGame save = game.getSession().getGame();
+        Club home = save.getClubById(match.getHomeClubId()) != null ? save.getClubById(match.getHomeClubId()) : homeClub;
+        Club away = save.getClubById(match.getAwayClubId()) != null ? save.getClubById(match.getAwayClubId()) : awayClub;
+        TeamSheet homeSheet = TeamSheets.preview(match, home, true, save, game.random());
+        TeamSheet awaySheet = TeamSheets.preview(match, away, false, save, game.random());
+
+        // PT-C01-3: who is the stronger side, in the committee's eyes, with each side's place and form
+        buildStrength(home, homeSheet, away, awaySheet);
+
         VisTable sheets = new VisTable(true);
-        addSheet(sheets, match, homeClub, true);
-        addSheet(sheets, match, awayClub, false);
+        addSheet(sheets, match, home, homeSheet);
+        addSheet(sheets, match, away, awaySheet);
         this.row();
         this.add(sheets).center().top().padTop(UiTheme.space("sm"));
     }
@@ -306,14 +318,49 @@ public class MatchPreviewScreenTable extends VisTable {
         }
     }
 
-    private void addSheet(VisTable sheets, Match match, Club fallback, boolean home) {
-        SaveGame save = game.getSession().getGame();
-        Club club = save.getClubById(home ? match.getHomeClubId() : match.getAwayClubId());
-        if (club == null) {
-            club = fallback;
+    /**
+     * PT-C01-3: a card with the committee's view ("The committee thinks Preston the stronger side") and, per side,
+     * its strength in words (the figure too with "Show figures" on) and its place in the league.
+     */
+    private void buildStrength(Club home, TeamSheet homeSheet, Club away, TeamSheet awaySheet) {
+        TeamStrength hs = TeamStrength.of(homeSheet, TeamSheets.squadById(home));
+        TeamStrength as = TeamStrength.of(awaySheet, TeamSheets.squadById(away));
+        MatchPreviewData.Favourite fav = MatchPreviewData.favourite(hs, as);
+        String view = switch (fav) {
+            case HOME -> LanguageModLoader.format("preview_committee_thinks_stronger", home.getName());
+            case AWAY -> LanguageModLoader.format("preview_committee_thinks_stronger", away.getName());
+            case EVEN -> LanguageModLoader.getValue("preview_committee_thinks_even");
+        };
+        VisTable card = new VisTable(true);
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("sm"));
+        VisLabel heading = new VisLabel(view);
+        heading.setColor(UiTheme.color("text.heading"));
+        card.add(heading).colspan(3).center().row();
+        strengthRow(card, home, hs);
+        strengthRow(card, away, as);
+        this.row();
+        this.add(card).center().padTop(UiTheme.space("sm"));
+    }
+
+    private void strengthRow(VisTable card, Club club, TeamStrength strength) {
+        String word = LanguageModLoader.getValue(MatchPreviewData.strengthKey(strength.overall()));
+        if (GameOptions.showFigures()) {
+            word = LanguageModLoader.format("preview_strength_figure", word, GameFormat.decimal(strength.overall(), 1));
         }
+        HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game.getSession().getGame(), club);
+        card.add(new VisLabel(club.getName())).left().padRight(UiTheme.space("md"));
+        card.add(new VisLabel(word)).left().padRight(UiTheme.space("md"));
+        VisLabel where = CompetitionUi.dim(place == null ? LanguageModLoader.getValue("preview_place_none")
+                : LanguageModLoader.format("preview_place", GameFormat.integer(place.position()),
+                        GameFormat.integer(place.clubs()), place.league()));
+        card.add(where).left();
+        card.row();
+    }
+
+    private void addSheet(VisTable sheets, Match match, Club club, TeamSheet sheet) {
+        SaveGame save = game.getSession().getGame();
         LocalDate date = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
-        TeamSheet sheet = TeamSheets.preview(match, club, home, save, game.random());
 
         VisTable column = new VisTable(true);
         column.top().left();
