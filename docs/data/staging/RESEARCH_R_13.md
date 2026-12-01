@@ -27,3 +27,12 @@ Sources: English Wikipedia (KNVB, HFC Haarlem, Sparta Rotterdam, RAP Amsterdam, 
 1. Hungary/Prague/Budapest and Russia/Spain/Portugal 1888-1900 (MTK, BTC, Recreativo Huelva 1889, Athletic Bilbao 1898), plus RSSSF country pages for line-ups.
 2. The Netherlands 1890-1900 deepening (Dutch Wikipedia, RSSSF yearly tables, HVV, Quick, Haarlem ground) and Denmark's Fodboldturneringen tables.
 3. American Cup finals 1885-1895 and Canada/US 1885-86 matches (ussoccerhistory, rsssf).
+
+## Fold (R-13, 2026-12-01)
+- `incoming/R-13/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 39 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

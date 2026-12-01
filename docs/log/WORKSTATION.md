@@ -254,3 +254,4 @@
 - 2026-12-01 · MERGE · R-22 @ d7b4fd45, folded (36 corrections applied) · Brazil 1902-07; validate_staging 0 errors. Sonnet ~75 min. CLAIM R-24 `ws/R-R-24` Argentina 3 (lane 3).
 - 2026-12-01 · MERGE · R-12 @ f5d204c9, folded · 20 society/money events + economy notes; validate_staging 0 errors. Sonnet ~40 min. CLAIM R-13 `ws/R-R-13` football beyond Britain.
 - 2026-12-01 · MERGE · R-24 @ d10e94fb, folded (39 corrections applied; squads: jacobs-lomas→frederick-henry-jacobs 1893, h-monroe→hector-munro 1896) · Retiro 1894-96 from the CIHF study, league officials 1893-1905; validate_staging 0 errors. Sonnet ~60 min. CLAIM R-27 `ws/R-R-27` Argentina CIHF studies (lane 3).
+- 2026-12-01 · MERGE · R-13 @ 8462b36a, folded · football beyond Britain: 26 clubs, 40 events; validate_staging 0 errors. Sonnet ~45 min. CLAIM R-14 `ws/R-R-14` Spanish histories.
