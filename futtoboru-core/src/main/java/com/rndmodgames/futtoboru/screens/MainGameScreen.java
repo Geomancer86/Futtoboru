@@ -167,6 +167,22 @@ public class MainGameScreen implements Screen {
         // Multiplex Input Processors
         InputMultiplexer inputMultiplexer = new InputMultiplexer();
         
+        // D31: after any click or key is handled, the Inbox badge counts again (answering a letter, reading one, a
+        // friendly accepted or a man added all happen in a screen's listener); first, so the stage cannot swallow it
+        inputMultiplexer.addProcessor(new InputAdapter() {
+            @Override
+            public boolean touchUp(int screenX, int screenY, int pointer, int button) {
+                Gdx.app.postRunnable(menuManager::refreshInboxBadge);
+                return false;
+            }
+
+            @Override
+            public boolean keyUp(int keycode) {
+                Gdx.app.postRunnable(menuManager::refreshInboxBadge);
+                return false;
+            }
+        });
+
         // UI Stage Adapter
         inputMultiplexer.addProcessor(stage);
         
