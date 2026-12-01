@@ -7,7 +7,6 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.game.Futtoboru;
-import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -66,7 +65,7 @@ public class CalendarScreenTable extends VisTable {
         VisTable page = new VisTable();
         page.top();
         page.add(left).top().grow().minWidth(UiTheme.space("none"));
-        page.add(MonthView.upcomingCard(save, skin)).top().width(UiTheme.size("schedule.form.w"))
+        page.add(MonthView.upcomingCard(save, skin, this::open)).top().width(UiTheme.size("schedule.form.w"))
                 .padLeft(UiTheme.space("md"));
         VisScrollPane scroll = UiScroll.vertical(page);
         add(scroll).grow();
@@ -81,7 +80,7 @@ public class CalendarScreenTable extends VisTable {
             menuManager.showMatchResult(match);
         } else {
             Log.info(Log.UI_SCHEDULE, "CalendarScreenTable", "Open preview from calendar, match " + match.getId());
-            menuManager.setActiveMainScreen(GameScreenId.MATCH_PREVIEW);
+            menuManager.showMatchPreview(match); // BUG-03: this match's preview, not the next playable one
         }
     }
 }

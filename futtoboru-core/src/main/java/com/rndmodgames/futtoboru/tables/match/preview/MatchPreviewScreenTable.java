@@ -93,6 +93,9 @@ public class MatchPreviewScreenTable extends VisTable {
     private static final Map<String, Color> KIT_COLOURS = new HashMap<>();
 
     Futtoboru game;
+
+    /** BUG-03: the match chosen in the Calendar (null: the next playable one) */
+    private Match selectedMatch;
     
     // Dynamic Components
     VisTable mainTable = new VisTable(true);
@@ -105,40 +108,22 @@ public class MatchPreviewScreenTable extends VisTable {
         this.game = (Futtoboru) parent;
     }
     
-    // 
+    /** BUG-03: the next build shows this match (null: the club's next playable match). */
+    public void setSelectedMatch(Match match) {
+        this.selectedMatch = match;
+    }
+
     public void updateDynamicComponents() {
         
         this.clear();
         
-        // Find the next playable match (both teams determined, not played, date is today or past)
-        Match match = null;
+        // BUG-03: the match chosen in the Calendar, else the next playable one (today or past)
         Club currentClub = game.getSession().getGame().getCurrentClub();
         java.time.LocalDateTime today = game.getSession().getGame().getGameDate();
-        
-        if (currentClub.getScheduledMatches() != null) {
-            for (Match m : currentClub.getScheduledMatches()) {
-                if (m == null) continue;
-                
-                // Skip matches where teams are not yet determined (future round cup matches)
-                if (m.getHomeClubId() == null || m.getAwayClubId() == null) {
-                    continue;
-                }
-                
-                // Skip matches already played
-                if (m.getIsPlayed() != null && m.getIsPlayed()) {
-                    continue;
-                }
-                
-                // Check if match date is today or in the past
-                if (m.getMatchDateTime() != null && 
-                    (m.getMatchDateTime().toLocalDate().isBefore(today.toLocalDate()) ||
-                     m.getMatchDateTime().toLocalDate().isEqual(today.toLocalDate()))) {
-                    match = m;
-                    break; // Use first playable match found
-                }
-            }
-        }
-        
+        Match match = MatchPreviewData.previewMatch(currentClub, today != null ? today.toLocalDate() : null,
+                selectedMatch);
+        boolean future = MatchPreviewData.isFuture(match, today != null ? today.toLocalDate() : null);
+
         if (match == null) {
             this.row();
             this.add(LanguageModLoader.getValue("match_no_upcoming"));
@@ -165,7 +150,13 @@ public class MatchPreviewScreenTable extends VisTable {
         this.top();
         buildHeader(match, homeClub, awayClub);
         // U-20 lane C: the actions right under the header card, never below the fold
-        buildButtons();
+        if (future) {
+            // BUG-03: a future fixture is only looked at: no Play, no Watch; the team sheet stays at hand
+            VisLabel note = CompetitionUi.dim(LanguageModLoader.getValue("match_preview_future"));
+            this.row();
+            this.add(note).center();
+        }
+        buildButtons(future);
 
         // G-01 / F-08: both expected elevens side by side in their shape, each with kit swatch, position, rating
         VisTable sheets = new VisTable(true);
@@ -260,10 +251,10 @@ public class MatchPreviewScreenTable extends VisTable {
     }
 
     /** Watch (new engine), Play match, Team sheet. */
-    private void buildButtons() {
+    private void buildButtons(boolean future) {
         VisTable buttons = new VisTable(true);
         // E-21f: with the ECS engine the match can be watched (the instant engine has nothing to show)
-        if (game.getGameEngine() != null && game.getGameEngine().canWatchMatch()) {
+        if (!future && game.getGameEngine() != null && game.getGameEngine().canWatchMatch()) {
             VisTextButton watch = new VisTextButton(LanguageModLoader.getValue("watch_match"),
                     UiTheme.style("button.primary"));
             watch.addListener(new ChangeListener() {
@@ -290,7 +281,9 @@ public class MatchPreviewScreenTable extends VisTable {
                 }
             }
         });
-        buttons.add(play).pad(UiTheme.space("sm"));
+        if (!future) {
+            buttons.add(play).pad(UiTheme.space("sm"));
+        }
         VisTextButton sheet = new VisTextButton(LanguageModLoader.getValue("preview_team_sheet"));
         sheet.addListener(new ChangeListener() {
             @Override

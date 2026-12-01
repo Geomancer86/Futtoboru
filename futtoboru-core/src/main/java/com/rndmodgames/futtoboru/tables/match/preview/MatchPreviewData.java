@@ -50,6 +50,36 @@ public final class MatchPreviewData {
     public record Forecast(String skyKey, String groundKey) {
     }
 
+    /**
+     * BUG-03: the match the preview shows. A {@code chosen} match (a click in the Calendar) while it is not played
+     * (a cup tie not drawn yet shows its clubs as undecided); otherwise the club's first playable match: both clubs known, not played, dated today or
+     * earlier. Null when there is none.
+     */
+    public static Match previewMatch(Club club, LocalDate today, Match chosen) {
+        if (chosen != null && !Boolean.TRUE.equals(chosen.getIsPlayed())) {
+            return chosen;
+        }
+        if (club == null || club.getScheduledMatches() == null || today == null) {
+            return null;
+        }
+        for (Match m : club.getScheduledMatches()) {
+            if (m == null || m.getHomeClubId() == null || m.getAwayClubId() == null
+                    || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchDateTime() == null) {
+                continue;
+            }
+            if (!m.getMatchDateTime().toLocalDate().isAfter(today)) {
+                return m;
+            }
+        }
+        return null;
+    }
+
+    /** BUG-03: true for a match dated after {@code today}: its preview is read-only (no Play, no Watch). */
+    public static boolean isFuture(Match match, LocalDate today) {
+        return match != null && match.getMatchDateTime() != null && today != null
+                && match.getMatchDateTime().toLocalDate().isAfter(today);
+    }
+
     /** The eleven of {@code sheet} in shape order (keeper first) with the rating each has in his place. */
     public static List<Line> eleven(TeamSheet sheet, Club club) {
         List<Line> out = new ArrayList<>();

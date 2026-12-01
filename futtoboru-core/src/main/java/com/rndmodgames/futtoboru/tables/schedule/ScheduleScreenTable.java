@@ -76,7 +76,14 @@ public class ScheduleScreenTable extends VisTable {
 
         VisTable right = new VisTable();
         right.top();
-        right.add(MonthView.upcomingCard(save, skin)).growX().row();
+        right.add(MonthView.upcomingCard(save, skin, m -> {
+            // BUG-03: a fixture in the list opens its own preview (a played one its result)
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine() != null
+                    ? game.getGameEngine().getMainMenuManager() : null;
+            if (menu != null) {
+                menu.showMatchPreview(m);
+            }
+        })).growX().row();
         right.add(arrangeFriendlyTable).growX().padTop(UiTheme.space("md")).row();
 
         VisTable page = new VisTable();

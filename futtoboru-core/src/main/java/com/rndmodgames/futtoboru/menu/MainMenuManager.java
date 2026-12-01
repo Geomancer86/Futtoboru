@@ -78,6 +78,8 @@ public class MainMenuManager {
     private SquadScreenTable squadScreenTable = null;
     private ScheduleScreenTable scheduleScreenTable = null;
     private MatchPreviewScreenTable matchPreviewScreenTable = null;
+    /** BUG-03: the match the next Match Preview shows (set by {@link #showMatchPreview}, used once) */
+    private com.rndmodgames.futtoboru.data.Match previewChoice;
     private MatchResultScreenTable matchResultScreenTable = null;
     private MatchHistoryScreenTable matchHistoryScreenTable = null;
     private com.rndmodgames.futtoboru.tables.history.HistoryScreenTable historyScreenTable = null;
@@ -672,6 +674,9 @@ public class MainMenuManager {
 
         case MATCH_PREVIEW:
 
+            // BUG-03: the match chosen in the Calendar for this showing only; any other way here shows the next one
+            matchPreviewScreenTable.setSelectedMatch(previewChoice);
+            previewChoice = null;
             // Update dynamic components
             matchPreviewScreenTable.updateDynamicComponents();
             
@@ -1209,6 +1214,19 @@ public class MainMenuManager {
      * G-03: opens the result and report of a played match (any club's: Match History, a cup's schedule, a league's
      * latest results, an inbox result). Continue on the result screen comes back to the screen it was opened from.
      */
+    /**
+     * BUG-03: the Match Preview of {@code match} (a click on a fixture in the Calendar or Schedule). A future match
+     * is shown read-only (no Play, no Watch); a played one opens its result instead.
+     */
+    public void showMatchPreview(com.rndmodgames.futtoboru.data.Match match) {
+        if (match != null && Boolean.TRUE.equals(match.getIsPlayed())) {
+            showMatchResult(match);
+            return;
+        }
+        previewChoice = match;
+        setActiveMainScreen(GameScreenId.MATCH_PREVIEW);
+    }
+
     public void showMatchResult(com.rndmodgames.futtoboru.data.Match match) {
         if (match == null || match.getIsPlayed() == null || !match.getIsPlayed()) {
             return;
