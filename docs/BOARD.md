@@ -10,6 +10,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane A: LP-01b → BUG-01 → DESK-01b → DESK-01c (chunk 1, letter tray and Continue) | WORKSTATION | `ws/DESK-01` | 2026-12-01 |
 | WS lane B: BUG-05 → BUG-06 → INV-01 → PT-C02c → SHEET-01 → QOL-04 (chunk 2 rest + chunk 4) | WORKSTATION | `ws/LANE-B2` | 2026-12-02 |
 | FIX-ECO close-season running costs push clubs deep into debt before a match (Derby +£100 → −£326 May-Sep; drives repeat secretary dismissals) | BOOK3PRO | `b3/FIX-ECO` | 2026-12-01 |
+| D36-9b job board secretary-only (SEASON-DEC card; D36-9a + SAVE-01 on develop) | BOOK3PRO | `b3/D36-9b` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
