@@ -868,10 +868,16 @@ public class ContractManager {
         String body = LanguageModLoader.format("contracts_retained_list_body", deadline, next)
                 + (season + 1 < ContractCalendar.RETAIN_AND_TRANSFER_FROM
                         ? "\n\n" + LanguageModLoader.getValue("contracts_retained_list_free") : "");
-        letter(club, MESSAGE_RETAINED_LIST, LanguageModLoader.format("contracts_retained_list_title", next), body, true);
+        letter(club, MESSAGE_RETAINED_LIST, LanguageModLoader.format("contracts_retained_list_title", next), body, true,
+                ContractCalendar.seasonEnd(season).toLocalDate());
     }
 
     private void letter(Club club, String type, String title, String body, boolean linkToList) {
+        letter(club, type, title, body, linkToList, null);
+    }
+
+    /** @param replyBy BUG-01: the letter needs an answer by this day; null: it asks for none */
+    private void letter(Club club, String type, String title, String body, boolean linkToList, LocalDate replyBy) {
         if (messages == null) {
             return;
         }
@@ -887,6 +893,9 @@ public class ContractManager {
         }
         m.setIsRead(false);
         m.setIsDeleted(false);
+        if (replyBy != null) {
+            com.rndmodgames.futtoboru.engine.messages.ReplyMarks.mark(m, replyBy);
+        }
         messages.deliverMessage(m);
     }
 }

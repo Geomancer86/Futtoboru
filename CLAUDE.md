@@ -13,6 +13,8 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    screens those features touch.
 3. **The match engine stays frozen** (D40-2): no `match/ecs/**`, calibration (CAL-*), E-* items or viewer work except a
    crash fix; no `InstantMatchEngine` changes before January (R-FUT-D24). New gameplay numbers are `placeholder` (D30).
+4. **Historical content (D42):** research for the 1.0 seasons (1888-89 to 1891-92) goes to the staging pack `docs/data/staging/`,
+   checked with `python tools/data/validate_staging.py`; never edit `gamedata/core` for it before 15 Dec.
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)

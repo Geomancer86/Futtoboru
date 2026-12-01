@@ -103,4 +103,29 @@ class LoopProbeTest {
         assertTrue(r.longestDeadRun.days() <= LoopProbe.MAX_DEAD_RUN_DAYS, r.longestDeadRun.toString());
         assertTrue(r.flags.stream().noneMatch(f -> f.contains("dead run")), r.flags.toString());
     }
+
+    @Test
+    void firstKickOffLine() {
+        LocalDate from = LocalDate.of(1888, 8, 1);
+        assertEquals("loop first kick-off: 38 days, 45 presses (1888-08-01..1888-09-08)",
+                LoopProbe.firstKickOffLine(from, LocalDate.of(1888, 9, 8), 45));
+        assertTrue(LoopProbe.firstKickOffLine(from, null, 3).contains("not reached"));
+    }
+
+    @Test
+    void decisionsPerWeekLine() {
+        LocalDate from = LocalDate.of(1888, 9, 3); // a Monday; four whole weeks
+        LocalDate to = LocalDate.of(1888, 9, 30);
+        List<Event> ev = new ArrayList<>();
+        decide(ev, from, "teamsheet");
+        decide(ev, from.plusDays(1), "offer");
+        decide(ev, from.plusDays(2), "friendlies");
+        decide(ev, from.plusDays(8), "teamsheet"); // week 2: no League match
+        decide(ev, from.plusDays(14), "teamsheet");
+        LoopProbe.Result r = LoopProbe.analyse("1888-89", ev, from, to, Map.of());
+        // League matches on the Saturdays of weeks 1 and 3
+        String line = LoopProbe.decisionsPerWeekLine(r, List.of(from.plusDays(5), from.plusDays(19)));
+        assertEquals("loop 1888-89: decisions per League week mean 2.0 min 1 max 3 over 2 weeks", line);
+        assertTrue(LoopProbe.decisionsPerWeekLine(r, List.of()).contains("no League week"));
+    }
 }

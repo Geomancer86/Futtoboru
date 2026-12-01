@@ -57,8 +57,9 @@ public final class GameplayRun {
         public long msMaxDay = 15_000;
         /** at most this many dismissals (all clubs) in a season */
         // FIX-AGM: 5-6 in 1888-89 over seeds 1888-1891 (1-3 at the annual meeting, the rest in-season at clubs deep in
-        // debt); develop before AGM-01 already had 4-5 (BUG-08's double-counted overdraft), bound 3 was stale
-        public int dismissalsPerSeason = 6;
+        // debt); develop before AGM-01 already had 4-5 (BUG-08's double-counted overdraft), bound 3 was stale.
+        // FIX-ECO: no in-season running costs in the close season: 3, 3, 4, 5 over seeds 1888-1891
+        public int dismissalsPerSeason = 5;
         /**
          * On this day the bot's committee has lost patience (two warnings, confidence 5, the last warning long ago):
          * its own weekly judgement dismisses him (G-05) and he plays on as a job seeker (J-01). Null: never.
@@ -96,6 +97,10 @@ public final class GameplayRun {
     /** LP-01: the first day played and the milliseconds of each day, for the loop probe. */
     private LocalDate firstDay;
     private final Map<LocalDate, Long> dayMillis = new java.util.TreeMap<>();
+    /** LP-01b: the day of the first match of the human's club, the presses before it, and his League match days. */
+    private LocalDate firstKickOff;
+    private int pressesToKickOff;
+    private final Set<LocalDate> leagueMatchDays = new java.util.TreeSet<>();
 
     private final Set<String> injuriesSeen = new HashSet<>();
     private Map<Long, Long> clubOfPlayer;
@@ -213,6 +218,7 @@ public final class GameplayRun {
             firstDay = today;
         }
         dayMillis.put(today, ms);
+        humanMatches(today);
         days++;
         if (ms > slowestDay) {
             slowestDay = ms;
@@ -541,18 +547,41 @@ public final class GameplayRun {
         return out;
     }
 
+    /** LP-01b: notes the first match of the human's club and his League match days, once {@code today} is played. */
+    private void humanMatches(LocalDate today) {
+        Club club = bot.game().getCurrentClub();
+        if (club == null) {
+            return;
+        }
+        for (Match m : club.getPlayedMatches()) {
+            if (m.getMatchDateTime() == null || !m.getMatchDateTime().toLocalDate().equals(today)) {
+                continue;
+            }
+            if (firstKickOff == null) {
+                firstKickOff = today;
+                pressesToKickOff = bot.presses;
+            }
+            if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH) {
+                leagueMatchDays.add(today);
+            }
+        }
+    }
+
     /** LP-01: the loop probe of each report season (July to June) the run played, as {@code loop ...} lines. */
     public List<String> loopLines() {
         List<String> out = new ArrayList<>();
         if (firstDay == null) {
             return out;
         }
+        out.add(LoopProbe.firstKickOffLine(firstDay, firstKickOff, pressesToKickOff));
         LocalDate last = bot.today().minusDays(1);
         for (int y = reportYear(firstDay); y <= reportYear(last); y++) {
             LocalDate from = firstDay.isAfter(LocalDate.of(y, 7, 1)) ? firstDay : LocalDate.of(y, 7, 1);
             LocalDate to = last.isBefore(LocalDate.of(y + 1, 6, 30)) ? last : LocalDate.of(y + 1, 6, 30);
             String title = y + "-" + String.valueOf(y + 1).substring(2);
-            out.addAll(LoopProbe.analyse(title, bot.loop, from, to, dayMillis).lines());
+            LoopProbe.Result r = LoopProbe.analyse(title, bot.loop, from, to, dayMillis);
+            out.addAll(r.lines());
+            out.add(LoopProbe.decisionsPerWeekLine(r, leagueMatchDays));
         }
         return out;
     }

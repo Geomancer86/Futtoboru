@@ -31,10 +31,10 @@ def new_registry(taken_ranges: list[tuple[int, int]]) -> dict:
     raise SystemExit("no free block of numbers left for a new pack")
 
 
-def assign(root: Path, write: bool = True) -> list[str]:
+def assign(root: Path, write: bool = True, strict: bool = True) -> list[str]:
     """Numbers every record that has none; returns `pack kind id -> number` lines. Writes only when `write`."""
     s = validate.scan(root)
-    if s.rep.errors:
+    if s.rep.errors and strict:
         raise SystemExit("fix these data errors first:\n  " + "\n  ".join(s.rep.errors))
     numbers = validate.record_numbers(s)
     taken = [tuple(reg["range"]) for reg, _w in s.registries.values()
