@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.NewGameFixture;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.engine.AutoAdvanceStop;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
@@ -98,12 +99,23 @@ class PreseasonPracticeTests extends BaseTest {
                 .min(LocalDate::compareTo).orElseThrow();
         var engine = application.getGameEngine();
         Set<Object> baseline = engine.attentionSnapshot();
-        String stop = null;
-        for (int i = 0; i < 60 && stop == null; i++) {
+        AutoAdvanceStop stop = null;
+        for (int i = 0; i < 60; i++) {
             engine.continueGame();
             stop = engine.autoAdvanceStopReason(baseline);
+            if (stop != null && stop.kind() == AutoAdvanceStop.Kind.MATCH_DAY) {
+                break;
+            }
+            if (stop != null) { // BUG-01: a pre-season letter stops the run; the player reads it and goes on
+                assertTrue(stop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED
+                        || stop.kind() == AutoAdvanceStop.Kind.IMPORTANT, stop.toString());
+                if (stop.letter() != null) {
+                    stop.letter().setIsRead(true);
+                }
+                baseline = engine.attentionSnapshot();
+            }
         }
-        assertEquals("match day", stop);
+        assertEquals(AutoAdvanceStop.Kind.MATCH_DAY, stop.kind());
         assertEquals(first, game.getGameDate().toLocalDate());
     }
 }

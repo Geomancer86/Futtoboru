@@ -257,6 +257,8 @@ public class FriendlyArranger {
                 ground));
         message.setIsRead(false);
         message.setIsDeleted(false);
+        com.rndmodgames.futtoboru.engine.messages.ReplyMarks.mark(message,
+                com.rndmodgames.futtoboru.engine.messages.ReplyMarks.invitationReplyBy(match.getMatchDateTime())); // BUG-01
         messages.deliverMessage(message);
     }
 

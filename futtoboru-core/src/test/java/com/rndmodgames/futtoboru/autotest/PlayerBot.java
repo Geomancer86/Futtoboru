@@ -126,6 +126,8 @@ public final class PlayerBot {
     public final List<Reload> reloads = new ArrayList<>();
     /** LP-01: what reached the human, for {@link LoopProbe}. */
     public final List<LoopProbe.Event> loop = new ArrayList<>();
+    /** LP-01b: main-button presses so far (Draw, Match Preview, Continue). */
+    public int presses;
     private final RandomSource dice;
     private final Set<Long> readMessages = new HashSet<>();
     private final Set<Long> appliedTo = new HashSet<>();
@@ -216,11 +218,14 @@ public final class PlayerBot {
             manageClub();
             int action = engine().getNextGameAction();
             if (action == FuttoboruGameEngine.DRAW_ACTION) {
+                presses++;
                 openDraws();
                 continue;
             }
             noteFitMen(fitBefore);
+            presses++;
             if (action == FuttoboruGameEngine.MATCH_PREVIEW_ACTION) {
+                presses++; // Match Preview, then Continue on the result
                 prepareMatch();
                 engine().getMatchResult();
                 readInbox();

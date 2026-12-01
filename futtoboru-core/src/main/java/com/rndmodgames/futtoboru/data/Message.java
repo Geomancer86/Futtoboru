@@ -39,6 +39,8 @@ public class Message implements Serializable {
     private LocalDateTime expirationDate;  // When message expires (optional)
     private String sender;  // Authority id when the message is an official circular or press item (e.g. "ifab"); null otherwise
     private Boolean isMandatory;  // If true, blocks time advancement until viewed/actioned (e.g., draw screen)
+    private Boolean needsReply;  // BUG-01: asks for an answer (its own mark; the priority is not touched)
+    private LocalDateTime replyBy;  // BUG-01: the answer is due by this day
 
     public Long getId() {
         return id;
@@ -183,5 +185,23 @@ public class Message implements Serializable {
     
     public void setIsMandatory(Boolean isMandatory) {
         this.isMandatory = isMandatory;
+    }
+
+    /** BUG-01: true when the letter asks the secretary for an answer; null on letters never looked at (old saves). */
+    public Boolean getNeedsReply() {
+        return needsReply;
+    }
+
+    public void setNeedsReply(Boolean needsReply) {
+        this.needsReply = needsReply;
+    }
+
+    /** BUG-01: the last day an answer counts (the letter lapses after it); null: no date. */
+    public LocalDateTime getReplyBy() {
+        return replyBy;
+    }
+
+    public void setReplyBy(LocalDateTime replyBy) {
+        this.replyBy = replyBy;
     }
 }

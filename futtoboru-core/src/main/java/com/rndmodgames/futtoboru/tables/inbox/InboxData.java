@@ -3,8 +3,13 @@ package com.rndmodgames.futtoboru.tables.inbox;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.messages.WeeklyPaper;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -20,9 +25,12 @@ import java.util.Map;
  */
 public final class InboxData {
 
-    /** The tabs. {@link #ALL} holds every message; each message is in exactly one other tab. */
+    /**
+     * The tabs. {@link #ALL} holds every message; each message is in exactly one other tab, apart from
+     * {@link #TO_ANSWER} (DESK-01b), the letters awaiting an answer whatever their tab ({@link #toAnswer}).
+     */
     public enum Tab {
-        ALL("inbox_tab_all"), LEAGUE_AUTHORITY("inbox_tab_league"), CLUB("inbox_tab_club"),
+        ALL("inbox_tab_all"), TO_ANSWER("inbox_tab_to_answer"), LEAGUE_AUTHORITY("inbox_tab_league"), CLUB("inbox_tab_club"),
         PLAYERS("inbox_tab_players"), NEWSPAPER("inbox_tab_newspaper"), PERSONAL("inbox_tab_personal");
 
         public final String key;
@@ -124,6 +132,45 @@ public final class InboxData {
         }
         return changed;
     }
+
+    /**
+     * DESK-01b: the letters awaiting an answer on {@code today} ({@link ReplyMarks#awaiting}: marked, not lapsed, not
+     * answered), the one due first on top; letters with no date last, then oldest first.
+     */
+    public static List<Message> toAnswer(SaveGame game, List<Message> all, LocalDate today) {
+        List<Message> out = new ArrayList<>();
+        if (game == null || today == null) {
+            return out;
+        }
+        for (Message m : live(all)) {
+            if (ReplyMarks.awaiting(game, m, today)) {
+                out.add(m);
+            }
+        }
+        out.sort(DUE_ORDER);
+        return out;
+    }
+
+    /** DESK-01b: "Reply by 14 May 1889" for a marked letter with a date, "An answer is wanted" without one. */
+    public static String replyByLine(Message m) {
+        return m.getReplyBy() != null
+                ? LanguageModLoader.format("inbox_reply_by", GameFormat.mediumDate(m.getReplyBy().toLocalDate()))
+                : LanguageModLoader.getValue("inbox_reply_no_date");
+    }
+
+    /** DESK-01b: the Inbox entry of the left menu: "Inbox", or with the count of letters to answer. */
+    public static String menuLabel(String inbox, int toAnswer) {
+        if (toAnswer <= 0) {
+            return inbox;
+        }
+        return toAnswer == 1 ? LanguageModLoader.format("inbox_badge_one", inbox)
+                : LanguageModLoader.format("inbox_badge_many", inbox, toAnswer);
+    }
+
+    private static final Comparator<Message> DUE_ORDER = Comparator
+            .comparing(Message::getReplyBy, Comparator.nullsLast(Comparator.<LocalDateTime>naturalOrder()))
+            .thenComparing(Message::getMessageTime, Comparator.nullsLast(Comparator.<LocalDateTime>naturalOrder()))
+            .thenComparing(Message::getId, Comparator.nullsLast(Comparator.<Long>naturalOrder()));
 
     private static boolean isPaper(Message m) {
         return WeeklyPaper.MSG_TYPE.equals(m.getMessageType());

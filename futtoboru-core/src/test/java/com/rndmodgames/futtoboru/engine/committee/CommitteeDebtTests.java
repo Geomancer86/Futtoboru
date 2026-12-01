@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.engine.committee;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.math.BigDecimal;
@@ -63,5 +64,48 @@ class CommitteeDebtTests extends BaseTest {
             assertEquals(2, BudgetManager.debtLevel(club));
             assertEquals(1, CommitteeManager.debtWeight(club));
         }
+    }
+
+    @Test
+    void theOverdraftIsCountedOnceAWeek() {
+        // FIX-AGM: a club that promised to stay in credit and sits in the red zone lost 1 + 1 a week (broken promise
+        // plus BUG-08's debt level); the same overdraft now costs the larger of the two
+        Club club = game.getCurrentClub();
+        ClubCommittee c = new ClubCommittee();
+        c.setKeepBalancePositive(true);
+        LocalDateTime inSeason = LocalDateTime.of(1888, 11, 3, 12, 0);
+        debt(club, 600, 1000);
+        assertEquals(2, BudgetManager.debtLevel(club));
+        assertEquals(1, CommitteeManager.balanceWeight(club, c, inSeason));
+        debt(club, 1500, 1000);
+        assertEquals(2, CommitteeManager.balanceWeight(club, c, inSeason));
+        debt(club, 10, 1000);
+        assertEquals(1, CommitteeManager.balanceWeight(club, c, inSeason), "the broken promise alone");
+        debt(club, 0, 1000);
+        assertEquals(0, CommitteeManager.balanceWeight(club, c, inSeason));
+    }
+
+    @Test
+    void theCloseSeasonOverdraftIsExpectedButNotADebtOverTheLimit() {
+        Club club = game.getCurrentClub();
+        ClubCommittee c = new ClubCommittee();
+        c.setKeepBalancePositive(true);
+        LocalDateTime summer = LocalDateTime.of(1888, 7, 4, 12, 0); // before the League's opening Saturday
+        debt(club, 600, 1000);
+        assertEquals(0, CommitteeManager.balanceWeight(club, c, summer));
+        debt(club, 1500, 1000);
+        assertEquals(2, CommitteeManager.balanceWeight(club, c, summer));
+    }
+
+    @Test
+    void aSecretaryJustEngagedIsNotJudgedOnTheSeason() {
+        ClubCommittee c = new ClubCommittee();
+        LocalDateTime review = LocalDateTime.of(1889, 4, 24, 12, 0);
+        c.setSecretarySince(review.minusDays(13));
+        assertTrue(CommitteeManager.newMan(c, review));
+        c.setSecretarySince(review.minusDays(CommitteeManager.NEW_MAN_DAYS + 1));
+        assertFalse(CommitteeManager.newMan(c, review));
+        c.setSecretarySince(null);
+        assertFalse(CommitteeManager.newMan(c, review));
     }
 }

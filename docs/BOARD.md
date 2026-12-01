@@ -7,9 +7,12 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| WS lane A: LP-01b → BUG-01 → DESK-01b → DESK-01c (chunk 1, letter tray and Continue) | WORKSTATION | `ws/DESK-01` | 2026-12-01 |
+| WS lane A: DESK-01d → PT-C01-3 → PT-C02b → CMP-01 (+ inbox badge refresh) (chunks 1 end + 3) | WORKSTATION | `ws/LANE-A2` | 2026-12-02 |
 | WS lane B: BUG-05 → BUG-06 → INV-01 → PT-C02c → SHEET-01 → QOL-04 (chunk 2 rest + chunk 4) | WORKSTATION | `ws/LANE-B2` | 2026-12-02 |
-| FIX-AGM AI secretaries mass-dismissed at the annual meeting (11/season vs bound 3; D31 fix) | BOOK3PRO | `b3/FIX-AGM` | 2026-12-01 |
+| WS lane C (D42): DATA-00 staging pack + `tools/data/validate_staging.py` → DATA-01 `places` schema proposal (country > region > town) for BOOK3PRO → flake fix if develop stays red (headless create 60 s on the VM) | WORKSTATION | `ws/LANE-C1` | 2026-12-01 |
+| WS lane D (D42, data): HIST-01 research batch 1 — Football League + Football Alliance 1889-90: clubs, grounds, people (squads), towns, era events 1889-90, into `docs/data/staging/` | WORKSTATION | `ws/HIST-01` | 2026-12-01 |
+| FIX-STOKE Stoke falls to about -£1,500 by May 1889 in-season (5,000 ground, £200 rent, 32 contracts), AI and bot alike | BOOK3PRO | `b3/FIX-STOKE` | 2026-12-01 |
+| D36-9b job board secretary-only (SEASON-DEC card; D36-9a + SAVE-01 on develop) | BOOK3PRO | `b3/D36-9b` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

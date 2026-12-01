@@ -63,9 +63,7 @@ public final class AnnualMeeting {
 
     /** Placeholder (D30): the confidence a committee needs to keep its secretary. */
     static final int REENGAGE_AT = 35;
-    /** Placeholder: a debt in the red zone asks for more, a club voted out of the League asks for more still. */
-    static final int DEBT_LEVEL_2_EXTRA = 5;
-    static final int DEBT_LEVEL_3_EXTRA = 10;
+    /** Placeholder: a League member that lost its place at the vote asks for more. */
     static final int VOTED_OUT_EXTRA = 10;
 
     /** AGM-01b: the options for each question (bundle {@code agm_screen_answer_<n>}). */
@@ -84,15 +82,22 @@ public final class AnnualMeeting {
 
     /**
      * Does the committee keep its secretary? Nobody to keep after a dismissal; otherwise his confidence must reach
-     * {@value #REENGAGE_AT}, raised by a deep debt (BUG-08) and by being voted out of the League.
+     * {@value #REENGAGE_AT}, more for a League member that lost its place at the vote ({@link #lostPlace}). FIX-AGM:
+     * an applicant that was not elected is where it was a year ago and asks for nothing more (every year most
+     * applicants fail); nor does the debt, already in the confidence every week (BUG-08) and at the season's review.
      */
-    public static boolean reengages(Long secretaryId, int confidence, int debtLevel, String vote) {
+    public static boolean reengages(Long secretaryId, int confidence, boolean lostPlace) {
         if (secretaryId == null) {
             return false;
         }
-        int need = REENGAGE_AT + (debtLevel >= 3 ? DEBT_LEVEL_3_EXTRA : debtLevel == 2 ? DEBT_LEVEL_2_EXTRA : 0)
-                + (AnnualMeetingRecord.VOTE_OUT.equals(vote) ? VOTED_OUT_EXTRA : 0);
+        int need = REENGAGE_AT + (lostPlace ? VOTED_OUT_EXTRA : 0);
         return confidence >= need;
+    }
+
+    /** FIX-AGM: was the club a retiring League member that the vote did not re-elect? */
+    public static boolean lostPlace(ReElection vote, Long clubId) {
+        return vote != null && clubId != null && vote.getRetiringIds().contains(clubId)
+                && !vote.getElectedIds().contains(clubId);
     }
 
     /** What the vote made of a club: not a candidate, re-elected (a member), elected (an applicant) or out. */
@@ -212,7 +217,7 @@ public final class AnnualMeeting {
             }
         }
         r.setSecretaryId(committee.getSecretaryId());
-        r.setReengaged(reengages(committee.getSecretaryId(), committee.getConfidence(), r.getDebtLevel(), r.getVote()));
+        r.setReengaged(reengages(committee.getSecretaryId(), committee.getConfidence(), lostPlace(vote, club.getId())));
         return r;
     }
 
