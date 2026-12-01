@@ -177,28 +177,8 @@ public class CupDrawScreenTable extends VisTable {
         
         Log.info(Log.UI_DRAW, "CupDrawScreenTable: Checked " + totalClubsChecked + " clubs, found " + matchesFoundForEdition + " total matches for edition, " + editionMatches.size() + " are unplayed.");
         
-        // If no matches exist, generate the draw now
-        if (editionMatches.isEmpty() && !com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition)) {
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: No matches found for this edition, generating draw now...");
-            generateCupDraw();
-            // Re-collect matches after generation - refresh currentGame reference first
-            currentGame = game.getSession().getGame();
-            editionMatches = new ArrayList<>();
-            for (Club club : currentGame.getAllClubs()) {
-                if (club != null && club.getScheduledMatches() != null) {
-                    for (Match match : club.getScheduledMatches()) {
-                        if (match != null && 
-                            match.getCompetitionEditionId() != null && 
-                            match.getCompetitionEditionId().equals(currentEdition.getId()) &&
-                            !match.getIsPlayed() && !editionMatches.contains(match)) {
-                            editionMatches.add(match);
-                        }
-                    }
-                }
-            }
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: After generation, found " + editionMatches.size() + " matches");
-        }
-        
+        // BUG-07b: opening the screen only reads; the draw is made by the engine (AuthorityManager) or the button
+
         if (editionMatches.isEmpty()) {
             Log.info(Log.UI_DRAW, "CupDrawScreenTable: Still no matches after generation attempt!");
             return;

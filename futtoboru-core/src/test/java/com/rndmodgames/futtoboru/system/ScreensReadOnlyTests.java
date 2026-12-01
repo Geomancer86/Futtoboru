@@ -12,11 +12,15 @@ import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.NewGameFixture;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.save.GameFingerprint;
 
 /**
@@ -51,6 +55,35 @@ class ScreensReadOnlyTests extends BaseTest {
             Perception.report(game, c.getPlayer(), c, application.random());
             Signings.wantedShillings(game, game.getCurrentClub(), c.getPlayer(), day, application.random());
         }
+        assertEquals(before, GameFingerprint.of(game).toString());
+    }
+
+    /**
+     * BUG-07b: the squad list and player card read an AI club's sheet with {@code TeamSheets.peek}: nothing is stored
+     * on the club, and the sheet the engine makes later ({@code standing}) is the same pick. Club detail makes no
+     * job opening and the Cup draw screen no draw; the engine does (JobManager.updateJobOpenings, AuthorityManager).
+     */
+    @Test
+    void clubDetailSheetAndDraw() {
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        String before = GameFingerprint.of(game).toString();
+        int checked = 0;
+        for (Club club : game.getAllClubs()) {
+            if (club == null || TeamSheets.isManaged(club, game) || club.getTeamSheet() != null) {
+                continue;
+            }
+            TeamSheet seen = TeamSheets.peek(club);
+            assertNotNull(seen);
+            assertEquals(null, club.getTeamSheet(), "peek stores nothing on " + club.getName());
+            TeamSheet made = TeamSheets.standing(club);
+            for (int s = 0; s < TeamShape.SLOTS; s++) {
+                assertEquals(made.getPlayerId(s), seen.getPlayerId(s), club.getName() + " slot " + s);
+            }
+            checked++;
+        }
+        assertFalse(checked == 0, "some AI club had no standing sheet yet");
+        // jobs, fixtures and editions stay as they were
         assertEquals(before, GameFingerprint.of(game).toString());
     }
 }

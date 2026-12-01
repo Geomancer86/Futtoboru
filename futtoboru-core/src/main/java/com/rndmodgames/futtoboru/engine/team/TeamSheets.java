@@ -98,6 +98,30 @@ public final class TeamSheets {
         return sheet;
     }
 
+    /**
+     * BUG-07b: the club's standing sheet for a screen that only looks (a squad list, a player card): the stored sheet
+     * pruned of men who left, or, when none is stored yet, the committee's best sheet. Nothing is stored or
+     * changed; the engine makes the standing sheet ({@link #standing}) at kick-off and in the signing paths.
+     */
+    public static TeamSheet peek(Club club) {
+        TeamSheet stored = club.getTeamSheet();
+        if (stored == null) {
+            return TeamSelector.bestSheet(club.getId(), available(club), null);
+        }
+        TeamSheet sheet = stored.copy();
+        if (sheet.getClubId() == null) {
+            sheet.setClubId(club.getId());
+        }
+        Map<Long, Player> squad = squadById(club);
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            if (id != null && !squad.containsKey(id)) {
+                sheet.setPlayerId(s, null);
+            }
+        }
+        return sheet;
+    }
+
     /** Re-picks the standing sheet's eleven for its shape (the editor's Auto-pick); style and shape stay. */
     public static void autoPick(Club club) {
         TeamSheet sheet = standing(club);
