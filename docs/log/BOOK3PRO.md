@@ -120,3 +120,5 @@
 - 2026-12-01 · CLAIM · PT-C04b compare card (Sonnet).
 - 2026-12-01 · MERGE · TR-2t @ 6fade91b · Training: four one-press week templates (era, cup, recovery, pre-season; data gamedata/core/training/templates.json, placeholder, ids 1073-1076); trainer's note names the plan; AI clubs pick by date/cup tie/condition. Additive nullable ClubTraining.template / TrainingWeekReport.template. AI training changes may shift seeded season expectations: the next daily verdict on the new Jenkins decides (re-pin on purpose if so). Bundle append conflict with PT-C04s resolved; validate 0 errors; guards green.
 - 2026-12-01 · CLAIM · FS-01c practice matches (Sonnet).
+- 2026-12-01 · MERGE · PT-C04b @ 4a5b6320 · Compare button on Candidates/Shortlist: candidate beside the first-eleven man of his place (else same line), trainer's words, read-only; `CompareData` + tests. Bundle append conflict resolved; guards green. Chunk 7 done except R-07w (needs WS BUG-06).
+- 2026-12-01 · CLAIM · D36-9a secretary-only New Game (Sonnet), then BUG-10/BUG-11.
