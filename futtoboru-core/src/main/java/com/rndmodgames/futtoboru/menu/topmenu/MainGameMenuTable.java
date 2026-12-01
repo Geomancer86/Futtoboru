@@ -271,6 +271,8 @@ public class MainGameMenuTable extends VisTable {
         busyBarBox.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
         buttonStack.add(busyBarBox);
         
+        refreshFacts();
+        rightMenu.add(facts).right().center().padRight(UiTheme.space("md"));
         rightMenu.add(dateTimeWidget).right().center().padRight(UiTheme.space("md"));
         rightMenu.add(gameSettingsSelectBox).right().center();
         rightMenu.add(buttonAndProgressContainer).right().center();
@@ -317,6 +319,46 @@ public class MainGameMenuTable extends VisTable {
             names.add(new Label(owner, skin.smallDimStyle)).row();
         }
         identity.add(names).left();
+    }
+
+    /** DESK-02: the balance and the next fixture, the two facts looked up most often */
+    private final VisTable facts = new VisTable();
+    private final Label balanceLabel = new com.kotcrab.vis.ui.widget.VisLabel("");
+    private final Label fixtureLabel = new com.kotcrab.vis.ui.widget.VisLabel("");
+
+    /** DESK-02: the balance and "Sat 15 Sep v Accrington (H)" again (after each day, a match, a new post) */
+    public void refreshFacts() {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save != null ? save.getCurrentClub() : null;
+        if (facts.getChildren().size == 0) {
+            facts.defaults().right();
+            fixtureLabel.setEllipsis(true);
+            fixtureLabel.setAlignment(com.badlogic.gdx.utils.Align.right);
+            balanceLabel.setAlignment(com.badlogic.gdx.utils.Align.right);
+            facts.add(balanceLabel).right().width(UiTheme.size("col.club")).row();
+            facts.add(fixtureLabel).right().width(UiTheme.size("col.club")); // long names end in "..." (1280x720)
+        }
+        facts.setVisible(club != null);
+        if (club == null) {
+            return;
+        }
+        java.math.BigDecimal balance = club.getClubBalance();
+        balanceLabel.setText(LanguageModLoader.format("topbar_balance",
+                com.rndmodgames.futtoboru.engine.finances.Money.format(balance)));
+        balanceLabel.setColor(UiTheme.color(balance != null && balance.signum() < 0 ? "state.negative" : "text.primary"));
+        com.rndmodgames.futtoboru.tables.main.HomeDashboard.Fixture next =
+                com.rndmodgames.futtoboru.tables.main.HomeDashboard.nextFixture(save, club, save.getGameDate());
+        String fixture;
+        if (next == null) {
+            fixture = LanguageModLoader.getValue("topbar_no_fixture");
+        } else {
+            String opponent = next.opponent() != null ? next.opponent() : LanguageModLoader.getValue("dashboard_opponent_tbd");
+            fixture = LanguageModLoader.format("topbar_next_fixture",
+                    com.rndmodgames.localization.GameFormat.date(next.date(), "topbar_date_pattern"), opponent,
+                    LanguageModLoader.getValue(next.home() ? "topbar_home" : "topbar_away"));
+        }
+        fixtureLabel.setText(fixture);
+        fixtureLabel.setColor(UiTheme.color(next != null && next.daysUntil() <= 1 ? "state.warning" : "text.secondary"));
     }
 
     /** the person's first and last name, or null */
@@ -433,6 +475,7 @@ public class MainGameMenuTable extends VisTable {
     public void setMainContainerButton() {
 
         // get next action from game engine
+        refreshFacts(); // DESK-02: a day, a match or a draw may change the balance or the next fixture
         int nextGameAction = ((Futtoboru)(game)).getGameEngine().getNextGameAction();
         
         Log.info(Log.UI_MENU, "SETTING NEXT GAME ACTION BUTTON: " + nextGameAction);

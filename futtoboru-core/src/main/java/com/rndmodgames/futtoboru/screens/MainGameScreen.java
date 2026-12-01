@@ -230,6 +230,23 @@ public class MainGameScreen implements Screen {
                     }
                     return mainGameMenu.pressPrimary();
 
+                /**
+                 * 1-9 - the left menu's entries in order (DESK-02), with the same guards as Space
+                 */
+                case Keys.NUM_1: case Keys.NUM_2: case Keys.NUM_3: case Keys.NUM_4: case Keys.NUM_5:
+                case Keys.NUM_6: case Keys.NUM_7: case Keys.NUM_8: case Keys.NUM_9:
+                    if (isDialogOpen() || isTyping() || mainGameMenu.isBusy()) {
+                        return false;
+                    }
+                    return menuManager.openMenuEntryAt(keycode - Keys.NUM_0);
+
+                case Keys.NUMPAD_1: case Keys.NUMPAD_2: case Keys.NUMPAD_3: case Keys.NUMPAD_4: case Keys.NUMPAD_5:
+                case Keys.NUMPAD_6: case Keys.NUMPAD_7: case Keys.NUMPAD_8: case Keys.NUMPAD_9:
+                    if (isDialogOpen() || isTyping() || mainGameMenu.isBusy()) {
+                        return false;
+                    }
+                    return menuManager.openMenuEntryAt(keycode - Keys.NUMPAD_0);
+
                 case Keys.ESCAPE:
                     if (isDialogOpen()) {
                         return false;
