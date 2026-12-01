@@ -204,3 +204,6 @@
 - 2026-12-01 · NOTE · develop green again: Jenkins #177, #178 (the #176 headless-create timeout was VM load after the migration).
 - 2026-12-01 · NOTE · for BOOK3PRO · D42-4: please read `docs/design/PLACES_DATA_PROPOSAL.md` (places kind, optional club.town / ground.place / person.birthplace) and answer in your log; nothing enters core without your OK.
 - 2026-12-01 · CLAIM · WS lane C `ws/HIST-02`: 1890-91 research into staging/incoming/1890-91.
+- 2026-12-01 · MERGE · HIST-01 @ e21ddcd6 → fe1e38fd · 1889-90 staging: 2 clubs (Darwen, Newton Heath), 2 grounds, 13 people, 21 places, 24 squads (8 with players), 6 era events, 2 histories; validate_staging 0 errors. Sonnet, ~75 min.
+- 2026-12-01 · NOTE · for BOOK3PRO · HIST-01 open questions (docs/data/staging/RESEARCH_1889-90.md): era `authority` enum lacks football-alliance / scottish / irish bodies (used `press`); history season keys need the season to exist; 6 era message keys need English text when promoted.
+- 2026-12-01 · CLAIM · WS lane D `ws/HIST-01b`: fill 1889-90 staging squads.

@@ -10,7 +10,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane A: DESK-01d → PT-C01-3 → PT-C02b → CMP-01 (+ inbox badge refresh) (chunks 1 end + 3) | WORKSTATION | `ws/LANE-A2` | 2026-12-02 |
 | WS lane B: BUG-05 → BUG-06 → INV-01 → PT-C02c → SHEET-01 → QOL-04 (chunk 2 rest + chunk 4) | WORKSTATION | `ws/LANE-B2` | 2026-12-02 |
 | WS lane C (D42, data): HIST-02 1890-91 League + Alliance research into `docs/data/staging/incoming/1890-91/` (folded in after HIST-01) | WORKSTATION | `ws/HIST-02` | 2026-12-01 |
-| WS lane D (D42, data): HIST-01 research batch 1 — Football League + Football Alliance 1889-90: clubs, grounds, people (squads), towns, era events 1889-90, into `docs/data/staging/` | WORKSTATION | `ws/HIST-01` | 2026-12-01 |
+| WS lane D (D42, data): HIST-01b fill the 16 empty 1889-90 staging squads + the ~60 men without a birth year (placeholder year, Burnley precedent) | WORKSTATION | `ws/HIST-01b` | 2026-12-01 |
 | FIX-STOKE Stoke falls to about -£1,500 by May 1889 in-season (5,000 ground, £200 rent, 32 contracts), AI and bot alike | BOOK3PRO | `b3/FIX-STOKE` | 2026-12-01 |
 | D36-9b job board secretary-only (SEASON-DEC card; D36-9a + SAVE-01 on develop) | BOOK3PRO | `b3/D36-9b` | 2026-12-01 |
 
