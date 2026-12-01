@@ -202,4 +202,47 @@ class CalendarDataTest {
         assertFalse(MonthView.hasFixture(new Cell(LocalDate.of(1888, 10, 21), true, false,
                 List.of(new CalendarData.Entry(Kind.TRAINING, null, false, "seaside", false, null, 0, 0)))));
     }
+
+    /** QOL-05: the retained list's days, a draw day and a letter's reply-by day on the month; free days. */
+    @Test
+    void deadlines() {
+        Club club = new Club();
+        club.setId(1L);
+        LocalDate today = LocalDate.of(1889, 4, 2);
+        Message draw = new Message();
+        draw.setTitle("FA Cup draw");
+        draw.setMessageType("CUP_DRAW");
+        draw.setIsMandatory(true);
+        draw.setScheduledDate(LocalDateTime.of(1889, 4, 8, 9, 0));
+        Message letter = new Message();
+        letter.setTitle("An invitation");
+        letter.setReplyBy(LocalDateTime.of(1889, 4, 10, 23, 59));
+        Message answered = new Message();
+        answered.setTitle("Answered");
+        answered.setReplyBy(LocalDateTime.of(1889, 4, 11, 23, 59));
+
+        List<CalendarData.Dated> deadlines = CalendarData.deadlines(1888, today, List.of(letter, answered),
+                List.of(draw), m -> m != answered);
+        List<Cell> cells = CalendarData.cells(YearMonth.of(1889, 4), today, club, List.of(), id -> null,
+                List.of(draw), deadlines);
+
+        assertEquals(List.of(Kind.RETAINED_OPENS), kinds(cell(cells, LocalDate.of(1889, 4, 16))));
+        assertEquals(List.of(Kind.RETAINED_CLOSES), kinds(cell(cells, LocalDate.of(1889, 4, 30))));
+        assertEquals(List.of(Kind.DRAW), kinds(cell(cells, LocalDate.of(1889, 4, 8))), "a draw day, not a plain letter");
+        assertEquals("FA Cup draw", cell(cells, LocalDate.of(1889, 4, 8)).entries().get(0).opponent());
+        assertEquals(List.of(Kind.REPLY_DUE), kinds(cell(cells, LocalDate.of(1889, 4, 10))));
+        assertTrue(kinds(cell(cells, LocalDate.of(1889, 4, 11))).isEmpty(), "an answered letter is no deadline");
+        assertTrue(deadlines.stream().anyMatch(d -> d.date().equals(LocalDate.of(1890, 4, 30))), "next season too");
+
+        assertFalse(CalendarData.isFreeDay(cell(cells, LocalDate.of(1889, 4, 3)), today), "too soon to invite");
+        assertTrue(CalendarData.isFreeDay(cell(cells, LocalDate.of(1889, 4, 10)), today), "a deadline is no fixture");
+        Match fixture = match(20, Match.LEAGUE_MATCH, 1, 2, LocalDate.of(1889, 4, 13), false, 0, 0);
+        club.setScheduledMatches(new java.util.ArrayList<>(List.of(fixture)));
+        List<Cell> withFixture = CalendarData.cells(YearMonth.of(1889, 4), today, club, List.of(), id -> null, null);
+        assertFalse(CalendarData.isFreeDay(cell(withFixture, LocalDate.of(1889, 4, 13)), today), "a match day");
+    }
+
+    private static List<Kind> kinds(Cell cell) {
+        return cell.entries().stream().map(CalendarData.Entry::kind).toList();
+    }
 }

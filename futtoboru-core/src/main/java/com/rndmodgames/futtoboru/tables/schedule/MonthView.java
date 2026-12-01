@@ -169,6 +169,14 @@ final class MonthView {
             return text("calendar_training");
         case MESSAGE:
             return entry.opponent() != null ? entry.opponent() : text("calendar_message");
+        case RETAINED_OPENS:
+            return text("calendar_deadline_retained_opens");
+        case RETAINED_CLOSES:
+            return text("calendar_deadline_retained_closes");
+        case DRAW:
+            return FriendlyArranger.fill(text("calendar_deadline_draw"), entry.opponent() != null ? entry.opponent() : "");
+        case REPLY_DUE:
+            return FriendlyArranger.fill(text("calendar_deadline_reply"), entry.opponent() != null ? entry.opponent() : "");
         default:
             String line = FriendlyArranger.fill(text("calendar_chip"), side(entry), opponent(entry));
             return entry.played() ? FriendlyArranger.fill(text("calendar_result"), line, entry.own(), entry.other())
@@ -215,6 +223,11 @@ final class MonthView {
             return "calendar_legend_training";
         case MESSAGE:
             return "calendar_message";
+        case RETAINED_OPENS:
+        case RETAINED_CLOSES:
+        case DRAW:
+        case REPLY_DUE:
+            return "calendar_deadline_legend";
         default:
             return "calendar_kind_friendly";
         }
@@ -243,7 +256,8 @@ final class MonthView {
         String[][] items = { { "category.league", "calendar_legend_league" },
                 { "category.cup", "calendar_legend_fa_cup" }, { "category.recruitment", "calendar_legend_county" },
                 { "text.secondary", "calendar_legend_friendly" }, { "state.warning", "calendar_legend_training" },
-                { "category.authority", "calendar_legend_letter" } };
+                { "category.authority", "calendar_legend_letter" },
+                { "state.critical", "calendar_deadline_legend" } };
         for (String[] item : items) {
             legend.add(strip(item[0])).size(UiTheme.size("preview.swatch")).padRight(UiTheme.space("xs"));
             VisLabel word = new VisLabel(text(item[1]), UiTheme.style("label.small"));

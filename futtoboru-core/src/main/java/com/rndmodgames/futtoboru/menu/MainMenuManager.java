@@ -1291,6 +1291,12 @@ public class MainMenuManager {
         return true;
     }
 
+    /** QOL-05: the Schedule with {@code day} picked in Arrange a friendly (Back returns to the Calendar). */
+    public void arrangeFriendlyOn(java.time.LocalDate day) {
+        scheduleScreenTable.pickForFriendly(day);
+        setActiveMainScreen(GameScreenId.SCHEDULE);
+    }
+
     /** KEYS: Space skips the result's minute ticker; @return true when a ticker was running */
     public boolean skipMatchTicker() {
         if (navigation.current() == GameScreenId.MATCH_RESULT && matchResultScreenTable.tickerRunning()) {
