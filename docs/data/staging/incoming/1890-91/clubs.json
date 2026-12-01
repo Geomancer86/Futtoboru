@@ -1,0 +1,49 @@
+[
+  {
+    "id": "sunderland",
+    "name": "Sunderland",
+    "fullName": "Sunderland Association Football Club",
+    "founded": 1879,
+    "country": "england",
+    "origin": "school",
+    "nameHistory": [
+      {
+        "name": "Sunderland and District Teachers A.F.C.",
+        "from": 1879,
+        "to": 1880,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+    ],
+    "notes": "Founded October 1879 by schoolmaster James Allan; Wikipedia says evidence suggests the club was formally created on 25 September 1880. Elected to the Football League for 1890-91 in place of Stoke. Distinct from Sunderland Albion (core id sunderland-albion). The name change from the Teachers club is not dated by the source (dates here are the founding years only)."
+  },
+  {
+    "id": "newton-heath",
+    "name": "Newton Heath",
+    "fullName": "Newton Heath L&YR Football Club",
+    "founded": 1878,
+    "country": "england",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton_Heath_L%26YR_F.C."
+    ],
+    "notes": "Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath, Manchester. Football Alliance member 1889-92. Later Manchester United (not modelled here)."
+  },
+  {
+    "id": "darwen",
+    "name": "Darwen",
+    "fullName": "Darwen Football Club",
+    "founded": 1870,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Founded 1870, an association club from 1875; founder member of the Football Alliance in 1889; elected to the Football League in 1891 when it grew to fourteen clubs. Origin enum 'other' because the source gives none."
+  }
+]

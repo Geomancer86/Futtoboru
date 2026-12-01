@@ -1,0 +1,50 @@
+[
+  {
+    "id": "molineux",
+    "name": "Molineux",
+    "opened": 1889,
+    "ownedByClub": false,
+    "description": "Wolverhampton Wanderers' home from 1889; the grounds were sold to the Northampton Brewery, which rented them to the club. First League match there 7 September 1889, a 2-0 win over Notts County before about 4,000. Replaces Dudley Road (1881-1889) for 1890-91.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ]
+  },
+  {
+    "id": "newcastle-road",
+    "name": "Newcastle Road",
+    "description": "Sunderland's home ground from 1886 until 1898 (then Roker Park, opened 10 September 1898). Opening date not given by the source.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+    ]
+  },
+  {
+    "id": "north-road",
+    "name": "North Road",
+    "opened": 1878,
+    "capacity": 12000,
+    "description": "Newton Heath's first ground, a field on North Road near the railway yard, 1878-1893; original capacity about 12,000. Some expansion in 1887; in 1891 the club bought two 1,000-seat grandstands. The owners evicted the club in June 1893 for charging admission (then Bank Street).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton_Heath_L%26YR_F.C."
+    ]
+  },
+  {
+    "id": "barley-bank",
+    "name": "Barley Bank",
+    "description": "Darwen's ground, originally the home of Darwen Cricket Club; record attendance 14,000 for a friendly against Blackburn Rovers on 18 March 1882. Used while Darwen were in the Football League (from 1891) until the move to the Anchor Ground in 1899. Opening date and capacity not given by the source.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barley_Bank",
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ]
+  },
+  {
+    "id": "town-ground-nottingham",
+    "name": "Town Ground (Nottingham)",
+    "opened": 1890,
+    "ownedByClub": true,
+    "description": "Nottingham Forest bought Councillor Woodward's Field at the end of Arkwright Street in July 1890 and opened the Town Ground on 2 October 1890 with a 4-2 win over Queen's Park before 3,500; original covered stand held 1,000. Forest left for the City Ground in September 1898. Forest's earlier ground in the core pack is gregory-ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)"
+    ]
+  }
+]
