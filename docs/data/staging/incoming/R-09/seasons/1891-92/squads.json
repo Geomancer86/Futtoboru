@@ -1,0 +1,234 @@
+[
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "jock-fairbairn-1871",
+      "jimmy-adams-1864",
+      "george-goodfellow-1865",
+      "isaac-begbie-1868",
+      "james-masterton-1865",
+      "johnny-hill-1860",
+      "willie-taylor-1869",
+      "davie-baird-1869",
+      "davie-russell-1871",
+      "davie-ross-1865",
+      "george-scott-1865",
+      "john-waterston-1865",
+      "william-nicoll-1865",
+      "james-fairbairn-1865",
+      "robert-craigie-gray-1865",
+      "robert-baird-moyes-1865",
+      "david-ellis-1865",
+      "bob-brand-1865-2",
+      "john-stirling-1865",
+      "john-mcpherson-1863"
+    ],
+    "notes": "3rd in 1891-92. Names from the Hearts line-ups on the London Hearts match pages (league and Scottish Cup); surname-only entries (Hastie, Thomson, A Greig, R Davy) skipped. John McPherson: only the 7 May 1892 line-up (Wikipedia: Forest from 1891, back at Hearts on loan in 1892). Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189109191.html, https://londonhearts.com/scores/games/189109211.html (and 18 more match pages)."
+  },
+  {
+    "club": "celtic",
+    "ground": "celtic-park-1888",
+    "players": [
+      "joe-cullen-1868",
+      "thomas-duff-1865",
+      "charles-kelly-1865",
+      "jerry-reynolds-1867",
+      "dan-doyle-1864",
+      "willie-maley-1868",
+      "james-kelly-1865",
+      "peter-dowds-1871",
+      "neil-mccallum-1868",
+      "alec-brady-1865",
+      "john-madden-1865",
+      "james-mcghee-1865",
+      "sandy-mcmahon-1870",
+      "john-campbell-1872",
+      "patrick-gallacher-1865"
+    ],
+    "notes": "Scottish Cup winners 1892 (final replay line-up on the Wikipedia final page), 2nd in the League. Joe Cullen signed January 1892 (Celtic Wiki snippet). Not the full squad. Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189110171.html, https://en.wikipedia.org/wiki/1892_Scottish_Cup_final, https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players."
+  },
+  {
+    "club": "third-lanark",
+    "ground": "cathkin-park-old",
+    "players": [
+      "robert-downie-1867",
+      "andrew-thomson-1865",
+      "robert-mcfarlane-1865",
+      "george-murdoch-1865",
+      "malcolm-mcvean-1871",
+      "william-johnstone-1864",
+      "robert-woodburn-1865",
+      "bernard-crossan-1865",
+      "william-love-1865",
+      "william-blair-1865",
+      "hugh-fleming-smith-1865",
+      "james-burke-1865",
+      "william-lapsley-1865",
+      "william-thomson-1865-2"
+    ],
+    "notes": "3rd Lanark 1891-92 (21 points). London Hearts line-ups (26 Sep 1891, 7 May 1892) and the Wikipedia players list; the 1891-92 page prints \"William Johnston\", taken as William Johnstone (list 1884-94). Malcolm McVean: Wikipedia has him at Third Lanark 1891-92. Not the full squad. Sources: https://londonhearts.com/scores/games/189109261.html, https://londonhearts.com/scores/games/189205071.html, https://en.wikipedia.org/wiki/List_of_Third_Lanark_A.C._players."
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "john-fleming-1865",
+      "john-mccartney-1865",
+      "andrew-campbell-brown-1865",
+      "edward-mcbain-1865",
+      "james-morrison-1865",
+      "alex-wylie-1865",
+      "james-dunlop-1865",
+      "john-douglas-1865",
+      "robert-mcfarlane-1865-2",
+      "harry-hamilton-1865"
+    ],
+    "notes": "St Mirren line-ups on the London Hearts pages (22 Aug, 10 Oct 1891); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189110101.html."
+  },
+  {
+    "club": "abercorn",
+    "ground": "underwood-park",
+    "players": [
+      "andrew-duff-1865",
+      "andrew-cuthbertson-1865",
+      "david-cuthbertson-1865",
+      "james-bowie-1865",
+      "john-reid-1865",
+      "thomas-nicol-1865",
+      "robert-mcclung-1865",
+      "peter-mclaren-1865",
+      "john-bonnar-1865",
+      "neil-munro-1865",
+      "harry-miller-1865"
+    ],
+    "notes": "Abercorn line-ups on the London Hearts pages (21 Sep 1891, 12 Mar 1892); surname-only entries (Hubbard, Buchanan, Wylie) skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189109211.html, https://londonhearts.com/scores/games/189203121.html."
+  },
+  {
+    "club": "vale-of-leven",
+    "ground": "millburn-park",
+    "players": [
+      "thomas-wilson-1865",
+      "thomas-busby-1865",
+      "gilbert-rankin-1870",
+      "david-tait-1865",
+      "john-mcnicol-1865",
+      "james-logan-1865-2",
+      "daniel-john-ferguson-paton-1865",
+      "daniel-bruce-1865",
+      "john-cowan-1865",
+      "peter-mcfarlane-1865",
+      "walter-bruce-1865"
+    ],
+    "notes": "Vale of Leven line-ups on the London Hearts pages (31 Oct 1891, 19 Mar 1892; last in the League); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189110311.html, https://londonhearts.com/scores/games/189203191.html."
+  },
+  {
+    "club": "cambuslang",
+    "ground": "whitefield-park",
+    "players": [
+      "sydney-ross-1865",
+      "william-smith-1865-2",
+      "john-buchanan-1865",
+      "james-ramsay-1865",
+      "james-jamieson-1865",
+      "james-low-1865",
+      "william-paterson-1865",
+      "hugh-gourlay-1865",
+      "george-smith-1865",
+      "bernard-coyle-1865",
+      "john-robertson-1865",
+      "george-mcfarlane-1865",
+      "robert-jackson-1865"
+    ],
+    "notes": "Cambuslang line-ups on the London Hearts pages (5 Sep, 26 Dec 1891); surname-or-initial-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189112261.html."
+  },
+  {
+    "club": "renton",
+    "ground": "tontine-park",
+    "players": [
+      "john-lindsay-1862",
+      "andrew-hannah-1864",
+      "archibald-mccall-1865",
+      "daniel-gerard-devine-1865",
+      "robert-robinson-kelso-1865",
+      "james-mcbride-1865",
+      "john-murray-1865-2",
+      "john-duncan-1865",
+      "george-davie-1865-2",
+      "james-mccall-1865",
+      "joseph-brady-1865",
+      "robert-allison-1865",
+      "george-mathieson-1865",
+      "joseph-lindsay-1865"
+    ],
+    "notes": "Renton readmitted to the League for 1891-92 (6th). Renton line-ups on the London Hearts pages (12 Sep 1891, the three Scottish Cup ties in Jan-Feb 1892, 9 Apr 1892). 1890-91 not staged: record expunged and no source line-up. Not the full squad. Sources: https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189201231.html, https://londonhearts.com/scores/games/189201301.html, https://londonhearts.com/scores/games/189202061.html, https://londonhearts.com/scores/games/189204091.html."
+  },
+  {
+    "club": "clyde",
+    "ground": "barrowfield-park",
+    "players": [
+      "john-fortune-1865",
+      "alex-sawers-1865",
+      "james-maxwell-1865",
+      "william-sawers-1865",
+      "claude-lambie-1868",
+      "john-harvey-1865",
+      "thomas-mcinnes-1865",
+      "john-mclachlan-1865",
+      "thomas-mcintosh-1865",
+      "john-mccorkindale-1865",
+      "william-bowie-1865",
+      "john-cherrie-1865",
+      "andrew-johnstone-1865"
+    ],
+    "notes": "Clyde 1891-92 (8th). Clyde line-ups on the London Hearts pages (3 Oct, 5 Dec 1891, 16 Apr 1892); Claude Lambie also on his Wikipedia page. Andrew Johnstone is the same name as the 3rd Lanark man of 1890-91 (unsure if one man). Not the full squad. Sources: https://londonhearts.com/scores/games/189110031.html, https://londonhearts.com/scores/games/189112051.html, https://londonhearts.com/scores/games/189204161.html."
+  },
+  {
+    "club": "leith-athletic",
+    "ground": "bank-park",
+    "players": [
+      "robert-burnside-1865",
+      "robert-mccartney-1865",
+      "william-anderson-1865",
+      "matthew-mcqueen-1865",
+      "george-anderson-1865",
+      "peter-stevenson-1865",
+      "james-blessington-1865",
+      "robert-laing-1865",
+      "robert-clements-1865",
+      "hugh-mcqueen-1865",
+      "alex-mcleod-1865",
+      "james-henderson-1865-2"
+    ],
+    "notes": "Leith Athletic, elected to the League for 1891-92 (4th). Leith line-ups on the London Hearts pages (24 Oct 1891, 30 Apr 1892); surname-only entry (Scott) skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189110241.html, https://londonhearts.com/scores/games/189204301.html."
+  },
+  {
+    "club": "linfield",
+    "ground": "ulsterville-avenue",
+    "players": [
+      "samuel-torrans-1869",
+      "george-gaffikin-1868",
+      "william-dalton-1864",
+      "jack-peden-1863"
+    ],
+    "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer)."
+  },
+  {
+    "club": "distillery",
+    "ground": "grosvenor-park",
+    "players": [
+      "olphie-stanfield-1869",
+      "billy-crone-1863",
+      "george-forbes-1868"
+    ],
+    "notes": "Distillery: Stanfield, Crone, Forbes from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/Olphert_Stanfield, https://en.wikipedia.org/wiki/Billy_Crone, https://en.wikipedia.org/wiki/George_Forbes_(footballer,_born_1868)."
+  },
+  {
+    "club": "ulster",
+    "ground": "ulster-cricket-ground",
+    "players": [
+      "bill-cunningham-1865"
+    ],
+    "notes": "Ulster: Bill Cunningham (Wikipedia: Ulster, Ireland caps in 1892 and 1893, so 1891-92 from his February-March 1892 caps). Not the full squad. Sources: https://en.wikipedia.org/wiki/Bill_Cunningham_(footballer)."
+  }
+]
