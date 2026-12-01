@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | U-21 UI leftovers: MainGameScreen sideways overflow, Inbox panes, Schedule/Calendar usable (PT-D03/D04) | WORKSTATION | `ws/U-21-ui-leftovers` | 2026-12-01 |
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | PT-D01 Authorities screen: real content and actions in the new UI (D40 #2) | BOOK3PRO | `b3/PT-D01-authorities` | 2026-12-01 |
-| PT-D02 Personal details screen: real content in the new UI (D40 #2) | BOOK3PRO | `b3/PT-D02-personal-details` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
