@@ -4373,5 +4373,453 @@
       "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "w-dunne-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-04-21",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year placeholder replaced by a sourced one (CIHF, Ricardo O. Mase, \"Aproximaciones sobre el Retiro Athletic Club\", from census and civil records). William Dunne, born at Cashel; Retiro 1895-96, Lanus 1897-99, Quilmes 1900-01.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "w-dunne-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "w-dunne-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "ireland",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Country set to the sourced place of birth (the staging default \"argentina\" was the residence).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-murphy-retiro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year placeholder replaced by a sourced one (CIHF, Ricardo O. Mase, \"Aproximaciones sobre el Retiro Athletic Club\", from census and civil records). Jasper (Gaspar) Murphy, machinist, born 1869 or 1870 in Ireland; Retiro 1894-96.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-murphy-retiro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-murphy-retiro-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "ireland",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Country set to the sourced place of birth (the staging default \"argentina\" was the residence).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "w-brunt-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-09-28",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year placeholder replaced by a sourced one (CIHF, Ricardo O. Mase, \"Aproximaciones sobre el Retiro Athletic Club\", from census and civil records). Walter Brunt, born in Entre Rios; machinist; Retiro 1894 and 1896.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "w-brunt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-grindrod-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year placeholder replaced by a sourced one (CIHF, Ricardo O. Mase, \"Aproximaciones sobre el Retiro Athletic Club\", from census and civil records). James (Jas) William Grindrod, born 1874 or 1875 in England; Retiro 1896, Lanus 1897-98, Banfield 1899.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-grindrod-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-grindrod-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "england",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Country set to the sourced place of birth (the staging default \"argentina\" was the residence).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "anderson-lomas-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year placeholder replaced by a sourced one (CIHF, Ricardo O. Mase, \"Aproximaciones sobre el Retiro Athletic Club\", from census and civil records). Henry Burn Anderson, born 1868 or 1869 in Buenos Aires, son of William Anderson (Glasgow) and Margaret Hughes; merchant; Buenos Aires FC 1891, Lomas 1893-95 and 1897-98, champion 1893, 1894, 1895, 1897, 1898.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "anderson-lomas-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-oswald-anderson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-03-18",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year placeholder replaced by a sourced one (CIHF, Ricardo O. Mase, \"Aproximaciones sobre el Retiro Athletic Club\", from census and civil records). Born in Argentina; Lomas 1895-1901 (champion 1895, 1897, 1898); president of the Union Argentina de Rugby 1904-05.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-oswald-anderson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bridger-lomas-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year placeholder replaced by a sourced one (CIHF, Ricardo O. Mase, \"Aproximaciones sobre el Retiro Athletic Club\", from census and civil records). Born in Sussex, son of Lt-Col Charles Bridger; engineer; married Lola Gibson (daughter of the stockbroker Diego Gibson) in 1897; Lomas 1893, 1895, 1897, 1898.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bridger-lomas-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bridger-lomas-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "england",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Country set to the sourced place of birth (the staging default \"argentina\" was the residence).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "w-dunne-1865",
+    "field": "firstName",
+    "old": "W.",
+    "new": "William",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-murphy-retiro-1865",
+    "field": "firstName",
+    "old": "J.",
+    "new": "Jasper",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "w-brunt-1865",
+    "field": "firstName",
+    "old": "W.",
+    "new": "Walter",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-grindrod-1865",
+    "field": "firstName",
+    "old": "J.",
+    "new": "James William",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hector-munro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Born year placeholder replaced by a sourced one (CIHF, Ricardo O. Mase, \"Aproximaciones sobre el Retiro Athletic Club\", from census and civil records). Héctor Munro, born 1876 or 1877 in England, blacksmith; Retiro 1895-96, Lanus 1897-98, Banfield 1899, Central 1900.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hector-munro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hector-munro-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "england",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Place of birth.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "h-monroe-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro forward.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro forward. R-24: Same man as hector-munro-1865 (RSSSF prints \"H. Monroe\" in the 11 Jul 1896 Retiro line-up; the CIHF Retiro study lists Héctor Munro as a forward of 1895-96). Squad rewrite: seasons/1896 retiro-athletic-club h-monroe-1865 -> hector-munro-1865.",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf",
+      "https://www.rsssf.org/tablesa/arg1896.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jacobs-lomas-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced).",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced). R-24: Same man as frederick-henry-jacobs-1865 (both carry the first name Frederick Henry; the 1893 \"F. Jacobs\" and the 1897-98 Lomas Jacobs). Squad rewrite: seasons/1893 lomas-athletic jacobs-lomas-1865 -> frederick-henry-jacobs-1865. Not proven by one source; identity assumed by the surname and initial.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1897.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fh-chevallier-boutell-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Lomas Athletic president 1894-1918.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Lomas Athletic president 1894-1918. R-24: Same man as frank-john-chevallier-boutell-1865 (probable): English Wikipedia names the AFA president 1900-05 \"Frank Chevallier Boutell\" and the Lomas president (1894-1918) is the club's Chevallier-Boutell; \"F. H.\" in the Spanish page reads as a misprint. Squad rewrite: none (president only); officials rows use the Frank John id.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "carlos-gibson-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Lomas 1897 line-up ('Carlos Gibson'); may be the James Gibson of staging (james-gibson-1865): unsure.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Lomas 1897 line-up ('Carlos Gibson'); may be the James Gibson of staging (james-gibson-1865): unsure. R-24: NOT the man of james-gibson-1865: the CIHF study says Lola Gibson (b. c.1879), who married P. L. G. Bridger in 1897, was the daughter of the stockbroker Diego Gibson (Diego = James), so the 1891 co-founder is Diego/James; Carlos (Lomas 1897) is probably a son or relation. Keep separate.",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-gibson-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Co-founder of Lomas Athletic (1891).",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Co-founder of Lomas Athletic (1891). R-24: Known in Spanish as Diego Gibson (stockbroker, father of Lola Gibson who married Bridger in 1897). Not carlos-gibson-1865. A \"D. Gibson\" also appears among the unverified Retiro friendly names (CIHF).",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mcewen-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Umpire of the 13 Sep 1891 playoff ('McEwen') and referee of the 11 Sep 1898 Lomas-Lobos playoff (W. McEwen); one man assumed, unsure.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Umpire of the 13 Sep 1891 playoff ('McEwen') and referee of the 11 Sep 1898 Lomas-Lobos playoff (W. McEwen); one man assumed, unsure. R-24: Only one McEwen id exists (mcewen-1865, 1891 umpire and 1898 referee): no duplicate to merge. The W. McEwen of 1898 and \"McEwen\" of 1891 are still assumed one man (unsure).",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html",
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "syer-flores-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown. R-24: Possibly the same man as barrington-bloomfield-syer-1865 (referee 1897-1900; \"B. Syers\" on the 1893 league board): no source states it, the Flores 1893 line-up prints only \"Syer\". Kept apart; no squad rewrite.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-pendergast-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro back.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro back. R-24: Probably Richard Prendergast (richard-prendergast-1868, CIHF Retiro study; initial differs). Squad rewrite if confirmed: seasons/1896 retiro-athletic-club j-pendergast-1865 -> richard-prendergast-1868.",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "f-clark-retiro-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro forward.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro forward. R-24: Possibly Abel James Clark (abel-james-clark-1857, Retiro 1895-96); the RSSSF initial is F. Not merged.",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-mccarthy-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1899 line-ups (Lobos 0-0 Belgrano Athletic, 9 Sep 1899, at English High School). Lobos half-back.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1899 line-ups (Lobos 0-0 Belgrano Athletic, 9 Sep 1899, at English High School). Lobos half-back. R-24: Possibly Patrick McCarthy (patrick-mccarthy-1871, Retiro 1896, Lobos 1899); not shown.",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-dunn-retiro-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro half-back.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro half-back. R-24: RSSSF \"J. Dunn\" of Retiro 1896: either Michael (michael-dunne-1875) or William Dunne (w-dunne-1865); the first initial J. fits neither.",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "j-holmes-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro half-back.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Retiro half-back. R-24: The CIHF study calls him John or Jorge Holmes (son of Syndham Samuel Holmes; about 18 or 24 years old in the mid-1890s); Retiro 1895-96, Lanus 1897, Banfield 1898.",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "retiro-athletic-club",
+    "field": "origin",
+    "old": "other",
+    "new": "works",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Skilled employees of the Buenos Aires port works (contractor Thomas Walker and Co.).",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "retiro-athletic-club",
+    "field": "notes",
+    "old": "Debuted 1894 (last, one point, 1 goal in 10 matches); fourth in 1895. Founding date and origin not sourced.",
+    "new": "Debuted 15 Apr 1894 (last of seven, 1 point, 1 goal in 10 league matches); 1895 last again (shared, 5 points; the English page's \"fourth\" does not fit its own table); 1896 last (1 point, 6-23 in 8 games). Colours white and black. Played at Retiro ground. Out of the league after Aug 1896. 28 league games, 2 wins, 3 draws, 23 defeats, 13-74. Origin from the CIHF study (Mase).",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "applied": true
   }
 ]

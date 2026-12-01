@@ -607,5 +607,131 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)"
     ]
+  },
+  {
+    "id": "alexander-watson-hutton-1853-aaf-president",
+    "person": "alexander-watson-hutton-1853",
+    "club": "argentine-association-football-league",
+    "role": "president",
+    "from": "1893-02-21",
+    "until": "1896",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino"
+    ]
+  },
+  {
+    "id": "b-guy-1865-aaf-vice-president",
+    "person": "b-guy-1865",
+    "club": "argentine-association-football-league",
+    "role": "committee",
+    "from": "1893-02-21",
+    "until": "1893",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino"
+    ],
+    "notes": "Vice-president of the first board."
+  },
+  {
+    "id": "f-webb-1865-aaf-treasurer",
+    "person": "f-webb-1865",
+    "club": "argentine-association-football-league",
+    "role": "committee",
+    "from": "1893-02-21",
+    "until": "1893",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino"
+    ],
+    "notes": "Treasurer of the first board."
+  },
+  {
+    "id": "alec-lamont-1865-aaf-secretary",
+    "person": "alec-lamont-1865",
+    "club": "argentine-association-football-league",
+    "role": "secretary",
+    "from": "1893-02-21",
+    "until": "1893",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino"
+    ]
+  },
+  {
+    "id": "hj-reeves-1865-aaf-treasurer",
+    "person": "hj-reeves-1865",
+    "club": "argentine-association-football-league",
+    "role": "committee",
+    "from": "1895",
+    "until": "1895",
+    "confidence": "placeholder",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Treasurer in 1895."
+  },
+  {
+    "id": "frederick-william-green-1861-aaf-committee",
+    "person": "frederick-william-green-1861",
+    "club": "argentine-association-football-league",
+    "role": "committee",
+    "from": "1896",
+    "until": "1896",
+    "confidence": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ]
+  },
+  {
+    "id": "michael-hart-1861-aaf-committee",
+    "person": "michael-hart-1861",
+    "club": "argentine-association-football-league",
+    "role": "committee",
+    "from": "1896",
+    "until": "1896",
+    "confidence": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ]
+  },
+  {
+    "id": "alfredo-p-boyd-1865-aaf-president",
+    "person": "alfredo-p-boyd-1865",
+    "club": "argentine-association-football-league",
+    "role": "president",
+    "from": "1897",
+    "until": "1898",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ]
+  },
+  {
+    "id": "fc-wibberley-1865-aaf-president",
+    "person": "fc-wibberley-1865",
+    "club": "argentine-association-football-league",
+    "role": "president",
+    "from": "1899",
+    "until": "1899",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ],
+    "notes": "English Wikipedia names \"Charles Wibberley\"; staged fc-wibberley-1865 (Belgrano forward 1899, first name F. C.) is not shown to be the same man."
+  },
+  {
+    "id": "frank-john-chevallier-boutell-1865-aaf-president",
+    "person": "frank-john-chevallier-boutell-1865",
+    "club": "argentine-association-football-league",
+    "role": "president",
+    "from": "1900",
+    "until": "1905",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ],
+    "notes": "English Wikipedia: \"Frank Chevallier Boutell\", 1900-05; also president of Lomas Athletic from 1894 (fh-chevallier-boutell-1865)."
   }
 ]

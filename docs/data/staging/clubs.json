@@ -676,12 +676,13 @@
     "id": "retiro-athletic-club",
     "name": "Retiro Athletic",
     "country": "argentina",
-    "origin": "other",
+    "origin": "works",
     "sources": [
       "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
-      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n",
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
     ],
-    "notes": "Debuted 1894 (last, one point, 1 goal in 10 matches); fourth in 1895. Founding date and origin not sourced."
+    "notes": "Debuted 15 Apr 1894 (last of seven, 1 point, 1 goal in 10 league matches); 1895 last again (shared, 5 points; the English page's \"fourth\" does not fit its own table); 1896 last (1 point, 6-23 in 8 games). Colours white and black. Played at Retiro ground. Out of the league after Aug 1896. 28 league games, 2 wins, 3 draws, 23 defeats, 13-74. Origin from the CIHF study (Mase)."
   },
   {
     "id": "albion-uruguay",
@@ -1889,5 +1890,76 @@
       "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
     ],
     "notes": "Tijuca club of the 1907 Liga Metropolitana (4 clubs). Lost 0-5 to Fluminense on 5 May 1907, beat Paysandu 2-1 on 20 Oct, was suspended by the league before the Fluminense match of 6 Oct (Botafogo got a 29 Sep walkover). Not the same as Sport Club Internacional of São Paulo. No founding year read."
+  },
+  {
+    "id": "port-works-athletic-club",
+    "name": "Port Works Athletic",
+    "fullName": "Port Works Athletic Club",
+    "founded": 1893,
+    "country": "argentina",
+    "origin": "works",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Founded 1893 (announcement in the press) by employees of the Buenos Aires port works (contractor Thomas Walker and Co.); football, baseball and cricket; ground at Retiro 1895, at Dock 3 in 1899. Probable parent or twin of Retiro Athletic (same men, same ground); no league football under this name. Last mentioned 1899-1900."
+  },
+  {
+    "id": "madero-rangers",
+    "name": "Madero Rangers",
+    "fullName": "Madero Rangers Athletic Club",
+    "country": "argentina",
+    "origin": "works",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Port club of 1899-1900 at Dock 3 (Puerto Madero); friendlies only; same players as Port Works and Retiro. Not in the league."
+  },
+  {
+    "id": "central-athletic-club-ar",
+    "name": "Central Athletic",
+    "fullName": "Central Athletic Club",
+    "founded": 1900,
+    "country": "argentina",
+    "origin": "works",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1900_(Argentina)"
+    ],
+    "notes": "Port club born in 1900 with its ground between Docks 2 and 3 (CIHF); fourth of five in the 1900 Second Division (4 points). Spanish Wikipedia says it was not going to continue in 1901. Same-name club as the Uruguayan Central: kept apart by the -ar suffix."
+  },
+  {
+    "id": "porteno-athletic-club",
+    "name": "Porteño Athletic",
+    "fullName": "Porteño Athletic Club",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1899_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1900_(Argentina)"
+    ],
+    "notes": "Second Division 1899 (sixth of nine, 17 points) and 1900 (last, 3 points). Founding and origin not sourced."
+  },
+  {
+    "id": "maldonado-athletic-club",
+    "name": "Maldonado Athletic",
+    "fullName": "Maldonado Athletic Club",
+    "founded": 1899,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1899_(Argentina)"
+    ],
+    "notes": "Founded 1899 (CIHF); Second Division 1899, joint seventh with Saint Andrew's (6 points). Some former Retiro/Port Works men played for it (F. W. Green)."
+  },
+  {
+    "id": "barker-memorial-school",
+    "name": "Barker Memorial School",
+    "country": "argentina",
+    "origin": "school",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1899_(Argentina)"
+    ],
+    "notes": "Second Division 1899, last (2 points); forfeited points and later withdrew. Nothing else sourced."
   }
 ]

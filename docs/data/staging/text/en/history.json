@@ -1042,6 +1042,36 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
       ]
+    },
+    "retiro-athletic-club": {
+      "hook": "Port-works engineers who lost every league game they could, and played Albion of Montevideo.",
+      "history": [
+        "Retiro Athletic was a team of skilled men from the Buenos Aires port works, mostly Irish and English machinists, stokers and blacksmiths employed by the contractor Thomas Walker and Co., and not the common labourers of later legend. Their field lay at the foot of calle Paraguay beyond the old Catalinas mole, where the Dársena Norte was being dug.",
+        "The club entered the league in 1894 and finished last three years running: one point and one goal in 1894, five points in 1895 (two wins, over Quilmes Rovers and English High School) and one point in 1896. Its colours were white and black. On 15 August 1896 it lost 1-4 at home to Albion of Montevideo.",
+        "The study of Ricardo Mase thinks the club grew out of the Port Works Athletic Club of 1893. It stopped competing in mid-1896, and its men spread to Lanus, Banfield, Palermo, Belgrano and later Quilmes and Central."
+      ],
+      "sources": [
+        "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+      ]
+    },
+    "port-works-athletic-club": {
+      "hook": "The port-works employees' club behind Retiro Athletic.",
+      "history": [
+        "Port Works Athletic Club was announced in the Buenos Aires press in 1893 by employees of the port works, and played football, cricket and baseball on the same Retiro field as Retiro Athletic. It reappears in 1899 with a ground at Dock 3 and many of the same men."
+      ],
+      "sources": [
+        "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+      ]
+    },
+    "central-athletic-club-ar": {
+      "hook": "A port-district side of the 1900 Second Division.",
+      "history": [
+        "Central Athletic was born in 1900 among port workers, with its field between Docks 2 and 3. It played the 1900 Second Division and finished fourth of five."
+      ],
+      "sources": [
+        "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1900_(Argentina)"
+      ]
     }
   },
   "person": {
@@ -1099,6 +1129,12 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Ramos",
         "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+      ]
+    },
+    "patrick-mccarthy-1871": {
+      "bio": "Born at Cashel, Tipperary, on 17 March 1871, McCarthy reached Buenos Aires on the Dresden in 1889 to teach English and athletics at the Escuela de Comercio. He played for Retiro and Lobos, boxed, refereed for the AAF for many years and founded the Colón Athletic Club in 1900. He died on 10 August 1963.",
+      "sources": [
+        "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
       ]
     }
   }

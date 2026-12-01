@@ -24,3 +24,19 @@ people 24 (22 CIHF Retiro men with births, H. J. Reeves, Alfredo P. Boyd), clubs
 1. Spanish Wikipedia/CIHF pieces for Flores, Quilmes (CIHF Quilmes bulletin, Gallego), Lobos and Rosario Athletic ("Cuando el Rosario Athletic salio campeon", CIHF) for 1894-95 names; Yametti's "Historia del Futbol de AFA 1891-1899" if any extract is online.
 2. Wayback/INDEC copy of the 1895 census Tomo II (Capital sections) for Flores and Belgrano.
 3. Banfield/Lanus/Belgrano Athletic CIHF studies of the same type (Mase's method yields births via port-worker records).
+
+## Fold (R-24, 2026-12-01)
+- `incoming/R-24/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/officials.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 39 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1896/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `text/en/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1896/squads.json: `retiro-athletic-club` differs from the top-level record (top-level kept, sources/notes merged)
