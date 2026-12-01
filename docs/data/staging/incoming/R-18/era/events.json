@@ -1,0 +1,403 @@
+[
+  {
+    "id": "press-1894-miller-returns-with-footballs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-02-18",
+    "effective": "1894-02-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-miller-returns-with-footballs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Charles_Miller",
+      "https://en.wikipedia.org/wiki/Charles_William_Miller"
+    ],
+    "notes": "Charles Miller returns to São Paulo from England with two balls, boots, a rulebook and a pump (Portuguese page gives 18 Feb 1894; the English page only the year). Bangu's supporters instead credit the Scot Thomas Donohoe with a May 1894 match (disputed)."
+  },
+  {
+    "id": "press-1895-first-match-varzea-do-carmo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-14",
+    "effective": "1895-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-first-match-varzea-do-carmo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Charles_Miller",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_futebol_do_Brasil"
+    ],
+    "notes": "São Paulo Railway beat São Paulo Gas Company 4-2 at Várzea do Carmo in Brás, counted as the first organised match in Brazil. Players not named in the sources read."
+  },
+  {
+    "id": "press-1898-mackenzie-college-club-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-08-18",
+    "effective": "1898-08-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-mackenzie-college-club-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Mackenzie_College"
+    ],
+    "notes": "Mackenzie College students found the first football club made wholly of Brazilians."
+  },
+  {
+    "id": "press-1899-internacional-and-germania-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-08-19",
+    "effective": "1899-08-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-internacional-and-germania-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Sport_Club_Internacional_(S%C3%A3o_Paulo)",
+      "https://pt.wikipedia.org/wiki/Esporte_Clube_Pinheiros"
+    ],
+    "notes": "Sport Club Internacional (19 Aug) and Sport Club Germânia (7 Sep) founded in São Paulo, the first clubs given over to football."
+  },
+  {
+    "id": "press-1900-paulistano-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-12-29",
+    "effective": "1900-12-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-paulistano-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano"
+    ],
+    "notes": "Club Athletico Paulistano founded (29 Dec 1900; the first meeting on 30 Nov 1900)."
+  },
+  {
+    "id": "press-1901-sao-paulo-rio-first-matches",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-10-18",
+    "effective": "1901-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-sao-paulo-rio-first-matches",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Vel%C3%B3dromo_Paulistano",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_futebol_do_Brasil",
+      "https://pt.wikipedia.org/wiki/Oscar_Cox"
+    ],
+    "notes": "First São Paulo v Rio selection match at the Velódromo (1-1, 18 Oct 1901 by the Velódromo page; the history page gives 19 and 20 Oct, 1-1 and 2-2; the Oscar Cox page 2-2 and 0-0). Dates and scores conflict."
+  },
+  {
+    "id": "press-1901-liga-paulista-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-12-13",
+    "effective": "1901-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-liga-paulista-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_futebol_do_Brasil"
+    ],
+    "notes": "Liga Paulista de Foot-Ball founded (13 Dec per the Paulistano page, idealised by Antônio Casimiro da Costa; 19 Dec per the history page) by SPAC, Paulistano, Mackenzie, Internacional and Germânia."
+  },
+  {
+    "id": "press-1902-first-paulista-match",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-05-03",
+    "effective": "1902-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-first-paulista-match",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Mackenzie_College",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Mackenzie 2-1 Germânia opens the first Campeonato Paulista, Brazil's first official league."
+  },
+  {
+    "id": "press-1902-spac-first-paulista-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-10-26",
+    "effective": "1902-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-spac-first-paulista-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "SPAC beat Paulistano 2-1 in the title playoff at the Velódromo (Miller 2, Álvaro Rocha), winning the first Paulista league; Miller top scorer with 10."
+  },
+  {
+    "id": "press-1902-fluminense-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-07-21",
+    "effective": "1902-07-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-fluminense-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Oscar_Cox",
+      "https://pt.wikipedia.org/wiki/Fluminense_Football_Club"
+    ],
+    "notes": "Fluminense Football Club founded in Rio with Oscar Cox as first president."
+  },
+  {
+    "id": "press-1903-spac-second-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-10-25",
+    "effective": "1903-10-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-spac-second-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "SPAC again beat Paulistano 2-1 in a playoff (Parque Antarctica); Paulistano's appeal over the referee was rejected."
+  },
+  {
+    "id": "press-1904-spac-unbeaten-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-10-30",
+    "effective": "1904-10-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-spac-unbeaten-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ],
+    "notes": "SPAC win a third title, unbeaten, beating Paulistano 1-0 in the decider (Miller). Six clubs now play."
+  },
+  {
+    "id": "press-1904-rio-clubs-botafogo-bangu-america",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-08-12",
+    "effective": "1904-08-12",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-rio-clubs-botafogo-bangu-america",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
+      "https://pt.wikipedia.org/wiki/Bangu_Atl%C3%A9tico_Clube",
+      "https://pt.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)"
+    ],
+    "notes": "Rio clubs multiply: Bangu (17 April), Botafogo (12 Aug) and America (18 Sep) are founded in 1904."
+  },
+  {
+    "id": "press-1905-paulistano-first-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-11-01",
+    "effective": "1905-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-paulistano-first-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+    ],
+    "notes": "Paulistano win the Paulista league unbeaten, ending SPAC's three-year run; Hermann Friese scores 14 for Germânia."
+  },
+  {
+    "id": "press-1906-first-carioca-league-opens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-05-03",
+    "effective": "1906-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-first-carioca-league-opens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+    ],
+    "notes": "The Liga Metropolitana de Football opens its first championship: Paysandu 1-7 Fluminense at Rua Guanabara."
+  },
+  {
+    "id": "press-1906-fluminense-first-carioca-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-10-28",
+    "effective": "1906-10-28",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-fluminense-first-carioca-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+    ],
+    "notes": "Fluminense win the first Carioca league (18 points from 10 games, 52-6). The league ran 3 May to 28 Oct; Football and Athletic stayed up on 4 Nov."
+  },
+  {
+    "id": "press-1906-spac-leave-league-after-9-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-12-31",
+    "effective": "1906-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-spac-leave-league-after-9-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_William_Miller"
+    ],
+    "notes": "English page: after a 9-1 loss to Internacional SPAC left the league (back in 1907) and Miller left its directorate. Date of the match not given and the Portuguese pages read do not confirm it."
+  }
+]

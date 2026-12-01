@@ -1,0 +1,26 @@
+[
+  {
+    "club": "sao-paulo-athletic-club",
+    "ground": "chacara-dulley-sao-paulo",
+    "players": [
+      "charles-miller-1874"
+    ],
+    "notes": "Only Miller (top scorer, 10) is named for 1902; Álvaro Rocha scored in the playoff (club not stated, not staged). No line-ups found."
+  },
+  {
+    "club": "mackenzie-college-sao-paulo",
+    "ground": "parque-antarctica-paulista-sao-paulo",
+    "players": [
+      "mario-eppinghaus-1865"
+    ],
+    "notes": "Only Eppinghaus (scored the first official goal, 3 May 1902) is named."
+  },
+  {
+    "club": "germania-sao-paulo",
+    "ground": "parque-antarctica-paulista-sao-paulo",
+    "players": [
+      "hans-nobiling-1877"
+    ],
+    "notes": "Founder and president to 1902; not sourced as playing in the league."
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "club": {
+    "sao-paulo-athletic-club": {
+      "hook": "O clube dos ferroviários de Charles Miller.",
+      "history": [
+        "O São Paulo Athletic Club foi fundado em 13 de maio de 1888 num bar da Rua São Bento por engenheiros e funcionários britânicos da ferrovia, tendo William Snape como primeiro presidente. O futebol começou em 1895, por iniciativa de Charles Miller. O clube venceu os três primeiros campeonatos paulistas, de 1902 a 1904, de azul-claro e branco."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo_Athletic_Club"
+      ]
+    },
+    "clube-athletico-paulistano": {
+      "hook": "Três vezes vice, depois campeão.",
+      "history": [
+        "O Club Athletico Paulistano foi fundado em 29 de dezembro de 1900 por 59 sócios, com o jornalista Bento Pereira Bueno como primeiro presidente. A seção de futebol foi aprovada no fim de 1901 e treinava no Velódromo da Rua da Consolação. Foi vice-campeão nos três primeiros campeonatos e conquistou o primeiro título em 1905."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano"
+      ]
+    },
+    "mackenzie-college-sao-paulo": {
+      "hook": "O primeiro clube de brasileiros.",
+      "history": [
+        "Estudantes do Mackenzie College fundaram sua associação atlética em 18 de agosto de 1898, a primeira dedicada ao futebol formada inteiramente por brasileiros. Em 3 de maio de 1902 venceu a primeira partida oficial do Paulista, por 2 a 1 sobre o Germânia."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Mackenzie_College"
+      ]
+    },
+    "internacional-sao-paulo": {
+      "hook": "Fundado por quem os outros clubes recusaram.",
+      "history": [
+        "O Sport Club Internacional foi fundado em 19 de agosto de 1899 por cerca de 25 jovens de várias nacionalidades, excluídos de outros clubes. Treinava na Chácara Dulley, foi um dos cinco fundadores da Liga Paulista e disputou o campeonato desde 1902."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Sport_Club_Internacional_(S%C3%A3o_Paulo)"
+      ]
+    },
+    "germania-sao-paulo": {
+      "hook": "O clube alemão, depois Pinheiros.",
+      "history": [
+        "O Sport Club Germânia foi fundado em 7 de setembro de 1899 por jovens alemães em São Paulo, liderados por Hans Nobiling, que lhe deu o nome do seu antigo clube de Hamburgo. Reforçado por Hermann Friese a partir de 1903, foi vice em 1905 e campeão em 1906. Tornou-se Pinheiros em 1942."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Pinheiros"
+      ]
+    },
+    "fluminense-football-club": {
+      "hook": "O clube de Oscar Cox e primeiro campeão carioca.",
+      "history": [
+        "O Fluminense Football Club foi fundado em 21 de julho de 1902 no Rio de Janeiro, tendo Oscar Cox como primeiro presidente. Jogou no campo do Paysandu e depois na Rua Guanabara, em Laranjeiras, e venceu o primeiro Campeonato Carioca em 1906, com 52 gols em dez jogos."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Fluminense_Football_Club",
+        "https://pt.wikipedia.org/wiki/Oscar_Cox"
+      ]
+    },
+    "botafogo-football-club": {
+      "hook": "Do Electro Club ao Botafogo.",
+      "history": [
+        "O Botafogo nasceu como Electro Club, de dois estudantes, Flávio Ramos e Emmanuel Sodré, e foi fundado em 12 de agosto de 1904. O primeiro amistoso, em 2 de outubro de 1904, foi uma derrota por 3 a 0 para o Football and Athletic. Adotou a camisa listrada em 1906."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas"
+      ]
+    },
+    "bangu-athletic-club": {
+      "hook": "O clube da fábrica de Bangu.",
+      "history": [
+        "O Bangu Atlético Clube foi fundado em 17 de abril de 1904 na fábrica têxtil de Bangu, depois que Andrew Procter propôs um clube em dezembro de 1903. Perdeu o primeiro jogo por 5 a 0 para o Rio Cricket e disputou o primeiro Campeonato Carioca, em 1906."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Bangu_Atl%C3%A9tico_Clube"
+      ]
+    },
+    "paysandu-cricket-club": {
+      "hook": "Vice do primeiro campeonato carioca.",
+      "history": [
+        "O Paysandu Cricket Club descende do Rio Cricket Club de 1872 e fixou-se na Rua Paysandu em 1880. Foi vice-campeão do primeiro Campeonato Carioca, em 1906, mandando seus jogos no campo da Rua Guanabara, do Fluminense."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Paysandu_Cricket_Club"
+      ]
+    },
+    "rio-cricket-and-athletic-association": {
+      "hook": "O clube de críquete de Niterói.",
+      "history": [
+        "A Rio Cricket and Athletic Association, da Praia Grande em Niterói, terminou em terceiro no primeiro campeonato carioca, em 1906, e perdeu para o Fluminense por 4 a 1 na partida decisiva."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+      ]
+    },
+    "america-football-club-rio": {
+      "hook": "Camisa preta da Tijuca.",
+      "history": [
+        "O America Football Club foi fundado em 18 de setembro de 1904 na Tijuca e vestiu camisa preta até 1906."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)"
+      ]
+    }
+  },
+  "person": {
+    "charles-miller-1874": {
+      "bio": "Nascido em São Paulo em 24 de novembro de 1874, de pai escocês e mãe brasileira, Miller estudou na Inglaterra e voltou em 18 de fevereiro de 1894 com duas bolas e um livro de regras. Liderou a primeira partida organizada em 14 de abril de 1895, ajudou a fundar a Liga Paulista e marcou 10 gols pelo SPAC no primeiro campeonato, em 1902. Morreu em 30 de junho de 1953.",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Charles_Miller"
+      ]
+    },
+    "oscar-cox-1880": {
+      "bio": "Nascido no Rio de Janeiro em 20 de janeiro de 1880, de pai inglês, Cox trouxe o futebol ao Rio depois de uma temporada na Suíça, organizou os jogos de 1901 contra São Paulo e foi o primeiro presidente do Fluminense a partir de 21 de julho de 1902. Morreu na França em 6 de outubro de 1931.",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Oscar_Cox"
+      ]
+    }
+  }
+}
