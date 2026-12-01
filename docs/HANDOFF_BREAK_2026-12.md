@@ -10,7 +10,7 @@ game-breaking bugs first, small tests only). Live claims: [BOARD.md](BOARD.md). 
 - **Hand-played:** producer playtests on 28-29 Nov (`docs/playtest/PLAYTEST_2026-11-28.md`, PT-A..PT-E). The fixes
   are on develop. No complete hand-played season yet.
 - **ECS physics engine:** built, opt-in (Settings → Match engine → New (beta)), frozen by D40. It is not the default.
-- **Last release:** `v0.6.0-alpha` (main, 2026-11-28). Release pass for the next tag: see "Release" below.
+- **Last release:** `v0.6.1-alpha` (tag on develop a97ac923, 2026-12-01; main to be fast-forwarded by the producer). Previous: `v0.6.0-alpha`.
 
 ## Release (REL-0.6)
 Pre-release long pass run on the EXECUTOR_BACKUP VM directly over SSH (the Jenkins controller was down), from fresh
@@ -22,7 +22,7 @@ clones, JDK 17, xvfb, each run with its own HOME:
 | dev-soak | e4c131dd | `-Psoak` 16 seeds × 3 seasons + GameplayLongTests 3 × 5 + EcsSeasonSoakTests | green |
 | e21n / u21 smoke | f42daefd / 49766589 | `-Pfull,smoke` | the same 6 red as develop: the branches add none |
 | e21n / u21 ITs | f42daefd / 49766589 | DesktopSmokeIT + PlaythroughIT | green (176 s playthrough each) |
-| final | _develop after E-21n + U-21_ | smoke (failure-ignore, ITs run) + soak | _pending_ |
+| final (gate) | 400adb80 (develop + E-21n + U-21) | smoke (ITs run) + soak | green: 964 units (ECS band advisory), DesktopSmokeIT + PlaythroughIT, soak 16×3, long bot 3×5, ECS season soak |
 
 The 6 reds on develop, all handled: BudgetTests, ContractSeasonTests and RecruitmentGameTests (save → load → save
 differed by `currentCountry`, FIX-06); MatchEventsPlayTest (stale since the E-23 toss, FIX-06b); GameplayMidTests

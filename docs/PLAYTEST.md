@@ -11,7 +11,7 @@ Candidates (a club secretary sees these; Job Board and the like only show with n
 ## Start the build
 1. Build once: `./mvnw -B -DskipTests package` (PowerShell: `.\mvnw.cmd ...`). Or take the `playable-latest` jar from Jenkins.
 2. Run: `java -Dfuttoboru.seed=1888 -jar futtoboru-desktop/target/futtoboru-desktop-<version>-jar-with-dependencies.jar`
-   (for example `0.6.1-alpha`; use the newest file in that folder).
+   (for example `0.6.2-SNAPSHOT`; use the newest file in that folder).
 3. The seed makes the draws, injuries and results repeat. Without it every New Game gets a fresh seed. Use 1888
    for sittings 1-4 so two people can compare; a second run without it is welcome too.
 4. **Pass:** the main menu shows New Game, Load Game, Settings, Quit. **Report if:** the window does not open or the menu is wrong.

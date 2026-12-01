@@ -84,7 +84,7 @@ button.sec {{ background:transparent; color:var(--accent); border:1px solid var(
 <h1>Futtoboru playtest: 1888-89 in four sittings</h1>
 <div class="meta">
   <input id="tester" placeholder="Tester name"><input id="seed" placeholder="Seed" value="1888">
-  <input id="jar" placeholder="Build" value="playtest_1888-89_20261128 (0.6.1-alpha)"><input id="day" placeholder="Date played">
+  <input id="jar" placeholder="Build" value="playtest_1888-89_20261128 (0.6.2-SNAPSHOT)"><input id="day" placeholder="Date played">
 </div>
 <div class="howto"><b>Start:</b> from <code>C:\\git\\futtoboru</code> run
 <code>java -Dfuttoboru.seed=1888 -jar {html.escape(jar)}</code>.

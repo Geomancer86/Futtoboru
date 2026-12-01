@@ -3,7 +3,7 @@
 # Port of build-and-run.bat.
 cd "$(dirname "$0")" || exit 1
 
-JAR=${JAR:-futtoboru-desktop/target/futtoboru-desktop-0.6.1-alpha-jar-with-dependencies.jar}
+JAR=${JAR:-futtoboru-desktop/target/futtoboru-desktop-0.6.2-SNAPSHOT-jar-with-dependencies.jar}
 export JAR
 
 echo "========================================"

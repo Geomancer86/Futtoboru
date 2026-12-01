@@ -3,4 +3,4 @@ rem Futtoboru launcher: no console window (javaw). Log and crash reports: Docume
 rem For console output use run-game-debug.bat.
 cd /d "%~dp0"
 echo Futtoboru log: %USERPROFILE%\Documents\RndModGames\Futtoboru\logs\futtoboru.log
-start "" javaw -jar ./futtoboru-desktop/target/futtoboru-desktop-0.6.1-alpha-jar-with-dependencies.jar
+start "" javaw -jar ./futtoboru-desktop/target/futtoboru-desktop-0.6.2-SNAPSHOT-jar-with-dependencies.jar

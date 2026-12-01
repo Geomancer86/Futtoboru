@@ -10,7 +10,7 @@
 ```
 ./mvnw -B -DskipTests package       # fast build (PowerShell/cmd: .\mvnw.cmd ...)
 ./mvnw -B verify                    # ~600 tests: Jenkins and releases only, never per change (see "The gate")
-java -jar futtoboru-desktop/target/futtoboru-desktop-0.6.1-alpha-jar-with-dependencies.jar
+java -jar futtoboru-desktop/target/futtoboru-desktop-0.6.2-SNAPSHOT-jar-with-dependencies.jar
 ```
 Scripts at the repo root, each in a Windows `.bat` and a POSIX `.sh` version (Linux, Git Bash, WSL):
 
