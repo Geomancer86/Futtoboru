@@ -379,5 +379,209 @@
       "danny-whittle-1865"
     ],
     "notes": "FA Cup tie of 4 Oct 1890 vs Liverpool Stanley (season page squad table); Campbell, McWhinnie and Simon not added (no first name). Not a full squad."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "jock-fairbairn-1871",
+      "hugh-mackay-1865",
+      "willie-gibson-1865",
+      "jimmy-adams-1864",
+      "george-goodfellow-1865",
+      "james-cairns-1865",
+      "andrew-foyers-1865",
+      "isaac-begbie-1868",
+      "john-mcpherson-1863",
+      "johnny-hill-1860",
+      "willie-taylor-1869",
+      "willie-mason-1865",
+      "davie-russell-1871",
+      "tommy-jenkinson-1865",
+      "jimmy-common-1865",
+      "george-scott-1865",
+      "davie-baird-1869",
+      "davie-ross-1865",
+      "john-stirling-1865",
+      "john-waterston-1865",
+      "caury-lumsden-1865"
+    ],
+    "notes": "Scottish Cup winners 1891 (final v Dumbarton, line-up on the Wikipedia final page), 6th in the League. Names from the Hearts line-ups printed on the London Hearts match pages (league games, the final) and the Wikipedia Hearts players list; surname-only or initial-only entries (Fleming, Hastie, Crawford, A Wilson) skipped. Not every player of the season is here. Sources: https://londonhearts.com/scores/games/189008161.html, https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189008301.html, https://londonhearts.com/scores/games/189009131.html, https://londonhearts.com/scores/games/189010251.html, https://londonhearts.com/scores/games/189101241.html (and 15 more match pages)."
+  },
+  {
+    "club": "celtic",
+    "ground": "celtic-park-1888",
+    "players": [
+      "james-bell-1865",
+      "jerry-reynolds-1867",
+      "mick-mckeown-1865",
+      "willie-maley-1868",
+      "james-kelly-1865",
+      "james-mclaren-1865",
+      "john-madden-1865",
+      "peter-dowds-1871",
+      "willie-groves-1865",
+      "michael-dunbar-1865",
+      "bernard-crossan-1865",
+      "patrick-gallacher-1865",
+      "james-boyle-1865",
+      "john-campbell-1872"
+    ],
+    "notes": "3rd in 1890-91 after a 4-point deduction. Celtic line-ups printed on the two London Hearts match pages (23 Aug 1890, 28 Feb 1891) plus Wikipedia career spans (Campbell 1890-95). Not the full squad. Sources: https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189102281.html."
+  },
+  {
+    "club": "third-lanark",
+    "ground": "cathkin-park-old",
+    "players": [
+      "robert-downie-1867",
+      "andrew-thomson-1865",
+      "hugh-fleming-smith-1865",
+      "robert-scott-1865",
+      "william-love-1865",
+      "william-lapsley-1865",
+      "william-thomson-1865-2",
+      "andrew-johnstone-1865",
+      "neil-mcinnes-1865",
+      "james-burke-1865",
+      "robert-mcfarlane-1865",
+      "alex-lochhead-1863",
+      "william-wilson-1865-2",
+      "william-johnstone-1864"
+    ],
+    "notes": "3rd Lanark 1890-91 (4 points docked). From the 3rd Lanark line-ups on the London Hearts pages (31 Jan, 21 Mar, 18 Apr 1891) and the Wikipedia 3rd Lanark players list (William Johnstone 1884-94, Lochhead 1888-91). Not the full squad. Sources: https://londonhearts.com/scores/games/189101311.html, https://londonhearts.com/scores/games/189103211.html, https://londonhearts.com/scores/games/189104181.html, https://en.wikipedia.org/wiki/List_of_Third_Lanark_A.C._players."
+  },
+  {
+    "club": "cowlairs",
+    "ground": "gourlay-park",
+    "players": [
+      "thomas-duff-1865",
+      "william-mcleod-1865",
+      "james-masterton-1865",
+      "james-mcpherson-1865",
+      "james-binks-1865",
+      "andrew-dickson-1865",
+      "thomas-henderson-1865",
+      "andrew-bishop-1865",
+      "thomas-lyle-1865",
+      "john-shanks-1865"
+    ],
+    "notes": "Last in 1890-91 (4 points docked). Cowlairs line-ups on the London Hearts pages (13 Sep 1890, 7 Mar 1891); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189009131.html, https://londonhearts.com/scores/games/189103071.html."
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "james-cameron-1865",
+      "alexander-mcbain-1865",
+      "john-mccartney-1865",
+      "andrew-campbell-brown-1865",
+      "edward-mcbain-1865",
+      "james-morrison-1865",
+      "james-mcaulay-1865",
+      "alex-wylie-1865",
+      "james-dunlop-1865",
+      "john-douglas-1865",
+      "dan-mcphee-1865",
+      "robert-mcfarlane-1865-2"
+    ],
+    "notes": "St Mirren line-ups on the London Hearts pages (21 Feb, 11 Apr 1891); surname-only entries skipped. The St Mirren Robert McFarlane (page marks him with a count of 10) is kept apart from the 3rd Lanark man of the same name. Not the full squad. Sources: https://londonhearts.com/scores/games/189102211.html, https://londonhearts.com/scores/games/189104111.html."
+  },
+  {
+    "club": "abercorn",
+    "ground": "underwood-park",
+    "players": [
+      "james-fleming-1865",
+      "andrew-cuthbertson-1865",
+      "david-cuthbertson-1865",
+      "james-johnston-1865",
+      "james-bowie-1865",
+      "john-reid-1865",
+      "alex-wallace-1865",
+      "thomas-nicol-1865",
+      "peter-mclaren-1865",
+      "robert-buchanan-1865",
+      "john-bonnar-1865"
+    ],
+    "notes": "Abercorn line-ups on the London Hearts pages (28 Mar, 25 Apr 1891); the two pages give the same eleven. Not the full squad. Sources: https://londonhearts.com/scores/games/189103281.html, https://londonhearts.com/scores/games/189104251.html."
+  },
+  {
+    "club": "vale-of-leven",
+    "ground": "millburn-park",
+    "players": [
+      "james-wilson-1865",
+      "andrew-whitelaw-1865",
+      "james-sharp-1865",
+      "robert-mcleod-1865",
+      "john-nicol-1865",
+      "andrew-paterson-1865",
+      "john-cowan-1865",
+      "gilbert-rankin-1870",
+      "thomas-graham-1865",
+      "james-buchanan-1865-2",
+      "daniel-bruce-1865",
+      "malcolm-mcvean-1871",
+      "john-gallacher-1865",
+      "john-darroch-1865"
+    ],
+    "notes": "Vale of Leven line-ups on the London Hearts pages (25 Oct 1890, 9 May 1891); Rankin (Wikipedia: Vale 1887-92) and McVean (Vale 1890-91). Not the full squad. Sources: https://londonhearts.com/scores/games/189010251.html, https://londonhearts.com/scores/games/189105091.html."
+  },
+  {
+    "club": "cambuslang",
+    "ground": "whitefield-park",
+    "players": [
+      "sydney-ross-1865",
+      "william-smith-1865-2",
+      "james-collins-1865",
+      "john-russell-1865",
+      "andrew-jackson-1865",
+      "james-jamieson-1865",
+      "james-low-1865",
+      "john-buchanan-1865",
+      "allan-maxwell-1865",
+      "hugh-gourlay-1865",
+      "robert-brown-1865",
+      "archibald-scoular-1865",
+      "robert-guy-1865",
+      "james-ramsay-1865"
+    ],
+    "notes": "Cambuslang line-ups on the London Hearts pages (14 Feb, 2 May 1891). Not the full squad. Sources: https://londonhearts.com/scores/games/189102141.html, https://londonhearts.com/scores/games/189105021.html."
+  },
+  {
+    "club": "linfield",
+    "ground": "ulsterville-avenue",
+    "players": [
+      "samuel-torrans-1869",
+      "george-gaffikin-1868",
+      "william-dalton-1864",
+      "jack-peden-1863"
+    ],
+    "notes": "Irish League and Irish Cup winners 1890-91 (Cup final 14 Mar 1891, 4-2 v Ulster; scorers Hill, Torrans, Gaffikin). Four men whose own Wikipedia pages put them at Linfield in the season (Torrans 1886-1902, Gaffikin 1886-98, Dalton 1890-94, Peden 1886-93). Cup-final line-ups not online (only surnames of scorers). Sources: https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer)."
+  },
+  {
+    "club": "distillery",
+    "ground": "grosvenor-park",
+    "players": [
+      "olphie-stanfield-1869",
+      "billy-crone-1863",
+      "george-forbes-1868",
+      "jack-taggart-1872"
+    ],
+    "notes": "Distillery: men whose own Wikipedia pages place them at the club in the season (Stanfield 1886-98, Crone 1881-93, Forbes 1889-92, Taggart 1890-91). Not the full squad. Sources: https://en.wikipedia.org/wiki/Olphert_Stanfield, https://en.wikipedia.org/wiki/Billy_Crone, https://en.wikipedia.org/wiki/George_Forbes_(footballer,_born_1868), https://en.wikipedia.org/wiki/Jack_Taggart_(footballer)."
+  },
+  {
+    "club": "ulster",
+    "ground": "ulster-cricket-ground",
+    "players": [
+      "jack-reynolds-1865",
+      "william-mccabe-1865"
+    ],
+    "notes": "Ulster, Irish Cup finalists 1891. Jack Reynolds (Ulster 1890-91, Wikipedia); William McCabe (Wikipedia: Ulster forward, one Ireland cap in 1891, so the 1890-91 season). Not the full squad. Sources: https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869), https://en.wikipedia.org/wiki/William_McCabe_(footballer), https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup."
+  },
+  {
+    "club": "glentoran",
+    "players": [
+      "john-mcvicker-1868"
+    ],
+    "notes": "Glentoran: John McVicker (Wikipedia: Glentoran 1889-91). Not the full squad. Sources: https://en.wikipedia.org/wiki/John_McVicker."
   }
 ]

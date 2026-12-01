@@ -66,3 +66,11 @@ Validated with `python tools/data/validate_staging.py --incoming R-09`: 0 errors
    opposition rosters for those years (Dumbarton, Rangers and Third Lanark also fill from the pages for 1890-92).
 3. Irish squads: `nifootball.blogspot.com` match posts for Linfield/Cliftonville cup finals and Irish League club pages (Linfield, Distillery
    club histories) once a reachable source with line-ups is found; Belfast Charity Cup pages.
+
+## Fold (R-09, 2026-12-01)
+- `incoming/R-09/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `people.json`: 180 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1891-92/squads.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
