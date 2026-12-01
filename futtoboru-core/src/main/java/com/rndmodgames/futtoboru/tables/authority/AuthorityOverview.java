@@ -1,0 +1,145 @@
+package com.rndmodgames.futtoboru.tables.authority;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.ReElection;
+import com.rndmodgames.futtoboru.data.recruitment.Registration;
+import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.EraProfile;
+import com.rndmodgames.futtoboru.system.data.RecruitmentData;
+
+/**
+ * PT-D01: what the Authorities screen shows, as plain data (headless, unit tested): the bodies that rule football in
+ * 1888-89, the circulars they have sent (era events announced to the game), the registration rules in force and the
+ * club's own dealings (registrations waiting for the FA, the League's annual meeting, the letters from the bodies).
+ * Only what the engine already models; the screen formats the text.
+ */
+public final class AuthorityOverview {
+
+    /** The bodies of the era events, in the order the screen lists them. */
+    public static final List<String> BODIES = List.of("football-league", "fa", "ifab");
+
+    /** How many circulars the screen lists. */
+    public static final int MAX_CIRCULARS = 8;
+
+    private AuthorityOverview() {
+    }
+
+    /** A circular: the era event, and whether its change already holds on the day. */
+    public record Circular(EraProfile.Event event, boolean inForce) {
+    }
+
+    /** The League's annual meeting that decides re-election (a finished season waits for it). */
+    public record Meeting(LocalDateTime when, int places, int retiring, boolean ourClubRetiring) {
+    }
+
+    /** The circulars of the three bodies announced to the game up to {@code today}, newest first (at most {@code max}). */
+    public static List<Circular> circulars(EraProfile era, SaveGame game, LocalDate today, int max) {
+        List<Circular> out = new ArrayList<>();
+        if (era == null || today == null) {
+            return out;
+        }
+        LocalDate start = game != null && game.getGameStartDate() != null ? game.getGameStartDate().toLocalDate() : null;
+        List<EraProfile.Event> events = new ArrayList<>(era.events());
+        events.sort(Comparator.comparing(EraProfile.Event::announced).reversed());
+        for (EraProfile.Event e : events) {
+            if (!BODIES.contains(e.authority()) || e.announced().isAfter(today)
+                    || (start != null && e.announced().isBefore(start))) {
+                continue;
+            }
+            out.add(new Circular(e, !e.effective().isAfter(today)));
+            if (out.size() >= max) {
+                break;
+            }
+        }
+        return out;
+    }
+
+    /** How many circulars a body has sent up to today (the same filter as {@link #circulars}). */
+    public static int circularCount(EraProfile era, SaveGame game, LocalDate today, String body) {
+        int n = 0;
+        for (Circular c : circulars(era, game, today, Integer.MAX_VALUE)) {
+            if (body.equals(c.event().authority())) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /** The registration rules in force on the day, as the data lists them. */
+    public static List<RegistrationRule> rules(RecruitmentData data, LocalDate today) {
+        List<RegistrationRule> out = new ArrayList<>();
+        if (data != null && today != null) {
+            out.addAll(data.rulesInForce(today));
+        }
+        return out;
+    }
+
+    /** The club's registrations the FA has not yet approved, by approval day. */
+    public static List<Registration> pendingRegistrations(SaveGame game, Club club) {
+        List<Registration> out = new ArrayList<>();
+        if (game == null || club == null || club.getId() == null) {
+            return out;
+        }
+        for (Registration r : game.getRegistrations()) {
+            if (r.isPending() && club.getId().equals(r.getClub()) && r.getApproval() != null) {
+                out.add(r);
+            }
+        }
+        out.sort(Comparator.comparing(Registration::getApproval));
+        return out;
+    }
+
+    /** The annual meeting a league's finished season waits for, or null. */
+    public static Meeting meeting(League league, Club club) {
+        if (league == null || league.getEditions() == null) {
+            return null;
+        }
+        for (CompetitionEdition e : league.getEditions()) {
+            ReElection r = e != null ? e.getReElection() : null;
+            if (r != null && !r.isHeld() && r.getMeeting() != null) {
+                boolean ours = club != null && club.getId() != null && r.getRetiringIds().contains(club.getId());
+                return new Meeting(r.getMeeting(), r.getPlaces() != null ? r.getPlaces() : 0, r.getRetiringIds().size(),
+                        ours);
+            }
+        }
+        return null;
+    }
+
+    /** The letters the bodies sent (inbox category AUTHORITY, not deleted), newest first. */
+    public static List<Message> letters(SaveGame game) {
+        List<Message> out = new ArrayList<>();
+        if (game == null) {
+            return out;
+        }
+        for (Message m : game.getAllMessages()) {
+            if (m != null && m.getCategory() == MessageCategory.AUTHORITY && !Boolean.TRUE.equals(m.getIsDeleted())) {
+                out.add(m);
+            }
+        }
+        out.sort(Comparator.comparing(Message::getMessageTime, Comparator.nullsFirst(Comparator.<LocalDateTime>naturalOrder()))
+                .reversed());
+        return out;
+    }
+
+    /** How many of those letters are still unread. */
+    public static int unread(List<Message> letters) {
+        int n = 0;
+        for (Message m : letters) {
+            if (!Boolean.TRUE.equals(m.getIsRead())) {
+                n++;
+            }
+        }
+        return n;
+    }
+}

@@ -148,6 +148,7 @@ public class MainMenuManager {
         personDetailsScreenTable = new PersonDetailsScreenTable(game);
         personDetailsScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
+        authorityScreenTable.setMenuManager(this);
         inboxScreenTable = new InboxScreenTable(game);
         inboxScreenTable.setMenuManager(this);
         inboxScreenTable.setSkin(skin); // U-20 polish: the message list as selectable rows

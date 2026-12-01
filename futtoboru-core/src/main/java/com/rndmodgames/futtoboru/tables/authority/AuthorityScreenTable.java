@@ -1,159 +1,340 @@
 package com.rndmodgames.futtoboru.tables.authority;
 
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.LinkLabel;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.data.recruitment.Registration;
+import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.HistoryProvider;
-import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.EraProfile;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * Authority Screen Table v1
- *
- * TODO / WIP:
- *
- *  - Data structure
- *
- *  ----------------------------------
- *  FIFA: Sport Top Governing Body
- *  IFAB: Rules of the Game Management
- *
- *
- *  ----------------------------------
- *  Federation internationale de football association [FIFA] https://en.wikipedia.org/wiki/FIFA
- *
- *  - Foundation: 21 May 1904
- *  - HQ       : Zurich, Switzerland
- *
- *  ----------------------------------
- *
- *  International Football Association Board [IFAB] https://en.wikipedia.org/wiki/International_Football_Association_Board
- *
- *  - Formation: 2 June 1886
- *  - Purpose  : Manage the [Laws of the Game]
- *  - HQ       : Zurich, Switzerland
- *  - Members  : FIFA,
- *               The Football Association [ENGLAND]
- *               Scotish Football Association
- *               Football Association of Wales
- *               Irish Football Association
+ * Authorities screen (PT-D01): the bodies that rule football in 1888-89 (the Football League, the FA, the IFAB), the
+ * club's dealings with them (registrations waiting for the FA, the League's annual meeting, their letters), the
+ * circulars they sent, the registration rules in force, and the league and its clubs. The data is
+ * {@link AuthorityOverview}; the buttons open the inbox, competitions, candidates and committee screens.
  *
  * @author Geomancer86
  */
 public class AuthorityScreenTable extends VisTable {
 
+    /** bundle key prefixes (the key is the prefix + the body, rule kind or audience id) */
+    private static final String BODY_KEY = "authority_body_";
+    private static final String ROLE_KEY = "authority_role_";
+    private static final String RULE_KEY = "authority_rule_";
+    private static final String APPLIES_KEY = "authority_applies_";
+    /** the suffixes of an era event's message keys */
+    private static final String TITLE = ".title";
+    private static final String BODY = ".body";
+
     //
     Game game;
     SaveGame currentGame;
+    private MainMenuManager menuManager;
 
-    //
-    private static final String IFAB_WIKIPEDIA_URL = "https://en.wikipedia.org/wiki/International_Football_Association_Board";
-
-    // Dynamic Components
-    VisTable leaguesListTable = new VisTable(true);
-    VisTable teamsListTable = new VisTable(true);
-    VisLabel seasonValueLabel = new VisLabel("");
+    private final VisTable content = new VisTable(false);
 
     public AuthorityScreenTable(Game parent) {
-
-        // auto margins
-        super (true);
-
-        //
+        super(true);
         this.game = parent;
-        this.currentGame = ((Futtoboru)game).getSession().getGame();
-
-        /**
-         * Main Authority (U-20 lane C: the name as the title, aligned label/value rows, left headings with a hairline)
-         */
-        float pad = com.rndmodgames.futtoboru.ui.UiTheme.space("sm");
-        float gap = com.rndmodgames.futtoboru.ui.UiTheme.space("md");
+        this.currentGame = ((Futtoboru) game).getSession().getGame();
         this.top().left();
-        this.defaults().left();
-        this.add(CompetitionUi.title(currentGame.getMainAuthority().getName())).padLeft(pad).padTop(pad).row();
-
-        VisTable facts = new VisTable();
-        facts.add(CompetitionUi.dim(LanguageModLoader.getValue("name"))).width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.label")).left();
-        facts.add(new VisLabel(currentGame.getMainAuthority().getName())).left().row();
-        // Season (U-12): the one the league is in; 1889-90 from the rollover on
-        facts.add(CompetitionUi.dim(LanguageModLoader.getValue("authority_season"))).width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.label")).left()
-            .padTop(com.rndmodgames.futtoboru.ui.UiTheme.space("xxs"));
-        facts.add(seasonValueLabel).left().padTop(com.rndmodgames.futtoboru.ui.UiTheme.space("xxs")).row();
-        this.add(facts).padLeft(pad).padTop(com.rndmodgames.futtoboru.ui.UiTheme.space("xs")).row();
-
-        // Leagues
-        this.add(CompetitionUi.heading(LanguageModLoader.getValue("leagues"))).growX().pad(gap, pad, com.rndmodgames.futtoboru.ui.UiTheme.space("xs"), pad).row();
-        this.add(leaguesListTable).padLeft(pad).row();
-
-        // Teams
-        this.add(CompetitionUi.heading(LanguageModLoader.getValue("teams"))).growX().pad(gap, pad, com.rndmodgames.futtoboru.ui.UiTheme.space("xs"), pad).row();
-        this.add(teamsListTable).padLeft(pad).padBottom(com.rndmodgames.futtoboru.ui.UiTheme.space("lg")).row();
-
-        //
+        VisScrollPane scroll = UiScroll.vertical(content);
+        scroll.setFadeScrollBars(false);
+        this.add(scroll).grow().fill();
         updateDynamicComponents();
     }
 
-    public void updateDynamicComponents() {
+    /** the menu the buttons open screens through (set by the menu manager) */
+    public void setMenuManager(MainMenuManager menuManager) {
+        this.menuManager = menuManager;
+    }
 
-        //
+    private static String text(String key) {
+        return LanguageModLoader.getValue(key);
+    }
+
+    private static float pad() {
+        return UiTheme.space("sm");
+    }
+
+    /** Reads the game again (the day moved on) and rebuilds the page. */
+    public void updateDynamicComponents() {
         this.currentGame = ((Futtoboru) game).getSession().getGame();
-        seasonValueLabel.setText(seasonLabel(currentGame));
-        listActiveLeagues();
-        listActiveTeams();
+        content.clear();
+        content.top().left();
+        content.defaults().left();
+        LocalDate today = currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
+        Club club = currentGame.getCurrentClub();
+        EraProfile era = EraRules.profile();
+
+        content.add(CompetitionUi.title(currentGame.getMainAuthority().getName())).padLeft(pad()).padTop(pad()).row();
+        VisTable facts = new VisTable();
+        facts.add(CompetitionUi.dim(text("authority_season"))).width(UiTheme.size("col.label")).left();
+        facts.add(new VisLabel(seasonLabel(currentGame))).left().row();
+        content.add(facts).padLeft(pad()).padTop(UiTheme.space("xs")).row();
+        content.add(actions(club)).padLeft(pad()).padTop(UiTheme.space("sm")).row();
+
+        section(text("authority_bodies"));
+        for (String body : AuthorityOverview.BODIES) {
+            content.add(bodyRow(body, AuthorityOverview.circularCount(era, currentGame, today, body))).growX()
+                .padLeft(pad()).padBottom(UiTheme.space("xs")).row();
+        }
+
+        section(text("authority_your_club"));
+        content.add(clubDealings(club)).growX().padLeft(pad()).row();
+
+        section(text("authority_circulars"));
+        content.add(circulars(era, today)).growX().padLeft(pad()).row();
+
+        section(text("authority_rules"));
+        content.add(rules(today)).padLeft(pad()).row();
+
+        section(text("leagues"));
+        VisTable leagues = new VisTable(true);
+        listActiveLeagues(leagues);
+        content.add(leagues).padLeft(pad()).row();
+
+        section(text("teams"));
+        VisTable teams = new VisTable(true);
+        listActiveTeams(teams);
+        content.add(teams).padLeft(pad()).padBottom(UiTheme.space("lg")).row();
+    }
+
+    private void section(String title) {
+        content.add(CompetitionUi.heading(title)).growX()
+            .pad(UiTheme.space("md"), pad(), UiTheme.space("xs"), pad()).row();
+    }
+
+    private VisTable actions(Club club) {
+        VisTable row = new VisTable(true);
+        row.add(button(text("authority_btn_inbox"), GameScreenId.INBOX)).left();
+        row.add(button(text("authority_btn_competitions"), GameScreenId.COMPETITIONS)).left();
+        if (club != null) {
+            row.add(button(text("authority_btn_candidates"), GameScreenId.CANDIDATES)).left();
+            row.add(button(text("authority_btn_committee"), GameScreenId.COMMITTEE)).left();
+        }
+        return row;
+    }
+
+    private VisTextButton button(String label, final GameScreenId screen) {
+        VisTextButton b = new VisTextButton(label);
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (menuManager != null) {
+                    menuManager.openMenuEntry(screen);
+                }
+            }
+        });
+        return b;
+    }
+
+    /** one body: its name, what it does, how many circulars it has sent. */
+    private VisTable bodyRow(String body, int circulars) {
+        VisTable t = new VisTable();
+        VisLabel name = new VisLabel(text(BODY_KEY + body));
+        name.setColor(UiTheme.color("text.heading"));
+        t.add(name).width(UiTheme.size("col.xwide")).left().top();
+        VisLabel role = new VisLabel(text(ROLE_KEY + body));
+        role.setWrap(true);
+        t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).left().top();
+        t.add(CompetitionUi.dim(LanguageModLoader.format("authority_circulars_count", circulars))).left().top()
+            .padLeft(UiTheme.space("lg"));
+        return t;
+    }
+
+    private static VisLabel sub(String text) {
+        VisLabel l = new VisLabel(text);
+        l.setColor(UiTheme.color("text.secondary"));
+        return l;
+    }
+
+    /** the club's registrations at the FA, the League's meeting and the bodies' letters */
+    private VisTable clubDealings(Club club) {
+        VisTable t = new VisTable();
+        t.defaults().left();
+        if (club == null) {
+            t.add(CompetitionUi.dim(text("authority_no_club"))).row();
+            return t;
+        }
+        List<Registration> pending = AuthorityOverview.pendingRegistrations(currentGame, club);
+        t.add(sub(text("signing_pending_heading"))).row();
+        int shown = 0;
+        for (Registration r : pending) {
+            Player p = null;
+            for (Player x : club.getPlayers()) {
+                if (x != null && x.getId() != null && x.getId().equals(r.getPlayer())) {
+                    p = x;
+                }
+            }
+            if (p == null || p.getPerson() == null) {
+                continue;
+            }
+            String name = ((p.getPerson().getName() == null ? "" : p.getPerson().getName()) + " "
+                    + (p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname())).trim();
+            t.add(new VisLabel(LanguageModLoader.format("signing_pending_line", name,
+                    GameFormat.mediumDate(r.getApproval().toLocalDate())))).row();
+            shown++;
+        }
+        if (shown == 0) {
+            t.add(CompetitionUi.dim(text("authority_pending_none"))).row();
+        }
+
+        t.add(sub(text("authority_meeting_heading"))).padTop(UiTheme.space("xs")).row();
+        AuthorityOverview.Meeting meeting = AuthorityOverview.meeting(CommitteeManager.leagueOf(currentGame, club), club);
+        if (meeting == null) {
+            t.add(CompetitionUi.dim(text("authority_meeting_none"))).row();
+        } else {
+            t.add(new VisLabel(LanguageModLoader.format("authority_meeting_line", GameFormat.mediumDate(meeting.when()),
+                    meeting.places(), meeting.retiring()))).row();
+            if (meeting.ourClubRetiring()) {
+                VisLabel ours = new VisLabel(text("authority_meeting_ours"));
+                ours.setColor(UiTheme.color("state.warning"));
+                t.add(ours).row();
+            }
+        }
+
+        List<Message> letters = AuthorityOverview.letters(currentGame);
+        t.add(sub(text("authority_letters_heading"))).padTop(UiTheme.space("xs")).row();
+        if (letters.isEmpty()) {
+            t.add(CompetitionUi.dim(text("authority_no_letters"))).row();
+        } else {
+            t.add(CompetitionUi.dim(LanguageModLoader.format("authority_letters_count", letters.size(),
+                AuthorityOverview.unread(letters)))).row();
+            for (int i = 0; i < Math.min(3, letters.size()); i++) {
+                Message m = letters.get(i);
+                String when = m.getMessageTime() != null ? GameFormat.mediumDate(m.getMessageTime().toLocalDate()) + "  " : "";
+                t.add(new VisLabel(when + (m.getTitle() != null ? m.getTitle() : ""))).row();
+            }
+        }
+        return t;
+    }
+
+    /** the latest circulars of the three bodies, each with its body, date, status and text */
+    private VisTable circulars(EraProfile era, LocalDate today) {
+        VisTable t = new VisTable();
+        t.defaults().left();
+        List<AuthorityOverview.Circular> list = AuthorityOverview.circulars(era, currentGame, today,
+                AuthorityOverview.MAX_CIRCULARS);
+        if (list.isEmpty()) {
+            t.add(CompetitionUi.dim(text("authority_no_circulars"))).row();
+            return t;
+        }
+        for (AuthorityOverview.Circular c : list) {
+            EraProfile.Event e = c.event();
+            Object[] args = e.messageArgs().toArray();
+            VisLabel title = new VisLabel(LanguageModLoader.format(e.messageKey() + TITLE, args));
+            title.setColor(UiTheme.color("text.heading"));
+            t.add(title).left().row();
+            String status = c.inForce() ? text("authority_in_force")
+                    : LanguageModLoader.format("authority_takes_effect", GameFormat.mediumDate(e.effective()));
+            t.add(CompetitionUi.dim(text(BODY_KEY + e.authority()) + "  |  "
+                    + GameFormat.mediumDate(e.announced()) + "  |  " + status)).left().row();
+            VisLabel body = new VisLabel(LanguageModLoader.format(e.messageKey() + BODY, args));
+            body.setWrap(true);
+            t.add(body).width(CompetitionUi.PARAGRAPH_WIDTH).left().padBottom(UiTheme.space("sm")).row();
+        }
+        return t;
+    }
+
+    /** the registration rules in force today: body, rule, who it applies to, the figure */
+    private VisTable rules(LocalDate today) {
+        VisTable t = new VisTable(true);
+        t.defaults().left();
+        List<RegistrationRule> rules = AuthorityOverview.rules(
+                ((Futtoboru) game).getSession().database().getRecruitmentData(), today);
+        int shown = 0;
+        for (RegistrationRule r : rules) {
+            if (r.getKind() == null) {
+                continue;
+            }
+            t.add(CompetitionUi.dim(text(BODY_KEY + r.getBody()))).width(UiTheme.size("col.xwide")).left();
+            t.add(new VisLabel(text(RULE_KEY + r.getKind().dataId()))).width(UiTheme.size("col.club") * 1.6f).left();
+            t.add(CompetitionUi.dim(text(APPLIES_KEY + (r.getAppliesTo() == null ? "all" : r.getAppliesTo()))))
+                .width(UiTheme.size("col.long")).left();
+            t.add(new VisLabel(ruleFigure(r))).width(UiTheme.size("col.wide")).left();
+            t.add(CompetitionUi.dim(LanguageModLoader.format("authority_rule_since", GameFormat.mediumDate(r.getFrom())))).left();
+            t.row();
+            shown++;
+        }
+        if (shown == 0) {
+            t.add(CompetitionUi.dim(text("authority_no_rules"))).row();
+        }
+        return t;
+    }
+
+    /** the number a rule carries (days, miles, years, money), or "" */
+    static String ruleFigure(RegistrationRule r) {
+        if (r.getDays() != null) {
+            return LanguageModLoader.format("authority_rule_days", r.getDays());
+        }
+        if (r.getMiles() != null) {
+            return LanguageModLoader.format("authority_rule_miles", r.getMiles());
+        }
+        if (r.getYears() != null) {
+            return LanguageModLoader.format("authority_rule_years", r.getYears());
+        }
+        if (r.getPence() != null) {
+            return LanguageModLoader.format("authority_rule_pence", r.getPence() / 12, r.getPence() % 12);
+        }
+        return "";
     }
 
     /** the authority's leagues: a label/value row (the top-level league) */
-    public void listActiveLeagues() {
-
+    private void listActiveLeagues(VisTable leaguesListTable) {
         Authority main = currentGame.getMainAuthority();
-
-        leaguesListTable.clear();
         leaguesListTable.defaults().left();
-
-        // No existing Leagues
         if (main.getLeagues().isEmpty()) {
-
-            leaguesListTable.add(CompetitionUi.dim(LanguageModLoader.getValue("authority_no_leagues")));
-
+            leaguesListTable.add(CompetitionUi.dim(text("authority_no_leagues")));
         } else {
-
-            // Add Leagues Component
-            leaguesListTable.add(CompetitionUi.dim(LanguageModLoader.getValue("top_level_league"))).width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.label"));
+            leaguesListTable.add(CompetitionUi.dim(text("top_level_league"))).width(UiTheme.size("col.label"));
             leaguesListTable.add(new VisLabel(main.getLeagues().get(0).getName()));
         }
     }
 
     /** The clubs of the current season ({@link #seasonClubs}), each with its year and source link. */
-    public void listActiveTeams() {
-
+    private void listActiveTeams(VisTable teamsListTable) {
         List<Club> clubs = seasonClubs(currentGame, () -> ((Futtoboru) game).getSession().database().getSeasons());
-
         Log.info(Log.UI_COMPETITIONS, "LISTING SEASON " + clubs.size() + " ACTIVE TEAMS");
-
-        //
-        teamsListTable.clear();
-        float gap = com.rndmodgames.futtoboru.ui.UiTheme.space("xxs");
-
+        float gap = UiTheme.space("xxs");
         for (Club club : clubs) {
-
-            teamsListTable.add(new VisLabel(club.getFullName())).width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.xwide")).left().padTop(gap);
+            teamsListTable.add(new VisLabel(club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap);
             teamsListTable.add(new VisLabel(club.getYear() != null ? club.getYear().toString() : "-", com.badlogic.gdx.utils.Align.right))
-                .width(com.rndmodgames.futtoboru.ui.UiTheme.size("col.mid")).right().padTop(gap);
-            teamsListTable.add(new LinkLabel(LanguageModLoader.getValue("authority_wikipedia"), club.getUrlSource())).left()
-                .padLeft(com.rndmodgames.futtoboru.ui.UiTheme.space("lg")).padTop(gap);
+                .width(UiTheme.size("col.mid")).right().padTop(gap);
+            if (club.getUrlSource() != null) {
+                teamsListTable.add(new LinkLabel(text("authority_wikipedia"), club.getUrlSource())).left()
+                    .padLeft(UiTheme.space("lg")).padTop(gap);
+            }
             teamsListTable.row();
         }
     }
