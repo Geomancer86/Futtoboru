@@ -1,0 +1,26 @@
+[
+  {
+    "id": "quilmes-club",
+    "name": "Quilmes Club",
+    "fullName": "Quilmes Club",
+    "founded": 1892,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Formed Sep 1892 by the merger of Rover's Polo Club and Quilmes Athletic Club (CIHF bulletin 41); colours dark blue and orange; secretary A. M. Hudson; member of the 1893 league (third); wound up in July 1894 (liquidators Pembroke Jones, Bailey and Mac Kill). Staged ground not known: a new field by the railway station from Oct 1893."
+  },
+  {
+    "id": "rovers-athletic-club-quilmes",
+    "name": "Rover's A.C.",
+    "fullName": "Rover's Athletic Club (Quilmes)",
+    "founded": 1893,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Quilmes side of 1893-97 (first matches May-Jun 1893; second annual meeting 4 May 1895); second to Lomas in 1895 per the CIHF study; no league football in 1894 or 1896; meeting to liquidate called for 8 Nov 1897. Quilmes Rovers/Rowers spellings are errors for Rover's."
+  }
+]
