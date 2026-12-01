@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -134,6 +135,10 @@ public class TeamSheetEditor extends VisTable {
         // warnings, under the controls they are about
         TeamSheets.Check check = TeamSheets.check(sheet, club);
         VisTable warnings = new VisTable(true);
+        // BUG-02: a man on the sheet who cannot play is named first, with why
+        for (TeamSheets.Unavailable u : check.unavailable()) {
+            warning(warnings, unavailableLine(u.player(), u.reason()), "state.critical");
+        }
         if (check.playsShort()) {
             warning(warnings, LanguageModLoader.format("team_sheet_short", check.fitMen()), "state.critical");
         } else if (check.hasEmptyPlaces()) {
@@ -177,6 +182,7 @@ public class TeamSheetEditor extends VisTable {
             boolean isCaptain = p != null && p.getId().equals(sheet.getCaptainId());
             places.add(isCaptain ? UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_captain_mark")),
                     "tip_team_sheet_captain_mark") : new VisLabel("")).left();
+            places.add(unavailableMark(p)).left();
             places.row();
         }
         eleven.add(places).left();
@@ -240,6 +246,23 @@ public class TeamSheetEditor extends VisTable {
         label.setWrap(true);
         table.add(label).left().width(UiTheme.size("col.xwide"));
         table.row();
+    }
+
+    /** BUG-02: "Tom Smith cannot play (Injured): ..." */
+    static String unavailableLine(Player p, Availability.Reason reason) {
+        return LanguageModLoader.format("team_sheet_unavailable", name(p),
+                LanguageModLoader.getValue(reason.labelKey()));
+    }
+
+    /** BUG-02: a red "Out" (with why in the tooltip) for a man on the sheet who cannot play, else nothing. */
+    private static Actor unavailableMark(Player p) {
+        if (p == null || TeamSheets.isAvailable(p)) {
+            return new VisLabel("");
+        }
+        VisLabel mark = new VisLabel(LanguageModLoader.getValue("team_sheet_unavailable_mark"));
+        mark.setColor(UiTheme.color("state.critical"));
+        UiTooltips.tipText(mark, unavailableLine(p, TeamSheets.reasonOut(p)));
+        return mark;
     }
 
     /** His own position, abbreviated with a tooltip; orange (and saying so) when it is not the place's. */
@@ -343,6 +366,11 @@ public class TeamSheetEditor extends VisTable {
     /** Every squad man, by line and position, then name; "-" for an empty place. */
     private VisSelectBox<Choice> manBox(int slot, Map<Long, Player> squad) {
         List<Player> men = new ArrayList<>(TeamSheets.available(club));
+        // BUG-02: the man in this place stays listed (and shown) even when he cannot play, so he is never hidden
+        Player current = sheet.getPlayerId(slot) != null ? squad.get(sheet.getPlayerId(slot)) : null;
+        if (current != null && !men.contains(current)) {
+            men.add(current);
+        }
         men.sort(Comparator.comparing((Player p) -> p.getPosition() == null ? Integer.MAX_VALUE
                 : p.getPosition().ordinal()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
         Array<Choice> items = new Array<>();
@@ -352,7 +380,9 @@ public class TeamSheetEditor extends VisTable {
         for (Player p : men) {
             String pos = p.getPosition() != null
                     ? " (" + LanguageModLoader.getValue(abbreviationKey(p.getPosition())) + ")" : "";
-            Choice c = new Choice(p.getId(), name(p) + pos);
+            String out = TeamSheets.isAvailable(p) ? ""
+                    : " - " + LanguageModLoader.getValue(TeamSheets.reasonOut(p).labelKey());
+            Choice c = new Choice(p.getId(), name(p) + pos + out);
             items.add(c);
             if (p.getId().equals(sheet.getPlayerId(slot))) {
                 selected = c;

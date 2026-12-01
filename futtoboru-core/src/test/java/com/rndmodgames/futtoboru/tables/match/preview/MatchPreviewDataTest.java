@@ -1,7 +1,10 @@
 package com.rndmodgames.futtoboru.tables.match.preview;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -30,6 +33,35 @@ class MatchPreviewDataTest {
         m.setAwayGoals(ag);
         m.setMatchDateTime(LocalDateTime.of(1888, 9, 1, 15, 0).plusDays(day));
         return m;
+    }
+
+    /** BUG-03: a click on a future fixture shows that fixture (read-only), not "no upcoming match". */
+    @Test
+    void previewOfChosenFutureMatch() {
+        Club c = new Club();
+        c.setId(1L);
+        Match next = new Match();
+        next.setHomeClubId(1L);
+        next.setAwayClubId(2L);
+        next.setMatchDateTime(LocalDateTime.of(1888, 10, 6, 15, 0));
+        Match later = new Match();
+        later.setHomeClubId(3L);
+        later.setAwayClubId(1L);
+        later.setMatchDateTime(LocalDateTime.of(1888, 11, 3, 15, 0));
+        c.setScheduledMatches(new ArrayList<>(List.of(next, later)));
+        LocalDate today = LocalDate.of(1888, 10, 1);
+
+        assertNull(MatchPreviewData.previewMatch(c, today, null), "nothing playable today");
+        assertSame(later, MatchPreviewData.previewMatch(c, today, later), "the clicked match");
+        assertTrue(MatchPreviewData.isFuture(later, today), "read-only: no Play, no Watch");
+
+        LocalDate matchDay = LocalDate.of(1888, 10, 6);
+        assertSame(next, MatchPreviewData.previewMatch(c, matchDay, null), "the day's match without a click");
+        assertFalse(MatchPreviewData.isFuture(next, matchDay));
+        assertSame(later, MatchPreviewData.previewMatch(c, matchDay, later), "a click still wins on a match day");
+
+        later.setIsPlayed(true);
+        assertSame(next, MatchPreviewData.previewMatch(c, matchDay, later), "a played match is not previewed");
     }
 
     @Test

@@ -52,11 +52,22 @@ public final class MatchEngines {
     }
 
     /**
-     * PT-C03: the engine that plays a match the player chose to watch: always the ECS engine, whatever the Settings
-     * choice (the instant engine has nothing to show).
+     * PT-C03: the engine that plays a match the player chose to watch: the ECS engine (the instant engine has nothing
+     * to show). BUG-04: only offered while it is the selected engine ({@link #watchAvailable()}), so a watched match
+     * never plays on another engine than the one Settings names.
      */
     public static MatchEngine watchEngine() {
         return create(MatchEngine.ECS);
+    }
+
+    /** BUG-04: a match can be watched only while the selected engine is the ECS one ("New (beta)" in Settings). */
+    public static boolean watchAvailable() {
+        return watchAvailable(selected);
+    }
+
+    /** BUG-04: {@link #watchAvailable()} for an engine id. */
+    static boolean watchAvailable(String selectedId) {
+        return MatchEngine.ECS.equals(parse(selectedId));
     }
 
     /** Settings hook: use {@code id} for the matches played from now on. */

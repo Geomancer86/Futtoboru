@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.team;
 
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedHashMap;
@@ -8,12 +9,17 @@ import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * G-01: the team sheets of the game. Every club has a standing sheet ({@link #standing}); every match gets a sheet
@@ -198,14 +204,119 @@ public final class TeamSheets {
     // ------------------------------------------------------------------------------------------------ warnings
 
     /**
+     * BUG-02: why a squad man cannot play today ({@link Availability.Reason#AVAILABLE} when he can). The same rule
+     * as {@link #isAvailable}: an injury record or a registration still pending.
+     */
+    public static Availability.Reason reasonOut(Player p) {
+        if (p == null) {
+            return Availability.Reason.AVAILABLE;
+        }
+        if (p.getRegistrationDue() != null) {
+            return Availability.Reason.UNREGISTERED;
+        }
+        return p.getInjury() != null ? Availability.Reason.INJURED : Availability.Reason.AVAILABLE;
+    }
+
+    /** BUG-02: a man on the sheet who cannot play, in place {@code slot}. */
+    public record Unavailable(int slot, Player player, Availability.Reason reason) {
+    }
+
+    /**
+     * BUG-02: a man of the player's standing sheet who could not play, and the man the committee put in his place
+     * at kick-off ({@code in} is null when nobody was left).
+     */
+    public record Swap(int slot, Player out, Availability.Reason reason, Player in) {
+    }
+
+    /**
+     * BUG-02: the swaps the committee made at kick-off for {@code club}'s side of a played {@code match}: each place
+     * of the club's standing sheet whose man was not fit and is not the man in the frozen sheet's place. Asked
+     * before the match's own injuries are applied (the recorder), so the reasons are those of kick-off.
+     */
+    public static List<Swap> swaps(Match match, Club club) {
+        List<Swap> out = new ArrayList<>();
+        if (match == null || club == null || club.getId() == null || club.getTeamSheet() == null) {
+            return out;
+        }
+        boolean home = club.getId().equals(match.getHomeClubId());
+        if (!home && !club.getId().equals(match.getAwayClubId())) {
+            return out;
+        }
+        TeamSheet frozen = home ? match.getHomeSheet() : match.getAwaySheet();
+        TeamSheet standing = club.getTeamSheet();
+        if (frozen == null || frozen.getShape() != standing.getShape()) {
+            return out;
+        }
+        Map<Long, Player> squad = squadById(club);
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Player was = standing.getPlayerId(s) != null ? squad.get(standing.getPlayerId(s)) : null;
+            if (was == null || isAvailable(was) || was.getId().equals(frozen.getPlayerId(s))) {
+                continue;
+            }
+            Player in = frozen.getPlayerId(s) != null ? squad.get(frozen.getPlayerId(s)) : null;
+            out.add(new Swap(s, was, reasonOut(was), in));
+        }
+        return out;
+    }
+
+    /** BUG-02: the letter type of the kick-off swap letter. */
+    public static final String MSG_SWAP = "TEAM_SHEET_SWAP";
+
+    /**
+     * BUG-02: the player's club's letter after a match in which the committee replaced men of his sheet who could not
+     * play: one line per place naming both men. Null when nothing was swapped or {@code club} is not his.
+     */
+    public static Message swapLetter(SaveGame game, Match match, Club club) {
+        if (game == null || !isManaged(club, game)) {
+            return null;
+        }
+        List<Swap> swaps = swaps(match, club);
+        if (swaps.isEmpty()) {
+            return null;
+        }
+        Long opponentId = club.getId().equals(match.getHomeClubId()) ? match.getAwayClubId() : match.getHomeClubId();
+        Club opponent = game.getClubById(opponentId);
+        LocalDateTime day = match.getMatchDateTime() != null ? match.getMatchDateTime() : game.getGameDate();
+        StringBuilder text = new StringBuilder();
+        for (Swap s : swaps) {
+            text.append(LanguageModLoader.format("team_sheet_unavailable_letter_line", nameOf(s.out()),
+                    LanguageModLoader.getValue(s.reason().labelKey()),
+                    s.in() != null ? nameOf(s.in()) : LanguageModLoader.getValue("preview_empty_place")))
+                    .append("\n");
+        }
+        Message m = new Message();
+        m.setCategory(MessageCategory.MATCH);
+        m.setMessageType(MSG_SWAP);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setTitle(LanguageModLoader.format("team_sheet_unavailable_letter_title",
+                opponent != null ? opponent.getName() : "", day != null ? GameFormat.mediumDate(day.toLocalDate()) : ""));
+        m.setPlainTextMessage(text.toString().trim());
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
+    }
+
+    /** "First Last" (the id when the man has no person). */
+    public static String nameOf(Player p) {
+        if (p.getPerson() == null) {
+            return String.valueOf(p.getId());
+        }
+        String first = p.getPerson().getName() == null ? "" : p.getPerson().getName();
+        String last = p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname();
+        return (first + " " + last).trim();
+    }
+
+    /**
      * What the editor warns about.
      *
      * @param filled        places with a man
      * @param fitMen        fit men in the squad
      * @param outOfPosition places whose man is not in his own position
      * @param noCaptain     nobody named captain
+     * @param unavailable   BUG-02: men on the sheet who cannot play (hurt, not registered), by place
      */
-    public record Check(int filled, int fitMen, List<Integer> outOfPosition, boolean noCaptain) {
+    public record Check(int filled, int fitMen, List<Integer> outOfPosition, boolean noCaptain,
+            List<Unavailable> unavailable) {
 
         /** @return true when the club has fewer fit men than places: it will play short */
         public boolean playsShort() {
@@ -222,6 +333,7 @@ public final class TeamSheets {
     public static Check check(TeamSheet sheet, Club club) {
         Map<Long, Player> squad = squadById(club);
         List<Integer> out = new ArrayList<>();
+        List<Unavailable> unavailable = new ArrayList<>();
         int filled = 0;
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Player p = sheet.getPlayerId(s) != null ? squad.get(sheet.getPlayerId(s)) : null;
@@ -229,11 +341,15 @@ public final class TeamSheets {
                 continue;
             }
             filled++;
+            if (!isAvailable(p)) {
+                unavailable.add(new Unavailable(s, p, reasonOut(p)));
+            }
             if (TeamRatings.outOfPosition(p, sheet.position(s))) {
                 out.add(s);
             }
         }
         boolean noCaptain = sheet.getCaptainId() == null || !sheet.isSelected(sheet.getCaptainId());
-        return new Check(filled, available(club).size(), Collections.unmodifiableList(out), noCaptain);
+        return new Check(filled, available(club).size(), Collections.unmodifiableList(out), noCaptain,
+                Collections.unmodifiableList(unavailable));
     }
 }

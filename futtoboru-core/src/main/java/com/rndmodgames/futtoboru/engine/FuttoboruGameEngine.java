@@ -379,10 +379,14 @@ public class FuttoboruGameEngine {
     }
 
     /**
-     * True when the player has a match to play. PT-C03: watching always plays that one match on the ECS engine, even
-     * when Settings says instant (see {@link MatchEngines#watchEngine()}).
+     * True when the player has a match to play and Settings selects the ECS engine ("New (beta)"). BUG-04: with the
+     * instant engine there is nothing to watch, so no Watch at all (a watched match never contradicts the Settings
+     * choice; see {@link MatchEngines#watchAvailable()}).
      */
     public boolean canWatchMatch() {
+        if (!MatchEngines.watchAvailable()) {
+            return false;
+        }
         Club club = gameInstance.getCurrentGame().getCurrentClub();
         return club != null && club.getScheduledMatches() != null && !club.getScheduledMatches().isEmpty();
     }

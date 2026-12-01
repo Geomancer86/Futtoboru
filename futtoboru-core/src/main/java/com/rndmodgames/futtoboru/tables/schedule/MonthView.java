@@ -272,8 +272,12 @@ final class MonthView {
         return card;
     }
 
-    /** the card of the next fixtures: the day and competition over the side, the opponent and the state */
-    static VisTable upcomingCard(SaveGame save, ShellSkin skin) {
+    /**
+     * the card of the next fixtures: the day and competition over the side, the opponent and the state
+     *
+     * @param onMatch a click on a fixture (BUG-03: its Match Preview); null: not clickable
+     */
+    static VisTable upcomingCard(SaveGame save, ShellSkin skin, Consumer<Match> onMatch) {
         VisTable card = card("calendar_upcoming", skin);
         List<CalendarData.Dated> next = CalendarData.upcomingForGame(save, UPCOMING);
         if (next.isEmpty()) {
@@ -307,6 +311,15 @@ final class MonthView {
             lines.add(state).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
             row.add(lines).growX().minWidth(UiTheme.space("none"));
             UiTooltips.tipText(row, longText(entry));
+            if (entry.match() != null && onMatch != null) {
+                row.setTouchable(Touchable.enabled);
+                row.addListener(new ClickListener() {
+                    @Override
+                    public void clicked(InputEvent event, float x, float y) {
+                        onMatch.accept(entry.match());
+                    }
+                });
+            }
             card.add(row).growX().padBottom(UiTheme.space("xs")).row();
         }
         return card;

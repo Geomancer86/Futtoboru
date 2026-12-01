@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -28,12 +29,55 @@ public final class MatchPreviewData {
     private MatchPreviewData() {
     }
 
-    /** One place of the expected eleven. {@code player} is null for an empty place. */
-    public record Line(Position slot, Player player, double rating) {
+    /**
+     * One place of the expected eleven. {@code player} is null for an empty place; {@code out} says why he cannot
+     * play (BUG-02; {@link Availability.Reason#AVAILABLE} when he can).
+     */
+    public record Line(Position slot, Player player, double rating, Availability.Reason out) {
+
+        /** A place whose man can play. */
+        public Line(Position slot, Player player, double rating) {
+            this(slot, player, rating, Availability.Reason.AVAILABLE);
+        }
+
+        /** @return true when a man is in the place but cannot play (the committee replaces him at kick-off) */
+        public boolean unavailable() {
+            return player != null && out != Availability.Reason.AVAILABLE;
+        }
     }
 
     /** Bundle keys of the kick-off forecast: sky ("Heavy rain") and ground ("ground soft"). */
     public record Forecast(String skyKey, String groundKey) {
+    }
+
+    /**
+     * BUG-03: the match the preview shows. A {@code chosen} match (a click in the Calendar) while it is not played
+     * (a cup tie not drawn yet shows its clubs as undecided); otherwise the club's first playable match: both clubs known, not played, dated today or
+     * earlier. Null when there is none.
+     */
+    public static Match previewMatch(Club club, LocalDate today, Match chosen) {
+        if (chosen != null && !Boolean.TRUE.equals(chosen.getIsPlayed())) {
+            return chosen;
+        }
+        if (club == null || club.getScheduledMatches() == null || today == null) {
+            return null;
+        }
+        for (Match m : club.getScheduledMatches()) {
+            if (m == null || m.getHomeClubId() == null || m.getAwayClubId() == null
+                    || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchDateTime() == null) {
+                continue;
+            }
+            if (!m.getMatchDateTime().toLocalDate().isAfter(today)) {
+                return m;
+            }
+        }
+        return null;
+    }
+
+    /** BUG-03: true for a match dated after {@code today}: its preview is read-only (no Play, no Watch). */
+    public static boolean isFuture(Match match, LocalDate today) {
+        return match != null && match.getMatchDateTime() != null && today != null
+                && match.getMatchDateTime().toLocalDate().isAfter(today);
     }
 
     /** The eleven of {@code sheet} in shape order (keeper first) with the rating each has in his place. */
@@ -46,7 +90,7 @@ public final class MatchPreviewData {
         for (int slot = 0; slot < sheet.getShape().slots().size(); slot++) {
             Position pos = sheet.position(slot);
             Player p = squad.get(sheet.getPlayerId(slot));
-            out.add(new Line(pos, p, p == null ? 0 : TeamRatings.inSlot(p, pos)));
+            out.add(new Line(pos, p, p == null ? 0 : TeamRatings.inSlot(p, pos), TeamSheets.reasonOut(p)));
         }
         return out;
     }

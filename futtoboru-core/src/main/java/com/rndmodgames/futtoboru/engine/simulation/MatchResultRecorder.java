@@ -171,6 +171,15 @@ public class MatchResultRecorder {
             }
         }
 
+        // BUG-02: men of the player's sheet who could not play were replaced at kick-off: a letter names both men
+        // (asked before this match's injuries change anyone's availability)
+        if (messageManager != null && manager != null) {
+            Message swap = com.rndmodgames.futtoboru.engine.team.TeamSheets.swapLetter(game, match, manager);
+            if (swap != null) {
+                messageManager.deliverMessage(swap);
+            }
+        }
+
         // G-02: the men hurt in the match get their days out (every club), the player's club its injury letter
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.applyAfterMatch(game, match, messageManager);
 

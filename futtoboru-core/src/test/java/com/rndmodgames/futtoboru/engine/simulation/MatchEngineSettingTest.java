@@ -56,12 +56,4 @@ class MatchEngineSettingTest {
         assertEquals(MatchEngine.INSTANT, MatchEngines.choose("instant", "ecs"));
         assertEquals(MatchEngine.ECS, MatchEngines.choose("ecs", "instant"));
     }
-
-    /** PT-C03: a watched match is always on the ECS engine, even when the chosen engine is instant. */
-    @Test
-    void watchedMatchUsesTheEcsEngineWhateverIsSelected() {
-        MatchEngines.select(MatchEngine.INSTANT);
-        assertEquals(MatchEngine.INSTANT, MatchEngines.selected().id());
-        assertEquals(MatchEngine.ECS, MatchEngines.watchEngine().id());
-    }
 }
