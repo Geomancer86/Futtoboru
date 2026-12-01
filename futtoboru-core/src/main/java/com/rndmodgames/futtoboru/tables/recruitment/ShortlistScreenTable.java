@@ -2,7 +2,10 @@ package com.rndmodgames.futtoboru.tables.recruitment;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -25,6 +28,7 @@ import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
 import com.rndmodgames.futtoboru.data.recruitment.Offer;
 import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
 import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.recruitment.CandidateListData;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
@@ -57,6 +61,8 @@ public class ShortlistScreenTable extends VisTable {
     /** R-07: the terms being drafted (null = no form open) and the last send's result */
     private Offer draft;
     private String result;
+    /** PT-C04s: the list's sort and filter; opens in the order the men were listed */
+    private final ListControls controls = new ListControls(null);
 
     public ShortlistScreenTable(Game parent) {
         super(true);
@@ -106,6 +112,7 @@ public class ShortlistScreenTable extends VisTable {
         top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()
                 .padLeft(UiTheme.space("lg"));
         this.add(top).left().row();
+        this.add(controls.filterBar(this::updateDynamicComponents)).left().row();
 
         VisTable content = new VisTable(true);
         for (ShortlistEntry e : list) {
@@ -153,16 +160,25 @@ public class ShortlistScreenTable extends VisTable {
         String[] headers = { "candidates_col_name", "candidates_col_age", "candidates_col_position",
                 "candidates_col_plays_for", "shortlist_col_source", "shortlist_col_suggested", "shortlist_col_since",
                 "candidates_col_view", "signing_col_offer", "shortlist_col_action" };
-        for (String h : headers) {
+        CandidateListData.Column[] sorts = { CandidateListData.Column.NAME, CandidateListData.Column.AGE,
+                CandidateListData.Column.POSITION, CandidateListData.Column.CLUB, null, CandidateListData.Column.TIP,
+                CandidateListData.Column.SINCE, CandidateListData.Column.TRAINER, null, null };
+        for (int h = 0; h < headers.length; h++) {
             // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
-            rows.add(new VisLabel(text(h))).left();
+            // PT-C04s: a click on a heading sorts by it, a second click reverses
+            rows.add(controls.heading(headers[h], sorts[h], this::updateDynamicComponents)).left();
         }
         rows.row();
         if (list.isEmpty()) {
             rows.add(new VisLabel(text("shortlist_empty"))).colspan(headers.length).left();
             return rows;
         }
-        for (ShortlistEntry e : list) {
+        List<ShortlistEntry> shown = sorted(save, list, today);
+        if (shown.isEmpty()) {
+            rows.add(new VisLabel(text("candidates_filter_none"))).colspan(headers.length).left();
+            return rows;
+        }
+        for (ShortlistEntry e : shown) {
             Player p = Shortlists.man(save, e.getPlayer());
             Person person = p != null ? p.getPerson() : null;
             if (person == null) {
@@ -230,6 +246,47 @@ public class ShortlistScreenTable extends VisTable {
             rows.row();
         }
         return rows;
+    }
+
+    /** PT-C04s: the listed men after the sort and filter; "the committee favours" is judged among the listed men. */
+    private List<ShortlistEntry> sorted(SaveGame save, List<ShortlistEntry> list, LocalDateTime today) {
+        List<Candidate> cands = new ArrayList<>();
+        for (ShortlistEntry e : list) {
+            Player p = Shortlists.man(save, e.getPlayer());
+            Candidate c = p != null && p.getPerson() != null ? Perception.candidateOf(save, p) : null;
+            if (c != null && c.getPlayer() != null && c.getPlayer().getPerson() != null) {
+                cands.add(c);
+            }
+        }
+        Map<Long, CandidatesScreenTable.Row> verdicts = new HashMap<>();
+        if (!cands.isEmpty()) {
+            for (CandidatesScreenTable.Row r : CandidatesScreenTable.verdicts(game, currentClub, save, cands, today)) {
+                verdicts.put(r.c().getPlayer().getId(), r);
+            }
+        }
+        List<CandidateListData.Item<ShortlistEntry>> items = new ArrayList<>();
+        for (ShortlistEntry e : list) {
+            Player p = Shortlists.man(save, e.getPlayer());
+            Person person = p != null ? p.getPerson() : null;
+            if (person == null) {
+                continue;
+            }
+            CandidatesScreenTable.Row r = verdicts.get(p.getId());
+            Candidate c = r != null ? r.c() : Perception.candidateOf(save, p);
+            items.add(new CandidateListData.Item<>(e, CandidateSourcesText.name(person),
+                    person.getBirthDate() != null ? CandidatePools.age(person, today) : 0, p.getPosition(),
+                    r != null ? r.v().trainer().level() : 0, r != null ? r.v().score() : 0,
+                    r != null ? r.v().committee().wage().ordinal() : 1, e.getSuggestedBy() != null,
+                    c != null ? c.getPlaysFor() : null,
+                    e.getSince() != null ? e.getSince().toLocalDate().toEpochDay() : 0,
+                    r != null && r.favoured()));
+        }
+        List<ShortlistEntry> out = new ArrayList<>();
+        for (CandidateListData.Item<ShortlistEntry> i : CandidateListData.apply(items, controls.column(),
+                controls.descending(), controls.filter())) {
+            out.add(i.ref());
+        }
+        return out;
     }
 
     /** the advert form and the club's adverts */
