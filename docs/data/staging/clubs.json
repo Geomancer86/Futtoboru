@@ -1682,5 +1682,201 @@
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
     ],
     "notes": "Founded 1900 in El Prado (founding year from the club table of the 1902 season page), later at the Reducto field; absorbed the Eastern club. League member 1902-03 only (10 games 1902: 2 wins, both v Albion, 4 points, last; 11 in 1903, 7 points, sixth). No page of its own found (es Wikipedia 404 for Triunfo Football Club); nothing else sourced."
+  },
+  {
+    "id": "chirk",
+    "name": "Chirk",
+    "fullName": "Chirk Association Football Club",
+    "country": "wales",
+    "founded": 1876,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chirk_AAA_F.C.",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "Chirk AAA (\"The Colliers\"), founded 1876, founder member of the FAW; early teams drawn from Chirk Castle and Black Park Colliery workers. Welsh Cup winners 1886-87, 1887-88, 1889-90 and 1891-92 (finals v Davenham, Newtown, Wrexham, Westminster Rovers); semi-finalists 1888-89 and 1890-91. Combination 7th in 1891-92. Wikipedia counts twenty Wales internationals from the club (Billy Owen, Peter Griffiths, Jack Mates, Joe Davies, William Egan in 1889-92)."
+  },
+  {
+    "id": "druids",
+    "name": "Druids",
+    "fullName": "Druids Football Club",
+    "country": "wales",
+    "founded": 1872,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Druids_F.C.",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "Ruabon club: founded October 1872 as Ruabon Rovers (David and George Thomson), Plasmadoc 1874, Druids 1876. Welsh Cup winners 1880, 1881, 1882, 1885 and 1886, finalists 1878, 1883 and 1884. Wynnstay Park from 1878. Re-formed 1888 by merging with Ruabon Wanderers. Welsh Senior League champions 1890-91 (first league title). Declined with professionalism: never past the second round of the Welsh Cup until 1892-93. Nothing found on the exact date of the 1888 merger."
+  },
+  {
+    "id": "newtown",
+    "name": "Newtown",
+    "fullName": "Newtown Association Football Club",
+    "country": "wales",
+    "founded": 1875,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newtown_A.F.C.",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "Newtown and White Stars both played from 1875; White Stars won the 1879 Welsh Cup and lost the 1881 final; a merger as Excelsior failed in 1879-80. Newtown re-established at the Lion Hotel on 23 July 1884. Welsh Cup runners-up 1886 (Druids 4-0) and 1888 (Chirk 5-0). Round 1 1888-89 lost to Oswestry; 1891-92 beat Rhayader 6-0 and Builth 6-1, lost to Shrewsbury Town 5-1."
+  },
+  {
+    "id": "bangor",
+    "name": "Bangor",
+    "fullName": "Bangor Football Club",
+    "country": "wales",
+    "founded": 1876,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangor_City_F.C.",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "Founded 1876 (later Bangor City). Played at Maes-y-Dref, Hirael, before 1919. Welsh Cup winners 1888-89: beat St Asaph 7-0, Ruthin 4-1, Wrexham 3-2 (semi-final, Chester) and Northwich Victoria 2-1 in the final (22 April 1889, Racecourse Ground, Wrexham; Whitley-Hughes and R. O. Roberts scored). 1889-90 semi-finalists (lost to Wrexham 3-1). 1891-92 lost to Chirk 1-0 in round three. Four Bangor men played for Wales in 1889 (Hughes, R. O. Jones, W. Lewis, Leary)."
+  },
+  {
+    "id": "oswestry",
+    "name": "Oswestry",
+    "fullName": "Oswestry Football Club",
+    "country": "england",
+    "founded": 1875,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "Shropshire border club formed out of Oswestry Cricket Club on 4 September 1875 (claimed 1870); ground the Oswestry Cricket Ground. First English club to win the Welsh Cup (1883-84, 0-0 and 1-0 v Druids), finalists 1885. Secretary J. N. Whittaker. The page says the club was dissolved in 1891 and succeeded by Oswestry United, but it still entered the Welsh Cup 1890-91 and 1891-92 (scratched to Chirk). Seth Powell (Wales, later West Bromwich) was an Oswestry man. Not the 1920 Oswestry Town club."
+  },
+  {
+    "id": "westminster-rovers",
+    "name": "Westminster Rovers",
+    "fullName": "Westminster Rovers Football Club",
+    "country": "wales",
+    "founded": 1889,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Westminster_Rovers_F.C.",
+      "https://rsssf.org/tablesw/wal1892.html"
+    ],
+    "notes": "Wrexham club of the Westminster Colliery, formed about 1889, ground Stansty Park, white shirts. Welsh Cup finalists 1891-92 (lost 2-1 to Chirk at the Racecourse, 18 April 1892, 4,000) and 1894. Route 1891-92: Brymbo Institute 4-1 (replay), Gresford 6-1, Crewe Alexandra Hornets (walkover), Shrewsbury Town 3-1 (semi-final replay, Chirk, 12 March 1892, after a 4-0 defeat that was annulled). Founder of the Welsh Senior League; last mentioned 1897. Job Wilding and Harry Trainer (1894) are named."
+  },
+  {
+    "id": "shrewsbury-town",
+    "name": "Shrewsbury Town",
+    "fullName": "Shrewsbury Town Football Club",
+    "country": "england",
+    "founded": 1886,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C.",
+      "https://www.rsssf.org/tablesw/wal1891.html"
+    ],
+    "notes": "Formed 1886 (Lion Hotel or Turf Hotel). Racecourse, Monkmoor 1886-89, Ambler's Field, Copthorne 1889-93. Founder member of the Shropshire & District League 1890-91. Won the Welsh Cup 1890-91 (final 5-2 v Wrexham at the Oswestry Cricket Field, Easter Monday 30 March 1891, 3,000), reaching it past Builth 4-1, Oswestry 4-1 (replay) and Mold 5-0. Semi-finalists 1891-92 (lost to Westminster Rovers). 18-0 v Wellington Town on 22 Feb 1890: Bowdler 8, Phasey 3, Gosson 3, Rowlands 2, Aston, Murphy. Bowdler, Albert Davies and Bastock won Wales caps from the club. Welsh Cup entry reason not stated on the page."
+  },
+  {
+    "id": "aberystwyth-town",
+    "name": "Aberystwyth Town",
+    "fullName": "Aberystwyth Town Football Club",
+    "country": "wales",
+    "founded": 1884,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberystwyth_Town_F.C."
+    ],
+    "notes": "Formally established 1884 (an earlier town club existed in the 1870s; re-established 1876). Early years mostly friendlies; entered the FA Cup on several occasions (no dates). First Welsh Cup win 1900. No pre-1892 ground named."
+  },
+  {
+    "id": "rhyl",
+    "name": "Rhyl",
+    "fullName": "Rhyl Football Club",
+    "country": "wales",
+    "founded": 1878,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhyl_F.C.",
+      "https://www.rsssf.org/tablesw/wal1891.html"
+    ],
+    "notes": "Formed 25 September 1878 at Rhyl Town Hall (badge says 1879); first captain W. C. Langley; field by the Winter Gardens. Merged with Rhyl Grosvenor September 1879. Lost 1-0 to Friars School Bangor in the 1878 Welsh Cup. Founder of the Welsh League 1890 and left in 1891. Lost to Mold 3-2 after extra time in round three, 3 January 1891. Reformed as Rhyl Athletic in November 1892."
+  },
+  {
+    "id": "ruthin",
+    "name": "Ruthin",
+    "fullName": "Ruthin Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33"
+    ],
+    "notes": "Welsh Cup finalist 1880 (lost 2-1 to Druids). 1888-89: beat Holywell 4-2 and Mold 9-0 (replay 3-0), lost 4-1 to Bangor in round three. Richard Jarrett (Ruthin) hat-trick for Wales v Ireland, 27 April 1889. Table-only record."
+  },
+  {
+    "id": "mold",
+    "name": "Mold",
+    "fullName": "Mold Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
+      "https://www.rsssf.org/tablesw/wal1891.html"
+    ],
+    "notes": "Welsh Cup 1888-89: beat Porthmadoc 3-0, lost to Ruthin in round two. 1890-91 semi-finalist (beat Holywell 3-2, Bangor by scratch, Rhyl 3-2 aet; lost 5-0 to Shrewsbury Town at the Racecourse, 31 January 1891). Table-only record."
+  },
+  {
+    "id": "holywell",
+    "name": "Holywell",
+    "fullName": "Holywell Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
+      "https://www.rsssf.org/tablesw/wal1891.html"
+    ],
+    "notes": "Welsh Cup: lost 4-2 to Ruthin in round one 1888-89; lost 3-2 to Mold in round one 1890-91. Table-only record."
+  },
+  {
+    "id": "rhostyllen-victoria",
+    "name": "Rhostyllen Victoria",
+    "fullName": "Rhostyllen Victoria Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
+      "https://www.rsssf.org/tablesw/wal1890.html",
+      "https://www.rsssf.org/tablesw/wal1891.html"
+    ],
+    "notes": "Village club near Wrexham. Welsh Cup 1888-89: beat Corwen 8-1, Vale of Llangollen 3-3/2-1, lost 4-0 to Wrexham in round three (replay). 1889-90 lost 7-0 to Chirk. 1890-91 third in the Welsh Senior League, beat Wrexham Hibernians 5-3, lost 2-1 to Chirk. Allen Pugh (Rhostyllen) was in goal for Wales v Scotland, 15 April 1889. Table-only record."
+  },
+  {
+    "id": "rhos",
+    "name": "Rhos",
+    "fullName": "Rhos Football Club",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1891.html",
+      "https://rsssf.org/tablesw/wal1892.html"
+    ],
+    "notes": "Rhosllanerchrugog club, Welsh Senior League runners-up 1890-91. Welsh Cup 1890-91 beat Corwen 2-0, lost 2-1 to Chirk (Johnstown); 1891-92 beat Llangollen Rovers 6-1 and Druids 2-1, lost 3-1 to Wrexham. Table-only record."
+  },
+  {
+    "id": "davenham",
+    "name": "Davenham",
+    "fullName": "Davenham Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "Cheshire side that entered the Welsh Cup: finalists 1886-87 (lost 2-1 to Chirk at Crewe). 1888-89 beat Nantwich 5-1 (second replay) and lost 4-3 (replay) to Northwich Victoria. 1889-90 merged as Hartford and Davenham, lost 2-1 to Wrexham. Table-only record."
+  },
+  {
+    "id": "brymbo-institute",
+    "name": "Brymbo Institute",
+    "fullName": "Brymbo Institute Football Club",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/tablesw/wal1891.html",
+      "https://rsssf.org/tablesw/wal1892.html"
+    ],
+    "notes": "Brymbo club of the steelworks institute. Welsh Cup 1890-91 beat Gresford 4-3 (second replay), lost 4-3 to Westminster Rovers; 1891-92 lost 4-3 (annulled) and 4-1 (replay, 21 November 1891) to Westminster Rovers. Table-only record."
   }
 ]

@@ -58,3 +58,17 @@ The staged Welsh Cup finals have no line-ups: none found (Wikipedia pages name o
 1. Welsh newspapers online (newspapers.library.wales) for the four cup-final line-ups and FAW committee reports 1888-92 (check terms of use).
 2. Vision of Britain 1891 units for the Welsh places (R-06 method) and Welsh Senior League 1890-91 table.
 3. Welsh internationals 1888-92 with births from their Wikipedia pages (placeholders: Oswald Davies, Pugh, Ben and D. M. Lewis, Lloyd, Hughes, W. P. Jones, S. Jones, A. T. Davies, Egan).
+
+## Fold (R-10, 2026-12-01)
+- `incoming/R-10/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/officials.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1891-92/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

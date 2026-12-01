@@ -250,3 +250,4 @@
 - 2026-12-01 · MERGE · R-08 @ 935795b3, folded · 49 non-League clubs, 26 grounds, 20 places, 23 events, league tables 1889-92; validate_staging 0 errors. Sonnet ~60 min. CLAIM R-10 `ws/R-R-10` Wales.
 - 2026-12-01 · MERGE · R-21 @ cd7a9978, folded (27 corrections applied) · Uruguay 1900-05, Montevideo census, first Uruguay–Argentina matches; lane skipped the pre-commit hook: author checked (noreply) and hook run by the PM on the merge, clean. CLAIM R-22 `ws/R-R-22` Brazil deepening (lane 3).
 - 2026-12-01 · MERGE · R-09 @ 8f4aea93, folded · 180 Scottish/Irish men, squads for 15 clubs 1890-92; validate_staging 0 errors. Sonnet ~90 min. CLAIM R-11 `ws/R-R-11` internationals.
+- 2026-12-01 · MERGE · R-10 @ 200ba612, folded · Wales 1888-92; validate_staging 0 errors. Sonnet ~50 min. CLAIM R-12 `ws/R-R-12` society and money events.

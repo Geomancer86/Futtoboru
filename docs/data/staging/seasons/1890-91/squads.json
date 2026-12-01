@@ -583,5 +583,48 @@
       "john-mcvicker-1868"
     ],
     "notes": "Glentoran: John McVicker (Wikipedia: Glentoran 1889-91). Not the full squad. Sources: https://en.wikipedia.org/wiki/John_McVicker."
+  },
+  {
+    "club": "chirk",
+    "players": [
+      "jack-mates-1870",
+      "peter-griffiths-1862",
+      "joe-davies-1864",
+      "billy-owen-1865"
+    ],
+    "notes": "Partial: Chirk men in the Wales line-up v Ireland, 7 February 1891 (archive id 37). Welsh Cup semi-finalists 1890-91 (lost 4-3 to Wrexham). Joseph Davies listed at Chirk in February 1891 and at Ardwick on 7 and 21 March 1891: taken as the staged joe-davies-1864 (Chirk, Newton Heath, Ardwick); unsure. Not a full squad."
+  },
+  {
+    "club": "wrexham",
+    "ground": "racecourse-ground-wrexham",
+    "players": [
+      "dick-turner-1866",
+      "arthur-lea-1866",
+      "william-turner-1866"
+    ],
+    "notes": "Partial: Wrexham men in the 1891 Wales line-ups (archive ids 37-39). Welsh Cup runners-up 1890-91 (lost 5-2 to Shrewsbury Town); first Combination season 1890-91, 8th. Not a full squad."
+  },
+  {
+    "club": "shrewsbury-town",
+    "ground": "amblers-field-shrewsbury",
+    "players": [
+      "albert-davies-1865",
+      "jack-bowdler-1869"
+    ],
+    "notes": "Partial: Shrewsbury Town men in the Wales line-ups of 7 February and 21 March 1891 (archive ids 37, 39). Welsh Cup winners 1890-91. Not a full squad."
+  },
+  {
+    "club": "oswestry",
+    "players": [
+      "seth-powell-1862"
+    ],
+    "notes": "Partial: Seth Powell listed at Oswestry for Wales v England 7 March 1891 and v Scotland 21 March 1891 (archive ids 38, 39)."
+  },
+  {
+    "club": "ruthin",
+    "players": [
+      "robert-lloyd-1865"
+    ],
+    "notes": "Partial: Lloyd of Ruthin, Wales v Ireland 7 February 1891 (archive id 37)."
   }
 ]

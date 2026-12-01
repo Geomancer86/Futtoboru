@@ -2045,5 +2045,206 @@
       "https://es.wikipedia.org/wiki/Montevideo_Wanderers"
     ],
     "notes": "Barrio of Montevideo where Triunfo was founded and where the Sardeson brothers lived when they founded Wanderers (en Wikipedia). Spanish page for the barrio 404: no coordinates, no population."
+  },
+  {
+    "id": "bangor",
+    "name": "Bangor",
+    "kind": "town",
+    "area": "wales-west",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangor,_Gwynedd",
+      "https://test.visionofbritain.org.uk/unit/12827015/cube/TOT_POP"
+    ],
+    "notes": "Caernarfonshire cathedral city; Bangor FC (Welsh Cup 1889). Population: Bangor Urban Sanitary District, 1891 census.",
+    "lat": 53.228,
+    "lon": -4.128,
+    "population": {
+      "count": 9892,
+      "year": 1891
+    }
+  },
+  {
+    "id": "rhyl",
+    "name": "Rhyl",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhyl"
+    ],
+    "notes": "Flintshire seaside town; Rhyl FC from 1878. No census figure read.",
+    "lat": 53.321,
+    "lon": -3.48
+  },
+  {
+    "id": "newtown",
+    "name": "Newtown",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newtown,_Powys"
+    ],
+    "notes": "Montgomeryshire; Newtown and White Stars, Welsh Cup winners 1879. No census figure read (the page has only 2001-2021).",
+    "lat": 52.5132,
+    "lon": -3.3141
+  },
+  {
+    "id": "ruabon",
+    "name": "Ruabon",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruabon"
+    ],
+    "notes": "Home of Druids (Wynnstay Park) and of the FAW's May 1876 constitutional meeting. No census figure read.",
+    "lat": 52.986,
+    "lon": -3.039
+  },
+  {
+    "id": "rhos",
+    "name": "Rhosllanerchrugog",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhosllanerchrugog"
+    ],
+    "notes": "Mining village near Wrexham, Rhos FC, Welsh Senior League runners-up 1890-91. No census figure read.",
+    "lat": 53.011,
+    "lon": -3.052
+  },
+  {
+    "id": "rhostyllen",
+    "name": "Rhostyllen",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhostyllen"
+    ],
+    "notes": "Rhostyllen Victoria, Welsh Senior League third 1890-91. No census figure read.",
+    "lat": 53.033,
+    "lon": -3.017
+  },
+  {
+    "id": "johnstown",
+    "name": "Johnstown",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnstown,_Wrexham"
+    ],
+    "notes": "Welsh Cup ties of Rhos played here. No census figure read.",
+    "lat": 53.009,
+    "lon": -3.038
+  },
+  {
+    "id": "brymbo",
+    "name": "Brymbo",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brymbo"
+    ],
+    "notes": "Steelworks village; Brymbo Institute. No census figure read.",
+    "lat": 53.076,
+    "lon": -3.05
+  },
+  {
+    "id": "aberystwyth",
+    "name": "Aberystwyth",
+    "kind": "town",
+    "area": "wales-west",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberystwyth"
+    ],
+    "notes": "Cardiganshire seaside town; Aberystwyth Town from 1884. No census figure read.",
+    "lat": 52.4144,
+    "lon": -4.0817
+  },
+  {
+    "id": "shrewsbury",
+    "name": "Shrewsbury",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shrewsbury"
+    ],
+    "notes": "Shropshire county town; Shrewsbury Town, Welsh Cup winners 1891, John Hawley Edwards' birthplace. No census figure read.",
+    "lat": 52.708,
+    "lon": -2.754
+  },
+  {
+    "id": "builth-wells",
+    "name": "Builth Wells",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Builth_Wells"
+    ],
+    "notes": "Breconshire; Builth FC (E. Gwynne Howell). No census figure read.",
+    "lat": 52.149,
+    "lon": -3.405
+  },
+  {
+    "id": "ruthin",
+    "name": "Ruthin",
+    "kind": "town",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruthin"
+    ],
+    "notes": "Denbighshire market town; Ruthin FC (1880 Welsh Cup finalists; Jarrett, Lloyd). No census figure read.",
+    "lat": 53.115,
+    "lon": -3.312
+  },
+  {
+    "id": "mold",
+    "name": "Mold",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mold,_Flintshire"
+    ],
+    "notes": "Flintshire county town; Mold FC (1891 semi-finalists). No census figure read.",
+    "lat": 53.166,
+    "lon": -3.133
+  },
+  {
+    "id": "holywell",
+    "name": "Holywell",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holywell,_Flintshire"
+    ],
+    "notes": "Flintshire; Holywell FC. No census figure read.",
+    "lat": 53.274,
+    "lon": -3.223
   }
 ]

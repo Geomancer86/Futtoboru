@@ -939,6 +939,100 @@
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
       ]
+    },
+    "chirk": {
+      "hook": "A colliery and castle village on the border that won the Welsh Cup four times in six years.",
+      "history": [
+        "Chirk AAA were formed in 1876, the year of the Welsh association itself, from workers of Chirk Castle and Black Park Colliery. They played friendlies until October 1877 and then entered the Welsh Cup.",
+        "They won the cup in 1887 and 1888 and again in 1890, beating Wrexham 1-0 at the Racecourse, and in 1892, beating Westminster Rovers 2-1. The village sent twenty men to play for Wales; in these years Billy Owen, Peter Griffiths, Jack Mates, Joe Davies and William Egan."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chirk_AAA_F.C.",
+        "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      ]
+    },
+    "druids": {
+      "hook": "The Ruabon club that won the Welsh Cup five times and then could not follow the game into professionalism.",
+      "history": [
+        "Druids began in October 1872 as Ruabon Rovers, became Plasmadoc and took the name Druids in 1876. They played at Plasmadoc Park until the death of the MP who lent it in 1878, then at Wynnstay Park on the Williams-Wynn estate, and won the Welsh Cup in 1880, 1881, 1882, 1885 and 1886.",
+        "Professionalism drained them: they merged with Ruabon Wanderers in 1888 and, after 1887-88, no longer reached the FA Cup first round. In 1890-91 they won the Welsh Senior League, their first league title."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Druids_F.C."
+      ]
+    },
+    "newtown": {
+      "hook": "A Montgomeryshire town whose White Stars won the cup in 1879 and whose rebuilt club lost two finals.",
+      "history": [
+        "Newtown and White Stars both played from 1875. White Stars won the Welsh Cup in 1879 and lost the final in 1881; a merger as Excelsior failed. On 23 July 1884 a meeting at the Lion Hotel re-established Newtown, with many White Stars men.",
+        "The club were runners-up in the Welsh Cup in 1886 and 1888, beaten 4-0 by Druids and 5-0 by Chirk."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newtown_A.F.C.",
+        "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+      ]
+    },
+    "bangor": {
+      "hook": "The North Wales side that took the Welsh Cup in 1889 with a goal in the last quarter of an hour.",
+      "history": [
+        "Bangor were founded in 1876 and played at Maes-y-Dref in the Hirael district, a field visiting teams complained about. In 1888-89 they won the Welsh Cup, beating St Asaph 7-0, Ruthin 4-1, Wrexham 3-2 in the semi-final at Chester and Northwich Victoria 2-1 in the final at the Racecourse on 22 April 1889.",
+        "Four Bangor men played for Wales that year: Hughes, R. O. Jones, William Lewis and Leary."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bangor_City_F.C.",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup"
+      ]
+    },
+    "oswestry": {
+      "hook": "A border cricket club and the first English winners of the Welsh Cup.",
+      "history": [
+        "Oswestry were formed from the cricket club on 4 September 1875 and played at the Cricket Ground. In 1884 they won the Welsh Cup after a goalless draw and a 1-0 replay against Druids at Wrexham, the first English club to do so, and in 1885 lost the final to Druids after extra time.",
+        "Llewelyn Kenrick and Seth Powell played for the club. The Wikipedia page says the club dissolved in 1891, to be succeeded by Oswestry United; the Welsh Cup draws of 1890-91 and 1891-92 still carry the name."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)"
+      ]
+    },
+    "westminster-rovers": {
+      "hook": "The Westminster Colliery side that reached the 1892 Welsh Cup final.",
+      "history": [
+        "Westminster Rovers were the works team of the Westminster Colliery at Wrexham, formed about 1889, playing in white at Stansty Park. In 1891-92 they beat Brymbo Institute, Gresford and (by walkover) Crewe Alexandra Hornets, and then Shrewsbury Town in a semi-final replay at Chirk.",
+        "They lost the final 2-1 to Chirk at the Racecourse on Easter Monday, 18 April 1892, before 4,000 people. They reached the final again in 1894 and are last mentioned in 1897."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Westminster_Rovers_F.C.",
+        "https://rsssf.org/tablesw/wal1892.html"
+      ]
+    },
+    "shrewsbury-town": {
+      "hook": "An English club that won the Welsh Cup in 1891 at Oswestry.",
+      "history": [
+        "Shrewsbury Town were formed in 1886 after Shropshire Wanderers folded, and played at the Racecourse in Monkmoor, then at Ambler's Field in Copthorne from 1889. They were founder members of the Shropshire and District League in 1890-91.",
+        "That season they won the Welsh Cup, beating Builth, Oswestry, Mold 5-0 in the semi-final and Wrexham 5-2 in the final at the Oswestry Cricket Field on Easter Monday, 30 March 1891. In February 1890 they had beaten Wellington Town 18-0, Bowdler scoring eight."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C.",
+        "https://www.rsssf.org/tablesw/wal1891.html"
+      ]
+    },
+    "aberystwyth-town": {
+      "hook": "A seaside club formed in 1884 that played mostly friendlies in its first years.",
+      "history": [
+        "Aberystwyth Town were formally established in 1884, though an earlier town club had existed in the 1870s and one was re-established in 1876. In the early years they played mainly friendlies and entered the English FA Cup on several occasions. Their first Welsh Cup win came in 1900."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aberystwyth_Town_F.C."
+      ]
+    },
+    "rhyl": {
+      "hook": "A seaside club with a skull-and-crossbones kit and a short life in the first Welsh League.",
+      "history": [
+        "Rhyl FC were formed at the Town Hall on 25 September 1878 and chose a field by the Winter Gardens. Their first colours were black with a white skull and crossbones. They lost 1-0 to Friars School, Bangor, in the 1878 Welsh Cup and merged with Rhyl Grosvenor in 1879.",
+        "A founder member of the Welsh League in 1890, they left it a year later and reformed as Rhyl Athletic in November 1892."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rhyl_F.C."
+      ]
     }
   },
   "person": {
@@ -965,6 +1059,18 @@
       "bio": "Born in Rio de Janeiro on 20 January 1880 to an English father, Cox brought football to Rio after a stay in Switzerland, organised the 1901 matches against São Paulo and was the first president of Fluminense from 21 July 1902. He died in France on 6 October 1931.",
       "sources": [
         "https://pt.wikipedia.org/wiki/Oscar_Cox"
+      ]
+    },
+    "samuel-llewelyn-kenrick-1847": {
+      "bio": "Born at Ruabon on 9 June 1847, Llewelyn Kenrick was a solicitor and a full-back for Druids, Shropshire Wanderers and Wales. He called the meeting at Wrexham on 2 February 1876 that founded the Football Association of Wales, and was its first chairman and honorary secretary until 1884. He died at Ruabon on 29 May 1933.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Llewelyn_Kenrick"
+      ]
+    },
+    "john-hawley-edwards-1850": {
+      "bio": "Born at Shrewsbury on 21 March 1850, John Hawley Edwards was a solicitor, a Wanderers player in the 1876 FA Cup final and the first treasurer of the Welsh FA in 1876. He was clerk to the Shrewsbury magistrates until his death at Old Colwyn on 14 January 1893.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Hawley_Edwards"
       ]
     }
   }
