@@ -216,6 +216,20 @@ public class MainGameScreen implements Screen {
                  * ESC - BACK (U-04b), unless a dialog is open: the dialog takes Esc as its Cancel / Close and stops it
                  * (UiDialogs, U-12), so it only gets here while a closing dialog fades out
                  */
+                /**
+                 * SPACE - the bar's main action (KEYS, DESK-01d): skips the result's minute ticker first, else
+                 * Continue / Play match and continue / Match Result / the draw. Never while a text field has the
+                 * keyboard or a dialog is open.
+                 */
+                case Keys.SPACE:
+                    if (isDialogOpen() || isTyping()) {
+                        return false;
+                    }
+                    if (menuManager.skipMatchTicker()) {
+                        return true;
+                    }
+                    return mainGameMenu.pressPrimary();
+
                 case Keys.ESCAPE:
                     if (isDialogOpen()) {
                         return false;
@@ -356,6 +370,13 @@ public class MainGameScreen implements Screen {
             }
         }
         return false;
+    }
+
+    /** @return true while a text field has the keyboard (Space is a character there) */
+    private boolean isTyping() {
+        Actor focus = stage.getKeyboardFocus();
+        return focus instanceof com.badlogic.gdx.scenes.scene2d.ui.TextField
+                || focus instanceof com.kotcrab.vis.ui.widget.VisTextField;
     }
 
     // Toasts

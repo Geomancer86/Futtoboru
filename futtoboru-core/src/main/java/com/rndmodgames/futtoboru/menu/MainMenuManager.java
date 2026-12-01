@@ -1277,6 +1277,15 @@ public class MainMenuManager {
         showLatestMatchResult();
     }
 
+    /** KEYS: Space skips the result's minute ticker; @return true when a ticker was running */
+    public boolean skipMatchTicker() {
+        if (navigation.current() == GameScreenId.MATCH_RESULT && matchResultScreenTable.tickerRunning()) {
+            matchResultScreenTable.skipTicker();
+            return true;
+        }
+        return false;
+    }
+
     public void showLatestMatchResult() {
         matchResultScreenTable.setSelectedMatch(null);
         setActiveMainScreen(GameScreenId.MATCH_RESULT);

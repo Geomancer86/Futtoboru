@@ -70,6 +70,8 @@ public class MainGameMenuTable extends VisTable {
     VisTextButton continueToEventButton = new VisTextButton(LanguageModLoader.getValue("continue_to_event"));
     VisTextButton matchPreviewButton = new VisTextButton(LanguageModLoader.getValue("match_preview"));
     VisTextButton matchResultButton = new VisTextButton(LanguageModLoader.getValue("match_result"));
+    /** DESK-01d: match day in one press: the match is played, the day goes on and the result is told by the ticker */
+    VisTextButton playAndContinueButton = new VisTextButton(LanguageModLoader.getValue("play_match_and_continue"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
     VisTextButton backButton = new VisTextButton(LanguageModLoader.getValue("back"));  // U-04b: Back on drill-down screens (also Esc)
     BusyBar processingBusyBar = new BusyBar();  // Progress indicator during game processing
@@ -200,6 +202,13 @@ public class MainGameMenuTable extends VisTable {
             }
         });
         
+        playAndContinueButton.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                playMatchAndContinue();
+            }
+        });
+
         /**
          * Match Result Button
          */
@@ -275,6 +284,7 @@ public class MainGameMenuTable extends VisTable {
         skin.primary(continueGameButton);
         skin.primary(matchPreviewButton);
         skin.primary(matchResultButton);
+        skin.quiet(playAndContinueButton);
         skin.primary(drawButton);
         skin.dressGame(this);
     }
@@ -452,6 +462,8 @@ public class MainGameMenuTable extends VisTable {
 
             // Set match preview button
             mainButtonContainer.add(matchPreviewButton);
+            playAndContinueButton.setDisabled(isProcessing);
+            mainButtonContainer.add(playAndContinueButton);
             
             break;
             
@@ -473,150 +485,7 @@ public class MainGameMenuTable extends VisTable {
                     
                     @Override
                     public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                        Log.info(Log.UI_MENU, "MainGameMenuTable: INBOX -> DRAW button clicked");
-                        
-                        if (mainMenuManager != null) {
-                            // Find the mandatory draw message and navigate to draw screen
-                            // Check both getAllMessages() (already delivered) and scheduledMessages (not yet delivered)
-                            com.rndmodgames.futtoboru.system.SaveGame currentGame = 
-                                ((Futtoboru)(game)).getSession().getGame();
-                            
-                            com.rndmodgames.futtoboru.data.Message messageToProcess = null;
-                            java.time.LocalDateTime currentDate = currentGame != null ? currentGame.getGameDate() : null;
-                            
-                            // First check getAllMessages() for already delivered messages
-                            if (currentGame != null && currentGame.getAllMessages() != null) {
-                                for (com.rndmodgames.futtoboru.data.Message message : currentGame.getAllMessages()) {
-                                    if (message != null) {
-                                        boolean isMandatory = message.getIsMandatory() != null && message.getIsMandatory();
-                                        boolean isUnread = message.getIsRead() == null || !message.getIsRead();
-                                        String messageType = message.getMessageType();
-                                        
-                                        if (isMandatory && isUnread && 
-                                            messageType != null && 
-                                            (messageType.equals("LEAGUE_DRAW") || 
-                                             messageType.equals("CUP_DRAW") ||
-                                             messageType.equals("FIXTURE_DRAW"))) {
-                                            messageToProcess = message;
-                                            Log.info(Log.UI_MENU, "MainGameMenuTable: Found mandatory draw message in getAllMessages: " + message.getTitle());
-                                            break;
-                                        }
-                                    }
-                                }
-                            }
-                            
-                            // If not found in getAllMessages(), check scheduledMessages for ANY mandatory draw messages
-                            // When user clicks INBOX->DRAW button, we deliver the message regardless of scheduled date
-                            // This allows the user to perform the draw even if the message was scheduled for a future date
-                            if (messageToProcess == null && currentGame != null && currentGame.getScheduledMessages() != null) {
-                                for (com.rndmodgames.futtoboru.data.Message message : currentGame.getScheduledMessages()) {
-                                    if (message != null) {
-                                        boolean isMandatory = message.getIsMandatory() != null && message.getIsMandatory();
-                                        String messageType = message.getMessageType();
-                                        
-                                        // Deliver ANY mandatory draw message when button is clicked, regardless of scheduled date
-                                        // This ensures the user can access the draw screen when the button is shown
-                                        if (isMandatory && 
-                                            messageType != null && 
-                                            (messageType.equals("LEAGUE_DRAW") || 
-                                             messageType.equals("CUP_DRAW") ||
-                                             messageType.equals("FIXTURE_DRAW"))) {
-                                            // Message is scheduled but not yet delivered - deliver it now so user can access draw screen
-                                            if (((Futtoboru)(game)).getGameEngine() != null &&
-                                                ((Futtoboru)(game)).getGameEngine().getMessageManager() != null) {
-                                                Log.info(Log.UI_MENU, "MainGameMenuTable: Found scheduled mandatory draw message, delivering: " + message.getTitle() + 
-                                                    " (scheduled: " + message.getScheduledDate() + ", current: " + currentDate + ")");
-                                                ((Futtoboru)(game)).getGameEngine().getMessageManager().deliverMessage(message);
-                                                messageToProcess = message;
-                                                break;
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                            
-                            // Process the message if found
-                            if (messageToProcess != null) {
-                                String messageType = messageToProcess.getMessageType();
-                                
-                                Log.info(Log.UI_MENU, "MainGameMenuTable: Found mandatory draw message: " + messageToProcess.getTitle());
-                                
-                                // Handle CUP_DRAW separately
-                                if ("CUP_DRAW".equals(messageType)) {
-                                    Log.info(Log.UI_MENU, "MainGameMenuTable: Found mandatory cup draw message");
-                                    mainMenuManager.setActiveMainScreen(GameScreenId.CUP_DRAW);
-                                    return;
-                                }
-                                
-                                // Handle LEAGUE_DRAW and FIXTURE_DRAW
-                                if ("LEAGUE_DRAW".equals(messageType) || "FIXTURE_DRAW".equals(messageType)) {
-                                    // Get league ID from actionData
-                                    if (messageToProcess.getActionData() instanceof Long) {
-                                        Long leagueId = (Long) messageToProcess.getActionData();
-                                        Log.info(Log.UI_MENU, "MainGameMenuTable: League ID from actionData: " + leagueId);
-                                        
-                                        // Find league in SaveGame
-                                        com.rndmodgames.futtoboru.data.League league = null;
-                                        if (currentGame != null && currentGame.getMainAuthority() != null && 
-                                            currentGame.getMainAuthority().getLeagues() != null) {
-                                            for (com.rndmodgames.futtoboru.data.League l : 
-                                                 currentGame.getMainAuthority().getLeagues()) {
-                                                if (l != null && l.getId() != null && l.getId().equals(leagueId)) {
-                                                    league = l;
-                                                    Log.info(Log.UI_MENU, "MainGameMenuTable: Found league: " + league.getName());
-                                                    break;
-                                                }
-                                            }
-                                        }
-                                        
-                                        if (league != null) {
-                                            // Set selected league and navigate directly to draw screen
-                                            mainMenuManager.setSelectedLeague(league);
-                                            mainMenuManager.setActiveMainScreen(GameScreenId.LEAGUE_DRAW);
-                                            Log.info(Log.UI_MENU, "MainGameMenuTable: Navigating directly to league draw screen");
-                                            return;
-                                        } else {
-                                            Log.warn(Log.UI_MENU, "MainGameMenuTable: ERROR - League not found, falling back to inbox");
-                                            // Fallback: navigate to inbox and select message
-                                            mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
-                                            com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() {
-                                                @Override
-                                                public void run() {
-                                                    com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inboxTable = 
-                                                        mainMenuManager.getInboxScreenTable();
-                                                    if (inboxTable != null) {
-                                                        inboxTable.selectMessageByType(messageType);
-                                                    }
-                                                }
-                                            }, 0.1f);
-                                            return;
-                                        }
-                                    } else {
-                                        Log.warn(Log.UI_MENU, "MainGameMenuTable: ERROR - actionData is not a Long, falling back to inbox");
-                                        // Fallback: navigate to inbox and select message
-                                        mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
-                                        com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() {
-                                            @Override
-                                            public void run() {
-                                                com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inboxTable = 
-                                                    mainMenuManager.getInboxScreenTable();
-                                                if (inboxTable != null) {
-                                                    inboxTable.selectMessageByType(messageType);
-                                                }
-                                            }
-                                        }, 0.1f);
-                                        return;
-                                    }
-                                }
-                            }
-                            
-                            // No mandatory draw message found: the button was stale (PT-B01); show the real action
-                            Log.warn(Log.UI_MENU, "MainGameMenuTable: No mandatory draw message found, refreshing the button");
-                            ((Futtoboru)(game)).getGameEngine().drawStillPending();
-                            setMainContainerButton();
-                        } else {
-                            Log.error(Log.UI_MENU, "MainGameMenuTable: ERROR - mainMenuManager is null");
-                        }
+                        openMandatoryDraw();
                     }
                 });
             }
@@ -627,6 +496,154 @@ public class MainGameMenuTable extends VisTable {
             
         default:
             Log.warn(Log.UI_MENU, "GAME ACTION " + nextGameAction + " NOT IMPLEMENTED!");
+        }
+    }
+
+    /** Q-01: INBOX -> DRAW (the draw button, or Space while it shows): opens the mandatory draw. */
+    private void openMandatoryDraw() {
+        Log.info(Log.UI_MENU, "MainGameMenuTable: INBOX -> DRAW button clicked");
+        
+        if (mainMenuManager != null) {
+            // Find the mandatory draw message and navigate to draw screen
+            // Check both getAllMessages() (already delivered) and scheduledMessages (not yet delivered)
+            com.rndmodgames.futtoboru.system.SaveGame currentGame = 
+                ((Futtoboru)(game)).getSession().getGame();
+            
+            com.rndmodgames.futtoboru.data.Message messageToProcess = null;
+            java.time.LocalDateTime currentDate = currentGame != null ? currentGame.getGameDate() : null;
+            
+            // First check getAllMessages() for already delivered messages
+            if (currentGame != null && currentGame.getAllMessages() != null) {
+                for (com.rndmodgames.futtoboru.data.Message message : currentGame.getAllMessages()) {
+                    if (message != null) {
+                        boolean isMandatory = message.getIsMandatory() != null && message.getIsMandatory();
+                        boolean isUnread = message.getIsRead() == null || !message.getIsRead();
+                        String messageType = message.getMessageType();
+                        
+                        if (isMandatory && isUnread && 
+                            messageType != null && 
+                            (messageType.equals("LEAGUE_DRAW") || 
+                             messageType.equals("CUP_DRAW") ||
+                             messageType.equals("FIXTURE_DRAW"))) {
+                            messageToProcess = message;
+                            Log.info(Log.UI_MENU, "MainGameMenuTable: Found mandatory draw message in getAllMessages: " + message.getTitle());
+                            break;
+                        }
+                    }
+                }
+            }
+            
+            // If not found in getAllMessages(), check scheduledMessages for ANY mandatory draw messages
+            // When user clicks INBOX->DRAW button, we deliver the message regardless of scheduled date
+            // This allows the user to perform the draw even if the message was scheduled for a future date
+            if (messageToProcess == null && currentGame != null && currentGame.getScheduledMessages() != null) {
+                for (com.rndmodgames.futtoboru.data.Message message : currentGame.getScheduledMessages()) {
+                    if (message != null) {
+                        boolean isMandatory = message.getIsMandatory() != null && message.getIsMandatory();
+                        String messageType = message.getMessageType();
+                        
+                        // Deliver ANY mandatory draw message when button is clicked, regardless of scheduled date
+                        // This ensures the user can access the draw screen when the button is shown
+                        if (isMandatory && 
+                            messageType != null && 
+                            (messageType.equals("LEAGUE_DRAW") || 
+                             messageType.equals("CUP_DRAW") ||
+                             messageType.equals("FIXTURE_DRAW"))) {
+                            // Message is scheduled but not yet delivered - deliver it now so user can access draw screen
+                            if (((Futtoboru)(game)).getGameEngine() != null &&
+                                ((Futtoboru)(game)).getGameEngine().getMessageManager() != null) {
+                                Log.info(Log.UI_MENU, "MainGameMenuTable: Found scheduled mandatory draw message, delivering: " + message.getTitle() + 
+                                    " (scheduled: " + message.getScheduledDate() + ", current: " + currentDate + ")");
+                                ((Futtoboru)(game)).getGameEngine().getMessageManager().deliverMessage(message);
+                                messageToProcess = message;
+                                break;
+                            }
+                        }
+                    }
+                }
+            }
+            
+            // Process the message if found
+            if (messageToProcess != null) {
+                String messageType = messageToProcess.getMessageType();
+                
+                Log.info(Log.UI_MENU, "MainGameMenuTable: Found mandatory draw message: " + messageToProcess.getTitle());
+                
+                // Handle CUP_DRAW separately
+                if ("CUP_DRAW".equals(messageType)) {
+                    Log.info(Log.UI_MENU, "MainGameMenuTable: Found mandatory cup draw message");
+                    mainMenuManager.setActiveMainScreen(GameScreenId.CUP_DRAW);
+                    return;
+                }
+                
+                // Handle LEAGUE_DRAW and FIXTURE_DRAW
+                if ("LEAGUE_DRAW".equals(messageType) || "FIXTURE_DRAW".equals(messageType)) {
+                    // Get league ID from actionData
+                    if (messageToProcess.getActionData() instanceof Long) {
+                        Long leagueId = (Long) messageToProcess.getActionData();
+                        Log.info(Log.UI_MENU, "MainGameMenuTable: League ID from actionData: " + leagueId);
+                        
+                        // Find league in SaveGame
+                        com.rndmodgames.futtoboru.data.League league = null;
+                        if (currentGame != null && currentGame.getMainAuthority() != null && 
+                            currentGame.getMainAuthority().getLeagues() != null) {
+                            for (com.rndmodgames.futtoboru.data.League l : 
+                                 currentGame.getMainAuthority().getLeagues()) {
+                                if (l != null && l.getId() != null && l.getId().equals(leagueId)) {
+                                    league = l;
+                                    Log.info(Log.UI_MENU, "MainGameMenuTable: Found league: " + league.getName());
+                                    break;
+                                }
+                            }
+                        }
+                        
+                        if (league != null) {
+                            // Set selected league and navigate directly to draw screen
+                            mainMenuManager.setSelectedLeague(league);
+                            mainMenuManager.setActiveMainScreen(GameScreenId.LEAGUE_DRAW);
+                            Log.info(Log.UI_MENU, "MainGameMenuTable: Navigating directly to league draw screen");
+                            return;
+                        } else {
+                            Log.warn(Log.UI_MENU, "MainGameMenuTable: ERROR - League not found, falling back to inbox");
+                            // Fallback: navigate to inbox and select message
+                            mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
+                            com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() {
+                                @Override
+                                public void run() {
+                                    com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inboxTable = 
+                                        mainMenuManager.getInboxScreenTable();
+                                    if (inboxTable != null) {
+                                        inboxTable.selectMessageByType(messageType);
+                                    }
+                                }
+                            }, 0.1f);
+                            return;
+                        }
+                    } else {
+                        Log.warn(Log.UI_MENU, "MainGameMenuTable: ERROR - actionData is not a Long, falling back to inbox");
+                        // Fallback: navigate to inbox and select message
+                        mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
+                        com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() {
+                            @Override
+                            public void run() {
+                                com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inboxTable = 
+                                    mainMenuManager.getInboxScreenTable();
+                                if (inboxTable != null) {
+                                    inboxTable.selectMessageByType(messageType);
+                                }
+                            }
+                        }, 0.1f);
+                        return;
+                    }
+                }
+            }
+            
+            // No mandatory draw message found: the button was stale (PT-B01); show the real action
+            Log.warn(Log.UI_MENU, "MainGameMenuTable: No mandatory draw message found, refreshing the button");
+            ((Futtoboru)(game)).getGameEngine().drawStillPending();
+            setMainContainerButton();
+        } else {
+            Log.error(Log.UI_MENU, "MainGameMenuTable: ERROR - mainMenuManager is null");
         }
     }
     
@@ -678,6 +695,64 @@ public class MainGameMenuTable extends VisTable {
         mainButtonContainer.add(matchResultButton);
     }
     
+    /**
+     * DESK-01d: "Play match and continue": the player's match is played (instant result), the day is advanced as
+     * Continue does, then the result screen tells the match with the minute ticker (CMP-01).
+     */
+    public void playMatchAndContinue() {
+        if (isProcessing || autoAdvancing || playAndContinueButton.isDisabled()) {
+            return;
+        }
+        Log.info(Log.UI_MENU, "MainGameMenuTable", "Play match and continue");
+        ((Futtoboru) game).getGameEngine().getMatchResult();
+        isProcessing = true;
+        playAndContinueButton.setDisabled(true);
+        continueGameButton.setDisabled(true);
+        startFailsafeTimer();
+        continueGame(() -> {
+            if (mainMenuManager != null) {
+                mainMenuManager.showLatestMatchResultWithTicker();
+            }
+            return false;
+        });
+    }
+
+    /**
+     * KEYS: Space presses the bar's main action: Continue, "Play match and continue" on match day, Match Result after
+     * the preview, or the mandatory draw. Nothing while a day is processed.
+     *
+     * @return true when an action was started
+     */
+    public boolean pressPrimary() {
+        if (isProcessing || autoAdvancing) {
+            return false;
+        }
+        if (contains(continueGameButton)) {
+            if (continueGameButton.isDisabled()) {
+                return false;
+            }
+            startContinueGame();
+            return true;
+        }
+        if (contains(playAndContinueButton)) {
+            playMatchAndContinue();
+            return true;
+        }
+        if (contains(matchResultButton)) {
+            matchResult();
+            return true;
+        }
+        if (contains(drawButton)) {
+            openMandatoryDraw();
+            return true;
+        }
+        return false;
+    }
+
+    private boolean contains(Actor button) {
+        return button.getParent() == mainButtonContainer;
+    }
+
     /**
      * Called by the continue button listener for an accepted click: marks the advance as in progress
      * (later clicks are ignored until resetProcessingState()) and starts it.
