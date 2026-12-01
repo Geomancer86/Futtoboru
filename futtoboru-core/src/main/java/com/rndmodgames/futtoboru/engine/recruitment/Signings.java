@@ -104,6 +104,8 @@ public final class Signings {
     static final double AI_STRETCH = 1.25;
     /** an AI club signs from its list while it has fewer men than its band's minimum squad plus this (placeholder) */
     static final int AI_OVER_MINIMUM = 2;
+    /** an AI club withdraws an open offer, or a reply it never followed, after this many days (R-07w, placeholder) */
+    static final int AI_STALE_DAYS = 14;
 
     private Signings() {
     }
@@ -247,6 +249,22 @@ public final class Signings {
         return null;
     }
 
+    /**
+     * R-07w: the club takes back its open offer to the man (the player's Withdraw, an AI club's stale offer). Nothing is
+     * owed; the man answers nothing and is free to hear other clubs, and the club may put new terms (a later round).
+     *
+     * @return true when an open offer was withdrawn
+     */
+    public static boolean withdraw(SaveGame game, Club club, Long player) {
+        Offer o = club != null ? openOffer(game, club.getId(), player) : null;
+        if (o == null) {
+            return false;
+        }
+        o.setStatus(Offer.WITHDRAWN);
+        o.setDue(null);
+        return true;
+    }
+
     /** @return the club's last offer to the man (any status), or null */
     public static Offer lastOffer(SaveGame game, Long club, Long player) {
         Offer last = null;
@@ -387,6 +405,7 @@ public final class Signings {
         answerDue(game, now, root);
         Poaching.daily(game, now, root);
         if (now.getDayOfWeek() == DayOfWeek.MONDAY) {
+            withdrawStale(game, now);
             aiOffers(game, now, root);
         }
     }
@@ -493,6 +512,23 @@ public final class Signings {
         }
         if (club.getTeamSheet() != null) {
             TeamSheets.standing(club);
+        }
+    }
+
+    /**
+     * R-07w (D31): an AI secretary does not leave terms lying: an offer still open, or a reply asking for more that he
+     * never followed, after {@link #AI_STALE_DAYS} days is withdrawn (the man is free, the club looks to another).
+     */
+    static void withdrawStale(SaveGame game, LocalDateTime now) {
+        for (Offer o : game.getOffers()) {
+            Club club = game.getClubById(o.getClub());
+            if (club == null || Shortlists.isHuman(game, club) || o.getMade() == null
+                    || !(o.isOpen() || Offer.ASKED.equals(o.getStatus()))
+                    || ChronoUnit.DAYS.between(o.getMade(), now) < AI_STALE_DAYS) {
+                continue;
+            }
+            o.setStatus(Offer.WITHDRAWN);
+            o.setDue(null);
         }
     }
 
@@ -650,6 +686,8 @@ public final class Signings {
                 return LanguageModLoader.format("signing_status_asked", money(o.getAskedPence()));
             case Offer.VOTED_DOWN:
                 return LanguageModLoader.getValue("signing_status_voted_down");
+            case Offer.WITHDRAWN:
+                return LanguageModLoader.getValue("offer_withdraw_status");
             case Offer.REFUSED:
                 return LanguageModLoader.format("signing_status_refused",
                         LanguageModLoader.getValue(reasonKey(o.getReason())));

@@ -48,6 +48,13 @@ public final class SpendConfirm {
                 LanguageModLoader.getValue("confirm_release_yes"), action);
     }
 
+    /** "Withdraw the offer to X?" then {@code action} on Yes (R-07w). */
+    public static void withdraw(Stage stage, String man, Runnable action) {
+        ask(stage, LanguageModLoader.getValue("offer_withdraw_title"),
+                LanguageModLoader.format("offer_withdraw_text", man),
+                LanguageModLoader.getValue("offer_withdraw_yes"), action);
+    }
+
     private static void ask(Stage stage, String title, String text, String yes, Runnable action) {
         if (stage == null) { // no stage (a table not yet shown): nothing to ask on, do not act unasked
             return;
