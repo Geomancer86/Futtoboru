@@ -152,6 +152,7 @@ public class MainMenuManager {
         inboxScreenTable.setSkin(skin); // U-20 polish: the message list as selectable rows
         squadScreenTable = new SquadScreenTable(game);
         scheduleScreenTable = new ScheduleScreenTable(game);
+        scheduleScreenTable.setSkin(skin); // U-21: the cards and days on the theme
         matchPreviewScreenTable = new MatchPreviewScreenTable(game);
         matchResultScreenTable = new MatchResultScreenTable(game);
         matchHistoryScreenTable = new MatchHistoryScreenTable(game);
@@ -363,7 +364,8 @@ public class MainMenuManager {
             
         // 
         case INBOX:
-            // Update inbox to show latest messages
+            // Update inbox to show latest messages; U-21: opening the Inbox shows the list (a letter opens full width)
+            inboxScreenTable.showList();
             inboxScreenTable.updateDynamicComponents();
             parentTable.add(inboxScreenTable).grow();
             break;

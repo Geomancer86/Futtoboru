@@ -1,0 +1,346 @@
+package com.rndmodgames.futtoboru.tables.schedule;
+
+import java.time.LocalDate;
+import java.time.YearMonth;
+import java.util.List;
+import java.util.function.Consumer;
+
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.InputEvent;
+import com.badlogic.gdx.scenes.scene2d.Touchable;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
+import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
+import com.badlogic.gdx.utils.Align;
+import com.kotcrab.vis.ui.VisUI;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * U-21 (PT-D03, PT-D04): the pieces the Schedule and the Calendar screens share. A month grid (Monday to Sunday) whose
+ * days show the club's fixtures as short lines with a strip in the competition colour (the club's match days on the
+ * own-club fill, today and the picked day marked), the month's navigation, the colour legend and a card of the
+ * upcoming fixtures. Built from {@link CalendarData}; no scroll of its own (the screen has one).
+ */
+final class MonthView {
+
+    static final String[] DAY_KEYS = { "schedule_mon", "schedule_tue", "schedule_wed", "schedule_thu",
+            "schedule_fri", "schedule_sat", "schedule_sun" };
+
+    /** how many fixtures the upcoming card lists */
+    static final int UPCOMING = 6;
+
+    private MonthView() {
+    }
+
+    /** previous / the month / next on the left, Today on the right */
+    static VisTable navigation(YearMonth month, YearMonth thisMonth, Consumer<YearMonth> go) {
+        VisTable bar = new VisTable(true);
+        bar.add(button("calendar_previous", () -> go.accept(month.minusMonths(1)))).left();
+        VisLabel title = new VisLabel(GameFormat.date(month, GameFormat.MONTH));
+        title.setFontScale(UiTheme.fontScale("subheading"));
+        title.setAlignment(Align.center);
+        bar.add(title).width(UiTheme.size("col.wide"));
+        bar.add(button("calendar_next", () -> go.accept(month.plusMonths(1)))).left();
+        bar.add().expandX();
+        VisTextButton today = button("calendar_today", () -> go.accept(thisMonth));
+        today.setDisabled(month.equals(thisMonth));
+        bar.add(today).right();
+        return bar;
+    }
+
+    /**
+     * The month's grid.
+     *
+     * @param selected the picked day (marked), or null
+     * @param onDay    a click on a day (null: days are not clickable)
+     * @param onMatch  a click on a fixture (null: the click goes to the day)
+     */
+    static VisTable grid(List<CalendarData.Cell> cells, LocalDate selected, ShellSkin skin, Consumer<LocalDate> onDay,
+            Consumer<Match> onMatch) {
+        VisTable grid = new VisTable();
+        grid.defaults().uniformX().expandX().fill().minWidth(UiTheme.space("none")).pad(UiTheme.space("xxs"));
+        for (String key : DAY_KEYS) {
+            VisLabel name = new VisLabel(text(key), UiTheme.style("label.small"));
+            name.setColor(UiTheme.color("text.secondary"));
+            grid.add(name).left();
+        }
+        for (int i = 0; i < cells.size(); i++) {
+            if (i % 7 == 0) {
+                grid.row();
+            }
+            grid.add(dayCell(cells.get(i), selected, skin, onDay, onMatch)).top().left()
+                    .minHeight(UiTheme.size("calendar.day.h"));
+        }
+        return grid;
+    }
+
+    private static VisTable dayCell(CalendarData.Cell cell, LocalDate selected, ShellSkin skin,
+            Consumer<LocalDate> onDay, Consumer<Match> onMatch) {
+        VisTable table = new VisTable();
+        table.align(Align.topLeft);
+        table.pad(UiTheme.space("xs"));
+        boolean matchDay = hasFixture(cell);
+        if (matchDay && cell.inMonth()) {
+            table.setBackground(fill("table.row.own")); // the club's match days stand out
+        } else if (skin != null && !skin.isStock() && skin.box != null && cell.inMonth()) {
+            table.setBackground(skin.box);
+        }
+        boolean picked = selected != null && selected.equals(cell.date());
+        VisLabel number = new VisLabel(String.valueOf(cell.date().getDayOfMonth()), UiTheme.style("label.small"));
+        number.setColor(UiTheme.color(picked ? "selection" : cell.today() ? "accent"
+                : cell.inMonth() ? "text.secondary" : "text.muted"));
+        table.add(number).left();
+        String mark = picked ? text("schedule_selected") : cell.today() ? text("schedule_today") : null;
+        if (mark != null) {
+            VisLabel markLabel = new VisLabel(mark, UiTheme.style("label.small"));
+            markLabel.setColor(UiTheme.color(picked ? "selection" : "accent"));
+            markLabel.setEllipsis(true);
+            table.add(markLabel).left().padLeft(UiTheme.space("xs")).expandX().fillX()
+                    .minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
+        } else {
+            table.add().expandX();
+        }
+        for (CalendarData.Entry entry : cell.entries()) {
+            table.row();
+            table.add(entryLine(entry, onMatch)).left().colspan(2).growX().padTop(UiTheme.space("xxs"));
+        }
+        if (onDay != null) {
+            table.setTouchable(Touchable.enabled);
+            table.addListener(new ClickListener() {
+                @Override
+                public void clicked(InputEvent event, float x, float y) {
+                    onDay.accept(cell.date());
+                }
+            });
+        }
+        return table;
+    }
+
+    static boolean hasFixture(CalendarData.Cell cell) {
+        for (CalendarData.Entry entry : cell.entries()) {
+            if (entry.match() != null) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** a strip in the entry's colour and its short text ("H Bury", "A Wolves 2-1", "Training week away") */
+    private static VisTable entryLine(CalendarData.Entry entry, Consumer<Match> onMatch) {
+        VisTable line = new VisTable();
+        line.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
+                .padRight(UiTheme.space("xs"));
+        VisLabel label = new VisLabel(shortText(entry), UiTheme.style("label.small"));
+        label.setWrap(true);
+        label.setAlignment(Align.left);
+        label.setColor(lineColor(entry));
+        line.add(label).growX().minWidth(UiTheme.space("none"));
+        UiTooltips.tipText(line, longText(entry));
+        if (entry.match() != null && onMatch != null) {
+            line.setTouchable(Touchable.enabled);
+            line.addListener(new ClickListener() {
+                @Override
+                public void clicked(InputEvent event, float x, float y) {
+                    event.stop(); // the fixture, not the day
+                    onMatch.accept(entry.match());
+                }
+            });
+        }
+        return line;
+    }
+
+    /** what a day shows: the side and the opponent, the score once played */
+    static String shortText(CalendarData.Entry entry) {
+        switch (entry.kind()) {
+        case TRAINING:
+            return text("calendar_training");
+        case MESSAGE:
+            return entry.opponent() != null ? entry.opponent() : text("calendar_message");
+        default:
+            String line = FriendlyArranger.fill(text("calendar_chip"), side(entry), opponent(entry));
+            return entry.played() ? FriendlyArranger.fill(text("calendar_result"), line, entry.own(), entry.other())
+                    : line;
+        }
+    }
+
+    /** the tooltip: the competition too, and whether a friendly is fixed or waits for an answer */
+    static String longText(CalendarData.Entry entry) {
+        if (entry.match() == null) {
+            return shortText(entry);
+        }
+        String line = FriendlyArranger.fill(text("calendar_fixture"), text(kindKey(entry.kind())), side(entry),
+                opponent(entry));
+        return entry.played() ? FriendlyArranger.fill(text("calendar_result"), line, entry.own(), entry.other())
+                : line + " - " + text(state(entry.match()));
+    }
+
+    private static String side(CalendarData.Entry entry) {
+        return text(entry.home() ? "calendar_home" : "calendar_away");
+    }
+
+    private static String opponent(CalendarData.Entry entry) {
+        return entry.opponent() != null ? entry.opponent() : text("schedule_opponent_tbd");
+    }
+
+    static String state(Match match) {
+        if (Boolean.TRUE.equals(match.getIsPlayed())) {
+            return "schedule_played";
+        }
+        return Boolean.TRUE.equals(match.getIsAccepted()) || match.getMatchType() == null
+                || match.getMatchType() != Match.FRIENDLY_MATCH ? "schedule_fixed" : "schedule_awaiting_answer";
+    }
+
+    static String kindKey(CalendarData.Kind kind) {
+        switch (kind) {
+        case LEAGUE:
+            return "calendar_kind_league";
+        case FA_CUP:
+            return "calendar_kind_fa_cup";
+        case COUNTY_CUP:
+            return "calendar_kind_county_cup";
+        case TRAINING:
+            return "calendar_legend_training";
+        case MESSAGE:
+            return "calendar_message";
+        default:
+            return "calendar_kind_friendly";
+        }
+    }
+
+    private static com.badlogic.gdx.graphics.Color lineColor(CalendarData.Entry entry) {
+        if (entry.outcome() != null) {
+            switch (entry.outcome()) {
+            case WIN:
+                return UiTheme.color("state.positive");
+            case LOSS:
+                return UiTheme.color("state.negative");
+            default:
+                return UiTheme.color("text.secondary");
+            }
+        }
+        if (entry.match() != null && "schedule_awaiting_answer".equals(state(entry.match()))) {
+            return UiTheme.color("text.muted");
+        }
+        return UiTheme.color(entry.match() != null ? "text.primary" : CalendarData.colorToken(entry.kind()));
+    }
+
+    /** the colours of the grid, one swatch and word each, in one wrapping row */
+    static VisTable legend() {
+        VisTable legend = new VisTable();
+        String[][] items = { { "category.league", "calendar_legend_league" },
+                { "category.cup", "calendar_legend_fa_cup" }, { "category.recruitment", "calendar_legend_county" },
+                { "text.secondary", "calendar_legend_friendly" }, { "state.warning", "calendar_legend_training" },
+                { "category.authority", "calendar_legend_letter" } };
+        for (String[] item : items) {
+            legend.add(strip(item[0])).size(UiTheme.size("preview.swatch")).padRight(UiTheme.space("xs"));
+            VisLabel word = new VisLabel(text(item[1]), UiTheme.style("label.small"));
+            word.setColor(UiTheme.color("text.secondary"));
+            legend.add(word).left().padRight(UiTheme.space("md"));
+        }
+        legend.add(new Image(fill("table.row.own"))).size(UiTheme.size("preview.swatch")).padRight(UiTheme.space("xs"));
+        VisLabel own = new VisLabel(text("calendar_legend_matchday"), UiTheme.style("label.small"));
+        own.setColor(UiTheme.color("text.secondary"));
+        legend.add(own).left();
+        return legend;
+    }
+
+    /** a card on the theme's box (VisUI: plain) with its title */
+    static VisTable card(String titleKey, ShellSkin skin) {
+        VisTable card = new VisTable();
+        card.top().left();
+        card.defaults().left();
+        if (skin != null && !skin.isStock() && skin.box != null) {
+            card.setBackground(skin.box);
+        }
+        card.pad(UiTheme.space("sm"));
+        VisLabel title = new VisLabel(text(titleKey));
+        title.setFontScale(UiTheme.fontScale("subheading"));
+        card.add(title).left().padBottom(UiTheme.space("xs")).row();
+        return card;
+    }
+
+    /** the card of the next fixtures: the day and competition over the side, the opponent and the state */
+    static VisTable upcomingCard(SaveGame save, ShellSkin skin) {
+        VisTable card = card("calendar_upcoming", skin);
+        List<CalendarData.Dated> next = CalendarData.upcomingForGame(save, UPCOMING);
+        if (next.isEmpty()) {
+            VisLabel none = new VisLabel(text("calendar_upcoming_none"), UiTheme.style("label.small"));
+            none.setColor(UiTheme.color("text.muted"));
+            card.add(none).left().row();
+            return card;
+        }
+        for (CalendarData.Dated dated : next) {
+            CalendarData.Entry entry = dated.entry();
+            VisTable row = new VisTable();
+            row.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
+                    .padRight(UiTheme.space("xs"));
+            VisTable lines = new VisTable();
+            lines.defaults().left();
+            String day = LanguageModLoader.format("calendar_upcoming_date",
+                    text(DAY_KEYS[dated.date().getDayOfWeek().getValue() - 1]),
+                    GameFormat.formatter("schedule_day_pattern", "d MMM").format(dated.date()));
+            VisLabel when = new VisLabel(day + "  " + text(kindKey(entry.kind())), UiTheme.style("label.small"));
+            when.setColor(UiTheme.color(CalendarData.colorToken(entry.kind())));
+            lines.add(when).left().row();
+            VisLabel who = new VisLabel(shortText(entry));
+            who.setEllipsis(true);
+            who.setColor(lineColor(entry));
+            lines.add(who).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
+            String where = neutralGround(entry.match(), save);
+            VisLabel state = new VisLabel(where != null ? where : text(state(entry.match())),
+                    UiTheme.style("label.small"));
+            state.setColor(UiTheme.color("text.secondary"));
+            state.setEllipsis(true);
+            lines.add(state).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
+            row.add(lines).growX().minWidth(UiTheme.space("none"));
+            UiTooltips.tipText(row, longText(entry));
+            card.add(row).growX().padBottom(UiTheme.space("xs")).row();
+        }
+        return card;
+    }
+
+    /** P2-14: "v Bolton (at Kennington Oval)" for a cup tie at a neutral ground, else null */
+    private static String neutralGround(Match match, SaveGame save) {
+        if (match == null || !NeutralVenues.isNeutral(match)) {
+            return null;
+        }
+        Stadium ground = NeutralVenues.stadiumOf(match, save);
+        return FriendlyArranger.fill(text("calendar_neutral"), ground != null ? ground.getName() : match.getVenue());
+    }
+
+    static VisTextButton button(String key, Runnable action) {
+        VisTextButton button = new VisTextButton(text(key));
+        button.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                action.run();
+            }
+        });
+        return button;
+    }
+
+    private static Image strip(String colorToken) {
+        return new Image(fill(colorToken));
+    }
+
+    private static Drawable fill(String colorToken) {
+        return VisUI.getSkin().newDrawable("white", UiTheme.color(colorToken));
+    }
+
+    static String text(String key) {
+        return LanguageModLoader.getValue(key);
+    }
+}

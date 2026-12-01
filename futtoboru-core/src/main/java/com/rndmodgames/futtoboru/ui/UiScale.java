@@ -5,6 +5,7 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
+import com.badlogic.gdx.scenes.scene2d.ui.ScrollPane;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 
 /**
@@ -146,13 +147,19 @@ public final class UiScale {
     }
 
     /**
-     * Like {@link #newOverflowScrollPane(Actor)} but only sideways: the content keeps the pane's height, so the
-     * content's own vertical scroll panes keep working.
+     * U-21: the game screen's content panel. The content gets exactly the panel's size, never more: nothing scrolls
+     * sideways at 1280x720 (PT-A02); a screen that is taller scrolls inside itself ({@link UiScroll}), a wide data table
+     * (the squad) scrolls sideways inside itself ({@link UiScroll#both}). What is still too wide is clipped by the pane.
      */
-    public static VisScrollPane newWideOverflowScrollPane(Actor content) {
-        VisScrollPane scroll = newOverflowScrollPane(content);
-        scroll.setScrollingDisabled(false, true);
-        return scroll;
+    public static VisScrollPane newFitPane(Actor content) {
+        VisScrollPane pane = newOverflowScrollPane(content);
+        fit(pane);
+        return pane;
+    }
+
+    /** makes {@code pane} a fit pane (see {@link #newFitPane(Actor)}): both directions off */
+    public static void fit(ScrollPane pane) {
+        pane.setScrollingDisabled(true, true);
     }
 
     /** the screen root: {@code content} fills the stage and scrolls when it does not fit (instead of fill-parent) */

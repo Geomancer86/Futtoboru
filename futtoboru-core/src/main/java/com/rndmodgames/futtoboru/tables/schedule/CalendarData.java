@@ -62,17 +62,8 @@ public final class CalendarData {
         if (game == null || game.getCurrentClub() == null || game.getGameDate() == null) {
             return Collections.emptyList();
         }
-        List<Competition> competitions = new ArrayList<>();
-        if (game.getAllLeagues() != null) {
-            competitions.addAll(game.getAllLeagues());
-        }
-        if (game.getAllCups() != null) {
-            competitions.addAll(game.getAllCups());
-        }
-        return cells(month, game.getGameDate().toLocalDate(), game.getCurrentClub(), competitions, id -> {
-            Club c = game.getClubById(id);
-            return c == null ? null : c.getShortName() != null ? c.getShortName() : c.getName();
-        }, game.getScheduledMessages());
+        return cells(month, game.getGameDate().toLocalDate(), game.getCurrentClub(), competitionsOf(game),
+                clubNames(game), game.getScheduledMessages());
     }
 
     /**
@@ -113,6 +104,78 @@ public final class CalendarData {
             cells.add(new Cell(day, YearMonth.from(day).equals(month), day.equals(today), entries));
         }
         return cells;
+    }
+
+    /** U-21: a fixture with its day, for the list of upcoming fixtures. */
+    public record Dated(LocalDate date, Entry entry) {
+    }
+
+    /** U-21: the game's current club's next {@code limit} fixtures not played yet (empty without a club) */
+    public static List<Dated> upcomingForGame(SaveGame game, int limit) {
+        if (game == null || game.getCurrentClub() == null || game.getGameDate() == null) {
+            return Collections.emptyList();
+        }
+        return upcoming(game.getGameDate().toLocalDate(), game.getCurrentClub(), competitionsOf(game),
+                clubNames(game), limit);
+    }
+
+    /**
+     * U-21: the club's fixtures not played yet from {@code today} on (fixed or waiting for an answer), soonest first,
+     * at most {@code limit}.
+     */
+    public static List<Dated> upcoming(LocalDate today, Club club, List<Competition> competitions,
+            Function<Long, String> clubName, int limit) {
+        List<Match> next = new ArrayList<>();
+        for (Match m : fixtures(club)) {
+            if (!Boolean.TRUE.equals(m.getIsPlayed()) && !m.getMatchDateTime().toLocalDate().isBefore(today)) {
+                next.add(m);
+            }
+        }
+        next.sort((a, b) -> a.getMatchDateTime().compareTo(b.getMatchDateTime()));
+        List<Dated> out = new ArrayList<>();
+        for (Match m : next) {
+            if (out.size() >= limit) {
+                break;
+            }
+            out.add(new Dated(m.getMatchDateTime().toLocalDate(), fixtureEntry(m, club, competitions, clubName)));
+        }
+        return out;
+    }
+
+    /** U-21: the theme colour token of an entry's kind (the competition colour of a fixture) */
+    public static String colorToken(Kind kind) {
+        switch (kind) {
+        case LEAGUE:
+            return "category.league";
+        case FA_CUP:
+            return "category.cup";
+        case COUNTY_CUP:
+            return "category.recruitment";
+        case TRAINING:
+            return "state.warning";
+        case MESSAGE:
+            return "category.authority";
+        default:
+            return "text.secondary";
+        }
+    }
+
+    private static List<Competition> competitionsOf(SaveGame game) {
+        List<Competition> competitions = new ArrayList<>();
+        if (game.getAllLeagues() != null) {
+            competitions.addAll(game.getAllLeagues());
+        }
+        if (game.getAllCups() != null) {
+            competitions.addAll(game.getAllCups());
+        }
+        return competitions;
+    }
+
+    private static Function<Long, String> clubNames(SaveGame game) {
+        return id -> {
+            Club c = game.getClubById(id);
+            return c == null ? null : c.getShortName() != null ? c.getShortName() : c.getName();
+        };
     }
 
     private static boolean isOfficial(Message m) {

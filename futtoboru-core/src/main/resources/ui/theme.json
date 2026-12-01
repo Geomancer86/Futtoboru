@@ -218,7 +218,9 @@
     "inbox.dot.w": 14,
     "inbox.date.w": 90,
     "inbox.sender.w": 110,
-    "inbox.detail.w": 380,
+    "inbox.letter.w": 720,
+    "calendar.strip.w": 3,
+    "calendar.day.h": 64,
     "schedule.form.w": 340
   },
   "styles": {
