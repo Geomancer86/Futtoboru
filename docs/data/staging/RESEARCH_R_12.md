@@ -50,3 +50,8 @@ Football Field specials, Saturday half-day, Sunderland excursions, Newcastle 189
    Dec 1889-Feb 1890 and the 1890-91 frost fixture lists.
 3. Society calendar: Bank Holidays, Easter and Christmas fixtures, fog and snow winters 1891-92, free schooling
    (1891) and 1891 census employment shares for the club towns.
+
+## Fold (R-12, 2026-12-01)
+- `incoming/R-12/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
