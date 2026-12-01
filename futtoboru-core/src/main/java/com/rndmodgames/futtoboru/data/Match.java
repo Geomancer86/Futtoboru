@@ -73,6 +73,9 @@ public class Match implements Serializable {
     /** G-02: the men hurt in this match, per side (optional: an older save or an unplayed match has none). */
     private java.util.List<MatchInjury> homeInjuries = new java.util.ArrayList<>();
     private java.util.List<MatchInjury> awayInjuries = new java.util.ArrayList<>();
+    // PT-C02b: why the match went as it did, per side (MatchWhy cause codes; optional, null before)
+    private java.util.List<String> homeWhy;
+    private java.util.List<String> awayWhy;
 
     // Basic attendance stats to avoid overselling a Match
     private Integer attendance = 0;
@@ -254,6 +257,24 @@ public class Match implements Serializable {
 
     public void setAwayInjuries(java.util.List<MatchInjury> awayInjuries) {
         this.awayInjuries = awayInjuries;
+    }
+
+    /** PT-C02b: the home side's cause codes ({@code MatchWhy}); null for a match recorded before them. */
+    public java.util.List<String> getHomeWhy() {
+        return homeWhy;
+    }
+
+    public void setHomeWhy(java.util.List<String> homeWhy) {
+        this.homeWhy = homeWhy;
+    }
+
+    /** PT-C02b: the away side's cause codes ({@code MatchWhy}); null for a match recorded before them. */
+    public java.util.List<String> getAwayWhy() {
+        return awayWhy;
+    }
+
+    public void setAwayWhy(java.util.List<String> awayWhy) {
+        this.awayWhy = awayWhy;
     }
 
     public java.util.List<Long> getHomeScorerIds() {

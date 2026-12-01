@@ -132,6 +132,9 @@ public class MatchResultRecorder {
             return; // already recorded
         }
 
+        // PT-C02b: why it went so, for both sides, read from the frozen sheets before injuries and condition change
+        com.rndmodgames.futtoboru.engine.report.MatchWhy.store(match, homeClub, awayClub);
+
         updateLeagueTable(match, homeClub, awayClub);
 
         boolean cup = match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH

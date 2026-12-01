@@ -8,6 +8,7 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.data.TeamShape;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.report.MatchReport;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
+import com.rndmodgames.futtoboru.engine.report.MatchWhy;
 import com.rndmodgames.futtoboru.match.watch.MatchStatsTable;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
@@ -195,6 +197,13 @@ public class MatchResultScreenTable extends VisTable {
         details.add(facts).top().left().growX();
         this.add(details).width(column).padTop(UiTheme.space("sm")).row();
 
+        // PT-C02b: why it went so (both sides, when the match stored its causes) and the men hurt
+        VisTable why = whyTable(match, homeClub, awayClub);
+        if (why != null) {
+            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_why_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            this.add(why).width(column).padTop(UiTheme.space("xs")).row();
+        }
+
         // Goals (G-03): both sides in minute order, the half-time line between the halves
         this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_goals_heading"))).width(column).padTop(UiTheme.space("md")).row();
         this.add(goalsTable(report)).padTop(UiTheme.space("xs")).row();
@@ -226,6 +235,81 @@ public class MatchResultScreenTable extends VisTable {
         paragraph.setAlignment(Align.left);
         reportTable.add(paragraph).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
         this.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
+    }
+
+    /** PT-C02b: "Preston North End: three men out of their places; a tired eleven" per side, then the men hurt. */
+    private VisTable whyTable(Match match, Club homeClub, Club awayClub) {
+        VisTable table = new VisTable();
+        table.top().left();
+        boolean any = false;
+        any |= addWhy(table, homeClub, match.getHomeWhy());
+        any |= addWhy(table, awayClub, match.getAwayWhy());
+        any |= addHurt(table, homeClub, match.getHomeInjuries());
+        any |= addHurt(table, awayClub, match.getAwayInjuries());
+        return any ? table : null;
+    }
+
+    private boolean addWhy(VisTable table, Club club, java.util.List<String> codes) {
+        String line = MatchWhy.line(codes, id -> playerName(club, id));
+        if (line == null) {
+            return false;
+        }
+        VisLabel label = new VisLabel(LanguageModLoader.format("match_why_line", club.getName(), line));
+        label.setWrap(true);
+        table.add(label).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xxs")).row();
+        return true;
+    }
+
+    private boolean addHurt(VisTable table, Club club, java.util.List<com.rndmodgames.futtoboru.data.MatchInjury> hurt) {
+        if (hurt == null || hurt.isEmpty()) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.MatchInjury injury : hurt) {
+            String name = personName(club, injury.getPersonId());
+            String kind = injury.getKindEnum() != null ? LanguageModLoader.getValue(injury.getKindEnum().labelKey()) : "";
+            int days = injury.getDaysOut() != null ? injury.getDaysOut() : 0;
+            String out = days > 0 ? LanguageModLoader.format("match_hurt_days", GameFormat.integer(days))
+                    : LanguageModLoader.getValue("match_hurt_fit");
+            VisLabel label = new VisLabel(LanguageModLoader.format("match_hurt_line", club.getName(),
+                    name != null ? name : "?", kind, out));
+            label.setColor(UiTheme.color("state.warning"));
+            label.setWrap(true);
+            table.add(label).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xxs")).row();
+        }
+        return true;
+    }
+
+    private static String playerName(Club club, Long playerId) {
+        if (club == null || club.getPlayers() == null || playerId == null) {
+            return null;
+        }
+        for (Player p : club.getPlayers()) {
+            if (p != null && playerId.equals(p.getId())) {
+                return fullName(p);
+            }
+        }
+        return null;
+    }
+
+    private static String personName(Club club, Long personId) {
+        if (club == null || club.getPlayers() == null || personId == null) {
+            return null;
+        }
+        for (Player p : club.getPlayers()) {
+            if (p != null && p.getPerson() != null && personId.equals(p.getPerson().getId())) {
+                return fullName(p);
+            }
+        }
+        return null;
+    }
+
+    private static String fullName(Player p) {
+        if (p.getPerson() == null) {
+            return String.valueOf(p.getId());
+        }
+        String first = p.getPerson().getName() == null ? "" : p.getPerson().getName();
+        String last = p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname();
+        return (first + " " + last).trim();
     }
 
     /** a label/value line of the match facts */
