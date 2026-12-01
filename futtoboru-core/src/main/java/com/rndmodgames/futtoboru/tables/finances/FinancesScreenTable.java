@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.tables.finances;
 
 import java.math.BigDecimal;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
+import com.rndmodgames.futtoboru.engine.finances.FinanceForecast;
 import com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.finances.Budget;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -76,6 +78,7 @@ public class FinancesScreenTable extends VisTable {
         // ======================================== SUMMARY
         this.add(Cards.heading(LanguageModLoader.getValue("finances_summary"), "title")).left().pad(gap).row();
         this.add(summaryCard(club)).left().growX().pad(gap).row();
+        this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
 
         // ======================================== INCOME
         section(LanguageModLoader.getValue("finances_income_season"));
@@ -177,6 +180,50 @@ public class FinancesScreenTable extends VisTable {
         card.add(stat(LanguageModLoader.getValue("finances_profit_month"), month)).left().top()
                 .padRight(UiTheme.space("xl"));
         card.add(stat(LanguageModLoader.getValue("finances_profit_season"), season)).left().top();
+        return card;
+    }
+
+    /** FIN-02: how long the money lasts at this rate, and the last weeks' balances */
+    private static VisTable forecastCard(Club club) {
+        VisTable card = Cards.card();
+        Cards.section(card, LanguageModLoader.getValue("finances_forecast_heading"), 2);
+        FinanceForecast.Forecast f = FinanceForecast.of(club.getFinancialHistory(), club.getClubBalance(),
+                club.getBudget() != null ? club.getBudget().getFacilityLimit() : null);
+        String line;
+        switch (f.kind()) {
+            case FACILITY:
+                line = LanguageModLoader.format("finances_forecast_facility", GameFormat.integer(f.weeks()));
+                break;
+            case BALANCE:
+                line = LanguageModLoader.format("finances_forecast_balance", GameFormat.integer(f.weeks()));
+                break;
+            case SPENT:
+                line = LanguageModLoader.getValue("finances_forecast_spent");
+                break;
+            case HOLDS:
+                line = LanguageModLoader.getValue("finances_forecast_holds");
+                break;
+            default:
+                line = LanguageModLoader.getValue("finances_forecast_unknown");
+        }
+        card.add(Cards.prose(line, f.kind() == FinanceForecast.Kind.SPENT ? "state.negative"
+                : f.kind() == FinanceForecast.Kind.HOLDS ? "state.positive" : "text.primary")).colspan(2).left()
+                .width(UiTheme.size("text.wrap")).row();
+        if (GameOptions.showFigures() && f.kind() != FinanceForecast.Kind.UNKNOWN) {
+            card.add(Cards.tinted(LanguageModLoader.format("finances_forecast_rate", Money.format(f.weeklyRate())),
+                    "text.secondary")).colspan(2).left().row();
+        }
+        if (!f.recent().isEmpty()) {
+            card.add(Cards.tinted(LanguageModLoader.getValue("finances_forecast_recent"), "text.secondary"))
+                    .colspan(2).left().padTop(UiTheme.space("xxs")).row();
+            for (com.rndmodgames.futtoboru.data.FinancialSnapshot s : f.recent()) {
+                card.add(Cards.tinted(GameFormat.mediumDate(s.getSnapshotDate().toLocalDate()), "text.secondary"))
+                        .left().minWidth(UiTheme.size("col.wide"));
+                amount(card, Money.format(s.getBalance()), s.getBalance().signum() < 0 ? "state.negative"
+                        : "text.primary");
+                card.row();
+            }
+        }
         return card;
     }
 
