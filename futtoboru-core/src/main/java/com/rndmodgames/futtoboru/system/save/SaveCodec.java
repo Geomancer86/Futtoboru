@@ -129,6 +129,8 @@ public final class SaveCodec {
      * @return the save as pretty-printed standard JSON
      */
     public static String encode(SaveGame game, String saveName, LocalDateTime savedAt) {
+        // FIX-06: the same current-country fill-up the load does (PT-E01), so save -> load -> save is identical
+        SaveDefaults.fillCurrentCountry(game.getAllPersons());
         Writing w = new Writing(game);
         Json json = w.json;
 

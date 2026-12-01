@@ -47,6 +47,25 @@ public final class SaveDefaults {
     }
 
     /**
+     * FIX-06: a person without a current country gets his country (no data lookup, so the save path can run it too).
+     *
+     * @return how many persons were changed
+     */
+    public static int fillCurrentCountry(Collection<Person> people) {
+        int n = 0;
+        if (people == null) {
+            return 0;
+        }
+        for (Person p : people) {
+            if (p != null && p.getCurrentCountry() == null && p.getCountry() != null) {
+                p.setCurrentCountry(p.getCountry());
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /**
      * PT-B01: a draw message read in the inbox (not through the draw screen) kept its mandatory flag; the engine
      * no longer waited for it but the top bar still showed INBOX -> DRAW. A read draw is no longer mandatory.
      *
