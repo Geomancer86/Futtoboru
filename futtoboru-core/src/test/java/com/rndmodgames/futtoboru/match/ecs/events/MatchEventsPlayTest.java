@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.match.ecs.events;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -86,9 +87,11 @@ class MatchEventsPlayTest {
         for (EcsMatchResult r : List.of(dry, rain)) {
             MatchEventLog log = r.events();
             assertTrue(log.size() > 20, counts(log).toString());
-            MatchEvent first = log.get(0);
-            assertEquals(MatchEventType.KICK_OFF, first.type());
-            assertEquals(Team.HOME, first.side());
+            // E-23: the toss is logged first; the side that lost it kicks off
+            MatchEvent toss = log.get(0);
+            assertEquals(MatchEventType.TOSS, toss.type());
+            MatchEvent first = log.of(MatchEventType.KICK_OFF).get(0);
+            assertNotEquals(toss.side(), first.side());
             assertEquals(MatchEventLevel.KEY, first.level());
             assertEquals(1, first.minute());
             List<MatchEvent> ht = log.of(MatchEventType.HALF_TIME);
