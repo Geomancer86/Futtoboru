@@ -54,6 +54,10 @@ public class AnnualMeetingRecord implements Serializable {
     private Boolean reengaged;
     /** True once the re-engagement is settled (always at an AI club; the player's club after AGM-01b). */
     private Boolean decided;
+    /** AGM-01b: the player's answer to each of the three questions (the option picked, 0-2), in the questions' order. */
+    private List<Integer> answers = new ArrayList<>();
+    /** AGM-01b: the player accepted the terms (true) or looked elsewhere (false); null while he has not answered. */
+    private Boolean accepted;
 
     public AnnualMeetingRecord() {
     }
@@ -254,5 +258,21 @@ public class AnnualMeetingRecord implements Serializable {
 
     public void setDecided(boolean decided) {
         this.decided = decided;
+    }
+
+    public List<Integer> getAnswers() {
+        if (answers == null) {
+            answers = new ArrayList<>();
+        }
+        return answers;
+    }
+
+    /** @return true when the player accepted the terms; false when he looked elsewhere or has not answered */
+    public boolean isAccepted() {
+        return Boolean.TRUE.equals(accepted);
+    }
+
+    public void setAccepted(boolean accepted) {
+        this.accepted = accepted;
     }
 }

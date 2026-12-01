@@ -36,7 +36,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
 public class AnnualMeetingTests extends BaseTest {
 
     private static final LocalDateTime FROM = LocalDateTime.of(1888, 4, 1, 0, 0);
-    private static final LocalDateTime NOW = LocalDateTime.of(1889, 4, 28, 12, 0);
+    static final LocalDateTime NOW = LocalDateTime.of(1889, 4, 28, 12, 0);
 
     private static BigDecimal pounds(int n) {
         return new BigDecimal(n);
@@ -66,7 +66,7 @@ public class AnnualMeetingTests extends BaseTest {
         return club;
     }
 
-    private static ClubCommittee committee(int confidence, int men) {
+    static ClubCommittee committee(int confidence, int men) {
         ClubCommittee c = new ClubCommittee();
         for (int i = 0; i < men; i++) {
             CommitteeMember m = new CommitteeMember();
@@ -149,7 +149,7 @@ public class AnnualMeetingTests extends BaseTest {
     }
 
     /** A 12-club League at the end of its season; every club has a committee and a secretary. */
-    private EngineTestWorld meetingWorld(int ownClub) {
+    static EngineTestWorld meetingWorld(int ownClub) {
         EngineTestWorld world = new EngineTestWorld(new Futtoboru(1888L), 12);
         world.game.setGameStartDate(LocalDateTime.of(1888, 4, 1, 0, 0));
         world.game.setGameDate(NOW);
