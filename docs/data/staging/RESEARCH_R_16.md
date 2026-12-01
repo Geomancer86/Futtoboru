@@ -29,3 +29,17 @@ Points: 2 for a win, 1 for a draw (inferred from tables, never stated).
 1. RSSSF Argentina 1891-95 pages and Spanish-language club histories (Lomas, Alumni, Quilmes) for line-ups, grounds and results; 1895 census figures (INDEC / Censo 1895 PDF).
 2. 1896-1900 Argentina (Belgrano Athletic, Banfield, Alumni era, Segunda Division 1899).
 3. Buenos Aires Cricket Club / British community sports pre-1891 (first match 1867, Hogg brothers' Buenos Aires F.C.).
+
+## Fold (R-16, 2026-12-01)
+- `incoming/R-16/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1891/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

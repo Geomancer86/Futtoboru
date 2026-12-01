@@ -1032,5 +1032,114 @@
       "https://en.wikipedia.org/wiki/Milford,_County_Armagh"
     ],
     "notes": "Co. Armagh village; Milford FC, the only non-Belfast Irish League club of 1890-91 (the page fetched was the club's, so the place page is unread). No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires",
+    "kind": "city",
+    "country": "argentina",
+    "lat": -34.60389,
+    "lon": -58.38139,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires"
+    ],
+    "notes": "Capital; the league's home. 1895 census population not on a reachable cited page (national 1895 total 4,044,911 per https://en.wikipedia.org/wiki/Demographics_of_Argentina)."
+  },
+  {
+    "id": "flores-buenos-aires",
+    "name": "Flores",
+    "kind": "district",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires",
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Town annexed to Buenos Aires city in 1888 (Law 2089); Flores Athletic and the Flores Old Ground (Caballito)."
+  },
+  {
+    "id": "belgrano-buenos-aires",
+    "name": "Belgrano",
+    "kind": "district",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Town annexed to Buenos Aires in 1888; Belgrano F.C. (1891)."
+  },
+  {
+    "id": "barracas-buenos-aires",
+    "name": "Barracas",
+    "kind": "district",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club"
+    ],
+    "notes": "Southern Buenos Aires barrio; St. Andrew's and Old Caledonians played here."
+  },
+  {
+    "id": "lomas-de-zamora",
+    "name": "Lomas de Zamora",
+    "kind": "town",
+    "country": "argentina",
+    "lat": -34.767,
+    "lon": -58.4,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_de_Zamora",
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Founded 1864 as Ciudad de La Paz; British settlers from c.1860 (Buenos Aires Great Southern Railway); Lomas Athletic and Lomas Academy."
+  },
+  {
+    "id": "quilmes",
+    "name": "Quilmes",
+    "kind": "town",
+    "country": "argentina",
+    "lat": -34.71667,
+    "lon": -58.26667,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quilmes",
+      "https://es.wikipedia.org/wiki/Quilmes_Athletic_Club"
+    ],
+    "notes": "Railway station 1872 (club page); brewery 1888; Quilmes Rovers."
+  },
+  {
+    "id": "rosario",
+    "name": "Rosario",
+    "kind": "city",
+    "country": "argentina",
+    "population": {
+      "count": 50914,
+      "year": 1887
+    },
+    "lat": -32.9575,
+    "lon": -60.63944,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rosario,_Argentina",
+      "https://en.wikipedia.org/wiki/Rosario_Athletic_Club"
+    ],
+    "notes": "Santa Fe province. Population is the 1887 figure of the Wikipedia table (no 1895 figure there; about 92,000 in 1896). Rosario Athletic."
+  },
+  {
+    "id": "lobos-buenos-aires",
+    "name": "Lobos",
+    "kind": "town",
+    "country": "argentina",
+    "lat": -35.183,
+    "lon": -59.083,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lobos,_Buenos_Aires",
+      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club"
+    ],
+    "notes": "Founded 2 June 1802 as Pago de Los Lobos; Lobos Athletic (1892)."
   }
 ]

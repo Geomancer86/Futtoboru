@@ -3752,5 +3752,493 @@
       "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers"
     ],
     "notes": "Non-player (secretary, walsall, 1891-08-01 to 1893-08-01). First names and birth year unknown (1865 placeholder). Dates approximate."
+  },
+  {
+    "id": "alexander-watson-hutton-1853",
+    "firstName": "Alexander",
+    "lastName": "Watson Hutton",
+    "born": "1853-06-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Watson_Hutton",
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Born Gorbals, Glasgow; died 9 March 1936, Buenos Aires. Educated Daniel Stewart's School and Edinburgh University; to Argentina 1882; founded Buenos Aires English High School in 1884; founded the 1893 Argentine Association Football League (21 February 1893) and was its first president."
+  },
+  {
+    "id": "alec-lamont-1865",
+    "firstName": "Alec",
+    "lastName": "Lamont",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Railway employee (Buenos Aires Great Southern), St. Andrew's player; founder of the 1891 league; secretary of the 1893 league. Birthplace and nationality not sourced ('argentina' = residence). The Watson Hutton page calls him headmaster of St Andrew's Scots School; sources disagree."
+  },
+  {
+    "id": "fl-wooley-1865",
+    "firstName": "F. L.",
+    "lastName": "Wooley",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). President of the 1891 Argentine Association Football League. Spelling as sourced."
+  },
+  {
+    "id": "b-guy-1865",
+    "firstName": "B.",
+    "lastName": "Guy",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Vice-president of the 1893 league."
+  },
+  {
+    "id": "f-webb-1865",
+    "firstName": "F.",
+    "lastName": "Webb",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Treasurer of the 1893 league."
+  },
+  {
+    "id": "charles-douglas-moffatt-1870",
+    "firstName": "Charles Douglas",
+    "lastName": "Moffatt",
+    "born": "1870-07-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Douglas_Moffatt"
+    ],
+    "notes": "Born London; died 1 March 1953, Buenos Aires. Inside forward; to Argentina Nov 1889. St. Andrew's 1891 (three goals in the playoff per the St. Andrew's page), Lomas 1892, Flores 1893-97, Banfield 1897-1901."
+  },
+  {
+    "id": "james-gifford-1864",
+    "firstName": "James",
+    "lastName": "Gifford",
+    "born": "1864-01-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Gifford_(sportsman)",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Born Buenos Aires; died 18 April 1931. Flores forward, 1894 top scorer; MCC first-class cricketer 1897-98. The 1894 page gives his nationality as England; his own page says Argentine of English descent."
+  },
+  {
+    "id": "william-leslie-1865",
+    "firstName": "William",
+    "lastName": "Leslie",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lomas forward, top scorer of the 1893 league; in the Lomas 1893 squad (W. Leslie)."
+  },
+  {
+    "id": "frederick-archer-1865",
+    "firstName": "Frederick",
+    "lastName": "Archer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Buenos Aires and Rosario Railway, 1891 top scorer with 7 goals. Nationality assumed from the name; not sourced."
+  },
+  {
+    "id": "thomas-dodds-1865",
+    "firstName": "Thomas",
+    "lastName": "Dodds",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Co-founder and first president (three years) of Lomas Athletic."
+  },
+  {
+    "id": "john-cowes-1865",
+    "firstName": "John",
+    "lastName": "Cowes",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Co-founder of Lomas Athletic (1891)."
+  },
+  {
+    "id": "james-gibson-1865",
+    "firstName": "James",
+    "lastName": "Gibson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Co-founder of Lomas Athletic (1891)."
+  },
+  {
+    "id": "fh-chevallier-boutell-1865",
+    "firstName": "F. H.",
+    "lastName": "Chevallier-Boutell",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lomas Athletic president 1894-1918."
+  },
+  {
+    "id": "edmundo-kirk-1865",
+    "firstName": "Edmundo",
+    "lastName": "Kirk",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). First president of Lobos Athletic (3 July 1892)."
+  },
+  {
+    "id": "hg-caird-1865",
+    "firstName": "H. G.",
+    "lastName": "Caird",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Old Caledonians official in the 1891 league. Nationality assumed from the club."
+  },
+  {
+    "id": "t-mac-ewen-1865",
+    "firstName": "T.",
+    "lastName": "Mac Ewen",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club",
+      "https://en.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Old Caledonians official; on the 1891 league board ('Mc Ewen'). Nationality assumed."
+  },
+  {
+    "id": "j-wilson-referee-1865",
+    "firstName": "J.",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Referee of the 13 September 1891 playoff."
+  },
+  {
+    "id": "e-wilson-old-caledonians-1865",
+    "firstName": "E.",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Old Caledonians, scored in the 1891 playoff (goal icon on the page)."
+  },
+  {
+    "id": "bridge-lomas-1865",
+    "firstName": "T.",
+    "lastName": "Bridge",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "bridger-lomas-1865",
+    "firstName": "P.",
+    "lastName": "Bridger",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "buchanan-lomas-1865",
+    "firstName": "A.",
+    "lastName": "Buchanan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "rath-lomas-1865",
+    "firstName": "P.",
+    "lastName": "Rath",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "cowes-lomas-1865",
+    "firstName": "W.",
+    "lastName": "Cowes",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "jacobs-lomas-1865",
+    "firstName": "F.",
+    "lastName": "Jacobs",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "reynolds-lomas-1865",
+    "firstName": "C.",
+    "lastName": "Reynolds",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "carter-lomas-1865",
+    "firstName": "F.",
+    "lastName": "Carter",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "leslie-lomas-1865",
+    "firstName": "G.",
+    "lastName": "Leslie",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "anderson-lomas-1865",
+    "firstName": "H.",
+    "lastName": "Anderson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "nobili-lomas-1865",
+    "firstName": "L.",
+    "lastName": "Nobili",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the Spanish Lomas article as the 1893 champion squad (initial only; nationality unsourced)."
+  },
+  {
+    "id": "brown-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "gordon-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Gordon",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "syer-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Syer",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "gahan-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Gahan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "goddard-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Goddard",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "murphy-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Murphy",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "fothergill-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Fothergill",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "jordan-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Jordan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "allen-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Allen",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "bartman-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Bartman",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
+  },
+  {
+    "id": "wilson-flores-1865",
+    "firstName": "(unknown)",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
   }
 ]
