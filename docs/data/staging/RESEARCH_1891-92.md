@@ -65,3 +65,17 @@ certainty, verified, with those sources. The meeting venue (Holton Hotel was a g
   people `andrew-hannah-1864`, `dan-doyle-1864`, `alex-latta-1867`, and 21 place ids; whoever merges must drop one copy.
   Nothing in 1891-92 overlaps the top-level pack.
 - Event message keys `era.<id>` have no text in `text/*` yet.
+
+## FOLD-02 (lane D, 2026-12-01): folded into the top-level staging files
+- `incoming/1891-92/` merged by id into `clubs/grounds/people/places.json`, `era/events.json`, `text/en/history.json`;
+  squads moved to `seasons/1891-92/squads.json`. The folder is gone. This file was its RESEARCH.md.
+- Differing duplicates (top-level record kept, sources unioned, both notes kept): people `james-logan-1865`, `jimmy-hill-1865`,
+  `alexander-mclardie-1865`, `daniel-spiers-1865`, `alec-stewart-1865`, `billy-dunn-1865`, `sammy-nicholls-1865` (1889-90
+  placeholders also named in 1891-92; the lane said there was no overlap). No club, ground, place, event or history overlaps.
+- One man, one id (surname match over core + staging, birth year +-2): `billy-dickson-1865` -> staged `billy-dickson-1866`
+  (Aston Villa, Scotland) and `james-cowan-1865` -> staged `jimmy-cowan-1868` (Aston Villa, Scotland); staged ids dropped,
+  squads rewritten. Core `jimmy-hannah-1868` / staged `david-hannah-1867` confirmed different men.
+- Unsure pairs, left separate: `billy-forrester-1865` (Stoke 1891-92) vs core `tom-forrester-1865` (Stoke 1888-89);
+  `william-graham-1865` (Burnley) vs core `willie-graham-1866` (Preston, Scotland); `john-tunnicliffe-1865` vs core
+  `billy-tunnicliffe-1865`; `ted-evans-1865` vs core `edward-evans-1860`; `alec-stewart-1865` vs staged `willie-stewart-1870`;
+  `jimmy-hill-1865` vs core `jack-hill-1866`/`ted-hill-1865`; `hope-robertson-1868` vs core `j-robertson-1865`.
