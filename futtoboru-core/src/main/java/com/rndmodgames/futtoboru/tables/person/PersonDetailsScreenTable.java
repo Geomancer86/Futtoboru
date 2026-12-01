@@ -1,112 +1,204 @@
 package com.rndmodgames.futtoboru.tables.person;
 
+import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
+import java.util.Set;
 
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.engine.committee.Committee;
+import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.menu.MenuEntries;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * Person Details Screen Table v1
- * 
+ * Person Details Screen Table v2 (PT-D02): the manager's own page. Cards of label: value rows: who he is, his post and
+ * the committee's view of him, this season's record, the club's past seasons, and links to the pages he uses most.
+ * Everything is read from the save through {@link ManagerDetailsData} and is null-safe (PT-E01).
+ *
  * @author Geomancer86
  */
 public class PersonDetailsScreenTable extends VisTable {
 
-    //
-    Game game;
-//    Stage stage;
-    
-    // Static Components
-    VisLabel nameLabel = new VisLabel(LanguageModLoader.getValue("name"));
-    VisLabel lastNameLabel = new VisLabel(LanguageModLoader.getValue("last_name"));
-    VisLabel nationalityLabel = new VisLabel(LanguageModLoader.getValue("nationality"));
-    VisLabel ageLabel = new VisLabel(LanguageModLoader.getValue("player_birth_date")); // U-20: the value is the date
-    VisLabel currentCountryLabel = new VisLabel(LanguageModLoader.getValue("current_country"));
-    VisLabel currentJobLabel = new VisLabel(LanguageModLoader.getValue("current_job"));
-    VisLabel currentClubLabel = new VisLabel(LanguageModLoader.getValue("current_club"));
-    
-    // Dynamic Components
-    VisLabel nameValueLabel = new VisLabel();
-    VisLabel lastNameValueLabel = new VisLabel();
-    VisLabel nationalityValueLabel = new VisLabel();
-    VisLabel ageValueLabel = new VisLabel();
-    VisLabel currentCountryValueLabel = new VisLabel();
-    VisLabel currentJobValueLabel = new VisLabel();
-    VisLabel currentClubValueLabel = new VisLabel();
-    
-    //
-    DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.NUMERIC); // U-12: the game language
-    
+    private static final Set<GameScreenId> NO_LINK = Set.of(GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY);
+
+    private final Game game;
+    private MainMenuManager menuManager;
+
+    private final DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.NUMERIC); // U-12: the game language
+
     public PersonDetailsScreenTable(Game parent) {
-        
-        // auto margins
-        super (true);
-        
-        //
+        super(true);
         this.game = parent;
-     
-        // U-20: a card of label: value rows at the top left (it was a centred two-column block)
         top().left();
-        VisTable card = Cards.card("personal_details");
-        VisTable rows = new VisTable(true);
-        row(rows, nameLabel, nameValueLabel);
-        row(rows, lastNameLabel, lastNameValueLabel);
-        row(rows, nationalityLabel, nationalityValueLabel);
-        row(rows, ageLabel, ageValueLabel);
-        row(rows, currentCountryLabel, currentCountryValueLabel);
-        row(rows, currentJobLabel, currentJobValueLabel);
-        row(rows, currentClubLabel, currentClubValueLabel);
-        card.add(rows).left();
-        this.add(card).left().top().minWidth(UiTheme.size("col.xwide"));
-        this.row();
-        this.add().grow();
     }
 
-    /** a dim label and its value */
-    private static void row(VisTable rows, VisLabel label, VisLabel value) {
-        label.setColor(UiTheme.color("text.secondary"));
-        rows.add(label).left().width(UiTheme.size("col.label"));
-        rows.add(value).left();
-        rows.row();
+    /** the menu the link buttons open screens through */
+    public void setMenuManager(MainMenuManager menuManager) {
+        this.menuManager = menuManager;
     }
 
-    //
+    /** rebuilds the page from the save: it is shown each time the entry is opened */
     public void updateDynamicPersonComponents(Person person) {
-        
-        // 
-        if (person != null) {
-            
-            //
-            nameValueLabel.setText(person.getName());
-            lastNameValueLabel.setText(person.getLastname());
-            nationalityValueLabel.setText(PersonDisplay.country(person.getCountry())); // PT-E01
-            
-            //
-            ageValueLabel.setText(PersonDisplay.date(person.getBirthDate(), dateFormatter)); // V-01 / PT-E01
-            
-            //
-            currentCountryValueLabel.setText(PersonDisplay.country(person.getCurrentCountry()));
-            currentJobValueLabel.setText(PersonDisplay.orUnknown(person.getPrimaryProfession() == null ? null : person.getPrimaryProfession().getName()));
-            
-            //
-            if (person.getCurrentClubId() == null) {
-                
-                currentClubValueLabel.setText(LanguageModLoader.getValue("person_no_club"));
-                
-            } else {
-                
-                Club currentClub = ((Futtoboru)game).getSession().getGame().getCurrentClub();
-                
-                currentClubValueLabel.setText(PersonDisplay.orUnknown(currentClub == null ? null : currentClub.getName()));
+        clearChildren();
+        top().left();
+        if (person == null) {
+            add(Cards.wrap(Cards.dim(PersonDisplay.unknown()))).left().top().minWidth(UiTheme.size("col.xwide"));
+            return;
+        }
+        SaveGame save = game instanceof Futtoboru ? ((Futtoboru) game).getSession().getGame() : null;
+        Club club = person.getCurrentClubId() == null || save == null ? null : save.getClubById(person.getCurrentClubId());
+        LocalDateTime today = save == null ? null : save.getGameDate();
+        ManagerDetailsData data = ManagerDetailsData.of(person, club, today);
+
+        float gap = UiTheme.space("sm");
+        add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
+        add(postCard(data)).top().left().growX().uniformX().padBottom(gap);
+        row();
+        add(recordCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
+        add(careerCard(data, save)).top().left().growX().uniformX().padBottom(gap);
+        row();
+        add(linksCard(data)).colspan(2).left().top().growX();
+        row();
+        add().grow();
+    }
+
+    private VisTable identityCard(ManagerDetailsData d) {
+        Person p = d.person;
+        VisTable card = Cards.card("personal_details");
+        pair(card, "name", text(joinName(p)));
+        pair(card, "nationality", PersonDisplay.country(p.getCountry()));
+        pair(card, "player_birth_date", PersonDisplay.date(p.getBirthDate(), dateFormatter));
+        pair(card, "age", d.age < 0 ? "-" : String.valueOf(d.age));
+        pair(card, "current_country", PersonDisplay.country(p.getCurrentCountry()));
+        pair(card, "pd_reputation", d.reputation + " / 100");
+        return card;
+    }
+
+    private VisTable postCard(ManagerDetailsData d) {
+        Person p = d.person;
+        VisTable card = Cards.card("pd_post");
+        pair(card, "current_job", PersonDisplay.orUnknown(p.getPrimaryProfession() == null ? null : p.getPrimaryProfession().getName()));
+        if (!d.hasClub()) {
+            pair(card, "current_club", LanguageModLoader.getValue("person_no_club"));
+            Cards.paragraph(card, LanguageModLoader.getValue("pd_no_club_note"), UiTheme.size("text.wrap.narrow")).colspan(2);
+            card.row();
+            return card;
+        }
+        pair(card, "current_club", PersonDisplay.orUnknown(d.club.getName()));
+        pair(card, "pd_league", PersonDisplay.orUnknown(d.club.getCurrentLeague() == null ? null : d.club.getCurrentLeague().getName()));
+        if (d.inPostSince != null) {
+            pair(card, "pd_since", GameFormat.mediumDate(d.inPostSince));
+        }
+        if (d.confidence >= 0) {
+            VisLabel confidence = new VisLabel(LanguageModLoader.getValue(Committee.confidenceKey(d.confidence)) + " (" + d.confidence + ")");
+            Cards.pair(card, LanguageModLoader.getValue("committee_confidence"), confidence);
+            pair(card, "pd_warnings", d.warnings + " / 2");
+            if (d.targetPosition != null) {
+                pair(card, "pd_target", LanguageModLoader.getValue("pd_target_value").replace("{0}", String.valueOf(d.targetPosition)));
+            }
+            if (d.wageBandPence != null) {
+                pair(card, "pd_wage_limit", Money.format(Shortlists.pounds(d.wageBandPence)));
             }
         }
+        return card;
+    }
+
+    private VisTable recordCard(ManagerDetailsData d) {
+        VisTable card = Cards.card("pd_record");
+        if (!d.hasClub()) {
+            Cards.paragraph(card, LanguageModLoader.getValue("pd_no_record"), UiTheme.size("text.wrap.narrow")).colspan(2);
+            card.row();
+            return card;
+        }
+        String place = d.leaguePosition > 0
+                ? LanguageModLoader.getValue("pd_place_value").replace("{0}", String.valueOf(d.leaguePosition)).replace("{1}", String.valueOf(d.leagueSize))
+                : PersonDisplay.unknown();
+        pair(card, "pd_league_place", place);
+        pair(card, "history_p", String.valueOf(d.played));
+        pair(card, "history_w", String.valueOf(d.won));
+        pair(card, "history_d", String.valueOf(d.drawn));
+        pair(card, "history_l", String.valueOf(d.lost));
+        pair(card, "pd_goals", d.goalsFor + " - " + d.goalsAgainst);
+        pair(card, "history_pts", String.valueOf(d.points));
+        return card;
+    }
+
+    private VisTable careerCard(ManagerDetailsData d, SaveGame save) {
+        VisTable card = Cards.card("pd_career");
+        Person p = d.person;
+        Club previous = p.getPreviousClubId() == null || save == null ? null : save.getClubById(p.getPreviousClubId());
+        pair(card, "pd_previous_club", previous == null ? LanguageModLoader.getValue("person_no_club") : PersonDisplay.orUnknown(previous.getName()));
+        if (!d.hasClub()) {
+            return card;
+        }
+        pair(card, "pd_titles", String.valueOf(d.titles));
+        if (d.seasons.isEmpty()) {
+            Cards.paragraph(card, LanguageModLoader.getValue("pd_career_none"), UiTheme.size("text.wrap.narrow")).colspan(2);
+            card.row();
+            return card;
+        }
+        for (ManagerDetailsData.Season s : d.seasons) {
+            String line = LanguageModLoader.getValue("pd_season_line")
+                    .replace("{0}", String.valueOf(s.position())).replace("{1}", String.valueOf(s.points()));
+            VisLabel value = new VisLabel(s.champion() ? line + "  " + LanguageModLoader.getValue("pd_champions") : line);
+            if (s.champion()) {
+                value.setColor(UiTheme.color("state.positive"));
+            }
+            card.add(Cards.dim(s.name())).left().width(UiTheme.size("col.label"));
+            card.add(value).left();
+            card.row();
+        }
+        return card;
+    }
+
+    private VisTable linksCard(ManagerDetailsData d) {
+        VisTable card = Cards.card("pd_links");
+        VisTable buttons = new VisTable(true);
+        for (MenuEntries.MenuEntry entry : MenuEntries.forProfession(d.hasClub())) {
+            if (NO_LINK.contains(entry.screen()) || entry.screen() == GameScreenId.HOME) {
+                continue;
+            }
+            VisTextButton button = new VisTextButton(LanguageModLoader.getValue(entry.labelKey()));
+            button.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    if (menuManager != null) {
+                        menuManager.openMenuEntry(entry.screen());
+                    }
+                }
+            });
+            buttons.add(button).left().minWidth(UiTheme.size("col.long"));
+        }
+        card.add(buttons).left();
+        return card;
+    }
+
+    private static String joinName(Person p) {
+        String name = p.getName() == null ? "" : p.getName();
+        String last = p.getLastname() == null ? "" : p.getLastname();
+        return (name + " " + last).trim();
+    }
+
+    private static String text(String value) {
+        return PersonDisplay.orUnknown(value);
+    }
+
+    /** a dim label (bundle key) and its value text */
+    private static void pair(VisTable card, String labelKey, String value) {
+        Cards.pair(card, LanguageModLoader.getValue(labelKey), new VisLabel(value));
     }
 }

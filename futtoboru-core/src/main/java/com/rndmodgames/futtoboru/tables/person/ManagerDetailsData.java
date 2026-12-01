@@ -1,0 +1,132 @@
+package com.rndmodgames.futtoboru.tables.person;
+
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubCommittee;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.LeagueStandingRow;
+import com.rndmodgames.futtoboru.data.Person;
+
+/**
+ * PT-D02: the numbers of the Personal details page, read from the save and null-safe (an old save may lack any
+ * optional field). Pure: no widgets, no texts.
+ */
+public final class ManagerDetailsData {
+
+    /** one past season of the club's league: the edition name, the club's place (0 = not in the table) and points */
+    public record Season(String name, int position, int points, boolean champion) {
+    }
+
+    public final Person person;
+    public final Club club;
+    public final long age;
+    public final int reputation;
+    /** 1-based league place of the club now, 0 when it has no league table */
+    public final int leaguePosition;
+    public final int leagueSize;
+    public final int played;
+    public final int won;
+    public final int drawn;
+    public final int lost;
+    public final int goalsFor;
+    public final int goalsAgainst;
+    public final int points;
+    /** the committee's confidence 0..100, -1 when there is no committee */
+    public final int confidence;
+    public final int warnings;
+    public final Integer targetPosition;
+    public final String standing;
+    public final Integer wageBandPence;
+    public final LocalDateTime inPostSince;
+    public final List<Season> seasons;
+    public final int titles;
+
+    private ManagerDetailsData(Person person, Club club, LocalDateTime today) {
+        this.person = person;
+        this.club = club;
+        this.age = PersonDisplay.age(person, today);
+        this.reputation = person == null || person.getReputation() == null ? 50 : person.getReputation();
+        this.played = n(club == null ? null : club.getMatchesPlayed());
+        this.won = n(club == null ? null : club.getMatchesWon());
+        this.drawn = n(club == null ? null : club.getMatchesDrawn());
+        this.lost = n(club == null ? null : club.getMatchesLost());
+        this.goalsFor = n(club == null ? null : club.getGoalsScored());
+        this.goalsAgainst = n(club == null ? null : club.getGoalsConceded());
+        this.points = n(club == null ? null : club.getPoints());
+        League league = club == null ? null : club.getCurrentLeague();
+        List<Club> table = standings(league, club);
+        this.leagueSize = table.size();
+        this.leaguePosition = club == null ? 0 : table.indexOf(club) + 1;
+        ClubCommittee committee = club == null ? null : club.getCommittee();
+        this.confidence = committee == null ? -1 : committee.getConfidence();
+        this.warnings = committee == null ? 0 : committee.getWarnings();
+        this.targetPosition = committee == null ? null : committee.getTargetPosition();
+        this.standing = committee == null ? null : committee.getStanding();
+        this.wageBandPence = committee == null ? null : committee.getWageBandPence();
+        this.inPostSince = committee == null ? null : committee.getSecretarySince();
+        this.seasons = seasons(league, club);
+        int champs = 0;
+        for (Season s : seasons) {
+            if (s.champion()) {
+                champs++;
+            }
+        }
+        this.titles = champs;
+    }
+
+    /** @param club the manager's club, null when he has none; @param today the game date, null allowed */
+    public static ManagerDetailsData of(Person person, Club club, LocalDateTime today) {
+        return new ManagerDetailsData(person, club, today);
+    }
+
+    public boolean hasClub() {
+        return club != null;
+    }
+
+    private static int n(Integer value) {
+        return value == null ? 0 : value;
+    }
+
+    /** the league's clubs in table order: points, goal difference, goals for (the club included even if not listed) */
+    static List<Club> standings(League league, Club club) {
+        List<Club> list = new ArrayList<>();
+        if (club == null) {
+            return list;
+        }
+        if (league != null && league.getLeagueClubs() != null) {
+            list.addAll(league.getLeagueClubs());
+        }
+        if (!list.contains(club)) {
+            list.add(club);
+        }
+        list.sort(Comparator.<Club>comparingInt(c -> -n(c.getPoints()))
+                .thenComparingInt(c -> -(n(c.getGoalsScored()) - n(c.getGoalsConceded())))
+                .thenComparingInt(c -> -n(c.getGoalsScored())));
+        return list;
+    }
+
+    private static List<Season> seasons(League league, Club club) {
+        List<Season> out = new ArrayList<>();
+        if (league == null || club == null || club.getId() == null || league.getEditions() == null) {
+            return out;
+        }
+        for (CompetitionEdition edition : league.getEditions()) {
+            if (edition == null || edition.getFinalStandings() == null) {
+                continue;
+            }
+            for (LeagueStandingRow row : edition.getFinalStandings()) {
+                if (row != null && club.getId().equals(row.getClubId())) {
+                    out.add(new Season(edition.getName() == null ? "" : edition.getName(), n(row.getPosition()),
+                            n(row.getPoints()), club.getId().equals(edition.getChampionsId())));
+                    break;
+                }
+            }
+        }
+        return out;
+    }
+}

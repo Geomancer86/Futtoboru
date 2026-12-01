@@ -146,6 +146,7 @@ public class MainMenuManager {
         homeScreenTable.setMenuManager(this);
         homeScreenTable.setSkin(skin); // U-20 polish: the cards on the theme's panels
         personDetailsScreenTable = new PersonDetailsScreenTable(game);
+        personDetailsScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
         inboxScreenTable = new InboxScreenTable(game);
         inboxScreenTable.setMenuManager(this);
