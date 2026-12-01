@@ -1,0 +1,94 @@
+[
+  {
+    "club": "newton-heath",
+    "ground": "north-road",
+    "players": [
+      "tom-craig-1865",
+      "john-clements-1865",
+      "joseph-denman-1865",
+      "george-evans-1865-2",
+      "charles-felton-1865",
+      "bob-milarvie-1864",
+      "william-sharpe-1865",
+      "john-slater-1865",
+      "bob-ramsay-1863",
+      "jack-doughty-1865",
+      "roger-doughty-1868",
+      "alf-farman-1869",
+      "andrew-mitchell-1865",
+      "jack-owen-1866",
+      "jack-powell-1860",
+      "willie-stewart-1870"
+    ],
+    "notes": "mufcinfo 1890/91 squad page; Wikipedia list of 1-24 appearance players. Bob Ramsay = Daniel Robertson Ramsay (Stoke 1888-90, Newton Heath 1890-91), taken to be core bob-ramsay-1863 (Stoke, born 1863 by core; Wikipedia says 1864): unsure pair. Unused squad names (no first-team game): McMillan, Phasey, Sadler."
+  },
+  {
+    "club": "small-heath",
+    "ground": "muntz-street",
+    "players": [
+      "chris-charsley-1864",
+      "charlie-partridge-1865",
+      "walter-ward-1865",
+      "tom-bayley-1868",
+      "fred-speller-1863",
+      "walter-charsley-1865",
+      "ted-devey-1871",
+      "albert-evers-1865",
+      "frederick-heath-1865",
+      "jack-hughes-1865",
+      "caesar-jenkyns-1866",
+      "harry-morris-1866",
+      "charlie-simms-1865",
+      "james-wollaston-1865",
+      "will-devey-1866",
+      "jack-hallam-1865",
+      "tommy-hands-1870",
+      "billy-pratt-1865",
+      "charlie-short-1865",
+      "arthur-turner-1865",
+      "billy-walton-1865",
+      "fred-wheldon-1869"
+    ],
+    "notes": "Appearances table of the 1890-91 season page (Alliance + FA Cup)."
+  },
+  {
+    "club": "sunderland-albion",
+    "ground": "blue-house-field",
+    "players": [
+      "jimmy-hannah-1868",
+      "bob-mcfarlane-1866"
+    ],
+    "notes": "Hannah to Jan 1891 (Wikipedia); McFarlane 1890-91 (Wikipedia). Thin: source ceiling."
+  },
+  {
+    "club": "bootle",
+    "ground": "hawthorne-road",
+    "players": [
+      "bob-cain-1866"
+    ],
+    "notes": "Cain joined Bootle summer 1890 for one season (Wikipedia). Thin: source ceiling."
+  },
+  {
+    "club": "walsall",
+    "ground": "chuckery-ground",
+    "players": [
+      "harry-withington-1868"
+    ],
+    "notes": "Withington joined from Darlington in 1890 (Wikipedia). Thin: source ceiling."
+  },
+  {
+    "club": "ardwick",
+    "ground": "hyde-road",
+    "players": [
+      "william-douglas-1865",
+      "tom-haydock-1865",
+      "jack-hodgetts-1865",
+      "john-milne-1865",
+      "david-robson-1865",
+      "walter-rushton-1865",
+      "david-weir-1865",
+      "danny-whittle-1865"
+    ],
+    "notes": "FA Cup tie of 4 Oct 1890 vs Liverpool Stanley (season page squad table); Campbell, McWhinnie and Simon not added (no first name). Not a full squad."
+  }
+]
