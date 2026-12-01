@@ -24,3 +24,9 @@ Wikipedia lists his tenure under Manchester City.
 Next ideas: (1) club-history sites/local newspaper pages for trainers and committees (Burnley, Derby, Notts County,
 Forest); (2) Football League founding meeting delegates 1888 (clubs' representatives) with first names; (3) schema
 promotion of `officials.json` into core with `profession` links.
+
+## Fold (R-04, 2026-12-01)
+- `incoming/R-04/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `people.json`: 27 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/officials.json`: 27 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

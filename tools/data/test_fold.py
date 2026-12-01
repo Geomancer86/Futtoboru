@@ -136,3 +136,13 @@ def test_validate_incoming_catches_an_error_in_the_folder(staging):
     assert vs.run(staging)[0] == []  # the plain run does not see the folder
     errors, _w, _p = vs.run_incoming("x", staging)
     assert "bogusField" in "\n".join(errors)
+
+
+def test_non_json_files_are_kept_with_the_batch_id(staging):
+    put(staging, "incoming/R-9/people.json", [person("note-man-1860")])
+    p = staging / "incoming/R-9/proposed/schema_notes.md"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text("# notes\n", encoding="utf-8")
+    res = fi.fold(staging, "R-9")
+    fi.apply(staging, res)
+    assert (staging / "proposed/schema_notes_R-9.md").read_text(encoding="utf-8") == "# notes\n"
