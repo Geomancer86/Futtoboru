@@ -221,3 +221,7 @@
 - 2026-12-01 · MERGE · FOLD-01 @ c1519591 · incoming/1890-91 folded into staging (seasons/1890-91/squads.json, RESEARCH_1890-91.md); 3 staged men merged to core ids (townley, ingram, cawley); PLACES-01: 69 places (populations still thin), RESEARCH_PLACES.md. Sonnet, ~40 min.
 - 2026-12-01 · CLAIM · WS lane D `ws/FOLD-02`: fold 1891-92 + SQUADS-02.
 - 2026-12-02 · MERGE · LANE-E2 @ 22c01617 → 24b1216a · PT-C02d player page "Last five" marks in words + trend from stored match ratings (bands placeholder). Guards green. Sonnet ~3 min. Lane E kept free for sitting-1 fixes.
+- 2026-12-01 · MERGE · FOLD-02 @ 84453a13 · 1891-92 folded; SQUADS-02: 16 League clubs with squads both seasons (national-football-teams.com), 165 staged people (94 unverified, 71 placeholder), 7 placeholder births sourced. Alliance squads still empty for 11 clubs (no online source). Sonnet, ~45 min.
+- 2026-12-01 · MERGE · HIST-04 @ 8494f1c1 · Scottish + Irish leagues 1890-92 in incoming/scotland-ireland: 25 clubs, 17 grounds, 17 places, 41 people, 16 events, Rangers + Dumbarton squads, competitions note. Sonnet, ~35 min.
+- 2026-12-01 · NOTE · D42 web research is near its ceiling: national-football-teams.com now behind a bot check (not circumvented), per-club season pages mostly 404. Remaining squad gaps need print sources (Joyce, Football League Players' Records; Football Alliance match-by-match). Lane C released.
+- 2026-12-01 · CLAIM · WS lane D `ws/FOLD-03`: fold scotland-ireland + staging status table.
