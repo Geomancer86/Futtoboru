@@ -8,7 +8,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 1. Pick the first `todo` batch; set it `running` with branch `ws/R-<id>` and today's date; push.
 2. Launch a Sonnet lane in a worktree with the **lane brief** below (prompt = brief + the batch row). Three at a time,
    never two batches that write the same `incoming/` folder.
-3. On hand-back: `git merge --no-ff origin/ws/R-<id>` on develop → `python tools/data/fold_incoming.py <id>` → `python tools/data/apply_corrections.py` →
+3. On hand-back: `git merge --no-ff origin/ws/R-<id>` on develop → `python tools/data/fold_incoming.py <id>` → `python tools/data/apply_corrections.py` → `python tools/data/apply_dedupe.py` (certain pairs only) →
    `python tools/data/validate_staging.py --quiet` (0 errors) → `python tools/data/staging_status.py` →
    commit, push, set the batch `merged` with its numbers in one line, start the next batch at once.
 4. Add new batches found by lanes (their "next" lines) to the end of the queue. Glance at Jenkins once per few merges.
