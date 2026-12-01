@@ -122,5 +122,23 @@ Full audit with evidence: `docs/analysis/FUTTOBORU_ANALYSIS_2026-11-27.html` (op
 - **E. 1889-90 and on → v0.7.0 and 1.0** (VISION: 1.0 = playable seasons 1888-89 to 1891-92): PK-01 the 1889-90 pack with a cost sheet (people, share sourced, research minutes) · institutions as data (AU-01..03) only as that pack needs them (D36-12) · CMD-01 one command path for human, bot and AI · R-06 trial scenes on the physics engine (D28 Q4) · TR and VH designs re-read against the play reports, then sliced · packs 1890-91 and 1891-92 (penalty kick, goal nets and the referee on the pitch arrive with 1891) · outside testers on `playable-latest`.
 - Version labels (v0.6.0-beta, v0.7.0) are proposals; a 0.x.0 tag needs the hand-played script (D36-1).
 
+**Parity horizons (PARITY-01, 2026-12-01; a proposal, decisions R-FUT-D24..D31 pending).** Goals per horizon for the ten
+biggest gaps against old-school Championship Manager, each in its 1888 form: `docs/design/PARITY_GAPS_PLAN.md`.
+Parity today 83 / 70 / 55% (CM1 / CM2 / CM 01-02); expected 90 / 81 / 69 after December, 97 / 91 / 82 after the mid
+horizon, 100 / 96 / 94 at 1.0, if every item lands and is played.
+- **Short (December):** eight cards in `docs/design/SEASON_DEC_2026.md`, chunks 14 and 15: QOL-11, QOL-12, SCT-01,
+  MOR-01a/b, GATE-01, DIS-01, SQD-01.
+- **Mid (Jan-Mar 2027, the hand-played 1888-89 then the 1889-90 pack; v0.8, v0.9):** the interval and orders to the
+  captain (MATCH-01..03, CMP-02; needs R-FUT-D24) · the unhappy man, a word with a man, spirits in the result
+  (MOR-02..04) · motions and the supporters' mood (COM-01, FAN-01/02) · a trial in a practice match and AI judging by
+  estimates (SCT-02/03) · engaging and dismissing the trainer (TRN-01/02) · a second eleven (RES-01/02) · terms and
+  offers in mid-season (SQD-02/03) · sendings-off and FA suspensions after research (H-DIS, DIS-02) · prices, season
+  tickets and ground works in the close season (GATE-02, GRD-01/02) · QOL-13/14 · ageing and career history with the
+  pack (AGE-01, HIST-01).
+- **Long (1.0 and after):** the toss and weather in the result, the 1891 laws (MATCH-04/05) · orders and statistics in
+  the watched match after E-06 (MATCH-06, STAT-01) · the trainer's methods, drink and the rule book (TRN-03, DIS-03,
+  with TR and VH) · reserve competitions as data (RES-03) · treatment (MED-01) · landlord, patron and company (GRD-03) ·
+  delegation (DEL-01) · AI secretaries and a second competition (JOB-02, WLD-01) · a mod folder (MOD-01).
+
 **Phase 5: season 2 (1889-90)**: re-election vote, contract expiry and free agents, then "seasons as releases".
 Marketing only once a full season plays end to end.

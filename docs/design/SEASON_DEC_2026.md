@@ -11,6 +11,11 @@ not one agent. **PT-D01 and PT-D02 are merged** (`3c8c76e0`, `b01d3268`): chunk 
 11-12 Dec back for sitting fixes. **PT-C04 (all of PT-C04a/s/b) and PT-C02 are claimed by BOOK3PRO.** Its PT-C02 claim
 ("visible training/XI feedback") overlaps PT-C02a/b/c/d: WORKSTATION does not start PT-C02b/c/d until BOOK3PRO's log
 says which parts it covers; the rest of each chunk goes ahead as planned.
+**Parity cards, 2026-12-01 (PARITY-01):** the short horizon of [PARITY_GAPS_PLAN.md](PARITY_GAPS_PLAN.md) adds eight
+cards in two chunks (14 and 15), placed in section 5.1. They wait for the producer's answers to **R-FUT-D25** (two
+items leave the OUT list of Motion 5: SCT-01 and GATE-01) and **R-FUT-D26** (MOR-01a, MOR-01b, DIS-01 and SQD-01 join
+the ranked set); QOL-11 and QOL-12 need no decision. With answer B the cards are dropped and nothing else moves.
+The 56 cards planned before are unchanged.
 Paths are under `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/` unless written in full.
 
 ## 1. Theme and target
@@ -33,8 +38,8 @@ A card is **done** only when its lane is merged **and** a sitting played a build
 ## 2. How to read a card, and the rules every lane keeps
 
 Every card has: the goal as the player sees it, the files in scope, data, the AI side, save fields, language keys, the
-tests by name, "done when", size, machine, day, branch and what it needs first. 56 cards: 13 bug cards and 43 feature
-lanes; about 35 hours of lane time on WORKSTATION and 27 on BOOK3PRO. No lane is over 90 minutes.
+tests by name, "done when", size, machine, day, branch and what it needs first. 64 cards: 13 bug cards and 51 feature
+lanes; about 37 hours of lane time on WORKSTATION and 35 on BOOK3PRO. No lane is over 90 minutes.
 
 1. **Tests (D40-3):** the lane's own tests by name plus the four guards, once, then push. Nothing else.
 2. **No UI code changes the game.** A screen reads a pure data class; an action is one engine call.
@@ -192,6 +197,8 @@ Class A: the screen lies or a decision is lost silently; fixed on 2-3 Dec, befor
 
 Lanes: DESK-01b, DESK-01c, DESK-01d. Bug cards of this chunk (section 3): BUG-01.
 
+*Parity (PARITY-01):* DIS-01 (chunk 15) uses BUG-01's "needs a reply" mark for its letter; nothing changes here.
+
 #### DESK-01b · "To answer" tray and the inbox badge
 - **Goal for the player:** See at once which letters wait for an answer, and by when.
 - **Scope:** `tables/inbox/InboxData`, `InboxScreenTable`, `menu/MainMenuManager` (badge on the Inbox entry)
@@ -254,6 +261,8 @@ Lanes: LP-01b, SAVE-01, INV-01. Bug cards of this chunk (section 3): BUG-02, BUG
 
 Lanes: PT-C01-3, PT-C02b, CMP-01.
 
+*Parity (PARITY-01):* parity gap 1 (nothing to decide during a match). CMP-01 is its short step; the interval and orders to the captain (MATCH-01 to 03) are mid-horizon and need R-FUT-D24. No new card here.
+
 #### PT-C01-3 · Preview: who is the stronger side
 - **Goal for the player:** Before the match, know what to expect and why.
 - **Scope:** `tables/match/preview/MatchPreviewData`, `MatchPreviewScreenTable`; reads `TeamStrength.of`
@@ -284,6 +293,8 @@ Lanes: PT-C01-3, PT-C02b, CMP-01.
 ### Chunk 4: Team sheet and squad (WORKSTATION; answers PT-C02, PT-D05)
 
 Lanes: PT-C02c, SHEET-01, QOL-04, PT-C02d.
+
+*Parity (PARITY-01):* MOR-01b (chunk 15, 9 Dec) adds a spirits word beside the condition word of PT-C02c and a column to QOL-04's list; QOL-12 (chunk 14, 11 Dec) adds a note mark to the same list. Both come after this chunk's cards and ask in the log.
 
 #### PT-C02c · Condition beside each man
 - **Goal for the player:** See who is fresh and who is jaded when picking the eleven.
@@ -324,6 +335,8 @@ Lanes: PT-C02c, SHEET-01, QOL-04, PT-C02d.
 ### Chunk 5: Why II: committee and money (WORKSTATION; answers playable 3; PT-C04)
 
 Lanes: WHY-01a, WHY-01b, R-07f, RET-01, FIN-02. Bug cards of this chunk (section 3): BUG-08, BUG-09.
+
+*Parity (PARITY-01):* parity gap 3 (the committee cannot be asked). These cards are its short step; motions (COM-01) and the supporters' mood (FAN-01) are mid-horizon. No new card here.
 
 #### WHY-01a · The committee remembers what moved it
 - **Goal for the player:** The game keeps the reasons behind the committee's mood, for every club.
@@ -374,6 +387,8 @@ Lanes: WHY-01a, WHY-01b, R-07f, RET-01, FIN-02. Bug cards of this chunk (section
 
 Lanes: PT-C02a, TR-2t.
 
+*Parity (PARITY-01):* MOR-01b adds one line to the trainer's note (the man lowest in spirits). Engaging and dismissing the trainer (TRN-01) is mid-horizon.
+
 #### PT-C02a · The trainer's Monday note
 - **Goal for the player:** Each Monday the trainer says who is sharp, who is jaded and what the week's work did.
 - **Scope:** `engine/training/Training` (build the note from `TrainingWeekReport`), `MessageManager`, the Training screen shows the last note
@@ -395,6 +410,8 @@ Lanes: PT-C02a, TR-2t.
 ### Chunk 7: Candidates with opinions (BOOK3PRO; answers PT-C04)
 
 Lanes: PT-C04a, PT-C04s, PT-C04b, R-07w.
+
+*Parity (PARITY-01):* SCT-01 (chunk 15, 7 Dec) adds "Send a man to watch him" to the shortlist and the opinion card of PT-C04a; it starts only when PT-C04a is merged.
 
 #### PT-C04a · Candidates: each judge's opinion and the club's view
 - **Goal for the player:** Choose between men with other people's opinions on the table.
@@ -435,6 +452,8 @@ Lanes: PT-C04a, PT-C04s, PT-C04b, R-07w.
 ### Chunk 8: Home desk and deadlines (WORKSTATION; answers A1 Q6, Q9, Q16)
 
 Lanes: QOL-01, DESK-02, QOL-06, QOL-05.
+
+*Parity (PARITY-01):* QOL-11 (chunk 14, 11 Dec) puts the Find box in DESK-02's top bar.
 
 #### QOL-01 · Home: "Today's business"
 - **Goal for the player:** Home lists what awaits a decision and by when, one click each.
@@ -529,6 +548,8 @@ Lanes: PT-D01, PT-D02.
 
 Lanes: FS-01c, FC-01a, FC-01b, FC-01c, FC-01d.
 
+*Parity (PARITY-01):* GATE-01 (chunk 15, 11 Dec) adds the admission price to FC-01c's gate book; it starts only when FC-01c is merged.
+
 #### FS-01c · Dated practice matches before the first League Saturday
 - **Goal for the player:** A first kick-off inside the first sitting, without having to arrange one.
 - **Scope:** `engine/preseason/Preseason`, `engine/temporal/FriendlyArranger`
@@ -578,6 +599,8 @@ Lanes: FS-01c, FC-01a, FC-01b, FC-01c, FC-01d.
 
 Lanes: D36-8a, D36-8b. Bug cards of this chunk (section 3): BUG-12.
 
+*Parity (PARITY-01):* DIS-01 (chunk 15) runs on the same day as D36-8a/b in BOOK3PRO's second lane; it does not touch `engine/committee`.
+
 #### D36-8a · Committee night: the rule
 - **Goal for the player:** The committee ratifies the eleven; when uneasy it may change one place.
 - **Scope:** new `engine/committee/CommitteeNight` (pure rule), called from `TeamSheets.kickOff` for every club; own stream `committee-night:<club>:<match>`; `gamedata/core/committee/rules.json`
@@ -599,6 +622,8 @@ Lanes: D36-8a, D36-8b. Bug cards of this chunk (section 3): BUG-12.
 ### Chunk 13: AGM scene and season page (BOOK3PRO; answers season-end payoff)
 
 Lanes: AGM-01a, AGM-01b, AN-01.
+
+*Parity (PARITY-01):* SQD-01 (chunk 15, 18 Dec) follows BUG-12 in `engine/contracts/ContractManager`; prices at the meeting (GATE-02) and ground works (GRD-01) are mid-horizon and hang on AGM-01b.
 
 #### AGM-01a · The annual meeting: the facts
 - **Goal for the player:** The season ends on a meeting built from the year's real accounts.
@@ -627,37 +652,126 @@ Lanes: AGM-01a, AGM-01b, AN-01.
 - **Done when:** History has "1888-89: the season page" with the table, your place, best gate, top scorer and most-picked eleven.
 - **Size:** 75 min · **Machine:** BOOK3PRO · **Day:** Fri 18 Dec · **Branch:** `b3/AN-01` · **Needs:** AGM-01a
 
+### Chunk 14: Parity I: find and note (WORKSTATION; answers parity gap 10)
+
+Lanes: QOL-12, QOL-11.
+
+#### QOL-12 · A pencil note on a man
+- **Goal for the player:** Write a line about a man and find it again: the secretary's own book.
+- **Scope:** `system/SaveGame` (a map of notes by player id), `tables/player/PlayerDetailData`, `PlayerDetailScreenTable` (the page's first input), `tables/squad/PlayersListData` (a mark)
+- **Data (D30):** none. **AI side (D31):** none (the secretary's own book).
+- **Save (additive, saveVersion 3):** `SaveGame.playerNotes` (optional). **Keys (4 bundles):** `player_note_*`, 4.
+- **Tests:** `PlayerNotesTests` (a note survives save and load; an empty note is removed; the v0.6.1 fixture still loads)
+- **Done when:** The player page has a "Note" line of up to 140 characters; the squad list shows a pencil mark on a man who has one.
+- **Size:** 45 min · **Machine:** WORKSTATION, lane B · **Day:** Fri 11 Dec · **Branch:** `ws/QOL-12` · **Needs:** QOL-04, SAVE-01
+
+#### QOL-11 · Find: one box for men, clubs, letters and notes
+- **Goal for the player:** Type a name and go to the man, the club or the letter.
+- **Scope:** new `tables/main/FindData` (pure), a field in `menu/topmenu/MainGameMenuTable`, `screens/MainGameScreen` (the key `/`)
+- **Data (D30):** none. **AI side (D31):** none.
+- **Save (additive, saveVersion 3):** none. **Keys (4 bundles):** `find_*`, 6.
+- **Tests:** `FindDataTest` (start and middle of a word; accents folded; a man the club has not heard of is not found; a note's words are found)
+- **Done when:** Typing "Ross" in the top bar lists the men, clubs and letters with that word; Enter opens the first. Only men the club knows of are listed.
+- **Size:** 75 min · **Machine:** WORKSTATION, lane B · **Day:** Fri 11 Dec · **Branch:** `ws/QOL-11` · **Needs:** DESK-02, QOL-12
+
+### Chunk 15: Parity II: the men, the watch and the gate (BOOK3PRO; answers parity gaps 2, 4, 7, 8 and 9; R-FUT-D25, R-FUT-D26)
+
+Lanes: SCT-01, MOR-01a, MOR-01b, GATE-01, DIS-01, SQD-01.
+
+#### SCT-01 · Send a man to watch him
+- **Goal for the player:** When the judges disagree about a candidate, send the trainer or a committee man to see him play.
+- **Scope:** new `engine/recruitment/WatchTrips` (pure: who can go, the fare, the day; own stream `watch-trip:<club>:<day>`), the existing `Perception.watch` (`engine/recruitment/Perception.java:503`), `tables/recruitment/ShortlistScreenTable`, `PerceptionCard`, a Monday report letter
+- **Data (D30):** Fare by distance band: placeholder (fares are not sourced). Ninety minutes seen per trip: rule. **AI side (D31):** AI clubs send their trainer to watch their first choice before an offer, by the same function and fare.
+- **Save (additive, saveVersion 3):** `SaveGame.watchTrips` (optional). **Keys (4 bundles):** `watch_trip_*`, 8.
+- **Tests:** `WatchTripTests` (the range narrows after the trip; the fare is booked; no trip without the money; an AI club's trip takes the same path); re-pin on purpose
+- **Done when:** A shortlisted man has "Send a man to watch him": you choose who goes and see the fare. On Monday a letter gives that judge's opinion and the range is narrower.
+- **Size:** 90 min · **Machine:** BOOK3PRO, lane 2 · **Day:** Mon 7 Dec · **Branch:** `b3/SCT-01` · **Needs:** PT-C04a, BUG-06, R-FUT-D25
+
+#### MOR-01a · A man's spirits: the value and what moves it
+- **Goal for the player:** Every man has a mood that follows how he is treated.
+- **Scope:** new `engine/morale/Spirits` (pure weekly rule), `data/Player` (one optional field), the weekly hook in `engine/FuttoboruGameEngine` beside the training week, `gamedata/core/morale/rules.json`
+- **Data (D30):** Movers and weights (picked or left out, results, his wage against what he asked, a fine, a long injury): placeholder. **AI side (D31):** Every man of every club, by the same rule.
+- **Save (additive, saveVersion 3):** `Player.spirits` (optional; absent reads as level). **Keys (4 bundles):** none (MOR-01b).
+- **Tests:** `SpiritsTests` (left out four weeks: it falls; a win lifts the eleven; same seed, same values; a save without the field reads level); data: `validate.py`, `pytest tools/data`
+- **Done when:** Nothing on screen yet (MOR-01b). Spirits do not enter the instant result (R-FUT-D24), so the results of a seeded season do not move.
+- **Size:** 90 min · **Machine:** BOOK3PRO, lane 2 · **Day:** Tue 8 Dec · **Branch:** `b3/MOR-01a` · **Needs:** PT-C02a, sitting 1 report, R-FUT-D26
+
+#### MOR-01b · Spirits in words: sheet, squad list, player page and the trainer's note
+- **Goal for the player:** See who is in good heart and who is sullen, and why.
+- **Scope:** new `engine/morale/SpiritsWords` (pure), `tables/squad/TeamSheetEditor`, `PlayersListData`, `tables/player/PlayerDetailData` (WORKSTATION's tables: ask in the log), `engine/training/Training` (one line in the Monday note)
+- **Data (D30):** Word bands: placeholder. **AI side (D31):** none (a read-out).
+- **Save (additive, saveVersion 3):** none. **Keys (4 bundles):** `spirits_*`, 8.
+- **Tests:** `SpiritsWordsTest`, `TrainerNoteTests.namesTheLowestMan`
+- **Done when:** Each man shows one word ("in good heart", "content", "unsettled", "sullen") with its cause on hover ("left out four weeks"); Monday's note names the lowest man.
+- **Size:** 60 min · **Machine:** BOOK3PRO, lane 2 · **Day:** Wed 9 Dec · **Branch:** `b3/MOR-01b` · **Needs:** MOR-01a, PT-C02c, QOL-04
+
+#### GATE-01 · The price at the gate
+- **Goal for the player:** Choose the admission for League, cup and friendly matches, and see what it did to the crowd and the takings.
+- **Scope:** `data/ClubEconomy` (`admission` reads the club's own choice first), `engine/temporal/MatchScheduler` (`ticketPrice`, `:42`), `engine/finances/GateBook` (the forecast uses the chosen price), the Schedule's gate book panel, `gamedata/core/seasons/1888-89/economy.json` (the price steps)
+- **Data (D30):** Steps of 2d, 3d, 4d and 6d: sourced (the admissions already cited in `economy.json`). How the crowd answers a price: placeholder. The League's minimum admission is not confirmed and stays empty. **AI side (D31):** AI clubs price through the same function and keep their data price this season (an unchanged price moves no seeded number); their own changes are GATE-02.
+- **Save (additive, saveVersion 3):** `Club.admissionChoice` (per kind of match, optional). **Keys (4 bundles):** `gate_price_*`, 7.
+- **Tests:** `GatePriceTests` (the data price gives the same gate as before; a dearer gate brings fewer people at more a head; the gate book's forecast follows the price); data: `validate.py`, `pytest tools/data`
+- **Done when:** The gate book shows "Admission: League 4d, Cup 6d, friendlies 3d" with a step up and down and the expected gate beside each; after a match it shows the price charged.
+- **Size:** 90 min · **Machine:** BOOK3PRO, lane 2 · **Day:** Fri 11 Dec · **Branch:** `b3/GATE-01` · **Needs:** FC-01c, R-FUT-D25
+
+#### DIS-01 · A discipline case by letter
+- **Goal for the player:** A man misses training or the train, or is seen the worse for drink: accept his apology, fine him, or leave him out on Saturday.
+- **Scope:** new `engine/discipline/DisciplineCases` (pure; own stream `discipline:<club>:<week>`), `engine/injuries/Availability` (a new reason, suspended by the club), `engine/morale/Spirits`, new `tables/discipline/DisciplineLetterActions` (one hook line in the Inbox), `gamedata/core/discipline/rules.json`
+- **Data (D30):** Offence kinds: text (an absence with a written apology is sourced; fines for drink are attested, medium confidence). Rate and fine bands: placeholder; never in the first month of a post. **AI side (D31):** AI secretaries answer their own cases by the same function; a man left out is missing from the AI sheet.
+- **Save (additive, saveVersion 3):** `SaveGame.disciplineCases`, `Player.suspendedUntil` (optional). **Keys (4 bundles):** `discipline_*`, about 14.
+- **Tests:** `DisciplineCaseTests` (a fine is booked as income and lowers his spirits; left out: unavailable for one match, then free; a second offence is named as one; an AI club takes the same path); `PlayerBot` answers cases; re-pin on purpose
+- **Done when:** A letter that needs a reply: "Holmes was absent from Tuesday's training and sends his apology." Three answers. The next letter says what he and the others made of it; a man left out shows "suspended by the club" on the sheet.
+- **Size:** 90 min · **Machine:** BOOK3PRO, lane 2 · **Day:** Wed 16 Dec · **Branch:** `b3/DIS-01` · **Needs:** BUG-01, MOR-01a, sitting 2 report, R-FUT-D26
+
+#### SQD-01 · Release a man in mid-season
+- **Goal for the player:** Let a man go outside April, knowing what it costs.
+- **Scope:** `engine/contracts/ContractManager` (a release outside the 16-30 April window), `tables/player/PlayerDetailScreenTable` ("Release him", with `UiDialogs.confirm`), `engine/recruitment/CandidatePools` (he joins the men any club may approach)
+- **Data (D30):** What a released man is paid (to the end of the month): placeholder. **AI side (D31):** AI clubs at debt level 2 or 3 release their least-picked man by the same function; any club may then approach him under the existing registration rules.
+- **Save (additive, saveVersion 3):** none (the engagement's end date; a reason code, optional). **Keys (4 bundles):** `release_*`, 6.
+- **Tests:** `MidSeasonReleaseTests` (wages stop and the pay-up is booked; he appears among the candidates; an AI club deep in debt releases one man; no club goes under eleven men); re-pin on purpose
+- **Done when:** The player page has "Release him" in any month: it shows the cost and the balance after; once confirmed he leaves the squad and can be approached by any club.
+- **Size:** 75 min · **Machine:** BOOK3PRO, lane 2 · **Day:** Fri 18 Dec · **Branch:** `b3/SQD-01` · **Needs:** BUG-06, BUG-12, R-FUT-D26
+
 ## 5. The dated schedule
 
 ### 5.1 Day by day
 
 WORKSTATION runs two code lanes at a time (A and B) from 2 to 15 Dec. BOOK3PRO runs one agent from 2 to 23 Dec. A day
 holds one to three cards per lane; each card is its own branch and merges when green. *Italics* are reserved time.
+Since 1 Dec BOOK3PRO may run a second lane (the note at the top); the parity cards of chunk 15 are placed in it.
 
-| Day | WORKSTATION lane A | WORKSTATION lane B | BOOK3PRO | Producer and PM |
-|---|---|---|---|---|
-| Wed 2 Dec | LP-01b, BUG-01 | SAVE-01, BUG-02, BUG-03 | PT-C02a, TR-2t | Decision sheet |
-| Thu 3 Dec | DESK-01b, DESK-01c | BUG-04, BUG-05, BUG-06 | FS-01c, BUG-07a |  |
-| Fri 4 Dec | DESK-01d, PT-C01-3 | BUG-07b, INV-01, PT-C02c | PT-C04a, PT-C04s | Build S1 |
-| Sat 5 Dec | PT-C02b | SHEET-01, QOL-04 | PT-C04b | **Sitting 1** |
-| Sun 6 Dec | CMP-01, *Fixes from sitting 1* | PT-C02d, *Fixes from sitting 1* | R-07w, *Fixes from sitting 1* |  |
-| Mon 7 Dec | WHY-01a, BUG-08 | QOL-01 | FC-01a |  |
-| Tue 8 Dec | BUG-09, WHY-01b | DESK-02, QOL-06 | FC-01b | Build S2 |
-| Wed 9 Dec | R-07f, RET-01 | QOL-05 | FC-01c | **Sitting 2** |
-| Thu 10 Dec | FIN-02, *Fixes from sitting 2* | *Fixes from sitting 2* | FC-01d, *Fixes from sitting 2* |  |
-| Fri 11 Dec | *Reserved: fixes* | PT-D01 | D36-9a |  |
-| Sat 12 Dec | *Reserved: fixes* | PT-D02 | BUG-10, D36-9b | Build S3 |
-| Sun 13 Dec | *Fixes from sitting 3* | *Fixes from sitting 3* | BUG-11, NP-04m | **Sitting 3** |
-| Mon 14 Dec | *Release pass, notes* | — | *Fixes from sitting 3* | Long pass |
-| Tue 15 Dec | *Tag, handoff* | — | *Takes over all packages* | **v0.6.2-alpha** |
-| Wed 16 Dec |  |  | D36-8a, D36-8b |  |
-| Thu 17 Dec |  |  | BUG-12, AGM-01a |  |
-| Fri 18 Dec |  |  | AGM-01b, AN-01 | Build S4 |
-| Sat 19 Dec |  |  | *Fixes, same day* | **Sitting 4** |
-| Sun 20 Dec |  |  | *Fixes from sitting 4* |  |
-| Mon 21 Dec |  |  | *Fixes from sitting 4* |  |
-| Tue 22 Dec |  |  | *Release pass* | Long pass |
-| Wed 23 Dec |  |  | *Tag, break handoff* | **v0.7.0-alpha or v0.6.3-alpha** |
+| Day | WORKSTATION lane A | WORKSTATION lane B | BOOK3PRO | BOOK3PRO lane 2 (parity) | Producer and PM |
+|---|---|---|---|---|---|
+| Wed 2 Dec | LP-01b, BUG-01 | SAVE-01, BUG-02, BUG-03 | PT-C02a, TR-2t |  | Decision sheet |
+| Thu 3 Dec | DESK-01b, DESK-01c | BUG-04, BUG-05, BUG-06 | FS-01c, BUG-07a |  |  |
+| Fri 4 Dec | DESK-01d, PT-C01-3 | BUG-07b, INV-01, PT-C02c | PT-C04a, PT-C04s |  | Build S1 |
+| Sat 5 Dec | PT-C02b | SHEET-01, QOL-04 | PT-C04b |  | **Sitting 1** |
+| Sun 6 Dec | CMP-01, *Fixes from sitting 1* | PT-C02d, *Fixes from sitting 1* | R-07w, *Fixes from sitting 1* | *Fixes from sitting 1* |  |
+| Mon 7 Dec | WHY-01a, BUG-08 | QOL-01 | FC-01a | SCT-01 |  |
+| Tue 8 Dec | BUG-09, WHY-01b | DESK-02, QOL-06 | FC-01b | MOR-01a | Build S2 |
+| Wed 9 Dec | R-07f, RET-01 | QOL-05 | FC-01c | MOR-01b | **Sitting 2** |
+| Thu 10 Dec | FIN-02, *Fixes from sitting 2* | *Fixes from sitting 2* | FC-01d, *Fixes from sitting 2* | *Fixes from sitting 2* |  |
+| Fri 11 Dec | *Reserved: fixes* | PT-D01, QOL-12, QOL-11 | D36-9a | GATE-01 |  |
+| Sat 12 Dec | *Reserved: fixes* | PT-D02 | BUG-10, D36-9b | *Reserved: fixes* | Build S3 |
+| Sun 13 Dec | *Fixes from sitting 3* | *Fixes from sitting 3* | BUG-11, NP-04m | *Fixes from sitting 3* | **Sitting 3** |
+| Mon 14 Dec | *Release pass, notes* | — | *Fixes from sitting 3* | *Fixes from sitting 3* | Long pass |
+| Tue 15 Dec | *Tag, handoff* | — | *Takes over all packages* |  | **v0.6.2-alpha** |
+| Wed 16 Dec |  |  | D36-8a, D36-8b | DIS-01 |  |
+| Thu 17 Dec |  |  | BUG-12, AGM-01a | *Reserved: fixes* |  |
+| Fri 18 Dec |  |  | AGM-01b, AN-01 | SQD-01 | Build S4 |
+| Sat 19 Dec |  |  | *Fixes, same day* | *Fixes, same day* | **Sitting 4** |
+| Sun 20 Dec |  |  | *Fixes from sitting 4* | *Fixes from sitting 4* |  |
+| Mon 21 Dec |  |  | *Fixes from sitting 4* | *Fixes from sitting 4* |  |
+| Tue 22 Dec |  |  | *Release pass* |  | Long pass |
+| Wed 23 Dec |  |  | *Tag, break handoff* |  | **v0.7.0-alpha or v0.6.3-alpha** |
+
+**Parity cards and capacity (PARITY-01).** WORKSTATION has 28 lane-days. PT-D01 and PT-D02 merged early, which gave lane B
+back 11 and 12 Dec: QOL-12 and QOL-11 take **11 Dec** (120 minutes) and 12 Dec stays reserved, so about 9.5 of the 28
+lane-days (34%) remain for sitting fixes. BOOK3PRO's second lane (open since 1 Dec) carries the six cards of chunk 15 on
+six days, all after sitting 1's report (Motion 4): 7, 8, 9 and 11 Dec for the build of sitting 3, 16 and 18 Dec for the
+build of sitting 4. Its other days are reserved, so more than a third of BOOK3PRO's lane-days stay free for fixes.
+**Nothing planned before is displaced.** If a sitting's fix list is longer than a day, the PM drops parity cards in this
+order: MOR-01b with MOR-01a, GATE-01, SQD-01, DIS-01, QOL-11, SCT-01, QOL-12. A dropped card moves to January.
 
 **Merge points.** Each machine merges its own green branches to develop at once (CLAUDE.md). Four merges are fixed:
 the build for a sitting is develop at the end of the day before it (4, 8, 12 and 18 Dec). A card not merged by then waits
@@ -684,14 +798,14 @@ would tell". What blocks play is fixed the same day. The next days are re-ranked
 - Checks: 2.1 each result has a why line. 2.2 the hurt man is flagged. 2.3-2.5 candidates carry opinions; an offer can be withdrawn. 2.9 the committee's word comes with its causes. "Did you know why?" for result, refusal and committee mood.
 - Decides: Whether the week reaches 3 real decisions; whether a stretch item is taken.
 
-**Sitting 3, about Sun 13 Dec.** Build: develop at the end of 12 Dec. Contains: + the rest of chunks 5 and 8, chunk 10, chunk 11 (fixture card).
+**Sitting 3, about Sun 13 Dec.** Build: develop at the end of 12 Dec. Contains: + the rest of chunks 5 and 8, chunk 10, chunk 11 (fixture card); the parity cards merged by 12 Dec (chunk 14 and, from chunk 15, SCT-01, MOR-01a/b and GATE-01).
 - Script: PLAYTEST sitting 3, steps 3.1-3.10 (Jan to Apr 1889): cup, a week away, the retained list. Three more timed weeks.
-- Checks: A fixture offer answered each week, with the gate book after. 3.3 the rules page agrees with the era letters. 3.5 Watch only after choosing "New (beta)". 3.8 the retained list shows asking wages and refusal reasons. Finances: forecast and prize row.
+- Checks: A fixture offer answered each week, with the gate book after. 3.3 the rules page agrees with the era letters. 3.5 Watch only after choosing "New (beta)". 3.8 the retained list shows asking wages and refusal reasons. Finances: forecast and prize row. Parity: Find opens a man by name and by a word of his note (QOL-11, QOL-12); a watch trip narrows a range on Monday (SCT-01); each man shows his spirits in a word with a cause (MOR-01b); a changed admission shows in the gate book (GATE-01).
 - Decides: What goes into `v0.6.2-alpha`.
 
-**Sitting 4, about Sat 19 Dec.** Build: develop at the end of 18 Dec. Contains: + chunks 9, 12, 13.
+**Sitting 4, about Sat 19 Dec.** Build: develop at the end of 18 Dec. Contains: + chunks 9, 12, 13; DIS-01 and SQD-01 from chunk 15.
 - Script: PLAYTEST sitting 4, steps 4.1-4.8 (late Apr to Sep 1889): the season's end and the rollover.
-- Checks: 4.2-4.3 the annual meeting replaces the bare letters. 3.4 a committee change comes with a letter. 4.4 the 1 May proposal letter (BUG-12). 4.6 the season page. 4.7-4.8 every new feature survives into 1889-90. New Game shows the secretary only. Committee night may not fire this late: also replay two autumn weeks from the `sitting1` save to meet it.
+- Checks: 4.2-4.3 the annual meeting replaces the bare letters. 3.4 a committee change comes with a letter. 4.4 the 1 May proposal letter (BUG-12). 4.6 the season page. 4.7-4.8 every new feature survives into 1889-90. New Game shows the secretary only. Committee night may not fire this late: also replay two autumn weeks from the `sitting1` save to meet it. Parity: a discipline case answered, and a man released outside April (DIS-01, SQD-01); if no case comes this late, meet one in the two autumn weeks replayed from the `sitting1` save.
 - Decides: `v0.7.0-alpha` or `v0.6.3-alpha`. The closing question: would you start season two?
 
 Between sittings the unattended nets run each night on the build agent: the UI playthrough, the soak (16 seeds, 3
@@ -707,14 +821,14 @@ WORKSTATION desktop.
 
 Planned crossings, each asked in the other log and dated so the owner is elsewhere: BUG-05, BUG-06 and R-07f
 (`tables/recruitment`; 3 and 9 Dec), WHY-01a and BUG-08 (`engine/committee`; 7 Dec only), BUG-07b
-(`tables/club/ClubDetailScreenTable`, jobs; 4 Dec), FC-01b and NP-04m (one hook line each in `tables/inbox`).
+(`tables/club/ClubDetailScreenTable`, jobs; 4 Dec), FC-01b and NP-04m (one hook line each in `tables/inbox`). Parity cards: MOR-01b (`tables/squad`, `tables/player`; 9 Dec) and GATE-01 (`data/ClubEconomy`; 11 Dec) ask in WORKSTATION's log; DIS-01 and SQD-01 run after 15 Dec, when BOOK3PRO owns everything.
 
 ### 5.4 Releases (R-FUT-18)
 
 | Tag | Date | Cut by | Must contain | Release pass |
 |---|---|---|---|---|
-| `v0.6.2-alpha` | 14-15 Dec | WORKSTATION | BUG-01 to BUG-09; chunks 1, 2, 3, 4, 5 and 8; chunks 6, 7 and 10 and the fixture card if a sitting played them; the `v0.6.1` fixture loads | 14 Dec: the long pass once on the build agent (full, smoke, playthrough, soak). 15 Dec: no class A bug open; sittings 1-3 reported; save a `v0.6.2` fixture; STATUS and the placeholder total updated; tag, fast-forward `main`, handoff line. |
-| `v0.7.0-alpha` "The secretary's desk" | 22-23 Dec | BOOK3PRO | all of v0.6.2; the fixture card; the secretary-only start; committee night; the annual meeting and the season page; BUG-10 to BUG-12; a save fixture per tag; `v0.6.1` and `v0.6.2` saves load | 22 Dec: the long pass once (R-FUT-D20). 23 Dec: the four sittings reported and the producer says yes to "would you start season two?"; otherwise the same content ships as `v0.6.3-alpha` and v0.7.0 waits. Then the break handoff. |
+| `v0.6.2-alpha` | 14-15 Dec | WORKSTATION | BUG-01 to BUG-09; chunks 1, 2, 3, 4, 5 and 8; chunks 6, 7 and 10 and the fixture card if a sitting played them; the `v0.6.1` fixture loads; the parity cards of chunks 14 and 15 that sitting 3 played (R-FUT-D25, D26) | 14 Dec: the long pass once on the build agent (full, smoke, playthrough, soak). 15 Dec: no class A bug open; sittings 1-3 reported; save a `v0.6.2` fixture; STATUS and the placeholder total updated; tag, fast-forward `main`, handoff line. |
+| `v0.7.0-alpha` "The secretary's desk" | 22-23 Dec | BOOK3PRO | all of v0.6.2; the fixture card; the secretary-only start; committee night; the annual meeting and the season page; BUG-10 to BUG-12; a save fixture per tag; `v0.6.1` and `v0.6.2` saves load; DIS-01 and SQD-01 if sitting 4 played them | 22 Dec: the long pass once (R-FUT-D20). 23 Dec: the four sittings reported and the producer says yes to "would you start season two?"; otherwise the same content ships as `v0.6.3-alpha` and v0.7.0 waits. Then the break handoff. |
 
 The version names are proposals; the producer names the tags.
 
@@ -751,6 +865,12 @@ The version names are proposals; the producer names the tags.
 
 **Stretch**, only when a sitting report says the week is still thin: An absence or discipline case by letter, with three answers (F9); Derby days: a marked fixture, a bigger gate, a paper line (RIV-01); The paper prints gates, the committee's mood and one line about another club (NP-01s); The re-election canvass as a choice (RE-01).
 
+**Amendments waiting for the producer (PARITY-01).** R-FUT-D25: "A 'go and watch him' action" becomes SCT-01 (the hook
+`Perception.watch` is verified in the code; the fare is a placeholder) and the gate price becomes GATE-01 (the price steps
+are sourced; season tickets and the League minimum stay out). R-FUT-D26: the stretch item F9 becomes DIS-01, with MOR-01a,
+MOR-01b and SQD-01 beside it. Every other line of this list stands, ground works and monthly motions included. Until the
+answers come the list above is the rule and the cards of chunk 15 do not start.
+
 ## 7. Risks
 
 | Risk | What it is | How the plan holds it |
@@ -766,6 +886,7 @@ The version names are proposals; the producer names the tags.
 | **Rollover** | Features built in 1888-89 may break on 1 May or in 1889-90 (two season clocks). | Sitting 4 plays into September 1889. The soak (16 seeds, 3 seasons) runs nightly on the build agent. Each engine lane's test includes one case dated after the rollover where it stores per-season state. |
 | **The build agent after 15 Dec** | The long pass and the nightly nets need it; its disk is nearly full and the controller is being moved. | R-FUT-D20 A. If it is down on 22 Dec, BOOK3PRO runs the release pass locally once (option B) and the tag notes it. |
 | **A sitting slips** | The schedule hangs on four reports. | A chunk that is not in a sitting's build moves down; the sitting does not move. With fewer than four reports the last tag is `v0.6.3-alpha`. |
+| **Parity cards crowd the sittings** | Eight more cards: six more checks in sitting 3 and two in sitting 4. Four of them are new systems (spirits, discipline, watch trips, the gate price) with placeholder numbers; SCT-01, DIS-01 and SQD-01 move seeded numbers. | They sit on days that were free and keep the reserved third. None starts before sitting 1's report or before its decision (R-FUT-D25, D26). Spirits stay off the match result. A fixed drop order (section 5.1) protects the fix days; a dropped card moves to January. |
 
 ## 8. What this plan changes in the review's calendar, and why
 
@@ -789,3 +910,6 @@ The version names are proposals; the producer names the tags.
 10. **Play reports go to `docs/playtest/`** (the folder that exists); VISION and PLAYTEST name `docs/playtests/` and
     are corrected by the PM in the STATUS truth pass.
 11. Work starts on **2 Dec**, not 1 Dec; develop already holds the `v0.6.1-alpha` release, so no landing step is left.
+12. **Eight parity cards are added (chunks 14 and 15)** from [PARITY_GAPS_PLAN.md](PARITY_GAPS_PLAN.md), on days that were
+    free: one of lane B's two returned days and BOOK3PRO's second lane. Two of them amend Motion 5's OUT list and four
+    are outside the ranked set, so they wait for R-FUT-D25 and R-FUT-D26.
