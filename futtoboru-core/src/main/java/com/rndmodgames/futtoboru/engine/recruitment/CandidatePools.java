@@ -118,7 +118,7 @@ public final class CandidatePools {
      * The season the pools are for: the engagements' season ({@code ContractCalendar.seasonOf}: from 1 May), never
      * before the game's own first season (the 1888-89 game starts on 1 April 1888 with 1888 engagements, G-04).
      */
-    static int poolSeason(SaveGame game, LocalDate day) {
+    public static int poolSeason(SaveGame game, LocalDate day) {
         int season = ContractCalendar.seasonOf(day);
         if (game.getContractsSeason() != null) {
             season = Math.max(season, game.getContractsSeason());

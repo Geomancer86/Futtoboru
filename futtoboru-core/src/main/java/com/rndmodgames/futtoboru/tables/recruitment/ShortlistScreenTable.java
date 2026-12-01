@@ -107,7 +107,6 @@ public class ShortlistScreenTable extends VisTable {
                 .padLeft(UiTheme.space("lg"));
         this.add(top).left().row();
 
-        Perception.ensure(save);
         VisTable content = new VisTable(true);
         for (ShortlistEntry e : list) {
             Player p = Shortlists.man(save, e.getPlayer());

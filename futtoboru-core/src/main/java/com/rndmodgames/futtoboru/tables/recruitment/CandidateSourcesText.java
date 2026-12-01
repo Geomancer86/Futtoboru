@@ -4,6 +4,8 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
 import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
 import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.recruitment.CandidateOpinions;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.data.RecruitmentData;
@@ -14,6 +16,11 @@ final class CandidateSourcesText {
 
     /** bundle key prefix of a source ({@code recruit_source_letter}) */
     static final String SOURCE_KEY = "recruit_source_";
+
+    private static final String[] LEVEL_KEYS = { "opinion_level_0", "opinion_level_1", "opinion_level_2",
+            "opinion_level_3", "opinion_level_4", "opinion_level_5" };
+    /** by {@code CandidateOpinions.Wage} ordinal: AMATEUR, WITHIN, OVER */
+    private static final String[] WAGE_KEYS = { "opinion_wage_amateur", "opinion_wage_within", "opinion_wage_over" };
 
     private CandidateSourcesText() {
     }
@@ -58,5 +65,57 @@ final class CandidateSourcesText {
                 : n.region();
         return LanguageModLoader.format("shortlist_advert_paper_line", n.name(), n.place(), region,
                 Money.format(Shortlists.pounds(n.costPence())));
+    }
+
+    /** PT-C04: "A good player (a fair idea): a rare turn of speed", or "Not seen yet" */
+    static String trainerLine(CandidateOpinions.Opinion o, java.util.Map<Perception.Attr, Perception.Range> ranges,
+            com.rndmodgames.futtoboru.data.Player p) {
+        String level = LanguageModLoader.getValue(LEVEL_KEYS[o.level()]);
+        if (!o.seen()) {
+            return capital(level);
+        }
+        boolean keeper = p.getPosition() == com.rndmodgames.futtoboru.data.Position.GOALKEEPER;
+        StringBuilder words = new StringBuilder();
+        for (String key : Perception.phraseKeys(ranges, keeper)) {
+            words.append(words.length() == 0 ? "" : LanguageModLoader.getValue("perceive_join"))
+                    .append(LanguageModLoader.getValue(key));
+        }
+        String sure = o.confidenceKey() != null ? LanguageModLoader.getValue(o.confidenceKey()) : "?";
+        return LanguageModLoader.format("opinion_line", capital(level), sure, words.toString());
+    }
+
+    /** PT-C04: "His wage is within our band; a local man; well known" */
+    static String committeeLine(CandidateOpinions.Favour f) {
+        StringBuilder sb = new StringBuilder(capital(LanguageModLoader.getValue(WAGE_KEYS[f.wage().ordinal()])));
+        if (f.local()) {
+            sb.append("; ").append(LanguageModLoader.getValue("opinion_local"));
+        }
+        if (f.reputationBand() != 0) {
+            sb.append("; ").append(LanguageModLoader.getValue(f.reputationBand() > 0 ? "opinion_known_high"
+                    : "opinion_known_low"));
+        }
+        return sb.toString();
+    }
+
+    /** PT-C04a: "Trainer: fast, good wind. Captain: shirks a charge." on lines of their own, and the doubt */
+    static String judgeLines(java.util.List<CandidateOpinions.Judge> judges) {
+        StringBuilder sb = new StringBuilder();
+        for (CandidateOpinions.Judge j : judges) {
+            StringBuilder words = new StringBuilder();
+            for (String key : j.phraseKeys()) {
+                words.append(words.length() == 0 ? "" : LanguageModLoader.getValue("perceive_join"))
+                        .append(LanguageModLoader.getValue(key));
+            }
+            sb.append('\n').append(LanguageModLoader.format("opinion_judge",
+                    LanguageModLoader.getValue(PerceptionCard.roleKey(j.role())), words.toString()));
+        }
+        if (CandidateOpinions.disagree(judges)) {
+            sb.append('\n').append(LanguageModLoader.getValue("opinion_disagree"));
+        }
+        return sb.toString();
+    }
+
+    private static String capital(String s) {
+        return s.isEmpty() ? s : Character.toUpperCase(s.charAt(0)) + s.substring(1);
     }
 }

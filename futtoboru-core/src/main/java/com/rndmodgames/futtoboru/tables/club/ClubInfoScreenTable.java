@@ -68,12 +68,6 @@ public class ClubInfoScreenTable extends VisTable {
                     club.getClubBalance().signum() < 0 ? "state.negative" : null);
         }
         Cards.section(clubCard, LanguageModLoader.getValue("club_staff"), 2);
-        if (com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.trainerOf(currentGame, club) == null
-                && currentGame.getGameDate() != null) {
-            // a new game before its first day: the posts it would get on that day
-            com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.ensure(currentGame, currentGame.getGameDate(),
-                    game.random());
-        }
         com.rndmodgames.futtoboru.data.Person secretary =
                 com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(currentGame, club);
         String secretaryName = secretary == null ? LanguageModLoader.getValue("club_post_vacant")

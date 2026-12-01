@@ -27,5 +27,6 @@ public final class Recruitment {
         }
         StaffRoles.ensure(game, now, root);
         CandidatePools.afterDay(game, now, root);
+        Perception.ensure(game); // R-04: the matches played before it, counted once (screens only read)
     }
 }
