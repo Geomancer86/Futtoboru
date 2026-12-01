@@ -1,0 +1,62 @@
+[
+  {
+    "id": "lomas-athletic-field",
+    "name": "Lomas Athletic Field",
+    "description": "The Lomas Athletic Club's field in Lomas de Zamora, scene of the 1897 league and playoff matches (a footnote places the regular home games on a field on Meeks avenue between Fonrouge street and the Hospital); Lomas Academy's round-10 and Lomas v Retiro/Flores matches of 1894-96 are also given 'at Lomas Athletic'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1897.html",
+      "https://www.rsssf.org/tablesa/arg1894.html",
+      "https://www.rsssf.org/tablesa/arg1896.html"
+    ],
+    "notes": "Opening year not found. Distinct from the club's later headquarters on Calle Arenales and the Longchamps field (Spanish club page)."
+  },
+  {
+    "id": "barker-memorial-school",
+    "name": "Barker Memorial School",
+    "description": "School ground in Lomas de Zamora where the 28 Aug and 11 Sep 1898 Lomas-Lobos championship playoffs were played.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1898.html"
+    ],
+    "notes": "Capacity and opening not found."
+  },
+  {
+    "id": "belgrano-polo-ground",
+    "name": "Belgrano Polo Ground",
+    "description": "Ground used by Belgrano Athletic for the 1896 round-12 match v Lomas Athletic (2-2); RSSSF asks whether it was Belgrano's ground for all home games in 1896.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1896.html",
+      "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club"
+    ],
+    "notes": "The club's first grounds are given as Pampa and Melian streets until it took the Virrey del Pino land in 1902 (English club page): relation to the Polo Ground not stated."
+  },
+  {
+    "id": "lanus-los-talleres",
+    "name": "Los Talleres (Lanus)",
+    "description": "The Buenos Aires Great Southern Railway workshops at Lanus (today the Remedios de Escalada district), home ground of Lanus Athletic Club.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lan%C3%BAs_Athletic_Club"
+    ],
+    "notes": "Opening year and capacity not found."
+  },
+  {
+    "id": "banfield-first-ground",
+    "name": "Banfield first ground",
+    "description": "A grazing field two blocks north of Banfield railway station, beside the tracks on the east side; first pitch of Banfield Athletic Club from 1896.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+    ],
+    "notes": "A 1897 match v Palermo (RSSSF) was 'at Banfield'; no name for the ground."
+  },
+  {
+    "id": "english-high-school-ground",
+    "name": "English High School ground",
+    "description": "The Buenos Aires English High School's field: venue of the Lomas 11-0 English High School match of 29 Jun 1893 and of the 9 Sep 1899 Lobos v Belgrano Athletic decider.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1893.html",
+      "https://www.rsssf.org/tablesa/arg1899.html"
+    ],
+    "notes": "Location (Palermo, Coghlan later, per the Alumni page) and opening not established; the Alumni page says the school bought a Coghlan facility."
+  }
+]
