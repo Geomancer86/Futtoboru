@@ -195,20 +195,21 @@
     "id": "press-1890-scottish-league-first-season",
     "kind": "authority",
     "authority": "press",
-    "announced": "1890-04-20",
+    "announced": "1890-04-30",
     "effective": "1890-08-16",
-    "dateCertainty": "month",
+    "dateCertainty": "day",
     "effects": [],
     "message": {
       "key": "era.press-1890-scottish-league-first-season",
       "newsOnly": true
     },
-    "confidence": "unverified",
+    "confidence": "verified",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
-      "https://en.wikipedia.org/wiki/Scottish_Professional_Football_League"
+      "https://en.wikipedia.org/wiki/Scottish_Football_League",
+      "https://www.scotsman.com/sport/football/sfl-history-league-created-boom-time-for-scotland-1571477"
     ],
-    "notes": "First Scottish Football League season began 16 August 1890 with 11 clubs (3rd LRV, Abercorn, Cambuslang, Celtic, Cowlairs, Dumbarton, Hearts, Rangers, Renton, St Mirren, Vale of Leven). Dumbarton and Rangers were joint champions after a 2-2 play-off on 21 May 1891. The founding-meeting date of 20 April 1890 is from memory of the SFL history and is NOT confirmed by a fetched page (hence month certainty, unverified)."
+    "notes": "First Scottish Football League season began 16 August 1890 with 11 clubs (3rd LRV, Abercorn, Cambuslang, Celtic, Cowlairs, Dumbarton, Hearts, Rangers, Renton, St Mirren, Vale of Leven). Dumbarton and Rangers were joint champions after a 2-2 play-off on 21 May 1891. The league was inaugurated on 30 April 1890 (Wikipedia Scottish Football League; the Scotsman history places a meeting on that date). HIST-03 correction: the earlier 20 April date was from memory and is wrong. In March 1890 Renton's secretary had written to thirteen other clubs; all but Queen's Park and Clyde accepted. The meeting venue was not found."
   },
   {
     "id": "press-1890-scottish-league-renton-expelled",
