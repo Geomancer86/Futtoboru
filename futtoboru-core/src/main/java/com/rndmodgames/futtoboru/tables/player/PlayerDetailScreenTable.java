@@ -410,8 +410,8 @@ public class PlayerDetailScreenTable extends VisTable {
 
             if (contract.isAmateur()) {
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_weekly_wage"))).left().width(UiTheme.size("col.label"));
-                contractTable.add(new VisLabel(LanguageModLoader.format("player_amateur_expenses",
-                        com.rndmodgames.futtoboru.engine.finances.Money.format(contract.getWeeklyExpenses())))).left();
+                contractTable.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(new VisLabel(LanguageModLoader.format("player_amateur_expenses",
+                        com.rndmodgames.futtoboru.engine.finances.Money.format(contract.getWeeklyExpenses()))), "player_amateur_expenses")).left();
                 contractTable.row();
             } else {
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_weekly_wage"))).left().width(UiTheme.size("col.label"));

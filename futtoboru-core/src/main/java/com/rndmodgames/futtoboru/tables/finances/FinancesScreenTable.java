@@ -251,7 +251,7 @@ public class FinancesScreenTable extends VisTable {
 
     /** BUG-09: a season-income row: label and amount */
     private static void plainRow(VisTable t, String key, BigDecimal season) {
-        t.add(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary")).left().minWidth(UiTheme.size("col.xwide"));
+        t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key)).left().minWidth(UiTheme.size("col.xwide"));
         amount(t, Money.format(season), season.signum() != 0 ? "state.positive" : null);
         t.row();
     }
@@ -270,7 +270,7 @@ public class FinancesScreenTable extends VisTable {
 
     /** G-13: one guarantee row: label, season amount, month amount. */
     private static void guaranteeRow(VisTable t, String key, BigDecimal season, BigDecimal month, String colorToken) {
-        t.add(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary")).left().minWidth(UiTheme.size("col.xwide"));
+        t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key)).left().minWidth(UiTheme.size("col.xwide"));
         amount(t, Money.format(season), season.signum() != 0 ? colorToken : null);
         VisLabel monthLabel = Cards.tinted(LanguageModLoader.format("finances_guarantees_month", Money.format(month)),
                 month.signum() != 0 ? colorToken : "text.secondary");
