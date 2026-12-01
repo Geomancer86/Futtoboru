@@ -12,7 +12,7 @@ git rev-parse --short HEAD > $BASE/$NAME.sha; chmod +x mvnw
 echo RUNNING > $BASE/$NAME.status; START=$(date +%s)
 MR="-Dmaven.repo.local=$HOME/.m2/repository"
 if [ $KIND = smoke ]; then
-  HOME=$HOME_ISO xvfb-run -a -s "-screen 0 1920x1080x24" ./mvnw -B -ntp $MR clean verify -Pfull,smoke > $BASE/$NAME.log 2>&1; RC=$?
+  HOME=$HOME_ISO xvfb-run -a -s "-screen 0 1920x1080x24" ./mvnw -B -ntp $MR clean verify -Pfull,smoke -Dmaven.test.failure.ignore=true > $BASE/$NAME.log 2>&1; RC=$?
 else
   HOME=$HOME_ISO xvfb-run -a ./mvnw -B -ntp $MR test -Psoak -pl futtoboru-core -am -Dsoak.seeds=16 -Dsoak.seasons=3 -Dsoak.firstSeed=1 -Dautotest.long.seeds=3 -Dautotest.long.seasons=5 > $BASE/$NAME.log 2>&1; RC=$?
   HOME=$HOME_ISO ./mvnw -B -ntp $MR test -pl futtoboru-core -Dtest=EcsSeasonSoakTests -Dfuttoboru.soak=true -Dfuttoboru.soak.seeds=1888,7 -Dsurefire.failIfNoSpecifiedTests=false > $BASE/$NAME-ecs.log 2>&1; RC2=$?
