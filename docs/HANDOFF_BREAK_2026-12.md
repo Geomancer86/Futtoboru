@@ -33,15 +33,14 @@ and ROADMAP D22-4 defines v0.6.0 as "the physics engine is the default". Neither
 ROADMAP decision row that amends D22-4/D36-1.
 
 ## Machines and CI
-- **WORKSTATION:** main dev box (Threadripper). Maven needs JDK 17 (`JAVA_HOME` set by hand; the default JDK 25
+- **WORKSTATION:** main dev box. Maven needs JDK 17 (`JAVA_HOME` set by hand; the default JDK 25
   changes GameFormat output).
-- **EXECUTOR_BACKUP:** Ubuntu VirtualBox VM on WORKSTATION (24 vCPU / 32 GB, xvfb). It is the Jenkins build agent
+- **EXECUTOR_BACKUP:** Ubuntu VM on WORKSTATION (xvfb). It is the Jenkins build agent
   and SonarQube host. After a power cut its state is "aborted": run
-  `VBoxManage startvm EXECUTOR_BACKUP --type headless`. Disk 87 % full (13 GB free): clean `/home/jenkins/workspace`
+  `VBoxManage startvm EXECUTOR_BACKUP --type headless`. Disk nearly full: clean `/home/jenkins/workspace`
   and `~/rel06` before big runs.
-- **Jenkins controller:** the old Dell Inspiron (LAN .102) has a **failing disk** (SMART failed, reallocated sectors).
-  Being migrated to the TOSHIBA laptop (.220) from the verified backup `F:\backups\inspiron-2026-12-01\` (624 MB).
-  Don't put load on the Inspiron. Jobs: "Futtoboru DEV" (fast tier per develop commit), "Futtoboru Soak" (manual).
+- **Jenkins controller:** the old controller laptop has a **failing disk**. It is being migrated to another Windows
+  laptop from a verified config backup (where it is: private notes, not this repo). Don't put load on the old one. Jobs: "Futtoboru DEV" (fast tier per develop commit), "Futtoboru Soak" (manual).
   After the migration, check the agent link to EXECUTOR_BACKUP and the `GITHUB_GEOMANCER86` credential.
 - **BOOK3PRO:** the producer's laptop, gameplay lanes. Its last items: PT fixes, CON-01, RAT-01/02, CAL-01 on real
   squads.
