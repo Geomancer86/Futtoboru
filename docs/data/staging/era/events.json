@@ -812,5 +812,144 @@
       "https://en.wikipedia.org/wiki/Linfield_F.C."
     ],
     "notes": "Linfield won their second Irish League title in 1891-92 (31 points, 106 goals; season 5 September 1891 to 4 May 1892). Ten Belfast clubs started; only Linfield, Ulster, Glentoran and Cliftonville and the Fusiliers/Distillery finished fully; Milltown and Lancashire Fusiliers 'withdrew' at an unstated date."
+  },
+  {
+    "id": "fa-1889-cup-final-preston-wolves",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1889-03-30",
+    "effective": "1889-03-30",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1889-cup-final-preston-wolves",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Preston_North_End_F.C._season"
+    ],
+    "notes": "Preston North End 3-0 Wolverhampton Wanderers at Kennington Oval before 27,000 (referee Major Marindin); Preston had also won the first League title without losing a League match."
+  },
+  {
+    "id": "fa-1889-cup-chatham-10-1-albion",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1889-03-02",
+    "effective": "1889-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1889-cup-chatham-10-1-albion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
+    ],
+    "notes": "Chatham, a non-League club that had needed two replays to beat Nottingham Forest, lost 10-1 to West Bromwich Albion in the quarter-final (third round proper)."
+  },
+  {
+    "id": "fa-1891-cup-final-blackburn-notts",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1891-03-21",
+    "effective": "1891-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1891-cup-final-blackburn-notts",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+    ],
+    "notes": "Blackburn Rovers 3-1 Notts County at Kennington Oval before 23,000 (Dewar, Southworth, Townley); Blackburn's second Cup in a row."
+  },
+  {
+    "id": "fa-1891-cup-highland-regiment-run",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1891-cup-highland-regiment-run",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
+    ],
+    "notes": "The 93rd Highland Regiment, stationed at Aldershot, beat Luton Town, Watford, Swindon Town and Ipswich Town through the qualifying rounds; the page calls it the first giant-killing run through the qualifiers. Date is a season placeholder."
+  },
+  {
+    "id": "fa-1891-cup-forest-14-0-clapton",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1891-cup-forest-14-0-clapton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
+    ],
+    "notes": "First round proper: Clapton 0-14 Nottingham Forest, the largest margin of the round (Aston Villa 13-1 Casuals and The Wednesday 12-0 Halliwell were also heavy). Exact date not captured; season placeholder."
+  },
+  {
+    "id": "fa-1891-cup-stoke-beat-preston-villa",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1891-cup-stoke-beat-preston-villa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
+    ],
+    "notes": "Stoke, voted out of the Football League that summer, beat Preston North End 3-0 in the first round and Aston Villa 3-0 in the second, reaching the third round. Exact dates not captured; season placeholder."
   }
 ]

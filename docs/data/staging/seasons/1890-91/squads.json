@@ -114,9 +114,11 @@
       "jack-southworth-1866",
       "nat-walton-1867",
       "harry-campbell-1867",
-      "william-townley-1866"
+      "william-townley-1866",
+      "rowland-pennington-1870",
+      "coombe-hall-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/661/1890/Blackburn_Rovers.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/661/1890/Blackburn_Rovers.html (only the players that page lists). Added from the 1890-91 final line-up (https://en.wikipedia.org/wiki/1891_FA_Cup_final)."
   },
   {
     "club": "bolton-wanderers",
@@ -162,9 +164,15 @@
       "tom-mcinnes-1869",
       "harry-daft-1866",
       "henry-cursham-1863",
-      "billy-gunn-1858"
+      "billy-gunn-1858",
+      "james-thraves-1869",
+      "sandy-ferguson-1865",
+      "jack-hendry-1865",
+      "archie-osborne-1869",
+      "andrew-mcgregor-1865",
+      "william-locker-1865-2"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1890/Notts_County.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1890/Notts_County.html (only the players that page lists). Added from the 1890-91 final line-up (https://en.wikipedia.org/wiki/1891_FA_Cup_final)."
   },
   {
     "club": "crewe-alexandra",

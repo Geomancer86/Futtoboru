@@ -39,3 +39,15 @@ Not yet staged: Derby Midland, Sheffield United, Clapton, Casuals, Kidderminster
 1. Club season pages for the semi-finalists (Bolton 1890, WBA 1889, Sunderland 1891, Forest 1892) for their semi XIs.
 2. Amateur sides in the cup (Casuals, Clapton, Old Etonians, Old Carthusians) as Corinthian-era line-ups.
 3. Resolve the placeholders above from englandstats and Notts County / Aston Villa history sites.
+
+## Fold (R-02, 2026-12-01)
+- `incoming/R-02/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1890-91/squads.json: `blackburn-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)

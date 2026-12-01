@@ -112,9 +112,14 @@
       "jimmy-cowan-1868",
       "percy-hislop-1865",
       "jimmy-warner-1865",
-      "walter-evans-1867"
+      "walter-evans-1867",
+      "gershom-cox-1863",
+      "harry-devey-1864",
+      "john-baird-1865",
+      "john-devey-1866",
+      "lewis-campbell-1864"
     ],
-    "notes": "Names from scorer and line-up mentions on https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season (no squad table). FA Cup finalists 1892. Core jack-devey-1866 and jimmy-warner-1865 matched by name only (unverified; core also has other Deveys). Lewis Campbell, Charlie Hare, James Brown left out as ambiguous. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/659/1891/Aston_Villa_Fc.html (only the players that page lists)."
+    "notes": "Names from scorer and line-up mentions on https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season (no squad table). FA Cup finalists 1892. Core jack-devey-1866 and jimmy-warner-1865 matched by name only (unverified; core also has other Deveys). Lewis Campbell, Charlie Hare, James Brown left out as ambiguous. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/659/1891/Aston_Villa_Fc.html (only the players that page lists). Added from the 1891-92 final line-up (https://en.wikipedia.org/wiki/1892_FA_Cup_final)."
   },
   {
     "club": "west-bromwich-albion",
@@ -134,9 +139,11 @@
       "chris-charsley-1864",
       "seth-powell-1862",
       "jem-bayliss-1865",
-      "tom-perry-1871"
+      "tom-perry-1871",
+      "mark-nicholson-1871",
+      "tom-mcculloch-1865"
     ],
-    "notes": "FA Cup winners 1892 (3-0 v Villa, Kennington Oval). Names from https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season and https://en.wikipedia.org/wiki/1892_FA_Cup_final; no squad table. Tom Perry left out (ambiguous with core charlie-perry-1864). Five men are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/699/1891/West_Bromwich_Albion.html (only the players that page lists)."
+    "notes": "FA Cup winners 1892 (3-0 v Villa, Kennington Oval). Names from https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season and https://en.wikipedia.org/wiki/1892_FA_Cup_final; no squad table. Tom Perry left out (ambiguous with core charlie-perry-1864). Five men are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/699/1891/West_Bromwich_Albion.html (only the players that page lists). Added from the 1891-92 final line-up (https://en.wikipedia.org/wiki/1892_FA_Cup_final)."
   },
   {
     "club": "blackburn-rovers",
