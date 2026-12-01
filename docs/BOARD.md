@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
-| WS lane E: PT-C02d player page last five marks in words (chunk 4 end) | WORKSTATION | `ws/LANE-E2` | 2026-12-02 |
 | WS lane C (D42, data): HIST-04 Scottish League + Irish League 1890-92 (clubs, grounds, places, squads, events) into `docs/data/staging/incoming/scotland-ireland/` | WORKSTATION | `ws/HIST-04` | 2026-12-01 |
 | WS lane D (D42, data): FOLD-02 fold incoming/1891-92 into staging → SQUADS-02 fill 1890-91 / 1891-92 squads, upgrade 1865 placeholders | WORKSTATION | `ws/FOLD-02` | 2026-12-01 |
 | FIX-STOKE-2 contract renewals and committee wage decisions respect the clubs means (StartingTerms cap) so season 2 does not slide back into debt | BOOK3PRO | `b3/FIX-STOKE-2` | 2026-12-01 |
