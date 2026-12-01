@@ -1,11 +1,14 @@
 package com.rndmodgames.futtoboru.tables.match.result;
 
 import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
+import java.util.List;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
@@ -61,6 +64,122 @@ public class MatchResultScreenTable extends VisTable {
     public void setSelectedMatch(Match match) {
         this.selectedMatch = match;
         this.olderEngineNote = false;
+        this.ticker = null;
+    }
+
+    // ------------------------------------------------------------------ CMP-01: the minute ticker
+
+    /** Set by Play match: the next build tells the result minute by minute before the report. */
+    private boolean tickerNext;
+    private MinuteTicker ticker;
+    private VisLabel tickerScore;
+    private VisLabel tickerMinute;
+    private VisTable tickerLines;
+    private int tickerLinesShown;
+
+    /** CMP-01: the next build (the match just played) starts with the minute ticker. */
+    public void playTickerNext() {
+        this.tickerNext = true;
+    }
+
+    /** @return true while the ticker runs (tests and the top bar) */
+    public boolean tickerRunning() {
+        return ticker != null && !ticker.finished();
+    }
+
+    /** CMP-01: one press: the final score and the report. */
+    public void skipTicker() {
+        if (ticker != null) {
+            ticker.skip();
+            ticker = null;
+            updateDynamicComponents();
+        }
+    }
+
+    private static List<MinuteTicker.Goal> tickerGoals(MatchReport report) {
+        List<MinuteTicker.Goal> out = new ArrayList<>();
+        for (MatchReport.GoalLine g : report.getGoals()) {
+            out.add(new MinuteTicker.Goal(g.minute(), g.home(), g.scorer()));
+        }
+        return out;
+    }
+
+    private void buildTicker(Club homeClub, Club awayClub) {
+        float column = CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * 4;
+        VisTable card = new VisTable();
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("md"));
+        VisTable scoreTable = new VisTable();
+        VisLabel homeLabel = CompetitionUi.title(homeClub.getName());
+        homeLabel.setAlignment(Align.right);
+        homeLabel.setEllipsis(true);
+        scoreTable.add(homeLabel).width(UiTheme.size("col.club")).right();
+        tickerScore = new VisLabel("", Align.center);
+        tickerScore.setFontScale(UiTheme.fontScale("display"));
+        scoreTable.add(tickerScore).width(UiTheme.size("col.long")).center();
+        VisLabel awayLabel = CompetitionUi.title(awayClub.getName());
+        awayLabel.setEllipsis(true);
+        scoreTable.add(awayLabel).width(UiTheme.size("col.club")).left();
+        card.add(scoreTable).center().row();
+        tickerMinute = new VisLabel("");
+        tickerMinute.setColor(UiTheme.color("text.heading"));
+        card.add(tickerMinute).center().padTop(UiTheme.space("xs")).row();
+        tickerLines = new VisTable(true);
+        tickerLinesShown = 0;
+        card.add(tickerLines).center().padTop(UiTheme.space("sm")).row();
+        VisTextButton skip = new VisTextButton(LanguageModLoader.getValue("ticker_skip"), UiTheme.style("button.primary"));
+        skip.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                skipTicker();
+            }
+        });
+        card.add(skip).center().padTop(UiTheme.space("md")).row();
+        this.row().padTop(UiTheme.space("md"));
+        this.add(card).width(column).row();
+        refreshTicker();
+    }
+
+    private void refreshTicker() {
+        if (ticker == null || tickerScore == null) {
+            return;
+        }
+        tickerScore.setText(ticker.homeScore() + " - " + ticker.awayScore());
+        int minute = ticker.minute();
+        tickerMinute.setText(minute >= ticker.length() ? LanguageModLoader.getValue("ticker_full_time")
+                : minute == MinuteTicker.HALF ? LanguageModLoader.getValue("ticker_half_time")
+                : LanguageModLoader.format("ticker_minute", minute));
+        List<MinuteTicker.Goal> shown = ticker.shown();
+        for (int i = tickerLinesShown; i < shown.size(); i++) {
+            MinuteTicker.Goal g = shown.get(i);
+            String scorer = g.scorer() != null ? g.scorer() : LanguageModLoader.getValue("match_scorer_unknown");
+            String minuteText = LanguageModLoader.format("match_goal_minute", g.minute());
+            tickerLines.add(new VisLabel(g.home() ? scorer + "  " + minuteText : "")).width(UiTheme.size("col.club")).right();
+            tickerLines.add(new VisLabel(g.home() ? "" : minuteText + "  " + scorer)).width(UiTheme.size("col.club")).left().row();
+        }
+        tickerLinesShown = shown.size();
+    }
+
+    @Override
+    public void act(float delta) {
+        super.act(delta);
+        if (ticker != null) {
+            ticker.advance(delta);
+            if (ticker.finished()) {
+                ticker = null;
+                updateDynamicComponents(); // the final score is the report's header
+            } else {
+                refreshTicker();
+            }
+        }
+    }
+
+    @Override
+    protected void setStage(com.badlogic.gdx.scenes.scene2d.Stage stage) {
+        super.setStage(stage);
+        if (stage == null) {
+            ticker = null; // left the screen: the next visit shows the report
+        }
     }
 
     /** F-07: show "played with an older engine" over the report; cleared by the next {@link #setSelectedMatch}. */
@@ -111,6 +230,17 @@ public class MatchResultScreenTable extends VisTable {
         }
 
         MatchReport report = MatchReport.of(game.getSession().getGame(), match);
+
+        // CMP-01: right after Play match the score builds minute by minute first (stored goal minutes only)
+        if (tickerNext) {
+            tickerNext = false;
+            ticker = report.isMinutesKnown() ? new MinuteTicker(tickerGoals(report)) : null;
+        }
+        if (ticker != null && !ticker.finished()) {
+            buildTicker(homeClub, awayClub);
+            return;
+        }
+        ticker = null;
 
         // Format date
         DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language, not the machine's

@@ -1271,6 +1271,12 @@ public class MainMenuManager {
     }
 
     /** The result screen shows the current club's latest played match again (the top bar's Match Result). */
+    /** CMP-01: the result of the match just played starts with the minute ticker (Play match, not Watch). */
+    public void showLatestMatchResultWithTicker() {
+        matchResultScreenTable.playTickerNext();
+        showLatestMatchResult();
+    }
+
     public void showLatestMatchResult() {
         matchResultScreenTable.setSelectedMatch(null);
         setActiveMainScreen(GameScreenId.MATCH_RESULT);
