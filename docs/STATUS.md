@@ -1,6 +1,6 @@
 # Status (update in place, don't add new summary files)
 
-_Truth pass 2026-11-28 (BOOK3PRO, DOC-03), after the D36 review._ Version 0.6.0-SNAPSHOT; tags v0.5.0-alpha, v0.5.0, v0.6.0-alpha (the last "season 2 playable on the instant result, bot-tested").
+_Truth pass 2026-11-28 (BOOK3PRO, DOC-03), after the D36 review._ Version 0.6.1-alpha; tags v0.5.0-alpha, v0.5.0, v0.6.0-alpha (the last "season 2 playable on the instant result, bot-tested").
 
 **Played by hand: nothing yet.** No hand-played season and no report in `docs/playtests/` exist. Everything below is "built and bot-tested" unless a row says otherwise; "working" never means "played". The one human attempt (Q-01) found the real UI unplayable while all suites were green; its two bugs were fixed and `PlaythroughIT` was added. Next: the producer plays 1888-89 with [PLAYTEST.md](PLAYTEST.md) (D36-2). Aims and definitions: [VISION.md](VISION.md). Order of work: [ROADMAP.md](ROADMAP.md) "Milestones after D34". Detail per slice: `docs/log/*.md` and the code; a long per-system version of this table is in git history before this commit.
 
