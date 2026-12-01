@@ -109,6 +109,14 @@ class CommitteeMoversTests extends BaseTest {
     }
 
     @Test
+    void theReadoutMirrorsTheJudgementsLines() {
+        assertEquals(CommitteeManager.WARNING_BELOW, com.rndmodgames.futtoboru.tables.club.CommitteeReadout.WARNING_BELOW);
+        assertEquals(CommitteeManager.FINAL_WARNING_BELOW,
+                com.rndmodgames.futtoboru.tables.club.CommitteeReadout.FINAL_WARNING_BELOW);
+        assertEquals(CommitteeManager.DISMISS_BELOW, com.rndmodgames.futtoboru.tables.club.CommitteeReadout.DISMISS_BELOW);
+    }
+
+    @Test
     void theLastSixAreKeptNewestFirst() {
         ClubCommittee c = new ClubCommittee();
         for (int w = 0; w < 4; w++) {

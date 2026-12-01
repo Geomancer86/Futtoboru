@@ -1,19 +1,27 @@
 package com.rndmodgames.futtoboru.tables.club;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import com.badlogic.gdx.Game;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
+import com.rndmodgames.futtoboru.data.CommitteeMover;
+import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.tables.jobs.StatusChip;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -79,6 +87,14 @@ public class CommitteeScreenTable extends VisTable {
         add(expectations).top().left().growX().fillY().pad(gap);
         row();
 
+        // WHY-01b: why they feel as they do (their last causes, the place against the target, the next warning)
+        VisTable why = Cards.card();
+        Cards.section(why, LanguageModLoader.getValue("committee_why_heading"), 1);
+        for (String line : whyLines(currentGame, club, c)) {
+            why.add(Cards.prose(line, "text.primary")).left().width(UiTheme.size("text.wrap")).row();
+        }
+        add(why).colspan(2).top().left().growX().pad(gap).row();
+
         // members: a table of their own (header, bands)
         add(Cards.heading(LanguageModLoader.getValue("committee_members"), "subheading")).colspan(2).left()
                 .padLeft(gap).padTop(gap).row();
@@ -96,6 +112,52 @@ public class CommitteeScreenTable extends VisTable {
             members.row();
         }
         add(members).colspan(2).top().left().growX().pad(gap);
+    }
+
+    /** WHY-01b: the mood and its last causes, the place against the target, how far the next warning is. */
+    static List<String> whyLines(SaveGame game, Club club, ClubCommittee c) {
+        List<String> lines = new ArrayList<>();
+        String mood = LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence()));
+        List<String> causes = new ArrayList<>();
+        for (CommitteeMover m : CommitteeReadout.lately(c)) {
+            causes.add(LanguageModLoader.format(CommitteeReadout.moverKey(m), matchText(game, club, m)));
+        }
+        lines.add(causes.isEmpty() ? LanguageModLoader.format("committee_why_nothing", mood)
+                : LanguageModLoader.format("committee_why_lately", mood, String.join(", ", causes)));
+        HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game, club);
+        if (place != null && c.getTargetPosition() != null) {
+            lines.add(LanguageModLoader.format("committee_why_place", GameFormat.integer(place.position()),
+                    GameFormat.integer(place.clubs()), GameFormat.integer(c.getTargetPosition())));
+        }
+        Integer weeks = CommitteeReadout.weeksToNext(c);
+        String step = LanguageModLoader.getValue(CommitteeReadout.nextStepKey(c.getWarnings()));
+        lines.add(weeks == null ? LanguageModLoader.getValue("committee_why_safe")
+                : weeks == 0 ? LanguageModLoader.format("committee_why_now", step)
+                        : LanguageModLoader.format("committee_why_soon", step, GameFormat.integer(weeks)));
+        if (GameOptions.showFigures()) {
+            lines.add(LanguageModLoader.format("committee_why_figure", GameFormat.integer(c.getConfidence()),
+                    GameFormat.decimal(CommitteeReadout.weeklyRate(c.getMovers()), 1)));
+        }
+        return lines;
+    }
+
+    /** "0-4 at Bolton Wanderers" for a result (the club's score first), "" otherwise */
+    private static String matchText(SaveGame game, Club club, CommitteeMover mover) {
+        if (mover.getMatchId() == null) {
+            return "";
+        }
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && mover.getMatchId().equals(m.getId()) && m.getHomeGoals() != null
+                    && m.getAwayGoals() != null) {
+                boolean home = club.getId().equals(m.getHomeClubId());
+                Club opponent = game.getClubById(home ? m.getAwayClubId() : m.getHomeClubId());
+                String name = opponent != null ? opponent.getName() : "";
+                return LanguageModLoader.format(home ? "committee_why_against" : "committee_why_at",
+                        GameFormat.integer(home ? m.getHomeGoals() : m.getAwayGoals()),
+                        GameFormat.integer(home ? m.getAwayGoals() : m.getHomeGoals()), name);
+            }
+        }
+        return LanguageModLoader.getValue("committee_why_a_match");
     }
 
     /** a fact row whose value is a chip in a state colour */
