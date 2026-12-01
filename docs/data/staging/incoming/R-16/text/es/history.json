@@ -1,0 +1,94 @@
+{
+  "club": {
+    "lomas-athletic": {
+      "hook": "El club del colegio inglés de Lomas de Zamora que ganó los primeros campeonatos de la AFA.",
+      "history": [
+        "Lomas Athletic nació el 15 de marzo de 1891 como Lomas Academy Athletic Club, fundado por alumnos y exalumnos de la Lomas Academy; su primer presidente fue Thomas Dodds. Pocos años después adoptó el nombre actual.",
+        "Cuando Alexander Watson Hutton fundó en febrero de 1893 la nueva Argentine Association Football League, Lomas se sumó y ganó el primer campeonato con 15 puntos en 8 partidos; W. Leslie fue el goleador. Repitió en 1894 y 1895. La sección de fútbol se cerró en 1909."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "flores-athletic": {
+      "hook": "Un club de Caballito sobre el viejo campo de polo, subcampeón de la primera liga oficial.",
+      "history": [
+        "Flores Athletic aparece por primera vez en The Standard el 15 de enero de 1893. Jugaba en el Flores Old Ground de Caballito, el terreno del primer partido de polo del país. Debutó el 22 de abril de 1893 con una derrota 4-2 ante Quilmes Rovers y fue segundo ese año. Se disolvió hacia 1907."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "st-andrews-athletic-ar": {
+      "hook": "El equipo del colegio escocés que ganó el título de 1891.",
+      "history": [
+        "St. Andrew's nació en 1890 en Barracas, vinculado al St Andrew's Scots School y a trabajadores ferroviarios. En 1891 igualó en 13 puntos con Old Caledonians y ganó el desempate 3-1 en tiempo suplementario, el 13 de septiembre en Flores; Charles Moffatt marcó tres goles. Se disolvió hacia 1894."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "old-caledonians": {
+      "hook": "Escoceses constructores del Palacio de Aguas Corrientes que compartieron el primer título.",
+      "history": [
+        "Old Caledonians se fundó en 1890 en Barracas por escoceses que trabajaban para Batman, Parsons & Bateman en la obra del Palacio de Aguas Corrientes. En 1891 igualó con St. Andrew's y perdió el desempate. Se disolvió en 1894, al terminar las obras."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club",
+        "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "buenos-aires-english-high-school": {
+      "hook": "El equipo del colegio de Watson Hutton, antecesor de Alumni.",
+      "history": [
+        "Alexander Watson Hutton abrió el Buenos Aires English High School en 1884 e incorporó el fútbol a la enseñanza. Sus alumnos jugaron la liga de 1893, pero el equipo se retiró tras ocho partidos. No jugó en 1894, fue último en 1895 y en 1898 se convirtió en English High School Athletic Club, luego Alumni."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
+        "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+      ]
+    },
+    "rosario-athletic-club": {
+      "hook": "El club ferroviario de Rosario, primer equipo del interior en Primera.",
+      "history": [
+        "Rosario Athletic nació el 27 de marzo de 1867 como Rosario Cricket Club entre obreros británicos del ferrocarril. Jugó en Plaza Jewell desde 1889 y sólo disputó la Primera en 1894, cuando fue subcampeón de Lomas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rosario_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "quilmes-rovers": {
+      "hook": "Los futbolistas de Quilmes, socios fundadores de la liga de 1893.",
+      "history": [
+        "Quilmes Rover's Athletic Club, formado por jóvenes de la colectividad británica de Quilmes, fue fundador de la liga de 1893 y terminó tercero. Jugó también en 1895 y en noviembre de 1897 se integró al Quilmes Cricket Club."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Quilmes_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "lobos-athletic-club": {
+      "hook": "Un club del interior fundado para la juventud de Lobos.",
+      "history": [
+        "Lobos Athletic se fundó el 3 de julio de 1892; su primer presidente fue Edmundo Kirk. Jugó la Primera desde 1894 y fue cuarto en su primera temporada."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lobos_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    }
+  },
+  "person": {
+    "alexander-watson-hutton-1853": {
+      "bio": "Nacido en Glasgow el 10 de junio de 1853, Watson Hutton llegó a Buenos Aires en 1882, fundó el Buenos Aires English High School en 1884 y el 21 de febrero de 1893 la Argentine Association Football League, de la que fue primer presidente. Murió en Buenos Aires el 9 de marzo de 1936.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Argentine_Association_Football_League",
+        "https://en.wikipedia.org/wiki/Alexander_Watson_Hutton"
+      ]
+    }
+  }
+}

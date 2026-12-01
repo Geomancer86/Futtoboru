@@ -1,0 +1,187 @@
+[
+  {
+    "id": "lomas-athletic",
+    "name": "Lomas Athletic",
+    "fullName": "Lomas Athletic Club",
+    "founded": 1891,
+    "country": "argentina",
+    "origin": "school",
+    "nameHistory": [
+      {
+        "name": "Lomas Academy Athletic Club",
+        "from": 1891,
+        "to": 1892,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Founded 15 March 1891 as Lomas Academy Athletic Club by pupils and former pupils of the Lomas Academy (Lomas de Zamora); renamed Lomas Athletic Club in 1892 per one passage of the English article, 'two years later' (1893) per the Spanish one. Champion of the 1893, 1894 and 1895 leagues. Football section ended 1909."
+  },
+  {
+    "id": "lomas-academy",
+    "name": "Lomas Academy",
+    "country": "argentina",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Subsidiary / associated side of Lomas Athletic; runner-up in 1895 (6 wins, 1 draw, 3 losses, 13 points). English article says it won a 1896 title; its founding date is not sourced. Probably dissolved soon after 1896."
+  },
+  {
+    "id": "flores-athletic",
+    "name": "Flores Athletic",
+    "fullName": "Flores Athletic Club",
+    "founded": 1893,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Founding date falls in 1892-93 (first cited by The Standard on 15 January 1893); founder member of the 1893 league; debut 22 April 1893, lost 4-2 to Quilmes Rovers; runner-up 1893. Home on the Flores Old Ground, Caballito, the lot of the first polo match in Argentina (1875). Dissolved about 1907."
+  },
+  {
+    "id": "quilmes-rovers",
+    "name": "Quilmes Rovers",
+    "fullName": "Quilmes Rover's Athletic Club",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Quilmes_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Quilmes football side (Quilmes Rover's Athletic Club, blue and red); founder member of the 1893 league (third in 1893, last in 1895). The Quilmes sporting clubs date from 27 November 1887 (official date approved 1950; no early minutes survive); Rover's Polo Club and Quilmes Athletic Club merged in 1892. Rovers joined the Quilmes Cricket Club in November 1897. Founding year of the football side not sourced."
+  },
+  {
+    "id": "buenos-aires-english-high-school",
+    "name": "Buenos Aires English High School",
+    "fullName": "Buenos Aires English High School Athletic",
+    "founded": 1884,
+    "country": "argentina",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "School founded by Alexander Watson Hutton (opened in early February 1884; pages give 1 or 4 February). Its pupils formed the team for the 1893 league (fourth, retired after eight matches), skipped 1894 (players went to Lobos and Lanus), 5th in 1895. Became English High School Athletic Club on 3 October 1898 (later Alumni)."
+  },
+  {
+    "id": "buenos-aires-and-rosario-railway",
+    "name": "Buenos Aires and Rosario Railway",
+    "country": "argentina",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club"
+    ],
+    "notes": "Railway company side (Buenos Aires and Rosario Railway A.C.); 1891 league third, 1893 fifth (retired from the third round), withdrew early in 1894. Merged with St. Lawrence Club on 17 August 1896 to form Belgrano Athletic. Founding year not sourced."
+  },
+  {
+    "id": "st-andrews-athletic-ar",
+    "name": "St. Andrew's",
+    "fullName": "St. Andrew's Athletic Club",
+    "founded": 1890,
+    "country": "argentina",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Team of St Andrew's Scots School, formed 1890 with railway workers; Alec Lamont (railway employee) was a player. Ground Montes de Oca 1336, Barracas. 1891 league joint champion, won the 13 September playoff 3-1 a.e.t.; 1894 fifth of six. Dissolved c. 1894. Origin 'school' follows the English article (founded by the school)."
+  },
+  {
+    "id": "old-caledonians",
+    "name": "Old Caledonians",
+    "founded": 1890,
+    "country": "argentina",
+    "origin": "works",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Founded 1890 in Barracas by Scots working for Batman, Parsons & Bateman, contractors of the Palacio de Aguas Corrientes; 1891 league joint champion (13 points; lost the playoff). Friendlies in 1892-93; dissolved 1894 when the works ended. Officials named: H. G. Caird, T. Mac Ewen."
+  },
+  {
+    "id": "buenos-aires-football-club",
+    "name": "Buenos Aires F.C.",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "1891 league fourth (8 played, 2 wins, 5 points). The English page says it is not the Hogg brothers' Buenos Aires F.C.; its home is given as Flores Old Ground. Founding date not sourced."
+  },
+  {
+    "id": "belgrano-football-club",
+    "name": "Belgrano F.C.",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "1891 league fifth (1 win, 3 points). Field called 'Highfield' or Prado General Belgrano. Not tied by the sources to the Belgrano Athletic Club of 1896. Founding date not sourced."
+  },
+  {
+    "id": "hurlingham-fc-ar",
+    "name": "Hurlingham",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+    ],
+    "notes": "Registered for 1891 but played no match."
+  },
+  {
+    "id": "rosario-athletic-club",
+    "name": "Rosario Athletic",
+    "founded": 1867,
+    "country": "argentina",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rosario_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Founded 27 March 1867 as Rosario Cricket Club by workers of the British Central Argentine Railway (Rosario-Cordoba line); renamed Rosario Athletic Club 1884. First Rosario side in the Primera, only in 1894 (runner-up, 14 points). Ground Plaza Jewell from 1889."
+  },
+  {
+    "id": "lobos-athletic-club",
+    "name": "Lobos Athletic",
+    "founded": 1892,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Founded 3 July 1892 in Lobos, Buenos Aires province; first president Edmundo Kirk, first captain Tomas Moore. In the Primera 1894-99; 1894 fourth of six."
+  },
+  {
+    "id": "retiro-athletic-club",
+    "name": "Retiro Athletic",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Debuted 1894 (last, one point, 1 goal in 10 matches); fourth in 1895. Founding date and origin not sourced."
+  }
+]
