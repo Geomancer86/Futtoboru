@@ -216,3 +216,5 @@
 - 2026-12-01 · CLAIM · WS lane D `ws/FOLD-01`: fold 1890-91 + PLACES-01.
 - 2026-12-01 · MERGE · HIST-03 @ 6ed14159 → 55b2b6fe · 1891-92 staging in incoming/1891-92: 3 clubs (Ardwick, Burton Swifts, Lincoln City), 3 grounds, 50 people (11 sourced, 39 placeholder), 11 news events (first League penalty 14 Sep 1891), 6 squads; Scottish League founding fixed to 30 Apr 1890 (verified). Sonnet, ~45 min.
 - 2026-12-01 · CLAIM · WS lane C `ws/HIST-04`: Scottish + Irish leagues 1890-92 into staging/incoming/scotland-ireland.
+- 2026-12-02 · MERGE · LANE-E1 @ 6caaee7f → 56a4c862 · QOL-12 pencil note (`SaveGame.playerNotes` optional), QOL-11 Find box (/, Enter, Esc). Guards + SaveFixtureTests green. Spanish accents restored as escapes on two keys. Sonnet ~9 min.
+- 2026-12-02 · CLAIM · WS lane E `ws/LANE-E2`: PT-C02d.
