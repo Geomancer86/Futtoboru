@@ -1,0 +1,327 @@
+[
+  {
+    "club": "sunderland",
+    "ground": "newcastle-road",
+    "players": [
+      "ned-doig-1866",
+      "donald-gow-1868",
+      "tom-porteous-1865",
+      "john-auld-1862",
+      "jimmy-hannah-1868",
+      "john-murray-1865",
+      "will-gibson-1865",
+      "hughie-wilson-1869",
+      "john-campbell-1869",
+      "jimmy-millar-1871",
+      "john-scott-1865",
+      "james-logan-1865",
+      "david-hannah-1867"
+    ],
+    "notes": "League champions 1891-92 (42 points, no draws). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season. Core jimmy-hannah-1868 (Sunderland Albion) is taken to be the Wikipedia Jimmy Hannah (born 17 March 1869, Sunderland Albion then Sunderland); the id keeps the core year. Gaps: John Oliver and John Smith (ambiguous ids). Murray, Gibson, Logan, Scott are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html (only the players that page lists)."
+  },
+  {
+    "club": "everton",
+    "ground": "anfield",
+    "players": [
+      "david-jardine-1867",
+      "duncan-mclean-1868",
+      "bob-howarth-1865",
+      "bob-kelso-1863",
+      "johnny-holt-1865",
+      "hope-robertson-1868",
+      "alex-latta-1867",
+      "tom-wylie-1865",
+      "alan-maxwell-1865",
+      "edgar-chadwick-1869",
+      "alf-milward-1865",
+      "robert-jones-1868",
+      "joe-marsden-1868",
+      "alex-lochhead-1863",
+      "sam-thomson-1862",
+      "charlie-parry-1869",
+      "fred-geary-1868",
+      "harry-bradshaw-1873",
+      "james-mcmillan-1869"
+    ],
+    "notes": "Last season at Anfield. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season. Core bob-kelso-1863 and david-jardine-1867 matched by name only (unverified). Wylie and Maxwell are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/665/1891/Everton_Fc.html (only the players that page lists)."
+  },
+  {
+    "club": "burnley",
+    "ground": "turf-moor",
+    "players": [
+      "jack-hillman-1871",
+      "billy-bowes-1865",
+      "jock-espie-1868",
+      "hugh-galbraith-1866",
+      "william-graham-1865",
+      "jimmy-hill-1865",
+      "robert-haresnape-1866",
+      "william-jeffrey-1865",
+      "jack-keenan-1865",
+      "sandy-lang-1865",
+      "james-matthew-1865",
+      "bill-mcfettridge-1865",
+      "alexander-mclardie-1865",
+      "tom-nicol-1870",
+      "walter-place-1865",
+      "daniel-spiers-1865",
+      "alec-stewart-1865",
+      "john-walker-1865",
+      "john-yates-1861"
+    ],
+    "notes": "Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season. Core hugh-galbraith-1866, jack-keenan-1865, sandy-lang-1865, bill-mcfettridge-1865, robert-haresnape-1866 matched by name only (unverified). Eight men are placeholders (name only). SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/684/1891/Burnley_Fc.html (only the players that page lists)."
+  },
+  {
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "players": [
+      "ike-brookes-1865",
+      "bill-rowley-1863",
+      "george-bateman-1865",
+      "tommy-clare-1865",
+      "jesse-stanley-1865",
+      "alf-underwood-1869",
+      "davy-brodie-1863",
+      "davy-christie-1867",
+      "hughie-clifford-1873",
+      "billy-draycott-1865",
+      "jack-proctor-1865",
+      "bobby-smith-1865",
+      "tommy-arthern-1865",
+      "lewis-ballham-1864",
+      "john-cameron-1865",
+      "billy-dunn-1865",
+      "ted-evans-1865",
+      "billy-forrester-1865",
+      "billy-fraser-1865",
+      "willie-naughton-1870",
+      "joe-schofield-1865",
+      "john-tunnicliffe-1865",
+      "wilmot-turner-1865"
+    ],
+    "notes": "First League season back after the Alliance (re-elected with 6 votes). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season. Fourteen men are placeholders (name only). davy-brodie-1863 and davy-christie-1867 come from the top-level staging people.json (lane D). SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/13251/1891/Stoke_Fc.html (only the players that page lists)."
+  },
+  {
+    "club": "aston-villa",
+    "ground": "wellington-road",
+    "players": [
+      "dennis-hodgetts-1863",
+      "jack-devey-1866",
+      "billy-dickson-1866",
+      "charlie-athersmith-1865",
+      "jimmy-cowan-1868",
+      "percy-hislop-1865",
+      "jimmy-warner-1865",
+      "walter-evans-1867"
+    ],
+    "notes": "Names from scorer and line-up mentions on https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season (no squad table). FA Cup finalists 1892. Core jack-devey-1866 and jimmy-warner-1865 matched by name only (unverified; core also has other Deveys). Lewis Campbell, Charlie Hare, James Brown left out as ambiguous. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/659/1891/Aston_Villa_Fc.html (only the players that page lists)."
+  },
+  {
+    "club": "west-bromwich-albion",
+    "ground": "stoney-lane",
+    "players": [
+      "tom-pearson-1866",
+      "charlie-perry-1864",
+      "george-woodhall-1864",
+      "billy-bassett-1869",
+      "sammy-nicholls-1865",
+      "willie-groves-1865",
+      "roddy-mcleod-1865",
+      "alfred-geddes-1865",
+      "jack-reynolds-1865",
+      "joe-reader-1866",
+      "bob-roberts-1859",
+      "chris-charsley-1864",
+      "seth-powell-1862",
+      "jem-bayliss-1865",
+      "tom-perry-1871"
+    ],
+    "notes": "FA Cup winners 1892 (3-0 v Villa, Kennington Oval). Names from https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season and https://en.wikipedia.org/wiki/1892_FA_Cup_final; no squad table. Tom Perry left out (ambiguous with core charlie-perry-1864). Five men are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/699/1891/West_Bromwich_Albion.html (only the players that page lists)."
+  },
+  {
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "players": [
+      "herby-arthur-1863",
+      "john-forbes-1862",
+      "thomas-mckeown-1869",
+      "tom-brandon-1867",
+      "jimmy-forrest-1864",
+      "geordie-dewar-1867",
+      "joe-lofthouse-1864",
+      "albert-smith-1869",
+      "jimmy-douglas-1859",
+      "john-barton-1866",
+      "jack-southworth-1866",
+      "harry-campbell-1867",
+      "nat-walton-1867",
+      "william-townley-1866",
+      "henry-chippendale-1870"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/661/1891/Blackburn_Rovers.html (only the players that page lists)."
+  },
+  {
+    "club": "bolton-wanderers",
+    "ground": "pikes-lane",
+    "players": [
+      "john-sutcliffe-1868",
+      "di-jones-1867",
+      "jimmy-turner-1865",
+      "bob-roberts-1864",
+      "kenny-davenport-1862"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/662/1891/Bolton_Wanderers.html (only the players that page lists)."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "players": [
+      "william-rose-1861",
+      "dickie-baugh-1864",
+      "charlie-mason-1863",
+      "george-kinsey-1866",
+      "harry-allen-1866",
+      "joe-davies-1864",
+      "arthur-lowder-1863",
+      "albert-fletcher-1867",
+      "robert-topham-1867",
+      "harry-wood-1868",
+      "jack-bowdler-1869"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1891/Wolverhampton_Wanderers.html (only the players that page lists)."
+  },
+  {
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "players": [
+      "george-toone-1868",
+      "andrew-whitelaw-1865",
+      "allan-elleman-1866",
+      "david-calderhead-1864",
+      "alf-shelton-1865",
+      "charlie-shelton-1864",
+      "tom-mcinnes-1869",
+      "jimmy-oswald-1868",
+      "harry-daft-1866",
+      "billy-gunn-1858"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/715/1891/Notts_County.html (only the players that page lists)."
+  },
+  {
+    "club": "crewe-alexandra",
+    "ground": "alexandra-recreation-ground",
+    "players": [
+      "edwin-williams-1868",
+      "billy-lewis-1864",
+      "john-pearson-1868"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/681/1891/Crewe_Alexandra.html (only the players that page lists)."
+  },
+  {
+    "club": "grimsby-town",
+    "ground": "abbey-park",
+    "players": [
+      "allan-elleman-1866",
+      "jimmy-lundie-1861"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/712/1891/Grimsby_Town.html (only the players that page lists)."
+  },
+  {
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "players": [
+      "james-trainer-1863",
+      "robert-holmes-1867",
+      "bob-howarth-1865",
+      "bob-roberts-1864",
+      "frank-becton-1873",
+      "tinsley-lindley-1865"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1891/Preston_North_End.html (only the players that page lists)."
+  },
+  {
+    "club": "derby-county",
+    "ground": "racecourse-ground",
+    "players": [
+      "jack-robinson-1870",
+      "john-cox-1867",
+      "archie-goodall-1865",
+      "john-goodall-1863",
+      "steve-bloomer-1874"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1891/Derby_County.html (only the players that page lists)."
+  },
+  {
+    "club": "accrington",
+    "ground": "thorneyholme-road",
+    "players": [
+      "john-lindsay-1862",
+      "john-mcvicker-1868",
+      "george-haworth-1863",
+      "sam-thomson-1862",
+      "jimmy-whitehead-1870"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/18974/1891/Accrington_Fc.html (only the players that page lists)."
+  },
+  {
+    "club": "nottingham-forest",
+    "ground": "town-ground-nottingham",
+    "players": [
+      "archie-ritchie-1872",
+      "thomas-hamilton-1872",
+      "albert-smith-1869",
+      "john-mcpherson-1863",
+      "alex-higgins-1863",
+      "tinsley-lindley-1865",
+      "frank-burton-1865"
+    ],
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1891/Nottingham_Forest.html (only the players that page lists)."
+  },
+  {
+    "club": "rangers",
+    "ground": "ibrox-park-1887",
+    "players": [
+      "david-haddow-1869",
+      "william-hodge-1865",
+      "robert-marshall-1865",
+      "james-mcintyre-1865",
+      "david-mitchell-1866",
+      "hugh-mccreadie-1874",
+      "james-henderson-1865",
+      "neil-kerr-1871",
+      "john-muir-1865",
+      "john-mcpherson-1865",
+      "andrew-mccreadie-1863",
+      "archibald-mckenzie-1865",
+      "bob-blyth-1865",
+      "tom-dunbar-1865",
+      "john-barker-1865",
+      "frank-watt-1865",
+      "jock-drummond-1870",
+      "peter-turnbull-1865"
+    ],
+    "notes": "5th in 1891-92. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season. Surname-only entries on the page (Hay, Scott, Cullen, Tait, Fraser, Fleming, Glass, McGowan, McBain, Allan, J. Steel, J. Law, D. McPherson) were not staged."
+  },
+  {
+    "club": "dumbarton",
+    "ground": "boghead-park",
+    "players": [
+      "john-barr-1865",
+      "john-mcleod-1866",
+      "alex-miller-1865",
+      "alf-smith-1865",
+      "daniel-watson-1865",
+      "dickie-boyle-1869",
+      "leitch-keir-1861",
+      "alex-lang-1865",
+      "alex-mcdonald-1865",
+      "jack-bell-1868",
+      "james-mcnaught-1870",
+      "john-miller-1870",
+      "james-galbraith-1865",
+      "jack-taylor-1872",
+      "william-thomson-1865"
+    ],
+    "notes": "Champions 1891-92 (37 points). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season. The fetch cut the table after John Taylor/Willie Thomson; surname-only entries (Richmond, Black, Buchan, Hodge, W. Bell) and Richard Hunter, John Gillan were not staged."
+  }
+]

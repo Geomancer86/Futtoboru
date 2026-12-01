@@ -157,3 +157,4 @@
 - 2026-12-01 · NOTE · D36-9b (secretary-only job board) not merged: GameplayMidTests on the merged tree = 6 dismissals (bound 5; develop alone 3). Back to its lane.
 - 2026-12-01 · NOTE · for the producer/SEASON-DEC · gate model: grounds of 20,000 draw 12-18k every week (capacity × 60-90%), above the crowds sourced in GROUNDS_1888-89.md; WBA/Villa/Everton end £600-800 up. Calibration, so left alone (D36-5) unless the producer says otherwise.
 - 2026-12-01 · CLAIM · FIX-STOKE-2 (Sonnet).
+- 2026-12-01 · NOTE · **develop red** (d5dc23fb): GameplayMidTests seed 1888 → INV-01 'dead end: Continue waits on a draw but no draw letter can be opened (the first is scheduled for 1889-01-08)' on 1889-01-07. Suspects: B3 BUG-07b (Cup draw screen no longer draws on open) vs WS INV-01/DESK-01 Continue logic. · CLAIM · FIX-DRAW (Opus) — WORKSTATION: don't start a parallel fix; shout in your log if you already know the cause. D36-9b (ready, 51f092a0) waits for green.

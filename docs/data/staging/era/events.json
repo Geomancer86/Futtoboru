@@ -300,5 +300,517 @@
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ],
     "notes": "1891 amendments also introduced the pitch markings (goal area, penalty area, centre spot and circle). Announced at the same IFAB meeting as the penalty (2 June 1891, per the Penalty kick page); effective 1891-92. Outside the Jun 1890-May 1891 window but listed so nothing is announced early."
+  },
+  {
+    "id": "press-1891-first-penalty-airdrie-charity-cup",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-06-06",
+    "effective": "1891-06-06",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-first-penalty-airdrie-charity-cup",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "The first penalty kick ever awarded, five days after the IFAB approved the law (2 June 1891): the Airdrie Charity Cup final, Airdrieonians v Royal Albert at Mavisbank Park, 15 minutes in, scored. Not yet in force in England (effective 1891-92, core ifab-1891-penalty-kick)."
+  },
+  {
+    "id": "league-1891-stoke-darwen-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1891-06-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1891-stoke-darwen-elected",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://en.wikipedia.org/wiki/Football_Alliance"
+    ],
+    "notes": "Stoke (Alliance champions) and Darwen were elected to the League, which grew to 14 clubs (core league-1891-fourteen-clubs has the rule effect; this is the news of who). Annual-meeting day not given by the pages (month only)."
+  },
+  {
+    "id": "press-1891-first-league-penalty-molineux",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-09-14",
+    "effective": "1891-09-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-first-league-penalty-molineux",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "The first penalty awarded in the Football League: Wolverhampton Wanderers v Accrington at Molineux, scored by Billy Heath; Wolves won 5-0."
+  },
+  {
+    "id": "press-1892-everton-anfield-dispute",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-25",
+    "effective": "1892-01-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-everton-anfield-dispute",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "notes": "Everton members at a special general meeting on 25 January 1892 defeated John Houlding's proposal (a limited company to buy his and Orrell's land); George Mahon revealed a lease on Mere Green Field, Walton. The rent dispute (about 100 pounds in 1889 up to a demand of 370 pounds) ended with Everton leaving Anfield; Goodison Park opened 24 August 1892, after the 1891-92 season."
+  },
+  {
+    "id": "press-1892-liverpool-fc-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-03-01",
+    "effective": "1892-03-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-liverpool-fc-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_F.C."
+    ],
+    "notes": "Houlding kept Anfield and formed a new club, first named Everton F.C. and Athletic Grounds Ltd, which became Liverpool F.C. in March 1892; the page gives 3 June 1892 as the founding date (after the window). The March day is not stated."
+  },
+  {
+    "id": "press-1892-villa-12-2-accrington",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-03-12",
+    "effective": "1892-03-12",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-villa-12-2-accrington",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "Aston Villa 12-2 Accrington on 12 March 1892, the highest-scoring League match of the season (Accrington finished 11th and were re-elected)."
+  },
+  {
+    "id": "fa-1892-cup-final-wba-villa",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1892-03-19",
+    "effective": "1892-03-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1892-cup-final-wba-villa",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892_FA_Cup_final"
+    ],
+    "notes": "West Bromwich Albion 3-0 Aston Villa at Kennington Oval before 32,710 (Reynolds, Nicholls, Geddes; referee Charles Clegg)."
+  },
+  {
+    "id": "press-1892-wba-12-0-darwen",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-04-04",
+    "effective": "1892-04-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-wba-12-0-darwen",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "West Bromwich Albion 12-0 Darwen on 4 April 1892, the biggest home win of the season; Darwen finished last with 11 points (and lost 7-1 at Sunderland on 23 April)."
+  },
+  {
+    "id": "press-1892-alliance-disbanded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-05-01",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-alliance-disbanded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "At the end of 1891-92 the Football Alliance was disbanded and merged with the League (core league-1892-second-division carries the rule). The meeting day is not given by the page. Sunderland Albion had left earlier for the Northern League (undated). Birmingham St George's disbanded for money troubles."
+  },
+  {
+    "id": "league-1892-alliance-clubs-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-01",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1892-alliance-clubs-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "Alliance champions Nottingham Forest, runners-up Newton Heath and fourth-placed The Wednesday were elected to the enlarged First Division; Small Heath, Burton Swifts, Crewe, Ardwick, Bootle, Lincoln, Grimsby and Walsall went to the new Second Division with Northwich Victoria, Burslem Port Vale and Sheffield United. Votes (Wednesday 10, Forest 9, Newton Heath 6; Sheffield United 5) are from the League season page. Meeting day not given (month only)."
+  },
+  {
+    "id": "league-1892-darwen-demoted",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-01",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1892-darwen-demoted",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "Darwen finished last (11 points) and failed re-election, so went to the Second Division; Accrington (7 votes) and Stoke (6) were re-elected; West Bromwich Albion, 12th, were spared the vote as FA Cup holders. Meeting day not given (month only)."
+  },
+  {
+    "id": "press-1890-scottish-league-docked-points",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-scottish-league-docked-points",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League"
+    ],
+    "notes": "Celtic, 3rd LRV and Cowlairs were each docked four points in 1890-91 for fielding ineligible players (day not stated by the page; 1 Jan 1891 is a year-level placeholder)."
+  },
+  {
+    "id": "press-1891-scottish-league-shared-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-05-21",
+    "effective": "1891-05-21",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-scottish-league-shared-title",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Scottish_Football_League"
+    ],
+    "notes": "Dumbarton and Rangers finished level on 29 points; the play-off on 21 May 1891 at Cathkin Park ended 2-2 and the first Scottish League title was shared (no other tie-break existed)."
+  },
+  {
+    "id": "press-1891-scottish-league-leith-replaces-cowlairs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-06-01",
+    "effective": "1891-08-15",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-scottish-league-leith-replaces-cowlairs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "At the 1891 re-election Cowlairs lost their place to Leith Athletic; St Mirren and Vale of Leven were re-elected. Clyde also joined for 1891-92. The meeting day is not stated; the 1891-92 season began 15 August 1891 (Clyde's first match)."
+  },
+  {
+    "id": "press-1891-scottish-league-renton-readmitted",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-06-01",
+    "effective": "1891-08-15",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-scottish-league-renton-readmitted",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton_F.C.",
+      "https://en.wikipedia.org/wiki/Scottish_Football_League"
+    ],
+    "notes": "Renton won their case against the SFA in the Court of Session and were readmitted to the League for 1891-92 (month and day not stated; the page says 1891)."
+  },
+  {
+    "id": "press-1891-scottish-football-alliance-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-06-01",
+    "effective": "1891-08-15",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-scottish-football-alliance-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_Alliance"
+    ],
+    "notes": "The Scottish Football Alliance was founded in 1891 as a rival league, the idea of five Glasgow clubs (Clyde, Linthouse, Thistle, Partick Thistle, Northern). Linthouse were 1891-92 champions; the Alliance's clubs mostly fed the 1893 Second Division. Month not stated."
+  },
+  {
+    "id": "press-1892-dumbarton-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-05-07",
+    "effective": "1892-05-07",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-dumbarton-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "Dumbarton won the 1891-92 title outright on 7 May 1892 with a 1-1 draw at Abercorn in their last match (37 points, Celtic 35)."
+  },
+  {
+    "id": "press-1892-scottish-league-agm-reduced",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-06-03",
+    "effective": "1892-08-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-scottish-league-agm-reduced",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+    ],
+    "notes": "The League's AGM of 3 June 1892 voted to cut the League to 10 clubs for 1892-93; Cambuslang and Vale of Leven (bottom two) were not re-elected, St Mirren were re-elected. Effective date is a month-level estimate."
+  },
+  {
+    "id": "press-1890-sfa-professionalism-cowlairs-st-bernards",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-09-30",
+    "effective": "1890-09-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-sfa-professionalism-cowlairs-st-bernards",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton_F.C.",
+      "https://en.wikipedia.org/wiki/St_Bernard%27s_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League"
+    ],
+    "notes": "St Bernard's were expelled by the SFA in 1890 for concealed professionalism; Renton, who played them under the name 'Edinburgh Saints', were suspended on 30 September 1890 and expelled from the League (the Scottish Football League page says after five games; the season page says four). Part of the SFA professionalism debate that ended with professionalism legalised in 1893."
+  },
+  {
+    "id": "press-1893-sfa-professionalism-legalised",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-08-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-sfa-professionalism-legalised",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Scottish_football"
+    ],
+    "notes": "The SFA legalised professionalism in 1893 (the History of Scottish football page says 560 players were registered as professionals; the exact date is not stated, the month-level 1 Jan 1893 is a placeholder) after Scottish clubs had left the FA Cup in 1887 out of hostility to professionalism and England legalised it in 1885. News only for 1890-92 seasons."
+  },
+  {
+    "id": "press-1891-linfield-first-irish-league-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-04-30",
+    "effective": "1891-04-30",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-linfield-first-irish-league-title",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+      "https://en.wikipedia.org/wiki/Linfield_F.C."
+    ],
+    "notes": "Linfield won the first Irish League title, 1890-91 (25 points, 89 goals; season 6 September 1890 to 30 April 1891, with Ulster second on 21). Milford resigned on 20 January 1891."
+  },
+  {
+    "id": "press-1891-irish-league-milford-resigns",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-20",
+    "effective": "1891-01-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-irish-league-milford-resigns",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+    ],
+    "notes": "Milford, the only non-Belfast club of the eight, resigned from the Irish League on 20 January 1891 with five games left; the remaining games were awarded to their opponents."
+  },
+  {
+    "id": "press-1891-irish-league-clarence-withdraws",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-09-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-irish-league-clarence-withdraws",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clarence_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Clarence withdrew from the Irish League on 1 September 1891, before playing a match; the Lancashire Fusiliers (army side) took their place."
+  },
+  {
+    "id": "press-1891-irish-league-ymca-resigns",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-12-19",
+    "effective": "1891-12-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-irish-league-ymca-resigns",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Belfast YMCA resigned from the Irish League on 19 December 1891 after nine games (one point); their remaining fixtures were void."
+  },
+  {
+    "id": "press-1892-irish-league-distillery-penalised",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-02-02",
+    "effective": "1892-02-02",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-irish-league-distillery-penalised",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Distillery were fined GBP 10 and docked 2 points for fielding an ineligible player in the match with Linfield, and were briefly expelled, then reinstated after paying a reduced fine; Glentoran were fined GBP 15 for refusing to play Distillery. The page dates the penalty '2 February 1882' (a typo); month-level 1892."
+  },
+  {
+    "id": "press-1892-irish-league-oldpark-resign",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-04-20",
+    "effective": "1892-04-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-irish-league-oldpark-resign",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Oldpark resigned from the Irish League on 20 April 1892 after hostility over playing Distillery; the remaining fixtures were awarded to opponents."
+  },
+  {
+    "id": "press-1892-linfield-second-irish-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-05-04",
+    "effective": "1892-05-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-linfield-second-irish-title",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League",
+      "https://en.wikipedia.org/wiki/Linfield_F.C."
+    ],
+    "notes": "Linfield won their second Irish League title in 1891-92 (31 points, 106 goals; season 5 September 1891 to 4 May 1892). Ten Belfast clubs started; only Linfield, Ulster, Glentoran and Cliftonville and the Fusiliers/Distillery finished fully; Milltown and Lancashire Fusiliers 'withdrew' at an unstated date."
   }
 ]

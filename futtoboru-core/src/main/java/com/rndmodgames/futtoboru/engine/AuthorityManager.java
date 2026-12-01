@@ -1359,12 +1359,14 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager: FINAL VERIFICATION - Matches by round in clubs: " + finalMatchesByRoundInClubs);
         
-        // Create MANDATORY draw message for the user (to reveal the draw)
+        // Create MANDATORY draw message for the user (to reveal the draw). FIX-DRAW: delivered on the draw day.
+        // Continue stops on any mandatory draw, scheduled or not, so a letter scheduled for tomorrow left the
+        // player on a "Draw" with nothing in the inbox to open (INV-01 dead end), saved only by the top bar's
+        // early delivery.
         Message mandatoryDrawMessage = messageManager.createCupDrawMessage(cup, edition, 1, LanguageModLoader.getValue("msg_round_first"));
         if (mandatoryDrawMessage != null) {
-            mandatoryDrawMessage.setScheduledDate(currentDate.plusDays(1));
-            messageManager.scheduleMessage(mandatoryDrawMessage);
-            Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Scheduled mandatory cup draw message for: " + cup.getName());
+            messageManager.deliverMessage(mandatoryDrawMessage);
+            Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Delivered mandatory cup draw message for: " + cup.getName());
         }
         
         // Log summary (already logged above with matchesByRound)
