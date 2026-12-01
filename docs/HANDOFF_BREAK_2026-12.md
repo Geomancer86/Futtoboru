@@ -73,9 +73,13 @@ sittings (D36-1), and ROADMAP D22-4 makes v0.6.0 the release where the physics e
 | `ws/CAL-01-ecs-goals` | ECS calibration, stopped by the producer (no calibration until playtesters complain) |
 | `b3/G-13-ai-friendlies` | WIP; G-13 itself landed through another branch, check before deleting |
 | `b3/SND-00-sound-design` | parked by the producer |
-| `feature/ui-auto-scale` | old auto-scale experiment, 400k lines of assets; superseded by U-20 scale settings |
+| `feature/competition-completion-v1` | old (2026-06) pre-consolidation work, never merged |
 | `worktree-fix-menu-goal-perspective` | ground art goal posts in perspective (45 PNGs + `ground_art.py`); small, cosmetic |
 
-## Cleanup done / to do
-See "Cleanup" in `docs/log/WORKSTATION.md` (2026-12-01) for what was removed. Rule: delete only branches already
-merged into `origin/develop`, and only worktrees that are clean and have no live session.
+## Cleanup
+- **Done 2026-12-01:** 168 GitHub branches already merged into develop deleted (producer approved); 13 remain (develop,
+  main, the kept ones above, and today's merged E-21n, U-21, FIX-07, rel-0.6.1, rel06-handoff, safe to delete).
+- **To do on WORKSTATION (local):** about 85 old sub-agent worktrees and ~300 merged local branches. From the main
+  checkout: `bash tools/dev/cleanup_worktrees.sh --dry-run`, then without `--dry-run`. It removes only clean, merged
+  `agent-*` worktrees and merged branches; dirty or unmerged ones are listed and kept (4 dirty: H-01b, P2-4s4, U-07,
+  H-02; check them by hand).
