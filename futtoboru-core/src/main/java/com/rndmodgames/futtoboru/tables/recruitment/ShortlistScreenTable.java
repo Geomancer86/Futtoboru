@@ -56,6 +56,8 @@ public class ShortlistScreenTable extends VisTable {
     private Club currentClub;
     /** the man whose card is open (by player id), or null */
     private Long selected;
+    /** PT-C04b: the man shown beside ours, or null */
+    private Long comparing;
     private String paperId;
     private String wanted = Advert.ANY;
     /** R-07: the terms being drafted (null = no form open) and the last send's result */
@@ -121,6 +123,18 @@ public class ShortlistScreenTable extends VisTable {
                 content.add(PerceptionCard.card(game.getSession(), CandidateSourcesText.name(p.getPerson()), p,
                         Perception.report(save, p, game.random()), this::updateDynamicComponents)).left()
                         .padBottom(UiTheme.space("lg")).row();
+            }
+        }
+        for (ShortlistEntry e : list) {
+            Player p = Shortlists.man(save, e.getPlayer());
+            if (p != null && e.getPlayer().equals(comparing)) {
+                VisTable cmp = CompareCard.card(game, save, currentClub, p, () -> {
+                    comparing = null;
+                    updateDynamicComponents();
+                });
+                if (cmp != null) {
+                    content.add(cmp).left().padBottom(UiTheme.space("lg")).row();
+                }
             }
         }
         if (draft != null) {
@@ -242,7 +256,13 @@ public class ShortlistScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            rows.add(remove).left();
+            VisTable end = new VisTable(true);
+            end.add(remove).left();
+            end.add(CompareCard.button(() -> {
+                comparing = e.getPlayer().equals(comparing) ? null : e.getPlayer();
+                updateDynamicComponents();
+            })).left();
+            rows.add(end).left();
             rows.row();
         }
         return rows;

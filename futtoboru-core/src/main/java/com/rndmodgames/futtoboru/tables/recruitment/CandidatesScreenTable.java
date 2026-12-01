@@ -54,6 +54,8 @@ public class CandidatesScreenTable extends VisTable {
     private final VisTable rows = new VisTable(true);
     /** R-04: the man whose card is open (by player id), or null */
     private Long selected;
+    /** PT-C04b: the man shown beside ours (by player id), or null */
+    private Long comparing;
     /** PT-C04: the list opens with our pick first; the button flips to the pool's own order. PT-C04s: any column */
     private final ListControls controls = new ListControls(CandidateListData.Column.PICK);
 
@@ -164,6 +166,17 @@ public class CandidatesScreenTable extends VisTable {
                     open.getPlayer(), Perception.report(save, open.getPlayer(), open, game.random()),
                     this::updateDynamicComponents)).left().padBottom(UiTheme.space("lg")).row();
         }
+        for (Candidate c : men) {
+            if (c.getPlayer() != null && comparing != null && comparing.equals(c.getPlayer().getId())) {
+                VisTable cmp = CompareCard.card(game, save, currentClub, c.getPlayer(), () -> {
+                    comparing = null;
+                    updateDynamicComponents();
+                });
+                if (cmp != null) {
+                    content.add(cmp).left().padBottom(UiTheme.space("lg")).row();
+                }
+            }
+        }
         buildRows(save, men);
         content.add(rows).left().top();
         VisScrollPane scroll = UiScroll.vertical(content);
@@ -272,11 +285,12 @@ public class CandidatesScreenTable extends VisTable {
                     : text("candidates_no_tip"));
             tip.setWrap(true);
             rows.add(tip).left().top().width(UiTheme.size("col.long"));
-            // R-05: on the shortlist, or Add
+            // R-05: on the shortlist, or Add; PT-C04b: Compare
+            VisTable actions = new VisTable(true);
             if (entry != null && entry.isListed()) {
                 VisLabel listed = new VisLabel(text("candidates_listed"));
                 listed.setColor(UiTheme.color("text.secondary"));
-                rows.add(listed).left().top();
+                actions.add(listed).left();
             } else {
                 VisTextButton add = new VisTextButton(text("candidates_add"));
                 add.addListener(new ChangeListener() {
@@ -286,8 +300,13 @@ public class CandidatesScreenTable extends VisTable {
                         updateDynamicComponents();
                     }
                 });
-                rows.add(add).left().top();
+                actions.add(add).left();
             }
+            actions.add(CompareCard.button(() -> {
+                comparing = p.getId() != null && p.getId().equals(comparing) ? null : p.getId();
+                updateDynamicComponents();
+            })).left();
+            rows.add(actions).left().top();
             rows.row();
         }
     }
