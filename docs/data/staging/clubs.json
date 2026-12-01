@@ -494,7 +494,7 @@
       "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
       "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Founded 15 March 1891 as Lomas Academy Athletic Club by pupils and former pupils of the Lomas Academy (Lomas de Zamora); renamed Lomas Athletic Club in 1892 per one passage of the English article, 'two years later' (1893) per the Spanish one. Champion of the 1893, 1894 and 1895 leagues. Football section ended 1909."
+    "notes": "Colours: blue and white jersey in the first league years, then green, gold and red (adopted 1897 per en footnote). Ground: two fields in 1891 (cricket and tennis; rugby), a field two blocks from the station in 1892, land at Arenales and Alberti from 1897 (en article)."
   },
   {
     "id": "lomas-academy",
@@ -519,9 +519,10 @@
       "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
       "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
-      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n",
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html"
     ],
-    "notes": "Founding date falls in 1892-93 (first cited by The Standard on 15 January 1893); founder member of the 1893 league; debut 22 April 1893, lost 4-2 to Quilmes Rovers; runner-up 1893. Home on the Flores Old Ground, Caballito, the lot of the first polo match in Argentina (1875). Dissolved about 1907."
+    "notes": "Founding assembly 13 Sep 1892 (Teatro Flores), football colours light blue, yellow and dark blue with narrow white stripes (1893), magenta, black and blue (1897); ground in Caballito by the B.A. Western Railway workshops on calle Segí between Bogota and Avellaneda, about 5.7 ha, donated by the railway; Ferro Carril Oeste bought the remains in 1907."
   },
   {
     "id": "quilmes-rovers",
@@ -533,9 +534,10 @@
       "https://es.wikipedia.org/wiki/Quilmes_Athletic_Club",
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
       "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n",
-      "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+      "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club",
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
     ],
-    "notes": "Quilmes football side (Quilmes Rover's Athletic Club, blue and red); founder member of the 1893 league (third in 1893, last in 1895). The Quilmes sporting clubs date from 27 November 1887 (official date approved 1950; no early minutes survive); Rover's Polo Club and Quilmes Athletic Club merged in 1892. Rovers joined the Quilmes Cricket Club in November 1897. Founding year of the football side not sourced.",
+    "notes": "CIHF bulletin 41 (J. Gallego, 2006): the 1893 side was the Quilmes Club (colours dark blue and orange, secretary A. M. Hudson, Rivadavia 423), formed Sep 1892 by merging Rover's Polo Club and Quilmes Athletic Club, liquidated Jul 1894 (a tennis club split off 25 Jun 1894; the polo men formed The Rangers Polo Club, 4 Sep 1894). The 1895 side was Rover's Athletic Club (founded 1893, Quilmes), liquidated about Nov 1897. The club that played from 1900 (English High won 4-0 at Quilmes on 14 Jun 1900) is the Quilmes Cricket Club founded 5 Nov 1897 (colours dark blue and crimson; Quilmes Athletic Club from 14 Oct 1901; football added Mar 1898), not a continuation. Staged id quilmes-rovers is kept for all of them; see the new clubs quilmes-club and rovers-athletic-club-quilmes.",
     "nameHistory": [
       {
         "name": "Quilmes Athletic Club",
@@ -557,9 +559,11 @@
       "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
       "https://es.wikipedia.org/wiki/Argentine_Association_Football_League",
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
-      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Alumni_Athletic_Club",
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin64.pdf"
     ],
-    "notes": "School founded by Alexander Watson Hutton (opened in early February 1884; pages give 1 or 4 February). Its pupils formed the team for the 1893 league (fourth, retired after eight matches), skipped 1894 (players went to Lobos and Lanus), 5th in 1895. Became English High School Athletic Club on 3 October 1898 (later Alumni).",
+    "notes": "Club (Buenos Aires English Athletic Club) founded 3 Oct 1898; kit white shirt with red stripes (horizontal, vertical from 1901); school at Montes de Oca 21 Barracas 1886-96, Av. Santa Fe 3592 Palermo 1896-1906, a Coghlan site bought for sport after 1898 (CIHF Alumni piece, es Alumni article). Six Lobos men (Armando Coste, Walter Buchanan, Guillermo and Heriberto Jordan, Juan McKechnie) returned to English High in 1900 after the league barred Lobos (30 km rule).",
     "nameHistory": [
       {
         "name": "English High School Athletic Club",
@@ -668,9 +672,11 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Lobos_Athletic_Club",
-      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Lobos_Athletic_Club",
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin27.pdf"
     ],
-    "notes": "Founded 3 July 1892 in Lobos, Buenos Aires province; first president Edmundo Kirk, first captain Tomas Moore. In the Primera 1894-99; 1894 fourth of six."
+    "notes": "Founded 3 Jul 1892 by Irish residents (19 founders, see officials). In 1900 the league barred Lobos (ground more than 30 km from the capital); several players went to Alumni. Won at Montevideo 30-31 Jul 1899 v Albion (2-0) and CURCC (2-1)."
   },
   {
     "id": "retiro-athletic-club",
@@ -1036,9 +1042,10 @@
       "https://en.wikipedia.org/wiki/Lan%C3%BAs_Athletic_Club",
       "https://www.rsssf.org/tablesa/arg1897.html",
       "https://www.rsssf.org/tablesa/arg1898.html",
-      "https://www.rsssf.org/tablesa/arg1899.html"
+      "https://www.rsssf.org/tablesa/arg1899.html",
+      "https://es.wikipedia.org/wiki/Lan%C3%BAs_Athletic_Club"
     ],
-    "notes": "Formed at the end of 1887 by Buenos Aires Great Southern Railway employees as Barracas Instituto Cricket Club; Lanus Cricket Club from September 1888; Lanus Athletic Club from June 1895 and registered with the Association that year. Played at the BAGSR workshops ('Los Talleres'). 1897 level on 20 points with Lomas (lost the 19 Sep third playoff 0-1), 1898 fourth, 1899 played two games then disaffiliated. Not related to Club Atletico Lanus (1915). First league season on the pages read: 1897."
+    "notes": "Colours green and yellow; founded late 1887 as Barracas Instituto Cricket Club by Buenos Aires Great Southern Railway employees, Lanus Cricket Club Sep 1888, renamed Lanus Athletic Club in Jun 1895 when football was added; league debut 16 May 1897 (lost 3-2 to Belgrano Athletic); disaffiliated after 1899 (es Lanus Athletic article)."
   },
   {
     "id": "banfield-athletic-club",
@@ -1051,9 +1058,10 @@
       "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield",
       "https://www.rsssf.org/tablesa/arg1897.html",
       "https://www.rsssf.org/tablesa/arg1898.html",
-      "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
     ],
-    "notes": "Founded 21 January 1896 by British-origin residents of Banfield (first president Daniel Kingsland, vice president George Burton); cricket first. Last in the First Division in 1897 (1 point) and 1898 (0 points); Second Division champion 1899 and 1900. Origin enum 'other' because the page gives cricket as the main sport but no origin."
+    "notes": "Colours brown and old gold in 1900 (railway origin), white and green after the 1904 reorganisation; first pitch a grazing field two blocks north of the station, beside the tracks on the east side (es Banfield article)."
   },
   {
     "id": "palermo-athletic-club",
@@ -1089,9 +1097,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club",
       "https://www.rsssf.org/tablesa/arg1896.html",
-      "https://www.rsssf.org/tablesa/arg1899.html"
+      "https://www.rsssf.org/tablesa/arg1899.html",
+      "https://es.wikipedia.org/wiki/Belgrano_Athletic_Club",
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin12.pdf"
     ],
-    "notes": "Founded 17 August 1896 by the merger of the Buenos Aires and Rosario Railway Athletic Club and the St. Lawrence Club (the staged 1893 railway club is the first of these); premises on rented railway land at Virrey del Pino and Superi streets. 1896 fourth, 1897 third, 1898 third, 1899 first champion title (9 Sep), 1900 third; Tie Cup 1900. 'Belgrano A.C. B' played 1897 and left in 1898. Not the 1891 Belgrano F.C. (belgrano-football-club)."
+    "notes": "Early colours red, green and silver, taken from the railway company (es article); founded 14 Aug 1896 per CIHF bulletin 12 (17 Aug per Wikipedia). Won the first Tie Cup 1900 (4-1 v Lomas 15 Jul, 1-0 v Albion 12 Aug, 2-0 v Rosario 26 Aug)."
   },
   {
     "id": "derby-midland",
@@ -2249,5 +2259,29 @@
       "https://en.wikipedia.org/wiki/Mohun_Bagan_AC"
     ],
     "notes": "Founded 15 Aug 1889 as Mohun Bagan Sporting Club by members of three prominent north Calcutta families; renamed Athletic; won the 1911 IFA Shield."
+  },
+  {
+    "id": "quilmes-club",
+    "name": "Quilmes Club",
+    "fullName": "Quilmes Club",
+    "founded": 1892,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Formed Sep 1892 by the merger of Rover's Polo Club and Quilmes Athletic Club (CIHF bulletin 41); colours dark blue and orange; secretary A. M. Hudson; member of the 1893 league (third); wound up in July 1894 (liquidators Pembroke Jones, Bailey and Mac Kill). Staged ground not known: a new field by the railway station from Oct 1893."
+  },
+  {
+    "id": "rovers-athletic-club-quilmes",
+    "name": "Rover's A.C.",
+    "fullName": "Rover's Athletic Club (Quilmes)",
+    "founded": 1893,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Quilmes side of 1893-97 (first matches May-Jun 1893; second annual meeting 4 May 1895); second to Lomas in 1895 per the CIHF study; no league football in 1894 or 1896; meeting to liquidate called for 8 Nov 1897. Quilmes Rovers/Rowers spellings are errors for Rover's."
   }
 ]

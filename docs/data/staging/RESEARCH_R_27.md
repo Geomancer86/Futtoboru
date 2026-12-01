@@ -28,3 +28,16 @@ penman-quilmes/nc-penman, francis-quilmes/f-francis, muir-quilmes/F. B. Muir, mo
 1. en.wikipedia pages of the Alumni/Belgrano internationals (Jorge Brown, J. J. Moore, Forrester, Duggan, Frers, Weiss, Rodman) for births.
 2. 1895 census Tomo II via INDEC PDF (try again) for Flores and Belgrano partidos.
 3. The Standard / Herald line-up notes quoted in other CIHF-style studies (Gallego) for Lomas, Rosario AC.
+
+## Fold (R-27, 2026-12-01)
+- `incoming/R-27/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 73 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/officials.json`: 70 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 12 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1893/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1899/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'ernesto-brown-1865', 'firstName')` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893/squads.json: `flores-athletic` differs from the top-level record (top-level kept, sources/notes merged)
