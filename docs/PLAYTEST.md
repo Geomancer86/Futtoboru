@@ -91,7 +91,7 @@ the first League Saturday is 8 Sep, so use Continue to event and the pre-season 
 | 4.8 | Play the first 1889-90 League match. Save Game (`sitting4`), load it. | The season label, table (zeroed) and squads are right; the load matches. | A carry-over of last year's table, or a load failure. |
 
 ## How to report
-Copy the template below to `docs/playtests/YYYY-MM-DD_<sitting>.md` (for example `2026-12-02_sitting1.md`), fill it
+Copy the template below to `docs/playtest/YYYY-MM-DD_<sitting>.md` (for example `2026-12-02_sitting1.md`), fill it
 in the same day and commit it with the fixes it started. Each "Report if" is one line: **date in game**, **screen and
 button**, **what you saw**, **what you expected**. Add the **seed** (1888, or the number in the save), the **jar name**
 and the **save file** (the sitting save just before the problem; copy it next to the report if it is small). A
@@ -129,7 +129,7 @@ Three outcomes you did not understand (result, refusal, committee mood): <what, 
 **The closing question.** After sitting 4 (and after any later full run) the report ends with: *"Would you start season
 two?"* A "no" is a release blocker as much as a crash is; the reason becomes the next item.
 
-Reports go in `docs/playtests/` (create the folder with the first report). The bot's season (A-01) and the playthrough
+Reports go in `docs/playtest/`. The bot's season (A-01) and the playthrough
 (Q-01) are separate nets; this script is the only one that counts as "played by hand".
 
 ## Checklist (tick when the sitting passed; list the failing steps)

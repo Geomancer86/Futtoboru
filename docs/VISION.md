@@ -35,7 +35,7 @@ person can start, play through four seasons and want to continue.
 4. can save, quit, load and continue, and a save from an earlier tag still loads.
 
 **Done** for an item means: merged, the daily verdict green (D36-1), and played by hand with the play report saved in
-`docs/playtests/`. A bot season is not played (PlayerBot calls the engine; it cannot see a dead button).
+`docs/playtest/`. A bot season is not played (PlayerBot calls the engine; it cannot see a dead button).
 **Done for 1.0** means: all four seasons are packs with a source per record and the placeholder register
 (PH-01) printed; the hand-played script covers each season; the engine on screen is the engine that calibrated;
 the producer answers "would you start the next season?" with yes after each sitting set.
