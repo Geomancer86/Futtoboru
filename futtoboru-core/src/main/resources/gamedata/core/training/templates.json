@@ -1,0 +1,36 @@
+[
+  {
+    "id": "era-week",
+    "monday": "rest", "tuesday": "walking", "wednesday": "sprints", "thursday": "ball-practice", "friday": "skipping", "saturday": "rest",
+    "intensity": "normal",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "TR-2t: the era plan's week (plans.json); pressing it hands the week back to the trainer."
+  },
+  {
+    "id": "cup-week",
+    "monday": "walking", "tuesday": "sprints", "wednesday": "ball-practice", "thursday": "sprints", "friday": "rest", "saturday": "rest",
+    "intensity": "hard",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "TR-2t: the week before a cup tie, built from the week-away mix of weeks.json (runs, sprints, football), rest before the tie. AI clubs take it when a cup tie falls within the week window."
+  },
+  {
+    "id": "recovery",
+    "monday": "walking", "tuesday": "rest", "wednesday": "walking", "thursday": "rest", "friday": "skipping", "saturday": "rest",
+    "intensity": "light",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "TR-2t: a light week to win condition back. AI clubs take it when the eleven's condition is below the condition pivot."
+  },
+  {
+    "id": "pre-season",
+    "monday": "walking", "tuesday": "sprints", "wednesday": "walking", "thursday": "ball-practice", "friday": "sprints", "saturday": "skipping",
+    "intensity": "hard",
+    "aiFromMonth": 7,
+    "aiUntilMonth": 8,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "TR-2t: the summer's build-up of walks and sprints (6.6). AI clubs take it from aiFromMonth to aiUntilMonth (July and August)."
+  }
+]

@@ -72,7 +72,7 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # R-05 candidate sources: newspapers for adverts, Scottish agents (DATA_MODEL.md "Recruitment and languages")
          "newspaper", "agent",
          # G-09 training (DATA_MODEL.md "Training")
-         "training-activity", "training-intensity", "training-plan", "training-week", "training-rule"]
+         "training-activity", "training-intensity", "training-plan", "training-week", "training-rule", "training-template"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -319,6 +319,13 @@ SPECS = {
                       "costPence": ("int", True), "condition": ("num", True), "injury": ("num", True),
                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                       "notes": ("str", False)},
+    "training_template": {"id": ("str", True), "monday": ("ref:training-activity", True),
+                          "tuesday": ("ref:training-activity", True), "wednesday": ("ref:training-activity", True),
+                          "thursday": ("ref:training-activity", True), "friday": ("ref:training-activity", True),
+                          "saturday": ("ref:training-activity", True), "intensity": ("ref:training-intensity", True),
+                          "aiFromMonth": ("int", False), "aiUntilMonth": ("int", False),
+                          "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                          "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -348,6 +355,7 @@ PACK_FILES = {
     "training/plans.json": ("training_plan", "training-plan"),
     "training/weeks.json": ("training_week", "training-week"),
     "training/rules.json": ("training_rule", "training-rule"),
+    "training/templates.json": ("training_template", "training-template"),
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
@@ -951,6 +959,15 @@ def check_training_weeks(data, where: str, rep: Report):
             rep.error(f"{w}.injury", "must be from 0 to 1")
 
 
+def check_training_templates(data, where: str, rep: Report):
+    """TR-2t templates: the AI months (when given) are 1..12."""
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        for f in ("aiFromMonth", "aiUntilMonth"):
+            if is_int(r.get(f)) and not 1 <= r[f] <= 12:
+                rep.error(f"{w}.{f}", "must be from 1 to 12")
+
+
 def check_training_rules(data, where: str, rep: Report):
     """G-09 rules: values not negative."""
     for r, w in recs(data, where):
@@ -969,7 +986,8 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "training/activities.json": check_training_activities,
                "training/intensities.json": check_training_intensities,
                "training/plans.json": check_training_plans, "training/weeks.json": check_training_weeks,
-               "training/rules.json": check_training_rules}
+               "training/rules.json": check_training_rules,
+               "training/templates.json": check_training_templates}
 
 
 def check_results(data: list, where: str, sid: str, season: dict | None, rep: Report):

@@ -84,13 +84,14 @@ public class GameData {
     public static final String TRAINING_PLAN = "training-plan";
     public static final String TRAINING_WEEK = "training-week";
     public static final String TRAINING_RULE = "training-rule";
+    public static final String TRAINING_TEMPLATE = "training-template";
     // G-10 fan-love meter rules
     public static final String FAN_RULE = "fan-rule";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
-            TRAINING_WEEK, TRAINING_RULE, FAN_RULE);
+            TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -339,6 +340,11 @@ public class GameData {
         spec("training_week", "id", "str!", "example", "str!", "days", "int!", "activities",
                 "refs:training-activity!", "intensity", "ref:training-intensity!", "costPence", "int!", "condition",
                 "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("training_template", "id", "str!", "monday", "ref:training-activity!", "tuesday",
+                "ref:training-activity!", "wednesday", "ref:training-activity!", "thursday", "ref:training-activity!",
+                "friday", "ref:training-activity!", "saturday", "ref:training-activity!", "intensity",
+                "ref:training-intensity!", "aiFromMonth", "int", "aiUntilMonth", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("training_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
         // G-10: one record per fan-meter rule
@@ -385,6 +391,7 @@ public class GameData {
         PACK_FILES.put("training/plans.json", new String[] { "training_plan", TRAINING_PLAN });
         PACK_FILES.put("training/weeks.json", new String[] { "training_week", TRAINING_WEEK });
         PACK_FILES.put("training/rules.json", new String[] { "training_rule", TRAINING_RULE });
+        PACK_FILES.put("training/templates.json", new String[] { "training_template", TRAINING_TEMPLATE });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         SEASON_FILES.put("nationality_modifiers.json", new String[] { "nationality_modifier", null });
@@ -1479,6 +1486,7 @@ public class GameData {
         case "training_plan":
         case "training_week":
         case "training_rule":
+        case "training_template":
             checkSourced(v, where);
             break;
         case "origin_club":

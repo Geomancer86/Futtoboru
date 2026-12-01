@@ -58,6 +58,12 @@ public final class Training {
 
     public static final String MSG_TRAINING_INJURY = "TRAINING_INJURY";
     public static final String MSG_TRAINER_NOTE = "TRAINER_NOTE";
+    /** Bundle key prefix of the template ids (keys in all four bundles, checked by TrainingTemplateTests). */
+    private static final String TEMPLATE_NAME = "training_template_";
+    public static final String ERA_WEEK = "era-week";
+    public static final String CUP_WEEK = "cup-week";
+    public static final String RECOVERY = "recovery";
+    public static final String PRE_SEASON = "pre-season";
     public static final int SKILL_MIN = StaffJudgement.MIN;
     public static final int SKILL_SPAN = StaffJudgement.MAX - StaffJudgement.MIN;
 
@@ -106,6 +112,53 @@ public final class Training {
         t.setDays(days);
         t.setIntensity(intensity);
         t.setChosen(true);
+        t.setTemplate(null);
+        if (t.getCurrent() != null) {
+            t.getCurrent().setTemplate(null);
+        }
+    }
+
+    /**
+     * TR-2t: sets the week from a plan template in one press (the era week hands it back to the trainer). The
+     * running week's report and the next Monday note carry the template.
+     *
+     * @return false when there is no such template
+     */
+    public static boolean applyTemplate(Club club, String id, TrainingRules rules) {
+        TrainingRules.Template tpl = rules.template(id);
+        if (tpl == null) {
+            return false;
+        }
+        if (ERA_WEEK.equals(id)) {
+            useEraPlan(club);
+        } else {
+            setPlan(club, tpl.days(), tpl.intensity());
+        }
+        ClubTraining t = of(club);
+        t.setTemplate(id);
+        if (t.getCurrent() != null) {
+            t.getCurrent().setTemplate(id);
+        }
+        return true;
+    }
+
+    /**
+     * TR-2t: the template an AI club trains to on that day: pre-season by date, a cup week when a cup tie is
+     * near, recovery when the men are worn, else the era week.
+     */
+    public static String aiTemplate(Club club, LocalDate day, TrainingRules rules) {
+        for (TrainingRules.Template tpl : rules.templates()) {
+            if (tpl.aiMonth(day.getMonthValue())) {
+                return tpl.id();
+            }
+        }
+        if (rules.template(CUP_WEEK) != null && nextCupTie(club, day, (int) rules.value("week-window-days")) != null) {
+            return CUP_WEEK;
+        }
+        if (rules.template(RECOVERY) != null && meanCondition(club) < rules.value("condition-pivot")) {
+            return RECOVERY;
+        }
+        return ERA_WEEK;
     }
 
     /** The player hands the week back to the trainer's era plan. */
@@ -330,6 +383,10 @@ public final class Training {
                 continue;
             }
             ClubTraining t = of(club);
+            if (club != game.getCurrentClub() && (!t.isChosen() || t.getTemplate() != null)
+                    && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
+                applyTemplate(club, aiTemplate(club, today.toLocalDate(), rules), rules);
+            }
             rollWeek(game, club, t, today, rules, messages);
             if (club != game.getCurrentClub()) {
                 aiWeekAway(game, club, today, root, rules);
@@ -362,7 +419,9 @@ public final class Training {
                 t.getReports().remove(0);
             }
         }
-        t.setCurrent(new TrainingWeekReport(start, intensityOf(club, today.getYear(), rules)));
+        TrainingWeekReport next = new TrainingWeekReport(start, intensityOf(club, today.getYear(), rules));
+        next.setTemplate(t.getTemplate());
+        t.setCurrent(next);
     }
 
     private static void train(SaveGame game, Club club, ClubTraining t, LocalDateTime today, RandomSource root,
@@ -616,6 +675,10 @@ public final class Training {
                 : LanguageModLoader.getValue("trainer_note_the_trainer");
         StringBuilder out = new StringBuilder(LanguageModLoader.format("trainer_note_open", who,
                 LanguageModLoader.getValue(effectKey(report))));
+        if (report.getTemplate() != null) {
+            out.append(' ').append(LanguageModLoader.format("training_template_note",
+                    LanguageModLoader.getValue(TEMPLATE_NAME + report.getTemplate().replace('-', '_'))));
+        }
         if (report.getSpecial() != null) {
             out.append(' ').append(LanguageModLoader.getValue("trainer_note_away"));
         }

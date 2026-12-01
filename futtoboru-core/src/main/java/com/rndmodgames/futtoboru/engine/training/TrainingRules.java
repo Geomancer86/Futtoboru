@@ -44,6 +44,14 @@ public final class TrainingRules {
             int costPence, double condition, double injury) {
     }
 
+    /** TR-2t: a plan template the player presses (a week in one go) and AI clubs pick by date. */
+    public record Template(String id, List<String> days, String intensity, Integer aiFromMonth, Integer aiUntilMonth) {
+        /** @return true when the AI's date rule picks this template in that month (1..12) */
+        public boolean aiMonth(int month) {
+            return aiFromMonth != null && aiUntilMonth != null && month >= aiFromMonth && month <= aiUntilMonth;
+        }
+    }
+
     public static final TrainingRules DEFAULTS = defaults();
 
     private static GameData cachedFor;
@@ -53,10 +61,12 @@ public final class TrainingRules {
     private final Map<String, Intensity> intensities;
     private final List<Plan> plans;
     private final Map<String, Week> weeks;
+    private final Map<String, Template> templates;
     private final Map<String, Double> values;
 
     TrainingRules(Map<String, Activity> activities, Map<String, Intensity> intensities, List<Plan> plans,
-            Map<String, Week> weeks, Map<String, Double> values) {
+            Map<String, Week> weeks, Map<String, Template> templates, Map<String, Double> values) {
+        this.templates = Collections.unmodifiableMap(templates);
         this.activities = Collections.unmodifiableMap(activities);
         this.intensities = Collections.unmodifiableMap(intensities);
         this.plans = Collections.unmodifiableList(plans);
@@ -83,6 +93,14 @@ public final class TrainingRules {
                 List.of("walking", "sprints", "ball-practice"), "hard", 2880, 18, 0.01));
         w.put("seaside", new Week("seaside", "Liverpool at St Anne's, 1899", 6, List.of("walking", "sprints", REST_DAY),
                 "normal", 3600, 22, 0.008));
+        Map<String, Template> t = new LinkedHashMap<>();
+        t.put("era-week", new Template("era-week", p.get(0).days(), "normal", null, null));
+        t.put("cup-week", new Template("cup-week",
+                List.of("walking", "sprints", "ball-practice", "sprints", REST_DAY, REST_DAY), "hard", null, null));
+        t.put("recovery", new Template("recovery",
+                List.of("walking", REST_DAY, "walking", REST_DAY, "skipping", REST_DAY), "light", null, null));
+        t.put("pre-season", new Template("pre-season",
+                List.of("walking", "sprints", "walking", "ball-practice", "sprints", "skipping"), "hard", 7, 8));
         Map<String, Double> v = new LinkedHashMap<>();
         v.put("condition-start", 80.0);
         v.put("condition-decay", 0.5);
@@ -100,7 +118,7 @@ public final class TrainingRules {
         v.put("ai-week-chance", 0.4);
         v.put("ai-week-balance", 4.0);
         v.put("history-weeks", 8.0);
-        return new TrainingRules(a, i, new ArrayList<>(p), w, v);
+        return new TrainingRules(a, i, new ArrayList<>(p), w, t, v);
     }
 
     /** The rules of the loaded game data (code defaults when there is none). */
@@ -142,19 +160,30 @@ public final class TrainingRules {
             w.put(r.id(), new Week(r.id(), r.str("example"), r.integer("days"), r.refs("activities"),
                     r.ref("intensity"), r.integer("costPence"), num(r, "condition", 0), num(r, "injury", 0)));
         }
+        Map<String, Template> t = new LinkedHashMap<>();
+        for (DataRecord r : data.all(GameData.TRAINING_TEMPLATE)) {
+            List<String> days = new ArrayList<>();
+            for (String d : new String[] { "monday", "tuesday", "wednesday", "thursday", "friday", "saturday" }) {
+                days.add(r.ref(d) != null ? r.ref(d) : REST_DAY);
+            }
+            t.put(r.id(), new Template(r.id(), days, r.ref("intensity"),
+                    r.has("aiFromMonth") ? r.integer("aiFromMonth") : null,
+                    r.has("aiUntilMonth") ? r.integer("aiUntilMonth") : null));
+        }
         Map<String, Double> v = new LinkedHashMap<>(DEFAULTS.values);
         for (DataRecord r : data.all(GameData.TRAINING_RULE)) {
             v.put(r.id(), num(r, "value", 0));
         }
         return new TrainingRules(a.isEmpty() ? DEFAULTS.activities : a, i.isEmpty() ? DEFAULTS.intensities : i,
-                p.isEmpty() ? DEFAULTS.plans : p, w.isEmpty() ? DEFAULTS.weeks : w, v);
+                p.isEmpty() ? DEFAULTS.plans : p, w.isEmpty() ? DEFAULTS.weeks : w,
+                t.isEmpty() ? DEFAULTS.templates : t, v);
     }
 
     /** The defaults with these rule values replaced (tests, tuning). */
     public TrainingRules withValue(String id, double value) {
         Map<String, Double> v = new LinkedHashMap<>(values);
         v.put(id, value);
-        return new TrainingRules(activities, intensities, plans, weeks, v);
+        return new TrainingRules(activities, intensities, plans, weeks, templates, v);
     }
 
     private static double num(DataRecord r, String field, double def) {
@@ -201,6 +230,15 @@ public final class TrainingRules {
 
     public List<Week> weeks() {
         return new ArrayList<>(weeks.values());
+    }
+
+    public Template template(String id) {
+        return id != null ? templates.get(id) : null;
+    }
+
+    /** @return the plan templates in data order (era week, cup week, recovery, pre-season) */
+    public List<Template> templates() {
+        return new ArrayList<>(templates.values());
     }
 
     public double value(String id) {

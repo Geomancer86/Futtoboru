@@ -307,7 +307,8 @@ out keeps the code default (`InjuryRules`). Saves: `Player.injury` (kind, since,
 `down`, `condition` and `injury` multipliers), `plans.json` (`training-plan`: era default week `monday`..`saturday`
 activity refs, `intensity`, `cupWeek`, `from`/`until` years), `weeks.json` (`training-week`: a week away before a cup
 tie, sourced `example`, `days` 1-7, `activities`, `intensity`, `costPence`, `condition` boost, `injury`),
-`rules.json` (`training-rule`: `id` + `value`: condition start/decay/match/pivot/result weight, trainer scale, recovery
+`templates.json` (`training-template`, TR-2t: era-week/cup-week/recovery/pre-season, `monday`..`saturday`, `intensity`,
+optional `aiFromMonth`/`aiUntilMonth`; ids 1073-1076), `rules.json` (`training-rule`: `id` + `value`: condition start/decay/match/pivot/result weight, trainer scale, recovery
 cut, training-injury days, week window, AI chance/balance, history weeks). Code defaults in `TrainingRules` equal the
 shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, weeks, current, reports) and
 `Player.condition` are optional fields (saveVersion stays 3).
