@@ -25,3 +25,10 @@ because the grounds shape has no lat/lon fields. Corrections: `proposed/core_cor
 1. R-07b: Scottish and Irish grounds (club history sites, Scottish football historical society), Alliance grounds.
 2. Pre-move grounds used in 1888-92 not yet staged (Wolves' Dudley Road details, Grimsby Clee Park, Ewood/Leamington carry-over).
 3. Decide the grounds shape gets `lat`/`lon` (promotion lane).
+
+## Fold (R-07, 2026-12-01)
+- `incoming/R-07/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/core_corrections.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
