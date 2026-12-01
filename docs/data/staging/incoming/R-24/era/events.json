@@ -1,0 +1,141 @@
+[
+  {
+    "id": "press-1893-port-works-athletic-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-port-works-athletic-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "The founding of the Port Works Athletic Club (Buenos Aires port-works employees) is announced in the press in 1893; its men form Retiro Athletic, which joins the league in 1894."
+  },
+  {
+    "id": "press-1894-retiro-athletic-debut",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-15",
+    "effective": "1894-04-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-retiro-athletic-debut",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf",
+      "https://www.rsssf.org/tablesa/arg1894.html"
+    ],
+    "notes": "Retiro Athletic debut in the league on 15 Apr 1894 (0-3 v Lobos); last of seven that year with one point and one goal."
+  },
+  {
+    "id": "press-1896-retiro-v-albion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-08-15",
+    "effective": "1896-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-retiro-v-albion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "Retiro Athletic lose 1-4 to Albion of Montevideo at the Retiro ground on 15 Aug 1896, the day before Albion play Belgrano Athletic; the earliest Uruguayan visit in the study."
+  },
+  {
+    "id": "press-1899-segunda-division-first-season",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-05-21",
+    "effective": "1899-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-segunda-division-first-season",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1899_(Argentina)"
+    ],
+    "notes": "First Second Division season, 21 May to 8 Oct 1899, 72 matches: Banfield 27 points (13 wins, 1 draw, 2 defeats, 58-14), English High School 26, Belgrano B 22, Lanus II 20, Lomas II 18, Porteño 17, Saint Andrew's 6, Maldonado 6, Barker Memorial School 2 (forfeited points, withdrew). The page itself says 10 clubs, an infobox 9 and its lead 5. No promotion or relegation, so Banfield stayed down."
+  },
+  {
+    "id": "press-1900-segunda-division-banfield",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-segunda-division-banfield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1900_(Argentina)"
+    ],
+    "notes": "Second Division 1900, double round-robin of five clubs, 20 matches (dates and results lost): Banfield 14 points (6-2-0, 25-7), English High School II 11, Belgrano Athletic II 8, Central 4, Porteño 3. Banfield champion again, no promotion; English High School joined the First Division; Lomas II and Saint Andrew's went to a Third Division."
+  },
+  {
+    "id": "press-1900-tie-cup-belgrano-rosario",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-tie-cup-belgrano-rosario",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tie_Cup"
+    ],
+    "notes": "Tie Cup 1900 (English Wikipedia list): Belgrano Athletic beat Rosario Athletic 2-0 in the final at Flores Old Ground. No date, line-ups or scorers on the page; the list gives Spencer Leonard (Alumni) as top scorer with 3. Not confirmed by any second source."
+  }
+]
