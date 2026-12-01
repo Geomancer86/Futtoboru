@@ -94,6 +94,7 @@ public class TrainingScreenTable extends VisTable {
 
         plan(body, club, training, rules, year);
         weekAway(body, current, club, rules);
+        note(body, current, club);
         reports(body, training);
         add(body).expand().top().left().pad(UiTheme.space("md"));
     }
@@ -233,6 +234,12 @@ public class TrainingScreenTable extends VisTable {
     }
 
     // ------------------------------------------------------------------------------------------- the reports
+
+    private void note(VisTable body, SaveGame current, Club club) {
+        String note = Training.latestNote(current, club);
+        section(body, text("trainer_note_heading"));
+        wrap(body, note != null ? note : text("trainer_note_none"));
+    }
 
     private void reports(VisTable body, ClubTraining training) {
         section(body, text("training_reports"));
