@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.function.BiFunction;
 import java.util.function.Supplier;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -79,6 +80,7 @@ public class BudgetManager {
     private final Supplier<SaveGame> game;
     private final MessageManager messages;
     private final List<DebtListener> listeners = new ArrayList<>();
+    private BiFunction<Club, LocalDateTime, ClubExpenses> weekSampler;
 
     /** @param messages the inbox for the player's club's warnings (null: no letters) */
     public BudgetManager(Supplier<SaveGame> game, MessageManager messages) {
@@ -88,6 +90,14 @@ public class BudgetManager {
 
     public void addListener(DebtListener listener) {
         listeners.add(listener);
+    }
+
+    /**
+     * FIX-ECO: how a playing week would cost a club (the engine's {@link ExpenseCalculator}), for a budget planned in
+     * the close season; without one every week is priced like the week booked.
+     */
+    public void setWeekSampler(BiFunction<Club, LocalDateTime, ClubExpenses> weekSampler) {
+        this.weekSampler = weekSampler;
     }
 
     // -------------------------------------------------------------------------------------------- the week
@@ -162,24 +172,36 @@ public class BudgetManager {
         BigDecimal wages = BigDecimal.ZERO;
         BigDecimal season35 = ContractTerms.wageBill(club, false);
         BigDecimal summer = ContractTerms.wageBill(club, true);
+        // FIX-ECO: the close season's running costs are lower than a playing week's; a budget planned in the close
+        // season prices its playing weeks on a sampled October week
+        ClubExpenses playingWeek = week;
+        if (ContractCalendar.isCloseSeason(from) && weekSampler != null) {
+            ClubExpenses sample = weekSampler.apply(club, LocalDate.of(season, 10, 1).atStartOfDay());
+            if (sample != null) {
+                playingWeek = sample;
+            }
+        }
+        BigDecimal ground = BigDecimal.ZERO;
+        BigDecimal other = BigDecimal.ZERO;
         LocalDate end = ContractCalendar.seasonEnd(season).toLocalDate();
         for (LocalDate d = from; !d.isAfter(end); d = d.plusWeeks(1)) {
             weeks++;
+            ClubExpenses like = week;
             if (ContractCalendar.isCloseSeason(d)) {
                 wages = wages.add(summer);
             } else {
                 playing++;
                 wages = wages.add(season35);
+                like = playingWeek;
             }
+            ground = ground.add(groundOf(like));
+            other = other.add(otherOf(like));
         }
-        BigDecimal groundWeek = week.getStadiumRent().add(week.getStadiumMaintenance()).add(week.getPitchMaintenance());
-        BigDecimal otherWeek = week.getTotalExpenses().subtract(week.getPlayerWages()).subtract(groundWeek)
-                .subtract(week.getInterestExpenses());
         b.setWeeksPlanned(weeks);
         b.setPlayingWeeksPlanned(playing);
         b.setExpectedWages(wages);
-        b.setExpectedGround(groundWeek.multiply(BigDecimal.valueOf(weeks)));
-        b.setExpectedOther(otherWeek.multiply(BigDecimal.valueOf(weeks)));
+        b.setExpectedGround(ground);
+        b.setExpectedOther(other);
         BigDecimal spend = b.expectedSpend();
         // last season's gates count when a good part of it was played (a game starting in April has a 4-week stub)
         BigDecimal lastGates = last != null && last.getWeeksDone() >= MIN_WEEKS_FOR_LAST_GATES ? last.getActualGates()
@@ -195,6 +217,17 @@ public class BudgetManager {
             b.setLastLevel(last.getLastLevel());
         }
         return b;
+    }
+
+    /** A week's ground: rent and upkeep */
+    private static BigDecimal groundOf(ClubExpenses week) {
+        return week.getStadiumRent().add(week.getStadiumMaintenance()).add(week.getPitchMaintenance());
+    }
+
+    /** A week's running costs other than wages, ground and interest */
+    private static BigDecimal otherOf(ClubExpenses week) {
+        return week.getTotalExpenses().subtract(week.getPlayerWages()).subtract(groundOf(week))
+                .subtract(week.getInterestExpenses());
     }
 
     // ----------------------------------------------------------------------------------------------- debt
