@@ -11,7 +11,10 @@ import com.rndmodgames.futtoboru.data.ClubEconomy;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * FIX-STOKE: the engagements a club starts the game with fit its means, as its committee would have made them.
@@ -108,13 +111,53 @@ public final class StartingTerms {
             if (c == null || c.isAmateur() || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0) {
                 continue;
             }
-            int wage = Math.max(MIN_WAGE_SHILLINGS,
-                    (int) Math.round(ContractBand.shillings(c.getWeeklyWage()) * share));
-            c.setWeeklyWage(ContractBand.ofShillings(wage));
-            if (c.getSummerWage() != null && c.getSummerWage().signum() > 0) {
-                int summer = Math.max(1, (int) Math.round(ContractBand.shillings(c.getSummerWage()) * share));
-                c.setSummerWage(ContractBand.ofShillings(Math.min(summer, wage - 1))); // summer pay stays lower
-            }
+            BigDecimal wage = cutWage(c.getWeeklyWage(), share);
+            c.setWeeklyWage(wage);
+            c.setSummerWage(cutSummer(c.getSummerWage(), share, wage));
         }
+    }
+
+    /** A wage times {@code share}, never below {@link #MIN_WAGE_SHILLINGS}. */
+    static BigDecimal cutWage(BigDecimal wage, double share) {
+        return ContractBand.ofShillings(Math.max(MIN_WAGE_SHILLINGS,
+                (int) Math.round(ContractBand.shillings(wage) * share)));
+    }
+
+    /** Summer pay times {@code share}, kept below the (cut) wage; none stays none. */
+    static BigDecimal cutSummer(BigDecimal summer, double share, BigDecimal cutWage) {
+        if (summer == null || summer.signum() <= 0) {
+            return summer;
+        }
+        int cut = Math.max(1, (int) Math.round(ContractBand.shillings(summer) * share));
+        return ContractBand.ofShillings(Math.min(cut, ContractBand.shillings(cutWage) - 1)); // summer pay stays lower
+    }
+
+    /**
+     * What the club's committee may spend on professionals a playing week in a season, or null for a club outside the
+     * League or without a ground (no cap). The same rule as {@link #fit} applies at the start of the game.
+     */
+    public static BigDecimal meansOf(SaveGame g, Club club, int season) {
+        if (g == null || club == null || club.getStadium() == null || club.getStadium().getCapacity() == null
+                || g.getMainAuthority() == null) {
+            return null;
+        }
+        int homeGames = 0;
+        if (ContractManager.hasLeagueClubs(g)) {
+            for (League league : g.getMainAuthority().getLeagues()) {
+                if (league != null && league.getLeagueClubs() != null && league.getLeagueClubs().stream()
+                        .anyMatch(c -> c != null && club.getId() != null && club.getId().equals(c.getId()))) {
+                    homeGames = league.getLeagueClubs().size() - 1;
+                }
+            }
+        } else { // the League is not formed yet: the data season's clubs, as ContractManager.standingOf
+            java.util.Collection<String> clubs = DatabaseLoader.getInstance().getSeasonLeagueClubs(season);
+            homeGames = clubs.contains(club.getDataId()) ? clubs.size() - 1 : 0;
+        }
+        if (homeGames <= 0) {
+            return null;
+        }
+        ClubEconomy economy = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(season),
+                ContractManager.standingOf(g, club, season));
+        return weeklyMeans(club.getStadium().getCapacity(), economy, homeGames);
     }
 }

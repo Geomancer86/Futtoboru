@@ -6,6 +6,10 @@ import java.math.RoundingMode;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.contracts.StartingTerms;
+import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * G-05 (D28 Q1): what the rest of the game asks a club's committee. The secretary recruits; a weekly wage up to the
@@ -35,15 +39,32 @@ public final class Committee {
      * @return approved without a vote when within the band; otherwise the members' vote (a majority approves)
      */
     public static WageDecision approveWage(Club club, BigDecimal weekly) {
+        return approveWage(null, club, weekly);
+    }
+
+    /**
+     * FIX-STOKE-2: as {@link #approveWage(Club, BigDecimal)}, and a wage that takes a League club's professional bill
+     * beyond its means ({@link StartingTerms#meansOf}) always goes to the vote, the excess over the means counting
+     * like the excess over the band (a committee votes down what the gates cannot carry).
+     */
+    public static WageDecision approveWage(SaveGame game, Club club, BigDecimal weekly) {
         ClubCommittee committee = club != null ? club.getCommittee() : null;
         BigDecimal band = bandWeekly(club);
-        if (weekly == null || weekly.compareTo(band) <= 0) {
+        BigDecimal means = game != null && game.getGameDate() != null && weekly != null
+                ? StartingTerms.meansOf(game, club, ContractCalendar.seasonOf(game.getGameDate().toLocalDate())) : null;
+        double overMeans = 0;
+        if (means != null && means.signum() > 0) {
+            BigDecimal over = ContractTerms.wageBill(club, false).add(weekly).subtract(means);
+            overMeans = over.signum() > 0 ? over.divide(means, 4, RoundingMode.HALF_UP).doubleValue() : 0;
+        }
+        if (weekly == null || (weekly.compareTo(band) <= 0 && overMeans <= 0)) {
             return new WageDecision(true, false, 0, 0, band);
         }
         if (club == null) {
             return new WageDecision(false, false, 0, 0, band);
         }
-        double excess = weekly.subtract(band).divide(band, 4, RoundingMode.HALF_UP).doubleValue();
+        double excess = Math.max(weekly.subtract(band).divide(band, 4, RoundingMode.HALF_UP).doubleValue(), 0)
+                + overMeans;
         int confidence = committee != null ? committee.getConfidence() : 50;
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         // a year of the extra wage the club can carry: easier; a club in debt: harder
