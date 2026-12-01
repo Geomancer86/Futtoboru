@@ -30,6 +30,8 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
+import com.rndmodgames.futtoboru.tables.person.PersonDisplay;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * SAVE-01: a career saved by the last release still loads. Each fixture under {@code saves/} was written by the
@@ -62,8 +64,7 @@ class SaveFixtureTests {
         SaveLoadSystem.setGameFolder(null);
     }
 
-    @Test
-    void v061Loads() throws IOException {
+    private LoadResult decodeV061() throws IOException {
         String text;
         try (InputStream raw = getClass().getClassLoader().getResourceAsStream(V061)) {
             assertNotNull(raw, V061 + " is missing");
@@ -71,8 +72,20 @@ class SaveFixtureTests {
                 text = new String(in.readAllBytes(), StandardCharsets.UTF_8);
             }
         }
+        return SaveCodec.decode(text);
+    }
 
-        LoadResult result = SaveCodec.decode(text);
+    /** D36-9b: the save began as a manager; the player's page reads "Secretary". */
+    @Test
+    void v061RoleShownAsSecretary() throws IOException {
+        SaveGame game = decodeV061().getGame();
+        assertEquals(LanguageModLoader.getValue("role_secretary_display"),
+                PersonDisplay.postName(game.getOwner(), game.getOwner()));
+    }
+
+    @Test
+    void v061Loads() throws IOException {
+        LoadResult result = decodeV061();
 
         assertTrue(result.isLoaded(), result.toString());
         SaveGame game = result.getGame();

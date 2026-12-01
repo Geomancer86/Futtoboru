@@ -47,6 +47,9 @@ public class PersonDetailsScreenTable extends VisTable {
     }
 
     /** the menu the link buttons open screens through */
+    /** D36-9b: the player's own person, shown as "Secretary" whatever an old save says */
+    private Person owner;
+
     public void setMenuManager(MainMenuManager menuManager) {
         this.menuManager = menuManager;
     }
@@ -62,6 +65,7 @@ public class PersonDetailsScreenTable extends VisTable {
         SaveGame save = game instanceof Futtoboru ? ((Futtoboru) game).getSession().getGame() : null;
         Club club = person.getCurrentClubId() == null || save == null ? null : save.getClubById(person.getCurrentClubId());
         LocalDateTime today = save == null ? null : save.getGameDate();
+        owner = save == null ? null : save.getOwner();
         ManagerDetailsData data = ManagerDetailsData.of(person, club, today);
 
         float gap = UiTheme.space("sm");
@@ -91,7 +95,7 @@ public class PersonDetailsScreenTable extends VisTable {
     private VisTable postCard(ManagerDetailsData d) {
         Person p = d.person;
         VisTable card = Cards.card("pd_post");
-        pair(card, "current_job", PersonDisplay.orUnknown(p.getPrimaryProfession() == null ? null : p.getPrimaryProfession().getName()));
+        pair(card, "current_job", PersonDisplay.postName(p, owner));
         if (!d.hasClub()) {
             pair(card, "current_club", LanguageModLoader.getValue("person_no_club"));
             Cards.paragraph(card, LanguageModLoader.getValue("pd_no_club_note"), UiTheme.size("text.wrap.narrow")).colspan(2);

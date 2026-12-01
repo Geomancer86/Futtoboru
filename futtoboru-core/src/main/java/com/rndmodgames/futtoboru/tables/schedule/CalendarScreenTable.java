@@ -59,8 +59,13 @@ public class CalendarScreenTable extends VisTable {
             updateDynamicComponents();
         })).growX().padBottom(UiTheme.space("sm")).row();
         List<CalendarData.Cell> cells = CalendarData.forGame(save, month);
-        left.add(MonthView.grid(cells, null, skin, null, this::open)).growX().row();
+        java.time.LocalDate today = save.getGameDate().toLocalDate();
+        left.add(MonthView.grid(cells, null, skin, day -> pickDay(cells, day, today), this::open)).growX().row();
         left.add(MonthView.legend()).left().padTop(UiTheme.space("sm")).row();
+        com.kotcrab.vis.ui.widget.VisLabel hint = new com.kotcrab.vis.ui.widget.VisLabel(
+                com.rndmodgames.localization.LanguageModLoader.getValue("calendar_free_day_hint"), UiTheme.style("label.small"));
+        hint.setColor(UiTheme.color("text.muted"));
+        left.add(hint).left().padTop(UiTheme.space("xs")).row();
 
         VisTable page = new VisTable();
         page.top();
@@ -70,6 +75,20 @@ public class CalendarScreenTable extends VisTable {
         VisScrollPane scroll = UiScroll.vertical(page);
         add(scroll).grow();
         Log.debug(Log.UI_SCHEDULE, "CalendarScreenTable", "Calendar " + month + ", " + cells.size() + " days");
+    }
+
+    /** QOL-05: a click on a free day opens Arrange a friendly on that date (the Schedule's form) */
+    private void pickDay(List<CalendarData.Cell> cells, java.time.LocalDate day, java.time.LocalDate today) {
+        if (menuManager == null) {
+            return;
+        }
+        for (CalendarData.Cell cell : cells) {
+            if (cell.date().equals(day) && CalendarData.isFreeDay(cell, today)) {
+                Log.info(Log.UI_SCHEDULE, "CalendarScreenTable", "Arrange a friendly from the calendar on " + day);
+                menuManager.arrangeFriendlyOn(day);
+                return;
+            }
+        }
     }
 
     private void open(Match match) {

@@ -202,9 +202,12 @@ class CommitteeTests extends BaseTest {
         assertEquals(1, dismissal.size());
         assertEquals(MessageCategory.JOB, dismissal.get(0).getCategory(), "a job seeker's inbox shows it");
 
-        // the J-01 job market advertises the post; the committee does not take him back
+        // the J-01 job market advertises the club's secretary post (D36-9b: the board lists no other); the committee
+        // does not take him back
+        passDays(1);
+        Profession secretaryPost = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
         JobOpening opening = jobs.getAvailableJobs(preston).stream()
-                .filter(j -> j.getProfessionId().equals(manager.getId())).findFirst().orElse(null);
+                .filter(j -> j.getProfessionId().equals(secretaryPost.getId())).findFirst().orElse(null);
         assertNotNull(opening, "Preston's secretary post is on the Job Board");
         JobApplication application = jobs.applyForJob(owner, opening);
         assertNotNull(application);
@@ -236,9 +239,9 @@ class CommitteeTests extends BaseTest {
         assertTrue(c.getDismissedIds().contains(first));
         assertTrue(letters(CommitteeManager.MSG_DISMISSAL).isEmpty(), "no letter to the player about an AI club");
 
-        // the club's staff step (R-09) appoints a new secretary; the committee judges him from the next day
-        com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.ensure(game, game.getGameDate(), Futtoboru.randomOf(application));
-        passDays(1);
+        // D36-9b: the club advertises the post and appoints a new secretary at the deadline (21-42 days); the
+        // committee judges him from the next day
+        passDays(45);
         Long next = bolton.getStaffId(secretaryPost.getId());
         assertNotNull(next, "the club appointed a new secretary");
         assertNotEquals(first, next, "not the man it dismissed");

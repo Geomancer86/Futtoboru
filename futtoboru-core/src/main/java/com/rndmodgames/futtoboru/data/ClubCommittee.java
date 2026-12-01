@@ -17,6 +17,9 @@ public class ClubCommittee implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
+    /** WHY-01a: the movers kept. */
+    public static final int MAX_MOVERS = 6;
+
     private List<CommitteeMember> members = new ArrayList<>();
 
     /** The football year the expectations below are for; null until first set. */
@@ -52,6 +55,8 @@ public class ClubCommittee implements Serializable {
     private LocalDateTime secretarySince;
     /** People this committee dismissed: it never appoints them again. */
     private List<Long> dismissedIds = new ArrayList<>();
+    /** WHY-01a: what moved the committee in its last judgements, newest first, at most {@link #MAX_MOVERS}. */
+    private List<CommitteeMover> movers = new ArrayList<>();
 
     public ClubCommittee() {
     }
@@ -204,6 +209,29 @@ public class ClubCommittee implements Serializable {
 
     public void setDismissedIds(List<Long> dismissedIds) {
         this.dismissedIds = dismissedIds;
+    }
+
+    /** WHY-01a: what moved the committee lately, newest first (never null). */
+    public List<CommitteeMover> getMovers() {
+        if (movers == null) {
+            movers = new ArrayList<>();
+        }
+        return movers;
+    }
+
+    public void setMovers(List<CommitteeMover> movers) {
+        this.movers = movers;
+    }
+
+    /** WHY-01a: keeps one judgement's movers (already in order of weight) in front, dropping the oldest. */
+    public void addMovers(List<CommitteeMover> week) {
+        if (week == null || week.isEmpty()) {
+            return;
+        }
+        getMovers().addAll(0, week);
+        while (movers.size() > MAX_MOVERS) {
+            movers.remove(movers.size() - 1);
+        }
     }
 
     /** @return the member with that role (the first), or null */

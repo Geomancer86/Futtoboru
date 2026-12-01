@@ -144,6 +144,21 @@ class ContractSeasonTests extends BaseTest {
         roundTrip(game);
     }
 
+    @Test
+    void stokesRenewalsAndSigningsOf1889StayWithinItsMeans() {
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        ContractManager contracts = application.getGameEngine().getContractManager();
+        LocalDateTime may = LocalDateTime.of(1889, 5, 1, 4, 0);
+        game.setGameDate(may);
+        contracts.afterDay(may);
+        Club stoke = game.getAllClubs().stream().filter(c -> "stoke".equals(c.getDataId())).findFirst().orElseThrow();
+        BigDecimal means = StartingTerms.meansOf(game, stoke, 1889);
+        assertNotNull(means, "Stoke is a League club with a ground");
+        BigDecimal bill = ContractTerms.wageBill(stoke, false);
+        assertTrue(bill.compareTo(means.add(new BigDecimal("2"))) <= 0, "Stoke 1889-90 bill " + bill + ", means " + means);
+    }
+
     private static void roundTrip(SaveGame game) {
         // the fixture's manager has no languages (R-11a fills them on load): give them now so the text compares
         com.rndmodgames.futtoboru.system.generators.LanguageGenerator.fillMissing(game.getAllPersons(),

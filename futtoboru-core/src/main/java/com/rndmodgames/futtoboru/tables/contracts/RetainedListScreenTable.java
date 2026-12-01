@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.tables.contracts;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
+import java.math.BigDecimal;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -16,6 +17,7 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
@@ -76,6 +78,7 @@ public class RetainedListScreenTable extends VisTable {
         VisLabel title = new VisLabel(LanguageModLoader.format("contracts_retained_list_title",
                 ContractCalendar.seasonName(season + 1)));
         title.setFontScale(UiTheme.fontScale("heading"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.term(title, "contracts_retained_list_title"); // QOL-06
         this.add(title).left().row();
         this.addSeparator(); // U-20: a hairline under the title, as the other screens
         this.row();
@@ -128,7 +131,7 @@ public class RetainedListScreenTable extends VisTable {
     private void buildRows(ContractManager manager, boolean open) {
         rows.clear();
         String[] headers = { "contracts_col_name", "contracts_col_position", "contracts_col_age", "contracts_col_type",
-                "contracts_col_now", "contracts_col_decision", "contracts_col_offer", "contracts_col_summer",
+                "contracts_col_now", "retained_asks", "contracts_col_decision", "contracts_col_offer", "contracts_col_summer",
                 "contracts_col_reply" };
         for (String h : headers) {
             // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
@@ -145,11 +148,30 @@ public class RetainedListScreenTable extends VisTable {
             if (p == null) {
                 continue;
             }
-            addRow(manager, p, c, open);
+            addRow(manager, p, c, open, asking(manager, p));
         }
     }
 
-    private void addRow(ContractManager manager, Player p, PlayerContract c, boolean open) {
+    /** RET-01: the weekly wage he asks for next season (his asking wage in next season's band) */
+    private BigDecimal asking(ContractManager manager, Player p) {
+        SaveGame save = game.getSession().getGame();
+        ContractBand band = manager.bandOf(currentClub, manager.runningSeason(save) + 1);
+        return ContractTerms.askingWage(p, band, save.getGameDate().toLocalDate());
+    }
+
+    /** RET-01: "Declined: wants 5s more a week", "Declined: has terms elsewhere", or the plain reply state */
+    static String replyText(PlayerContract c, BigDecimal asking, String plain) {
+        if (c.getAnswer() != PlayerContract.Answer.DECLINED || c.getRefusalReason() == null) {
+            return plain;
+        }
+        int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
+        String why = ContractTerms.REFUSED_WAGE.equals(c.getRefusalReason()) && more > 0
+                ? LanguageModLoader.format("retained_refused_wage", Money.format(ContractBand.ofShillings(more)))
+                : LanguageModLoader.getValue("retained_refused_elsewhere");
+        return LanguageModLoader.format("retained_refused", why);
+    }
+
+    private void addRow(ContractManager manager, Player p, PlayerContract c, boolean open, BigDecimal asking) {
         boolean accepted = c.getAnswer() == PlayerContract.Answer.ACCEPTED;
         boolean waiting = ContractManager.isSentAndWaiting(c);
         boolean retained = c.getRetain() == PlayerContract.Retain.RETAINED;
@@ -173,6 +195,8 @@ public class RetainedListScreenTable extends VisTable {
                 .left();
         rows.add(new VisLabel(text(ContractType.labelKey(c.getContractType())))).left();
         rows.add(new VisLabel(ContractManager.terms(c))).left();
+        rows.add(new VisLabel(c.isAmateur() || asking.signum() <= 0 ? text("contracts_terms_amateur_short")
+                : Money.format(asking))).left();
 
         // decision
         VisTable decision = new VisTable(true);
@@ -221,6 +245,7 @@ public class RetainedListScreenTable extends VisTable {
         rows.add(offer).left();
 
         VisCheckBox summer = new VisCheckBox(text("contracts_summer_short"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.term(summer, "contracts_summer_short"); // QOL-06
         summer.setChecked(retained && c.getOfferedSummerWage() != null && c.getOfferedSummerWage().signum() > 0);
         summer.setDisabled(!canOffer);
         summer.addListener(new ChangeListener() {
@@ -238,7 +263,7 @@ public class RetainedListScreenTable extends VisTable {
         String reply = accepted ? "contracts_reply_state_accepted"
                 : c.getAnswer() == PlayerContract.Answer.DECLINED ? "contracts_reply_state_declined"
                         : waiting ? "contracts_reply_state_waiting" : "contracts_reply_state_none";
-        VisLabel replyLabel = new VisLabel(text(reply));
+        VisLabel replyLabel = new VisLabel(replyText(c, asking, text(reply)));
         replyLabel.setColor(UiTheme.color(accepted ? "state.positive"
                 : c.getAnswer() == PlayerContract.Answer.DECLINED ? "state.negative" : "text.secondary"));
         rows.add(replyLabel).left();

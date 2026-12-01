@@ -100,6 +100,12 @@ public class ScheduleScreenTable extends VisTable {
         updateDynamicComponents();
     }
 
+    /** QOL-05: the Calendar's click on a free day: that day picked for Arrange a friendly (its month shown) */
+    public void pickForFriendly(LocalDate day) {
+        selectedDate = day;
+        month = day != null ? YearMonth.from(day) : month;
+    }
+
     /** the friendly form was sent or cleared: no day picked */
     void clearSelectedDate() {
         selectedDate = null;

@@ -82,6 +82,8 @@ public class HomeScreenTable extends VisTable {
         VisTable cards = new VisTable();
         cards.defaults().uniformX().growX().fillY().top().pad(UiTheme.space("xs"));
         if (dashboard.hasClub()) {
+            cards.add(businessCard(dashboard)).colspan(2); // QOL-01: the first card, across both columns
+            cards.row();
             cards.add(fixtureCard(dashboard));
             cards.add(leagueCard(dashboard));
             cards.row();
@@ -101,6 +103,110 @@ public class HomeScreenTable extends VisTable {
     }
 
     // ------------------------------------------------------------------ cards
+
+    /** QOL-01: "Today's business": what awaits a decision, the item due first on top, one button each. */
+    private VisTable businessCard(HomeDashboard dashboard) {
+        VisTable card = card("desk_title");
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        java.time.LocalDate today = dashboard.getDate() != null ? dashboard.getDate().toLocalDate() : null;
+        java.util.List<DeskData.Item> items = DeskData.of(save, today, retainedCloses(save),
+                DeskData.dayOf(dashboard.getNextFixture()));
+        if (items.isEmpty()) {
+            line(card, text("desk_nothing"), "text.muted");
+            return card;
+        }
+        VisTable rows = new VisTable();
+        rows.defaults().left().padBottom(UiTheme.space("xxs"));
+        for (DeskData.Item item : items) {
+            VisLabel what = new VisLabel(deskLine(item));
+            what.setWrap(true);
+            what.setColor(UiTheme.color(item.kind() == DeskData.Kind.SHEET_UNAVAILABLE
+                    || item.kind() == DeskData.Kind.SHEET_EMPTY ? "state.warning" : "text.primary"));
+            rows.add(what).growX().left();
+            VisLabel due = new VisLabel(dueText(item.due(), today));
+            boolean soon = item.due() != null && today != null && !item.due().isAfter(today.plusDays(1));
+            due.setColor(UiTheme.color(soon ? "state.warning" : "text.secondary"));
+            rows.add(due).right().padLeft(UiTheme.space("md"));
+            VisTextButton open = new VisTextButton(text("desk_open"));
+            open.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    openItem(item);
+                }
+            });
+            rows.add(open).right().padLeft(UiTheme.space("sm"));
+            rows.row();
+        }
+        card.add(rows).growX().left();
+        card.row();
+        return card;
+    }
+
+    /** the last day of the retained list while it is open, else null */
+    private java.time.LocalDate retainedCloses(com.rndmodgames.futtoboru.system.SaveGame save) {
+        com.rndmodgames.futtoboru.engine.FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
+        com.rndmodgames.futtoboru.engine.contracts.ContractManager contracts = engine != null ? engine.getContractManager() : null;
+        if (save == null || contracts == null || !contracts.isRetainedListOpen()) {
+            return null;
+        }
+        return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(contracts.runningSeason(save)).toLocalDate();
+    }
+
+    private static String deskLine(DeskData.Item item) {
+        switch (item.kind()) {
+        case LETTER:
+            return format("desk_letter", item.subject() != null ? item.subject() : "");
+        case SHEET_UNAVAILABLE:
+            return format("desk_sheet_unavailable", item.subject(), text(item.reason()));
+        case SHEET_EMPTY:
+            return format("desk_sheet_empty", item.subject());
+        case RETAINED_LIST:
+            return text("desk_retained_list");
+        default:
+            return item.subject() != null ? format("desk_offer", item.subject()) : text("desk_offer_unknown");
+        }
+    }
+
+    private static String dueText(java.time.LocalDate due, java.time.LocalDate today) {
+        if (due == null) {
+            return text("desk_no_date");
+        }
+        if (due.equals(today)) {
+            return text("desk_due_today");
+        }
+        return format("desk_due", GameFormat.mediumDate(due));
+    }
+
+    /** the screen of an item: the letter in the Inbox, the Squad's sheet, the retained list, the Shortlist */
+    private void openItem(DeskData.Item item) {
+        if (menuManager == null) {
+            return;
+        }
+        switch (item.kind()) {
+        case LETTER:
+            menuManager.openMenuEntry(GameScreenId.INBOX);
+            com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() { // once the inbox shows
+                @Override
+                public void run() {
+                    com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox = menuManager.getInboxScreenTable();
+                    if (inbox != null) {
+                        inbox.selectMessage(item.letter());
+                    }
+                }
+            }, 0.1f);
+            break;
+        case SHEET_UNAVAILABLE:
+        case SHEET_EMPTY:
+            menuManager.openMenuEntry(GameScreenId.MAIN_SQUAD);
+            break;
+        case RETAINED_LIST:
+            menuManager.setActiveMainScreen(GameScreenId.RETAINED_LIST);
+            break;
+        default:
+            menuManager.setActiveMainScreen(GameScreenId.SHORTLIST);
+            break;
+        }
+    }
 
     private VisTable fixtureCard(HomeDashboard dashboard) {
         VisTable card = card("dashboard_next_fixture");

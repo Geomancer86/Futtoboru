@@ -36,9 +36,16 @@ abstract class JobGameTestBase extends BaseTest {
         jobs = application.getJobManager();
         staff = application.getClubStaffManager();
         owner = game.getOwner();
-        manager = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
+        manager = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY); // D36-9b: the board lists secretary posts only
         director = DatabaseLoader.getInstance().getProfessionByDataId(Profession.DIRECTOR);
         jobs.setStaffDeparturePerDay(0.0);
+        // D36-9b: a new game starts with every AI club's secretary in his post; these tests need adverts to take
+        for (Club club : new java.util.LinkedHashSet<>(game.getAllClubs())) {
+            if (club != game.getCurrentClub()) {
+                staff.leavePost(club, manager);
+            }
+        }
+        jobs.updateJobOpenings();
     }
 
     /** The owner leaves Preston: a retired player without a club looking for a post (the job-seeker start). */

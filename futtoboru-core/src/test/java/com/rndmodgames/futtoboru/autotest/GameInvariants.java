@@ -299,7 +299,7 @@ public final class GameInvariants {
      * at least 11 registered men.
      */
     static void clubsAtSeasonStart(String where, SaveGame game, List<JobOpening> openings) {
-        Profession secretary = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
+        Profession secretary = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
         Set<Long> advertised = new HashSet<>();
         for (JobOpening o : openings) {
             if (secretary.getId().equals(o.getProfessionId())) {
@@ -309,7 +309,8 @@ public final class GameInvariants {
         for (Club c : game.getAllClubs()) {
             String w = where + " " + c.getName();
             check(c.getStadium() != null, w, "no ground");
-            Long sec = c.getStaff().get(secretary.getId());
+            // D36-9b: the player is his own club's secretary (never stored)
+            Object sec = com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, c);
             check(sec != null || advertised.contains(c.getId()), w, "no secretary and the post is not advertised");
             check(c.getPlayers().size() >= TeamShape.SLOTS, w, "only " + c.getPlayers().size() + " registered men");
         }

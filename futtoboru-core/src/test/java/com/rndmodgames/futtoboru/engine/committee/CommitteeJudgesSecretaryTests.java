@@ -110,15 +110,13 @@ class CommitteeJudgesSecretaryTests extends BaseTest {
         careerAs(Profession.SECRETARY);
         Club mine = game.getCurrentClub();
         untilTheCommitteeMeets();
-        passDays(43); // the job market fills the club's empty manager post (J-01 deadlines 21-42 days)
-        Long aiManager = mine.getStaffId(profession(Profession.MANAGER).getId());
-        assertNotNull(aiManager, "an AI manager at the player's club");
-        assertNotEquals(owner.getId(), aiManager);
+        passDays(43); // D36-9b: the board lists secretary posts only, so nobody fills the empty manager post
+        assertNull(mine.getStaffId(profession(Profession.MANAGER).getId()), "the manager post stays empty");
         assertEquals(owner.getId(), mine.getCommittee().getSecretaryId(), "the player is judged, not that manager");
 
         judgedAndDismissed(mine);
-        // the club has a secretary of its own again the next day, judged from the day after
-        passDays(2);
+        // D36-9b: the club advertises the post and appoints a secretary at the deadline (21-42 days), judged the day after
+        passDays(45);
         Person next = StaffRoles.secretaryOf(game, mine);
         assertNotNull(next);
         assertNotEquals(owner, next);
@@ -142,7 +140,7 @@ class CommitteeJudgesSecretaryTests extends BaseTest {
         Club bolton = DatabaseLoader.getInstance().getClubByDataId("bolton-wanderers");
         Long secretary = bolton.getStaffId(profession(Profession.SECRETARY).getId());
         assertNotNull(secretary);
-        assertNotNull(bolton.getStaffId(profession(Profession.MANAGER).getId()), "a manager appointed too");
+        assertNull(bolton.getStaffId(profession(Profession.MANAGER).getId()), "no manager appointed (D36-9b)");
         assertEquals(secretary, bolton.getCommittee().getSecretaryId(), "the secretary is judged");
         assertEquals(secretary, StaffRoles.secretaryOf(game, bolton).getId(), "the same man recruitment uses");
     }

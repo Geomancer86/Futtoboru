@@ -99,7 +99,7 @@ class JobOffersTests extends JobGameTestBase {
         Club club = DatabaseLoader.getInstance().getClubByDataId("bolton-wanderers");
         assertSame(club, game.getCurrentClub());
         assertEquals(owner.getId(), club.getStaffId(manager.getId()));
-        assertTrue(owner.getPrimaryProfession().is(Profession.MANAGER));
+        assertTrue(owner.getPrimaryProfession().is(Profession.SECRETARY));
         assertTrue(MenuEntries.hasClub(game), "the menu switches to the club menu");
         assertEquals(JobStatus.FILLED, boltonJob.getStatus());
         assertEquals(ApplicationStatus.ACCEPTED, applicationFor(boltonJob).getStatus());
@@ -114,29 +114,18 @@ class JobOffersTests extends JobGameTestBase {
         assertTrue(openOpenings(club, manager).isEmpty(), "the post is not advertised again");
     }
 
-    /** The menu went by the profession: a director hired from the board kept the job-seeker menu. */
-    @Test
-    void acceptingADirectorsPostAlsoGivesTheClubMenu() {
-        becomeJobSeeker();
-        jobs.applyForJob(owner, opening("bolton-wanderers", director));
-        assertTrue(jobs.acceptOffer(jobs.getPlayerOffers(owner).get(0)));
-        assertTrue(owner.getPrimaryProfession().is(Profession.DIRECTOR));
-        assertTrue(MenuEntries.hasClub(game), "a director with a club sees the club menu");
-    }
-
     /** A move vacated the new profession's post at the old club, not the post he held. */
     @Test
     void movingClubsVacatesTheOldPost() {
         becomeJobSeeker();
-        jobs.applyForJob(owner, opening("bolton-wanderers", director));
+        jobs.applyForJob(owner, opening("bolton-wanderers", manager));
         jobs.acceptOffer(jobs.getPlayerOffers(owner).get(0));
         Club bolton = game.getCurrentClub();
-        // the director is offered Derby's manager's post (a club approaches him)
         JobOffer derby = jobs.makeOffer(opening("derby-county", manager), owner);
         assertTrue(jobs.acceptOffer(derby));
-        assertNull(bolton.getStaffId(director.getId()), "the old post is vacant again");
+        assertNull(bolton.getStaffId(manager.getId()), "the old post is vacant again");
         assertEquals(DatabaseLoader.getInstance().getClubByDataId("derby-county").getId(), owner.getCurrentClubId());
-        assertNull(bolton.getStaffId(manager.getId()), "nobody was taken off a post the director did not hold");
+        assertTrue(MenuEntries.hasClub(game), "a secretary with a club sees the club menu");
     }
 
     /** The round never advanced ("Round 0/3" for ever, no limit). */

@@ -311,7 +311,7 @@ public final class Signings {
             offer.setSigningOnPence(0);
         } else {
             offer.setExpensesPence(0);
-            Committee.WageDecision vote = Committee.approveWage(club, Shortlists.pounds(offer.getWeeklyPence()));
+            Committee.WageDecision vote = Committee.approveWage(game, club, Shortlists.pounds(offer.getWeeklyPence()));
             if (vote.voted() && Shortlists.isHuman(game, club)) {
                 post(game, club, now, MSG_VOTE, LanguageModLoader.format("signing_vote_title",
                         CandidateSources.name(p.getPerson())),

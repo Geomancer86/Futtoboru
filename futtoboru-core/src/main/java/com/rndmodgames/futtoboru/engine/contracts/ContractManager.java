@@ -282,6 +282,9 @@ public class ContractManager {
         double chance = ContractTerms.acceptChance(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking, age);
         RandomSource rng = random().fork("contracts:answer:" + season + ":" + c.getPlayerId());
         c.setAnswer(ContractTerms.accepts(chance, rng) ? PlayerContract.Answer.ACCEPTED : PlayerContract.Answer.DECLINED);
+        // RET-01: why he said no, for the retained list
+        c.setRefusalReason(c.getAnswer() == PlayerContract.Answer.DECLINED
+                ? ContractTerms.refusalReason(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking) : null);
     }
 
     // ------------------------------------------------------------------------------------------- the rollover
@@ -411,6 +414,7 @@ public class ContractManager {
         }
         ranked.sort(Comparator.comparingDouble((Player p) -> -ContractTerms.ability(p))
                 .thenComparing(ContractManager::idOf, Comparator.nullsLast(Comparator.naturalOrder())));
+        List<PlayerContract> decided = new ArrayList<>();
         for (int i = 0; i < ranked.size(); i++) {
             Player p = ranked.get(i);
             PlayerContract c = contractOf(ending, p);
@@ -439,7 +443,47 @@ public class ContractManager {
                         .withNoise(asking, 0.25 + 0.5 * rng.nextDouble(), band);
                 c.setOfferedWage(wage);
                 c.setOfferedSummerWage(c.hasSummerPay() ? ContractTerms.summerFor(wage, band) : BigDecimal.ZERO);
+                decided.add(c);
             }
+        }
+        cutOffersToMeans(club, decided, season + 1);
+    }
+
+    /**
+     * FIX-STOKE-2: the committee's offers keep a League club's professional wage bill within its means
+     * ({@link StartingTerms#meansOf}): the men it decided are offered the same share less (no draw), never below
+     * {@link StartingTerms#MIN_WAGE_SHILLINGS}. Every other engagement of the club (amateurs' expenses, men the
+     * manager decided or already engaged) counts as spent.
+     */
+    private void cutOffersToMeans(Club club, List<PlayerContract> offers, int season) {
+        BigDecimal means = StartingTerms.meansOf(game(), club, season);
+        if (means == null || offers.isEmpty()) {
+            return;
+        }
+        BigDecimal offered = BigDecimal.ZERO;
+        for (PlayerContract c : offers) {
+            offered = offered.add(c.getOfferedWage());
+        }
+        BigDecimal spent = BigDecimal.ZERO;
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c == null || offers.contains(c) || !Boolean.TRUE.equals(c.getIsActive())
+                    || c.getRetain() == PlayerContract.Retain.NOT_RETAINED) {
+                continue;
+            }
+            BigDecimal wage = c.getRetain() == PlayerContract.Retain.RETAINED && c.getOfferedWage() != null
+                    ? c.getOfferedWage() : c.getWeeklyWage();
+            spent = spent.add(wage != null ? wage : BigDecimal.ZERO)
+                    .add(c.getWeeklyExpenses() != null ? c.getWeeklyExpenses() : BigDecimal.ZERO);
+        }
+        BigDecimal room = means.subtract(spent);
+        if (offered.signum() <= 0 || offered.compareTo(room) <= 0) {
+            return;
+        }
+        double share = Math.max(0, room.doubleValue()) / offered.doubleValue();
+        for (PlayerContract c : offers) {
+            BigDecimal wage = StartingTerms.cutWage(c.getOfferedWage(), share);
+            c.setOfferedSummerWage(StartingTerms.cutSummer(c.getOfferedSummerWage(), share, wage));
+            c.setOfferedWage(wage);
         }
     }
 
@@ -596,6 +640,12 @@ public class ContractManager {
         if (professional) {
             c.setContractType(ContractType.PROFESSIONAL);
             BigDecimal wage = ContractTerms.askingWage(p, band, start.toLocalDate());
+            BigDecimal means = StartingTerms.meansOf(g, club, season);
+            if (means != null) { // FIX-STOKE-2: what is left of the club's means, never below the least wage
+                BigDecimal room = means.subtract(ContractTerms.wageBill(club, false));
+                wage = ContractBand.ofShillings(Math.max(StartingTerms.MIN_WAGE_SHILLINGS,
+                        Math.min(ContractBand.shillings(wage), ContractBand.shillings(room))));
+            }
             c.setWeeklyWage(wage);
             c.setSummerWage(rng.nextDouble() < band.getSummerPayShare() ? ContractTerms.summerFor(wage, band)
                     : BigDecimal.ZERO);
