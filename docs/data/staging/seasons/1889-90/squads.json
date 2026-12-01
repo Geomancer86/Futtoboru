@@ -332,9 +332,10 @@
     "ground": "abbey-park",
     "players": [
       "jimmy-lundie-1861",
-      "david-black-1870"
+      "david-black-1870",
+      "william-hopewell-1864"
     ],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. William Turtle Hopewell, half back, Grimsby 1889-90 (Wikipedia). Core id william-hopewell-1864 (Derby 1888-89) is the same man. Sources: https://en.wikipedia.org/wiki/William_Hopewell"
   },
   {
     "club": "newton-heath",
@@ -353,7 +354,6 @@
       "willie-stewart-1870",
       "william-tait-1864",
       "james-pedley-1865",
-      "andrew-mitchell-1865",
       "charlie-harrison-1865",
       "edgar-wilson-1865",
       "tom-craig-1865",
@@ -392,14 +392,19 @@
   {
     "club": "long-eaton-rangers",
     "ground": "recreation-ground",
-    "players": [],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "players": [
+      "billy-hutchinson-1865"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Only man found: William Hutchinson, right winger, joined at the end of 1889-90 (Wikipedia). Core id billy-hutchinson-1865 is taken as him (Stoke 1888-89 appearance matches); unverified. Sources: https://en.wikipedia.org/wiki/Billy_Hutchinson_(footballer,_born_1870)"
   },
   {
     "club": "birmingham-st-georges",
     "ground": "cape-hill",
-    "players": [],
-    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+    "players": [
+      "john-devey-1866",
+      "billy-siddons-1864"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial: only men a club-history page places in the season (Devey top scorer with 17; Siddons 1889-91 per infobox). Squad otherwise unknown. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/William_Siddons"
   },
   {
     "club": "wrexham",

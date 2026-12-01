@@ -574,9 +574,10 @@
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/mitchell_andrew.html"
     ],
-    "notes": "Named on the season page; no birth year found, estimated. Scottish full-back; Wikipedia gives only \"before 1875\"."
+    "notes": "WARNING (mufcinfo): Andrew Mitchell, right-back born Scotland, aged 22, joined Newton Heath from Airdrieonians only in Sept 1892 (61 apps, left for Burton Swifts May 1894). His 1889-90 and 1890-91 Newton Heath squad entries (R-03) look wrong; born about 1870."
   },
   {
     "id": "charlie-harrison-1865",
@@ -598,9 +599,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Newton_Heath_LYR_F.C._season",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/wilson_edgar.html"
     ],
-    "notes": "Named on the season page; no birth year found, estimated. 19 Alliance appearances."
+    "notes": "mufcinfo: J. Edgar Wilson, inside-left, Newton Heath from Aug 1889 (14 goals in 40), Walsall Town Swifts 1890-92 (12 Alliance games; ever-present first 17 of 1891-92). Birth date unknown. His Walsall entries are not staged."
   },
   {
     "id": "jimmy-cowan-1868",
@@ -3105,9 +3107,10 @@
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18891890.htm",
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18901891.htm",
-      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/craig_thomas.html"
     ],
-    "notes": "Thomas Craig, forward (Wikipedia list: 1890, 2 apps); mufcinfo gives only 'T. Craig'. Named on the cited squad list; no birth year found, estimated (placeholder 1865). Nationality unknown, england assumed."
+    "notes": "mufcinfo: Thomas Craig, forward, born Manchester; Newton Heath 1889/90-1891, scorer in the first FA Cup tie 18 Jan 1890 (Preston, lost 6-1), Stockport County 1891; died 1936. Birth date unknown."
   },
   {
     "id": "charles-felton-1865",
@@ -3119,20 +3122,22 @@
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18891890.htm",
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18901891.htm",
-      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/felton_charles.html"
     ],
-    "notes": "Half-back 1890 (Wikipedia list: Charles Felton; mufcinfo prints 'Felton George'). Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "mufcinfo: Charles Felton, half-back, born Birmingham (Handsworth Oakfield, Excelsior, Small Heath Alliance), Newton Heath 1887-95 \"eternal reserve\", died 7 Aug 1918. Birth date unknown."
   },
   {
     "id": "john-clements-1865",
     "firstName": "John",
     "lastName": "Clements",
-    "born": "1865",
+    "born": "1867-11-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18901891.htm",
-      "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm"
+      "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/clements_john.html"
     ],
     "notes": "mufcinfo Newton Heath squads 1890-91 and 1891-92 (England flag). Named on the cited squad list; no birth year found, estimated (placeholder 1865). Possibly the Notts County man john-clements-1864 (core): not established, not merged."
   },
@@ -3146,20 +3151,22 @@
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18901891.htm",
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
-      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/denman_joseph.html"
     ],
-    "notes": "Full-back (Wikipedia list: Joseph Denman, 1891, 1 app). Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "mufcinfo: Joe Denman, right-back, from South Bank (Cleveland), joined Newton Heath Mar 1891, Darlington 1892. Birth date and place unknown."
   },
   {
     "id": "george-evans-1865-2",
     "firstName": "George",
     "lastName": "Evans",
-    "born": "1865",
+    "born": "1864-06-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18901891.htm",
-      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/evans_george.html"
     ],
     "notes": "Forward, 1890, 1 app (Wikipedia list). Named on the cited squad list; no birth year found, estimated (placeholder 1865). Different man from george-evans-1865 (West Brom) unless a source says otherwise."
   },
@@ -3173,9 +3180,10 @@
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18901891.htm",
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
-      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/sharpe_william.html"
     ],
-    "notes": "Forward 1890-91 (2 apps per Wikipedia list). Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "mufcinfo: William Sharpe, forward, born Nottingham; Newton Heath 1890-91, Ardwick 1891-92, Loughborough, Arsenal 1894, Glossop, Oldham Athletic to 1901. Birth date unknown."
   },
   {
     "id": "john-slater-1865",
@@ -3187,9 +3195,10 @@
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18901891.htm",
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
-      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/slater_john.html"
     ],
-    "notes": "Goalkeeper 1890-91 (4 apps per Wikipedia list); mufcinfo 'Slater J. F.'. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "mufcinfo: John Frank Slater, goalkeeper, born Nottingham (Basford Rovers), Newton Heath Aug 1890-92, Fairfield 1892-93. Birth date unknown."
   },
   {
     "id": "bob-donaldson-1865",
@@ -3228,9 +3237,10 @@
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Newton_Heath_LYR_F.C._season",
-      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/mathieson_william.html"
     ],
-    "notes": "Forward 1891-94; scored in a league match 1891-92. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "mufcinfo: William Mathieson, outside-left, born Glasgow (Glasgow Thistle), joined Newton Heath March 1892, 10 apps to 1894, Fairfield 1894-96. Birth date unknown."
   },
   {
     "id": "john-sneddon-1865",
@@ -3242,9 +3252,10 @@
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Newton_Heath_LYR_F.C._season",
-      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/sneddon_john.html"
     ],
-    "notes": "Forward 1891 (3 apps per Wikipedia list); scored in league, FA Cup. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "mufcinfo: John Sneddon, forward, born Scotland; Airdrieonians, Hearts to Nov 1888, Accrington trial Apr 1891, Newton Heath 1891-92, left Oct 1892. Birth date unknown."
   },
   {
     "id": "arthur-henrys-1865",
@@ -3256,9 +3267,10 @@
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Newton_Heath_LYR_F.C._season",
-      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/henrys_arthur.html"
     ],
-    "notes": "Half-back 1891-93; scored in an FA Cup match 1891-92. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "mufcinfo: Arthur Henrys, engine fitter, born Newcastle (Nottingham clubs, Gainsborough Trinity 1890-91), Newton Heath 1891-93, Leicester Fosse Mar 1893; died 29 Jun 1922. Birth date unknown."
   },
   {
     "id": "charlie-partridge-1865",
@@ -3472,11 +3484,12 @@
     "id": "wilbert-harrison-1865",
     "firstName": "Wilbert",
     "lastName": "Harrison",
-    "born": "1865",
+    "born": "1867",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Wilbert_Harrison_(footballer)"
     ],
     "notes": "Forward, 1 app. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
   },
@@ -14931,5 +14944,70 @@
       "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Banfield 1900, noted for dribbling (es Banfield article); the Flores blog also lists a Charles Douglas Moffatt as a Flores football player."
+  },
+  {
+    "id": "ted-hadley-1865",
+    "firstName": "Ted",
+    "lastName": "Hadley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.",
+      "https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C."
+    ],
+    "notes": "Regular Birmingham St George's goalkeeper who left for Burton Swifts before 1891-92 (club page). Named on the cited page; no birth found, estimated (placeholder 1865)."
+  },
+  {
+    "id": "john-castle-1865",
+    "firstName": "John",
+    "lastName": "Castle",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.",
+      "https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C."
+    ],
+    "notes": "Birmingham St George's player who left for West Bromwich Albion before the final season 1891-92 (club page). No birth found, estimated (placeholder 1865)."
+  },
+  {
+    "id": "harry-stansbie-1865",
+    "firstName": "Harry",
+    "lastName": "Stansbie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.",
+      "https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C."
+    ],
+    "notes": "Goalkeeper and cellarman at the brewery whose connection brought the club to Cape Hill (Mitchells Brewery page). Season not stated. No birth found, estimated (placeholder 1865)."
+  },
+  {
+    "id": "harry-davies-1865",
+    "firstName": "Harry",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.",
+      "https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C."
+    ],
+    "notes": "Sold by Birmingham St George's to The Wednesday for GBP 40; the club later sued him over overpaid wages. Year of the move not stated (placed 1890-91 St George's, 1891-92 Wednesday: unverified). No birth found, estimated (placeholder 1865). Not matched to any other Davies."
+  },
+  {
+    "id": "george-perrins-1873",
+    "firstName": "George",
+    "lastName": "Perrins",
+    "born": "1873-02-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Perrins",
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
+    ],
+    "notes": "Born Birmingham; half back / right-back. Birmingham St George's until 1892, then Newton Heath 1892-96, Luton Town, Chatham, Stockport County."
   }
 ]
