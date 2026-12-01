@@ -158,6 +158,12 @@ def fold(staging: Path, fid: str) -> Result:
             continue
         top_path = staging / rel
         top = read(top_path) if top_path.exists() else None
+        # Lanes sometimes wrap a proposed list as {note, corrections: [...]}: fold the list inside.
+        if rel.startswith("proposed/"):
+            if isinstance(data, dict) and isinstance(data.get("corrections"), list):
+                data = data["corrections"]
+            if isinstance(top, dict) and isinstance(top.get("corrections"), list):
+                top = top["corrections"]
         if rel.startswith("text/") and isinstance(data, dict):
             new = fold_text(top if isinstance(top, dict) else {}, data, rel, res.conflicts, stats)
         elif isinstance(data, list):

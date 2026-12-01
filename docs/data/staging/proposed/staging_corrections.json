@@ -2662,5 +2662,545 @@
     ],
     "notes": "Wikipedia infobox/header coordinates",
     "applied": true
+  },
+  {
+    "id": "sammy-nicholls-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sammy_Nicholls"
+    ],
+    "applied": true
+  },
+  {
+    "id": "alfred-geddes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Geddes"
+    ],
+    "applied": true
+  },
+  {
+    "id": "roddy-mcleod-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-02-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roddy_McLeod"
+    ],
+    "applied": true
+  },
+  {
+    "id": "tommy-arthern-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-09-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Arthern"
+    ],
+    "applied": true
+  },
+  {
+    "id": "ike-brookes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1861-01-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ike_Brookes"
+    ],
+    "applied": true
+  },
+  {
+    "id": "jesse-stanley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jesse_Stanley"
+    ],
+    "applied": true
+  },
+  {
+    "id": "billy-draycott-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-02-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Draycott"
+    ],
+    "applied": true
+  },
+  {
+    "id": "jack-proctor-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Proctor_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "john-tunnicliffe-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1866",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Tunnicliffe_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "ted-evans-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Evans_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "billy-forrester-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Forrester_(footballer,_born_1869)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "bobby-smith-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Smith_(footballer,_born_1870)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "francis-banks-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francis_Banks"
+    ],
+    "applied": true
+  },
+  {
+    "id": "archibald-barton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1862",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archibald_Barton"
+    ],
+    "applied": true
+  },
+  {
+    "id": "edward-clarke-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edward_Clarke_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "billy-walton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-08-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Walton"
+    ],
+    "applied": true
+  },
+  {
+    "id": "dick-wilcock-1865",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Wilcock"
+    ],
+    "applied": true
+  },
+  {
+    "id": "dick-wilcock-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-10-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Wilcock"
+    ],
+    "applied": true
+  },
+  {
+    "id": "jack-hallam-1865",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hallam_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "jack-hallam-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-06-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hallam_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "jimmy-owen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Owen"
+    ],
+    "applied": true
+  },
+  {
+    "id": "len-mudie-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Mudie"
+    ],
+    "applied": true
+  },
+  {
+    "id": "len-mudie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Mudie"
+    ],
+    "applied": true
+  },
+  {
+    "id": "daniel-spiers-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Spiers"
+    ],
+    "applied": true
+  },
+  {
+    "id": "daniel-spiers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Spiers"
+    ],
+    "applied": true
+  },
+  {
+    "id": "alec-stewart-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "alec-stewart-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "archibald-kaye-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archibald_Kaye"
+    ],
+    "applied": true
+  },
+  {
+    "id": "archibald-kaye-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archibald_Kaye"
+    ],
+    "applied": true
+  },
+  {
+    "id": "claude-lambie-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claude_Lambie"
+    ],
+    "applied": true
+  },
+  {
+    "id": "claude-lambie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claude_Lambie"
+    ],
+    "applied": true
+  },
+  {
+    "id": "jimmy-hill-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "jimmy-hill-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "william-mccoll-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McColl_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "william-mccoll-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-02-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McColl_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "john-walker-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "john-walker-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1866",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "john-cameron-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1868)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "harry-hammond-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Hammond_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "bob-cain-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "bob-cain-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1866-02-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "james-weir-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Weir_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "james-weir-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-01-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Weir_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "william-locker-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1866-02-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Locker"
+    ],
+    "applied": true
+  },
+  {
+    "id": "thomas-wyllie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-04-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Wyllie"
+    ],
+    "applied": true
+  },
+  {
+    "id": "william-thomson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-05-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Thomson_(Dumbarton_footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "john-mcpherson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-06-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1868)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "percy-hislop-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-09-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Percy_Hislop"
+    ],
+    "applied": true
+  },
+  {
+    "id": "david-hislop-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-09-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Percy_Hislop"
+    ],
+    "applied": true
+  },
+  {
+    "id": "robert-marshall-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-10-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Marshall_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "bob-blyth-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-10-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Blyth"
+    ],
+    "applied": true
+  },
+  {
+    "id": "tom-dunbar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-08-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Dunbar_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "john-barker-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-06-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Barker_(Scottish_footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "frank-watt-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1866-02-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Watt_(footballer)"
+    ],
+    "applied": true
   }
 ]
