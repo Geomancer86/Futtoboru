@@ -369,6 +369,7 @@ public class ContractManager {
             // the season's money starts again from nothing (the Finances screen's "this season")
             club.setSeasonIncome(BigDecimal.ZERO);
             club.setSeasonExpenditure(BigDecimal.ZERO);
+            club.setSeasonPrizeIncome(BigDecimal.ZERO);
         }
 
         int signed = fillSquads(g, settled, next, start, day, mine, summary, releasedBy);

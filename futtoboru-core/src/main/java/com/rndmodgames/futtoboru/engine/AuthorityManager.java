@@ -323,13 +323,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         java.math.BigDecimal championPrize = LEAGUE_CHAMPION_PRIZE;
         java.math.BigDecimal runnerUpPrize = LEAGUE_RUNNER_UP_PRIZE;
         
-        if (champion.getClubBalance() != null) {
-            champion.setClubBalance(champion.getClubBalance().add(championPrize));
-        }
-        
-        if (runnerUp != null && runnerUp.getClubBalance() != null) {
-            runnerUp.setClubBalance(runnerUp.getClubBalance().add(runnerUpPrize));
-        }
+        // BUG-09: the prize is season income (and the balance), not only a balance entry
+        com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(champion, championPrize);
+        com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(runnerUp, runnerUpPrize);
         
         // Create completion and awards messages
         MessageManager messageManager = game.getGameEngine().getMessageManager();
