@@ -36,3 +36,16 @@ Table: Fluminense 18 (10 P, 9-0-1, 52-6), Paysandu 14 (7-0-3, 26-12), Rio Cricke
 1. RSSSF Brazil / Portuguese Wikipedia 1906 Paulista, 1907-1910 Paulista and Carioca (Liga Metropolitana 1907 onwards, Corinthians 1910, Palestra), match results and line-ups, Riachuelo/Rio Cricket pages, first Brazil v Argentina matches.
 2. Brazilian census 1890 and 1900/1906 (IBGE) for São Paulo, Rio and Niterói, plus lat/lon for the bairros.
 3. Other states 1901-1906: Bahia (Zuza Ferreira 1901), Rio Grande do Sul (Rio Grande 1900, Grêmio 1903, Internacional 1909), Minas (1904), Recife 1905.
+
+## Fold (R-18, 2026-12-01)
+- `incoming/R-18/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1902/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

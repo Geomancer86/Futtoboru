@@ -329,5 +329,75 @@
       "https://es.wikipedia.org/wiki/Deutscher_Fussball_Klub"
     ],
     "notes": "Capacity not sourced; whether Deutscher's ground and Nacional's were the same pitch is unsure (the Spanish Deutscher page says 'beside the current Gran Parque Central')."
+  },
+  {
+    "id": "velodromo-paulistano-sao-paulo",
+    "name": "Velódromo Paulistano",
+    "description": "Velódromo de São Paulo (Velódromo Paulista), Rua da Consolação, between Martinho Prado and Olinda streets, on land of Veridiana Prado. Built 1891-92 as a cycling track, opened 21 June 1896; the football field opened 18 Oct 1901 (1-1, São Paulo v Rio selections). Main venue of the first Paulista leagues; Paulistano's home. Sold on Veridiana Prado's death (1910), expropriated 1915 for Rua Nestor Pestana, demolished 1916.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Vel%C3%B3dromo_Paulistano",
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano"
+    ],
+    "notes": "Capacity about 2,000, later 5,000 (undated). Used as Internacional's home in 1902 per the league page.",
+    "capacity": 2000
+  },
+  {
+    "id": "chacara-dulley-sao-paulo",
+    "name": "Chácara Dulley",
+    "description": "Chácara Dulley, a farm plot in Bom Retiro lent to SPAC by the Dulley family (site of today's Avenida Tiradentes); SPAC's sports ground and an early training field of Internacional.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo_Athletic_Club",
+      "https://pt.wikipedia.org/wiki/Sport_Club_Internacional_(S%C3%A3o_Paulo)"
+    ],
+    "notes": "Capacity not sourced. The 1902 league page gives SPAC's ground as 'Rua da Consolação' (its clubhouse was in Consolação from 1899)."
+  },
+  {
+    "id": "parque-antarctica-paulista-sao-paulo",
+    "name": "Parque Antarctica Paulista",
+    "description": "Parque Antarctica Paulista, São Paulo; named as the 1902 ground of Mackenzie and Germânia and the site of the 25 Oct 1903 playoff (SPAC 2-1 Paulistano).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "Location and capacity not read."
+  },
+  {
+    "id": "varzea-do-carmo-sao-paulo",
+    "name": "Várzea do Carmo",
+    "description": "Várzea do Carmo, the riverside meadow in Brás, São Paulo, where the São Paulo Railway beat the Gas Company 4-2 on 14 April 1895, counted as the first organised football match in Brazil.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Charles_Miller",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_futebol_do_Brasil"
+    ],
+    "notes": "Pitch, not an enclosed ground."
+  },
+  {
+    "id": "campo-da-rua-guanabara-laranjeiras",
+    "name": "Campo da Rua Guanabara",
+    "description": "Fluminense's ground in Laranjeiras, Rio de Janeiro (Rua Guanabara, now Rua Pinheiro Machado), on the site of today's Estádio Manoel Schwartz. First major match 14 Aug 1904 v Paulistano with a small wooden stand and paid admission; Eduardo Guinle paid for Rio's first football grandstand in 1905. Used by Paysandu 1906-14 and for the 1906 league matches.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_das_Laranjeiras",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+    ],
+    "notes": "Capacity not sourced for this period. The 1919 concrete stadium held 18,000. The Fluminense page says the club played at Laranjeiras from 1904."
+  },
+  {
+    "id": "campo-da-rua-paysandu-flamengo",
+    "name": "Campo da Rua Paysandu",
+    "description": "Paysandu Cricket Club's field on Rua Paysandu, Laranjeiras/Flamengo, Rio de Janeiro; Fluminense's first field (first match 19 Oct 1902, 8-0 v Rio Football Club).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Paysandu_Cricket_Club",
+      "https://pt.wikipedia.org/wiki/Fluminense_Football_Club"
+    ],
+    "notes": "Capacity not sourced. The 1906 league page puts Paysandu in Flamengo; the Fluminense page puts the field in Laranjeiras (the street straddles both)."
+  },
+  {
+    "id": "rua-da-constituicao-niteroi",
+    "name": "Campo da Rua da Constituição",
+    "description": "Rio Cricket's ground in Praia Grande, Niterói, across Guanabara Bay from Rio; the venue of 1906 league matches such as the title decider Rio Cricket v Fluminense (1-4).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+    ],
+    "notes": "Capacity not sourced."
   }
 ]

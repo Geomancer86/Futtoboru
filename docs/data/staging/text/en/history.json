@@ -514,6 +514,106 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Montevideo_Wanderers_F.C."
       ]
+    },
+    "sao-paulo-athletic-club": {
+      "hook": "The railwaymen's club of Charles Miller.",
+      "history": [
+        "São Paulo Athletic Club was founded on 13 May 1888 in a bar on Rua São Bento by British railway engineers and clerks, with William Snape as first president. Football began in 1895 on the initiative of Charles Miller. The club won the first three Paulista leagues, 1902 to 1904, in light blue and white."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo_Athletic_Club"
+      ]
+    },
+    "clube-athletico-paulistano": {
+      "hook": "Runner-up three times, then champion.",
+      "history": [
+        "Club Athletico Paulistano was founded on 29 December 1900 by 59 men, with the journalist Bento Pereira Bueno as first president. Its football section was approved in late 1901 and trained at the Velódromo on Rua da Consolação. It was runner-up in the first three leagues and won its first title in 1905."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano"
+      ]
+    },
+    "mackenzie-college-sao-paulo": {
+      "hook": "The first club of Brazilians.",
+      "history": [
+        "Mackenzie College students founded their athletic association on 18 August 1898, the first football body made entirely of Brazilians. On 3 May 1902 it won the first official Paulista match, 2-1 against Germânia."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Mackenzie_College"
+      ]
+    },
+    "internacional-sao-paulo": {
+      "hook": "Founded by those the other clubs turned away.",
+      "history": [
+        "Sport Club Internacional was founded on 19 August 1899 by about 25 young men of many nationalities who had been shut out of the other clubs. It trained at Chácara Dulley, was one of the five founders of the Liga Paulista and played the league from 1902."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Sport_Club_Internacional_(S%C3%A3o_Paulo)"
+      ]
+    },
+    "germania-sao-paulo": {
+      "hook": "The German club, later Pinheiros.",
+      "history": [
+        "Sport Club Germânia was founded on 7 September 1899 by young Germans in São Paulo, led by Hans Nobiling, who named it after his old club in Hamburg. Strengthened by Hermann Friese from 1903, it was runner-up in 1905 and champion in 1906. It became Pinheiros in 1942."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Pinheiros"
+      ]
+    },
+    "fluminense-football-club": {
+      "hook": "Oscar Cox's club and the first Rio champion.",
+      "history": [
+        "Fluminense Football Club was founded on 21 July 1902 in Rio de Janeiro, with Oscar Cox as its first president. It played at the Paysandu field, then at Rua Guanabara in Laranjeiras, and won the first Carioca league in 1906, scoring 52 goals in ten games."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Fluminense_Football_Club",
+        "https://pt.wikipedia.org/wiki/Oscar_Cox"
+      ]
+    },
+    "botafogo-football-club": {
+      "hook": "From the Electro Club to Botafogo.",
+      "history": [
+        "Botafogo began as the Electro Club of two students, Flávio Ramos and Emmanuel Sodré, and was founded on 12 August 1904. Its first friendly, on 2 October 1904, was a 3-0 loss to Football and Athletic. It took its striped shirt in 1906."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas"
+      ]
+    },
+    "bangu-athletic-club": {
+      "hook": "The mill club of Bangu.",
+      "history": [
+        "Bangu Athletic Club was founded on 17 April 1904 at the Bangu textile mill, after Andrew Procter proposed a club in December 1903. It lost its first game 5-0 to Rio Cricket and played in the first Carioca league in 1906."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Bangu_Atl%C3%A9tico_Clube"
+      ]
+    },
+    "paysandu-cricket-club": {
+      "hook": "Runner-up of the first Rio league.",
+      "history": [
+        "Paysandu Cricket Club grew from the Rio Cricket Club of 1872 and settled on Rua Paysandu in 1880. It was runner-up in the first Carioca league in 1906, playing its home matches at Fluminense's Rua Guanabara ground."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Paysandu_Cricket_Club"
+      ]
+    },
+    "rio-cricket-and-athletic-association": {
+      "hook": "The Niterói cricket club.",
+      "history": [
+        "Rio Cricket and Athletic Association, of Praia Grande in Niterói, finished third in the first Rio league in 1906 and lost the title decider to Fluminense, 4-1."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+      ]
+    },
+    "america-football-club-rio": {
+      "hook": "Black shirts from Tijuca.",
+      "history": [
+        "America Football Club was founded on 18 September 1904 in Tijuca and wore black shirts until 1906."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)"
+      ]
     }
   },
   "person": {
@@ -527,6 +627,19 @@
       "bio": "Born in Bromley on 7 November 1866, Poole came to Montevideo in 1885 to teach English at the English High School. He taught his pupils football, among them Henry Lichtenberger who founded Albion, and later played for Albion, was league president in 1901 and scored in the first match against an Argentine side. He died in Montevideo on 22 August 1931.",
       "sources": [
         "https://es.wikipedia.org/wiki/William_Leslie_Poole"
+      ]
+    },
+    "charles-miller-1874": {
+      "bio": "Born in São Paulo on 24 November 1874 to a Scottish father and a Brazilian mother, Miller studied in England and came home on 18 February 1894 with two balls and a rulebook. He led the first organised match on 14 April 1895, helped found the Liga Paulista and scored 10 goals for SPAC in the first league in 1902. He died on 30 June 1953.",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Charles_Miller",
+        "https://en.wikipedia.org/wiki/Charles_William_Miller"
+      ]
+    },
+    "oscar-cox-1880": {
+      "bio": "Born in Rio de Janeiro on 20 January 1880 to an English father, Cox brought football to Rio after a stay in Switzerland, organised the 1901 matches against São Paulo and was the first president of Fluminense from 21 July 1902. He died in France on 6 October 1931.",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Oscar_Cox"
       ]
     }
   }
