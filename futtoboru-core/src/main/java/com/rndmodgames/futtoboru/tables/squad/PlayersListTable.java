@@ -1,96 +1,87 @@
 package com.rndmodgames.futtoboru.tables.squad;
 
-import com.rndmodgames.futtoboru.menu.GameScreenId;
-
-import java.time.format.DateTimeFormatter;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Comparator;
 import java.util.List;
+import java.util.Map;
+import java.util.function.Function;
 
-import com.badlogic.gdx.scenes.scene2d.InputEvent;
-import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.kotcrab.vis.ui.widget.LinkLabel;
 import com.kotcrab.vis.ui.widget.LinkLabel.LinkLabelListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
-import com.rndmodgames.futtoboru.game.Futtoboru;
-import com.rndmodgames.futtoboru.system.AttributeChangeCalculator;
-import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.system.AttributeChangeCalculator;
+import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.tables.person.PersonDisplay;
+import com.rndmodgames.futtoboru.tables.recruitment.ListControls;
+import com.rndmodgames.futtoboru.tables.squad.PlayersListData.Column;
+import com.rndmodgames.futtoboru.tables.squad.PlayersListData.Row;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
-import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * Players List Table v1
- * 
- * Enhanced to show player attributes with sorting (v1.0)
- * 
- * SOURCE:
- * https://3.bp.blogspot.com/-ADphk9k3mNs/VmiRVkpfgDI/AAAAAAAAA1g/lK3Ij3MtTmQ8D8Nkl3BrjRowVTbAGvFTgCPcB/s1600/Squad_.png
- * 
+ * The squad list: name, age, country, position, wage, contract, condition (PT-C02c's word), injury, fans, then the
+ * attributes with their change. QOL-04: every column sorts (a click on its heading, a second click reverses) and a
+ * filter keeps one line (goal, backs, half-backs, forwards); the sort and filter widgets are the shared
+ * {@link ListControls} (PT-C04s), the data work {@link PlayersListData}.
+ *
  * @author Geomancer86
  */
 public class PlayersListTable extends VisTable {
 
-    //
+    /** An attribute column: its sort column, heading key, tooltip name and change-calculator name. */
+    private record Attribute(Column column, String key, String tip, String change, Function<Player, Float> value) {
+    }
+
+    private static final List<Attribute> ATTRIBUTES = List.of(
+            new Attribute(Column.ACCELERATION, "squad_col_acceleration", "acceleration", "Acceleration",
+                    Player::getAcceleration),
+            new Attribute(Column.SPEED, "squad_col_speed", "speed", "Speed", Player::getSpeed),
+            new Attribute(Column.STRENGTH, "squad_col_strength", "strength", "Strength", Player::getStrength),
+            new Attribute(Column.STAMINA, "squad_col_stamina", "stamina", "Stamina", Player::getStamina),
+            new Attribute(Column.JUMPING, "squad_col_jumping", "jumping", "Jumping", Player::getJumping),
+            new Attribute(Column.PASSING, "squad_col_passing", "passing", "Passing", Player::getPassing),
+            new Attribute(Column.LONG_SHOTS, "squad_col_long_shots", "longShots", "Long Shots", Player::getLongShots),
+            new Attribute(Column.HEADING, "squad_col_heading", "heading", "Heading", Player::getHeading),
+            new Attribute(Column.TACKLING, "squad_col_tackling", "tackling", "Tackling", Player::getTackling),
+            new Attribute(Column.MARKING, "squad_col_marking", "marking", "Marking", Player::getMarking),
+            new Attribute(Column.DETERMINATION, "squad_col_determination", "determination", "Determination",
+                    Player::getDetermination),
+            new Attribute(Column.POSITIONING, "squad_col_positioning", "positioning", "Positioning",
+                    Player::getPositioning),
+            new Attribute(Column.TEAMWORK, "squad_col_teamwork", "teamwork", "Teamwork", Player::getTeamwork));
+
+    /** Name, age, country, position, wage, contract, condition, injury, fans */
+    private static final int FIXED_COLUMNS = 9;
+
     Futtoboru game;
-    
-    // Attribute change calculator for showing tendencies
+
+    /** Attribute change calculator for showing tendencies */
     private AttributeChangeCalculator changeCalculator;
-    
-    //
+
     private List<Player> currentPlayers;
-    private List<Player> sortedPlayers; // Sorted copy for display
-    
-    // Sorting state
-    private String currentSortColumn = null;
-    private boolean sortAscending = true;
-    
-    // Column visibility - Expanded based on Football Manager squad screen
-    // Physical attributes
-    private boolean showAcceleration = true;
-    private boolean showSpeed = true;
-    private boolean showStrength = true;
-    private boolean showStamina = true;
-    private boolean showJumping = true;
-    
-    // Technical attributes
-    private boolean showPassing = true;
-    private boolean showLongShots = true;
-    private boolean showHeading = true;
-    private boolean showTackling = true;
-    private boolean showMarking = true;
-    
-    // Mental attributes
-    private boolean showDetermination = true;
-    private boolean showPositioning = true;
-    private boolean showTeamwork = true;
-    
-    // Dynamic Components
-    VisTable mainTable;
-    
-    //
-    DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.NUMERIC); // U-12: the game language
-    
+
+    /** QOL-04: sort and filter (kept while the screen is refreshed) */
+    private final ListControls<Column> controls = new ListControls<>(null, PlayersListData::defaultDescending,
+            false);
+
     public PlayersListTable(Futtoboru parent) {
-        
-        // default table spacing
         super(true);
-        
-        // 
         this.game = parent;
-        
-        // Initialize change calculator
         if (game != null && game.getSession().getGame() != null) {
             this.changeCalculator = new AttributeChangeCalculator(game.getSession().getGame());
         }
-        
-        //
         updateDynamicComponents();
     }
 
@@ -98,104 +89,70 @@ public class PlayersListTable extends VisTable {
      * Update the players list display with attributes
      */
     public void updateDynamicComponents() {
-        
-        // clear
         this.clear();
-        
-        // No Players
+        int columnCount = FIXED_COLUMNS + ATTRIBUTES.size() * 2;
         if (currentPlayers == null || currentPlayers.isEmpty()) {
-            int columnCount = getColumnCount();
             this.row();
             this.add(new VisLabel(LanguageModLoader.getValue("no_registered_players_at_club"))).colspan(columnCount);
             return;
         }
-        
-        // Create sorted copy
-        sortedPlayers = new ArrayList<>(currentPlayers);
-        if (currentSortColumn != null) {
-            sortPlayers(sortedPlayers, currentSortColumn, sortAscending);
-        }
-        
-        // Calculate actual number of columns
-        int columnCount = getColumnCount();
-        
-        /**
-         * Header Row with Sortable Columns
-         */
+        LocalDateTime today = game.getSession().getGame().getGameDate();
+
+        // QOL-04: the line filter over the list
         this.row();
-        this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_name"), "name")).left().width(UiTheme.size("table.squad.name"));
-        this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_age"), "age")).width(UiTheme.size("table.squad.age"));
-        this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_country"), "country")).left().width(UiTheme.size("table.squad.country"));
-        // U-20: injury then fans, the order of the cells in the rows (the headers were swapped)
-        this.add(createSortableHeader(LanguageModLoader.getValue("squad_col_injury"), "injury")).width(UiTheme.size("table.squad.injury"));
-        this.add(new VisLabel(LanguageModLoader.getValue("squad_col_fan"))).width(UiTheme.size("table.squad.fan")); // G-10
-        
-        // Physical attribute columns
-        if (showAcceleration) {
-            addAttributeHeader("squad_col_acceleration", "acceleration");
+        this.add(controls.filterBar(this::updateDynamicComponents)).left().colspan(columnCount);
+
+        // header row: every heading sorts
+        Runnable refresh = this::updateDynamicComponents;
+        this.row();
+        this.add(controls.heading("squad_col_name", Column.NAME, refresh)).left().width(UiTheme.size("table.squad.name"));
+        this.add(controls.heading("squad_col_age", Column.AGE, refresh)).width(UiTheme.size("table.squad.age"));
+        this.add(controls.heading("squad_col_country", Column.COUNTRY, refresh)).left()
+                .width(UiTheme.size("table.squad.country"));
+        this.add(UiTooltips.tip(controls.heading("squad_col_position", Column.POSITION, refresh),
+                "tip_squad_col_position")).left().width(UiTheme.size("col.score"));
+        this.add(controls.heading("squad_col_wage", Column.WAGE, refresh)).left().width(UiTheme.size("col.value"));
+        this.add(UiTooltips.tip(controls.heading("squad_col_contract", Column.CONTRACT, refresh),
+                "tip_squad_col_contract")).left().width(UiTheme.size("col.long"));
+        this.add(UiTooltips.tip(controls.heading("squad_col_condition", Column.CONDITION, refresh),
+                "tip_team_sheet_condition")).left().width(UiTheme.size("col.value"));
+        // U-20: injury then fans, the order of the cells in the rows
+        this.add(controls.heading("squad_col_injury", Column.INJURY, refresh)).width(UiTheme.size("table.squad.injury"));
+        this.add(controls.heading("squad_col_fan", Column.FAN, refresh)).width(UiTheme.size("table.squad.fan")); // G-10
+        for (Attribute a : ATTRIBUTES) {
+            // U-20: an attribute is two columns, the sortable name over the value and an empty header over the change
+            this.add(UiTooltips.tip(controls.heading(a.key(), a.column(), refresh), "tip_attr_" + a.tip()))
+                    .minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
+            this.add(new VisLabel(""));
         }
-        if (showSpeed) {
-            addAttributeHeader("squad_col_speed", "speed");
-        }
-        if (showStrength) {
-            addAttributeHeader("squad_col_strength", "strength");
-        }
-        if (showStamina) {
-            addAttributeHeader("squad_col_stamina", "stamina");
-        }
-        if (showJumping) {
-            addAttributeHeader("squad_col_jumping", "jumping");
-        }
-        
-        // Technical attribute columns
-        if (showPassing) {
-            addAttributeHeader("squad_col_passing", "passing");
-        }
-        if (showLongShots) {
-            addAttributeHeader("squad_col_long_shots", "longShots");
-        }
-        if (showHeading) {
-            addAttributeHeader("squad_col_heading", "heading");
-        }
-        if (showTackling) {
-            addAttributeHeader("squad_col_tackling", "tackling");
-        }
-        if (showMarking) {
-            addAttributeHeader("squad_col_marking", "marking");
-        }
-        
-        // Mental attribute columns
-        if (showDetermination) {
-            addAttributeHeader("squad_col_determination", "determination");
-        }
-        if (showPositioning) {
-            addAttributeHeader("squad_col_positioning", "positioning");
-        }
-        if (showTeamwork) {
-            addAttributeHeader("squad_col_teamwork", "teamwork");
-        }
-        
-        // Add separator with correct column span
         this.row();
         this.addSeparator().colspan(columnCount);
-        
-        /**
-         * Player Rows
-         */
-        com.rndmodgames.futtoboru.history.HistoryFacts facts = new com.rndmodgames.futtoboru.history.HistoryFacts(
-                game.getSession().database().getGameData(),
-                com.rndmodgames.futtoboru.history.HistoryFacts.dataLanguage(LanguageModLoader.getCurrentLanguage().getId()));
-        for (Player player : sortedPlayers) {
+
+        List<Row<Player>> rows = new ArrayList<>();
+        for (Player p : currentPlayers) {
+            if (p != null && p.getPerson() != null) {
+                rows.add(row(p, today));
+            }
+        }
+        List<Row<Player>> shown = PlayersListData.apply(rows, controls.column(), controls.descending(),
+                controls.line());
+        if (shown.isEmpty()) {
             this.row();
-            
-            // Name
-            LinkLabel playerDetailLink = new LinkLabel(player.getPerson().getName() + " " + player.getPerson().getLastname());
+            VisLabel none = new VisLabel(LanguageModLoader.getValue("candidates_filter_none"));
+            none.setColor(UiTheme.color("text.muted"));
+            this.add(none).left().colspan(columnCount);
+            return;
+        }
+        for (Row<Player> r : shown) {
+            Player player = r.ref();
+            this.row();
+
+            LinkLabel playerDetailLink = new LinkLabel(r.name());
             playerDetailLink.setListener(new LinkLabelListener() {
                 @Override
-                public void clicked (String url) {
-                    // Get MainMenuManager from game engine
-                    com.rndmodgames.futtoboru.menu.MainMenuManager menuManager = 
-                        game.getGameEngine().getMainMenuManager();
+                public void clicked(String url) {
+                    com.rndmodgames.futtoboru.menu.MainMenuManager menuManager =
+                            game.getGameEngine().getMainMenuManager();
                     if (menuManager != null) {
                         menuManager.setSelectedPlayer(player);
                         menuManager.setActiveMainScreen(GameScreenId.PLAYER_DETAIL);
@@ -205,116 +162,96 @@ public class PlayersListTable extends VisTable {
                 }
             });
             VisTable nameCell = new VisTable();
-            nameCell.add(thumbnail(player)).size(UiTheme.size("portrait.thumb.w"), UiTheme.size("portrait.thumb.h")).padRight(UiTheme.space("xs"));
+            nameCell.add(thumbnail(player)).size(UiTheme.size("portrait.thumb.w"), UiTheme.size("portrait.thumb.h"))
+                    .padRight(UiTheme.space("xs"));
             nameCell.add(playerDetailLink).left().expandX();
             this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
-            
-            // Age
-            String yearsOld = PersonDisplay.ageText(player.getPerson(), game.getSession().getGame().getGameDate());
-            this.add(new VisLabel(yearsOld)).width(UiTheme.size("table.squad.age"));
-            
-            // Country
-            String countryName = player.getPerson().getCountry() != null ? 
-                player.getPerson().getCountry().getCommonName() : LanguageModLoader.getValue("not_available");
-            this.add(new VisLabel(countryName)).width(UiTheme.size("table.squad.country"));
 
+            this.add(new VisLabel(PersonDisplay.ageText(player.getPerson(), today))).width(UiTheme.size("table.squad.age"));
+            this.add(new VisLabel(r.country() != null ? r.country() : LanguageModLoader.getValue("not_available")))
+                    .width(UiTheme.size("table.squad.country"));
+            this.add(positionCell(player)).left();
+            this.add(new VisLabel(wageText(player))).left();
+            this.add(new VisLabel(contractText(player))).left();
+            this.add(TeamSheetEditor.condition(player)).left();
             // G-02: injury mark + days out (empty when available)
             this.add(injuryCell(player)).width(UiTheme.size("table.squad.injury"));
-            
             // G-10: fan-love tier marker (0-5), shown as the tier number in the tier colour
-            this.add(fanMarker(player, facts)).width(UiTheme.size("table.squad.fan"));
-            
-            // Physical attributes (with change indicators)
-            if (showAcceleration) {
-                addAttributeCell(player, "Acceleration", player.getAcceleration());
-            }
-            if (showSpeed) {
-                addAttributeCell(player, "Speed", player.getSpeed());
-            }
-            if (showStrength) {
-                addAttributeCell(player, "Strength", player.getStrength());
-            }
-            if (showStamina) {
-                addAttributeCell(player, "Stamina", player.getStamina());
-            }
-            if (showJumping) {
-                addAttributeCell(player, "Jumping", player.getJumping());
-            }
-            
-            // Technical attributes (with change indicators)
-            if (showPassing) {
-                addAttributeCell(player, "Passing", player.getPassing());
-            }
-            if (showLongShots) {
-                addAttributeCell(player, "Long Shots", player.getLongShots());
-            }
-            if (showHeading) {
-                addAttributeCell(player, "Heading", player.getHeading());
-            }
-            if (showTackling) {
-                addAttributeCell(player, "Tackling", player.getTackling());
-            }
-            if (showMarking) {
-                addAttributeCell(player, "Marking", player.getMarking());
-            }
-            
-            // Mental attributes (with change indicators)
-            if (showDetermination) {
-                addAttributeCell(player, "Determination", player.getDetermination());
-            }
-            if (showPositioning) {
-                addAttributeCell(player, "Positioning", player.getPositioning());
-            }
-            if (showTeamwork) {
-                addAttributeCell(player, "Teamwork", player.getTeamwork());
+            this.add(fanMarker(r.fan())).width(UiTheme.size("table.squad.fan"));
+            for (Attribute a : ATTRIBUTES) {
+                addAttributeCell(player, a.change(), a.value().apply(player));
             }
         }
     }
-    
-    /**
-     * Create a sortable header label
-     */
-    private VisLabel createSortableHeader(String text, final String columnName) {
-        VisLabel header = new VisLabel(text);
-        // abbreviated attribute columns explain themselves on hover (U-09)
-        if (UiTooltips.SQUAD_ATTRIBUTE_COLUMNS.contains(columnName)) {
-            UiTooltips.tip(header, "tip_attr_" + columnName);
+
+    /** QOL-04: one man as a row of the pure list data. */
+    private Row<Player> row(Player p, LocalDateTime today) {
+        Club club = clubOf(p);
+        PlayerContract k = club != null ? club.getContractForPlayer(p.getId()) : null;
+        int weekly = 0;
+        long end = Long.MAX_VALUE;
+        if (k != null && !k.isAmateur()) {
+            BigDecimal w = k.getWeeklyWage();
+            weekly = w != null ? w.multiply(BigDecimal.valueOf(240)).intValue() : 0;
+            end = k.getEndDate() != null ? k.getEndDate().toLocalDate().toEpochDay() : Long.MAX_VALUE;
         }
-        
-        // Add click listener for sorting
-        header.addCaptureListener(new InputListener() {
-            @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
+        Map<Column, Float> attributes = PlayersListData.attributes();
+        for (Attribute a : ATTRIBUTES) {
+            Float v = a.value().apply(p);
+            if (v != null) {
+                attributes.put(a.column(), v);
             }
-            
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                if (event.getButton() == 0) { // Left click
-                    // Toggle sort direction if same column, otherwise sort ascending
-                    if (columnName.equals(currentSortColumn)) {
-                        sortAscending = !sortAscending;
-                    } else {
-                        currentSortColumn = columnName;
-                        sortAscending = true;
-                    }
-                    Log.info(Log.UI_CLUB, "PlayersListTable", "Sorting by: " + columnName + " (" + (sortAscending ? "ASC" : "DESC") + ")");
-                    updateDynamicComponents();
-                }
-            }
-        });
-        
-        // Add visual indicator if this is the current sort column
-        if (columnName.equals(currentSortColumn)) {
-            // U-12: "^" / "v" from the bundles (the font has no arrow glyphs)
-            String mark = sortAscending ? LanguageModLoader.getValue("sort_ascending_mark")
-                    : LanguageModLoader.getValue("sort_descending_mark");
-            header.setText(text + " " + mark);
         }
-        
-        return header;
+        String country = p.getPerson().getCountry() != null ? p.getPerson().getCountry().getCommonName() : null;
+        int fan = com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, club); // G-10: the runtime meter
+        return new Row<>(p, name(p), (int) PersonDisplay.age(p.getPerson(), today), country, p.getPosition(), weekly,
+                end, Training.conditionOf(p), Availability.of(p, today).getDaysLeft(), fan, attributes);
     }
-    
+
+    private Club clubOf(Player p) {
+        Long id = p.getPerson() != null ? p.getPerson().getCurrentClubId() : null;
+        return id == null || game.getSession().getGame() == null ? null : game.getSession().getGame().getClubById(id);
+    }
+
+    private static String name(Player p) {
+        String first = p.getPerson().getName() == null ? "" : p.getPerson().getName();
+        String last = p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname();
+        return (first + " " + last).trim();
+    }
+
+    /** QOL-04: his position abbreviated, the full name in the tooltip. */
+    private static VisLabel positionCell(Player p) {
+        if (p.getPosition() == null) {
+            return new VisLabel("");
+        }
+        VisLabel label = new VisLabel(LanguageModLoader.getValue(TeamSheetEditor.abbreviationKey(p.getPosition())));
+        UiTooltips.tipText(label, LanguageModLoader.getValue(p.getPosition().labelKey()));
+        return label;
+    }
+
+    /** QOL-04: "£1 15s" a week, or "Amateur" (expenses only); empty without an engagement. */
+    private String wageText(Player p) {
+        Club club = clubOf(p);
+        PlayerContract k = club != null ? club.getContractForPlayer(p.getId()) : null;
+        if (k == null) {
+            return "";
+        }
+        if (k.isAmateur()) {
+            return LanguageModLoader.getValue("signing_kind_amateur");
+        }
+        return k.getWeeklyWage() != null ? Money.format(k.getWeeklyWage()) : "";
+    }
+
+    /** QOL-04: the day his engagement ends; empty for an amateur or an engagement without an end. */
+    private String contractText(Player p) {
+        Club club = clubOf(p);
+        PlayerContract k = club != null ? club.getContractForPlayer(p.getId()) : null;
+        if (k == null || k.isAmateur() || k.getEndDate() == null) {
+            return "";
+        }
+        return GameFormat.mediumDate(k.getEndDate().toLocalDate());
+    }
+
     /** G-02: "Inj. 12d" in the injury colour while he is out, else nothing. */
     private VisLabel injuryCell(Player player) {
         Availability.Status status = Availability.of(player, game.getSession().getGame().getGameDate());
@@ -327,85 +264,11 @@ public class PlayersListTable extends VisTable {
         return label;
     }
 
-    /**
-     * Sort players by column
-     */
-    private void sortPlayers(List<Player> players, String column, boolean ascending) {
-        Comparator<Player> comparator = null;
-        
-        switch (column) {
-            case "name":
-                comparator = Comparator.comparing(p -> p.getPerson().getName() + " " + p.getPerson().getLastname());
-                break;
-            case "age":
-                comparator = Comparator.comparing(p -> 
-                    PersonDisplay.age(p.getPerson(), game.getSession().getGame().getGameDate()));
-                break;
-            case "country":
-                comparator = Comparator.comparing(p -> 
-                    p.getPerson().getCountry() != null ? p.getPerson().getCountry().getCommonName() : "");
-                break;
-            case "injury":
-                comparator = Comparator.comparing(p -> Availability.of(p, game.getSession().getGame().getGameDate()).getDaysLeft());
-                break;
-            case "strength":
-                comparator = Comparator.comparing(p -> p.getStrength() != null ? p.getStrength() : 0.0f);
-                break;
-            case "speed":
-                comparator = Comparator.comparing(p -> p.getSpeed() != null ? p.getSpeed() : 0.0f);
-                break;
-            case "passing":
-                comparator = Comparator.comparing(p -> p.getPassing() != null ? p.getPassing() : 0.0f);
-                break;
-            case "stamina":
-                comparator = Comparator.comparing(p -> p.getStamina() != null ? p.getStamina() : 0.0f);
-                break;
-            case "acceleration":
-                comparator = Comparator.comparing(p -> p.getAcceleration() != null ? p.getAcceleration() : 0.0f);
-                break;
-            case "jumping":
-                comparator = Comparator.comparing(p -> p.getJumping() != null ? p.getJumping() : 0.0f);
-                break;
-            case "longShots": // U-20: the header's column name (sorting by it did nothing)
-                comparator = Comparator.comparing(p -> p.getLongShots() != null ? p.getLongShots() : 0.0f);
-                break;
-            case "heading":
-                comparator = Comparator.comparing(p -> p.getHeading() != null ? p.getHeading() : 0.0f);
-                break;
-            case "tackling":
-                comparator = Comparator.comparing(p -> p.getTackling() != null ? p.getTackling() : 0.0f);
-                break;
-            case "marking":
-                comparator = Comparator.comparing(p -> p.getMarking() != null ? p.getMarking() : 0.0f);
-                break;
-            case "determination":
-                comparator = Comparator.comparing(p -> p.getDetermination() != null ? p.getDetermination() : 0.0f);
-                break;
-            case "positioning":
-                comparator = Comparator.comparing(p -> p.getPositioning() != null ? p.getPositioning() : 0.0f);
-                break;
-            case "teamwork":
-                comparator = Comparator.comparing(p -> p.getTeamwork() != null ? p.getTeamwork() : 0.0f);
-                break;
-        }
-        
-        if (comparator != null) {
-            if (!ascending) {
-                comparator = comparator.reversed();
-            }
-            Collections.sort(players, comparator);
-        }
-    }
-    
-    /**
-     * Calculates the total number of columns currently displayed.
-     */
     /** F-10: the player's pixel portrait, tiny; an empty image when anything is missing. */
     private com.badlogic.gdx.scenes.scene2d.ui.Image thumbnail(Player player) {
         try {
             com.rndmodgames.futtoboru.data.Person person = player.getPerson();
-            com.rndmodgames.futtoboru.data.Club club = person.getCurrentClubId() == null || game.getSession().getGame() == null ? null
-                    : game.getSession().getGame().getClubById(person.getCurrentClubId());
+            Club club = clubOf(player);
             return com.rndmodgames.futtoboru.ui.gfx.PortraitArt.image(person.getId(), person.getDataId(),
                     club == null ? null : club.getDataId(), 1);
         } catch (RuntimeException e) {
@@ -414,73 +277,28 @@ public class PlayersListTable extends VisTable {
         }
     }
 
-    /** G-10: the tier of a player at his club as a small coloured number; empty when he has no data id. */
-    private VisLabel fanMarker(Player player, com.rndmodgames.futtoboru.history.HistoryFacts facts) {
-        com.rndmodgames.futtoboru.data.Person person = player.getPerson();
-        com.rndmodgames.futtoboru.data.Club club = person.getCurrentClubId() == null || game.getSession().getGame() == null ? null
-                : game.getSession().getGame().getClubById(person.getCurrentClubId());
-        int tier = com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(player, club); // G-10: the runtime meter
+    /** G-10: the tier of a player at his club as a small coloured number. */
+    private static VisLabel fanMarker(int tier) {
         VisLabel label = new VisLabel(String.valueOf(tier));
         label.setColor(UiTheme.color(com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.fanTierColor(tier)));
         return label;
     }
 
-    private int getColumnCount() {
-        int count = 5; // Name, Age, Country, Fans (G-10), Injury (always shown)
-        int fixed = count;
-        
-        // Physical
-        if (showAcceleration) count++;
-        if (showSpeed) count++;
-        if (showStrength) count++;
-        if (showStamina) count++;
-        if (showJumping) count++;
-        
-        // Technical
-        if (showPassing) count++;
-        if (showLongShots) count++;
-        if (showHeading) count++;
-        if (showTackling) count++;
-        if (showMarking) count++;
-        
-        // Mental
-        if (showDetermination) count++;
-        if (showPositioning) count++;
-        if (showTeamwork) count++;
-
-        // U-20: an attribute is two columns, its value and its change
-        return fixed + (count - fixed) * 2;
-    }
-    
-    /**
-     * U-20: an attribute header over two columns: the sortable name over the value (numbers and their header are set
-     * right by the in-game dress) and an empty header over the change.
-     */
-    private void addAttributeHeader(String key, String columnName) {
-        this.add(createSortableHeader(LanguageModLoader.getValue(key), columnName))
-                .minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
-        this.add(new VisLabel(""));
-    }
-
     /**
      * Add an attribute cell with value and change indicator. U-20: two cells, the value in the body font and the
-     * change beside it smaller and coloured ("+1.5" up, "-2.0" down, nothing when it did not move), so a wide change no
-     * longer runs into the next column.
+     * change beside it smaller and coloured ("+1.5" up, "-2.0" down, nothing when it did not move).
      */
     private void addAttributeCell(Player player, String attributeName, Float value) {
         String valueText = value != null ? GameFormat.decimal(value, 1) : LanguageModLoader.getValue("not_available");
-
-        // Get change indicator
         String changeText = "";
         if (changeCalculator != null && value != null) {
             AttributeChangeCalculator.AttributeChangeResult result =
-                changeCalculator.calculateAttributeChange(player, attributeName);
-            if (result != null && !result.getDisplayText().isEmpty() &&
-                !result.getDisplayText().equals("No historical data")) {
+                    changeCalculator.calculateAttributeChange(player, attributeName);
+            if (result != null && !result.getDisplayText().isEmpty()
+                    && !result.getDisplayText().equals("No historical data")) {
                 changeText = result.getDisplayText();
             }
         }
-
         this.add(new VisLabel(valueText)).minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
         this.add(com.rndmodgames.futtoboru.tables.player.Cards.changeLabel(changeText)).left();
     }
@@ -489,10 +307,8 @@ public class PlayersListTable extends VisTable {
         return currentPlayers;
     }
 
+    /** The men to list; the sort and filter stay as the player set them. */
     public void setCurrentPlayers(List<Player> currentPlayers) {
         this.currentPlayers = currentPlayers;
-        // Reset sort when players change
-        currentSortColumn = null;
-        sortAscending = true;
     }
 }

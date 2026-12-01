@@ -287,6 +287,7 @@ public class Futtoboru extends Game {
 
         // U-13: the saved match engine (the -Dfuttoboru.match.engine flag still wins)
         com.rndmodgames.futtoboru.engine.simulation.MatchEngines.applyPreference(preferences.getMatchEngine());
+        // PT-C02c: words by default, figures beside them when "Show figures" is on (R-FUT-D19)
 
         // The desktop launcher already opened the window from the same preferences; this only changes the mode
         // when it differs (no startup double resize)

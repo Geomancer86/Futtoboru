@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
+import java.util.function.Predicate;
+
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -16,11 +18,13 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * PT-C04s: the sort and filter state of one list (Candidates or Shortlist) and the widgets that change it: clickable
- * column headings and a filter bar (line, "the committee favours"). It only holds view state; the data work is
- * {@link CandidateListData}.
+ * PT-C04s: the sort and filter state of one list and the widgets that change it: clickable column headings and a
+ * filter bar (line, and for Candidates and Shortlist "the committee favours"). It only holds view state; the data
+ * work is the list's own pure class ({@link CandidateListData}; QOL-04's {@code PlayersListData} for the squad).
+ *
+ * @param <C> the list's column type
  */
-final class ListControls {
+public final class ListControls<C> {
 
     /** the line choices in the box, null = every line */
     private static final Position.Line[] LINES = { null, Position.Line.FORWARD, Position.Line.HALF,
@@ -28,42 +32,61 @@ final class ListControls {
     private static final String[] LINE_KEYS = { "candidates_filter_all", "candidates_filter_forward",
             "candidates_filter_half", "candidates_filter_back", "candidates_filter_goal" };
 
-    private Column column;
+    private final Predicate<C> naturalDescending;
+    private final boolean favouredBox;
+    private C column;
     private boolean descending;
     private Position.Line line;
     private boolean favouredOnly;
 
-    ListControls(Column column) {
+    /**
+     * @param column            the starting sort column, null = the order given
+     * @param naturalDescending true for a column whose first click sorts high to low
+     * @param favouredBox       true to show "the committee favours" in the filter bar
+     */
+    public ListControls(C column, Predicate<C> naturalDescending, boolean favouredBox) {
+        this.naturalDescending = naturalDescending;
+        this.favouredBox = favouredBox;
         setColumn(column);
     }
 
-    Column column() {
+    /** Candidates and Shortlist: their columns, with the favoured box. */
+    static ListControls<Column> forCandidates(Column column) {
+        return new ListControls<>(column, CandidateListData::defaultDescending, true);
+    }
+
+    public C column() {
         return column;
     }
 
-    void setColumn(Column c) {
+    public void setColumn(C c) {
         column = c;
-        descending = c != null && CandidateListData.defaultDescending(c);
+        descending = c != null && naturalDescending.test(c);
     }
 
     CandidateListData.Filter filter() {
         return new CandidateListData.Filter(line, favouredOnly);
     }
 
-    boolean sorts(Column c) {
+    /** @return the line filtered on, null = every line */
+    public Position.Line line() {
+        return line;
+    }
+
+    public boolean sorts(C c) {
         return c != null && c == column;
     }
 
-    boolean descending() {
+    public boolean descending() {
         return descending;
     }
 
-    boolean filtering() {
+    public boolean filtering() {
         return line != null || favouredOnly;
     }
 
     /** A column heading: a click sorts by it, a second click reverses. A null column is a plain heading. */
-    VisLabel heading(String key, Column c, Runnable refresh) {
+    public VisLabel heading(String key, C c, Runnable refresh) {
         String arrow = sorts(c) ? (descending ? " v" : " ^") : "";
         VisLabel label = new VisLabel(LanguageModLoader.getValue(key) + arrow);
         if (c != null) {
@@ -82,8 +105,8 @@ final class ListControls {
         return label;
     }
 
-    /** The filter bar: line box and the favoured check box. */
-    VisTable filterBar(Runnable refresh) {
+    /** The filter bar: line box and, when asked for, the favoured check box. */
+    public VisTable filterBar(Runnable refresh) {
         VisTable bar = new VisTable(true);
         bar.add(new VisLabel(LanguageModLoader.getValue("candidates_filter_line"))).left();
         VisSelectBox<String> box = new VisSelectBox<>();
@@ -108,6 +131,9 @@ final class ListControls {
             }
         });
         bar.add(box).left();
+        if (!favouredBox) {
+            return bar;
+        }
         VisCheckBox favoured = new VisCheckBox(LanguageModLoader.getValue("candidates_filter_favoured"));
         favoured.setChecked(favouredOnly);
         favoured.addListener(new ChangeListener() {
