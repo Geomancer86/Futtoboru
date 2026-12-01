@@ -468,6 +468,7 @@ public class PlayerDetailScreenTable extends VisTable {
             
             // G-04: no bonus rows: the old generated bonuses (goal, appearance, league win) were never paid and no
             // 1888 source gives any (a signing-on present comes in the 1890s)
+            addReleaseButton(contractTable, contract);
         } else {
             contractTable.row();
             contractTable.add(new VisLabel(LanguageModLoader.getValue("player_no_contract_found"))).colspan(2).left();
@@ -476,6 +477,50 @@ public class PlayerDetailScreenTable extends VisTable {
         place(contractTable);
     }
     
+    /**
+     * SQD-01: "Release him" on one of the player's own men, in any month: the cost and the balance after are shown
+     * first (SpendConfirm); nothing changes until the answer is yes. Off with the reason when the club cannot pay or
+     * would go under eleven men.
+     */
+    private void addReleaseButton(VisTable contractTable, com.rndmodgames.futtoboru.data.PlayerContract contract) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club mine = save != null ? save.getCurrentClub() : null;
+        if (mine == null || !com.rndmodgames.futtoboru.engine.recruitment.Shortlists.isHuman(save, squadOf(currentPlayer))) {
+            return;
+        }
+        final Player man = currentPlayer;
+        int pence = com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.payUpPence(contract,
+                save.getGameDate().toLocalDate());
+        String why = com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.whyNot(mine, man);
+        VisTextButton release = new VisTextButton(LanguageModLoader.getValue("release_button"));
+        String reason = why != null ? LanguageModLoader.getValue(why)
+                : com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.whyNot(mine, pence);
+        release.setDisabled(reason != null);
+        release.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                if (release.isDisabled()) {
+                    return;
+                }
+                com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.releaseMidSeason(release.getStage(), mine,
+                        man.getPerson().getName() + " " + man.getPerson().getLastname(), pence, () -> {
+                            com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.release(save, mine, man,
+                                    save.getGameDate(), true);
+                            updateDynamicComponents(man);
+                        });
+            }
+        });
+        contractTable.add(release).left().colspan(2);
+        contractTable.row();
+        if (reason != null) {
+            VisLabel whyLabel = new VisLabel(reason);
+            whyLabel.setWrap(true);
+            whyLabel.setColor(UiTheme.color("state.negative"));
+            contractTable.add(whyLabel).left().colspan(2).width(UiTheme.size("col.wide"));
+            contractTable.row();
+        }
+    }
+
     /**
      * Build modifiers and bonuses section (v2.0 - 3d6 system)
      * Shows nationality modifiers, region modifiers, and profession bonuses
