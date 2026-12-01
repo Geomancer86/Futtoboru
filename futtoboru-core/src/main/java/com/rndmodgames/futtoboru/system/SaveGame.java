@@ -228,6 +228,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.recruitment.Registration> registrations = new ArrayList<>();
     /** R-07: close-season approaches to the player's men (engine/recruitment/Poaching). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
+    /** AGM-01a: the annual meeting of each club each season, the facts as they were (optional, saveVersion 3). */
+    private List<com.rndmodgames.futtoboru.data.AnnualMeetingRecord> annualMeetings = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -479,6 +481,14 @@ public class SaveGame implements Serializable {
             approaches = new ArrayList<>();
         }
         return approaches;
+    }
+
+    /** @return the annual meetings held, one record per club and season (never null) */
+    public List<com.rndmodgames.futtoboru.data.AnnualMeetingRecord> getAnnualMeetings() {
+        if (annualMeetings == null) {
+            annualMeetings = new ArrayList<>();
+        }
+        return annualMeetings;
     }
 
     /** @return every club's shortlist entries (never null) */

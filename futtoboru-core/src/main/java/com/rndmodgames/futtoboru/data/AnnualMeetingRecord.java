@@ -1,0 +1,258 @@
+package com.rndmodgames.futtoboru.data;
+
+import java.io.Serializable;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * AGM-01a: the facts of one club's annual meeting at the end of a season, stored when the League's vote is held
+ * (never recomputed, so a later screen shows what was true then). One record per club and season, in
+ * {@code SaveGame.annualMeetings} (optional, saveVersion 3). Built by {@code engine/season/AnnualMeeting}.
+ */
+public class AnnualMeetingRecord implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    /** The club did not stand for election (it is a member the vote did not touch, or not in the League). */
+    public static final String VOTE_NONE = "none";
+    /** A member that retired and was re-elected. */
+    public static final String VOTE_REELECTED = "reelected";
+    /** An applicant that was elected. */
+    public static final String VOTE_ELECTED = "elected";
+    /** A member that was not re-elected, or an applicant that was not elected. */
+    public static final String VOTE_OUT = "out";
+
+    private Long clubId;
+    /** The football year (1888 = 1888-89). */
+    private Integer seasonYear;
+    private LocalDateTime held;
+
+    /** The season's accounts: income lines then expenditure lines. */
+    private List<Line> accounts = new ArrayList<>();
+    /** The three members' questions, about the three largest lines. */
+    private List<Question> questions = new ArrayList<>();
+
+    private Integer place;
+    private Integer leagueSize;
+    private Integer targetPosition;
+    private Integer confidence;
+    private Integer debtLevel;
+    private BigDecimal balanceStart;
+    private BigDecimal balanceEnd;
+
+    private String vote = VOTE_NONE;
+    private Integer votesFor;
+
+    private Long secretaryId;
+    /**
+     * An AI club: the secretary was re-engaged (true) or dismissed (false), by the same rule as the player's offer. The
+     * player's club: whether the committee offers him new terms (false: he must look elsewhere); AGM-01b records his
+     * answer.
+     */
+    private Boolean reengaged;
+    /** True once the re-engagement is settled (always at an AI club; the player's club after AGM-01b). */
+    private Boolean decided;
+
+    public AnnualMeetingRecord() {
+    }
+
+    /** One account line: {@code key} is a stable id ({@code AnnualMeeting.GATES}...), {@code income} tells the side. */
+    public static class Line implements Serializable {
+        private static final long serialVersionUID = 1L;
+        private String key;
+        private Boolean income;
+        private BigDecimal amount;
+
+        public Line() {
+        }
+
+        public Line(String key, boolean income, BigDecimal amount) {
+            this.key = key;
+            this.income = income;
+            this.amount = amount;
+        }
+
+        public String getKey() {
+            return key;
+        }
+
+        public boolean isIncome() {
+            return Boolean.TRUE.equals(income);
+        }
+
+        public BigDecimal getAmount() {
+            return amount != null ? amount : BigDecimal.ZERO;
+        }
+    }
+
+    /** One member's question: the account line it is about and the member who asks (a name, a role). */
+    public static class Question implements Serializable {
+        private static final long serialVersionUID = 1L;
+        private String lineKey;
+        private String member;
+        private String role;
+        private BigDecimal amount;
+
+        public Question() {
+        }
+
+        public Question(String lineKey, String member, String role, BigDecimal amount) {
+            this.lineKey = lineKey;
+            this.member = member;
+            this.role = role;
+            this.amount = amount;
+        }
+
+        public String getLineKey() {
+            return lineKey;
+        }
+
+        public String getMember() {
+            return member;
+        }
+
+        public String getRole() {
+            return role;
+        }
+
+        public BigDecimal getAmount() {
+            return amount != null ? amount : BigDecimal.ZERO;
+        }
+    }
+
+    public Long getClubId() {
+        return clubId;
+    }
+
+    public void setClubId(Long clubId) {
+        this.clubId = clubId;
+    }
+
+    public Integer getSeasonYear() {
+        return seasonYear;
+    }
+
+    public void setSeasonYear(Integer seasonYear) {
+        this.seasonYear = seasonYear;
+    }
+
+    public LocalDateTime getHeld() {
+        return held;
+    }
+
+    public void setHeld(LocalDateTime held) {
+        this.held = held;
+    }
+
+    public List<Line> getAccounts() {
+        if (accounts == null) {
+            accounts = new ArrayList<>();
+        }
+        return accounts;
+    }
+
+    public List<Question> getQuestions() {
+        if (questions == null) {
+            questions = new ArrayList<>();
+        }
+        return questions;
+    }
+
+    public Integer getPlace() {
+        return place;
+    }
+
+    public void setPlace(Integer place) {
+        this.place = place;
+    }
+
+    public Integer getLeagueSize() {
+        return leagueSize;
+    }
+
+    public void setLeagueSize(Integer leagueSize) {
+        this.leagueSize = leagueSize;
+    }
+
+    public Integer getTargetPosition() {
+        return targetPosition;
+    }
+
+    public void setTargetPosition(Integer targetPosition) {
+        this.targetPosition = targetPosition;
+    }
+
+    public Integer getConfidence() {
+        return confidence;
+    }
+
+    public void setConfidence(Integer confidence) {
+        this.confidence = confidence;
+    }
+
+    public int getDebtLevel() {
+        return debtLevel != null ? debtLevel : 0;
+    }
+
+    public void setDebtLevel(Integer debtLevel) {
+        this.debtLevel = debtLevel;
+    }
+
+    public BigDecimal getBalanceStart() {
+        return balanceStart;
+    }
+
+    public void setBalanceStart(BigDecimal balanceStart) {
+        this.balanceStart = balanceStart;
+    }
+
+    public BigDecimal getBalanceEnd() {
+        return balanceEnd;
+    }
+
+    public void setBalanceEnd(BigDecimal balanceEnd) {
+        this.balanceEnd = balanceEnd;
+    }
+
+    public String getVote() {
+        return vote != null ? vote : VOTE_NONE;
+    }
+
+    public void setVote(String vote) {
+        this.vote = vote;
+    }
+
+    public Integer getVotesFor() {
+        return votesFor;
+    }
+
+    public void setVotesFor(Integer votesFor) {
+        this.votesFor = votesFor;
+    }
+
+    public Long getSecretaryId() {
+        return secretaryId;
+    }
+
+    public void setSecretaryId(Long secretaryId) {
+        this.secretaryId = secretaryId;
+    }
+
+    public boolean isReengaged() {
+        return Boolean.TRUE.equals(reengaged);
+    }
+
+    public void setReengaged(boolean reengaged) {
+        this.reengaged = reengaged;
+    }
+
+    public boolean isDecided() {
+        return Boolean.TRUE.equals(decided);
+    }
+
+    public void setDecided(boolean decided) {
+        this.decided = decided;
+    }
+}
