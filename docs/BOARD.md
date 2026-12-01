@@ -13,6 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane C (D42, data): HIST-04 Scottish League + Irish League 1890-92 (clubs, grounds, places, squads, events) into `docs/data/staging/incoming/scotland-ireland/` | WORKSTATION | `ws/HIST-04` | 2026-12-01 |
 | WS lane D (D42, data): FOLD-02 fold incoming/1891-92 into staging → SQUADS-02 fill 1890-91 / 1891-92 squads, upgrade 1865 placeholders | WORKSTATION | `ws/FOLD-02` | 2026-12-01 |
 | FIX-STOKE-2 contract renewals and committee wage decisions respect the clubs means (StartingTerms cap) so season 2 does not slide back into debt | BOOK3PRO | `b3/FIX-STOKE-2` | 2026-12-01 |
+| FIX-DRAW develop red: GameplayMidTests seed 1888 dead end 1889-01-07, Continue waits on a draw but no draw letter can be opened (INV-01) | BOOK3PRO | `b3/FIX-DRAW` | 2026-12-01 |
 | D36-9b job board secretary-only (SEASON-DEC card; D36-9a + SAVE-01 on develop) | BOOK3PRO | `b3/D36-9b` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
