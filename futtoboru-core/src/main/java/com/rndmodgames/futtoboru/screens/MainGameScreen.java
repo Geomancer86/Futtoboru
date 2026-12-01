@@ -213,6 +213,16 @@ public class MainGameScreen implements Screen {
                     return true;
 
                 /**
+                 * / - FIND (QOL-11): the stage has already taken the key when a text field has the focus
+                 */
+                case Keys.SLASH:
+                    if (isDialogOpen()) {
+                        return false;
+                    }
+                    mainGameMenu.focusFind();
+                    return true;
+
+                /**
                  * ESC - BACK (U-04b), unless a dialog is open: the dialog takes Esc as its Cancel / Close and stops it
                  * (UiDialogs, U-12), so it only gets here while a closing dialog fades out
                  */

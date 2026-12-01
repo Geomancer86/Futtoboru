@@ -115,6 +115,26 @@ public class InboxScreenTable extends VisTable {
         updateDynamicComponents();
     }
 
+    /** QOL-11: the letters the inbox lists (delivered, not deleted, relevant to the player's club) */
+    public List<Message> findable() {
+        List<Message> out = new ArrayList<>();
+        if (currentGame == null || currentGame.getAllMessages() == null) {
+            return out;
+        }
+        for (Message m : currentGame.getAllMessages()) {
+            if (m != null && !m.isScheduled() && (m.getIsDeleted() == null || !m.getIsDeleted())
+                    && isMessageRelevantToPlayer(m)) {
+                out.add(m);
+            }
+        }
+        return out;
+    }
+
+    /** QOL-11: opens one letter full width (call after the Inbox is the active screen) */
+    public void openLetter(Message message) {
+        open(message);
+    }
+
     /** U-20 polish: the theme of the rows (null: VisUI's toggle buttons) */
     private com.rndmodgames.futtoboru.ui.shell.ShellSkin skin;
 
