@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.dialogs.LoadGameDialog;
 import com.rndmodgames.futtoboru.dialogs.SaveGameDialog;
 import com.rndmodgames.futtoboru.engine.AutoAdvanceStop;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.messages.AwaySummary;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.menu.UnsavedProgress;
@@ -755,6 +756,8 @@ public class MainGameMenuTable extends VisTable {
         autoStopRequested = false;
         autoDays = 0;
         autoBaseline = ((Futtoboru) game).getGameEngine().attentionSnapshot();
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        awayStart = save != null && save.getGameDate() != null ? AwaySummary.start(save) : null; // DESK-01c
         isProcessing = true;
         continueGameButton.setDisabled(true);
         Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: started");
@@ -794,9 +797,20 @@ public class MainGameMenuTable extends VisTable {
         this.toaster = toaster;
     }
 
-    /** BUG-01: the run's stop in a toast; a letter that needs an answer opens in the inbox. */
+    /** DESK-01c: the game when the run started, for "While you were away". */
+    private AwaySummary.Start awayStart;
+
+    /**
+     * BUG-01: the run's stop in a toast; a letter that needs an answer opens in the inbox. DESK-01c: a run of more
+     * than one day ends with the "While you were away" note instead, its last line the stop.
+     */
     private void showStop(AutoAdvanceStop stop) {
-        if (toaster != null) {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        AwaySummary away = awayStart != null && save != null ? AwaySummary.of(save, awayStart, stop.text()) : null;
+        awayStart = null;
+        if (away != null && away.days > 1 && getStage() != null) {
+            UiDialogs.info(getStage(), AwaySummary.title(), String.join("\n", away.lines()));
+        } else if (toaster != null) {
             toaster.accept(stop.text());
         }
         if (stop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED && stop.letter() != null && mainMenuManager != null) {
