@@ -208,7 +208,7 @@ class WeeklyPaperTests {
 
         assertNotNull(paper);
         assertEquals(WeeklyPaper.MSG_TYPE, paper.getMessageType());
-        assertEquals("The Athletic News — Monday 8 October 1888", paper.getTitle());
+        assertEquals("The Northern Football Gazette — Monday 8 October 1888", paper.getTitle());
         String body = paper.getPlainTextMessage();
         // the result and its scorers
         assertTrue(body.contains("Preston North End 1, Burnley 1."), body);
@@ -270,7 +270,7 @@ class WeeklyPaperTests {
             assertFalse(all.contains("{") || all.contains("paper_") || all.contains("msg_month"), name + ": " + all);
         }
         Message es = WeeklyPaper.build(game, MONDAY, text("BaseBundle_sp_sp"));
-        assertEquals("Las Noticias Atléticas — lunes 8 de octubre de 1888", es.getTitle());
+        assertEquals("La Gaceta del Fútbol del Norte — lunes 8 de octubre de 1888", es.getTitle());
         assertTrue(es.getPlainTextMessage().contains("Los Resultados de la Semana"), es.getPlainTextMessage());
     }
 }

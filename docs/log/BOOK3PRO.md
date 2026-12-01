@@ -126,3 +126,4 @@
 - 2026-12-01 · NOTE · D36-9a pushed (dfe7689a, secretary only in New Game) but held: CommitteeManager still judges the MANAGER post and StaffRoles looks for the MANAGER holder, so it merges together with BUG-10 + BUG-11 (lane on top of b3/D36-9a). · CLAIM · BUG-10, BUG-11, FS-01c-2.
 - 2026-12-01 · MERGE · FS-01c-2 @ 9bfad467 · Continue already stops on the player's practice match days (MatchScheduler.checkClubMatchDay); test added, no engine change.
 - 2026-12-01 · CLAIM · NP-04m (Sonnet). Next B3 cards wait on WS: R-07w (BUG-06), BUG-12/FC-01a (BUG-01), D36-9b (SAVE-01).
+- 2026-12-01 · MERGE · NP-04m @ 155552f6 · Monday paper masthead 'The Northern Football Gazette' (es 'La Gaceta del Fútbol del Norte'), key paper_masthead (paper_name removed); WeeklyPaperTests re-pinned. Real 'Athletic News' kept as a sourced recruitment advert source (newspapers.json), not a masthead. Clean merge.

@@ -22,7 +22,7 @@ _Truth pass 2026-11-28 (BOOK3PRO, DOC-03), after the D36 review._ Version 0.6.2-
 | Finances | working | G-12 budget, debt and patrons; G-12a economy by standing (15 of 23 non-League clubs near break-even in the seeded year); friendlies and guarantees (G-13, G-13b); all rates estimates |
 | Friendlies | working | player arranges; AI clubs arrange among themselves and invite the player (Accept/Decline) |
 | History, fans, era events | working | history screens; fan tiers and meter (G-10); era events in the inbox (G-11); 22 code-generated ground pictures; `history/ClubStrength` (D19-1) shifts ECS ratings from the real 1888-89 table: a named crutch until D36-11 fades it |
-| The paper | working (Monday) | F-09: Monday paper in the inbox in the season; masthead is the real "The Athletic News" (open question in PLAY_FIRST); the other clubs' results and rumours are NP-01, not built |
+| The paper | working (Monday) | F-09: Monday paper in the inbox in the season; masthead is the fictional "The Northern Football Gazette" (NP-04m, placeholder until NP-04 regional mastheads); the other clubs' results and rumours are NP-01, not built |
 | Settings, UI, languages | working | UI scale, 1280x720 minimum, language files in 4 bundles (English; Spanish translated) with guard tests; Esc closes dialogs; dev-only items behind `-Dfuttoboru.dev=true` |
 | Not built | stub or absent | Transfers, Scouting, Staff, Board screens were empty stubs at the last pass (not re-checked in this pass); season annual and record book (AN-01/02); placeholder register (PH-01); "no dead end" invariant (INV-01); day-order test (ORD-01); first-kick-off line in the loop probe |
 

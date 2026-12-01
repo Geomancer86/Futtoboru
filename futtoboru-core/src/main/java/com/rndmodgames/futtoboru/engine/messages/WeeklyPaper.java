@@ -27,7 +27,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * F-09: the period newspaper that reaches the inbox each Monday of the season ("The Athletic News, Monday 10
+ * F-09: the period newspaper that reaches the inbox each Monday of the season ("The Northern Football Gazette, Monday 10
  * September 1888"). It prints the past week's results in the player's competitions with their scorers, an extract
  * of the League table (the top four and the player's club), the leading scorers, two to four talking points drawn
  * from the stored match events and ratings, and the titles of the authority news announced that week (the circulars
@@ -81,7 +81,7 @@ public final class WeeklyPaper {
 
     /** Every language key the paper can use (for the bundle tests). */
     public static List<String> keys() {
-        List<String> keys = new ArrayList<>(List.of("paper_name", "paper_title", "paper_results", "paper_result_line",
+        List<String> keys = new ArrayList<>(List.of("paper_masthead", "paper_title", "paper_results", "paper_result_line",
                 "paper_scorers", "paper_scorer_minute", "paper_own_goal", "paper_table", "paper_table_row",
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
@@ -128,7 +128,7 @@ public final class WeeklyPaper {
         m.setCategory(MessageCategory.LEAGUE);
         m.setMessageType(MSG_TYPE);
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(t("paper_title", t("paper_name"), dateLine(monday)));
+        m.setTitle(t("paper_title", t("paper_masthead"), dateLine(monday)));
         m.setPlainTextMessage(out.toString().trim());
         m.setMessageTime(monday.atStartOfDay());
         m.setIsRead(false);
