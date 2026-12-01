@@ -247,6 +247,19 @@ public class ShortlistScreenTable extends VisTable {
                 });
                 offerCell.add(offer).left();
             }
+            if (last != null && last.isOpen()) {
+                VisTextButton withdraw = new VisTextButton(text("offer_withdraw"));
+                withdraw.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        SpendConfirm.withdraw(withdraw.getStage(), CandidateSourcesText.name(p.getPerson()), () -> {
+                            Signings.withdraw(save, currentClub, e.getPlayer());
+                            updateDynamicComponents();
+                        });
+                    }
+                });
+                offerCell.add(withdraw).left();
+            }
             rows.add(offerCell).left();
             VisTextButton remove = new VisTextButton(text("shortlist_remove"));
             remove.addListener(new ChangeListener() {

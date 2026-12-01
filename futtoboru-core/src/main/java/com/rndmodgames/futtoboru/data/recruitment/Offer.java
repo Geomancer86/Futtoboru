@@ -25,6 +25,8 @@ public class Offer implements Serializable {
     public static final String ASKED = "asked";
     /** the committee voted the wage down; never sent */
     public static final String VOTED_DOWN = "voted-down";
+    /** R-07w: the club took the terms back before he answered (or let a stale reply lapse); he is free to hear others */
+    public static final String WITHDRAWN = "withdrawn";
 
     private Long id;
     private Long club;
