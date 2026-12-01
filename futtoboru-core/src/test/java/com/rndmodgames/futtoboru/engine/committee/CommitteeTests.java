@@ -162,7 +162,9 @@ class CommitteeTests extends BaseTest {
         preston.getPlayedMatches().clear();
         BigDecimal kept = preston.getClubBalance();
         preston.setClubBalance(BigDecimal.valueOf(-50));
-        assertTrue(CommitteeManager.weeklyDelta(preston, CommitteeManager.leagueOf(game, preston), c, from, from.plusDays(7), new java.util.HashMap<>()) < 0,
+        // FIX-AGM: a week of the League season (a close-season overdraft below the bank's limit is expected)
+        LocalDateTime inSeason = LocalDateTime.of(1888, 11, 3, 12, 0);
+        assertTrue(CommitteeManager.weeklyDelta(preston, CommitteeManager.leagueOf(game, preston), c, inSeason, inSeason.plusDays(7), new java.util.HashMap<>()) < 0,
                 "a balance in debt costs confidence");
         preston.setClubBalance(kept);
 
