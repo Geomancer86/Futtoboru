@@ -1,0 +1,56 @@
+[
+  {
+    "club": "nacional-uruguay",
+    "ground": "parque-central-montevideo",
+    "players": [
+      "amilcar-cespedes-1865",
+      "carlos-carve-urioste-1865",
+      "ernesto-bouton-reyes-1865",
+      "emilio-mongay-1865",
+      "gaudencio-pigni-1865",
+      "german-arimalo-1865",
+      "bolivar-cespedes-1865",
+      "carlos-maria-cuadra-1865",
+      "carlos-cespedes-1865",
+      "eduardo-de-castro-1865",
+      "alejandro-cordero-1865"
+    ],
+    "notes": "XI of the playoff v CURCC (3-2), Spanish 1903 season page; Cordero is listed as coach with a question mark (taken as the eleventh man). The playoff date is 28 Aug 1904 on the Spanish pages (delayed by the 1904 civil war)."
+  },
+  {
+    "club": "curcc",
+    "ground": "villa-penarol-curcc",
+    "players": [
+      "juan-villalba-1865",
+      "juan-camacho-1865",
+      "william-davies-1865",
+      "roberto-matheson-1865",
+      "lorenzo-mazzuco-1865",
+      "jorge-arteaga-1865",
+      "juan-pena-1865",
+      "edmundo-acevedo-1865",
+      "aniceto-camacho-1865",
+      "felipe-barruffa-1865",
+      "eugenio-manana-1865"
+    ],
+    "notes": "XI of the playoff v Nacional (2-3), Spanish 1903 season page: Guillermo Davies = William Davies of the 1900 notes; Manana is listed as coach but scored (80 min), taken as the eleventh man."
+  },
+  {
+    "club": "montevideo-wanderers-uruguay",
+    "ground": "camino-millan-wanderers",
+    "players": [
+      "cayetano-saporiti-1865",
+      "aphesteguy-wanderers-1865",
+      "nicolich-wanderers-1865",
+      "serrato-wanderers-1865",
+      "branda-wanderers-1865",
+      "enrique-sardeson-1865",
+      "rafael-de-miquelerena-1865",
+      "juan-sardeson-1865",
+      "ortiz-garzon-wanderers-1865",
+      "peralta-wanderers-1865",
+      "candido-hernandez-bentancor-1865"
+    ],
+    "notes": "XI of the first formal match, 24 May 1903, 2-2 v Albion (Spanish Wanderers page). Two men named Sardeson: Enrique and Juan assumed. Ground assumed from the 1903 season page."
+  }
+]
