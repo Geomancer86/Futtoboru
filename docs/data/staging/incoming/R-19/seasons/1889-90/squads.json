@@ -1,0 +1,27 @@
+[
+  {
+    "club": "birmingham-st-georges",
+    "ground": "cape-hill",
+    "players": [
+      "john-devey-1866",
+      "billy-siddons-1864"
+    ],
+    "notes": "Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial: only men a club-history page places in the season (Devey top scorer with 17; Siddons 1889-91 per infobox). Squad otherwise unknown. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/William_Siddons"
+  },
+  {
+    "club": "long-eaton-rangers",
+    "ground": "recreation-ground",
+    "players": [
+      "billy-hutchinson-1865"
+    ],
+    "notes": "Only man found: William Hutchinson, right winger, joined at the end of 1889-90 (Wikipedia). Core id billy-hutchinson-1865 is taken as him (Stoke 1888-89 appearance matches); unverified. Sources: https://en.wikipedia.org/wiki/Billy_Hutchinson_(footballer,_born_1870)"
+  },
+  {
+    "club": "grimsby-town",
+    "ground": "abbey-park",
+    "players": [
+      "william-hopewell-1864"
+    ],
+    "notes": "William Turtle Hopewell, half back, Grimsby 1889-90 (Wikipedia). Core id william-hopewell-1864 (Derby 1888-89) is the same man. Sources: https://en.wikipedia.org/wiki/William_Hopewell"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "club": "birmingham-st-georges",
+    "ground": "cape-hill",
+    "players": [
+      "john-devey-1866",
+      "billy-siddons-1864",
+      "george-kinsey-1866",
+      "ted-hadley-1865",
+      "john-castle-1865",
+      "harry-stansbie-1865",
+      "harry-davies-1865"
+    ],
+    "notes": "Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial. Kinsey moved to Wolves in Jan 1891 (club page; his own infobox says 1891-93, conflict). Devey left for Villa in 1891. Hadley and Castle left before 1891-92, so placed here. Stansbie and Davies: season not stated, placed here unverified. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/Mitchells_Brewery_F.C., https://en.wikipedia.org/wiki/George_Kinsey, https://en.wikipedia.org/wiki/William_Siddons"
+  },
+  {
+    "club": "long-eaton-rangers",
+    "ground": "recreation-ground",
+    "players": [
+      "james-thraves-1869"
+    ],
+    "notes": "James Thraves, goalkeeper, Long Eaton Rangers 1890-92 per his infobox (years not cleanly tied to the club). Sources: https://en.wikipedia.org/wiki/James_Thraves"
+  }
+]
