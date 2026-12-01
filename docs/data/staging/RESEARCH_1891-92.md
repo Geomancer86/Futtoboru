@@ -79,3 +79,25 @@ certainty, verified, with those sources. The meeting venue (Holton Hotel was a g
   `william-graham-1865` (Burnley) vs core `willie-graham-1866` (Preston, Scotland); `john-tunnicliffe-1865` vs core
   `billy-tunnicliffe-1865`; `ted-evans-1865` vs core `edward-evans-1860`; `alec-stewart-1865` vs staged `willie-stewart-1870`;
   `jimmy-hill-1865` vs core `jack-hill-1866`/`ted-hill-1865`; `hope-robertson-1868` vs core `j-robertson-1865`.
+
+## SQUADS-02 (lane D, 2026-12-01): thin 1890-91 and 1891-92 squads filled
+- Source: national-football-teams.com club-season pages (`/club/<id>/<year>/<Name>.html`: birth date, land of origin). Club ids: Villa 659,
+  Blackburn 661, Bolton 662, Everton 665, Wolves 677, Notts County 715, Stoke 13251, Crewe 681, Grimsby 712, Preston 695, Sunderland 688,
+  WBA 699, Derby 683, Accrington 18974, Forest 694, Burnley 684 (some seasons use the `<year>_1` form). The site lists only a handful of men per
+  club (those with a record), so squads are still short. Squads were extended by union with the existing ones; each squad's `notes` names the page.
+- New clubs with a squad: blackburn-rovers, bolton-wanderers, wolverhampton-wanderers, notts-county, crewe-alexandra, grimsby-town,
+  preston-north-end, derby-county, accrington, nottingham-forest (both seasons). 26 new men (unverified, birth date from the site).
+- Placeholders upgraded (id kept, true date in `born`, note says "id year is a placeholder", confidence unverified): `charlie-athersmith-1865`
+  (1872-05-10), `joe-schofield-1865` (1871-01-01), `james-logan-1865` (1870-06-24), `willie-groves-1865` (1868-08-20), `jack-reynolds-1865`
+  (1869-02-21), `john-murray-1865` (1865-04-24), `tom-wylie-1865` (1870-04-05, = Thomas Wyllie of the site: same club, nation and role).
+  `duncan-mclean-1868` got the day (1868-01-20).
+- Date conflicts left as they were (staged vs site): `alex-latta-1867` 09-01/09-07, `jack-hillman-1871` 10-30/05-01, `jimmy-millar-1871`
+  1871-02-10 (Wikipedia) / 1870-03-02 (site; the Sunderland "Jimmy Miller"). Core men whose core date differs from the site (core untouched):
+  `albert-aldridge-1863`, `archie-goodall-1865`, `bob-kelso-1863` (core says England, site Scotland), `jimmy-turner-1865`, `seth-powell-1862`.
+- Unsure pairs: core `jack-devey-1866` / `john-devey-1866` are one man twice (same date; Villa squad uses jack-devey); core `william-gunn-1865` /
+  `billy-gunn-1858` likewise (Notts squad uses billy-gunn-1858); core `william-rose-1865` vs staged `william-rose-1861` (Wolves GK; squad uses 1861);
+  `john-mcvicker-1868` (Accrington, Ireland) vs core `william-mcvicker-1867`/`harry-mcvicker-1865` (Linfield); `robert-roberts-1866` (WBA, Wales) vs
+  `bob-roberts-1864`; `tom-perry-1871` vs core `charlie-perry-1864` (brothers? not merged).
+- Gaps: no Football Alliance squads except Forest, Stoke, Crewe, Grimsby (none on the site for Sunderland Albion, Birmingham St George's,
+  Walsall, Bootle, Newton Heath, Small Heath, The Wednesday, Darwen, Lincoln, Ardwick, Burton Swifts; Wikipedia season pages 404). FA Cup
+  line-ups were not mined (no time-boxed source reached). Positions and ratings not staged.
