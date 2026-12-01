@@ -220,3 +220,4 @@
 - 2026-12-02 · CLAIM · WS lane E `ws/LANE-E2`: PT-C02d.
 - 2026-12-01 · MERGE · FOLD-01 @ c1519591 · incoming/1890-91 folded into staging (seasons/1890-91/squads.json, RESEARCH_1890-91.md); 3 staged men merged to core ids (townley, ingram, cawley); PLACES-01: 69 places (populations still thin), RESEARCH_PLACES.md. Sonnet, ~40 min.
 - 2026-12-01 · CLAIM · WS lane D `ws/FOLD-02`: fold 1891-92 + SQUADS-02.
+- 2026-12-02 · MERGE · LANE-E2 @ 22c01617 → 24b1216a · PT-C02d player page "Last five" marks in words + trend from stored match ratings (bands placeholder). Guards green. Sonnet ~3 min. Lane E kept free for sitting-1 fixes.
