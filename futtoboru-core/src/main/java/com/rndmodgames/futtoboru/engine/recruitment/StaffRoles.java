@@ -86,13 +86,13 @@ public final class StaffRoles {
             if (club == mine) {
                 // the player is his club's secretary: a man left in the post (a club the player just joined) goes
                 Person previous = holder(game, club, secretary);
-                if (previous != null) {
+                if (previous != null && previous != owner) {
                     club.setStaffId(secretary.getId(), null);
                     if (club.getId().equals(previous.getCurrentClubId())) {
                         previous.setCurrentClubId(null);
                     }
                 }
-            } else if (holder(game, club, secretary) == null) {
+            } else if (holder(game, club, secretary) == null && !advertised(game, club, secretary)) {
                 appoint(game, club, secretary, day, root);
                 appointed++;
             }
@@ -114,6 +114,20 @@ public final class StaffRoles {
             Log.info(Log.ENGINE_JOBS, "StaffRoles", appointed + " trainers and secretaries appointed");
         }
         return appointed;
+    }
+
+    /** D36-9b: a secretary post on the job board is filled at its advert's deadline (JobManager), not here. */
+    private static boolean advertised(SaveGame game, Club club, Profession post) {
+        if (game.getActiveJobOpenings() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.jobs.JobOpening job : game.getActiveJobOpenings()) {
+            if (job != null && job.getStatus() == com.rndmodgames.futtoboru.data.jobs.JobStatus.OPEN
+                    && club.getId().equals(job.getClubId()) && post.getId().equals(job.getProfessionId())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** @return the club's trainer, or null */

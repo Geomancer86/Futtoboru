@@ -164,9 +164,12 @@ public class JobManager {
             Log.error(Log.ENGINE_JOBS, "JobManager", "Cannot create job opening: missing club, profession or game");
             return null;
         }
-        if (!ClubStaffManager.isStaffPosition(profession) || !clubStaffManager.isPositionVacant(club, profession)) {
+        if (!ClubStaffManager.isBoardPost(profession) || !clubStaffManager.isPositionVacant(club, profession)) {
             Log.debug(Log.ENGINE_JOBS, "JobManager", "Post not vacant: " + profession.getName() + " at " + club.getName());
             return null;
+        }
+        if (clubStaffManager.isPlayersClub(club)) {
+            return null; // D36-9b: the player is his own club's secretary
         }
         // one opening per post: also one past its deadline (an offer still open keeps it), so no second advert
         JobOpening existing = getOpenOpening(club, profession);
@@ -276,13 +279,14 @@ public class JobManager {
             return;
         }
         clubStaffManager.ensureHoldsPost(currentGame.getOwner());
+        // R-09 + R-03: a new game starts with its trainers, secretaries and candidate pools (not on the first day:
+        // the same in every flow, whatever screen the player opens first). D36-9b: before the adverts, so a club
+        // that starts with its secretary advertises nothing; posts come up as staff leave.
+        com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(currentGame, currentGame.getGameDate(),
+                Futtoboru.randomOf(gameInstance));
         int created = advertiseVacancies(clubsById());
         Log.info(Log.ENGINE_JOBS, "JobManager", "Initialized " + created + " job openings for "
                 + clubsById().size() + " clubs");
-        // R-09 + R-03: a new game starts with its trainers, secretaries and candidate pools (not on the first day:
-        // the same in every flow, whatever screen the player opens first)
-        com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(currentGame, currentGame.getGameDate(),
-                Futtoboru.randomOf(gameInstance));
     }
 
     /**
@@ -352,7 +356,7 @@ public class JobManager {
             if (club == null) {
                 continue;
             }
-            if (!ClubStaffManager.isStaffPosition(DatabaseLoader.getInstance().getProfessionById(job.getProfessionId()))) {
+            if (!ClubStaffManager.isBoardPost(DatabaseLoader.getInstance().getProfessionById(job.getProfessionId()))) {
                 // saves from before J-01 advertised agents, investors and owners as club posts
                 job.setStatus(JobStatus.EXPIRED);
                 continue;
@@ -379,7 +383,7 @@ public class JobManager {
             }
             Club club = clubs.get(job.getClubId());
             Profession profession = DatabaseLoader.getInstance().getProfessionById(job.getProfessionId());
-            if (club == null || !ClubStaffManager.isStaffPosition(profession) || !club.isPositionVacant(profession.getId())) {
+            if (club == null || !ClubStaffManager.isBoardPost(profession) || !club.isPositionVacant(profession.getId())) {
                 continue;
             }
             Person candidate = clubStaffManager.appointCandidate(club, profession,
@@ -401,7 +405,7 @@ public class JobManager {
         Long ownerId = owner != null ? owner.getId() : null;
         int left = 0;
         for (Club club : clubs.values()) {
-            for (Profession profession : clubStaffManager.getStaffPositions()) {
+            for (Profession profession : clubStaffManager.getBoardPositions()) {
                 Long holder = club.getStaffId(profession.getId());
                 if (holder == null || holder.equals(ownerId)) {
                     continue;
@@ -471,11 +475,14 @@ public class JobManager {
      * A post's opening counts while the post is vacant (a club without the opening's club id counts as vacant)
      * and it is a club post at all (saves from before J-01 advertised agents, investors and owners).
      */
-    private static boolean isPostVacant(JobOpening job, Map<Long, Club> clubs) {
-        if (!ClubStaffManager.isStaffPosition(DatabaseLoader.getInstance().getProfessionById(job.getProfessionId()))) {
+    private boolean isPostVacant(JobOpening job, Map<Long, Club> clubs) {
+        if (!ClubStaffManager.isBoardPost(DatabaseLoader.getInstance().getProfessionById(job.getProfessionId()))) {
             return false;
         }
         Club club = clubs.get(job.getClubId());
+        if (club != null && clubStaffManager != null && clubStaffManager.isPlayersClub(club)) {
+            return false; // D36-9b: the player is his own club's secretary
+        }
         return club == null || club.isPositionVacant(job.getProfessionId());
     }
 

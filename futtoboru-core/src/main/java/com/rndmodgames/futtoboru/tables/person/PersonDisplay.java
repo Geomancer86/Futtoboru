@@ -30,6 +30,18 @@ public final class PersonDisplay {
         return date == null ? unknown() : formatter.format(date);
     }
 
+    /**
+     * D36-9b: the post a person is shown with. The player is the secretary of his club: an old save that began as a
+     * manager (or director, scout) reads "Secretary" too.
+     */
+    public static String postName(Person person, Person owner) {
+        if (person != null && person == owner) {
+            return LanguageModLoader.getValue("role_secretary_display");
+        }
+        return orUnknown(person == null || person.getPrimaryProfession() == null ? null
+                : person.getPrimaryProfession().getName());
+    }
+
     /** @return the age in years on {@code day}, or -1 when the birth date or the day is missing */
     public static long age(Person person, LocalDateTime day) {
         if (person == null || person.getBirthDate() == null || day == null) {

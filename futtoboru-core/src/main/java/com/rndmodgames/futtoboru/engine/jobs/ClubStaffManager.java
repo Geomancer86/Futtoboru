@@ -32,6 +32,12 @@ public class ClubStaffManager {
     public static final List<String> STAFF_POSITIONS = List.of(Profession.MANAGER, Profession.DIRECTOR,
             Profession.SCOUT);
 
+    /**
+     * D36-9b: the posts the job board advertises and the clubs fill through it: the secretary only. The posts of
+     * {@link #STAFF_POSITIONS} stay for old saves that have a manager, a director or a scout in them.
+     */
+    public static final List<String> BOARD_POSITIONS = List.of(Profession.SECRETARY);
+
     /** Age range of an appointed AI candidate (placeholder, D30). */
     static final int CANDIDATE_MIN_AGE = 28;
     static final int CANDIDATE_AGE_SPAN = 30;
@@ -114,6 +120,29 @@ public class ClubStaffManager {
                 && STAFF_POSITIONS.contains(profession.getDataId());
     }
 
+    /** @return true for a post the job board lists ({@link #BOARD_POSITIONS}) */
+    public static boolean isBoardPost(Profession profession) {
+        return profession != null && profession.getDataId() != null && BOARD_POSITIONS.contains(profession.getDataId());
+    }
+
+    /** D36-9b: true while the player works at this club (a dismissed player's old club is just a club again) */
+    boolean isPlayersClub(Club club) {
+        Person owner = currentGame != null ? currentGame.getOwner() : null;
+        return club != null && owner != null && club.getId() != null && club.getId().equals(owner.getCurrentClubId());
+    }
+
+    /** @return the posts the job board lists ({@link #BOARD_POSITIONS}), as the database's professions */
+    public List<Profession> getBoardPositions() {
+        List<Profession> posts = new ArrayList<>();
+        for (String dataId : BOARD_POSITIONS) {
+            Profession profession = DatabaseLoader.getInstance().getProfessionByDataId(dataId);
+            if (profession != null && profession.getId() != null) {
+                posts.add(profession);
+            }
+        }
+        return posts;
+    }
+
     /** @return the posts every club fills ({@link #STAFF_POSITIONS}), as the database's professions */
     public List<Profession> getStaffPositions() {
         List<Profession> posts = new ArrayList<>();
@@ -137,7 +166,11 @@ public class ClubStaffManager {
         if (club == null) {
             return vacant;
         }
-        for (Profession profession : getStaffPositions()) {
+        // D36-9b: the player's club's secretary is the player (never stored), so it is never vacant
+        if (isPlayersClub(club)) {
+            return vacant;
+        }
+        for (Profession profession : getBoardPositions()) {
             if (isPositionVacant(club, profession)) {
                 vacant.add(profession);
             }
