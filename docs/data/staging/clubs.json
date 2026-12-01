@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "darwen",
+    "name": "Darwen",
+    "fullName": "Darwen Football Club",
+    "founded": 1870,
+    "country": "england",
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+    ],
+    "notes": "Founded 1870 as a football and cricket club; an association football club from 1875. Lost the 1888 vote for the League's twelfth place to Accrington by one vote; Football Alliance member 1889-92; League 1891-99."
+  },
+  {
+    "id": "newton-heath",
+    "name": "Newton Heath",
+    "fullName": "Newton Heath LYR Football Club",
+    "founded": 1878,
+    "country": "england",
+    "origin": "works",
+    "nameHistory": [
+      {
+        "name": "Newton Heath LYR",
+        "from": 1878,
+        "to": 1892,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+    ],
+    "notes": "Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath; later Manchester United. No nickname given in the sources read, so none is staged."
+  }
+]

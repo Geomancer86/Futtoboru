@@ -1,1 +1,171 @@
-[]
+[
+  {
+    "id": "andrew-hannah-1864",
+    "firstName": "Andrew",
+    "lastName": "Hannah",
+    "born": "1864-09-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Hannah",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Born Renton, Dunbartonshire. Right-back."
+  },
+  {
+    "id": "dan-doyle-1864",
+    "firstName": "Dan",
+    "lastName": "Doyle",
+    "born": "1864-09-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dan_Doyle_(footballer)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Born Paisley. Left-back; joined Everton in 1889 from Bolton Wanderers."
+  },
+  {
+    "id": "alex-latta-1867",
+    "firstName": "Alex",
+    "lastName": "Latta",
+    "born": "1867-09-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Latta",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+    ],
+    "notes": "Born Dumbarton. Outside-right."
+  },
+  {
+    "id": "david-calderhead-1864",
+    "firstName": "David",
+    "lastName": "Calderhead",
+    "born": "1864-06-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Calderhead",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+    ],
+    "notes": "Born Hurlford. Centre half."
+  },
+  {
+    "id": "davy-brodie-1863",
+    "firstName": "Davy",
+    "lastName": "Brodie",
+    "born": "1863-11-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davy_Brodie",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Born Paisley. Half-back."
+  },
+  {
+    "id": "davy-christie-1867",
+    "firstName": "Davy",
+    "lastName": "Christie",
+    "born": "1867-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davy_Christie",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Born Forfar; month sourced, day not. Half-back."
+  },
+  {
+    "id": "wally-mcreddie-1871",
+    "firstName": "Wally",
+    "lastName": "McReddie",
+    "born": "1871",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wally_McReddie",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Born Lochee; year only. Inside forward."
+  },
+  {
+    "id": "harry-simpson-1869",
+    "firstName": "Harry",
+    "lastName": "Simpson",
+    "born": "1869",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Simpson_(footballer,_born_1869)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+    ],
+    "notes": "Born Falkirk; year only. Left winger. Identification with the Stoke player rests on the matching appearance count (12 apps, 3 League goals)."
+  },
+  {
+    "id": "jimmy-crabtree-1871",
+    "firstName": "Jimmy",
+    "lastName": "Crabtree",
+    "born": "1871-12-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Crabtree",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+    ],
+    "notes": "Born Burnley, aged 17 in 1889-90. Full-back and half-back."
+  },
+  {
+    "id": "joe-reader-1866",
+    "firstName": "Joe",
+    "lastName": "Reader",
+    "born": "1866-02-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Reader",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+    ],
+    "notes": "Born West Bromwich. Goalkeeper."
+  },
+  {
+    "id": "fred-wheldon-1869",
+    "firstName": "Fred",
+    "lastName": "Wheldon",
+    "born": "1869-11-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Wheldon",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Born Langley Green. Inside forward; 2 Alliance appearances for Small Heath in 1889-90."
+  },
+  {
+    "id": "walter-gittins-1865",
+    "firstName": "Walter",
+    "lastName": "Gittins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Gittins",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+    ],
+    "notes": "Born Aston; year only. Full-back."
+  },
+  {
+    "id": "jack-graham-1868",
+    "firstName": "Jack",
+    "lastName": "Graham",
+    "born": "1868-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Graham_(footballer,_born_1868)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season"
+    ],
+    "notes": "Born Smethwick; month only. Forward, one appearance for Aston Villa in 1889-90."
+  }
+]

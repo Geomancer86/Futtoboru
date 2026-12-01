@@ -1,1 +1,128 @@
-[]
+[
+  {
+    "id": "league-1889-re-election",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1889-06-01",
+    "effective": "1889-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1889-re-election",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League"
+    ],
+    "notes": "The bottom four of the first season (Stoke, Burnley, Derby County, Notts County) had to seek re-election and kept their places. Exact meeting date not found; June 1889 is a placeholder (ERA_TIMELINE says May-Jun 1889)."
+  },
+  {
+    "id": "press-1889-football-alliance-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-05-01",
+    "effective": "1889-09-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-football-alliance-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+    ],
+    "notes": "The Combination clubs left out of the League formed the Football Alliance (Midland Hotel, Derby, May 1889 for fixtures) after a proposal to enlarge the League to 24 clubs was rejected. Twelve clubs, 22 matches each, two points a win; the bottom four had to seek re-election and could not vote. Authority is `press` because the validator has no `football-alliance` authority: a schema proposal for BOOK3PRO. Announce date is a placeholder (May 1889)."
+  },
+  {
+    "id": "fa-1890-cup-final-townley-hat-trick",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1890-03-29",
+    "effective": "1890-03-29",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1890-cup-final-townley-hat-trick",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ],
+    "notes": "Blackburn Rovers 6-1 The Wednesday at Kennington Oval before 20,000; William Townley scored the first hat-trick in an FA Cup final."
+  },
+  {
+    "id": "press-1890-irish-league-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-04-01",
+    "effective": "1890-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-irish-league-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_League"
+    ],
+    "notes": "The Irish Football League was formed in 1890, a week before the Scottish league; eight clubs, seven from Belfast, played the first season 1890-91 (Linfield champions). Exact date and founders not found. Authority `press`: no Irish authority exists in the validator enum."
+  },
+  {
+    "id": "press-1890-scottish-league-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-04-30",
+    "effective": "1890-08-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-scottish-league-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_League"
+    ],
+    "notes": "The Scottish Football League was inaugurated on 30 April 1890 after Renton's secretary wrote to thirteen clubs in March; eleven started in 1890-91 (Abercorn, Cambuslang, Celtic, Cowlairs, Dumbarton, Hearts, Rangers, Renton, St Mirren, Third Lanark, Vale of Leven). Opening date of the season not sourced; August placeholder. Authority `press`, as above."
+  },
+  {
+    "id": "league-1890-re-election-sunderland",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1890-05-01",
+    "effective": "1890-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1890-re-election-sunderland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League"
+    ],
+    "notes": "At the 1890 election meeting Burnley and Notts County were re-elected without a vote; Stoke lost their place to Sunderland. Alliance clubs Bootle, Darwen, Grimsby Town, Newton Heath and Sunderland Albion applied and were rejected. Stoke played in the Alliance in 1890-91 and returned to the League a year later. Meeting date not found (placeholder)."
+  }
+]
