@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | U-21 UI leftovers: MainGameScreen sideways overflow, Inbox panes, Schedule/Calendar usable (PT-D03/D04) | WORKSTATION | `ws/U-21-ui-leftovers` | 2026-12-01 |
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | BUG-09 prize money is income + finance snapshot (SEASON-DEC card, taken over from WS; unblocks AGM-01a) | BOOK3PRO | `b3/BUG-09` | 2026-12-01 |
-| BUG-08 debt reaches the committee confidence (SEASON-DEC card, taken over from WS: engine/committee is BOOK3PRO) | BOOK3PRO | `b3/BUG-08` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
