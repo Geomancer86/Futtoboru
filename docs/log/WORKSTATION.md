@@ -214,3 +214,5 @@
 - 2026-12-01 · CLAIM · WS lane C `ws/HIST-03`: 1891-92 research into staging/incoming/1891-92.
 - 2026-12-01 · MERGE · HIST-01b @ 0b76dac0 · 1889-90 staging squads: 11 of 16 empty filled (Wednesday full XI), +83 people (34 unverified, 49 placeholder 1865); still empty: Bootle, Darwen, Sunderland Albion, Long Eaton Rangers, Birmingham St George's. Core discrepancies (robert-jones, Woodhall, Seth Powell birth years) listed in RESEARCH_1889-90.md for review after 15 Dec. Sonnet, ~45 min.
 - 2026-12-01 · CLAIM · WS lane D `ws/FOLD-01`: fold 1890-91 + PLACES-01.
+- 2026-12-02 · MERGE · LANE-E1 @ 6caaee7f → 56a4c862 · QOL-12 pencil note (`SaveGame.playerNotes` optional), QOL-11 Find box (/, Enter, Esc). Guards + SaveFixtureTests green. Spanish accents restored as \u escapes on two keys. Sonnet ~9 min.
+- 2026-12-02 · CLAIM · WS lane E `ws/LANE-E2`: PT-C02d.
