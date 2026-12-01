@@ -11,7 +11,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane B: BUG-05 → BUG-06 → INV-01 → PT-C02c → SHEET-01 → QOL-04 (chunk 2 rest + chunk 4) | WORKSTATION | `ws/LANE-B2` | 2026-12-02 |
 | WS lane C (D42): DATA-00 staging pack + `tools/data/validate_staging.py` → DATA-01 `places` schema proposal (country > region > town) for BOOK3PRO → flake fix if develop stays red (headless create 60 s on the VM) | WORKSTATION | `ws/LANE-C1` | 2026-12-01 |
 | WS lane D (D42, data): HIST-01 research batch 1 — Football League + Football Alliance 1889-90: clubs, grounds, people (squads), towns, era events 1889-90, into `docs/data/staging/` | WORKSTATION | `ws/HIST-01` | 2026-12-01 |
-| FIX-ECO close-season running costs push clubs deep into debt before a match (Derby +£100 → −£326 May-Sep; drives repeat secretary dismissals) | BOOK3PRO | `b3/FIX-ECO` | 2026-12-01 |
+| FIX-STOKE Stoke falls to about -£1,500 by May 1889 in-season (5,000 ground, £200 rent, 32 contracts), AI and bot alike | BOOK3PRO | `b3/FIX-STOKE` | 2026-12-01 |
 | D36-9b job board secretary-only (SEASON-DEC card; D36-9a + SAVE-01 on develop) | BOOK3PRO | `b3/D36-9b` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
