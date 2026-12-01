@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /**
  * G-05: every club's committee sets the season's expectations, its confidence in the secretary moves, it warns and
- * then dismisses him (the player becomes a job seeker; an AI club appoints a replacement from the job market), the
+ * then dismisses him (the player becomes a job seeker; an AI club appoints a new secretary), the
  * same seed gives the same committees, and it is saved with the club. A new 1888-89 game, seed 1888, the manager at
  * Preston; days pass for the committees and the job market only (no matches).
  */
@@ -214,9 +214,11 @@ class CommitteeTests extends BaseTest {
 
     @Test
     void anAiCommitteeDismissesItsSecretaryAndTheClubAppointsAnother() {
-        passDays(43); // every advert of the first day filled (J-01: deadlines 21-42 days)
+        // BUG-11 (re-pinned): the committee judges the club's secretary (R-09), not the job market's manager
+        Profession secretaryPost = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
+        passDays(1);
         Club bolton = club("bolton-wanderers");
-        Long first = bolton.getStaffId(manager.getId());
+        Long first = bolton.getStaffId(secretaryPost.getId());
         assertNotNull(first);
         ClubCommittee c = bolton.getCommittee();
         assertEquals(first, c.getSecretaryId());
@@ -226,17 +228,17 @@ class CommitteeTests extends BaseTest {
         c.setLastReview(game.getGameDate().minusDays(7));
 
         passDays(1);
-        assertNull(bolton.getStaffId(manager.getId()), "dismissed");
+        assertNull(bolton.getStaffId(secretaryPost.getId()), "dismissed");
         Person gone = CommitteeManager.person(game, first);
         assertNull(gone.getCurrentClubId(), "out of work, a candidate for other clubs");
         assertTrue(c.getDismissedIds().contains(first));
         assertTrue(letters(CommitteeManager.MSG_DISMISSAL).isEmpty(), "no letter to the player about an AI club");
-        assertTrue(jobs.getAvailableJobs(bolton).stream().anyMatch(j -> j.getProfessionId().equals(manager.getId())
-                && j.getStatus() == JobStatus.OPEN), "the post is advertised");
 
-        passDays(43);
-        Long next = bolton.getStaffId(manager.getId());
-        assertNotNull(next, "the club appointed a new secretary from the job market");
+        // the club's staff step (R-09) appoints a new secretary; the committee judges him from the next day
+        com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.ensure(game, game.getGameDate(), Futtoboru.randomOf(application));
+        passDays(1);
+        Long next = bolton.getStaffId(secretaryPost.getId());
+        assertNotNull(next, "the club appointed a new secretary");
         assertNotEquals(first, next, "not the man it dismissed");
         assertEquals(next, c.getSecretaryId(), "the committee judges the new man");
         assertEquals(0, c.getWarnings(), "and starts afresh");

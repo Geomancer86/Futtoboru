@@ -196,17 +196,22 @@ public class ClubStaffManager {
             return null;
         }
         Person owner = currentGame.getOwner();
+        Integer min = JobManager.minStanding(currentGame, club);
         List<Person> pool = new ArrayList<>();
         for (Person person : currentGame.getAllPersons()) {
             if (person != null && person != owner && person.getId() != null && person.getCurrentClubId() == null
                     && person.getPrimaryProfession() != null
                     && profession.getId().equals(person.getPrimaryProfession().getId())
-                    && !com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, person.getId())) {
-                pool.add(person); // G-05: never the man this club's committee dismissed
+                    && !com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, person.getId())
+                    && !JobManager.lacksStanding(person, min)) {
+                pool.add(person); // G-05: never the man this club's committee dismissed; BUG-10: a man of its standing
             }
         }
         pool.sort((a, b) -> Long.compare(a.getId(), b.getId()));
         Person candidate = !pool.isEmpty() ? pool.get(rng.nextInt(pool.size())) : newCandidate(club, profession, rng);
+        if (JobManager.lacksStanding(candidate, min)) {
+            candidate.setReputation(min); // a man found for a leading club has its standing
+        }
         hireStaff(club, profession, candidate);
         return candidate;
     }

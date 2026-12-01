@@ -33,7 +33,10 @@ public class ClubExpenses implements Serializable {
     
     // Staff Wages
     private BigDecimal staffWages = BigDecimal.ZERO; // Trainer, groundsmen, etc.
-    
+
+    /** BUG-10: the club secretary's weekly salary (the player at his own club); absent (zero) in older saves. */
+    private BigDecimal secretaryWage = BigDecimal.ZERO;
+
     // Stadium & Ground Maintenance
     private BigDecimal stadiumMaintenance = BigDecimal.ZERO; // Stands, facilities
     private BigDecimal pitchMaintenance = BigDecimal.ZERO; // Pitch upkeep
@@ -99,6 +102,7 @@ public class ClubExpenses implements Serializable {
         totalExpenses = BigDecimal.ZERO
             .add(getPlayerWages())
             .add(getStaffWages())
+            .add(getSecretaryWage())
             .add(getStadiumMaintenance())
             .add(getPitchMaintenance())
             .add(getMaterialsEquipment())
@@ -174,6 +178,14 @@ public class ClubExpenses implements Serializable {
 
     public void setStaffWages(BigDecimal staffWages) {
         this.staffWages = staffWages;
+    }
+
+    public BigDecimal getSecretaryWage() {
+        return secretaryWage != null ? secretaryWage : BigDecimal.ZERO;
+    }
+
+    public void setSecretaryWage(BigDecimal secretaryWage) {
+        this.secretaryWage = secretaryWage;
     }
 
     public BigDecimal getStadiumMaintenance() {

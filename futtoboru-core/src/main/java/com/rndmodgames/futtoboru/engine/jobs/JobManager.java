@@ -48,6 +48,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class JobManager {
 
+    /** BUG-10: the letter of a club that turned the player down for want of standing. */
+    public static final String MSG_REFUSED_STANDING = "JOB_REFUSED_STANDING";
+
     private Futtoboru gameInstance;
     private SaveGame currentGame;
     private ClubStaffManager clubStaffManager;
@@ -227,16 +230,39 @@ public class JobManager {
     }
 
     /**
-     * Calculate minimum reputation requirement (v1.0: simple)
+     * BUG-10: the minimum standing (reputation, 0-100) a club asks of a man for its posts.
      *
-     * @param club The club
-     * @param profession The profession
-     * @return Minimum reputation (0-100), or null if no requirement
+     * @return the minimum, or null if the club asks none
      */
     private Integer calculateMinReputation(Club club, Profession profession) {
-        // v1.0: Simple calculation - higher reputation clubs require higher reputation
-        // For now, return null (no requirement) - can be enhanced in v2.0
+        return minStanding(currentGame, club);
+    }
+
+    /**
+     * BUG-10: the minimum standing (reputation) a club asks of a man for its posts, the player's applications and AI
+     * appointments alike (D31): from the club's standing ({@code CommitteeManager.standingOf}), a leading club
+     * {@link JobConstants#MIN_REPUTATION_LEADING}, a middling one {@link JobConstants#MIN_REPUTATION_MIDDLING}, a
+     * small one none. Placeholders (D30).
+     *
+     * @return the minimum, or null if the club asks none
+     */
+    public static Integer minStanding(SaveGame game, Club club) {
+        if (club == null) {
+            return null;
+        }
+        String standing = com.rndmodgames.futtoboru.engine.committee.CommitteeManager.standingOf(game, club);
+        if ("leading".equals(standing)) {
+            return JobConstants.MIN_REPUTATION_LEADING;
+        }
+        if ("middling".equals(standing)) {
+            return JobConstants.MIN_REPUTATION_MIDDLING;
+        }
         return null;
+    }
+
+    /** @return true when {@code person} has less standing than {@code min} asks */
+    public static boolean lacksStanding(Person person, Integer min) {
+        return person != null && min != null && min > 0 && person.getReputation() < min;
     }
 
     /**
@@ -499,6 +525,8 @@ public class JobManager {
             return existing.isActive() ? existing : null;
         }
 
+        // BUG-10: the club's standing today (an advert of the first days predates the League's table of sizes)
+        jobOpening.setMinReputation(minStanding(currentGame, clubs.get(jobOpening.getClubId())));
         JobApplication application = new JobApplication(applicant, jobOpening);
         application.setId(nextId());
         application.setApplicationDate(gameDate);
@@ -587,19 +615,45 @@ public class JobManager {
             return;
         }
         Integer matchPercentage = application.getMatchPercentage();
+        Club club = currentGame.getClubById(jobOpening.getClubId());
         // G-05: a committee does not take back a secretary it dismissed
-        boolean dismissedHere = com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(
-                currentGame.getClubById(jobOpening.getClubId()), applicant.getId());
+        boolean dismissedHere = com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, applicant.getId());
+        // BUG-10: a club wants a man of its standing
+        boolean shortOfStanding = lacksStanding(applicant, jobOpening.getMinReputation());
         // v1.0: Simple logic - make offer if match percentage >= 70%
-        if (!dismissedHere && matchPercentage != null && matchPercentage >= 70
+        if (!dismissedHere && !shortOfStanding && matchPercentage != null && matchPercentage >= 70
                 && makeOffer(jobOpening, applicant) != null) {
             application.setStatus(ApplicationStatus.OFFER_RECEIVED);
         } else {
             application.setStatus(ApplicationStatus.REJECTED);
             applicant.getActiveApplicationIds().remove(application.getId());
             Log.info(Log.ENGINE_JOBS, "JobManager", "Application rejected: " + application.getId() + " (match: "
-                    + matchPercentage + "%)");
+                    + matchPercentage + "%, standing " + applicant.getReputation() + "/" + jobOpening.getMinReputation()
+                    + (dismissedHere ? ", dismissed here" : "") + ")");
+            if (shortOfStanding && !dismissedHere && club != null && applicant == currentGame.getOwner()) {
+                sendRefusal(applicant, club);
+            }
         }
+    }
+
+    /** BUG-10: the club's letter turning the player down for want of standing (the reason, in his inbox). */
+    private void sendRefusal(Person applicant, Club club) {
+        Message message = new Message();
+        message.setId(nextId());
+        message.setRemitent(null);
+        message.setMessageTime(currentGame.getGameDate());
+        message.setCategory(MessageCategory.JOB);
+        message.setPriority(MessagePriority.NORMAL);
+        message.setMessageType(MSG_REFUSED_STANDING);
+        message.setTitle(LanguageModLoader.format("job_refused_standing_title", club.getName()));
+        message.setPlainTextMessage(LanguageModLoader.format("job_refused_standing", club.getName(),
+                applicant.getReputation(), minStanding(currentGame, club)));
+        message.setIsRead(false);
+        message.setIsDeleted(false);
+        if (currentGame.getAllMessages() == null) {
+            currentGame.setAllMessages(new ArrayList<>());
+        }
+        currentGame.getAllMessages().add(message);
     }
 
     /**

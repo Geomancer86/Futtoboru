@@ -11,7 +11,9 @@ import com.rndmodgames.futtoboru.data.ClubExpenses;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * Expense Calculator v1.0
@@ -46,7 +48,14 @@ public class ExpenseCalculator {
     private static final BigDecimal MIN_GROUNDSMAN_WAGE = new BigDecimal("0.50"); // £0.50/week per groundsman
     private static final BigDecimal MAX_GROUNDSMAN_WAGE = new BigDecimal("1.00"); // £1.00/week per groundsman
     private static final int GROUNDSMEN_PER_CAPACITY = 5000; // 1 groundsman per 5000 capacity
-    
+
+    /**
+     * BUG-10: the club secretary's weekly salary before the club's overhead share (placeholder, D30: listed for
+     * review; nothing sourced on 1888 secretaries' pay yet). An amateur club's small share stands for an honorary
+     * secretary's expenses.
+     */
+    static final BigDecimal SECRETARY_WAGE = new BigDecimal("1.50");
+
     // Administrative expenses (weekly)
     private static final BigDecimal MIN_ADMIN_EXPENSE = new BigDecimal("0.50");  // £0.50/week
     private static final BigDecimal MAX_ADMIN_EXPENSE = new BigDecimal("2.00"); // £2.00/week
@@ -108,6 +117,8 @@ public class ExpenseCalculator {
         expenses.setPitchMaintenance(scaled(calculatePitchMaintenance(stadiumValue, gameDate, monthlyRandom), share));
         expenses.setMaterialsEquipment(scaled(calculateMaterialsEquipment(rosterSize, monthlyRandom), share));
         expenses.setStaffWages(scaled(calculateStaffWages(stadiumCapacity, monthlyRandom), share));
+        // BUG-10: every club pays its secretary (the player at his own club), no draw (the month's draws stay put)
+        expenses.setSecretaryWage(secretaryWage(game != null ? game.getCurrentGame() : null, club, share));
         expenses.setAdministrativeExpenses(scaled(calculateAdministrativeExpenses(rosterSize, monthlyRandom), share));
         expenses.setStadiumRent(calculateStadiumRent(stadium));
         expenses.setOtherExpenses(scaled(calculateOtherExpenses(monthlyRandom), share));
@@ -128,6 +139,18 @@ public class ExpenseCalculator {
         return expenses;
     }
     
+    /**
+     * BUG-10: the week's salary of the club's secretary ({@link StaffRoles#secretaryOf}: the player at his own club,
+     * an AI club's secretary), {@link #SECRETARY_WAGE} times the club's overhead share; nothing while the post is
+     * empty (the day after a dismissal).
+     */
+    static BigDecimal secretaryWage(SaveGame save, Club club, BigDecimal share) {
+        if (save == null || club == null || StaffRoles.secretaryOf(save, club) == null) {
+            return BigDecimal.ZERO;
+        }
+        return scaled(SECRETARY_WAGE, share);
+    }
+
     /** A base overhead times the club's share of it, to the penny */
     private static BigDecimal scaled(BigDecimal amount, BigDecimal share) {
         return amount.multiply(share).setScale(2, RoundingMode.HALF_UP);

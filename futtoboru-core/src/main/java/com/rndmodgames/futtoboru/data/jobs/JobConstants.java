@@ -28,6 +28,13 @@ public class JobConstants {
      * average). Placeholder, not researched (D30).
      */
     public static final double AI_STAFF_DEPARTURE_PER_DAY = 1.0 / (3 * 365);
+
+    /**
+     * BUG-10: the standing (reputation, 0-100; a man starts at 50) a leading club and a middling club ask of a man for
+     * their posts; a small club asks none. Placeholders, not researched (D30).
+     */
+    public static final int MIN_REPUTATION_LEADING = 60;
+    public static final int MIN_REPUTATION_MIDDLING = 45;
     
     // Application processing delay (v1.0: simplified - instant for MVP, can add delay later)
     public static final int APPLICATION_PROCESSING_DELAY_DAYS = 0; // 0 = instant
