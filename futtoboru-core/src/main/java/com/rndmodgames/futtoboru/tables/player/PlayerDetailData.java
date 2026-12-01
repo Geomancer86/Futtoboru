@@ -151,6 +151,97 @@ public final class PlayerDetailData {
         return rows;
     }
 
+    // ------------------------------------------------------------------------------------------ PT-C02d: form words
+
+    /** How many matches the form line shows. */
+    public static final int FORM = 5;
+    /** placeholder (D30): a mark at or above this is "great" */
+    public static final double GREAT_FROM = 7.5;
+    /** placeholder (D30): at or above this "good" */
+    public static final double GOOD_FROM = 6.5;
+    /** placeholder (D30): at or above this "fair"; below it "poor" */
+    public static final double FAIR_FROM = 5.5;
+    /** placeholder (D30): the newest two marks against the older ones must differ by this to be a trend */
+    public static final double TREND_GAP = 0.4;
+
+    /** The mark words, best first; keys in the bundles. */
+    public enum MarkWord {
+        GREAT("player_form_great"), GOOD("player_form_good"), FAIR("player_form_fair"), POOR("player_form_poor");
+
+        private final String key;
+
+        MarkWord(String key) {
+            this.key = key;
+        }
+
+        public String key() {
+            return key;
+        }
+    }
+
+    /** The direction of his last marks. */
+    public enum Trend {
+        IMPROVING("player_form_improving"), STEADY("player_form_steady"), GOING_BACK("player_form_going_back");
+
+        private final String key;
+
+        Trend(String key) {
+            this.key = key;
+        }
+
+        public String key() {
+            return key;
+        }
+    }
+
+    /** @return the word for a match mark 1.0 to 10.0 */
+    public static MarkWord markWord(double mark) {
+        return mark >= GREAT_FROM ? MarkWord.GREAT : mark >= GOOD_FROM ? MarkWord.GOOD
+                : mark >= FAIR_FROM ? MarkWord.FAIR : MarkWord.POOR;
+    }
+
+    /**
+     * @param marks the last marks, oldest first (the stored match ratings; nothing is drawn)
+     * @return improving or going back when the newest two differ from the older ones by {@link #TREND_GAP}; steady
+     *         otherwise and with fewer than three marks
+     */
+    public static Trend trend(List<Double> marks) {
+        int n = marks.size();
+        if (n < 3) {
+            return Trend.STEADY;
+        }
+        int recent = Math.min(2, n - 1);
+        double newer = 0;
+        double older = 0;
+        for (int i = 0; i < n; i++) {
+            if (i >= n - recent) {
+                newer += marks.get(i) / recent;
+            } else {
+                older += marks.get(i) / (n - recent);
+            }
+        }
+        double gap = newer - older;
+        return gap >= TREND_GAP ? Trend.IMPROVING : gap <= -TREND_GAP ? Trend.GOING_BACK : Trend.STEADY;
+    }
+
+    /** @return his last {@link #FORM} marks, oldest first (matches with no stored mark are skipped) */
+    public static List<Double> lastMarks(Club club, Player player) {
+        List<Double> marks = new ArrayList<>();
+        for (Match m : playedOldestFirst(club, player)) {
+            double r = ratingIn(m, club, player);
+            if (r > 0) {
+                marks.add(r);
+            }
+        }
+        return marks.size() > FORM ? new ArrayList<>(marks.subList(marks.size() - FORM, marks.size())) : marks;
+    }
+
+    /** @return one mark as shown: the word, then the figure when {@code figures} (the "Show figures" setting) */
+    public static String markText(double mark, boolean figures, Function<String, String> text) {
+        String word = text.apply(markWord(mark).key());
+        return figures ? word + " " + String.format(java.util.Locale.ROOT, "%.1f", mark) : word;
+    }
+
     /** First day (1 August) of the football season that {@code today} falls in. */
     static LocalDate seasonStart(LocalDate today) {
         return LocalDate.of(today.getMonthValue() >= 8 ? today.getYear() : today.getYear() - 1, 8, 1);

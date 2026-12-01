@@ -972,6 +972,19 @@ public class PlayerDetailScreenTable extends VisTable {
         }
         block.add(spark).left().height(maxH).colspan(2);
         block.row();
+        java.util.List<Double> form = PlayerDetailData.lastMarks(club, currentPlayer);
+        if (!form.isEmpty()) {
+            StringBuilder words = new StringBuilder();
+            for (double mark : form) {
+                words.append(words.length() == 0 ? "" : ", ").append(PlayerDetailData.markText(mark,
+                        com.rndmodgames.futtoboru.system.GameOptions.showFigures(), LanguageModLoader::getValue));
+            }
+            block.add(Cards.dim(LanguageModLoader.getValue("player_form_title"))).left().width(UiTheme.size("col.label"));
+            VisLabel formLabel = new VisLabel(words + ". " + LanguageModLoader.getValue(PlayerDetailData.trend(form).key()));
+            formLabel.setWrap(true);
+            block.add(formLabel).left().colspan(2).width(UiTheme.size("col.wide") * 2);
+            block.row();
+        }
 
         block.add(Cards.titleLabel(LanguageModLoader.getValue("player_match_log"))).colspan(3).left()
                 .padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
