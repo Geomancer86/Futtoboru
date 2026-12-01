@@ -57,7 +57,8 @@ public class CandidatesScreenTable extends VisTable {
     /** PT-C04b: the man shown beside ours (by player id), or null */
     private Long comparing;
     /** PT-C04: the list opens with our pick first; the button flips to the pool's own order. PT-C04s: any column */
-    private final ListControls controls = new ListControls(CandidateListData.Column.PICK);
+    private final ListControls<CandidateListData.Column> controls =
+            ListControls.forCandidates(CandidateListData.Column.PICK);
 
     public CandidatesScreenTable(Game parent) {
         super(true);

@@ -64,7 +64,7 @@ public class ShortlistScreenTable extends VisTable {
     private Offer draft;
     private String result;
     /** PT-C04s: the list's sort and filter; opens in the order the men were listed */
-    private final ListControls controls = new ListControls(null);
+    private final ListControls<CandidateListData.Column> controls = ListControls.forCandidates(null);
 
     public ShortlistScreenTable(Game parent) {
         super(true);
