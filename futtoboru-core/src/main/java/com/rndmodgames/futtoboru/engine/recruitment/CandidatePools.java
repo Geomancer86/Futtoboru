@@ -228,6 +228,21 @@ public final class CandidatePools {
         return out;
     }
 
+    /**
+     * SQD-01: a man a club released joins the men any club may approach: a candidate of the club's pool region (kind
+     * {@code released}, no club), beside his place among the free agents. Nothing when the club has no region or he is
+     * one already.
+     */
+    public static void addReleased(SaveGame game, Club from, Player p, LocalDateTime now) {
+        PoolRegion region = regionOf(from);
+        if (region == null || p == null || Perception.candidateOf(game, p) != null) {
+            return;
+        }
+        Candidate c = base(region, poolSeason(game, now.toLocalDate()), now, p, "released");
+        c.setReal(p.getPerson() != null && p.getPerson().getDataId() != null);
+        game.getCandidates().add(c);
+    }
+
     /** @return the pool region of a club, or null */
     public static PoolRegion regionOf(Club club) {
         RecruitmentData data = data();

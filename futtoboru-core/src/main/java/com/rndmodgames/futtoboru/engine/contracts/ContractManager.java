@@ -127,6 +127,7 @@ public class ContractManager {
             openRetainedList(running);
         }
         answerOffers(today);
+        MidSeasonRelease.aiDaily(g, running, now); // SQD-01 (D31): AI clubs deep in debt let a man go
     }
 
     /**
@@ -529,7 +530,7 @@ public class ContractManager {
     }
 
     /** He leaves the club: off its squad and its books, into the free-agent pool. */
-    private static void leave(SaveGame g, Club club, Player p, PlayerContract c) {
+    static void leave(SaveGame g, Club club, Player p, PlayerContract c) {
         removeSame(club.getPlayers(), p);
         club.getPlayerContracts().remove(c);
         com.rndmodgames.futtoboru.engine.recruitment.Registrations.cancelPending(g, club, p); // none waits on a man gone
@@ -737,6 +738,11 @@ public class ContractManager {
 
     /** Signs him for the season on his asking terms (a professional by the band's share, some with summer pay). */
     private void sign(SaveGame g, Club club, Player p, ContractBand band, int season, LocalDateTime start) {
+        com.rndmodgames.futtoboru.data.recruitment.Candidate known =
+                com.rndmodgames.futtoboru.engine.recruitment.Perception.candidateOf(g, p);
+        if (known != null) {
+            g.getCandidates().remove(known); // SQD-01: a released man engaged by the committee leaves the pool too
+        }
         RandomSource rng = random().fork("contracts:sign:" + season + ":" + club.getId() + ":" + idOf(p));
         boolean professional = band.getProfessionalShare() > 0 && rng.nextDouble() < band.getProfessionalShare();
         PlayerContract c = new PlayerContract();
@@ -935,7 +941,7 @@ public class ContractManager {
         return null;
     }
 
-    private static <T> void removeSame(List<T> list, T item) {
+    static <T> void removeSame(List<T> list, T item) {
         for (int i = 0; i < list.size(); i++) {
             if (list.get(i) == item) {
                 list.remove(i);
@@ -944,7 +950,7 @@ public class ContractManager {
         }
     }
 
-    private static <T> boolean containsSame(List<T> list, T item) {
+    static <T> boolean containsSame(List<T> list, T item) {
         for (T t : list) {
             if (t == item) {
                 return true;
