@@ -188,6 +188,17 @@ public final class Poaching {
         return Signings.SENT;
     }
 
+    /** BUG-05: the answer to a counter-offer, in words (what the row and the toast say). */
+    public static String counterAnswer(String result, int weeklyPence) {
+        if (Signings.SENT.equals(result)) {
+            return LanguageModLoader.format("poach_counter_result_sent", Signings.money(weeklyPence));
+        }
+        if (Signings.VOTED_DOWN.equals(result)) {
+            return LanguageModLoader.format("poach_counter_result_voted_down", Signings.money(weeklyPence));
+        }
+        return LanguageModLoader.getValue("poach_counter_result_gone");
+    }
+
     /** The secretary lets him go: he leaves on the day. */
     public static void letGo(Approach a) {
         if (a != null && a.isOpen()) {

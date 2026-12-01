@@ -41,6 +41,15 @@ public final class SigningForm {
     /** a counter-offer: the rival's wage and this many shillings more */
     static final int COUNTER_OVER = 2;
 
+    /** BUG-05: the last answer to each counter-offer (shown on the row; not saved) */
+    private static final java.util.Map<Long, String> ANSWERS = new java.util.HashMap<>();
+    /** BUG-05: shows a toast (set by the game screen) */
+    private static Consumer<String> toaster;
+
+    public static void setToaster(Consumer<String> toast) {
+        toaster = toast;
+    }
+
     private SigningForm() {
     }
 
@@ -172,6 +181,12 @@ public final class SigningForm {
             t.add(done).left();
             return t;
         }
+        String answer = ANSWERS.get(a.getId());
+        if (answer != null) {
+            VisLabel r = new VisLabel(answer);
+            r.setColor(UiTheme.color("accent"));
+            t.add(r).left();
+        }
         if (a.getCounterPence() != null) {
             VisLabel c = new VisLabel(LanguageModLoader.format("poach_countered", money(a.getCounterPence())));
             c.setColor(UiTheme.color("text.secondary"));
@@ -183,7 +198,13 @@ public final class SigningForm {
         }
         int counter = a.getOfferedPence() + COUNTER_OVER * 12;
         t.add(button(LanguageModLoader.format("poach_counter", money(counter)),
-                () -> Poaching.counter(save, a, counter, today), refresh)).left();
+                () -> {
+                    String text = Poaching.counterAnswer(Poaching.counter(save, a, counter, today), counter);
+                    ANSWERS.put(a.getId(), text);
+                    if (toaster != null) {
+                        toaster.accept(text);
+                    }
+                }, refresh)).left();
         t.add(button(text("poach_let_go"), () -> Poaching.letGo(a), refresh)).left();
         return t;
     }
