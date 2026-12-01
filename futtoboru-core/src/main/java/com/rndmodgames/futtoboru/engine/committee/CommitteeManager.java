@@ -480,6 +480,15 @@ public final class CommitteeManager {
     }
 
     /**
+     * AGM-01a: the annual meeting does not re-engage an AI club's secretary: he leaves like any dismissed man (no
+     * letter: it is not the player's club); the club has a secretary of its own again the next day.
+     */
+    public static void dismissAtMeeting(SaveGame game, Club club, ClubCommittee c, LocalDateTime today,
+            ClubStaffManager staff) {
+        dismiss(game, club, c, today, false, staff, person(game, c.getSecretaryId()), null);
+    }
+
+    /**
      * The secretary leaves the club: every post he holds there is vacant and he is out of work, a candidate for other
      * clubs (the player a job seeker). An AI club's secretary post is filled again the next day ({@code StaffRoles}); a
      * vacant job-market post (an old save's manager) goes to the job market.

@@ -248,6 +248,7 @@ public class ReElectionManager {
             vote.getElectedIds().add(candidates.get(order.get(k)));
         }
         vote.setHeld(true);
+        AnnualMeeting.hold(game, league, season, now); // AGM-01a: each club's meeting, from the books as they stand
 
         // membership for the next season: the losers leave, the elected applicants join
         for (Long id : vote.getRetiringIds()) {

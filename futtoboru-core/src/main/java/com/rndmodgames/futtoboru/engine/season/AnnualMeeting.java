@@ -1,0 +1,286 @@
+package com.rndmodgames.futtoboru.engine.season;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord;
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord.Line;
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord.Question;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubCommittee;
+import com.rndmodgames.futtoboru.data.ClubExpenses;
+import com.rndmodgames.futtoboru.data.CommitteeMember;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.LeagueStandingRow;
+import com.rndmodgames.futtoboru.data.MatchIncome;
+import com.rndmodgames.futtoboru.data.ReElection;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
+import com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * AGM-01a: the annual meeting at the end of the season, built from the year's real accounts, the committee's review
+ * and the League's vote. {@link #build} is pure (club data in, one {@link AnnualMeetingRecord} out); {@link #hold}
+ * is the hook the vote calls: every club of the League and every candidate gets its record (D31), and an AI club's
+ * secretary is re-engaged or dismissed by {@link #reengages}, the rule the player's offer follows too (the player's
+ * answer is AGM-01b).
+ *
+ * <p>The three questions point at the three largest account lines; the text lives in the bundles
+ * ({@code agm_question_<line key>}, {@code agm_line_<line key>}).
+ */
+public final class AnnualMeeting {
+
+    // account line keys (stable: saved in the records)
+    public static final String GATES = "gates";
+    public static final String GUARANTEES = "guarantees";
+    public static final String PRIZES = "prizes";
+    public static final String SUBSCRIPTIONS = "subscriptions";
+    public static final String PLAYER_WAGES = "player_wages";
+    public static final String STAFF_WAGES = "staff_wages";
+    public static final String GROUND = "ground";
+    public static final String RUNNING = "running";
+    public static final String INTEREST = "interest";
+
+    public static final int QUESTIONS = 3;
+
+    /** Placeholder (D30): the confidence a committee needs to keep its secretary. */
+    static final int REENGAGE_AT = 35;
+    /** Placeholder: a debt in the red zone asks for more, a club voted out of the League asks for more still. */
+    static final int DEBT_LEVEL_2_EXTRA = 5;
+    static final int DEBT_LEVEL_3_EXTRA = 10;
+    static final int VOTED_OUT_EXTRA = 10;
+
+    private AnnualMeeting() {
+    }
+
+    // ------------------------------------------------------------------------------------------------ the rule
+
+    /**
+     * Does the committee keep its secretary? Nobody to keep after a dismissal; otherwise his confidence must reach
+     * {@value #REENGAGE_AT}, raised by a deep debt (BUG-08) and by being voted out of the League.
+     */
+    public static boolean reengages(Long secretaryId, int confidence, int debtLevel, String vote) {
+        if (secretaryId == null) {
+            return false;
+        }
+        int need = REENGAGE_AT + (debtLevel >= 3 ? DEBT_LEVEL_3_EXTRA : debtLevel == 2 ? DEBT_LEVEL_2_EXTRA : 0)
+                + (AnnualMeetingRecord.VOTE_OUT.equals(vote) ? VOTED_OUT_EXTRA : 0);
+        return confidence >= need;
+    }
+
+    /** What the vote made of a club: not a candidate, re-elected (a member), elected (an applicant) or out. */
+    public static String voteOutcome(ReElection vote, Long clubId) {
+        if (vote == null || clubId == null || !vote.candidates().contains(clubId)) {
+            return AnnualMeetingRecord.VOTE_NONE;
+        }
+        boolean elected = vote.getElectedIds().contains(clubId);
+        if (!elected) {
+            return AnnualMeetingRecord.VOTE_OUT;
+        }
+        return vote.getRetiringIds().contains(clubId) ? AnnualMeetingRecord.VOTE_REELECTED
+                : AnnualMeetingRecord.VOTE_ELECTED;
+    }
+
+    // ------------------------------------------------------------------------------------------------ accounts
+
+    /**
+     * The season's accounts from the club's books between {@code from} and {@code to}: gates (ticket money), the
+     * friendly guarantees received, prize money (BUG-09) and subscriptions; then player wages, staff wages (with the
+     * secretary's), the ground (upkeep, pitch, rent), running costs (materials, administration, travel, match days,
+     * other) and interest. Always the same nine lines, in this order.
+     */
+    public static List<Line> accounts(Club club, LocalDateTime from, LocalDateTime to) {
+        BigDecimal gates = BigDecimal.ZERO;
+        BigDecimal subscriptions = BigDecimal.ZERO;
+        BigDecimal playerWages = BigDecimal.ZERO;
+        BigDecimal staffWages = BigDecimal.ZERO;
+        BigDecimal ground = BigDecimal.ZERO;
+        BigDecimal running = BigDecimal.ZERO;
+        BigDecimal interest = BigDecimal.ZERO;
+        BigDecimal guarantees = BigDecimal.ZERO;
+        BigDecimal prizes = BigDecimal.ZERO;
+        if (club != null) {
+            for (MatchIncome income : club.getMatchIncomes()) {
+                if (income != null && income.getMatchDate() != null && !income.getMatchDate().isBefore(from)
+                        && !income.getMatchDate().isAfter(to)) {
+                    gates = gates.add(income.getTicketRevenue());
+                }
+            }
+            guarantees = FriendlyGuarantee.received(club, from);
+            prizes = club.getSeasonPrizeIncome();
+            for (ClubExpenses e : club.getExpensesHistory()) {
+                if (e == null || e.getPeriodStart() == null || e.getPeriodStart().isBefore(from)
+                        || e.getPeriodStart().isAfter(to)) {
+                    continue;
+                }
+                subscriptions = subscriptions.add(e.getSubscriptions());
+                playerWages = playerWages.add(e.getPlayerWages());
+                staffWages = staffWages.add(e.getStaffWages()).add(e.getSecretaryWage());
+                ground = ground.add(e.getStadiumMaintenance()).add(e.getPitchMaintenance()).add(e.getStadiumRent());
+                running = running.add(e.getMaterialsEquipment()).add(e.getAdministrativeExpenses())
+                        .add(e.getTravelExpenses()).add(e.getMatchdayExpenses()).add(e.getOtherExpenses());
+                interest = interest.add(e.getInterestExpenses());
+            }
+        }
+        List<Line> lines = new ArrayList<>();
+        lines.add(new Line(GATES, true, gates));
+        lines.add(new Line(GUARANTEES, true, guarantees));
+        lines.add(new Line(PRIZES, true, prizes));
+        lines.add(new Line(SUBSCRIPTIONS, true, subscriptions));
+        lines.add(new Line(PLAYER_WAGES, false, playerWages));
+        lines.add(new Line(STAFF_WAGES, false, staffWages));
+        lines.add(new Line(GROUND, false, ground));
+        lines.add(new Line(RUNNING, false, running));
+        lines.add(new Line(INTEREST, false, interest));
+        return lines;
+    }
+
+    /**
+     * The members' questions: one for each of the {@value #QUESTIONS} largest account lines (ties keep the accounts'
+     * order), each put by a committee member (the asker rotates by the season, so it differs year to year).
+     */
+    public static List<Question> questions(List<Line> accounts, List<CommitteeMember> members, int seasonYear) {
+        List<Line> sorted = new ArrayList<>(accounts);
+        sorted.sort((a, b) -> b.getAmount().compareTo(a.getAmount())); // stable: ties stay in the accounts' order
+        List<Question> out = new ArrayList<>();
+        for (int i = 0; i < Math.min(QUESTIONS, sorted.size()); i++) {
+            Line line = sorted.get(i);
+            CommitteeMember who = members.isEmpty() ? null
+                    : members.get(Math.floorMod(i + seasonYear, members.size()));
+            out.add(new Question(line.getKey(), who != null ? who.getFullName() : "", who != null ? who.getRole() : "",
+                    line.getAmount()));
+        }
+        return out;
+    }
+
+    // -------------------------------------------------------------------------------------------------- build
+
+    /**
+     * One club's record, pure: the accounts from {@code from} to {@code now}, the three questions, the review's
+     * result (place, confidence, balance, debt level), the vote and whether the committee keeps its secretary.
+     *
+     * @param place the club's place in the final table, or null (not a member)
+     * @param leagueSize the clubs in that table, or null
+     */
+    public static AnnualMeetingRecord build(Club club, ClubCommittee committee, ReElection vote, Integer place,
+            Integer leagueSize, int seasonYear, LocalDateTime from, LocalDateTime now) {
+        AnnualMeetingRecord r = new AnnualMeetingRecord();
+        r.setClubId(club.getId());
+        r.setSeasonYear(seasonYear);
+        r.setHeld(now);
+        r.getAccounts().addAll(accounts(club, from, now));
+        r.getQuestions().addAll(questions(r.getAccounts(), committee.getMembers(), seasonYear));
+        r.setPlace(place);
+        r.setLeagueSize(leagueSize);
+        r.setTargetPosition(committee.getTargetPosition());
+        r.setConfidence(committee.getConfidence());
+        r.setDebtLevel(BudgetManager.debtLevel(club));
+        r.setBalanceStart(committee.getStartBalance());
+        r.setBalanceEnd(club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO);
+        r.setVote(voteOutcome(vote, club.getId()));
+        if (vote != null) {
+            int at = vote.candidates().indexOf(club.getId());
+            if (at >= 0 && at < vote.getVotes().size()) {
+                r.setVotesFor(vote.getVotes().get(at));
+            }
+        }
+        r.setSecretaryId(committee.getSecretaryId());
+        r.setReengaged(reengages(committee.getSecretaryId(), committee.getConfidence(), r.getDebtLevel(), r.getVote()));
+        return r;
+    }
+
+    /** @return the club's record for a season, or null */
+    public static AnnualMeetingRecord find(SaveGame game, Long clubId, int seasonYear) {
+        if (game == null || clubId == null) {
+            return null;
+        }
+        for (AnnualMeetingRecord r : game.getAnnualMeetings()) {
+            if (r != null && clubId.equals(r.getClubId()) && r.getSeasonYear() != null && r.getSeasonYear() == seasonYear) {
+                return r;
+            }
+        }
+        return null;
+    }
+
+    // ---------------------------------------------------------------------------------------------------- hold
+
+    /**
+     * Called when the League's vote has just been held: a record for every club of the League and every candidate
+     * (and the player's club), stored once per season. At an AI club the committee's decision about its secretary is
+     * carried out now; the player's club is left for AGM-01b.
+     *
+     * @return the records made
+     */
+    public static List<AnnualMeetingRecord> hold(Futtoboru app, League league, CompetitionEdition season,
+            LocalDateTime now) {
+        List<AnnualMeetingRecord> made = new ArrayList<>();
+        SaveGame game = app != null ? app.getCurrentGame() : null;
+        if (game == null || league == null || season == null || season.getReElection() == null || now == null) {
+            return made;
+        }
+        ReElection vote = season.getReElection();
+        int year = season.getStartDate() != null ? season.getStartDate().getYear() : SeasonCalendar.startYearOf(now.toLocalDate());
+        LocalDateTime from = seasonStart(game, year);
+        List<LeagueStandingRow> table = season.getFinalStandings();
+
+        Map<Long, Club> clubs = new LinkedHashMap<>();
+        for (Club c : league.getLeagueClubs()) {
+            if (c != null && c.getId() != null) {
+                clubs.put(c.getId(), c);
+            }
+        }
+        for (Long id : vote.candidates()) {
+            Club c = game.getClubById(id);
+            if (c != null && c.getId() != null) {
+                clubs.putIfAbsent(c.getId(), c);
+            }
+        }
+        Club own = game.getCurrentClub();
+        if (own != null && own.getId() != null) {
+            clubs.putIfAbsent(own.getId(), own);
+        }
+        for (Club club : clubs.values()) {
+            ClubCommittee committee = club.getCommittee();
+            if (committee == null || find(game, club.getId(), year) != null) {
+                continue;
+            }
+            Integer place = null;
+            for (int i = 0; i < table.size(); i++) {
+                if (club.getId().equals(table.get(i).getClubId())) {
+                    place = i + 1;
+                }
+            }
+            AnnualMeetingRecord r = build(club, committee, vote, place, table.isEmpty() ? null : table.size(), year, from, now);
+            boolean ours = club == own;
+            if (!ours) {
+                r.setDecided(true);
+                if (!r.isReengaged() && committee.getSecretaryId() != null) {
+                    CommitteeManager.dismissAtMeeting(game, club, committee, now, app.getClubStaffManager());
+                }
+            }
+            game.getAnnualMeetings().add(r);
+            made.add(r);
+        }
+        Log.info(Log.ENGINE_GAME, "AnnualMeeting", league.getName() + " " + year + ": " + made.size() + " clubs held their meeting");
+        return made;
+    }
+
+    /** The day the club's books for the season begin: the last 1 May rollover, or the game's start in its first season. */
+    static LocalDateTime seasonStart(SaveGame game, int year) {
+        LocalDateTime gameStart = game.getGameStartDate();
+        if (gameStart == null || year > SeasonCalendar.startYearOf(gameStart.toLocalDate())) {
+            return ContractCalendar.nextSeasonStart(year - 1);
+        }
+        return gameStart;
+    }
+}
