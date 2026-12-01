@@ -262,6 +262,8 @@ public class MainGameMenuTable extends VisTable {
         busyBarBox.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
         buttonStack.add(busyBarBox);
         
+        findBox = new com.rndmodgames.futtoboru.tables.main.FindBox((Futtoboru) game, stage, () -> mainMenuManager);
+        rightMenu.add(findBox).right().center().padRight(UiTheme.space("md"));
         rightMenu.add(dateTimeWidget).right().center().padRight(UiTheme.space("md"));
         rightMenu.add(gameSettingsSelectBox).right().center();
         rightMenu.add(buttonAndProgressContainer).right().center();
@@ -277,6 +279,14 @@ public class MainGameMenuTable extends VisTable {
         skin.primary(matchResultButton);
         skin.primary(drawButton);
         skin.dressGame(this);
+    }
+
+    /** QOL-11: the Find box (the key / focuses it) */
+    private com.rndmodgames.futtoboru.tables.main.FindBox findBox;
+
+    /** QOL-11: put the cursor in the Find box */
+    public void focusFind() {
+        findBox.focus();
     }
 
     /** U-20h: the club's badge (initials) and name, the owner under it; the owner alone without a club */
