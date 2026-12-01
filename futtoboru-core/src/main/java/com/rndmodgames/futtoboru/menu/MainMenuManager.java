@@ -340,6 +340,19 @@ public class MainMenuManager {
         if (topMenuTable != null) {
             topMenuTable.setBackButtonVisible(history.canGoBack());
         }
+        refreshInboxBadge();
+    }
+
+    /** DESK-01b: the Inbox entry shows how many letters wait for an answer, from any screen. */
+    private void refreshInboxBadge() {
+        VisTextButton inbox = entryButtons.get(GameScreenId.INBOX);
+        if (inbox == null || currentGame == null) {
+            return;
+        }
+        int n = currentGame.getGameDate() == null ? 0
+                : com.rndmodgames.futtoboru.tables.inbox.InboxData.toAnswer(currentGame, currentGame.getAllMessages(),
+                        currentGame.getGameDate().toLocalDate()).size();
+        inbox.setText(com.rndmodgames.futtoboru.tables.inbox.InboxData.menuLabel(LanguageModLoader.getValue("inbox"), n));
     }
 
     /**
@@ -975,6 +988,7 @@ public class MainMenuManager {
      *  - this is used to automatically update the current screen, as it will have dynamic data
      */
     public void updateDynamicComponents() {
+        refreshInboxBadge(); // DESK-01b: a new day may bring or lapse letters to answer
 
         // G-05: the committee dismissed the secretary (or he took a post): the menu follows, and a club screen
         // without a club goes Home

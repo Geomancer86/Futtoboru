@@ -219,6 +219,7 @@ public class InboxScreenTable extends VisTable {
 
         // F-19: the tabs, each with its unread count, then "Mark all read"
         java.util.Map<InboxData.Tab, Integer> unread = InboxData.unreadCounts(relevantMessages());
+        unread.put(InboxData.Tab.TO_ANSWER, toAnswer().size()); // DESK-01b: read or not, until answered
         for (InboxData.Tab t : InboxData.Tab.values()) {
             int n = unread.get(t);
             Button tabButton = rowButton(tab == t);
@@ -371,7 +372,9 @@ public class InboxScreenTable extends VisTable {
 
         // Date
         String dateStr = LanguageModLoader.getValue("inbox_no_date");
-        if (message.getMessageTime() != null) {
+        if (tab == InboxData.Tab.TO_ANSWER && message.getReplyBy() != null) {
+            dateStr = GameFormat.mediumDate(message.getReplyBy().toLocalDate()); // DESK-01b: the date due
+        } else if (message.getMessageTime() != null) {
             dateStr = message.getMessageTime().format(dateFormatter);
         }
         VisLabel date = label(dateStr, "text.secondary", true);
@@ -595,6 +598,13 @@ public class InboxScreenTable extends VisTable {
                     .pad(UiTheme.space("xs")).row(); // F-19: letter, telegram or circular
         }
 
+        // DESK-01b: a letter awaiting an answer says by when
+        if (currentGame != null && currentGame.getGameDate() != null && com.rndmodgames.futtoboru.engine.messages
+                .ReplyMarks.awaiting(currentGame, message, currentGame.getGameDate().toLocalDate())) {
+            messageDetailTable.add(label(InboxData.replyByLine(message), "state.warning", true)).left()
+                    .pad(UiTheme.space("xs")).row();
+        }
+
         // R-05: a recruitment letter's men (Add to shortlist / Ignore, an agent's Pay / Ignore)
         if (message.getCategory() == MessageCategory.RECRUITMENT) {
             VisTable actions = com.rndmodgames.futtoboru.tables.recruitment.RecruitmentLetterActions.of(currentGame,
@@ -717,7 +727,16 @@ public class InboxScreenTable extends VisTable {
      * Get filtered messages based on current filter
      */
     private List<Message> getFilteredMessages() {
+        if (tab == InboxData.Tab.TO_ANSWER) {
+            return toAnswer(); // DESK-01b
+        }
         return InboxData.filter(relevantMessages(), tab);
+    }
+
+    /** DESK-01b: the letters awaiting an answer, the one due first on top. */
+    private List<Message> toAnswer() {
+        return InboxData.toAnswer(currentGame, relevantMessages(),
+                currentGame != null && currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null);
     }
 
     /** Every live message that concerns the player (all tabs). */
