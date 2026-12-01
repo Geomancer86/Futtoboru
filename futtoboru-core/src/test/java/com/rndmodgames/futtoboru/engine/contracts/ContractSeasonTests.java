@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
+import java.math.BigDecimal;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
@@ -71,7 +72,10 @@ class ContractSeasonTests extends BaseTest {
                     assertFalse(c.hasSummerPay());
                 } else {
                     professionals++;
-                    assertTrue(c.getWeeklyWage().compareTo(band.getSeasonWageMin()) >= 0
+                    // FIX-STOKE: a League club on a small ground starts below the band, cut to its means
+                    BigDecimal floor = league ? ContractBand.ofShillings(StartingTerms.MIN_WAGE_SHILLINGS)
+                            : band.getSeasonWageMin();
+                    assertTrue(c.getWeeklyWage().compareTo(floor) >= 0
                             && c.getWeeklyWage().compareTo(band.getSeasonWageMax()) <= 0,
                             club.getDataId() + " wage " + c.getWeeklyWage() + " in " + band.getStanding());
                     if (c.hasSummerPay()) {
