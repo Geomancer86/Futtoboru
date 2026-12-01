@@ -147,6 +147,7 @@ public class MainMenuManager {
         homeScreenTable.setSkin(skin); // U-20 polish: the cards on the theme's panels
         personDetailsScreenTable = new PersonDetailsScreenTable(game);
         authorityScreenTable = new AuthorityScreenTable(game);
+        authorityScreenTable.setMenuManager(this);
         inboxScreenTable = new InboxScreenTable(game);
         inboxScreenTable.setMenuManager(this);
         inboxScreenTable.setSkin(skin); // U-20 polish: the message list as selectable rows
