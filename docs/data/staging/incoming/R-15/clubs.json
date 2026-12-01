@@ -1,0 +1,15 @@
+[
+ {
+  "id": "liverpool",
+  "name": "Liverpool",
+  "fullName": "Liverpool Football Club",
+  "founded": 1892,
+  "country": "england",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Liverpool_F.C._(1892%E2%80%931959)",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+  ],
+  "notes": "Formed by John Houlding after Everton left Anfield (the Wikipedia history page says 15 March 1892; the club article is quoted as 3 June 1892 in the staged event press-1892-liverpool-fc-formed, an open conflict). The League ruled the name Everton belonged to the departed club, so the new club took the name Liverpool. First season 1892-93 in the Lancashire League (champions, 36 points level with Blackpool, better goal average) and the FA Cup (out in the third qualifying round); managers William Barclay and John McKenna, an all-Scottish team (the team of Macs). Refused a League place in 1892, admitted to the Second Division for 1893-94 after Accrington and Bootle resigned."
+ }
+]

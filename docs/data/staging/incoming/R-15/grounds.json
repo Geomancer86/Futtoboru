@@ -1,0 +1,33 @@
+[
+ {
+  "id": "goodison-park",
+  "name": "Goodison Park",
+  "opened": 1892,
+  "ownedByClub": false,
+  "description": "Everton's ground from 1892, on the Mere Green Field in Walton, Liverpool (land owned by Christopher Leyland, rented at first; groundwork 552 pounds). Two uncovered stands of 4,000 and a covered stand of 3,000 were built by the Kelly Brothers of Walton (stands 1,640 pounds, total about 3,000 pounds; Dr James Baxter lent 1,000 pounds interest free). Opened 24 August 1892 by Lord Kinnaird and Frederick Wall of the FA with athletics, music and fireworks before about 12,000; first football match 2 September 1892 (Everton 4-2 Bolton, exhibition), first League match 3 September 1892 (2-2 v Nottingham Forest).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goodison_Park",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+  ],
+  "notes": "Capacity not stated by the page (planned stands 11,000, opening crowd about 12,000): left empty. Everton announced on 22 March 1895 that they could buy it (a price 650 pounds below Anfield's). The move followed the 25 January 1892 meeting (George Mahon) and the rent dispute with John Houlding, see press-1892-everton-anfield-dispute."
+ },
+ {
+  "id": "athletic-ground-cobridge",
+  "name": "Athletic Ground, Cobridge",
+  "description": "Burslem Port Vale's home ground in 1892-93 (Wikipedia: Athletic Ground, Cobridge), their first League season. Highest home crowd 2,000 (v Darwen, 1 October 1892), lowest 500 (v Grimsby, 17 February 1893).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+  ],
+  "notes": "Opening year, capacity, landlord and rent not on the page fetched. Staged moorland-road-burslem was the club's ground from 1884 (R-08); when the move happened is not established here."
+ },
+ {
+  "id": "fallowfield-stadium",
+  "name": "Fallowfield Stadium",
+  "description": "Athletics and sports ground in Fallowfield, Manchester; neutral venue of the 1893 FA Cup final (Wolverhampton Wanderers 1-0 Everton, 25 March 1893, 45,000 officially, perhaps 60,000 present).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_FA_Cup"
+  ],
+  "notes": "Only its use for the 1893 final is sourced here; opening year, capacity and owners not looked up."
+ }
+]

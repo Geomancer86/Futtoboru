@@ -1,0 +1,26 @@
+[
+ {
+  "id": "burslem",
+  "name": "Burslem",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burslem"
+  ],
+  "notes": "Port Vale, Athletic Ground (Cobridge) and earlier grounds; a Potteries town in North Staffordshire. No census figure or coordinates looked up."
+ },
+ {
+  "id": "fallowfield",
+  "name": "Fallowfield",
+  "kind": "district",
+  "area": "lancashire",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893_FA_Cup_final"
+  ],
+  "notes": "Southern district of Manchester; the Fallowfield Stadium hosted the 1893 FA Cup final. No census figure or coordinates looked up."
+ }
+]
