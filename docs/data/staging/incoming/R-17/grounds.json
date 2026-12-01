@@ -1,0 +1,44 @@
+[
+  {
+    "id": "paso-molino-albion-field",
+    "name": "Field del Albion (Paso Molino)",
+    "description": "Albion's ground at Paso Molino, Montevideo, used from April 1899 to 1905 after leaving Punta Carretas; promoted by a tramway company. Albion's 1900 home.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Albion_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1900"
+    ],
+    "notes": "Capacity and opening day not sourced."
+  },
+  {
+    "id": "villa-penarol-curcc",
+    "name": "Villa Peñarol (CURCC)",
+    "description": "CURCC's ground at Villa Peñarol, about 10 km from central Montevideo near the Central Uruguay Railway workshops. CURCC's 1900 home. Not the 1916 Las Acacias stadium.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1900",
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol"
+    ],
+    "notes": "The English CURCC page names no ground; capacity not sourced."
+  },
+  {
+    "id": "punta-carretas-athletic",
+    "name": "Punta Carretas field",
+    "description": "Field at Punta Carretas, Montevideo, used by Albion until April 1899 and then the main ground of Uruguay Athletic; Uruguay Athletic's 1900 home.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Uruguay_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1900"
+    ],
+    "notes": "Capacity not sourced."
+  },
+  {
+    "id": "parque-central-montevideo",
+    "name": "Parque Central",
+    "description": "Parque Central, then on the outskirts of Montevideo, in the Quinta de la Paraguaya where Artigas was named Jefe de los Orientales in 1811. Deutscher's 1900 home; Nacional received the ground in 1900 and inaugurated it 25 May 1900 as Gran Parque Central.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1900",
+      "https://es.wikipedia.org/wiki/Club_Nacional_de_Football",
+      "https://en.wikipedia.org/wiki/Club_Nacional_de_Football",
+      "https://es.wikipedia.org/wiki/Deutscher_Fussball_Klub"
+    ],
+    "notes": "Capacity not sourced; whether Deutscher's ground and Nacional's were the same pitch is unsure (the Spanish Deutscher page says 'beside the current Gran Parque Central')."
+  }
+]
