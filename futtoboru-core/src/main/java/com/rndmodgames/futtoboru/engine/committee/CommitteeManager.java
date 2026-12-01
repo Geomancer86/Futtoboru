@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
+import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.League;
@@ -165,7 +166,9 @@ public final class CommitteeManager {
         if (holder == null) {
             return; // nobody to judge
         }
-        int delta = weeklyDelta(club, league, c, from, today, tables);
+        List<CommitteeMover> movers = new ArrayList<>();
+        int delta = weeklyDelta(club, league, c, from, today, tables, movers);
+        c.addMovers(byWeight(movers)); // WHY-01a: what moved them, kept for the Committee screen
         int mood = root.fork("committee-week:" + key(club) + ":" + today.toLocalDate()).nextInt(3) - 1;
         // a quiet week: the committee drifts back towards an even temper
         int drift = (int) Math.round((NEUTRAL_CONFIDENCE - c.getConfidence()) / (double) DRIFT_DIVISOR);
@@ -387,6 +390,15 @@ public final class CommitteeManager {
     /** Results, the League place, gates and the balance since {@code from} (placeholder weights, D30). */
     static int weeklyDelta(Club club, League league, ClubCommittee c, LocalDateTime from, LocalDateTime to,
             Map<Long, List<Club>> tables) {
+        return weeklyDelta(club, league, c, from, to, tables, null);
+    }
+
+    /**
+     * WHY-01a: the same, adding what moved the committee to {@code movers} (when not null): each result, the place
+     * against the target, the big gates and the debt, with its weight. Recording never changes the delta.
+     */
+    static int weeklyDelta(Club club, League league, ClubCommittee c, LocalDateTime from, LocalDateTime to,
+            Map<Long, List<Club>> tables, List<CommitteeMover> movers) {
         double up = 0;
         double down = 0;
         for (Match m : club.getPlayedMatches()) {
@@ -399,8 +411,11 @@ public final class CommitteeManager {
             int weight = m.getMatchType() != null && m.getMatchType() == Match.FRIENDLY_MATCH ? 1 : 3;
             if (margin > 0) {
                 up += weight;
+                mover(movers, to, CommitteeMover.WIN, true, weight, m.getId());
             } else if (margin < 0) {
                 down += weight + (margin <= -4 ? 2 : 0);
+                mover(movers, to, margin <= -4 ? CommitteeMover.HEAVY_DEFEAT : CommitteeMover.DEFEAT, false,
+                        weight + (margin <= -4 ? 2 : 0), m.getId());
             }
         }
         // the League place against the target
@@ -416,11 +431,14 @@ public final class CommitteeManager {
             }
             if (place > c.getTargetPosition()) {
                 down += Math.min(2, place - c.getTargetPosition());
+                mover(movers, to, CommitteeMover.PLACE_BELOW, false, Math.min(2, place - c.getTargetPosition()), null);
             } else if (place > 0) {
                 up += 1;
+                mover(movers, to, CommitteeMover.PLACE_ON, true, 1, null);
             }
         }
         // home gates against the ground
+        int bigGates = 0;
         int capacity = club.getStadium() != null && club.getStadium().getCapacity() != null
                 ? club.getStadium().getCapacity() : 0;
         for (MatchIncome income : club.getMatchIncomes()) {
@@ -431,10 +449,35 @@ public final class CommitteeManager {
             }
             if (income.getAttendance() / (double) capacity >= 0.6) {
                 up += 1; // a big gate pleases; a small one is not held against him (grounds were rarely full)
+                bigGates++;
             }
         }
-        down += balanceWeight(club, c, to);
+        if (bigGates > 0) {
+            mover(movers, to, CommitteeMover.BIG_GATE, true, bigGates, null);
+        }
+        int balance = balanceWeight(club, c, to);
+        down += balance;
+        int debt = debtWeight(club);
+        if (debt > 0) {
+            mover(movers, to, CommitteeMover.DEBT, false, debt, null); // BOOK3PRO: whenever the debt level weighs
+        } else if (balance > 0) {
+            mover(movers, to, CommitteeMover.BROKEN_PROMISE, false, balance, null);
+        }
         return (int) Math.round(up - down * severity(c));
+    }
+
+    private static void mover(List<CommitteeMover> movers, LocalDateTime week, String cause, boolean up, int weight,
+            Long matchId) {
+        if (movers != null && weight > 0) {
+            movers.add(new CommitteeMover(week, cause, up, weight, matchId));
+        }
+    }
+
+    /** WHY-01a: one judgement's movers, heaviest first (the order found kept among equals). */
+    static List<CommitteeMover> byWeight(List<CommitteeMover> movers) {
+        List<CommitteeMover> sorted = new ArrayList<>(movers);
+        sorted.sort((a, b) -> Integer.compare(b.getWeight(), a.getWeight()));
+        return sorted;
     }
 
     /**
