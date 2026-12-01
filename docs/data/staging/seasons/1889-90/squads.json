@@ -12,7 +12,9 @@
       "fred-dewhurst-1863",
       "jack-gordon-1861",
       "jimmy-ross-1866",
-      "nick-ross-1863"
+      "nick-ross-1863",
+      "sam-thomson-1862",
+      "jock-inglis-1859"
     ],
     "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Preston_North_End_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
   },
@@ -32,7 +34,14 @@
       "alf-milward-1865",
       "charles-jolliffe-1865",
       "robert-jones-1864",
-      "frank-sugg-1862"
+      "frank-sugg-1862",
+      "charlie-parry-1869",
+      "bob-cain-1865",
+      "harry-hammond-1865",
+      "jimmy-jamieson-1865",
+      "daniel-kirkwood-1865",
+      "willie-orr-1865",
+      "james-weir-1865"
     ],
     "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
   },
@@ -54,7 +63,12 @@
       "bob-roberts-1859",
       "luther-walker-1862",
       "joe-reader-1866",
-      "george-timmins-1863"
+      "george-timmins-1863",
+      "seth-powell-1862",
+      "james-pittaway-1865",
+      "sammy-nicholls-1865",
+      "charles-donnachie-1865",
+      "george-evans-1865"
     ],
     "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
   },
@@ -72,7 +86,17 @@
       "sandy-lang-1865",
       "bill-mcfettridge-1865",
       "william-smith-1865",
-      "john-yates-1861"
+      "john-yates-1861",
+      "john-ashworth-1865",
+      "jimmy-hill-1865",
+      "archibald-kaye-1865",
+      "claude-lambie-1865",
+      "william-mccoll-1865",
+      "james-mcconnell-1865",
+      "alexander-mclardie-1865",
+      "daniel-spiers-1865",
+      "alec-stewart-1865",
+      "thomas-white-1865"
     ],
     "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
   },
@@ -93,7 +117,10 @@
       "albert-moore-1865",
       "bill-hodder-1864",
       "harry-jackson-1865",
-      "fred-weightman-1865"
+      "fred-weightman-1865",
+      "jimmy-oswald-1868",
+      "arthur-locker-1865",
+      "james-logan-1865"
     ],
     "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
   },
@@ -119,7 +146,13 @@
       "freddie-gee-1865",
       "wally-mcreddie-1871",
       "jimmy-sayer-1865",
-      "harry-simpson-1869"
+      "harry-simpson-1869",
+      "bob-mccormick-1864",
+      "jack-eccles-1865",
+      "billy-dunn-1865",
+      "william-locker-1865",
+      "len-mudie-1865",
+      "jimmy-owen-1865"
     ],
     "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
   },
@@ -129,7 +162,22 @@
     "players": [
       "jimmy-warner-1865",
       "albert-aldridge-1863",
-      "jack-graham-1868"
+      "jack-graham-1868",
+      "jimmy-cowan-1868",
+      "billy-dickson-1866",
+      "dennis-hodgetts-1863",
+      "albert-allen-1867",
+      "lewis-campbell-1864",
+      "archie-hunter-1859",
+      "tom-clarkson-1865",
+      "james-connor-1867",
+      "ike-moore-1867",
+      "arthur-hickton-1865",
+      "george-davis-1865",
+      "bill-dickie-1865",
+      "sammy-gray-1865",
+      "jim-paton-1865",
+      "tom-mcknight-1865"
     ],
     "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
   },
@@ -147,44 +195,108 @@
       "will-devey-1866",
       "george-short-1866",
       "eddy-stanley-1866",
-      "fred-wheldon-1869"
+      "fred-wheldon-1869",
+      "frederick-heath-1865",
+      "francis-banks-1865",
+      "archibald-barton-1865",
+      "edward-clarke-1865",
+      "thomas-davenport-1865",
+      "jack-hallam-1865",
+      "wilton-lines-1865",
+      "billy-pratt-1865",
+      "billy-walton-1865",
+      "ernie-watts-1865",
+      "dick-wilcock-1865"
     ],
     "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
   },
   {
     "club": "wolverhampton-wanderers",
     "ground": "dudley-road",
-    "players": [],
+    "players": [
+      "william-rose-1861",
+      "dickie-baugh-1864",
+      "charlie-mason-1863",
+      "harry-allen-1866",
+      "albert-fletcher-1867",
+      "arthur-lowder-1863",
+      "harry-wood-1868",
+      "john-brodie-1862"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
     "club": "blackburn-rovers",
     "ground": "leamington-road",
-    "players": [],
+    "players": [
+      "johnny-horne-1862",
+      "james-southworth-1864",
+      "john-forbes-1862",
+      "john-barton-1866",
+      "geordie-dewar-1867",
+      "jimmy-forrest-1864",
+      "joe-lofthouse-1864",
+      "harry-campbell-1867",
+      "jack-southworth-1866",
+      "nat-walton-1867",
+      "billy-townley-1866",
+      "herby-arthur-1863",
+      "ned-doig-1866",
+      "tom-brandon-1867",
+      "jimmy-douglas-1859"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
     "club": "bolton-wanderers",
     "ground": "pikes-lane",
-    "players": [],
+    "players": [
+      "john-sutcliffe-1868",
+      "di-jones-1867",
+      "david-weir-1863",
+      "bob-roberts-1864",
+      "jimmy-turner-1865",
+      "kenny-davenport-1862",
+      "alexander-barbour-1862"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
     "club": "accrington",
     "ground": "thorneyholme-road",
-    "players": [],
+    "players": [
+      "john-lindsay-1862",
+      "george-haworth-1863",
+      "henry-chippendale-1870"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
     "club": "derby-county",
     "ground": "racecourse-ground",
-    "players": [],
+    "players": [
+      "archie-goodall-1865",
+      "alex-higgins-1863",
+      "john-goodall-1863"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
     "club": "sheffield-wednesday",
     "ground": "olive-grove",
-    "players": [],
+    "players": [
+      "jim-smith-1863",
+      "haydn-morley-1864",
+      "teddy-brayshaw-1864",
+      "jack-dungworth-1866",
+      "billy-betts-1864",
+      "george-waller-1864",
+      "billy-ingram-1865",
+      "harry-woolhouse-1867",
+      "micky-bennett-1862",
+      "albert-mumford-1865",
+      "tom-cawley-1865"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
@@ -196,7 +308,14 @@
   {
     "club": "crewe-alexandra",
     "ground": "alexandra-recreation-ground",
-    "players": [],
+    "players": [
+      "william-bell-1860",
+      "alfred-davies-1863",
+      "edwin-williams-1868",
+      "richard-jones-1867",
+      "billy-lewis-1864",
+      "john-pearson-1868"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
@@ -208,19 +327,43 @@
   {
     "club": "grimsby-town",
     "ground": "abbey-park",
-    "players": [],
+    "players": [
+      "jimmy-lundie-1861",
+      "david-black-1870"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
     "club": "newton-heath",
     "ground": "north-road",
-    "players": [],
+    "players": [
+      "tom-hay-1858",
+      "jack-powell-1860",
+      "tom-burke-1863",
+      "joe-davies-1864",
+      "jack-owen-1866",
+      "jack-doughty-1865",
+      "roger-doughty-1868",
+      "alf-farman-1869",
+      "james-gotheridge-1863",
+      "george-owen-1865",
+      "willie-stewart-1870",
+      "william-tait-1864",
+      "james-pedley-1865",
+      "andrew-mitchell-1865",
+      "charlie-harrison-1865",
+      "edgar-wilson-1865"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
     "club": "nottingham-forest",
     "ground": "gregory-ground",
-    "players": [],
+    "players": [
+      "albert-smith-1869",
+      "tinsley-lindley-1865",
+      "frank-burton-1865"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
@@ -232,7 +375,11 @@
   {
     "club": "walsall",
     "ground": "chuckery-ground",
-    "players": [],
+    "players": [
+      "alf-jones-1861",
+      "tom-bayley-1868",
+      "sammy-holmes-1865"
+    ],
     "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
   },
   {
