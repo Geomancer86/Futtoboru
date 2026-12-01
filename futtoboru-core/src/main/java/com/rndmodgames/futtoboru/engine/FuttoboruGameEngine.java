@@ -99,6 +99,7 @@ public class FuttoboruGameEngine {
         this.expenseCalculator = new ExpenseCalculator(gameInstance);
         this.budgetManager = new com.rndmodgames.futtoboru.engine.finances.BudgetManager(
                 () -> gameInstance.getCurrentGame(), messageManager);
+        this.budgetManager.setWeekSampler(expenseCalculator::calculateWeeklyExpenses);
         this.contractManager = new com.rndmodgames.futtoboru.engine.contracts.ContractManager(gameInstance,
                 messageManager);
     }

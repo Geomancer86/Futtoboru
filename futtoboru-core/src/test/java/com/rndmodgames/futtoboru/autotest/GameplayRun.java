@@ -57,8 +57,9 @@ public final class GameplayRun {
         public long msMaxDay = 15_000;
         /** at most this many dismissals (all clubs) in a season */
         // FIX-AGM: 5-6 in 1888-89 over seeds 1888-1891 (1-3 at the annual meeting, the rest in-season at clubs deep in
-        // debt); develop before AGM-01 already had 4-5 (BUG-08's double-counted overdraft), bound 3 was stale
-        public int dismissalsPerSeason = 6;
+        // debt); develop before AGM-01 already had 4-5 (BUG-08's double-counted overdraft), bound 3 was stale.
+        // FIX-ECO: no in-season running costs in the close season: 3, 3, 4, 5 over seeds 1888-1891
+        public int dismissalsPerSeason = 5;
         /**
          * On this day the bot's committee has lost patience (two warnings, confidence 5, the last warning long ago):
          * its own weekly judgement dismisses him (G-05) and he plays on as a job seeker (J-01). Null: never.
