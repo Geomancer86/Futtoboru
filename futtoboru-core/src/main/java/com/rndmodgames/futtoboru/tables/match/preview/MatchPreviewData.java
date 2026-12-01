@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -28,8 +29,21 @@ public final class MatchPreviewData {
     private MatchPreviewData() {
     }
 
-    /** One place of the expected eleven. {@code player} is null for an empty place. */
-    public record Line(Position slot, Player player, double rating) {
+    /**
+     * One place of the expected eleven. {@code player} is null for an empty place; {@code out} says why he cannot
+     * play (BUG-02; {@link Availability.Reason#AVAILABLE} when he can).
+     */
+    public record Line(Position slot, Player player, double rating, Availability.Reason out) {
+
+        /** A place whose man can play. */
+        public Line(Position slot, Player player, double rating) {
+            this(slot, player, rating, Availability.Reason.AVAILABLE);
+        }
+
+        /** @return true when a man is in the place but cannot play (the committee replaces him at kick-off) */
+        public boolean unavailable() {
+            return player != null && out != Availability.Reason.AVAILABLE;
+        }
     }
 
     /** Bundle keys of the kick-off forecast: sky ("Heavy rain") and ground ("ground soft"). */
@@ -46,7 +60,7 @@ public final class MatchPreviewData {
         for (int slot = 0; slot < sheet.getShape().slots().size(); slot++) {
             Position pos = sheet.position(slot);
             Player p = squad.get(sheet.getPlayerId(slot));
-            out.add(new Line(pos, p, p == null ? 0 : TeamRatings.inSlot(p, pos)));
+            out.add(new Line(pos, p, p == null ? 0 : TeamRatings.inSlot(p, pos), TeamSheets.reasonOut(p)));
         }
         return out;
     }

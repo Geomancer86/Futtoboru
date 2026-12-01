@@ -332,10 +332,29 @@ public class MatchPreviewScreenTable extends VisTable {
             column.add(jaded).left().colspan(4);
             column.row();
         }
+        // BUG-02: a man in the eleven who cannot play is named, with why, before the match (never a silent swap)
+        for (MatchPreviewData.Line line : eleven) {
+            if (line.unavailable()) {
+                VisLabel warn = new VisLabel(LanguageModLoader.format("team_sheet_unavailable", name(line.player()),
+                        LanguageModLoader.getValue(line.out().labelKey())));
+                warn.setColor(UiTheme.color("state.critical"));
+                warn.setWrap(true);
+                column.add(warn).left().colspan(4).width(UiTheme.size("col.xwide"));
+                column.row();
+            }
+        }
         for (MatchPreviewData.Line line : eleven) {
             column.add(swatch(shirt)).size(UiTheme.size("preview.swatch")).left();
-            column.add(new VisLabel(line.player() != null ? name(line.player())
-                    : LanguageModLoader.getValue("preview_empty_place"))).left().width(UiTheme.size("preview.col.name"));
+            String shown = line.player() != null ? name(line.player())
+                    : LanguageModLoader.getValue("preview_empty_place");
+            if (line.unavailable()) {
+                shown += " (" + LanguageModLoader.getValue("team_sheet_unavailable_mark") + ")";
+            }
+            VisLabel man = new VisLabel(shown);
+            if (line.unavailable()) {
+                man.setColor(UiTheme.color("state.critical"));
+            }
+            column.add(man).left().width(UiTheme.size("preview.col.name"));
             VisLabel pos = new VisLabel(LanguageModLoader.getValue(line.slot().labelKey()));
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
