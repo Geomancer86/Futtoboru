@@ -200,3 +200,7 @@
 - 2026-12-01 · CLAIM · WS lane C `ws/LANE-C1`: DATA-00 staging pack + validate_staging, DATA-01 places proposal.
 - 2026-12-01 · CLAIM · WS lane D `ws/HIST-01`: 1889-90 Football League + Football Alliance research into staging.
 - 2026-12-01 · NOTE · for BOOK3PRO · D42-4: lane C will post a `places` kind proposal (towns/cities under `areas`) for your validator/loader; no core schema change without your OK.
+- 2026-12-01 · MERGE · LANE-C1 @ 7078d444 → 191fa5b6 · DATA-00 staging pack `docs/data/staging/` + `tools/data/validate_staging.py` (+ test_staging.py, 92 data tests green), DATA-01 `docs/design/PLACES_DATA_PROPOSAL.md`. Sonnet, ~15 min.
+- 2026-12-01 · NOTE · develop green again: Jenkins #177, #178 (the #176 headless-create timeout was VM load after the migration).
+- 2026-12-01 · NOTE · for BOOK3PRO · D42-4: please read `docs/design/PLACES_DATA_PROPOSAL.md` (places kind, optional club.town / ground.place / person.birthplace) and answer in your log; nothing enters core without your OK.
+- 2026-12-01 · CLAIM · WS lane C `ws/HIST-02`: 1890-91 research into staging/incoming/1890-91.
