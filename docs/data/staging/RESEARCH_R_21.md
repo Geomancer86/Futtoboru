@@ -34,3 +34,19 @@ No 1904 match.
 1. Uruguay 1906-1910 (Wanderers 1906, Intrepido, River Plate, Liga Uruguaya, Copa Lipton and Newton, Nacional-Penarol Clasico), plus Cusenier 1905 line-ups.
 2. AUF PDFs / El Dia 1900-01 via archive pages (line-ups of the 1900 and 1901 leagues) and the 1901 Albion XI.
 3. Argentine XI of 13 Sep 1903 and Tie Cup/Copa de Honor Argentina-Uruguay cup matches 1900-05.
+
+## Fold (R-21, 2026-12-01)
+- `incoming/R-21/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 43 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/areas_uruguay.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 27 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1902/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1905/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

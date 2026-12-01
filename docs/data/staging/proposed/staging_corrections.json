@@ -3601,5 +3601,334 @@
     ],
     "notes": "Quilmes Rover's team played 1893-95; football lapsed 1896-97, Quilmes Cricket Club 5 Nov 1897 absorbed the Rovers; back in the League in 1900 (fourth) and renamed Quilmes Athletic Club on 14 Oct 1901.",
     "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "montevideo",
+    "field": "lat",
+    "old": null,
+    "new": -34.90556,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montevideo"
+    ],
+    "notes": "Wikipedia header coordinates 34 54 20 S 56 11 03 W",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "montevideo",
+    "field": "lon",
+    "old": null,
+    "new": -56.18417,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montevideo"
+    ],
+    "notes": "Wikipedia header coordinates",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "montevideo",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 215061,
+      "year": 1889
+    },
+    "sources": [
+      "https://fhce.edu.uy/wp-content/uploads/2025/12/Fasciculo4-poblacion.pdf"
+    ],
+    "notes": "1889 Censo Departamental de Montevideo (municipal census), table 1 of Pollero and Gonzalez Demuro, Poblacion y sociedad de Montevideo (300 anos de Montevideo, fasciculo 4); department of Montevideo, urban plus rural",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "montevideo",
+    "field": "notes",
+    "old": "Capital and port; every club of the 1900 league is from the city. Traditional founding date 24 Dec 1726. 1889 and 1908 census populations not found on any reachable page; coordinates not read; lat/lon omitted.",
+    "new": "Capital and port; every club of the 1900 league is from the city. Traditional founding date 24 Dec 1726. 1889 and 1908 census populations not found on any reachable page; coordinates not read; lat/lon omitted. | R-21: 1889 municipal census 215,061 (growth 3.97% a year since 1860: 57,916); 1908 national census 309,231 (1.89% a year); 1930: 655,389 (same table, https://fhce.edu.uy/wp-content/uploads/2025/12/Fasciculo4-poblacion.pdf). The 1889 figure is the staged one; the 1908 count belongs to a later date. Coordinates from en Wikipedia.",
+    "sources": [
+      "https://fhce.edu.uy/wp-content/uploads/2025/12/Fasciculo4-poblacion.pdf"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "penarol-montevideo",
+    "field": "lat",
+    "old": null,
+    "new": -34.82519,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Pe%C3%B1arol_(barrio)"
+    ],
+    "notes": "Spanish barrio article 34 49 31 S 56 11 57 W; the article gives no population of its own (66,000 for Penarol, Sayago, Colon and Lavalleja together)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "penarol-montevideo",
+    "field": "lon",
+    "old": null,
+    "new": -56.19917,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Pe%C3%B1arol_(barrio)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "la-union-montevideo",
+    "field": "lat",
+    "old": null,
+    "new": -34.8786,
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Uni%C3%B3n_(Montevideo)"
+    ],
+    "notes": "Spanish barrio article 34 52 43 S 56 08 09 W; no population",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "la-union-montevideo",
+    "field": "lon",
+    "old": null,
+    "new": -56.1358,
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Uni%C3%B3n_(Montevideo)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "punta-carretas",
+    "field": "lat",
+    "old": null,
+    "new": -34.9219,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Punta_Carretas"
+    ],
+    "notes": "Spanish barrio article 34 55 19 S 56 09 34 W; the infobox shows 24,679 inhabitants with no census year, not used",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "punta-carretas",
+    "field": "lon",
+    "old": null,
+    "new": -56.1594,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Punta_Carretas"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "paso-molino",
+    "field": "lat",
+    "old": null,
+    "new": -34.85,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Paso_Molino"
+    ],
+    "notes": "Spanish article 34 51 S 56 13 W; its infobox shows 236,073 inhabitants, apparently a wider area and with no year: not used",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "paso-molino",
+    "field": "lon",
+    "old": null,
+    "new": -56.21667,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Paso_Molino"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "parque-central-montevideo",
+    "field": "capacity",
+    "old": null,
+    "new": 7000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "Capacity column of the club table on the Spanish 1902 and 1903 season pages (the same figure for Nacional and Deutscher at Parque Central); a Wikipedia table figure, not an opening-day count",
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "villa-penarol-curcc",
+    "field": "capacity",
+    "old": null,
+    "new": 3870,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "Capacity column of the club table on the Spanish 1902 and 1903 season pages (the same figure for Nacional and Deutscher at Parque Central); a Wikipedia table figure, not an opening-day count",
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "paso-molino-albion-field",
+    "field": "capacity",
+    "old": null,
+    "new": 5000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "Capacity column of the club table on the Spanish 1902 and 1903 season pages (the same figure for Nacional and Deutscher at Parque Central); a Wikipedia table figure, not an opening-day count",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1901-first-uruguay-argentina-match",
+    "field": "announced",
+    "old": "1901-01-01",
+    "new": "1901-05-16",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cl%C3%A1sico_del_R%C3%ADo_de_la_Plata",
+      "https://en.wikipedia.org/wiki/Argentina%E2%80%93Uruguay_football_rivalry"
+    ],
+    "notes": "Resolved: the 1901 meeting was 16 May 1901 (Albion v a side of J. O. Anderson; Argentina 3-2; unofficial). The official first international is 20 July 1902 (Argentina 6-0), the first Uruguayan win 13 Sep 1903 (Nacional side, 3-2); see press-1902-first-uruguay-argentina-international.",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1901-first-uruguay-argentina-match",
+    "field": "effective",
+    "old": "1901-01-01",
+    "new": "1901-05-16",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cl%C3%A1sico_del_R%C3%ADo_de_la_Plata"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1901-first-uruguay-argentina-match",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cl%C3%A1sico_del_R%C3%ADo_de_la_Plata"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "eo-morgan-1865",
+    "field": "firstName",
+    "old": "E. O.",
+    "new": "Edward O.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion"
+    ],
+    "notes": "Edward O. Morgan, Quilmes forward in the 1902 Argentina XI (initials match)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "carlos-buchanan-1865",
+    "field": "firstName",
+    "old": "Carlos",
+    "new": "Carlos J.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match"
+    ],
+    "notes": "Carlos J. Buchanan, 1902 Argentina XI",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ernesto-brown-1865",
+    "field": "firstName",
+    "old": "Ernesto",
+    "new": "Ernesto A.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion"
+    ],
+    "notes": "Ernesto A. Brown, Alumni, 1902 Argentina XI",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-oswald-anderson-1865",
+    "field": "knownAs",
+    "old": null,
+    "new": "Juan O. Anderson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion"
+    ],
+    "notes": "Juan O. Anderson (Lomas), chose the 1901/1902 Argentine sides; Juan = James assumed (R-20 note) - unsure",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-davies-1865",
+    "field": "knownAs",
+    "old": null,
+    "new": "Guillermo Davies",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final"
+    ],
+    "notes": "CURCC, 1903 playoff and 1905 Tie Cup XIs; Guillermo = William",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bolivar-cespedes-1865",
+    "field": "knownAs",
+    "old": null,
+    "new": "Bolívar Céspedes",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "Nacional; top scorer 1902 (11); died of smallpox in June 1905",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "carlos-cespedes-1865",
+    "field": "knownAs",
+    "old": null,
+    "new": "Carlos Céspedes",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "Nacional; scored the 1903 playoff winner side; died of smallpox in June 1905",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "curcc",
+    "field": "notes",
+    "old": "Founded 28 Sept 1891 (a footnote gives 28 Dec) by employees of the English-owned Central Uruguay Railway Company, whose workshops had moved to Peñarol; first president Frank Henderson (to 1899); football from 1892 (first match 3-2 v a combined English High School side; 25 May 1892 lost 3-2 to Albion). Founder member of the league; champion 1900 with six wins from six (36-2, 12 points); 1900 league debut 10 June, 2-1 v Albion (Spanish article). Became Peñarol in 1914 (name change acknowledged by AUF president Abelardo Véscoli); not in nameHistory because the model has no open-ended 'to'.",
+    "new": "Founded 28 Sept 1891 (a footnote gives 28 Dec) by employees of the English-owned Central Uruguay Railway Company, whose workshops had moved to Peñarol; first president Frank Henderson (to 1899); football from 1892 (first match 3-2 v a combined English High School side; 25 May 1892 lost 3-2 to Albion). Founder member of the league; champion 1900 with six wins from six (36-2, 12 points); 1900 league debut 10 June, 2-1 v Albion (Spanish article). Became Peñarol in 1914 (name change acknowledged by AUF president Abelardo Véscoli); not in nameHistory because the model has no open-ended 'to'. | R-21: champion 1900, 1901 (30-4), 1905 (8 wins in 8), runner-up 1902-03 (lost the 1903 playoff 2-3); lost the 1905 Tie Cup final 3-4 a.e.t. to Rosario A.C.; signed Nacional men in 1905.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "montevideo-wanderers-uruguay",
+    "field": "notes",
+    "old": "Founded 15 Aug 1902 in a bar at 19 de Abril and Adolfo Berro, led by the Sardeson brothers (Juan first president) of El Prado, who left Albion over sporting differences. Outside the 1900 league; staged because the brief names it.",
+    "new": "Founded 15 Aug 1902 in a bar at 19 de Abril and Adolfo Berro, led by the Sardeson brothers (Juan first president) of El Prado, who left Albion over sporting differences. Outside the 1900 league; staged because the brief names it. | R-21: first formal match 24 May 1903 (2-2 v Albion), third in the 1903 league (4-1-6, 20-24), champion 1906 unbeaten (9 wins, 1 draw); founders listed in 1902: Arimalo, Rafael de Miquelerena, Juan and Enrique Sardeson, Alfredo Victor Viera, Federico Canfield.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers",
+      "https://rsssf.org/tablesu/uruhist.html"
+    ],
+    "applied": true
   }
 ]

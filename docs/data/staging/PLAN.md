@@ -34,7 +34,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 > Check with `python tools/data/validate_staging.py --incoming <id>` → 0 errors (if `--incoming` does not exist yet, copy staging + your folder into a temp layout and run the validator on it). Commit every ~30 min (author
 > `77251262+Geomancer86@users.noreply.github.com`, `sh tools/hooks/pre-commit` via Bash first) and push
 > `ws/R-<id>` each time. Write `incoming/<id>/RESEARCH.md` (sources, gaps, unsure id pairs, 1-3 "next" batch ideas).
-> Report: branch, sha, counts per file, gaps, model + minutes. Stop at ~90 minutes or at the source ceiling.
+> Run `sh tools/hooks/pre-commit` from the Bash tool (not PowerShell). Report: branch, sha, counts per file, gaps, model + minutes. Stop at ~90 minutes or at the source ceiling.
 
 ## Queue
 | Id | Batch | Status | Branch / result |
@@ -60,9 +60,9 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-18 | Brazil 1894-1906: Charles Miller, the 1902 São Paulo league, the 1906 Rio league — clubs, grounds, places, squads, events (Portuguese names kept as sourced) | merged | 917ab23e: Brazil 14 clubs, 7 grounds, 40 people, 12 places, 17 events, en+pt histories, Paulista 1902-05 + Carioca 1906 formats (SPAC 1902-04, Paulistano 1905) |
 | R-19 | Club-history sites pass for the 9 Alliance clubs without squads (Wednesday, Darwen, Lincoln, Burton Swifts, Crewe, Grimsby, Forest, Long Eaton, Birmingham St George's) + births of the Newton Heath placeholders (R-03 next ideas) | todo | |
 | R-20 | Argentina deepening (lane 3 after R-18): RSSSF + Spanish club histories for 1891/1893-95 line-ups and first names, 1895 census, then seasons 1896-1900 (Lomas, Lobos, Belgrano Athletic, Alumni's rise) | merged | 59daf5de: 99 men (RSSSF line-ups), 5 clubs, 6 grounds, 9 events, 12 squads (1891, 1896-1900), 1895 census partido totals, 15 corrections; champions to 1900 (Belgrano 1899, EHS 1900); 1894-95 line-ups not found |
-| R-21 | Uruguay deepening (lane 3 after R-20): RSSSF + Spanish club histories for 1900 line-ups/results, Montevideo census, Uruguay area for areas.json (proposal), seasons 1901-05 (Nacional 1902, Wanderers), first Uruguay–Argentina internationals | running | `ws/R-R-21` 2026-12-01 (lane 3) |
+| R-21 | Uruguay deepening (lane 3 after R-20): RSSSF + Spanish club histories for 1900 line-ups/results, Montevideo census, Uruguay area for areas.json (proposal), seasons 1901-05 (Nacional 1902, Wanderers), first Uruguay–Argentina internationals | merged | cd7a9978: 43 men, Triunfo, 2 grounds, 13 events, 5 squads 1902-05, Montevideo 1889 census 215,061, Uruguay areas proposal, 27 corrections; Uru–Arg 1901 friendly / 1902 first official resolved; no 1900 line-ups exist online |
 | R-01b | The 57 remaining staged placeholders via club-history sites + englandstats; squad dedupe for one-man pairs (percy-hislop-1865 = david-hislop-1865; arthur/william locker) using `"replaces"` notes in proposed/staging_corrections.json | todo | |
-| R-22 | Brazil deepening (lane 3 after R-21): Paulista 1903-06 + Carioca 1906-07 line-ups, RSSSF Brazil, 1890/1900 census, the 1901 São Paulo–Rio matches | todo | |
+| R-22 | Brazil deepening (lane 3 after R-21): Paulista 1903-06 + Carioca 1906-07 line-ups, RSSSF Brazil, 1890/1900 census, the 1901 São Paulo–Rio matches | running | `ws/R-R-22` 2026-12-01 (lane 3) |
 | R-23 | Grounds 2: Scottish, Irish and Alliance grounds from club-history sites (capacities, landlords, rents 1888-92), pre-move grounds not yet staged | todo | |
 | R-24 | Argentina 3 (lane 3 after R-22): Historia y Fútbol + Spanish season pages for 1894-96 line-ups, Flores/Retiro club pages, Segunda División 1899-1900, Tie Cup 1900, census Tomo II barrios; dedupe the R-20 pairs (Jacobs, Chevallier-Boutell, Gibson, McEwen, Syer) | todo | |
 | R-25 | Non-League depth: squads for the Northern/Midland/Lancashire champions (Ironopolis, Gainsborough, Rotherham Town, Bury, Higher Walton, Darlington St Augustine's) + 1891 census and coordinates for the R-08 places (R-06 method: Vision of Britain mirror, 1911 Census Table 9) | todo | |

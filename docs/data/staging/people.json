@@ -4465,9 +4465,12 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/Central_Uruguay_Railway_Cricket_Club"
+      "https://en.wikipedia.org/wiki/Central_Uruguay_Railway_Cricket_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). William 'Guillermo' Davies, CURCC captain, scored the club's first official goal; stayed until CURCC dissolved in 1915 (English page; the year of his captaincy is not stated, so his 1900 squad place is unsure). Nationality assumed."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). William 'Guillermo' Davies, CURCC captain, scored the club's first official goal; stayed until CURCC dissolved in 1915 (English page; the year of his captaincy is not stated, so his 1900 squad place is unsure). Nationality assumed.",
+    "knownAs": "Guillermo Davies"
   },
   {
     "id": "juan-sardeson-1865",
@@ -4555,9 +4558,12 @@
     "confidence": "placeholder",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Nacional_de_Football",
-      "https://es.wikipedia.org/wiki/Albion_Football_Club"
+      "https://es.wikipedia.org/wiki/Albion_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Céspedes brother; scored in the 1901 match v an Argentine side (Albion article) and joined Nacional in 1900."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Céspedes brother; scored in the 1901 match v an Argentine side (Albion article) and joined Nacional in 1900.",
+    "knownAs": "Bolívar Céspedes"
   },
   {
     "id": "amilcar-cespedes-1865",
@@ -4580,9 +4586,12 @@
     "country": "uruguay",
     "confidence": "placeholder",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Nacional_de_Football"
+      "https://es.wikipedia.org/wiki/Club_Nacional_de_Football",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Céspedes brother; joined Nacional 1900."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Céspedes brother; joined Nacional 1900.",
+    "knownAs": "Carlos Céspedes"
   },
   {
     "id": "alejandro-cordero-1865",
@@ -5887,9 +5896,12 @@
       "https://www.rsssf.org/tablesa/arg1897.html",
       "https://www.rsssf.org/tablesa/arg1898.html",
       "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n",
-      "https://en.wikipedia.org/wiki/1898_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1898_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lomas captain 1897-98, scorer in the 1897 and 1898 playoffs. The 1896 joint top scorer 'Juan Anderson' is probably the same man (unsure)."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lomas captain 1897-98, scorer in the 1897 and 1898 playoffs. The 1896 joint top scorer 'Juan Anderson' is probably the same man (unsure).",
+    "knownAs": "Juan O. Anderson"
   },
   {
     "id": "frank-john-chevallier-boutell-1865",
@@ -6283,14 +6295,15 @@
   },
   {
     "id": "carlos-buchanan-1865",
-    "firstName": "Carlos",
+    "firstName": "Carlos J.",
     "lastName": "Buchanan",
     "born": "1865",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://www.rsssf.org/tablesa/arg1899.html",
-      "https://www.rsssf.org/tablesa/arg1900.html"
+      "https://www.rsssf.org/tablesa/arg1900.html",
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lobos 1899 ('C. Buchanan'), English High School 1900 ('Carlos Buchanan')."
   },
@@ -6309,14 +6322,16 @@
   },
   {
     "id": "ernesto-brown-1865",
-    "firstName": "Ernesto",
+    "firstName": "Ernesto A.",
     "lastName": "Brown",
     "born": "1865",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://www.rsssf.org/tablesa/arg1900.html",
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). English High School 1900 ('Ernesto Brown'); one of the Brown brothers named on the Alumni page."
   },
@@ -6420,14 +6435,569 @@
   },
   {
     "id": "eo-morgan-1865",
-    "firstName": "E. O.",
+    "firstName": "Edward O.",
     "lastName": "Morgan",
     "born": "1865",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.rsssf.org/tablesa/arg1900.html"
+      "https://www.rsssf.org/tablesa/arg1900.html",
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1900 line-ups (English High School 5-0 Quilmes, 15 Aug 1900). Quilmes forward."
+  },
+  {
+    "id": "german-arimalo-1865",
+    "firstName": "Germán",
+    "lastName": "Arímalo",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional half-back/defender, 1902 title side and 1903 playoff XI; own goal (31 min) in the 1902 international; hired by CURCC in 1905."
+  },
+  {
+    "id": "miguel-nebel-1865",
+    "firstName": "Miguel",
+    "lastName": "Nebel",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.elobservador.com.uy/nota/cuando-nacional-fue-uruguay-se-cumplen-120-anos-del-primer-triunfo-de-la-seleccion-celeste-2023913114141"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional midfielder, captain and organiser of the 1902 title side; captain and coach of the 1902 Uruguay side (aged about 18 per the 1902 season page)."
+  },
+  {
+    "id": "alberto-peixoto-1865",
+    "firstName": "Alberto",
+    "lastName": "Peixoto",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Albion half-back in the 1902 Uruguay side."
+  },
+  {
+    "id": "luis-carbone-1865",
+    "firstName": "Luis",
+    "lastName": "Carbone",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905",
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional midfielder 1902-04 (1902 and 1903 internationals), then CURCC in 1905 (hired with the brothers Francisco and Pedro Carbone)."
+  },
+  {
+    "id": "gonzalo-rincon-1865",
+    "firstName": "Gonzalo",
+    "lastName": "Rincón",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.elobservador.com.uy/nota/cuando-nacional-fue-uruguay-se-cumplen-120-anos-del-primer-triunfo-de-la-seleccion-celeste-2023913114141"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional forward, 1902 title side; 1902 and 1903 internationals."
+  },
+  {
+    "id": "ernesto-bouton-reyes-1865",
+    "firstName": "Ernesto",
+    "lastName": "Boutón Reyes",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional defender/forward 1902-05 (the 1905 Lipton page spells Boután); 1902, 1903 and 1905 internationals."
+  },
+  {
+    "id": "gaudencio-pigni-1865",
+    "firstName": "Gaudencio",
+    "lastName": "Pigni",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://www.elobservador.com.uy/nota/cuando-nacional-fue-uruguay-se-cumplen-120-anos-del-primer-triunfo-de-la-seleccion-celeste-2023913114141"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional midfielder, 16 years old in 1902 (born about 1886), 1903 international."
+  },
+  {
+    "id": "eduardo-de-castro-1865",
+    "firstName": "Eduardo",
+    "lastName": "De Castro",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://www.elobservador.com.uy/nota/cuando-nacional-fue-uruguay-se-cumplen-120-anos-del-primer-triunfo-de-la-seleccion-celeste-2023913114141"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional forward, 1902 title side, 1903 playoff and international."
+  },
+  {
+    "id": "emilio-mongay-1865",
+    "firstName": "Emilio",
+    "lastName": "Mongay",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional midfielder in the 1903 playoff XI."
+  },
+  {
+    "id": "carlos-maria-cuadra-1865",
+    "firstName": "Carlos María",
+    "lastName": "Cuadra",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Nacional midfielder (1903 playoff), Uruguay XI of the 1905 Copa Lipton."
+  },
+  {
+    "id": "juan-villalba-1865",
+    "firstName": "Juan",
+    "lastName": "Villalba",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC goalkeeper in the 1903 playoff XI."
+  },
+  {
+    "id": "juan-camacho-1865",
+    "firstName": "Juan",
+    "lastName": "Camacho",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC defender in the 1903 playoff XI; may be the same man as the 1905 Ceferino Camacho (unsure, not merged)."
+  },
+  {
+    "id": "roberto-matheson-1865",
+    "firstName": "Roberto",
+    "lastName": "Matheson",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC midfielder in the 1903 playoff XI (nationality not sourced; Uruguay assumed)."
+  },
+  {
+    "id": "lorenzo-mazzuco-1865",
+    "firstName": "Lorenzo",
+    "lastName": "Mazzuco",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC midfielder: 1903 playoff and 1905 Tie Cup final (spelled Mazzucco there)."
+  },
+  {
+    "id": "jorge-arteaga-1865",
+    "firstName": "Jorge",
+    "lastName": "Arteaga",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC forward in the 1903 playoff XI."
+  },
+  {
+    "id": "juan-pena-1865",
+    "firstName": "Juan",
+    "lastName": "Pena",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1901",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC forward: top scorer of the 1901 league (6 goals), 1903 playoff, 1905 Tie Cup final, 1905 Copa Lipton."
+  },
+  {
+    "id": "edmundo-acevedo-1865",
+    "firstName": "Edmundo",
+    "lastName": "Acevedo",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC forward: 1903 playoff and 1905 Tie Cup final."
+  },
+  {
+    "id": "aniceto-camacho-1865",
+    "firstName": "Aniceto",
+    "lastName": "Camacho",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905",
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC forward: scored in the 1903 playoff (62 min), top scorer of the 1905 league (6), scored in the 1905 Tie Cup final."
+  },
+  {
+    "id": "felipe-barruffa-1865",
+    "firstName": "Felipe",
+    "lastName": "Barruffa",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC forward in the 1903 playoff XI."
+  },
+  {
+    "id": "eugenio-manana-1865",
+    "firstName": "Eugenio",
+    "lastName": "Mañana",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC: scored in the 1903 playoff (80 min) although the page also calls him the coach; played the 1905 Tie Cup final."
+  },
+  {
+    "id": "ceferino-camacho-1865",
+    "firstName": "Ceferino",
+    "lastName": "Camacho",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC midfielder: 1905 Tie Cup final (scored) and 1905 Copa Lipton."
+  },
+  {
+    "id": "francisco-carbone-1865",
+    "firstName": "Francisco",
+    "lastName": "Carbone",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC goalkeeper in the 1905 Tie Cup final; one of the Carbone brothers hired from Nacional."
+  },
+  {
+    "id": "angel-irisarri-1865",
+    "firstName": "Ángel",
+    "lastName": "Irisarri",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC defender in the 1905 Tie Cup final."
+  },
+  {
+    "id": "pedro-zibechi-1865",
+    "firstName": "Pedro",
+    "lastName": "Zibechi",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Tie_Cup_Final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). CURCC forward, scored in the 1905 Tie Cup final."
+  },
+  {
+    "id": "cayetano-saporiti-1865",
+    "firstName": "Cayetano",
+    "lastName": "Saporiti",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Wanderers goalkeeper in the 24 May 1903 first match (surname Saporiti, same man assumed); Uruguay goalkeeper in the 1905 Copa Lipton."
+  },
+  {
+    "id": "arturo-rovegno-1865",
+    "firstName": "Arturo",
+    "lastName": "Rovegno",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Uruguay half-back in the 1905 Copa Lipton (club not stated)."
+  },
+  {
+    "id": "candido-hernandez-bentancor-1865",
+    "firstName": "Cándido",
+    "lastName": "Hernández Bentancor",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Wanderers forward in the 1903 first match (Hernández) and Uruguay forward in the 1905 Copa Lipton: same man assumed."
+  },
+  {
+    "id": "rafael-de-miquelerena-1865",
+    "firstName": "Rafael",
+    "lastName": "de Miquelerena",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Founder member of Wanderers (1902 list) and right winger in its first match, 24 May 1903 (De Miquelerena, same man assumed)."
+  },
+  {
+    "id": "aphesteguy-wanderers-1865",
+    "firstName": "(unknown)",
+    "lastName": "Aphesteguy",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Back in the Wanderers XI of 24 May 1903 (2-2 v Albion); surname only, no first name sourced."
+  },
+  {
+    "id": "nicolich-wanderers-1865",
+    "firstName": "(unknown)",
+    "lastName": "Nicolich",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Back in the Wanderers XI of 24 May 1903 (2-2 v Albion); surname only, no first name sourced."
+  },
+  {
+    "id": "serrato-wanderers-1865",
+    "firstName": "(unknown)",
+    "lastName": "Serrato",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Half-back in the Wanderers XI of 24 May 1903 (2-2 v Albion); surname only, no first name sourced."
+  },
+  {
+    "id": "branda-wanderers-1865",
+    "firstName": "(unknown)",
+    "lastName": "Branda",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Centre half in the Wanderers XI of 24 May 1903 (2-2 v Albion); surname only, no first name sourced."
+  },
+  {
+    "id": "ortiz-garzon-wanderers-1865",
+    "firstName": "(unknown)",
+    "lastName": "Ortiz Garzón",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Forward in the Wanderers XI of 24 May 1903 (2-2 v Albion); surname only, no first name sourced."
+  },
+  {
+    "id": "peralta-wanderers-1865",
+    "firstName": "(unknown)",
+    "lastName": "Peralta",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Forward in the Wanderers XI of 24 May 1903 (2-2 v Albion); surname only, no first name sourced."
+  },
+  {
+    "id": "jose-buruca-laforia-1865",
+    "firstName": "José María",
+    "lastName": "Laforia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Barracas A.C. goalkeeper, nicknamed Buruca; Argentina goalkeeper in the 1902 and 1905 matches v Uruguay.",
+    "knownAs": "Buruca"
+  },
+  {
+    "id": "eduardo-patricio-duggan-1865",
+    "firstName": "Eduardo Patricio",
+    "lastName": "Duggan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
+      "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Belgrano Athletic half-back, Argentina XI of 20 July 1902. Perhaps the E. L. Duggan of the RSSSF 1899 Belgrano line-up (el-duggan-1865): initials differ (L v P), not merged."
+  },
+  {
+    "id": "juan-dodds-brown-1865",
+    "firstName": "Juan Dodds",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Argentina back in the 1905 Copa Lipton; one of the Brown brothers (Alumni)."
+  },
+  {
+    "id": "eliseo-brown-1865",
+    "firstName": "Eliseo",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Argentina half-back in the 1905 Copa Lipton; one of the Brown brothers (Alumni)."
+  },
+  {
+    "id": "john-burnett-tannahill-rodman-1865",
+    "firstName": "John Burnett Tannahill",
+    "lastName": "Rodman",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Argentina half-back in the 1905 Copa Lipton."
+  },
+  {
+    "id": "arturo-humphreys-forrester-1865",
+    "firstName": "Arturo Humphreys",
+    "lastName": "Forrester",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Argentina half-back in the 1905 Copa Lipton."
+  },
+  {
+    "id": "carlos-arturo-lett-1865",
+    "firstName": "Carlos Arturo",
+    "lastName": "Lett",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Argentina forward in the 1905 Copa Lipton."
+  },
+  {
+    "id": "gottlob-eduardo-weiss-1865",
+    "firstName": "Gottlob Eduardo",
+    "lastName": "Weiss",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Argentina forward in the 1905 Copa Lipton."
+  },
+  {
+    "id": "pablo-frers-1865",
+    "firstName": "Pablo",
+    "lastName": "Frers",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Argentina forward in the 1905 Copa Lipton."
   }
 ]
