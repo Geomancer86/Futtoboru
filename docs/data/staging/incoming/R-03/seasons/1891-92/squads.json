@@ -1,0 +1,85 @@
+[
+  {
+    "club": "newton-heath",
+    "ground": "north-road",
+    "players": [
+      "john-clements-1865",
+      "bob-donaldson-1865",
+      "alf-edge-1865",
+      "arthur-henrys-1865",
+      "billy-hood-1873",
+      "william-mathieson-1865",
+      "bob-mcfarlane-1866",
+      "john-sneddon-1865",
+      "william-sharpe-1865",
+      "john-slater-1865",
+      "joseph-denman-1865",
+      "jack-doughty-1865",
+      "roger-doughty-1868",
+      "alf-farman-1869",
+      "jack-owen-1866",
+      "willie-stewart-1870"
+    ],
+    "notes": "mufcinfo 1891/92 squad page + season page scorers. mufcinfo also lists a Joseph Davies, left out: his Wikipedia page ends at Newton Heath in 1890."
+  },
+  {
+    "club": "small-heath",
+    "ground": "muntz-street",
+    "players": [
+      "chris-charsley-1864",
+      "george-hollis-1869",
+      "charlie-simms-1865",
+      "tom-bayley-1868",
+      "fred-speller-1863",
+      "bill-taylor-1865",
+      "ted-devey-1871",
+      "caesar-jenkyns-1866",
+      "w-kendrick-1865",
+      "billy-ollis-1871",
+      "fred-allen-1865",
+      "walter-brown-1865",
+      "edward-burton-1865",
+      "len-curryer-1865",
+      "jack-hallam-1865",
+      "tommy-hands-1870",
+      "wilbert-harrison-1865",
+      "arthur-millard-1865",
+      "harry-morris-1866",
+      "billy-pratt-1865",
+      "george-short-1866",
+      "billy-walton-1865",
+      "fred-wheldon-1869",
+      "frederick-wilkes-1865"
+    ],
+    "notes": "Appearances table of the 1891-92 season page (Alliance + FA Cup)."
+  },
+  {
+    "club": "ardwick",
+    "ground": "hyde-road",
+    "players": [
+      "william-douglas-1865",
+      "john-milne-1865",
+      "david-robson-1865",
+      "david-weir-1865",
+      "danny-whittle-1865",
+      "alec-boggie-1865",
+      "joe-baker-1865",
+      "william-hopkins-1865",
+      "harry-middleton-1865",
+      "hugh-morris-1865",
+      "robert-robinson-1865",
+      "archie-ferguson-1865",
+      "john-mcvicker-1865",
+      "bob-milarvie-1864"
+    ],
+    "notes": "Appearances table of the 1891-92 Ardwick season page; Joe Davies, Jack Angus, Charlie Parry, and surname-only entries not added (identity unclear)."
+  },
+  {
+    "club": "walsall",
+    "ground": "chuckery-ground",
+    "players": [
+      "harry-withington-1868"
+    ],
+    "notes": "Withington at Walsall Town Swifts 1890-93 (Wikipedia). Thin: source ceiling."
+  }
+]

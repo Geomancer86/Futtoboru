@@ -1,0 +1,27 @@
+[
+  {
+    "club": "newton-heath",
+    "ground": "north-road",
+    "players": [
+      "tom-craig-1865",
+      "charles-felton-1865"
+    ],
+    "notes": "mufcinfo 1889/90 squad page (Craig; Felton printed as George, Wikipedia list gives Charles). Other men already staged."
+  },
+  {
+    "club": "sunderland-albion",
+    "ground": "blue-house-field",
+    "players": [
+      "jimmy-hannah-1868"
+    ],
+    "notes": "Jimmy Hannah: Sunderland Albion 1889-91 (Wikipedia Jimmy_Hannah). Thin: source ceiling."
+  },
+  {
+    "club": "bootle",
+    "ground": "hawthorne-road",
+    "players": [
+      "bob-mcfarlane-1866"
+    ],
+    "notes": "Bob McFarlane: Bootle 1888-90 (Wikipedia Bob_McFarlane_(footballer,_died_1898)). Thin: source ceiling."
+  }
+]
