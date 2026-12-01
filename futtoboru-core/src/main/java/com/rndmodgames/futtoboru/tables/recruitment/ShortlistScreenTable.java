@@ -381,14 +381,28 @@ public class ShortlistScreenTable extends VisTable {
             VisTextButton place = new VisTextButton(LanguageModLoader.format("shortlist_advert_place",
                     Money.format(Shortlists.pounds(paper.costPence()))));
             final String chosen = paper.dataId();
+            final int cost = paper.costPence();
+            String why = SpendConfirm.whyNot(currentClub, cost);
+            place.setDisabled(why != null);
             place.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    CandidateSources.placeAdvert(save, currentClub, chosen, wanted, today, game.random());
-                    updateDynamicComponents();
+                    if (place.isDisabled()) {
+                        return;
+                    }
+                    SpendConfirm.spend(place.getStage(), currentClub, cost, () -> {
+                        CandidateSources.placeAdvert(save, currentClub, chosen, wanted, today, game.random());
+                        updateDynamicComponents();
+                    });
                 }
             });
             t.add(place).left().colspan(2).row();
+            if (why != null) {
+                VisLabel whyLabel = new VisLabel(why);
+                whyLabel.setWrap(true);
+                whyLabel.setColor(UiTheme.color("state.negative"));
+                t.add(whyLabel).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).row();
+            }
         }
 
         for (Advert a : CandidateSources.advertsOf(save, currentClub)) {

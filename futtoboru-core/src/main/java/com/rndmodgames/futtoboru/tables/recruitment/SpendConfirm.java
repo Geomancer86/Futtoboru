@@ -1,0 +1,63 @@
+package com.rndmodgames.futtoboru.tables.recruitment;
+
+import java.math.BigDecimal;
+
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * BUG-06: the question before money leaves the club (an advert, an agent's fee) and before a man is released. The
+ * screen stays read-only until the answer is yes; the engine's {@link CandidateSources#canAfford} decides whether the
+ * button is on at all.
+ */
+public final class SpendConfirm {
+
+    private static final int YES = 1;
+    private static final int NO = 0;
+
+    private SpendConfirm() {
+    }
+
+    /** @return why the button is off (no money), or null when the club can pay {@code pence} */
+    public static String whyNot(Club club, int pence) {
+        if (CandidateSources.canAfford(club, pence)) {
+            return null;
+        }
+        return LanguageModLoader.format("confirm_spend_short", Money.format(Shortlists.pounds(pence)),
+                Money.format(CandidateSources.balanceAfter(club, pence)));
+    }
+
+    /** "Pay 12s? Balance after: ..." then {@code action} on Yes. */
+    public static void spend(Stage stage, Club club, int pence, Runnable action) {
+        BigDecimal after = CandidateSources.balanceAfter(club, pence);
+        ask(stage, LanguageModLoader.getValue("confirm_spend_title"),
+                LanguageModLoader.format("confirm_spend_text", Money.format(Shortlists.pounds(pence)),
+                        Money.format(after)),
+                LanguageModLoader.getValue("confirm_spend_yes"), action);
+    }
+
+    /** "Release X?" then {@code action} on Yes. */
+    public static void release(Stage stage, String man, Runnable action) {
+        ask(stage, LanguageModLoader.getValue("confirm_release_title"),
+                LanguageModLoader.format("confirm_release_text", man),
+                LanguageModLoader.getValue("confirm_release_yes"), action);
+    }
+
+    private static void ask(Stage stage, String title, String text, String yes, Runnable action) {
+        if (stage == null) { // no stage (a table not yet shown): nothing to ask on, do not act unasked
+            return;
+        }
+        UiDialogs.confirm(stage, title, text,
+                new String[] { yes, LanguageModLoader.getValue("cancel") }, new Integer[] { YES, NO }, NO,
+                result -> {
+                    if (result == YES) {
+                        action.run();
+                    }
+                });
+    }
+}

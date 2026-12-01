@@ -25,6 +25,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -186,7 +187,19 @@ public class RetainedListScreenTable extends VisTable {
         retain.addListener(change(() -> manager.retain(c)));
         VisTextButton release = new VisTextButton(text("contracts_release"));
         release.setDisabled(!editable || c.getRetain() == PlayerContract.Retain.NOT_RETAINED);
-        release.addListener(change(() -> manager.release(c)));
+        release.addListener(new ChangeListener() { // BUG-06: asks first
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (release.isDisabled()) {
+                    return;
+                }
+                SpendConfirm.release(release.getStage(),
+                        p.getPerson().getName() + " " + p.getPerson().getLastname(), () -> {
+                            manager.release(c);
+                            updateDynamicComponents();
+                        });
+            }
+        });
         decision.add(retain);
         decision.add(release);
         rows.add(decision).left();

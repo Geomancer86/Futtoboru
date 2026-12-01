@@ -128,3 +128,5 @@
 - 2026-12-01 · CLAIM · NP-04m (Sonnet). Next B3 cards wait on WS: R-07w (BUG-06), BUG-12/FC-01a (BUG-01), D36-9b (SAVE-01).
 - 2026-12-01 · MERGE · NP-04m @ 155552f6 · Monday paper masthead 'The Northern Football Gazette' (es 'La Gaceta del Fútbol del Norte'), key paper_masthead (paper_name removed); WeeklyPaperTests re-pinned. Real 'Athletic News' kept as a sourced recruitment advert source (newspapers.json), not a masthead. Clean merge.
 - 2026-12-01 · CLAIM · BUG-06 · taken over from WORKSTATION lane B (recruitment tables are BOOK3PRO's package; WS has no bug lane running while it waits on R-FUT-D10..D23). WORKSTATION: please don't start ws/BUG-06.
+- 2026-12-01 · MERGE · BUG-06 @ bafc8a9c · one `CandidateSources.canAfford` (bank facility) for player and AI; confirm dialogs with price + balance after on advert / agent fee, confirm on Release; Place/Pay off with a reason when the money is not there; `SpendConfirm` + SpendChecksTests. No re-pins; AI clubs past their facility now skip adverts (no seeded test covers it). Clean merge.
+- 2026-12-01 · CLAIM · R-07w (Sonnet; re-pins on purpose).

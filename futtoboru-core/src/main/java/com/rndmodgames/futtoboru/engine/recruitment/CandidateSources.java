@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.recruitment;
 
+import java.math.BigDecimal;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -257,17 +258,38 @@ public final class CandidateSources {
     }
 
     /**
+     * BUG-06: whether {@code club} can pay {@code pence} now: the balance after must stay within the bank's facility
+     * (the budget's limit; none when the club has no budget yet). One answer for the player's screens and the AI.
+     */
+    public static boolean canAfford(Club club, int pence) {
+        return club != null && balanceAfter(club, pence).compareTo(facilityOf(club).negate()) >= 0;
+    }
+
+    /** BUG-06: the club's balance once {@code pence} is paid (it may be negative) */
+    public static BigDecimal balanceAfter(Club club, int pence) {
+        BigDecimal balance = club != null && club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        return balance.subtract(Shortlists.pounds(pence));
+    }
+
+    private static BigDecimal facilityOf(Club club) {
+        return club.getBudget() != null && club.getBudget().getFacilityLimit() != null
+                ? club.getBudget().getFacilityLimit() : BigDecimal.ZERO;
+    }
+
+    /**
      * Places an advert: its cost is booked now, once; its replies (from the paper's region pool, a man of the wanted
      * line when there is one) are drawn now on {@code fork("recruit:advert:<club>:<paper>:<day>")} and arrive by
      * letter over the paper's reply days.
      *
-     * @return the advert, or null when the paper is unknown, not yet founded, or the club's advert there still runs
+     * @return the advert, or null when the paper is unknown, not yet founded, the club's advert there still runs, or
+     *         the club cannot pay ({@link #canAfford})
      */
     public static Advert placeAdvert(SaveGame game, Club club, String newspaper, String wanted, LocalDateTime now,
             RandomSource root) {
         Newspaper paper = data() == null || newspaper == null ? null : data().getNewspapers().get(newspaper);
         if (game == null || club == null || club.getId() == null || paper == null || now == null
-                || paper.founded() > now.getYear() || running(game, club, newspaper, now) != null) {
+                || paper.founded() > now.getYear() || running(game, club, newspaper, now) != null
+                || !canAfford(club, paper.costPence())) {
             return null;
         }
         String line = wanted == null ? Advert.ANY : wanted;
@@ -472,8 +494,7 @@ public final class CandidateSources {
         boolean human = Shortlists.isHuman(game, club);
         int total = agent.feePence() * men.size();
         if (!human) {
-            boolean affords = club.getClubBalance() != null && club.getClubBalance()
-                    .compareTo(Shortlists.pounds(total * AI_AGENT_FEES_IN_HAND)) >= 0;
+            boolean affords = canAfford(club, total * AI_AGENT_FEES_IN_HAND);
             if (!affords || rng.nextDouble() >= AI_AGENT_PAYS) {
                 return entries;
             }
@@ -514,6 +535,15 @@ public final class CandidateSources {
     public static int payAgent(SaveGame game, Club club, Long letter, LocalDateTime now, RandomSource root) {
         int paid = 0;
         List<ShortlistEntry> bought = new ArrayList<>();
+        int owed = 0;
+        for (ShortlistEntry e : Shortlists.ofLetter(game, letter)) {
+            if (club.getId().equals(e.getClub()) && ShortlistEntry.UNPAID.equals(e.getStatus())) {
+                owed += e.getFeePence();
+            }
+        }
+        if (!canAfford(club, owed)) {
+            return 0; // BUG-06: the fee is over the club's means; the men stay unpaid
+        }
         for (ShortlistEntry e : Shortlists.ofLetter(game, letter)) {
             if (club.getId().equals(e.getClub()) && ShortlistEntry.UNPAID.equals(e.getStatus())) {
                 paid += e.getFeePence();

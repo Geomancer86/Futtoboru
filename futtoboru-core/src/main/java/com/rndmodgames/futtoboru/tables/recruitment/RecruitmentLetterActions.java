@@ -57,11 +57,30 @@ public final class RecruitmentLetterActions {
         if (unpaid > 0) {
             VisTextButton pay = new VisTextButton(LanguageModLoader.format("recruit_pay",
                     Money.format(Shortlists.pounds(unpaid))));
-            pay.addListener(changed(() -> CandidateSources.payAgent(game, club, letter.getId(), today, root), refresh));
+            final int fee = unpaid;
+            String why = SpendConfirm.whyNot(club, fee);
+            pay.setDisabled(why != null);
+            pay.addListener(new ChangeListener() { // BUG-06: asks first
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (pay.isDisabled()) {
+                        return;
+                    }
+                    SpendConfirm.spend(pay.getStage(), club, fee, () -> {
+                        CandidateSources.payAgent(game, club, letter.getId(), today, root);
+                        refresh.run();
+                    });
+                }
+            });
             VisTextButton ignore = new VisTextButton(LanguageModLoader.getValue("recruit_ignore"));
             ignore.addListener(changed(() -> entries.forEach(Shortlists::ignore), refresh));
             t.add(pay).left();
             t.add(ignore).left().row();
+            if (why != null) {
+                VisLabel whyLabel = new VisLabel(why);
+                whyLabel.setColor(UiTheme.color("state.negative"));
+                t.add(whyLabel).left().colspan(2).row();
+            }
             return t;
         }
         for (ShortlistEntry e : entries) {
