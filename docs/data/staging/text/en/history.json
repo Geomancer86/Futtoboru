@@ -669,6 +669,265 @@
         "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club",
         "https://www.rsssf.org/tablesa/arg1899.html"
       ]
+    },
+    "derby-midland": {
+      "hook": "The Midland Railway's own team, runners-up in the first Midland League and gone within two years.",
+      "history": [
+        "Derby Midland were formed in 1881 as the works team of the Midland Railway and played at Midland Station in Derby. Their FA Cup entries ran from 1883-84, with a last-16 run in 1889-90 that ended 2-1 at Bootle.",
+        "They were in The Combination of 1888-89 and founder members of the Midland League in 1889, finishing second to Lincoln City in 1889-90 and fourth in 1890-91. They also won the Derbyshire Senior Cup in 1889-90.",
+        "In 1891 the railway company stopped employing professional footballers. The committee planned a merger with Derby County, but the Midland League refused to admit what would have been a second XI, and the club ended."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Derby_Midland_F.C.",
+        "https://rsssf.org/tablese/engmidlandhist.html"
+      ]
+    },
+    "sheffield-united": {
+      "hook": "A cricket club's football team, started in a hotel in March 1889 and in the League three years later.",
+      "history": [
+        "Sheffield United were founded on 22 March 1889 at the Adelphi Hotel by Charles Clegg, as the football side of Sheffield United Cricket Club, which had been formed in 1854. They played at Bramall Lane, where the cricket club had leased the ground from the Duke of Norfolk in 1855.",
+        "In their first seasons they played in the Midland League, finishing fifth in 1890-91, and then in the Northern League, where they came third in 1891-92 as a new member. They were then invited to be founder members of the Football League Second Division in 1892."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",
+        "https://rsssf.org/tablese/engmidlandhist.html",
+        "https://en.wikipedia.org/wiki/1891–92_Northern_Football_League"
+      ]
+    },
+    "clapton": {
+      "hook": "An amateur club from the Hackney Downs that took the Spotted Dog ground and a trip to Antwerp in 1890.",
+      "history": [
+        "Clapton began in 1877 as Downs Football Club on Hackney Downs and took the name Clapton a year later. After spells at North Millfield and other fields they settled in 1887 at the Old Spotted Dog Ground in Forest Gate, opening it with a 1-1 draw against Old Carthusians on 29 September 1888.",
+        "They entered the FA Cup in 1888-89 and won the London Senior Cup and Middlesex Senior Cup that season. In 1890 they became the first British club to play on the Continent, beating a Belgian side 7-0 at Antwerp.",
+        "They played in no league until the Southern League began in 1894."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clapton_F.C."
+      ]
+    },
+    "casuals": {
+      "hook": "An old boys' side of the public schools, amateur to the last.",
+      "history": [
+        "Casuals were formed in 1883 in London from old boys of Eton, Westminster and Charterhouse, and later took players from every public school and university. They began on Wandsworth Common and moved to Wormwood Scrubs in 1890.",
+        "For the 1890 FA Cup they joined forces with Old Carthusians, who had won the Cup nine years before. In 1939 they merged with Corinthian to become Corinthian-Casuals."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casuals_F.C."
+      ]
+    },
+    "kidderminster-harriers": {
+      "hook": "Rugby and athletics men turned footballers, wound up in debt after a 13-0 replay in the cup.",
+      "history": [
+        "Kidderminster Harriers grew from an athletics and rugby club of 1877 that took in the Clarence rugby club in 1880. They changed to association football in 1886-87 and played at Chester Road and Aggborough.",
+        "A rival club, Olympic, appeared in 1887. In 1890 the two merged as Kidderminster Football Club and joined the Midland League, and in the 1890-91 FA Cup they won four qualifying rounds. A first-round tie at Darwen was lost 3-1, the protest was upheld, and the replay ended 13-0.",
+        "With debts of 369 pounds the club resigned from the league and was wound up in March 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C.",
+        "https://rsssf.org/tablese/engmidlandhist.html"
+      ]
+    },
+    "luton-town": {
+      "hook": "The hatters' town club, the first fully professional side in the south of England.",
+      "history": [
+        "Luton Town were formed on 11 April 1885 when Luton Wanderers and local players combined in a town club, and they played at Dallow Lane, the old Excelsior ground. Payments to some players began in 1890.",
+        "In 1891 Luton became the first club in southern England to be fully professional. They did not join a league until the Southern League began in 1894-95."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luton_Town_F.C."
+      ]
+    },
+    "watford-rovers": {
+      "hook": "A Hertfordshire club that moved to Cassio Road in 1890 and shed its Rovers name for West Herts.",
+      "history": [
+        "Watford Rovers were an amateur club of the 1880s that first entered the FA Cup in 1886-87 and won the Herts County Cup in 1889. They played at several sites in the town before moving in 1890 to Cassio Road, where they stayed for 32 years.",
+        "In 1891 the team became the football section of the West Hertfordshire Club and Ground, and later took the name West Herts. Watford Football Club proper was named in 1898."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Watford_F.C."
+      ]
+    },
+    "swindon-town": {
+      "hook": "A vicar's club from Liddington that grew into the Robins.",
+      "history": [
+        "The club was formed in 1879 by the Reverend William Pitt of Liddington as Swindon AFC. After a year as the Spartans it became Swindon Town in 1883.",
+        "They played on several fields, the first beside a quarry that a spectator fell into, and for eleven years near The Croft. Town turned professional in 1894 and joined the Southern League, and played at the County Ground from 1896."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+      ]
+    },
+    "ipswich-town": {
+      "hook": "An amateur club that has played at Portman Road since 1884.",
+      "history": [
+        "Ipswich AFC began in 1878 and played at Broomhill and Brook's Hall before settling at Portman Road in 1884. In 1888 the club joined the Ipswich Rugby Club to become Ipswich Town.",
+        "In 1890 they were among the first clubs to use goal nets at Portman Road. They stayed amateur and won local Suffolk cups, and did not turn professional until 1936."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ipswich_Town_F.C."
+      ]
+    },
+    "ninety-third-highland-regiment": {
+      "hook": "Soldiers from Aldershot who won through the qualifying rounds in 1890-91.",
+      "history": [
+        "The 93rd Sutherland Highlanders' football team dated from 1872 and began as a rugby club. Its home ground followed the regiment's postings; in 1890-91 it was at Aldershot.",
+        "In the 1890-91 FA Cup the soldiers beat Luton Town 7-0, Watford Rovers 3-2, Swindon Town 6-0 and Ipswich Town 4-1 in the qualifying rounds, and so reached the first round proper. They were Army Cup runners-up that season."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/93rd_Highland_Regiment_F.C."
+      ]
+    },
+    "darlington-st-augustines": {
+      "hook": "The first Northern League champions, and bottom of it a year later.",
+      "history": [
+        "Darlington St Augustine's were one of the ten founder members of the Northern League in 1889 and won the first title on goal ratio over Newcastle West End, both on 26 points.",
+        "A year later they finished bottom with 3 points and left the league. They played friendlies only in 1891-93 and returned to the league in 1893."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League",
+        "https://fchd.info/DARLINSA.HTM"
+      ]
+    },
+    "newcastle-west-end": {
+      "hook": "The first tenants of St James' Park, wound up in 1892 after losing their players to East End.",
+      "history": [
+        "Newcastle West End started in August 1882 as the football section of the West End Cricket Club, played first on the Town Moor, and from 1885 at St James' Park.",
+        "They were Northern League founders and finished second in 1889-90, level on points with the champions. The loss of Tom Watson to East End weakened them, and they were dissolved in 1892."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newcastle_West_End_F.C.",
+        "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+      ]
+    },
+    "newcastle-east-end": {
+      "hook": "A cricket club's team that turned professional in 1889 and became Newcastle United in 1892.",
+      "history": [
+        "East End began in November 1881 as the football section of Stanley Cricket Club and took its name in October 1882. They played at Byker, then at Chillingham Road in Heaton from 1884.",
+        "In 1889 they became Newcastle's first professional club and in March 1890 a limited company with 1,000 pounds capital. They finished fourth, sixth and fourth in the Northern League.",
+        "In 1892 they took over St James' Park and some West End players, asked for a League place and got one vote. They became Newcastle United in December 1892."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C.",
+        "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+      ]
+    },
+    "stockton": {
+      "hook": "A Teesside founder member of the Northern League.",
+      "history": [
+        "Stockton were formed in 1882 and played at the Victoria Ground. They were founder members of the Northern League and finished third, fourth and fifth in its first three seasons."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stockton_F.C.",
+        "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+      ]
+    },
+    "darlington": {
+      "hook": "A Quaker town's club that helped start the Northern League.",
+      "history": [
+        "Darlington were formed at a July 1883 meeting at the Grammar School, with the engineer Charles Craven as secretary, and played at Feethams. They won the Durham Challenge Cup in 1885.",
+        "Craven was a prime mover of the Northern League in 1889. Darlington finished fifth in the first two seasons and last in 1891-92."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Darlington_F.C.",
+        "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+      ]
+    },
+    "middlesbrough": {
+      "hook": "Teesside's old club, twice second in the Northern League behind Ironopolis.",
+      "history": [
+        "Middlesbrough began in 1876 and moved to Linthorpe Road in 1882, sharing it with the cricket club. They turned professional in 1889 and in the Northern League they came sixth, then second twice behind Ironopolis.",
+        "In 1892 they gave up professionalism and returned to the amateur game."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
+        "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+      ]
+    },
+    "middlesbrough-ironopolis": {
+      "hook": "A professional breakaway from Middlesbrough that won three Northern League titles.",
+      "history": [
+        "Ironopolis were formed in 1889 by Middlesbrough men who wanted a fully professional club, and played at the Paradise Ground on Linthorpe Road.",
+        "They joined the Northern League in 1890-91 and won it that year with 20 points, and again in 1891-92 losing only once. Their 1892 bid for the First Division won one vote."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C.",
+        "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+      ]
+    },
+    "south-bank": {
+      "hook": "A Teesside works village club that came and went from the Northern League.",
+      "history": [
+        "South Bank claimed a founding in 1868 and entered the FA Cup in 1886-87. In 1889-90 they moved to Normanby Road and joined the Northern League as founders, left after one season, and returned for 1891-92."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/South_Bank_F.C."
+      ]
+    },
+    "rotherham-town": {
+      "hook": "Arthur Wharton's club and Midland League champions of 1891-92.",
+      "history": [
+        "Rotherham Town began in 1878 as Lunar Rovers and became Rotherham Town after changing its name. They were Midland League founders in 1889 and moved to Clifton Grove in 1891.",
+        "The goalkeeper Arthur Wharton played for them from 1889. They won the Midland League in 1891-92 with 27 points."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
+        "https://rsssf.org/tablese/engmidlandhist.html"
+      ]
+    },
+    "staveley": {
+      "hook": "An old Sheffield-rules club from a Derbyshire ironworks village, bust in 1891.",
+      "history": [
+        "Staveley were founded in 1875, played under Sheffield rules, and won the Sheffield Senior Cup in 1879-80. They reached the fifth round of the FA Cup in 1885-86.",
+        "They were Midland League founders and finished fifth, then bottom in 1890-91. They went bust in 1891 and did not renew their membership of the Derbyshire FA for 1892-93."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Staveley_F.C.",
+        "https://rsssf.org/tablese/engmidlandhist.html"
+      ]
+    },
+    "gainsborough-trinity": {
+      "hook": "A vicar's recreation club that won the Midland League in 1890-91.",
+      "history": [
+        "Trinity Recreationists were formed in 1873 by the vicar of Holy Trinity, the Reverend George Hodgkinson, and moved to the Northolme in 1884. They joined the Midland League in 1889 and in 1890-91 won it with 24 points from 18 games.",
+        "They were runners-up to Rotherham Town a year later."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+        "https://rsssf.org/tablese/engmidlandhist.html"
+      ]
+    },
+    "higher-walton": {
+      "hook": "A Lancashire village club that won the first Lancashire League.",
+      "history": [
+        "Higher Walton were formed in 1882 and played on a ground by the Mill Tavern. In 1889 they were founder members of the Lancashire League and won the first title, finishing one point ahead of Bury after a 1-0 win at Southport Central.",
+        "They finished ninth and eighth in the next two years, were bottom in 1892-93 and were dissolved in 1895."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Higher_Walton_F.C.",
+        "https://www.rsssf.org/tablese/englancashirehist.html"
+      ]
+    },
+    "bury": {
+      "hook": "A church-team merger that was professional from the start and won two Lancashire League titles.",
+      "history": [
+        "Bury were formed on 24 April 1885 from two church teams and leased a plot on Gigg Lane from the Earl of Derby. They were professional from the beginning.",
+        "Officials of the club were the prime movers of the Lancashire League of 1889. Bury were second in the first season and champions in 1890-91 (33 points from 20) and 1891-92 (40 from 22, losing twice). They won the Lancashire Cup in 1891-92 and joined the Football League in 1894."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bury_F.C.",
+        "https://www.rsssf.org/tablese/englancashirehist.html"
+      ]
+    },
+    "blackburn-olympic": {
+      "hook": "The 1883 Cup winners, in the Combination in 1888-89 and closed a year later.",
+      "history": [
+        "Blackburn Olympic were formed in February 1878 by the merger of Black Star and James Street, and played at the Hole-i'-th'-Wall. In 1883 they beat Old Etonians to win the FA Cup.",
+        "They were a founder member of The Combination in 1888-89, not being admitted to the Football League, and closed in September 1889."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blackburn_Olympic_F.C.",
+        "https://en.wikipedia.org/wiki/The_Combination"
+      ]
     }
   },
   "person": {

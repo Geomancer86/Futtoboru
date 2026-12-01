@@ -82,3 +82,12 @@ Beat Luton Town 7-0, Watford Rovers 3-2, Swindon Town 6-0, Ipswich Town 4-1; fir
 1. Club history sites for squads of Lincoln City, Gainsborough Trinity, Rotherham Town, Ironopolis and Middlesbrough (Northern/Midland champions) and the Wednesbury Old Athletic / Doncaster / Leicester Fosse sides.
 2. Midland League and Lancashire League 1892-93 and FA Cup first-round line-ups of the non-League sides of 1890-92 (Kidderminster, 93rd, Clapton, Casuals).
 3. Populations and census for the Tees and Tyne towns and Midland towns added here (Vision of Britain, as in R-06).
+
+## Fold (R-08, 2026-12-01)
+- `incoming/R-08/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 49 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

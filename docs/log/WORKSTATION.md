@@ -247,3 +247,4 @@
 - 2026-12-01 · MERGE · R-07 @ 1bcc19c8, folded · grounds: 16 staging fixes applied; 21 core ground corrections in docs/data/staging/proposed/core_corrections.json (rents would move the economy: review with BOOK3PRO after 15 Dec). CLAIM R-09 `ws/R-R-09` Scotland/Ireland squads.
 - 2026-12-01 · NOTE · for BOOK3PRO · core grounds.json has no lat/lon; R-07 put coordinates in notes. Consider optional lat/lon on grounds with the places proposal.
 - 2026-12-01 · MERGE · R-20 @ 59daf5de, folded (15 corrections applied) · Argentina 1891 line-ups, 1895 census, seasons 1896-1900; validate_staging 0 errors. Sonnet ~45 min. CLAIM R-21 `ws/R-R-21` Uruguay deepening (lane 3).
+- 2026-12-01 · MERGE · R-08 @ 935795b3, folded · 49 non-League clubs, 26 grounds, 20 places, 23 events, league tables 1889-92; validate_staging 0 errors. Sonnet ~60 min. CLAIM R-10 `ws/R-R-10` Wales.

@@ -2022,5 +2022,420 @@
       "https://www.rsssf.org/tablesa/arg1900.html"
     ],
     "notes": "English High School Athletic Club (later Alumni) won its first title (11 points from 6 games, 18-3 goals; top scorer S. Leonard 8) with Quilmes returning after a lapse; the Association barred school names from clubs in 1901."
+  },
+  {
+    "id": "press-1888-combination-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1888-10-01",
+    "effective": "1888-10-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-combination-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Combination"
+    ],
+    "notes": "The Combination, an 1888-89 league of ten clubs, founded at a meeting at Crewe (Small Heath Alliance, Walsall Town Swifts, Derby Midland, Notts Rangers, Burslem Port Vale, Leek, Crewe Alexandra, Newton Heath, Witton, Blackburn Olympic; Mitchell St George's, Halliwell, Derby Junction pledged). Exact meeting date not found; Oct 1888 is a placeholder."
+  },
+  {
+    "id": "press-1889-combination-wound-up",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-04-05",
+    "effective": "1889-04-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-combination-wound-up",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Combination"
+    ],
+    "notes": "The Combination was wound up at a 25-minute board meeting on 5 April 1889. No table was produced; Newton Heath were thought to have the best record (10 wins in 14). The Football Alliance followed."
+  },
+  {
+    "id": "press-1889-northern-league-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-09-01",
+    "effective": "1889-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-northern-league-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Football_League",
+      "https://en.wikipedia.org/wiki/Darlington_F.C."
+    ],
+    "notes": "Northern League founded 1889 with ten professional and amateur clubs; Darlington secretary C S Craven was instrumental. First season 1889-90. Exact date not found; September 1889 is a placeholder."
+  },
+  {
+    "id": "press-1889-midland-league-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-09-01",
+    "effective": "1889-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-midland-league-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Midland_Football_League_(1889)"
+    ],
+    "notes": "Midland League founded 1889, eleven clubs in the first season. Exact date not found; September 1889 is a placeholder."
+  },
+  {
+    "id": "press-1889-lancashire-league-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-09-01",
+    "effective": "1889-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-lancashire-league-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_League_(football)"
+    ],
+    "notes": "Lancashire League founded 1889 by Bury officials as a stepping stone to the Football League. Exact date not found; September 1889 is a placeholder."
+  },
+  {
+    "id": "press-1889-sheffield-united-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-03-22",
+    "effective": "1889-03-22",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-sheffield-united-founded",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+    ],
+    "notes": "Sheffield United football club founded at the Adelphi Hotel on 22 March 1889 by Charles Clegg, from the cricket club."
+  },
+  {
+    "id": "press-1889-ironopolis-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-09-01",
+    "effective": "1889-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-ironopolis-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "Middlesbrough Ironopolis founded 1889 by Middlesbrough men wanting a professional club. Month not found; placeholder."
+  },
+  {
+    "id": "press-1889-blackburn-olympic-closes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-09-01",
+    "effective": "1889-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-blackburn-olympic-closes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Olympic_F.C."
+    ],
+    "notes": "The 1883 FA Cup winners, Blackburn Olympic, closed in September 1889."
+  },
+  {
+    "id": "press-1890-northern-league-st-augustines",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-04-30",
+    "effective": "1890-04-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-northern-league-st-augustines",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Darlington St Augustine's won the first Northern League on goal ratio over Newcastle West End (26 points each, 18 games). End date placeholder."
+  },
+  {
+    "id": "press-1890-midland-league-lincoln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-04-30",
+    "effective": "1890-04-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-midland-league-lincoln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Lincoln City won the first Midland League: 20 played, 34 points, 75-19. End date placeholder."
+  },
+  {
+    "id": "press-1890-lancashire-league-higher-walton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-04-30",
+    "effective": "1890-04-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-lancashire-league-higher-walton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Higher Walton won the first Lancashire League: 24 played, 32 points; Bury second on 31. End date placeholder."
+  },
+  {
+    "id": "press-1890-clapton-antwerp",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-06-01",
+    "effective": "1890-06-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-clapton-antwerp",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clapton_F.C."
+    ],
+    "notes": "Clapton became the first British club to play on the Continent, beating a Belgian XI 7-0 at Antwerp in 1890. Month not found; placeholder."
+  },
+  {
+    "id": "press-1891-derby-midland-ends",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-06-01",
+    "effective": "1891-06-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-derby-midland-ends",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_Midland_F.C."
+    ],
+    "notes": "Derby Midland ended in 1891 when the Midland Railway stopped employing professionals; the Midland League refused a merged Derby County side. Month not found; placeholder."
+  },
+  {
+    "id": "press-1891-kidderminster-wound-up",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-03-01",
+    "effective": "1891-03-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-kidderminster-wound-up",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C."
+    ],
+    "notes": "Kidderminster FC, in debt by 369 pounds after a 13-0 FA Cup replay, resigned from the Midland League and was wound up in March 1891."
+  },
+  {
+    "id": "press-1891-warwick-county-expelled",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-04-04",
+    "effective": "1891-04-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-warwick-county-expelled",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warwick_County_F.C."
+    ],
+    "notes": "Warwick County gave up after a 4-0 defeat at Burton Wanderers on 4 April 1891 and were expelled from the Midland League."
+  },
+  {
+    "id": "press-1891-luton-fully-professional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-06-01",
+    "effective": "1891-06-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-luton-fully-professional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luton_Town_F.C."
+    ],
+    "notes": "Luton Town became the first fully professional club in southern England in 1891 (payments began 1890). Month not found; placeholder."
+  },
+  {
+    "id": "press-1891-northern-league-ironopolis",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-04-30",
+    "effective": "1891-04-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-northern-league-ironopolis",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+    ],
+    "notes": "Middlesbrough Ironopolis won the 1890-91 Northern League with 20 points from 14, a point ahead of Middlesbrough. End date placeholder."
+  },
+  {
+    "id": "press-1891-midland-league-gainsborough",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-04-30",
+    "effective": "1891-04-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-midland-league-gainsborough",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Gainsborough Trinity won the 1890-91 Midland League with 24 points from 18. End date placeholder."
+  },
+  {
+    "id": "press-1891-lancashire-league-bury",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-04-30",
+    "effective": "1891-04-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-lancashire-league-bury",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Bury won the 1890-91 Lancashire League with 33 points from 20. End date placeholder."
+  },
+  {
+    "id": "press-1892-northern-league-ironopolis",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-04-30",
+    "effective": "1892-04-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-northern-league-ironopolis",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891–92_Northern_Football_League"
+    ],
+    "notes": "Ironopolis won the 1891-92 Northern League with 29 points from 16, losing once. End date placeholder."
+  },
+  {
+    "id": "press-1892-midland-league-rotherham",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-04-30",
+    "effective": "1892-04-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-midland-league-rotherham",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Rotherham Town won the 1891-92 Midland League with 27 points from 20 (Thornhill United flagged as a possible alternate identity by RSSSF). End date placeholder."
+  },
+  {
+    "id": "press-1892-lancashire-league-bury",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-04-30",
+    "effective": "1892-04-30",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-lancashire-league-bury",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Bury won the 1891-92 Lancashire League with 40 points from 22 (RSSSF flags errors in this table). End date placeholder."
+  },
+  {
+    "id": "press-1892-newcastle-west-end-dissolved",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-06-01",
+    "effective": "1892-06-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-newcastle-west-end-dissolved",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_West_End_F.C."
+    ],
+    "notes": "Newcastle West End dissolved in 1892 after money troubles and the loss of Tom Watson to East End. Month not found; placeholder."
   }
 ]

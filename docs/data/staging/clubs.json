@@ -1089,5 +1089,583 @@
       "https://www.rsssf.org/tablesa/arg1899.html"
     ],
     "notes": "Founded 17 August 1896 by the merger of the Buenos Aires and Rosario Railway Athletic Club and the St. Lawrence Club (the staged 1893 railway club is the first of these); premises on rented railway land at Virrey del Pino and Superi streets. 1896 fourth, 1897 third, 1898 third, 1899 first champion title (9 Sep), 1900 third; Tie Cup 1900. 'Belgrano A.C. B' played 1897 and left in 1898. Not the 1891 Belgrano F.C. (belgrano-football-club)."
+  },
+  {
+    "id": "derby-midland",
+    "name": "Derby Midland",
+    "fullName": "Derby Midland Football Club",
+    "country": "england",
+    "founded": 1881,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_Midland_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Midland Railway works team (the Railwaymen, the Mids), ground at Midland Station, Derby. In The Combination 1888-89; Midland League founder, 2nd 1889-90 (19 games), 4th 1890-91. Last-16 FA Cup 1889-90 (lost 2-1 at Bootle). Wound up 1891 when the railway stopped employing professionals."
+  },
+  {
+    "id": "sheffield-united",
+    "name": "Sheffield United",
+    "fullName": "Sheffield United Football Club",
+    "country": "england",
+    "founded": 1889,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/1891–92_Northern_Football_League"
+    ],
+    "notes": "Founded 22 March 1889 at the Adelphi Hotel, Sheffield by Charles Clegg, as the football offshoot of Sheffield United Cricket Club; home Bramall Lane (core ground bramall-lane). Midland League 1890-91 (5th); Northern League 1891-92 (3rd, new club); Football League Second Division founder in 1892. Nickname The Cutlers 1889-1912, now The Blades. Football Alliance 1891 not confirmed by the pages read."
+  },
+  {
+    "id": "clapton",
+    "name": "Clapton",
+    "fullName": "Clapton Football Club",
+    "country": "england",
+    "founded": 1877,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clapton_F.C."
+    ],
+    "notes": "Founded 1877 as Downs FC, renamed Clapton the next year; The Tons. From 1887 at the Old Spotted Dog Ground, Forest Gate (first match there 29 Sept 1888, 1-1 v Old Carthusians, 700). FA Cup from 1888-89. 1890: first British club to play on the Continent (7-0 v a Belgian XI at Antwerp). London Senior Cup and Middlesex Senior Cup 1888-89, Essex Senior Cup 1890-91. Amateur; no league before 1894 (Southern League founder). The Forest 14-0 FA Cup tie is in staged era events."
+  },
+  {
+    "id": "casuals",
+    "name": "Casuals",
+    "fullName": "Casuals Football Club",
+    "country": "england",
+    "founded": 1883,
+    "origin": "old-boys",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casuals_F.C."
+    ],
+    "notes": "Amateur club founded 1883 for old boys of Eton, Westminster and Charterhouse, later any public school or university men. Wandsworth Common first, Wormwood Scrubs from 1890. For the 1890 FA Cup merged with Old Carthusians. Merged with Corinthian in 1939."
+  },
+  {
+    "id": "kidderminster-harriers",
+    "name": "Kidderminster Harriers",
+    "fullName": "Kidderminster Harriers and Football Club",
+    "country": "england",
+    "founded": 1886,
+    "origin": "rugby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Athletics and rugby club of 1877, merged with Clarence RFC in July 1880 as Kidderminster Harriers and Football Club; association rules from 1886-87 (first game 18 Sept 1886, won 2-1 at Wilden). Played Chester Road, White Wickets (Franche Road), then Aggborough from 1887-88 (the page also says the whole history was at Aggborough). Olympic founded 1887 as a rival; both in the Birmingham and District League 1889; merged 1890 as Kidderminster FC and joined the Midland League. 1890-91 FA Cup: four qualifying wins, lost 3-1 at Darwen, protest upheld, replay lost 13-0. Debts of 369 pounds: resigned and wound up March 1891."
+  },
+  {
+    "id": "luton-town",
+    "name": "Luton Town",
+    "fullName": "Luton Town Football Club",
+    "country": "england",
+    "founded": 1885,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luton_Town_F.C."
+    ],
+    "notes": "Founded 11 April 1885 after a Luton Wanderers player proposed a town club; played at Dallow Lane (former Luton Excelsior ground) until 1897. The Hatters. Paid some players from 1890; in 1891 the first fully professional club in southern England. Lost 7-0 to the 93rd Highland Regiment in the 1890-91 FA Cup qualifying rounds (per the Cup page, not the club page)."
+  },
+  {
+    "id": "watford-rovers",
+    "name": "Watford Rovers",
+    "fullName": "Watford Rovers Football Club",
+    "country": "england",
+    "founded": 1881,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Watford_F.C."
+    ],
+    "notes": "Infobox founding 1881 (the history text gives 1898 as the amalgamation that named Watford FC). Watford Rovers became the football section of the West Hertfordshire Club and Ground in 1891 and took the name West Herts in 1893. Grounds: Cassiobury Park, Vicarage Meadow, Market Street; Cassio Road from 1890 for 32 years. First FA Cup 1886-87; Herts County Cup first won 1889. The Hornets/Brewers."
+  },
+  {
+    "id": "swindon-town",
+    "name": "Swindon Town",
+    "fullName": "Swindon Town Football Club",
+    "country": "england",
+    "founded": 1879,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+    ],
+    "notes": "Founded 1879 by the Rev William Pitt of Liddington as Swindon AFC; Spartans the next year; Swindon Town from 1883. The Robins. Pitches near Okus Quarry, Lansdown Road, then near The Croft (11 years), the County Ground cricket site from 1893 and permanently 1896. Professional 1894, Southern League 1894."
+  },
+  {
+    "id": "ipswich-town",
+    "name": "Ipswich Town",
+    "fullName": "Ipswich Town Football Club",
+    "country": "england",
+    "founded": 1878,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ipswich_Town_F.C."
+    ],
+    "notes": "Founded 16 October 1878 as Ipswich AFC; merged with Ipswich Rugby Club in 1888 as Ipswich Town. Broomhill and Brook's Hall until 1884, then Portman Road. Among the first clubs to use goal nets (1890). Amateur until 1936. Suffolk cups. The Blues."
+  },
+  {
+    "id": "ninety-third-highland-regiment",
+    "name": "93rd Highland Regiment",
+    "fullName": "93rd Highland Regiment Football Club",
+    "country": "england",
+    "founded": 1872,
+    "origin": "rugby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/93rd_Highland_Regiment_F.C."
+    ],
+    "notes": "Regimental team of the 93rd Sutherland Highlanders (Aldershot in 1890-91; later Simla, Edinburgh), organised 1872 originally as a rugby club. 1890-91 FA Cup first round proper after qualifying wins over Luton Town (7-0), Watford Rovers (3-2), Swindon Town (6-0) and Ipswich Town (4-1). Army Cup runners-up 1890-91. Link to Argyll and Sutherland Highlanders not confirmed by the sources read."
+  },
+  {
+    "id": "darlington-st-augustines",
+    "name": "Darlington St Augustine's",
+    "fullName": "Darlington St Augustine's Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League",
+      "https://fchd.info/DARLINSA.HTM"
+    ],
+    "notes": "Darlington club, founder of the Northern League; champions 1889-90 (26 points, goal ratio ahead of Newcastle West End), bottom in 1890-91 (3 points). No league football 1891-93. Founded year, origin (origin enum other: none given) and ground not found."
+  },
+  {
+    "id": "newcastle-west-end",
+    "name": "Newcastle West End",
+    "fullName": "Newcastle West End Football Club",
+    "country": "england",
+    "founded": 1882,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_West_End_F.C.",
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Football section of West End Cricket Club, August 1882. Town Moor, then St James' Park from 1885. Northern League founder, 2nd 1889-90, 7th 1890-91, 8th 1891-92. Lost to Grimsby in the 1889-90 FA Cup first round. Dissolved 1892 (not merged with East End)."
+  },
+  {
+    "id": "newcastle-east-end",
+    "name": "Newcastle East End",
+    "fullName": "Newcastle East End Football Club",
+    "country": "england",
+    "founded": 1881,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C.",
+      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+    ],
+    "notes": "Formed November 1881 as the football section of Stanley Cricket Club; renamed East End in October 1882. Stanley Street (Byker), Chillingham Road (Heaton) from 1884, St James' Park from 1892. Professional 1889, limited company March 1890 (1,000 pounds). Northern League 4th, 6th, 4th. Applied for the League 1892 (one vote). Became Newcastle United in December 1892."
+  },
+  {
+    "id": "stockton",
+    "name": "Stockton",
+    "fullName": "Stockton Football Club",
+    "country": "england",
+    "founded": 1882,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockton_F.C.",
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Founded 1882; Victoria Ground, Stockton-on-Tees; Northern League founder: 3rd 1889-90, 4th 1890-91, 5th 1891-92."
+  },
+  {
+    "id": "darlington",
+    "name": "Darlington",
+    "fullName": "Darlington Football Club",
+    "country": "england",
+    "founded": 1883,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darlington_F.C.",
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Formed July 1883 at Darlington Grammar School; Feethams from 1883; the Quakers. Secretary C S Craven helped found the Northern League 1889. Durham Challenge Cup winners 1885. 5th, 5th, 9th in its first three seasons."
+  },
+  {
+    "id": "middlesbrough",
+    "name": "Middlesbrough",
+    "fullName": "Middlesbrough Football Club",
+    "country": "england",
+    "founded": 1876,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
+      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+    ],
+    "notes": "Founded 20 October 1876; Albert Park, Breckon Hill, Linthorpe Road from 1882 (shared with the cricket club); professional 1889, amateur again 1892. Northern League: 6th 1889-90, 2nd 1890-91 and 1891-92. Ayresome Park only in 1903."
+  },
+  {
+    "id": "middlesbrough-ironopolis",
+    "name": "Middlesbrough Ironopolis",
+    "fullName": "Middlesbrough Ironopolis Football Club",
+    "country": "england",
+    "founded": 1889,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C.",
+      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+    ],
+    "notes": "Founded 1889 by members of Middlesbrough FC wanting a professional club; Paradise Ground on Linthorpe Road (capacity 14,000 in the infobox). Northern League champions 1890-91, 1891-92, 1892-93. 1892 First Division application: one vote. Dissolved 1894."
+  },
+  {
+    "id": "south-bank",
+    "name": "South Bank",
+    "fullName": "South Bank Football Club",
+    "country": "england",
+    "founded": 1868,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Bank_F.C."
+    ],
+    "notes": "Claimed to be founded 1868 (thin evidence); merged with Eribus and Excelsior 1885 and absorbed Black Watch 1886. Normanby Road from 1889-90. Northern League founder 1889-90 (7th, left), back 1891-92 (7th of 9)."
+  },
+  {
+    "id": "bishop-auckland",
+    "name": "Bishop Auckland",
+    "fullName": "Bishop Auckland Football Club",
+    "country": "england",
+    "founded": 1886,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Founded 1886 as Auckland Town after a breakaway; The Two Blues. Northern League founder 1889-90 (8th as Auckland Town); no league 1891-93; Durham Challenge Cup 1892. Kingsway from 1892."
+  },
+  {
+    "id": "birtley",
+    "name": "Birtley",
+    "fullName": "Birtley Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Northern League member 1889-90 only (9th of 10, 9 points). Nothing else found."
+  },
+  {
+    "id": "elswick-rangers",
+    "name": "Elswick Rangers",
+    "fullName": "Elswick Rangers Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Northern League member 1889-90 only (10th of 10, 9 points). Two matches were classified as draws. Nothing else found."
+  },
+  {
+    "id": "rotherham-town",
+    "name": "Rotherham Town",
+    "fullName": "Rotherham Town Football Club",
+    "country": "england",
+    "founded": 1878,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founded 1878 as Lunar Rovers, Rotherham in 1882, then Rotherham Town. Clifton Lane, then Clifton Grove from 1891. Midland League founder; champions 1891-92 and 1892-93. Arthur Wharton played 1889-94. Football League Second Division 1893-96; dissolved 1896."
+  },
+  {
+    "id": "burton-wanderers",
+    "name": "Burton Wanderers",
+    "fullName": "Burton Wanderers Football Club",
+    "country": "england",
+    "founded": 1871,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founded 1871, Derby Turn, Burton upon Trent. Midland League 4th 1889-90, 6th 1890-91, 5th 1891-92. Football Alliance membership not confirmed."
+  },
+  {
+    "id": "staveley",
+    "name": "Staveley",
+    "fullName": "Staveley Football Club",
+    "country": "england",
+    "founded": 1875,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staveley_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founded 1875 under Sheffield rules, Staveley, Derbyshire; the Recreation Ground (last match April 1890) then the Works cricket ground. Sheffield Senior Cup 1879-80; FA Cup fifth round 1885-86. Midland League founder: 5th 1889-90, bottom 1890-91. Went bust 1891 and defunct by 1892."
+  },
+  {
+    "id": "warwick-county",
+    "name": "Warwick County",
+    "fullName": "Warwick County Football Club",
+    "country": "england",
+    "founded": 1887,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warwick_County_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founded 1887 as the football division of Warwickshire County Cricket Club, Edgbaston, Birmingham. Midland League 6th 1889-90; gave up April 1891 after 4-0 at Burton Wanderers and was expelled."
+  },
+  {
+    "id": "gainsborough-trinity",
+    "name": "Gainsborough Trinity",
+    "fullName": "Gainsborough Trinity Football Club",
+    "country": "england",
+    "founded": 1873,
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founded 1873 as Trinity Recreationists by the Rev George Langton Hodgkinson of Holy Trinity; the Northolme from 1884. Midland League founder: 7th 1889-90, champions 1890-91 (24 points from 18), runners-up 1891-92."
+  },
+  {
+    "id": "burslem-port-vale",
+    "name": "Burslem Port Vale",
+    "fullName": "Burslem Port Vale Football Club",
+    "country": "england",
+    "founded": 1876,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C.",
+      "https://en.wikipedia.org/wiki/The_Combination",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founding 1876 disputed (Jeff Kent: 1879, offshoot of Porthill Victoria). Limekiln Lane, Westport Meadows, Moorland Road (from 1884), later the Athletic Ground, Cobridge. At the Crewe founding meeting of The Combination 1888; Midland League 8th 1890-91, 3rd 1891-92. Football League Second Division founder 1892."
+  },
+  {
+    "id": "leek",
+    "name": "Leek",
+    "fullName": "Leek Football Club",
+    "country": "england",
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/The_Combination"
+    ],
+    "notes": "Midland League 9th of 11 in 1889-90, then to The Combination. At the 1888 Combination founding meeting. Nothing else found."
+  },
+  {
+    "id": "wednesbury-old-athletic",
+    "name": "Wednesbury Old Athletic",
+    "fullName": "Wednesbury Old Athletic Football Club",
+    "country": "england",
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Midland League newly admitted 1890-91; 4th in 1891-92. Nothing else found."
+  },
+  {
+    "id": "grantham-rovers",
+    "name": "Grantham Rovers",
+    "fullName": "Grantham Rovers Football Club",
+    "country": "england",
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Midland League newly admitted 1890-91; 7th in 1891-92. Nothing else found."
+  },
+  {
+    "id": "loughborough-town",
+    "name": "Loughborough Town",
+    "fullName": "Loughborough Town Football Club",
+    "country": "england",
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/Derby_Midland_F.C."
+    ],
+    "notes": "Midland League newly admitted 1890-91; 8th in 1891-92. Beat Derby Midland in the 1890-91 FA Cup first qualifying round."
+  },
+  {
+    "id": "doncaster-rovers",
+    "name": "Doncaster Rovers",
+    "fullName": "Doncaster Rovers Football Club",
+    "country": "england",
+    "founded": 1879,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founded September 1879 by Albert Jenkins, a Great Northern Railway works fitter; Town Moor/Racecourse, then the Intake Ground from 1885-86; professional 1885. Midland League 1891-92 (6th); won the Sheffield and Hallamshire Cup 1891-92 beating Sheffield United 2-1."
+  },
+  {
+    "id": "leicester-fosse",
+    "name": "Leicester Fosse",
+    "fullName": "Leicester Fosse Football Club",
+    "country": "england",
+    "founded": 1884,
+    "origin": "old-boys",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leicester_City_F.C.",
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "Founded 1884 by old boys of Wyggeston School; five grounds to 1891 including Victoria Park, then Filbert Street (1891). Midland League 1891-92 (11th of 11)."
+  },
+  {
+    "id": "higher-walton",
+    "name": "Higher Walton",
+    "fullName": "Higher Walton Football Club",
+    "country": "england",
+    "founded": 1882,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Higher_Walton_F.C.",
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Founded 1882, Higher Walton village, Lancashire. Lancashire League founder and first champions 1889-90 (24 played, 32 points); 9th 1890-91, 8th 1891-92. Bottom 1892-93, dissolved 1895."
+  },
+  {
+    "id": "bury",
+    "name": "Bury",
+    "fullName": "Bury Football Club",
+    "country": "england",
+    "founded": 1885,
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bury_F.C.",
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Founded 24 April 1885 from the Bury Wesleyans and Bury Unitarians church teams, professional from the start; Gigg Lane from 1885-86 (first match 12 Sept 1885, 4-3 v Wigan). Lancashire League founder: 2nd 1889-90, champions 1890-91 and 1891-92. Lancashire Cup first won 1891-92; Shakers nickname from the 1892 cup final. Elected to the League 1894."
+  },
+  {
+    "id": "northwich-victoria",
+    "name": "Northwich Victoria",
+    "fullName": "Northwich Victoria Football Club",
+    "country": "england",
+    "founded": 1874,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C.",
+      "https://en.wikipedia.org/wiki/The_Combination"
+    ],
+    "notes": "Founded 1874, the Drill Field, Northwich. Requested membership of The Combination 1888-89 (not in the playing list). First Cheshire Senior Cup 1880; Welsh Cup runners-up 1882 and 1889. February 1890 amalgamated with Hartford and Davenham United. Football League Second Division founder 1892."
+  },
+  {
+    "id": "blackburn-olympic",
+    "name": "Blackburn Olympic",
+    "fullName": "Blackburn Olympic Football Club",
+    "country": "england",
+    "founded": 1878,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Olympic_F.C.",
+      "https://en.wikipedia.org/wiki/The_Combination"
+    ],
+    "notes": "Formed February 1878 by Black Star and James Street; Hole-i'-th'-Wall ground; 1883 FA Cup winners (beat Old Etonians); in The Combination 1888-89; closed September 1889."
+  },
+  {
+    "id": "blackpool",
+    "name": "Blackpool",
+    "fullName": "Blackpool Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "southport-central",
+    "name": "Southport Central",
+    "fullName": "Southport Central Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "nelson",
+    "name": "Nelson",
+    "fullName": "Nelson Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "heywood-central",
+    "name": "Heywood Central",
+    "fullName": "Heywood Central Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "rossendale",
+    "name": "Rossendale",
+    "fullName": "Rossendale Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "fleetwood-rangers",
+    "name": "Fleetwood Rangers",
+    "fullName": "Fleetwood Rangers Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "west-manchester",
+    "name": "West Manchester",
+    "fullName": "West Manchester Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "heywood",
+    "name": "Heywood",
+    "fullName": "Heywood Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "oswaldtwistle-rovers",
+    "name": "Oswaldtwistle Rovers",
+    "fullName": "Oswaldtwistle Rovers Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "blackburn-park-road",
+    "name": "Blackburn Park Road",
+    "fullName": "Blackburn Park Road Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "hyde",
+    "name": "Hyde",
+    "fullName": "Hyde Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
+  },
+  {
+    "id": "burnley-union-star",
+    "name": "Burnley Union Star",
+    "fullName": "Burnley Union Star Football Club",
+    "country": "england",
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
   }
 ]

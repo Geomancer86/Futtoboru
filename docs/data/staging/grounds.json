@@ -486,5 +486,241 @@
       "https://www.rsssf.org/tablesa/arg1899.html"
     ],
     "notes": "Location (Palermo, Coghlan later, per the Alumni page) and opening not established; the Alumni page says the school bought a Coghlan facility."
+  },
+  {
+    "id": "midland-station-derby",
+    "name": "Midland Station",
+    "description": "Derby Midland's ground at Midland Station, Derby.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby_Midland_F.C."
+    ],
+    "notes": "Opening and capacity not given."
+  },
+  {
+    "id": "old-spotted-dog-ground",
+    "name": "Old Spotted Dog Ground",
+    "description": "Clapton's ground at Forest Gate from 1887, vacated by St Bartholomew's Hospital; first match there 29 September 1888 (1-1 v Old Carthusians, 700 spectators).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clapton_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "aggborough",
+    "name": "Aggborough",
+    "description": "Kidderminster's ground, used from 1887-88; earlier matches at Chester Road and White Wickets, Franche Road.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C."
+    ],
+    "notes": "Opening date not given; the page contradicts itself on earlier grounds."
+  },
+  {
+    "id": "dallow-lane-luton",
+    "name": "Dallow Lane",
+    "description": "Luton Town's ground from 1885, former home of Luton Excelsior; sold in 1896-97 and left in 1897 for Dunstable Road.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luton_Town_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "cassio-road-watford",
+    "name": "Cassio Road",
+    "description": "Watford's ground from 1890 for 32 years, before Vicarage Road in 1922.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Watford_F.C."
+    ],
+    "notes": "Earlier sites: Cassiobury Park, Vicarage Meadow, Market Street."
+  },
+  {
+    "id": "the-croft-swindon",
+    "name": "The Croft",
+    "description": "Swindon Town's pitch near The Croft, used for eleven years before the County Ground cricket site (1893, permanently 1896).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+    ],
+    "notes": "Exact dates not given."
+  },
+  {
+    "id": "portman-road",
+    "name": "Portman Road",
+    "description": "Ipswich's ground since 1884; goal nets used here from 1890.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ipswich_Town_F.C."
+    ],
+    "notes": "Capacity then not given."
+  },
+  {
+    "id": "feethams",
+    "name": "Feethams",
+    "description": "Darlington's ground from 1883, earlier used by Darlington Cricket Club and for football from the 1860s.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darlington_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "st-james-park-newcastle",
+    "name": "St James' Park",
+    "description": "Newcastle's ground off the Great North Road: West End's from 1885, East End's from 1892.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_West_End_F.C.",
+      "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "chillingham-road-heaton",
+    "name": "Chillingham Road",
+    "description": "Newcastle East End's ground in Heaton from 1884 to 1892.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "victoria-ground-stockton",
+    "name": "Victoria Ground (Stockton)",
+    "description": "Stockton's ground at Stockton-on-Tees.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockton_F.C."
+    ],
+    "notes": "Not the Victoria Ground in Stoke. Opening and capacity not given."
+  },
+  {
+    "id": "linthorpe-road-middlesbrough",
+    "name": "Linthorpe Road",
+    "description": "Middlesbrough's ground from 1882, shared with Middlesbrough Cricket Club until 1893-94.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "paradise-ground-middlesbrough",
+    "name": "Paradise Ground",
+    "capacity": 14000,
+    "description": "Ironopolis's ground, a former rugby pitch on Linthorpe Road next to Ayresome Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "Capacity from the infobox; opening not given."
+  },
+  {
+    "id": "normanby-road-south-bank",
+    "name": "Normanby Road",
+    "description": "South Bank's ground from 1889-90, after the Cricket Field and the Paradise Field.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Bank_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "clifton-grove-rotherham",
+    "name": "Clifton Grove",
+    "description": "Rotherham Town's ground from 1891, moved from nearby Clifton Lane.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)"
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "derby-turn-burton",
+    "name": "Derby Turn",
+    "description": "Burton Wanderers' ground at Burton upon Trent; record crowd 6,000 on 10 February 1894 v Notts County.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "staveley-recreation-ground",
+    "name": "Staveley Recreation Ground",
+    "description": "Staveley's ground near the Crown Inn; last match there April 1890, then the Staveley Works cricket ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staveley_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "edgbaston-county-ground",
+    "name": "Edgbaston (Warwick County)",
+    "description": "Warwick County's winter ground at Edgbaston, Birmingham.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warwick_County_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "northolme",
+    "name": "The Northolme",
+    "description": "Gainsborough Trinity's ground from 1884, also a cricket venue.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "moorland-road-burslem",
+    "name": "Moorland Road",
+    "description": "Burslem Port Vale's ground from 1884, after Limekiln Lane and Westport Meadows.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "notes": "Stay of one or two years (the page disagrees); the Athletic Ground, Cobridge followed."
+  },
+  {
+    "id": "intake-ground-doncaster",
+    "name": "Intake Ground",
+    "description": "Doncaster Rovers' ground near the Deaf and Dumb Institute, so named in 1886.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "filbert-street",
+    "name": "Filbert Street",
+    "description": "Leicester Fosse's ground from 1891, their sixth.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "gigg-lane",
+    "name": "Gigg Lane",
+    "description": "Bury's ground, leased from the Earl of Derby's estate before 1885-86; first match 12 September 1885 (4-3 v Wigan).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bury_F.C."
+    ],
+    "notes": "Capacity about 35,000 before the 1990s rebuild, not for 1888-92."
+  },
+  {
+    "id": "higher-walton-football-ground",
+    "name": "Higher Walton Football Ground",
+    "description": "Higher Walton's ground, partly on the present King George V playing fields; the Mill Tavern and Farmer's Arms served as changing rooms.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Higher_Walton_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "drill-field-northwich",
+    "name": "The Drill Field",
+    "description": "Northwich Victoria's ground in central Northwich, 1874 to 2002.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+    ],
+    "notes": "Capacity not given."
+  },
+  {
+    "id": "hole-i-th-wall-blackburn",
+    "name": "Hole-i'-th'-Wall",
+    "description": "Blackburn Olympic's ground, named for the adjoining pub.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Olympic_F.C."
+    ],
+    "notes": "Capacity not given."
   }
 ]
