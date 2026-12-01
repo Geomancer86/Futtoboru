@@ -5,6 +5,12 @@ The lane cards and the dated schedule for the gameplay and QoL season of review 
 Rules: [../../CLAUDE.md](../../CLAUDE.md), [../VISION.md](../VISION.md), [../CODE_GUIDE.md](../CODE_GUIDE.md),
 [INTERFACE_GUIDE.md](INTERFACE_GUIDE.md). Script of the sittings: [../PLAYTEST.md](../PLAYTEST.md).
 Checked against the code on develop `f5a7c394` (after `v0.6.1-alpha`; U-21 and E-21n are in). Nothing was run or played.
+
+**Reconciled with BOOK3PRO, 2026-12-01 evening (develop `a348a4bf`):** BOOK3PRO works at up to 2 lanes (producer, same day),
+not one agent. **PT-D01 and PT-D02 are merged** (`3c8c76e0`, `b01d3268`): chunk 10 is done, and WORKSTATION lane B gets
+11-12 Dec back for sitting fixes. **PT-C04 (all of PT-C04a/s/b) and PT-C02 are claimed by BOOK3PRO.** Its PT-C02 claim
+("visible training/XI feedback") overlaps PT-C02a/b/c/d: WORKSTATION does not start PT-C02b/c/d until BOOK3PRO's log
+says which parts it covers; the rest of each chunk goes ahead as planned.
 Paths are under `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/` unless written in full.
 
 ## 1. Theme and target
