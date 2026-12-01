@@ -1,7 +1,7 @@
 # Research plan (D42): the staging pack, batch by batch
 
-The driver for the continuous research track. The WORKSTATION PM keeps **two research lanes running at all
-times**, takes the next `todo` batch from the queue, merges each result, folds it and pushes, then starts the next.
+The driver for the continuous research track. The WORKSTATION PM keeps **three research lanes running at all
+times** (D43: lanes 1-2 take the queue in order, lane 3 works R-16 → R-17 → R-18, then joins the queue), takes the next `todo` batch from the queue, merges each result, folds it and pushes, then starts the next.
 Any new or restarted session resumes from this file (see "Resume"). Only the PM edits this file.
 
 ## The loop (PM)
