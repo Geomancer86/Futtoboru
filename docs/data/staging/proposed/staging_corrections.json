@@ -3941,5 +3941,437 @@
       "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1867)"
     ],
     "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "sao-paulo-city",
+    "field": "lat",
+    "old": null,
+    "new": -23.55,
+    "sources": [
+      "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo"
+    ],
+    "notes": "en Wikipedia header 23 33 S 46 38 W",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "sao-paulo-city",
+    "field": "lon",
+    "old": null,
+    "new": -46.633,
+    "sources": [
+      "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "sao-paulo-city",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 64934,
+      "year": 1890
+    },
+    "sources": [
+      "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/chamadas/312_censo_br-rm-uf-msp_pop-abs_1872-2022_final_1715804954.htm",
+      "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/S%C3%A3o_Paulo_(city)"
+    ],
+    "notes": "Município de São Paulo, 1890 federal census (Prefeitura de São Paulo table of IBGE census series; EB 1911 also 64,934). Other counts of the same table: 1872 31,385; 1900 239,820 (Prefeitura table); 1920 579,033. R-18 left \"about 65,000 in 1890\" in notes; these are the exact counts. Scholars warn the 1890 and 1900 censuses are defective.",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "rio-de-janeiro",
+    "field": "lat",
+    "old": null,
+    "new": -22.91111,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia 22 54 40 S 43 12 20 W",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "rio-de-janeiro",
+    "field": "lon",
+    "old": null,
+    "new": -43.20556,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "rio-de-janeiro",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 522651,
+      "year": 1890
+    },
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Demografia_do_Rio_de_Janeiro_(cidade)"
+    ],
+    "notes": "City (Distrito Federal) 1890 census 522,651. Same table: 1872 274,972; 1900 746,749 (the 1900 count is disputed: an EB 1911 table prints 691,565 for 1900 and calls the census defective for the city). The 1906 municipal census (taken 20 Sep 1906, published 1907, IBGE scan liv49678.pdf) was not readable: only the share of Portuguese residents, 133,393 = 16%, which implies about 830,000; no total staged.",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "laranjeiras-rio",
+    "field": "lat",
+    "old": null,
+    "new": -22.93583,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laranjeiras,_Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "laranjeiras-rio",
+    "field": "lon",
+    "old": null,
+    "new": -43.18889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laranjeiras,_Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "botafogo-rio",
+    "field": "lat",
+    "old": null,
+    "new": -22.95,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Botafogo,_Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "botafogo-rio",
+    "field": "lon",
+    "old": null,
+    "new": -43.18417,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Botafogo,_Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "flamengo-rio",
+    "field": "lat",
+    "old": null,
+    "new": -22.93361,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flamengo,_Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "flamengo-rio",
+    "field": "lon",
+    "old": null,
+    "new": -43.17444,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flamengo,_Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "tijuca-rio",
+    "field": "lat",
+    "old": null,
+    "new": -22.93111,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tijuca"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "tijuca-rio",
+    "field": "lon",
+    "old": null,
+    "new": -43.24278,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tijuca"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bangu-rio",
+    "field": "lat",
+    "old": null,
+    "new": -22.86528,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangu,_Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "bangu-rio",
+    "field": "lon",
+    "old": null,
+    "new": -43.4875,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangu,_Rio_de_Janeiro"
+    ],
+    "notes": "en Wikipedia header",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hermann-friese-1865",
+    "field": "firstName",
+    "old": "Hermann",
+    "new": "Georg Paul Hermann",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Hermann_Friese"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hermann-friese-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-05-22",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Hermann_Friese"
+    ],
+    "notes": "Born Hamburg; the infobox also gives 30 May 1882. Died Oct 1945 São Paulo; emigrated 1903; 1500 m German champion 1902; Brazilian from 1930.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "belfort-duarte-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-11-27",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Belfort_Duarte"
+    ],
+    "notes": "Born São Luís, Maranhão; murdered 27 Nov 1918 at Campo Belo (Resende). Mackenzie 1898-1907, America (Rio) 1908-15.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "oswaldo-gomes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-04-30",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Oswaldo_Gomes"
+    ],
+    "notes": "Born Rio de Janeiro; died 5 Jul 1963. Fluminense 1906-21 (38 goals in 189 games), scored the first goal by a Brazil player (v Exeter City, 1914), CBD president 1922-24.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "flavio-ramos-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-04-14",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Ramos"
+    ],
+    "notes": "Born Rio de Janeiro; died 14 Sep 1967. Founding teenager and first president of Botafogo, 58 goals in 58 games 1904-13, Carioca top scorer 1907 and 1909.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "flavio-ramos-1865",
+    "field": "firstName",
+    "old": "Flávio",
+    "new": "Flávio da Silva",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Ramos"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "herbert-boyes-1865",
+    "field": "firstName",
+    "old": "Herbert",
+    "new": "Herbert John Singleton",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ibanez-salles-1865",
+    "field": "firstName",
+    "old": "Ibanez",
+    "new": "Ibanez de Moraes",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "horacio-costa-santos-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, top scorer of the 1906 league (18 goals); also 'Horácio Costa' / 'Costa dos Santos'.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, top scorer of the 1906 league (18 goals); also 'Horácio Costa' / 'Costa dos Santos'; in the 1901 Rio XI as Horácio da Costa Santos (caption). Scored 3 on 3 May 1906 and 3 on 6 May 1906.",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "francis-walter-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense goalkeeper in one listing of the 1906 squad (another gives 'Waterman'; unsure). Nationality assumed.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense goalkeeper in one listing of the 1906 squad (another gives 'Waterman'; unsure). The 1906 page says Francis Walter was the Liga's president, Fluminense's president and its goalkeeper in six matches; also in the 1901 Rio XI (caption, 'Francis Walter'). Nationality assumed.",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "emilio-etchegaray-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, 1906 (scored 3 on 3 May 1906; 'Emile' in one line).",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, 1906 (scored 3 on 3 May 1906; 'Emile' in the 1906 and 1907 pages: scored again 5 May, 23 Jun and 27 Oct 1907).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edwin-cox-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Oscar Cox's brother, a dribbler and Fluminense's first star; 1906 champion.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Oscar Cox's brother, a dribbler and Fluminense's first star; 1906 champion; scored 1 on 3 May and 1 on 6 May 1906 and 3 on 2 Jun 1907 (v Botafogo). In the 1901 Rio XI he is not named (Oscar Cox is).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mario-eppinghaus-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie founder (1898); scored in the first official Paulista match, 3 May 1902 (2-1 v Germânia).",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie founder (1898); scored in the first official Paulista match, 3 May 1902 (2-1 v Germânia) and again on 7 Jun 1902; spelled Eppingaus/Eppinghauss.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1901-sao-paulo-rio-first-matches",
+    "field": "notes",
+    "old": null,
+    "new": "Two São Paulo v Rio matches, Oct 1901 (R-22 resolution). Sources: (a) Velódromo Paulistano page: the football field inaugurated 18 Oct 1901 with 'Seleção Paulista 1-1 Seleção Carioca' (no other 1901 match); (b) the Before The 'D' blog (19 and 20 Oct, 1-1 then 2-2, both at the SPAC ground, 5 a.m. kick-offs, notes that other sources give 2-2 then 0-0 on 22 Oct), which the pt history page follows (19 and 20 Oct 1-1, 2-2); (c) pt Oscar Cox page: two matches, 2-2 and 0-0 in 1901, the Rio side is 'Rio Team' Cox formed in 1901 (en Wikipedia: both drawn, Cox's first Rio game 22 Sep 1901). Chosen reading: 1-1 and 2-2 draws, 19-20 Oct, the 18 Oct date being the inauguration of the field (a different counting of the same first game cannot be excluded). Line-ups (caption, match not stated). Paulistas: Holland, Nobiling, E. Boyes, Ibañez Salles, Miller, Godffrey, Antonio C. Costa, Mass, L. Boyes, René Vanordem, Savoy. Cariocas: Mario Frias, Walter Schuback, Louis da Nóbrega, Oscar Cox, A. Wright, J. McCulloch, Francis Walter, Horácio da Costa Santos, Eurico de Moraes, Júlio de Moraes, Félix Frias.",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html",
+      "https://pt.wikipedia.org/wiki/Vel%C3%B3dromo_Paulistano",
+      "https://pt.wikipedia.org/wiki/Oscar_Cox",
+      "https://en.wikipedia.org/wiki/Oscar_Cox"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1901-sao-paulo-rio-first-matches",
+    "field": "announced",
+    "old": "1901-10-18",
+    "new": "1901-10-19",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1901-sao-paulo-rio-first-matches",
+    "field": "effective",
+    "old": "1901-10-18",
+    "new": "1901-10-19",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-spac-leave-league-after-9-1",
+    "field": "announced",
+    "old": "1906-12-31",
+    "new": "1906-08-05",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-spac-leave-league-after-9-1",
+    "field": "effective",
+    "old": "1906-12-31",
+    "new": "1906-08-05",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-spac-leave-league-after-9-1",
+    "field": "dateCertainty",
+    "old": "season",
+    "new": "day",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-spac-leave-league-after-9-1",
+    "field": "notes",
+    "old": null,
+    "new": "Confirmed by the pt 1906 page: SPAC lost 1-9 to Internacional on 5 Aug 1906 at the Velódromo Paulista and abandoned the tournament (it had played 7 games, 1 point; Athletica, Mackenzie and Paulistano fixtures were cancelled). A dissident group (Jeffery, Robottom, Viotti, Butler, Rowlands) left to found the Concordia Football Club and Charles Miller resigned as Liga vice-president before the end of the season. The English Miller page's 'back in 1907' is not on the 1906 page.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "applied": true
   }
 ]

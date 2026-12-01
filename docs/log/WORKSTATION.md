@@ -251,3 +251,4 @@
 - 2026-12-01 · MERGE · R-21 @ cd7a9978, folded (27 corrections applied) · Uruguay 1900-05, Montevideo census, first Uruguay–Argentina matches; lane skipped the pre-commit hook: author checked (noreply) and hook run by the PM on the merge, clean. CLAIM R-22 `ws/R-R-22` Brazil deepening (lane 3).
 - 2026-12-01 · MERGE · R-09 @ 8f4aea93, folded · 180 Scottish/Irish men, squads for 15 clubs 1890-92; validate_staging 0 errors. Sonnet ~90 min. CLAIM R-11 `ws/R-R-11` internationals.
 - 2026-12-01 · MERGE · R-10 @ 200ba612, folded · Wales 1888-92; validate_staging 0 errors. Sonnet ~50 min. CLAIM R-12 `ws/R-R-12` society and money events.
+- 2026-12-01 · MERGE · R-22 @ d7b4fd45, folded (36 corrections applied) · Brazil 1902-07; validate_staging 0 errors. Sonnet ~75 min. CLAIM R-24 `ws/R-R-24` Argentina 3 (lane 3).

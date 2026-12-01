@@ -4760,9 +4760,10 @@
     "confidence": "placeholder",
     "sources": [
       "https://pt.wikipedia.org/wiki/Oscar_Cox",
-      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Oscar Cox's brother, a dribbler and Fluminense's first star; 1906 champion."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Oscar Cox's brother, a dribbler and Fluminense's first star; 1906 champion; scored 1 on 3 May and 1 on 6 May 1906 and 3 on 2 Jun 1907 (v Botafogo). In the 1901 Rio XI he is not named (Oscar Cox is)."
   },
   {
     "id": "harold-cox-1865",
@@ -4803,27 +4804,29 @@
   },
   {
     "id": "hermann-friese-1865",
-    "firstName": "Hermann",
+    "firstName": "Georg Paul Hermann",
     "lastName": "Friese",
-    "born": "1865",
+    "born": "1880-05-22",
     "country": "germany",
     "confidence": "placeholder",
     "sources": [
       "https://pt.wikipedia.org/wiki/Esporte_Clube_Pinheiros",
-      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905",
+      "https://pt.wikipedia.org/wiki/Hermann_Friese"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). German forward of Germânia from 1903; top scorer 1905 (14 goals)."
   },
   {
     "id": "herbert-boyes-1865",
-    "firstName": "Herbert",
+    "firstName": "Herbert John Singleton",
     "lastName": "Boyes",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
-      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC forward; joint top scorer 1903 (4) and 1904 (9). Nationality assumed."
   },
@@ -4913,13 +4916,15 @@
   },
   {
     "id": "ibanez-salles-1865",
-    "firstName": "Ibanez",
+    "firstName": "Ibanez de Moraes",
     "lastName": "Salles",
     "born": "1865",
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano"
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie player who pushed Paulistano's football section in 1901."
   },
@@ -4931,20 +4936,22 @@
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Mackenzie_College"
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Mackenzie_College",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie founder (1898); scored in the first official Paulista match, 3 May 1902 (2-1 v Germânia)."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie founder (1898); scored in the first official Paulista match, 3 May 1902 (2-1 v Germânia) and again on 7 Jun 1902; spelled Eppingaus/Eppinghauss."
   },
   {
     "id": "belfort-duarte-1865",
     "firstName": "João Evangelista",
     "lastName": "Belfort Duarte",
-    "born": "1865",
+    "born": "1883-11-27",
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
       "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Mackenzie_College",
-      "https://pt.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)"
+      "https://pt.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)",
+      "https://pt.wikipedia.org/wiki/Belfort_Duarte"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie founder (1898) and later of America (Rio).",
     "knownAs": "Belfort Duarte"
@@ -5011,13 +5018,14 @@
   },
   {
     "id": "flavio-ramos-1865",
-    "firstName": "Flávio",
+    "firstName": "Flávio da Silva",
     "lastName": "Ramos",
-    "born": "1865",
+    "born": "1889-04-14",
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas"
+      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
+      "https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Ramos"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Student, co-originator of the Electro Club / Botafogo; scored Botafogo's first win (1-0 v Petropolitano, May 1905)."
   },
@@ -5066,9 +5074,10 @@
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, top scorer of the 1906 league (18 goals); also 'Horácio Costa' / 'Costa dos Santos'.",
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, top scorer of the 1906 league (18 goals); also 'Horácio Costa' / 'Costa dos Santos'; in the 1901 Rio XI as Horácio da Costa Santos (caption). Scored 3 on 3 May 1906 and 3 on 6 May 1906.",
     "knownAs": "Horácio Costa"
   },
   {
@@ -5091,9 +5100,10 @@
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, 1906 (scored 3 on 3 May 1906; 'Emile' in one line)."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, 1906 (scored 3 on 3 May 1906; 'Emile' in the 1906 and 1907 pages: scored again 5 May, 23 Jun and 27 Oct 1907)."
   },
   {
     "id": "salmond-1865",
@@ -5163,20 +5173,22 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense goalkeeper in one listing of the 1906 squad (another gives 'Waterman'; unsure). Nationality assumed."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense goalkeeper in one listing of the 1906 squad (another gives 'Waterman'; unsure). The 1906 page says Francis Walter was the Liga's president, Fluminense's president and its goalkeeper in six matches; also in the 1901 Rio XI (caption, 'Francis Walter'). Nationality assumed."
   },
   {
     "id": "oswaldo-gomes-1865",
     "firstName": "Oswaldo",
     "lastName": "Gomes",
-    "born": "1865",
+    "born": "1886-04-30",
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
       "https://pt.wikipedia.org/wiki/Fluminense_Football_Club",
-      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://pt.wikipedia.org/wiki/Oswaldo_Gomes"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense star of the era (8 Carioca titles)."
   },
@@ -5214,7 +5226,7 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Rio Cricket; scored 4 in the 7-0 v Football and Athletic, 6 May 1906. First name unknown. Nationality assumed."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Rio Cricket; scored 4 in the 7-0 v Football and Athletic, 6 May 1906. First name unknown. Nationality assumed. Born year unknown (1865 placeholder, Burnley precedent). Rio Cricket forward, scored 4 (page says 3) in the 7-0 win over Football and Athletic, 6 May 1906. First name unknown; nationality unknown."
   },
   {
     "id": "fv-carter-1865",
@@ -10807,5 +10819,1137 @@
       "https://en.wikipedia.org/wiki/Oswestry_F.C._(1875)"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Secretary of Oswestry FC (date not given)."
+  },
+  {
+    "id": "jeffery-1865",
+    "firstName": "Walter",
+    "lastName": "Jeffery",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC goalkeeper in the 1902 playoff and a defender in 1903-04; scored twice on 20 Jul 1902. Nationality assumed."
+  },
+  {
+    "id": "george-kenworthy-1865",
+    "firstName": "George",
+    "lastName": "Kenworthy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC defender, 1902 playoff. Nationality assumed."
+  },
+  {
+    "id": "albert-kenworthy-1865",
+    "firstName": "Albert",
+    "lastName": "Kenworthy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC defender, 1902 playoff. Nationality assumed."
+  },
+  {
+    "id": "biddell-1865",
+    "firstName": "Norman",
+    "lastName": "Biddell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC half-back 1902-03 (scored 3 Aug 1902). Nationality assumed."
+  },
+  {
+    "id": "wucherer-1865",
+    "firstName": "Oswald L.",
+    "lastName": "Wucherer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC half-back, 1902 playoff. Nationality unknown, English assumed."
+  },
+  {
+    "id": "heyecock-1865",
+    "firstName": "",
+    "lastName": "Heyecock",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC half-back, 1902 playoff; spelling as on the page. First name unknown. Nationality assumed."
+  },
+  {
+    "id": "brough-1865",
+    "firstName": "",
+    "lastName": "Brough",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC forward 1902, scored 5 league goals (13 May, 3 Aug, 20 Sep). First name unknown. Nationality assumed."
+  },
+  {
+    "id": "montandon-1865",
+    "firstName": "P.",
+    "lastName": "Montandon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC forward in the 1902 and 1903 playoffs. Nationality unknown."
+  },
+  {
+    "id": "blacklock-1865",
+    "firstName": "",
+    "lastName": "Blacklock",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC forward, 1902 playoff. First name unknown. Nationality assumed."
+  },
+  {
+    "id": "william-holland-1865",
+    "firstName": "William",
+    "lastName": "Holland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904",
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC goalkeeper in the 1903 and 1904 playoffs (\"Willy Holland\" on the 1904 page); a Holland also scored for Internacional on 15 Jun 1902 and a \"Holland\" is in the 1901 Paulista XI (same man not confirmed). Nationality assumed."
+  },
+  {
+    "id": "hodgkiss-1865",
+    "firstName": "Frank",
+    "lastName": "Hodgkiss",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC defender, 1903 and 1904 playoffs. Nationality assumed."
+  },
+  {
+    "id": "john-robinson-1865",
+    "firstName": "John",
+    "lastName": "Robinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC half-back in the 1903 playoff (\"Robinson\" in 1904). Not the English Robinsons of the staged Football League pack. Nationality assumed."
+  },
+  {
+    "id": "duff-1865",
+    "firstName": "",
+    "lastName": "Duff",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC half-back, 1903 and 1904 playoffs. First name unknown. Nationality assumed."
+  },
+  {
+    "id": "king-1865",
+    "firstName": "",
+    "lastName": "King",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC forward, 1903 playoff. First name unknown. Nationality assumed."
+  },
+  {
+    "id": "poole-spac-1865",
+    "firstName": "",
+    "lastName": "Poole",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC forward, scored in the 1903 playoff. Possibly the staged William Leslie Poole (william-leslie-poole-1866), not confirmed, so kept separate. Nationality assumed."
+  },
+  {
+    "id": "mac-ewan-1865",
+    "firstName": "",
+    "lastName": "Mac Ewan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC half-back, 1904 playoff. First name unknown. Nationality assumed from the surname."
+  },
+  {
+    "id": "sadler-1865",
+    "firstName": "",
+    "lastName": "Sadler",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC forward, 1904 playoff. First name unknown. Nationality assumed."
+  },
+  {
+    "id": "wright-spac-1865",
+    "firstName": "",
+    "lastName": "Wright",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC forward, 1904 playoff. First name unknown. Nationality assumed."
+  },
+  {
+    "id": "robottom-1865",
+    "firstName": "",
+    "lastName": "Robottom",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC forward (\"Roboton\" in the 1904 playoff XI; \"Robottom\" among the 1906 dissidents who left for Concordia FC; the two spellings are assumed one man). First name unknown."
+  },
+  {
+    "id": "viotti-1865",
+    "firstName": "",
+    "lastName": "Viotti",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC player, one of the 1906 dissidents who left the league for Concordia FC. First name unknown; nationality assumed."
+  },
+  {
+    "id": "butler-1865",
+    "firstName": "",
+    "lastName": "Butler",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC player, one of the 1906 dissidents who left the league for Concordia FC. First name unknown; nationality assumed."
+  },
+  {
+    "id": "rowlands-1865",
+    "firstName": "",
+    "lastName": "Rowlands",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). SPAC player, one of the 1906 dissidents who left the league for Concordia FC. First name unknown; nationality assumed from the surname."
+  },
+  {
+    "id": "tutu-1865",
+    "firstName": "Jorge de Miranda",
+    "lastName": "Filho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Known as Tutu (Tutu Miranda); Paulistano goalkeeper 1902-05 and captain of the 1905 deciding match. The 1903 page lists \"Tutu\" as a half-back (probably an error)."
+  },
+  {
+    "id": "thiers-1865",
+    "firstName": "Thiers",
+    "lastName": "da Costa Marques",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano defender 1902-03; scored an own goal in the 1903 playoff."
+  },
+  {
+    "id": "guilherme-rubiao-1865",
+    "firstName": "Guilherme Vallim Alvares",
+    "lastName": "Rubião",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano defender 1902-05, brother of José; stayed at Paulistano in 1905."
+  },
+  {
+    "id": "jose-rubiao-1865",
+    "firstName": "José",
+    "lastName": "Rubião",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano defender 1904; refused the captaincy in 1905 and left for Athletica das Palmeiras."
+  },
+  {
+    "id": "edgard-barros-1865",
+    "firstName": "Edgard",
+    "lastName": "de Barros",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano half-back 1902 (scored 27 Jul and 14 Sep 1902)."
+  },
+  {
+    "id": "olavo-barros-1865",
+    "firstName": "Olavo",
+    "lastName": "Pais de Barros",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano half-back and captain 1902-03; recalled for the 1905 deciding match."
+  },
+  {
+    "id": "renato-miranda-1865",
+    "firstName": "Renato",
+    "lastName": "Miranda",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano half-back 1902-03, scored 7 Jun 1902; club president in 1903."
+  },
+  {
+    "id": "berwasky-1865",
+    "firstName": "Berwasky",
+    "lastName": "Cerqueira Cesar",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Called Vevé; Paulistano forward 1902 (scored 4 Oct 1902)."
+  },
+  {
+    "id": "joao-costa-marques-1865",
+    "firstName": "João",
+    "lastName": "da Costa Marques",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano forward 1902-03 (scored 15 Jun twice and 4 Oct 1902)."
+  },
+  {
+    "id": "oscar-costa-marques-1865",
+    "firstName": "Oscar",
+    "lastName": "da Costa Marques",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano forward 1902 (scored 27 Jul and 17 Aug 1902)."
+  },
+  {
+    "id": "alvaro-rocha-1865",
+    "firstName": "Álvaro",
+    "lastName": "Rocha",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano forward 1902-05: scored the 1902 playoff goal and four more in 1902; top scorer 1903 as \"Álvaro\"; recalled for the 1905 deciding match."
+  },
+  {
+    "id": "mesquita-1865",
+    "firstName": "Jorge de Almeida Campos",
+    "lastName": "Mesquita",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano half-back 1903-04, captain of the 1905 deciding match; left for Athletica das Palmeiras in 1905."
+  },
+  {
+    "id": "sampaio-paulistano-1865",
+    "firstName": "",
+    "lastName": "Sampaio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1904"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano forward, 1903 and 1904 playoffs. First name unknown."
+  },
+  {
+    "id": "pederneiras-1865",
+    "firstName": "",
+    "lastName": "Pederneiras",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paulistano goalkeeper in the 1903 playoff. First name unknown."
+  },
+  {
+    "id": "rehder-1865",
+    "firstName": "",
+    "lastName": "Rehder",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie goalkeeper, opening match 3 May 1902. First name unknown."
+  },
+  {
+    "id": "warner-1865",
+    "firstName": "",
+    "lastName": "Warner",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie defender, 3 May 1902. First name unknown; nationality assumed."
+  },
+  {
+    "id": "sampaio-mackenzie-1865",
+    "firstName": "",
+    "lastName": "Sampaio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie half-back, 3 May 1902. First name unknown."
+  },
+  {
+    "id": "alicio-carvalho-1865",
+    "firstName": "Alício",
+    "lastName": "de Carvalho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie half-back; scored the winner of the first official match (83rd minute) and five more goals in 1902."
+  },
+  {
+    "id": "lourenco-1865",
+    "firstName": "",
+    "lastName": "Lourenço",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie half-back, 3 May 1902. First name unknown."
+  },
+  {
+    "id": "yelrd-1865",
+    "firstName": "",
+    "lastName": "Yelrd",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie forward, 3 May 1902; spelling as on the page (probably garbled). First name unknown."
+  },
+  {
+    "id": "pedro-bicudo-1865",
+    "firstName": "Pedro",
+    "lastName": "Bicudo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie forward 1902 (scored 14 Jul and twice on 20 Sep)."
+  },
+  {
+    "id": "armando-paixao-1865",
+    "firstName": "Armando",
+    "lastName": "Paixão",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie forward, 3 May 1902."
+  },
+  {
+    "id": "edmundo-lopes-1865",
+    "firstName": "Edmundo",
+    "lastName": "Lopes",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie forward 1902 (scored 20 Sep); \"Lopes\" in the 3 May line-up (same man assumed)."
+  },
+  {
+    "id": "antonio-telles-1865",
+    "firstName": "Antonio",
+    "lastName": "Telles",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie, scored 25 Oct 1902."
+  },
+  {
+    "id": "brasche-1865",
+    "firstName": "",
+    "lastName": "Brasche",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia goalkeeper, 3 May 1902. First name unknown."
+  },
+  {
+    "id": "riether-1865",
+    "firstName": "",
+    "lastName": "Riether",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia defender, 3 May 1902. First name unknown."
+  },
+  {
+    "id": "kawwal-1865",
+    "firstName": "",
+    "lastName": "Kawwal",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia half-back, 3 May 1902. First name unknown."
+  },
+  {
+    "id": "baumann-1865",
+    "firstName": "",
+    "lastName": "Baumann",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia half-back, 3 May 1902. First name unknown."
+  },
+  {
+    "id": "muss-1865",
+    "firstName": "",
+    "lastName": "Muss",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia half-back, 3 May 1902 (\"Mass\" in the 1901 Paulista XI, same man assumed). First name unknown."
+  },
+  {
+    "id": "linz-1865",
+    "firstName": "",
+    "lastName": "Linz",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia forward, 3 May 1902. First name unknown."
+  },
+  {
+    "id": "russo-1865",
+    "firstName": "",
+    "lastName": "Russo",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia forward, 3 May 1902. First name unknown; nationality unknown."
+  },
+  {
+    "id": "kirschner-1865",
+    "firstName": "A.",
+    "lastName": "Kirschner",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia forward; scored the club's first league goal (37th minute, 3 May 1902) and twice on 11 May."
+  },
+  {
+    "id": "nicolau-gordo-1865",
+    "firstName": "Nicolau",
+    "lastName": "Gordo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia forward 1902 (scored 10 and 17 Aug)."
+  },
+  {
+    "id": "hinghehardt-1865",
+    "firstName": "",
+    "lastName": "Hinghehardt",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia forward, 3 May 1902; spelling as on the page. First name unknown."
+  },
+  {
+    "id": "casimiro-costa-1865",
+    "firstName": "Antonio",
+    "lastName": "Casimiro da Costa",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Referee of the opening match 3 May 1902, Internacional scorer 29 May and 25 Oct 1902 and the man who \"idealised\" the Liga Paulista (the page does not say whether the referee and the scorer are one man)."
+  },
+  {
+    "id": "duarte-azevedo-1865",
+    "firstName": "Duarte",
+    "lastName": "de Azevedo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Internacional forward, scored 10 Aug 1902."
+  },
+  {
+    "id": "holland-internacional-1865",
+    "firstName": "",
+    "lastName": "Holland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Internacional player who scored on 15 Jun 1902; possibly the SPAC goalkeeper William Holland, not confirmed. First name unknown."
+  },
+  {
+    "id": "e-boyes-1865",
+    "firstName": "E.",
+    "lastName": "Boyes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Paulista XI against Rio (photo caption); not the SPAC forward Herbert Boyes."
+  },
+  {
+    "id": "l-boyes-1865",
+    "firstName": "L.",
+    "lastName": "Boyes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Paulista XI against Rio (photo caption)."
+  },
+  {
+    "id": "godffrey-1865",
+    "firstName": "",
+    "lastName": "Godffrey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Paulista XI against Rio (caption spelling). First name unknown."
+  },
+  {
+    "id": "antonio-c-costa-1865",
+    "firstName": "Antonio",
+    "lastName": "C. Costa",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Paulista XI (\"Antonio C. Costa\"); probably Antonio Casimiro da Costa, not confirmed."
+  },
+  {
+    "id": "vanordem-1865",
+    "firstName": "René",
+    "lastName": "Vanordem",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Paulista XI against Rio (caption spelling)."
+  },
+  {
+    "id": "savoy-1865",
+    "firstName": "",
+    "lastName": "Savoy",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Paulista XI against Rio (caption). First name unknown."
+  },
+  {
+    "id": "mario-frias-1865",
+    "firstName": "Mario",
+    "lastName": "Frias",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Rio XI (caption); relation to Félix Frias not stated."
+  },
+  {
+    "id": "walter-schuback-1865",
+    "firstName": "Walter",
+    "lastName": "Schuback",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Rio XI (caption)."
+  },
+  {
+    "id": "louis-nobrega-1865",
+    "firstName": "Louis",
+    "lastName": "da Nóbrega",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Rio XI (caption)."
+  },
+  {
+    "id": "a-wright-1865",
+    "firstName": "A.",
+    "lastName": "Wright",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Rio XI (caption). Nationality assumed."
+  },
+  {
+    "id": "j-mcculloch-1865",
+    "firstName": "J.",
+    "lastName": "McCulloch",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Rio XI (caption). Not the staged Football League Tom McCulloch. Nationality assumed."
+  },
+  {
+    "id": "eurico-moraes-1865",
+    "firstName": "Eurico",
+    "lastName": "de Moraes",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Rio XI (caption)."
+  },
+  {
+    "id": "julio-moraes-1865",
+    "firstName": "Júlio",
+    "lastName": "de Moraes",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). In the 1901 Rio XI (caption)."
+  },
+  {
+    "id": "fuller-1865",
+    "firstName": "",
+    "lastName": "Fuller",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germânia forward, joint top scorer 1906 (6 goals). First name unknown; nationality unknown."
+  },
+  {
+    "id": "leo-internacional-1865",
+    "firstName": "",
+    "lastName": "Leo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Internacional (São Paulo) forward, joint top scorer 1906 (6 goals). Given name or nickname only."
+  },
+  {
+    "id": "vero-1865",
+    "firstName": "",
+    "lastName": "Vero",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Rio Cricket forward, scored 3 on 6 May 1906. First name unknown; nationality unknown."
+  },
+  {
+    "id": "john-walmsley-1865",
+    "firstName": "John",
+    "lastName": "Walmsley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Football and Athletic, scored twice in the 4 Nov 1906 playoff v Riachuelo. Nationality assumed."
+  },
+  {
+    "id": "j-allen-1865",
+    "firstName": "J.",
+    "lastName": "Allen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Football and Athletic, scored twice in the 4 Nov 1906 playoff. Nationality assumed."
+  },
+  {
+    "id": "joao-leal-1865",
+    "firstName": "João",
+    "lastName": "Leal",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, scored on 5 May 1907."
+  },
+  {
+    "id": "reidy-1865",
+    "firstName": "",
+    "lastName": "Reidy",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, scored on 5 May 1907. First name unknown; nationality assumed from the surname."
+  },
+  {
+    "id": "octavio-simonsen-1865",
+    "firstName": "Octávio",
+    "lastName": "Simonsen",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, scored on 23 Jun 1907."
+  },
+  {
+    "id": "hermano-simonsen-1865",
+    "firstName": "Hermano",
+    "lastName": "Simonsen",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense forward, scored on 27 Oct 1907; relation to Octávio not stated."
+  },
+  {
+    "id": "raul-rodrigues-1865",
+    "firstName": "Raul",
+    "lastName": "Rodrigues",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Botafogo forward 1907 (scored 16 Jun and 14 Jul)."
+  },
+  {
+    "id": "ataliba-sampaio-1865",
+    "firstName": "Ataliba",
+    "lastName": "Sampaio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Botafogo forward, scored 14 Jul 1907."
+  },
+  {
+    "id": "canto-1865",
+    "firstName": "",
+    "lastName": "Canto",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Botafogo forward, scored 15 Sep 1907. First name unknown."
+  },
+  {
+    "id": "gilbert-hime-1865",
+    "firstName": "Gilbert",
+    "lastName": "Hime",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Botafogo forward, scored 22 Sep 1907."
+  },
+  {
+    "id": "noble-1865",
+    "firstName": "",
+    "lastName": "Noble",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paysandu forward, scored 26 May 1907. First name unknown; nationality assumed."
+  },
+  {
+    "id": "leigh-1865",
+    "firstName": "",
+    "lastName": "Leigh",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paysandu forward, scored twice on 16 Jun 1907. First name unknown; nationality assumed."
+  },
+  {
+    "id": "james-calvert-1865",
+    "firstName": "James",
+    "lastName": "Calvert",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paysandu forward 1907 (scored 16 Jun, 23 Jun, 15 Sep). Nationality assumed."
+  },
+  {
+    "id": "leo-yeats-1865",
+    "firstName": "Leo",
+    "lastName": "Yeats",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Paysandu, scored 20 Oct 1907. Nationality assumed."
+  },
+  {
+    "id": "ernesto-paranhos-1865",
+    "firstName": "Ernesto",
+    "lastName": "Paranhos",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Internacional (Rio) forward, scored 20 Oct 1907."
+  },
+  {
+    "id": "rocha-gomes-1865",
+    "firstName": "",
+    "lastName": "Rocha Gomes",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Internacional (Rio) forward, scored 20 Oct 1907. First name unknown."
+  },
+  {
+    "id": "carl-waymar-1865",
+    "firstName": "Carl",
+    "lastName": "Waymar",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Referee of Botafogo 4-2 Fluminense, 22 Sep 1907. Nationality assumed."
   }
 ]

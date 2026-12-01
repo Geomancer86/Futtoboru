@@ -3,25 +3,55 @@
     "club": "sao-paulo-athletic-club",
     "ground": "chacara-dulley-sao-paulo",
     "players": [
-      "charles-miller-1874"
+      "charles-miller-1874",
+      "jeffery-1865",
+      "george-kenworthy-1865",
+      "albert-kenworthy-1865",
+      "biddell-1865",
+      "wucherer-1865",
+      "heyecock-1865",
+      "herbert-boyes-1865",
+      "brough-1865",
+      "montandon-1865",
+      "blacklock-1865"
     ],
-    "notes": "Only Miller (top scorer, 10) is named for 1902; Álvaro Rocha scored in the playoff (club not stated, not staged). No line-ups found."
+    "notes": "Only Miller (top scorer, 10) is named for 1902; Álvaro Rocha scored in the playoff (club not stated, not staged). No line-ups found. Playoff XI, 26 Oct 1902 (SPAC 2-1 Paulistano at the Velódromo, referee Egídio de Souza Aranha), GK Jeffery; coaches Boyes and Miller. Positions as on the Portuguese page. Other 1902 SPAC scorers: Miller, Boyes, Jeffery, Brough, Biddell. Ground: the club page's Chácara Dulley (the league page says Rua da Consolação)."
   },
   {
     "club": "mackenzie-college-sao-paulo",
     "ground": "parque-antarctica-paulista-sao-paulo",
     "players": [
-      "mario-eppinghaus-1865"
+      "mario-eppinghaus-1865",
+      "rehder-1865",
+      "belfort-duarte-1865",
+      "warner-1865",
+      "sampaio-mackenzie-1865",
+      "alicio-carvalho-1865",
+      "lourenco-1865",
+      "yelrd-1865",
+      "pedro-bicudo-1865",
+      "armando-paixao-1865",
+      "edmundo-lopes-1865"
     ],
-    "notes": "Only Eppinghaus (scored the first official goal, 3 May 1902) is named."
+    "notes": "Only Eppinghaus (scored the first official goal, 3 May 1902) is named. XI of the opening match, 3 May 1902 (Mackenzie 2-1 Germânia; the page prints the names with semicolons, which look like GK; backs; half-backs; forwards). Edmundo Lopes is 'Lopes' there. Also scored in 1902: Antonio Telles."
   },
   {
     "club": "germania-sao-paulo",
     "ground": "parque-antarctica-paulista-sao-paulo",
     "players": [
-      "hans-nobiling-1877"
+      "hans-nobiling-1877",
+      "brasche-1865",
+      "riether-1865",
+      "kawwal-1865",
+      "baumann-1865",
+      "muss-1865",
+      "linz-1865",
+      "russo-1865",
+      "kirschner-1865",
+      "nicolau-gordo-1865",
+      "hinghehardt-1865"
     ],
-    "notes": "Founder and president to 1902; not sourced as playing in the league."
+    "notes": "Founder and president to 1902; not sourced as playing in the league. XI of the opening match, 3 May 1902 (lost 1-2). Nobiling plays at back here (his 1902 playing role was unsourced in R-18)."
   },
   {
     "club": "nacional-uruguay",
@@ -41,5 +71,33 @@
       "alejandro-cordero-1865"
     ],
     "notes": "Champion side 1902 (10 wins in 10, 40-5), as listed on the Spanish season page: captain Nebel; Arimalo or Bouton Reyes at left back and Bouton Reyes or Cordero up front (the page gives alternatives, 12 names for 11 places). Top scorer Bolivar Cespedes, 11. https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902"
+  },
+  {
+    "club": "clube-athletico-paulistano",
+    "ground": "velodromo-paulistano-sao-paulo",
+    "players": [
+      "tutu-1865",
+      "thiers-1865",
+      "guilherme-rubiao-1865",
+      "edgard-barros-1865",
+      "olavo-barros-1865",
+      "renato-miranda-1865",
+      "berwasky-1865",
+      "joao-costa-marques-1865",
+      "alvaro-rocha-1865",
+      "ibanez-salles-1865",
+      "oscar-costa-marques-1865"
+    ],
+    "notes": "Playoff XI, 26 Oct 1902 (GK Tutu = Jorge de Miranda Filho). Paulistano's 1902 scorers: Rocha, J. da Costa Marques, O. da Costa Marques, de Barros, Renato Miranda, Salles, Berwasky Cerqueira."
+  },
+  {
+    "club": "internacional-sao-paulo",
+    "ground": "velodromo-paulistano-sao-paulo",
+    "players": [
+      "casimiro-costa-1865",
+      "duarte-azevedo-1865",
+      "holland-internacional-1865"
+    ],
+    "notes": "Only the three Internacional men named on the 1902 page (scorers). No line-up read."
   }
 ]

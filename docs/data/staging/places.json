@@ -1604,9 +1604,18 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/History_of_S%C3%A3o_Paulo"
+      "https://en.wikipedia.org/wiki/History_of_S%C3%A3o_Paulo",
+      "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+      "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/chamadas/312_censo_br-rm-uf-msp_pop-abs_1872-2022_final_1715804954.htm",
+      "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/S%C3%A3o_Paulo_(city)"
     ],
-    "notes": "City of São Paulo. History page: 31,385 in the 1872 census, 'about 65,000' in 1890, 240,000 'in 1900' (rounded; the official 1890 and 1900 census counts were not read). Population field left empty because the figures are approximate."
+    "notes": "City of São Paulo. History page: 31,385 in the 1872 census, 'about 65,000' in 1890, 240,000 'in 1900' (rounded; the official 1890 and 1900 census counts were not read). Population field left empty because the figures are approximate.",
+    "lat": -23.55,
+    "lon": -46.633,
+    "population": {
+      "count": 64934,
+      "year": 1890
+    }
   },
   {
     "id": "bom-retiro-sao-paulo",
@@ -1649,9 +1658,17 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Oscar_Cox"
+      "https://pt.wikipedia.org/wiki/Oscar_Cox",
+      "https://en.wikipedia.org/wiki/Rio_de_Janeiro",
+      "https://pt.wikipedia.org/wiki/Demografia_do_Rio_de_Janeiro_(cidade)"
     ],
-    "notes": "City of Rio de Janeiro, Brazil's capital in this period. 1890/1906 census populations not read."
+    "notes": "City of Rio de Janeiro, Brazil's capital in this period. 1890/1906 census populations not read.",
+    "lat": -22.91111,
+    "lon": -43.20556,
+    "population": {
+      "count": 522651,
+      "year": 1890
+    }
   },
   {
     "id": "laranjeiras-rio",
@@ -1661,9 +1678,12 @@
     "confidence": "unverified",
     "sources": [
       "https://pt.wikipedia.org/wiki/Fluminense_Football_Club",
-      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_das_Laranjeiras"
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_das_Laranjeiras",
+      "https://en.wikipedia.org/wiki/Laranjeiras,_Rio_de_Janeiro"
     ],
-    "notes": "District of Rio de Janeiro; Fluminense's home. No population found."
+    "notes": "District of Rio de Janeiro; Fluminense's home. No population found.",
+    "lat": -22.93583,
+    "lon": -43.18889
   },
   {
     "id": "botafogo-rio",
@@ -1672,9 +1692,12 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas"
+      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
+      "https://en.wikipedia.org/wiki/Botafogo,_Rio_de_Janeiro"
     ],
-    "notes": "District of Rio de Janeiro; the Rio Cricket Club began here in 1872 and the football club took its name from the bairro. No population found."
+    "notes": "District of Rio de Janeiro; the Rio Cricket Club began here in 1872 and the football club took its name from the bairro. No population found.",
+    "lat": -22.95,
+    "lon": -43.18417
   },
   {
     "id": "humaita-rio",
@@ -1695,9 +1718,12 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Paysandu_Cricket_Club"
+      "https://pt.wikipedia.org/wiki/Paysandu_Cricket_Club",
+      "https://en.wikipedia.org/wiki/Flamengo,_Rio_de_Janeiro"
     ],
-    "notes": "District of Rio de Janeiro; Paysandu Cricket Club from 1880. No population found."
+    "notes": "District of Rio de Janeiro; Paysandu Cricket Club from 1880. No population found.",
+    "lat": -22.93361,
+    "lon": -43.17444
   },
   {
     "id": "bangu-rio",
@@ -1706,9 +1732,12 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Bangu_Atl%C3%A9tico_Clube"
+      "https://pt.wikipedia.org/wiki/Bangu_Atl%C3%A9tico_Clube",
+      "https://en.wikipedia.org/wiki/Bangu,_Rio_de_Janeiro"
     ],
-    "notes": "Western district of Rio de Janeiro, home of the Fábrica Bangu mill and Bangu Athletic Club. No population found."
+    "notes": "Western district of Rio de Janeiro, home of the Fábrica Bangu mill and Bangu Athletic Club. No population found.",
+    "lat": -22.86528,
+    "lon": -43.4875
   },
   {
     "id": "tijuca-rio",
@@ -1718,9 +1747,12 @@
     "confidence": "unverified",
     "sources": [
       "https://pt.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)",
-      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas"
+      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
+      "https://en.wikipedia.org/wiki/Tijuca"
     ],
-    "notes": "District of Rio de Janeiro; America's later home and the ground of Football and Athletic in 1904. No population found."
+    "notes": "District of Rio de Janeiro; America's later home and the ground of Football and Athletic in 1904. No population found.",
+    "lat": -22.93111,
+    "lon": -43.24278
   },
   {
     "id": "niteroi",

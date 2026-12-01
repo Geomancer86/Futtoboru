@@ -1531,8 +1531,8 @@
     "id": "press-1901-sao-paulo-rio-first-matches",
     "kind": "authority",
     "authority": "press",
-    "announced": "1901-10-18",
-    "effective": "1901-10-18",
+    "announced": "1901-10-19",
+    "effective": "1901-10-19",
     "dateCertainty": "day",
     "scope": {
       "countries": [
@@ -1548,9 +1548,11 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Vel%C3%B3dromo_Paulistano",
       "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_futebol_do_Brasil",
-      "https://pt.wikipedia.org/wiki/Oscar_Cox"
+      "https://pt.wikipedia.org/wiki/Oscar_Cox",
+      "https://gottfriedfuchs.blogspot.com/2012/09/paulistas-v-cariocas-1901.html",
+      "https://en.wikipedia.org/wiki/Oscar_Cox"
     ],
-    "notes": "First São Paulo v Rio selection match at the Velódromo (1-1, 18 Oct 1901 by the Velódromo page; the history page gives 19 and 20 Oct, 1-1 and 2-2; the Oscar Cox page 2-2 and 0-0). Dates and scores conflict."
+    "notes": "Two São Paulo v Rio matches, Oct 1901 (R-22 resolution). Sources: (a) Velódromo Paulistano page: the football field inaugurated 18 Oct 1901 with 'Seleção Paulista 1-1 Seleção Carioca' (no other 1901 match); (b) the Before The 'D' blog (19 and 20 Oct, 1-1 then 2-2, both at the SPAC ground, 5 a.m. kick-offs, notes that other sources give 2-2 then 0-0 on 22 Oct), which the pt history page follows (19 and 20 Oct 1-1, 2-2); (c) pt Oscar Cox page: two matches, 2-2 and 0-0 in 1901, the Rio side is 'Rio Team' Cox formed in 1901 (en Wikipedia: both drawn, Cox's first Rio game 22 Sep 1901). Chosen reading: 1-1 and 2-2 draws, 19-20 Oct, the 18 Oct date being the inauguration of the field (a different counting of the same first game cannot be excluded). Line-ups (caption, match not stated). Paulistas: Holland, Nobiling, E. Boyes, Ibañez Salles, Miller, Godffrey, Antonio C. Costa, Mass, L. Boyes, René Vanordem, Savoy. Cariocas: Mario Frias, Walter Schuback, Louis da Nóbrega, Oscar Cox, A. Wright, J. McCulloch, Francis Walter, Horácio da Costa Santos, Eurico de Moraes, Júlio de Moraes, Félix Frias."
   },
   {
     "id": "press-1901-liga-paulista-founded",
@@ -1791,9 +1793,9 @@
     "id": "press-1906-spac-leave-league-after-9-1",
     "kind": "authority",
     "authority": "press",
-    "announced": "1906-12-31",
-    "effective": "1906-12-31",
-    "dateCertainty": "season",
+    "announced": "1906-08-05",
+    "effective": "1906-08-05",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "brazil"
@@ -1806,9 +1808,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Charles_William_Miller"
+      "https://en.wikipedia.org/wiki/Charles_William_Miller",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
     ],
-    "notes": "English page: after a 9-1 loss to Internacional SPAC left the league (back in 1907) and Miller left its directorate. Date of the match not given and the Portuguese pages read do not confirm it."
+    "notes": "Confirmed by the pt 1906 page: SPAC lost 1-9 to Internacional on 5 Aug 1906 at the Velódromo Paulista and abandoned the tournament (it had played 7 games, 1 point; Athletica, Mackenzie and Paulistano fixtures were cancelled). A dissident group (Jeffery, Robottom, Viotti, Butler, Rowlands) left to found the Concordia Football Club and Charles Miller resigned as Liga vice-president before the end of the season. The English Miller page's 'back in 1907' is not on the 1906 page."
   },
   {
     "id": "press-1895-argentine-national-census",
@@ -2932,5 +2935,74 @@
       "https://en.wikipedia.org/wiki/Druids_F.C."
     ],
     "notes": "Druids merged with Ruabon Wanderers in 1888 and kept the name, after failing to adapt to professionalism (never past round two of the Welsh Cup until 1892-93). Month not found; placeholder."
+  },
+  {
+    "id": "press-1906-germania-first-paulista-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-10-22",
+    "effective": "1906-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-germania-first-paulista-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "notes": "Sport Club Germânia win the 1906 Paulista: 16 points from 9 games (7-0-2, 25-6) ahead of Internacional 12, Paulistano 7, Mackenzie 6, SPAC 1. Athletica das Palmeiras led on 18 points until the Liga disqualified it on 22 Oct after Internacional's appeal over the gate money of the 30 Sep match (Athletica 2-0); the Liga later annulled the whole season (1908-09) but the Paulista federation counts Germânia as champions. Mackenzie withdrew from late Sep. Top scorers Friese, Fuller (Germânia) and Leo (Internacional), 6 each."
+  },
+  {
+    "id": "press-1907-carioca-title-dispute",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-10-27",
+    "effective": "1907-10-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-carioca-title-dispute",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1907"
+    ],
+    "notes": "Last match of the 1907 Liga Metropolitana, Fluminense 2-0 Paysandu: Fluminense and Botafogo end level on 10 points (4 clubs, 10 played games, 38 goals). Fluminense claim the title on goal average, Botafogo demand a playoff the rules do not provide; the league dissolves with no champion. In 1996 FERJ declared both champions. Botafogo's Flávio Ramos top scorer with 6. Botafogo 4-2 Fluminense on 22 Sep was the decisive match; Internacional (Rio) was suspended."
+  },
+  {
+    "id": "press-1906-athletica-disqualified",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-10-22",
+    "effective": "1906-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-athletica-disqualified",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1906"
+    ],
+    "notes": "The Liga Paulista disqualifies Athletica das Palmeiras on 22 Oct 1906 after Internacional appealed over the ticket revenue of the 30 Sep match; its points are annulled and Germânia lead the table. Athletica is invited back for 1909."
   }
 ]
