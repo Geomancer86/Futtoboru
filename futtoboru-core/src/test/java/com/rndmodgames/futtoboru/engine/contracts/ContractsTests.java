@@ -262,6 +262,7 @@ class ContractsTests extends BaseTest {
         assertEquals(Integer.valueOf(1888), world.game.getContractsSeason(), "30 April: still the 1888-89 engagements");
         day(1889, 5, 1);
         assertEquals(Integer.valueOf(1889), world.game.getContractsSeason());
+        contracts.answerProposal(null, false); // BUG-12: the committee's men for his club wait for his answer (re-pinned)
 
         // he accepted: a new one-season engagement on the terms offered
         PlayerContract renewed = mine.getContractForPlayer(keeper.getId());

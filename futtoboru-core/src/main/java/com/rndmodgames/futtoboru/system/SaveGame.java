@@ -230,6 +230,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
     /** AGM-01a: the annual meeting of each club each season, the facts as they were (optional, saveVersion 3). */
     private List<com.rndmodgames.futtoboru.data.AnnualMeetingRecord> annualMeetings = new ArrayList<>();
+    /** BUG-12: the men the committee would sign for the player's club on 1 May, until he answers (optional). */
+    private com.rndmodgames.futtoboru.data.SigningProposal proposedSignings;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
 
@@ -475,6 +477,15 @@ public class SaveGame implements Serializable {
             registrations = new ArrayList<>();
         }
         return registrations;
+    }
+
+    /** @return BUG-12: the signings waiting for the player's answer, or null */
+    public com.rndmodgames.futtoboru.data.SigningProposal getProposedSignings() {
+        return proposedSignings;
+    }
+
+    public void setProposedSignings(com.rndmodgames.futtoboru.data.SigningProposal proposedSignings) {
+        this.proposedSignings = proposedSignings;
     }
 
     /** @return the close-season approaches (never null) */

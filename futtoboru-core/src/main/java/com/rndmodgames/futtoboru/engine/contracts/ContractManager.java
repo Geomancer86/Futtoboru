@@ -65,6 +65,12 @@ public class ContractManager {
     public static final String MESSAGE_RETAINED_LIST = "RETAINED_LIST";
     public static final String MESSAGE_REPLIES = "RETAINED_REPLIES";
     public static final String MESSAGE_CLOSE_SEASON = "CLOSE_SEASON";
+    /** BUG-12: the letter proposing the men the committee would sign on 1 May (needs a reply) */
+    public static final String MESSAGE_SIGNING_PROPOSAL = "SIGNING_PROPOSAL";
+    /** BUG-12: the letter saying the committee signed the proposed men unanswered */
+    public static final String MESSAGE_SIGNING_DONE = "SIGNING_DONE";
+    /** BUG-12: days the player has to answer the proposal (D30: placeholder) */
+    public static final int PROPOSAL_REPLY_DAYS = 3;
 
     /** A committee lets a man outside its best eleven go this often on a whim (placeholder, D30 A3) */
     static final double COMMITTEE_WHIM = 0.1;
@@ -101,6 +107,10 @@ public class ContractManager {
         }
         int running = runningSeason(g);
         LocalDate today = now.toLocalDate();
+        com.rndmodgames.futtoboru.data.SigningProposal pending = g.getProposedSignings();
+        if (pending != null && pending.getReplyBy() != null && today.isAfter(pending.getReplyBy().toLocalDate())) {
+            answerProposal(null, true); // BUG-12: no answer, the committee signs them
+        }
         if (today.isAfter(ContractCalendar.seasonEnd(running).toLocalDate())) {
             // G-08: a League whose annual meeting is still to come decides its clubs first (the band of a club
             // elected or voted out follows the vote); never later than MAX_VOTE_WAIT_DAYS after 1 May
@@ -388,6 +398,14 @@ public class ContractManager {
                 + " re-engaged, " + left + " left their clubs, " + signed + " signed, " + g.getFreeAgents().size()
                 + " free agents");
 
+        com.rndmodgames.futtoboru.data.SigningProposal proposal = g.getProposedSignings();
+        if (mine != null && proposal != null && proposal.getReplyBy() == null) {
+            proposal.setReplyBy(day.plusDays(PROPOSAL_REPLY_DAYS).atTime(23, 59, 59)); // BUG-12
+            letter(mine, MESSAGE_SIGNING_PROPOSAL, LanguageModLoader.format("contracts_proposal_title",
+                    ContractCalendar.seasonName(next)), LanguageModLoader.format("contracts_proposal_body",
+                    formatDate(proposal.getReplyBy().toLocalDate()), lines(proposal.getLines(), "")),
+                    GameScreenId.SIGNING_PROPOSAL, proposal.getReplyBy().toLocalDate());
+        }
         if (mine != null && containsSame(settled, mine)) {
             String none = LanguageModLoader.getValue("contracts_summary_none");
             letter(mine, MESSAGE_CLOSE_SEASON,
@@ -535,7 +553,12 @@ public class ContractManager {
     int fillSquads(SaveGame g, List<Club> clubs, int season, LocalDateTime start, LocalDate day, Club mine,
             Summary summary, java.util.Map<Player, Club> releasedBy) {
         int signed = 0;
+        Club proposing = null;
         for (Club club : clubs) {
+            if (mine != null && mine.getId() != null && mine.getId().equals(club.getId())) {
+                proposing = club; // BUG-12: the player's club is asked, after the others have signed theirs
+                continue;
+            }
             ContractBand band = bandOf(club, season);
             int locals = 0;
             for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
@@ -548,15 +571,103 @@ public class ContractManager {
                 }
                 sign(g, club, p, band, season, start);
                 signed++;
-                if (mine != null && mine.getId() != null && mine.getId().equals(club.getId())) {
-                    PlayerContract c = club.getContractForPlayer(idOf(p));
-                    summary.signed.add(LanguageModLoader.format("contracts_summary_signed", name(p),
-                            p.getPosition() != null ? LanguageModLoader.getValue(p.getPosition().labelKey()) : "",
-                            terms(c)));
-                }
             }
         }
+        if (proposing != null) {
+            propose(g, proposing, season, start, day, releasedBy);
+        }
         return signed;
+    }
+
+    /**
+     * BUG-12: the men the committee would sign for the player's club, picked as it picks for any club but not signed:
+     * they stay in the free-agent pool, held by {@link SaveGame#getProposedSignings()} until the player answers.
+     */
+    private void propose(SaveGame g, Club club, int season, LocalDateTime start, LocalDate day,
+            java.util.Map<Player, Club> releasedBy) {
+        ContractBand band = bandOf(club, season);
+        List<Player> men = new ArrayList<>();
+        List<String> lines = new ArrayList<>();
+        int locals = 0;
+        for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
+            Position.Line line = shortLine(club.getPlayers());
+            Player p = bestFreeAgent(g, line, club, releasedBy);
+            if (p != null) {
+                removeSame(g.getFreeAgents(), p);
+            } else {
+                p = localMan(g, club, season, locals++, day);
+            }
+            sign(g, club, p, band, season, start); // tried on, so the next man fills what is still missing
+            men.add(p);
+            lines.add(LanguageModLoader.format("contracts_summary_signed", name(p),
+                    p.getPosition() != null ? LanguageModLoader.getValue(p.getPosition().labelKey()) : "",
+                    terms(club.getContractForPlayer(idOf(p)))));
+        }
+        if (men.isEmpty()) {
+            return;
+        }
+        com.rndmodgames.futtoboru.data.SigningProposal proposal = new com.rndmodgames.futtoboru.data.SigningProposal();
+        proposal.setClub(club.getId());
+        proposal.setSeason(season);
+        for (Player p : men) {
+            club.getPlayerContracts().remove(club.getContractForPlayer(idOf(p)));
+            removeSame(club.getPlayers(), p);
+            if (p.getPerson() != null) {
+                p.getPerson().setCurrentClubId(null);
+            }
+            if (!containsSame(g.getFreeAgents(), p)) {
+                g.getFreeAgents().add(p);
+            }
+            proposal.getPlayers().add(idOf(p));
+        }
+        proposal.getLines().addAll(lines);
+        g.setProposedSignings(proposal);
+    }
+
+    /**
+     * BUG-12: answers the committee's proposal: signs every proposed man not in {@code struck} (null: none struck) who
+     * is still a free agent. {@code byCommittee}: the player did not answer in time, so a letter says who was signed.
+     *
+     * @return how many men were signed
+     */
+    public int answerProposal(java.util.Collection<Long> struck, boolean byCommittee) {
+        SaveGame g = game();
+        com.rndmodgames.futtoboru.data.SigningProposal proposal = g != null ? g.getProposedSignings() : null;
+        if (proposal == null) {
+            return 0;
+        }
+        g.setProposedSignings(null);
+        Club club = g.getCurrentClub();
+        if (club == null || club.getId() == null || !club.getId().equals(proposal.getClub())) {
+            return 0; // he left the club: the men stay in the pool
+        }
+        ContractBand band = bandOf(club, proposal.getSeason());
+        LocalDateTime start = ContractCalendar.nextSeasonStart(proposal.getSeason() - 1);
+        List<String> done = new ArrayList<>();
+        for (int i = 0; i < proposal.getPlayers().size(); i++) {
+            Long id = proposal.getPlayers().get(i);
+            if (struck != null && struck.contains(id)) {
+                continue;
+            }
+            Player p = null;
+            for (Player f : g.getFreeAgents()) {
+                if (f != null && id.equals(idOf(f))) {
+                    p = f;
+                    break;
+                }
+            }
+            if (p == null) {
+                continue; // another club engaged him meanwhile
+            }
+            removeSame(g.getFreeAgents(), p);
+            sign(g, club, p, band, proposal.getSeason(), start);
+            done.add(i < proposal.getLines().size() ? proposal.getLines().get(i) : name(p));
+        }
+        if (byCommittee && !done.isEmpty()) {
+            letter(club, MESSAGE_SIGNING_DONE, LanguageModLoader.getValue("contracts_proposal_lapsed_title"),
+                    LanguageModLoader.format("contracts_proposal_lapsed_body", lines(done, "")), false);
+        }
+        return done.size();
     }
 
     private static boolean needsMen(Club club, ContractBand band) {
@@ -928,6 +1039,10 @@ public class ContractManager {
 
     /** @param replyBy BUG-01: the letter needs an answer by this day; null: it asks for none */
     private void letter(Club club, String type, String title, String body, boolean linkToList, LocalDate replyBy) {
+        letter(club, type, title, body, linkToList ? GameScreenId.RETAINED_LIST : null, replyBy);
+    }
+
+    private void letter(Club club, String type, String title, String body, GameScreenId screen, LocalDate replyBy) {
         if (messages == null) {
             return;
         }
@@ -938,8 +1053,8 @@ public class ContractManager {
         m.setTitle(title);
         m.setPlainTextMessage(body);
         m.setActionData(club.getId());
-        if (linkToList) {
-            m.setActionScreen(GameScreenId.RETAINED_LIST);
+        if (screen != null) {
+            m.setActionScreen(screen);
         }
         m.setIsRead(false);
         m.setIsDeleted(false);
