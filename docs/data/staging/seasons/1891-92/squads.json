@@ -117,9 +117,11 @@
       "harry-devey-1864",
       "john-baird-1865",
       "john-devey-1866",
-      "lewis-campbell-1864"
+      "lewis-campbell-1864",
+      "h-hodgetts-1863",
+      "w-harper-1872"
     ],
-    "notes": "Names from scorer and line-up mentions on https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season (no squad table). FA Cup finalists 1892. Core jack-devey-1866 and jimmy-warner-1865 matched by name only (unverified; core also has other Deveys). Lewis Campbell, Charlie Hare, James Brown left out as ambiguous. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/659/1891/Aston_Villa_Fc.html (only the players that page lists). Added from the 1891-92 final line-up (https://en.wikipedia.org/wiki/1892_FA_Cup_final)."
+    "notes": "Names from scorer and line-up mentions on https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season (no squad table). FA Cup finalists 1892. Core jack-devey-1866 and jimmy-warner-1865 matched by name only (unverified; core also has other Deveys). Lewis Campbell, Charlie Hare, James Brown left out as ambiguous. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/659/1891/Aston_Villa_Fc.html (only the players that page lists). Added from the 1891-92 final line-up (https://en.wikipedia.org/wiki/1892_FA_Cup_final). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
   },
   {
     "club": "west-bromwich-albion",
@@ -193,9 +195,10 @@
       "albert-fletcher-1867",
       "robert-topham-1867",
       "harry-wood-1868",
-      "jack-bowdler-1869"
+      "jack-bowdler-1869",
+      "joe-davies-1870"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1891/Wolverhampton_Wanderers.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/677/1891/Wolverhampton_Wanderers.html (only the players that page lists). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
   },
   {
     "club": "notts-county",
@@ -624,9 +627,11 @@
       "samuel-torrans-1869",
       "george-gaffikin-1868",
       "william-dalton-1864",
-      "jack-peden-1863"
+      "jack-peden-1863",
+      "nathaniel-mckeown-1868",
+      "william-gordon-1871"
     ],
-    "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer)."
+    "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
   },
   {
     "club": "distillery",
@@ -634,9 +639,10 @@
     "players": [
       "olphie-stanfield-1869",
       "billy-crone-1863",
-      "george-forbes-1868"
+      "george-forbes-1868",
+      "samuel-spencer-1868"
     ],
-    "notes": "Distillery: Stanfield, Crone, Forbes from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/Olphert_Stanfield, https://en.wikipedia.org/wiki/Billy_Crone, https://en.wikipedia.org/wiki/George_Forbes_(footballer,_born_1868)."
+    "notes": "Distillery: Stanfield, Crone, Forbes from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/Olphert_Stanfield, https://en.wikipedia.org/wiki/Billy_Crone, https://en.wikipedia.org/wiki/George_Forbes_(footballer,_born_1868). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
   },
   {
     "club": "ulster",
@@ -653,9 +659,10 @@
       "robert-davies-1869",
       "ben-lewis-1865",
       "william-turner-1866",
-      "job-wilding-1862"
+      "job-wilding-1862",
+      "joseph-turner-1872"
     ],
-    "notes": "Partial: Wrexham men in the 1892 Wales line-ups (archive ids 40-42; Wilding at Wrexham 26 March 1892, \"Joseph H Turner\" on 5 March taken as William Turner, unsure). Welsh Cup semi-finalists 1891-92 (lost 2-1 to Chirk in a replay); Combination 6th. Not a full squad."
+    "notes": "Partial: Wrexham men in the 1892 Wales line-ups (archive ids 40-42; Wilding at Wrexham 26 March 1892, \"Joseph H Turner\" on 5 March taken as William Turner, unsure). Welsh Cup semi-finalists 1891-92 (lost 2-1 to Chirk in a replay); Combination 6th. Not a full squad. R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
   },
   {
     "club": "chirk",
@@ -680,5 +687,52 @@
       "seth-powell-1862"
     ],
     "notes": "Partial: Seth Powell at Oswestry for Wales v England, 5 March 1892 (archive id 41); at West Bromwich Albion on 26 March 1892."
+  },
+  {
+    "club": "belfast-ymca",
+    "players": [
+      "william-dalton-1864"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+  },
+  {
+    "club": "bootle",
+    "players": [
+      "smart-arridge-1872",
+      "william-hughes-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+  },
+  {
+    "club": "cliftonville",
+    "players": [
+      "james-williamson-1869",
+      "robert-stewart-1868",
+      "william-clugston-1869"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+  },
+  {
+    "club": "old-brightonians",
+    "players": [
+      "gh-cotterill-1868"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+  },
+  {
+    "club": "old-westminsters",
+    "players": [
+      "rupert-sandilands-1868",
+      "w-winckworth-1870"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "e-lilley-1868",
+      "michael-whitham-1867"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source)."
   }
 ]

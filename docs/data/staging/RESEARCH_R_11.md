@@ -52,3 +52,28 @@ Validated with `python tools/data/validate_staging.py --incoming R-11`: 0 errors
 1. Queen's Park, Corinthians, Kilmarnock, Partick Thistle, East Stirlingshire, Chester club records + 1889-92 squads (Queen's Park players from London Hearts match pages and Wikipedia).
 2. Ireland v Wales 1889, 1890, 1891: Irish XIs from the Belfast News-Letter via a reachable archive, plus Irish men's births (Irish FA records, nifootball.blogspot.com).
 3. Cap numbers and first-cap dates of every Welsh and Irish man (EFO opponents pages, Welsh Soccer Archive player pages) to replace "earlier caps not checked" in the notes.
+
+## Fold (R-11, 2026-12-01)
+- `incoming/R-11/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 62 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/core_corrections.json`: 74 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 135 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 20 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1890-91/squads.json`: 9 new, 0 identical, 5 differing, 5 squads unioned
+- `seasons/1891-92/squads.json`: 6 new, 0 identical, 5 differing, 5 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/staging_corrections.json: `('person', 'harry-hammond-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `chirk` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `distillery` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `linfield` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `distillery` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `linfield` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `wrexham` differs from the top-level record (top-level kept, sources/notes merged)
