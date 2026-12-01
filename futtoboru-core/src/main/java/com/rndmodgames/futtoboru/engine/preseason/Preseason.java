@@ -233,6 +233,10 @@ public final class Preseason {
         m.setActionData(club.getId());
         m.setIsRead(false);
         m.setIsDeleted(false);
+        if (!"reminder".equals(item.id())) {
+            // BUG-01: an item asks for its action before the first match; the reminder only reminds
+            com.rndmodgames.futtoboru.engine.messages.ReplyMarks.mark(m, firstMatch.toLocalDate());
+        }
         return m;
     }
 

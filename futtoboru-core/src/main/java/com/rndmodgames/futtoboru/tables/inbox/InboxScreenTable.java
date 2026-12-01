@@ -176,7 +176,18 @@ public class InboxScreenTable extends VisTable {
         
         Log.info(Log.UI_INBOX, "InboxScreenTable: No unread message found with type: " + messageType);
     }
-    
+
+    /** BUG-01: opens {@code message} full width (the letter that stopped a "Continue to next event" run). */
+    public void selectMessage(Message message) {
+        if (message == null) {
+            return;
+        }
+        selectedMessage = message;
+        reading = true;
+        messageDetailScrollPane.setScrollY(0f);
+        updateDynamicComponents();
+    }
+
     /**
      * Update inbox display with current messages
      */

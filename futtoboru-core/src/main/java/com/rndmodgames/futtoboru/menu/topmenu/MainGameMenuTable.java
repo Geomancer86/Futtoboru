@@ -17,6 +17,7 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.dialogs.LoadGameDialog;
 import com.rndmodgames.futtoboru.dialogs.SaveGameDialog;
+import com.rndmodgames.futtoboru.engine.AutoAdvanceStop;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -765,24 +766,51 @@ public class MainGameMenuTable extends VisTable {
     /** Q-02: after each day of a run; true when another day was started. */
     private boolean nextAutoDay() {
         autoDays++;
-        String stop;
+        AutoAdvanceStop stop;
         if (autoStopRequested) {
-            stop = "stopped by the player";
+            stop = AutoAdvanceStop.of(AutoAdvanceStop.Kind.PLAYER);
         } else if (autoDays >= AUTO_MAX_DAYS) {
-            stop = "day cap";
+            stop = AutoAdvanceStop.of(AutoAdvanceStop.Kind.DAY_CAP);
         } else {
             stop = ((Futtoboru) game).getGameEngine().autoAdvanceStopReason(autoBaseline);
         }
         if (stop != null) {
-            Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: stopped after " + autoDays + " days (" + stop + ")");
+            Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: stopped after " + autoDays + " days (" + stop.kind() + ")");
             autoAdvancing = false;
             autoStopRequested = false;
             autoBaseline = null;
+            showStop(stop);
             return false;
         }
         startFailsafeTimer(); // each day gets the full fail-safe window
         continueGame(this::nextAutoDay);
         return true;
+    }
+
+    /** BUG-01: shows the game screen's toasts (set by MainGameScreen); null in tests. */
+    private java.util.function.Consumer<String> toaster;
+
+    public void setToaster(java.util.function.Consumer<String> toaster) {
+        this.toaster = toaster;
+    }
+
+    /** BUG-01: the run's stop in a toast; a letter that needs an answer opens in the inbox. */
+    private void showStop(AutoAdvanceStop stop) {
+        if (toaster != null) {
+            toaster.accept(stop.text());
+        }
+        if (stop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED && stop.letter() != null && mainMenuManager != null) {
+            mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
+            Timer.schedule(new Timer.Task() { // after the inbox has been shown, as the draw letter does
+                @Override
+                public void run() {
+                    com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox = mainMenuManager.getInboxScreenTable();
+                    if (inbox != null) {
+                        inbox.selectMessage(stop.letter());
+                    }
+                }
+            }, 0.1f);
+        }
     }
 
     /**

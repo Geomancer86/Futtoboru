@@ -1,0 +1,141 @@
+package com.rndmodgames.futtoboru.engine.messages;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.recruitment.Approach;
+import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
+import com.rndmodgames.futtoboru.engine.preseason.Preseason;
+import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
+import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * BUG-01: the "needs a reply" mark of a letter and its reply-by date. The mark is its own field on {@link Message}
+ * (the priority is not touched). A letter is awaiting a reply while it is marked, not deleted, not answered and its
+ * reply-by day has not passed; "Continue to next event" stops on a new one (FuttoboruGameEngine.autoAdvanceStopReason).
+ * The senders mark their letters ({@link #mark}); the recruitment letters (approaches, candidates, agents) are marked
+ * by {@link #markRecruitmentLetters} once a day, as their senders post them straight into the inbox.
+ */
+public final class ReplyMarks {
+
+    /** Days a candidate's or an agent's letter waits for Add / Ignore before it lapses (D30: placeholder). */
+    public static final int CANDIDATE_REPLY_DAYS = 14;
+
+    private ReplyMarks() {
+    }
+
+    /** Marks {@code m} as needing a reply by the end of {@code replyBy} (null: no date). */
+    public static Message mark(Message m, LocalDate replyBy) {
+        m.setNeedsReply(true);
+        m.setReplyBy(replyBy == null ? null : replyBy.atTime(23, 59, 59));
+        return m;
+    }
+
+    /** True when the reply-by day of {@code m} is before {@code today}. */
+    public static boolean lapsed(Message m, LocalDate today) {
+        return m.getReplyBy() != null && today.isAfter(m.getReplyBy().toLocalDate());
+    }
+
+    /** True when {@code m} is marked, not deleted, not lapsed and not answered. */
+    public static boolean awaiting(SaveGame game, Message m, LocalDate today) {
+        return m != null && Boolean.TRUE.equals(m.getNeedsReply()) && !Boolean.TRUE.equals(m.getIsDeleted())
+                && !lapsed(m, today) && !answered(game, m);
+    }
+
+    /**
+     * True when what the letter asks is done: the invitation accepted or declined, the approach closed, every man of
+     * a candidate letter added or ignored, the pre-season item cleared; any other marked letter once it is read.
+     */
+    public static boolean answered(SaveGame game, Message m) {
+        String type = m.getMessageType() != null ? m.getMessageType() : "";
+        if (FriendlyArranger.MESSAGE_INVITATION.equals(type)) {
+            return !stillProposed(game, m.getActionData());
+        }
+        if (Poaching.MSG_APPROACH.equals(type)) {
+            for (Approach a : game.getApproaches()) {
+                if (m.getId() != null && m.getId().equals(a.getLetter())) {
+                    return !a.isOpen();
+                }
+            }
+            return true;
+        }
+        if (isCandidateLetter(type)) {
+            for (ShortlistEntry e : Shortlists.ofLetter(game, m.getId())) {
+                if (ShortlistEntry.OFFERED.equals(e.getStatus()) || ShortlistEntry.UNPAID.equals(e.getStatus())) {
+                    return false;
+                }
+            }
+            return true;
+        }
+        if (type.startsWith(Preseason.MSG_PREFIX)) {
+            return game.getPreseason().getCleared().contains(type.substring(Preseason.MSG_PREFIX.length())
+                    .toLowerCase(java.util.Locale.ROOT));
+        }
+        return Boolean.TRUE.equals(m.getIsRead());
+    }
+
+    /** Marks the approach, candidate and agent letters not looked at yet (needsReply still null). */
+    public static void markRecruitmentLetters(SaveGame game) {
+        if (game == null || game.getAllMessages() == null) {
+            return;
+        }
+        for (Message m : game.getAllMessages()) {
+            if (m == null || m.getNeedsReply() != null) {
+                continue;
+            }
+            String type = m.getMessageType() != null ? m.getMessageType() : "";
+            LocalDate sent = m.getMessageTime() != null ? m.getMessageTime().toLocalDate() : null;
+            if (Poaching.MSG_APPROACH.equals(type)) {
+                Approach a = approachOf(game, m);
+                mark(m, a != null && a.getDue() != null ? a.getDue().toLocalDate() : sent);
+            } else if (isCandidateLetter(type) && !Shortlists.ofLetter(game, m.getId()).isEmpty()) {
+                mark(m, sent != null ? sent.plusDays(CANDIDATE_REPLY_DAYS) : null);
+            }
+        }
+    }
+
+    /** The letters with men to add or ignore (an agent's names are paid for or ignored). */
+    static boolean isCandidateLetter(String type) {
+        return CandidateSources.MSG_LETTER.equals(type) || CandidateSources.MSG_ADVERT.equals(type)
+                || CandidateSources.MSG_TIP.equals(type) || CandidateSources.MSG_AGENT.equals(type)
+                || CandidateSources.MSG_AGENT_NAMES.equals(type) || CandidateSources.MSG_RELEASED.equals(type);
+    }
+
+    private static Approach approachOf(SaveGame game, Message m) {
+        for (Approach a : game.getApproaches()) {
+            if (m.getId() != null && m.getId().equals(a.getLetter())) {
+                return a;
+            }
+        }
+        return null;
+    }
+
+    private static boolean stillProposed(SaveGame game, Object matchId) {
+        if (!(matchId instanceof Number) || game.getAllClubs() == null) {
+            return false;
+        }
+        long id = ((Number) matchId).longValue();
+        for (Club c : game.getAllClubs()) {
+            if (c.getProposedMatches() == null) {
+                continue;
+            }
+            for (Match match : c.getProposedMatches()) {
+                if (match != null && match.getId() != null && match.getId() == id) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /** The reply-by day of an invitation: it lapses {@link FriendlyArranger#MIN_NOTICE_DAYS} before the match. */
+    public static LocalDate invitationReplyBy(LocalDateTime matchDay) {
+        return matchDay == null ? null : matchDay.toLocalDate().minusDays(FriendlyArranger.MIN_NOTICE_DAYS + 1L);
+    }
+}

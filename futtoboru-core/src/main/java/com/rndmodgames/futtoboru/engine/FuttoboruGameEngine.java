@@ -183,13 +183,17 @@ public class FuttoboruGameEngine {
             return keys;
         }
         if (save.getAllMessages() != null) {
+            com.rndmodgames.futtoboru.engine.messages.ReplyMarks.markRecruitmentLetters(save);
+            LocalDate today = save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
             for (com.rndmodgames.futtoboru.data.Message m : save.getAllMessages()) {
                 if (m == null || Boolean.TRUE.equals(m.getIsRead()) || Boolean.TRUE.equals(m.getIsDeleted())) {
                     continue;
                 }
                 if (Boolean.TRUE.equals(m.getIsMandatory())
                         || m.getPriority() == com.rndmodgames.futtoboru.data.MessagePriority.URGENT
-                        || "JOB_OFFER".equals(m.getMessageType())) {
+                        || "JOB_OFFER".equals(m.getMessageType())
+                        || (today != null && com.rndmodgames.futtoboru.engine.messages.ReplyMarks.awaiting(save, m,
+                                today))) { // BUG-01
                     keys.add(m);
                 }
             }
@@ -207,22 +211,41 @@ public class FuttoboruGameEngine {
     /**
      * Q-02: why "Continue to next event" must stop now, or null to go on: the next action is no longer Continue (a
      * mandatory draw, or the player's match day) or something in {@link #attentionSnapshot()} is new since {@code baseline}.
+     * BUG-01: a new letter that needs an answer comes first among the new items, and the reason names it.
      */
-    public String autoAdvanceStopReason(java.util.Set<Object> baseline) {
+    public AutoAdvanceStop autoAdvanceStopReason(java.util.Set<Object> baseline) {
         int action = getNextGameAction();
         if (action == DRAW_ACTION) {
-            return "draw";
+            return AutoAdvanceStop.of(AutoAdvanceStop.Kind.DRAW);
         }
         if (action != CONTINUE_GAME_ACTION) {
-            return "match day";
+            return AutoAdvanceStop.of(AutoAdvanceStop.Kind.MATCH_DAY);
         }
+        com.rndmodgames.futtoboru.data.Message reply = null;
+        AutoAdvanceStop important = null;
         for (Object key : attentionSnapshot()) {
-            if (!baseline.contains(key)) {
-                return "new important item";
+            if (baseline.contains(key)) {
+                continue;
+            }
+            com.rndmodgames.futtoboru.data.Message letter = key instanceof com.rndmodgames.futtoboru.data.Message m ? m
+                    : null;
+            if (letter != null && Boolean.TRUE.equals(letter.getNeedsReply())) {
+                if (reply == null || REPLY_ORDER.compare(letter, reply) < 0) {
+                    reply = letter; // the answer due first
+                }
+            } else if (important == null) {
+                important = new AutoAdvanceStop(AutoAdvanceStop.Kind.IMPORTANT, letter);
             }
         }
-        return null;
+        return reply != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, reply) : important;
     }
+
+    /** BUG-01: letters by reply-by day (none last), then by id. */
+    private static final java.util.Comparator<com.rndmodgames.futtoboru.data.Message> REPLY_ORDER =
+            java.util.Comparator.comparing(com.rndmodgames.futtoboru.data.Message::getReplyBy,
+                    java.util.Comparator.nullsLast(java.util.Comparator.<LocalDateTime>naturalOrder()))
+                    .thenComparing(com.rndmodgames.futtoboru.data.Message::getId,
+                            java.util.Comparator.nullsLast(java.util.Comparator.<Long>naturalOrder()));
 
     private boolean staleDrawWarned;
 
@@ -648,6 +671,8 @@ public class FuttoboruGameEngine {
         messageManager.deliverScheduledMessages(newDate);
         // F-09: Mondays of the season, the newspaper of the week gone (after the day's authority news arrived)
         messageManager.deliverWeeklyPaper(newDate);
+        // BUG-01: the recruitment letters of the day get their "needs a reply" mark
+        com.rndmodgames.futtoboru.engine.messages.ReplyMarks.markRecruitmentLetters(gameInstance.getCurrentGame());
 
         int finalScheduledCount = (gameInstance.getCurrentGame().getScheduledMessages() != null) ? 
             gameInstance.getCurrentGame().getScheduledMessages().size() : 0;
