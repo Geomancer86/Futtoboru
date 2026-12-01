@@ -1,0 +1,339 @@
+[
+  {
+    "id": "william-mcgregor-1846",
+    "firstName": "William",
+    "lastName": "McGregor",
+    "born": "1846-04-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McGregor_(football)"
+    ],
+    "notes": "Non-player (president/director/vice-chairman/chairman, aston-villa, c.1880 to 1911). Born Braco, Perthshire; died 20 Dec 1911 Birmingham. Draper; Aston Villa committee 1877, president c.1880, director 1881, vice-chairman 1895, chairman 1897; founder and first president of the Football League (1888)."
+  },
+  {
+    "id": "george-ramsay-1855",
+    "firstName": "George",
+    "lastName": "Ramsay",
+    "born": "1855-03-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Ramsay_(footballer,_born_1855)",
+      "https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._managers"
+    ],
+    "notes": "Non-player (secretary (secretary-manager), aston-villa, 1884-08 to 1926-05). Born Gorbals, Glasgow (1 or 4 March 1855 per article); died 7 Oct 1935 Llandrindod Wells. Villa player 1876-82, then committee; list page gives secretary of the selection committee Aug 1884 to May 1926, the article gives paid secretary appointed 26 June 1886. Later honorary adviser and vice-president."
+  },
+  {
+    "id": "dick-molyneux-1858",
+    "firstName": "Dick",
+    "lastName": "Molyneux",
+    "born": "1858",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Molyneux",
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers"
+    ],
+    "notes": "Non-player (secretary (secretary-manager), everton, 1889-08-23 to 1901-09-11). Born Prescot, January 1858; died West Derby 5 June 1906. Joined St Domingo FC 1878; secretary-manager until suspended 11 Sept 1901."
+  },
+  {
+    "id": "alexander-nisbet-1865",
+    "firstName": "Alexander",
+    "lastName": "Nisbet",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers"
+    ],
+    "notes": "Non-player (secretary, everton, 1886-08 to 1888-06-12). Birth year unknown (1865 placeholder). Everton secretary Aug 1886 to 12 June 1888 per the list page."
+  },
+  {
+    "id": "william-edward-barclay-1865",
+    "firstName": "William Edward",
+    "lastName": "Barclay",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers"
+    ],
+    "notes": "Non-player (secretary, everton, 1888-06-12 to 1889-08-23). Birth year unknown (1865 placeholder). Everton secretary 12 June 1888 to 23 Aug 1889 per the list page."
+  },
+  {
+    "id": "john-houlding-1833",
+    "firstName": "John",
+    "lastName": "Houlding",
+    "born": "1833",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Houlding"
+    ],
+    "notes": "Non-player (president and chairman; ground landlord (Anfield, Sandon Hotel), everton, 1884 to 1892). Born c. August 1833 (place not stated); died 17 March 1902 Cimiez, Nice. Owner of the Sandon Hotel, Anfield; Everton president, chairman 1884-92; bought the Anfield Road land in 1885 and charged Everton rent; Everton left in 1892 and he founded Liverpool, chairman until 1902."
+  },
+  {
+    "id": "william-sudell-1850",
+    "firstName": "William",
+    "lastName": "Sudell",
+    "born": "1850-07-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Sudell",
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._managers"
+    ],
+    "notes": "Non-player (chairman and manager, preston-north-end, 1874/75 to 1893). Born Preston; died 5 Aug 1911 Cape Town. Chairman from 1874 or 1875 until he left in 1893, managed the team from 1881 (list page: manager 1881-89); honorary treasurer of the Football League for its first four years."
+  },
+  {
+    "id": "e-h-bahr-1865",
+    "firstName": "E. H.",
+    "lastName": "Bahr",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._managers"
+    ],
+    "notes": "Non-player (manager, preston-north-end, 1889 to 1906). First names and birth year unknown (1865 placeholder); manager 1889-1906 per the list page."
+  },
+  {
+    "id": "john-james-bentley-1860",
+    "firstName": "John James",
+    "lastName": "Bentley",
+    "born": "1860-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_James_Bentley",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._managers"
+    ],
+    "notes": "Non-player (secretary (secretary-manager), bolton-wanderers, 1885 / 1887-12 to 1895). Born Chapeltown, Lancashire, June 1860; died 2 Sept 1918. Bolton secretary from 1885, in charge 1885-86 and again from 1 Dec 1887 to May 1895; founding Football League committee man, League president 1894-1910."
+  },
+  {
+    "id": "thomas-mitchell-1843",
+    "firstName": "Thomas",
+    "lastName": "Mitchell",
+    "born": "1843",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Mitchell_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._managers"
+    ],
+    "notes": "Non-player (secretary-manager, blackburn-rovers, 1887-08-01 to 1896-05-31). Thomas Brown Mitchell, born c.1843 Dumfries; died Blackburn Aug 1921. Rovers won the FA Cup 1890 and 1891 under him; the list page gives 1887-96, the article elsewhere 1884."
+  },
+  {
+    "id": "harry-bradshaw-1853",
+    "firstName": "Harry",
+    "lastName": "Bradshaw",
+    "born": "1853",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Bradshaw_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._managers"
+    ],
+    "notes": "Non-player (committee man, then first team manager, burnley, 1887 to 1899). Born Burnley 1853; died 28 Sept 1924 Wandsworth. Involved since the 1882 foundation, committee member from 1887, manager Aug 1894 to 1899. Not the player harry-bradshaw-1873. Burnley's secretaries 1888-92 are not named on Wikipedia."
+  },
+  {
+    "id": "harry-lockett-1855",
+    "firstName": "Harry",
+    "lastName": "Lockett",
+    "born": "1855",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Lockett",
+      "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers"
+    ],
+    "notes": "Non-player (secretary-manager, stoke, 1884-04 to 1890-08). Born Stoke-upon-Trent 1855; died 1930. Appointed 1884; article gives April 1884-Aug 1890, navbox 1884-91."
+  },
+  {
+    "id": "joseph-bradshaw-1865",
+    "firstName": "Joseph",
+    "lastName": "Bradshaw",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers"
+    ],
+    "notes": "Non-player (secretary-manager, stoke, 1890 to 1892). Birth year unknown (1865 placeholder). 1890-92 per the statistics table (navbox 1891-92)."
+  },
+  {
+    "id": "arthur-reeves-1865",
+    "firstName": "Arthur",
+    "lastName": "Reeves",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers"
+    ],
+    "notes": "Non-player (secretary-manager, stoke, 1892 to 1895). Birth year unknown (1865 placeholder). Appointed mid-season 1892, took over from Joseph Bradshaw."
+  },
+  {
+    "id": "tom-watson-1859",
+    "firstName": "Tom",
+    "lastName": "Watson",
+    "born": "1859-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Watson_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._managers"
+    ],
+    "notes": "Non-player (manager (secretary-manager), sunderland, 1889-08 to 1896-08-17). Born Newcastle upon Tyne April 1859; died 6 May 1915 Liverpool. Sunderland's first manager (infobox says 1888-96)."
+  },
+  {
+    "id": "jack-addenbrooke-1865",
+    "firstName": "Jack",
+    "lastName": "Addenbrooke",
+    "born": "1865-06-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Addenbrooke",
+      "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._managers"
+    ],
+    "notes": "Non-player (secretary (secretary-manager), wolverhampton-wanderers, 1885-08 to 1922-06). John Henry Addenbrooke, born Wolverhampton; died 7 Sept 1922. Teacher at St Luke's School, helped found St Luke's FC (1877); first paid secretary-manager."
+  },
+  {
+    "id": "louis-ford-1845",
+    "firstName": "Louis",
+    "lastName": "Ford",
+    "born": "1845",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Ford",
+      "https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._managers"
+    ],
+    "notes": "Non-player (honorary financial secretary, then general secretary (secretary-manager), west-bromwich-albion, 1887 to 1892). Born c.1845 West Bromwich. Honorary financial secretary 1887-90, general secretary on 50 pounds a year 1890-92 (club's first paid secretary); FA councillor 1890-93, League vice-president 1894-97; later Walsall and Leicester Fosse secretary."
+  },
+  {
+    "id": "henry-jackson-1865",
+    "firstName": "Henry",
+    "lastName": "Jackson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._managers"
+    ],
+    "notes": "Non-player (secretary-manager, west-bromwich-albion, 1892-08-01 to 1894-05-31). Birth year unknown (1865 placeholder). Pre-1948 dates approximate."
+  },
+  {
+    "id": "a-h-albut-1865",
+    "firstName": "A. H.",
+    "lastName": "Albut",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._managers"
+    ],
+    "notes": "Non-player (secretary, newton-heath, 1889 to 1900-05-26). First names and birth year unknown (1865 placeholder). Secretary of the committee that selected the team; 1889 is a year-level date (exact appointment unknown)."
+  },
+  {
+    "id": "arthur-dickinson-1865",
+    "firstName": "Arthur",
+    "lastName": "Dickinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Dickinson_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._managers"
+    ],
+    "notes": "Non-player (manager and honorary secretary, sheffield-wednesday, 1891 to 1920). Birth date not given by Wikipedia (1865 placeholder); died 4 Nov 1930 at the Euston Hotel, London. First manager 1891, honorary secretary from 1893."
+  },
+  {
+    "id": "lawrence-furniss-1862",
+    "firstName": "Lawrence",
+    "lastName": "Furniss",
+    "born": "1862",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Furniss",
+      "https://en.wikipedia.org/wiki/List_of_Manchester_City_F.C._managers"
+    ],
+    "notes": "Non-player (secretary-manager, later chairman, ardwick, 1889-08 to 1893-05). Born 1862; died 1941. First manager of Manchester City (Ardwick); later club chairman (a year after the 1892 League entry per the list page; no dates)."
+  },
+  {
+    "id": "walter-chew-1865",
+    "firstName": "Walter",
+    "lastName": "Chew",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Manchester_City_F.C._managers"
+    ],
+    "notes": "Non-player (manager (secretarial duties), ardwick, 1887 to 1889). Birth year unknown (1865 placeholder). West Gorton (St Mark's)/Ardwick; early managers also played."
+  },
+  {
+    "id": "alfred-jones-1865",
+    "firstName": "Alfred",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Jones_(football_manager)",
+      "https://en.wikipedia.org/wiki/List_of_Birmingham_City_F.C._managers"
+    ],
+    "notes": "Non-player (secretary, later paid secretary-manager, small-heath, 1885 to 1908). Floruit 1885-1915, birth year unknown (1865 placeholder). Unpaid secretary from 1885, saw the club into the Alliance (1889) and League; first paid secretary-manager from 1 July 1892."
+  },
+  {
+    "id": "w-c-mcneill-1865",
+    "firstName": "W. C.",
+    "lastName": "McNeill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._managers"
+    ],
+    "notes": "Non-player (secretary-manager, crewe-alexandra, 1892-08 to 1894-05). First names and birth year unknown (1865 placeholder)."
+  },
+  {
+    "id": "john-strawson-1865",
+    "firstName": "John",
+    "lastName": "Strawson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._managers"
+    ],
+    "notes": "Non-player (secretary-manager, lincoln-city, 1892-09 to 1896-02). Birth year unknown (1865 placeholder). First of the club's secretary-managers."
+  },
+  {
+    "id": "henry-smallwood-1865",
+    "firstName": "Henry",
+    "lastName": "Smallwood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers"
+    ],
+    "notes": "Non-player (secretary, walsall, 1888-08-01 to 1891-08-01). Birth year unknown (1865 placeholder). Dates approximate."
+  },
+  {
+    "id": "a-g-burton-1865",
+    "firstName": "A. G.",
+    "lastName": "Burton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers"
+    ],
+    "notes": "Non-player (secretary, walsall, 1891-08-01 to 1893-08-01). First names and birth year unknown (1865 placeholder). Dates approximate."
+  }
+]
