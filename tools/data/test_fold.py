@@ -1,0 +1,138 @@
+"""Tests for fold_incoming.py and validate_staging.py --incoming (D42). Run: python -m pytest tools/data"""
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import fold_incoming as fi  # noqa: E402
+import validate_staging as vs  # noqa: E402
+
+
+def person(pid, **kw):
+    rec = {"id": pid, "firstName": "Test", "lastName": "Man", "born": "1860-01-01", "country": "england",
+           "confidence": "unverified", "sources": ["https://example.org/a"]}
+    rec.update(kw)
+    return rec
+
+
+def put(root, rel, data):
+    p = root / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+
+def get(root, rel):
+    return json.loads((root / rel).read_text(encoding="utf-8"))
+
+
+@pytest.fixture
+def staging(tmp_path):
+    d = tmp_path / "staging"
+    for f, empty in [("clubs.json", []), ("grounds.json", []), ("people.json", []), ("places.json", []),
+                     ("era/events.json", []), ("text/en/history.json", {})]:
+        put(d, f, empty)
+    return d
+
+
+def snapshot(root):
+    return {p.relative_to(root).as_posix(): p.read_bytes() for p in sorted(root.rglob("*")) if p.is_file()}
+
+
+def test_new_identical_and_differing_records(staging):
+    same, diff = person("same-man-1860"), person("diff-man-1860", notes="top note")
+    put(staging, "people.json", [same, diff])
+    put(staging, "incoming/x/people.json",
+        [same, person("new-man-1860"), person("diff-man-1860", sources=["https://example.org/b"], notes="inc note")])
+    res = fi.fold(staging, "x")
+    people = res.outputs["people.json"]
+    assert [p["id"] for p in people] == ["same-man-1860", "diff-man-1860", "new-man-1860"]
+    d = people[1]
+    assert d["sources"] == ["https://example.org/a", "https://example.org/b"]
+    assert d["notes"] == "top note inc note"
+    assert res.stats["people.json"] == {"new": 1, "identical": 1, "differing": 1, "merged": 0}
+    assert len(res.conflicts) == 1 and "diff-man-1860" in res.conflicts[0]
+
+
+def test_squads_union_players_and_append_clubs(staging):
+    put(staging, "seasons/1891-92/squads.json", [{"club": "a", "players": ["p1", "p2"]}])
+    put(staging, "incoming/x/seasons/1891-92/squads.json",
+        [{"club": "a", "players": ["p2", "p3"]}, {"club": "b", "players": ["p9"]}])
+    res = fi.fold(staging, "x")
+    assert res.outputs["seasons/1891-92/squads.json"] == [
+        {"club": "a", "players": ["p1", "p2", "p3"]}, {"club": "b", "players": ["p9"]}]
+    assert res.conflicts == []
+
+
+def test_history_merge_keeps_longer_text_and_unions_sources(staging):
+    put(staging, "text/en/history.json", {"club": {
+        "a": {"hook": "h", "history": ["short"], "sources": ["s1"]}, "c": {"hook": "same"}}})
+    put(staging, "incoming/x/text/en/history.json", {"club": {
+        "a": {"hook": "h", "history": ["a much longer paragraph"], "sources": ["s2"]},
+        "b": {"hook": "new"}, "c": {"hook": "same"}}})
+    res = fi.fold(staging, "x")
+    club = res.outputs["text/en/history.json"]["club"]
+    assert club["a"]["history"] == ["a much longer paragraph"]
+    assert club["a"]["sources"] == ["s1", "s2"]
+    assert list(club) == ["a", "c", "b"]
+    assert res.stats["text/en/history.json"]["new"] == 1
+
+
+def test_proposed_files_are_created_and_list_merged(staging):
+    put(staging, "proposed/core_corrections.json", [{"id": "a", "v": 1}])
+    put(staging, "incoming/x/proposed/core_corrections.json", [{"id": "a", "v": 1}, {"id": "b", "v": 2}])
+    put(staging, "incoming/x/proposed/other.json", [{"id": "z"}])
+    res = fi.fold(staging, "x")
+    assert [r["id"] for r in res.outputs["proposed/core_corrections.json"]] == ["a", "b"]
+    assert res.outputs["proposed/other.json"] == [{"id": "z"}]
+
+
+def test_real_fold_writes_files_research_and_deletes_folder(staging):
+    put(staging, "people.json", [person("a-man-1860")])
+    put(staging, "incoming/scotland-ireland/people.json", [person("b-man-1860"), person("a-man-1860", notes="n")])
+    (staging / "incoming/scotland-ireland/RESEARCH.md").write_text("# Research\n", encoding="utf-8")
+    sys.argv = ["fold_incoming.py", "scotland-ireland", "--staging", str(staging)]
+    assert fi.main() == 0
+    assert [p["id"] for p in get(staging, "people.json")] == ["a-man-1860", "b-man-1860"]
+    # the file keeps the exact 2-space format
+    assert (staging / "people.json").read_text(encoding="utf-8") == fi.dump(get(staging, "people.json"))
+    md = (staging / "RESEARCH_SCOTLAND_IRELAND.md").read_text(encoding="utf-8")
+    assert md.startswith("# Research") and "## Fold (scotland-ireland" in md and "a-man-1860" in md
+    assert not (staging / "incoming").exists()
+
+
+def test_numeric_id_research_name():
+    assert fi.research_name("1891-92") == "RESEARCH_1891-92.md"
+    assert fi.research_name("scotland-ireland") == "RESEARCH_SCOTLAND_IRELAND.md"
+
+
+def test_dry_run_writes_nothing(staging):
+    put(staging, "incoming/x/people.json", [person("new-man-1860")])
+    (staging / "incoming/x/RESEARCH.md").write_text("r", encoding="utf-8")
+    before = snapshot(staging)
+    sys.argv = ["fold_incoming.py", "x", "--dry-run", "--staging", str(staging)]
+    assert fi.main() == 0
+    assert snapshot(staging) == before
+
+
+def test_missing_incoming_folder_is_an_error(staging):
+    assert fi.fold(staging, "nope").errors
+
+
+def test_validate_incoming_passes_and_writes_nothing(staging):
+    put(staging, "incoming/x/people.json", [person("new-man-1860")])
+    before = snapshot(staging)
+    errors, _w, plan = vs.run_incoming("x", staging)
+    assert errors == []
+    assert plan["people.json"]["add"] == ["new-man-1860"]
+    assert snapshot(staging) == before
+
+
+def test_validate_incoming_catches_an_error_in_the_folder(staging):
+    bad = person("bad-man-1860", bogusField=1)
+    put(staging, "incoming/x/people.json", [bad])
+    assert vs.run(staging)[0] == []  # the plain run does not see the folder
+    errors, _w, _p = vs.run_incoming("x", staging)
+    assert "bogusField" in "\n".join(errors)

@@ -4,8 +4,8 @@ Copies the core pack to a temp dir, merges the staged records by id (an id that 
 the staged record says `"replaces": true`), adds staged season files, numbers the new records in the temp registry,
 and runs validate.py on the result. `places.json` is not a core kind yet: it has its own checks (PLACES_DATA_PROPOSAL).
 
-Usage:  python tools/data/validate_staging.py [--staging DIR] [--root DIR] [--promote-dry-run] [--quiet]
-Exit 1 when there is any error. --promote-dry-run prints what promotion would add to core (writes nothing).
+Usage:  python tools/data/validate_staging.py [--staging DIR] [--root DIR] [--incoming ID] [--promote-dry-run] [--quiet]
+Exit 1 when there is any error. --incoming ID validates with incoming/ID virtually folded in (no writes). --promote-dry-run prints what promotion would add to core (writes nothing).
 """
 from __future__ import annotations
 
@@ -20,6 +20,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
+import fold_incoming  # noqa: E402
 import validate  # noqa: E402
 
 DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
@@ -215,14 +216,30 @@ def run(staging: Path = DEFAULT_STAGING, core_root: Path = validate.DEFAULT_ROOT
         return errors + rep.errors, rep.warnings, plan
 
 
+def run_incoming(fid: str, staging: Path = DEFAULT_STAGING, core_root: Path = validate.DEFAULT_ROOT):
+    """Like run(), with staging/incoming/<fid> folded into a temp copy of staging (nothing is written to staging)."""
+    res = fold_incoming.fold(staging, fid)
+    if res.errors:
+        return res.errors, [], {}
+    with tempfile.TemporaryDirectory(prefix="futtoboru-fold-") as t:
+        copy = Path(t) / "staging"
+        shutil.copytree(staging, copy, ignore=shutil.ignore_patterns("incoming"))
+        fold_incoming.apply(copy, res)
+        return run(copy, core_root)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--staging", type=Path, default=DEFAULT_STAGING)
     ap.add_argument("--root", type=Path, default=validate.DEFAULT_ROOT, help="the gamedata folder holding core")
+    ap.add_argument("--incoming", metavar="ID", help="validate with staging/incoming/ID virtually folded in")
     ap.add_argument("--promote-dry-run", action="store_true", help="print what promotion would add to core")
     ap.add_argument("--quiet", action="store_true")
     args = ap.parse_args()
-    errors, warnings, plan = run(args.staging, args.root)
+    if args.incoming:
+        errors, warnings, plan = run_incoming(args.incoming, args.staging, args.root)
+    else:
+        errors, warnings, plan = run(args.staging, args.root)
     for e in errors:
         print(f"ERROR   {e}")
     if not args.quiet:
