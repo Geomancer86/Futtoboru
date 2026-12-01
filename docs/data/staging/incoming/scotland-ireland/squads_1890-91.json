@@ -1,0 +1,49 @@
+[
+  {
+    "club": "rangers",
+    "ground": "ibrox-park-1887",
+    "players": [
+      "david-mitchell-1866",
+      "john-mcpherson-1865",
+      "david-hislop-1865",
+      "david-reid-1865",
+      "donald-gow-1868",
+      "robert-marshall-1865",
+      "andrew-mccreadie-1863",
+      "hugh-mccreadie-1874",
+      "james-henderson-1865",
+      "william-hodge-1865",
+      "james-mcintyre-1865",
+      "john-muir-1865",
+      "thomas-wyllie-1865",
+      "archibald-mckenzie-1865",
+      "john-white-1865",
+      "william-wilson-1865",
+      "neil-kerr-1871"
+    ],
+    "notes": "Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season. All 17 men of the page's appearance table. Donald Gow is the id staged in incoming/1891-92 (he moved to Sunderland in 1891). Placeholders (1865) are men with no birth year found."
+  },
+  {
+    "club": "dumbarton",
+    "ground": "boghead-park",
+    "players": [
+      "john-mcleod-1866",
+      "john-hannah-1865",
+      "alex-mcdonald-1865",
+      "alex-miller-1865",
+      "daniel-watson-1865",
+      "dickie-boyle-1869",
+      "leitch-keir-1861",
+      "alex-lang-1865",
+      "james-mcnaught-1870",
+      "jack-bell-1868",
+      "james-galbraith-1865",
+      "alex-hutcheson-1865",
+      "hugh-mair-1865",
+      "jack-taylor-1872",
+      "william-thomson-1865",
+      "john-miller-1870"
+    ],
+    "notes": "Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season. The page's appearance table was only partly read: 16 of what is probably ~20 players (the rows between Alex Miller and Daniel Watson were missing from the fetch). Jack Taylor (28 goals) is the top scorer."
+  }
+]
