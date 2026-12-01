@@ -1,4 +1,4 @@
-# Roadmap and decisions (decisions to D38, 2026-11-28)
+# Roadmap and decisions (decisions to D40, 2026-12-01)
 
 What the game is for and when it is done: [VISION.md](VISION.md). Hand-played script: [PLAYTEST.md](PLAYTEST.md). Slice designs of D36: [design/PLAY_FIRST.md](design/PLAY_FIRST.md).
 Full audit with evidence: `docs/analysis/FUTTOBORU_ANALYSIS_2026-11-27.html` (open in a browser).
