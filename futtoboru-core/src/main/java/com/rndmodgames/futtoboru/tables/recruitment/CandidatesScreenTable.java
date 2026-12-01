@@ -3,7 +3,6 @@ package com.rndmodgames.futtoboru.tables.recruitment;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
-import java.util.Comparator;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -22,6 +21,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.recruitment.CandidateListData;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateOpinions;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.data.Person;
@@ -54,8 +54,8 @@ public class CandidatesScreenTable extends VisTable {
     private final VisTable rows = new VisTable(true);
     /** R-04: the man whose card is open (by player id), or null */
     private Long selected;
-    /** PT-C04: the list opens with our pick first; the button flips to the pool's own order */
-    private boolean sortByPick = true;
+    /** PT-C04: the list opens with our pick first; the button flips to the pool's own order. PT-C04s: any column */
+    private final ListControls controls = new ListControls(CandidateListData.Column.PICK);
 
     public CandidatesScreenTable(Game parent) {
         super(true);
@@ -136,16 +136,20 @@ public class CandidatesScreenTable extends VisTable {
             }
         });
         top.add(shortlist).left().padLeft(UiTheme.space("lg"));
-        VisTextButton order = new VisTextButton(sortByPick ? text("candidates_sort_rec") : text("candidates_sort_pool"));
+        VisTextButton order = new VisTextButton(controls.column() == null ? text("candidates_sort_pool")
+                : controls.column() == CandidateListData.Column.PICK ? text("candidates_sort_rec")
+                        : text("candidates_sort_by"));
         order.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                sortByPick = !sortByPick;
+                controls.setColumn(controls.column() == CandidateListData.Column.PICK ? null
+                        : CandidateListData.Column.PICK);
                 updateDynamicComponents();
             }
         });
         top.add(order).left().padLeft(UiTheme.space("lg"));
         this.add(top).left().row();
+        this.add(controls.filterBar(this::updateDynamicComponents)).left().row();
 
         VisTable content = new VisTable(true);
         Candidate open = null;
@@ -170,7 +174,7 @@ public class CandidatesScreenTable extends VisTable {
     }
 
     /** One man of the list with the staff's verdict. */
-    private record Row(Candidate c, Perception.Report report, CandidateOpinions.Verdict v, ShortlistEntry entry,
+    record Row(Candidate c, Perception.Report report, CandidateOpinions.Verdict v, ShortlistEntry entry,
             List<CandidateOpinions.Judge> judges, boolean favoured) {
     }
 
@@ -179,9 +183,13 @@ public class CandidatesScreenTable extends VisTable {
         String[] headers = { "candidates_col_rec", "candidates_col_name", "candidates_col_age",
                 "candidates_col_position", "candidates_col_trainer", "candidates_col_committee",
                 "candidates_col_tip", "shortlist_col_action" };
-        for (String h : headers) {
+        CandidateListData.Column[] sorts = { CandidateListData.Column.PICK, CandidateListData.Column.NAME,
+                CandidateListData.Column.AGE, CandidateListData.Column.POSITION, CandidateListData.Column.TRAINER,
+                CandidateListData.Column.COMMITTEE, CandidateListData.Column.TIP, null };
+        for (int h = 0; h < headers.length; h++) {
             // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
-            rows.add(new VisLabel(text(h))).left();
+            // PT-C04s: a click on a heading sorts by it, a second click reverses
+            rows.add(controls.heading(headers[h], sorts[h], this::updateDynamicComponents)).left();
         }
         rows.row();
         if (men.isEmpty()) {
@@ -189,9 +197,22 @@ public class CandidatesScreenTable extends VisTable {
             return;
         }
         LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
-        List<Row> list = verdicts(save, men, today);
-        if (sortByPick) {
-            list.sort(Comparator.comparingDouble((Row r) -> -r.v().score()));
+        List<CandidateListData.Item<Row>> items = new ArrayList<>();
+        for (Row r : verdicts(game, currentClub, save, men, today)) {
+            Person who = r.c().getPlayer().getPerson();
+            items.add(new CandidateListData.Item<>(r, who.getName() + " " + who.getLastname(),
+                    who.getBirthDate() != null ? CandidatePools.age(who, today) : 0, r.c().getPlayer().getPosition(),
+                    r.v().trainer().level(), r.v().score(), r.v().committee().wage().ordinal(),
+                    r.v().tipped(), r.c().getPlaysFor(), 0, r.favoured()));
+        }
+        List<Row> list = new ArrayList<>();
+        for (CandidateListData.Item<Row> i : CandidateListData.apply(items, controls.column(),
+                controls.descending(), controls.filter())) {
+            list.add(i.ref());
+        }
+        if (list.isEmpty() && controls.filtering()) {
+            rows.add(new VisLabel(text("candidates_filter_none"))).colspan(headers.length).left();
+            return;
         }
         for (Row r : list) {
             Candidate c = r.c();
@@ -272,7 +293,8 @@ public class CandidatesScreenTable extends VisTable {
     }
 
     /** PT-C04: the trainer's and committee's view of every man, and the recommended picks. */
-    private List<Row> verdicts(SaveGame save, List<Candidate> men, LocalDateTime today) {
+    static List<Row> verdicts(Futtoboru game, Club currentClub, SaveGame save, List<Candidate> men,
+            LocalDateTime today) {
         int season = CandidatePools.poolSeason(save, today.toLocalDate());
         ContractBand band = ContractManager.bandOf(save, currentClub, season);
         int bandMax = band != null && band.getSeasonWageMax() != null ? ContractBand.shillings(band.getSeasonWageMax())
