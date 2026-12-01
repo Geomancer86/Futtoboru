@@ -19,6 +19,8 @@ import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.season.AnnualMeeting;
 import com.rndmodgames.futtoboru.engine.season.AnnualMeetingPage;
+import com.rndmodgames.futtoboru.engine.season.SeasonPage;
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
@@ -101,6 +103,23 @@ class ScreensReadOnlyTests extends BaseTest {
                 game.getGameDate().minusDays(300), game.getGameDate()));
         String before = GameFingerprint.of(game).toString();
         assertNotNull(AnnualMeetingPage.of(game, club));
+        assertEquals(before, GameFingerprint.of(game).toString());
+    }
+
+    /** AN-01: the season page reads the stored facts (and the list of seasons) and stores nothing. */
+    @Test
+    void seasonPage() {
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        Club club = game.getCurrentClub();
+        AnnualMeetingRecord record = AnnualMeeting.build(club,
+                CommitteeManager.ensure(game, club, application.random()), null, 3, 8, 1888,
+                game.getGameDate().minusDays(300), game.getGameDate());
+        record.setSeasonFacts(SeasonPage.facts(club, null, game.getGameDate().minusDays(300), game.getGameDate(), game));
+        game.getAnnualMeetings().add(record);
+        String before = GameFingerprint.of(game).toString();
+        assertNotNull(SeasonPage.of(game, club, 1888));
+        assertEquals(1, SeasonPage.years(game, club).size());
         assertEquals(before, GameFingerprint.of(game).toString());
     }
 }
