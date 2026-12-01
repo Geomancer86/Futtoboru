@@ -1,0 +1,58 @@
+{
+  "note": "R-05 facts for existing records; core is read-only.",
+  "corrections": [
+    {
+      "record": "core era/events ifab-1889-ball-weight, ifab-1889-referee-free-kick",
+      "field": "announced",
+      "current": "1889-06-03",
+      "proposed": "1889-06-01",
+      "detail": "Wikipedia IFAB table: 1889 meeting 1 June, Commercial Hotel, Belfast (cited Northern Whig report is dated 3 June, which may be the source of 3 June).",
+      "sources": [
+        "https://en.wikipedia.org/wiki/International_Football_Association_Board"
+      ]
+    },
+    {
+      "record": "core era/events ifab-1892-keeper-charge",
+      "field": "announced",
+      "current": "1892-06-01",
+      "proposed": "1892-06-13",
+      "detail": "IFAB 1892 meeting: 13 June, Prince of Wales Hotel, Llandudno (FAW host).",
+      "sources": [
+        "https://en.wikipedia.org/wiki/International_Football_Association_Board"
+      ]
+    },
+    {
+      "record": "staging era/events ifab-1890 and ifab-1891 events",
+      "field": "venue note",
+      "proposed": "Meetings 2 June 1890 at Anderton's Hotel, London (FA host); 2 June 1891 at Alexandra Hotel, Glasgow (SFA host).",
+      "sources": [
+        "https://en.wikipedia.org/wiki/International_Football_Association_Board"
+      ]
+    },
+    {
+      "record": "staging era/events league-1890-stoke-not-reelected",
+      "field": "notes",
+      "proposed": "The 1890 meeting took no vote: Burnley and Notts County were re-elected and Sunderland elected in place of Stoke by agreement; Alliance applicants Bootle, Darwen, Grimsby, Newton Heath, Sunderland Albion rejected.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+      ]
+    },
+    {
+      "record": "staging era/events league-1891-stoke-darwen-elected",
+      "field": "notes",
+      "proposed": "Votes: Accrington 8, Aston Villa 8, Darwen 7, Stoke 7, Derby 6, West Bromwich Albion 6; not elected Ardwick 4, Nottingham Forest 1, Sunderland Albion 1, Newton Heath 0. Wikipedia pages disagree on how the table lines up with the 1890 Sunderland election (see RESEARCH.md).",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance"
+      ]
+    },
+    {
+      "record": "staging people william-mcgregor-1846 / william-sudell-1850 / harry-lockett-1855",
+      "field": "notes",
+      "proposed": "See proposed/officials.json R-05 rows: League offices 1888-92 (McGregor president/chairman, Sudell treasurer to 1892, Lockett secretary 1888-1902 and treasurer from 1892). Lockett secretary-manager of Stoke 1884-90/91, left to concentrate on League work.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harry_Lockett"
+      ]
+    }
+  ]
+}
