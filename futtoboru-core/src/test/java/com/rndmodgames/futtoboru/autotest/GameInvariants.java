@@ -22,7 +22,16 @@ import com.rndmodgames.futtoboru.data.PlayerInjury;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
+import com.rndmodgames.futtoboru.data.recruitment.Approach;
+import com.rndmodgames.futtoboru.data.recruitment.Offer;
+import com.rndmodgames.futtoboru.data.recruitment.Registration;
+import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
+import com.rndmodgames.futtoboru.engine.preseason.Preseason;
+import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -625,6 +634,122 @@ public final class GameInvariants {
                     where + " " + league.getName(), "the league has " + league.getLeagueClubs().size()
                             + " clubs, its edition " + eds.get(eds.size() - 1).getParticipantClubsIds().size());
         }
+    }
+
+    // ------------------------------------------------------------------------------------------ INV-01 dead ends
+
+    /**
+     * INV-01 "no dead end": at every stop there is something the player can press, and no queue is stuck.
+     * <ul>
+     *   <li>a mandatory letter waiting in the inbox (unread, not deleted) opens a screen;</li>
+     *   <li>a letter marked for a reply (BUG-01, not lapsed) has its action: an invitation names
+     *       its match, an approach is on record, a pre-season item opens a screen (a candidate letter awaits only
+     *       while it has men to add or ignore; any other marked letter is answered by reading it);</li>
+     *   <li>the next action of the Continue button can be done: "Draw" has a draw letter to open (or one due for
+     *       delivery today), "Play match" has a match of the club today with both sides known;</li>
+     *   <li>the queues of every club, AI clubs too, move: no open offer, open approach or pending registration is
+     *       past its day (they are settled on their day).</li>
+     * </ul>
+     *
+     * @param nextAction {@code FuttoboruGameEngine.getNextGameAction()} for this stop
+     */
+    public static void noDeadEnd(String where, SaveGame game, int nextAction) {
+        LocalDate today = game.getGameDate().toLocalDate();
+        boolean drawLetter = false;
+        if (game.getAllMessages() != null) {
+            for (Message m : game.getAllMessages()) {
+                if (m == null || Boolean.TRUE.equals(m.getIsDeleted())) {
+                    continue;
+                }
+                if (Boolean.TRUE.equals(m.getIsMandatory()) && !Boolean.TRUE.equals(m.getIsRead())) {
+                    check(m.getActionScreen() != null, where, "dead end: the mandatory letter " + letter(m)
+                            + " opens no screen");
+                    drawLetter |= isDraw(m);
+                }
+                // marked and not lapsed, answered or not: ReplyMarks.answered takes a letter whose approach or
+                // match is missing as answered, which is the very dead end looked for here
+                if (Boolean.TRUE.equals(m.getNeedsReply()) && !ReplyMarks.lapsed(m, today)) {
+                    String missing = missingAction(game, m);
+                    check(missing == null, where, "dead end: the letter " + letter(m) + " needs a reply but "
+                            + missing);
+                }
+            }
+        }
+        if (nextAction == FuttoboruGameEngine.DRAW_ACTION) {
+            boolean dueDraw = false;
+            LocalDate firstDue = null;
+            List<Message> scheduled = game.getScheduledMessages() != null ? game.getScheduledMessages() : List.of();
+            for (Message m : scheduled) {
+                if (m != null && Boolean.TRUE.equals(m.getIsMandatory()) && isDraw(m)) {
+                    LocalDate due = m.getScheduledDate() != null ? m.getScheduledDate().toLocalDate() : null;
+                    dueDraw |= due != null && !due.isAfter(today);
+                    if (due != null && (firstDue == null || due.isBefore(firstDue))) {
+                        firstDue = due;
+                    }
+                }
+            }
+            check(drawLetter || dueDraw, where, "dead end: Continue waits on a draw but no draw letter can be opened"
+                    + (firstDue != null ? " (the first is scheduled for " + firstDue + ")" : ""));
+        }
+        if (nextAction == FuttoboruGameEngine.MATCH_PREVIEW_ACTION) {
+            Club club = game.getCurrentClub();
+            check(club != null && playableToday(club, today), where, "dead end: Continue offers Play match but "
+                    + (club == null ? "the player has no club" : club.getName() + " has no match it can play today"));
+        }
+        for (Offer o : game.getOffers()) {
+            if (o.isOpen() && o.getDue() != null && o.getDue().toLocalDate().isBefore(today)) {
+                fail(where, "stuck queue: offer " + o.getId() + " of club " + o.getClub() + " to " + o.getPlayer()
+                        + " is still open after its day " + o.getDue().toLocalDate());
+            }
+        }
+        for (Approach a : game.getApproaches()) {
+            if (a.isOpen() && a.getDue() != null && a.getDue().toLocalDate().isBefore(today)) {
+                fail(where, "stuck queue: approach " + a.getId() + " of club " + a.getClub() + " for "
+                        + a.getPlayer() + " is still open after its day " + a.getDue().toLocalDate());
+            }
+        }
+        for (Registration r : game.getRegistrations()) {
+            if (r.isPending() && r.getApproval() != null && r.getApproval().toLocalDate().isBefore(today)) {
+                fail(where, "stuck queue: " + r + " is still pending after its day " + r.getApproval().toLocalDate());
+            }
+        }
+    }
+
+    /** INV-01: what a letter awaiting a reply lacks to be answered, or null when it has its action. */
+    static String missingAction(SaveGame game, Message m) {
+        String type = m.getMessageType() != null ? m.getMessageType() : "";
+        if (FriendlyArranger.MESSAGE_INVITATION.equals(type)) {
+            return m.getActionData() instanceof Number ? null : "the invitation names no match (no Accept / Decline)";
+        }
+        if (Poaching.MSG_APPROACH.equals(type)) {
+            return Poaching.ofLetter(game, m.getId()) != null ? null
+                    : "the approach is not on record (no Counter-offer / Let him go)";
+        }
+        if (type.startsWith(Preseason.MSG_PREFIX)) {
+            return m.getActionScreen() != null ? null : "the pre-season item opens no screen";
+        }
+        return null;
+    }
+
+    private static boolean isDraw(Message m) {
+        String type = m.getMessageType();
+        return "LEAGUE_DRAW".equals(type) || "CUP_DRAW".equals(type) || "FIXTURE_DRAW".equals(type);
+    }
+
+    private static boolean playableToday(Club club, LocalDate today) {
+        List<Match> scheduled = club.getScheduledMatches() != null ? club.getScheduledMatches() : List.of();
+        for (Match m : scheduled) {
+            if (m != null && m.getMatchDateTime() != null && m.getMatchDateTime().toLocalDate().equals(today)
+                    && m.getHomeClubId() != null && m.getAwayClubId() != null
+                    && !Boolean.TRUE.equals(m.getIsPlayed())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static String letter(Message m) {
+        return "'" + m.getTitle() + "' (" + m.getMessageType() + ", id " + m.getId() + ")";
     }
 
     /** All the dismissals so far (G-05), every club. */
