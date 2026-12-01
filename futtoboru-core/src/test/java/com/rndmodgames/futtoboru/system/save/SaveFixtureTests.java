@@ -13,9 +13,11 @@ import java.nio.file.Path;
 import java.time.LocalDateTime;
 import java.util.Arrays;
 import java.util.List;
+import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -32,12 +34,16 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 /**
  * SAVE-01: a career saved by the last release still loads. Each fixture under {@code saves/} was written by the
  * tagged build (a throw-away test on the tag, seed 1888, Preston North End) and is never rewritten; a later format
- * change adds a migration step instead.
+ * change adds a migration step instead. Slow tier: a headless start plus a 15 MB decode is about 2 s.
  */
+@Tag("slow")
 class SaveFixtureTests {
 
-    /** v0.6.1-alpha (saveVersion 3), new game played 200 days to 18 October 1888 */
-    static final String V061 = "saves/v0.6.1_1888-89_autumn.json";
+    /**
+     * v0.6.1-alpha (saveVersion 3), new game played 200 days to 18 October 1888. Stored gzipped (15 MB of JSON, most
+     * of it weekly attribute snapshots; 1 MB on disk): the test unzips it and feeds the text to the normal load path.
+     */
+    static final String V061 = "saves/v0.6.1_1888-89_autumn.json.gz";
 
     @TempDir
     static Path folder;
@@ -59,9 +65,11 @@ class SaveFixtureTests {
     @Test
     void v061Loads() throws IOException {
         String text;
-        try (InputStream in = getClass().getClassLoader().getResourceAsStream(V061)) {
-            assertNotNull(in, V061 + " is missing");
-            text = new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        try (InputStream raw = getClass().getClassLoader().getResourceAsStream(V061)) {
+            assertNotNull(raw, V061 + " is missing");
+            try (InputStream in = new GZIPInputStream(raw)) {
+                text = new String(in.readAllBytes(), StandardCharsets.UTF_8);
+            }
         }
 
         LoadResult result = SaveCodec.decode(text);
