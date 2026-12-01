@@ -1,1 +1,33 @@
-{}
+{
+  "club": {
+    "darwen": {
+      "hook": "A Lancashire cotton town that missed the League's twelfth place by a single vote and found its home in the Alliance.",
+      "history": [
+        "Darwen began in 1870 as a football and cricket club on the initiative of a local man and the sons of a cotton-mill owner, and turned to the association game in 1875. They played at Barley Bank, the cricket club's ground, with the football pitch in one corner. Lancashire's first floodlit match is claimed for the ground in 1878.",
+        "When the Football League was formed in 1888 Darwen lost a vote for the last place to Accrington by one vote. In 1889 they joined the Football Alliance, where they spent three middling seasons. They were elected to the League in 1891, finished bottom, and went down when the Second Division was made.",
+        "Darwen were founder members of the Football Alliance and finished sixth of twelve with 22 points from 22 games, scoring 70 and conceding 75. At the end of the season they applied for a League place with four other Alliance clubs, and were rejected."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)",
+        "https://en.wikipedia.org/wiki/Barley_Bank",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+      ]
+    },
+    "newton-heath": {
+      "hook": "The railway carriage-works club of a Manchester suburb, one rung below the League.",
+      "history": [
+        "Newton Heath LYR was formed on 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot. They played at North Road beside the railway yard, on a field that belonged to Manchester Cathedral and was leased through the railway company.",
+        "They were members of The Combination in 1888-89, and one of the twelve clubs of the Football Alliance the next season. The club would drop \"LYR\" from its name by 1892 and one day become Manchester United, but that was long ahead.",
+        "Newton Heath played the first Alliance season at North Road and finished eighth of twelve with 20 points from 22 games, 40 goals for and 44 against. In the summer they applied for a League place with four other Alliance clubs, and were rejected."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+        "https://en.wikipedia.org/wiki/North_Road_(stadium)",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+      ]
+    }
+  },
+  "person": {}
+}

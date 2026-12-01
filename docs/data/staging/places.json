@@ -1,1 +1,270 @@
-[]
+[
+  {
+    "id": "preston",
+    "name": "Preston",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston,_Lancashire"
+    ],
+    "notes": "Preston North End, Deepdale."
+  },
+  {
+    "id": "blackburn",
+    "name": "Blackburn",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn"
+    ],
+    "notes": "Blackburn Rovers, Leamington Road; 1890 FA Cup winners."
+  },
+  {
+    "id": "bolton",
+    "name": "Bolton",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "population": {
+      "count": 146487,
+      "year": 1891
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolton"
+    ],
+    "notes": "Bolton Wanderers, Pikes Lane. The 1891 figure is the one the Wikipedia article gives first in its population table; its boundary (county borough or town) is not stated, 1881 not found."
+  },
+  {
+    "id": "accrington",
+    "name": "Accrington",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington"
+    ],
+    "notes": "Accrington, Thorneyholme Road; the smallest town of the 1888 League."
+  },
+  {
+    "id": "burnley",
+    "name": "Burnley",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "population": {
+      "count": 87016,
+      "year": 1891
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley"
+    ],
+    "notes": "Burnley, Turf Moor. 1891 figure from the article text; boundary not stated, 1881 not found."
+  },
+  {
+    "id": "darwen",
+    "name": "Darwen",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen"
+    ],
+    "notes": "Darwen, Barley Bank; a cotton town."
+  },
+  {
+    "id": "newton-heath",
+    "name": "Newton Heath",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton_Heath"
+    ],
+    "notes": "Newton Heath LYR, North Road. A district of Manchester, incorporated into the city in 1890; historically Lancashire. No census figure found."
+  },
+  {
+    "id": "liverpool",
+    "name": "Liverpool",
+    "kind": "city",
+    "area": "liverpool",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool"
+    ],
+    "notes": "Everton, Anfield (Anfield is a district of Liverpool). Census figure not found in the sources read; core areas.json gives an 1881 estimate for the rate area."
+  },
+  {
+    "id": "bootle",
+    "name": "Bootle",
+    "kind": "town",
+    "area": "liverpool",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle"
+    ],
+    "notes": "Bootle, Hawthorne Road; a dock town, with heavy Irish immigration. No census figure found."
+  },
+  {
+    "id": "birmingham",
+    "name": "Birmingham",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham"
+    ],
+    "notes": "Aston Villa (Perry Barr), Small Heath (Muntz Street) and Birmingham St George's (Cape Hill) all lay in or beside Birmingham. No census figure found."
+  },
+  {
+    "id": "wolverhampton",
+    "name": "Wolverhampton",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton"
+    ],
+    "notes": "Wolverhampton Wanderers, Dudley Road. No census figure found."
+  },
+  {
+    "id": "west-bromwich",
+    "name": "West Bromwich",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "population": {
+      "count": 56295,
+      "year": 1881
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich"
+    ],
+    "notes": "West Bromwich Albion, Stoney Lane. 1881 census figure from the Wikipedia article's historical table (1891: 59,538); boundary not stated."
+  },
+  {
+    "id": "walsall",
+    "name": "Walsall",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall"
+    ],
+    "notes": "Walsall Town Swifts, The Chuckery. No census figure found."
+  },
+  {
+    "id": "derby",
+    "name": "Derby",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby"
+    ],
+    "notes": "Derby County, Racecourse Ground. No census figure found."
+  },
+  {
+    "id": "nottingham",
+    "name": "Nottingham",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "population": {
+      "count": 159000,
+      "year": 1881
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham"
+    ],
+    "notes": "Notts County (Trent Bridge) and Nottingham Forest (Gregory Ground, Lenton). The Wikipedia article's table gives about 159,000 for 1881, rounded, boundary not stated (the city was extended in 1877)."
+  },
+  {
+    "id": "long-eaton",
+    "name": "Long Eaton",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton"
+    ],
+    "notes": "Long Eaton Rangers, Recreation Ground (Derbyshire). Exceeded 10,000 people only by 1900. No 1881/1891 figure found."
+  },
+  {
+    "id": "stoke-upon-trent",
+    "name": "Stoke-upon-Trent",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoke-on-Trent"
+    ],
+    "notes": "Stoke, Victoria Ground. A pottery town; the 'Stoke' of core areas.json. No census figure found."
+  },
+  {
+    "id": "sheffield",
+    "name": "Sheffield",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield"
+    ],
+    "notes": "The Wednesday, Olive Grove; Sheffield became a city only in 1893. No 1881/1891 figure found (the article gives 1801 and 1901)."
+  },
+  {
+    "id": "sunderland",
+    "name": "Sunderland",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland"
+    ],
+    "notes": "Sunderland Albion (Blue House Field, Hendon). Sunderland A.F.C. was elected to the League in 1890. No census figure found."
+  },
+  {
+    "id": "crewe",
+    "name": "Crewe",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe"
+    ],
+    "notes": "Crewe Alexandra, Alexandra Recreation Ground; a railway-works town. About 40,000 by 1871 per the article (approximate, not a census figure given), so left unstated."
+  },
+  {
+    "id": "grimsby",
+    "name": "Grimsby",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby"
+    ],
+    "notes": "Grimsby Town, Abbey Park. No 1881/1891 figure found."
+  }
+]

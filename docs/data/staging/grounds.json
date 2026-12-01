@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "barley-bank",
+    "name": "Barley Bank",
+    "capacity": 12500,
+    "description": "Darwen's ground, originally the home of Darwen Cricket Club with football played in the north-west corner. A 1,200-seat covered stand stood on the western touchline and a temporary stand went up on the east side in the season. Record crowd 14,000 for a friendly with Blackburn Rovers on 18 March 1882.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barley_Bank",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+    ],
+    "notes": "Capacity 12,500 as given for 1889-90 on the Football Alliance season page; opened year not found (cricket ground older than the football club's 1875 association start). Ownership and rent not found."
+  },
+  {
+    "id": "north-road",
+    "name": "North Road",
+    "capacity": 12000,
+    "ownedByClub": false,
+    "description": "Newton Heath LYR's ground beside the railway yard, 1878-1893. The site belonged to Manchester Cathedral and was leased to the club through the Lancashire and Yorkshire Railway, which paid a nominal rent. The club bought two 1,000-seat grandstands in 1891; it was evicted in 1893 and moved to Bank Street, Clayton.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road_(stadium)",
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+    ],
+    "notes": "Capacity about 12,000 originally (an estimate in the sources), about 15,000 after 1891. Opened year not staged: the club used the field from its founding in 1878, first recorded matches 1880."
+  }
+]
