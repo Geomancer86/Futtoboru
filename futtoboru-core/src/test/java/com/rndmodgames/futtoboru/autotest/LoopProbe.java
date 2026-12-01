@@ -5,6 +5,7 @@ import java.time.LocalDate;
 import java.time.YearMonth;
 import java.time.temporal.TemporalAdjusters;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -189,5 +190,47 @@ public final class LoopProbe {
             }
         }
         return r;
+    }
+
+    /**
+     * LP-01b: days and main-button presses from the first day played to the first match of the human's club.
+     *
+     * @param kickOff the day of that match, null when the run never reached it
+     * @param presses main-button presses (Continue, Draw, Match Preview) before that match was played
+     */
+    public static String firstKickOffLine(LocalDate firstDay, LocalDate kickOff, int presses) {
+        if (kickOff == null) {
+            return "loop first kick-off: not reached (from " + firstDay + ")";
+        }
+        int days = (int) (kickOff.toEpochDay() - firstDay.toEpochDay());
+        return String.format(Locale.ROOT, "loop first kick-off: %d days, %d presses (%s..%s)", days, presses,
+                firstDay, kickOff);
+    }
+
+    /**
+     * LP-01b: decisions offered in the League weeks of {@code r} (the weeks with a League match of the human's club);
+     * the season's target is a mean of 3 or more.
+     */
+    public static String decisionsPerWeekLine(Result r, Collection<LocalDate> leagueMatchDays) {
+        List<Week> league = new ArrayList<>();
+        for (Week w : r.weeks) {
+            LocalDate sunday = w.monday().plusDays(6);
+            if (leagueMatchDays.stream().anyMatch(d -> !d.isBefore(w.monday()) && !d.isAfter(sunday))) {
+                league.add(w);
+            }
+        }
+        if (league.isEmpty()) {
+            return "loop " + r.title + ": decisions per League week: no League week";
+        }
+        int min = Integer.MAX_VALUE;
+        int max = 0;
+        long sum = 0;
+        for (Week w : league) {
+            sum += w.offered();
+            min = Math.min(min, w.offered());
+            max = Math.max(max, w.offered());
+        }
+        return String.format(Locale.ROOT, "loop %s: decisions per League week mean %.1f min %d max %d over %d weeks",
+                r.title, sum / (double) league.size(), min, max, league.size());
     }
 }
