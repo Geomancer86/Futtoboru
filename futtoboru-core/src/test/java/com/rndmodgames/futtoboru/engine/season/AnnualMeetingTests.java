@@ -121,14 +121,29 @@ public class AnnualMeetingTests extends BaseTest {
     }
 
     @Test
-    void theSecretaryStaysOnConfidenceAndDebtAndTheVoteDecide() {
-        assertTrue(AnnualMeeting.reengages(5L, 60, 0, AnnualMeetingRecord.VOTE_NONE));
-        assertFalse(AnnualMeeting.reengages(5L, 20, 0, AnnualMeetingRecord.VOTE_NONE), "no confidence");
-        assertFalse(AnnualMeeting.reengages(null, 90, 0, AnnualMeetingRecord.VOTE_NONE), "a dismissed man gets none");
-        assertTrue(AnnualMeeting.reengages(5L, 40, 0, AnnualMeetingRecord.VOTE_NONE));
-        assertFalse(AnnualMeeting.reengages(5L, 40, 3, AnnualMeetingRecord.VOTE_NONE), "deep debt asks for more");
-        assertFalse(AnnualMeeting.reengages(5L, 40, 0, AnnualMeetingRecord.VOTE_OUT), "voted out of the League asks for more");
-        assertTrue(AnnualMeeting.reengages(5L, 55, 3, AnnualMeetingRecord.VOTE_OUT));
+    void theSecretaryStaysOnConfidenceAndTheVoteDecide() {
+        assertTrue(AnnualMeeting.reengages(5L, 60, false));
+        assertFalse(AnnualMeeting.reengages(5L, 20, false), "no confidence");
+        assertFalse(AnnualMeeting.reengages(null, 90, false), "a dismissed man gets none");
+        assertTrue(AnnualMeeting.reengages(5L, 40, false));
+        assertFalse(AnnualMeeting.reengages(5L, 40, true), "a member voted out of the League asks for more");
+        assertTrue(AnnualMeeting.reengages(5L, 55, true));
+    }
+
+    @Test
+    void onlyAMemberThatLostItsPlaceAsksForMoreNotAFailedApplicantNorTheDebt() {
+        // FIX-AGM: every May most applicants fail the vote; their committees used to ask 45 of their secretaries
+        // and the debt raised the bar again (5/10 for levels 2/3) on top of the weekly debt and the review
+        ReElection vote = new ReElection();
+        vote.getRetiringIds().add(1L);
+        vote.getRetiringIds().add(2L);
+        vote.getApplicantIds().add(3L);
+        vote.getElectedIds().add(1L);
+        assertFalse(AnnualMeeting.lostPlace(vote, 1L), "re-elected");
+        assertTrue(AnnualMeeting.lostPlace(vote, 2L), "a member voted out");
+        assertFalse(AnnualMeeting.lostPlace(vote, 3L), "an applicant not elected lost nothing");
+        assertFalse(AnnualMeeting.lostPlace(vote, 9L));
+        assertTrue(AnnualMeeting.reengages(5L, AnnualMeeting.REENGAGE_AT, AnnualMeeting.lostPlace(vote, 3L)));
     }
 
     @Test

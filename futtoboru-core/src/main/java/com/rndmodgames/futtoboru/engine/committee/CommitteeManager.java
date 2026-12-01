@@ -84,6 +84,8 @@ public final class CommitteeManager {
     static final int DISMISS_BELOW = 25;
     static final int DISMISS_AFTER_DAYS = 14;
     static final int RELIEVED_AT = 45;
+    /** FIX-AGM: a secretary this many days in post or fewer is not judged on the season's review. */
+    static final int NEW_MAN_DAYS = 56;
     static final int PRAISE_AT = 80;
     static final int PRAISE_EVERY_DAYS = 56;
     static final int LEAGUE_GAMES_BEFORE_PLACE_COUNTS = 4;
@@ -431,13 +433,24 @@ public final class CommitteeManager {
                 up += 1; // a big gate pleases; a small one is not held against him (grounds were rarely full)
             }
         }
-        // the balance
-        BigDecimal balance = balance(club);
-        if (c.isKeepBalancePositive() && balance.signum() < 0) {
-            down += 1; // a club in debt from the start is judged on the debt at the season's end only
-        }
-        down += debtWeight(club);
+        down += balanceWeight(club, c, to);
         return (int) Math.round(up - down * severity(c));
+    }
+
+    /**
+     * The week's cost of the balance, counted once (FIX-AGM): the broken promise to stay in credit (1) or the debt
+     * level (BUG-08), whichever is larger. Both read the same overdraft; added together a club in the red zone lost
+     * two a week, every week, and AI committees sank below the meeting's bar by the season's end. In the close season
+     * (before the League's opening Saturday) a club has no gates and runs into the red as every club did then: only a
+     * debt over the bank's limit (level 3) counts.
+     */
+    static int balanceWeight(Club club, ClubCommittee c, LocalDateTime today) {
+        int weight = debtWeight(club);
+        if (today != null && today.toLocalDate().isBefore(SeasonCalendar.forDate(today).leagueOpening())) {
+            return weight >= 2 ? weight : 0;
+        }
+        int broken = c.isKeepBalancePositive() && balance(club).signum() < 0 ? 1 : 0;
+        return Math.max(broken, weight);
     }
 
     /** BUG-08: what the club's debt level costs in a week's confidence (0 to 2), read directly, for every club. */
@@ -596,6 +609,9 @@ public final class CommitteeManager {
                         won)).append('\n');
             }
         }
+        if (newMan(c, today)) {
+            delta = 0; // FIX-AGM: a man engaged in the season's last weeks is not judged on a season he did not run
+        }
         c.setConfidence(clamp(c.getConfidence() + delta));
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + " judged: "
                 + delta + ", confidence " + c.getConfidence() + ", balance " + c.getStartBalance() + " -> " + balance);
@@ -604,6 +620,16 @@ public final class CommitteeManager {
                     lines.toString().trim(), LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())));
             messages.deliverMessage(m);
         }
+    }
+
+    /**
+     * FIX-AGM: is the secretary new to the post ({@value #NEW_MAN_DAYS} days or fewer)? The season's review does not
+     * fall on him: before this, an AI club that dismissed its secretary in March judged the new man on the old man's
+     * season at the review and again at the annual meeting, three weeks after engaging him.
+     */
+    static boolean newMan(ClubCommittee c, LocalDateTime today) {
+        return c.getSecretarySince() != null && today != null
+                && ChronoUnit.DAYS.between(c.getSecretarySince(), today) <= NEW_MAN_DAYS;
     }
 
     // ------------------------------------------------------------------------------------------ letters

@@ -56,7 +56,9 @@ public final class GameplayRun {
         /** fail when a single day takes longer than this (ms; rollover days included) */
         public long msMaxDay = 15_000;
         /** at most this many dismissals (all clubs) in a season */
-        public int dismissalsPerSeason = 15; // AGM-01c re-pin: AI committees now also dismiss at the annual meeting (11 in 1888-89)
+        // FIX-AGM: 5-6 in 1888-89 over seeds 1888-1891 (1-3 at the annual meeting, the rest in-season at clubs deep in
+        // debt); develop before AGM-01 already had 4-5 (BUG-08's double-counted overdraft), bound 3 was stale
+        public int dismissalsPerSeason = 6;
         /**
          * On this day the bot's committee has lost patience (two warnings, confidence 5, the last warning long ago):
          * its own weekly judgement dismisses him (G-05) and he plays on as a job seeker (J-01). Null: never.
