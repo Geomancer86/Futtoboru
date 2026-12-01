@@ -19,3 +19,11 @@ FA council lists. Unsure: Kinnaird's nationality field (scotland, family) ; Crum
 
 Next: (1) newspaper-archive pass (British Newspaper Archive snippets, Lancashire Evening Post) for League AGM minutes 1889-92;
 (2) Cup final umpires and League referees (e.g. Hughes, Clegg, Crump matches) from englandfootballonline; (3) county FA presidents.
+
+## Fold (R-05, 2026-12-01)
+- `incoming/R-05/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/core_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/officials.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

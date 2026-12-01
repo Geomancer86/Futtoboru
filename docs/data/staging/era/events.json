@@ -1141,5 +1141,100 @@
       "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
     ],
     "notes": "Lomas win a third title (18 points), ahead of Lomas Academy (13), Flores, Retiro, English High School and Quilmes Rovers; 10 May to 30 August 1895; table tagged citation needed."
+  },
+  {
+    "id": "league-1888-founding-meeting-anderton",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1888-03-23",
+    "effective": "1888-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1888-founding-meeting-anderton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McGregor_(football)",
+      "https://en.wikipedia.org/wiki/Football_League",
+      "https://www.footballsite.co.uk/History/Formation%20of%20Football%20League.htm"
+    ],
+    "notes": "William McGregor (Aston Villa) wrote on 2 March 1888 to Aston Villa, Blackburn, Bolton, Preston and West Bromwich Albion proposing a league; the first meeting was at Anderton's Hotel, London, on the eve of the FA Cup final, with representatives of about ten clubs and none from the south. Date: Wikipedia and the McGregor page say 23 March (the final was 24 March); some sources say 22 March. Delegate names not found online. Before the 1888-89 start; kept for history screens."
+  },
+  {
+    "id": "league-1888-royal-hotel-meeting",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1888-04-17",
+    "effective": "1888-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1888-royal-hotel-meeting",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://playupliverpool.com/1888/04/17/the-formation-of-the-football-league",
+      "https://www.footballsite.co.uk/History/Formation%20of%20Football%20League.htm",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League"
+    ],
+    "notes": "Royal Hotel, Manchester: McGregor (Aston Villa) presided and Harry Lockett (Stoke) acted as secretary. Twelve clubs admitted; Nottingham Forest, Sheffield Wednesday and Halliwell refused because of fixture clashes with cup ties. Sudell proposed the name The Football League. Season to end 30 April, bottom four to seek re-election, annual subscription 2 guineas. Officers per footballsite: McGregor president, Lockett secretary, Sudell treasurer (the Nottingham Evening Post report names only chair and secretary). Excluded clubs (Derby Junction, Crewe, Mitchell St George's) planned a rival league to meet at Birmingham on 2 May. Before the 1888-89 start."
+  },
+  {
+    "id": "fa-1890-kinnaird-succeeds-marindin",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1890-06-01",
+    "effective": "1890-06-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1890-kinnaird-succeeds-marindin",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Kinnaird,_11th_Lord_Kinnaird",
+      "https://en.wikipedia.org/wiki/Francis_Marindin",
+      "https://en.wikipedia.org/wiki/Charles_Clegg_(footballer)"
+    ],
+    "notes": "Lord Kinnaird became FA president in 1890, succeeding Major Francis Marindin (president 1874-90, referee of the 1888, 1889 and 1890 FA Cup finals); Kinnaird held the post 33 years. Charles Clegg became FA chairman in 1890. Month is a placeholder: the pages give the year only."
+  },
+  {
+    "id": "league-1892-mcgregor-president-lockett-treasurer",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-06-01",
+    "effective": "1892-06-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1892-mcgregor-president-lockett-treasurer",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McGregor_(football)",
+      "https://en.wikipedia.org/wiki/William_Sudell",
+      "https://en.wikipedia.org/wiki/Harry_Lockett"
+    ],
+    "notes": "In 1892 McGregor stood down as chairman of the management committee (ill health) and became honorary president (1892-94); Sudell, honorary treasurer for the first four years, gave up the post as his health declined and Harry Lockett succeeded him. Year only in the sources (June is a placeholder)."
   }
 ]

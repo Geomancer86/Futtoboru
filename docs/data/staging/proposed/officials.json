@@ -335,5 +335,227 @@
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers"
     ]
+  },
+  {
+    "id": "william-mcgregor-1846-football-league-chairman",
+    "person": "william-mcgregor-1846",
+    "club": "football-league",
+    "role": "chairman of the management committee (president at the 1888 founding)",
+    "from": "1888-04-17",
+    "until": "1892",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McGregor_(football)",
+      "https://www.footballsite.co.uk/History/Formation%20of%20Football%20League.htm"
+    ]
+  },
+  {
+    "id": "william-mcgregor-1846-football-league-honorary",
+    "person": "william-mcgregor-1846",
+    "club": "football-league",
+    "role": "honorary president",
+    "from": "1892",
+    "until": "1894",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McGregor_(football)"
+    ]
+  },
+  {
+    "id": "william-sudell-1850-football-league-honorary",
+    "person": "william-sudell-1850",
+    "club": "football-league",
+    "role": "honorary treasurer",
+    "from": "1888-04-17",
+    "until": "1892",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Sudell",
+      "https://www.footballsite.co.uk/History/Formation%20of%20Football%20League.htm"
+    ]
+  },
+  {
+    "id": "harry-lockett-1855-football-league-secretary",
+    "person": "harry-lockett-1855",
+    "club": "football-league",
+    "role": "secretary",
+    "from": "1888-04-17",
+    "until": "1902",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Lockett",
+      "https://playupliverpool.com/1888/04/17/the-formation-of-the-football-league"
+    ]
+  },
+  {
+    "id": "harry-lockett-1855-football-league-honorary",
+    "person": "harry-lockett-1855",
+    "club": "football-league",
+    "role": "honorary treasurer (succeeded Sudell)",
+    "from": "1892",
+    "until": "",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Sudell"
+    ]
+  },
+  {
+    "id": "charles-crump-1840-football-league-committee",
+    "person": "charles-crump-1840",
+    "club": "football-league",
+    "role": "committee member (few specifics)",
+    "from": "",
+    "until": "",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Crump_(footballer)"
+    ]
+  },
+  {
+    "id": "arthur-kinnaird-1847-fa-president",
+    "person": "arthur-kinnaird-1847",
+    "club": "fa",
+    "role": "president",
+    "from": "1890",
+    "until": "1923",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Kinnaird,_11th_Lord_Kinnaird"
+    ]
+  },
+  {
+    "id": "arthur-kinnaird-1847-fa-treasurer",
+    "person": "arthur-kinnaird-1847",
+    "club": "fa",
+    "role": "treasurer",
+    "from": "c.1877",
+    "until": "",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Kinnaird,_11th_Lord_Kinnaird"
+    ]
+  },
+  {
+    "id": "charles-alcock-1842-fa-secretary",
+    "person": "charles-alcock-1842",
+    "club": "fa",
+    "role": "secretary",
+    "from": "1870",
+    "until": "1895",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_W._Alcock"
+    ]
+  },
+  {
+    "id": "francis-marindin-1838-fa-president",
+    "person": "francis-marindin-1838",
+    "club": "fa",
+    "role": "president",
+    "from": "1874",
+    "until": "1890",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francis_Marindin"
+    ]
+  },
+  {
+    "id": "francis-marindin-1838-fa-referee,",
+    "person": "francis-marindin-1838",
+    "club": "fa",
+    "role": "referee, FA Cup finals 1888, 1889, 1890",
+    "from": "1888-03-24",
+    "until": "1890-03-29",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1889_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1890_FA_Cup_final"
+    ]
+  },
+  {
+    "id": "charles-crump-1840-fa-vice-president",
+    "person": "charles-crump-1840",
+    "club": "fa",
+    "role": "vice-president",
+    "from": "1886",
+    "until": "1923",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Crump_(footballer)"
+    ]
+  },
+  {
+    "id": "charles-clegg-1850-fa-vice-president",
+    "person": "charles-clegg-1850",
+    "club": "fa",
+    "role": "vice-president",
+    "from": "1889",
+    "until": "1890",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Clegg_(footballer)"
+    ]
+  },
+  {
+    "id": "charles-clegg-1850-fa-chairman",
+    "person": "charles-clegg-1850",
+    "club": "fa",
+    "role": "chairman",
+    "from": "1890",
+    "until": "",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Clegg_(footballer)"
+    ]
+  },
+  {
+    "id": "charles-clegg-1850-fa-referee,",
+    "person": "charles-clegg-1850",
+    "club": "fa",
+    "role": "referee, FA Cup final 1892",
+    "from": "1892-03-19",
+    "until": "1892-03-19",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892_FA_Cup_final"
+    ]
+  },
+  {
+    "id": "charles-james-hughes-1853-fa-referee,",
+    "person": "charles-james-hughes-1853",
+    "club": "fa",
+    "role": "referee, FA Cup final 1891",
+    "from": "1891-03-21",
+    "until": "1891-03-21",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Charles_J._Hughes_(footballer)"
+    ]
+  },
+  {
+    "id": "john-holmes-1865-football-alliance-president",
+    "person": "john-holmes-1865",
+    "club": "football-alliance",
+    "role": "president",
+    "from": "1889-05",
+    "until": "",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance"
+    ]
+  },
+  {
+    "id": "harry-mitchell-1865-football-alliance-chairman",
+    "person": "harry-mitchell-1865",
+    "club": "football-alliance",
+    "role": "chairman of the founding meeting, Midland Hotel Derby",
+    "from": "1889-05",
+    "until": "1889-05",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance"
+    ]
   }
 ]
