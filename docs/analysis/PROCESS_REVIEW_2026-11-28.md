@@ -101,3 +101,18 @@ None waits on a test. They wait on a claim, a slice or a hand-off between machin
 
 ## Producer decision (2026-11-28)
 All nine approved as recommended (option A for R-FUT-D1..D9); recorded as **D33** in `docs/ROADMAP.md`.
+
+## Addendum, evening 2026-11-28: why D40
+
+Producer: "match engine is already good enough ... we are waiting on the UI ... and game-breaking bugs ... you keep testing million of tests every tiny change".
+Compared with DarkBlade (7 weeks of agent work against Futtoboru's 2 days):
+
+| Finding | Fix in D40 |
+|---|---|
+| The test rule changed about five times on 2026-11-28 and stayed in four docs that disagreed: CLAUDE.md said "no local gates" and "a merge needs the fast tier" in the same bullet, plus "push only green"; BUILD/STATUS/CODE_GUIDE still said D35 | One rule, a numbered list in CLAUDE.md "Tests: the whole rule" (DarkBlade's "close an item" shape); BUILD.md "The gate" says the same; the others link |
+| Plain `./mvnw verify` runs ~600 tests, so any "build it" runs the fast tier | CLAUDE.md gives the exact `-Dtest` command and `-DskipTests package` for a jar |
+| WORKSTATION's open claims were ECS calibration and a release long pass, while the producer waits on UI and bug fixes | BOARD "Priority (D40)": bugs, then U-20 and the in-game screens; engine frozen |
+| PM briefs restated rules (and drifted); every sub-agent ran on the top model | Briefs at most 15 lines, never restate CLAUDE.md; `.claude/settings.json` sets Sonnet for sub-agents as DarkBlade does |
+
+Changing these rules again needs a producer decision row in ROADMAP; lane briefs never override CLAUDE.md.
+

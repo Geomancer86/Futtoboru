@@ -66,8 +66,8 @@ Never `new Random()`/`Math.random()`. Fork the root: `game.random().fork("match:
 Stream names contain what makes the draw unique (club, day). Same seed = same game; saves store the seed.
 
 ## Tests and tiers (details in [BUILD.md](BUILD.md))
-- Before a merge (D35) a lane runs only the affected tests (`tools/test-changed.sh` / `.ps1`) plus the fast-tier level
-  gate (`python tools/test_level.py --run`, Maven under `tools/suite_lock.py`). Never slow/soak/bot seasons on the laptop.
+- Before a push (D40) a lane runs only its own new tests plus the four guard tests, once; no fast-tier gate, no
+  slow/soak/bot seasons, no playthrough. The rule is CLAUDE.md "Tests: the whole rule".
 - Tags: untagged = fast tier (`./mvnw test`); `@Tag("slow")` (`-Pslow`/`-Pfull`) and `@Tag("soak")` (`-Psoak`) run in
   Jenkins' one unattended daily verdict (D36-1); a 0.x.0 release also needs the hand-played script. A test over ~2 s is slow.
 - Autotests (`src/test/.../autotest`): `PlayerBot` plays as the human through the screens' calls, `GameInvariants`
