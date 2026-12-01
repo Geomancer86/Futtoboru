@@ -230,6 +230,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
     /** AGM-01a: the annual meeting of each club each season, the facts as they were (optional, saveVersion 3). */
     private List<com.rndmodgames.futtoboru.data.AnnualMeetingRecord> annualMeetings = new ArrayList<>();
+    /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
+    private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
 
     /**
      * Proposed Matches
@@ -481,6 +483,39 @@ public class SaveGame implements Serializable {
             approaches = new ArrayList<>();
         }
         return approaches;
+    }
+
+    /** QOL-12: longest pencil note, in characters. */
+    public static final int NOTE_MAX = 140;
+
+    /** @return the pencil note on a man, "" when none */
+    public String getPlayerNote(Long playerId) {
+        String n = playerId == null || playerNotes == null ? null : playerNotes.get(String.valueOf(playerId));
+        return n == null ? "" : n;
+    }
+
+    /** QOL-12: set the note on a man (trimmed, at most {@link #NOTE_MAX} characters); an empty one removes it. */
+    public void setPlayerNote(Long playerId, String text) {
+        if (playerId == null) {
+            return;
+        }
+        if (playerNotes == null) {
+            playerNotes = new java.util.TreeMap<>();
+        }
+        String t = text == null ? "" : text.strip();
+        if (t.length() > NOTE_MAX) {
+            t = t.substring(0, NOTE_MAX).strip();
+        }
+        if (t.isEmpty()) {
+            playerNotes.remove(String.valueOf(playerId));
+        } else {
+            playerNotes.put(String.valueOf(playerId), t);
+        }
+    }
+
+    /** @return every note, player id (as text) to text; never null, read-only */
+    public java.util.Map<String, String> getPlayerNotes() {
+        return playerNotes == null ? java.util.Map.of() : java.util.Collections.unmodifiableMap(playerNotes);
     }
 
     /** @return the annual meetings held, one record per club and season (never null) */
