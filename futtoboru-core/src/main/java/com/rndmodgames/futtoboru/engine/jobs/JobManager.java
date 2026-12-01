@@ -414,6 +414,10 @@ public class JobManager {
                         + today.toLocalDate());
                 if (rng.nextDouble() < staffDeparturePerDay && clubStaffManager.leavePost(club, profession) != null) {
                     left++;
+                    JobOpening advert = createJobOpening(club, profession);
+                    if (advert != null) {
+                        advert.setHeldOpen(true);
+                    }
                 }
             }
         }

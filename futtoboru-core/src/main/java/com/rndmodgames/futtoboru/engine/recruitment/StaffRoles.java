@@ -99,6 +99,14 @@ public final class StaffRoles {
         }
         Profession manager = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
         for (Club club : ContractManager.uniqueClubs(game)) {
+            // D36-9b: a secretary the job board appointed has no judgement yet (he would recruit blind): he gets his own
+            Person boardSecretary = holder(game, club, secretary);
+            if (boardSecretary != null && boardSecretary != owner && boardSecretary.getJudgement() == null) {
+                boardSecretary.setJudgement(judgementFor(Profession.SECRETARY, networkOf(club),
+                        root.fork("judge:" + boardSecretary.getId())));
+                RandomSource languages = DatabaseLoader.getRandom() != null ? DatabaseLoader.getRandom() : root;
+                LanguageGenerator.assign(boardSecretary, DatabaseLoader.getInstance().getLanguageData(), null, languages);
+            }
             // a secretary-manager the job market appointed (old saves; the fallback of secretaryOf) judges too
             Person secretaryManager = holder(game, club, manager);
             if (secretaryManager != null && secretaryManager != owner && secretaryManager.getJudgement() == null) {
@@ -116,14 +124,16 @@ public final class StaffRoles {
         return appointed;
     }
 
-    /** D36-9b: a secretary post on the job board is filled at its advert's deadline (JobManager), not here. */
+    /** D36-9b: a secretary who left of his own accord: the club appoints at the advert's deadline (JobManager), not here.
+     * A dismissed secretary is replaced the next day as before (his post may be on the board meanwhile). */
     private static boolean advertised(SaveGame game, Club club, Profession post) {
         if (game.getActiveJobOpenings() == null) {
             return false;
         }
         for (com.rndmodgames.futtoboru.data.jobs.JobOpening job : game.getActiveJobOpenings()) {
             if (job != null && job.getStatus() == com.rndmodgames.futtoboru.data.jobs.JobStatus.OPEN
-                    && club.getId().equals(job.getClubId()) && post.getId().equals(job.getProfessionId())) {
+                    && job.isHeldOpen() && club.getId().equals(job.getClubId())
+                    && post.getId().equals(job.getProfessionId())) {
                 return true;
             }
         }
