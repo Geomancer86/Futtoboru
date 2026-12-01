@@ -1,0 +1,57 @@
+# Research plan (D42): the staging pack, batch by batch
+
+The driver for the continuous research track. The WORKSTATION PM keeps **two research lanes running at all
+times**, takes the next `todo` batch from the queue, merges each result, folds it and pushes, then starts the next.
+Any new or restarted session resumes from this file (see "Resume"). Only the PM edits this file.
+
+## The loop (PM)
+1. Pick the first `todo` batch; set it `running` with branch `ws/R-<id>` and today's date; push.
+2. Launch a Sonnet lane in a worktree with the **lane brief** below (prompt = brief + the batch row). Two at a time,
+   never two batches that write the same `incoming/` folder.
+3. On hand-back: `git merge --no-ff origin/ws/R-<id>` on develop → `python tools/data/fold_incoming.py <id>` →
+   `python tools/data/validate_staging.py --quiet` (0 errors) → `python tools/data/staging_status.py` →
+   commit, push, set the batch `merged` with its numbers in one line, start the next batch at once.
+4. Add new batches found by lanes (their "next" lines) to the end of the queue. Glance at Jenkins once per few merges.
+5. A batch that hits its source ceiling is `merged` with its gaps listed. Never retry the same dead sources, and never
+   get around a bot check or paywall.
+
+## Resume (after a restart, a crash or a new session)
+1. `git fetch origin`; read this file and the bottom of `docs/log/WORKSTATION.md`.
+2. For each `running` batch: if `origin/ws/R-<id>` has commits not in develop, merge + fold as in step 3 (lanes push
+   after every sub-batch, so partial work survives) and relaunch the lane for the remainder with "continue from
+   your branch"; if the branch is missing, relaunch the batch from scratch.
+3. Recreate the watchdog cron (session-only) and continue the loop.
+
+## Lane brief (copy as the prompt, then append the batch row)
+> You are a WORKSTATION research lane of Futtoboru (repo G:\git\futtoboru). Read CLAUDE.md, docs/DATA_MODEL.md,
+> docs/data/staging/README.md and the batch row below. `git fetch origin && git checkout -B ws/R-<id> origin/develop`
+> (the worktree default base is main — wrong; if the branch exists on origin, check it out and continue it).
+> Write ONLY in `docs/data/staging/incoming/<id>/` using the same file names and record shapes as the top-level
+> staging files (clubs, grounds, people, places, era/events, text/en/history, seasons/<s>/squads, proposed/*).
+> Reuse ids from core + staging (one man = one id); men with no birth year: 1865 placeholder (core's Burnley
+> precedent); every record has source URLs and an honest confidence; never invent names; never circumvent bot
+> checks. Facts for core records go to `incoming/<id>/proposed/core_corrections.json` (core is read-only).
+> Check with `python tools/data/validate_staging.py --incoming <id>` → 0 errors (if `--incoming` does not exist yet, copy staging + your folder into a temp layout and run the validator on it). Commit every ~30 min (author
+> `77251262+Geomancer86@users.noreply.github.com`, `sh tools/hooks/pre-commit` via Bash first) and push
+> `ws/R-<id>` each time. Write `incoming/<id>/RESEARCH.md` (sources, gaps, unsure id pairs, 1-3 "next" batch ideas).
+> Report: branch, sha, counts per file, gaps, model + minutes. Stop at ~90 minutes or at the source ceiling.
+
+## Queue
+| Id | Batch | Status | Branch / result |
+|---|---|---|---|
+| T-01 | Tooling: `tools/data/fold_incoming.py <id>` (fold an incoming folder by id: new → add, identical → drop, differing → keep top-level + union sources + list in RESEARCH; squads append per club; delete folder) and `validate_staging.py --incoming <id>` (validate staging + that folder), with pytest; T-01 edits tools/data only, not incoming/ | running | `ws/R-T-01` 2026-12-01 |
+| R-01 | Placeholder sweep: sourced birth dates/places for the ~120 staged 1865 placeholders (Wikipedia player pages, englandstats, club history sites); core placeholders → proposed/core_corrections.json | running | `ws/R-R-01` 2026-12-01 |
+| R-02 | FA Cup 1888-89 to 1891-92 line-ups (finals, semis, quarter-finals) → squad entries + men; matches as era news events for the notable ones | todo | |
+| R-03 | Football Alliance 1889-92 squads (11 empty clubs) from club history sites (Newton Heath/MUFC history, Wednesday, Small Heath/Blues, Ardwick/City, Bootle, Walsall, Birmingham St George's, Long Eaton, Lincoln, Burton) | todo | |
+| R-04 | Club officials: secretaries, chairmen/presidents, committee men, trainers of every 1888-92 League and Alliance club (the game's secretary career needs them) | todo | |
+| R-05 | Governing bodies: Football League management committee, FA council, referees and umpires 1888-92, League AGM dates and votes | todo | |
+| R-06 | Census 1881/1891 populations + county/region for every staged place (Wikipedia town pages, GENUKI); add lat/lon from Wikipedia coordinates | todo | |
+| R-07 | Grounds deepening 1888-92: openings, capacities, records, landlords, rents, moves, pavilions, enclosures (club histories, Wikipedia, Simon Inglis references cited by pages) | todo | |
+| R-08 | More real clubs: Northern League, Midland League, Football Combination 1888-92 (clubs, grounds, towns) | todo | |
+| R-09 | Scotland + Ireland squads fill (Celtic, Hearts, Third Lanark, Renton, St Mirren, Linfield, Distillery, Glentoran, Cliftonville...) | todo | |
+| R-10 | Wales: Welsh Cup 1888-92, Wrexham, Chirk, Druids, Newtown, Bangor; Welsh internationals | todo | |
+| R-11 | International football 1888-92: Home Championship matches, caps (link to staged/core men), first matches abroad | todo | |
+| R-12 | Era events: society and money 1888-92 (Russian flu 1889-90, strikes, wages/registration/transfer rules, Saturday half-holiday, railways and fares) as news events with sources | todo | |
+| R-13 | Football beyond Britain 1888-92: Argentina 1891 league, USA AFA, Netherlands, Denmark, Switzerland, Belgium early clubs (countries/places/clubs) | todo | |
+| R-14 | Spanish history texts (`text/es/history.json` shape) for every staged club with English history | todo | |
+| R-15 | Season 1892-93 (First + Second Division): clubs, grounds, squads, events — first post-1.0 pack research | todo | |

@@ -227,3 +227,4 @@
 - 2026-12-01 · CLAIM · WS lane D `ws/FOLD-03`: fold scotland-ireland + staging status table.
 - 2026-12-01 · MERGE · FOLD-03 @ b4136da3 · Scotland/Ireland folded; incoming/ gone; `tools/data/staging_status.py` + status table in docs/data/staging/README.md (1889-90: 24 clubs, 11 squads ≥11; 1890-91: 18/6; 1891-92: 18/9; Scotland/Ireland: 25 clubs, 4 squads, 32 places). Checks: validate_staging 0 errors, pytest tools/data 92 passed, core validate 0 errors. Sonnet, ~20 min.
 - 2026-12-01 · DONE · D42 content round 1 (HIST-01..04, FOLD-01..03, PLACES-01). Lanes C, D released. Next (not started): print-source squad fill, promotion lane into core after 15 Dec with BOOK3PRO's places answer.
+- 2026-12-01 · CLAIM · D42 research track driven by docs/data/staging/PLAN.md (2 lanes always on; resume procedure in the plan). Running: T-01 `ws/R-T-01`, R-01 `ws/R-R-01`.
