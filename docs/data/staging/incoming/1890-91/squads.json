@@ -1,0 +1,84 @@
+[
+  {
+    "club": "everton",
+    "ground": "anfield",
+    "players": [
+      "jack-angus-1865",
+      "andrew-hannah-1864",
+      "dan-doyle-1864",
+      "johnny-holt-1865",
+      "alec-brady-1865",
+      "fred-geary-1868",
+      "edgar-chadwick-1869",
+      "alf-milward-1865",
+      "alex-latta-1867",
+      "charlie-parry-1869",
+      "david-jardine-1867",
+      "robert-smalley-1865"
+    ],
+    "notes": "1890-91 champions. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season. Gaps (no sourced birth): Daniel Kirkwood, William Campbell, Jack Elliott, Duncan McLean, Tom Wylie, Patrick Gordon, Hope Robertson, Alex Lochhead. Core ids alec-brady-1865 (b. 1870, Burnley 1888-89) and david-jardine-1867 (Bootle GK) are matched by name and nationality only (unverified)."
+  },
+  {
+    "club": "sunderland",
+    "ground": "newcastle-road",
+    "players": [
+      "ned-doig-1866",
+      "tom-porteous-1865",
+      "john-auld-1862",
+      "hughie-wilson-1869",
+      "david-hannah-1867",
+      "john-campbell-1869"
+    ],
+    "notes": "First League season. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season. Gaps: William Kirkley, John Oliver, John Murray, Will Gibson, John Spence, John Harvey, John Smith, Jimmy Millar (two birth dates conflict), James Gillespie, John Scott. core john-campbell-1869 matched by name/nationality (Celtic and Sunderland man), unverified."
+  },
+  {
+    "club": "burnley",
+    "ground": "turf-moor",
+    "players": [
+      "william-bury-1865",
+      "james-duerden-1866",
+      "robert-haresnape-1866",
+      "jack-keenan-1865",
+      "sandy-lang-1865",
+      "bill-mcfettridge-1865",
+      "john-yates-1861",
+      "claude-lambie-1868"
+    ],
+    "notes": "Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season. Gaps (no sourced birth or id clash): Billy Bowes, John Brodie (core john-brodie-1862 is a Wolves man, unresolved), Zacharious Carr, Thomas Crossley, Jimmy Hill, Archibald Kaye, Robert Marr, Alexander McLardie, Joseph Nash, Tom Nicol, John Oswald, T Patterson, Walter Place, Daniel Spiers, Alec Stewart, John Walker. core john-yates-1861 (Jack Yates) matched by name."
+  },
+  {
+    "club": "west-bromwich-albion",
+    "ground": "stoney-lane",
+    "players": [
+      "tom-pearson-1866",
+      "jem-bayliss-1865",
+      "charlie-perry-1864",
+      "george-woodhall-1864"
+    ],
+    "notes": "Only the goalscorers named on https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season who match core ids; the season page has no squad table. Gaps: Frank Dyer (core frank-dyer-1867 is a Bolton man, unresolved), Burns, Willie Groves, Roddy McLeod, Sammy Nicholls, Riley, Harry Gardiner, T. Perry."
+  },
+  {
+    "club": "aston-villa",
+    "ground": "wellington-road",
+    "players": [
+      "albert-brown-1862",
+      "dennis-hodgetts-1863",
+      "albert-allen-1867"
+    ],
+    "notes": "Only goalscorers named on https://en.wikipedia.org/wiki/1890%E2%80%9391_Aston_Villa_F.C._season who match core ids; no squad table. Gaps: Walter Evans, Fred Marshall, Tom McKnight, Charles Harley, George Campbell, James Brown, Charlie Athersmith, Billy Dickson, Jimmy Cowan, Jack Graham, Daniel Paton."
+  },
+  {
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "players": [
+      "bill-rowley-1863",
+      "wilf-merritt-1865",
+      "tommy-clare-1865",
+      "alf-underwood-1869",
+      "alf-edge-1865",
+      "charlie-baker-1865",
+      "peter-coupar-1866"
+    ],
+    "notes": "Football Alliance champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Stoke_F.C._season. Gaps: Ike Brookes, George Bateman, Jack Eccles, Davy Brodie, Davy Christie, Hughie Clifford, Hughie Phillips, Lewis Ballham, Billy Dunn, Willie Naughton, Wilmot Turner. core peter-coupar-1866 (Sunderland Albion in core) matched by name, unverified."
+  }
+]
