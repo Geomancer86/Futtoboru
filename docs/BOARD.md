@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | REL-0.6 pre-release long pass on Jenkins (DEV smoke + playthrough, Soak) — PM | WORKSTATION | `—` | 2026-11-28 |
 | E-21n viewer bugs: Skip to result black screen; player scale vs depth (producer 2026-12-01: fix now) | WORKSTATION | `ws/E-21n-viewer-bugs` | 2026-12-01 |
 | U-21 UI leftovers: MainGameScreen sideways overflow, Inbox panes, Schedule/Calendar usable (PT-D03/D04) | WORKSTATION | `ws/U-21-ui-leftovers` | 2026-12-01 |
+| SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
