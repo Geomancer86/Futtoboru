@@ -1,0 +1,189 @@
+[
+  {
+    "id": "dumbarton",
+    "name": "Dumbarton",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumbarton"
+    ],
+    "notes": "Home of Dumbarton FC (Boghead Park). No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "renton",
+    "name": "Renton",
+    "kind": "village",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton,_West_Dunbartonshire"
+    ],
+    "notes": "Village in the Vale of Leven, West Dunbartonshire; dye works of William Stirling and Sons; home of Renton FC. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "alexandria",
+    "name": "Alexandria",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandria,_West_Dunbartonshire"
+    ],
+    "notes": "Vale of Leven town; home of Vale of Leven FC, backed by the Orr-Ewing dye works. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "cambuslang",
+    "name": "Cambuslang",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang"
+    ],
+    "notes": "Lanarkshire town; home of Cambuslang FC (Whitefield Park). No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "paisley",
+    "name": "Paisley",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paisley"
+    ],
+    "notes": "Renfrewshire town; home of St Mirren and Abercorn. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "glasgow",
+    "name": "Glasgow",
+    "kind": "city",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow"
+    ],
+    "notes": "Home of Celtic, Rangers, Third Lanark, Clyde and Cowlairs; its districts are staged separately. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "govan",
+    "name": "Govan",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Govan"
+    ],
+    "notes": "Glasgow south bank; the Ibrox area is where Rangers moved in 1887. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "parkhead",
+    "name": "Parkhead",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parkhead"
+    ],
+    "notes": "East Glasgow; site of the first Celtic Park (1888-92). No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "springburn",
+    "name": "Springburn",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Springburn"
+    ],
+    "notes": "North Glasgow railway-works district; home of Cowlairs FC. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "bridgeton",
+    "name": "Bridgeton",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridgeton,_Glasgow"
+    ],
+    "notes": "East Glasgow; Clyde's Barrowfield Park was on its edge. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "edinburgh",
+    "name": "Edinburgh",
+    "kind": "city",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edinburgh"
+    ],
+    "notes": "Home of Hearts, Leith Athletic and St Bernard's. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "gorgie",
+    "name": "Gorgie",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorgie"
+    ],
+    "notes": "West Edinburgh; Tynecastle Park, Hearts' ground. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "leith",
+    "name": "Leith",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith"
+    ],
+    "notes": "Port of Edinburgh; home of Leith Athletic. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "belfast",
+    "name": "Belfast",
+    "kind": "city",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belfast"
+    ],
+    "notes": "Home of every 1890-92 Irish League club but Milford. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "ballynafeigh",
+    "name": "Ballynafeigh",
+    "kind": "district",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballynafeigh"
+    ],
+    "notes": "South Belfast district; Ulster FC. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "ligoniel",
+    "name": "Ligoniel",
+    "kind": "village",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ligoniel"
+    ],
+    "notes": "Village on the outskirts of Belfast in 1881; Ligoniel FC. No population (1881/1891 census not reached); no lat/lon."
+  },
+  {
+    "id": "milford-armagh",
+    "name": "Milford",
+    "kind": "village",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milford,_County_Armagh"
+    ],
+    "notes": "Co. Armagh village; Milford FC, the only non-Belfast Irish League club of 1890-91 (the page fetched was the club's, so the place page is unread). No population (1881/1891 census not reached); no lat/lon."
+  }
+]
