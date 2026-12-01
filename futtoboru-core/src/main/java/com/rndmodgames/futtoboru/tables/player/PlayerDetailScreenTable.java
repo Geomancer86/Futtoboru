@@ -904,8 +904,25 @@ public class PlayerDetailScreenTable extends VisTable {
                 + LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(tier)));
         badge.setColor(UiTheme.color(fanTierColor(tier)));
         text.add(badge).left();
+        text.row();
+        text.add(noteLine(save, currentPlayer)).left();
         header.add(text).left().top();
         place(header);
+    }
+
+    /** QOL-12: "Note: [..........]" up to 140 characters, saved as he types (the secretary's own book). */
+    private VisTable noteLine(com.rndmodgames.futtoboru.system.SaveGame save, Player player) {
+        VisTable line = new VisTable(true);
+        VisLabel label = new VisLabel(LanguageModLoader.getValue("player_note_label"));
+        label.setColor(UiTheme.color("text.secondary"));
+        line.add(label).left();
+        com.kotcrab.vis.ui.widget.VisTextField field =
+                new com.kotcrab.vis.ui.widget.VisTextField(save.getPlayerNote(player.getId()));
+        field.setMaxLength(com.rndmodgames.futtoboru.system.SaveGame.NOTE_MAX);
+        field.setMessageText(LanguageModLoader.getValue("player_note_hint"));
+        field.setTextFieldListener((f, c) -> save.setPlayerNote(player.getId(), f.getText()));
+        line.add(field).left().width(UiTheme.size("col.wide") * 3);
+        return line;
     }
 
     /** The contract line: the type and pay from the club's contract, or "no contract". */

@@ -165,6 +165,7 @@ public class PlayersListTable extends VisTable {
             nameCell.add(thumbnail(player)).size(UiTheme.size("portrait.thumb.w"), UiTheme.size("portrait.thumb.h"))
                     .padRight(UiTheme.space("xs"));
             nameCell.add(playerDetailLink).left().expandX();
+            nameCell.add(noteMark(player)).padLeft(UiTheme.space("xs"));
             this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
 
             this.add(new VisLabel(PersonDisplay.ageText(player.getPerson(), today))).width(UiTheme.size("table.squad.age"));
@@ -182,6 +183,18 @@ public class PlayersListTable extends VisTable {
                 addAttributeCell(player, a.change(), a.value().apply(player));
             }
         }
+    }
+
+    /** QOL-12: a small "note" mark on a man the secretary has written about; the note is its tooltip. */
+    private VisLabel noteMark(Player p) {
+        String note = game.getSession().getGame().getPlayerNote(p.getId());
+        if (note.isEmpty()) {
+            return new VisLabel("");
+        }
+        VisLabel mark = new VisLabel(LanguageModLoader.getValue("player_note_mark"));
+        mark.setColor(UiTheme.color("text.muted"));
+        UiTooltips.tipText(mark, note);
+        return mark;
     }
 
     /** QOL-04: one man as a row of the pure list data. */
