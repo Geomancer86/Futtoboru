@@ -234,3 +234,4 @@
 - 2026-12-01 · NOTE · for BOOK3PRO · WHY-01a touched `engine/committee` (`CommitteeManager.weeklyDelta` overload filling movers) and `data/ClubCommittee`; RET-01 touched `ContractManager.answer` (stores the refusal reason). Additive, no dice. Lanes: stage bundles with `git -c core.autocrlf=false add`; a branch that rewrites line endings gets merged with `-Xignore-cr-at-eol`.
 - 2026-12-01 · NOTE · all WORKSTATION cards due before sitting 1 are on develop; sitting-1 build next.
 - 2026-12-01 · NOTE · log dates fixed (entries were written as 12-02 by mistake). Sitting-1 build: jar from develop 4fdd58f6 kept in the private playable folder (not committed here).
+- 2026-12-01 · MERGE · R T-01 @ da3cd9db · fold_incoming.py + validate_staging --incoming (102 data tests). Sonnet ~15 min. CLAIM R-02 `ws/R-R-02` FA Cup line-ups.
