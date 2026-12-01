@@ -146,7 +146,8 @@ public interface ActorSprites {
     /** A chosen picture: the sprite, its texel size in screen pixels and an optional overlay (mud) with its alpha. */
     final class Frame {
         public Sprite sprite;
-        public int texel = 1;
+        /** Screen pixels per texel ({@link SpriteScale#size}: continuous in depth, may be fractional). */
+        public float texel = 1;
         public Sprite overlay;
         public float overlayAlpha;
         /** What was chosen (tests, debug): animation name, direction 0..7, frame. */

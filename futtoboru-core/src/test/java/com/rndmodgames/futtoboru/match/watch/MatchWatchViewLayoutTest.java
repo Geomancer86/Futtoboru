@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.match.watch;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -19,5 +20,20 @@ class MatchWatchViewLayoutTest {
     void sameSizeOrMinimizedDoesNot() {
         assertFalse(MatchWatchView.needsRefit(1280, 720, 1280, 720));
         assertFalse(MatchWatchView.needsRefit(1280, 720, 0, 0)); // minimized
+    }
+
+    @Test
+    void skipShowsThePlayingLineUntilTheMatchIsOver() {
+        assertTrue(MatchWatchView.showsSkipLine(true, false));
+        assertFalse(MatchWatchView.showsSkipLine(true, true));
+        assertFalse(MatchWatchView.showsSkipLine(false, false));
+        assertFalse(MatchWatchView.showsSkipLine(false, true));
+    }
+
+    @Test
+    void skippingRedrawsThePitchFrozenNotBlack() {
+        assertEquals(0.0, MatchWatchView.viewerFrameSeconds(true, 0.016f), 0.0); // drawn, no time passes
+        assertEquals(0.016, MatchWatchView.viewerFrameSeconds(false, 0.016f), 1e-6);
+        assertEquals(0.1, MatchWatchView.viewerFrameSeconds(false, 0.5f), 1e-6); // capped
     }
 }

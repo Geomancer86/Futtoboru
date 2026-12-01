@@ -87,6 +87,34 @@ public final class SpriteScale {
         return choice >> 8;
     }
 
+    /**
+     * E-21n: screen pixels per texel that draw a sheet at exactly the perspective size of its depth. Players, officials
+     * and the ball use this instead of the whole-pixel {@link #texel(int)}: rounding the texel to whole screen pixels
+     * made the drawn size a step function of depth (at magnification 2 a man at 14.9 screen px/m drew at 1 px per
+     * texel, one a few centimetres nearer at 15.1 at 2: half and double size side by side). Size is now continuous in
+     * depth, the same for every man at the same depth; the sheet choice ({@link #choose}) is unchanged.
+     *
+     * @param artPixelsPerMetre perspective scale at the sprite's depth ({@link ViewCamera#scale(double)})
+     * @param magnification     screen pixels per art pixel (at least 1)
+     * @param sheet             sheet scale drawn (1 or 2)
+     */
+    public static float size(double artPixelsPerMetre, int magnification, int sheet) {
+        int m = Math.max(1, magnification);
+        return (float) (Math.max(1e-3, artPixelsPerMetre) * m / (BASE_PIXELS_PER_METRE * Math.max(1, sheet)));
+    }
+
+    /**
+     * The ball's continuous texel size, matching {@link #chooseBall}: in the default view the small 1x frame at the 2x
+     * players' texel size (so it keeps its proportion to them), in the wide view {@link #size} of its sheet.
+     */
+    public static float ballSize(double artPixelsPerMetre, int magnification, double viewPixelsPerMetre) {
+        int m = Math.max(1, magnification);
+        if (viewPixelsPerMetre * m >= FINE_PIXELS_PER_METRE - 1e-9) {
+            return size(artPixelsPerMetre, m, 2);
+        }
+        return size(artPixelsPerMetre, m, sheet(chooseBall(artPixelsPerMetre, m, viewPixelsPerMetre)));
+    }
+
     /** Screen pixels per texel of a choice. */
     public static int texel(int choice) {
         return choice & 0xFF;
@@ -108,6 +136,11 @@ public final class SpriteScale {
      * snapped to the screen grid, so every texel edge is a screen pixel edge.
      */
     public static void draw(Batch batch, ActorSprites.Sprite s, double sx, double sy, int texel, int magnification) {
+        draw(batch, s, sx, sy, (float) texel, magnification);
+    }
+
+    /** As {@link #draw(Batch, ActorSprites.Sprite, double, double, int, int)} at a fractional texel size ({@link #size}). */
+    public static void draw(Batch batch, ActorSprites.Sprite s, double sx, double sy, float texel, int magnification) {
         int m = Math.max(1, magnification);
         float k = texel / (float) m;
         float px = snap(sx, m);
