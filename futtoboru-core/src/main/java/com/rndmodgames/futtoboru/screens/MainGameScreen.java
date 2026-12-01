@@ -149,6 +149,7 @@ public class MainGameScreen implements Screen {
             int inset = (int) (UiTheme.size("game.gap") * 3);
             toastManager.setScreenPadding(inset, inset);
         }
+        com.rndmodgames.futtoboru.tables.recruitment.SigningForm.setToaster(this::toastShort); // BUG-05
         toastManager.toFront(); // TODO FIX: showing the toast in front/foreground is not priority as they are mostly for debug
         
         //
