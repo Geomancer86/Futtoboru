@@ -27,6 +27,17 @@
         "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
         "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
       ]
+    },
+    "sunderland": {
+      "hook": "A teachers' club from the Wear, brought into the League in the third season in Stoke's place.",
+      "history": [
+        "Sunderland began in October 1879 as Sunderland and District Teachers, founded by the schoolmaster James Allan; the club itself dates its formal creation to 25 September 1880. From 1886 they played at Newcastle Road.",
+        "In 1890 the League did not re-elect Stoke, and Sunderland were voted in for the third season. They finished seventh in 1890-91 with 23 points, after a two-point deduction. Their stand-in squad leaned heavily on Scotsmen such as the goalkeeper Ned Doig from Blackburn Rovers."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      ]
     }
   },
   "person": {}

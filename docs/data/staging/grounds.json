@@ -6,7 +6,8 @@
     "description": "Darwen's ground, originally the home of Darwen Cricket Club with football played in the north-west corner. A 1,200-seat covered stand stood on the western touchline and a temporary stand went up on the east side in the season. Record crowd 14,000 for a friendly with Blackburn Rovers on 18 March 1882.",
     "sources": [
       "https://en.wikipedia.org/wiki/Barley_Bank",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
     ],
     "notes": "Capacity 12,500 as given for 1889-90 on the Football Alliance season page; opened year not found (cricket ground older than the football club's 1875 association start). Ownership and rent not found."
   },
@@ -19,8 +20,39 @@
     "sources": [
       "https://en.wikipedia.org/wiki/North_Road_(stadium)",
       "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Newton_Heath_L%26YR_F.C."
     ],
-    "notes": "Capacity about 12,000 originally (an estimate in the sources), about 15,000 after 1891. Opened year not staged: the club used the field from its founding in 1878, first recorded matches 1880."
+    "notes": "Capacity about 12,000 originally (an estimate in the sources), about 15,000 after 1891. Opened year not staged: the club used the field from its founding in 1878, first recorded matches 1880.",
+    "opened": 1878
+  },
+  {
+    "id": "molineux",
+    "name": "Molineux",
+    "opened": 1889,
+    "ownedByClub": false,
+    "description": "Wolverhampton Wanderers' home from 1889; the grounds were sold to the Northampton Brewery, which rented them to the club. First League match there 7 September 1889, a 2-0 win over Notts County before about 4,000. Replaces Dudley Road (1881-1889) for 1890-91.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ]
+  },
+  {
+    "id": "newcastle-road",
+    "name": "Newcastle Road",
+    "description": "Sunderland's home ground from 1886 until 1898 (then Roker Park, opened 10 September 1898). Opening date not given by the source.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+    ]
+  },
+  {
+    "id": "town-ground-nottingham",
+    "name": "Town Ground (Nottingham)",
+    "opened": 1890,
+    "ownedByClub": true,
+    "description": "Nottingham Forest bought Councillor Woodward's Field at the end of Arkwright Street in July 1890 and opened the Town Ground on 2 October 1890 with a 4-2 win over Queen's Park before 3,500; original covered stand held 1,000. Forest left for the City Ground in September 1898. Forest's earlier ground in the core pack is gregory-ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)"
+    ]
   }
 ]
