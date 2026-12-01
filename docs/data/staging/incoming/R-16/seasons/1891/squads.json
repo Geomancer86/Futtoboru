@@ -1,0 +1,26 @@
+[
+  {
+    "club": "st-andrews-athletic-ar",
+    "ground": "montes-de-oca-barracas",
+    "players": [
+      "charles-douglas-moffatt-1870",
+      "alec-lamont-1865"
+    ],
+    "notes": "Only men named on the cited pages (Moffatt in the playoff; Lamont a player). No full line-up found."
+  },
+  {
+    "club": "old-caledonians",
+    "ground": "estacion-sola-barracas",
+    "players": [
+      "e-wilson-old-caledonians-1865"
+    ],
+    "notes": "Only E. Wilson (playoff scorer) is named. No full line-up found."
+  },
+  {
+    "club": "buenos-aires-and-rosario-railway",
+    "players": [
+      "frederick-archer-1865"
+    ],
+    "notes": "Only the league's top scorer is named."
+  }
+]

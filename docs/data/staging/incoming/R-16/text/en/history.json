@@ -1,0 +1,93 @@
+{
+  "club": {
+    "lomas-athletic": {
+      "hook": "The English school club of Lomas de Zamora that won the first three Argentine championships of the AFA era.",
+      "history": [
+        "Lomas Athletic began on 15 March 1891 as the Lomas Academy Athletic Club, formed by pupils and old boys of a school in the railway suburb of Lomas de Zamora, with Thomas Dodds as first president. It was renamed Lomas Athletic Club within a couple of years.",
+        "When Alexander Watson Hutton founded the new Argentine Association Football League in February 1893, Lomas joined and won its first championship with 15 points from 8 games; W. Leslie was top scorer. They won again in 1894 and 1895, the first side to retain the title. The football section closed in 1909."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lomas_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "flores-athletic": {
+      "hook": "A Caballito club on the old polo lot, runner-up in the first official league.",
+      "history": [
+        "Flores Athletic is first mentioned in The Standard on 15 January 1893. It played at the Flores Old Ground in Caballito, on the lot of Argentina's first polo match. It debuted on 22 April 1893, losing 4-2 to Quilmes Rovers, and finished second that year. James Gifford was top scorer in 1894. The club dissolved about 1907."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "st-andrews-athletic-ar": {
+      "hook": "The Scottish school side that took the first Argentine title in 1891.",
+      "history": [
+        "St. Andrew's grew out of St Andrew's Scots School in Barracas and was formed in 1890 with railwaymen. In 1891 it tied on 13 points with Old Caledonians and won the playoff 3-1 after extra time at the Flores Old Ground on 13 September, Charles Moffatt scoring three. The club faded about 1894."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "old-caledonians": {
+      "hook": "Scottish builders of a waterworks palace who shared the first title.",
+      "history": [
+        "Old Caledonians were founded in 1890 in Barracas by Scots working for Batman, Parsons and Bateman on the Palacio de Aguas Corrientes. They finished level with St. Andrew's in 1891 and lost the playoff. They dissolved in 1894 when the works ended and the men left."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club",
+        "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "buenos-aires-english-high-school": {
+      "hook": "Watson Hutton's school team, forerunner of Alumni.",
+      "history": [
+        "Alexander Watson Hutton opened the Buenos Aires English High School in 1884 and made football part of its lessons. Its pupils entered the 1893 league he founded, but the side retired after eight matches. It sat out 1894, came last in 1895, and in 1898 became the English High School Athletic Club, later Alumni."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
+        "https://en.wikipedia.org/wiki/Alexander_Watson_Hutton"
+      ]
+    },
+    "rosario-athletic-club": {
+      "hook": "The railwaymen's club from Rosario, the first provincial side in the Primera.",
+      "history": [
+        "Rosario Athletic began as Rosario Cricket Club on 27 March 1867 among British railway workers. It played at Plaza Jewell from 1889 and took part in the Primera only in 1894, finishing second to Lomas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rosario_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "quilmes-rovers": {
+      "hook": "The Quilmes footballers, founder members of the 1893 league.",
+      "history": [
+        "The Quilmes Rovers football side came from the British community of Quilmes and was a founding member of the 1893 league, finishing third that year. It took part again in 1895 and joined the Quilmes Cricket Club in November 1897."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Quilmes_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "lobos-athletic-club": {
+      "hook": "A country club founded for the youth of Lobos.",
+      "history": [
+        "Lobos Athletic was founded on 3 July 1892, with Edmundo Kirk as first president, 'to serve as an entertainment for the youth of Lobos'. It entered the Primera in 1894 and finished fourth."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lobos_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    }
+  },
+  "person": {
+    "alexander-watson-hutton-1853": {
+      "bio": "Born in Glasgow on 10 June 1853, Watson Hutton came to Buenos Aires in 1882, founded the Buenos Aires English High School in 1884 and on 21 February 1893 founded the Argentine Association Football League, becoming its first president. He died in Buenos Aires on 9 March 1936.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alexander_Watson_Hutton"
+      ]
+    }
+  }
+}
