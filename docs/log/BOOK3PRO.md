@@ -111,3 +111,4 @@
 - 2026-12-01 · MERGE · PT-D02 @ d319d2d8 · Personal details: identity, post + committee standing, season record, career (club's finished seasons), menu links; `ManagerDetailsData` + tests. Save has no manager contract or per-manager career, so wage = committee limit and career = current club's seasons.
 - 2026-12-01 · CLAIM · PT-C04 candidate picks (Sonnet).
 - 2026-12-01 · MERGE · PT-D01 @ 09563d8c · Authorities page: bodies (League, FA, IFAB), club's pending registrations + re-election meeting + letters, era circulars in force, registration rules, member clubs; `AuthorityOverview` + tests. No officers/fines (not modelled). Bundle conflict with PT-D02 (both appended keys) resolved keeping both; guards + new tests green on the merged tree.
+- 2026-12-01 · CLAIM · PT-C02 visible training/XI feedback (Sonnet).
