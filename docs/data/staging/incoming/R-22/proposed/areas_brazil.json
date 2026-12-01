@@ -1,0 +1,57 @@
+[
+  {
+    "id": "sao-paulo-city-area",
+    "name": "São Paulo",
+    "country": "brazil",
+    "weight": 0.014,
+    "places": [
+      "São Paulo",
+      "Bom Retiro",
+      "Consolação",
+      "Brás"
+    ],
+    "confidence": "estimate",
+    "sources": [
+      "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/chamadas/312_censo_br-rm-uf-msp_pop-abs_1872-2022_final_1715804954.htm",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_futebol_do_Brasil",
+      "https://agenciadenoticias.ibge.gov.br/pt/agencia-noticias/33495-em-150-anos-conheca-a-historia-que-o-censo-conta.html?lang=pt-BR",
+      "estimate: 239,820 in the municipality in the 1900 census against 17,438,434 in Brazil (IBGE series via search summary), 1.4%, rounded"
+    ],
+    "notes": "Home of the whole 1902-06 Paulista league. 1890: 64,934 of 14,333,915 (0.45%): the weight is the 1900 share because the Paulista league starts in 1902 and the city quadrupled in the decade. Both censuses are defective."
+  },
+  {
+    "id": "rio-de-janeiro-area",
+    "name": "Rio de Janeiro",
+    "country": "brazil",
+    "weight": 0.043,
+    "places": [
+      "Rio de Janeiro",
+      "Laranjeiras",
+      "Botafogo",
+      "Humaitá",
+      "Flamengo",
+      "Bangu",
+      "Tijuca"
+    ],
+    "confidence": "estimate",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Demografia_do_Rio_de_Janeiro_(cidade)",
+      "estimate: 746,749 in the city in the 1900 census (disputed: 691,565 in an EB 1911 table) against 17,438,434 in Brazil, 4.3% (4.2% with 691,565), rounded"
+    ],
+    "notes": "The capital (Distrito Federal): 522,651 in 1890 (3.6% of 14.3 million). Niterói across the bay is left in the rest of Brazil because it belonged to Rio de Janeiro state."
+  },
+  {
+    "id": "brazil-rest",
+    "name": "Rest of Brazil",
+    "country": "brazil",
+    "weight": 0.943,
+    "places": [
+      "Niterói"
+    ],
+    "confidence": "estimate",
+    "sources": [
+      "estimate: 1 minus the two city shares"
+    ],
+    "notes": "Rural and small-town Brazil plus the other state capitals (Bahia, Pernambuco, Rio Grande do Sul, Minas: football starts there 1901-05, none staged). Weights sum to 1.0."
+  }
+]
