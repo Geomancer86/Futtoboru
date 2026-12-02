@@ -472,7 +472,13 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
      */
     private void ranking(int i, boolean keeper) {
         PerceptionComponent pc = perception[i];
-        double tMe = quickTime(pc, pc.x[i], pc.y[i], sprint(i));
+        // E-19b-b: the believed ball's planning velocity and its square are the same for every man i ranks: computed
+        // once per ranking with the very operations quickTime/solve use, so every time is bit-identical
+        double scale = pc.ballZ > 0.3 ? 0.85 : 0.7;
+        double bvx = pc.ballVx * scale;
+        double bvy = pc.ballVy * scale;
+        double bvv = bvx * bvx + bvy * bvy;
+        double tMe = quickTime(pc, pc.x[i], pc.y[i], sprint(i), bvx, bvy, bvv);
         intercept(pc, body[i].x, body[i].y, sprint(i));
         rank = 0;
         tMateBest = INF;
@@ -485,8 +491,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             if (!keeper && side[j] != side[i]) {
                 continue; // only the keeper reads tOppBest: skip the opponents' times for everyone else
             }
-            double t = quickTime(pc, pc.x[j], pc.y[j], sprint(j));
             if (side[j] == side[i]) {
+                // skipped mates never use their time: test before solving (the tests do not read it)
                 int sj = tc.slotOf[body[j].slot];
                 if (!keeper && sj == 0) {
                     continue;
@@ -494,6 +500,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                 if (injury[j] != null && injury[j].state == InjuryComponent.PASSENGER || holdsOff(j)) {
                     continue;
                 }
+            }
+            double t = quickTime(pc, pc.x[j], pc.y[j], sprint(j), bvx, bvy, bvv);
+            if (side[j] == side[i]) {
                 if (t < tMe - p.rankMarginS || t <= tMe + p.rankMarginS && j < i) {
                     rank++;
                 }
@@ -636,7 +645,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         double bx = pc.ballX;
         double by = pc.ballY;
         double fwd = s * bx;
-        double nearest = nearestOpponent(pc, side[i], b.x, b.y);
+        gatherOpponents(pc, side[i]); // E-19b-b: one gather for the carrier's ~30 opponent scans below
+        double nearest = nearestGathered(b.x, b.y);
         double pressure = clamp01(1 - nearest / 5);
         bestU = -1;
         bestIntent = ActionIntent.NONE;
@@ -676,10 +686,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             // progress: upfield, or in shooting range nearer the goal
             double gain = dg < (p.shotRangeM + tc.talkEffect.shotRangeM()) + 8 ? dg - dist(mx, my, gx, 0) : s * (mx - bx);
             double progress = clamp(0.5 + gain / 30, 0.1, 1.5);
-            double open = clamp01(nearestOpponent(pc, side[i], mx, my) / 8);
+            double open = clamp01(nearestGathered(mx, my) / 8);
             double tech = 0.6 + 0.4 * sk.technique;
             double len = dp <= shortM ? 1 : shortM / dp;
-            double lane = clamp01(laneClearance(pc, side[i], bx, by, mx, my) / 3);
+            double lane = clamp01(laneGathered(bx, by, mx, my) / 3);
             boolean believedOnside = s * pc.x[j] <= onside + p.passOffsideToleranceM;
             double u = p.wPass * style * progress * open * lane * len * tech
                     * (believedOnside ? 1 : p.offsidePassFactor);
@@ -697,8 +707,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                 if (dl >= 8 && dl <= 45 && Math.abs(lx) < hl - 3 && Math.abs(ly) < hw - 1) {
                     double gainT = dg < (p.shotRangeM + tc.talkEffect.shotRangeM()) + 8 ? dg - dist(lx, ly, gx, 0) : s * (lx - bx);
                     double ut = p.wThrough * style * clamp(0.5 + gainT / 30, 0.1, 1.5)
-                            * clamp01(nearestOpponent(pc, side[i], lx, ly) / 8)
-                            * clamp01(laneClearance(pc, side[i], bx, by, lx, ly) / 3) * tech
+                            * clamp01(nearestGathered(lx, ly) / 8)
+                            * clamp01(laneGathered(bx, by, lx, ly) / 3) * tech
                             * (dl <= shortM ? 1 : shortM / dl);
                     consider(ut + wGround, ActionIntent.PASS, lx, ly, 0, 0.5);
                 }
@@ -1006,8 +1016,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
         }
         // come out for a loose ball near goal when he is there first
-        if (loose && depth < p.keeperRushM && Math.abs(by) < 22 && tMateBest + 0.3 > quickTime(pc, b.x, b.y, sprint(i))
-                && quickTime(pc, b.x, b.y, sprint(i)) < tOppBest - 0.2) {
+        double tKeeper = loose && depth < p.keeperRushM && Math.abs(by) < 22 ? quickTime(pc, b.x, b.y, sprint(i)) : INF;
+        if (loose && depth < p.keeperRushM && Math.abs(by) < 22 && tMateBest + 0.3 > tKeeper && tKeeper < tOppBest - 0.2) {
             go(i, ix, iy, sprint(i));
             if (d < 3 && pc.ballZ < 2.5 && !ac.armed()) {
                 armSave(i, d);
@@ -1296,6 +1306,16 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         return p.startDelayS + solve(pc.ballX - px, pc.ballY - py, pc.ballVx * scale, pc.ballVy * scale, speed, 0.8);
     }
 
+    /**
+     * {@link #quickTime(PerceptionComponent, double, double, double)} with the ball's planning velocity
+     * ({@code bvx, bvy} = ball velocity x scale) and {@code bvv = bvx * bvx + bvy * bvy} hoisted by the caller: the same
+     * operations in the same order, so the same result bit for bit.
+     */
+    private double quickTime(PerceptionComponent pc, double px, double py, double speed, double bvx, double bvy,
+            double bvv) {
+        return p.startDelayS + solve(pc.ballX - px, pc.ballY - py, bvx, bvy, bvv, speed, 0.8);
+    }
+
     /** Where (ix, iy) and when he meets the believed ball, with constant deceleration (three refinements). */
     private double intercept(PerceptionComponent pc, double px, double py, double speed) {
         double v = Math.sqrt(pc.ballVx * pc.ballVx + pc.ballVy * pc.ballVy);
@@ -1325,7 +1345,21 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         if (c <= 0) {
             return 0;
         }
-        double a = vx * vx + vy * vy - u * u;
+        return solveTail(rx, ry, vx, vy, vx * vx + vy * vy, u, reach, c);
+    }
+
+    /** {@link #solve} with {@code vv = vx * vx + vy * vy} given (hoisted when vx, vy are the same for many calls). */
+    private static double solve(double rx, double ry, double vx, double vy, double vv, double u, double reach) {
+        double c = rx * rx + ry * ry - reach * reach;
+        if (c <= 0) {
+            return 0;
+        }
+        return solveTail(rx, ry, vx, vy, vv, u, reach, c);
+    }
+
+    private static double solveTail(double rx, double ry, double vx, double vy, double vv, double u, double reach,
+            double c) {
+        double a = vv - u * u;
         double b = 2 * (rx * vx + ry * vy - u * reach);
         if (Math.abs(a) < 1e-9) {
             return b < 0 ? -c / b : INF;
@@ -1345,42 +1379,101 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         return hi >= 0 ? hi : INF;
     }
 
+    /**
+     * Distance to the nearest opponent (of {@code team}) as {@code pc} believes them, INF when none. E-19b-b: the
+     * minimum is taken over the squared distances and rooted once; sqrt is correctly rounded and monotone, so
+     * sqrt(min d2) is bit-identical to min sqrt(d2).
+     */
     private double nearestOpponent(PerceptionComponent pc, int team, double x, double y) {
-        double best = INF;
+        double best = Double.POSITIVE_INFINITY;
         for (int j = 0; j < cached; j++) {
             if (side[j] == team || !onField(j)) {
                 continue;
             }
-            double d = dist(pc.x[j], pc.y[j], x, y);
-            if (d < best) {
-                best = d;
+            double dx = x - pc.x[j];
+            double dy = y - pc.y[j];
+            double d2 = dx * dx + dy * dy;
+            if (d2 < best) {
+                best = d2;
             }
         }
-        return best;
+        return rootOrInf(best);
     }
 
-    /** Closest an opponent stands to the segment from (x0, y0) to (x1, y1) (ends excluded behind the passer). */
-    private double laneClearance(PerceptionComponent pc, int team, double x0, double y0, double x1, double y1) {
+    /**
+     * The root of a minimum squared distance, as the old per-candidate scans returned it: INF when nothing was found,
+     * and a root that is not below INF counts as not found (the old {@code d < INF} test).
+     */
+    private static double rootOrInf(double best2) {
+        if (best2 == Double.POSITIVE_INFINITY) {
+            return INF;
+        }
+        double d = Math.sqrt(best2);
+        return d < INF ? d : INF;
+    }
+
+    // ---- the carrier's scans (E-19b-b): his believed on-field opponents gathered once per withBall --------------------
+
+    /** Believed positions of the carrier's on-field opponents, in player order; {@code oppN} valid. */
+    private double[] oppX = new double[0];
+    private double[] oppY = new double[0];
+    private int oppN;
+
+    private void gatherOpponents(PerceptionComponent pc, int team) {
+        if (oppX.length < cached) {
+            oppX = new double[cached];
+            oppY = new double[cached];
+        }
+        int n = 0;
+        for (int j = 0; j < cached; j++) {
+            if (side[j] == team || !onField(j)) {
+                continue;
+            }
+            oppX[n] = pc.x[j];
+            oppY[n] = pc.y[j];
+            n++;
+        }
+        oppN = n;
+    }
+
+    /** {@link #nearestOpponent} over the gathered opponents (same values, same order). */
+    private double nearestGathered(double x, double y) {
+        double best = Double.POSITIVE_INFINITY;
+        for (int k = 0; k < oppN; k++) {
+            double dx = x - oppX[k];
+            double dy = y - oppY[k];
+            double d2 = dx * dx + dy * dy;
+            if (d2 < best) {
+                best = d2;
+            }
+        }
+        return rootOrInf(best);
+    }
+
+    /**
+     * Closest a gathered opponent stands to the segment from (x0, y0) to (x1, y1) (ends excluded behind the passer),
+     * INF when none; minimum over squared distances, rooted once (see {@link #nearestOpponent}).
+     */
+    private double laneGathered(double x0, double y0, double x1, double y1) {
         double sx = x1 - x0;
         double sy = y1 - y0;
         double len2 = sx * sx + sy * sy;
-        double best = INF;
-        for (int j = 0; j < cached; j++) {
-            if (side[j] == team || !onField(j)) {
-                continue;
-            }
-            double t = ((pc.x[j] - x0) * sx + (pc.y[j] - y0) * sy) / len2;
+        double best = Double.POSITIVE_INFINITY;
+        for (int k = 0; k < oppN; k++) {
+            double ox = oppX[k];
+            double oy = oppY[k];
+            double t = ((ox - x0) * sx + (oy - y0) * sy) / len2;
             if (t <= 0 || t > 1.05) {
                 continue;
             }
-            double qx = x0 + sx * t - pc.x[j];
-            double qy = y0 + sy * t - pc.y[j];
-            double d = Math.sqrt(qx * qx + qy * qy);
-            if (d < best) {
-                best = d;
+            double qx = x0 + sx * t - ox;
+            double qy = y0 + sy * t - oy;
+            double d2 = qx * qx + qy * qy;
+            if (d2 < best) {
+                best = d2;
             }
         }
-        return best;
+        return rootOrInf(best);
     }
 
     /** Move toward (x, y) at up to {@code speed}, slowing on arrival. */
