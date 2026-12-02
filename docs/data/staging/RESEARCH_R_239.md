@@ -32,3 +32,26 @@ Dead (404): Scotland / Wales / Northern Ireland "(1990-1999)" results pages, de.
 1. CAF and CONCACAF 1998 qualifiers, AFC second round, remaining CONMEBOL matchdays and the Northern Ireland Group 9 dates (RSSSF).
 2. 1998-99 English Premier League and 1998 domestic seasons for the 116 unmapped squad clubs.
 3. Euro 2000 qualifiers.
+
+## Fold (R-239, 2026-12-02)
+- `incoming/R-239/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 188 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 403 new, 0 identical, 11 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1998/squads.json`: 166 new, 0 identical, 3 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `mobi-oparaku-1976` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `celestine-babayaro-1978` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `garba-lawal-1974` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tijani-babangida-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wilson-oruma-1976` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `eddie-pope-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-ayala-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `claudio-lopez-1974` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pablo-paz-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pablo-cavallero-1974` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marcelo-delgado-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1998/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1998/squads.json: `vasco-da-gama` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1998/squads.json: `barcelona-sc` differs from the top-level record (top-level kept, sources/notes merged)
