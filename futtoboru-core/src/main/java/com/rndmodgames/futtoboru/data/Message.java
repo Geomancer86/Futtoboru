@@ -42,6 +42,10 @@ public class Message implements Serializable {
     private Boolean needsReply;  // BUG-01: asks for an answer (its own mark; the priority is not touched)
     private LocalDateTime replyBy;  // BUG-01: the answer is due by this day
     private Boolean isFiled;  // QOL-14: filed away out of the tray (null on old saves: in the tray)
+    // DELEG-01: who answered a delegated letter and how (optional; null = the player answered, or unanswered)
+    private Long handledByPersonId;  // the delegate who answered (null = the player, or unanswered)
+    private String handledByRole;    // "trainer"/"committee" when the delegate was a role, for the label
+    private String handledChoiceKey; // the chosen option's bundle key, for the "why" line
 
     public Long getId() {
         return id;
@@ -213,5 +217,37 @@ public class Message implements Serializable {
 
     public void setIsFiled(Boolean isFiled) {
         this.isFiled = isFiled;
+    }
+
+    /** DELEG-01: the delegate who answered this letter, or null (the player answered, or it is unanswered). */
+    public Long getHandledByPersonId() {
+        return handledByPersonId;
+    }
+
+    public void setHandledByPersonId(Long handledByPersonId) {
+        this.handledByPersonId = handledByPersonId;
+    }
+
+    /** DELEG-01: "trainer"/"committee" when the delegate was a role, for the stamped thread line; null otherwise. */
+    public String getHandledByRole() {
+        return handledByRole;
+    }
+
+    public void setHandledByRole(String handledByRole) {
+        this.handledByRole = handledByRole;
+    }
+
+    /** DELEG-01: the bundle key of the option the delegate took, for the "why" line; null when not delegated. */
+    public String getHandledChoiceKey() {
+        return handledChoiceKey;
+    }
+
+    public void setHandledChoiceKey(String handledChoiceKey) {
+        this.handledChoiceKey = handledChoiceKey;
+    }
+
+    /** DELEG-01: true when a delegate (not the player) answered this letter. */
+    public boolean wasDelegated() {
+        return handledByPersonId != null || handledByRole != null;
     }
 }

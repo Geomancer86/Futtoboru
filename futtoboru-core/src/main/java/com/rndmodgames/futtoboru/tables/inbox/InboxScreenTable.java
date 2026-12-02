@@ -783,6 +783,13 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(invitationActions(message)).left().pad(UiTheme.space("xs")).row();
         }
 
+        // DELEG-01: "Hand to…" picker + "handle all from now on", and the answered-thread stamp line
+        VisTable delegation = InboxDelegationActions.of(currentGame, message, ((Futtoboru) game).random(),
+                () -> displayMessageDetail(message));
+        if (delegation != null) {
+            messageDetailTable.add(delegation).left().pad(UiTheme.space("xs")).row();
+        }
+
         // Action button (if applicable)
         if (message.getActionScreen() != null) {
             messageDetailTable.add().height(UiTheme.space("sm")).row();

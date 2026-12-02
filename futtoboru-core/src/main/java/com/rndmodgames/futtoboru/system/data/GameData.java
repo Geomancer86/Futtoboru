@@ -374,6 +374,9 @@ public class GameData {
                 "strs!", "notes", "str");
         spec("spirits_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // DELEG-01: one record per delegable inbox category/messageType (who may answer it, the AI default)
+        spec("delegation_rule", "id", "str!", "scope", "str!", "key", "str!", "eligible", "strs!", "default", "str!",
+                "delegable", "bool!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("discipline_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
         spec("advice_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
@@ -431,6 +434,7 @@ public class GameData {
         PACK_FILES.put("training/templates.json", new String[] { "training_template", TRAINING_TEMPLATE });
         PACK_FILES.put("committee/rules.json", new String[] { "committee_rule", COMMITTEE_RULE });
         PACK_FILES.put("morale/rules.json", new String[] { "spirits_rule", SPIRITS_RULE });
+        PACK_FILES.put("inbox/delegation.json", new String[] { "delegation_rule", null });
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
@@ -1555,6 +1559,7 @@ public class GameData {
         case "training_week":
         case "training_rule":
         case "training_template":
+        case "delegation_rule":
             checkSourced(v, where);
             break;
         case "origin_club":

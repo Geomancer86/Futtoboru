@@ -83,6 +83,15 @@ public class PersonDetailsScreenTable extends VisTable {
         row();
         add(linksCard(data)).colspan(2).left().top().growX();
         row();
+        // DELEG-01: what this man answers for the club (his standing policies), assign/revoke, his judging stars
+        if (save != null && game instanceof Futtoboru) {
+            VisTable responsibilities = ResponsibilitiesCard.of(save, person, ((Futtoboru) game).random(),
+                    () -> updateDynamicPersonComponents(person));
+            if (responsibilities != null) {
+                add(responsibilities).colspan(2).left().top().growX();
+                row();
+            }
+        }
         add().grow();
     }
 

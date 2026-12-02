@@ -219,6 +219,37 @@ public class FriendlyArranger {
     }
 
     /**
+     * DELEG-01: the manager's answer to a friendly invitation without the {@link Futtoboru} app, so a delegate's
+     * chooser ({@code engine/inbox/InboxDelegate}) can apply the same answer the inbox button does. The manager is
+     * {@code game.getCurrentClub()} (the invitation is in his inbox); the proposer and match are found by id.
+     *
+     * @return {@link Reason#NONE} when the answer was taken, else why the friendly could not be fixed
+     */
+    public static Reason answerInvitation(SaveGame game, Long matchId, boolean accept) {
+        if (game == null || matchId == null || game.getAllClubs() == null) {
+            return Reason.TOO_LATE;
+        }
+        Club proposer = null;
+        Match match = null;
+        for (Club club : game.getAllClubs()) {
+            if (club == null || club.getProposedMatches() == null) {
+                continue;
+            }
+            for (Match m : club.getProposedMatches()) {
+                if (m != null && matchId.equals(m.getId())) {
+                    proposer = club;
+                    match = m;
+                }
+            }
+        }
+        Club manager = game.getCurrentClub();
+        if (proposer == null || manager == null) {
+            return Reason.TOO_LATE;
+        }
+        return settle(game, proposer, manager, match, accept);
+    }
+
+    /**
      * FC-01a: the one answer to an offer, for the manager (from the inbox) and for an AI club alike (D31): the match
      * leaves the proposer's list; accepted it goes to both scheduled lists unless a match or the day got in the way.
      */
