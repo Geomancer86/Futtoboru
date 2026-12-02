@@ -869,6 +869,9 @@ public class FuttoboruGameEngine {
         // BUG-01: the recruitment letters of the day get their "needs a reply" mark
         step("messages.replyMarks", () -> com.rndmodgames.futtoboru.engine.messages.ReplyMarks.markRecruitmentLetters(
                 gameInstance.getCurrentGame()));
+        // DELEG-01: the player's standing delegation policies answer the matching letters of the day (design §6.3)
+        step("inbox.delegation", () -> com.rndmodgames.futtoboru.engine.inbox.InboxDelegate.applyStandingPolicies(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
 
         int finalScheduledCount = (gameInstance.getCurrentGame().getScheduledMessages() != null) ? 
             gameInstance.getCurrentGame().getScheduledMessages().size() : 0;

@@ -46,6 +46,7 @@ unrest
 messages.deliver
 messages.paper
 messages.replyMarks
+inbox.delegation
 attributes.daily
 attributes.snapshots
 expenses.weekly

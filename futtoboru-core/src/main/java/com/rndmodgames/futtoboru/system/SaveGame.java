@@ -252,6 +252,8 @@ public class SaveGame implements Serializable {
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
     /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
     private java.util.Map<String, String> world = new java.util.TreeMap<>();
+    /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -401,6 +403,18 @@ public class SaveGame implements Serializable {
 
     public void setWorld(java.util.Map<String, String> world) {
         this.world = world;
+    }
+
+    /** DELEG-01: the standing delegation policies of every club (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.DelegationPolicy> getDelegationPolicies() {
+        if (delegationPolicies == null) {
+            delegationPolicies = new ArrayList<>();
+        }
+        return delegationPolicies;
+    }
+
+    public void setDelegationPolicies(List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies) {
+        this.delegationPolicies = delegationPolicies;
     }
 
     /** @return the seed of the game's root random source, or null before the game is made current */

@@ -1,0 +1,4 @@
+[
+  {"id": "recruitment", "scope": "category", "key": "RECRUITMENT", "eligible": ["trainer", "committee"], "default": "trainer", "delegable": true, "confidence": "placeholder", "sources": [], "notes": "DELEG-01 December slice (docs/design/INBOX_DELEGATION.md §4, §10): trial requests, replies to adverts, tips, agents' names, not-retained lists. The trainer judges footballers first, then a committee man. AI clubs default to the trainer."},
+  {"id": "friendly-invitation", "scope": "messageType", "key": "FRIENDLY_INVITATION", "eligible": ["committee"], "default": "committee", "delegable": true, "confidence": "placeholder", "sources": [], "notes": "DELEG-01 December slice (G-13): a friendly invitation from another club. Fixture-making is clerical; the deputy is a committee man (the player is the secretary). AI clubs default to a committee man."}
+]

@@ -1,0 +1,495 @@
+package com.rndmodgames.futtoboru.engine.inbox;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.DelegationPolicy;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.StaffJudgement;
+import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
+import com.rndmodgames.futtoboru.engine.recruitment.Observers;
+import com.rndmodgames.futtoboru.engine.recruitment.Observers.Observer;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+
+/**
+ * DELEG-01 (docs/design/INBOX_DELEGATION.md §5): one chooser, one method, reused for the "Hand to…" picker, the
+ * standing policy and (later) the AI path. A delegate does not roll dice: he weighs the same options the player would,
+ * scoring each with the <b>same words and 1-5 stars</b> ({@link PerceptionStars}) the player reads everywhere, through
+ * <b>his own</b> eyes (his {@link StaffJudgement} shapes the pick and the confidence), and takes the best, ties broken
+ * by the stable option id. No new draw, no new hidden number (D46).
+ *
+ * <p>December slice: two scorers whose star-scorer already exists — <b>Recruitment</b> (a candidate letter's men, via
+ * {@link ClubJudges#quality}) and <b>Friendly invitations</b> (the opponent's strength on a star scale). Only the
+ * player's delegation is routed here this month; the existing AI paths ({@link FriendlyArranger}, recruitment AI) are
+ * left as they are (brief; design §11.5).
+ */
+public final class InboxDelegate {
+
+    /** recruitment options */
+    public static final String OPT_ADD = "add";
+    public static final String OPT_IGNORE = "ignore";
+    /** friendly options */
+    public static final String OPT_ACCEPT = "accept";
+    public static final String OPT_DECLINE = "decline";
+
+    /** Recruitment: a man whose quality stars reach this (half stars, 2..10) clears the band and is worth adding. */
+    static final int ADD_MIN_HALVES = 6; // three stars (placeholder, D30)
+    /** Friendly strength cuts: the four cuts between the five strength words (attribute scale; placeholder, D30). */
+    static final double[] STRENGTH_CUTS = { 8.5, 10.5, 12.5, 14.5 };
+    /** Friendly confidence: the widest and narrowest half-band a delegate's judgement gives (attribute points). */
+    static final double WIDEST = 6.0;
+    static final double NARROWEST = 0.5;
+
+    private static final List<OptionScorer> SCORERS = List.of(new RecruitmentScorer(), new FriendlyScorer());
+
+    private InboxDelegate() {
+    }
+
+    /** A delegate's pick: the option, its rating in words+stars from his view, and the bundle key of the "why" line. */
+    public record Choice(String optionId, PerceptionStars.Rating score, String whyKey) {
+    }
+
+    /** One category's scorer: enumerates the letter's options and rates each from the delegate's view (design §5). */
+    interface OptionScorer {
+        boolean handles(SaveGame game, Message letter);
+
+        Choice choose(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root);
+
+        /** Applies the chosen answer by the same engine call the human button makes (design §5 "Applying"). */
+        void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root);
+    }
+
+    // ------------------------------------------------------------------------------------------- public API
+
+    /** @return the scorer for this letter, or null when nothing can be delegated */
+    static OptionScorer scorerFor(SaveGame game, Message letter) {
+        for (OptionScorer s : SCORERS) {
+            if (s.handles(game, letter)) {
+                return s;
+            }
+        }
+        return null;
+    }
+
+    /** @return true when this letter has a registered chooser (so the delegate controls are offered) */
+    public static boolean canDelegate(SaveGame game, Message letter) {
+        return letter != null && DelegationCatalog.isDelegable(letter) && scorerFor(game, letter) != null;
+    }
+
+    /** @return the eligible delegates for this letter (the club's observers whose role the data allows), in order */
+    public static List<Observer> eligibleDelegates(SaveGame game, Club club, Message letter, RandomSource root) {
+        List<Observer> out = new ArrayList<>();
+        List<String> roles = DelegationCatalog.eligibleRoles(letter);
+        if (roles.isEmpty()) {
+            return out;
+        }
+        for (Observer o : Observers.of(game, club, root)) {
+            String role = roleOf(o);
+            if (role != null && roles.contains(role)) {
+                out.add(o);
+            }
+        }
+        return out;
+    }
+
+    /** @return the delegate's pick for this letter, or null when it cannot be delegated */
+    public static Choice choose(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root) {
+        OptionScorer s = scorerFor(game, letter);
+        if (s == null || delegate == null || club == null) {
+            return null;
+        }
+        return s.choose(game, club, delegate, letter, root);
+    }
+
+    /**
+     * "Delegate this one": the delegate chooses, his answer is applied by the same engine call the player's button
+     * makes, the letter is stamped (§6.2) and marked read. Immediate, on the UI thread or in the day step.
+     *
+     * @return his pick, or null when nothing could be done
+     */
+    public static Choice handleNow(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root) {
+        OptionScorer s = scorerFor(game, letter);
+        if (s == null || delegate == null || club == null) {
+            return null;
+        }
+        Choice c = s.choose(game, club, delegate, letter, root);
+        s.apply(game, club, letter, c, root);
+        stamp(letter, delegate, c);
+        letter.setIsRead(true);
+        Log.info(Log.ENGINE_GAME, "InboxDelegate", delegate.name() + " (" + delegate.role() + ") answered \""
+                + letter.getTitle() + "\": " + c.optionId());
+        return c;
+    }
+
+    // ------------------------------------------------------------------------------------------- standing policy
+
+    /** @return the most specific enabled policy of {@code club} for this letter (message-type over category), or null */
+    public static DelegationPolicy resolvePolicy(SaveGame game, Club club, Message letter) {
+        if (game == null || club == null || club.getId() == null || letter == null) {
+            return null;
+        }
+        DelegationPolicy best = null;
+        for (DelegationPolicy p : game.getDelegationPolicies()) {
+            if (p == null || !p.isEnabled() || !club.getId().equals(p.getClubId()) || !covers(p, letter)) {
+                continue;
+            }
+            if (best == null || p.moreSpecificThan(best)) {
+                best = p;
+            }
+        }
+        return best;
+    }
+
+    /** @return true when {@code policy} covers {@code letter} (its message-type, or its category) */
+    static boolean covers(DelegationPolicy policy, Message letter) {
+        if (DelegationPolicy.SCOPE_MESSAGE_TYPE.equals(policy.getScope())) {
+            return policy.getKey() != null && policy.getKey().equals(letter.getMessageType());
+        }
+        if (DelegationPolicy.SCOPE_CATEGORY.equals(policy.getScope())) {
+            return letter.getCategory() != null && letter.getCategory().name().equals(policy.getKey());
+        }
+        return false;
+    }
+
+    /**
+     * @return the live delegate a policy names: the named man if still an eligible observer, else the role's man, else
+     *         null (the policy has lapsed; the letter stays in the tray for the player)
+     */
+    public static Observer resolveDelegate(SaveGame game, Club club, DelegationPolicy policy, Message letter,
+            RandomSource root) {
+        List<Observer> eligible = eligibleDelegates(game, club, letter, root);
+        if (policy.getPersonId() != null) {
+            String key = "p" + policy.getPersonId();
+            for (Observer o : eligible) {
+                if (key.equals(o.key())) {
+                    return o;
+                }
+            }
+        }
+        return firstOfRole(eligible, policy.getRole());
+    }
+
+    /**
+     * DELEG-01 (design §6.3): the day step. The player's standing policies answer every matching letter awaiting a
+     * reply the day it arrives, by the same chooser the "delegate this one" button uses, so a delegated and a hand
+     * reply are identical (no new draw). Runs after {@code messages.replyMarks}. The player's club only this month
+     * (brief; the AI paths stay as they are).
+     *
+     * @return how many letters were auto-handled
+     */
+    public static int applyStandingPolicies(SaveGame game, LocalDate today, RandomSource root) {
+        if (game == null || today == null) {
+            return 0;
+        }
+        Club club = game.getCurrentClub();
+        if (club == null) {
+            return 0;
+        }
+        int handled = 0;
+        for (Message m : new ArrayList<>(game.getAllMessages())) {
+            if (m == null || !ReplyMarks.awaiting(game, m, today) || !canDelegate(game, m)) {
+                continue;
+            }
+            DelegationPolicy p = resolvePolicy(game, club, m);
+            if (p == null) {
+                continue;
+            }
+            Observer d = resolveDelegate(game, club, p, m, root);
+            if (d == null) {
+                Log.info(Log.ENGINE_GAME, "InboxDelegate", "policy for \"" + m.getTitle()
+                        + "\" has no live delegate; left for the secretary");
+                continue;
+            }
+            handleNow(game, club, d, m, root);
+            handled++;
+        }
+        if (handled > 0) {
+            Log.info(Log.ENGINE_GAME, "InboxDelegate", handled + " letters auto-handled by standing policy");
+        }
+        return handled;
+    }
+
+    // ------------------------------------------------------------------------------------------- policy edits
+
+    /**
+     * DELEG-01: sets (or replaces) a standing policy for {@code club} on a scope+key, delegating to {@code delegate}.
+     * Stored by role and, when the delegate is a person (the trainer), by his id too, so it follows him or his office.
+     */
+    public static void setPolicy(SaveGame game, Club club, String scope, String key, Observer delegate,
+            LocalDateTime now) {
+        if (game == null || club == null || club.getId() == null || scope == null || key == null
+                || delegate == null) {
+            return;
+        }
+        clearPolicy(game, club, scope, key);
+        Long personId = delegate.key() != null && delegate.key().startsWith("p")
+                ? parseLong(delegate.key().substring(1)) : null;
+        game.getDelegationPolicies().add(new DelegationPolicy(club.getId(), scope, key, roleOf(delegate), personId,
+                now));
+    }
+
+    /** DELEG-01: the same, deriving the scope and key from the letter's data rule (§8). */
+    public static void setPolicy(SaveGame game, Club club, Message letter, Observer delegate, LocalDateTime now) {
+        com.rndmodgames.futtoboru.system.data.DataRecord rule = DelegationCatalog.ruleFor(letter);
+        if (rule != null) {
+            setPolicy(game, club, rule.str("scope"), rule.str("key"), delegate, now);
+        }
+    }
+
+    /** DELEG-01: revokes every policy of {@code club} for a scope+key (the category returns to the player). */
+    public static void clearPolicy(SaveGame game, Club club, String scope, String key) {
+        if (game == null || club == null || club.getId() == null) {
+            return;
+        }
+        game.getDelegationPolicies().removeIf(p -> p != null && club.getId().equals(p.getClubId())
+                && scope.equals(p.getScope()) && key.equals(p.getKey()));
+    }
+
+    /** @return the enabled policy of {@code club} for a scope+key, or null */
+    public static DelegationPolicy policyFor(SaveGame game, Club club, String scope, String key) {
+        if (game == null || club == null || club.getId() == null) {
+            return null;
+        }
+        for (DelegationPolicy p : game.getDelegationPolicies()) {
+            if (p != null && p.isEnabled() && club.getId().equals(p.getClubId()) && scope.equals(p.getScope())
+                    && key.equals(p.getKey())) {
+                return p;
+            }
+        }
+        return null;
+    }
+
+    // ------------------------------------------------------------------------------------------- helpers
+
+    /** @return {@link DelegationPolicy#ROLE_TRAINER}/{@code ROLE_COMMITTEE} for a delegable observer, else null */
+    public static String roleOf(Observer o) {
+        if (o == null) {
+            return null;
+        }
+        if (Observers.TRAINER.equals(o.role())) {
+            return DelegationPolicy.ROLE_TRAINER;
+        }
+        if (Observers.COMMITTEE.equals(o.role())) {
+            return DelegationPolicy.ROLE_COMMITTEE;
+        }
+        return null; // the secretary is the player; the captain is not an office (design §4)
+    }
+
+    private static Observer firstOfRole(List<Observer> eligible, String role) {
+        for (Observer o : eligible) {
+            if (role != null && role.equals(roleOf(o))) {
+                return o;
+            }
+        }
+        return null;
+    }
+
+    private static void stamp(Message letter, Observer delegate, Choice choice) {
+        Long personId = delegate.key() != null && delegate.key().startsWith("p")
+                ? parseLong(delegate.key().substring(1)) : null;
+        letter.setHandledByPersonId(personId);
+        letter.setHandledByRole(roleOf(delegate));
+        letter.setHandledChoiceKey(choice != null ? choice.whyKey() : null);
+    }
+
+    private static Long parseLong(String s) {
+        try {
+            return Long.valueOf(s);
+        } catch (NumberFormatException e) {
+            return null;
+        }
+    }
+
+    /** @return the better of two ratings (higher stars; a seen rating beats an unseen one) */
+    static PerceptionStars.Rating better(PerceptionStars.Rating a, PerceptionStars.Rating b) {
+        if (a == null || !a.seen()) {
+            return b;
+        }
+        if (b == null || !b.seen()) {
+            return a;
+        }
+        return (b.lo() + b.hi()) > (a.lo() + a.hi()) ? b : a;
+    }
+
+    /** @return true when a quality rating clears the add band (worth a place on the list) */
+    static boolean clears(PerceptionStars.Rating r) {
+        return r != null && r.seen() && (r.lo() + r.hi()) / 2.0 >= ADD_MIN_HALVES;
+    }
+
+    // ------------------------------------------------------------------------------------------- scorers
+
+    /** Recruitment (design §5): a candidate letter's men — Add to shortlist / Ignore, by the delegate's quality stars. */
+    static final class RecruitmentScorer implements OptionScorer {
+        @Override
+        public boolean handles(SaveGame game, Message letter) {
+            if (game == null || letter == null || letter.getId() == null
+                    || letter.getCategory() != com.rndmodgames.futtoboru.data.MessageCategory.RECRUITMENT) {
+                return false;
+            }
+            for (ShortlistEntry e : Shortlists.ofLetter(game, letter.getId())) {
+                if (ShortlistEntry.OFFERED.equals(e.getStatus())) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        @Override
+        public Choice choose(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root) {
+            ClubJudges judges = ClubJudges.of(game, club, root);
+            PerceptionStars.Rating best = PerceptionStars.NONE;
+            boolean anyAdd = false;
+            for (ShortlistEntry e : Shortlists.ofLetter(game, letter.getId())) {
+                if (!ShortlistEntry.OFFERED.equals(e.getStatus())) {
+                    continue;
+                }
+                Player p = Shortlists.man(game, e.getPlayer());
+                if (p == null) {
+                    continue;
+                }
+                PerceptionStars.Rating r = PerceptionStars.of(judges.quality(p));
+                if (clears(r)) {
+                    anyAdd = true;
+                }
+                best = better(best, r);
+            }
+            return anyAdd ? new Choice(OPT_ADD, best, "inbox_deleg_choice_add")
+                    : new Choice(OPT_IGNORE, best, "inbox_deleg_choice_ignore");
+        }
+
+        @Override
+        public void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root) {
+            ClubJudges judges = ClubJudges.of(game, club, root);
+            LocalDateTime now = game.getGameDate();
+            for (ShortlistEntry e : Shortlists.ofLetter(game, letter.getId())) {
+                if (!ShortlistEntry.OFFERED.equals(e.getStatus())) {
+                    continue;
+                }
+                Player p = Shortlists.man(game, e.getPlayer());
+                PerceptionStars.Rating r = p == null ? PerceptionStars.NONE
+                        : PerceptionStars.of(judges.quality(p));
+                if (clears(r)) {
+                    Shortlists.accept(e, now);
+                } else {
+                    Shortlists.ignore(e);
+                }
+            }
+        }
+    }
+
+    /** Friendly invitation (design §5): Accept / Decline, by the opponent's strength stars vs. calendar room. */
+    static final class FriendlyScorer implements OptionScorer {
+        @Override
+        public boolean handles(SaveGame game, Message letter) {
+            return game != null && letter != null
+                    && FriendlyArranger.MESSAGE_INVITATION.equals(letter.getMessageType())
+                    && letter.getActionData() instanceof Number;
+        }
+
+        @Override
+        public Choice choose(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root) {
+            long matchId = ((Number) letter.getActionData()).longValue();
+            Match match = matchOf(game, matchId);
+            Club opponent = proposerOf(game, matchId);
+            PerceptionStars.Rating strength = opponentStrength(opponent, delegate);
+            LocalDate today = game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
+            boolean open = match != null && match.getMatchDateTime() != null && today != null
+                    && match.getMatchDateTime().toLocalDate().isAfter(today);
+            boolean room = match != null && !congested(club, match);
+            boolean accept = open && room;
+            return accept ? new Choice(OPT_ACCEPT, strength, "inbox_deleg_choice_accept")
+                    : new Choice(OPT_DECLINE, strength, "inbox_deleg_choice_decline");
+        }
+
+        @Override
+        public void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root) {
+            long matchId = ((Number) letter.getActionData()).longValue();
+            FriendlyArranger.answerInvitation(game, matchId, OPT_ACCEPT.equals(choice.optionId()));
+        }
+
+        /** The delegate's view of the opponent's strength: centred on its mean ability, as wide as his judgement. */
+        private PerceptionStars.Rating opponentStrength(Club opponent, Observer delegate) {
+            if (opponent == null || opponent.getPlayers() == null || opponent.getPlayers().isEmpty()) {
+                return PerceptionStars.NONE;
+            }
+            double sum = 0;
+            int n = 0;
+            for (Player p : opponent.getPlayers()) {
+                if (p != null) {
+                    sum += ContractTerms.ability(p); // 0..1
+                    n++;
+                }
+            }
+            if (n == 0) {
+                return PerceptionStars.NONE;
+            }
+            float centre = (float) (Perception.MIN + (sum / n) * (Perception.MAX - Perception.MIN));
+            int mental = delegate != null && delegate.judgement() != null ? delegate.judgement().getMental()
+                    : StaffJudgement.MIN;
+            double t = (mental - StaffJudgement.MIN) / (double) (StaffJudgement.MAX - StaffJudgement.MIN);
+            float half = (float) (WIDEST + t * (NARROWEST - WIDEST)); // a poor judge: wide; a shrewd one: narrow
+            Perception.Range r = Perception.seen(centre - half, centre + half, centre);
+            return PerceptionStars.onScale(r, STRENGTH_CUTS);
+        }
+
+        private static boolean congested(Club club, Match friendly) {
+            LocalDate day = friendly.getMatchDateTime().toLocalDate();
+            if (club.getScheduledMatches() == null) {
+                return false;
+            }
+            for (Match m : club.getScheduledMatches()) {
+                if (m == null || m == friendly || Boolean.TRUE.equals(m.getIsPlayed())
+                        || m.getMatchDateTime() == null) {
+                    continue;
+                }
+                if (m.getMatchDateTime().toLocalDate().equals(day)
+                        && (club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()))) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        private static Match matchOf(SaveGame game, long matchId) {
+            for (Club c : game.getAllClubs()) {
+                if (c == null || c.getProposedMatches() == null) {
+                    continue;
+                }
+                for (Match m : c.getProposedMatches()) {
+                    if (m != null && m.getId() != null && m.getId() == matchId) {
+                        return m;
+                    }
+                }
+            }
+            return null;
+        }
+
+        private static Club proposerOf(SaveGame game, long matchId) {
+            for (Club c : game.getAllClubs()) {
+                if (c == null || c.getProposedMatches() == null) {
+                    continue;
+                }
+                for (Match m : c.getProposedMatches()) {
+                    if (m != null && m.getId() != null && m.getId() == matchId) {
+                        return c;
+                    }
+                }
+            }
+            return null;
+        }
+    }
+}

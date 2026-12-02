@@ -1,0 +1,249 @@
+package com.rndmodgames.futtoboru.engine.inbox;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.LocalDateTime;
+import java.util.List;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.NewGameFixture;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.DelegationPolicy;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.StaffJudgement;
+import com.rndmodgames.futtoboru.data.recruitment.Candidate;
+import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.Observers;
+import com.rndmodgames.futtoboru.engine.recruitment.Observers.Observer;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.recruitment.WatchTrips;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.save.LoadResult;
+import com.rndmodgames.futtoboru.system.save.SaveCodec;
+
+/**
+ * DELEG-01 (docs/design/INBOX_DELEGATION.md §6.4): the chooser picks the best option for each December category; a
+ * weaker-judgement delegate is less sure (a wider confidence band); a {@link DelegationPolicy} survives a save; and a
+ * standing policy answers the next matching letter the day it arrives. No new draw (the scorers read ranges only).
+ */
+@Tag("slow")
+class InboxDelegateTest extends BaseTest {
+
+    private static SaveGame g;
+    private static RandomSource root;
+    private static Club mine;
+    private static Observer trainer;
+
+    @BeforeAll
+    static void game() {
+        application.setSeed(1888L);
+        g = NewGameFixture.newGame(application);
+        root = application.random();
+        mine = g.getCurrentClub();
+        assertNotNull(mine);
+        for (Observer o : Observers.of(g, mine, root)) {
+            if (Observers.TRAINER.equals(o.role())) {
+                trainer = o;
+            }
+        }
+        assertNotNull(trainer, "the player's club has a trainer");
+    }
+
+    @AfterAll
+    static void restore() {
+        DatabaseLoader.resetDatabaseLoaderInstance();
+    }
+
+    // ------------------------------------------------------------------------------------- recruitment scorer
+
+    @Test
+    void recruitmentDelegateAddsAStrongManAndIgnoresAWeakOne() {
+        Player strong = pick(true);
+        Player weak = pick(false);
+        Perception.watch(g, trainer.key(), strong, WatchTrips.MINUTES);
+        Perception.watch(g, trainer.key(), weak, WatchTrips.MINUTES);
+
+        Message strongLetter = candidateLetter(strong);
+        InboxDelegate.Choice add = InboxDelegate.choose(g, mine, trainer, strongLetter, root);
+        assertNotNull(add);
+        assertEquals(InboxDelegate.OPT_ADD, add.optionId(), "a strong man is worth a place: " + add.score());
+        assertTrue(add.score().seen(), "the trainer has seen him, so he has an opinion in stars");
+
+        Message weakLetter = candidateLetter(weak);
+        InboxDelegate.Choice ignore = InboxDelegate.choose(g, mine, trainer, weakLetter, root);
+        assertEquals(InboxDelegate.OPT_IGNORE, ignore.optionId(), "a weak man is left: " + ignore.score());
+    }
+
+    // --------------------------------------------------------------------------------------- friendly scorer
+
+    @Test
+    void friendlyDelegateAcceptsAFreeDateAndDeclinesACongestedOne() {
+        LocalDateTime day = g.getGameDate().plusDays(14);
+        Club opponent = anAiClub();
+        Message free = friendlyInvitation(opponent, day);
+        Observer committee = aCommitteeMan();
+
+        InboxDelegate.Choice accept = InboxDelegate.choose(g, mine, committee, free, root);
+        assertEquals(InboxDelegate.OPT_ACCEPT, accept.optionId(), "a free Saturday is taken");
+
+        // a league match already fixed that day: the fixture is congested, so he declines
+        Match clash = new Match();
+        clash.setId(g.getIdAllocator().nextId());
+        clash.setMatchType(Match.LEAGUE_MATCH);
+        clash.setHomeClubId(mine.getId());
+        clash.setAwayClubId(opponent.getId());
+        clash.setMatchDateTime(day);
+        mine.getScheduledMatches().add(clash);
+        InboxDelegate.Choice decline = InboxDelegate.choose(g, mine, committee, free, root);
+        assertEquals(InboxDelegate.OPT_DECLINE, decline.optionId(), "a congested day is declined");
+        mine.getScheduledMatches().remove(clash);
+    }
+
+    @Test
+    void aWeakerJudgementDelegateIsLessSure() {
+        LocalDateTime day = g.getGameDate().plusDays(14);
+        Message invite = friendlyInvitation(anAiClub(), day);
+        Observer sharp = committeeObserver(23); // a shrewd eye: narrow stars
+        Observer vague = committeeObserver(3); // a poor eye: a wide, doubtful band
+
+        InboxDelegate.Choice sharpChoice = InboxDelegate.choose(g, mine, sharp, invite, root);
+        InboxDelegate.Choice vagueChoice = InboxDelegate.choose(g, mine, vague, invite, root);
+        int sharpWidth = sharpChoice.score().hi() - sharpChoice.score().lo();
+        int vagueWidth = vagueChoice.score().hi() - vagueChoice.score().lo();
+        assertTrue(vagueWidth > sharpWidth, "the poorer judge is less sure: " + vagueChoice.score() + " vs "
+                + sharpChoice.score());
+    }
+
+    // ------------------------------------------------------------------------------------------- save + policy
+
+    @Test
+    void aDelegationPolicySurvivesASave() {
+        g.getDelegationPolicies().clear();
+        g.getDelegationPolicies().add(new DelegationPolicy(mine.getId(), DelegationPolicy.SCOPE_CATEGORY,
+                "RECRUITMENT", DelegationPolicy.ROLE_TRAINER, null, g.getGameDate()));
+        String text = SaveCodec.encode(g, "DELEG-01", g.getGameDate());
+        LoadResult result = SaveCodec.decode(text);
+        assertTrue(result.isLoaded(), result.toString());
+        List<DelegationPolicy> loaded = result.getGame().getDelegationPolicies();
+        assertEquals(1, loaded.size(), "the policy is on the loaded save");
+        DelegationPolicy p = loaded.get(0);
+        assertEquals("RECRUITMENT", p.getKey());
+        assertEquals(DelegationPolicy.ROLE_TRAINER, p.getRole());
+        assertEquals(DelegationPolicy.SCOPE_CATEGORY, p.getScope());
+        assertTrue(p.isEnabled());
+        g.getDelegationPolicies().clear();
+    }
+
+    @Test
+    void aStandingPolicyAnswersTheNextMatchingLetter() {
+        Player strong = pick(true);
+        Perception.watch(g, trainer.key(), strong, WatchTrips.MINUTES);
+        Message letter = candidateLetter(strong);
+        ReplyMarks.mark(letter, g.getGameDate().toLocalDate().plusDays(14));
+        assertTrue(ReplyMarks.awaiting(g, letter, g.getGameDate().toLocalDate()), "the letter awaits an answer");
+
+        g.getDelegationPolicies().clear();
+        g.getDelegationPolicies().add(new DelegationPolicy(mine.getId(), DelegationPolicy.SCOPE_CATEGORY,
+                "RECRUITMENT", DelegationPolicy.ROLE_TRAINER, null, g.getGameDate()));
+
+        int handled = InboxDelegate.applyStandingPolicies(g, g.getGameDate().toLocalDate(), root);
+        assertTrue(handled >= 1, "the policy answered the letter");
+        assertEquals(DelegationPolicy.ROLE_TRAINER, letter.getHandledByRole(), "the thread is stamped with the trainer");
+        assertNotNull(letter.getHandledChoiceKey(), "the stamp names the option he took");
+        assertTrue(letter.wasDelegated());
+        g.getDelegationPolicies().clear();
+    }
+
+    // ------------------------------------------------------------------------------------------- helpers
+
+    private static Player pick(boolean strongest) {
+        Player best = null;
+        double bestAbility = strongest ? -1 : 2;
+        for (Candidate c : g.getCandidates()) {
+            Player p = c.getPlayer();
+            if (p == null || p.getId() == null || p.getPerson() == null || Perception.isOwn(g, p)) {
+                continue;
+            }
+            double a = ContractTerms.ability(p);
+            if (strongest ? a > bestAbility : a < bestAbility) {
+                best = p;
+                bestAbility = a;
+            }
+        }
+        assertNotNull(best, "a candidate in the pools");
+        return best;
+    }
+
+    private static Message candidateLetter(Player man) {
+        Message letter = new Message();
+        letter.setId(g.getIdAllocator().nextId());
+        letter.setCategory(MessageCategory.RECRUITMENT);
+        letter.setMessageType("RECRUIT_LETTER");
+        letter.setMessageTime(g.getGameDate());
+        ShortlistEntry e = new ShortlistEntry(mine.getId(), man.getId(), ShortlistEntry.LETTER,
+                ShortlistEntry.OFFERED, g.getGameDate());
+        e.setLetter(letter.getId());
+        g.getShortlist().add(e);
+        g.getAllMessages().add(letter);
+        return letter;
+    }
+
+    private static Message friendlyInvitation(Club opponent, LocalDateTime day) {
+        Match match = new Match();
+        match.setId(g.getIdAllocator().nextId());
+        match.setMatchType(Match.FRIENDLY_MATCH);
+        match.setHomeClubId(opponent.getId());
+        match.setAwayClubId(mine.getId());
+        match.setMatchDateTime(day);
+        match.setIsProposed(true);
+        opponent.getProposedMatches().add(match);
+        Message letter = new Message();
+        letter.setId(g.getIdAllocator().nextId());
+        letter.setCategory(MessageCategory.MATCH);
+        letter.setMessageType(FriendlyArranger.MESSAGE_INVITATION);
+        letter.setActionData(match.getId());
+        letter.setMessageTime(g.getGameDate());
+        return letter;
+    }
+
+    private static Club anAiClub() {
+        for (Club c : ContractManager.uniqueClubs(g)) {
+            if (c.getId() != null && !c.getId().equals(mine.getId()) && c.getPlayers() != null
+                    && c.getPlayers().size() >= 11) {
+                return c;
+            }
+        }
+        throw new AssertionError("an AI club with an eleven");
+    }
+
+    private static Observer aCommitteeMan() {
+        for (Observer o : Observers.of(g, mine, root)) {
+            if (Observers.COMMITTEE.equals(o.role())) {
+                return o;
+            }
+        }
+        return committeeObserver(12);
+    }
+
+    private static Observer committeeObserver(int mental) {
+        return new Observer("p-test-" + mental, Observers.COMMITTEE, "Test Deputy",
+                new StaffJudgement(12, 12, mental, 10, StaffJudgement.BIAS_LOCAL, List.of()));
+    }
+}
