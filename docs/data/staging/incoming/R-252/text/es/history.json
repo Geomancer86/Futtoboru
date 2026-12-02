@@ -779,6 +779,126 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Spartak_Varna"
    ]
+  },
+  "wts-odra-wodzislaw": {
+   "hook": "El club silesio que fue tercero en la liga polaca en 1997.",
+   "history": [
+    "El Odra Wodzisław se fundó en 1922 en Wodzisław Śląski, jugó como Kolejarz y después como Górnik de 1963 a 1974, y se disolvió en 2011. Su Stadion MOSiR tiene capacidad para 7.400 espectadores.",
+    "Fue tercero de la Ekstraklasa en 1996-97 y llegó a las semifinales de la Copa de Polonia esa temporada."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+   ]
+  },
+  "hnk-sibenik": {
+   "hook": "El club de Šibenik que perdió las finales de la copa croata de 2010 y 2023.",
+   "history": [
+    "El HNK Šibenik se fundó el 1 de diciembre de 1932 en Šibenik como Radničko sportsko društvo Šibenik y jugaba en el Stadion Šubićevac, con capacidad para 3.970 espectadores. El cuadro de datos recoge su disolución el 31 de mayo de 2026.",
+    "Perdió las finales de la Copa de Croacia de 2009-10 y 2022-23."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/HNK_%C5%A0ibenik"
+   ]
+  },
+  "fk-proleter-zrenjanin": {
+   "hook": "El club de Zrenjanin fundado en 1947 con la fusión de tres rivales locales.",
+   "history": [
+    "El Proleter Zrenjanin se fundó el 27 de junio de 1947 en Zrenjanin, en Voivodina, por la fusión de tres rivales locales. Su Stadion Karađorđev park tiene capacidad para 8.500 espectadores.",
+    "Ganó el grupo este de la Segunda Liga yugoslava en 1966-67 y 1970-71."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Proleter_Zrenjanin"
+   ]
+  },
+  "az-alkmaar": {
+   "hook": "El club de Alkmaar nacido en 1967 de una fusión, campeón neerlandés en 1981 y 2009.",
+   "history": [
+    "El AZ se fundó el 10 de mayo de 1967 como AZ '67 por la fusión del Alkmaar '54 y el FC Zaanstreek y se llama AZ desde 1986. Su AFAS Stadion tiene capacidad para 19.500 espectadores.",
+    "Ganó la Eredivisie en 1980-81 y 2008-09, perdió la final de la Copa de la UEFA de 1981 ante el Ipswich Town y ganó la Copa KNVB de 2012-13 ante el PSV, entre cinco victorias."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+   ]
+  },
+  "de-graafschap": {
+   "hook": "El club de Doetinchem, en el Achterhoek, en De Vijverberg desde 1954.",
+   "history": [
+    "El De Graafschap se fundó el 1 de febrero de 1954 en Doetinchem y juega en De Vijverberg, con capacidad para 12.600 espectadores, desde su fundación.",
+    "Ganó la segunda división neerlandesa en 1991, 2007 y 2010."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/De_Graafschap"
+   ]
+  },
+  "rkc-waalwijk": {
+   "hook": "El club de Waalwijk, de origen católico, en su estadio Mandemakers desde 1996.",
+   "history": [
+    "El RKC Waalwijk se fundó el 26 de agosto de 1940 en Waalwijk como Rooms Katholieke Combinatie y añadió el nombre de la ciudad al oficial antes de 1995-96. Su Mandemakers Stadion se inauguró con un partido contra el Roda JC al comienzo de 1996-97.",
+    "Ganó la segunda división neerlandesa en 1987-88 y 2010-11."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/RKC_Waalwijk"
+   ]
+  },
+  "kaa-gent": {
+   "hook": "La Gantoise, el club de Gante, campeón de Bélgica en 2015.",
+   "history": [
+    "El Gent se remonta a una asociación gimnástica de 1864 y a una asociación de fútbol de 1900 en Gante, se conocía como La Gantoise y adoptó su nombre neerlandés actual en 1971. Su Planet Group Arena se inauguró el 17 de julio de 2013 y tiene capacidad para 20.175 espectadores.",
+    "Ganó la Copa de Bélgica en 1963-64, 1983-84, 2009-10 y 2021-22 y la liga en 2014-15."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/K.A.A._Gent"
+   ]
+  },
+  "mke-ankaragucu": {
+   "hook": "El club de Ankara que ganó la copa turca en 1972 y 1981.",
+   "history": [
+    "El Ankaragücü da el 31 de agosto de 1910 como fecha de fundación con el nombre de Turan Sanatkarangücü, aunque su historia sitúa un primer club en Zeytinburnu, Estambul, en 1904. Adoptó el nombre de Ankaragücü en 1948.",
+    "Ganó la Copa de Turquía en 1971-72 y 1980-81 y perdió las finales de 1972-73, 1981-82 y 1990-91; el estadio Eryaman, abierto en 2019, lo comparte con el Gençlerbirliği."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+   ]
+  },
+  "bk-hacken": {
+   "hook": "El club de Hisingen, en Gotemburgo, campeón de Suecia en 2022.",
+   "history": [
+    "El BK Häcken se fundó el 2 de agosto de 1940 en la isla de Hisingen, en Gotemburgo; se llamó primero BK Kick, un nombre ya ocupado. Su Nordic Wellness Arena tiene capacidad para 6.500 espectadores.",
+    "Ganó la Superettan en 2004, la Svenska Cupen cuatro veces entre 2015-16 y 2024-25 y el campeonato sueco en 2022."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BK_H%C3%A4cken"
+   ]
+  },
+  "djurgardens-if": {
+   "hook": "El club de Estocolmo que ganó la copa sueca en 2002 y la liga en 2002 y 2003.",
+   "history": [
+    "El Djurgårdens IF se fundó el 12 de marzo de 1891 en la isla de Djurgården, en Estocolmo, y creó su sección de fútbol en 1899. Su 3Arena de Johanneshov, llamada Tele2 Arena hasta 2025, jugó su primer partido el 31 de julio de 2013 y tiene capacidad para 30.000 espectadores.",
+    "Ganó la liga sueca en 2002, 2003, 2005 y 2019, entre doce títulos, y la Svenska Cupen en 1990, 2002, 2004, 2005 y 2018."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Djurg%C3%A5rdens_IF_Fotboll"
+   ]
+  },
+  "sogndal-fotball": {
+   "hook": "El club de Sogndal que perdió la final de la copa noruega de 1976.",
+   "history": [
+    "El Sogndal Fotball se fundó el 19 de febrero de 1926 como sección de fútbol del Sogndal IL, en Vestland. Su Fosshaugane Campus tiene capacidad para 5.622 espectadores y se renovó y reabrió en 2006.",
+    "Perdió la final de la Copa de Noruega de 1976 y ganó la segunda categoría en 1981, 1987, 1990, 1993, 2010 y 2015."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sogndal_Fotball"
+   ]
+  },
+  "fc-alverca": {
+   "hook": "El club de Alverca do Ribatejo, fundado en 1939.",
+   "history": [
+    "El Futebol Clube de Alverca se fundó el 1 de septiembre de 1939 en Alverca do Ribatejo y juega en el Complexo Desportivo do FC Alverca, con capacidad para 6.932 espectadores.",
+    "Ganó la Liga 3 en 2023-24 y fue subcampeón de la Liga Portugal 2 en 2024-25."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/F.C._Alverca"
+   ]
   }
  }
 }

@@ -763,5 +763,129 @@
   ],
   "notes": "R-252: capacity 7,000 as printed; opening not printed; coordinates not read.",
   "capacity": 7000
+ },
+ {
+  "id": "stadion-mosir-wodzislaw",
+  "name": "Stadion MOSiR Wodzisław",
+  "description": "Ground of Odra Wodzisław, capacity 7,400 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+  ],
+  "notes": "R-252: capacity 7,400 as printed; opening not stated; coordinates not read.",
+  "capacity": 7400
+ },
+ {
+  "id": "stadion-subicevac-sibenik",
+  "name": "Stadion Šubićevac",
+  "description": "Ground of Šibenik, capacity 3,970 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HNK_%C5%A0ibenik"
+  ],
+  "notes": "R-252: capacity 3,970 as printed; opening not given; coordinates not read.",
+  "capacity": 3970
+ },
+ {
+  "id": "stadion-karadjordjev-park-zrenjanin",
+  "name": "Stadion Karađorđev park",
+  "description": "Ground of Proleter Zrenjanin, capacity 8,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Proleter_Zrenjanin"
+  ],
+  "notes": "R-252: capacity 8,500 as printed; opening not stated; coordinates not read.",
+  "capacity": 8500
+ },
+ {
+  "id": "afas-stadion-alkmaar",
+  "name": "AFAS Stadion",
+  "description": "Ground of AZ, capacity 19,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+  ],
+  "notes": "R-252: capacity 19,500 as printed; opening not stated (the page also mentions a 17,000-capacity AZ Stadion from summer 2006); coordinates not read.",
+  "capacity": 19500
+ },
+ {
+  "id": "de-vijverberg-doetinchem",
+  "name": "De Vijverberg",
+  "description": "Ground of De Graafschap, capacity 12,600 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/De_Graafschap"
+  ],
+  "notes": "R-252: capacity 12,600 as printed; played there since 1954, opening year not printed; coordinates not read.",
+  "capacity": 12600
+ },
+ {
+  "id": "mandemakers-stadion-waalwijk",
+  "name": "Mandemakers Stadion",
+  "description": "Ground of RKC Waalwijk, capacity 7,508 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RKC_Waalwijk"
+  ],
+  "notes": "R-252: opened with a match against Roda JC at the start of 1996-97, capacity 7,508 infobox; coordinates not read.",
+  "capacity": 7508,
+  "opened": 1996
+ },
+ {
+  "id": "planet-group-arena-ghent",
+  "name": "Planet Group Arena",
+  "description": "Ground of Gent, capacity 20,175 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K.A.A._Gent"
+  ],
+  "notes": "R-252: inaugurated 17 July 2013, capacity 20,175 as printed; also called Ghelamco Arena; coordinates not read.",
+  "capacity": 20175,
+  "opened": 2013
+ },
+ {
+  "id": "eryaman-stadium-ankara",
+  "name": "Eryaman Stadium",
+  "description": "Ground of Ankaragücü, capacity 20,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+  ],
+  "notes": "R-252: opened 2019, capacity 20,000 as printed, shared with Genclerbirligi; coordinates not read.",
+  "capacity": 20000,
+  "opened": 2019
+ },
+ {
+  "id": "nordic-wellness-arena-gothenburg",
+  "name": "Nordic Wellness Arena",
+  "description": "Ground of Häcken, capacity 6,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BK_H%C3%A4cken"
+  ],
+  "notes": "R-252: capacity 6,500 as printed; opening not printed; the sidebar names Bravida Arena (2015-present); coordinates not read.",
+  "capacity": 6500
+ },
+ {
+  "id": "3arena-stockholm",
+  "name": "3Arena Stockholm",
+  "description": "Ground of Djurgården, capacity 30,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djurg%C3%A5rdens_IF_Fotboll"
+  ],
+  "notes": "R-252: first match 31 July 2013, capacity 30,000 as printed; Tele2 Arena until 2025, Johanneshov; coordinates not read.",
+  "capacity": 30000,
+  "opened": 2013
+ },
+ {
+  "id": "fosshaugane-campus-sogndal",
+  "name": "Fosshaugane Campus",
+  "description": "Ground of Sogndal, capacity 5,622 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sogndal_Fotball"
+  ],
+  "notes": "R-252: capacity 5,622 as printed; renovated and reopened 2006, original opening not printed; coordinates not read.",
+  "capacity": 5622
+ },
+ {
+  "id": "complexo-desportivo-alverca",
+  "name": "Complexo Desportivo do FC Alverca",
+  "description": "Ground of Alverca, capacity 6,932 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F.C._Alverca"
+  ],
+  "notes": "R-252: capacity 6,932 as printed; opening not stated; coordinates not read.",
+  "capacity": 6932
  }
 ]

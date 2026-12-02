@@ -779,6 +779,126 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Spartak_Varna"
    ]
+  },
+  "wts-odra-wodzislaw": {
+   "hook": "The Silesian club that finished third in the Polish league in 1997.",
+   "history": [
+    "Odra Wodzisław was founded in 1922 in Wodzisław Śląski, played as Kolejarz and then as Górnik from 1963 to 1974, and was dissolved in 2011. Its Stadion MOSiR holds 7,400.",
+    "It finished third in the Ekstraklasa in 1996-97 and reached the Polish Cup semi-finals that season."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+   ]
+  },
+  "hnk-sibenik": {
+   "hook": "The Šibenik club that lost the Croatian cup finals of 2010 and 2023.",
+   "history": [
+    "HNK Šibenik was founded on 1 December 1932 in Šibenik as Radničko sportsko društvo Šibenik and played at the Stadion Šubićevac, capacity 3,970. The infobox lists its dissolution on 31 May 2026.",
+    "It lost the Croatian Cup finals of 2009-10 and 2022-23."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/HNK_%C5%A0ibenik"
+   ]
+  },
+  "fk-proleter-zrenjanin": {
+   "hook": "The Zrenjanin club founded in 1947 from three local rivals.",
+   "history": [
+    "Proleter Zrenjanin was founded on 27 June 1947 in Zrenjanin, Vojvodina, by the merger of three local rivals. Its Stadion Karađorđev park holds 8,500.",
+    "It won the east group of the Yugoslav Second League in 1966-67 and 1970-71."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Proleter_Zrenjanin"
+   ]
+  },
+  "az-alkmaar": {
+   "hook": "The Alkmaar club born in 1967 from a merger, Dutch champion in 1981 and 2009.",
+   "history": [
+    "AZ was founded on 10 May 1967 as AZ '67 by the merger of Alkmaar '54 and FC Zaanstreek and has been called AZ since 1986. Its AFAS Stadion holds 19,500.",
+    "It won the Eredivisie in 1980-81 and 2008-09, lost the 1981 UEFA Cup final to Ipswich Town and won the KNVB Cup in 2012-13 over PSV among five wins."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+   ]
+  },
+  "de-graafschap": {
+   "hook": "The Doetinchem club of the Achterhoek, at De Vijverberg since 1954.",
+   "history": [
+    "De Graafschap was founded on 1 February 1954 in Doetinchem and has played at De Vijverberg, capacity 12,600, since its foundation.",
+    "It won the Dutch second division in 1991, 2007 and 2010."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/De_Graafschap"
+   ]
+  },
+  "rkc-waalwijk": {
+   "hook": "The Catholic-rooted club of Waalwijk, in its Mandemakers Stadion since 1996.",
+   "history": [
+    "RKC Waalwijk was founded on 26 August 1940 in Waalwijk as Rooms Katholieke Combinatie and added the town to its official name before 1995-96. Its Mandemakers Stadion opened with a match against Roda JC at the start of 1996-97.",
+    "It won the Dutch second division in 1987-88 and 2010-11."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/RKC_Waalwijk"
+   ]
+  },
+  "kaa-gent": {
+   "hook": "La Gantoise, the Ghent club, Belgian champion in 2015.",
+   "history": [
+    "Gent traces a gymnastics association of 1864 and a football association of 1900 in Ghent, was known as La Gantoise and took its present Dutch name in 1971. Its Planet Group Arena was inaugurated on 17 July 2013 and holds 20,175.",
+    "It won the Belgian Cup in 1963-64, 1983-84, 2009-10 and 2021-22 and the league in 2014-15."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/K.A.A._Gent"
+   ]
+  },
+  "mke-ankaragucu": {
+   "hook": "The Ankara club that won the Turkish cup in 1972 and 1981.",
+   "history": [
+    "Ankaragücü gives 31 August 1910 as its founding date as Turan Sanatkarangücü, while its history places a first club in Zeytinburnu, Istanbul, in 1904. It took the name Ankaragücü in 1948.",
+    "It won the Turkish Cup in 1971-72 and 1980-81 and lost the finals of 1972-73, 1981-82 and 1990-91; the Eryaman Stadium, opened in 2019, is shared with Gençlerbirliği."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+   ]
+  },
+  "bk-hacken": {
+   "hook": "The Hisingen club of Gothenburg, Swedish champion in 2022.",
+   "history": [
+    "BK Häcken was founded on 2 August 1940 on the island of Hisingen, Gothenburg; it was first named BK Kick, a name already taken. Its Nordic Wellness Arena holds 6,500.",
+    "It won the Superettan in 2004, the Svenska Cupen four times between 2015-16 and 2024-25 and the Swedish championship in 2022."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BK_H%C3%A4cken"
+   ]
+  },
+  "djurgardens-if": {
+   "hook": "The Stockholm club that won the Swedish cup in 2002 and the league in 2002 and 2003.",
+   "history": [
+    "Djurgårdens IF was founded on 12 March 1891 on the island of Djurgården in Stockholm and formed its football department in 1899. Its 3Arena in Johanneshov, called Tele2 Arena until 2025, had its first match on 31 July 2013 and holds 30,000.",
+    "It won the Swedish league in 2002, 2003, 2005 and 2019 among twelve titles and the Svenska Cupen in 1990, 2002, 2004, 2005 and 2018."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Djurg%C3%A5rdens_IF_Fotboll"
+   ]
+  },
+  "sogndal-fotball": {
+   "hook": "The Sogndal club that lost the 1976 Norwegian cup final.",
+   "history": [
+    "Sogndal Fotball was founded on 19 February 1926 as the football department of Sogndal IL, in Vestland. Its Fosshaugane Campus holds 5,622 and was renovated and reopened in 2006.",
+    "It lost the Norwegian Cup final of 1976 and won the second tier in 1981, 1987, 1990, 1993, 2010 and 2015."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sogndal_Fotball"
+   ]
+  },
+  "fc-alverca": {
+   "hook": "The club of Alverca do Ribatejo, founded in 1939.",
+   "history": [
+    "Futebol Clube de Alverca was founded on 1 September 1939 in Alverca do Ribatejo and plays at the Complexo Desportivo do FC Alverca, capacity 6,932.",
+    "It won the Liga 3 in 2023-24 and was runner-up in the Liga Portugal 2 in 2024-25."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/F.C._Alverca"
+   ]
   }
  }
 }

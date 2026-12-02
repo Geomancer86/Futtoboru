@@ -2688,5 +2688,235 @@
     ]
    }
   ]
+ },
+ {
+  "id": "wts-odra-wodzislaw",
+  "name": "Odra Wodzisław",
+  "fullName": "Wodzisławskie Towarzystwo Sportowe Odra Wodzisław Śląski",
+  "country": "poland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+  ],
+  "notes": "R-252: page prints founded 1922 in Wodzislaw Slaski, refounded as WTS Odra on 5 August 2025; Kolejarz (state railways) until 1963, Gornik 1963-74, KP Odra 1922 after the 2011 dissolution. Ekstraklasa third 1996-97, Polish Cup semi-finalist 1996-97. Stadion MOSiR capacity 7,400, opening not stated.",
+  "founded": 1922,
+  "nameHistory": [
+   {
+    "name": "Kolejarz Wodzisław",
+    "from": 1922,
+    "to": 1963,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+    ]
+   },
+   {
+    "name": "Górnik Wodzisław",
+    "from": 1963,
+    "to": 1974,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hnk-sibenik",
+  "name": "Šibenik",
+  "fullName": "Hrvatski nogometni klub Šibenik",
+  "country": "croatia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HNK_%C5%A0ibenik"
+  ],
+  "notes": "R-252: page prints founded 1 December 1932 as Radnicko sportsko drustvo Sibenik, Sibenik; the infobox lists dissolution on 31 May 2026. Croatian Cup runners-up 2009-10 and 2022-23; second/first league 2005-06, 2019-20, 2023-24; Yugoslav Third League South 1950-51, 1975-76, 1982-83. Stadion Subicevac capacity 3,970, opening not given. First 100,000 of 127,355 characters read.",
+  "founded": 1932,
+  "nameHistory": [
+   {
+    "name": "RSD Šibenik",
+    "from": 1932,
+    "sources": [
+     "https://en.wikipedia.org/wiki/HNK_%C5%A0ibenik"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fk-proleter-zrenjanin",
+  "name": "Proleter Zrenjanin",
+  "fullName": "Fudbalski klub Proleter Zrenjanin",
+  "country": "serbia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Proleter_Zrenjanin"
+  ],
+  "notes": "R-252: page prints founded 27 June 1947 by the merger of three local rivals, Zrenjanin (Vojvodina); former names not stated. Yugoslav Second League East 1966-67 and 1970-71, Serbian League Vojvodina 2002-03. Stadion Karadjordjev park capacity 8,500, opening not stated.",
+  "founded": 1947
+ },
+ {
+  "id": "az-alkmaar",
+  "name": "AZ",
+  "fullName": "Alkmaar Zaanstreek",
+  "country": "netherlands",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+  ],
+  "notes": "R-252: page prints founded 10 May 1967 as AZ 67 by the merger of Alkmaar 54 and FC Zaanstreek, Alkmaar; shortened to AZ in 1986. Eredivisie 1980-81 and 2008-09; KNVB Cup five wins (2012-13 over PSV dated, three between 1977 and 1982 undated), cup finals lost 2006-07 and 2025; UEFA Cup runners-up 1981; Eerste Divisie 1960-61 and 1997-98 (predecessor lines). AFAS Stadion capacity 19,500, opening not stated; the page mentions a 17,000-capacity AZ Stadion from summer 2006. First 100,000 of 309,287 characters read.",
+  "founded": 1967,
+  "nameHistory": [
+   {
+    "name": "AZ '67",
+    "from": 1967,
+    "to": 1986,
+    "sources": [
+     "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+    ]
+   },
+   {
+    "name": "AZ",
+    "from": 1986,
+    "sources": [
+     "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-graafschap",
+  "name": "De Graafschap",
+  "fullName": "Vereniging Betaald Voetbal De Graafschap",
+  "country": "netherlands",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/De_Graafschap"
+  ],
+  "notes": "R-252: page prints founded 1 February 1954, Doetinchem; former names not printed. Eerste Divisie 1991, 2007, 2010, Tweede Divisie 1969. De Vijverberg capacity 12,600, the club has played there since its foundation (opening not printed).",
+  "founded": 1954
+ },
+ {
+  "id": "rkc-waalwijk",
+  "name": "RKC Waalwijk",
+  "fullName": "Rooms Katholieke Combinatie Waalwijk",
+  "country": "netherlands",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RKC_Waalwijk"
+  ],
+  "notes": "R-252: page prints founded 26 August 1940, Waalwijk; Waalwijk added to the official name before 1995-96. Eerste Divisie 1987-88 and 2010-11. Mandemakers Stadion capacity 7,508 infobox (7,500 in the history), opened with a match against Roda JC at the start of 1996-97. First 100,000 of 116,933 characters read.",
+  "founded": 1940
+ },
+ {
+  "id": "kaa-gent",
+  "name": "Gent",
+  "fullName": "Koninklijke Atletiek Associatie Gent",
+  "country": "belgium",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K.A.A._Gent"
+  ],
+  "notes": "R-252: page prints founded 1864 as a gymnastics association and 1900 as a football association, Ghent; La Gantoise / ARA La Gantoise, Dutch name from 1971. League 2014-15 (runners-up 1954-55, 2009-10, 2019-20), Belgian Cup 1963-64, 1983-84, 2009-10, 2021-22 (runners-up 2007-08, 2018-19), Super Cup 2015. Planet Group Arena (Ghelamco Arena) capacity 20,175, inaugurated 17 July 2013. First 100,000 of 227,213 characters read.",
+  "founded": 1900,
+  "nameHistory": [
+   {
+    "name": "La Gantoise",
+    "from": 1900,
+    "to": 1971,
+    "sources": [
+     "https://en.wikipedia.org/wiki/K.A.A._Gent"
+    ]
+   },
+   {
+    "name": "KAA Gent",
+    "from": 1971,
+    "sources": [
+     "https://en.wikipedia.org/wiki/K.A.A._Gent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mke-ankaragucu",
+  "name": "Ankaragücü",
+  "fullName": "Makina ve Kimya Endüstrisi Ankaragücü Spor Kulübü",
+  "country": "turkey",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+  ],
+  "notes": "R-252: page prints founded 31 August 1910 as Turan Sanatkarangucu (infobox) and 1904 as Altinors Idman Yurdu in Zeytinburnu, Istanbul (history); AS-FA Gucu after a 1938 merger; Ankaragucu from 1948; the page does not print MKE Ankaragucu as a former name. Turkish Cup 1971-72 and 1980-81, runners-up 1972-73, 1981-82, 1990-91; Super Cup 1981. Eryaman Stadium opened 2019, capacity 20,000, shared with Genclerbirligi. First 100,000 of 135,786 characters read.",
+  "founded": 1910,
+  "nameHistory": [
+   {
+    "name": "Turan Sanatkarangücü",
+    "from": 1910,
+    "to": 1938,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+    ]
+   },
+   {
+    "name": "AS-FA Gücü",
+    "from": 1938,
+    "to": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+    ]
+   },
+   {
+    "name": "Ankaragücü",
+    "from": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bk-hacken",
+  "name": "Häcken",
+  "fullName": "Bollklubben Häcken",
+  "country": "sweden",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BK_H%C3%A4cken"
+  ],
+  "notes": "R-252: page prints founded 2 August 1940 (first called BK Kick), Gothenburg (Hisingen). Swedish champions 2022, Superettan 2004, Svenska Cupen 2015-16, 2018-19, 2022-23, 2024-25. Nordic Wellness Arena capacity 6,500, opening not printed (the sidebar lists Bravida Arena 2015-present, not reconciled).",
+  "founded": 1940
+ },
+ {
+  "id": "djurgardens-if",
+  "name": "Djurgården",
+  "fullName": "Djurgårdens IF Fotbollsförening",
+  "country": "sweden",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djurg%C3%A5rdens_IF_Fotboll"
+  ],
+  "notes": "R-252: page prints founded 12 March 1891 on the island of Djurgarden, Stockholm (football department 1899). League titles 1912, 1915, 1917, 1920 (Svenska Masterskapet), 1955, 1959, 1964, 1966, 2002, 2003, 2005, 2019; Svenska Cupen 1990, 2002, 2004, 2005, 2018, lost 1951 and 1975. 3Arena (Tele2 Arena until 2025) capacity 30,000, first match 31 July 2013, opening not printed. First 100,000 of 235,579 characters read.",
+  "founded": 1891
+ },
+ {
+  "id": "sogndal-fotball",
+  "name": "Sogndal",
+  "fullName": "Sogndal Fotball",
+  "country": "norway",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sogndal_Fotball"
+  ],
+  "notes": "R-252: page prints founded 19 February 1926, football department of Sogndal IL, Sogndal (Vestland); former names not printed. Norwegian Cup runners-up 1976; first/second division titles 1981, 1987, 1990, 1993, 2010, 2015. Fosshaugane Campus capacity 5,622, renovated and reopened 2006, original opening not printed.",
+  "founded": 1926
+ },
+ {
+  "id": "fc-alverca",
+  "name": "Alverca",
+  "fullName": "Futebol Clube de Alverca",
+  "country": "portugal",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F.C._Alverca"
+  ],
+  "notes": "R-252: page prints founded 1 September 1939, Alverca do Ribatejo (Vila Franca de Xira); former names not stated. Liga 3 2023-24, Liga Portugal 2 runners-up 2024-25. Complexo Desportivo do FC Alverca capacity 6,932, opening not stated.",
+  "founded": 1939
  }
 ]
