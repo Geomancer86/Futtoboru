@@ -36,6 +36,15 @@ def test_merges_staged_duplicate_and_rewrites_references(tmp_path):
     assert ad.apply(tmp_path)[0] == 0
 
 
+def test_later_batch_references_to_a_merged_id_are_repointed(tmp_path):
+    put(tmp_path, "people.json", [{"id": "a-1870"}])
+    put(tmp_path, "seasons/1895-96/squads.json", [{"club": "x", "players": ["a-1865", "b"]}])
+    put(tmp_path, "proposed/dedupe.json", [{"keep": "a-1870", "drop": "a-1865", "confidence": "certain",
+                                           "applied": True}])
+    ad.apply(tmp_path)
+    assert get(tmp_path, "seasons/1895-96/squads.json")[0]["players"] == ["a-1870", "b"]
+
+
 def test_remove_squad_entries_only_mode(tmp_path):
     put(tmp_path, "people.json", [{"id": "j-1870"}])
     put(tmp_path, "seasons/1891-92/squads.json", [{"club": "wolves", "players": ["j-1870", "k"]},

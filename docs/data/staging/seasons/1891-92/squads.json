@@ -934,5 +934,13 @@
       "robert-mills-roberts-1862"
     ],
     "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "broxburn-shamrock",
+    "players": [
+      "john-mccabe-1865",
+      "james-mccabe-1865"
+    ],
+    "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1891-92 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/189112191.html"
   }
 ]

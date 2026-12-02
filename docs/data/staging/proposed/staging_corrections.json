@@ -11940,5 +11940,77 @@
     ],
     "notes": "Born Dalziel, Lanarkshire; Motherwell Athletic, Blythe, Newton Heath 1893, Celtic return 1895. Wikipedia date differs from the staged 17 Jul 1872 (mufcinfo); left for review.",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bobby-walker-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-01-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Walker_(footballer,_born_1879)"
+    ],
+    "notes": "R-40: Robert Staig Walker, born Edinburgh 10 Jan 1879; joined Hearts from Dalry Primrose in April 1896 (matches the 18 Apr 1896 London Hearts page).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bobby-walker-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Walker_(footballer,_born_1879)"
+    ],
+    "notes": "R-40: Robert Staig Walker, born Edinburgh 10 Jan 1879; joined Hearts from Dalry Primrose in April 1896 (matches the 18 Apr 1896 London Hearts page).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-king-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-07-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_King_(footballer)"
+    ],
+    "notes": "R-40: Alexander King, born Shotts 27 Jul 1871; Hearts 1895-96, Celtic 1896-1900 (Wikipedia page 'Alexander King (footballer)').",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-king-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_King_(footballer)"
+    ],
+    "notes": "R-40: Alexander King, born Shotts 27 Jul 1871; Hearts 1895-96, Celtic 1896-1900 (Wikipedia page 'Alexander King (footballer)').",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-mclaren-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-08-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_McLaren"
+    ],
+    "notes": "R-40: Robert McLaren, born 20 Aug 1874 (place not stated); Hearts 1892-94 and 1894-1901.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-mclaren-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_McLaren"
+    ],
+    "notes": "R-40: Robert McLaren, born 20 Aug 1874 (place not stated); Hearts 1892-94 and 1894-1901.",
+    "applied": true
   }
 ]

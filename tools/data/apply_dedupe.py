@@ -39,6 +39,24 @@ def apply(staging: Path, probable: bool = False, dry_run: bool = False) -> tuple
     officials = read(off_path) if off_path.exists() else None
     applied, notes = 0, []
     ok = {"certain", "probable"} if probable else {"certain"}
+    # Re-point squads/officials of batches folded after a merge at the kept id (the drop record is gone).
+    redirect = {e["drop"]: e["keep"] for e in entries
+                if e.get("applied") and e.get("mode") != "remove-squad-entries-only" and e.get("drop")
+                and e.get("keep") and e["drop"] not in by_id}
+    repointed = 0
+    for f, data in squads.items():
+        for sq in data:
+            pl = sq.get("players", [])
+            if any(x in redirect for x in pl):
+                sq["players"] = list(dict.fromkeys(redirect.get(x, x) for x in pl))
+                repointed += 1
+    if isinstance(officials, list):
+        for row in officials:
+            if row.get("person") in redirect:
+                row["person"] = redirect[row["person"]]
+                repointed += 1
+    if repointed:
+        notes.append(f"re-pointed {repointed} squad/official references to merged ids")
     for e in entries:
         if e.get("applied"):
             continue
@@ -85,7 +103,7 @@ def apply(staging: Path, probable: bool = False, dry_run: bool = False) -> tuple
             k["notes"] = (k.get("notes", "") + " " + extra).strip()
         e["applied"] = True
         applied += 1
-    if not dry_run and applied:
+    if not dry_run and (applied or repointed):
         people[:] = [p for p in people if p["id"] in by_id]
         people_path.write_text(dump(people), encoding="utf-8", newline="\n")
         for f, data in squads.items():

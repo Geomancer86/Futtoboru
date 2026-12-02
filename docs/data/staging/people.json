@@ -18374,11 +18374,12 @@
     "id": "bob-mclaren-1865",
     "firstName": "Bob",
     "lastName": "McLaren",
-    "born": "1865",
+    "born": "1874-08-20",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189303251.html"
+      "https://londonhearts.com/scores/games/189303251.html",
+      "https://en.wikipedia.org/wiki/Bob_McLaren"
     ],
     "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -24787,5 +24788,1559 @@
       "https://www.rsssf.org/tablesa/arg1906.html"
     ],
     "notes": "Lomas Athletic, XI in the 7 Oct 1906 championship final (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "bob-mccartney-1865",
+    "firstName": "Bob",
+    "lastName": "McCartney",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508031.html",
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189508171.html",
+      "https://londonhearts.com/scores/games/189508241.html",
+      "https://londonhearts.com/scores/games/189508311.html",
+      "https://londonhearts.com/scores/games/189511021.html",
+      "https://londonhearts.com/scores/games/189511161.html",
+      "https://londonhearts.com/scores/games/189601011.html",
+      "https://londonhearts.com/scores/games/189601021.html",
+      "https://londonhearts.com/scores/games/189601041.html",
+      "https://londonhearts.com/scores/games/189601111.html",
+      "https://londonhearts.com/scores/games/189601181.html",
+      "https://londonhearts.com/scores/games/189601251.html",
+      "https://londonhearts.com/scores/games/189602011.html",
+      "https://londonhearts.com/scores/games/189602081.html",
+      "https://londonhearts.com/scores/games/189602151.html",
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://londonhearts.com/scores/games/189602291.html",
+      "https://londonhearts.com/scores/games/189603071.html",
+      "https://londonhearts.com/scores/games/189603141.html",
+      "https://londonhearts.com/scores/games/189603211.html",
+      "https://londonhearts.com/scores/games/189604041.html",
+      "https://londonhearts.com/scores/games/189604111.html",
+      "https://londonhearts.com/scores/games/189604181.html",
+      "https://londonhearts.com/scores/games/189604201.html",
+      "https://londonhearts.com/scores/games/189604251.html",
+      "https://londonhearts.com/scores/games/189604291.html",
+      "https://londonhearts.com/scores/games/189605021.html",
+      "https://londonhearts.com/scores/games/189605061.html",
+      "https://londonhearts.com/scores/games/189605161.html",
+      "https://londonhearts.com/scores/games/189605251.html",
+      "https://londonhearts.com/scores/games/189605301.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "alex-king-1865",
+    "firstName": "Alex",
+    "lastName": "King",
+    "born": "1871-07-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508031.html",
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189508171.html",
+      "https://londonhearts.com/scores/games/189509071.html",
+      "https://londonhearts.com/scores/games/189509141.html",
+      "https://londonhearts.com/scores/games/189509161.html",
+      "https://londonhearts.com/scores/games/189509211.html",
+      "https://londonhearts.com/scores/games/189509281.html",
+      "https://londonhearts.com/scores/games/189510051.html",
+      "https://londonhearts.com/scores/games/189510121.html",
+      "https://londonhearts.com/scores/games/189510191.html",
+      "https://londonhearts.com/scores/games/189510261.html",
+      "https://londonhearts.com/scores/games/189511021.html",
+      "https://londonhearts.com/scores/games/189511091.html",
+      "https://londonhearts.com/scores/games/189511161.html",
+      "https://londonhearts.com/scores/games/189511231.html",
+      "https://londonhearts.com/scores/games/189511301.html",
+      "https://londonhearts.com/scores/games/189512071.html",
+      "https://londonhearts.com/scores/games/189512141.html",
+      "https://londonhearts.com/scores/games/189512211.html",
+      "https://londonhearts.com/scores/games/189601021.html",
+      "https://londonhearts.com/scores/games/189601041.html",
+      "https://londonhearts.com/scores/games/189602151.html",
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://londonhearts.com/scores/games/189602291.html",
+      "https://londonhearts.com/scores/games/189603141.html",
+      "https://londonhearts.com/scores/games/189604181.html",
+      "https://londonhearts.com/scores/games/189604201.html",
+      "https://londonhearts.com/scores/games/189604251.html",
+      "https://londonhearts.com/scores/games/189604291.html",
+      "https://londonhearts.com/scores/games/189605021.html",
+      "https://londonhearts.com/scores/games/189605061.html",
+      "https://en.wikipedia.org/wiki/Alexander_King_(footballer)"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-leighton-1865",
+    "firstName": "John",
+    "lastName": "Leighton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508031.html",
+      "https://londonhearts.com/scores/games/189603211.html",
+      "https://londonhearts.com/scores/games/189604201.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (hibernian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "thomas-keir-1865-2",
+    "firstName": "Thomas",
+    "lastName": "Keir",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189509161.html",
+      "https://londonhearts.com/scores/games/189511301.html",
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-crawford-1865",
+    "firstName": "William",
+    "lastName": "Crawford",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189508171.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "george-wilson-1865",
+    "firstName": "George",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189509211.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-kinross-1865",
+    "firstName": "John",
+    "lastName": "Kinross",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://londonhearts.com/scores/games/189603071.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "hugh-mckinnon-1865",
+    "firstName": "Hugh",
+    "lastName": "McKinnon",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189509211.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "francis-mcnamee-1865",
+    "firstName": "Francis",
+    "lastName": "McNamee",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508101.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-mcknight-1865",
+    "firstName": "John",
+    "lastName": "McKnight",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189509211.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "alex-brown-1865",
+    "firstName": "Alex",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189509211.html",
+      "https://londonhearts.com/scores/games/189512141.html",
+      "https://londonhearts.com/scores/games/189603071.html",
+      "https://londonhearts.com/scores/games/189604041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "robert-haig-1865",
+    "firstName": "Robert",
+    "lastName": "Haig",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508171.html",
+      "https://londonhearts.com/scores/games/189510261.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "george-mcgathan-1865",
+    "firstName": "George",
+    "lastName": "McGathan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508171.html",
+      "https://londonhearts.com/scores/games/189510261.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-mckim-1865",
+    "firstName": "James",
+    "lastName": "McKim",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508171.html",
+      "https://londonhearts.com/scores/games/189510261.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-mcblane-1865",
+    "firstName": "James",
+    "lastName": "McBlane",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508171.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-russell-1865-3",
+    "firstName": "John",
+    "lastName": "Russell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508171.html",
+      "https://londonhearts.com/scores/games/189510261.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "george-farquhar-hurry-1865",
+    "firstName": "George Farquhar",
+    "lastName": "Hurry",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508171.html",
+      "https://londonhearts.com/scores/games/189510261.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-donnelly-1865-2",
+    "firstName": "William",
+    "lastName": "Donnelly",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508241.html",
+      "https://londonhearts.com/scores/games/189510051.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "jonathan-white-1865-2",
+    "firstName": "Jonathan",
+    "lastName": "White",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508241.html",
+      "https://londonhearts.com/scores/games/189510051.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "alexander-crawford-1865",
+    "firstName": "Alexander",
+    "lastName": "Crawford",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508241.html",
+      "https://londonhearts.com/scores/games/189510051.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-young-1865",
+    "firstName": "James",
+    "lastName": "Young",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508241.html",
+      "https://londonhearts.com/scores/games/189510051.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-gray-1865-3",
+    "firstName": "John",
+    "lastName": "Gray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508241.html",
+      "https://londonhearts.com/scores/games/189510051.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "ralph-mcelhaney-1865",
+    "firstName": "Ralph",
+    "lastName": "McElhaney",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508241.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "george-russell-1865",
+    "firstName": "George",
+    "lastName": "Russell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508311.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (rangers, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-stewart-1865-2",
+    "firstName": "William",
+    "lastName": "Stewart",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508311.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (rangers, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "thomas-miller-1865",
+    "firstName": "Thomas",
+    "lastName": "Miller",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508311.html",
+      "https://londonhearts.com/scores/games/189605021.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (rangers, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-oswald-1865",
+    "firstName": "James",
+    "lastName": "Oswald",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189508311.html",
+      "https://londonhearts.com/scores/games/189512071.html",
+      "https://londonhearts.com/scores/games/189605021.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (rangers, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "alex-thomson-1865",
+    "firstName": "Alex",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509071.html",
+      "https://londonhearts.com/scores/games/189511301.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (third-lanark, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "colin-draper-1865",
+    "firstName": "Colin",
+    "lastName": "Draper",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509071.html",
+      "https://londonhearts.com/scores/games/189511301.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (third-lanark, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-steele-1865",
+    "firstName": "James",
+    "lastName": "Steele",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509071.html",
+      "https://londonhearts.com/scores/games/189511301.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (third-lanark, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-garside-1865",
+    "firstName": "William",
+    "lastName": "Garside",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509071.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (third-lanark, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-j-dunlop-1865",
+    "firstName": "John J",
+    "lastName": "Dunlop",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509071.html",
+      "https://londonhearts.com/scores/games/189511301.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (third-lanark, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-h-peddie-1865",
+    "firstName": "John H",
+    "lastName": "Peddie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509071.html",
+      "https://londonhearts.com/scores/games/189511301.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (third-lanark, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "peter-meehan-1865-3",
+    "firstName": "Peter",
+    "lastName": "Meehan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509141.html",
+      "https://londonhearts.com/scores/games/189511231.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (celtic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "bernard-battles-1865",
+    "firstName": "Bernard",
+    "lastName": "Battles",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509141.html",
+      "https://londonhearts.com/scores/games/189511231.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (celtic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "peter-orourke-1865",
+    "firstName": "Peter",
+    "lastName": "O'Rourke",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509141.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (celtic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "allan-martin-1865-2",
+    "firstName": "Allan",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509141.html",
+      "https://londonhearts.com/scores/games/189511231.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (celtic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-ferguson-1865",
+    "firstName": "William",
+    "lastName": "Ferguson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509141.html",
+      "https://londonhearts.com/scores/games/189511231.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (celtic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "tom-gardner-1865",
+    "firstName": "Tom",
+    "lastName": "Gardner",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509161.html",
+      "https://londonhearts.com/scores/games/189510121.html",
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-mckee-1865",
+    "firstName": "James",
+    "lastName": "McKee",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509161.html",
+      "https://londonhearts.com/scores/games/189510191.html",
+      "https://londonhearts.com/scores/games/189510261.html",
+      "https://londonhearts.com/scores/games/189603071.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "andy-mccreadie-1865",
+    "firstName": "Andy",
+    "lastName": "McCreadie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509161.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (sunderland, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "archie-mckenzie-1865",
+    "firstName": "Archie",
+    "lastName": "McKenzie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509161.html",
+      "https://londonhearts.com/scores/games/189601021.html",
+      "https://londonhearts.com/scores/games/189604181.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (sunderland, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "thomas-tennant-1865",
+    "firstName": "Thomas",
+    "lastName": "Tennant",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509211.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "henry-white-1865",
+    "firstName": "Henry",
+    "lastName": "White",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189509281.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (hibernian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "samuel-daly-1865",
+    "firstName": "Samuel",
+    "lastName": "Daly",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510051.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "charles-burgess-1865",
+    "firstName": "Charles",
+    "lastName": "Burgess",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510121.html",
+      "https://londonhearts.com/scores/games/189511021.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-hendry-1865",
+    "firstName": "William",
+    "lastName": "Hendry",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510121.html",
+      "https://londonhearts.com/scores/games/189511021.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-thomson-1865-3",
+    "firstName": "William",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510121.html",
+      "https://londonhearts.com/scores/games/189511021.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "thomas-vail-1865",
+    "firstName": "Thomas",
+    "lastName": "Vail",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510121.html",
+      "https://londonhearts.com/scores/games/189511021.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "david-thomas-mcdonald-1865",
+    "firstName": "David Thomas",
+    "lastName": "McDonald",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510121.html",
+      "https://londonhearts.com/scores/games/189511021.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-docherty-1865",
+    "firstName": "John",
+    "lastName": "Docherty",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510191.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dumbarton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-stevenson-1865-2",
+    "firstName": "James",
+    "lastName": "Stevenson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510191.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dumbarton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-seaton-1865",
+    "firstName": "John",
+    "lastName": "Seaton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510191.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dumbarton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "michael-murray-1865-3",
+    "firstName": "Michael",
+    "lastName": "Murray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510261.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-milliken-1865",
+    "firstName": "James",
+    "lastName": "Milliken",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189510261.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "george-reid-1865",
+    "firstName": "George",
+    "lastName": "Reid",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189511021.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-fraser-1865",
+    "firstName": "John",
+    "lastName": "Fraser",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189511091.html",
+      "https://londonhearts.com/scores/games/189602291.html",
+      "https://londonhearts.com/scores/games/189604251.html",
+      "https://londonhearts.com/scores/games/189605251.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (leith-athletic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-white-1865-2",
+    "firstName": "John",
+    "lastName": "White",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189511091.html",
+      "https://londonhearts.com/scores/games/189602291.html",
+      "https://londonhearts.com/scores/games/189604251.html",
+      "https://londonhearts.com/scores/games/189605161.html",
+      "https://londonhearts.com/scores/games/189605251.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (leith-athletic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-baldie-1865",
+    "firstName": "James",
+    "lastName": "Baldie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189511091.html",
+      "https://londonhearts.com/scores/games/189602291.html",
+      "https://londonhearts.com/scores/games/189604251.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (leith-athletic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "robert-beveridge-1865",
+    "firstName": "Robert",
+    "lastName": "Beveridge",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189511301.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (third-lanark, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-bell-1865-5",
+    "firstName": "John",
+    "lastName": "Bell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189512071.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (rangers, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-russell-1865-4",
+    "firstName": "John",
+    "lastName": "Russell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189512141.html",
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://londonhearts.com/scores/games/189603071.html",
+      "https://londonhearts.com/scores/games/189604041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "duncan-mclean-1865",
+    "firstName": "Duncan",
+    "lastName": "McLean",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189512141.html",
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://londonhearts.com/scores/games/189604041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "robert-j-pillar-1865",
+    "firstName": "Robert J",
+    "lastName": "Pillar",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189512141.html",
+      "https://londonhearts.com/scores/games/189603071.html",
+      "https://londonhearts.com/scores/games/189604041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-russell-1865",
+    "firstName": "James",
+    "lastName": "Russell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189512141.html",
+      "https://londonhearts.com/scores/games/189603071.html",
+      "https://londonhearts.com/scores/games/189604041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-gordon-1865",
+    "firstName": "James",
+    "lastName": "Gordon",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kilmarnock, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "thomas-busby-1865-2",
+    "firstName": "Thomas",
+    "lastName": "Busby",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kilmarnock, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-watson-cochrane-1865",
+    "firstName": "James Watson",
+    "lastName": "Cochrane",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kilmarnock, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-brown-1865-3",
+    "firstName": "James",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kilmarnock, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-johnstone-1865",
+    "firstName": "John",
+    "lastName": "Johnstone",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kilmarnock, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "david-watson-1865",
+    "firstName": "David",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kilmarnock, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "david-harrow-1865",
+    "firstName": "David",
+    "lastName": "Harrow",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kilmarnock, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "alex-mclean-1865",
+    "firstName": "Alex",
+    "lastName": "McLean",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kilmarnock, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "richard-mcavoy-1865",
+    "firstName": "Richard",
+    "lastName": "McAvoy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kilmarnock, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "walter-cowan-1865",
+    "firstName": "Walter",
+    "lastName": "Cowan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601021.html",
+      "https://londonhearts.com/scores/games/189604181.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (sunderland, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-hillman-1865",
+    "firstName": "John",
+    "lastName": "Hillman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (everton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "smart-arridge-1865",
+    "firstName": "Smart",
+    "lastName": "Arridge",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (everton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "hugh-goldie-1865-2",
+    "firstName": "Hugh",
+    "lastName": "Goldie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (everton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-williams-1865",
+    "firstName": "William",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (everton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "albert-flewitt-1865",
+    "firstName": "Albert",
+    "lastName": "Flewitt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (everton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-murdoch-1865",
+    "firstName": "James",
+    "lastName": "Murdoch",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189601251.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (hibernian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "hugh-mcilhany-1865",
+    "firstName": "Hugh",
+    "lastName": "McIlhany",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189602151.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dumbarton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "samuel-woods-1865",
+    "firstName": "Samuel",
+    "lastName": "Woods",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189602151.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (dumbarton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "robert-j-smellie-1865-2",
+    "firstName": "Robert J",
+    "lastName": "Smellie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189602221.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "isaac-wark-1865",
+    "firstName": "Isaac",
+    "lastName": "Wark",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://londonhearts.com/scores/games/189603071.html",
+      "https://londonhearts.com/scores/games/189604041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-armstrong-1865",
+    "firstName": "William",
+    "lastName": "Armstrong",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189602291.html",
+      "https://londonhearts.com/scores/games/189604251.html",
+      "https://londonhearts.com/scores/games/189605161.html",
+      "https://londonhearts.com/scores/games/189605251.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (leith-athletic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-muirhead-1865",
+    "firstName": "William",
+    "lastName": "Muirhead",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189603071.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-oneill-1865",
+    "firstName": "John",
+    "lastName": "O'Neill",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189603141.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (hibernian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "robert-peden-1865",
+    "firstName": "Robert",
+    "lastName": "Peden",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189604041.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "bobby-walker-1865",
+    "firstName": "Bobby",
+    "lastName": "Walker",
+    "born": "1879-01-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://londonhearts.com/scores/games/189604181.html",
+      "https://en.wikipedia.org/wiki/Bobby_Walker_(footballer,_born_1879)"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-paterson-1865-2",
+    "firstName": "William",
+    "lastName": "Paterson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189604201.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (hibernian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "george-dougal-1865",
+    "firstName": "George",
+    "lastName": "Dougal",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189604201.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (hibernian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-sharp-1865-2",
+    "firstName": "James",
+    "lastName": "Sharp",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189604291.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "lawrence-bell-1865-3",
+    "firstName": "Lawrence",
+    "lastName": "Bell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189604291.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (sheffield-wednesday, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "matthew-dickie-1865",
+    "firstName": "Matthew",
+    "lastName": "Dickie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189605021.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (rangers, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "adam-fraser-1865",
+    "firstName": "Adam",
+    "lastName": "Fraser",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189605161.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-walker-1865-3",
+    "firstName": "John",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189605161.html",
+      "https://londonhearts.com/scores/games/189605251.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (leith-athletic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-walker-1865",
+    "firstName": "James",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189605161.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (leith-athletic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-balsillie-1865",
+    "firstName": "William",
+    "lastName": "Balsillie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189605251.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (leith-athletic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "robert-sneddon-1865",
+    "firstName": "Robert",
+    "lastName": "Sneddon",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "george-hunter-1865",
+    "firstName": "George",
+    "lastName": "Hunter",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "richard-grant-1865",
+    "firstName": "Richard",
+    "lastName": "Grant",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-martin-1865",
+    "firstName": "James",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "david-burden-1865",
+    "firstName": "David",
+    "lastName": "Burden",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "george-cowie-1865",
+    "firstName": "George",
+    "lastName": "Cowie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "archibald-ballantyne-1865",
+    "firstName": "Archibald",
+    "lastName": "Ballantyne",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "william-grant-1865",
+    "firstName": "William",
+    "lastName": "Grant",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "robert-lynch-1865",
+    "firstName": "Robert",
+    "lastName": "Lynch",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "walter-campbell-1865",
+    "firstName": "Walter",
+    "lastName": "Campbell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (boness, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-kelly-1865-3",
+    "firstName": "James",
+    "lastName": "Kelly",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809221.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (erin-rovers, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-kelly-1865",
+    "firstName": "John",
+    "lastName": "Kelly",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/188809221.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (erin-rovers, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "john-mccabe-1865",
+    "firstName": "John",
+    "lastName": "McCabe",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189112191.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (broxburn-shamrock, 1891-92); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-mccabe-1865",
+    "firstName": "James",
+    "lastName": "McCabe",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189112191.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (broxburn-shamrock, 1891-92); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-mackin-1865",
+    "firstName": "James",
+    "lastName": "Mackin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189501121.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kings-park, 1894-95); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "walter-thomson-1865",
+    "firstName": "Walter",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189501121.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kings-park, 1894-95); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "david-marshall-1865",
+    "firstName": "David",
+    "lastName": "Marshall",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189501121.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kings-park, 1894-95); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "donald-mcinnes-1865",
+    "firstName": "Donald",
+    "lastName": "McInnes",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189501121.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kings-park, 1894-95); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "robert-wilson-1865",
+    "firstName": "Robert",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189501121.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (kings-park, 1894-95); full name as printed, no birth source found (1865 placeholder)."
   }
 ]

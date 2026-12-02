@@ -1158,5 +1158,37 @@
       "https://en.wikipedia.org/wiki/St_Columb%27s_Court_F.C."
     ],
     "notes": "R-38: opening year and capacity not given."
+  },
+  {
+    "id": "newtown-park",
+    "name": "Newtown Park",
+    "opened": 1886,
+    "description": "Bo'ness FC's ground in Bo'ness from 1886 (opened with a 4-0 defeat to Dumbarton); the club's earlier grounds were a field by the parish church and Soo Cra Park. Hearts won there 1-0 in the Scottish Cup on 1 Sep 1888 before a crowd of 1000. Still used as a football ground (Bo'ness United, capacity 2,500).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bo%27ness_F.C.",
+      "https://en.wikipedia.org/wiki/Bo%27ness_United_F.C.",
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: no capacity for the 1880s, landlord or rent found."
+  },
+  {
+    "id": "shamrock-park",
+    "name": "Shamrock Park",
+    "opened": 1891,
+    "description": "Broxburn Shamrock's ground on Pyothall Road, Broxburn, leased for the 1891-92 season and known for being narrow.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broxburn_Shamrock_F.C."
+    ],
+    "notes": "R-40: 'opened' is the 1891-92 lease year (the club's founding), an interpretation; capacity, landlord and rent not found."
+  },
+  {
+    "id": "clune-park",
+    "name": "Clune Park",
+    "opened": 1883,
+    "description": "Port Glasgow Athletic's ground in Port Glasgow from 1883 until the club dissolved in 1912, after Bardrainney, Dubbs Farm and Devol Farm.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Glasgow_Athletic_F.C."
+    ],
+    "notes": "R-40: capacity, landlord and rent not found."
   }
 ]

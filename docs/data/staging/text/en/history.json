@@ -1716,6 +1716,61 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Wellingborough_School"
       ]
+    },
+    "boness": {
+      "hook": "A Linlithgowshire port side that went out of the Scottish Cup to Hearts at Newtown Park.",
+      "history": [
+        "Bo'ness played from 1881 on a field by the parish church, then at Soo Cra Park, and in 1886 moved to Newtown Park, opening it with a 4-0 defeat to Dumbarton. Wikipedia gives the club's founding year as 1878, although the club itself claimed 1881.",
+        "On 1 September 1888 they lost 1-0 at home to Hearts in the first round of the Scottish Cup before 1000 people. They won the East of Scotland Shield in 1894-95, and later played in the Scottish League Second Division from 1921 until their expulsion in 1932."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bo%27ness_F.C.",
+        "https://londonhearts.com/scores/games/188809011.html"
+      ]
+    },
+    "erin-rovers": {
+      "hook": "Irish workers' club of Bathgate that beat Leith Harp 6-0 and then met Hearts in the 1888 Scottish Cup.",
+      "history": [
+        "The Bathgate club was formed in 1883 as Durhamtown Rangers by Irish workers and took the name Erin Rovers in the summer of 1887, absorbing Bathgate Volunteers.",
+        "In 1888-89 they won 6-0 against Leith Harp in the Scottish Cup, then lost 4-0 at Hearts in the second round. They also reached the Edinburgh Shield semi-final, going out to Leith Athletic in a second replay."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bathgate_Rovers_F.C.",
+        "https://en.wikipedia.org/wiki/Leith_Harp_F.C.",
+        "https://londonhearts.com/scores/games/188809221.html"
+      ]
+    },
+    "broxburn-shamrock": {
+      "hook": "A West Lothian miners' club that took Hearts to 5-4 in the 1891 Scottish Cup and reached the 1893 semi-final.",
+      "history": [
+        "Broxburn Shamrock were founded in 1891 and leased Shamrock Park on Pyothall Road, a narrow pitch. They wore green and white and were nicknamed the Greens and the Miners.",
+        "They lost 5-4 to Hearts in the Scottish Cup on 19 December 1891 and reached the semi-final in 1892-93, beaten 4-2 by Queen's Park at Hampden Park. After professionalism came in 1893 the best players left, and the club was gone by 1898."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Broxburn_Shamrock_F.C.",
+        "https://londonhearts.com/scores/games/189112191.html"
+      ]
+    },
+    "kings-park": {
+      "hook": "A Stirling club that reached the Scottish Cup quarter-final in 1895 and lost at Hearts.",
+      "history": [
+        "King's Park were founded in 1875 in the King's Park area of Stirling and entered the Scottish Cup from 1879-80. They were founder members of the Scottish Football Alliance in 1891 but left it after a season.",
+        "Their best Cup run came in 1894-95, ending in a 4-2 quarter-final defeat at Hearts on 12 January 1895. They joined the Scottish League's Second Division in 1921 and folded during the Second World War."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/King%27s_Park_F.C.",
+        "https://londonhearts.com/scores/games/189501121.html"
+      ]
+    },
+    "port-glasgow-athletic": {
+      "hook": "A Clyde shipbuilding town side that went from the Alliance to a place in the Scottish First Division.",
+      "history": [
+        "Port Glasgow Athletic began in 1878 as Broadfield and took their name in 1881. After three moves they settled at Clune Park in 1883, and they were in the Scottish Football Alliance in 1891-92 and again in 1893-94.",
+        "They won Division Two in 1901-02 and spent about eight years in Division One. They went down in 1909-10, did not seek re-election in 1911 and dissolved in January 1912."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Glasgow_Athletic_F.C."
+      ]
     }
   },
   "person": {

@@ -31,3 +31,18 @@ Validated with `python tools/data/validate_staging.py --incoming R-40`: 0 errors
 ## Next batch ideas
 1. Hearts 1896-97 (League champions) and 1897-98 by the same londonhearts method (`/scores/sea/1896-97.html`).
 2. Opponents' births (Hibernian 1896 Cup final XI, Sunderland, Everton) via Wikipedia titles with birth-year disambiguators seen in 1896 Scottish Cup final page links (Tom McFarlane, Bernard Breslin, Robert Neil, Joe Murphy (footballer born 1873), Pat Murray (footballer), Jack Kennedy (footballer, born 1873), Willie Groves).
+
+## Fold (R-40, 2026-12-01)
+- `incoming/R-40/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 118 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1891-92/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895-96/squads.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

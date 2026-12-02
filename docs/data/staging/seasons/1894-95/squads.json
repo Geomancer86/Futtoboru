@@ -375,5 +375,16 @@
       "robert-barbour-1865"
     ],
     "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1894-95; not a full squad. Sources: https://londonhearts.com/scores/games/189408181.html, https://londonhearts.com/scores/games/189409081.html"
+  },
+  {
+    "club": "kings-park",
+    "players": [
+      "james-mackin-1865",
+      "walter-thomson-1865",
+      "david-marshall-1865",
+      "donald-mcinnes-1865",
+      "robert-wilson-1865"
+    ],
+    "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1894-95 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/189501121.html"
   }
 ]
