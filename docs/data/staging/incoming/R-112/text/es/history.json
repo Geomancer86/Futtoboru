@@ -1,0 +1,76 @@
+{
+  "club": {
+    "vasco-da-gama": {
+      "hook": "El club de remo de Río cuya sección de fútbol se negó en 1924 a despedir a sus jugadores negros.",
+      "history": [
+        "Vasco da Gama se fundó el 21 de agosto de 1898 en el barrio de Saúde, en Río de Janeiro, como club de remo, en recuerdo de los 400 años de la ruta marítima de Vasco da Gama hacia la India. El departamento de fútbol nació en 1915-16 y, tras ganar la segunda división en 1922, el club conquistó el Campeonato Carioca de 1923 en su debut en primera.",
+        "En 1924 los clubes principales de Río formaron la AMEA, que sólo admitiría a Vasco si despedía a doce de sus jugadores, todos negros. El presidente José Augusto Prestes se negó en una carta conocida como la Resposta Histórica, y Vasco ganó invicto el torneo rival de la LMDT. Volvió a la AMEA en 1925 e inauguró São Januário el 21 de abril de 1927. Cuatro de sus hombres fueron al Mundial de 1930."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CR_Vasco_da_Gama"
+      ]
+    },
+    "colo-colo": {
+      "hook": "El club de Santiago fundado en 1925 por David Arellano, el primer equipo chileno en girar por Europa.",
+      "history": [
+        "Colo-Colo se fundó el 19 de abril de 1925 por David Arellano y un grupo de jóvenes que habían dejado Magallanes; Luis Contreras eligió el nombre del cacique mapuche Colo-Colo. Ganó invicto la Liga Metropolitana de Honor de 1926 y los títulos de la Liga Central de 1928, 1929 y 1930.",
+        "En 1927 fue el primer club chileno en visitar Europa. El 2 de mayo de 1927, en un partido en Valladolid, Arellano chocó con un rival y murió de peritonitis; desde entonces el escudo lleva una franja negra de luto. Ocho de sus hombres integraron la selección de Chile en el Mundial de 1930."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Colo-Colo"
+      ]
+    },
+    "olimpia-asuncion": {
+      "hook": "El Club Olimpia de Asunción, fundado por un maestro holandés en 1902 y campeón tres años seguidos desde 1927.",
+      "history": [
+        "Olimpia se fundó el 25 de julio de 1902 en Asunción; su principal fundador fue el holandés William Paats, que el 23 de noviembre de 1901 había organizado un partido entre dos equipos de sus alumnos y bautizó el club en honor de la ciudad griega de Olimpia.",
+        "Ganó su primer título de Primera División en 1912, al vencer a Sol de América en la final, y fue campeón en 1925 y en 1927, 1928 y 1929. Cinco de sus hombres estuvieron en la selección de Paraguay en el Mundial de 1930."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Olimpia"
+      ]
+    },
+    "alianza-lima": {
+      "hook": "El club de Chacaritas, en Lima, único sobreviviente de la liga peruana de 1912.",
+      "history": [
+        "Alianza nació como Sport Alianza el 15 de febrero de 1901, formado por jóvenes obreros del barrio de Chacaritas, en Lima, y tomó su nombre de la Alianza Racing Horse Stud, donde jugó sus primeros partidos. En 1920 pasó a llamarse Alianza Lima.",
+        "Es el único miembro fundador que sobrevive de la liga amateur peruana de 1912; ganó su primer título en 1918 y volvió a ser campeón en 1928. Ocho de sus jugadores fueron elegidos para el Perú en el Mundial de 1930."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Alianza_Lima"
+      ]
+    },
+    "universitario-de-deportes": {
+      "hook": "El club limeño de los estudiantes de San Marcos, fundado en 1924 y campeón en 1929.",
+      "history": [
+        "Universitario nació el 7 de agosto de 1924 como Federación Universitaria, formada por estudiantes y profesores de la Universidad de San Marcos, con José Rubio como primer presidente. Entre los presentes estaban Plácido Galindo, Eduardo Astengo, Mario de las Casas, Alberto Denegri y Luis de Souza Ferreira.",
+        "Invitado a la Primera División de 1928, jugó su primer partido el 27 de mayo de 1928 (7-1 a José Olaya) y terminó segundo detrás de Alianza Lima; ganó su primer campeonato en 1929. Varios de sus jugadores formaron el núcleo de la selección peruana en el Mundial de 1930."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Universitario_de_Deportes"
+      ]
+    }
+  },
+  "person": {
+    "john-langenus-1891": {
+      "bio": "Nacido en Amberes el 9 de diciembre de 1891, Langenus fue el árbitro belga de la primera final de un Mundial, Uruguay 4-2 Argentina el 30 de julio de 1930, donde resolvió la disputa por la pelota haciendo que se usara la de cada equipo en un tiempo. También dirigió el partido por la medalla de bronce de los Juegos Olímpicos de 1928 y la semifinal de 1930 entre Argentina y Estados Unidos, y actuó en los Mundiales de 1934 y 1938. Murió en Amberes el 1 de octubre de 1952.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Langenus"
+      ]
+    },
+    "lucien-laurent-1907": {
+      "bio": "Nacido el 10 de diciembre de 1907, el delantero del Sochaux Lucien Laurent marcó el primer gol de la historia de los Mundiales, en el minuto 19 del 4-1 de Francia a México en el Estadio Pocitos de Montevideo el 13 de julio de 1930.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Estadio_Pocitos",
+        "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+      ]
+    },
+    "guillermo-stabile-1905": {
+      "bio": "Nacido el 17 de enero de 1905, el delantero de Huracán Guillermo Stábile no tenía partidos internacionales antes del Mundial de 1930, pero marcó tres goles a México, dos a Chile y dos en la semifinal contra Estados Unidos, y fue el goleador del torneo con 8 tantos. Anotó el segundo gol argentino en la final perdida 4-2 ante Uruguay.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+        "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+      ]
+    }
+  }
+}

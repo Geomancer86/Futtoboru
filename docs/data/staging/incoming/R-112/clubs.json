@@ -1,0 +1,62 @@
+[
+  {
+    "id": "vasco-da-gama",
+    "name": "Vasco da Gama",
+    "fullName": "Club de Regatas Vasco da Gama",
+    "founded": 1898,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CR_Vasco_da_Gama"
+    ],
+    "notes": "R-112: founded 21 August 1898 in the Saúde district of Rio de Janeiro as a rowing club by four clerks (Henrique Monteiro, Luiz Rodrigues, José d'Avellar Rodrigues, Manoel de Sousa Junior) and 62 members, named for the 400th anniversary of Vasco da Gama's route to India. Football department 1915-16 (absorbed the Lusitânia team), third division, won the second division in 1922 and the 1923 Carioca on its first-division debut. In 1924 it refused to dismiss twelve black players to join the new AMEA (the 'Resposta Histórica') and won the rival LMDT title unbeaten; back in the AMEA in 1925 (home field of Andarahy). São Januário opened 21 April 1927. Four of its men (Brilhante, Fausto, Itália, Russinho) were in Brazil's 1930 World Cup squad."
+  },
+  {
+    "id": "colo-colo",
+    "name": "Colo-Colo",
+    "fullName": "Club Social y Deportivo Colo-Colo",
+    "founded": 1925,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colo-Colo"
+    ],
+    "notes": "R-112: founded 19 April 1925 in Santiago by David Arellano and a group of young players who left Magallanes; the name, chosen by Luis Contreras, honours the Mapuche cacique Colo-Colo. Unbeaten champion of the 1926 Metropolitan League of Honour; Central League titles 1928-30. First Chilean club to tour Europe (1927); David Arellano died after a collision in a match at Valladolid on 2 May 1927 (the page implies 3 May). Moved to the Campos de Sports de Ñuñoa in January 1928. Eight of its men were in Chile's 1930 World Cup squad."
+  },
+  {
+    "id": "olimpia-asuncion",
+    "name": "Olimpia (Asunción)",
+    "fullName": "Club Olimpia",
+    "founded": 1902,
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Olimpia"
+    ],
+    "notes": "R-112: founded 25 July 1902 in Asunción (act drawn up at the Rodi family home), main founder the Dutchman William Paats, who chose the name after Olympia; he had organised a match between two teams of his pupils on 23 November 1901. First Primera División title 1912 (beat Sol de América in the final); champion 1925, 1927, 1928 and 1929. Five men of its squad were in Paraguay's 1930 World Cup squad (the page names none)."
+  },
+  {
+    "id": "alianza-lima",
+    "name": "Alianza Lima",
+    "fullName": "Club Alianza Lima",
+    "founded": 1901,
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Alianza_Lima"
+    ],
+    "notes": "R-112: founded 15 February 1901 as Sport Alianza by working-class youths of the Chacaritas district of Lima (first matches at the Alianza Racing Horse Stud); renamed Alianza Lima in 1920. Founding member of the 1912 Peruvian league; first title 1918, also 1928. Eight of its men were in Peru's 1930 World Cup squad (García, Lavalle, Neyra, Quintana, Sarmiento, Soria, Valdivieso, Villanueva)."
+  },
+  {
+    "id": "universitario-de-deportes",
+    "name": "Universitario de Deportes",
+    "fullName": "Club Universitario de Deportes",
+    "founded": 1924,
+    "country": "peru",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Universitario_de_Deportes"
+    ],
+    "notes": "R-112: founded 7 August 1924 in Lima as Federación Universitaria by students and teachers of San Marcos University (first president José Rubio); among those present were Plácido Galindo, Eduardo Astengo, Mario de las Casas, Alberto Denegri and Luis de Souza Ferreira. League debut 27 May 1928 (7-1 v José Olaya), second in 1928 behind Alianza Lima, first title 1929. The club page says eight of its footballers were in Peru's 1930 World Cup squad (the squads page prints seven with this club and De las Casas with Lawn Tennis)."
+  }
+]
