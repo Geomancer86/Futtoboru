@@ -14,7 +14,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane: RET-02c retained list shows the trainer's and the committee's advice per man, with reasons (PT1-09) | WORKSTATION | `ws/RET-02c` | 2026-12-02 |
 | WS fix: PT1-13 Continue hangs with no busy indicator | WORKSTATION | `ws/PT1-13-busy` | 2026-12-02 |
 | WS test: TEST-01 headless screen sweep: every in-game screen built at 1280x720 and 2560x1440 on a seeded game, no exception, nothing past an edge (D46) | WORKSTATION | `ws/TEST-01-sweep` | 2026-12-02 |
-| MOR-04 a word with a man: praise, warn, promise a place; promises remembered in the minute book (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/MOR-04` | 2026-12-02 |
+| COM-01 a motion put to the committee, one a month; the vote shown by name (PARITY_GAPS_PLAN; ahead of a played season, placeholders) | BOOK3PRO | `b3/COM-01` | 2026-12-02 |
 | SQD-03b AI-to-AI approaches actually happen in a real season (League squads start above the band size; measure + fix) | BOOK3PRO | `b3/SQD-03b` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 
