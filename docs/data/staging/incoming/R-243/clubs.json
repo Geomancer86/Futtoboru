@@ -1,0 +1,142 @@
+[
+ {
+  "id": "ituano-futebol-clube",
+  "name": "Ituano",
+  "fullName": "Ituano Futebol Clube",
+  "founded": 1947,
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Ituano_Futebol_Clube"
+  ],
+  "notes": "R-243: founded 24 May 1947 by workers of the Estrada de Ferro Sorocabana at Itu (the page names no individual founder, no first president, and says no more of the founding place than that the railway was established in Itu); first called Associação Atlética Sorocabana, then Ferroviário Atlético Ituano (FAI) after the unification of the city's football in 1977, and Ituano Futebol Clube after the 1989 Paulista Second Division title. Colours red and black; nicknames Galo de Itu, Galo Rubro-Negro, Rubro-Negro de Itu, Gigante Guerreiro, Ferroviário, Marechal de Ferro, Maior do Interior. Honours as printed: Campeonato Paulista 2002 and 2014, Paulista Divisão Especial 1989, Série C 2003 and 2021, Copa Paulista 2002, Copa Mauro Ramos 2002, Supercampeonato Paulista 2002. The 2002 Paulista was won without the capital's big clubs, who played the Torneio Rio-São Paulo, as the page says. Ground: Estádio Municipal Doutor Novelli Júnior, Itu. The 1999-2002 results are in the R-243 Paulista 2002 event. The page was read only through the part the fetch summary covered.",
+  "nameHistory": [
+   {
+    "name": "Associação Atlética Sorocabana",
+    "from": 1947,
+    "to": 1977,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Ituano_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Ferroviário Atlético Ituano",
+    "from": 1977,
+    "to": 1989,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Ituano_Futebol_Clube"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-cienciano-cusco",
+  "name": "Cienciano",
+  "fullName": "Club Cienciano",
+  "founded": 1901,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Sportivo_Cienciano"
+  ],
+  "notes": "R-243: founded 8 July 1901 in Cusco by the English missionary William Newell as San Bernardo Tescellino (named after the patron of a Cusco school); first official match 27 July 1902 against Atletic Club; renamed Club Cienciano del Cusco in 1973 to register with the Registros Públicos and entered the Peruvian professional league that year. Home kit red shirt, white shorts, red socks (the infobox names no colours). Nicknames El Papá de América, La Furia Roja, Escuadrón Rojo, Conjunto Incaico, Elenco Colegial, Los Imperiales, Rojos. Ground Estadio Inca Garcilaso de la Vega, Cusco (42,000; opened 1958). Honours as printed: Torneo Clausura 2001, Apertura 2005, Clausura 2006, Copa Sudamericana 2003, Recopa Sudamericana 2004, Liga2 2019 (the history text also names a 2026 Clausura, which the lead does not; the page is inconsistent). In the R-243 Peru 2001 event Cienciano is the Clausura champion and the national runner-up (lost the final on penalties to Alianza Lima), and in 1999 lost 3 points for fielding four foreign players. Only the first 100,000 of 314,621 characters were read.",
+  "nameHistory": [
+   {
+    "name": "San Bernardo Tescellino",
+    "from": 1901,
+    "to": 1973,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Sportivo_Cienciano"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deportivo-italia-caracas",
+  "name": "Deportivo Italia",
+  "fullName": "Deportivo Italia Fútbol Club",
+  "founded": 1948,
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportivo_Petare_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-243: founded 18 August 1948 in Caracas as Deportivo Italia Fútbol Club by Carlo Pescifeltri, Lorenzo Tommasi, Bruno Bianchi, Giordano Valentini, Samuel Rovatti, Angelo Bragaglia, Giovanni de Stefano, Giuseppe Pane, Alfredo Sacchi and Romano Consolini (no first president named); the page title is Deportivo Miranda Fútbol Club (2023-). Names as printed: Deportivo Italia 1948-1996, Deportivo Chacao 1996-1998, Deportivo Italchacao 1998-2006 (the name of the champion of 1998-99 in the R-243 Venezuela event), Deportivo Italia 2006-2010, Deportivo Petare 2010-2015, Petare 2015-2018, Deportivo Petare 2018-2023, Deportivo Miranda 2023-. Blue and white (the page says matching the Italian national team); nicknames Rojiazules and Estatales (infobox), Los Azules in the Deportivo Italia era. Titles as printed: 1961, 1963, 1966, 1972 (as Deportivo Italia), 1998-99 (as Deportivo Italchacao) and the Apertura 2008. Under D'Ambrosio (1958-1978) it was the first Venezuelan side in the Copa Libertadores; in 1996 the franchise was ceded to Chacao's municipal government and later backed by Parmalat. Ground Estadio Brígido Iriarte, El Paraíso, Caracas. Only the first 100,000 of 125,627 characters were read; the club id uses its founding name, as the staged early-name clubs do.",
+  "nameHistory": [
+   {
+    "name": "Deportivo Chacao Fútbol Club",
+    "from": 1996,
+    "to": 1998,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Deportivo_Petare_F%C3%BAtbol_Club"
+    ]
+   },
+   {
+    "name": "Deportivo Italchacao Fútbol Club",
+    "from": 1998,
+    "to": 2006,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Deportivo_Petare_F%C3%BAtbol_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "estudiantes-de-merida",
+  "name": "Estudiantes de Mérida",
+  "fullName": "Estudiantes de Mérida Fútbol Club",
+  "founded": 1971,
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Estudiantes_de_M%C3%A9rida_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-243: founded 4 April 1971 by Dr Guillermo Soto Rosa; the first board had Luis Alberto Jiménez Ron as first president; founding place not printed. Home kit red with vertical white stripes, blue shorts, red socks; nicknames Académico, El Equipo del pueblo Merideño, Rojiblanco. Champion of Venezuela in 1980 and 1985 (the page also says an Apertura 2019 title, against its 'two titles'); best international run the 1999 Copa Libertadores; relegated in 2006. In the R-243 Venezuela events it tops the cumulative table of 1998-99 and is the runner-up of 2001-02 (lost the final on penalties to Nacional Táchira); the 2000-01 and 2002-03 tables print the club as 'Estudiantes FC' and the scorer lists as 'Estudiantes de Mérida', and no page read says whether this is one name. Ground Estadio Olímpico Metropolitano de Mérida (42,500 in the infobox, 42,200 in the text; opened 25 May 2007). Only the first 100,000 of 165,387 characters were read."
+ },
+ {
+  "id": "deportivo-pasto",
+  "name": "Deportivo Pasto",
+  "fullName": "Club Profesional Deportivo Pasto S.A.",
+  "founded": 1949,
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportivo_Pasto"
+  ],
+  "notes": "R-243: founded 12 October 1949 in San Juan de Pasto with the support of the Bavaria brewery by Miguel Humberto López 'Milachel' and other people of the city; first called Oro Rojo Fútbol Club (the page gives no date for the change of name); first president not printed. Colours bermellón, azul marino and amarillo oro; nicknames La Fuerza Tricolor, Los Volcánicos, Superdepor. Recognised as an organised sports body in 1977, promoted by invitation to Primera B in 1996, to Primera A in 1998 (debut 1999); runner-up of the Torneo Finalización 2002 (lost to Independiente Medellín, per the R-243 Colombia 2002 Finalización event) and Apertura champion 2006; relegated in 2009 and back in 2012. Ground Estadio Departamental Libertad, Pasto (20,000; opened 1954). Only the first 100,000 of 345,653 characters were read."
+ },
+ {
+  "id": "foot-ball-club-melgar",
+  "name": "Melgar",
+  "fullName": "Foot Ball Club Melgar",
+  "founded": 1915,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Foot_Ball_Club_Melgar"
+  ],
+  "notes": "R-243: founded 25 March 1915 in Arequipa as Juventud Melgar (named after the poet Mariano Melgar) and renamed FBC Melgar in June 1915; the move began at the Parque Bolognesi, now Parque Duhamel; founders named by the page: Lino Linares, Edilberto Gallegos, José Giraldez, Víctor Ballón, Genaro Ortiz, Luis Chacaltana, Ángel García, Ricardo López, Pedro Grados, Domingo Guillén, Fanastino Carpio, Carlos Black, Benjamín Vergaray, Mariano Laguna, Octavio Huerta, Juan de la Vega and others; first president not stated. Red and black; nicknames Dominó, León del Sur, Sangre y Luto, Rojinegros, Characatos, Mistianos. Promoted in 1971 after the Copa Perú; first southern club to win the Primera División (1981); 2015 Descentralizado champion. Ground Estadio Monumental UNSA, Arequipa (60,060 in the infobox, 60,000 in the text; opened 30 July 1995). In the R-243 Peru tables Melgar is fourth in 1999 and 2000, with top scorers Ysrael Zúñiga (1999) and Luis Artime (2002). Only the first 100,000 of 350,202 characters were read.",
+  "nameHistory": [
+   {
+    "name": "Juventud Melgar",
+    "from": 1915,
+    "to": 1915,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Foot_Ball_Club_Melgar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cerro-cora",
+  "name": "Cerro Corá",
+  "fullName": "Club Cerro Corá",
+  "founded": 1925,
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Cerro_Cor%C3%A1"
+  ],
+  "notes": "R-243: founded 1 March 1925 in the Mbocayaty quarter of Asunción by José Marcía, who was its first president; no full official name printed apart from 'Club Cerro Corá'; colours not described in text; nicknames Los Potros and Rojinegro. Second Division 1990 and 1996, Torneo República 1993; first division from 1991, Copa Conmebol 1994 after the 1993 season, relegated 1995 and 2001, back in 1997; never a first-division champion (runner-up in the Clausura 1997 and 1999); relegated to the fourth tier after the 2015 crisis and the loss of its grounds in 2017, and removed from the association's registry around mid-2021. Ground Estadio General Andrés Rodríguez (capacity 6,000; city and opening date not printed, so no ground record is staged). In the R-243 Paraguay 1999 event Cerro Corá lost the Clausura final 0-3 and 1-2 to Cerro Porteño and the Libertadores play-off 1-2 to Colegiales."
+ }
+]

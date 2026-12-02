@@ -1,0 +1,75 @@
+{
+ "club": {
+  "ituano-futebol-clube": {
+   "hook": "The Galo de Itu, a railway workers' club that won the 2002 Paulista.",
+   "history": [
+    "Ituano Futebol Clube was founded on 24 May 1947 by workers of the Estrada de Ferro Sorocabana, a railway established in Itu, and was first called Associação Atlética Sorocabana. After the city's football was unified in 1977 it became Ferroviário Atlético Ituano, and after the 1989 Paulista Second Division title it took the name Ituano Futebol Clube. It plays in red and black at the Estádio Municipal Doutor Novelli Júnior and is known as the Galo de Itu.",
+    "In 2002 Ituano won the Campeonato Paulista, ahead of União São João, in a year when the big clubs of the capital played the Torneio Rio-São Paulo instead. It won the Série C in 2003 and 2021 and the Paulista again in 2014."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Ituano_Futebol_Clube"
+   ]
+  },
+  "club-cienciano-cusco": {
+   "hook": "The Inca club of Cusco, Clausura champion of 2001.",
+   "history": [
+    "Club Cienciano was founded in Cusco on 8 July 1901 by the English missionary William Newell, as San Bernardo Tescellino, named after the patron of a school in the city; its first official match was played on 27 July 1902 against Atletic Club. It was renamed Club Cienciano del Cusco in 1973, when it also joined the Peruvian professional league, and it plays in red at the Estadio Inca Garcilaso de la Vega.",
+    "In 2001 Cienciano won the Torneo Clausura and then lost the national final to Alianza Lima, level over two legs and beaten on penalties. It won the Copa Sudamericana in 2003 and the Recopa Sudamericana in 2004."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Sportivo_Cienciano"
+   ]
+  },
+  "deportivo-italia-caracas": {
+   "hook": "An Italian immigrants' club of Caracas, champion of 1998-99 as Deportivo Italchacao.",
+   "history": [
+    "Deportivo Italia Fútbol Club was founded in Caracas on 18 August 1948 by a group of Italian immigrants, among them Carlo Pescifeltri, Lorenzo Tommasi and Bruno Bianchi, and played in blue and white. Under the D'Ambrosio management of 1958 to 1978 it won national titles in 1961, 1963, 1966 and 1972 and became the first Venezuelan team to play in the Copa Libertadores.",
+    "In 1996 its franchise was ceded to the municipal government of Chacao, and with the backing of Parmalat it became Deportivo Italchacao in 1998. As Italchacao it won the 1998-99 championship by beating Unión Atlético Táchira 5-1 and 2-1 in the final. It later returned to the name Deportivo Italia and, from 2010, played as Deportivo Petare."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportivo_Petare_F%C3%BAtbol_Club"
+   ]
+  },
+  "estudiantes-de-merida": {
+   "hook": "The 'Académico' of Mérida, national champion in 1980 and 1985.",
+   "history": [
+    "Estudiantes de Mérida Fútbol Club was founded on 4 April 1971 by Dr Guillermo Soto Rosa, with Luis Alberto Jiménez Ron as its first president. It became national champion in 1980 and again in 1985, and plays in red with vertical white stripes.",
+    "Its best international run came in the 1999 Copa Libertadores. In the 2001-02 season it lost the national final to Nacional Táchira on penalties. It was relegated to the second division in 2006."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Estudiantes_de_M%C3%A9rida_F%C3%BAtbol_Club"
+   ]
+  },
+  "deportivo-pasto": {
+   "hook": "The 'Superdepor' of Pasto, runner-up of 2002.",
+   "history": [
+    "Deportivo Pasto was founded on 12 October 1949 in San Juan de Pasto, with the support of the Bavaria brewery, by Miguel Humberto López and other people of the city, and was first called Oro Rojo. It reached the Primera B in 1996, won promotion to the Primera A in 1998 and made its debut there in 1999.",
+    "In 2002 it reached the final of the Torneo Finalización and lost to Independiente Medellín 3-1 on aggregate. It won the Torneo Apertura of 2006, went down in 2009 and returned in 2012."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportivo_Pasto"
+   ]
+  },
+  "foot-ball-club-melgar": {
+   "hook": "The 'León del Sur' of Arequipa, first southern champion of Peru.",
+   "history": [
+    "Foot Ball Club Melgar was founded in Arequipa on 25 March 1915 as Juventud Melgar, after the poet Mariano Melgar, and took the name FBC Melgar a few months later. It won several Arequipa tournaments in the 1920s and rose to the Primera División in 1971 after winning the Copa Perú.",
+    "In 1981 it became the first club of southern Peru to win the Primera División. It plays in red and black, at the Estadio Monumental UNSA since 1995."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Foot_Ball_Club_Melgar"
+   ]
+  },
+  "cerro-cora": {
+   "hook": "A Mbocayaty club of Asunción that twice finished second in the Paraguayan Clausura.",
+   "history": [
+    "Club Cerro Corá was founded on 1 March 1925 in the Mbocayaty quarter of Asunción by José Marcía, who was also its first president. It won the second division in 1990 and played in the first division from 1991, reaching the Copa Conmebol of 1994 after a strong 1993 season.",
+    "It never won the first division, but was runner-up in the Clausura of 1997 and again in 1999, when it lost the final to Cerro Porteño. It went down in 1995 and 2001 and fell to the fourth tier after the financial crisis that began in 2015."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Cerro_Cor%C3%A1"
+   ]
+  }
+ },
+ "person": {}
+}
