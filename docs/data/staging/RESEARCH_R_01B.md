@@ -35,3 +35,21 @@ Charlie Partridge searches hit other people. Fetches stayed on en.wikipedia.org.
 1. The disambiguated Wikipedia pages (Jack Hendry b. 1867, Hugh Morris, Tom Haydock, Harry Middleton b. 1870) by their full titles.
 2. The ~250 Scottish 1890-92 placeholders (Scottish Football Museum / Wikipedia club season pages).
 3. Apply dedupe.json with a tool that rewrites squads and drops the `drop` ids (a tool on the PM side).
+
+## Fold (R-01b, 2026-12-01)
+- `incoming/R-01b/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `proposed/dedupe.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 61 new, 0 identical, 12 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'sammy-nicholls-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'tommy-arthern-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'ike-brookes-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'jesse-stanley-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'billy-draycott-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'jack-proctor-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'ted-evans-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'john-tunnicliffe-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'roddy-mcleod-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'alfred-geddes-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'len-mudie-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'daniel-spiers-1865', 'born')` differs from the top-level record (top-level kept, sources/notes merged)

@@ -786,19 +786,6 @@
     "notes": "Born 25 Dec 1869. | 1890-91 lane: Charles Frederick Parry, half-back/full-back, born Oswestry (Shropshire), Wales international (debut 7 March 1891); Everton 1890-91 (13 League apps). Not the West Bromwich Albion man Charlie Perry (core charlie-perry-1864). | R-11: Wales caps in the 1888-92 Home Championship (2): 7 Mar 1891 v England (1-4, Sunderland); 21 Mar 1891 v Scotland (3-4, Wrexham). First Wales cap of the 1888-92 matches read here: 7 Mar 1891 (earlier caps not checked)."
   },
   {
-    "id": "bob-cain-1865",
-    "firstName": "Bob",
-    "lastName": "Cain",
-    "born": "1866-02-13",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season",
-      "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)"
-    ],
-    "notes": "Named on the season page; no birth year found, estimated. Born Slamannan. Robert Cain; Everton 1889-90, Bootle, Sheffield United 1891-98. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
-  },
-  {
     "id": "harry-hammond-1865",
     "firstName": "Harry",
     "lastName": "Hammond",
@@ -883,25 +870,26 @@
     "lastName": "Nicholls",
     "born": "1870",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season",
       "https://en.wikipedia.org/wiki/Sammy_Nicholls"
     ],
-    "notes": "Named on the season page; no birth year found, estimated. | Forward; scored in the 1892 FA Cup final; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born West Bromwich. Samuel Nicholls (1870-1912); Wikipedia gives the year only. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | Forward; scored in the 1892 FA Cup final; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Named on the season page; no birth year found, estimated. | Forward; scored in the 1892 FA Cup final; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born West Bromwich. Samuel Nicholls (1870-1912); Wikipedia gives the year only. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | Forward; scored in the 1892 FA Cup final; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: b. 1870 West Bromwich (year only); WBA 1889-92 and 1893-94. id year is a placeholder."
   },
   {
     "id": "charles-donnachie-1865",
     "firstName": "Charles",
     "lastName": "Donnachie",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1869",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season",
+      "https://en.wikipedia.org/wiki/Charles_Donnachie"
     ],
-    "notes": "Named on the season page; no birth year found, estimated."
+    "notes": "Named on the season page; no birth year found, estimated. | R-01b: b. 1869 Invergowrie, Scotland (year only); Dundee 1889-90, WBA 2 League apps (years not given). Staged country england is wrong. id year is a placeholder."
   },
   {
     "id": "george-evans-1865",
@@ -955,19 +943,6 @@
     "notes": "Named on the season page; no birth year found, estimated. Born Glasgow. Year only; goalkeeper, Glasgow Thistle then Burnley 1889-91. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
   },
   {
-    "id": "claude-lambie-1865",
-    "firstName": "Claude",
-    "lastName": "Lambie",
-    "born": "1868",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
-      "https://en.wikipedia.org/wiki/Claude_Lambie"
-    ],
-    "notes": "Named on the season page; no birth year found, estimated. Born Glasgow. Year only; Glasgow Thistle, Burnley 1889-91 and 1892-93, Clyde 1891-92. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
-  },
-  {
     "id": "william-mccoll-1865",
     "firstName": "William",
     "lastName": "McColl",
@@ -1011,13 +986,13 @@
     "lastName": "Spiers",
     "born": "1868",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season",
       "https://en.wikipedia.org/wiki/Daniel_Spiers"
     ],
-    "notes": "Named on the season page; no birth year found, estimated. | Half-back; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Ayrshire. Year only; Scottish centre half, Burnley 1889-92 (27 League apps). Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | Half-back; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Named on the season page; no birth year found, estimated. | Half-back; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Ayrshire. Year only; Scottish centre half, Burnley 1889-92 (27 League apps). Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | Half-back; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: b. 1868 Ayrshire (year only), centre half; Greenock Morton and Burnley 1889-92. id year is a placeholder."
   },
   {
     "id": "alec-stewart-1865",
@@ -1114,13 +1089,14 @@
     "id": "jack-eccles-1865",
     "firstName": "Jack",
     "lastName": "Eccles",
-    "born": "1865",
+    "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season",
+      "https://en.wikipedia.org/wiki/Jack_Eccles"
     ],
-    "notes": "Named on the season page; no birth year found, estimated."
+    "notes": "Named on the season page; no birth year found, estimated. | R-01b: Wikipedia disambiguation entry: Jack Eccles (1869-1932), English footballer with Stoke; no article text read, club years not checked. id year is a placeholder."
   },
   {
     "id": "billy-dunn-1865",
@@ -1144,9 +1120,10 @@
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/William_Locker"
+      "https://en.wikipedia.org/wiki/William_Locker",
+      "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
     ],
-    "notes": "Named on the season page; no birth year found, estimated. Born Long Eaton. Cricketer and footballer; Stoke 1889 (1 League app), Notts County, Derby County. The separate staged arthur-locker-1865 (Notts County) may be a mis-named duplicate; left unresolved. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
+    "notes": "Named on the season page; no birth year found, estimated. Born Long Eaton. Cricketer and footballer; Stoke 1889 (1 League app), Notts County, Derby County. The separate staged arthur-locker-1865 (Notts County) may be a mis-named duplicate; left unresolved. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. Merged duplicate william-locker-1865-2. Named inside-forward of Notts County in the 1891 FA Cup final; no birth year found. Unsure pair with william-locker-1865 (Stoke 1889-90) and arthur-locker-1865 (Notts County 1889-90)."
   },
   {
     "id": "len-mudie-1865",
@@ -1154,12 +1131,12 @@
     "lastName": "Mudie",
     "born": "1872",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/Len_Mudie"
     ],
-    "notes": "Named on the season page; no birth year found, estimated. Born Forfar. Leonard Mudie; year only; Burnley 1888-89, Stoke 1889-90, Dundee Wanderers 1890. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
+    "notes": "Named on the season page; no birth year found, estimated. Born Forfar. Leonard Mudie; year only; Burnley 1888-89, Stoke 1889-90, Dundee Wanderers 1890. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | R-01b: Leonard Mudie b. 1872 Forfar; Burnley 1888-89, Stoke 1889-90 (3 apps). id year is a placeholder."
   },
   {
     "id": "jimmy-owen-1865",
@@ -1404,9 +1381,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Claude_Lambie",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
     ],
-    "notes": "Centre forward, born Glasgow in 1868 (no exact date in the source); Burnley 1890-91 (20 apps)."
+    "notes": "Centre forward, born Glasgow in 1868 (no exact date in the source); Burnley 1890-91 (20 apps). Merged duplicate claude-lambie-1865. Named on the season page; no birth year found, estimated. Born Glasgow. Year only; Glasgow Thistle, Burnley 1889-91 and 1892-93, Clyde 1891-92. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
   },
   {
     "id": "donald-gow-1868",
@@ -1656,12 +1634,12 @@
     "lastName": "Brookes",
     "born": "1861-01-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/Ike_Brookes"
     ],
-    "notes": "Goalkeeper; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Bilston. Isaac Brookes (1861-1935); Stoke 1891-92, then Northwich Victoria. | id year is a placeholder (id never changes). | was: Goalkeeper; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Goalkeeper; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Bilston. Isaac Brookes (1861-1935); Stoke 1891-92, then Northwich Victoria. | id year is a placeholder (id never changes). | was: Goalkeeper; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: Isaac Brookes b. 7 Jan 1861 Bilston, goalkeeper; Stoke 1890-92. id year is a placeholder."
   },
   {
     "id": "george-bateman-1865",
@@ -1681,12 +1659,12 @@
     "lastName": "Stanley",
     "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/Jesse_Stanley"
     ],
-    "notes": "Full-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Stoke-upon-Trent. Year only; Northwich Victoria 1890-91, Stoke 1891-92 (3 League apps). | id year is a placeholder (id never changes). | was: Full-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Full-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Stoke-upon-Trent. Year only; Northwich Victoria 1890-91, Stoke 1891-92 (3 League apps). | id year is a placeholder (id never changes). | was: Full-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: Jesse Walter Stanley b. 1869 Stoke-upon-Trent (year only); Stoke 1891-92, 3 apps. id year is a placeholder."
   },
   {
     "id": "billy-draycott-1865",
@@ -1694,12 +1672,12 @@
     "lastName": "Draycott",
     "born": "1869-02-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/Billy_Draycott"
     ],
-    "notes": "Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Newhall, Derbyshire. William Levi Draycott (1869-1943); Port Vale 1890-91, Stoke 1891-94. | id year is a placeholder (id never changes). | was: Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Newhall, Derbyshire. William Levi Draycott (1869-1943); Port Vale 1890-91, Stoke 1891-94. | id year is a placeholder (id never changes). | was: Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: William Levi Draycott b. 15 Feb 1869 Newhall, Derbyshire; Stoke 1891-94. id year is a placeholder."
   },
   {
     "id": "jack-proctor-1865",
@@ -1707,12 +1685,12 @@
     "lastName": "Proctor",
     "born": "1871",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/Jack_Proctor_(footballer)"
     ],
-    "notes": "Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Stoke-upon-Trent. Year only; joined Stoke from Dresden United in 1891. | id year is a placeholder (id never changes). | was: Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Stoke-upon-Trent. Year only; joined Stoke from Dresden United in 1891. | id year is a placeholder (id never changes). | was: Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: b. 1871 Stoke-upon-Trent (year only); Stoke 1891-93. id year is a placeholder."
   },
   {
     "id": "bobby-smith-1865",
@@ -1733,12 +1711,12 @@
     "lastName": "Arthern",
     "born": "1868-09-24",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/Tommy_Arthern"
     ],
-    "notes": "Forward; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Stoke-upon-Trent. Thomas James Arthern (1868-1947); the page text says Stoke-upon-Trent, its infobox says Stockport. | id year is a placeholder (id never changes). | was: Forward; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Forward; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Stoke-upon-Trent. Thomas James Arthern (1868-1947); the page text says Stoke-upon-Trent, its infobox says Stockport. | id year is a placeholder (id never changes). | was: Forward; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: Thomas James Arthern b. 24 Sep 1868 (infobox says Stockport, text says Stoke); Stoke Sep 1891-92, 1 League app. id year is a placeholder."
   },
   {
     "id": "john-cameron-1865",
@@ -1759,12 +1737,12 @@
     "lastName": "Evans",
     "born": "1868-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/Ted_Evans_(footballer)"
     ],
-    "notes": "Forward (6 goals); Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). John Edward \"Jammer\" Evans (1868-1942); month and year only; Bury, Port Vale, Stoke. | id year is a placeholder (id never changes). | was: Forward (6 goals); Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Forward (6 goals); Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). John Edward \"Jammer\" Evans (1868-1942); month and year only; Bury, Port Vale, Stoke. | id year is a placeholder (id never changes). | was: Forward (6 goals); Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: John Edward Evans b. Apr 1868 Fenton; Stoke 1891-95. Not core edward-evans-1860 (different birth year). id year is a placeholder."
   },
   {
     "id": "billy-forrester-1865",
@@ -1814,12 +1792,12 @@
     "lastName": "Tunnicliffe",
     "born": "1866",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/John_Tunnicliffe_(footballer)"
     ],
-    "notes": "Forward; not assumed to be core billy-tunnicliffe-1865; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Hanley. Year only; Stoke 1891-92 (3 apps); brother of Billy Tunnicliffe. | id year is a placeholder (id never changes). | was: Forward; not assumed to be core billy-tunnicliffe-1865; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Forward; not assumed to be core billy-tunnicliffe-1865; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Hanley. Year only; Stoke 1891-92 (3 apps); brother of Billy Tunnicliffe. | id year is a placeholder (id never changes). | was: Forward; not assumed to be core billy-tunnicliffe-1865; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: b. 1866 Hanley (year only); Stoke 1891-92, 3 League apps. id year is a placeholder."
   },
   {
     "id": "hughie-clifford-1873",
@@ -1896,9 +1874,10 @@
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/Percy_Hislop"
+      "https://en.wikipedia.org/wiki/Percy_Hislop",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season"
     ],
-    "notes": "Named on the season page; Aston Villa 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Glasgow. Percy Hislop, also known as David Hislop (1870-1929); Partick Thistle, Rangers 1890-91, Aston Villa 1891-92. Same man as staged david-hislop-1865. | id year is a placeholder (id never changes). | was: Named on the season page; Aston Villa 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Named on the season page; Aston Villa 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Glasgow. Percy Hislop, also known as David Hislop (1870-1929); Partick Thistle, Rangers 1890-91, Aston Villa 1891-92. Same man as staged david-hislop-1865. | id year is a placeholder (id never changes). | was: Named on the season page; Aston Villa 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Merged duplicate david-hislop-1865. Forward, Rangers 1890-91 (20 apps); not the Australian skier of the same name. No birth year found, 1865 is a placeholder estimate. Born Glasgow. Same man as staged percy-hislop-1865 (Percy Hislop, also known as David Hislop); duplicate id, both kept because ids never change. | id year is a placeholder (id never changes). | was: Forward, Rangers 1890-91 (20 apps); not the Australian skier of the same name. No birth year found, 1865 is a placeholder estimate."
   },
   {
     "id": "willie-groves-1865",
@@ -1927,12 +1906,12 @@
     "lastName": "McLeod",
     "born": "1872-02-12",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season",
       "https://en.wikipedia.org/wiki/Roddy_McLeod"
     ],
-    "notes": "Named on the season page; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Kilsyth. Roderick McLeod; Partick Thistle 1889-91 before West Bromwich Albion. | id year is a placeholder (id never changes). | was: Named on the season page; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Named on the season page; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Kilsyth. Roderick McLeod; Partick Thistle 1889-91 before West Bromwich Albion. | id year is a placeholder (id never changes). | was: Named on the season page; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: Roderick McLeod b. 12 Feb 1872 Kilsyth, forward; WBA 1891-97, won the 1892 FA Cup. id year is a placeholder."
   },
   {
     "id": "alfred-geddes-1865",
@@ -1940,12 +1919,12 @@
     "lastName": "Geddes",
     "born": "1871",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season",
       "https://en.wikipedia.org/wiki/Alfred_Geddes"
     ],
-    "notes": "Forward; scored in the 1892 FA Cup final; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born West Bromwich. Alf \"Jasper\" Geddes (1871-1927); year only. | id year is a placeholder (id never changes). | was: Forward; scored in the 1892 FA Cup final; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Forward; scored in the 1892 FA Cup final; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born West Bromwich. Alf \"Jasper\" Geddes (1871-1927); year only. | id year is a placeholder (id never changes). | was: Forward; scored in the 1892 FA Cup final; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: b. 1871 West Bromwich (year only); WBA 1891-94. Page does not say he played in the 1892 Cup run. id year is a placeholder."
   },
   {
     "id": "jack-reynolds-1865",
@@ -2475,19 +2454,6 @@
     "notes": "Forward, Rangers 1890-92 (20 and 24 apps). No birth year found, 1865 is a placeholder estimate. Cowlairs, Kilmarnock, Rangers, Scotland cap; identity matched on club only (probable). | id year is a placeholder (id never changes). | was: Forward, Rangers 1890-92 (20 and 24 apps). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (3): 13 Apr 1889 v England (3-2, London); 5 Apr 1890 v England (1-1, Glasgow); 26 Mar 1892 v Wales (6-1, Edinburgh). Cap 2 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window)."
   },
   {
-    "id": "david-hislop-1865",
-    "firstName": "David",
-    "lastName": "Hislop",
-    "born": "1870-09-12",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season",
-      "https://en.wikipedia.org/wiki/Percy_Hislop"
-    ],
-    "notes": "Forward, Rangers 1890-91 (20 apps); not the Australian skier of the same name. No birth year found, 1865 is a placeholder estimate. Born Glasgow. Same man as staged percy-hislop-1865 (Percy Hislop, also known as David Hislop); duplicate id, both kept because ids never change. | id year is a placeholder (id never changes). | was: Forward, Rangers 1890-91 (20 apps); not the Australian skier of the same name. No birth year found, 1865 is a placeholder estimate."
-  },
-  {
     "id": "david-reid-1865",
     "firstName": "David",
     "lastName": "Reid",
@@ -3002,18 +2968,6 @@
     "notes": "Named full-back of Notts County in the 1891 FA Cup final; no birth year found. Not billy-hendry-1865 (Stoke, born 1869) unless a source says so: unsure pair."
   },
   {
-    "id": "william-locker-1865-2",
-    "firstName": "William",
-    "lastName": "Locker",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
-    ],
-    "notes": "Named inside-forward of Notts County in the 1891 FA Cup final; no birth year found. Unsure pair with william-locker-1865 (Stoke 1889-90) and arthur-locker-1865 (Notts County 1889-90)."
-  },
-  {
     "id": "rowland-pennington-1870",
     "firstName": "Rowland",
     "lastName": "Pennington",
@@ -3126,20 +3080,6 @@
       "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/felton_charles.html"
     ],
     "notes": "mufcinfo: Charles Felton, half-back, born Birmingham (Handsworth Oakfield, Excelsior, Small Heath Alliance), Newton Heath 1887-95 \"eternal reserve\", died 7 Aug 1918. Birth date unknown."
-  },
-  {
-    "id": "john-clements-1865",
-    "firstName": "John",
-    "lastName": "Clements",
-    "born": "1867-11-03",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18901891.htm",
-      "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
-      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/clements_john.html"
-    ],
-    "notes": "mufcinfo Newton Heath squads 1890-91 and 1891-92 (England flag). Named on the cited squad list; no birth year found, estimated (placeholder 1865). Possibly the Notts County man john-clements-1864 (core): not established, not merged."
   },
   {
     "id": "joseph-denman-1865",
@@ -3288,61 +3228,66 @@
     "id": "walter-ward-1865",
     "firstName": "Walter",
     "lastName": "Ward",
-    "born": "1865",
+    "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Walter_Ward_(footballer)"
     ],
-    "notes": "Goalkeeper, 5 apps. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Goalkeeper, 5 apps. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: b. 1869 Birmingham (year only); Small Heath 1890-91, 5 apps. id year is a placeholder."
   },
   {
     "id": "walter-charsley-1865",
     "firstName": "Walter",
     "lastName": "Charsley",
-    "born": "1865",
+    "born": "1869-08-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Walter_Charsley"
     ],
-    "notes": "Half-back, 3 apps. Possibly related to chris-charsley-1864; no source read. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Half-back, 3 apps. Possibly related to chris-charsley-1864; no source read. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: Walter Augustine Charsley b. 28 Aug 1869 Stafford, wing half; Small Heath 1890-91, 3 apps. id year is a placeholder."
   },
   {
     "id": "albert-evers-1865",
     "firstName": "Albert",
     "lastName": "Evers",
-    "born": "1865",
+    "born": "1868",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Albert_Evers"
     ],
-    "notes": "Half-back, 2 apps. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Half-back, 2 apps. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: b. 1868 Birmingham (year only); Small Heath 2 Alliance apps late 1890-91. id year is a placeholder."
   },
   {
     "id": "jack-hughes-1865",
     "firstName": "Jack",
     "lastName": "Hughes",
-    "born": "1865",
+    "born": "1866",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Jack_Hughes_(footballer,_born_1866)"
     ],
-    "notes": "Half-back, 1 app. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Half-back, 1 app. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: b. 1866 Birmingham (year only); Small Heath 1890-91, 1 Alliance app. id year is a placeholder."
   },
   {
     "id": "james-wollaston-1865",
     "firstName": "James",
     "lastName": "Wollaston",
-    "born": "1865",
+    "born": "1873",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/James_Wollaston"
     ],
-    "notes": "Half-back, 1 app. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Half-back, 1 app. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: b. 1873 Hall Green, Birmingham (year only); Small Heath 1 Alliance app end of 1890-91. id year is a placeholder."
   },
   {
     "id": "charlie-short-1865",
@@ -3412,13 +3357,14 @@
     "id": "bill-taylor-1865",
     "firstName": "Bill",
     "lastName": "Taylor",
-    "born": "1865",
+    "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Bill_Taylor_(footballer,_born_1869)"
     ],
-    "notes": "Full-back, 10 apps. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Full-back, 10 apps. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: William Taylor b. 1869 Smethwick (year only); Small Heath 1891-92. id year is a placeholder."
   },
   {
     "id": "w-kendrick-1865",
@@ -3460,25 +3406,27 @@
     "id": "edward-burton-1865",
     "firstName": "Edward",
     "lastName": "Burton",
-    "born": "1865",
+    "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Edward_Burton_(footballer)"
     ],
-    "notes": "Forward, 1 app. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Forward, 1 app. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: b. 1869 Acocks Green, Birmingham (year only); Small Heath 1891-92, 1 app (infobox years unclear). id year is a placeholder."
   },
   {
     "id": "len-curryer-1865",
     "firstName": "Len",
     "lastName": "Curryer",
-    "born": "1865",
+    "born": "1864",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Len_Curryer"
     ],
-    "notes": "Forward, 2 apps. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Forward, 2 apps. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: Leonard Curryer b. 1864 Birmingham (year only); Small Heath 1891-92, 2 apps. id year is a placeholder."
   },
   {
     "id": "wilbert-harrison-1865",
@@ -3497,25 +3445,27 @@
     "id": "arthur-millard-1865",
     "firstName": "Arthur",
     "lastName": "Millard",
-    "born": "1865",
+    "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Millard"
     ],
-    "notes": "Forward, 4 apps. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Forward, 4 apps. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: b. 1869 Birmingham (year only); Small Heath 1891-92, 3 apps. id year is a placeholder."
   },
   {
     "id": "frederick-wilkes-1865",
     "firstName": "Fred",
     "lastName": "Wilkes",
-    "born": "1865",
+    "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Frederick_Wilkes"
     ],
-    "notes": "Forward, 5 apps (tried out in a friendly at the end of 1890-91). Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
+    "notes": "Forward, 5 apps (tried out in a friendly at the end of 1890-91). Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-01b: b. 1869 Handsworth, Birmingham (year only); Small Heath 1891-92, 4 apps. id year is a placeholder."
   },
   {
     "id": "william-douglas-1865",
@@ -3734,9 +3684,10 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)"
+      "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
     ],
-    "notes": "Robert Cain, born 13 Feb 1866, Slamannan. Everton 1889-90, Bootle 1890-91, Sheffield United 1891-98. Listed as a gap in RESEARCH_1889-90."
+    "notes": "Robert Cain, born 13 Feb 1866, Slamannan. Everton 1889-90, Bootle 1890-91, Sheffield United 1891-98. Listed as a gap in RESEARCH_1889-90. Merged duplicate bob-cain-1865. Named on the season page; no birth year found, estimated. Born Slamannan. Robert Cain; Everton 1889-90, Bootle, Sheffield United 1891-98. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
   },
   {
     "id": "william-mcgregor-1846",
