@@ -10,10 +10,13 @@ import org.junit.jupiter.api.Test;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
 import com.rndmodgames.futtoboru.engine.report.MatchStats.Row;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 
 /**
  * MD-02f: a seeded ECS match gives plausible pass and charge counts, the same on a second run. That the tally leaves
- * the simulation alone is pinned by {@link EcsPlayGoldenTest} (same match, unchanged golden hash).
+ * the simulation alone is pinned by {@link EcsPlayGoldenTest} (same match, unchanged golden hash). MD-02h: the stats
+ * built from the stored log alone equal the live tally's, field by field (a match nobody watched = a watched one).
  */
 @Tag("slow")
 class MatchStatsTallyPlayTest {
@@ -44,5 +47,30 @@ class MatchStatsTallyPlayTest {
             assertTrue(s.value(Row.TACKLES, home) >= 0, line);
         }
         assertTrue(s.value(Row.FAIR_CHARGES, true) + s.value(Row.FAIR_CHARGES, false) > 0, line);
+    }
+
+    @Test
+    void statsFromTheStoredLogEqualTheLiveTally() {
+        for (Surface surface : new Surface[] { Surface.DRY, Surface.MUDDY }) {
+            EcsMatchInput input = new EcsMatchInput("m1", new UniformPitch(surface,
+                    surface == Surface.DRY ? PitchConditions.DRY : 0.8));
+            EcsMatchEngine.Live live = new EcsMatchEngine().start(input, RandomSource.seeded(1888L).fork("match:m1"));
+            while (!live.finished()) {
+                live.tick();
+            }
+            MatchStats watched = MatchStats.fromEvents(live.events(), live.tally());
+            MatchEventLog stored = MatchEventLog.decode(live.events().encode());
+            MatchStats unwatched = MatchStats.fromEvents(stored, null);
+            System.out.println("MD-02h " + surface + " " + unwatched.encode() + " passes logged "
+                    + stored.count(MatchEventType.PASS) + " charges " + stored.count(MatchEventType.CHARGE));
+            for (Row row : Row.values()) {
+                for (boolean home : new boolean[] { true, false }) {
+                    assertEquals(watched.value(row, home), unwatched.value(row, home),
+                            surface + " " + row + (home ? " home" : " away"));
+                }
+            }
+            assertEquals(watched.encode(), live.result().stats(), "the result keeps the same numbers");
+            assertTrue(unwatched.value(Row.PASSES, true) > 0);
+        }
     }
 }

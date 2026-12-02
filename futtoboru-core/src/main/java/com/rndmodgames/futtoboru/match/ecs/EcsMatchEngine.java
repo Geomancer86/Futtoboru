@@ -134,7 +134,7 @@ public final class EcsMatchEngine {
         /** F-16: these sides' AI talks are given by the engine itself at the break (headless AI matches). */
         private final java.util.Set<Team> autoTalks = java.util.EnumSet.noneOf(Team.class);
         private boolean talked;
-        /** F-12b: ball-control time, corners and free kicks, counted every tick played (watched or not). */
+        /** F-12b: the live count behind the watched stats panel (the result's stats come from the log, MD-02h). */
         private final com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally;
 
         private Live(Setup s, EcsMatchInput input, RandomSource rng) {
@@ -317,7 +317,8 @@ public final class EcsMatchEngine {
             return new EcsMatchResult(input.matchKey(), ENGINE_VERSION, rng.getSeed(), s.world().tickCount(),
                     s.world().stateHash(), halfTimeMass, s.ball().massKg, play.homeGoals, play.awayGoals, actions,
                     play.offsidesGiven, play.foulsGiven, goals, s.events().log(),
-                    com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), tally).encode());
+                    // MD-02h: from the stored log alone, so a match nobody watched has the same stats as a watched one
+                    com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), null).encode());
         }
     }
 
