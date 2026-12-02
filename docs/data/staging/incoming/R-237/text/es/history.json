@@ -1,0 +1,55 @@
+{
+ "club": {
+  "dc-united": {
+   "hook": "Elegido por la MLS para Washington, D.C. el 15 de junio de 1994; primer partido el 6 de abril de 1996, derrota 0-1 ante el San Jose Clash.",
+   "history": [
+    "La MLS eligió al D.C. United para Washington, D.C. el 15 de junio de 1994. Bruce Arena fue su primer entrenador, contratado antes de la temporada de 1996, y su primer partido fue una derrota por 0-1 ante el San Jose Clash el 6 de abril de 1996.",
+    "Ganó la Copa MLS en 1996 y 1997 y la U.S. Open Cup en 1996, y el Supporters' Shield en 1997. Volvió a la final de la Copa MLS en 1998, pero la perdió ante el Chicago Fire. Sus colores principales eran el negro y el blanco, con el rojo como secundario. Jugó la mayoría de sus partidos en el estadio Robert F. Kennedy Memorial de 1996 a 2017."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/D.C._United"
+   ]
+  },
+  "chicago-fire-mls": {
+   "hook": "Fundado el 8 de octubre de 1997; primera temporada en 1998 con Bob Bradley; doblete de Copa MLS y U.S. Open Cup en 1998.",
+   "history": [
+    "El Chicago Fire Soccer Club se fundó el 8 de octubre de 1997 y empezó a jugar en 1998 como uno de los primeros equipos de expansión de la MLS, dirigido por Bob Bradley. Jugaba en el Soldier Field.",
+    "En esa primera temporada logró el doblete de la Copa MLS (2-0 ante el D.C. United en el Rose Bowl el 25 de octubre de 1998) y la U.S. Open Cup. La página leída no indica los colores originales del club."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chicago_Fire_FC"
+   ]
+  },
+  "jubilo-iwata": {
+   "hook": "Equipo de empresa de Yamaha Motor desde abril de 1972 (Yamaha Motor S.C.); en la J1 desde 1994, no fue miembro fundador de la J.League.",
+   "history": [
+    "El Jubilo Iwata nació en abril de 1972 como equipo de la empresa Yamaha Motor Corporation, con el nombre Yamaha Motor S.C., en Iwata, prefectura de Shizuoka. Ascendió a la J1 en 1994 y no fue miembro fundador de la J.League.",
+    "Ganó su primer título de la J.League en 1997, al vencer al Kashima Antlers por 4-2 en el global del Campeonato Suntory, y perdió el Campeonato de 1998 ante el mismo rival. Juega en el estadio Yamaha (capacidad de 15.165 según la página)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jubilo_Iwata"
+   ]
+  },
+  "orlando-pirates": {
+   "hook": "Fundado en 1937 en Orlando East, Soweto, como Orlando Boys Club; campeón de la Copa de Campeones de África en 1995.",
+   "history": [
+    "El Orlando Pirates se fundó en 1937 en Orlando East, Soweto, como Orlando Boys Club. Sus apodos incluyen The Sea Robbers, Bucs y Buccaneers.",
+    "En 1995 ganó la Copa de Campeones de Clubes de África al vencer al ASEC Mimosas por 3-2 en el global de la final (2-2 en el FNB Stadium de Johannesburgo el 2 de diciembre y 1-0 en Abiyán el 16 de diciembre). La página da su campo como Orlando Amstel Arena (capacidad de 37.313) en la ficha y como Orlando Stadium en el texto."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Orlando_Pirates_F.C."
+   ]
+  },
+  "asec-mimosas": {
+   "hook": "Fundado el 29 de abril de 1948 en Abiyán por empresarios de África Occidental, Líbano y Francia; amarillo y negro.",
+   "history": [
+    "El ASEC Mimosas se fundó el 29 de abril de 1948 en Abiyán por un grupo de empresarios de África Occidental, Líbano y Francia; el club procede de Sol-beni, en Abiyán-M'pouto. Sus colores son el amarillo y el negro y sus apodos Les Mimos y Les Jaunes et Noirs.",
+    "Perdió la final de la Copa de Campeones de África de 1995 ante el Orlando Pirates y ganó la Liga de Campeones de la CAF de 1998, al vencer al Dynamos Harare por 4-2 en el global. Juega en el estadio Robert Champroux (capacidad de 10.000 según la página)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/ASEC_Mimosas"
+   ]
+  }
+ },
+ "person": {}
+}

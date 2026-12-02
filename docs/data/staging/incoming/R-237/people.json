@@ -1,0 +1,587 @@
+[
+ {
+  "id": "emmanuel-babayaro-1976",
+  "firstName": "Emmanuel",
+  "lastName": "Babayaro",
+  "born": "1976-12-26",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 1, GK, birth date as printed on the squads page, club as printed: Plateau United. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "celestine-babayaro-1978",
+  "firstName": "Celestine",
+  "lastName": "Babayaro",
+  "born": "1978-08-29",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 2, DF, birth date as printed on the squads page, club as printed: Anderlecht. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "taribo-west-1974",
+  "firstName": "Taribo",
+  "lastName": "West",
+  "born": "1974-03-26",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 3, DF, birth date as printed on the squads page, club as printed: Auxerre. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "nwankwo-kanu-1976",
+  "firstName": "Nwankwo",
+  "lastName": "Kanu",
+  "born": "1976-08-01",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 4, FW, birth date as printed on the squads page, club as printed: Ajax. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "uche-okechukwu-1967",
+  "firstName": "Uche",
+  "lastName": "Okechukwu",
+  "born": "1967-09-27",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 5, DF, birth date as printed on the squads page, club as printed: Fenerbahce. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "emmanuel-amunike-1970",
+  "firstName": "Emmanuel",
+  "lastName": "Amunike",
+  "born": "1970-12-25",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 6, MF, birth date as printed on the squads page, club as printed: Sporting CP. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "tijani-babangida-1973",
+  "firstName": "Tijani",
+  "lastName": "Babangida",
+  "born": "1973-12-25",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 7, MF, birth date as printed on the squads page, club as printed: Roda. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "wilson-oruma-1976",
+  "firstName": "Wilson",
+  "lastName": "Oruma",
+  "born": "1976-12-30",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 8, MF, birth date as printed on the squads page, club as printed: Lens. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "teslim-fatusi-1977",
+  "firstName": "Teslim",
+  "lastName": "Fatusi",
+  "born": "1977-09-17",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 9, MF, birth date as printed on the squads page, club as printed: Ferencvaros. Country = the national team."
+ },
+ {
+  "id": "jay-jay-okocha-1973",
+  "firstName": "Jay-Jay",
+  "lastName": "Okocha",
+  "born": "1973-08-14",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 10, MF, birth date as printed on the squads page, club as printed: Eintracht Frankfurt. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "victor-ikpeba-1973",
+  "firstName": "Victor",
+  "lastName": "Ikpeba",
+  "born": "1973-06-12",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 11, FW, birth date as printed on the squads page, club as printed: AS Monaco. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "abiodun-obafemi-1973",
+  "firstName": "Abiodun",
+  "lastName": "Obafemi",
+  "born": "1973-12-25",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 12, DF, birth date as printed on the squads page, club as printed: Toulouse. Country = the national team."
+ },
+ {
+  "id": "garba-lawal-1974",
+  "firstName": "Garba",
+  "lastName": "Lawal",
+  "born": "1974-05-22",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 13, FW, birth date as printed on the squads page, club as printed: Esperance. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "daniel-amokachi-1972",
+  "firstName": "Daniel",
+  "lastName": "Amokachi",
+  "born": "1972-12-30",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 14, FW, birth date as printed on the squads page, club as printed: Everton. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "sunday-oliseh-1974",
+  "firstName": "Sunday",
+  "lastName": "Oliseh",
+  "born": "1974-09-01",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 15, MF, birth date as printed on the squads page, club as printed: 1. FC Koln. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "kingsley-obiekwu-1974",
+  "firstName": "Kingsley",
+  "lastName": "Obiekwu",
+  "born": "1974-11-12",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 16, DF, birth date as printed on the squads page, club as printed: Go Ahead Eagles. Country = the national team."
+ },
+ {
+  "id": "mobi-oparaku-1976",
+  "firstName": "Mobi",
+  "lastName": "Oparaku",
+  "born": "1976-12-01",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 17, DF, birth date as printed on the squads page, club as printed: Anderlecht. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "dosu-joseph-1977",
+  "firstName": "Dosu",
+  "lastName": "Joseph",
+  "born": "1977-06-19",
+  "country": "nigeria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 18, GK, birth date as printed on the squads page, club as printed: Julius Berger. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "carlos-bossio-1973",
+  "firstName": "Carlos",
+  "lastName": "Bossio",
+  "born": "1973-12-01",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 1, GK, birth date as printed on the squads page, club as printed: Estudiantes de La Plata. Country = the national team."
+ },
+ {
+  "id": "roberto-ayala-1973",
+  "firstName": "Roberto",
+  "lastName": "Ayala",
+  "born": "1973-04-14",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 2, DF, birth date as printed on the squads page, club as printed: Napoli. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "jose-chamot-1969",
+  "firstName": "Jose",
+  "lastName": "Chamot",
+  "born": "1969-05-17",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 3, DF, birth date as printed on the squads page, club as printed: Lazio. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "javier-zanetti-1973",
+  "firstName": "Javier",
+  "lastName": "Zanetti",
+  "born": "1973-08-10",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 4, DF, birth date as printed on the squads page, club as printed: Internazionale. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "matias-almeyda-1973",
+  "firstName": "Matias",
+  "lastName": "Almeyda",
+  "born": "1973-12-21",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 5, MF, birth date as printed on the squads page, club as printed: River Plate. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "roberto-sensini-1966",
+  "firstName": "Roberto",
+  "lastName": "Sensini",
+  "born": "1966-10-12",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 6, DF, birth date as printed on the squads page, club as printed: Parma. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "claudio-lopez-1974",
+  "firstName": "Claudio",
+  "lastName": "Lopez",
+  "born": "1974-07-17",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 7, FW, birth date as printed on the squads page, club as printed: Valencia. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "diego-simeone-1970",
+  "firstName": "Diego",
+  "lastName": "Simeone",
+  "born": "1970-04-28",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 8, MF, birth date as printed on the squads page, club as printed: Atletico Madrid. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "hernan-crespo-1975",
+  "firstName": "Hernan",
+  "lastName": "Crespo",
+  "born": "1975-07-05",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 9, FW, birth date as printed on the squads page, club as printed: Parma. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "ariel-ortega-1974",
+  "firstName": "Ariel",
+  "lastName": "Ortega",
+  "born": "1974-03-04",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 10, MF, birth date as printed on the squads page, club as printed: River Plate. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "hugo-morales-1974",
+  "firstName": "Hugo",
+  "lastName": "Morales",
+  "born": "1974-07-30",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 11, MF, birth date as printed on the squads page, club as printed: Lanus. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "pablo-cavallero-1974",
+  "firstName": "Pablo",
+  "lastName": "Cavallero",
+  "born": "1974-04-13",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 12, GK, birth date as printed on the squads page, club as printed: Velez Sarsfield. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "hector-pineda-1975",
+  "firstName": "Hector",
+  "lastName": "Pineda",
+  "born": "1975-07-13",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 13, MF, birth date as printed on the squads page, club as printed: Boca Juniors. Country = the national team."
+ },
+ {
+  "id": "pablo-paz-1973",
+  "firstName": "Pablo",
+  "lastName": "Paz",
+  "born": "1973-01-27",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 14, DF, birth date as printed on the squads page, club as printed: Banfield. Country = the national team."
+ },
+ {
+  "id": "christian-bassedas-1973",
+  "firstName": "Christian",
+  "lastName": "Bassedas",
+  "born": "1973-02-16",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 15, MF, birth date as printed on the squads page, club as printed: Velez Sarsfield. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "gustavo-lopez-1973",
+  "firstName": "Gustavo",
+  "lastName": "Lopez",
+  "born": "1973-04-13",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 16, MF, birth date as printed on the squads page, club as printed: Real Zaragoza. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+ },
+ {
+  "id": "marcelo-delgado-1973",
+  "firstName": "Marcelo",
+  "lastName": "Delgado",
+  "born": "1973-03-24",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 17, FW, birth date as printed on the squads page, club as printed: Racing Club. Country = the national team."
+ },
+ {
+  "id": "marcelo-gallardo-1976",
+  "firstName": "Marcelo",
+  "lastName": "Gallardo",
+  "born": "1976-01-18",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 18, MF, birth date as printed on the squads page, club as printed: River Plate. Country = the national team."
+ },
+ {
+  "id": "jaime-moreno-1974",
+  "firstName": "Jaime",
+  "lastName": "Moreno",
+  "born": "1974-01-19",
+  "country": "bolivia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaime_Moreno",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1974-01-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scored the first goal in the MLS Cup 1997 final."
+ },
+ {
+  "id": "marco-etcheverry-1970",
+  "firstName": "Marco",
+  "lastName": "Etcheverry",
+  "born": "1970-09-26",
+  "country": "bolivia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marco_Etcheverry",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1970-09-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: MLS Cup 1996 MVP."
+ },
+ {
+  "id": "roy-lassiter-1969",
+  "firstName": "Roy",
+  "lastName": "Lassiter",
+  "born": "1969-03-09",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roy_Lassiter",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1969-03-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tampa Bay Mutiny and D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: MLS Golden Boot 1996 (27 goals)."
+ },
+ {
+  "id": "jerzy-podbrozny-1966",
+  "firstName": "Jerzy",
+  "lastName": "Podbrozny",
+  "born": "1966-12-17",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerzy_Podbro%C5%BCny",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1966-12-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chicago Fire FC, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scored the first goal of MLS Cup 1998."
+ },
+ {
+  "id": "piotr-nowak-1964",
+  "firstName": "Piotr",
+  "lastName": "Nowak",
+  "born": "1964-07-05",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piotr_Nowak",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1964-07-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chicago Fire FC, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: captain of Chicago Fire in MLS Cup 1998."
+ },
+ {
+  "id": "tony-sanneh-1971",
+  "firstName": "Tony",
+  "lastName": "Sanneh",
+  "born": "1971-06-01",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tony_Sanneh",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1971-06-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scorer in MLS Cup 1996 and 1997."
+ },
+ {
+  "id": "eddie-pope-1973",
+  "firstName": "Eddie",
+  "lastName": "Pope",
+  "born": "1973-12-24",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eddie_Pope",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1973-12-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scored the golden goal of MLS Cup 1996."
+ },
+ {
+  "id": "zach-thornton-1973",
+  "firstName": "Zach",
+  "lastName": "Thornton",
+  "born": "1973-10-10",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zach_Thornton",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1973-10-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chicago Fire FC, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: goalkeeper in MLS Cup 1998."
+ },
+ {
+  "id": "carlos-valderrama-1961",
+  "firstName": "Carlos",
+  "lastName": "Valderrama",
+  "born": "1961-09-02",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Valderrama",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1961-09-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tampa Bay Mutiny, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: MLS MVP 1996."
+ }
+]
