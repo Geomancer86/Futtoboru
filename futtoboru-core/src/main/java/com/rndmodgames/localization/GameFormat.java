@@ -16,7 +16,8 @@ import java.util.concurrent.ConcurrentHashMap;
  * early statics) it is English (US), like the label fallback.</li>
  * <li>Date patterns come from the bundles ({@code date_*_pattern}, {@code time_pattern}), so each language orders day,
  * month and year its own way; month and day names come from the matching {@link Locale} ({@link #locale()}).</li>
- * <li>Money stays in {@code Money.format} (pounds sterling, the same in every language).</li>
+ * <li>Money: {@link #money} (pounds sterling, the same in every language) in the format the player chose, pounds,
+ * shillings and pence by default or decimal (CRAM-MONEY); {@code Money.format} is the same call.</li>
  * </ul>
  * UI code, screens and inbox texts format through here; {@code GameFormatGuardTest} fails on a new
  * {@code DateTimeFormatter.ofPattern}, {@code String.format}, {@code DecimalFormat} or {@code SimpleDateFormat} in them.
@@ -162,6 +163,16 @@ public final class GameFormat {
     /** A whole number with the language's grouping mark: "12,000" (English), "12.000" (Spanish, Spain). */
     public static String integer(long value) {
         return new DecimalFormat("#,##0", DecimalFormatSymbols.getInstance(locale)).format(value);
+    }
+
+    /**
+     * CRAM-MONEY: money in the chosen format, "£3 7s 6d" (default) or "£3.38". Display only, the amount is never
+     * changed; the one place every finance label goes through.
+     */
+    public static String money(java.math.BigDecimal amount) {
+        return com.rndmodgames.futtoboru.system.GameOptions.moneyFormat() == com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.DECIMAL
+                ? com.rndmodgames.futtoboru.engine.finances.Money.formatDecimal(amount)
+                : com.rndmodgames.futtoboru.engine.finances.Money.formatSd(amount);
     }
 
     /** {@link String#format} in the game language (for {@code %.1f}, {@code %,d}, {@code %+.1f}). */
