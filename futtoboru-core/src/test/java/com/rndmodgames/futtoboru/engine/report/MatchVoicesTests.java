@@ -183,8 +183,10 @@ class MatchVoicesTests {
         assertTrue(anyFrom(typical, "half_level"), "1 - 1 at the interval");
         assertTrue(anyFrom(typical, "full_win"));
         assertTrue(anyFrom(typical, "crowd_full_home"));
-        Line half = typical.stream().filter(l -> l.minute() == 45).findFirst().orElseThrow();
-        assertEquals(Voice.REPORTER, half.voice());
+        // MD-01h: the change-of-ends mark first, then the reporter's half-time line
+        List<Line> half = typical.stream().filter(l -> l.minute() == 45).toList();
+        assertEquals(Voice.INTERVAL, half.get(0).voice());
+        assertEquals(Voice.REPORTER, half.get(1).voice());
 
         List<Line> away = lines(match("a", List.of(new Goal(20, false, "Farmer", 0), new Goal(30, false, "Chadwick",
                 0)), -1, 0, 0, 0, false));
