@@ -1,0 +1,35 @@
+[
+ {
+  "id": "sint-truidense-vv",
+  "name": "Sint-Truiden",
+  "fullName": "Sint-Truidense Voetbalvereniging",
+  "country": "belgium",
+  "origin": "other",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1970-1971"
+  ],
+  "notes": "R-197: Belgian club named in a Belgian Cup final XI (1971 Sint-Truiden, 1974 Tongeren and Waregem); founding date not on the pages read."
+ },
+ {
+  "id": "sk-tongeren",
+  "name": "Tongeren",
+  "fullName": "Koninklijke Sportkring Tongeren",
+  "country": "belgium",
+  "origin": "other",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1973-1974"
+  ],
+  "notes": "R-197: Belgian club named in a Belgian Cup final XI (1971 Sint-Truiden, 1974 Tongeren and Waregem); founding date not on the pages read."
+ },
+ {
+  "id": "sv-waregem",
+  "name": "Waregem",
+  "fullName": "Koninklijke Sportvereniging Waregem",
+  "country": "belgium",
+  "origin": "other",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1973-1974"
+  ],
+  "notes": "R-197: Belgian club named in a Belgian Cup final XI (1971 Sint-Truiden, 1974 Tongeren and Waregem); founding date not on the pages read."
+ }
+]
