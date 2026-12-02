@@ -39,4 +39,27 @@ class FinancialSnapshotTests {
         assertEquals("WEEKLY", second.getPeriodType());
         assertEquals(0, new BigDecimal("580").compareTo(second.getBalance()));
     }
+
+    /** FIX-LEDGER: one-off costs and incomes since last week's books are split out, not netted into the income */
+    @Test
+    void oneOffsSinceLastWeekCountInTheWeek() {
+        Club club = new Club();
+        club.setId(8L);
+        club.setClubBalance(new BigDecimal("100"));
+        LocalDateTime d = LocalDateTime.of(1888, 9, 8, 0, 0);
+        ClubExpenses w1 = week("10", "0");
+        club.addExpense(w1);
+        FinancialSnapshots.weekly(club, w1, d);
+        // during the week: an advert of 3 (a ONE_OFF cost) and a fine of 0.50 (a ONE_OFF income)
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.book(club, 720, d.plusDays(2));
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receive(club, new BigDecimal("0.50"), d.plusDays(3));
+        ClubExpenses w2 = week("10", "0");
+        club.addExpense(w2);
+        club.setClubBalance(club.getClubBalance().subtract(new BigDecimal("10")));
+        FinancialSnapshot s = FinancialSnapshots.weekly(club, w2, d.plusDays(7));
+        assertEquals(0, new BigDecimal("13").compareTo(s.getExpenditure()));
+        assertEquals(0, new BigDecimal("0.50").compareTo(s.getIncome()));
+        assertEquals(0, new BigDecimal("0.50").compareTo(s.getOtherIncome()));
+        assertEquals(0, new BigDecimal("3").compareTo(s.getOtherExpenditure()));
+    }
 }

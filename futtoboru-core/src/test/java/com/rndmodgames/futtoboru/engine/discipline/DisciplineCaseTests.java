@@ -85,6 +85,21 @@ class DisciplineCaseTests extends BaseTest {
         assertFalse(c.isOpen());
     }
 
+    /** FIX-LEDGER: the fine was put on the balance with no record in the books (EconomySeasonTests ledger off by it) */
+    @Test
+    void aFineIsOnTheBooksAsOneOffOtherIncome() {
+        DisciplineCase c = caseOf(holmes, false);
+        int records = preston.getExpensesHistory().size();
+        BigDecimal monthBefore = preston.getMonthIncome();
+        DisciplineCases.answer(game, c, DisciplineCases.Answer.FINE, wednesday, messages());
+        assertEquals(records + 1, preston.getExpensesHistory().size());
+        com.rndmodgames.futtoboru.data.ClubExpenses e = preston.getExpensesHistory().get(records);
+        assertEquals(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF, e.getPeriodType());
+        assertEquals(0, new BigDecimal("0.50").compareTo(e.getOtherIncome()));
+        assertEquals(0, e.getTotalExpenses().signum());
+        assertEquals(0, monthBefore.add(new BigDecimal("0.50")).compareTo(preston.getMonthIncome()));
+    }
+
     @Test
     void leftOutIsUnavailableForOneMatchThenFree() {
         Match next = new Match();
