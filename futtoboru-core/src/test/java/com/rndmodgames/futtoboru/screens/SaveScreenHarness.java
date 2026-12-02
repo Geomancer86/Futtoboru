@@ -1,0 +1,387 @@
+package com.rndmodgames.futtoboru.screens;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.fail;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.zip.GZIPInputStream;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.BeforeEach;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.Graphics;
+import com.badlogic.gdx.backends.headless.HeadlessApplication;
+import com.badlogic.gdx.backends.headless.HeadlessApplicationConfiguration;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.math.Vector2;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.EventListener;
+import com.badlogic.gdx.scenes.scene2d.Group;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.Button;
+import com.badlogic.gdx.scenes.scene2d.ui.CheckBox;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.ScrollPane;
+import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent;
+import com.badlogic.gdx.utils.GdxNativesLoader;
+import com.kotcrab.vis.ui.VisUI;
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.NewGameFixture;
+import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.system.GameOptions;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.save.LoadResult;
+import com.rndmodgames.futtoboru.system.save.SaveCodec;
+import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * HL-B3b (D46): the shared set-up of the headless screen tests on the v0.6.1 autumn save (Preston, 18 October 1888):
+ * the real {@link MainGameScreen} built with a no-op GL at 1280x720, a frame, the menu opening a screen,
+ * presses as the player makes them, and the two checks every screen test makes (no {@code Log.error}; nothing visible
+ * past the window's side, no scroll pane scrolling sideways).
+ */
+abstract class SaveScreenHarness {
+
+    static final String SAVE = "saves/v0.6.1_1888-89_autumn.json.gz";
+    static final float EPS = 1f;
+    /** the window sizes every screen is built at (the game shell itself needs 1280 wide: 960x540 overflows its own menu column) */
+    static final int[][] SIZES = { { 1280, 720 } };
+
+    static Futtoboru application;
+    private static GL20 previousGl;
+    private static Graphics previousGraphics;
+    private static final HeadlessGl.SizedGraphics graphics = new HeadlessGl.SizedGraphics();
+    private static boolean loadedVisUi;
+    private static String saveText;
+
+    private static final List<String> errors = new ArrayList<>();
+    private static final Log.ErrorListener errorListener = (category, tag, message, error) -> {
+        synchronized (errors) {
+            errors.add(category + " " + (tag == null ? "" : tag + " ") + message
+                    + (error == null ? "" : " (" + error + ")"));
+        }
+    };
+
+    SaveGame game;
+    MainGameScreen screen;
+
+    @BeforeAll
+    static void setUpHarness() throws IOException {
+        application = new Futtoboru();
+        HeadlessApplicationConfiguration config = new HeadlessApplicationConfiguration();
+        config.updatesPerSecond = 30;
+        new HeadlessApplication(application, config);
+        BaseTest.awaitHeadlessCreate();
+        try (InputStream raw = SaveScreenHarness.class.getClassLoader().getResourceAsStream(SAVE)) {
+            assertNotNull(raw, SAVE + " is missing");
+            try (InputStream in = new GZIPInputStream(raw)) {
+                saveText = new String(in.readAllBytes(), StandardCharsets.UTF_8);
+            }
+        }
+        GdxNativesLoader.load();
+        previousGl = Gdx.gl;
+        previousGraphics = Gdx.graphics;
+        GL20 gl = HeadlessGl.fineGl();
+        Gdx.gl = gl;
+        Gdx.gl20 = gl;
+        Gdx.graphics = graphics;
+        if (!VisUI.isLoaded()) {
+            VisUI.load(Gdx.files.internal("skin/tixel.json"));
+            loadedVisUi = true;
+        }
+        UiScale.setSetting(UiScale.AUTO);
+        UiScale.setSystemScale(1f);
+        graphics.set(SIZES[0][0], SIZES[0][1]);
+        Log.addErrorListener(errorListener);
+    }
+
+    @AfterAll
+    static void tearDownHarness() {
+        Log.removeErrorListener(errorListener);
+        MatchEngines.reset();
+        GameOptions.reset();
+        if (loadedVisUi) {
+            VisUI.dispose();
+        }
+        Gdx.gl = previousGl;
+        Gdx.gl20 = previousGl;
+        Gdx.graphics = previousGraphics;
+    }
+
+    @BeforeEach
+    void loadTheSave() {
+        MatchEngines.select(MatchEngine.INSTANT);
+        GameOptions.reset();
+        LoadResult result = SaveCodec.decode(saveText);
+        assertTrue(result.isLoaded(), result.toString());
+        game = result.getGame();
+        NewGameFixture.bind(application, game);
+        application.getSession().navigation().reset();
+        synchronized (errors) {
+            errors.clear();
+        }
+    }
+
+    @AfterEach
+    void closeTheScreen() {
+        UiDialogs.closeOpen();
+        if (screen != null) {
+            screen.dispose();
+            screen = null;
+        }
+        MatchEngines.reset();
+        GameOptions.reset();
+    }
+
+    // ------------------------------------------------------------------------------------------------ driving
+
+    /** the game screen built fresh at a window size */
+    void openScreen(int width, int height) {
+        if (screen != null) {
+            screen.dispose();
+        }
+        graphics.set(width, height);
+        screen = new MainGameScreen(application);
+        screen.resize(width, height);
+        frame();
+    }
+
+    /** the menu opens a screen, frames are drawn */
+    void open(GameScreenId id) {
+        screen.menuManager.openMenuEntry(id);
+        frame();
+        assertEquals(id, current(), "the screen opened");
+    }
+
+    void frame() {
+        screen.render(1 / 60f);
+        screen.render(1 / 60f);
+    }
+
+    static GameScreenId current() {
+        return application.getSession().navigation().current();
+    }
+
+    static FuttoboruGameEngine engine() {
+        return application.getGameEngine();
+    }
+
+    Stage stage() {
+        return screen.stage();
+    }
+
+    @SuppressWarnings("unchecked")
+    <T extends Actor> T find(String name) {
+        return (T) stage().getRoot().findActor(name);
+    }
+
+    /** a press as the player makes it: a disabled button does nothing */
+    static void press(Actor button) {
+        assertNotNull(button, "the button");
+        if (button instanceof Button && ((Button) button).isDisabled()) {
+            fail("pressed a disabled button: " + describe(button));
+        }
+        button.fire(new ChangeEvent());
+    }
+
+    /** press, then draw (a full second of stage time: a closing dialog's fade is over and it is gone) */
+    void pressAndFrame(Actor button) {
+        boolean inDialog = inWindow(button);
+        press(button);
+        if (inDialog) { // a dialog's answer: the game closes it with the click, a fired change does not
+            UiDialogs.closeOpen();
+        }
+        screen.render(1f);
+        frame();
+    }
+
+    /** the visible text button whose label is the bundle text of {@code key} (the last one drawn, a dialog's), or null */
+    TextButton button(String key) {
+        List<TextButton> all = buttons(LanguageModLoader.getValue(key));
+        return all.isEmpty() ? null : all.get(all.size() - 1);
+    }
+
+    /** every visible text button whose label is exactly {@code text} */
+    List<TextButton> buttons(String text) {
+        List<TextButton> out = new ArrayList<>();
+        for (TextButton b : visible(stage().getRoot(), TextButton.class)) {
+            if (text.contentEquals(b.getText())) {
+                out.add(b);
+            }
+        }
+        return out;
+    }
+
+    /** the first visible text button whose label starts with {@code prefix}, or null */
+    TextButton buttonStarting(String prefix) {
+        for (TextButton b : visible(stage().getRoot(), TextButton.class)) {
+            if (b.getText().toString().startsWith(prefix)) {
+                return b;
+            }
+        }
+        return null;
+    }
+
+    /** the question on the stage is answered yes (its button's bundle key) */
+    void answerYes(String yesKey) {
+        TextButton yes = button(yesKey);
+        assertNotNull(yes, "the question has its '" + LanguageModLoader.getValue(yesKey) + "' button: "
+                + text(stage().getRoot()));
+        pressAndFrame(yes);
+    }
+
+    boolean dialogOpen() {
+        return UiDialogs.isOpenOn(stage());
+    }
+
+    // ------------------------------------------------------------------------------------------------ checks
+
+    static void noErrors(String where) {
+        synchronized (errors) {
+            if (!errors.isEmpty()) {
+                List<String> copy = new ArrayList<>(errors);
+                errors.clear();
+                fail(where + ": " + copy.size() + " Log.error(s):\n  " + String.join("\n  ", copy));
+            }
+        }
+    }
+
+    /** nothing visible past the window's left or right edge, and no scroll pane scrolls sideways */
+    void assertFits(String where) {
+        Stage stage = stage();
+        float width = stage.getWidth();
+        List<String> findings = new ArrayList<>();
+        for (Actor a : visible(stage.getRoot(), Actor.class)) {
+            if (a instanceof ScrollPane && ((ScrollPane) a).getMaxX() > EPS
+                    && !ScreenSweepTest.SIDEWAYS_BY_DESIGN.containsKey(
+                            ((ScrollPane) a).getActor().getClass().getSimpleName())) {
+                findings.add("scrolls sideways by " + Math.round(((ScrollPane) a).getMaxX()) + ": "
+                        + ((ScrollPane) a).getActor().getClass().getSimpleName());
+            }
+            if (a.getWidth() <= 0 || a.getHeight() <= 0 || insideScroll(a)) {
+                continue;
+            }
+            float left = a.localToStageCoordinates(new Vector2(0, 0)).x;
+            float right = a.localToStageCoordinates(new Vector2(a.getWidth(), 0)).x;
+            if (left < -EPS || right > width + EPS) {
+                findings.add(describe(a) + " spans " + Math.round(left) + ".." + Math.round(right) + " of "
+                        + Math.round(width));
+            }
+        }
+        if (!findings.isEmpty()) {
+            fail(where + ": wider than the window:\n  " + String.join("\n  ", findings));
+        }
+    }
+
+    /** the common end of a screen check: fits, no error, every enabled button listens */
+    void assertSound(String where) {
+        assertFits(where);
+        assertButtonsListen(where);
+        noErrors(where);
+    }
+
+    /** every visible, enabled push button has a listener of the game's */
+    void assertButtonsListen(String where) {
+        for (Button b : visible(stage().getRoot(), Button.class)) {
+            if (b.isDisabled() || b instanceof CheckBox || inWindow(b)) {
+                continue;
+            }
+            boolean listens = false;
+            for (EventListener l : b.getListeners()) {
+                listens |= l instanceof ChangeListener;
+            }
+            if (!listens && !hasGameClickListener(b)) {
+                fail(where + ": a button with no listener: " + describe(b));
+            }
+        }
+    }
+
+    private static boolean inWindow(Actor a) {
+        for (Group p = a.getParent(); p != null; p = p.getParent()) {
+            if (p instanceof com.badlogic.gdx.scenes.scene2d.ui.Window) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static boolean hasGameClickListener(Button b) {
+        for (EventListener l : b.getListeners()) {
+            String name = l.getClass().getName();
+            if (!name.startsWith("com.kotcrab") && !name.startsWith("com.badlogic")) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    static boolean insideScroll(Actor a) {
+        for (Group p = a.getParent(); p != null; p = p.getParent()) {
+            if (p instanceof ScrollPane) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    static String describe(Actor a) {
+        if (a instanceof TextButton) {
+            return "button '" + ((TextButton) a).getText() + "'";
+        }
+        if (a instanceof Label) {
+            return "label '" + ((Label) a).getText() + "'";
+        }
+        return a.getClass().getSimpleName() + (a.getName() != null ? " #" + a.getName() : "");
+    }
+
+    /** the visible labels and button labels, one a line */
+    static String text(Actor root) {
+        StringBuilder sb = new StringBuilder();
+        for (Label l : visible(root, Label.class)) {
+            sb.append(l.getText()).append('\n');
+        }
+        for (TextButton b : visible(root, TextButton.class)) {
+            sb.append('[').append(b.getText()).append("]\n");
+        }
+        return sb.toString();
+    }
+
+    /** the visible actors of a type (a hidden parent hides its children) */
+    static <T> List<T> visible(Actor root, Class<T> type) {
+        List<T> out = new ArrayList<>();
+        visible(root, type, out);
+        return out;
+    }
+
+    private static <T> void visible(Actor a, Class<T> type, List<T> out) {
+        if (!a.isVisible()) {
+            return;
+        }
+        if (type.isInstance(a)) {
+            out.add(type.cast(a));
+        }
+        if (a instanceof Group) {
+            for (Actor c : ((Group) a).getChildren()) {
+                visible(c, type, out);
+            }
+        }
+    }
+}

@@ -600,7 +600,12 @@ public class PlayerDetailScreenTable extends VisTable {
                         man.getPerson().getName() + " " + man.getPerson().getLastname(), pence, () -> {
                             com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.release(save, mine, man,
                                     save.getGameDate(), true);
-                            updateDynamicComponents(man);
+                            // HL-B3b: he is no longer ours (no contract to look up): the squad, not his page again
+                            if (menuManager != null) {
+                                menuManager.openMenuEntry(com.rndmodgames.futtoboru.menu.GameScreenId.MAIN_SQUAD);
+                            } else {
+                                updateDynamicComponents(man);
+                            }
                         });
             }
         });
