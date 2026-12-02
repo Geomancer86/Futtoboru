@@ -248,5 +248,27 @@
     ],
     "ground": "san-mames-1913",
     "notes": "R-133: men the 1930-31 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1930%E2%80%9331_La_Liga"
+  },
+  {
+    "club": "first-vienna-fc",
+    "players": [
+      "karl-horeschofsky-1905",
+      "karl-rainer-1901",
+      "josef-blum-1898",
+      "otto-kaller-1907",
+      "leopold-hofmann-1905",
+      "willibald-schmaus-1911",
+      "anton-brosenbauer-1909",
+      "josef-adelbrecht-1910",
+      "friedrich-gschweidl-1865",
+      "leonhard-machu-1909",
+      "leopold-marat-1865",
+      "gustav-togel-1907",
+      "franz-erdl-1911",
+      "leopold-giebisch-1865",
+      "karl-gerhold-1865",
+      "johann-penzinger-1865"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1930/31 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Ferdinand Frithum. Table top 3: 1 First Vienna 18 games 12-5-1 53:25 29 pts; 2 Admira 27 pts; 3 Rapid 26 pts. Top scorer Anton Schall (Admira, 25). Pramer (1 game) is printed with a surname only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1930/31"
   }
 ]

@@ -176,5 +176,28 @@
     ],
     "ground": "patronato-obrero-sevilla",
     "notes": "R-133: men the 1933-34 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1933%E2%80%9334_La_Liga"
+  },
+  {
+    "club": "sk-admira-wien",
+    "players": [
+      "rudolf-zohrer-1911",
+      "peter-platzer-1910",
+      "robert-pavlicek-1912",
+      "anton-janda-1904",
+      "johann-urbanek-1910",
+      "karl-humenberger-1906",
+      "josef-mirschitzka-1914",
+      "johann-klima-1900",
+      "ernst-galli-1865",
+      "leopold-vogl-1865",
+      "wilhelm-hahnemann-1914",
+      "karl-stoiber-1907",
+      "anton-schall-1907",
+      "adolf-vogl-1910",
+      "leopold-facco-1907",
+      "ignaz-sigl-1902",
+      "karl-durspekt-1913"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1933/34 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Johann Skolaut. Table top 3: 1 Admira 33 pts; 2 Rapid 31 pts; 3 Austria Wien 27 pts. Top scorer Josef Bican (Rapid, 29). Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1933/34"
   }
 ]
