@@ -1,0 +1,1254 @@
+[
+ {
+  "id": "press-1921-rangers-scottish-champions-1920-21",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-04-30",
+  "effective": "1921-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-rangers-scottish-champions-1920-21",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1920-21_Scottish_Division_One"
+  ],
+  "notes": "R-105: 1920-21 Scottish Division One champions: Rangers (35 W 6 D 1 L, 91-24, 76 points from 42 games) ten points ahead of Celtic (66); Heart of Midlothian 3rd (50), Dundee 4th (49), Motherwell 5th (48). 22 clubs, the largest First Division; St Mirren last (18), Dumbarton 21st (24). No relegation (infobox N/A). The page's table is marked 'citation needed'. Full table in RESEARCH.md. Month only: the title date is not on the page."
+ },
+ {
+  "id": "press-1922-celtic-scottish-champions-1921-22",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-04-30",
+  "effective": "1922-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-celtic-scottish-champions-1921-22",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1921-22_Scottish_Division_One"
+  ],
+  "notes": "R-105: 1921-22 Scottish Division One champions: Celtic (27-13-2, 83-20, 67 points from 42 games) one point ahead of Rangers (66, 28-10-4 83-26); Raith Rovers 3rd (51), Dundee 4th (49), Falkirk 5th (49). 22 clubs. Relegated: Dumbarton (30), Queen's Park (28), Clydebank (20, 34-103). Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1923-rangers-scottish-champions-1922-23",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-04-30",
+  "effective": "1923-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-rangers-scottish-champions-1922-23",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1922-23_Scottish_Division_One"
+  ],
+  "notes": "R-105: 1922-23 Scottish Division One champions: Rangers (23-9-6, 67-29, 55 points from 38 games) five points ahead of Airdrieonians (50); Celtic 3rd (46), Falkirk 4th (45), Aberdeen 5th (42). The division was cut to 20 clubs (Division Two promoted Alloa Athletic). Relegated: Albion Rovers (26) and Alloa Athletic (23). Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1924-rangers-scottish-champions-1923-24",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-04-30",
+  "effective": "1924-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-rangers-scottish-champions-1923-24",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1923-24_Scottish_Division_One"
+  ],
+  "notes": "R-105: 1923-24 Scottish Division One champions: Rangers (25-9-4, 72-22, 59 points from 38 games) nine points ahead of Airdrieonians (50, 72-46); Celtic 3rd (46), Raith Rovers 4th (43), Dundee 5th (43). Relegated: Clyde (29) and Clydebank (25). Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1925-rangers-scottish-champions-1924-25",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-04-30",
+  "effective": "1925-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-rangers-scottish-champions-1924-25",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1924-25_Scottish_Division_One"
+  ],
+  "notes": "R-105: 1924-25 Scottish Division One champions: Rangers (25-10-3, 76-26, 60 points from 38 games) three points ahead of Airdrieonians (57, 85-31); Hibernian 3rd (52), Celtic 4th (44), Cowdenbeath 5th (42). Relegated: Ayr United (30, 43-65) and Third Lanark (30, 53-84). Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1922-scottish-division-two-alloa-athletic-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-04-30",
+  "effective": "1922-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-scottish-division-two-alloa-athletic-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1921-22_Scottish_Division_Two"
+  ],
+  "notes": "R-105: 1921-22 season Division Two champions: Alloa Athletic. Alloa Athletic won Division Two (26-8-4, 81-32, 60 points from 38 games, 20 clubs) and were promoted; Cowdenbeath 2nd (47), Armadale 3rd (45), Vale of Leven 4th (44). Dundee Hibernian (19th) left the League; Clackmannan last (26). The page calls 1921-22 the first season after the war and the first with automatic promotion and relegation. Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1923-scottish-division-two-queens-park-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-04-30",
+  "effective": "1923-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-scottish-division-two-queens-park-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1922-23_Scottish_Division_Two"
+  ],
+  "notes": "R-105: 1922-23 season Division Two champions: Queen's Park. Queen's Park won Division Two (24-9-5, 73-31, 57 points) and with Clydebank (2nd, 52) were promoted back after relegation in 1922; St Johnstone 3rd (48, two points deducted), Dumbarton 4th (42). East Stirlingshire (19th) and Arbroath (20th) fell to the new Division Three after the 1923 vote. Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1924-scottish-division-two-st-johnstone-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-04-30",
+  "effective": "1924-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-scottish-division-two-st-johnstone-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1923-24_Scottish_Division_Two"
+  ],
+  "notes": "R-105: 1923-24 season Division Two champions: St Johnstone. St Johnstone won Division Two (22-12-4, 79-31, 56 points) with Cowdenbeath (2nd, 55) also promoted; Bathgate 3rd (44). Vale of Leven (19th) and Lochgelly United (20th, 4 wins, 12 points) were relegated to Division Three. Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1925-scottish-division-two-dundee-united-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-04-30",
+  "effective": "1925-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-scottish-division-two-dundee-united-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1924-25_Scottish_Division_Two"
+  ],
+  "notes": "R-105: 1924-25 season Division Two champions: Dundee United. Dundee United won Division Two (20-10-8, 58-44, 50 points) with Clydebank (2nd, 48) also promoted; Clyde 3rd (47), Alloa Athletic 4th (45). Johnstone (19th) and Forfar Athletic (20th) were relegated to Division Three. Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1921-scottish-division-two-restored",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-08-01",
+  "effective": "1921-08-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-scottish-division-two-restored",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1921–22_Scottish_Division_Two"
+  ],
+  "notes": "R-105: Division Two restored for 1921-22 after the wartime break (twenty clubs, 38 games each; Dundee Hibernian left the League at its end). The English Wikipedia season page says only that 1921-22 was the first season after the war and the first with automatic promotion and relegation; the date of the League's decision to restore it is not on the pages read: dated to the season start."
+ },
+ {
+  "id": "press-1923-scottish-third-division-formed",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-08-01",
+  "effective": "1923-08-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-scottish-third-division-formed",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1923–24_Scottish_Division_Three",
+   "https://en.wikipedia.org/wiki/1923–24_in_Scottish_football"
+  ],
+  "notes": "R-105: the Scottish League's Third Division begins in 1923-24: sixteen clubs, 30 games, mostly new members (Queen of the South, Montrose, Dykehead, Nithsdale Wanderers, Beith, Mid-Annandale, Royal Albert, Dumbarton Harp, Solway Star, Clackmannan, Galston, Peebles Rovers, Helensburgh, Brechin City) plus Arthurlie and East Stirlingshire. Two promotion places a year. The decision date and the League vote are not on the pages read: dated to the season start."
+ },
+ {
+  "id": "press-1924-arthurlie-third-division-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-04-30",
+  "effective": "1924-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-arthurlie-third-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1923–24_Scottish_Division_Three"
+  ],
+  "notes": "R-105: 1923-24 Division Three champions: Arthurlie (21-5-4, 59-24, 47 points from 30 games) ahead of East Stirlingshire (42); both promoted. Queen of the South 3rd (38), Montrose 4th (36); Brechin City last (14). Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1925-nithsdale-wanderers-third-division-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-04-30",
+  "effective": "1925-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-nithsdale-wanderers-third-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1924–25_Scottish_Division_Three"
+  ],
+  "notes": "R-105: 1924-25 Division Three champions: Nithsdale Wanderers (18-7-5, 81-40, 43 points from 30 games) and Queen of the South (40) promoted; Solway Star 3rd (40), Vale of Leven 4th (38, relegated from Division Two in 1924). Dumbarton Harp resigned after 17 games and its record was expunged; Montrose last (20). Leith Athletic and Lochgelly United also played. Full table in RESEARCH.md. Month only."
+ },
+ {
+  "id": "press-1926-scottish-third-division-abandoned",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-04-30",
+  "effective": "1926-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-scottish-third-division-abandoned",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1925–26_Scottish_Division_Three"
+  ],
+  "notes": "R-105: 1925-26 Division Three not completed: the 16 clubs (Helensburgh, Leith Athletic, Forfar Athletic, Dykehead, Royal Albert, Mid-Annandale, Vale of Leven, Montrose, Lochgelly United, Brechin City, Solway Star, Beith, Johnstone, Peebles Rovers, Clackmannan, Galston) had played between 15 and 30 games; the championship was withheld, Forfar Athletic (3rd) alone promoted (elected to Division Two for 1926-27). The page says match guarantees, travel and other costs were beyond several clubs' means; the division was dissolved and not re-formed until 1946-47. The table printed on the page is the stopped table (Helensburgh 38 points from 30). Month only."
+ },
+ {
+  "id": "press-1921-scottish-cup-final-partick-thistle-rangers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-04-16",
+  "effective": "1921-04-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-scottish-cup-final-partick-thistle-rangers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1921_Scottish_Cup_final"
+  ],
+  "notes": "R-105: Scottish Cup final 1920-21, Celtic Park, 16 April 1921: Partick Thistle 1-0 Rangers (28,294), John Blair scored; the club's only Scottish Cup. Referee not on the page. Partick Thistle (manager George Easton): Kenny Campbell; Tom Crichton, Willie Bulloch; Joe Harris, Matt Wilson, Walter Borthwick; John Blair, Jimmy Kinloch, Davie Johnstone, Jimmy McMenemy, Willie Salisbury. Rangers (manager Bill Struth): Willie Robb; Bert Manderson, Billy McCandless; Davie Meiklejohn, Arthur Dixon, James Bowie; Sandy Archibald, Andy Cunningham, Geordie Henderson, Tommy Cairns, Alan Morton. Thistle's route: Hibernian (0-0, 0-0, 1-0 MacFarlane), East Stirlingshire 2-0, Motherwell (0-0, 2-2, 2-1), Hearts in the semi-final (0-0, 0-0, 2-0 Kinloch 2, at Ibrox); Rangers beat Dumbarton 3-0 and Albion Rovers 4-1 in the semi-final (Cairns 2, Cunningham, Archibald)."
+ },
+ {
+  "id": "press-1922-scottish-cup-final-morton-rangers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-04-15",
+  "effective": "1922-04-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-scottish-cup-final-morton-rangers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1922_Scottish_Cup_final"
+  ],
+  "notes": "R-105: Scottish Cup final 1921-22, Hampden Park, 15 April 1922: Morton 1-0 Rangers (75,000), Jimmy Gourlay 12'; referee T. Dougray; Morton's only Scottish Cup. Morton (manager Bob Cochrane): Dave Edwards; Jock McIntyre, Robert Brown; Jimmy Gourlay, Jackie Wright, Bob McGregor; Jock Buchanan, Alex McNab, Bobby McKay, Alfred Brown, James McMinn. Rangers (manager Bill Struth): William Robb; Bert Manderson, Billy McCandless; David Meiklejohn, Arthur Dixon, Tommy Muirhead; Sandy Archibald, Andy Cunningham (off injured, fractured jaw, 30'), Geordie Henderson, Tommy Cairns, Alan Morton. Rangers played most of the game a man short. Earlier rounds not on the page."
+ },
+ {
+  "id": "press-1923-scottish-cup-final-celtic-hibernian",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-03-31",
+  "effective": "1923-03-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-scottish-cup-final-celtic-hibernian",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1923_Scottish_Cup_final"
+  ],
+  "notes": "R-105: Scottish Cup final 1922-23, Hampden Park, 31 March 1923: Celtic 1-0 Hibernian (82,000), Joe Cassidy scored; referee not on the page. Celtic (manager Willie Maley): Charlie Shaw; Alec McNair, Willie McStay; Jimmy McStay, Willie Cringan, John McFarlane; Andrew McAtee, Patsy Gallacher, Joe Cassidy, Adam McLean, Paddy Connolly. Hibernian (manager Alex Maley): Bill Harper; William McGinnigle, William Dornan; Peter Kerr, Willie Miller, Hugh Shaw; Harry Ritchie, Jimmy Dunn, Jimmy McColl, Johnny Halligan, John Walker. Semi-finals 10 March: Celtic 2-0 Motherwell at Ibrox (71,506); Hibernian 1-0 Third Lanark at Tynecastle (39,000)."
+ },
+ {
+  "id": "press-1924-scottish-cup-final-airdrieonians-hibernian",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-04-19",
+  "effective": "1924-04-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-scottish-cup-final-airdrieonians-hibernian",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1924_Scottish_Cup_final"
+  ],
+  "notes": "R-105: Scottish Cup final 1923-24, Ibrox Park, 19 April 1924: Airdrieonians 2-0 Hibernian (59,218), Willie Russell 4' and 37'; referee T. Dougray; Airdrie's only Scottish Cup. Airdrieonians (manager Willie Orr): Jock Ewart; Alex Dick, George McQueen; Tom Preston, Jock McDougall, Bob Bennie; James Reid, Willie Russell, Hughie Gallacher, Bob McPhail, Jimmy Somerville. Hibernian (manager Alex Maley): Bill Harper; William McGinnigle, William Dornan; Peter Kerr, William Miller, Hugh Shaw; Harry Ritchie, Jimmy Dunn, Jimmy McColl, Johnny Halligan, John Walker. Semi-finals 22 March: Airdrie 2-1 Falkirk at Celtic Park (30,000); Hibernian 0-0 Aberdeen at Dens Park, 0-0 aet (26 March) and 1-0 (9 April, second replay). Airdrie beat Ayr United 1-1, 0-0, 1-0 and Hibernian beat Kilmarnock 2-2, 1-1, 2-1 in the fourth round."
+ },
+ {
+  "id": "press-1925-scottish-cup-final-celtic-dundee",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-04-11",
+  "effective": "1925-04-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-scottish-cup-final-celtic-dundee",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1925_Scottish_Cup_final"
+  ],
+  "notes": "R-105: Scottish Cup final 1924-25, Hampden Park, 11 April 1925: Celtic 2-1 Dundee (75,317), Patsy Gallacher 81' and Jimmy McGrory 86'; Dave McLean 30' for Dundee; referee T. Dougray. Celtic's eleventh Cup, passing Queen's Park as the most successful club. Celtic (manager Willie Maley): Peter Shevlin; Willie McStay, Hugh Hilley; Peter Wilson, Jimmy McStay, John McFarlane; Paddy Connolly, Patsy Gallacher, Jimmy McGrory, Alec Thomson, Adam McLean. Dundee (manager Sandy MacFarlane): Jock Britton; Finlay Brown, Napper Thomson; Jock Ross, Willie Rankin, Sam Irving; Charlie Duncan, Dave McLean, Dave Halliday, Johnnie Rankin, Jock Gilmour. Earlier rounds not on the page."
+ },
+ {
+  "id": "press-1893-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-04-30",
+  "effective": "1893-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1892-93 final: Wrexham beat Chirk AAA 2-1 (the Cricket Field, Oswestry). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1894-welsh-cup-final-chirk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-04-30",
+  "effective": "1894-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-welsh-cup-final-chirk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1893-94 final: Chirk AAA beat Westminster Rovers 2-0 (Wynnstay Park, Ruabon). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1895-welsh-cup-final-newtown",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-04-30",
+  "effective": "1895-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-welsh-cup-final-newtown",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1894-95 final: Newtown beat Wrexham 3-2 (the Recreation Field, Welshpool). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1896-welsh-cup-final-bangor",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-04-30",
+  "effective": "1896-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-welsh-cup-final-bangor",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1895-96 final: Bangor beat Wrexham 3-1 (the Council Field, Llandudno). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1897-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-04-30",
+  "effective": "1897-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1896-97 final: Wrexham beat Newtown 2-0 (the Cricket Field, Oswestry). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1898-welsh-cup-final-druids",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-04-30",
+  "effective": "1898-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-welsh-cup-final-druids",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1897-98 final: Druids beat Wrexham 2-1 after a 1-1 draw (the Cricket Field, Oswestry (both games)). Replay won 2-1. Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1899-welsh-cup-final-druids",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-04-30",
+  "effective": "1899-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-welsh-cup-final-druids",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1898-99 final: Druids beat Wrexham 1-0 after a 2-2 draw (Hand Field, Chirk (both games)). Replay won 1-0. Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1900-welsh-cup-final-aberystwyth-town",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-04-30",
+  "effective": "1900-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-welsh-cup-final-aberystwyth-town",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1899-00 final: Aberystwyth beat Druids 3-0 (the Cunnings, Newtown). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1901-welsh-cup-final-oswestry-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-04-30",
+  "effective": "1901-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-welsh-cup-final-oswestry-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1900-01 final: Oswestry United beat Druids 1-0 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1902-welsh-cup-final-wellington-town",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-04-30",
+  "effective": "1902-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-welsh-cup-final-wellington-town",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1901-02 final: Wellington Town beat Wrexham 1-0 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1903-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-04-30",
+  "effective": "1903-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1902-03 final: Wrexham beat Aberaman Athletic 8-0 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1904-welsh-cup-final-druids",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-04-30",
+  "effective": "1904-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-welsh-cup-final-druids",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1903-04 final: Druids beat Aberdare Athletic 3-2 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1905-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-04-30",
+  "effective": "1905-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1904-05 final: Wrexham beat Aberdare Athletic 3-0 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1906-welsh-cup-final-wellington-town",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1906-04-30",
+  "effective": "1906-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1906-welsh-cup-final-wellington-town",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1905-06 final: Wellington Town beat Whitchurch 3-2 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1907-welsh-cup-final-oswestry-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-04-30",
+  "effective": "1907-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-welsh-cup-final-oswestry-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1906-07 final: Oswestry United beat Whitchurch 2-0 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1908-welsh-cup-final-chester",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-04-30",
+  "effective": "1908-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-welsh-cup-final-chester",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1907-08 final: Chester beat Connah's Quay & Shotton 3-1 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1909-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-04-30",
+  "effective": "1909-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1908-09 final: Wrexham beat Chester 1-0 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1910-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-04-30",
+  "effective": "1910-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1909-10 final: Wrexham beat Chester 2-1 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1911-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-04-30",
+  "effective": "1911-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1910-11 final: Wrexham beat Connah's Quay & Shotton 6-0 (the Racecourse Ground, Wrexham). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1912-welsh-cup-final-cardiff-city",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-04-30",
+  "effective": "1912-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-welsh-cup-final-cardiff-city",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1911-12 final: Cardiff City beat Pontypridd 3-0 after a 0-0 draw (drawn at Ninian Park, Cardiff; replay at Ynys Field, Aberdare). Cardiff City: first Welsh Cup, the first by a south Wales club. Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1913-welsh-cup-final-swansea-town",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-04-30",
+  "effective": "1913-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-welsh-cup-final-swansea-town",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1912-13 final: Swansea Town beat Pontypridd 1-0 after a 0-0 draw (drawn at Ninian Park, Cardiff; replay at the Mid-Rhondda Ground, Tonypandy). Swansea Town won the Cup in their first season, along with the Welsh League. Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1914-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-04-30",
+  "effective": "1914-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1913-14 final: Wrexham beat Llanelli 3-0 after a 0-0 draw (drawn at the Vetch Field, Swansea; replay at the Cricket Field, Oswestry). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1915-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-04-30",
+  "effective": "1915-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1914-15 final: Wrexham beat Swansea Town 1-0 after a 1-1 draw (drawn at the Racecourse Ground, Wrexham; replay at Ninian Park, Cardiff). The last final before the war: the Cup was not played 1915-19. Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1920-welsh-cup-final-cardiff-city",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-04-30",
+  "effective": "1920-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-welsh-cup-final-cardiff-city",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1919-20 final: Cardiff City beat Wrexham 2-1 (the Racecourse Ground, Wrexham). Cardiff City: second Welsh Cup. Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1921-welsh-cup-final-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-04-30",
+  "effective": "1921-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-welsh-cup-final-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-105: Welsh Cup 1920-21 final: Wrexham beat Pontypridd 3-1 after a 1-1 draw (drawn at Ninian Park, Cardiff; replay at Gay Meadow, Shrewsbury). Day, attendance, scorers and line-ups not on the list page (it prints venue and score only; the page text was read through the fetch tool's summary, so check a second table). "
+ },
+ {
+  "id": "press-1904-welsh-league-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-04-01",
+  "effective": "1904-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-welsh-league-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Welsh_Football_League",
+   "https://en.wikipedia.org/wiki/Welsh_Football_League_Division_One"
+  ],
+  "notes": "R-105: the Welsh League (first as the Rhymney Valley League, later the Glamorgan League and, from 1912, the Welsh League) is founded in 1904: a Merthyr Express report of April 1904 said a new league would be formed beside the South Wales League, which Cardiff clubs dominated. 1904-05: seven-club Division One won by Aberdare, Abergavenny won Division Two and Trelewis Division Three. Founder clubs not named. Division One champions (page list): 1905-06 Rogerstone, 1906-07 Cwmaman, 1907-08 Ton Pentre, 1908-09 Aberdare, 1909-10 Treharris, 1910-11 Merthyr Town, 1911-12 Aberdare, 1912-13 Swansea Town Reserves, 1913-14 Llanelli, 1914-15 Ton Pentre, none 1915-19, 1919-20 Mid Rhondda, 1920-21 Aberdare. Month only."
+ },
+ {
+  "id": "press-1899-riverside-afc-cardiff-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-06-01",
+  "effective": "1899-06-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-riverside-afc-cardiff-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+  ],
+  "notes": "R-105: Riverside AFC, the future Cardiff City, is founded at a meeting in the Cardiff home of the lithographic artist Bartley Wilson to keep Riverside Cricket Club's players together over the winter; first ground Sophia Gardens, Cardiff & District League from 1900. The day and month are not on the page (June is a placeholder; the certainty is the year)."
+ },
+ {
+  "id": "press-1908-cardiff-city-name-allowed",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-06-01",
+  "effective": "1908-06-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-cardiff-city-name-allowed",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+  ],
+  "notes": "R-105: permission to rename Riverside AFC 'Cardiff City' is granted in 1908 (a first request in 1905, the year Cardiff became a city, had been refused because the club did not play at a high enough level). The South Wales League from 1906. Day not on the page."
+ },
+ {
+  "id": "press-1910-ninian-park-opens-cardiff-city-professional",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-09-01",
+  "effective": "1910-09-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-ninian-park-opens-cardiff-city-professional",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ninian_Park",
+   "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+  ],
+  "notes": "R-105: Ninian Park, Cardiff, opens on 1 September 1910 with a friendly against Aston Villa (Villa 2-1, about 7,000); first competitive match 24 September 1910, Cardiff City 4-1 Ton Pentre. The club turns professional and joins the Southern League Division Two (4th in 1910-11) under player-manager Davy McDougall; Fred Stewart becomes manager in 1911 (first professional signing Jack Evans from Cwmparc)."
+ },
+ {
+  "id": "press-1912-swansea-town-formed-vetch-field",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-09-07",
+  "effective": "1912-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-swansea-town-formed-vetch-field",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
+   "https://en.wikipedia.org/wiki/Vetch_Field"
+  ],
+  "notes": "R-105: Swansea Town, the town's first professional club (chairman John William Thorpe, player-manager Walter Whittaker appointed July 1912), plays its first league match at the Vetch Field on 7 September 1912: 1-1 with Cardiff City, Billy Ball scoring Swansea's first goal. It is newly elected to the Southern League Division Two. Founding day not on the page (the event carries the first match)."
+ },
+ {
+  "id": "press-1912-newport-county-southern-league",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-04-01",
+  "effective": "1912-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-newport-county-southern-league",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newport_County_A.F.C.",
+   "https://en.wikipedia.org/wiki/Somerton_Park"
+  ],
+  "notes": "R-105: Newport County (The Newport & Monmouthshire County AFC, 'The Ironsides' after Lysaght's Orb Works) is accepted into the Southern League in April 1912, to play at Somerton Park; Division Two 1912-13, 10th (19 points). Newly elected with Swansea Town, Llanelly and Mid Rhondda that year."
+ },
+ {
+  "id": "press-1912-southern-league-welsh-clubs-elected",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-06-01",
+  "effective": "1912-06-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-southern-league-welsh-clubs-elected",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912–13_Southern_Football_League"
+  ],
+  "notes": "R-105: Southern League Division Two 1912-13 (13 clubs, 24 games): Cardiff City champions (41 points) and promoted with Southend United (34); newly elected Swansea Town (3rd, 31), Llanelly (6th, 24), Mid Rhondda (8th, 22) and Newport County (10th, 19); Pontypridd 7th (23), Aberdare 9th (22), Mardy 11th (15), Treharris 12th (12), Ton Pentre 13th (9). Merthyr Town, Division Two champions in 1911-12, were in Division One (12th, 36). Election date not on the page."
+ },
+ {
+  "id": "press-1920-cardiff-city-football-league-second-division",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-05-01",
+  "effective": "1920-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-cardiff-city-football-league-second-division",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cardiff_City_F.C.",
+   "https://en.wikipedia.org/wiki/1919–20_Southern_Football_League",
+   "https://en.wikipedia.org/wiki/1920–21_Football_League_Third_Division"
+  ],
+  "notes": "R-105: Cardiff City, the only Southern League club to apply, are elected to the Football League Second Division for 1920-21, the first Welsh club in the League; the other Division One clubs form the new Third Division, which takes Swansea Town and Merthyr Town (and Newport County). Cardiff's first League match: 28 August 1920, 5-2 v Stockport County. 1920-21: second to Birmingham on goal average, promoted to the First Division, FA Cup semi-final. Third Division 1920-21 positions: Swansea Town 5th, Merthyr Town 8th, Newport County 15th. Election date not on the pages (the League's annual meeting is in the spring or summer)."
+ },
+ {
+  "id": "press-1920-southern-league-welsh-section-formed",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-08-01",
+  "effective": "1920-08-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-southern-league-welsh-section-formed",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1920–21_Southern_Football_League",
+   "https://en.wikipedia.org/wiki/Southern_Football_League"
+  ],
+  "notes": "R-105: with the Division One clubs gone to the Football League, the Southern League is left with ten clubs and splits into English and Welsh sections for 1920-21. Welsh Section (11 clubs, 20 games): Barry 1st (30 points), Aberdare Athletic 2nd (27), Ebbw Vale 3rd (25), Pontypridd 4th and Mid Rhondda 5th (23), Abertillery 6th (21), Ton Pentre 7th (19), Aberaman Athletic 8th (17), Llanelly 9th (16), Mardy 10th (10), Porth Athletic 11th (9). Brighton & Hove Albion won the champions' play-off 2-1. Aberdare Athletic (38 votes) were elected to the Football League Third Division South for 1921-22."
+ },
+ {
+  "id": "press-1921-aberdare-athletic-elected-football-league",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-06-01",
+  "effective": "1921-06-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-aberdare-athletic-elected-football-league",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C.",
+   "https://en.wikipedia.org/wiki/1920–21_Southern_Football_League"
+  ],
+  "notes": "R-105: Aberdare Athletic, Welsh Section runners-up, are elected to the Football League Third Division South (the Division 3 North/South split of 1921) with 38 votes, with Charlton Athletic; 8th in 1921-22. Month placeholder: the election day is not on the pages read."
+ }
+]
