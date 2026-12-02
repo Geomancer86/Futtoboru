@@ -1,0 +1,453 @@
+[
+  {
+    "kind": "person",
+    "id": "john-mcvicker-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-04-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McVicker"
+    ],
+    "notes": "Wikipedia John McVicker: born 29 April 1868, Irish, Accrington and Ardwick in the Football League, capped by Ireland. Same man as john-mcvicker-1868 (Accrington); birthplace not stated."
+  },
+  {
+    "kind": "person",
+    "id": "john-mcvicker-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McVicker"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "david-weir-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1863-08-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Weir_(footballer)"
+    ],
+    "notes": "Wikipedia Davie Weir: David Weir, born 29 August 1863, died 1 December 1933, English, Bolton Wanderers and Ardwick (Manchester City). Staged scotland was a guess. Probably the same man as david-weir-1863 (Bolton 1888-89); birthplace not stated."
+  },
+  {
+    "kind": "person",
+    "id": "david-weir-1865",
+    "field": "country",
+    "old": "scotland",
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Weir_(footballer)"
+    ],
+    "notes": "Country as stated on the Wikipedia page."
+  },
+  {
+    "kind": "person",
+    "id": "david-weir-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Weir_(footballer)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "francis-banks-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francis_Banks"
+    ],
+    "notes": "Birth already staged and sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "archibald-barton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archibald_Barton"
+    ],
+    "notes": "Birth already staged and sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "edward-clarke-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edward_Clarke_(footballer)"
+    ],
+    "notes": "Birth already staged and sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-davenport-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1860",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Davenport_(footballer)"
+    ],
+    "notes": "Wikipedia Thomas Davenport: born 1860 in the Kingstanding district of Birmingham; Hockley Belmont, Small Heath Alliance from August 1885."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-davenport-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Davenport_(footballer)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-hallam-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hallam_(footballer)"
+    ],
+    "notes": "Birth already staged and sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-pratt-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Pratt_(footballer,_born_1872)"
+    ],
+    "notes": "Wikipedia Billy Pratt (born 1872), Highgate, Birmingham: Small Heath from 1889 (22 Football Alliance games), local football from 1892. Chosen over Billy Pratt born 1874 (139 Small Heath games, years not stated) because the 1889-92 span fits the 1872 man; flagged as probable."
+  },
+  {
+    "kind": "person",
+    "id": "billy-pratt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Pratt_(footballer,_born_1872)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-walton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Walton"
+    ],
+    "notes": "Birth already staged and sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "charlie-partridge-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Partridge_(footballer)"
+    ],
+    "notes": "Wikipedia Charles Partridge: born 1867 in Wednesbury, Staffordshire; Wednesbury Old Athletic, Small Heath from 1890 (29 League appearances)."
+  },
+  {
+    "kind": "person",
+    "id": "charlie-partridge-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Partridge_(footballer)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-turner-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Turner_(footballer,_born_1867)"
+    ],
+    "notes": "Wikipedia Arthur Samuel Turner: born 1867 in Birmingham; Aston Villa (no first-team game), Small Heath (one Football Alliance game, 1890-91)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-turner-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Turner_(footballer,_born_1867)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "walter-brown-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Brown_(footballer,_born_1867)"
+    ],
+    "notes": "Wikipedia Walter Ephraim Brown: born 1867 in the Handsworth district of Birmingham; Small Heath for about two months in 1891-92."
+  },
+  {
+    "kind": "person",
+    "id": "walter-brown-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Brown_(footballer,_born_1867)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "fred-jones-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Jones_(footballer,_born_1867)"
+    ],
+    "notes": "Wikipedia Frederick William Jones: born January 1867, Welsh, Small Heath and Lincoln City in the Football League. Staged england was a guess; years at Small Heath not stated on the extract (staged 1892-93)."
+  },
+  {
+    "kind": "person",
+    "id": "fred-jones-1865",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Jones_(footballer,_born_1867)"
+    ],
+    "notes": "Country as stated on the Wikipedia page."
+  },
+  {
+    "kind": "person",
+    "id": "fred-jones-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Jones_(footballer,_born_1867)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-edwards-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-09-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Edwards_(English_footballer)"
+    ],
+    "notes": "Wikipedia Henry Roby Edwards: born 26 September 1872, English, Small Heath in the Football League (years not stated on the extract; staged 1892-93)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-edwards-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Edwards_(English_footballer)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-skinner-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Skinner"
+    ],
+    "notes": "Wikipedia Albert James Skinner: born 1868, English full-back, Burslem Port Vale 1886-1893."
+  },
+  {
+    "kind": "person",
+    "id": "albert-skinner-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Skinner"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-pimlott-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Pimlott"
+    ],
+    "notes": "Wikipedia Arthur Pimlott: born 1872, died January 1895; forward at Burslem Port Vale 1891-1893."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-pimlott-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Pimlott"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "jos-randles-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos_Randles"
+    ],
+    "notes": "Wikipedia Joshua Randles: born June 1865, died 17 October 1925, English, Burslem Port Vale 1885-1899 (one-club man)."
+  },
+  {
+    "kind": "person",
+    "id": "jos-randles-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos_Randles"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-scarratt-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Scarratt"
+    ],
+    "notes": "Wikipedia James Scarratt: born 1868, died 1933, English winger, Burslem Port Vale early 1890s."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-scarratt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Scarratt"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "john-nash-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Nash_(footballer)"
+    ],
+    "notes": "Wikipedia John Henry Nash: born December 1867, died 21 April 1939, English forward, Burslem Port Vale 1890s."
+  },
+  {
+    "kind": "person",
+    "id": "john-nash-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Nash_(footballer)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "george-youds-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Youds"
+    ],
+    "notes": "Wikipedia George Youds: born 1872, died 1937, English left-back, Burslem Port Vale (53 league games)."
+  },
+  {
+    "kind": "person",
+    "id": "george-youds-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Youds"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "levi-higginson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Levi_Higginson"
+    ],
+    "notes": "Wikipedia Levi Higginson: born 1867, goalkeeper, Burslem Port Vale early 1890s."
+  },
+  {
+    "kind": "person",
+    "id": "levi-higginson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Levi_Higginson"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-watson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1931)"
+    ],
+    "notes": "Wikipedia Arthur Watson: born 1870 in Ecclesfield, Sheffield, died 3 June 1931; Sheffield United inside-left for most of his career, also Ecclesfield, Rotherham Swifts, West Bromwich Albion, Lincoln City."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-watson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1931)"
+    ],
+    "notes": "Born year sourced (R-53, Wikipedia player category)."
+  }
+]
