@@ -1,0 +1,205 @@
+[
+  {
+    "keep": "harry-marshall-1865",
+    "drop": "harry-marshall-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+    ],
+    "notes": "R-39: Henry James Hall Marshall (b. 24 Nov 1872) played for St Bernard's, then Hearts (1892), then Blackburn; one man at both clubs in 1891-92 / 1892-93."
+  },
+  {
+    "keep": "jack-earp-1865",
+    "drop": "jack-earp-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Earp"
+    ],
+    "notes": "R-39: Wikipedia has Nottingham Forest 1889-91 and 1892, The Wednesday 1893-1900 for one Jack Earp (b. 6 Sep 1872, Nottingham)."
+  },
+  {
+    "keep": "james-blessington-1865",
+    "drop": "james-blessington-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Blessington"
+    ],
+    "notes": "R-39: Hibernian 1890-92, loan to Leith Athletic 1891-92, Celtic 1892-98: one man."
+  },
+  {
+    "keep": "alexander-mcmahon-1865-2",
+    "drop": "alexander-mcmahon-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_McMahon"
+    ],
+    "notes": "R-39: Hibernian 1889-90 (returned Feb 1889), Celtic 1890-1903; page shows both clubs."
+  },
+  {
+    "keep": "archibald-taylor-brash-1865",
+    "drop": "archie-brash-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Brash"
+    ],
+    "notes": "R-39: St Mirren, signed for Sheffield Wednesday July 1894."
+  },
+  {
+    "keep": "george-bowman-1872",
+    "drop": "george-alexander-bowman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
+    ],
+    "notes": "R-39: Montrose then Third Lanark per the page (born 27 Jun 1872 Montrose); the Montrose man staged for 1891-92 and the Third Lanark man of 1893-95."
+  },
+  {
+    "keep": "sydney-ross-1865",
+    "drop": "sydney-henderson-ross-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)",
+      "https://en.wikipedia.org/wiki/Category:Third_Lanark_A.C._players"
+    ],
+    "notes": "R-39: Sydney Ross b. 8 Jun 1869 (Liverpool 1892-93) is a Third Lanark category member; the page extract does not name Third Lanark seasons."
+  },
+  {
+    "keep": "tom-mcinnes-1869",
+    "drop": "thomas-mcinnes-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)",
+      "https://en.wikipedia.org/wiki/Category:Third_Lanark_A.C._players"
+    ],
+    "notes": "R-39: Third Lanark category member; Notts County/Forest man; Third Lanark 1893-94 season not shown."
+  },
+  {
+    "keep": "joe-cassidy-1872",
+    "drop": "joseph-cassidy-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)"
+    ],
+    "notes": "R-39: one Joe Cassidy, Motherwell, Newton Heath 1893, Celtic (1895); londonhearts prints him in Celtic XIs 1893-95, so the seasons overlap and are unresolved."
+  },
+  {
+    "keep": "willie-groves-1865",
+    "drop": "willie-groves-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Groves"
+    ],
+    "notes": "R-39: Wikipedia: Hibernian 1885-88, Celtic from Aug 1888 to 1890; the Hibernian 1889-90 entry (londonhearts) conflicts with his page, so possibly a misprint or another Groves."
+  },
+  {
+    "keep": "jerry-reynolds-1867",
+    "drop": "jeremiah-reynolds-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jerry_Reynolds_(footballer)"
+    ],
+    "notes": "R-39: Jeremiah Reynolds b. 15 Apr 1867, Celtic; only one Jerry Reynolds footballer found; year ranges of the page unreadable. Staged ids: Celtic 1889-93 vs 1893-95."
+  },
+  {
+    "keep": "george-hogg-1865",
+    "drop": "george-hogg-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Hogg_(footballer)"
+    ],
+    "notes": "R-39: Hearts from 1892; page does not name St Bernard's (1891-92 entry), so only probable."
+  },
+  {
+    "keep": "alf-smith-1865",
+    "drop": "alfred-smith-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Smith_(Scottish_footballer)"
+    ],
+    "notes": "R-39: Dumbarton 1891-92 vs Dumbarton 1892-94, Alf/Alfred; no birth on the page."
+  },
+  {
+    "keep": "archibald-ritchie-1868",
+    "drop": "archibald-ritchie-1865-2",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: both East Stirlingshire 1890-91, same name, one born 1868-10; no page checked."
+  },
+  {
+    "keep": "john-waterston-1865",
+    "drop": "john-waterston-1865-2",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-34/R-39: Waterston prints for St Bernard's 1889-90 and Hearts 1890-95; no Wikipedia page; same man likely."
+  },
+  {
+    "keep": "thomas-lamb-1865",
+    "drop": "thomas-lamb-1865-2",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: Hearts 1889-91 and St Bernard's 1889-90 (neighbouring Edinburgh clubs); no page."
+  },
+  {
+    "keep": "john-bell-1865",
+    "drop": "john-bell-1865-2",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: Hearts 1889-90 and St Bernard's 1889-90; no page; weak (common name)."
+  },
+  {
+    "keep": "bernard-crossan-1865",
+    "drop": "bernard-crossan-1865-2",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: Celtic 1890-91, Third Lanark 1891-92 and St Bernard's 1892-95; Barney Crossan has no Wikipedia page."
+  },
+  {
+    "keep": "mick-mckeown-1865",
+    "drop": "mick-mckeown-1865-2",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: Celtic 1889-91 and Hibernian 1890-91 (Hibernian players moved to Celtic 1888-90); no page."
+  },
+  {
+    "keep": "charles-kelly-1865-2",
+    "drop": "charles-kelly-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: Hibernian 1888-91 then Celtic 1891-92; no page."
+  },
+  {
+    "keep": "james-mcghee-1865-2",
+    "drop": "james-mcghee-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: Hibernian 1888-91 then Celtic 1891-92; no page."
+  },
+  {
+    "keep": "charles-amos-1865-2",
+    "drop": "charles-amos-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: Hearts 1892-93 and Hibernian 1893-95; no page."
+  },
+  {
+    "keep": "james-mcginn-1865",
+    "drop": "james-mcginn-1865-2",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: Celtic 1893-94 and Hibernian 1894-95; no page."
+  },
+  {
+    "keep": "james-mirk-1865",
+    "drop": "james-mirk-1865-2",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: St Mirren 1892-94 then Hearts 1894-95, rare name; no page."
+  },
+  {
+    "keep": "john-herbert-fyfe-1865",
+    "drop": "john-herbert-fyfe-1865-2",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-39: St Mirren 1893-94 then Third Lanark 1894-95 (John Fyfe is in the Third Lanark category); no birth source."
+  }
+]
