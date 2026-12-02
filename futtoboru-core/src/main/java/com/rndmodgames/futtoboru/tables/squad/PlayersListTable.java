@@ -62,8 +62,8 @@ public class PlayersListTable extends VisTable {
                     Player::getPositioning),
             new Attribute(Column.TEAMWORK, "squad_col_teamwork", "teamwork", "Teamwork", Player::getTeamwork));
 
-    /** Name, age, country, position, wage, contract, condition, injury, fans */
-    private static final int FIXED_COLUMNS = 9;
+    /** Name, age, country, position, wage, contract, condition, injury, fans, spirits */
+    private static final int FIXED_COLUMNS = 10;
 
     Futtoboru game;
 
@@ -119,6 +119,8 @@ public class PlayersListTable extends VisTable {
         // U-20: injury then fans, the order of the cells in the rows
         this.add(controls.heading("squad_col_injury", Column.INJURY, refresh)).width(UiTheme.size("table.squad.injury"));
         this.add(controls.heading("squad_col_fan", Column.FAN, refresh)).width(UiTheme.size("table.squad.fan")); // G-10
+        this.add(UiTooltips.tip(controls.heading("squad_col_spirits", Column.SPIRITS, refresh), // MOR-01b
+                "tip_team_sheet_spirits")).left().width(UiTheme.size("col.value"));
         for (Attribute a : ATTRIBUTES) {
             // U-20: an attribute is two columns, the sortable name over the value and an empty header over the change
             this.add(UiTooltips.tip(controls.heading(a.key(), a.column(), refresh), "tip_attr_" + a.tip()))
@@ -179,6 +181,7 @@ public class PlayersListTable extends VisTable {
             this.add(injuryCell(player)).width(UiTheme.size("table.squad.injury"));
             // G-10: fan-love tier marker (0-5), shown as the tier number in the tier colour
             this.add(fanMarker(r.fan())).width(UiTheme.size("table.squad.fan"));
+            this.add(TeamSheetEditor.spirits(player)).left();
             for (Attribute a : ATTRIBUTES) {
                 addAttributeCell(player, a.change(), a.value().apply(player));
             }
@@ -218,7 +221,8 @@ public class PlayersListTable extends VisTable {
         String country = p.getPerson().getCountry() != null ? p.getPerson().getCountry().getCommonName() : null;
         int fan = com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, club); // G-10: the runtime meter
         return new Row<>(p, name(p), (int) PersonDisplay.age(p.getPerson(), today), country, p.getPosition(), weekly,
-                end, Training.conditionOf(p), Availability.of(p, today).getDaysLeft(), fan, attributes);
+                end, Training.conditionOf(p), Availability.of(p, today).getDaysLeft(), fan, attributes,
+                com.rndmodgames.futtoboru.engine.morale.Spirits.of(p));
     }
 
     private Club clubOf(Player p) {

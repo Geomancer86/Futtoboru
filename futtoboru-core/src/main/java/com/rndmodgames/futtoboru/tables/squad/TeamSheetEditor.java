@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.morale.SpiritsWords;
 import com.rndmodgames.futtoboru.engine.team.ConditionWords;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -190,6 +191,8 @@ public class TeamSheetEditor extends VisTable {
         places.add(UiTooltips.header("team_sheet_pos", "tip_team_sheet_pos")).left().width(UiTheme.size("col.short"));
         places.add(UiTooltips.header("team_sheet_condition", "tip_team_sheet_condition")).left()
                 .width(UiTheme.size("col.number"));
+        places.add(UiTooltips.header("team_sheet_spirits", "tip_team_sheet_spirits")).left()
+                .width(UiTheme.size("col.value"));
         places.add(UiTooltips.header("team_sheet_captain_mark", "tip_team_sheet_captain_mark")).left()
                 .width(UiTheme.size("col.short"));
         places.row();
@@ -208,6 +211,7 @@ public class TeamSheetEditor extends VisTable {
             }
             places.add(ownPosition(p, slot)).left();
             places.add(condition(p)).left();
+            places.add(spirits(p)).left();
             boolean isCaptain = p != null && p.getId().equals(sheet.getCaptainId());
             places.add(isCaptain ? UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_captain_mark")),
                     "tip_team_sheet_captain_mark") : new VisLabel("")).left();
@@ -237,6 +241,7 @@ public class TeamSheetEditor extends VisTable {
             restRows.add(new VisLabel(name(p))).left().width(UiTheme.size("col.wide"));
             restRows.add(ownPosition(p, null)).left().width(UiTheme.size("col.short"));
             restRows.add(condition(p)).left().width(UiTheme.size("col.number"));
+            restRows.add(spirits(p)).left().width(UiTheme.size("col.value"));
             restRows.row();
         }
         if (rest.isEmpty()) {
@@ -417,6 +422,24 @@ public class TeamSheetEditor extends VisTable {
             label.setColor(UiTheme.color("state.critical"));
         }
         UiTooltips.tip(label, "tip_team_sheet_condition");
+        return label;
+    }
+
+    /** MOR-01b: his spirits in a word (the figure beside it when "Show figures" is on); out of sorts orange, sulking red. */
+    static Actor spirits(Player p) {
+        if (p == null) {
+            return new VisLabel("");
+        }
+        double s = com.rndmodgames.futtoboru.engine.morale.Spirits.of(p);
+        String key = SpiritsWords.key(s);
+        String word = LanguageModLoader.getValue(key);
+        VisLabel label = new VisLabel(GameOptions.showFigures() ? word + " " + Math.round(s) : word);
+        if (key.equals("spirits_out_of_sorts")) {
+            label.setColor(UiTheme.color("state.warning"));
+        } else if (key.equals("spirits_sulking")) {
+            label.setColor(UiTheme.color("state.critical"));
+        }
+        UiTooltips.tip(label, "tip_team_sheet_spirits");
         return label;
     }
 

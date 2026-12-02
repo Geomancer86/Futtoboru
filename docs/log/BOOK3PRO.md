@@ -197,3 +197,5 @@
 - 2026-12-01 · CLAIM · MOR-01b2 (team sheet + squad list, on top of WS PT-C02c/QOL-04).
 - 2026-12-01 · MERGE · UI-REG @ 3e5c9810 · menu 'Registrations' → Registrations and approaches (GameScreenId REGISTRATIONS 50000): pending registrations, approaches to our men, our offers, watchers out, each with a link to where the player acts; read-only (RegistrationsDataTests, ScreensReadOnlyTests). MainMenuManager default case now falls back to Home (LEAGUE/WORLD/unknown ids from old saves). Menu width at 1280x720 with the extra entry not looked at.
 - 2026-12-01 · CLAIM · SCT-03 (parity plan, AI side). Next: FAN-01, TRN-01, SQD-02/03, MOR-04.
+- 2026-12-01 · MERGE · MOR-01b2 @ 30cbc67a · Spirits column on the team sheet (eleven + reserves) and the squad list (sortable; Out of sorts orange, Sulking red; figure with Show figures). PlayersListDataTest +1; 41 tests incl. GameplayMidTests green on the merged tree; no re-pins.
+- 2026-12-01 · CLAIM · FAN-01.
