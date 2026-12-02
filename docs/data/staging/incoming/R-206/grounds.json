@@ -1,0 +1,35 @@
+[
+  {
+    "id": "estadio-defensores-del-chaco-asuncion",
+    "name": "Estadio Defensores del Chaco (Asunción)",
+    "opened": 1917,
+    "description": "Stadium in the Sajonia neighbourhood of Asunción, inaugurated in November 1917 as the Stadium de Sajonia (coordinates 25°17′31.46″S 57°39′26.57″W, page); owned by the Paraguayan Football Association, home of the national team and of Club Olimpia and Guaraní.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Defensores_del_Chaco",
+      "https://en.wikipedia.org/wiki/1979_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-206: capacity 34,451 (infobox) or 36,000 (text), over 50,000 after construction, reduced to 42,354 by the 1939, 1996 and 2007 remodels (page). Matches in this batch: Copa Libertadores 1979 final first leg (Olimpia 2-0 Boca Juniors, 22 July 1979, 50,000), Intercontinental Cup 1979 second leg (Olimpia 2-1 Malmö FF, 2 March 1980, 47,000), Copa América 1979 matches."
+  },
+  {
+    "id": "estadio-beira-rio-porto-alegre",
+    "name": "Estádio Beira-Rio (Porto Alegre)",
+    "opened": 1969,
+    "description": "Estádio José Pinheiro Borda, Sport Club Internacional's ground on Avenida Padre Cacique in Praia de Belas, Porto Alegre, opened 6 April 1969 (coordinates 30°3′56″S 51°14′10″W, page).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Est%C3%A1dio_Beira-Rio",
+      "https://en.wikipedia.org/wiki/1980_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-206: capacity 50,848 (infobox) or 50,128 with 7,500 VIP seats (text), record attendance 106,554 on 17 June 1972; the page gives no 1980 figure. Matches in this batch: Copa Libertadores 1980 final first leg (Internacional 0-0 Nacional, 30 July 1980, 70,000), Brasileiro 1979 matches (Internacional 1-1 Palmeiras 16 December 1979, 69,575; Internacional 2-1 Vasco da Gama 23 December, 54,659)."
+  },
+  {
+    "id": "national-stadium-tokyo-1958",
+    "name": "National Stadium (Tokyo, 1958)",
+    "opened": 1958,
+    "description": "Japan's National Stadium at 10-2 Kasumigaoka-machi, Shinjuku, Tokyo, opened March 1958, closed 31 May 2014 and demolished in May 2015 (coordinates 35°40′41″N 139°42′53″E, page); venue of the 1964 Olympic ceremonies and athletics and of the Intercontinental Cup final from 1980 to 2001.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Japan_National_Stadium_(1958)",
+      "https://en.wikipedia.org/wiki/1980_Intercontinental_Cup"
+    ],
+    "notes": "R-206: infobox capacity 48,000, text gives an official capacity of 57,363 with 48,000 seats; no 1964 figure. Intercontinental Cup matches here: 11 February 1981 Nottingham Forest 0-1 Nacional (62,000), 13 December 1981 Liverpool 0-3 Flamengo (62,000), 12 December 1982 Aston Villa 0-2 Peñarol (63,000)."
+  }
+]
