@@ -1,0 +1,44 @@
+[
+  {
+    "keep": "charlie-slade-1865",
+    "drop": "charlie-slade-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085519",
+      "https://en.wikipedia.org/wiki/Charlie_Slade"
+    ],
+    "notes": "One Wikidata item (b. 1891-01-29, Aston Villa then Huddersfield Town); staged Aston Villa 1913-14 and Huddersfield 1914-15..1921-22 are one career."
+  },
+  {
+    "keep": "willie-wragg-1865",
+    "drop": "willie-wragg-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8021908",
+      "https://en.wikipedia.org/wiki/Willie_Wragg"
+    ],
+    "notes": "One Wikidata item (b. 1875, Nottingham Forest and Birmingham City=Small Heath); staged Forest 1897-98 and Small Heath 1900-01 are one career."
+  },
+  {
+    "keep": "bill-keech-1865",
+    "drop": "bill-keech-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20811103",
+      "https://en.wikipedia.org/wiki/Bill_Keech",
+      "https://www.wikidata.org/wiki/Q8013876",
+      "https://en.wikipedia.org/wiki/William_Keech"
+    ],
+    "notes": "Two Wikidata items (Q20811103 b. 1872-04-30, Q8013876 b. 1872-02-22) list the same clubs, Liverpool and Blackpool among them; staged Liverpool 1895-96 and Blackpool 1897-98 are one career. The two items disagree on the birth day, so no born correction is proposed."
+  },
+  {
+    "keep": "arthur-cartlidge-1865",
+    "drop": "arthur-cartlidge-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4798214",
+      "https://en.wikipedia.org/wiki/Arthur_Cartlidge"
+    ],
+    "notes": "One Wikidata item (b. 1880-06-12, Aston Villa and Stoke City) fits both ids, but the staged seasons overlap (Stoke 1899-1900..1911-12 vs Aston Villa 1908-09..1910-11), so one of the squads is wrong; check the Stoke seasons first."
+  }
+]
