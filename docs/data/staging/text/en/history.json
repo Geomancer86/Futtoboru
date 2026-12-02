@@ -5362,6 +5362,61 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Centro_Iqueño"
       ]
+    },
+    "olaria-rio": {
+      "hook": "A Rio suburban club that returned to the Carioca first division in 1947 and built its own ground that year.",
+      "history": [
+        "Olaria began on 1 July 1915 as Olaria Futebol Clube, formed by young men of the Olaria neighbourhood and Portuguese immigrants at the house of Captain Alfredo de Oliveira. In 1920 it became Olaria Atlético Clube and changed from black and white to blue and white, earning the nickname Azulão.",
+        "After Rio's football was reunified in 1937 the club was dropped from the new federation and its existence was threatened. It came back to the first division in 1947, the year its Rua Bariri ground opened with a Fluminense 5-4 Vasco friendly on 6 April. Under president Álvaro da Costa Mello (1945-49) it finished joint sixth in the 1947 Carioca on 17 points."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Olaria_Atl%C3%A9tico_Clube",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1947"
+      ]
+    },
+    "xv-de-novembro-piracicaba": {
+      "hook": "The Piracicaba side that became the first Paulista second-division champion to be promoted, in 1949.",
+      "history": [
+        "XV de Piracicaba was founded on 15 November 1913 when the Pousa and Guerrini families, who ran amateur football in Piracicaba, merged their teams; the dentist and National Guard captain Carlos Wingeter agreed to be president on condition that the club be named after the day of the Proclamation of the Republic. Its colours are black and white.",
+        "In 1948 the Paulista Second Division grew from 14 to 43 clubs and XV won it, beating Linense and Rio Pardo in the final stage and Lins 5-1 in the decisive match; the title carried promotion. It made its first-division debut in 1949 and finished eighth with 22 points from 22 matches."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_XV_de_Novembro_(Piracicaba)",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1949"
+      ]
+    },
+    "ciclista-lima": {
+      "hook": "A Lima club born from cycling that returned to the Primera in 1947 after seven years away.",
+      "history": [
+        "Ciclista Lima began on 22 December 1896 as Unión Ciclista Peruana under Pedro de Osma, with cycling and then baseball; in 1927 it merged with the Association Football Club (founded 1897) and took its black and white. Last in 1940, it dropped out of the top flight and won the Lima and Callao regional league in 1942.",
+        "It won the non-amateur Segunda in 1944 but lost the promotion play-off to Sporting Tabaco, and won it again in 1946, which brought direct promotion to the 1947 Primera after seven years. It finished fifth in 1947 on 20 points and last-but-one in 1948, when it was relegated with Jorge Chávez."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Ciclista_Lima",
+        "https://en.wikipedia.org/wiki/1948_Peruvian_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "cerro-montevideo": {
+      "hook": "The Villa del Cerro club that won the Uruguayan B in 1946 and reached the Primera in 1947.",
+      "history": [
+        "Cerro was constituted on 1 December 1922 at the old Café Panizza in Montevideo after the football split, promoted by a group of local young men led by Lorenzo Mendilaharzu, partly in reaction to Rampla Juniors moving to the neighbourhood in 1919. It registered with the FUF on 18 April 1923 and plays in white and sky blue, the colours of the defunct Oriental.",
+        "It won the Intermedia in 1940 and 1941, was a founder of the professional B in 1942, won it in 1946 and made its Primera debut in 1947. It finished eighth in 1947 on 14 points, tenth in the unfinished 1948 season and fifth in 1949 and 1950."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Cerro",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1947"
+      ]
+    },
+    "danubio-montevideo": {
+      "hook": "A club founded by schoolchildren in 1932 that reached the Uruguayan Primera in 1948.",
+      "history": [
+        "Danubio was founded on 1 March 1932 in the Curva de Maroñas, Montevideo, by children of the Escuela Pública República de Nicaragua; the Lazaroff brothers were among the founders and the name was suggested by their Bulgarian-born mother. It plays in white and black.",
+        "It enrolled with the AUF on 8 March 1941, rose through the Intermedia to the Primera B (debut 4 June 1944) and was promoted in 1947. Its first Primera match was on 25 April 1948 against Peñarol in the Torneo Competencia; it was ninth in the unfinished 1948 season, sixth in 1949 and 1950."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Danubio_F%C3%BAtbol_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1949"
+      ]
     }
   },
   "person": {
@@ -5741,6 +5796,12 @@
       "bio": "Born in Avellaneda on 25 December 1922, Loustau played for River Plate from 1942 to 1957 (365 league matches, 101 goals), debuting on 28 June 1942 in a 1-0 win over Platense as the left winger of 'La Máquina'. He played 27 matches (10 goals) for Argentina from 6 January 1945 to 14 December 1952 and won the South American Championship in 1945, 1946 and 1947. He died in Avellaneda on 5 January 2003.",
       "sources": [
         "https://es.wikipedia.org/wiki/F%C3%A9lix_Loustau"
+      ]
+    },
+    "alfredo-di-stefano-1926": {
+      "bio": "Born in Barracas, Buenos Aires, on 4 July 1926, Di Stéfano debuted for River Plate on 15 July 1945, was loaned to Huracan in 1946 (10 goals in 25 matches) and in 1947 became River's centre-forward and the league's top scorer with 27 goals, the year of his only Copa América title. After the 1948 players' strike he left in 1949 for Millonarios of Bogotá in Colombia's unaffiliated league, where he played until 1953, scoring 90 league goals in 101 matches.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
       ]
     }
   }

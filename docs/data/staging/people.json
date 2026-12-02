@@ -144103,5 +144103,3339 @@
       "https://en.wikipedia.org/wiki/1948_FA_Cup_final"
     ],
     "notes": "R-136: Blackpool left-half (printed Hugh Kelly) in the 1948 FA Cup final. Birth not staged: the Wikidata Hugh Kelly (Q5931346, 1919-08-17, Lurgan) lists Fulham, Southampton, Exeter, Glenavon, Belfast Celtic, Weymouth and no Blackpool, so the club test failed; placeholder 1865, nationality unknown."
+  },
+  {
+    "id": "juan-carlos-fonda-1919",
+    "firstName": "Juan Carlos",
+    "lastName": "Fonda",
+    "born": "1919-10-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'Platense'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-marante-1915",
+    "firstName": "José",
+    "lastName": "Marante",
+    "born": "1915-02-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "gabriel-ogando-1921",
+    "firstName": "Gabriel",
+    "lastName": "Ogando",
+    "born": "1921-08-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'Estudiantes (LP)'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "saul-ongaro-1916",
+    "firstName": "Saúl",
+    "lastName": "Ongaro",
+    "born": "1916-08-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'Estudiantes (LP)'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "eduardo-rodriguez-1918",
+    "firstName": "Eduardo",
+    "lastName": "Rodríguez",
+    "born": "1918-03-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-carlos-salvini-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Salvini",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'Huracán'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "juan-carlos-sobrero-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Sobrero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'Newell's Old Boys'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "leon-strembel-1918",
+    "firstName": "León",
+    "lastName": "Strembel",
+    "born": "1918-01-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'Racing'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ezra-sued-1923",
+    "firstName": "Ezra",
+    "lastName": "Sued",
+    "born": "1923-06-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'Racing'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "claudio-vacca-1915",
+    "firstName": "Claudio",
+    "lastName": "Vacca",
+    "born": "1915-10-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-bustamante-1921",
+    "firstName": "José",
+    "lastName": "Bustamante",
+    "born": "1921-03-05",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'Club Litoral'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "armando-delgadillo-1865",
+    "firstName": "Armando",
+    "lastName": "Delgadillo",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'none'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "leonardo-ferrel-1923",
+    "firstName": "Leonardo",
+    "lastName": "Ferrel",
+    "born": "1923-07-07",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'The Strongest'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "felix-garzon-1865",
+    "firstName": "Félix",
+    "lastName": "Garzón",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'Club Bolívar'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "zenon-gonzalez-1919",
+    "firstName": "Zenón",
+    "lastName": "González",
+    "born": "1919-06-23",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'Club Ferroviario'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rodolfo-maida-1865",
+    "firstName": "Rodolfo",
+    "lastName": "Maida",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'New Players Cochabamba'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "guillermo-navarro-1865",
+    "firstName": "Guillermo",
+    "lastName": "Navarro",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'none'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "juan-penaloza-1865",
+    "firstName": "Juan",
+    "lastName": "Peñaloza",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'Deportivo Bata'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jaime-rosenbluth-1865",
+    "firstName": "Jaime",
+    "lastName": "Rosenbluth",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'The Strongest'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "raul-vargas-1865",
+    "firstName": "Raúl",
+    "lastName": "Vargas",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'Club Ferroviario'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "serapio-vega-1919",
+    "firstName": "Serapio",
+    "lastName": "Vega",
+    "born": "1919-03-23",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of bolivia (club printed 'The Strongest'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "aleixo-1924",
+    "firstName": "",
+    "lastName": "Aleixo",
+    "born": "1924-04-09",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'Corinthians'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Aleixo"
+  },
+  {
+    "id": "ary-1919",
+    "firstName": "",
+    "lastName": "Ary",
+    "born": "1919-04-13",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'Botafogo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Ary"
+  },
+  {
+    "id": "augusto-1920",
+    "firstName": "",
+    "lastName": "Augusto",
+    "born": "1920-10-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'Vasco da Gama'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Augusto"
+  },
+  {
+    "id": "chico-1922",
+    "firstName": "",
+    "lastName": "Chico",
+    "born": "1922-01-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'Vasco da Gama'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Chico"
+  },
+  {
+    "id": "eduardo-lima-1920",
+    "firstName": "Eduardo",
+    "lastName": "Lima",
+    "born": "1920-08-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'Palmeiras'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "heleno-1920",
+    "firstName": "",
+    "lastName": "Heleno",
+    "born": "1920-02-12",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'Botafogo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Heleno"
+  },
+  {
+    "id": "ivan-1919",
+    "firstName": "",
+    "lastName": "Ivan",
+    "born": "1919-04-08",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'Botafogo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Ivan"
+  },
+  {
+    "id": "leonidas-da-silva-1913",
+    "firstName": "Leônidas",
+    "lastName": "da Silva",
+    "born": "1913-09-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "lele-1918",
+    "firstName": "",
+    "lastName": "Lelé",
+    "born": "1918-03-23",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'Vasco da Gama'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Lelé"
+  },
+  {
+    "id": "luiz-borracha-1920",
+    "firstName": "Luiz",
+    "lastName": "Borracha",
+    "born": "1920-11-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'Flamengo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "teixeirinha-1922",
+    "firstName": "",
+    "lastName": "Teixeirinha",
+    "born": "1922-03-04",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Teixeirinha"
+  },
+  {
+    "id": "jorge-araya-1924",
+    "firstName": "Jorge",
+    "lastName": "Araya",
+    "born": "1924-09-21",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Green Cross'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "hernan-carvallo-1922",
+    "firstName": "Hernán",
+    "lastName": "Carvallo",
+    "born": "1922-08-19",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Universidad Católica'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rodolfo-claveria-1922",
+    "firstName": "Rodolfo",
+    "lastName": "Clavería",
+    "born": "1922-10-20",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Universidad Católica'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "guillermo-fuenzalida-1918",
+    "firstName": "Guillermo",
+    "lastName": "Fuenzalida",
+    "born": "1918-03-24",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-lopez-1922",
+    "firstName": "José",
+    "lastName": "López",
+    "born": "1922-12-15",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Magallanes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jorge-penaloza-1922",
+    "firstName": "Jorge",
+    "lastName": "Peñaloza",
+    "born": "1922-02-21",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "domingo-pino-1922",
+    "firstName": "Domingo",
+    "lastName": "Pino",
+    "born": "1922-03-10",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Magallanes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "domingo-romo-1917",
+    "firstName": "Domingo",
+    "lastName": "Romo",
+    "born": "1917-04-17",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Audax Italiano'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "francisco-ruiz-1865",
+    "firstName": "Francisco",
+    "lastName": "Ruiz",
+    "born": "1865",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Green Cross'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "osvaldo-saez-1923",
+    "firstName": "Osvaldo",
+    "lastName": "Sáez",
+    "born": "1923-08-13",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Santiago Wanderers'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-sepulveda-1922",
+    "firstName": "José",
+    "lastName": "Sepúlveda",
+    "born": "1922-11-30",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of chile (club printed 'Universidad de Chile'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "francisco-calonga-1865",
+    "firstName": "Francisco",
+    "lastName": "Calonga",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "amado-casco-1865",
+    "firstName": "Amado",
+    "lastName": "Casco",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "doroteo-coronel-1865",
+    "firstName": "Doroteo",
+    "lastName": "Coronel",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Club Nacional'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "nemesio-ferreira-1865",
+    "firstName": "Nemesio",
+    "lastName": "Ferreira",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'none'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "isidoro-garcia-1865",
+    "firstName": "Isidoro",
+    "lastName": "García",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Chacarita Juniors'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "sinforiano-garcia-1924",
+    "firstName": "Sinforiano",
+    "lastName": "García",
+    "born": "1924-08-22",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Cerro Porteño'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alejandrino-genes-1865",
+    "firstName": "Alejandrino",
+    "lastName": "Genés",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Club Nacional'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "enrique-hugo-1865",
+    "firstName": "Enrique",
+    "lastName": "Hugo",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Guaraní'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "leocadio-marin-1865",
+    "firstName": "Leocadio",
+    "lastName": "Marín",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "julio-cesar-ramirez-1865",
+    "firstName": "Julio César",
+    "lastName": "Ramírez",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Huracán'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "albino-rodriguez-1865",
+    "firstName": "Albino",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "porfirio-rolon-1925",
+    "firstName": "Porfirio",
+    "lastName": "Rolón",
+    "born": "1925-05-04",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "martin-viadiu-1865",
+    "firstName": "Martín",
+    "lastName": "Viadiú",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Sol de América'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "juan-bautista-villalba-1924",
+    "firstName": "Juan Bautista",
+    "lastName": "Villalba",
+    "born": "1924-08-29",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of paraguay (club printed 'Sportivo Luqueño'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-cajiga-1926",
+    "firstName": "José",
+    "lastName": "Cajiga",
+    "born": "1926-09-24",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Rampla Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ramon-castro-1921",
+    "firstName": "Ramón",
+    "lastName": "Castro",
+    "born": "1921-02-20",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Montevideo Wanderers'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ubire-duran-1920",
+    "firstName": "Ubire",
+    "lastName": "Durán",
+    "born": "1920-06-21",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Rampla Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "walter-gomez-1927",
+    "firstName": "Walter",
+    "lastName": "Gómez",
+    "born": "1927-12-12",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Central Español'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mario-lorenzo-1865",
+    "firstName": "Mario",
+    "lastName": "Lorenzo",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alcides-manay-1927",
+    "firstName": "Alcides",
+    "lastName": "Mañay",
+    "born": "1927-01-18",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Defensor Sporting'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "sixto-possamai-1865",
+    "firstName": "Sixto",
+    "lastName": "Possamai",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "luis-prais-1925",
+    "firstName": "Luis",
+    "lastName": "Prais",
+    "born": "1925-02-24",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-sabatel-1865",
+    "firstName": "Luis",
+    "lastName": "Sabatel",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Rampla Juniors'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-vasquez-1865",
+    "firstName": "José",
+    "lastName": "Vásquez",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "luis-volpi-1920",
+    "firstName": "Luis",
+    "lastName": "Volpi",
+    "born": "1920-12-05",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "francisco-campana-1925",
+    "firstName": "Francisco",
+    "lastName": "Campana",
+    "born": "1925-05-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'Chacarita Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "camilo-cervino-1928",
+    "firstName": "Camilo",
+    "lastName": "Cerviño",
+    "born": "1928-03-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-carlos-colman-1922",
+    "firstName": "Juan Carlos",
+    "lastName": "Colmán",
+    "born": "1922-12-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'Newell's Old Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "julio-cozzi-1922",
+    "firstName": "Julio",
+    "lastName": "Cozzi",
+    "born": "1922-07-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'Platense'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "obdulio-diano-1919",
+    "firstName": "Obdulio",
+    "lastName": "Diano",
+    "born": "1919-10-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alfredo-di-stefano-1926",
+    "firstName": "Alfredo",
+    "lastName": "Di Stéfano",
+    "born": "1926-07-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mario-fernandez-1922",
+    "firstName": "Mario",
+    "lastName": "Fernández",
+    "born": "1922-01-26",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ernesto-gutierrez-1927",
+    "firstName": "Ernesto",
+    "lastName": "Gutiérrez",
+    "born": "1927-11-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'Racing'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "nestor-rossi-1925",
+    "firstName": "Néstor",
+    "lastName": "Rossi",
+    "born": "1925-05-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "norberto-yacono-1919",
+    "firstName": "Norberto",
+    "lastName": "Yácono",
+    "born": "1919-01-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "duberty-araoz-1920",
+    "firstName": "Duberty",
+    "lastName": "Aráoz",
+    "born": "1920-12-21",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of bolivia (club printed 'Club Litoral'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-guerra-1927",
+    "firstName": "Juan",
+    "lastName": "Guerra",
+    "born": "1927-04-13",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of bolivia (club printed 'Club Ferroviario'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "benigno-gutierrez-1925",
+    "firstName": "Benigno",
+    "lastName": "Gutiérrez",
+    "born": "1925-09-01",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of bolivia (club printed 'Club Litoral'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "eduardo-gutierrez-1925",
+    "firstName": "Eduardo",
+    "lastName": "Gutiérrez",
+    "born": "1925-01-17",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of bolivia (club printed 'CD Ingaví'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "benjamin-maldonado-1928",
+    "firstName": "Benjamín",
+    "lastName": "Maldonado",
+    "born": "1928-01-04",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of bolivia (club printed 'Club San José'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "arturo-tardio-1865",
+    "firstName": "Arturo",
+    "lastName": "Tardío",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of bolivia (club printed 'Club Aurora'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "victor-ugarte-1926",
+    "firstName": "Víctor",
+    "lastName": "Ugarte",
+    "born": "1926-05-05",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of bolivia (club printed 'Club Bolívar'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-manuel-acuna-1921",
+    "firstName": "Juan Manuel",
+    "lastName": "Acuña",
+    "born": "1921-10-16",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Audax Italiano'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "manuel-alvarez-1928",
+    "firstName": "Manuel",
+    "lastName": "Álvarez",
+    "born": "1928-05-23",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Universidad Católica'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "fernando-campos-1923",
+    "firstName": "Fernando",
+    "lastName": "Campos",
+    "born": "1923-10-15",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Santiago Wanderers'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "raimundo-infante-1928",
+    "firstName": "Raimundo",
+    "lastName": "Infante",
+    "born": "1928-02-02",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Universidad Católica'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "pedro-hugo-lopez-1927",
+    "firstName": "Pedro Hugo",
+    "lastName": "López",
+    "born": "1927-10-25",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "manuel-machuca-1924",
+    "firstName": "Manuel",
+    "lastName": "Machuca",
+    "born": "1924-06-06",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-negri-1925",
+    "firstName": "Juan",
+    "lastName": "Negri",
+    "born": "1925-01-05",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Universidad de Chile'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "andres-prieto-1928",
+    "firstName": "Andrés",
+    "lastName": "Prieto",
+    "born": "1928-12-19",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Universidad Católica'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "francisco-urroz-1920",
+    "firstName": "Francisco",
+    "lastName": "Urroz",
+    "born": "1920-12-14",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-varela-1918",
+    "firstName": "Carlos",
+    "lastName": "Varela",
+    "born": "1918-01-02",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Audax Italiano'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "fred-thomas-wood-1917",
+    "firstName": "Fred Thomas",
+    "lastName": "Wood",
+    "born": "1917-12-21",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Santiago Morning'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-arango-1928",
+    "firstName": "Carlos",
+    "lastName": "Arango",
+    "born": "1928-01-31",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Deportes Caldas'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "octavio-carrillo-1865",
+    "firstName": "Octavio",
+    "lastName": "Carrillo",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "luis-estupinan-1865",
+    "firstName": "Luis",
+    "lastName": "Estupiñán",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'América de Cali'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "saulo-flores-1865",
+    "firstName": "Saulo",
+    "lastName": "Flores",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'América de Cali'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jaime-gamboa-1865",
+    "firstName": "Jaime",
+    "lastName": "Gamboa",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'América de Cali'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "rigoberto-garcia-1865",
+    "firstName": "Rigoberto",
+    "lastName": "García",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "ricardo-granados-1865",
+    "firstName": "Ricardo",
+    "lastName": "Granados",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Millonarios'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "salvador-londono-1865",
+    "firstName": "Salvador",
+    "lastName": "Londoño",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'América de Cali'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "edgar-mallarino-1924",
+    "firstName": "Edgar",
+    "lastName": "Mallarino",
+    "born": "1924-01-25",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'América de Cali'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "apolinar-perez-1865",
+    "firstName": "Apolinar",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "octavio-ruiz-1865",
+    "firstName": "Octavio",
+    "lastName": "Ruiz",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "efrain-sanchez-1926",
+    "firstName": "Efraín",
+    "lastName": "Sánchez",
+    "born": "1926-02-26",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'San Lorenzo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rafael-serna-1865",
+    "firstName": "Rafael",
+    "lastName": "Serna",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Atlético Nacional'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "roberto-soto-1865",
+    "firstName": "Roberto",
+    "lastName": "Soto",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Atlético Nacional'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "efrain-vasquez-1865",
+    "firstName": "Efraín",
+    "lastName": "Vásquez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'América de Cali'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "carlos-vivares-1865",
+    "firstName": "Carlos",
+    "lastName": "Vivares",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Atlético Nacional'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "enrique-cantos-1925",
+    "firstName": "Enrique",
+    "lastName": "Cantos",
+    "born": "1925-01-18",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-alfredo-carrillo-1920",
+    "firstName": "Luis Alfredo",
+    "lastName": "Carrillo",
+    "born": "1920-11-03",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Macará'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "victor-cevallos-1865",
+    "firstName": "Víctor",
+    "lastName": "Cevallos",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Aucas'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "cesar-garnica-1919",
+    "firstName": "César",
+    "lastName": "Garnica",
+    "born": "1919-11-22",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Aucas'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jorge-henriquez-1921",
+    "firstName": "Jorge",
+    "lastName": "Henríquez",
+    "born": "1921-09-02",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Audax Italiano'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "heraclides-marin-1865",
+    "firstName": "Heráclides",
+    "lastName": "Marín",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alfredo-molina-1920",
+    "firstName": "Alfredo",
+    "lastName": "Molina",
+    "born": "1920-10-13",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'none'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "eduardo-ortiz-1929",
+    "firstName": "Eduardo",
+    "lastName": "Ortiz",
+    "born": "1929-04-09",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "gonzalo-pozo-1925",
+    "firstName": "Gonzalo",
+    "lastName": "Pozo",
+    "born": "1925-05-27",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Aucas'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ricardo-riveros-1865",
+    "firstName": "Ricardo",
+    "lastName": "Riveros",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "carlos-sanchez-1922",
+    "firstName": "Carlos",
+    "lastName": "Sánchez",
+    "born": "1922-07-15",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-vargas-1924",
+    "firstName": "José",
+    "lastName": "Vargas",
+    "born": "1924-12-19",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "federico-zenck-1865",
+    "firstName": "Federico",
+    "lastName": "Zenck",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of ecuador (club printed 'Panamá'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "enrique-avalos-1922",
+    "firstName": "Enrique",
+    "lastName": "Avalos",
+    "born": "1922",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Cerro Porteño'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "arturo-bobadilla-1865",
+    "firstName": "Arturo",
+    "lastName": "Bobadilla",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Cerro Porteño'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "casiano-cespedes-1923",
+    "firstName": "Casiano",
+    "lastName": "Céspedes",
+    "born": "1923-11-30",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "pedro-fernandez-1865",
+    "firstName": "Pedro",
+    "lastName": "Fernández",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Cerro Porteño'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "manuel-gavilan-1920",
+    "firstName": "Manuel",
+    "lastName": "Gavilán",
+    "born": "1920-11-30",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "cesar-lopez-fretes-1923",
+    "firstName": "César López",
+    "lastName": "Fretes",
+    "born": "1923-03-21",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "vicente-mino-1865",
+    "firstName": "Vicente",
+    "lastName": "Miño",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Club Nacional'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "ranulfo-miranda-1927",
+    "firstName": "Ranulfo",
+    "lastName": "Miranda",
+    "born": "1927-05-27",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Club Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-ocampos-1865",
+    "firstName": "José",
+    "lastName": "Ocampos",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Club Nacional'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "santiago-rivas-1865",
+    "firstName": "Santiago",
+    "lastName": "Rivas",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Cerro Porteño'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "roque-zarza-1865",
+    "firstName": "Roque",
+    "lastName": "Zarza",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'none'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "rafael-asca-1924",
+    "firstName": "Rafael",
+    "lastName": "Asca",
+    "born": "1924-10-24",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "guillermo-barbadillo-1925",
+    "firstName": "Guillermo",
+    "lastName": "Barbadillo",
+    "born": "1925-01-09",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "felix-castillo-1928",
+    "firstName": "Félix",
+    "lastName": "Castillo",
+    "born": "1928-02-21",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-castillo-1924",
+    "firstName": "Juan",
+    "lastName": "Castillo",
+    "born": "1924-08-22",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Atlético Chalaco'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "andres-da-silva-1921",
+    "firstName": "Andrés",
+    "lastName": "da Silva",
+    "born": "1921-03-21",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Universitario de Deportes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-gomez-sanchez-1923",
+    "firstName": "Carlos Gómez",
+    "lastName": "Sánchez",
+    "born": "1923-10-04",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "cornelio-heredia-1920",
+    "firstName": "Cornelio",
+    "lastName": "Heredia",
+    "born": "1920-10-16",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "valeriano-lopez-1926",
+    "firstName": "Valeriano",
+    "lastName": "López",
+    "born": "1926-05-04",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "eliseo-morales-1865",
+    "firstName": "Eliseo",
+    "lastName": "Morales",
+    "born": "1865",
+    "country": "peru",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'none'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "ernesto-morales-1925",
+    "firstName": "Ernesto",
+    "lastName": "Morales",
+    "born": "1925-05-17",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Atlético Chalaco'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "maximo-mosquera-1928",
+    "firstName": "Máximo",
+    "lastName": "Mosquera",
+    "born": "1928-01-08",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "lorenzo-pacheco-1919",
+    "firstName": "Lorenzo",
+    "lastName": "Pacheco",
+    "born": "1919-08-10",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "domingo-raffo-1920",
+    "firstName": "Domingo",
+    "lastName": "Raffo",
+    "born": "1920-03-31",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Atlético Chalaco'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "marin-reyna-1865",
+    "firstName": "Marín",
+    "lastName": "Reyna",
+    "born": "1865",
+    "country": "peru",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Mariscal Sucre'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "rene-rosasco-1924",
+    "firstName": "René",
+    "lastName": "Rosasco",
+    "born": "1924-10-29",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Atlético Chalaco'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-suarez-1926",
+    "firstName": "Luis",
+    "lastName": "Suárez",
+    "born": "1926-05-17",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-torres-1923",
+    "firstName": "Carlos",
+    "lastName": "Torres",
+    "born": "1923-10-06",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Atlético Chalaco'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "guillermo-valdivieso-1921",
+    "firstName": "Guillermo",
+    "lastName": "Valdivieso",
+    "born": "1921-05-26",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "lorenzo-barreto-1865",
+    "firstName": "Lorenzo",
+    "lastName": "Barreto",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Central Español'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "julio-cesar-britos-1926",
+    "firstName": "Julio César",
+    "lastName": "Britos",
+    "born": "1926-05-18",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "oscar-chelle-1922",
+    "firstName": "Oscar",
+    "lastName": "Chelle",
+    "born": "1922-02-19",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Montevideo Wanderers'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ramon-ferres-1921",
+    "firstName": "Ramón",
+    "lastName": "Ferrés",
+    "born": "1921-06-06",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Defensor Sporting'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roberto-gadea-1865",
+    "firstName": "Roberto",
+    "lastName": "Gadea",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Miramar Misiones'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "miguel-angel-lariccia-1865",
+    "firstName": "Miguel Ángel",
+    "lastName": "Lariccia",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Central Español'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "washington-puente-1865",
+    "firstName": "Washington",
+    "lastName": "Puente",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Rampla Juniors'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-riobo-1865",
+    "firstName": "José",
+    "lastName": "Riobó",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Defensor Sporting'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "victor-rodriguez-andrade-1865",
+    "firstName": "Víctor Rodríguez",
+    "lastName": "Andrade",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Central Español'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "hosiriz-romero-1865",
+    "firstName": "Hosiriz",
+    "lastName": "Romero",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Liverpool'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-sabini-1865",
+    "firstName": "Francisco",
+    "lastName": "Sabini",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Central Español'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "washington-stula-1865",
+    "firstName": "Washington",
+    "lastName": "Stula",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Cerro'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "julio-terra-1920",
+    "firstName": "Julio",
+    "lastName": "Terra",
+    "born": "1920-01-01",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'River Plate (Montevideo)'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-tulic-1865",
+    "firstName": "Juan",
+    "lastName": "Tulic",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'River Plate (Montevideo)'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alfredo-young-1865",
+    "firstName": "Alfredo",
+    "lastName": "Young",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of uruguay (club printed 'Defensor Sporting'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "victor-celestino-algaranaz-1926",
+    "firstName": "Víctor Celestino",
+    "lastName": "Algarañaz",
+    "born": "1926-04-06",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of bolivia (club printed 'Club Litoral'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-arias-1865",
+    "firstName": "Carlos",
+    "lastName": "Arias",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of bolivia (club printed 'Club Bolívar'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "rene-cabrera-1925",
+    "firstName": "René",
+    "lastName": "Cabrera",
+    "born": "1925-10-21",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of bolivia (club printed 'Jorge Wilstermann'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "benedicto-godoy-1924",
+    "firstName": "Benedicto",
+    "lastName": "Godoy",
+    "born": "1924-07-28",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of bolivia (club printed 'Club Ferroviario'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mario-mena-1928",
+    "firstName": "Mario",
+    "lastName": "Mena",
+    "born": "1928-07-28",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of bolivia (club printed 'Club Bolívar'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "humberto-montano-1865",
+    "firstName": "Humberto",
+    "lastName": "Montaño",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of bolivia (club printed 'Club Bolívar'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "nemesio-rojas-1865",
+    "firstName": "Nemesio",
+    "lastName": "Rojas",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of bolivia (club printed 'none'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-valencia-1925",
+    "firstName": "Antonio",
+    "lastName": "Valencia",
+    "born": "1925-05-10",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of bolivia (club printed 'Club Litoral'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "barbosa-1921",
+    "firstName": "",
+    "lastName": "Barbosa",
+    "born": "1921-03-27",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Vasco da Gama'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Barbosa"
+  },
+  {
+    "id": "jose-carlos-bauer-1925",
+    "firstName": "José Carlos",
+    "lastName": "Bauer",
+    "born": "1925-11-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "bigode-1922",
+    "firstName": "",
+    "lastName": "Bigode",
+    "born": "1922-04-04",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Fluminense'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Bigode"
+  },
+  {
+    "id": "canhotinho-1924",
+    "firstName": "",
+    "lastName": "Canhotinho",
+    "born": "1924-07-15",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Palmeiras'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Canhotinho"
+  },
+  {
+    "id": "ely-1921",
+    "firstName": "",
+    "lastName": "Ely",
+    "born": "1921-05-14",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Vasco da Gama'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Ely"
+  },
+  {
+    "id": "mauro-ramos-1930",
+    "firstName": "Mauro",
+    "lastName": "Ramos",
+    "born": "1930-08-30",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "nilton-santos-1925",
+    "firstName": "Nílton",
+    "lastName": "Santos",
+    "born": "1925-05-16",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Botafogo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "nininho-1923",
+    "firstName": "",
+    "lastName": "Nininho",
+    "born": "1923-11-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Portuguesa'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Nininho"
+  },
+  {
+    "id": "noronha-1918",
+    "firstName": "",
+    "lastName": "Noronha",
+    "born": "1918-11-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Noronha"
+  },
+  {
+    "id": "octavio-moraes-1923",
+    "firstName": "Octávio",
+    "lastName": "Moraes",
+    "born": "1923-07-09",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Botafogo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "orlando-1923",
+    "firstName": "",
+    "lastName": "Orlando",
+    "born": "1923-12-04",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Fluminense'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Orlando"
+  },
+  {
+    "id": "oswaldo-baliza-1923",
+    "firstName": "Oswaldo",
+    "lastName": "Baliza",
+    "born": "1923-10-09",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Botafogo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "simao-1928",
+    "firstName": "",
+    "lastName": "Simão",
+    "born": "1928-03-16",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Portuguesa'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Simão"
+  },
+  {
+    "id": "wilson-1927",
+    "firstName": "",
+    "lastName": "Wilson",
+    "born": "1927-12-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of brazil (club printed 'Vasco da Gama'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Wilson"
+  },
+  {
+    "id": "miguel-flores-1920",
+    "firstName": "Miguel",
+    "lastName": "Flores",
+    "born": "1920-10-11",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of chile (club printed 'Magallanes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-lopez-1924",
+    "firstName": "Luis",
+    "lastName": "López",
+    "born": "1924-01-01",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of chile (club printed 'Magallanes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "gilberto-munoz-1923",
+    "firstName": "Gilberto",
+    "lastName": "Muñoz",
+    "born": "1923-01-23",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ulises-ramos-1919",
+    "firstName": "Ulises",
+    "lastName": "Ramos",
+    "born": "1919-11-04",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of chile (club printed 'Universidad de Chile'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-rojas-1928",
+    "firstName": "Carlos",
+    "lastName": "Rojas",
+    "born": "1928-10-02",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of chile (club printed 'Unión Española'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "manuel-salamanca-1927",
+    "firstName": "Manuel",
+    "lastName": "Salamanca",
+    "born": "1927-07-29",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of chile (club printed 'Magallanes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-apolinario-1865",
+    "firstName": "Luis",
+    "lastName": "Apolinario",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "luz-gastelbondo-1865",
+    "firstName": "Luz",
+    "lastName": "Gastelbondo",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "casimiro-guerra-1865",
+    "firstName": "Casimiro",
+    "lastName": "Guerra",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "emiliano-gutierrez-1865",
+    "firstName": "Emiliano",
+    "lastName": "Gutiérrez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "mario-marriaga-1865",
+    "firstName": "Mario",
+    "lastName": "Marriaga",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "guillermo-munoz-1865",
+    "firstName": "Guillermo",
+    "lastName": "Muñoz",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "dagoberto-ojeda-1865",
+    "firstName": "Dagoberto",
+    "lastName": "Ojeda",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alfonso-pedraza-1865",
+    "firstName": "Alfonso",
+    "lastName": "Pedraza",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alfredo-perez-1865",
+    "firstName": "Alfredo",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "nelson-perez-1865",
+    "firstName": "Nelson",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "arturo-ucros-1865",
+    "firstName": "Arturo",
+    "lastName": "Ucrós",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of colombia (club printed 'Junior'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "bolivar-andrade-1865",
+    "firstName": "Bolívar",
+    "lastName": "Andrade",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "guido-andrade-1926",
+    "firstName": "Guido",
+    "lastName": "Andrade",
+    "born": "1926-07-08",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "victor-arteaga-1921",
+    "firstName": "Víctor",
+    "lastName": "Arteaga",
+    "born": "1921-04-30",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Norte América'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "marcos-bermeo-1865",
+    "firstName": "Marcos",
+    "lastName": "Bermeo",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Aucas'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jorge-cantos-1924",
+    "firstName": "Jorge",
+    "lastName": "Cantos",
+    "born": "1924-05-17",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "sigifredo-chuchuca-1925",
+    "firstName": "Sigifredo",
+    "lastName": "Chuchuca",
+    "born": "1925-03-16",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mario-lovato-1927",
+    "firstName": "Mario",
+    "lastName": "Lovato",
+    "born": "1927-06-21",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Aucas'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rafael-maldonado-1865",
+    "firstName": "Rafael",
+    "lastName": "Maldonado",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Deportivo Quito'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "hernan-salgado-1865",
+    "firstName": "Hernán",
+    "lastName": "Salgado",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'LDU Quito'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "marcos-spencer-1927",
+    "firstName": "Marcos",
+    "lastName": "Spencer",
+    "born": "1927-10-04",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Panamá'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "felix-torres-1922",
+    "firstName": "Félix",
+    "lastName": "Torres",
+    "born": "1922-05-02",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-torres-1865",
+    "firstName": "Luis",
+    "lastName": "Torres",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'Aucas'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "luis-vasquez-1865",
+    "firstName": "Luis",
+    "lastName": "Vásquez",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of ecuador (club printed 'LDU Quito'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "dionisio-arce-1927",
+    "firstName": "Dionisio",
+    "lastName": "Arce",
+    "born": "1927-06-14",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Sportivo Luqueño'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jorge-duilio-benitez-1927",
+    "firstName": "Jorge Duilio",
+    "lastName": "Benítez",
+    "born": "1927-04-23",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Club Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "antonio-cabrera-1865",
+    "firstName": "Antonio",
+    "lastName": "Cabrera",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alberto-gonzalez-1922",
+    "firstName": "Alberto",
+    "lastName": "González",
+    "born": "1922",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "armando-gonzalez-1924",
+    "firstName": "Armando",
+    "lastName": "González",
+    "born": "1924",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Guaraní'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "dionisio-maciel-1865",
+    "firstName": "Dionisio",
+    "lastName": "Maciel",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "pedro-nardelli-1926",
+    "firstName": "Pedro",
+    "lastName": "Nardelli",
+    "born": "1926-11-28",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Sportivo Luqueño'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rogelio-negri-1865",
+    "firstName": "Rogelio",
+    "lastName": "Negri",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Cerro Porteño'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "sixto-noceda-1865",
+    "firstName": "Sixto",
+    "lastName": "Noceda",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Presidente Hayes'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "estanislao-romero-1865",
+    "firstName": "Estanislao",
+    "lastName": "Romero",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Sporting Barranquilla'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "cesar-santome-1865",
+    "firstName": "César",
+    "lastName": "Santomé",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Club Nacional'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "felix-vazquez-1865",
+    "firstName": "Félix",
+    "lastName": "Vázquez",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Guaraní'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "luis-calderon-1929",
+    "firstName": "Luis",
+    "lastName": "Calderón",
+    "born": "1929-06-17",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "german-colunga-1922",
+    "firstName": "Germán",
+    "lastName": "Colunga",
+    "born": "1922-05-28",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "manuel-drago-1924",
+    "firstName": "Manuel",
+    "lastName": "Drago",
+    "born": "1924-11-14",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roberto-drago-1923",
+    "firstName": "Roberto",
+    "lastName": "Drago",
+    "born": "1923-07-28",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "felix-fuentes-1922",
+    "firstName": "Félix",
+    "lastName": "Fuentes",
+    "born": "1922-04-25",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "dagoberto-lavalle-1925",
+    "firstName": "Dagoberto",
+    "lastName": "Lavalle",
+    "born": "1925-03-25",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "leonidas-mendoza-1925",
+    "firstName": "Leonidas",
+    "lastName": "Mendoza",
+    "born": "1925-04-01",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Sporting Tabaco'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alfredo-mosquera-1928",
+    "firstName": "Alfredo",
+    "lastName": "Mosquera",
+    "born": "1928-02-15",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Sporting Tabaco'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "walter-ormeno-1926",
+    "firstName": "Walter",
+    "lastName": "Ormeño",
+    "born": "1926-12-03",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Universitario de Deportes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "victor-pedraza-1865",
+    "firstName": "Víctor",
+    "lastName": "Pedraza",
+    "born": "1865",
+    "country": "peru",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "juan-emilio-salinas-1925",
+    "firstName": "Juan Emilio",
+    "lastName": "Salinas",
+    "born": "1925-07-12",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "pedro-valdivieso-1922",
+    "firstName": "Pedro",
+    "lastName": "Valdivieso",
+    "born": "1922-10-19",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "raul-arizabalo-1865",
+    "firstName": "Raúl",
+    "lastName": "Arizábalo",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Defensor Sporting'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alberto-aviles-1865",
+    "firstName": "Alberto",
+    "lastName": "Avilés",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Central Español'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "juan-ayala-1865",
+    "firstName": "Juan",
+    "lastName": "Ayala",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "ernesto-betancour-1865",
+    "firstName": "Ernesto",
+    "lastName": "Betancour",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-maria-garcia-1865",
+    "firstName": "José María",
+    "lastName": "García",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Montevideo Wanderers'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "roberto-garcia-1865",
+    "firstName": "Roberto",
+    "lastName": "García",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Montevideo Wanderers'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "simon-garcia-1865",
+    "firstName": "Simón",
+    "lastName": "García",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Montevideo Wanderers'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "matias-gonzalez-1925",
+    "firstName": "Matías",
+    "lastName": "González",
+    "born": "1925-08-06",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Cerro'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jorge-la-paz-1865",
+    "firstName": "Jorge",
+    "lastName": "La Paz",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "miguel-martinez-1865",
+    "firstName": "Miguel",
+    "lastName": "Martínez",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "dagoberto-moll-1927",
+    "firstName": "Dagoberto",
+    "lastName": "Moll",
+    "born": "1927-07-22",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Miramar Misiones'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "nelson-moreno-1865",
+    "firstName": "Nelson",
+    "lastName": "Moreno",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "dionisio-sosa-1865",
+    "firstName": "Dionisio",
+    "lastName": "Sosa",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'River Plate (Montevideo)'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "esteban-suarez-1865",
+    "firstName": "Esteban",
+    "lastName": "Suárez",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Bella Vista'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "julio-cesar-villarreal-1865",
+    "firstName": "Julio César",
+    "lastName": "Villarreal",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
+    ],
+    "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Liverpool'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "benjamin-santos-1924",
+    "firstName": "Benjamín",
+    "lastName": "Santos",
+    "born": "1924-02-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Benjam%C3%ADn_Santos"
+    ],
+    "notes": "R-138: Rosario Central top scorer of the 1948 Primera (21 goals). Wikidata (query.wikidata.org) birth 1924-02-07; Rosario Central is in his club list."
+  },
+  {
+    "id": "juan-jose-pizzuti-1927",
+    "firstName": "Juan José",
+    "lastName": "Pizzuti",
+    "born": "1927-05-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti"
+    ],
+    "notes": "R-138: Banfield joint top scorer of the 1949 Primera (26 goals). Wikidata birth 1927-05-09; Banfield is in his club list."
+  },
+  {
+    "id": "llamil-simes-1923",
+    "firstName": "Llamil",
+    "lastName": "Simes",
+    "born": "1923-01-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Llamil_Simes"
+    ],
+    "notes": "R-138: Racing Club joint top scorer of the 1949 Primera (26 goals). Wikidata birth 1923-01-20; Racing is in his club list."
+  },
+  {
+    "id": "mario-papa-1865",
+    "firstName": "Mario",
+    "lastName": "Papa",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Mario_Papa"
+    ],
+    "notes": "R-138: San Lorenzo top scorer of the 1950 Primera (24 goals). The one Wikidata hit (b. 1925-08-04) lists Gimnasia y Esgrima (LP) only, not San Lorenzo, so it is not used: 1865 placeholder."
+  },
+  {
+    "id": "oscar-miguez-1927",
+    "firstName": "Óscar",
+    "lastName": "Míguez",
+    "born": "1927-12-05",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/%C3%93scar_M%C3%ADguez"
+    ],
+    "notes": "R-138: Peñarol top scorer of the 1948 (8) and 1949 (20) Uruguayan Primera. Wikidata birth 1927-12-05; Peñarol is in his club list."
+  },
+  {
+    "id": "juan-ramon-orlandi-1865",
+    "firstName": "Juan Ramón",
+    "lastName": "Orlandi",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1950"
+    ],
+    "notes": "R-138: Nacional top scorer of the 1950 Uruguayan Primera (14 goals). No Wikidata hit: 1865 placeholder."
+  },
+  {
+    "id": "cilas-1865",
+    "firstName": "",
+    "lastName": "Cilas",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1948"
+    ],
+    "notes": "R-138: Ypiranga top scorer of the 1948 Paulista (19). No birth read: 1865 placeholder.",
+    "knownAs": "Cilas"
+  },
+  {
+    "id": "friaca-1924",
+    "firstName": "",
+    "lastName": "Friaça",
+    "born": "1924-10-20",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1949"
+    ],
+    "notes": "R-138: São Paulo top scorer of the 1949 Paulista (24); also in Vasco's 1948 side. Wikidata birth 1924-10-20; São Paulo FC and Vasco da Gama are in his club list.",
+    "knownAs": "Friaça"
+  },
+  {
+    "id": "pinga-1865",
+    "firstName": "",
+    "lastName": "Pinga",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1950"
+    ],
+    "notes": "R-138: Portuguesa top scorer of the 1950 Paulista (22). The Wikidata hits for 'Pinga' are a 1965 man, not used: 1865 placeholder.",
+    "knownAs": "Pinga"
+  },
+  {
+    "id": "dimas-1865",
+    "firstName": "",
+    "lastName": "Dimas",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1947"
+    ],
+    "notes": "R-138: Vasco da Gama top scorer of the 1947 Carioca (18). No birth read: 1865 placeholder.",
+    "knownAs": "Dimas"
+  },
+  {
+    "id": "francisco-rodrigues-1865",
+    "firstName": "Francisco",
+    "lastName": "Rodrigues",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Campeonato_Carioca"
+    ],
+    "notes": "R-138: Fluminense top scorer of the 1946 Carioca (28). No birth read: 1865 placeholder."
+  },
+  {
+    "id": "apolonides-vera-1865",
+    "firstName": "Apolonides",
+    "lastName": "Vera",
+    "born": "1865",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1947"
+    ],
+    "notes": "R-138: Santiago National top scorer of the 1947 Primera (17). No Wikidata hit: 1865 placeholder."
+  },
+  {
+    "id": "mario-lorca-1865",
+    "firstName": "Mario",
+    "lastName": "Lorca",
+    "born": "1865",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1949"
+    ],
+    "notes": "R-138: Unión Española top scorer of the 1949 Primera (20). The Wikidata hit (b. 1927-09-10) has no club, so it is not used: 1865 placeholder."
+  },
+  {
+    "id": "felix-diaz-1865",
+    "firstName": "Félix",
+    "lastName": "Díaz",
+    "born": "1865",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1950"
+    ],
+    "notes": "R-138: Green Cross top scorer of the 1950 Primera (21). The Wikidata hits list Racing and Atlanta (an Argentine of 1927), not Green Cross, so they are not used: 1865 placeholder."
+  },
+  {
+    "id": "alberto-terry-1929",
+    "firstName": "Alberto",
+    "lastName": "Terry",
+    "born": "1929-05-16",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_Peruvian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-138: Universitario top scorer of the 1950 Primera (16). Wikidata birth 1929-05-16; Universitario is in his club list."
+  },
+  {
+    "id": "maneca-1926",
+    "firstName": "",
+    "lastName": "Maneca",
+    "born": "1926-01-28",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Expresso_da_Vit%C3%B3ria"
+    ],
+    "notes": "R-138: Attacker of Vasco da Gama's 1947-48 side. Wikidata birth 1926-01-28; Vasco da Gama is in his club list.",
+    "knownAs": "Maneca"
   }
 ]

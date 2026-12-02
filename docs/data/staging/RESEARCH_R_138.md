@@ -26,3 +26,18 @@ Every league table with printed figures was checked: W+D+L = P, points by the 2-
 1. 1950 World Cup squads and matches (the later lane the brief names), with Maracana's opening 16 June 1950 and the 16 July 1950 record crowd.
 2. Paraguayan 1947-50 tables and scorers, Colombia's 1948-50 Division Mayor (Millonarios, Santa Fe, Deportes Caldas, Junior) and the Pacto de Lima 1951.
 3. Bolivian, Ecuadorian and Colombian clubs of the Copa squads (The Strongest, Litoral, Ferroviario, Bolivar; Emelec, Barcelona SC, Aucas; Junior, America de Cali) so their men get squad rows; Peru 1949 squad rows between Mendoza and Morales.
+
+## Fold (R-138, 2026-12-02)
+- `incoming/R-138/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 116 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 276 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946/squads.json`: 38 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1947/squads.json`: 37 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949/squads.json`: 38 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

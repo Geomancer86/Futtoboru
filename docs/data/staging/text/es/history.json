@@ -4776,6 +4776,39 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Centro_Iqueño"
       ]
+    },
+    "ciclista-lima": {
+      "hook": "Un club limeño nacido del ciclismo que volvió a Primera en 1947 tras siete años fuera.",
+      "history": [
+        "Ciclista Lima nació el 22 de diciembre de 1896 como Unión Ciclista Peruana, bajo la presidencia de Pedro de Osma, con el ciclismo y luego el béisbol; en 1927 se fusionó con el Association Football Club (fundado en 1897) y adoptó su blanco y negro. Último en 1940, perdió la categoría y ganó la Liga Regional de Lima y Callao en 1942.",
+        "En 1944 ganó la Segunda no amateur pero perdió el desempate por el ascenso con Sporting Tabaco, y volvió a ganarla en 1946, lo que le dio el ascenso directo a la Primera de 1947 tras siete años. Fue quinto en 1947 con 20 puntos y descendió en 1948 junto con Jorge Chávez."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Ciclista_Lima",
+        "https://en.wikipedia.org/wiki/1948_Peruvian_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "cerro-montevideo": {
+      "hook": "El club de la Villa del Cerro que ganó la B uruguaya en 1946 y llegó a Primera en 1947.",
+      "history": [
+        "Cerro se constituyó el 1.º de diciembre de 1922 en el viejo Café Panizza de Montevideo tras el cisma del fútbol, impulsado por un grupo de jóvenes del barrio encabezado por Lorenzo Mendilaharzu, en parte como reacción a la llegada de Rampla Juniors al barrio en 1919. Se afilió a la FUF el 18 de abril de 1923 y juega de blanco y celeste, los colores del desaparecido Oriental.",
+        "Ganó la Intermedia en 1940 y 1941, fue fundador de la B profesional en 1942, la ganó en 1946 y debutó en Primera en 1947. Fue octavo en 1947 con 14 puntos, décimo en el torneo inconcluso de 1948 y quinto en 1949 y 1950."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Cerro",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1947"
+      ]
+    },
+    "danubio-montevideo": {
+      "hook": "Un club fundado por escolares en 1932 que llegó a la Primera uruguaya en 1948.",
+      "history": [
+        "Danubio se fundó el 1.º de marzo de 1932 en la Curva de Maroñas, Montevideo, por niños de la Escuela Pública República de Nicaragua; los hermanos Lazaroff fueron cofundadores y el nombre lo sugirió su madre, de origen búlgaro. Juega de blanco y negro.",
+        "Se inscribió en la AUF el 8 de marzo de 1941, subió por la Intermedia a la Primera B (debut el 4 de junio de 1944) y ascendió en 1947. Su primer partido en Primera fue el 25 de abril de 1948 ante Peñarol, por el Torneo Competencia; fue noveno en el torneo inconcluso de 1948 y sexto en 1949 y 1950."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Danubio_F%C3%BAtbol_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1949"
+      ]
     }
   },
   "person": {
@@ -5091,6 +5124,12 @@
       "bio": "Nacido en Avellaneda el 25 de diciembre de 1922, Loustau jugó en River Plate de 1942 a 1957 (365 partidos de liga y 101 goles) y debutó el 28 de junio de 1942 en un 1-0 sobre Platense como puntero izquierdo de 'La Máquina'. Jugó 27 partidos (10 goles) con Argentina entre el 6 de enero de 1945 y el 14 de diciembre de 1952 y ganó el Sudamericano de 1945, 1946 y 1947. Murió en Avellaneda el 5 de enero de 2003.",
       "sources": [
         "https://es.wikipedia.org/wiki/F%C3%A9lix_Loustau"
+      ]
+    },
+    "alfredo-di-stefano-1926": {
+      "bio": "Nacido en Barracas, Buenos Aires, el 4 de julio de 1926, Di Stéfano debutó en River Plate el 15 de julio de 1945, fue cedido a Huracán en 1946 (10 goles en 25 partidos) y en 1947 se convirtió en el centrodelantero de River y en el máximo goleador del campeonato con 27 goles, el año de su único título de Copa América. Tras la huelga de futbolistas de 1948 se fue en 1949 a Millonarios de Bogotá, en la liga colombiana no afiliada a la FIFA, donde jugó hasta 1953 y marcó 90 goles en 101 partidos de liga.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
       ]
     }
   }

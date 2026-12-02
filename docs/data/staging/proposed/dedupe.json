@@ -3825,5 +3825,23 @@
       "https://en.wikipedia.org/wiki/1945_South_American_Championship_squads"
     ],
     "notes": "R-135: same name and country as the 1865 placeholder `general-viana-1865`; the new record carries a printed birth (1913-12-03)."
+  },
+  {
+    "keep": "lele-1918",
+    "drop": "lele-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: same name and country; the new id carries a printed birth, the old one is a 1865 placeholder."
+  },
+  {
+    "keep": "domingo-romo-1917",
+    "drop": "domingo-romo-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: same name and country; the new id carries a printed birth, the old one is a 1865 placeholder."
   }
 ]
