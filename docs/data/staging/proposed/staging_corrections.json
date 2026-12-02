@@ -18907,5 +18907,18 @@
     ],
     "notes": "Friendly context added.",
     "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "northolme",
+    "field": "notes",
+    "old": "Capacity not given.",
+    "new": "Capacity not given for 1896. R-60: opened in the 1850s as a cricket ground; Trinity moved there in 1884 (a small covered stand); first League match 1-1 v Manchester City, 2,000 (1896-97); League record crowd 5,600 v Chelsea (1911); overall record 9,760 v Scunthorpe United (Midland League); later capacity 4,304 (504 seated). During League years some home games moved to the Bowling Green Ground or Sincil Bank, Lincoln, when the cricket club had the Northolme.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme",
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C."
+    ],
+    "notes": "R-60: appended facts (the Trinity page gives capacity 4,340 and the ground page 4,304).",
+    "applied": true
   }
 ]

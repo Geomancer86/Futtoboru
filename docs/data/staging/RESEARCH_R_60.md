@@ -43,3 +43,14 @@ hughie-clifford-1865 v hughie-clifford-1873/hugh-clifford-1865; charlie-ditchfie
 1. 1895-96 depth: remaining English squads from Wikipedia player lists and club heritage sites (Villa, Derby, Bolton, Burnley, Blackburn, Preston, Sheffield United, Forest, Albion, Wolves, Notts County, Grimsby, Burton, Lincoln, Darwen, Leicester Fosse, Arsenal) and births for the 96 new men (R-44 method).
 2. 1896 grounds: Athletic Grounds (Blackpool), Loughborough's Athletic Ground, Walsall's West Bromwich Road, Crewe's Alexandra Recreation Ground; Bloomfield Road 1899.
 3. Season 1896-97 structure (Blackpool, Gainsborough, Walsall in; Notts County champions; Villa League and Cup double; Burnley relegated; the 1897 AGM).
+
+## Fold (R-60, 2026-12-01)
+- `incoming/R-60/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 96 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895-96/squads.json`: 8 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1895-96/squads.json: `everton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
