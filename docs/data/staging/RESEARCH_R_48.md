@@ -39,3 +39,25 @@ events 10 (champions 1906-1914 and the CURCC-to-Penarol separation), clubs 6 (Ri
 1. Uruguay 4: Colon, Oriental, Universal, Independencia, Albion 1908, Intrepido and French club records; Segunda Division winners 1903-1914; Copa Competencia / Copa de Honor Cusenier finals 1905-14; Uruguay national-team matches v Argentina 1906-10 with XIs staged (check against albicelestes).
 2. RSSSF Uruguay international players list and AUF/Penarol/Nacional "historia" pages for 1911-14 club line-ups and the unborn men above (try pl/pt Wikipedia and BDFutbol-type pages that do not bot-check).
 3. Nacional 1911-14 men (Old Boys split, Bristol 1911): Spanish Nacional "Historia del Club Nacional de Football".
+
+## Fold (R-48, 2026-12-01)
+- `incoming/R-48/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1907/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1908/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1906/squads.json: `montevideo-wanderers-uruguay` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1907/squads.json: `nacional-uruguay` differs from the top-level record (top-level kept, sources/notes merged)

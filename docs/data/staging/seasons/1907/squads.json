@@ -83,8 +83,18 @@
   {
     "club": "nacional-uruguay",
     "players": [
-      "santiago-demarchi-1865"
+      "santiago-demarchi-1865",
+      "pedro-zuazu-1865"
     ],
-    "notes": "Goalkeeper of Nacional 1907-1918 (es Wikipedia); the only 1907 Nacional man sourced here."
+    "notes": "Goalkeeper of Nacional 1907-1918 (es Wikipedia); the only 1907 Nacional man sourced here. Jose Pedro Zuazu, joint top scorer of the 1907 league (6 goals) for Nacional (es 1907 page); no line-up on the page.",
+    "ground": "parque-central-montevideo"
+  },
+  {
+    "club": "montevideo-wanderers-uruguay",
+    "ground": "belvedere-wanderers",
+    "players": [
+      "eduardo-de-castro-1865"
+    ],
+    "notes": "Eduardo de Castro, joint top scorer of the 1907 league (6) for Wanderers (es 1907 page); no line-up on the page."
   }
 ]
