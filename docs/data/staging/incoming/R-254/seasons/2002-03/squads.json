@@ -1,0 +1,50 @@
+[
+  {
+    "club": "juventus",
+    "players": [
+      "gianluigi-buffon-1978",
+      "lilian-thuram-1972",
+      "ciro-ferrara-1967",
+      "igor-tudor-1978",
+      "paolo-montero-1865",
+      "mauro-camoranesi-1976",
+      "alessio-tacchinardi-1865",
+      "edgar-davids-1865",
+      "gianluca-zambrotta-1977",
+      "david-trezeguet-1977",
+      "alessandro-del-piero-1865",
+      "alessandro-birindelli-1974",
+      "antonio-conte-1969",
+      "marcelo-zalayeta-1978",
+      "antonio-chimenti-1970",
+      "gianluca-pessotto-1970",
+      "mark-iuliano-1865",
+      "marco-di-vaio-1976"
+    ],
+    "notes": "R-254: the XI, substitutes used and named unused substitutes of the final(s) of 2002-03 as printed on https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "dida-1865",
+      "alessandro-costacurta-1966",
+      "alessandro-nesta-1976",
+      "paolo-maldini-1968",
+      "kakha-kaladze-1978",
+      "gennaro-gattuso-1978",
+      "andrea-pirlo-1979",
+      "clarence-seedorf-1865",
+      "rui-costa-1972",
+      "andriy-shevchenko-1976",
+      "filippo-inzaghi-1973",
+      "roque-junior-1865",
+      "serginho-1953",
+      "massimo-ambrosini-1977",
+      "christian-abbiati-1977",
+      "martin-laursen-1977",
+      "cristian-brocchi-1976",
+      "rivaldo-1972"
+    ],
+    "notes": "R-254: the XI, substitutes used and named unused substitutes of the final(s) of 2002-03 as printed on https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final. Players listed once even if in several finals."
+  }
+]
