@@ -38,6 +38,8 @@ public class PlayerContract implements Serializable {
     // FINANCIAL TERMS
     // ========================================
     private BigDecimal weeklyWage = BigDecimal.ZERO;
+    /** SQD-02: when his wage was last raised (better terms), or null. Optional in saves. */
+    private LocalDateTime termsRaised;
     private BigDecimal signingBonus = BigDecimal.ZERO;
     private BigDecimal loyaltyBonus = BigDecimal.ZERO;
     private BigDecimal agentFee = BigDecimal.ZERO;
@@ -735,5 +737,13 @@ public class PlayerContract implements Serializable {
         answer = null;
         offers = 0;
         refusalReason = null;
+    }
+
+    public LocalDateTime getTermsRaised() {
+        return termsRaised;
+    }
+
+    public void setTermsRaised(LocalDateTime termsRaised) {
+        this.termsRaised = termsRaised;
     }
 }

@@ -13,7 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
 | TRN-01 engage and dismiss the trainer: advert, applicants in words, committee votes the wage, a week's notice (+TRN-02 AI side) (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/TRN-01` | 2026-12-02 |
-| SQD-02 better terms in mid-season: raise a man's wage to keep him or as a reward (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/SQD-02` | 2026-12-02 |
+| SQD-03 open to offers: a circular names the men you would let go; AI clubs approach each other's men (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/SQD-03` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
