@@ -1,9 +1,12 @@
 package com.rndmodgames.futtoboru.engine.finances;
 
 import java.math.BigDecimal;
+import java.math.RoundingMode;
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
 import java.util.Locale;
+
+import com.rndmodgames.localization.GameFormat;
 
 /**
  * One place for money text (P2-7): pounds sterling, "£1,234.50", whatever the machine's locale.
@@ -16,8 +19,45 @@ public final class Money {
     private Money() {
     }
 
-    /** "£1,234.50" ("£0.00" for null); negative amounts as "-£12.00" */
+    /** pence in the pound (12d = 1s, 20s = 1 pound) */
+    private static final BigDecimal PENCE_PER_POUND = BigDecimal.valueOf(240);
+
+    /**
+     * The one place for money text, in the player's chosen format (CRAM-MONEY): pounds, shillings and pence by
+     * default, decimal when chosen. Display only; the amount stays a decimal.
+     */
     public static String format(BigDecimal amount) {
+        return GameFormat.money(amount);
+    }
+
+    /**
+     * "£3 7s 6d": parts at zero are left out ("£3", "7s 6d", "9d", "£0"), but "£3 0s 6d" keeps its place;
+     * "-" first when negative.
+     */
+    public static String formatSd(BigDecimal amount) {
+        BigDecimal value = amount != null ? amount : BigDecimal.ZERO;
+        long pence = value.abs().multiply(PENCE_PER_POUND).setScale(0, RoundingMode.HALF_UP).longValueExact();
+        if (pence == 0) {
+            return SYMBOL + "0";
+        }
+        long pounds = pence / 240;
+        long shillings = pence % 240 / 12;
+        long rest = pence % 12;
+        StringBuilder text = new StringBuilder(value.signum() < 0 ? "-" : "");
+        if (pounds > 0) {
+            text.append(SYMBOL).append(new DecimalFormat("#,##0", DecimalFormatSymbols.getInstance(Locale.UK)).format(pounds));
+        }
+        if (shillings > 0 || pounds > 0 && rest > 0) {
+            text.append(pounds > 0 ? " " : "").append(shillings).append('s');
+        }
+        if (rest > 0) {
+            text.append(pounds > 0 || shillings > 0 ? " " : "").append(rest).append('d');
+        }
+        return text.toString();
+    }
+
+    /** "£1,234.50" ("£0.00" for null); negative amounts as "-£12.00" */
+    public static String formatDecimal(BigDecimal amount) {
         BigDecimal value = amount != null ? amount : BigDecimal.ZERO;
         String digits = new DecimalFormat("#,##0.00", DecimalFormatSymbols.getInstance(Locale.UK)).format(value.abs());
         return (value.signum() < 0 ? "-" : "") + SYMBOL + digits;
