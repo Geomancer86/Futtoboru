@@ -1,0 +1,111 @@
+[
+  {
+    "id": "hannover-96",
+    "name": "Hannover 96",
+    "fullName": "Hannoverscher Sportverein von 1896 e.V.",
+    "founded": 1896,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hannover_96"
+    ],
+    "notes": "R-143: founded 12 April 1896 as Hannoverscher Fußball-Club 1896 on the suggestion of Ferdinand-Wilhelm Fricke; 1913 merger with Ballverein 1898 Hannovera into Hannoverscher Sportverein 1896; dissolved by the occupying authorities in 1945 and re-established on 11 November 1945 as Hannoverscher SV, traditional name again on 27 April 1946. Gauliga Niedersachsen 1935 and 1938; German champions 1938 (beat Schalke 04 4-3 after extra time in the replay of 3 July 1938). Played the Gauliga Braunschweig-Südhannover from 1942; the 1947 Oberliga Nord season ended in relegation, back in the top flight in 1949 (page). Ground Niedersachsenstadion built 1954 (the page names no earlier ground)."
+  },
+  {
+    "id": "dresdner-sc",
+    "name": "Dresdner SC",
+    "fullName": "Dresdner Sport-Club 1898 e.V.",
+    "founded": 1898,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dresdner_SC",
+      "https://en.wikipedia.org/wiki/Dynamo_Dresden"
+    ],
+    "notes": "R-143: founded 30 April 1898 as Dresdner Sport-Club by former members of the Dresden English Football Club (founded 18 March 1874) and Neue Dresdner FC; founding member of the DFB in 1900. German champions 1943 and 1944, Tschammerpokal winners 1940 and 1941, Gauliga Sachsen titles 1933-34, 1938-39, 1939-40, 1940-41, 1942-43 and 1943-44; in 1942-43 it won all 23 league games (152 goals for, 16 against). After the war the Allied authorities banned the old clubs; it was re-constituted in early 1946 as SG Friedrichstadt and ended after losing 1-5 to ZSG Horch Zwickau on 16 April 1950 at the Heinz-Steyer-Stadion (Dynamo Dresden page; the Dresdner SC page says most players left for Hertha BSC). A new Dresdner SC 1898 was founded on 31 March 1990. No opening year for the ground is printed."
+  },
+  {
+    "id": "vfb-stuttgart",
+    "name": "VfB Stuttgart",
+    "fullName": "Verein für Bewegungsspiele Stuttgart 1893 e. V.",
+    "founded": 1893,
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/VfB_Stuttgart"
+    ],
+    "notes": "R-143: the Stuttgarter Fußball-Verein was founded on 9 September 1893 at the Zum Becher hotel; on 2 April 1912 it merged with FC Krone Cannstatt (a 1897 successor of the Cannstatter Fußballklub of 1890) into VfB Stuttgart. First at the Stöckach-Eisbahn, then the Cannstatter Wasen from 1894; Neckar Stadium from 1933. Gauliga Württemberg; lost the 1935 German final 4-6 to Schalke 04 and finished third in 1937; first post-war title the Oberliga Süd 1945-46; German champions 1950 (2-1 against Kickers Offenbach on 25 June 1950)."
+  },
+  {
+    "id": "vfr-mannheim",
+    "name": "VfR Mannheim",
+    "fullName": "Verein für Rasenspiele e.V. Mannheim",
+    "founded": 1896,
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/VfR_Mannheim"
+    ],
+    "notes": "R-143: the page gives 1896 as the founding year and 1911 as the merger of Mannheimer FG 1896, Mannheimer FG 1897 Union and FC Viktoria 1897 Mannheim into VfR. Southern German champions 1925; Gauliga Baden titles 1935, 1938, 1939, 1943 and 1944; lost the 1943 quarter-final 2-3 to FV Saarbrücken and the 1944 round of 16 to 1. FC Nürnberg; German champions 1949 (5-0 Hamburger SV, 2-1 Kickers Offenbach, 3-2 after extra time against Borussia Dortmund before about 90,000); in 1950 it beat Dortmund in the play-offs and lost to Preußen Dellbrück. Ground in the page: Rhein-Neckar-Stadion (8,000); no earlier ground is named."
+  },
+  {
+    "id": "1-fc-kaiserslautern",
+    "name": "1. FC Kaiserslautern",
+    "fullName": "1. Fußball-Club Kaiserslautern e. V.",
+    "founded": 1900,
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_Kaiserslautern"
+    ],
+    "notes": "R-143: founded 2 June 1900 as FC 1900 by the merger of Germania 1896 and FG Kaiserslautern; 1909 FV 1900 Kaiserslautern (with FC Palatia and FC Bavaria); 1929 FV Phönix-Kaiserslautern; 1933 the name 1. FC Kaiserslautern. Betzenberg ground used since 1920 (renamed Fritz-Walter-Stadion in 1985). Gauliga Westmark champions 1941-42 (lost 3-9 to Schalke 04 in the final rounds); finished 1945-46 one point behind 1. FC Saarbrücken in the Oberliga Südwest, then won it 1946-47 to 1949-50; lost the 1948 German final 1-2 to 1. FC Nürnberg; champions 1951 and 1953."
+  },
+  {
+    "id": "sv-waldhof-mannheim",
+    "name": "Waldhof Mannheim",
+    "fullName": "Sportverein Waldhof Mannheim 07 e.V.",
+    "founded": 1907,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Waldhof_Mannheim"
+    ],
+    "notes": "R-143: founded 1907 (the page gives no day or place). Gauliga Baden champions 1934, 1936, 1937, 1940 and 1942; lost the 1940 national semi-final to Schalke 04 and finished fourth after losing the consolation match to Rapid Wien; lost the Tschammerpokal final of 28 April 1940 to 1. FC Nürnberg (the club page lists a 1939 cup final); Oberliga Süd runners-up 1947. The page names no ground for these years (Carl-Benz-Stadion opened 1994)."
+  },
+  {
+    "id": "kickers-offenbach",
+    "name": "Kickers Offenbach",
+    "fullName": "Offenbacher Fußball-Club Kickers 1901 e. V.",
+    "founded": 1901,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kickers_Offenbach"
+    ],
+    "notes": "R-143: founded 27 May 1901 at the Rheinischer Hof by players from local clubs (Melitia, Teutonia, Viktoria, Germania, Neptun); 1921-25 merged with VfB 1900 Offenbach as VfR Kickers Offenbach. Gauliga Südwest/Mainhessen 1934, 1940, 1941 and Gauliga Hessen-Nassau 1942, 1943, 1944 (the text says it won the Gauliga at once in 1933, the honours list gives 1934); lost the 1942 semi-final 0-6 to Schalke 04; Oberliga Süd and Hesse Cup 1949; lost the 1950 German final 1-2 to VfB Stuttgart. Ground Stadion am Bieberer Berg (the old ground in use 1921-2011; no opening day for the old one)."
+  },
+  {
+    "id": "lsv-hamburg",
+    "name": "LSV Hamburg",
+    "fullName": "Luftwaffen-Sportverein Hamburg",
+    "founded": 1942,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Luftwaffen-Sportverein_Hamburg"
+    ],
+    "notes": "R-143: a military sports club of the Luftwaffe in Hamburg, founded on 8 December 1942 on the initiative of an officer commanding the Hamburg flak artillery. Home mostly Stadion Hoheluft, plus a pitch on the Hemmingstedter Weg. Gauliga Hamburg champions 1943-44 (117:13 goals); lost the Tschammerpokal final of 31 October 1943 2-3 after extra time to First Vienna and the German final of 18 June 1944 0-4 to Dresdner SC. It stopped playing from 19 September 1944 by order of the Army High Command (the page gives 1944, not 1945). The page names Otto Faist as coach in its prose and Karl Höger on the squad table; the finals pages name Höger."
+  },
+  {
+    "id": "fv-saarbruecken",
+    "name": "FV Saarbrücken",
+    "fullName": "Fußball-Verein Saarbrücken",
+    "founded": 1903,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://de.wikipedia.org/wiki/1._FC_Saarbr%C3%BCcken"
+    ],
+    "notes": "R-143: founded 18 April 1903 in Malstatt as the football department of TV 1876 Malstatt; 1907 FV Malstatt-Burbach; renamed FV Saarbrücken on 1 April 1909, the name used until 1945. Reached the Gauliga Südwest in 1935; won the Gau Westmark in 1943 and lost the German final 0-3 to Dresdner SC; in 1943-44 played as a war sports community with SC Altenkessel and lost the quarter-final to 1. FC Nürnberg. Dissolved and re-founded as 1. FC Saarbrücken on 25 November 1945; Südwest champions 1946; in 1948 Saarland football had to leave the German league system. Colours blue-black."
+  }
+]

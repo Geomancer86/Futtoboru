@@ -1,0 +1,70 @@
+[
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hans-klodt-1914",
+      "hans-bornemann-1913",
+      "otto-schweisfurth-1916",
+      "rudolf-gellesch-1914",
+      "otto-tibulski-1912",
+      "walter-berg-1916",
+      "hermann-eppenhoff-1919",
+      "fritz-szepan-1907",
+      "ernst-kalwitzki-1909",
+      "ernst-kuzorra-1905",
+      "adolf-urban-1914"
+    ],
+    "notes": "R-143: XI of the German championship final of 1939-06-18 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1938/39). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "sk-admira-wien",
+    "players": [
+      "emil-buchberger-1865",
+      "josef-mirschitzka-1914",
+      "otto-marischka-1912",
+      "fritz-klacl-1919",
+      "johann-urbanek-1910",
+      "franz-hanreiter-1913",
+      "leopold-vogl-1865",
+      "franz-schilling-1910",
+      "karl-stoiber-1907",
+      "wilhelm-hahnemann-1914",
+      "karl-durspekt-1913"
+    ],
+    "notes": "R-143: XI of the German championship final of 1939-06-18 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1938/39). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "rudolf-raftl-1911",
+      "heribert-sperner-1915",
+      "rudolf-schlauf-1910",
+      "franz-wagner-1911",
+      "johann-hofstatter-1913",
+      "stefan-skoumal-1909",
+      "franz-hofer-1918",
+      "georg-schors-1913",
+      "franz-binder-1911",
+      "wilhelm-holec-1914",
+      "hans-pesser-1911"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1939-01-08 (https://de.wikipedia.org/wiki/Tschammerpokal_1938). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fsv-frankfurt",
+    "players": [
+      "hans-wolf-1911",
+      "willi-may-1911",
+      "heinrich-schweinhardt-1913",
+      "arthur-bottgen-1919",
+      "heinrich-dietsch-1912",
+      "fritz-fend-1915",
+      "hermann-armbruster-1865",
+      "karl-heldmann-1865",
+      "franz-dosedzal-1913",
+      "franz-faust-1865",
+      "heini-worner-1865"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1939-01-08 (https://de.wikipedia.org/wiki/Tschammerpokal_1938). Eleven men of the final(s) only, not a full season squad."
+  }
+]

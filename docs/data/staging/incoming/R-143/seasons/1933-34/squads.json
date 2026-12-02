@@ -1,0 +1,36 @@
+[
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hermann-mellage-1906",
+      "hans-bornemann-1913",
+      "ferdinand-zajons-1906",
+      "otto-tibulski-1912",
+      "fritz-szepan-1907",
+      "valentin-przybylski-1906",
+      "ernst-kalwitzki-1909",
+      "adolf-urban-1914",
+      "hermann-nattkamper-1911",
+      "ernst-kuzorra-1905",
+      "emil-rothardt-1905"
+    ],
+    "notes": "R-143: XI of the German championship final of 1934-06-24 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1933/34). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "georg-kohl-1910",
+      "luitpold-popp-1893",
+      "andreas-munkert-1908",
+      "fritz-kreissel-1913",
+      "willi-billmann-1911",
+      "richard-oehm-1909",
+      "karl-gussner-1908",
+      "max-eiberger-1908",
+      "georg-friedel-1913",
+      "josef-schmitt-1908",
+      "willi-kund-1908"
+    ],
+    "notes": "R-143: XI of the German championship final of 1934-06-24 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1933/34). Eleven men of the final(s) only, not a full season squad."
+  }
+]
