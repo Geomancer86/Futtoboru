@@ -1,0 +1,255 @@
+[
+  {
+    "kind": "person",
+    "id": "james-brandon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6130171",
+      "https://en.wikipedia.org/wiki/James_Brandon_(footballer)"
+    ],
+    "notes": "Wikidata Q6130171: single birth date, year only; P54 club(s) matching the staged squad club(s): st-mirren."
+  },
+  {
+    "kind": "person",
+    "id": "james-brandon-1865",
+    "field": "confidence",
+    "old": "unverified",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6130171",
+      "https://en.wikipedia.org/wiki/James_Brandon_(footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "alec-stewart-1865",
+    "field": "born",
+    "old": "1868",
+    "new": "1868",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10490343",
+      "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+    ],
+    "notes": "Wikidata Q10490343: single birth date, year only; P54 club(s) matching the staged squad club(s): burnley, everton."
+  },
+  {
+    "kind": "person",
+    "id": "alec-stewart-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10490343",
+      "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-hill-1865",
+    "field": "born",
+    "old": "1872",
+    "new": "1872",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10482200",
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
+    ],
+    "notes": "Wikidata Q10482200: single birth date, year only; P54 club(s) matching the staged squad club(s): burnley. Same Wikidata item as the other Jimmy Hill id (Burnley + Stoke): probable duplicate id pair, left for a dedupe pass."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-hill-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10482200",
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-hill-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10482200",
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
+    ],
+    "notes": "Wikidata Q10482200: single birth date, year only; P54 club(s) matching the staged squad club(s): stoke. Same Wikidata item as the other Jimmy Hill id (Burnley + Stoke): probable duplicate id pair, left for a dedupe pass."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-hill-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10482200",
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "archibald-kaye-1865",
+    "field": "born",
+    "old": "1869",
+    "new": "1869",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4786380",
+      "https://en.wikipedia.org/wiki/Archibald_Kaye"
+    ],
+    "notes": "Wikidata Q4786380: single birth date, year only; P54 club(s) matching the staged squad club(s): burnley."
+  },
+  {
+    "kind": "person",
+    "id": "archibald-kaye-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4786380",
+      "https://en.wikipedia.org/wiki/Archibald_Kaye"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-walker-1865",
+    "field": "born",
+    "old": "1866",
+    "new": "1866",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10494874",
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)"
+    ],
+    "notes": "Wikidata Q10494874: single birth date, year only; P54 club(s) matching the staged squad club(s): burnley."
+  },
+  {
+    "kind": "person",
+    "id": "john-walker-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10494874",
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-cameron-1865",
+    "field": "born",
+    "old": "1868",
+    "new": "1868",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6224927",
+      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1868)"
+    ],
+    "notes": "Wikidata Q6224927: single birth date, year only; P54 club(s) matching the staged squad club(s): stoke."
+  },
+  {
+    "kind": "person",
+    "id": "john-cameron-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6224927",
+      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1868)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-mckennie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10551137",
+      "https://en.wikipedia.org/wiki/William_McKennie"
+    ],
+    "notes": "Wikidata Q10551137: single birth date, year only; P54 club(s) matching the staged squad club(s): darwen."
+  },
+  {
+    "kind": "person",
+    "id": "william-mckennie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10551137",
+      "https://en.wikipedia.org/wiki/William_McKennie"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "david-black-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-03-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10449393",
+      "https://en.wikipedia.org/wiki/David_Black_(footballer,_born_1868)"
+    ],
+    "notes": "Wikidata Q10449393: single birth date, full date; P54 club(s) matching the staged squad club(s): wolverhampton-wanderers."
+  },
+  {
+    "kind": "person",
+    "id": "david-black-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10449393",
+      "https://en.wikipedia.org/wiki/David_Black_(footballer,_born_1868)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "james-henderson-1865-3",
+    "field": "born",
+    "old": "1870",
+    "new": "1870",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6135844",
+      "https://en.wikipedia.org/wiki/James_Henderson_(footballer,_born_1870)"
+    ],
+    "notes": "Wikidata Q6135844: single birth date, year only; P54 club(s) matching the staged squad club(s): liverpool."
+  },
+  {
+    "kind": "person",
+    "id": "james-henderson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6135844",
+      "https://en.wikipedia.org/wiki/James_Henderson_(footballer,_born_1870)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-grewer-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200250",
+      "https://en.wikipedia.org/wiki/Jimmy_Grewer"
+    ],
+    "notes": "Wikidata Q6200250: single birth date, year only; P54 club(s) matching the staged squad club(s): stoke."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-grewer-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200250",
+      "https://en.wikipedia.org/wiki/Jimmy_Grewer"
+    ]
+  }
+]
