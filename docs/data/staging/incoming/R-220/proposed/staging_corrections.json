@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "ground",
+  "id": "stadio-san-siro-milan",
+  "field": "notes",
+  "old": "Capacity 55,000 on the 1934 World Cup page; the stadium page gives no 1934 capacity. Inter moved in only in 1947. No coordinates read.",
+  "new": "Capacity 55,000 on the 1934 World Cup page; the stadium page gives no 1934 capacity. Inter moved in only in 1947. No coordinates read. R-220: the same ground in 1990 (named San Siro (Stadio Giuseppe Meazza), Milan there) held 6 matches of the 1990 FIFA World Cup: 1990-06-08 Argentina 0-1 Cameroon (Group B, 73,780); 1990-06-10 West Germany 4-1 Yugoslavia (Group D, 74,765); 1990-06-15 West Germany 5-1 United Arab Emirates (Group D, 71,169); 1990-06-19 West Germany 1-1 Colombia (Group D, 72,510); 1990-06-24 West Germany 2-1 Netherlands (Round of 16, 74,559); 1990-07-01 Czechoslovakia 0-1 West Germany (Quarter-final, 73,347). Capacity 1990 not read from a stadium page; the tournament page's venue table prints match attendances beside the grounds.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup"
+  ],
+  "notes": "R-220: 1990 World Cup matches added to the existing ground note."
+ },
+ {
+  "kind": "ground",
+  "id": "stadio-marassi-genoa",
+  "field": "notes",
+  "old": "Capacity 25,000 on the Genoa page, 20,000 'at first' on the stadium page (conflict). Coordinates 44.41639, 8.95250 (stadium page).",
+  "new": "Capacity 25,000 on the Genoa page, 20,000 'at first' on the stadium page (conflict). Coordinates 44.41639, 8.95250 (stadium page). R-220: the same ground in 1990 (named Stadio Luigi Ferraris, Genoa there) held 4 matches of the 1990 FIFA World Cup: 1990-06-11 Costa Rica 1-0 Scotland (Group C, 30,867); 1990-06-16 Sweden 1-2 Scotland (Group C, 31,823); 1990-06-20 Sweden 1-2 Costa Rica (Group C, 30,223); 1990-06-25 Republic of Ireland 0-0 (5-4 on penalties) Romania (Round of 16 (after extra time), 31,818). Capacity 1990 not read from a stadium page; the tournament page's venue table prints match attendances beside the grounds.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup"
+  ],
+  "notes": "R-220: 1990 World Cup matches added to the existing ground note."
+ },
+ {
+  "kind": "ground",
+  "id": "stadio-giovanni-berta-florence",
+  "field": "notes",
+  "old": "Capacity 47,290 on the 1934 World Cup page; the stadium page itself prints 47,282 in the text and 24,786 in the infobox for today. No coordinates read.",
+  "new": "Capacity 47,290 on the 1934 World Cup page; the stadium page itself prints 47,282 in the text and 24,786 in the infobox for today. No coordinates read. R-220: the same ground in 1990 (named Stadio Comunale (Stadio Artemio Franchi), Florence there) held 4 matches of the 1990 FIFA World Cup: 1990-06-10 United States 1-5 Czechoslovakia (Group A, 33,266); 1990-06-15 Austria 0-1 Czechoslovakia (Group A, 38,962); 1990-06-19 Austria 2-1 United States (Group A, 34,857); 1990-06-30 Argentina 0-0 (3-2 on penalties) Yugoslavia (Quarter-final (after extra time), 38,971). Capacity 1990 not read from a stadium page; the tournament page's venue table prints match attendances beside the grounds.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup"
+  ],
+  "notes": "R-220: 1990 World Cup matches added to the existing ground note."
+ },
+ {
+  "kind": "ground",
+  "id": "stadio-littoriale-bologna",
+  "field": "notes",
+  "old": "Capacity 50,100 on the 1934 World Cup page; the stadium page gives only the present 36,532. No coordinates read.",
+  "new": "Capacity 50,100 on the 1934 World Cup page; the stadium page gives only the present 36,532. No coordinates read. R-220: the same ground in 1990 (named Stadio Renato Dall'Ara, Bologna there) held 4 matches of the 1990 FIFA World Cup: 1990-06-09 United Arab Emirates 0-2 Colombia (Group D, 30,791); 1990-06-14 Yugoslavia 1-0 Colombia (Group D, 32,257); 1990-06-19 Yugoslavia 4-1 United Arab Emirates (Group D, 27,833); 1990-06-26 England 1-0 Belgium (Round of 16 (after extra time), 34,520). Capacity 1990 not read from a stadium page; the tournament page's venue table prints match attendances beside the grounds.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup"
+  ],
+  "notes": "R-220: 1990 World Cup matches added to the existing ground note."
+ }
+]
