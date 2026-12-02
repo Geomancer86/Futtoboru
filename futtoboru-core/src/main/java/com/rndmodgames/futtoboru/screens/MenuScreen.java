@@ -95,6 +95,9 @@ public class MenuScreen implements Screen {
         stage.addListener(new InputListener() {
             @Override
             public boolean keyDown(InputEvent event, int keycode) {
+                if (LoadGameDialog.isLoading()) {
+                    return true; // PT1-13b: no key does anything while a save loads
+                }
                 if (UiDialogs.isOpen() || hasDialog()) {
                     return false;
                 }
