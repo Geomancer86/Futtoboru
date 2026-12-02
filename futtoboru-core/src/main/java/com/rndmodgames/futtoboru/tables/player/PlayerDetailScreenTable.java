@@ -238,6 +238,10 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.row();
 
         // E-01: this season's position in the 2-3-5
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("player_spirits"))).left().width(UiTheme.size("col.label"));
+        infoTable.add(new VisLabel(com.rndmodgames.futtoboru.engine.morale.SpiritsWords.word(currentPlayer))).left();
+        infoTable.row();
+
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_position"))).left().width(UiTheme.size("col.label"));
         infoTable.add(new VisLabel(currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")
                 : LanguageModLoader.getValue(currentPlayer.getPosition().labelKey()))).left();

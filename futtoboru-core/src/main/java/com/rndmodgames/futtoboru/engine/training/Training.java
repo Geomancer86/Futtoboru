@@ -30,6 +30,8 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.TrainingWeekReport;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.morale.Spirits;
+import com.rndmodgames.futtoboru.engine.morale.SpiritsWords;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
@@ -712,6 +714,12 @@ public final class Training {
         if (!men.isEmpty() && conditionOf(men.get(men.size() - 1), rules) >= 85) {
             out.append(' ').append(LanguageModLoader.format("trainer_note_sharp", nameOf(men.get(men.size() - 1))));
         }
+        Player lowSpirits = SpiritsWords.lowest(men);
+        Player highSpirits = SpiritsWords.highest(men);
+        if (lowSpirits != null && Spirits.of(lowSpirits) < Spirits.of(highSpirits)) {
+            out.append(' ').append(LanguageModLoader.format("trainer_note_spirits_low", nameOf(lowSpirits)));
+            out.append(' ').append(LanguageModLoader.format("trainer_note_spirits_high", nameOf(highSpirits)));
+        }
         if (report.getInjuries() > 0) {
             out.append(' ').append(LanguageModLoader.format("trainer_note_hurt", report.getInjuries()));
         }
@@ -755,7 +763,7 @@ public final class Training {
         return club.getId() != null && (club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()));
     }
 
-    static String nameOf(Player p) {
+    public static String nameOf(Player p) {
         if (p.getPerson() == null) {
             return "?";
         }

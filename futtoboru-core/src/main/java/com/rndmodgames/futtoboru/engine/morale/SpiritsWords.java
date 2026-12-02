@@ -1,0 +1,61 @@
+package com.rndmodgames.futtoboru.engine.morale;
+
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * MOR-01b: a man's spirits (0..100, {@link Spirits}) in period words. Pure data: the bands are placeholders (D30).
+ * Read only; spirits never enter a match result.
+ */
+public final class SpiritsWords {
+
+    /** Bundle keys from best to worst. */
+    public static final String[] KEYS = { "spirits_fine", "spirits_content", "spirits_out_of_sorts", "spirits_sulking" };
+    /** Lower bound of each band but the last (placeholder, D30). */
+    private static final double[] FLOORS = { 70, 45, 30 };
+
+    private SpiritsWords() {
+    }
+
+    /** @return the bundle key of the word for these spirits */
+    public static String key(double spirits) {
+        for (int i = 0; i < FLOORS.length; i++) {
+            if (spirits >= FLOORS[i]) {
+                return KEYS[i];
+            }
+        }
+        return KEYS[KEYS.length - 1];
+    }
+
+    public static String word(double spirits) {
+        return LanguageModLoader.getValue(key(spirits));
+    }
+
+    public static String word(Player p) {
+        return word(Spirits.of(p));
+    }
+
+    /** @return the man in lowest spirits (first on ties), or null for an empty list */
+    public static Player lowest(List<Player> men) {
+        Player best = null;
+        for (Player p : men) {
+            if (p != null && (best == null || Spirits.of(p) < Spirits.of(best))) {
+                best = p;
+            }
+        }
+        return best;
+    }
+
+    /** @return the man in best spirits (first on ties), or null for an empty list */
+    public static Player highest(List<Player> men) {
+        Player best = null;
+        for (Player p : men) {
+            if (p != null && (best == null || Spirits.of(p) > Spirits.of(best))) {
+                best = p;
+            }
+        }
+        return best;
+    }
+}
