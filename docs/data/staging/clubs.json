@@ -13264,8 +13264,23 @@
     "country": "romania",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/FC_Steaua_Bucure%C8%99ti"
+      "https://en.wikipedia.org/wiki/FC_Steaua_Bucure%C8%99ti",
+      "https://en.wikipedia.org/wiki/FCSB",
+      "https://en.wikipedia.org/wiki/1986_European_Cup_final"
     ],
-    "notes": "R-213: founded 7 June 1947 in Bucharest as ASA București (Asociația Sportivă a Armatei București) on the initiative of army officers, after a decree signed by General Mihail Lascăr, High Commander of the Romanian Royal Army; the page names no individual founders. Names: ASA București 1947-48, CSCA 1948-50, CCA 1950-61, CSA Steaua București 1961-98, AFC Steaua 1998-2003, FC Steaua București 2003-17, FC FCSB from 2017 (the 1986 club is staged here under Steaua București). Colours red and blue (first season yellow-and-red stripes); nickname Roș-albaștrii; Arena Națională, 55,634, is the present home (the 1986 ground was not read on the page). 1985-86 European Cup final: 7 May 1986 at the Ramón Sánchez Pizjuán Stadium, Seville, v Barcelona, 0-0 after normal time and won on penalties (Helmut Duckadam saved all four Barcelona penalties; Gavril Balint and Marius Lăcătuș scored theirs; the page prints no numeric shoot-out score). Lost the 1986 Intercontinental Cup final 1-0 to River Plate in Tokyo (14 December 1986). Page text read to character 100,000 of 308,921."
+    "notes": "R-213: founded 7 June 1947 in Bucharest as ASA București (Asociația Sportivă a Armatei București) on the initiative of army officers, after a decree signed by General Mihail Lascăr, High Commander of the Romanian Royal Army; the page names no individual founders. Names: ASA București 1947-48, CSCA 1948-50, CCA 1950-61, CSA Steaua București 1961-98, AFC Steaua 1998-2003, FC Steaua București 2003-17, FC FCSB from 2017 (the 1986 club is staged here under Steaua București). Colours red and blue (first season yellow-and-red stripes); nickname Roș-albaștrii; Arena Națională, 55,634, is the present home (the 1986 ground was not read on the page). 1985-86 European Cup final: 7 May 1986 at the Ramón Sánchez Pizjuán Stadium, Seville, v Barcelona, 0-0 after normal time and won on penalties (Helmut Duckadam saved all four Barcelona penalties; Gavril Balint and Marius Lăcătuș scored theirs; the page prints no numeric shoot-out score). Lost the 1986 Intercontinental Cup final 1-0 to River Plate in Tokyo (14 December 1986). Page text read to character 100,000 of 308,921. R-214: founded 7 June 1947 as ASA București (Asociația Sportivă a Armatei București), Bucharest; the army club, European Cup winners 1986 (0-0 v Barcelona, 2-0 on penalties, Seville); played at Stadionul Steaua (Ghencea), opened 9 April 1974, original capacity 30,000 (the 1986 capacity is not read). The Wikipedia page is titled FCSB, the name of a separate modern club; the Wikidata club lists of the men use FCSB and CSA Steaua București. The page was read to 100,000 of 308,801 characters."
+  },
+  {
+    "id": "videoton",
+    "name": "Videoton",
+    "fullName": "Videoton Sport Club",
+    "founded": 1941,
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fehérvár_FC",
+      "https://en.wikipedia.org/wiki/1985_UEFA_Cup_final"
+    ],
+    "notes": "R-214: founded 1941 (year only on the page) as Székesfehérvári Vadásztölténygyár SK in Székesfehérvár; named Videoton Sport Club 1968-90; UEFA Cup finalists 1985 (lost 1-3 on aggregate to Real Madrid). Home ground in 1985 Sóstói Stadion, capacity 14,201 in the infobox and 14,300 in the stadium section (not reconciled); its record attendance came in the 1985 UEFA Cup final first leg. The page was read to 100,000 of 146,332 characters."
   }
 ]

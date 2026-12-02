@@ -141,5 +141,82 @@
     ],
     "ground": "roker-park",
     "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1984-85 as printed on https://en.wikipedia.org/wiki/1985_Football_League_Cup_final."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "miguel-angel-1947",
+      "chendo-1961",
+      "manolo-sanchis-madrid-fc-1865",
+      "isidoro-san-jose-madrid-fc-1955",
+      "jose-antonio-camacho-1955",
+      "michel-1963",
+      "uli-stielike-1954",
+      "ricardo-gallego-1959",
+      "emilio-butragueno-1963",
+      "santillana-1952",
+      "jorge-valdano-1955",
+      "juanito-1954",
+      "jose-antonio-salguero-1865"
+    ],
+    "notes": "R-214: 1985 UEFA Cup final (won 3-1 on aggregate v Videoton; manager Luis Molowny, captain Santillana). Same XI in both legs (Ricardo Gallego, Stielike, Michel in midfield); Juanito and Salguero on in the first leg, Juanito on in the second. Source: https://en.wikipedia.org/wiki/1985_UEFA_Cup_final."
+  },
+  {
+    "club": "videoton",
+    "players": [
+      "peter-disztl-1960",
+      "istvan-borsanyi-1958",
+      "laszlo-disztl-1962",
+      "jozsef-csuhay-1957",
+      "gabor-horvath-1959",
+      "istvan-palkovics-1957",
+      "tibor-vegh-1956",
+      "geza-wittman-1865",
+      "imre-vadasz-1959",
+      "gyorgy-novath-1958",
+      "gyozo-burcsa-1954",
+      "laszlo-gyenti-1965",
+      "ferenc-csongradi-1956",
+      "jozsef-szabo-1956",
+      "lajos-majer-1956"
+    ],
+    "notes": "R-214: 1985 UEFA Cup final (lost 1-3 on aggregate to Real Madrid, won the second leg 1-0; manager Ferenc Kovacs, captain Tibor Vegh). First leg XI: P. Disztl, Borsanyi, L. Disztl, Csuhay, Horvath, Palkovics, Vegh, Wittman, Vadasz, Novath, Burcsa; Gyenti on. Second leg: Csongradi (captain), Szabo and Majer start; Palkovics and Wittman on. Source: https://en.wikipedia.org/wiki/1985_UEFA_Cup_final."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "angel-mejias-1865",
+      "miroslav-votava-1956",
+      "juan-carlos-arteche-1957",
+      "miguel-angel-ruiz-1865",
+      "clemente-athletic-club-de-madrid-1865",
+      "julio-prieto-1865",
+      "roberto-marina-1961",
+      "jesus-landaburu-1955",
+      "quique-ramos-1865",
+      "hugo-sanchez-1958",
+      "juan-jose-rubio-1956",
+      "balbino-athletic-club-de-madrid-1865"
+    ],
+    "notes": "R-214: XI of the 1985 Copa del Rey final (2-1 v Athletic Bilbao, Santiago Bernabeu, 30 June 1985; Hugo Sanchez 24' pen., 55'; manager Luis Aragones, captain Miguel Angel Ruiz); Balbino on for Clemente 61'. Several names are short forms as printed. Source: https://en.wikipedia.org/wiki/1985_Copa_del_Rey_final."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "andoni-zubizarreta-1961",
+      "santiago-urquiaga-1958",
+      "liceranzu-1959",
+      "andoni-goikoetxea-1956",
+      "luis-de-la-fuente-1961",
+      "patxi-salinas-1963",
+      "miguel-de-andres-1957",
+      "jose-ramon-gallego-1959",
+      "ismael-urtubi-1865",
+      "julio-salinas-1962",
+      "dani-1951",
+      "manuel-sarabia-1957",
+      "endika-1961"
+    ],
+    "notes": "R-214: XI of the 1985 Copa del Rey final (1-2 v Atletico Madrid; manager Javier Clemente, captain Dani); Liceranzu sent off 88'; Sarabia and Endika on for Patxi Salinas and Dani 55'. Source: https://en.wikipedia.org/wiki/1985_Copa_del_Rey_final."
   }
 ]

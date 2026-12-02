@@ -39,3 +39,20 @@ Every tie and final with an English, Scottish, Welsh or Irish club (Liverpool, A
 1. Cup Winners' Cup and UEFA Cup 1982-83 to 1985-86 non-British ties round by round; Eastern European league tables 1982-86.
 2. Euro 1984 squads page (national-team men with Wikidata births) and group-match XIs; KNVB Cup, Taça de Portugal and Belgian Cup finals.
 3. Full club squads for Hamburg 1983-84, Juventus 1983-86, Bayern 1984-86, Barcelona 1984-86.
+
+## Fold (R-214, 2026-12-02)
+- `incoming/R-214/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 234 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 138 new, 0 identical, 5 differing, 0 squads unioned
+- `seasons/1982-83/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1983-84/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1984-85/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1985-86/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `steaua-bucuresti` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wolfgang-rolff-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `miodrag-belodedici-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marius-lacatus-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `victor-piturca-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gabi-balint-1865` differs from the top-level record (top-level kept, sources/notes merged)
