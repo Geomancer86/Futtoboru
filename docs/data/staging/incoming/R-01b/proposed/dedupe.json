@@ -1,0 +1,198 @@
+[
+  {
+    "keep": "percy-hislop-1865",
+    "drop": "david-hislop-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Percy_Hislop"
+    ],
+    "squads": [
+      {
+        "season": "1890-91",
+        "club": "rangers"
+      }
+    ],
+    "notes": "One man, Percy Hislop aka David Hislop, b. 1870-09-12 Glasgow (R-01)."
+  },
+  {
+    "keep": "john-devey-1866",
+    "drop": "jack-devey-1866",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Devey"
+    ],
+    "squads": [
+      {
+        "season": "1888-89",
+        "club": "birmingham-st-georges"
+      },
+      {
+        "season": "1891-92",
+        "club": "aston-villa"
+      }
+    ],
+    "notes": "Same birth date 1866-12-26; one Aston Villa man twice in core (R-02, R-11: the cap is on john-devey-1866).",
+    "core": true
+  },
+  {
+    "keep": "john-clements-1864",
+    "drop": "john-clements-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/clements_john.html",
+      "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18901891.htm"
+    ],
+    "squads": [
+      {
+        "season": "1890-91",
+        "club": "newton-heath"
+      },
+      {
+        "season": "1891-92",
+        "club": "newton-heath"
+      }
+    ],
+    "notes": "mufcinfo: born 3 Nov 1867, joined Notts County late Oct 1888, joined Newton Heath Oct 1890; same birth date as core record."
+  },
+  {
+    "keep": "billy-gunn-1858",
+    "drop": "william-gunn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Gunn"
+    ],
+    "squads": [
+      {
+        "season": "1888-89",
+        "club": "notts-county"
+      }
+    ],
+    "notes": "Same birth date 1858-12-04; one man twice in core (1891-92 research).",
+    "core": true
+  },
+  {
+    "keep": "william-locker-1865",
+    "drop": "william-locker-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Locker",
+      "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+    ],
+    "squads": [
+      {
+        "season": "1890-91",
+        "club": "notts-county"
+      }
+    ],
+    "notes": "Wikipedia: William Locker (b. 1866-02-16 Long Eaton) played in the 1891 FA Cup final for Notts County; Notts County 1888-89 and 1890-92, Stoke 1889, Derby 1889-90."
+  },
+  {
+    "keep": "william-locker-1865",
+    "drop": "arthur-locker-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Locker"
+    ],
+    "squads": [
+      {
+        "season": "1889-90",
+        "club": "notts-county"
+      }
+    ],
+    "notes": "Staged \"Arthur Locker\" (Notts County 1889-90): Wikipedia has no Arthur Locker; William Locker was at Derby 1889-90 per his page and at Notts County 1888-89, 1890-92, so Arthur is probably a mis-name (the squad entry may belong to William in another season)."
+  },
+  {
+    "keep": "bob-cain-1866",
+    "drop": "bob-cain-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)"
+    ],
+    "squads": [
+      {
+        "season": "1889-90",
+        "club": "everton"
+      }
+    ],
+    "notes": "Same man: Robert Cain b. 1866-02-13 Slamannan, Everton 1889-90, Bootle 1890-91 (both staged records carry that date)."
+  },
+  {
+    "keep": "claude-lambie-1868",
+    "drop": "claude-lambie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claude_Lambie"
+    ],
+    "squads": [
+      {
+        "season": "1889-90",
+        "club": "burnley"
+      }
+    ],
+    "notes": "Same man: Claude Lambie b. 1868 Glasgow, Burnley 1889-91 (placeholder id 1865 vs 1868 id)."
+  },
+  {
+    "keep": "frederick-henry-jacobs-1865",
+    "drop": "jacobs-lomas-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "squads": [],
+    "notes": "R-24: same man (Lomas Athletic); jacobs-lomas-1865 has no squad entries left."
+  },
+  {
+    "keep": "hector-munro-1865",
+    "drop": "h-monroe-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "squads": [],
+    "notes": "R-24 RESEARCH: same man"
+  },
+  {
+    "keep": "frank-john-chevallier-boutell-1865",
+    "drop": "fh-chevallier-boutell-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "squads": [],
+    "notes": "R-24 RESEARCH: probable same man"
+  },
+  {
+    "keep": "joe-davies-1870",
+    "drop": "joe-davies-1864",
+    "mode": "remove-squad-entries-only",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Davies_(footballer,_born_1870)",
+      "https://en.wikipedia.org/wiki/Joe_Davies_(footballer,_born_1864)"
+    ],
+    "squads": [
+      {
+        "season": "1890-91",
+        "club": "chirk"
+      }
+    ],
+    "notes": "Different men, ids stay. Wikipedia: the 1864 man (Druids, Newton Heath 1886-90, Wolves 1890-93) never played for Chirk; Chirk 1889-91 is the 1870 man. Remove joe-davies-1864 from chirk 1890-91 only (joe-davies-1870 is already there)."
+  },
+  {
+    "keep": "joe-davies-1864",
+    "drop": "joe-davies-1870",
+    "mode": "remove-squad-entries-only",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Davies_(footballer,_born_1870)",
+      "https://en.wikipedia.org/wiki/Joe_Davies_(footballer,_born_1864)"
+    ],
+    "squads": [
+      {
+        "season": "1891-92",
+        "club": "wolverhampton-wanderers"
+      }
+    ],
+    "notes": "Different men, ids stay. Wikipedia: the 1870 man was at Ardwick 1891-94 (not Wolves); the Wolves man 1890-93 is the 1864 one (already in that squad). Remove joe-davies-1870 from wolverhampton-wanderers 1891-92 only."
+  }
+]
