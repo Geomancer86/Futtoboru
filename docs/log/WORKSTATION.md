@@ -552,3 +552,4 @@
 - 2026-12-02 · MERGE · R-227 @ 2c97d4ea, folded · continental Europe 1990-94; validate 0 errors. CLAIM R-230 1994 World Cup.
 - 2026-12-02 · MERGE · R-228 @ d30ea92a, folded · rest of the world 1990-94; validate 0 errors. CLAIM R-231 England 1994-98.
 - 2026-12-02 · MERGE · R-229 @ c24805b8, folded (83 corrections) · South America 1991-94 follow-up; validate 0 errors. CLAIM R-232 South America 1995-98.
+- 2026-12-02 · MERGE · R-230 @ 833eb34f, folded · 1994 World Cup; every World Cup 1930-94 staged; validate 0 errors. CLAIM R-233 club gap fill (1990/1994 squad clubs).

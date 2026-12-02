@@ -32,3 +32,17 @@ Dead: "England national football team results (1990-1999)" (404), `rsssf.org/tab
 1. Squads of Sweden, Russia, Saudi Arabia and the missing club clubs (en + es, Brazil pt) for the unstaged 1994 squad clubs.
 2. 1994-95 English FA Premier League and the 1994-95 European club season; the 1996 European Championship qualifiers.
 3. CAF 1994 qualifying matches and the AFC first-round matches from another page.
+
+## Fold (R-230, 2026-12-02)
+- `incoming/R-230/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 230 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 324 new, 0 identical, 3 differing, 0 squads unioned
+- `seasons/1994/squads.json`: 130 new, 0 identical, 3 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `abelardo-fernandez-1970` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `santiago-canizares-1969` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `luis-enrique-1970` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1994/squads.json: `ac-milan` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1994/squads.json: `sao-paulo-futebol-clube` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1994/squads.json: `velez-sarsfield` differs from the top-level record (top-level kept, sources/notes merged)
