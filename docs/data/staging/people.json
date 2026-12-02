@@ -975,11 +975,12 @@
     "lastName": "Hill",
     "born": "1872",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season",
-      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q10482200"
     ],
     "notes": "Named on the season page; no birth year found, estimated. | Outside forward (8 goals); Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Paisley. Year only; left-wing forward, St Mirren then Burnley 1889-97. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | Outside forward (8 goals); Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -989,10 +990,11 @@
     "lastName": "Kaye",
     "born": "1869",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
-      "https://en.wikipedia.org/wiki/Archibald_Kaye"
+      "https://en.wikipedia.org/wiki/Archibald_Kaye",
+      "https://www.wikidata.org/wiki/Q4786380"
     ],
     "notes": "Named on the season page; no birth year found, estimated. Born Glasgow. Year only; goalkeeper, Glasgow Thistle then Burnley 1889-91. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
   },
@@ -1055,11 +1057,12 @@
     "lastName": "Stewart",
     "born": "1868",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season",
-      "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)"
+      "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)",
+      "https://www.wikidata.org/wiki/Q10490343"
     ],
     "notes": "Named on the season page; no birth year found, estimated. | Inside forward; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Greenock. Alexander Stewart; year only; Greenock Morton 1889-92 and Burnley, later Everton and Nottingham Forest. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | Inside forward; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -1707,10 +1710,11 @@
     "lastName": "Walker",
     "born": "1866",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season",
-      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)"
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)",
+      "https://www.wikidata.org/wiki/Q10494874"
     ],
     "notes": "Full-back; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Carluke. Year only; full-back, Burnley 1890-92. Staged country england is wrong. | id year is a placeholder (id never changes). | was: Full-back; Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -1810,10 +1814,11 @@
     "lastName": "Cameron",
     "born": "1868",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1868)"
+      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1868)",
+      "https://www.wikidata.org/wiki/Q6224927"
     ],
     "notes": "Forward (4 goals); Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Year only; Stoke then Liverpool 1892-93. | id year is a placeholder (id never changes). | was: Forward (4 goals); Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -17225,12 +17230,13 @@
     "id": "james-brandon-1865",
     "firstName": "James",
     "lastName": "Brandon",
-    "born": "1865",
+    "born": "1867",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/188809291.html",
-      "https://en.wikipedia.org/wiki/James_Brandon_(footballer)"
+      "https://en.wikipedia.org/wiki/James_Brandon_(footballer)",
+      "https://www.wikidata.org/wiki/Q6130171"
     ],
     "notes": "R-26: named in a Hearts match page line-up (st-mirren, 1888-89); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -20589,11 +20595,13 @@
     "id": "william-mckennie-1865",
     "firstName": "William",
     "lastName": "McKennie",
-    "born": "1865",
+    "born": "1868",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://footballfacts.co.uk/clubs/england/darwen/darwen.php"
+      "https://footballfacts.co.uk/clubs/england/darwen/darwen.php",
+      "https://www.wikidata.org/wiki/Q10551137",
+      "https://en.wikipedia.org/wiki/William_McKennie"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Darwen top scorer 1892-93 (24 apps, 16 goals; footballfacts.co.uk). Nationality guessed from the name."
   },
@@ -37455,9 +37463,11 @@
     "lastName": "Henderson",
     "born": "1870",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season",
+      "https://www.wikidata.org/wiki/Q6135844",
+      "https://en.wikipedia.org/wiki/James_Henderson_(footballer,_born_1870)"
     ],
     "notes": "Forward (page table says midfielder); Liverpool 1893-94 (1 apps, 0 goals)."
   },
@@ -40092,11 +40102,13 @@
     "id": "david-black-1865-2",
     "firstName": "David",
     "lastName": "Black",
-    "born": "1865",
+    "born": "1868-03-22",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Port_Vale_F.C._season",
+      "https://www.wikidata.org/wiki/Q10449393",
+      "https://en.wikipedia.org/wiki/David_Black_(footballer,_born_1868)"
     ],
     "notes": "R-60: name as printed on the 1895-96 Port Vale season page; one man at Burslem Port Vale and Wolves 1895-96 (the Vale page lists him as leaving during the season); not matched to staged david-black-1870 (that record rests on national-football-teams.com) or david-black-1865 (Hearts)."
   },
@@ -40218,9 +40230,11 @@
     "lastName": "Grewer",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6200250",
+      "https://en.wikipedia.org/wiki/Jimmy_Grewer"
     ],
     "notes": "R-60: name as printed on the 1895-96 Stoke season page; first name and birth not given there; placeholder 1865."
   },
@@ -41344,11 +41358,13 @@
     "id": "jimmy-hill-1865-2",
     "firstName": "Jimmy",
     "lastName": "Hill",
-    "born": "1865",
+    "born": "1872",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q10482200",
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
     ],
     "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (james-hill-1865, jimmy-hill-1865)."
   },

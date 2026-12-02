@@ -24,3 +24,14 @@ Validated: `python tools/data/staging.py validate --incoming R-144` -> 0 errors.
 1. Resume at label 601 of 1845 (script order: earliest staged season first; later labels are mostly 1895-1912 men of Scottish clubs, hit rate falls).
 2. First-name variants (Willie/William, Jim/James, Jock/John) and hu/de/gd labels were not queried; the yield of exact labels for Scottish club men was about 1.3%, so variants of English-club men (Burnley, Everton, Stoke, Villa) are the better target.
 3. Jimmy Hill (burnley) and Jimmy Hill (stoke) are one man by Wikidata: dedupe pass.
+
+## Fold (R-144, 2026-12-02)
+- `incoming/R-144/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 16 new, 0 identical, 6 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'james-brandon-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'alec-stewart-1865', 'born', '"1868"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'jimmy-hill-1865', 'born', '"1872"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'archibald-kaye-1865', 'born', '"1869"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'john-walker-1865', 'born', '"1866"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'john-cameron-1865', 'born', '"1868"')` differs from the top-level record (top-level kept, sources/notes merged)
