@@ -117,17 +117,17 @@
   "notes": "R-262: birth 1982-09-28 from Wikidata (Q188918 SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds FC Zenit Saint Petersburg, the club a page places him at: press-2008-0829-uefa-super-cup-manchester-united-zenit-saint-petersburg); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland)."
  },
  {
-  "id": "alex-chelsea-1865",
+  "id": "alex-1982",
   "firstName": "",
   "lastName": "Alex",
-  "born": "1865",
+  "born": "1982-06-17",
   "country": "brazil",
-  "confidence": "placeholder",
+  "confidence": "unverified",
   "sources": [
    "https://en.wikipedia.org/wiki/Alex",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-262: birth not sourced (Wikidata gave no usable exact-label footballer row whose club list holds Chelsea, the club a page places him at: press-2008-0224-league-cup-final-chelsea-tottenham-hotspur): year placeholder 1865 as in core. Country = the nation of his club (nationality not read)."
+  "notes": "R-262: birth 1982-06-17 from Wikidata (Q216142 (label \"Alex Rodrigo Dias da Costa\") SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Chelsea F.C., the club a page places him at: press-2008-0224-league-cup-final-chelsea-tottenham-hotspur); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland)."
  },
  {
   "id": "alvaro-arbeloa-1983",
@@ -338,17 +338,17 @@
   "notes": "R-262: birth 1983-06-21 from Wikidata (Q313154 SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Fulham F.C., the club a page places him at: press-2010-0512-europa-league-final-atletico-madrid-fulham); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland)."
  },
  {
-  "id": "bojan-fc-barcelona-1865",
+  "id": "bojan-1990",
   "firstName": "",
   "lastName": "Bojan",
-  "born": "1865",
+  "born": "1990-08-28",
   "country": "spain",
-  "confidence": "placeholder",
+  "confidence": "unverified",
   "sources": [
    "https://en.wikipedia.org/wiki/Bojan",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-262: birth not sourced (Wikidata gave no usable exact-label footballer row whose club list holds FC Barcelona, the club a page places him at: press-2009-0527-champions-league-final-barcelona-manchester-united): year placeholder 1865 as in core. Country = the nation of his club (nationality not read)."
+  "notes": "R-262: birth 1990-08-28 from Wikidata (Q179172 (label \"Bojan Krkić\") SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds FC Barcelona, the club a page places him at: press-2009-0527-champions-league-final-barcelona-manchester-united); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland)."
  },
  {
   "id": "brad-guzan-1984",
@@ -598,17 +598,17 @@
   "notes": "R-262: birth 1985-05-02 from Wikidata (Q460137 SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Portsmouth F.C., the club a page places him at: press-2008-0517-fa-cup-final-cardiff-city-portsmouth); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland)."
  },
  {
-  "id": "denilson-arsenal-1865",
+  "id": "denilson-1988",
   "firstName": "",
   "lastName": "Denílson",
-  "born": "1865",
+  "born": "1988-02-16",
   "country": "brazil",
-  "confidence": "placeholder",
+  "confidence": "unverified",
   "sources": [
    "https://en.wikipedia.org/wiki/Denílson",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-262: birth not sourced (Wikidata gave no usable exact-label footballer row whose club list holds Arsenal, the club a page places him at: press-2007-0225-league-cup-final-chelsea-arsenal): year placeholder 1865 as in core. Country = the nation of his club (nationality not read)."
+  "notes": "R-262: birth 1988-02-16 from Wikidata (Q215322 (label \"Denílson Pereira Neves\") SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Arsenal F.C., the club a page places him at: press-2007-0225-league-cup-final-chelsea-arsenal); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland)."
  },
  {
   "id": "dickson-etuhu-1982",
@@ -1937,17 +1937,17 @@
   "notes": "R-262: birth 1980-01-16 from Wikidata (Q191080 SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds FC Barcelona, the club a page places him at: press-2009-0527-champions-league-final-barcelona-manchester-united); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland)."
  },
  {
-  "id": "simao-atletico-madrid-1865",
+  "id": "simao-1979",
   "firstName": "",
   "lastName": "Simão",
-  "born": "1865",
+  "born": "1979-10-31",
   "country": "portugal",
-  "confidence": "placeholder",
+  "confidence": "unverified",
   "sources": [
    "https://en.wikipedia.org/wiki/Simão",
    "https://query.wikidata.org/sparql"
   ],
-  "notes": "R-262: birth not sourced (Wikidata gave no usable exact-label footballer row whose club list holds Atlético Madrid, the club a page places him at: press-2010-0512-europa-league-final-atletico-madrid-fulham): year placeholder 1865 as in core. Country = the nation of his club (nationality not read)."
+  "notes": "R-262: birth 1979-10-31 from Wikidata (Q203665 (label \"Simão Sabrosa\") SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Atlético Madrid, the club a page places him at: press-2010-0512-europa-league-final-atletico-madrid-fulham); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland)."
  },
  {
   "id": "steed-malbranque-1980",
