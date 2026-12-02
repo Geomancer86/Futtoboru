@@ -4224,6 +4224,3272 @@
   "notes": "R-251: 2000 FIFA Club World Championship (Brazil, 5-14 Jan 2000, eight clubs, 14 matches, 43 goals, attendance 514,000): champions Corinthians (CONMEBOL host, 1998 Brasileirao winners), runners-up Vasco da Gama (1998 Copa Libertadores), third Necaxa (1999 CONCACAF Champions' Cup), fourth Real Madrid (1998 Intercontinental Cup). Others: Manchester United (1998-99 Champions League), Al-Nassr (1998 Asian Super Cup), Raja Casablanca (1999 CAF Champions League), South Melbourne (1999 Oceania Club Championship). Group tables computed from the staged matches at 3 points a win (agree with the printed ones; Group A Corinthians first on 7 points with Real Madrid level, Group B Necaxa ahead of Manchester United on 4 points as printed): Group A: Corinthians 3 2 1 0 6-2 7; Real Madrid 3 2 1 0 8-5 7; Al-Nassr 3 1 0 2 5-8 3; Raja Casablanca 3 0 0 3 5-9 0 Group B: Vasco da Gama 3 3 0 0 7-2 9; Necaxa 3 1 1 1 5-4 4; Manchester United 3 1 1 1 4-4 4; South Melbourne 3 0 0 3 1-7 0 (columns P W D L GF-GA Pts). Prize money: Corinthians 6M, Vasco 5M, Necaxa 4M, Real Madrid 3M, others 2.5M (USD). Best player Edilson, best goalkeeper Dida (Corinthians); top scorers Romario and Anelka (3 each); Fair Play Award Al-Nassr. Man of the final: not listed."
  },
  {
+  "id": "press-1998-1122-mexico-primera-invierno-1998-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-22",
+  "effective": "1998-11-22",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1122-mexico-primera-invierno-1998-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Primera Division de Mexico Invierno 1998 (1998-99 season), final regular-phase group tables as printed (columns P, W, D, L, GF, GA, Pts; checked in code: W+D+L = P, Pts = 3W + D, total GF = total GA: all pass). G1: 1. Cruz Azul 17 P, 12 W, 4 D, 1 L, GF 41, GA 14, 40 pts; 2. Guadalajara 17 P, 10 W, 4 D, 3 L, GF 34, GA 25, 34 pts; 3. Celaya 17 P, 6 W, 4 D, 7 L, GF 28, GA 29, 22 pts; 4. Leon 17 P, 4 W, 4 D, 9 L, GF 25, GA 34, 16 pts; 5. Puebla 17 P, 2 W, 3 D, 12 L, GF 13, GA 41, 9 pts. G2: 1. Atletico Morelia 17 P, 8 W, 3 D, 6 L, GF 28, GA 28, 27 pts; 2. UNAM 17 P, 7 W, 5 D, 5 L, GF 26, GA 20, 26 pts; 3. America 17 P, 6 W, 4 D, 7 L, GF 30, GA 31, 22 pts; 4. Pachuca 17 P, 5 W, 1 D, 11 L, GF 28, GA 39, 16 pts; 5. Toros Neza 17 P, 2 W, 3 D, 12 L, GF 18, GA 36, 9 pts. G3: 1. Necaxa 17 P, 10 W, 2 D, 5 L, GF 36, GA 22, 32 pts; 2. UAG 17 P, 9 W, 4 D, 4 L, GF 31, GA 23, 31 pts; 3. Atlante 17 P, 5 W, 4 D, 8 L, GF 22, GA 30, 19 pts; 4. Monterrey 17 P, 4 W, 7 D, 6 L, GF 20, GA 30, 19 pts. G4: 1. Toluca 17 P, 10 W, 6 D, 1 L, GF 39, GA 14, 36 pts; 2. Atlas 17 P, 8 W, 2 D, 7 L, GF 34, GA 28, 26 pts; 3. UANL 17 P, 5 W, 7 D, 5 L, GF 30, GA 28, 22 pts; 4. Santos Laguna 17 P, 4 W, 5 D, 8 L, GF 22, GA 33, 17 pts.  Date is a placeholder at the end of the regular phase (date certainty year)."
+ },
+ {
+  "id": "press-1998-1126-mexico-invierno-1998-quarter-final-first-leg-atletico-morelia-guadalajara",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-26",
+  "effective": "1998-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1126-mexico-invierno-1998-quarter-final-first-leg-atletico-morelia-guadalajara",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1998-11-26: Atletico Morelia 1-1 Guadalajara. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1129-mexico-invierno-1998-quarter-final-second-leg-guadalajara-atletico-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-29",
+  "effective": "1998-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1129-mexico-invierno-1998-quarter-final-second-leg-guadalajara-atletico-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1998-11-29: Guadalajara 4-1 Atletico Morelia. Goals: not printed in the read. Guadalajara won 5-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1125-mexico-invierno-1998-quarter-final-first-leg-unam-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-25",
+  "effective": "1998-11-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1125-mexico-invierno-1998-quarter-final-first-leg-unam-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1998-11-25: UNAM 3-2 Cruz Azul. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1128-mexico-invierno-1998-quarter-final-second-leg-cruz-azul-unam",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-28",
+  "effective": "1998-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1128-mexico-invierno-1998-quarter-final-second-leg-cruz-azul-unam",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1998-11-28: Cruz Azul 1-1 UNAM. Goals: not printed in the read. UNAM won 4-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1125-mexico-invierno-1998-quarter-final-first-leg-uag-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-25",
+  "effective": "1998-11-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1125-mexico-invierno-1998-quarter-final-first-leg-uag-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1998-11-25: UAG 2-0 Necaxa. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1129-mexico-invierno-1998-quarter-final-second-leg-necaxa-uag",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-29",
+  "effective": "1998-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1129-mexico-invierno-1998-quarter-final-second-leg-necaxa-uag",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1998-11-29: Necaxa 3-1 UAG. Goals: not printed in the read. 3-3 on aggregate; Necaxa advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1126-mexico-invierno-1998-quarter-final-first-leg-atlas-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-26",
+  "effective": "1998-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1126-mexico-invierno-1998-quarter-final-first-leg-atlas-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1998-11-26: Atlas 1-2 Toluca. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1129-mexico-invierno-1998-quarter-final-second-leg-toluca-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-29",
+  "effective": "1998-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1129-mexico-invierno-1998-quarter-final-second-leg-toluca-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1998-11-29: Toluca 0-2 Atlas. Goals: not printed in the read. Atlas won 3-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1203-mexico-invierno-1998-semi-final-first-leg-unam-guadalajara",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-03",
+  "effective": "1998-12-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1203-mexico-invierno-1998-semi-final-first-leg-unam-guadalajara",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Semi-final first leg, 1998-12-03: UNAM 1-1 Guadalajara. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1206-mexico-invierno-1998-semi-final-second-leg-guadalajara-unam",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-06",
+  "effective": "1998-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1206-mexico-invierno-1998-semi-final-second-leg-guadalajara-unam",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Semi-final second leg, 1998-12-06: Guadalajara 1-0 UNAM. Goals: not printed in the read. Guadalajara won 2-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1203-mexico-invierno-1998-semi-final-first-leg-atlas-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-03",
+  "effective": "1998-12-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1203-mexico-invierno-1998-semi-final-first-leg-atlas-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Semi-final first leg, 1998-12-03: Atlas 0-0 Necaxa. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1206-mexico-invierno-1998-semi-final-second-leg-necaxa-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-06",
+  "effective": "1998-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1206-mexico-invierno-1998-semi-final-second-leg-necaxa-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Semi-final second leg, 1998-12-06: Necaxa 3-2 Atlas. Goals: not printed in the read. Necaxa won 3-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1210-mexico-invierno-1998-final-first-leg-necaxa-guadalajara",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-10",
+  "effective": "1998-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1210-mexico-invierno-1998-final-first-leg-necaxa-guadalajara",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Final first leg, 1998-12-10: Necaxa 0-0 Guadalajara. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1213-mexico-invierno-1998-final-second-leg-guadalajara-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-13",
+  "effective": "1998-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1213-mexico-invierno-1998-final-second-leg-guadalajara-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Invierno 1998 (1998-99 season) liguilla (two legs; the home side is named first), Final second leg, 1998-12-13: Guadalajara 0-2 Necaxa. Goals: not printed in the read. Necaxa won 2-0 on aggregate (third title). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1998-1213-mexico-primera-invierno-1998-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-13",
+  "effective": "1998-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1213-mexico-primera-invierno-1998-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1998"
+  ],
+  "notes": "R-251: Primera Division de Mexico Invierno 1998 (1998-99 season): champion Necaxa (third title), beating Guadalajara 2-0 on aggregate."
+ },
+ {
+  "id": "press-1999-0509-mexico-primera-verano-1999-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-09",
+  "effective": "1999-05-09",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0509-mexico-primera-verano-1999-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Primera Division de Mexico Verano 1999 (1998-99 season), final regular-phase group tables as printed (columns P, W, D, L, GF, GA, Pts; checked in code: W+D+L = P, Pts = 3W + D, total GF = total GA: all pass). G1: 1. Cruz Azul 17 P, 9 W, 4 D, 4 L, GF 30, GA 24, 31 pts; 2. Guadalajara 17 P, 7 W, 5 D, 5 L, GF 24, GA 21, 26 pts; 3. Celaya 17 P, 6 W, 6 D, 5 L, GF 29, GA 26, 24 pts; 4. Leon 17 P, 5 W, 1 D, 11 L, GF 19, GA 33, 16 pts; 5. Puebla 17 P, 3 W, 4 D, 10 L, GF 15, GA 30, 13 pts. G2: 1. America 17 P, 9 W, 4 D, 4 L, GF 30, GA 25, 31 pts; 2. Atletico Morelia 17 P, 8 W, 1 D, 8 L, GF 23, GA 23, 25 pts; 3. Pachuca 17 P, 6 W, 6 D, 5 L, GF 23, GA 22, 24 pts; 4. UNAM 17 P, 6 W, 3 D, 8 L, GF 19, GA 27, 21 pts; 5. Toros Neza 17 P, 4 W, 5 D, 8 L, GF 21, GA 29, 17 pts. G3: 1. Necaxa 17 P, 5 W, 7 D, 5 L, GF 30, GA 25, 22 pts; 2. UAG 17 P, 6 W, 1 D, 10 L, GF 21, GA 28, 19 pts; 3. Atlante 17 P, 4 W, 6 D, 7 L, GF 31, GA 34, 18 pts; 4. Monterrey 17 P, 4 W, 2 D, 11 L, GF 25, GA 38, 14 pts. G4: 1. Toluca 17 P, 12 W, 3 D, 2 L, GF 50, GA 23, 39 pts; 2. Atlas 17 P, 10 W, 4 D, 3 L, GF 34, GA 22, 34 pts; 3. Santos Laguna 17 P, 9 W, 2 D, 6 L, GF 33, GA 29, 29 pts; 4. UANL 17 P, 7 W, 2 D, 8 L, GF 34, GA 32, 23 pts.  Date is a placeholder at the end of the regular phase (date certainty year)."
+ },
+ {
+  "id": "press-1999-0513-mexico-verano-1999-repechage-first-leg-uag-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-13",
+  "effective": "1999-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0513-mexico-verano-1999-repechage-first-leg-uag-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Repechage first leg, 1999-05-13: UAG 1-4 Santos Laguna at Estadio Tres de Marzo, Zapopan. Ref. Armando Archundia. Goals: Santos Laguna: Boasso 28', Ovelar 33', 42', Borgetti 77'. UAG: Palacios 90'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0516-mexico-verano-1999-repechage-second-leg-santos-laguna-uag",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-16",
+  "effective": "1999-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0516-mexico-verano-1999-repechage-second-leg-santos-laguna-uag",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Repechage second leg, 1999-05-16: Santos Laguna 3-4 UAG at Estadio Corona, Torreon. Ref. Gilberto Alcala Pineda. Goals: Santos Laguna: Borgetti 28', Rodriguez 58', Noriega 66'. UAG: Palacios 10', Rizo 18', Hernandez 25', da Silva 89'. Santos Laguna won 7-5 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0519-mexico-verano-1999-quarter-final-first-leg-necaxa-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-19",
+  "effective": "1999-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0519-mexico-verano-1999-quarter-final-first-leg-necaxa-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1999-05-19: Necaxa 1-3 Toluca at Estadio Azteca. Ref. Edgar Ulises Rangel. Goals: Necaxa: Vazquez 25'. Toluca: Garcia 43', Macias 56', Cardozo 63'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0522-mexico-verano-1999-quarter-final-second-leg-toluca-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-22",
+  "effective": "1999-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0522-mexico-verano-1999-quarter-final-second-leg-toluca-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1999-05-22: Toluca 1-2 Necaxa at Estadio Nemesio Diez. Ref. Felipe Ramos Rizo. Goals: Toluca: Cardozo 68'. Necaxa: Delgado 22', Aguinaga 61'. Toluca won 4-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0520-mexico-verano-1999-quarter-final-first-leg-santos-laguna-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-20",
+  "effective": "1999-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0520-mexico-verano-1999-quarter-final-first-leg-santos-laguna-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1999-05-20: Santos Laguna 3-0 America at Estadio Corona. Ref. Leon Padro Borja. Goals: Santos Laguna: Machon 10', Borgetti 28', Lillingston 78'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0523-mexico-verano-1999-quarter-final-second-leg-america-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-23",
+  "effective": "1999-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0523-mexico-verano-1999-quarter-final-second-leg-america-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1999-05-23: America 2-0 Santos Laguna at Estadio Azteca. Ref. Gilberto Alcala Pineda. Goals: America: Espinola 22', Blanco 60'. Santos Laguna won 3-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0519-mexico-verano-1999-quarter-final-first-leg-atletico-morelia-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-19",
+  "effective": "1999-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0519-mexico-verano-1999-quarter-final-first-leg-atletico-morelia-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1999-05-19: Atletico Morelia 1-1 Atlas at Estadio Morelos. Ref. Antonio Marrufo. Goals: Morelia: Franco 32'. Atlas: Osorno 21'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0522-mexico-verano-1999-quarter-final-second-leg-atlas-atletico-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-22",
+  "effective": "1999-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0522-mexico-verano-1999-quarter-final-second-leg-atlas-atletico-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1999-05-22: Atlas 2-2 Atletico Morelia at Estadio Jalisco. Ref. Edgar Ulises Rangel. Goals: Atlas: Bustos 57', Castillo 88'. Morelia: Mora 36', Osorno 64' (own goal, as printed). 3-3 on aggregate; Atlas advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0519-mexico-verano-1999-quarter-final-first-leg-guadalajara-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-19",
+  "effective": "1999-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0519-mexico-verano-1999-quarter-final-first-leg-guadalajara-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1999-05-19: Guadalajara 1-2 Cruz Azul at Estadio Jalisco. Ref. Eduardo Brizio Carter. Goals: Guadalajara: Arellano 84'. Cruz Azul: Reynoso 3', Palencia 86'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0522-mexico-verano-1999-quarter-final-second-leg-cruz-azul-guadalajara",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-22",
+  "effective": "1999-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0522-mexico-verano-1999-quarter-final-second-leg-cruz-azul-guadalajara",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1999-05-22: Cruz Azul 2-2 Guadalajara at Estadio Azul. Ref. Armando Archundia. Goals: Cruz Azul: Adomaitis 10', Reynoso 64'. Guadalajara: Garcia 12', 23'. Cruz Azul won 4-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0526-mexico-verano-1999-semi-final-first-leg-santos-laguna-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-26",
+  "effective": "1999-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0526-mexico-verano-1999-semi-final-first-leg-santos-laguna-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Semi-final first leg, 1999-05-26: Santos Laguna 1-1 Toluca at Estadio Corona. Ref. Eduardo Brizio Carter. Goals: Santos Laguna: Noriega 42'. Toluca: Cardozo 28'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0529-mexico-verano-1999-semi-final-second-leg-toluca-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-29",
+  "effective": "1999-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0529-mexico-verano-1999-semi-final-second-leg-toluca-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Semi-final second leg, 1999-05-29: Toluca 3-2 Santos Laguna at Estadio Nemesio Diez. Ref. Armando Archundia. Goals: Toluca: Macias 7', Abundis 25', Alfaro 74'. Santos Laguna: Ovelar 2', Borgetti 15' (pen.). Toluca won 4-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0526-mexico-verano-1999-semi-final-first-leg-cruz-azul-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-26",
+  "effective": "1999-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0526-mexico-verano-1999-semi-final-first-leg-cruz-azul-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Semi-final first leg, 1999-05-26: Cruz Azul 0-4 Atlas at Estadio Azul. Ref. Felipe Ramos Rizo. Goals: Atlas: Andrade 29', Zepeda 39', Rodriguez 48' (pen.), Castillo 50'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0529-mexico-verano-1999-semi-final-second-leg-atlas-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-29",
+  "effective": "1999-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0529-mexico-verano-1999-semi-final-second-leg-atlas-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Semi-final second leg, 1999-05-29: Atlas 2-0 Cruz Azul at Estadio Jalisco. Ref. Gilberto Alcala Pineda. Goals: Atlas: Rodriguez 25', Castillo 60'. Atlas won 6-0 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0603-mexico-verano-1999-final-first-leg-atlas-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-03",
+  "effective": "1999-06-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0603-mexico-verano-1999-final-first-leg-atlas-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Final first leg, 1999-06-03: Atlas 3-3 Toluca at Estadio Jalisco, Guadalajara. Ref. Eduardo Brizio Carter. Goals: Atlas: Andrade 21', Castillo 53', Marquez 69'. Toluca: Morales 3', 27', Cardozo 8'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0606-mexico-verano-1999-final-second-leg-toluca-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-06",
+  "effective": "1999-06-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0606-mexico-verano-1999-final-second-leg-toluca-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Verano 1999 (1998-99 season) liguilla (two legs; the home side is named first), Final second leg, 1999-06-06: Toluca 2-2 Atlas at Estadio Nemesio Diez, Toluca. Ref. Gilberto Alcala Pineda. Goals: Goals printed: Vazquez 3', Macias 26' and Castillo 1', Zepeda 50' (the read could not attribute the first pair to a team). After extra time; 5-5 on aggregate; Toluca won 5-4 on penalties (fifth title). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-0606-mexico-primera-verano-1999-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-06",
+  "effective": "1999-06-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0606-mexico-primera-verano-1999-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_1999"
+  ],
+  "notes": "R-251: Primera Division de Mexico Verano 1999 (1998-99 season): champion Toluca (fifth title), beating Atlas 5-4 on penalties after a 5-5 aggregate."
+ },
+ {
+  "id": "press-1999-1121-mexico-primera-invierno-1999-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-21",
+  "effective": "1999-11-21",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1121-mexico-primera-invierno-1999-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Primera Division de Mexico Invierno 1999 (1999-2000 season), final regular-phase group tables as printed (columns P, W, D, L, GF, GA, Pts; checked in code: W+D+L = P, Pts = 3W + D, total GF = total GA: all pass). G1: 1. Toluca 17 P, 9 W, 5 D, 3 L, GF 40, GA 25, 32 pts; 2. UAG 17 P, 7 W, 2 D, 8 L, GF 26, GA 35, 23 pts; 3. UNAM 17 P, 6 W, 3 D, 8 L, GF 28, GA 32, 21 pts; 4. Leon 17 P, 5 W, 3 D, 9 L, GF 22, GA 32, 18 pts; 5. Toros Neza 17 P, 3 W, 3 D, 11 L, GF 19, GA 41, 12 pts. G2: 1. Cruz Azul 17 P, 7 W, 6 D, 4 L, GF 25, GA 16, 27 pts; 2. Morelia 17 P, 6 W, 4 D, 7 L, GF 26, GA 26, 22 pts; 3. Puebla 17 P, 5 W, 5 D, 7 L, GF 19, GA 19, 20 pts; 4. Monterrey 17 P, 6 W, 2 D, 9 L, GF 29, GA 35, 20 pts; 5. Celaya 17 P, 5 W, 4 D, 8 L, GF 19, GA 27, 19 pts. G3: 1. Atlas 17 P, 11 W, 5 D, 1 L, GF 40, GA 16, 38 pts; 2. America 17 P, 8 W, 4 D, 5 L, GF 31, GA 18, 28 pts; 3. Santos Laguna 17 P, 5 W, 5 D, 7 L, GF 27, GA 35, 20 pts; 4. Atlante 17 P, 3 W, 7 D, 7 L, GF 20, GA 29, 16 pts. G4: 1. Necaxa 17 P, 9 W, 3 D, 5 L, GF 32, GA 22, 30 pts; 2. Guadalajara 17 P, 8 W, 4 D, 5 L, GF 20, GA 19, 28 pts; 3. Pachuca 17 P, 8 W, 2 D, 7 L, GF 28, GA 28, 26 pts; 4. UANL 17 P, 5 W, 7 D, 5 L, GF 27, GA 23, 22 pts.  Date is a placeholder at the end of the regular phase (date certainty year)."
+ },
+ {
+  "id": "press-1999-1125-mexico-invierno-1999-repechage-first-leg-morelia-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-25",
+  "effective": "1999-11-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1125-mexico-invierno-1999-repechage-first-leg-morelia-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Repechage first leg, 1999-11-25: Morelia 4-2 Pachuca at Estadio Morelos, Morelia. Ref. Gilberto Alcala Pineda. Goals: Morelia: Lozano 7', 80', Davino 11', Osuna 81'. Pachuca: Gomez 31', 78'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1128-mexico-invierno-1999-repechage-second-leg-pachuca-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-28",
+  "effective": "1999-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1128-mexico-invierno-1999-repechage-second-leg-pachuca-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Repechage second leg, 1999-11-28: Pachuca 2-0 Morelia at Estadio Hidalgo, Pachuca. Ref. Antonio Marrufo. Goals: Pachuca: Caballero 8', Bernal 90'. 4-4 on aggregate; Pachuca advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1201-mexico-invierno-1999-quarter-final-first-leg-cruz-azul-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-01",
+  "effective": "1999-12-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1201-mexico-invierno-1999-quarter-final-first-leg-cruz-azul-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1999-12-01: Cruz Azul 1-0 Necaxa at Estadio Azul. Ref. Felipe Ramos Rizo. Goals: Cruz Azul: Palencia 22'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1204-mexico-invierno-1999-quarter-final-second-leg-necaxa-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-04",
+  "effective": "1999-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1204-mexico-invierno-1999-quarter-final-second-leg-necaxa-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1999-12-04: Necaxa 3-4 Cruz Azul at Estadio Azteca. Ref. Armando Archundia. Goals: Necaxa: Delgado 8', 43', 75'. Cruz Azul: Camoranesi 39', Morales 50', Latorre 58', Pinheiro 86'. Cruz Azul won 5-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1202-mexico-invierno-1999-quarter-final-first-leg-guadalajara-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-02",
+  "effective": "1999-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1202-mexico-invierno-1999-quarter-final-first-leg-guadalajara-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1999-12-02: Guadalajara 0-0 America at Estadio Jalisco. Ref. Edgar Ulises Rangel. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1205-mexico-invierno-1999-quarter-final-second-leg-america-guadalajara",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-05",
+  "effective": "1999-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1205-mexico-invierno-1999-quarter-final-second-leg-america-guadalajara",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1999-12-05: America 1-0 Guadalajara at Estadio Azteca. Ref. Gilberto Alcala Pineda. Goals: America: Blanco 37'. America won 1-0 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1201-mexico-invierno-1999-quarter-final-first-leg-uag-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-01",
+  "effective": "1999-12-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1201-mexico-invierno-1999-quarter-final-first-leg-uag-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1999-12-01: UAG 2-3 Atlas at Estadio Tres de Marzo, Zapopan. Ref. Eduardo Brizio Carter. Goals: UAG: Hernandez 6', Muf 64'. Atlas: Cocca 9', Osorno 55', 60'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1204-mexico-invierno-1999-quarter-final-second-leg-atlas-uag",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-04",
+  "effective": "1999-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1204-mexico-invierno-1999-quarter-final-second-leg-atlas-uag",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1999-12-04: Atlas 2-2 UAG at Estadio Jalisco. Ref. Antonio Marrufo. Goals: Atlas: Osorno 29', Rodriguez 72'. UAG: Abreu 4', 85'. Atlas won 5-4 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1201-mexico-invierno-1999-quarter-final-first-leg-pachuca-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-01",
+  "effective": "1999-12-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1201-mexico-invierno-1999-quarter-final-first-leg-pachuca-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 1999-12-01: Pachuca 1-0 Toluca at Estadio Hidalgo. Ref. Marco Antonio Rodriguez. Goals: Pachuca: Bernal 21'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1204-mexico-invierno-1999-quarter-final-second-leg-toluca-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-04",
+  "effective": "1999-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1204-mexico-invierno-1999-quarter-final-second-leg-toluca-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 1999-12-04: Toluca 2-2 Pachuca at Estadio Nemesio Diez, Toluca. Ref. Felipe Ramos Rizo. Goals: Toluca: Abundis 48', Morales 87'. Pachuca: Gomez 33', 56'. Pachuca won 3-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1209-mexico-invierno-1999-semi-final-first-leg-cruz-azul-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-09",
+  "effective": "1999-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1209-mexico-invierno-1999-semi-final-first-leg-cruz-azul-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Semi-final first leg, 1999-12-09: Cruz Azul 0-0 America at Estadio Azul. Ref. Edgar Ulises Rangel. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1212-mexico-invierno-1999-semi-final-second-leg-america-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-12",
+  "effective": "1999-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1212-mexico-invierno-1999-semi-final-second-leg-america-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Semi-final second leg, 1999-12-12: America 1-2 Cruz Azul at Estadio Azteca. Ref. Felipe Ramos Rizo. Goals: America: Luna 43'. Cruz Azul: Palencia 40', Latorre 70'. Cruz Azul won 2-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1208-mexico-invierno-1999-semi-final-first-leg-pachuca-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-08",
+  "effective": "1999-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1208-mexico-invierno-1999-semi-final-first-leg-pachuca-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Semi-final first leg, 1999-12-08: Pachuca 2-0 Atlas at Estadio Hidalgo. Ref. Antonio Marrufo. Goals: Pachuca: Gomez 12', 47'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1211-mexico-invierno-1999-semi-final-second-leg-atlas-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-11",
+  "effective": "1999-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1211-mexico-invierno-1999-semi-final-second-leg-atlas-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Semi-final second leg, 1999-12-11: Atlas 1-0 Pachuca at Estadio Jalisco. Ref. Gilberto Alcala Pineda. Goals: Atlas: Castillo 24'. Pachuca won 2-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1216-mexico-invierno-1999-final-first-leg-pachuca-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-16",
+  "effective": "1999-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1216-mexico-invierno-1999-final-first-leg-pachuca-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Final first leg, 1999-12-16: Pachuca 2-2 Cruz Azul at Estadio Hidalgo, Pachuca. Ref. Antonio Marrufo. Goals: Pachuca: Glaria 23', 83'. Cruz Azul: Pinheiro 22', Resendiz 90'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1219-mexico-invierno-1999-final-second-leg-cruz-azul-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-19",
+  "effective": "1999-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1219-mexico-invierno-1999-final-second-leg-cruz-azul-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Invierno 1999 (1999-2000 season) liguilla (two legs; the home side is named first), Final second leg, 1999-12-19: Cruz Azul 0-1 Pachuca at Estadio Azul, Mexico City. Ref. Felipe Ramos Rizo. Goals: Pachuca: Glaria 92'. After extra time; Pachuca won 3-2 on aggregate (first title). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1219-mexico-primera-invierno-1999-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-19",
+  "effective": "1999-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1219-mexico-primera-invierno-1999-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_1999"
+  ],
+  "notes": "R-251: Primera Division de Mexico Invierno 1999 (1999-2000 season): champion Pachuca (first title), beating Cruz Azul 3-2 on aggregate."
+ },
+ {
+  "id": "press-2000-0507-mexico-primera-verano-2000-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-07",
+  "effective": "2000-05-07",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0507-mexico-primera-verano-2000-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Primera Division de Mexico Verano 2000 (1999-2000 season), final regular-phase group tables as printed (columns P, W, D, L, GF, GA, Pts; checked in code: W+D+L = P, Pts = 3W + D, total GF = total GA: all pass). G1: 1. Toluca 17 P, 13 W, 1 D, 3 L, GF 44, GA 28, 40 pts; 2. UNAM 17 P, 8 W, 4 D, 5 L, GF 29, GA 22, 28 pts; 3. Toros Neza 17 P, 6 W, 2 D, 9 L, GF 25, GA 37, 20 pts; 4. UAG 17 P, 6 W, 1 D, 10 L, GF 22, GA 33, 19 pts; 5. Leon 17 P, 3 W, 6 D, 8 L, GF 23, GA 30, 15 pts. G2: 1. Morelia 17 P, 5 W, 9 D, 3 L, GF 28, GA 21, 24 pts; 2. Puebla 17 P, 6 W, 6 D, 5 L, GF 30, GA 28, 24 pts; 3. Cruz Azul 17 P, 6 W, 3 D, 8 L, GF 38, GA 33, 21 pts; 4. Monterrey 17 P, 5 W, 6 D, 6 L, GF 20, GA 31, 21 pts; 5. Celaya 17 P, 4 W, 7 D, 6 L, GF 23, GA 28, 19 pts. G3: 1. Santos Laguna 17 P, 8 W, 7 D, 2 L, GF 31, GA 22, 31 pts; 2. Atlas 17 P, 7 W, 5 D, 5 L, GF 32, GA 29, 26 pts; 3. America 17 P, 6 W, 5 D, 6 L, GF 36, GA 31, 23 pts; 4. Atlante 17 P, 2 W, 5 D, 10 L, GF 16, GA 34, 11 pts. G4: 1. Guadalajara 17 P, 7 W, 6 D, 4 L, GF 25, GA 17, 27 pts; 2. Necaxa 17 P, 6 W, 7 D, 4 L, GF 27, GA 21, 25 pts; 3. UANL 17 P, 5 W, 7 D, 5 L, GF 25, GA 22, 22 pts; 4. Pachuca 17 P, 4 W, 5 D, 8 L, GF 18, GA 25, 17 pts.  Date is a placeholder at the end of the regular phase (date certainty year)."
+ },
+ {
+  "id": "press-2000-0514-mexico-verano-2000-quarter-final-first-leg-atlas-guadalajara",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-14",
+  "effective": "2000-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0514-mexico-verano-2000-quarter-final-first-leg-atlas-guadalajara",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2000-05-14: Atlas 1-1 Guadalajara. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0517-mexico-verano-2000-quarter-final-first-leg-puebla-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-17",
+  "effective": "2000-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0517-mexico-verano-2000-quarter-final-first-leg-puebla-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2000-05-17: Puebla 0-2 Toluca. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0518-mexico-verano-2000-quarter-final-first-leg-morelia-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-18",
+  "effective": "2000-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0518-mexico-verano-2000-quarter-final-first-leg-morelia-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2000-05-18: Morelia 2-3 Santos Laguna. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0518-mexico-verano-2000-quarter-final-first-leg-necaxa-unam",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-18",
+  "effective": "2000-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0518-mexico-verano-2000-quarter-final-first-leg-necaxa-unam",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2000-05-18: Necaxa 3-4 UNAM. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0520-mexico-verano-2000-quarter-final-second-leg-toluca-puebla",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-20",
+  "effective": "2000-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0520-mexico-verano-2000-quarter-final-second-leg-toluca-puebla",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2000-05-20: Toluca 7-0 Puebla. Goals: not printed in the read. Toluca won 9-0 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0521-mexico-verano-2000-quarter-final-second-leg-guadalajara-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-21",
+  "effective": "2000-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0521-mexico-verano-2000-quarter-final-second-leg-guadalajara-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2000-05-21: Guadalajara 1-1 Atlas. Goals: not printed in the read. 2-2 on aggregate; Guadalajara advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0521-mexico-verano-2000-quarter-final-second-leg-santos-laguna-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-21",
+  "effective": "2000-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0521-mexico-verano-2000-quarter-final-second-leg-santos-laguna-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2000-05-21: Santos Laguna 0-1 Morelia. Goals: not printed in the read. 3-3 on aggregate; Santos Laguna advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0521-mexico-verano-2000-quarter-final-second-leg-unam-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-21",
+  "effective": "2000-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0521-mexico-verano-2000-quarter-final-second-leg-unam-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2000-05-21: UNAM 2-1 Necaxa. Goals: not printed in the read. UNAM won 6-4 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0524-mexico-verano-2000-semi-final-first-leg-guadalajara-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-24",
+  "effective": "2000-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0524-mexico-verano-2000-semi-final-first-leg-guadalajara-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2000-05-24: Guadalajara 1-4 Toluca. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0525-mexico-verano-2000-semi-final-first-leg-unam-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-25",
+  "effective": "2000-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0525-mexico-verano-2000-semi-final-first-leg-unam-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2000-05-25: UNAM 1-1 Santos Laguna. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0527-mexico-verano-2000-semi-final-second-leg-toluca-guadalajara",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-27",
+  "effective": "2000-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0527-mexico-verano-2000-semi-final-second-leg-toluca-guadalajara",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2000-05-27: Toluca 2-2 Guadalajara. Goals: not printed in the read. Toluca won 6-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0528-mexico-verano-2000-semi-final-second-leg-santos-laguna-unam",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-28",
+  "effective": "2000-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0528-mexico-verano-2000-semi-final-second-leg-santos-laguna-unam",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2000-05-28: Santos Laguna 1-0 UNAM. Goals: not printed in the read. Santos Laguna won 2-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0531-mexico-verano-2000-final-first-leg-santos-laguna-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-31",
+  "effective": "2000-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0531-mexico-verano-2000-final-first-leg-santos-laguna-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Final first leg, 2000-05-31: Santos Laguna 0-2 Toluca at Estadio Corona, Torreon. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0603-mexico-verano-2000-final-second-leg-toluca-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-03",
+  "effective": "2000-06-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0603-mexico-verano-2000-final-second-leg-toluca-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Verano 2000 (1999-2000 season) liguilla (two legs; the home side is named first), Final second leg, 2000-06-03: Toluca 5-1 Santos Laguna. Goals: not printed in the read. Toluca won 7-1 on aggregate (sixth title). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0603-mexico-primera-verano-2000-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-03",
+  "effective": "2000-06-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0603-mexico-primera-verano-2000-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2000"
+  ],
+  "notes": "R-251: Primera Division de Mexico Verano 2000 (1999-2000 season): champion Toluca (sixth title), beating Santos Laguna 7-1 on aggregate."
+ },
+ {
+  "id": "press-2000-1119-mexico-primera-invierno-2000-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-19",
+  "effective": "2000-11-19",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1119-mexico-primera-invierno-2000-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Primera Division de Mexico Invierno 2000 (2000-01 season), final regular-phase group tables as printed (columns P, W, D, L, GF, GA, Pts; checked in code: W+D+L = P, Pts = 3W + D, total GF = total GA: the printed figures do not balance (total GF 478 v GA 480; every club's own W+D+L = P, Pts = 3W+D and GF-GA = the printed GD hold); kept as printed). G1: 1. Cruz Azul 17 P, 10 W, 3 D, 4 L, GF 34, GA 21, 33 pts; 2. Toluca 17 P, 9 W, 3 D, 5 L, GF 32, GA 26, 30 pts; 3. Morelia 17 P, 7 W, 6 D, 4 L, GF 29, GA 24, 27 pts; 4. Leon 17 P, 4 W, 6 D, 7 L, GF 27, GA 33, 18 pts; 5. Atlante 17 P, 3 W, 8 D, 6 L, GF 22, GA 28, 17 pts. G2: 1. Atlas 17 P, 6 W, 7 D, 4 L, GF 35, GA 29, 25 pts; 2. Irapuato 17 P, 6 W, 7 D, 4 L, GF 28, GA 26, 25 pts; 3. UANL 17 P, 6 W, 6 D, 5 L, GF 23, GA 23, 24 pts; 4. UNAM 17 P, 5 W, 4 D, 8 L, GF 24, GA 29, 19 pts; 5. Celaya 17 P, 3 W, 4 D, 10 L, GF 21, GA 27, 13 pts. G3: 1. Necaxa 17 P, 8 W, 4 D, 5 L, GF 29, GA 22, 28 pts; 2. Santos Laguna 17 P, 7 W, 5 D, 5 L, GF 32, GA 29, 26 pts; 3. Monterrey 17 P, 5 W, 5 D, 7 L, GF 23, GA 30, 20 pts; 4. Puebla 17 P, 4 W, 4 D, 9 L, GF 18, GA 29, 16 pts. G4: 1. Pachuca 17 P, 8 W, 4 D, 5 L, GF 24, GA 18, 28 pts; 2. America 17 P, 7 W, 5 D, 5 L, GF 26, GA 23, 26 pts; 3. UAG 17 P, 7 W, 4 D, 6 L, GF 33, GA 36, 25 pts; 4. Guadalajara 17 P, 3 W, 5 D, 9 L, GF 18, GA 27, 14 pts. The page shows Cruz Azul, Atlas, Necaxa and Pachuca as the direct qualifiers (group winners). Date is a placeholder at the end of the regular phase (date certainty year)."
+ },
+ {
+  "id": "press-2000-1123-mexico-invierno-2000-repechage-first-leg-irapuato-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-23",
+  "effective": "2000-11-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1123-mexico-invierno-2000-repechage-first-leg-irapuato-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Repechage first leg, 2000-11-23: Irapuato 1-0 Morelia. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1126-mexico-invierno-2000-repechage-second-leg-morelia-irapuato",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-26",
+  "effective": "2000-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1126-mexico-invierno-2000-repechage-second-leg-morelia-irapuato",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Repechage second leg, 2000-11-26: Morelia 7-2 Irapuato. Goals: not printed in the read. Morelia won 7-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1129-mexico-invierno-2000-quarter-final-first-leg-america-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-29",
+  "effective": "2000-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1129-mexico-invierno-2000-quarter-final-first-leg-america-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2000-11-29: America 0-2 Toluca. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1202-mexico-invierno-2000-quarter-final-second-leg-toluca-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-02",
+  "effective": "2000-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1202-mexico-invierno-2000-quarter-final-second-leg-toluca-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2000-12-02: Toluca 2-4 America. Goals: not printed in the read. 4-4 on aggregate; Toluca advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1129-mexico-invierno-2000-quarter-final-first-leg-atlas-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-29",
+  "effective": "2000-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1129-mexico-invierno-2000-quarter-final-first-leg-atlas-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2000-11-29: Atlas 0-1 Cruz Azul. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1202-mexico-invierno-2000-quarter-final-second-leg-cruz-azul-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-02",
+  "effective": "2000-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1202-mexico-invierno-2000-quarter-final-second-leg-cruz-azul-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2000-12-02: Cruz Azul 0-2 Atlas. Goals: not printed in the read. Atlas won 2-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1130-mexico-invierno-2000-quarter-final-first-leg-morelia-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-30",
+  "effective": "2000-11-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1130-mexico-invierno-2000-quarter-final-first-leg-morelia-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2000-11-30: Morelia 0-0 Pachuca. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1203-mexico-invierno-2000-quarter-final-second-leg-pachuca-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-03",
+  "effective": "2000-12-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1203-mexico-invierno-2000-quarter-final-second-leg-pachuca-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2000-12-03: Pachuca 1-2 Morelia. Goals: not printed in the read. Morelia won 2-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1129-mexico-invierno-2000-quarter-final-first-leg-santos-laguna-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-29",
+  "effective": "2000-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1129-mexico-invierno-2000-quarter-final-first-leg-santos-laguna-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2000-11-29: Santos Laguna 2-1 Necaxa. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1202-mexico-invierno-2000-quarter-final-second-leg-necaxa-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-02",
+  "effective": "2000-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1202-mexico-invierno-2000-quarter-final-second-leg-necaxa-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2000-12-02: Necaxa 2-2 Santos Laguna. Goals: not printed in the read. Santos Laguna won 4-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1206-mexico-invierno-2000-semi-final-first-leg-atlas-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-06",
+  "effective": "2000-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1206-mexico-invierno-2000-semi-final-first-leg-atlas-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2000-12-06: Atlas 3-3 Toluca. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1209-mexico-invierno-2000-semi-final-second-leg-toluca-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-09",
+  "effective": "2000-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1209-mexico-invierno-2000-semi-final-second-leg-toluca-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2000-12-09: Toluca 3-1 Atlas. Goals: not printed in the read. Toluca won 6-4 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1207-mexico-invierno-2000-semi-final-first-leg-santos-laguna-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-07",
+  "effective": "2000-12-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1207-mexico-invierno-2000-semi-final-first-leg-santos-laguna-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2000-12-07: Santos Laguna 0-0 Morelia. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1210-mexico-invierno-2000-semi-final-second-leg-morelia-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-10",
+  "effective": "2000-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1210-mexico-invierno-2000-semi-final-second-leg-morelia-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2000-12-10: Morelia 3-2 Santos Laguna. Goals: not printed in the read. Morelia won 3-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1213-mexico-invierno-2000-final-first-leg-morelia-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-13",
+  "effective": "2000-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1213-mexico-invierno-2000-final-first-leg-morelia-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Final first leg, 2000-12-13: Morelia 3-1 Toluca. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1216-mexico-invierno-2000-final-second-leg-toluca-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-16",
+  "effective": "2000-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1216-mexico-invierno-2000-final-second-leg-toluca-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Invierno 2000 (2000-01 season) liguilla (two legs; the home side is named first), Final second leg, 2000-12-16: Toluca 2-0 Morelia. Goals: not printed in the read. After extra time; 3-3 on aggregate; Morelia won 5-4 on penalties (first title). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1216-mexico-primera-invierno-2000-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-16",
+  "effective": "2000-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1216-mexico-primera-invierno-2000-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2000"
+  ],
+  "notes": "R-251: Primera Division de Mexico Invierno 2000 (2000-01 season): champion Morelia (first title), beating Toluca 5-4 on penalties after a 3-3 aggregate."
+ },
+ {
+  "id": "press-2001-0422-mexico-primera-verano-2001-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-04-22",
+  "effective": "2001-04-22",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0422-mexico-primera-verano-2001-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Primera Division de Mexico Verano 2001 (2000-01 season), final regular-phase group tables as printed (columns P, W, D, L, GF, GA, Pts; checked in code: W+D+L = P, Pts = 3W + D, total GF = total GA: all pass). G1: 1. Atlante 17 P, 6 W, 5 D, 6 L, GF 16, GA 16, 23 pts; 2. Leon 17 P, 6 W, 5 D, 6 L, GF 17, GA 22, 23 pts; 3. Morelia 17 P, 6 W, 5 D, 6 L, GF 21, GA 27, 23 pts; 4. Cruz Azul 17 P, 6 W, 4 D, 7 L, GF 25, GA 27, 22 pts; 5. Toluca 17 P, 3 W, 8 D, 6 L, GF 28, GA 33, 17 pts. G2: 1. UANL 17 P, 7 W, 6 D, 4 L, GF 23, GA 13, 27 pts; 2. Atlas 17 P, 6 W, 4 D, 7 L, GF 32, GA 33, 22 pts; 3. UNAM 17 P, 5 W, 7 D, 5 L, GF 21, GA 24, 22 pts; 4. Celaya 17 P, 5 W, 3 D, 9 L, GF 25, GA 27, 18 pts; 5. Irapuato 17 P, 3 W, 4 D, 10 L, GF 27, GA 38, 13 pts. G3: 1. Santos Laguna 17 P, 8 W, 4 D, 5 L, GF 35, GA 27, 28 pts; 2. Monterrey 17 P, 7 W, 7 D, 3 L, GF 25, GA 18, 28 pts; 3. Puebla 17 P, 7 W, 6 D, 4 L, GF 21, GA 17, 27 pts; 4. Necaxa 17 P, 5 W, 4 D, 8 L, GF 20, GA 25, 19 pts. G4: 1. America 17 P, 7 W, 7 D, 3 L, GF 25, GA 15, 28 pts; 2. Pachuca 17 P, 7 W, 4 D, 6 L, GF 22, GA 22, 25 pts; 3. UAG 17 P, 7 W, 4 D, 6 L, GF 24, GA 27, 25 pts; 4. Guadalajara 17 P, 5 W, 7 D, 5 L, GF 21, GA 17, 22 pts. Group 1 was level on 23 points for the first three clubs. Date is a placeholder at the end of the regular phase (date certainty year)."
+ },
+ {
+  "id": "press-2001-0425-mexico-verano-2001-repechage-first-leg-atlas-puebla",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-04-25",
+  "effective": "2001-04-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0425-mexico-verano-2001-repechage-first-leg-atlas-puebla",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Repechage first leg, 2001-04-25: Atlas 1-2 Puebla at Estadio Jalisco. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0428-mexico-verano-2001-repechage-second-leg-puebla-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-04-28",
+  "effective": "2001-04-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0428-mexico-verano-2001-repechage-second-leg-puebla-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Repechage second leg, 2001-04-28: Puebla 3-3 Atlas. Goals: not printed in the read. Puebla won 5-4 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0426-mexico-verano-2001-repechage-first-leg-morelia-uag",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-04-26",
+  "effective": "2001-04-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0426-mexico-verano-2001-repechage-first-leg-morelia-uag",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Repechage first leg, 2001-04-26: Morelia 3-3 UAG at Estadio Morelos. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0429-mexico-verano-2001-repechage-second-leg-uag-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-04-29",
+  "effective": "2001-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0429-mexico-verano-2001-repechage-second-leg-uag-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Repechage second leg, 2001-04-29: UAG 1-1 Morelia. Goals: not printed in the read. 4-4 on aggregate; UAG advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0502-mexico-verano-2001-quarter-final-first-leg-leon-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-02",
+  "effective": "2001-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0502-mexico-verano-2001-quarter-final-first-leg-leon-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2001-05-02: Leon 1-1 America at Estadio Leon. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0505-mexico-verano-2001-quarter-final-second-leg-america-leon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-05",
+  "effective": "2001-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0505-mexico-verano-2001-quarter-final-second-leg-america-leon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2001-05-05: America 4-1 Leon. Goals: not printed in the read. America won 5-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0502-mexico-verano-2001-quarter-final-first-leg-puebla-uanl",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-02",
+  "effective": "2001-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0502-mexico-verano-2001-quarter-final-first-leg-puebla-uanl",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2001-05-02: Puebla 3-1 UANL at Estadio Cuauhtemoc. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0505-mexico-verano-2001-quarter-final-second-leg-uanl-puebla",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-05",
+  "effective": "2001-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0505-mexico-verano-2001-quarter-final-second-leg-uanl-puebla",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2001-05-05: UANL 2-2 Puebla. Goals: not printed in the read. Puebla won 5-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0502-mexico-verano-2001-quarter-final-first-leg-pachuca-monterrey",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-02",
+  "effective": "2001-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0502-mexico-verano-2001-quarter-final-first-leg-pachuca-monterrey",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2001-05-02: Pachuca 4-0 Monterrey at Estadio Hidalgo. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0505-mexico-verano-2001-quarter-final-second-leg-monterrey-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-05",
+  "effective": "2001-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0505-mexico-verano-2001-quarter-final-second-leg-monterrey-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2001-05-05: Monterrey 2-2 Pachuca. Goals: not printed in the read. Pachuca won 6-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0503-mexico-verano-2001-quarter-final-first-leg-uag-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-03",
+  "effective": "2001-05-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0503-mexico-verano-2001-quarter-final-first-leg-uag-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2001-05-03: UAG 2-3 Santos Laguna at Estadio Tres de Marzo. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0506-mexico-verano-2001-quarter-final-second-leg-santos-laguna-uag",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-06",
+  "effective": "2001-05-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0506-mexico-verano-2001-quarter-final-second-leg-santos-laguna-uag",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2001-05-06: Santos Laguna 4-0 UAG. Goals: not printed in the read. Santos Laguna won 7-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0510-mexico-verano-2001-semi-final-first-leg-puebla-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-10",
+  "effective": "2001-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0510-mexico-verano-2001-semi-final-first-leg-puebla-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2001-05-10: Puebla 5-4 Santos Laguna at Estadio Cuauhtemoc. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0513-mexico-verano-2001-semi-final-second-leg-santos-laguna-puebla",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-13",
+  "effective": "2001-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0513-mexico-verano-2001-semi-final-second-leg-santos-laguna-puebla",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2001-05-13: Santos Laguna 2-1 Puebla. Goals: not printed in the read. 6-6 on aggregate; Santos Laguna advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0509-mexico-verano-2001-semi-final-first-leg-pachuca-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-09",
+  "effective": "2001-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0509-mexico-verano-2001-semi-final-first-leg-pachuca-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2001-05-09: Pachuca 2-0 America at Estadio Hidalgo. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0512-mexico-verano-2001-semi-final-second-leg-america-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-12",
+  "effective": "2001-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0512-mexico-verano-2001-semi-final-second-leg-america-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2001-05-12: America 1-1 Pachuca. Goals: not printed in the read. Pachuca won 3-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0517-mexico-verano-2001-final-first-leg-pachuca-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-17",
+  "effective": "2001-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0517-mexico-verano-2001-final-first-leg-pachuca-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Final first leg, 2001-05-17: Pachuca 2-1 Santos Laguna at Estadio Hidalgo. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0520-mexico-verano-2001-final-second-leg-santos-laguna-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-20",
+  "effective": "2001-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0520-mexico-verano-2001-final-second-leg-santos-laguna-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Verano 2001 (2000-01 season) liguilla (two legs; the home side is named first), Final second leg, 2001-05-20: Santos Laguna 3-1 Pachuca at Estadio Corona. Goals: not printed in the read. Santos Laguna won 4-3 on aggregate (second title). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0520-mexico-primera-verano-2001-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-20",
+  "effective": "2001-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0520-mexico-primera-verano-2001-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2001"
+  ],
+  "notes": "R-251: Primera Division de Mexico Verano 2001 (2000-01 season): champion Santos Laguna (second title), beating Pachuca 4-3 on aggregate."
+ },
+ {
+  "id": "press-2001-1125-mexico-primera-invierno-2001-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-11-25",
+  "effective": "2001-11-25",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1125-mexico-primera-invierno-2001-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Primera Division de Mexico Invierno 2001 (2001-02 season), final regular-phase group tables as printed (columns P, W, D, L, GF, GA, Pts; checked in code: W+D+L = P, Pts = 3W + D, total GF = total GA: all pass). G1: 1. Cruz Azul 18 P, 8 W, 6 D, 4 L, GF 33, GA 24, 30 pts; 2. Guadalajara 18 P, 6 W, 8 D, 4 L, GF 20, GA 20, 26 pts; 3. Atlas 18 P, 6 W, 3 D, 9 L, GF 25, GA 29, 21 pts; 4. Monterrey 18 P, 4 W, 8 D, 6 L, GF 23, GA 31, 20 pts; 5. Celaya 18 P, 5 W, 4 D, 9 L, GF 27, GA 33, 19 pts. G2: 1. Toluca 18 P, 8 W, 8 D, 2 L, GF 33, GA 22, 32 pts; 2. Santos Laguna 18 P, 7 W, 3 D, 8 L, GF 36, GA 34, 24 pts; 3. Morelia 18 P, 5 W, 5 D, 8 L, GF 24, GA 30, 20 pts; 4. Irapuato 18 P, 4 W, 7 D, 7 L, GF 27, GA 26, 19 pts; 5. La Piedad 18 P, 4 W, 7 D, 7 L, GF 28, GA 40, 19 pts. G3: 1. Necaxa 18 P, 6 W, 9 D, 3 L, GF 21, GA 20, 27 pts; 2. Atlante 18 P, 6 W, 8 D, 4 L, GF 24, GA 21, 26 pts; 3. America 18 P, 6 W, 6 D, 6 L, GF 21, GA 21, 24 pts; 4. UAG 18 P, 4 W, 7 D, 7 L, GF 21, GA 23, 19 pts; 5. Leon 18 P, 4 W, 7 D, 7 L, GF 25, GA 31, 19 pts. G4: 1. UANL 18 P, 11 W, 3 D, 4 L, GF 26, GA 12, 36 pts; 2. Pachuca 18 P, 9 W, 5 D, 4 L, GF 29, GA 24, 32 pts; 3. Puebla 18 P, 5 W, 8 D, 5 L, GF 22, GA 22, 23 pts; 4. UNAM 18 P, 3 W, 8 D, 7 L, GF 20, GA 22, 17 pts.  Date is a placeholder at the end of the regular phase (date certainty year)."
+ },
+ {
+  "id": "press-2001-1128-mexico-invierno-2001-quarter-final-first-leg-santos-laguna-uanl",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-11-28",
+  "effective": "2001-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1128-mexico-invierno-2001-quarter-final-first-leg-santos-laguna-uanl",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2001-11-28: Santos Laguna 1-1 UANL at Estadio Corona, Torreon. Goals: Borgetti 58'; Ochoa 76' (sides not labelled on the page). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1201-mexico-invierno-2001-quarter-final-second-leg-uanl-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-01",
+  "effective": "2001-12-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1201-mexico-invierno-2001-quarter-final-second-leg-uanl-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2001-12-01: UANL 3-0 Santos Laguna. Goals: del Olmo 75'; Ochoa 82'; Santillana 87' (UANL). UANL won 4-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1128-mexico-invierno-2001-quarter-final-first-leg-guadalajara-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-11-28",
+  "effective": "2001-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1128-mexico-invierno-2001-quarter-final-first-leg-guadalajara-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2001-11-28: Guadalajara 1-1 Toluca at Estadio Jalisco. Goals: Garcia 25'; Morales 42' (sides not labelled on the page). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1201-mexico-invierno-2001-quarter-final-second-leg-toluca-guadalajara",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-01",
+  "effective": "2001-12-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1201-mexico-invierno-2001-quarter-final-second-leg-toluca-guadalajara",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2001-12-01: Toluca 2-0 Guadalajara. Goals: Sanchez 13'; Morales 65' (Toluca). Toluca won 3-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1129-mexico-invierno-2001-quarter-final-first-leg-atlante-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-11-29",
+  "effective": "2001-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1129-mexico-invierno-2001-quarter-final-first-leg-atlante-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2001-11-29: Atlante 1-2 Pachuca at Estadio Azteca. Goals: Paredes 47'; Silvani 6', 74' (sides not labelled on the page). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1202-mexico-invierno-2001-quarter-final-second-leg-pachuca-atlante",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-02",
+  "effective": "2001-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1202-mexico-invierno-2001-quarter-final-second-leg-pachuca-atlante",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2001-12-02: Pachuca 0-1 Atlante. Goals: Abundis 44' (Atlante). 2-2 on aggregate; Pachuca advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1129-mexico-invierno-2001-quarter-final-first-leg-necaxa-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-11-29",
+  "effective": "2001-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1129-mexico-invierno-2001-quarter-final-first-leg-necaxa-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2001-11-29: Necaxa 2-0 Cruz Azul at Estadio Azteca. Goals: Perez 38'; Gonzalez 57' (pen.) (Necaxa). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1202-mexico-invierno-2001-quarter-final-second-leg-cruz-azul-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-02",
+  "effective": "2001-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1202-mexico-invierno-2001-quarter-final-second-leg-cruz-azul-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2001-12-02: Cruz Azul 4-0 Necaxa. Goals: Ledesma 11'; Mendoza 45'; Campos 56'; Pinheiro 90' (Cruz Azul). Cruz Azul won 4-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1205-mexico-invierno-2001-semi-final-first-leg-cruz-azul-uanl",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-05",
+  "effective": "2001-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1205-mexico-invierno-2001-semi-final-first-leg-cruz-azul-uanl",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2001-12-05: Cruz Azul 1-0 UANL at Estadio Azul. Goals: Ledesma 29' (Cruz Azul). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1208-mexico-invierno-2001-semi-final-second-leg-uanl-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-08",
+  "effective": "2001-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1208-mexico-invierno-2001-semi-final-second-leg-uanl-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2001-12-08: UANL 1-0 Cruz Azul. Goals: Suarez 51' (pen.) (UANL). 1-1 on aggregate; UANL advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1205-mexico-invierno-2001-semi-final-first-leg-pachuca-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-05",
+  "effective": "2001-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1205-mexico-invierno-2001-semi-final-first-leg-pachuca-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2001-12-05: Pachuca 1-1 Toluca at Estadio Hidalgo. Goals: Caballero 74'; Cardozo 52' (sides not labelled on the page). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1208-mexico-invierno-2001-semi-final-second-leg-toluca-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-08",
+  "effective": "2001-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1208-mexico-invierno-2001-semi-final-second-leg-toluca-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2001-12-08: Toluca 2-4 Pachuca. Goals: Sanchez 25'; Cardozo 47'; Santana 6'; Caballero 58' (pen.); Brizuela 66'; Silvani 88' (sides not labelled on the page). Pachuca won 5-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1212-mexico-invierno-2001-final-first-leg-pachuca-uanl",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-12",
+  "effective": "2001-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1212-mexico-invierno-2001-final-first-leg-pachuca-uanl",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Final first leg, 2001-12-12: Pachuca 2-0 UANL at Estadio Hidalgo. Goals: Silvani 23'; Santana 28' (Pachuca). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1215-mexico-invierno-2001-final-second-leg-uanl-pachuca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-15",
+  "effective": "2001-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1215-mexico-invierno-2001-final-second-leg-uanl-pachuca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Invierno 2001 (2001-02 season) liguilla (two legs; the home side is named first), Final second leg, 2001-12-15: UANL 1-1 Pachuca at Estadio Universitario. Goals: Olalde 19'; Silvani 71' (sides not labelled on the page). Pachuca won 3-1 on aggregate (second title). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1215-mexico-primera-invierno-2001-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-15",
+  "effective": "2001-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1215-mexico-primera-invierno-2001-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Invierno_2001"
+  ],
+  "notes": "R-251: Primera Division de Mexico Invierno 2001 (2001-02 season): champion Pachuca (second title), beating UANL 3-1 on aggregate."
+ },
+ {
+  "id": "press-2002-0428-mexico-primera-verano-2002-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-04-28",
+  "effective": "2002-04-28",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0428-mexico-primera-verano-2002-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Primera Division de Mexico Verano 2002 (2001-02 season), final regular-phase group tables as printed (columns P, W, D, L, GF, GA, Pts; checked in code: W+D+L = P, Pts = 3W + D, total GF = total GA: the printed figures do not balance (total GF 523 v GA 513; every club's own W+D+L = P, Pts = 3W+D and GF-GA = the printed GD hold); kept as printed). G1: 1. Atlas 18 P, 8 W, 6 D, 4 L, GF 30, GA 28, 30 pts; 2. Cruz Azul 18 P, 7 W, 6 D, 5 L, GF 32, GA 29, 27 pts; 3. Guadalajara 18 P, 5 W, 7 D, 6 L, GF 22, GA 21, 22 pts; 4. Monterrey 18 P, 5 W, 5 D, 8 L, GF 21, GA 28, 20 pts; 5. Celaya 18 P, 5 W, 5 D, 8 L, GF 19, GA 29, 20 pts. G2: 1. La Piedad 18 P, 12 W, 1 D, 5 L, GF 35, GA 17, 37 pts; 2. Toluca 18 P, 10 W, 5 D, 3 L, GF 35, GA 17, 35 pts; 3. Santos Laguna 18 P, 9 W, 4 D, 5 L, GF 42, GA 31, 31 pts; 4. Morelia 18 P, 8 W, 5 D, 5 L, GF 34, GA 25, 29 pts; 5. Veracruz 18 P, 7 W, 3 D, 8 L, GF 22, GA 30, 24 pts. G3: 1. Necaxa 18 P, 7 W, 6 D, 5 L, GF 34, GA 23, 27 pts; 2. America 18 P, 7 W, 6 D, 5 L, GF 27, GA 23, 27 pts; 3. Atlante 18 P, 5 W, 5 D, 8 L, GF 23, GA 29, 20 pts; 4. UAG 18 P, 2 W, 8 D, 8 L, GF 25, GA 34, 14 pts; 5. Leon 18 P, 2 W, 4 D, 12 L, GF 17, GA 36, 10 pts. G4: 1. UNAM 18 P, 9 W, 5 D, 4 L, GF 30, GA 22, 32 pts; 2. UANL 18 P, 7 W, 6 D, 5 L, GF 25, GA 23, 27 pts; 3. Pachuca 18 P, 6 W, 4 D, 8 L, GF 26, GA 23, 22 pts; 4. Puebla 18 P, 2 W, 5 D, 11 L, GF 24, GA 45, 11 pts. Group 3: Necaxa and America level on 27 points, America qualified directly on goal difference as printed. Date is a placeholder at the end of the regular phase (date certainty year)."
+ },
+ {
+  "id": "press-2002-0502-mexico-verano-2002-repechage-first-leg-cruz-azul-atletico-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-02",
+  "effective": "2002-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0502-mexico-verano-2002-repechage-first-leg-cruz-azul-atletico-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Repechage first leg, 2002-05-02: Cruz Azul 1-2 Atletico Morelia at Estadio Azul. Goals: Cruz Azul: Abreu 56' (pen.). Morelia: Alex 15', C. Morales 45'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0505-mexico-verano-2002-repechage-second-leg-atletico-morelia-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-05",
+  "effective": "2002-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0505-mexico-verano-2002-repechage-second-leg-atletico-morelia-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Repechage second leg, 2002-05-05: Atletico Morelia 3-2 Cruz Azul at Estadio Morelos. Goals: Morelia: Iniguez 54', Noriega 59', 85' (pen.). Cruz Azul: Zepeda 41', Abreu 48'. Morelia won 5-3 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0502-mexico-verano-2002-repechage-first-leg-uanl-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-02",
+  "effective": "2002-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0502-mexico-verano-2002-repechage-first-leg-uanl-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Repechage first leg, 2002-05-02: UANL 2-2 Santos Laguna at Estadio Universitario. Goals: UANL: Enilton 45', Thomas 90' (pen.). Santos Laguna: Lillingston 25', Gallaga 72'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0505-mexico-verano-2002-repechage-second-leg-santos-laguna-uanl",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-05",
+  "effective": "2002-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0505-mexico-verano-2002-repechage-second-leg-santos-laguna-uanl",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Repechage second leg, 2002-05-05: Santos Laguna 1-1 UANL at Estadio Corona. Goals: Santos Laguna: Altamirano 87' (pen.). UANL: Thomas 12'. 3-3 on aggregate; Santos Laguna advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0509-mexico-verano-2002-quarter-final-first-leg-atlas-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-09",
+  "effective": "2002-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0509-mexico-verano-2002-quarter-final-first-leg-atlas-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2002-05-09: Atlas 2-1 Santos Laguna at Estadio Jalisco. Goals: Atlas: Calderon 25', 27'. Santos Laguna: Gomes 15' (pen.). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0512-mexico-verano-2002-quarter-final-second-leg-santos-laguna-atlas",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-12",
+  "effective": "2002-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0512-mexico-verano-2002-quarter-final-second-leg-santos-laguna-atlas",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2002-05-12: Santos Laguna 2-1 Atlas at Estadio Corona. Goals: Santos Laguna: Caniza 73', Lillingston 89'. Atlas: Pajuelo 82'. 3-3 on aggregate; Santos Laguna advanced as the higher seed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0508-mexico-verano-2002-quarter-final-first-leg-necaxa-toluca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-08",
+  "effective": "2002-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0508-mexico-verano-2002-quarter-final-first-leg-necaxa-toluca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2002-05-08: Necaxa 1-0 Toluca at Estadio Azteca. Goals: Necaxa: Sosa 10'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0511-mexico-verano-2002-quarter-final-second-leg-toluca-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-11",
+  "effective": "2002-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0511-mexico-verano-2002-quarter-final-second-leg-toluca-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2002-05-11: Toluca 0-2 Necaxa at Estadio Nemesio Diez. Goals: Necaxa: Zague 80', Castro 90+4'. Necaxa won 3-0 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0509-mexico-verano-2002-quarter-final-first-leg-atletico-morelia-unam",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-09",
+  "effective": "2002-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0509-mexico-verano-2002-quarter-final-first-leg-atletico-morelia-unam",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2002-05-09: Atletico Morelia 1-3 UNAM at Estadio Morelos. Goals: Morelia: Alex 74'. UNAM: Muller 19', Lopez 75', 77'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0512-mexico-verano-2002-quarter-final-second-leg-unam-atletico-morelia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-12",
+  "effective": "2002-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0512-mexico-verano-2002-quarter-final-second-leg-unam-atletico-morelia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2002-05-12: UNAM 1-0 Atletico Morelia at Estadio Olimpico Universitario. Goals: UNAM: Marquez Lugo 30'. UNAM won 4-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0509-mexico-verano-2002-quarter-final-first-leg-america-la-piedad",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-09",
+  "effective": "2002-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0509-mexico-verano-2002-quarter-final-first-leg-america-la-piedad",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final first leg, 2002-05-09: America 3-1 La Piedad at Estadio Azteca. Goals: America: Patino 16', Rios 40', Castillo 90'. La Piedad: Medina 83'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0512-mexico-verano-2002-quarter-final-second-leg-la-piedad-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-12",
+  "effective": "2002-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0512-mexico-verano-2002-quarter-final-second-leg-la-piedad-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Quarter-final second leg, 2002-05-12: La Piedad 1-3 America at Estadio Juan N. Lopez. Goals: La Piedad: Medina 58'. America: Patino 17', Ortiz 29', Mendoza 56'. America won 6-2 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0516-mexico-verano-2002-semi-final-first-leg-necaxa-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-16",
+  "effective": "2002-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0516-mexico-verano-2002-semi-final-first-leg-necaxa-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2002-05-16: Necaxa 1-0 Santos Laguna at Estadio Azteca. Goals: Necaxa: Sosa 19'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0519-mexico-verano-2002-semi-final-second-leg-santos-laguna-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-19",
+  "effective": "2002-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0519-mexico-verano-2002-semi-final-second-leg-santos-laguna-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2002-05-19: Santos Laguna 0-0 Necaxa at Estadio Corona. Goals: none. Necaxa won 1-0 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0514-mexico-verano-2002-semi-final-first-leg-america-unam",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-14",
+  "effective": "2002-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0514-mexico-verano-2002-semi-final-first-leg-america-unam",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Semi-final first leg, 2002-05-14: America 0-0 UNAM at Estadio Azteca. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0518-mexico-verano-2002-semi-final-second-leg-unam-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-18",
+  "effective": "2002-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0518-mexico-verano-2002-semi-final-second-leg-unam-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Semi-final second leg, 2002-05-18: UNAM 1-2 America at Estadio Olimpico Universitario. Goals: UNAM: Muller 43'. America: Espana 6' (own goal, as printed), Patino 67'. America won 2-1 on aggregate. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0523-mexico-verano-2002-final-first-leg-america-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-23",
+  "effective": "2002-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0523-mexico-verano-2002-final-first-leg-america-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Final first leg, 2002-05-23: America 0-2 Necaxa at Estadio Azteca. Goals: Necaxa: Ruiz 12', Zague 42'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0526-mexico-verano-2002-final-second-leg-necaxa-america",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-26",
+  "effective": "2002-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0526-mexico-verano-2002-final-second-leg-necaxa-america",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Verano 2002 (2001-02 season) liguilla (two legs; the home side is named first), Final second leg, 2002-05-26: Necaxa 0-3 America at Estadio Azteca. Goals: America: Patino 58', Zamorano 62', Castillo 105+2'. After extra time; America won 3-2 on aggregate (ninth title); qualified for the 2003 CONCACAF Champions' Cup. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0526-mexico-primera-verano-2002-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-26",
+  "effective": "2002-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0526-mexico-primera-verano-2002-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_Verano_2002"
+  ],
+  "notes": "R-251: Primera Division de Mexico Verano 2002 (2001-02 season): champion America (ninth title), beating Necaxa 3-2 on aggregate after extra time."
+ },
+ {
   "id": "press-1999-0926-mls-1999-regular-season-final-table",
   "kind": "authority",
   "authority": "press",
@@ -4267,7 +7533,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G1, 1999-10-16: D.C. United 2-0 Miami Fusion at RFK Stadium, Washington. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G1, 1999-10-16: D.C. United 2-0 Miami Fusion at RFK Stadium, Washington. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1024-mls-1999-east-semi-final-g2-miami-fusion-dc-united",
@@ -4313,7 +7579,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G1, 1999-10-17: Columbus Crew 2-0 Tampa Bay Mutiny at Columbus Crew Stadium, Columbus. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G1, 1999-10-17: Columbus Crew 2-0 Tampa Bay Mutiny at Columbus Crew Stadium, Columbus. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1022-mls-1999-east-semi-final-g2-tampa-bay-mutiny-columbus-crew",
@@ -4336,7 +7602,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G2, 1999-10-22: Tampa Bay Mutiny 0-2 Columbus Crew at Raymond James Stadium, Tampa. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G2, 1999-10-22: Tampa Bay Mutiny 0-2 Columbus Crew at Raymond James Stadium, Tampa. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1017-mls-1999-west-semi-final-g1-los-angeles-galaxy-colorado-rapids",
@@ -4359,7 +7625,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G1, 1999-10-17: Los Angeles Galaxy 3-0 Colorado Rapids at Rose Bowl, Pasadena. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G1, 1999-10-17: Los Angeles Galaxy 3-0 Colorado Rapids at Rose Bowl, Pasadena. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1024-mls-1999-west-semi-final-g2-colorado-rapids-los-angeles-galaxy",
@@ -4382,7 +7648,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G2, 1999-10-24: Colorado Rapids 0-2 Los Angeles Galaxy at Mile High Stadium, Denver. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G2, 1999-10-24: Colorado Rapids 0-2 Los Angeles Galaxy at Mile High Stadium, Denver. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1016-mls-1999-west-semi-final-g1-dallas-burn-chicago-fire",
@@ -4405,7 +7671,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G1, 1999-10-16: Dallas Burn 2-1 Chicago Fire at Cotton Bowl, Dallas. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G1, 1999-10-16: Dallas Burn 2-1 Chicago Fire at Cotton Bowl, Dallas. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1023-mls-1999-west-semi-final-g2-chicago-fire-dallas-burn",
@@ -4428,7 +7694,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G2, 1999-10-23: Chicago Fire 4-0 Dallas Burn at Soldier Field, Chicago. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G2, 1999-10-23: Chicago Fire 4-0 Dallas Burn at Soldier Field, Chicago. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1027-mls-1999-west-semi-final-g3-dallas-burn-chicago-fire",
@@ -4451,7 +7717,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G3, 1999-10-27: Dallas Burn 3-2 Chicago Fire at Cotton Bowl, Dallas. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G3, 1999-10-27: Dallas Burn 3-2 Chicago Fire at Cotton Bowl, Dallas. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1031-mls-1999-east-final-g1-dc-united-columbus-crew",
@@ -4474,7 +7740,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East final G1, 1999-10-31: D.C. United 2-1 Columbus Crew at RFK Stadium, Washington. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East final G1, 1999-10-31: D.C. United 2-1 Columbus Crew at RFK Stadium, Washington. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1107-mls-1999-east-final-g2-columbus-crew-dc-united",
@@ -4497,7 +7763,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East final G2, 1999-11-07: Columbus Crew 5-1 D.C. United at Columbus Crew Stadium, Columbus. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East final G2, 1999-11-07: Columbus Crew 5-1 D.C. United at Columbus Crew Stadium, Columbus. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1113-mls-1999-east-final-g3-dc-united-columbus-crew",
@@ -4520,7 +7786,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East final G3, 1999-11-13: D.C. United 4-0 Columbus Crew at RFK Stadium, Washington. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East final G3, 1999-11-13: D.C. United 4-0 Columbus Crew at RFK Stadium, Washington. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1031-mls-1999-west-final-g1-los-angeles-galaxy-dallas-burn",
@@ -4543,7 +7809,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West final G1, 1999-10-31: Los Angeles Galaxy 2-1 Dallas Burn at Rose Bowl, Pasadena. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West final G1, 1999-10-31: Los Angeles Galaxy 2-1 Dallas Burn at Rose Bowl, Pasadena. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1107-mls-1999-west-final-g2-dallas-burn-los-angeles-galaxy",
@@ -4566,7 +7832,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West final G2, 1999-11-07: Dallas Burn 2-2 Los Angeles Galaxy at Cotton Bowl, Dallas. Goals: none. Dallas won the shoot-out 4-3 (series continued to game 3). Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West final G2, 1999-11-07: Dallas Burn 2-2 Los Angeles Galaxy at Cotton Bowl, Dallas. Goals: not printed in the read. Dallas won the shoot-out 4-3 (series continued to game 3). Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1111-mls-1999-west-final-g3-los-angeles-galaxy-dallas-burn",
@@ -4589,7 +7855,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/1999_MLS_season"
   ],
-  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West final G3, 1999-11-11: Los Angeles Galaxy 3-1 Dallas Burn at Rose Bowl, Pasadena. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West final G3, 1999-11-11: Los Angeles Galaxy 3-1 Dallas Burn at Rose Bowl, Pasadena. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0924-mls-2000-regular-season-final-table",
@@ -4635,7 +7901,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-15: New England Revolution 1-2 Chicago Fire at Soldier Field, Chicago. Att. 10,476. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-15: New England Revolution 1-2 Chicago Fire at Soldier Field, Chicago. Att. 10,476. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0919-mls-2000-quarter-final-g2-chicago-fire-new-england-revolution",
@@ -4658,7 +7924,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-19: Chicago Fire 1-2 New England Revolution at Foxboro Stadium, Foxborough. Att. 10,723. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-19: Chicago Fire 1-2 New England Revolution at Foxboro Stadium, Foxborough. Att. 10,723. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0922-mls-2000-quarter-final-g3-new-england-revolution-chicago-fire",
@@ -4681,7 +7947,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G3, 2000-09-22: New England Revolution 0-6 Chicago Fire at Soldier Field, Chicago. Att. 5,972. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G3, 2000-09-22: New England Revolution 0-6 Chicago Fire at Soldier Field, Chicago. Att. 5,972. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0914-mls-2000-quarter-final-g1-los-angeles-galaxy-tampa-bay-mutiny",
@@ -4704,7 +7970,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-14: Los Angeles Galaxy 1-0 Tampa Bay Mutiny at Raymond James Stadium, Tampa. Att. 5,583. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-14: Los Angeles Galaxy 1-0 Tampa Bay Mutiny at Raymond James Stadium, Tampa. Att. 5,583. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0920-mls-2000-quarter-final-g2-tampa-bay-mutiny-los-angeles-galaxy",
@@ -4727,7 +7993,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-20: Tampa Bay Mutiny 2-5 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 13,581. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-20: Tampa Bay Mutiny 2-5 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 13,581. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0915-mls-2000-quarter-final-g1-dallas-burn-metrostars",
@@ -4750,7 +8016,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-15: Dallas Burn 1-1 MetroStars at Giants Stadium, East Rutherford. Att. 14,868. Goals: none. After extra time; the series sudden-death decider was won 1-0 by the MetroStars as printed ('AET; 0-1 ASDET'). Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-15: Dallas Burn 1-1 MetroStars at Giants Stadium, East Rutherford. Att. 14,868. Goals: not printed in the read. After extra time; the series sudden-death decider was won 1-0 by the MetroStars as printed ('AET; 0-1 ASDET'). Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0920-mls-2000-quarter-final-g2-metrostars-dallas-burn",
@@ -4773,7 +8039,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-20: MetroStars 2-1 Dallas Burn at Cotton Bowl, Dallas. Att. 7,555. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-20: MetroStars 2-1 Dallas Burn at Cotton Bowl, Dallas. Att. 7,555. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0916-mls-2000-quarter-final-g1-colorado-rapids-kansas-city-wizards",
@@ -4796,7 +8062,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-16: Colorado Rapids 0-1 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 8,682. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-16: Colorado Rapids 0-1 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 8,682. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0920-mls-2000-quarter-final-g2-kansas-city-wizards-colorado-rapids",
@@ -4842,7 +8108,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G3, 2000-09-24: Colorado Rapids 2-3 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 4,156. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G3, 2000-09-24: Colorado Rapids 2-3 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 4,156. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0926-mls-2000-semi-final-g1-metrostars-chicago-fire",
@@ -4865,7 +8131,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G1, 2000-09-26: MetroStars 0-3 Chicago Fire at Soldier Field, Chicago. Att. 7,141. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G1, 2000-09-26: MetroStars 0-3 Chicago Fire at Soldier Field, Chicago. Att. 7,141. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0930-mls-2000-semi-final-g2-chicago-fire-metrostars",
@@ -4888,7 +8154,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G2, 2000-09-30: Chicago Fire 0-2 MetroStars at Giants Stadium, East Rutherford. Att. 15,476. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G2, 2000-09-30: Chicago Fire 0-2 MetroStars at Giants Stadium, East Rutherford. Att. 15,476. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-1006-mls-2000-semi-final-g3-metrostars-chicago-fire",
@@ -4911,7 +8177,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G3, 2000-10-06: MetroStars 2-3 Chicago Fire at Soldier Field, Chicago. Att. 10,133. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G3, 2000-10-06: MetroStars 2-3 Chicago Fire at Soldier Field, Chicago. Att. 10,133. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-0929-mls-2000-semi-final-g1-los-angeles-galaxy-kansas-city-wizards",
@@ -4957,7 +8223,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G2, 2000-10-03: Kansas City Wizards 1-1 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 20,849. Goals: none. After extra time; Kansas City won the series sudden-death extra time 1-0 after a 4-4 tie on points ('AET; 0-1 ASDET' as printed). Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G2, 2000-10-03: Kansas City Wizards 1-1 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 20,849. Goals: not printed in the read. After extra time; Kansas City won the series sudden-death extra time 1-0 after a 4-4 tie on points ('AET; 0-1 ASDET' as printed). Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2000-1006-mls-2000-semi-final-g3-los-angeles-galaxy-kansas-city-wizards",
@@ -4980,7 +8246,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2000_MLS_season"
   ],
-  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G3, 2000-10-06: Los Angeles Galaxy 0-1 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 8,320. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G3, 2000-10-06: Los Angeles Galaxy 0-1 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 8,320. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0909-mls-2001-regular-season-final-table",
@@ -5026,7 +8292,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-20: Dallas Burn 0-2 Chicago Fire at Soldier Field, Chicago. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-20: Dallas Burn 0-2 Chicago Fire at Soldier Field, Chicago. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0923-mls-2001-quarter-final-g2-chicago-fire-dallas-burn",
@@ -5049,7 +8315,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-23: Chicago Fire 1-1 Dallas Burn at Cotton Bowl, Dallas. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-23: Chicago Fire 1-1 Dallas Burn at Cotton Bowl, Dallas. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0929-mls-2001-quarter-final-g3-dallas-burn-chicago-fire",
@@ -5072,7 +8338,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G3, 2001-09-29: Dallas Burn 0-2 Chicago Fire at Soldier Field, Chicago. Goals: none. Chicago advanced 7-1 on points. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G3, 2001-09-29: Dallas Burn 0-2 Chicago Fire at Soldier Field, Chicago. Goals: not printed in the read. Chicago advanced 7-1 on points. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0922-mls-2001-quarter-final-g1-kansas-city-wizards-miami-fusion",
@@ -5095,7 +8361,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-22: Kansas City Wizards 0-2 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-22: Kansas City Wizards 0-2 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0926-mls-2001-quarter-final-g2-miami-fusion-kansas-city-wizards",
@@ -5118,7 +8384,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-26: Miami Fusion 0-3 Kansas City Wizards at Arrowhead Stadium, Kansas City. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-26: Miami Fusion 0-3 Kansas City Wizards at Arrowhead Stadium, Kansas City. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0929-mls-2001-quarter-final-g3-kansas-city-wizards-miami-fusion",
@@ -5141,7 +8407,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G3, 2001-09-29: Kansas City Wizards 1-2 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: none. Miami advanced 6-3 on points. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G3, 2001-09-29: Kansas City Wizards 1-2 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: not printed in the read. Miami advanced 6-3 on points. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0923-mls-2001-quarter-final-g1-metrostars-los-angeles-galaxy",
@@ -5164,7 +8430,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-23: MetroStars 1-1 Los Angeles Galaxy at Rose Bowl, Pasadena. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-23: MetroStars 1-1 Los Angeles Galaxy at Rose Bowl, Pasadena. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0926-mls-2001-quarter-final-g2-los-angeles-galaxy-metrostars",
@@ -5187,7 +8453,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-26: Los Angeles Galaxy 1-4 MetroStars at Giants Stadium, East Rutherford. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-26: Los Angeles Galaxy 1-4 MetroStars at Giants Stadium, East Rutherford. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0929-mls-2001-quarter-final-g3-metrostars-los-angeles-galaxy",
@@ -5210,7 +8476,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G3, 2001-09-29: MetroStars 2-3 Los Angeles Galaxy at Rose Bowl, Pasadena. Goals: none. Series tied 4-4 on points; LA won the series sudden-death extra time 1-0 (goal at 8'). Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G3, 2001-09-29: MetroStars 2-3 Los Angeles Galaxy at Rose Bowl, Pasadena. Goals: not printed in the read. Series tied 4-4 on points; LA won the series sudden-death extra time 1-0 (goal at 8'). Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0922-mls-2001-quarter-final-g1-san-jose-earthquakes-columbus-crew",
@@ -5233,7 +8499,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-22: San Jose Earthquakes 3-1 Columbus Crew at Columbus Crew Stadium, Columbus. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-22: San Jose Earthquakes 3-1 Columbus Crew at Columbus Crew Stadium, Columbus. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-0926-mls-2001-quarter-final-g2-columbus-crew-san-jose-earthquakes",
@@ -5256,7 +8522,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-26: Columbus Crew 0-3 San Jose Earthquakes at Spartan Stadium, San Jose. Goals: none. San Jose advanced 6-0 on points. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-26: Columbus Crew 0-3 San Jose Earthquakes at Spartan Stadium, San Jose. Goals: not printed in the read. San Jose advanced 6-0 on points. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-1010-mls-2001-semi-final-g1-los-angeles-galaxy-chicago-fire",
@@ -5279,7 +8545,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G1, 2001-10-10: Los Angeles Galaxy 1-1 Chicago Fire at Soldier Field, Chicago. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G1, 2001-10-10: Los Angeles Galaxy 1-1 Chicago Fire at Soldier Field, Chicago. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-1013-mls-2001-semi-final-g2-chicago-fire-los-angeles-galaxy",
@@ -5302,7 +8568,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G2, 2001-10-13: Chicago Fire 0-1 Los Angeles Galaxy at Rose Bowl, Pasadena. Goals: none. After extra time as printed. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G2, 2001-10-13: Chicago Fire 0-1 Los Angeles Galaxy at Rose Bowl, Pasadena. Goals: not printed in the read. After extra time as printed. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-1017-mls-2001-semi-final-g3-los-angeles-galaxy-chicago-fire",
@@ -5325,7 +8591,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G3, 2001-10-17: Los Angeles Galaxy 2-1 Chicago Fire at Soldier Field, Chicago. Goals: none. After extra time as printed. LA advanced 7-1 on points. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G3, 2001-10-17: Los Angeles Galaxy 2-1 Chicago Fire at Soldier Field, Chicago. Goals: not printed in the read. After extra time as printed. LA advanced 7-1 on points. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-1010-mls-2001-semi-final-g1-san-jose-earthquakes-miami-fusion",
@@ -5348,7 +8614,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G1, 2001-10-10: San Jose Earthquakes 0-1 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G1, 2001-10-10: San Jose Earthquakes 0-1 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-1014-mls-2001-semi-final-g2-miami-fusion-san-jose-earthquakes",
@@ -5371,7 +8637,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G2, 2001-10-14: Miami Fusion 0-4 San Jose Earthquakes at Spartan Stadium, San Jose. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G2, 2001-10-14: Miami Fusion 0-4 San Jose Earthquakes at Spartan Stadium, San Jose. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2001-1017-mls-2001-semi-final-g3-san-jose-earthquakes-miami-fusion",
@@ -5394,7 +8660,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2001_MLS_season"
   ],
-  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G3, 2001-10-17: San Jose Earthquakes 1-0 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: none. After extra time as printed. San Jose advanced 6-3 on points. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G3, 2001-10-17: San Jose Earthquakes 1-0 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: not printed in the read. After extra time as printed. San Jose advanced 6-3 on points. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-0922-mls-2002-regular-season-final-table",
@@ -5440,7 +8706,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-25: Kansas City Wizards 2-3 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 14,585. Goals: none. After extra time (a.e.t. as printed). Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-25: Kansas City Wizards 2-3 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 14,585. Goals: not printed in the read. After extra time (a.e.t. as printed). Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-0928-mls-2002-quarter-final-g2-los-angeles-galaxy-kansas-city-wizards",
@@ -5463,7 +8729,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-28: Los Angeles Galaxy 1-4 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 9,484. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-28: Los Angeles Galaxy 1-4 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 9,484. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-1002-mls-2002-quarter-final-g3-kansas-city-wizards-los-angeles-galaxy",
@@ -5486,7 +8752,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G3, 2002-10-02: Kansas City Wizards 2-5 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 14,713. Goals: none. Los Angeles advanced 6-3 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G3, 2002-10-02: Kansas City Wizards 2-5 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 14,713. Goals: not printed in the read. Los Angeles advanced 6-3 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-0926-mls-2002-quarter-final-g1-chicago-fire-new-england-revolution",
@@ -5509,7 +8775,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-26: Chicago Fire 0-2 New England Revolution at Gillette Stadium, Foxborough. Att. 6,306. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-26: Chicago Fire 0-2 New England Revolution at Gillette Stadium, Foxborough. Att. 6,306. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-0929-mls-2002-quarter-final-g2-new-england-revolution-chicago-fire",
@@ -5532,7 +8798,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-29: New England Revolution 1-2 Chicago Fire at Cardinal Stadium, Naperville. Att. 9,434. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-29: New England Revolution 1-2 Chicago Fire at Cardinal Stadium, Naperville. Att. 9,434. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-1002-mls-2002-quarter-final-g3-chicago-fire-new-england-revolution",
@@ -5555,7 +8821,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G3, 2002-10-02: Chicago Fire 0-2 New England Revolution at Gillette Stadium, Foxborough. Att. 6,954. Goals: none. New England advanced 6-3 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G3, 2002-10-02: Chicago Fire 0-2 New England Revolution at Gillette Stadium, Foxborough. Att. 6,954. Goals: not printed in the read. New England advanced 6-3 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-0926-mls-2002-quarter-final-g1-columbus-crew-san-jose-earthquakes",
@@ -5578,7 +8844,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-26: Columbus Crew 2-1 San Jose Earthquakes at Spartan Stadium, San Jose. Att. 8,069. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-26: Columbus Crew 2-1 San Jose Earthquakes at Spartan Stadium, San Jose. Att. 8,069. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-0928-mls-2002-quarter-final-g2-san-jose-earthquakes-columbus-crew",
@@ -5601,7 +8867,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-28: San Jose Earthquakes 1-2 Columbus Crew at Columbus Crew Stadium, Columbus. Att. 13,004. Goals: none. Columbus advanced 6-0 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-28: San Jose Earthquakes 1-2 Columbus Crew at Columbus Crew Stadium, Columbus. Att. 13,004. Goals: not printed in the read. Columbus advanced 6-0 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-0925-mls-2002-quarter-final-g1-colorado-rapids-dallas-burn",
@@ -5624,7 +8890,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-25: Colorado Rapids 2-4 Dallas Burn at Cotton Bowl, Dallas. Att. 6,360. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-25: Colorado Rapids 2-4 Dallas Burn at Cotton Bowl, Dallas. Att. 6,360. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-0928-mls-2002-quarter-final-g2-dallas-burn-colorado-rapids",
@@ -5647,7 +8913,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-28: Dallas Burn 0-1 Colorado Rapids at INVESCO Field at Mile High, Denver. Att. 9,637. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-28: Dallas Burn 0-1 Colorado Rapids at INVESCO Field at Mile High, Denver. Att. 9,637. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-1002-mls-2002-quarter-final-g3-colorado-rapids-dallas-burn",
@@ -5670,7 +8936,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G3, 2002-10-02: Colorado Rapids 1-1 Dallas Burn at Cotton Bowl, Dallas. Att. 8,008. Goals: none. Colorado advanced in the series sudden-death overtime (1-0) after a 4-4 tie on points as printed; the sudden-death row has no date or venue of its own (the page may attach attendance 8,008 to it). Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G3, 2002-10-02: Colorado Rapids 1-1 Dallas Burn at Cotton Bowl, Dallas. Att. 8,008. Goals: not printed in the read. Colorado advanced in the series sudden-death overtime (1-0) after a 4-4 tie on points as printed; the sudden-death row has no date or venue of its own (the page may attach attendance 8,008 to it). Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-1005-mls-2002-semi-final-g1-colorado-rapids-los-angeles-galaxy",
@@ -5693,7 +8959,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G1, 2002-10-05: Colorado Rapids 0-4 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 24,742. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G1, 2002-10-05: Colorado Rapids 0-4 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 24,742. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-1009-mls-2002-semi-final-g2-los-angeles-galaxy-colorado-rapids",
@@ -5716,7 +8982,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G2, 2002-10-09: Los Angeles Galaxy 1-0 Colorado Rapids at INVESCO Field at Mile High, Denver. Att. 12,367. Goals: none. Los Angeles advanced 6-0 on points. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G2, 2002-10-09: Los Angeles Galaxy 1-0 Colorado Rapids at INVESCO Field at Mile High, Denver. Att. 12,367. Goals: not printed in the read. Los Angeles advanced 6-0 on points. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-1006-mls-2002-semi-final-g1-columbus-crew-new-england-revolution",
@@ -5762,7 +9028,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G2, 2002-10-09: New England Revolution 1-0 Columbus Crew at Columbus Crew Stadium, Columbus. Att. 10,245. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G2, 2002-10-09: New England Revolution 1-0 Columbus Crew at Columbus Crew Stadium, Columbus. Att. 10,245. Goals: not printed in the read. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-2002-1012-mls-2002-semi-final-g3-columbus-crew-new-england-revolution",
@@ -5785,7 +9051,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
   ],
-  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G3, 2002-10-12: Columbus Crew 2-2 New England Revolution at Gillette Stadium, Foxborough. Att. 9,216. Goals: none. New England advanced 5-2 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G3, 2002-10-12: Columbus Crew 2-2 New England Revolution at Gillette Stadium, Foxborough. Att. 9,216. Goals: not printed in the read. New England advanced 5-2 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
  },
  {
   "id": "press-1999-1121-mls-1999-mls-cup-los-angeles-galaxy-dc-united",
