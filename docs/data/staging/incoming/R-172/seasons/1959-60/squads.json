@@ -1,0 +1,53 @@
+[
+  {
+    "club": "madrid-fc",
+    "players": [
+      "rogelio-antonio-dominguez-1931",
+      "marquitos-1933",
+      "pachin-1938",
+      "jose-maria-vidal-1935",
+      "jose-santamaria-1929",
+      "jose-maria-zarraga-1930",
+      "canario-1934",
+      "luis-del-sol-1935",
+      "alfredo-di-stefano-1926",
+      "ferenc-puskas-1927",
+      "paco-gento-1933"
+    ],
+    "notes": "R-172: the XI of the 1960 European Cup final only (7-3 v Eintracht Frankfurt; not the whole squad); manager Miguel Munoz; Zarraga captain. Source: https://en.wikipedia.org/wiki/1960_European_Cup_final"
+  },
+  {
+    "club": "eintracht-frankfurt",
+    "players": [
+      "egon-loy-1931",
+      "friedel-lutz-1939",
+      "hermann-hofer-1865",
+      "hans-weilbacher-1933",
+      "hans-walter-eigenbrodt-1935",
+      "dieter-stinka-1937",
+      "richard-kress-1925",
+      "dieter-lindner-1939",
+      "erwin-stein-1935",
+      "alfred-pfaff-1926",
+      "erich-meier-1935"
+    ],
+    "notes": "R-172: the XI of the 1960 European Cup final only (not the whole squad); manager Paul Osswald; Hans Weilbacher captain. Source: https://en.wikipedia.org/wiki/1960_European_Cup_final"
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "horst-schnoor-1934",
+      "erwin-piechowiak-1936",
+      "gerhard-krug-1936",
+      "jurgen-werner-1935",
+      "jochenfritz-meinke-1930",
+      "dieter-seeler-1931",
+      "klaus-neisner-1936",
+      "horst-dehn-1937",
+      "uwe-seeler-1936",
+      "klaus-sturmer-1935",
+      "gert-dorfel-1939"
+    ],
+    "notes": "R-172: the XI of the 1960 German final only (3-2 v 1. FC Koln; not the whole squad); coach Gunter Mahlmann. Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1959/60"
+  }
+]

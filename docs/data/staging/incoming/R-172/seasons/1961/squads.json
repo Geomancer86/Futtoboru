@@ -1,0 +1,36 @@
+[
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "edgardo-madinabeytia-1932",
+      "feliciano-rivilla-1936",
+      "jorge-griffa-1935",
+      "isacio-calleja-1936",
+      "ramiro-atletico-madrid-1865",
+      "alberto-callejo-1932",
+      "miguel-jones-1938",
+      "adelardo-rodriguez-1939",
+      "jorge-mendonca-atletico-madrid-1865",
+      "joaquin-peiro-1936",
+      "enrique-collar-1934"
+    ],
+    "notes": "R-172: the XI of the 1961 Copa del Generalisimo final only (3-2 v Real Madrid; not the whole squad); manager Jose Villalonga; Enrique Collar captain. Source: https://en.wikipedia.org/wiki/1961_Copa_del_General%C3%ADsimo_final"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-vicente-train-1931",
+      "marquitos-1933",
+      "jose-santamaria-1929",
+      "pedro-casado-1937",
+      "jose-maria-vidal-1935",
+      "pachin-1938",
+      "enrique-mateos-1934",
+      "luis-del-sol-1935",
+      "alfredo-di-stefano-1926",
+      "ferenc-puskas-1927",
+      "paco-gento-1933"
+    ],
+    "notes": "R-172: the XI of the 1961 Copa del Generalisimo final only (2-3 v Atletico Madrid; not the whole squad); manager Miguel Munoz; Paco Gento captain. Source: https://en.wikipedia.org/wiki/1961_Copa_del_General%C3%ADsimo_final"
+  }
+]
