@@ -1,0 +1,644 @@
+{
+  "club": {
+    "cfr-cluj": {
+      "hook": "The Cluj railwaymen's club that won the Romanian title in 2008 and again in 2010.",
+      "history": [
+        "CFR Cluj was founded in Cluj on 10 November 1907 as Kolozsvári Vasutas Sport Club and plays at the Dr. Constantin Rădulescu Stadium, which opened in 1973. It was called CSM Cluj after a 1960 merger with Rapid and Clujeana in 1964, and took the name CFR Cluj again in 1967.",
+        "A takeover by Árpád Pászkány in 2002 led it back up the divisions. It won the Cupa României in 2007-08, 2008-09 and 2009-10, and the Liga I in 2007-08 and 2009-10."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CFR_Cluj"
+      ]
+    },
+    "fc-unirea-urziceni": {
+      "hook": "The small-town club from Urziceni that won the Romanian league in 2009 and was dissolved two years later.",
+      "history": [
+        "Unirea Urziceni was founded in 1954 as Aurora Urziceni and played at the Stadionul Tineretului, opened in 1976, in the town of Urziceni. It reached Liga I in 2006 after a second place in its Liga II group and the promotion play-offs.",
+        "It won the Liga I in 2008-09 and was second in 2009-10, playing the Champions League both times. After the squad was sold in 2010 to pay a debt, the owner did not ask for a licence and the club was dissolved in 2011."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Unirea_Urziceni"
+      ]
+    },
+    "kalmar-ff": {
+      "hook": "The Kalmar club that won its only Swedish title in 2008, one point ahead of Elfsborg.",
+      "history": [
+        "Kalmar FF was founded on 15 June 1910 as IF Göta, became IF Gothia in 1912, merged in 1918 into Kalmar Idrotts Sällskap and took its present name in 1927. After relegation in 1955 it spent about twenty years in the second tier before returning to Allsvenskan in 1975.",
+        "It won the Svenska Cupen in 1980-81, 1986-87 and 2007, and its only Swedish championship in 2008, one point ahead of IF Elfsborg after a draw on the last day. It plays at the Guldfågeln Arena, capacity 12,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kalmar_FF"
+      ]
+    },
+    "fc-red-bull-salzburg": {
+      "hook": "The Austrian champions of 2007, 2009 and 2010, taken over by Red Bull in 2005.",
+      "history": [
+        "The club was founded on 13 September 1933 as SV Austria Salzburg and, after a series of sponsor names, was bought by Red Bull in 2005 and renamed FC Red Bull Salzburg. Its history back to 1933 was later restored on the club website, although the owner had said it was a new club.",
+        "It won the Bundesliga in 2006-07, 2008-09 and 2009-10 and had played the 1994 UEFA Cup final, lost to Inter. A group of supporters broke away in 2005 to refound Austria Salzburg. The club plays at the Red Bull Arena in Wals-Siezenheim, capacity 30,188."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Red_Bull_Salzburg"
+      ]
+    },
+    "msk-zilina": {
+      "hook": "The Žilina club that won the Slovak league in 2003 and 2004 and played the Champions League in 2010-11.",
+      "history": [
+        "MŠK Žilina was founded in 1908 as Zsolnai Testgyakorlók Köre under a Hungarian name and took its present name in 1995. It won its first Slovak championships in 1928 and 1929 and reached the 1961 Czechoslovak Cup final.",
+        "In the Slovak First League it won the title in 2001-02, 2002-03 and 2003-04, then again in 2006-07 and 2009-10. In 2010-11 it played the Champions League group stage after beating Sparta Prague in the play-off. Its ground is the Štadión pod Dubňom, capacity 10,280."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/M%C5%A0K_%C5%BDilina"
+      ]
+    },
+    "fc-petrzalka": {
+      "hook": "The Bratislava-Petržalka club that was Artmedia in its champion years, 2005 and 2008.",
+      "history": [
+        "The club was founded on 7 June 1898 as Pozsonyi Torna Egyesület and has had many names; it was Artmedia Petržalka from 1993, Artmedia Bratislava from 2004 and Artmedia Petržalka again from 2007. It won the Slovak league in 2004-05 and 2007-08 and the Slovak Cup in 2003-04 and 2007-08.",
+        "Under coach Vladimír Weiss it played the 2005-06 Champions League group stage and finished third. After most of the squad left in 2009 it was relegated in 2010, went bankrupt in 2014 and continued as a successor club, back in the second division in 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Petr%C5%BEalka"
+      ]
+    },
+    "sv-zulte-waregem": {
+      "hook": "The 2001 Waregem club that won the Belgian Cup in 2006.",
+      "history": [
+        "SV Zulte Waregem was founded on 1 July 2001 from a partnership of Zultse VV and KSV Waregem, and plays in the Regenboogstadion in Waregem. It won the second division in 2004-05 and so reached the top flight for the first time.",
+        "It won the Belgian Cup in 2005-06 and in 2016-17, and in the 2006-07 UEFA Cup it reached the round of 32, where it lost to Newcastle United. Its best league finish was second, in 2012-13."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.V._Zulte_Waregem"
+      ]
+    },
+    "fc-nordsjaelland": {
+      "hook": "The Farum club, renamed Nordsjælland in 2003, that won the Danish Cup in 2010 and 2011.",
+      "history": [
+        "The club was founded in 1991 in Farum, as Farum Boldklub, by a merger of Farum IK and Stavnsholt BK. It reached the top flight in 2003, when AKP Holding bought it and renamed it FC Nordsjælland to distance it from the Brixtofte scandal.",
+        "It won the Danish Cup in 2009-10 and 2010-11 and the Superliga in 2011-12, which took it to the 2012-13 Champions League. It plays at the Right to Dream Park, capacity 9,200."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Nordsj%C3%A6lland"
+      ]
+    },
+    "ks-dyskobolia-grodzisk": {
+      "hook": "The Grodzisk club, twice Polish runners-up, that won the Polish Cup in 2007 and left the top flight in 2008.",
+      "history": [
+        "Dyskobolia was founded in Grodzisk Wielkopolski on 30 April 1922. After a takeover by Zbigniew Drzymała in the mid-1990s it reached the top flight in 1997 and was Ekstraklasa runners-up in 2002-03 and 2004-05.",
+        "It won the Polish Cup in 2006-07. In July 2008 it announced a merger with Polonia Warsaw, which took over its Ekstraklasa place, and a new Dyskobolia started in the fifth tier. The page prints the club as dissolved in December 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dyskobolia_Grodzisk_Wielkopolski"
+      ]
+    },
+    "fc-akhmat-grozny": {
+      "hook": "The Grozny club that won the Russian Cup in 2004 as Terek and took the name Akhmat in 2017.",
+      "history": [
+        "The club from Grozny was Terek from 1958 until it was renamed Akhmat on 7 June 2017 after Akhmad Kadyrov. The page gives its founding as 1958 in the infobox and 1946 as Dynamo in the history text.",
+        "As Terek it won the Russian First Division and the Russian Cup in 2004 and played the 2005 Premier League, finishing last. It plays at the Akhmat Arena, opened on 20 May 2011, capacity 30,597."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Akhmat_Grozny"
+      ]
+    },
+    "raa-louvieroise": {
+      "hook": "The Hainaut club that won the Belgian Cup in 2003 and was dissolved in 2009.",
+      "history": [
+        "RAA Louviéroise was founded in La Louvière in January 1913 as AA Louviéroise and played no official match until 1921 because it had no ground. It was in the top flight in 1977-79 and had fallen to the third division by 1984.",
+        "It won the Belgian Cup in 2003, which took it into the UEFA Cup, where it lost to Benfica in the first round. In June 2009 it was dissolved after merging with RACS Couillet; the new club was renamed RAAL La Louvière in 2017. Its ground was the Stade du Tivoli."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/RAA_Louvi%C3%A9roise"
+      ]
+    },
+    "fc-vss-kosice": {
+      "hook": "The Košice club that won the Slovak league in 1997 and 1998 and the Slovak Cup in 2009.",
+      "history": [
+        "The Košice club was founded in 1903 as Kassai AC and became Jednota Košice in 1945, then VSS in 1952 after its sponsor. It won the Slovak league in 1996-97 and 1997-98 and in 1997-98 was the first Slovak club in the Champions League group stage.",
+        "Called MFK Košice from 2005, it won the Slovak Cup in 2008-09 and 2013-14, returned to the name FC VSS in 2015 and ceased operations on 27 July 2017. It played at the Lokomotíva Stadium, built in 1970."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MFK_Ko%C5%A1ice"
+      ]
+    },
+    "fc-midtjylland": {
+      "hook": "The 1999 merger club of Ikast and Herning, Danish champion from 2015.",
+      "history": [
+        "FC Midtjylland was founded on 2 February 1999 by Johnny Rune and Steen Hessel, who merged the two rival clubs Ikast FS and Herning Fremad. It won the first division in 1999-2000 and reached the Superliga in 2000.",
+        "It plays at the MCH Arena in Herning, opened in 2004, capacity 12,055. It won the Superliga for the first time in 2014-15, the year Matthew Benham became majority shareholder, and the Danish Cup in 2018-19 and 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Midtjylland"
+      ]
+    },
+    "esbjerg-fb": {
+      "hook": "The West Jutland club, Danish champions five times between 1961 and 1979 and cup winners in 2013.",
+      "history": [
+        "Esbjerg fB was formed on 23 July 1924 by the merger of Esbjerg Boldklub af 1898 and Esbjerg Amatørklub af 1911, after twelve years of rivalry. It won the Danish championship in 1961, 1962, 1963, 1965 and 1979, four of them under the Austrian coach Rudi Strittich.",
+        "It won the Danish Cup in 1963-64, 1975-76 and 2012-13. Its home is the Blue Water Arena, capacity 17,442, in use since 1955. It was relegated in 2022 for the first time in 28 years."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Esbjerg_fB"
+      ]
+    },
+    "1-fc-slovacko": {
+      "hook": "The Uherské Hradiště club, Czech Cup finalist in 2005 and 2009, formerly Synot.",
+      "history": [
+        "The club was founded in 1927 as SK Staré Město and, after a 2000 merger with Slovácká Slavia Uherské Hradiště, became 1. FC Synot, renamed 1. FC Slovácko in 2004. It plays in Uherské Hradiště, at a ground with capacity 8,121.",
+        "It lost the Czech Cup final 2-1 to Baník Ostrava in 2004-05 and to Teplice in 2008-09, and won the cup in 2021-22, beating Sparta Prague 3-1. It has played in the Czech First League since 2009, after a first spell from 2000 to 2007."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Slov%C3%A1cko"
+      ]
+    },
+    "fc-politehnica-timisoara": {
+      "hook": "The Timișoara polytechnic club, Romanian runners-up in 2009 and 2011 and dissolved in 2012.",
+      "history": [
+        "The club was founded on 4 December 1921 as Societatea Sportivă Politehnica by the Polytechnic University of Timișoara and rose to the top flight in 1948. It won the Cupa României in 1957-58 and 1979-80 and played at the Dan Păltinișanu Stadium, completed in 1963.",
+        "As FCU Politehnica Timișoara it was runner-up in Liga I in 2008-09 and 2010-11 without winning the title. After it could not get a licence over unpaid debts it was dissolved in 2012, and two successor entities later claimed its legacy."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Politehnica_Timi%C8%99oara"
+      ]
+    },
+    "sv-mattersburg": {
+      "hook": "The Burgenland club that played in the Austrian Bundesliga from 2003 to 2020.",
+      "history": [
+        "SV Mattersburg was formed in 1922 in Mattersburg, Burgenland, and played at the Pappelstadion. It was in the Bundesliga from 2003-04 until 2020, apart from two seasons between 2013 and 2015, and finished third in 2006-07.",
+        "The club was declared bankrupt in August 2020, after its main backer, Commerzialbank Mattersburg, closed following an accounting scandal."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SV_Mattersburg"
+      ]
+    },
+    "wisla-plock": {
+      "hook": "The Płock club that won the Polish Cup in 2006 and was once the oil company's Petrochemia and Orlen.",
+      "history": [
+        "The Płock club was founded in 1947 as Elektryczność Płock and passed through many names, among them Petrochemia Płock from 1992 and Orlen Płock in 2000, and has been Wisła Płock again since 7 June 2002. Its home is the Kazimierz Górski Stadium, capacity 15,004.",
+        "It lost the 2002-03 Polish Cup final, won the cup in 2005-06 and the Super Cup in 2006, and finished fourth in the Ekstraklasa in 2004-05, its best place."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wis%C5%82a_P%C5%82ock"
+      ]
+    },
+    "pfc-cherno-more-varna": {
+      "hook": "The Varna club that held four Bulgarian titles from the 1920s and 1930s and won the cup in 2015.",
+      "history": [
+        "The Varna club was founded on 3 March 1913 as the football branch of SC Galata, although many supporters date its origins to 1909. It won the Bulgarian title in 1925, 1926, 1934 (as Vladislav) and 1937-38 (as Ticha), and has been called Cherno More since 1959.",
+        "Its ground is the Stadion Ticha, completed in 1935. Communist-era mergers and renamings after the Second World War changed its identity several times, and its next trophy was the Bulgarian Cup of 2014-15."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PFC_Cherno_More_Varna"
+      ]
+    },
+    "nk-slaven-belupo": {
+      "hook": "The Koprivnica club, Croatian runners-up in 2008 and cup finalist in 2007.",
+      "history": [
+        "The Koprivnica club traces its present form to 20 August 1912, when HŠK Slaven was founded, although the infobox gives 1907. It was SD Podravka from 1953, NK Slaven from 1958, and took its current name after a sponsorship with the Belupo company.",
+        "It reached the Croatian Cup final in 2007, losing 2-1 on aggregate to Dinamo Zagreb, and was league runner-up in 2008. It has not been relegated from the top flight since it first came up in 1997, and plays at the Ivan Kušek-Apaš stadium, capacity 3,134."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Slaven_Belupo"
+      ]
+    },
+    "fc-sopron": {
+      "hook": "The Sopron club that won the Hungarian Cup in 2005 and was dissolved in 2008.",
+      "history": [
+        "FC Sopron was founded in 1921 in Sopron, near the Austrian border, and was MATÁV Sopron from 1994 with a short Compaq interlude. It won the Hungarian Cup on 11 May 2005, beating Ferencváros 5-1 in the final at the Sóstói Stadion.",
+        "After the club was sold in 2007 its licence was withdrawn in January 2008 over unpaid taxes and payments, and it was dissolved. Soproni VSE replaced it and later reached the second division."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Sopron"
+      ]
+    },
+    "fc-rubin-kazan": {
+      "hook": "The Kazan club that won the Russian league in 2008 and 2009.",
+      "history": [
+        "Rubin Kazan was founded on 20 April 1958 as Iskra and plays in Kazan, Tatarstan. It never played in the Soviet Top League, joined the Russian First Division in 1992 and first reached the Premier League in 2003.",
+        "It won the Russian Premier League in 2008 and 2009 and the Russian Cup in 2011-12. It was relegated in 2022 and returned on 20 May 2023. Its home is the Ak Bars Arena, capacity 45,379."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Rubin_Kazan"
+      ]
+    },
+    "korona-kielce": {
+      "hook": "The Kielce club, Polish Cup finalist in 2007, formed in 1973 from Iskra and SHL.",
+      "history": [
+        "Korona Kielce was founded on 10 July 1973 by a merger of two Kielce clubs, Iskra and SHL. Sponsorship from Kolporter began in 2002, and in 2005 it won the second tier and reached the top flight for the first time.",
+        "It lost the Polish Cup final of 2006-07 and was relegated in 2008 after involvement in match-fixing in 2003-04. Its best Ekstraklasa place is fifth, in 2011-12 and 2016-17, and it returned to the top flight in 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Korona_Kielce"
+      ]
+    },
+    "jagiellonia-bialystok": {
+      "hook": "The Białystok club, Polish Cup winner in 2010 and champion for the first time in 2024.",
+      "history": [
+        "Jagiellonia was founded on 30 May 1920 by soldiers of the reserve battalion of the 42nd Infantry Regiment in Białystok, and took the Jagiellonia name in 1932. It was dissolved in 1938 over money, and revivals and mergers led to a re-establishment in 1957.",
+        "It won the Polish Cup in 2009-10, beating Pogoń Szczecin, and its first Ekstraklasa championship in 2023-24. Its ground is the Chorten Arena, capacity 22,432."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jagiellonia_Bia%C5%82ystok"
+      ]
+    },
+    "sandefjord-fotball": {
+      "hook": "The Sandefjord club formed in 1998 that lost the 2006 Norwegian Cup final.",
+      "history": [
+        "Sandefjord Fotball was formed on 10 September 1998 by the parent clubs IL Runar and Sandefjord Ballklubb. It won the 2. divisjon in 1999 and was promoted from the first division in 2005 and 2008.",
+        "It was the Norwegian Cup runner-up in 2006 and won the first division in 2014. It plays at the Jotun Arena, opened on 21 July 2007, capacity 6,582."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sandefjord_Fotball"
+      ]
+    },
+    "aalesunds-fk": {
+      "hook": "The Ålesund club that won the Norwegian Cup in 2009 and 2011.",
+      "history": [
+        "Aalesunds FK was founded on 25 June 1914 in Ålesund and has played since 2005 at the Color Line Stadion, capacity 10,778. It won the first division in 2019.",
+        "It won the Norwegian Cup for the first time in 2009, beating Molde in the final, which gave it a Europa League place, and again in 2011, beating Brann."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aalesunds_FK"
+      ]
+    },
+    "randers-fc": {
+      "hook": "The 2003 Randers club of six local sides that won the Danish Cup in 2006.",
+      "history": [
+        "Randers FC was founded on 1 January 2003 by six local clubs, among them Randers Freja, whose licence it built on. It finished fourth in the 1st Division in its first season, was promoted in 2003-04 and won the Danish Cup in 2005-06.",
+        "It was third in the Superliga in 2012-13 and reached that season's cup final, and won the cup again in 2020-21. Its ground is the Cepheus Park Randers, capacity 10,300."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Randers_FC"
+      ]
+    },
+    "fc-amkar-perm": {
+      "hook": "The Perm club of a fertiliser company, in the Russian top flight 2004 to 2018, cup finalist in 2008.",
+      "history": [
+        "Amkar was created in 1994 to represent the Perm Inorganic Fertilizer Company, won the First Division in 2003 and played in the Russian Premier League from 2004 to 2018, its best place being fourth in 2008.",
+        "It lost the 2008 Russian Cup final to CSKA Moscow on penalties. The Russian Football Union withdrew its licence in June 2018 and the club announced it would be dissolved; it was re-established in August 2020 as an amateur club. Its ground is the Zvezda Stadium, capacity 14,999."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Amkar_Perm"
+      ]
+    },
+    "fc-senec": {
+      "hook": "The Senec club that won the Slovak Cup in 2002 and merged with DAC in 2008.",
+      "history": [
+        "The club from Senec was founded in 1990 as Koba Senec and called FC Senec from 2004. It won the Slovak Cup and Super Cup in 2002, lost the 2007 cup final and finished sixth in the league in 2006-07, its best place.",
+        "After the 2007-08 season it merged with FK DAC 1904 Dunajská Streda. Its ground was the NTC Senec, capacity 3,264."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Senec"
+      ]
+    },
+    "fc-khimki": {
+      "hook": "The Khimki club, Russian Cup finalist in 2005, dissolved in 2025.",
+      "history": [
+        "FC Khimki, from the town of Khimki about 18 km north-west of central Moscow, was founded in 1997 according to its infobox, from a merger of Rodina and Novator. It won the National Football League in 2006 and lost the 2005 Russian Cup final 0-1 to CSKA.",
+        "It reached the Premier League for 2020-21 and was refused a licence over debts in May 2025; it was officially dissolved on 18 June 2025. Its ground was the Arena Khimki, capacity 18,636."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Khimki"
+      ]
+    },
+    "fc-wil": {
+      "hook": "The Wil club, founded by two English workers in 1900, that won the Swiss Cup in 2004.",
+      "history": [
+        "FC Wil was founded in 1900 in eastern Switzerland by two English workers, as FC Stella, became FC Fors in 1902 and took the name Wil in 1907. It was inactive in wartime and revived in 1920.",
+        "Christian Gross, as player-manager from 1988 to 1993, led it to two promotions. It reached the top flight for the first time in 2002-03 and won the Swiss Cup in 2003-04. Its ground is the Lidl Arena, capacity 6,048."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Wil"
+      ]
+    },
+    "fc-karnten": {
+      "hook": "The Klagenfurt club that won the Austrian Cup in 2001 and ceased operations in 2009.",
+      "history": [
+        "FC Kärnten came from KSK Klagenfurt, founded in 1920, and took its name in 1999 after a merger with a Villach club. It won the Austrian Cup in 2000-01 and lost the 2002-03 final, and played in the Bundesliga until it was relegated in 2004.",
+        "It fell to the Regional League in 2008, went into administration in November 2008 and ceased operations on 21 January 2009. A rival club, SK Austria Kärnten, had been founded in June 2007."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_K%C3%A4rnten"
+      ]
+    },
+    "nk-istra-1961": {
+      "hook": "The Pula club, once the shipyard's Uljanik, renamed Istra 1961 in 2007.",
+      "history": [
+        "The Pula club began as NK Uljanik, founded by the Pula shipyard in 1948 according to the infobox, and was restarted in 1964. It was NK Pula 1856 in 2004-05, Pula Staro Češko in 2005 and Pula in 2006, and became Istra 1961 in 2007 after a fan group's ultimatum, with the city's yellow and green colours.",
+        "It lost the 2002-03 Croatian Cup final to Hajduk Split, 5-0 on aggregate, and made its first top-flight season in 2004-05, finishing tenth. It plays at the Stadion Aldo Drosina, capacity 10,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Istra_1961"
+      ]
+    },
+    "ac-bellinzona": {
+      "hook": "The Ticino club that reached the Swiss top flight in 2008 and went bankrupt in 2013.",
+      "history": [
+        "AC Bellinzona was founded in 1904 in Bellinzona, Ticino, and plays at the Stadio Comunale, capacity 5,000. It reached the top flight for 2008-09 after a relegation play-off win over St. Gallen.",
+        "The club was declared bankrupt before the 2013-14 season, rejoined professional football in 2014-15 and won the Promotion League in 2021-22."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AC_Bellinzona"
+      ]
+    },
+    "fc-vion-zlate-moravce": {
+      "hook": "The small Zlaté Moravce club that won the Slovak Cup in 2007 as a second-tier side.",
+      "history": [
+        "FC ViOn was founded on 22 January 1995 in Zlaté Moravce and played in regional leagues until it was promoted to the Second Division in 2004. In 2006-07, still in the second tier, it won the Slovak Cup, beating FC Senec 4-0 in the final.",
+        "That win took it to the 2007-08 UEFA Cup, where it beat FC Alma-Ata and lost 5-0 on aggregate to Zenit St. Petersburg. It plays at the ViOn Aréna, capacity 4,006."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_ViOn_Zlat%C3%A9_Moravce"
+      ]
+    },
+    "kayseri-erciyesspor": {
+      "hook": "The Kayseri club that swapped names with its neighbour in 2004 and lost the 2007 Turkish Cup final.",
+      "history": [
+        "The club was founded in 1966 as Kayserispor by the merger of Erciyesspor, Sanayispor and Ortaanadoluspor. Before 2004-05 two Kayseri clubs swapped names, chairmen and managers, and it became Kayseri Erciyesspor with blue and black colours.",
+        "It lost the 2006-07 Turkish Cup final to Beşiktaş and won the First League in 2012-13. After several relegations it withdrew before the 2018-19 amateur season and was dissolved in 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kayseri_Erciyesspor"
+      ]
+    },
+    "fk-haugesund": {
+      "hook": "The Haugesund club, formed in 1993, that lost the Norwegian Cup final in 2007.",
+      "history": [
+        "FK Haugesund was formed on 28 October 1993 by the merger of Djerv 1919 and SK Haugar and plays at Haugesund Stadion, capacity 8,754. It was in the top division in 1996-98 and 2000, and from 2010 to 2025.",
+        "It lost the Norwegian Cup final in 2007 and in 2019, and its best league finish is third, in 2013. It entered the Europa League qualifying rounds in 2014-15, 2017-18 and 2019-20."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Haugesund"
+      ]
+    },
+    "fc-zbrojovka-brno": {
+      "hook": "The Brno club, Czechoslovak champion in 1978, known as 1. FC Brno from 2002 to 2010.",
+      "history": [
+        "The Brno club was founded in 1913 as SK Židenice and became Zbrojovka Brno, after a firearms factory. It won the Czechoslovak First League in 1977-78 and lost the 1992-93 Czech Cup final.",
+        "It was FC Boby Brno from 1992, then Stavo Artikel and, from 2002 to 2010, 1. FC Brno, taking back the name FC Zbrojovka Brno in 2010. It has played at what is now the ShipEx Arena, capacity 10,600, since 2001."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Zbrojovka_Brno"
+      ]
+    },
+    "fc-metalist-kharkiv": {
+      "hook": "The Kharkiv works club, Soviet Cup winner in 1988, which ceased operations in 2016.",
+      "history": [
+        "Metalist was founded on 11 December 1925 as a team of the Kharkiv Steam Locomotive Factory and has used the name Metalist since 1967. It won the Soviet Cup in 1987-88 and joined the Ukrainian top tier when the Soviet Union ended.",
+        "In 2016 the football federation barred it from professional competition over unpaid wages and the club ceased operations; the page says it was liquidated between 2017 and 2019. A new club, Metal Kharkiv, was formed in 2019. Its stadium opened in 1926 and holds 40,003."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Metalist_Kharkiv"
+      ]
+    },
+    "fc-zlin": {
+      "hook": "The Zlín club of the Baťa shoe works, Czech Cup winner in 2017, known as Tescoma Zlín from 2002 to 2012.",
+      "history": [
+        "The Zlín club was founded in 1919 as SK Zlín and was SK Baťa Zlín from 1922 and TJ Gottwaldov from 1958. It was FC Tescoma Zlín from 2002 to 2012 and FC Fastav Zlín until 2022.",
+        "It won the Czechoslovak Cup in 1969-70 and the Czech Cup in 2016-17, beating SFC Opava 1-0 in the final. Its ground is the Letná Stadion, capacity 5,898. After winning the second division in 2024-25 it returned to the Czech First League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Fastav_Zl%C3%ADn"
+      ]
+    },
+    "fk-borac-cacak": {
+      "hook": "The Čačak club founded by union workers in 1926, fourth in the Serbian SuperLiga in 2008.",
+      "history": [
+        "FK Borac was founded on 1 May 1926 in Čačak by a group of union workers, its first president a carpenter, Jovan Jolović. It reached the Second Federal League in 1962 and the top flight for the first time in 1994.",
+        "In 2008 it finished fourth in the Serbian SuperLiga and entered European competition for the first time, in the 2008-09 UEFA Cup qualifying rounds. It was expelled from the First League in July 2019 over unpaid taxes and player debts."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Borac_%C4%8Ca%C4%8Dak"
+      ]
+    },
+    "fc-mariupol": {
+      "hook": "The Mariupol steelworks club, called Illichivets from 2002 to 2017.",
+      "history": [
+        "The Mariupol club was founded in 1960 as Azovstal, sponsored by the Azovstal iron and steel works, and was renamed Illichivets in 2002 after the Illich Steel and Iron Works took it over. It became FC Mariupol in 2017.",
+        "It won the First League in 2007-08 and 2016-17. It dropped out of competition during the siege of Mariupol in 2022 and was disqualified from the Ukrainian league in October 2025. Its ground was the Volodymyr Boyko Stadium, capacity 12,680."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Mariupol"
+      ]
+    },
+    "fc-thun": {
+      "hook": "The Thun club, Swiss runners-up in 2005 and in the Champions League that autumn.",
+      "history": [
+        "FC Thun was founded on 1 May 1898. It first reached the top flight in 1953-54 and came back in 2001-02, and in 2004-05 finished runner-up in the Swiss championship, which took it into the group stage of the 2005-06 Champions League.",
+        "It was relegated in 2019-20 after losing a play-off to Vaduz and won the Challenge League in 2024-25. Its ground, inaugurated in 2011 as Arena Thun, has been the Stockhorn Arena since 2014, capacity 10,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Thun"
+      ]
+    },
+    "fk-mlada-boleslav": {
+      "hook": "The Mladá Boleslav club of the Škoda works, Czech Cup winner in 2011 and 2016.",
+      "history": [
+        "FK Mladá Boleslav traces its roots to a student team of 1902 and, officially, to Mladoboleslavský SK of 1910. It was TJ Auto Škoda Mladá Boleslav from 1966 to 1990 and took its present name in 1995.",
+        "Bought in 2001 by the construction company Gema, it first reached the Czech First League in 2003-04, finished runner-up in 2005-06 and won the Czech Cup in 2010-11 and 2015-16. Its ground is the Lokotrans Aréna, capacity 5,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+      ]
+    },
+    "nk-zadar": {
+      "hook": "The Zadar club, a founding member of the Croatian First League in 1992, dissolved in 2020.",
+      "history": [
+        "NK Zadar came from the Fiskulturno društvo Zadar of 26 April 1945, whose football department became NK Zadar on 9 February 1949. It was a founding member of the Croatian First League in 1992 and played in the top tier in 1992-99, 2001-05 and 2007-15.",
+        "It was administratively relegated to the Third League after 2018-19 and dissolved in July 2020 because of bankruptcy, with HNK Zadar as its formal successor. It played at the Stadion Stanovi, opened in 1979."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Zadar"
+      ]
+    },
+    "nk-inter-zapresic": {
+      "hook": "The Zaprešić club of the Jugokeramika ceramics works, Croatian runners-up in 2005, dissolved in 2022.",
+      "history": [
+        "The Zaprešić club was founded on 25 June 1929 as NK Sava and was NK Jugokeramika from 1962, after a local ceramics factory, then NK Inker Zaprešić from 1991 and NK Inter Zaprešić from 2003. It won the Croatian Cup in 1992, the first season of the Croatian top flight.",
+        "It finished runner-up in the league in 2004-05 and made its European debut in the 2005-06 UEFA Cup, losing to Red Star Belgrade. It was dissolved in July 2022 over financial problems. Its ground was the Stadion ŠRC Zaprešić, opened in 1962."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Inter_Zapre%C5%A1i%C4%87"
+      ]
+    },
+    "diosgyori-vtk": {
+      "hook": "The Miskolc ironworks club, twice Hungarian Cup winner (1977, 1980).",
+      "history": [
+        "Diósgyőri VTK, from the Diósgyőr district of Miskolc, was founded on 6 February 1910 by local working-class youth as the sports club of the ironworks. It has spent most of its history in the top tier, with third place in 1978-79 and Hungarian Cup wins in 1976-77 and 1979-80.",
+        "It has no top-flight title. Its longest uninterrupted top-flight run lasted from 2011 to 2021. Its new stadium was officially opened on 5 May 2018, capacity 15,325."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+      ]
+    },
+    "kaposvari-rakoczi-fc": {
+      "hook": "The Kaposvár club formed by sugar-factory workers in 1923, in the Hungarian top flight in the 2000s.",
+      "history": [
+        "Kaposvári Rákóczi FC was formed on 15 August 1923 by workers at a local sugar factory. It won the second division in 1979-80, which brought promotion to the top flight, and again in 1986-87.",
+        "It was relegated from the top flight in 2014 and dropped to the county league in 2015, won it in 2015-16, and returned to the top flight after finishing second in 2018-19 before being relegated in June 2020. Its ground is the Rákóczi Stadion, capacity 7,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kaposv%C3%A1ri_R%C3%A1k%C3%B3czi_FC"
+      ]
+    },
+    "pfc-marek-dupnitsa": {
+      "hook": "The Dupnitsa club formed by four local clubs in 1947 that won the Bulgarian Cup in 1978.",
+      "history": [
+        "Marek was formed in 1947, according to the page's text, from four Dupnitsa clubs, although its infobox gives 1915. It first reached the top flight in 1948 and has spent 29 seasons there, the last in 2015.",
+        "It won the Bulgarian Cup in 1978 and played the 1977-78 UEFA Cup after a third place in the league. After relegation in 2015 the owners dissolved the club and registered FC Marek 1915."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PFC_Marek_Dupnitsa"
+      ]
+    },
+    "fc-politehnica-iasi-1945": {
+      "hook": "The Iași students' club of 1945, in the Romanian top flight 28 seasons until 2010.",
+      "history": [
+        "Politehnica Iași was founded on 27 April 1945 by students of the Technical University of Iași and was renamed Politehnica within a month. It spent twenty-eight seasons in the Romanian top flight between 1960 and 2010 and won the second division six times, the last in 2003-04.",
+        "After financial trouble it fell to the third tier in 2001 and merged that year with Unirea 2000. It was relegated from Liga I in 2010 and went bankrupt; the club formed in 2010 regards itself as its continuation. Its ground was the Emil Alexandrescu Stadium, capacity 11,390."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Politehnica_Ia%C8%99i_(1945)"
+      ]
+    },
+    "ofc-belasitsa-petrich": {
+      "hook": "The Petrich club that reached the Bulgarian top flight in 1980 and finished sixth in 2006.",
+      "history": [
+        "Belasitsa was founded in 1923 in Petrich as FC Manush Voivoda and took the name DFS Belasitsa in 1957 after several local clubs merged. It reached the top flight in 1980 and the Bulgarian Cup semi-finals in 1981, where it lost 6-0 to Botev Plovdiv.",
+        "It spent most of the 2000s in the top flight, finishing sixth in 2005-06, its best place, before being relegated in 2009. After financial and administrative trouble it dropped to the regional amateur league and won the Southwest Third League in 2021-22. Its ground is the Stadion Tsar Samuil, capacity 9,500."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PFC_Belasitsa_Petrich"
+      ]
+    },
+    "gif-sundsvall": {
+      "hook": "The Sundsvall club founded in a café in 1903, in Allsvenskan from 2015 to 2019.",
+      "history": [
+        "GIF Sundsvall was formed on 25 August 1903 at Matilda Anderssons Café in Sundsvall and for years was mainly a club for teetotallers, until alcohol restrictions eased in 1920. It reached Sweden's top tier in 1965 and has moved between divisions since.",
+        "It played in Allsvenskan in 2015-19 and has been Superettan runner-up in 2011, 2014 and 2021. Its ground, now the NP3 Arena, was inaugurated in August 1903 and holds 8,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/GIF_Sundsvall"
+      ]
+    },
+    "gefle-if": {
+      "hook": "The Gävle club founded in 1882 that reached the Swedish top flight in 2004.",
+      "history": [
+        "Gefle IF was founded on 5 December 1882 in Gävle as Gefle SK and changed to its present name only months later. It began as a winter-sports club, with rowing as its only summer activity, and started regular football training in 1896 under the English-born Robert Carrick.",
+        "It won the Rosenska Pokalen in 1899, 1900 and 1902 and skipped the national championship because of travel costs. It moved between the second and third tiers for much of the 20th century and reached the top flight in 2004. Its ground, the Gavlevallen, opened for the 2015 season, capacity 6,500."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gefle_IF"
+      ]
+    },
+    "fc-saturn-ramenskoye": {
+      "hook": "The Ramenskoye club of the Moscow region, in the Russian Premier League in the 2000s and dissolved in 2011.",
+      "history": [
+        "Saturn was founded in 1946 in Ramenskoye as Krylya Sovetov and has been called Saturn since 1960, with a spell as Saturn-REN TV in 2002-04. Based in Ramenskoye, it represents all of Moscow Oblast and played at the Saturn Stadium, capacity 14,685.",
+        "It was dissolved in January 2011 because of large debts and re-formed on the base of FC Saturn-2, rejoining the professional league for 2013-14. In 2006 it set a Russian Premier League record of 16 drawn matches in a season."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Saturn_Ramenskoye"
+      ]
+    },
+    "fc-shinnik-yaroslavl": {
+      "hook": "The Yaroslavl tyre-factory club, founded in 1957 as Khimik.",
+      "history": [
+        "Shinnik was founded in Yaroslavl in 1957 as Khimik and from 1961 was affiliated with the Yaroslavl Tyre Factory, taking a new name and logo. In USSR championships it played 1,346 matches.",
+        "It plays at the Shinnik Stadium, capacity 22,990, and competes in the Russian First League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Shinnik_Yaroslavl"
+      ]
+    },
+    "denizlispor": {
+      "hook": "The Denizli club that beat Lyon in the UEFA Cup of 2002.",
+      "history": [
+        "Denizlispor was formed on 26 May 1966 by merging two youth sports clubs from the Çaybaşı district of Denizli. In 2001-02 it finished fifth in the Süper Lig and in the UEFA Cup beat Lorient, Sparta Prague and Lyon before losing to Porto in the fourth round.",
+        "It won the First League in 2018-19 and reached the Turkish Cup semi-finals in 1984-85, 2004-05 and 2005-06. It plays at the Denizli Atatürk Stadium, built in 1950, capacity 18,745, and dropped out of professional football after 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Denizlispor"
+      ]
+    },
+    "fc-volyn-lutsk": {
+      "hook": "The Lutsk club formed in 1960, sponsored for years by the car plant as Torpedo.",
+      "history": [
+        "Volyn Lutsk took its name on 3 April 1960 under the Avanhard sports society, when Lutsk gained a place in the Soviet second tier. It was Torpedo from 1968, after the Lutsk Automobile Plant became its sponsor.",
+        "It won the Ukrainian SSR championship in 1989 but lost the promotion play-off, joined the Ukrainian Premier League in 1992 and won the First League in 2001-02 to return to the top flight. Its ground is the Avanhard Stadium, capacity 12,080."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Volyn_Lutsk"
+      ]
+    },
+    "fc-obolon-kyiv": {
+      "hook": "The Kyiv brewery club formed in 1992, in the Ukrainian top flight 2002 to 2005.",
+      "history": [
+        "Obolon was formed on 13 June 1992 by enthusiasts at the Zmina sports school in Kyiv and was sponsored by the Obolon brewery from 1999 to 2013, playing in the Obolonskyi District. It played in the top flight from 2002 to 2005 and from 2009 to 2012.",
+        "In early 2013 it withdrew from the First League over funding problems and was re-formed as Obolon-Brovar in amateur competitions, taking the name Obolon again in 2020. It returned to the top flight for 2023-24. Its ground is the Obolon Arena, capacity 5,100."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+      ]
+    },
+    "fc-zorya-luhansk": {
+      "hook": "The Luhansk club that won the Soviet league in 1972 as Zaria Voroshilovgrad.",
+      "history": [
+        "Zorya's roots are a 1923 factory team, Metalist, of the Luhansk steam locomotive plant; the modern club was formed in 1964 when the factory sports club merged with Trudovi Rezervy. In 1972, as Zaria Voroshilovgrad, it won the Soviet Top League.",
+        "It has been Zorya Luhansk since 1996 and won the Ukrainian First League in 2005-06. It was runner-up in the Ukrainian Cup in 2015-16 and 2020-21. After 2014 the team moved to Zaporizhzhia because of the war in Donbas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+      ]
+    },
+    "gks-gornik-leczna": {
+      "hook": "The Łęczna miners' club founded in 1979, in the Polish top flight from 2003.",
+      "history": [
+        "Górnik Łęczna was founded on 20 September 1979 for local coal miners, with heavy funding later from the nearby Bogdanka mine, which helped it climb quickly. It reached the Ekstraklasa in 2003 and played there until 2007, when a match-fixing scandal sent it down to the third tier.",
+        "It won the second division in 2007-08 and again in 2019-20, and was named GKS Bogdanka for sponsorship from 2011 until it announced a return to the old name in July 2013. Its ground is the Stadion Górnika, capacity 7,200."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/G%C3%B3rnik_%C5%81%C4%99czna"
+      ]
+    },
+    "mzks-arka-gdynia": {
+      "hook": "The Gdynia port workers' club, first Baltic coast side to win the Polish Cup, in 1979.",
+      "history": [
+        "Arka Gdynia was founded in 1929 by workers of the Port of Gdynia. In 1979 it became the first club from Poland's Baltic coast to win the Polish Cup, and it won the cup again in 2016-17 together with the Super Cups of 2017 and 2018.",
+        "It was relegated from the top flight in 1982, returned in 2005 and went down again in 2011, then won the I liga in 2015-16. It plays at the Stadion GOSiR, completed in 2011, capacity 15,139."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arka_Gdynia"
+      ]
+    },
+    "ksv-roeselare": {
+      "hook": "The Roeselare club that reached the Belgian top flight in 2005 and was dissolved in 2020.",
+      "history": [
+        "KSV Roeselare was formed on 1 July 1999 by the merger of K.S.K. Roeselare and K.F.C. Roeselare, and kept matricule 134. It was promoted for the first time in 2005 by winning the second division play-off and played in the top flight from 2005-06 to 2009-10.",
+        "It was runner-up in the First Division B in 2016-17. After relegation to the third tier and bankruptcy the club was dissolved in 2020. Its ground was the Schiervelde Stadion, capacity 9,490."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/K.S.V._Roeselare"
+      ]
+    },
+    "ksc-lokeren": {
+      "hook": "The Lokeren club, Belgian Cup winner in 2012 and 2014, declared bankrupt in 2020.",
+      "history": [
+        "The club was founded on 22 January 1923 as Racing Club Lokeren. A 1970 merger created Koninklijke Sporting Club Lokeren, which first reached the top flight in 1974-75 and finished second in 1980-81, reaching that season's cup final.",
+        "It won the Belgian Cup in 2011-12 and 2013-14 and was relegated in 2018. On 20 April 2020 it was declared bankrupt with debts of 5 million euros and agreed to merge with KSV Temse into a new club starting in the fourth level. Its ground was the Daknamstadion, capacity 12,136."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/K.S.C._Lokeren_Oost-Vlaanderen"
+      ]
+    },
+    "mfk-ruzomberok": {
+      "hook": "The Ružomberok club that won the Slovak league and cup in its centenary year, 2006.",
+      "history": [
+        "The Ružomberok club was founded in 1906, as Rózsahegyi Sport Club according to its infobox and Concordia Ružomberok in the text, and wears white, yellow and red, the colours of the town flag. It rose to the Second Division in 1993 and to the top flight in 1997.",
+        "In its centenary year, 2006, it won the Slovak league and the Slovak Cup; it won the cup again in 2023-24. Its ground is the Štadión pod Čebraťom, capacity 4,876."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+      ]
+    }
+  }
+}
