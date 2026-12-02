@@ -2353,6 +2353,535 @@
   "notes": "R-185: 1969-70 French Division 1 final table (P W D L GF GA Pts): Saint-Etienne 34 25 6 3 88 30 56; Marseille 34 18 9 7 75 41 45; RC Paris-Sedan 34 17 8 9 54 42 42; Angouleme 34 12 14 8 53 43 38; Strasbourg 34 15 6 13 65 55 36; Bordeaux 34 13 10 11 54 48 36; Angers 34 13 9 12 53 53 35; Metz 34 13 8 13 50 44 34; Sochaux 34 12 10 12 48 55 34; Nantes 34 13 7 14 62 56 33; Nimes 34 13 6 15 60 55 32; Rouen 34 10 12 12 41 45 32; Red Star 34 11 8 15 45 67 30; Rennes 34 9 11 14 52 73 29; Lyon 34 12 4 18 57 78 28; Ajaccio 34 11 4 19 34 51 26; Bastia 34 10 4 20 50 74 24; Valenciennes 34 8 6 20 32 63 22. Champions Saint-Etienne (sixth title); Rouen relegated (they gave up professional status), Ajaccio and Valenciennes were spared when the division grew to 20 clubs. Top scorer Herve Revelli (Saint-Etienne), 28 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
  },
  {
+  "id": "press-1967-0630-yugoslav-first-league-1966-67-sarajevo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1967-06-30",
+  "effective": "1967-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1967-0630-yugoslav-first-league-1966-67-sarajevo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1966%E2%80%9367_Yugoslav_First_League"
+  ],
+  "notes": "R-185: 1966-67 Yugoslav First League final table (P W D L GF GA Pts): Sarajevo 30 18 6 6 51 29 42; Dinamo Zagreb 30 15 10 5 42 21 40; Partizan 30 14 10 6 52 28 38; Vojvodina 30 12 9 9 40 39 33; Red Star Belgrade 30 12 8 10 53 46 32; Zeljeznicar 30 14 4 12 43 42 32; Hajduk Split 30 12 7 11 43 28 31; Vardar 30 13 5 12 41 44 31; Radnicki Nis 30 13 4 13 32 35 30; Velez 30 9 10 11 35 41 28; Rijeka 30 9 9 12 37 39 27; NK Zagreb 30 10 7 13 34 48 27; OFK Belgrade 30 8 7 15 36 37 23; Olimpija 30 9 5 16 33 47 23; Sutjeska Niksic 30 8 6 16 30 58 22; Celik 30 7 7 16 20 40 17. Champions Sarajevo (first title); Sutjeska Niksic and Celik Zenica relegated. Celik were docked 4 points (7 wins and 7 draws = 21, printed 17). Top scorer Mustafa Hasanagic (Partizan), 18 goals. Yugoslavia is staged as serbia. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1968-0630-yugoslav-first-league-1967-68-red-star-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1968-06-30",
+  "effective": "1968-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1968-0630-yugoslav-first-league-1967-68-red-star-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1967%E2%80%9368_Yugoslav_First_League"
+  ],
+  "notes": "R-185: 1967-68 Yugoslav First League final table (P W D L GF GA Pts): Red Star Belgrade 30 16 11 3 64 30 43; Partizan 30 15 8 7 45 31 38; Dinamo Zagreb 30 12 11 7 45 33 35; Hajduk Split 30 12 10 8 44 37 34; Zeljeznicar 30 12 9 9 44 34 33; Vardar 30 10 10 10 31 37 30; Sarajevo 30 13 3 14 46 39 29; Proleter Zrenjanin 30 10 9 11 35 44 29; Radnicki Nis 30 13 2 15 36 48 28; NK Zagreb 30 10 7 13 53 54 27; Olimpija 30 9 9 12 33 46 27; Maribor 30 8 11 11 38 53 27; Vojvodina 30 7 12 11 28 30 26; Velez 30 9 8 13 33 40 26; OFK Belgrade 30 9 7 14 38 46 25; Rijeka 30 8 7 15 37 48 23. Champions Red Star Belgrade (eighth title); nobody relegated (the league grew to 18 clubs). Top scorer Slobodan Santrac (OFK Belgrade), 22 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1969-0630-yugoslav-first-league-1968-69-red-star-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1969-06-30",
+  "effective": "1969-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1969-0630-yugoslav-first-league-1968-69-red-star-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1968%E2%80%9369_Yugoslav_First_League"
+  ],
+  "notes": "R-185: 1968-69 Yugoslav First League final table (P W D L GF GA Pts): Red Star Belgrade 34 18 12 4 75 30 48; Dinamo Zagreb 34 20 5 9 75 33 45; Partizan 34 13 14 7 55 40 40; Vojvodina 34 15 9 10 42 44 39; Zeljeznicar 34 15 8 11 51 38 38; Hajduk Split 34 11 16 7 47 38 38; Radnicki Nis 34 12 10 12 35 36 34; Velez 34 9 16 9 41 45 34; Celik 34 11 11 12 42 41 33; Vardar 34 12 9 13 37 36 33; Sarajevo 34 10 13 11 38 44 33; Olimpija 34 11 11 12 32 41 33; Bor 34 9 13 12 35 46 31; OFK Belgrade 34 13 4 17 43 52 30; NK Zagreb 34 11 7 16 41 59 29; Maribor 34 7 14 13 33 57 28; Rijeka 34 9 5 20 31 52 23; Proleter Zrenjanin 34 7 9 18 24 45 23. Champions Red Star Belgrade (ninth title); Rijeka and Proleter Zrenjanin relegated. Top scorer Vojin Lazarevic (Red Star), 22 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1970-0630-yugoslav-first-league-1969-70-red-star-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-06-30",
+  "effective": "1970-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-0630-yugoslav-first-league-1969-70-red-star-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1969%E2%80%9370_Yugoslav_First_League"
+  ],
+  "notes": "R-185: 1969-70 Yugoslav First League final table (P W D L GF GA Pts): Red Star Belgrade 34 20 6 8 67 37 46; Partizan 34 16 12 6 47 27 44; Velez 34 17 9 8 64 44 43; Zeljeznicar 34 17 9 8 52 33 43; OFK Belgrade 34 13 12 9 53 32 38; Dinamo Zagreb 34 13 12 9 47 42 38; Hajduk Split 34 16 5 13 51 37 37; Radnicki Nis 34 14 9 11 36 33 37; Sloboda Tuzla 34 11 13 10 35 34 35; Maribor 34 13 7 14 40 51 33; Vojvodina 34 11 10 13 38 42 32; Sarajevo 34 9 12 13 32 42 30; Celik 34 10 10 14 35 48 30; Bor 34 6 16 12 32 47 28; Radnicki Kragujevac 34 11 5 18 34 42 27; Olimpija 34 13 4 17 43 52 27; Vardar 34 9 8 17 25 46 26; NK Zagreb 34 4 7 23 22 64 15. Champions Red Star Belgrade (tenth title); Vardar and NK Zagreb relegated. Olimpija had three points docked after a disciplinary ruling tied to a match-fixing attempt (13 wins and 4 draws = 30, printed 27). Top scorers Dusan Bajevic (Velez) and Slobodan Santrac (OFK Belgrade), 20 goals each. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1967-0630-czechoslovak-first-league-1966-67-sparta-prague-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1967-06-30",
+  "effective": "1967-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1967-0630-czechoslovak-first-league-1966-67-sparta-prague-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1966%E2%80%9367_Czechoslovak_First_League"
+  ],
+  "notes": "R-185: 1966-67 Czechoslovak First League final table (P W D L GF GA Pts): Sparta Prague 26 18 3 5 53 21 39; Slovan Bratislava 26 14 7 5 33 17 35; Spartak Trnava 26 16 2 8 53 26 34; Dukla Prague 26 15 3 8 52 27 33; Slavia Prague 26 12 6 8 39 37 30; Jednota Trencin 26 11 7 8 40 29 29; Jednota Zilina 26 9 8 9 43 41 26; VSS Kosice 26 9 6 11 27 26 24; Sklo Union Teplice 26 9 4 13 23 36 22; Inter Bratislava 26 9 3 14 36 36 21; Bohemians Prague 26 8 4 14 24 52 20; Lokomotiva Kosice 26 6 6 14 16 46 18; Spartak ZJS Brno 26 7 3 16 24 49 17; Spartak Hradec Kralove 26 5 6 15 28 48 16. Champions Sparta Prague; Spartak ZJS Brno and Spartak Hradec Kralove relegated. Top scorer Jozef Adamec (Spartak Trnava), 21 goals (the page text names Adamec without a club). Czechoslovakia is staged as czech-republic. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1968-0630-czechoslovak-first-league-1967-68-spartak-trnava-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1968-06-30",
+  "effective": "1968-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1968-0630-czechoslovak-first-league-1967-68-spartak-trnava-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1967%E2%80%9368_Czechoslovak_First_League"
+  ],
+  "notes": "R-185: 1967-68 Czechoslovak First League final table (P W D L GF GA Pts): Spartak Trnava 26 15 5 6 57 26 35; Slovan Bratislava 26 13 4 9 36 20 30; Jednota Trencin 26 12 6 8 37 29 30; Dukla Prague 26 14 2 10 44 40 30; VSS Kosice 26 12 5 9 43 33 29; Inter Bratislava 26 11 6 9 49 38 28; Sparta Prague 26 12 4 10 38 33 28; Slavia Prague 26 11 6 9 39 38 28; Sklo Union Teplice 26 10 5 11 25 32 25; Lokomotiva Kosice 26 7 11 8 22 31 25; Banik Ostrava 26 7 8 11 27 31 22; Jednota Zilina 26 8 6 12 32 47 22; Skoda Plzen 26 4 10 12 26 46 18; Bohemians Prague 26 3 8 15 23 54 14. Champions Spartak Trnava; Skoda Plzen and Bohemians Prague relegated. Top scorer Jozef Adamec, 18 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1969-0630-czechoslovak-first-league-1968-69-spartak-trnava-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1969-06-30",
+  "effective": "1969-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1969-0630-czechoslovak-first-league-1968-69-spartak-trnava-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1968%E2%80%9369_Czechoslovak_First_League"
+  ],
+  "notes": "R-185: 1968-69 Czechoslovak First League final table (P W D L GF GA Pts): Spartak Trnava 26 17 5 4 50 21 39; Slovan Bratislava 26 12 10 4 35 18 34; Sparta Prague 26 12 5 9 36 27 29; Inter Bratislava 26 8 10 8 35 26 26; Dukla Prague 26 10 5 11 52 37 25; Jednota Trencin 26 9 7 10 35 35 25; ZVL Zilina 26 9 7 10 29 38 25; VSS Kosice 26 10 4 12 32 28 24; Banik Ostrava 26 8 8 10 22 37 24; Lokomotiva Kosice 26 9 6 11 23 39 24; Slavia Prague 26 10 3 13 26 37 23; Sklo Union Teplice 26 9 4 13 34 40 22; Dukla Banska Bystrica 26 10 3 13 39 41 21; VCHZ Pardubice 26 7 7 12 23 47 21. Champions Spartak Trnava; Dukla Banska Bystrica (two points deducted: 10 wins and 3 draws = 23, printed 21) and VCHZ Pardubice relegated. Top scorer Ladislav Petras, 20 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1970-0630-czechoslovak-first-league-1969-70-slovan-bratislava-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-06-30",
+  "effective": "1970-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-0630-czechoslovak-first-league-1969-70-slovan-bratislava-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1969%E2%80%9370_Czechoslovak_First_League"
+  ],
+  "notes": "R-185: 1969-70 Czechoslovak First League final table (P W D L GF GA Pts): Slovan Bratislava 30 16 11 3 39 15 43; Spartak Trnava 30 15 10 5 55 23 40; Sparta Prague 30 15 8 7 40 25 38; Inter Bratislava 30 14 8 8 45 32 36; Sklo Union Teplice 30 11 11 8 26 19 33; Lokomotiva Kosice 30 12 8 10 36 25 32; Dukla Prague 30 10 12 8 34 31 32; VSS Kosice 30 10 10 10 32 31 30; Tatran Presov 30 9 12 9 22 22 30; Jednota Trencin 30 8 11 11 35 29 27; Banik Ostrava 30 7 12 11 26 32 26; ZVL Zilina 30 9 8 13 34 42 26; Slavia Prague 30 7 12 11 29 42 26; TJ Gottwaldov 30 8 7 15 28 45 23; SONP Kladno 30 7 7 16 29 61 21; Bohemians Prague 30 3 11 16 23 59 17. Champions Slovan Bratislava; SONP Kladno and Bohemians Prague relegated. Top scorer Jozef Adamec, 18 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1967-0630-ekstraklasa-1966-67-gornik-zabrze-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1967-06-30",
+  "effective": "1967-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1967-0630-ekstraklasa-1966-67-gornik-zabrze-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1966%E2%80%9367_Ekstraklasa"
+  ],
+  "notes": "R-185: 1966-67 Ekstraklasa final table (P W D L GF GA Pts): Gornik Zabrze 26 16 5 5 44 20 37; Zaglebie Sosnowiec 26 14 6 6 45 25 34; Ruch Chorzow 26 13 4 9 44 30 30; Legia Warsaw 26 9 10 7 35 22 28; LKS Lodz 26 10 8 8 29 28 28; Polonia Bytom 26 11 5 10 35 34 27; GKS Katowice 26 11 5 10 29 32 27; Stal Rzeszow 26 9 8 9 24 30 26; Pogon Szczecin 26 10 4 12 30 39 24; Wisla Krakow 26 8 7 11 30 36 23; Szombierki Bytom 26 10 3 13 29 37 23; Slask Wroclaw 26 8 5 13 23 28 21; Zawisza Bydgoszcz 26 6 7 13 20 35 19; Cracovia 26 7 3 16 27 48 17. Champions Gornik Zabrze (eighth title); Zawisza Bydgoszcz and Cracovia relegated. Top scorer Wlodzimierz Lubanski (Gornik Zabrze), 18 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1968-0630-ekstraklasa-1967-68-ruch-chorzow-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1968-06-30",
+  "effective": "1968-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1968-0630-ekstraklasa-1967-68-ruch-chorzow-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1967%E2%80%9368_Ekstraklasa"
+  ],
+  "notes": "R-185: 1967-68 Ekstraklasa final table (P W D L GF GA Pts): Ruch Chorzow 26 14 10 2 56 26 38; Legia Warsaw 26 13 9 4 36 15 35; Gornik Zabrze 26 13 7 6 52 27 33; Polonia Bytom 26 9 8 9 31 31 26; Zaglebie Sosnowiec 26 10 6 10 28 29 26; Pogon Szczecin 26 10 6 10 23 28 26; Slask Wroclaw 26 8 9 9 22 22 25; GKS Katowice 26 8 9 9 29 34 25; Szombierki Bytom 26 10 3 13 37 40 23; Odra Opole 26 7 9 10 20 33 23; Stal Rzeszow 26 8 7 11 24 39 23; Wisla Krakow 26 5 11 10 18 24 21; LKS Lodz 26 7 7 12 22 38 21; Gwardia Warsaw 26 7 5 14 32 44 19. Champions Ruch Chorzow (10th title); LKS Lodz and Gwardia Warsaw relegated. Top scorer Wlodzimierz Lubanski (Gornik Zabrze), 24 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1969-0630-ekstraklasa-1968-69-legia-warsaw-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1969-06-30",
+  "effective": "1969-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1969-0630-ekstraklasa-1968-69-legia-warsaw-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1968%E2%80%9369_Ekstraklasa"
+  ],
+  "notes": "R-185: 1968-69 Ekstraklasa final table (P W D L GF GA Pts): Legia Warsaw 26 16 7 3 51 16 39; Gornik Zabrze 26 15 7 4 49 21 37; Polonia Bytom 26 8 12 9 30 23 28; Szombierki Bytom 26 11 6 9 35 35 28; Zaglebie Sosnowiec 26 12 4 10 32 33 28; Ruch Chorzow 26 9 9 8 34 34 27; Wisla Krakow 26 9 7 10 25 32 25; GKS Katowice 26 6 12 8 21 21 24; Odra Opole 26 8 8 10 28 33 24; Zaglebie Walbrzych 26 10 3 13 21 29 23; Pogon Szczecin 26 7 8 11 24 31 22; Stal Rzeszow 26 7 8 11 18 31 22; Slask Wroclaw 26 7 7 12 19 30 21; ROW Rybnik 26 3 10 13 23 41 16. Champions Legia Warsaw (third title); Slask Wroclaw and ROW Rybnik relegated. Top scorer Wlodzimierz Lubanski (Gornik Zabrze), 22 goals. The page prints 29 games for Polonia Bytom against 26 for every other club (8 wins, 12 draws, 9 losses, 28 points); kept as printed and flagged by the check. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; defects as printed by the page: Polonia Bytom games 29, W!=L 128 131.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1970-0630-ekstraklasa-1969-70-legia-warsaw-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-06-30",
+  "effective": "1970-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-0630-ekstraklasa-1969-70-legia-warsaw-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1969%E2%80%9370_Ekstraklasa"
+  ],
+  "notes": "R-185: 1969-70 Ekstraklasa final table (P W D L GF GA Pts): Legia Warsaw 26 17 6 3 43 17 40; Ruch Chorzow 26 12 11 3 42 20 35; Gornik Zabrze 26 13 9 4 35 20 35; Polonia Bytom 26 11 9 6 27 22 31; Zaglebie Sosnowiec 26 11 5 10 36 32 27; Gwardia Warsaw 26 9 8 9 26 23 26; GKS Katowice 26 8 10 8 19 18 26; Wisla Krakow 26 7 10 9 20 28 24; Stal Rzeszow 26 9 5 12 30 36 23; Szombierki Bytom 26 7 8 11 25 33 22; Zaglebie Walbrzych 26 6 10 10 20 28 22; Pogon Szczecin 26 6 9 11 21 31 21; Odra Opole 26 6 9 11 22 36 21; Cracovia 26 2 7 17 16 38 11. Champions Legia Warsaw (fourth title); Odra Opole and Cracovia relegated. Top scorer Andrzej Jarosik (Zaglebie Sosnowiec), 18 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1967-1231-soviet-top-league-1967-dynamo-kyiv-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1967-12-31",
+  "effective": "1967-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1967-1231-soviet-top-league-1967-dynamo-kyiv-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1967_Soviet_Top_League"
+  ],
+  "notes": "R-185: 1967 Soviet Top League final table (P W D L GF GA Pts): Dynamo Kyiv 36 21 12 3 51 11 54; Dynamo Moscow 36 18 13 5 55 28 49; Dinamo Tbilisi 36 16 13 7 53 33 45; Dinamo Minsk 36 13 17 6 47 31 43; Neftyanik Baku 36 16 10 10 51 33 42; Shakhtar Donetsk 36 13 16 7 43 38 42; Spartak Moscow 36 13 14 9 38 30 40; Ararat Yerevan 36 13 10 13 40 38 36; CSKA Moscow 36 12 12 12 35 35 36; SKA Rostov-on-Don 36 13 8 15 39 42 34; Krylya Sovetov Kuybyshev 36 8 18 10 23 28 34; Torpedo Moscow 36 12 9 15 38 47 33; Torpedo Kutaisi 36 8 15 13 37 50 31; Kairat Alma-Ata 36 10 11 15 27 47 31; Pakhtakor Tashkent 36 5 19 12 31 42 29; Zarya Luhansk 36 8 13 15 27 42 29; Lokomotiv Moscow 36 7 14 15 33 37 28; Chornomorets Odessa 36 8 11 17 25 46 27; Zenit Leningrad 36 6 9 21 28 63 21. Champions Dynamo Kyiv; the page names no relegated clubs. Top scorer Mikhail Mustygin (Dinamo Minsk), 19 goals. USSR is staged as russia. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1968-1231-soviet-top-league-1968-dynamo-kyiv-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1968-12-31",
+  "effective": "1968-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1968-1231-soviet-top-league-1968-dynamo-kyiv-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1968_Soviet_Top_League"
+  ],
+  "notes": "R-185: 1968 Soviet Class A, first group final table (P W D L GF GA Pts): Dynamo Kyiv 38 21 15 2 58 25 57; Spartak Moscow 38 21 10 7 64 43 52; Torpedo Moscow 38 18 14 6 60 32 50; CSKA Moscow 38 20 10 8 50 30 50; Dynamo Moscow 38 19 9 10 58 32 47; Dinamo Minsk 38 17 12 9 52 36 46; Dinamo Tbilisi 38 16 13 9 53 29 45; Chornomorets Odessa 38 11 16 11 47 49 38; Neftchi Baku 38 13 12 13 42 48 38; Lokomotiv Moscow 38 10 17 11 35 39 37; Zenit Leningrad 38 10 14 14 35 49 34; SKA Rostov-on-Don 38 11 11 16 44 48 33; Zarya Voroshilovgrad 38 10 13 15 23 41 33; Shakhtar Donetsk 38 9 14 15 38 42 32; Kairat Alma-Ata 38 12 8 18 33 42 32; Ararat Yerevan 38 11 9 18 34 46 31; Pakhtakor Tashkent 38 9 11 18 42 61 29; Krylya Sovetov Kuybyshev 38 9 11 18 24 45 29; Torpedo Kutaisi 38 9 10 19 27 48 28; Dynamo Kirovobad 38 5 9 24 25 59 19. Champions Dynamo Kyiv; Dynamo Kirovobad relegated to the Class A Second Group. Top scorers Berador Abduraimov (Pakhtakor) and Georgi Gavasheli (Dinamo Tbilisi), 22 goals each. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1969-1231-soviet-top-league-1969-spartak-moscow-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1969-12-31",
+  "effective": "1969-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1969-1231-soviet-top-league-1969-spartak-moscow-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1969_Soviet_Top_League"
+  ],
+  "notes": "R-185: 1969 Soviet Top League (two stages): Spartak Moscow champions. Top-14 table after the first stage (P W D L GF GA Pts): Spartak Moscow 26 19 5 2 40 11 43; Dynamo Kyiv 26 16 7 3 37 13 39; Dinamo Tbilisi 26 12 11 3 34 17 35; Dynamo Moscow 26 12 7 7 44 28 31; Torpedo Moscow 26 11 9 6 29 19 31; CSKA Moscow 26 10 9 7 19 14 29; Neftchi Baku 26 6 11 9 26 27 23; Chornomorets Odessa 26 7 7 12 17 26 21; Zenit Leningrad 26 6 9 11 21 34 21; Shakhtar Donetsk 26 6 8 12 20 28 20; Zarya Voroshilovgrad 26 5 9 12 21 30 19; SKA Rostov-on-Don 26 6 7 13 23 37 19; Dinamo Minsk 26 5 9 12 14 31 19; Torpedo Kutaisi 26 4 6 16 20 50 14. Second-stage table for places 15-20 (34 games each): Ararat Yerevan 13 11 10 48 40 37; Pakhtakor Tashkent 13 9 12 35 37 35; Kairat Alma-Ata 12 10 12 29 31 34; Lokomotiv Moscow 8 9 17 33 47 25; Krylya Sovetov Kuybyshev 8 8 18 34 48 24; Uralmash Sverdlovsk 7 8 19 19 39 22. Kairat, Lokomotiv, Krylya Sovetov and Uralmash relegated. Joint top scorers Dzhemal Kherhadze (Torpedo Kutaisi), Nikolai Osyanin (Spartak Moscow) and Vladimir Proskurin (SKA Rostov-on-Don), 16 each. The page mixes the two stages in one table; not checked in code because the stages carry different game counts. Dated by season."
+ },
+ {
+  "id": "press-1970-1231-soviet-top-league-1970-cska-moscow-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-12-31",
+  "effective": "1970-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-1231-soviet-top-league-1970-cska-moscow-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970_Soviet_Top_League"
+  ],
+  "notes": "R-185: 1970 Soviet Top League final table (P W D L GF GA Pts): CSKA Moscow 32 20 5 7 46 17 45; Dynamo Moscow 32 19 7 6 50 22 45; Spartak Moscow 32 12 14 6 43 25 38; Dinamo Tbilisi 32 14 8 10 43 30 36; Zarya Voroshilovgrad 32 10 14 8 27 25 34; Torpedo Moscow 32 12 10 10 36 38 34; Dynamo Kyiv 32 14 5 13 36 32 33; SKA Rostov-on-Don 32 9 15 8 28 29 33; Dinamo Minsk 32 11 10 11 33 29 32; Shakhtar Donetsk 32 11 8 13 35 50 30; Neftchi Baku 32 9 11 12 27 28 29; Ararat Yerevan 32 10 9 13 31 34 29; Pakhtakor Tashkent 32 8 12 12 28 46 28; Zenit Leningrad 32 10 7 15 30 40 27; Chornomorets Odessa 32 8 10 14 25 38 26; Torpedo Kutaisi 32 6 11 15 24 42 23; Spartak Ordzhonikidze 32 7 8 17 31 48 22. Champions CSKA Moscow, level on 45 points with Dynamo Moscow and winners of the championship play-off (0-0 and 4-3, Tashkent, 5-6 December 1970); Chornomorets Odessa, Torpedo Kutaisi and Spartak Ordzhonikidze relegated. Top scorer Givi Nodia (Dinamo Tbilisi), 17 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1967-0521-coupe-de-france-final-lyon-sochaux",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1967-05-21",
+  "effective": "1967-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1967-0521-coupe-de-france-final-lyon-sochaux",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1966%E2%80%9367_Coupe_de_France"
+  ],
+  "notes": "R-185: 1966-67 Coupe de France final: Olympique Lyonnais 3-1 Sochaux, 21 May 1967, Parc des Princes, Paris, attendance 32,523, referee Robert Lacoste. Scorers: Rambert 22', Perrin 81', Di Nallo 89' (Lyon; the page tags the line citation needed); Leclerc 33' (Sochaux). No XIs on the page. Semi-finals: Sochaux 0-0 Rennes after extra time (21 April) and 4-3 in the replay (29 April; Schmit 26', 45', 57', Lassalette 37'; Takac 15', 83', Prigent 84'); Lyon v Angouleme 3-3 after extra time (23 April; Di Nallo 12', 41', Palka 36'; Goujon 34', 51', Phelipon 77'), 1-1 (3 May; Rambert 3'; Edom 8') and 1-1 (10 May; Di Nallo 55'; Goujon 34'), Lyon going through on a toss."
+ },
+ {
+  "id": "press-1968-0512-coupe-de-france-final-saint-etienne-bordeaux",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1968-05-12",
+  "effective": "1968-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1968-0512-coupe-de-france-final-saint-etienne-bordeaux",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1967%E2%80%9368_Coupe_de_France"
+  ],
+  "notes": "R-185: 1967-68 Coupe de France final: Saint-Etienne 2-1 Bordeaux, 12 May 1968, Stade Yves-du-Manoir, Colombes, attendance 33,959, referee Roger Barde. Scorers: Rachid Mekhloufi 30', 78' (Saint-Etienne); Edouard Wojciak 5' (Bordeaux). No XIs on the page. Semi-finals: Saint-Etienne 1-1 Angouleme (17 April; Mekhloufi 29'; Grizzetti 33'), replay 2-1 (1 May; Herbin 26', Revelli 70'; Grizzetti 83'); Bordeaux 2-1 Quevilly after extra time (20 April; Masse 34', Duhayot 99'; Leroy 13')."
+ },
+ {
+  "id": "press-1969-0518-coupe-de-france-final-marseille-bordeaux",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1969-05-18",
+  "effective": "1969-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1969-0518-coupe-de-france-final-marseille-bordeaux",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1968%E2%80%9369_Coupe_de_France"
+  ],
+  "notes": "R-185: 1968-69 Coupe de France final: Marseille 2-0 Bordeaux, 18 May 1969, Stade Yves-du-Manoir, Colombes, attendance 39,460, referee Roger Machin. Scorers: Papin o.g. 82', Yegba Maya 89'. No XIs on the page. Semi-finals: Angers 0-0 Marseille and Paris-Sedan 0-0 Bordeaux (26 April), replays Bordeaux 4-3 Sedan (3 May; Chorda 10' pen., 77', Petyt 48', Ruiter 69'; Salem 28', Dellamore 47', Levavasseur 58') and Marseille 2-1 Angers (4 May; Magnusson 11', Bonnel 90'; Deloffre 16')."
+ },
+ {
+  "id": "press-1970-0531-coupe-de-france-final-saint-etienne-nantes",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-05-31",
+  "effective": "1970-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-0531-coupe-de-france-final-saint-etienne-nantes",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1969%E2%80%9370_Coupe_de_France"
+  ],
+  "notes": "R-185: 1969-70 Coupe de France final: Saint-Etienne 5-0 Nantes, 31 May 1970, Stade Yves-du-Manoir, Colombes, attendance 32,894, referee Robert Helies. Scorers: Parizon 26', Bereta 40', Herbin 51', Revelli 74', 87' (Saint-Etienne completed the league and cup double). No XIs on the page. Semi-finals (9 and 15 May 1970): Rennes 0-1 Saint-Etienne (Keita 4'), Saint-Etienne 1-1 Rennes (Larque 10'; Lenoir 79'); Valenciennes 0-2 Nantes (Levavasseur 66', Gondet 69'), Nantes 0-0 Valenciennes."
+ },
+ {
+  "id": "press-1967-0709-taca-de-portugal-final-vitoria-setubal-academica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1967-07-09",
+  "effective": "1967-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1967-0709-taca-de-portugal-final-vitoria-setubal-academica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1966%E2%80%9367_Ta%C3%A7a_de_Portugal"
+  ],
+  "notes": "R-185: 1966-67 Taca de Portugal final: Vitoria de Setubal 3-2 Academica de Coimbra after extra time, 9 July 1967, Estadio Nacional, Oeiras, referee Heliodoro Garcia (Lisbon). Scorers: Celestino 5', Ernesto 117' (Academica); Jose Maria 43', Guerreiro 97', Joao 144' (Setubal; the 144th minute is as printed, which cannot be a minute of a 120-minute match, so treat the minute as unverified). No XIs, no attendance, no replay on the page."
+ },
+ {
+  "id": "press-1968-0616-taca-de-portugal-final-porto-vitoria-setubal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1968-06-16",
+  "effective": "1968-06-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1968-0616-taca-de-portugal-final-porto-vitoria-setubal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1967%E2%80%9368_Ta%C3%A7a_de_Portugal"
+  ],
+  "notes": "R-185: 1967-68 Taca de Portugal final: Porto 2-1 Vitoria de Setubal, 16 June 1968, Estadio Nacional, Oeiras, referee Joaquim Campos (Lisbon). Scorers: Valdemar 15', Nobrega 23' (Porto); Pedras 5' (Setubal). No XIs, attendance or replay on the page."
+ },
+ {
+  "id": "press-1969-0622-taca-de-portugal-final-benfica-academica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1969-06-22",
+  "effective": "1969-06-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1969-0622-taca-de-portugal-final-benfica-academica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1968%E2%80%9369_Ta%C3%A7a_de_Portugal"
+  ],
+  "notes": "R-185: 1968-69 Taca de Portugal final: Benfica 2-1 Academica de Coimbra after extra time, 22 June 1969, Estadio Nacional, Oeiras, referee Ismael Baltazar (Setubal). Scorers: Simoes 85', Eusebio 109' (Benfica); Antonio 1' (Academica). No XIs, attendance or replay on the page."
+ },
+ {
   "id": "press-1967-0630-belgian-first-division-1966-67-anderlecht-champions",
   "kind": "authority",
   "authority": "press",
