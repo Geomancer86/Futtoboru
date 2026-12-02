@@ -31,3 +31,13 @@
 1. Squads for the gap clubs of 1909-11 from the second halves of the "List of X players" pages and club heritage sites (Newcastle, Tottenham, Everton, Sunderland, Sheffield clubs, Bolton, Oldham, Hull City, Derby, Fulham, Wolves, Burnley, Clapton Orient, Leeds City).
 2. Births via Wikipedia categories (R-71 method) for the 84 R-92 men and the 1909-11 placeholders; dedupe of the ambiguous id list above.
 3. Southern League 1909-10/1910-11 (Brighton 1910, Swindon 1911 champions): tables, Swindon's County Ground, squads from Wikipedia.
+
+## Fold (R-92, 2026-12-02)
+- `incoming/R-92/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 84 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909-10/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910-11/squads.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -360,3 +360,4 @@
 - 2026-12-02 · BATCH · sweep + golden + tally + RET + guards green on the merged tree; pushed (570a167e).
 - 2026-12-02 · CLAIM · ws/RET-02d, ws/MD-01a, ws/MD-01fg.
 - 2026-12-02 · MERGE · PT1-13b @ 6fd89406 · loading a save: "Loading..." after 150 ms behind an input curtain; worker only reads + parses (15 MB autumn save ~580 ms), DatabaseLoader rebuild (~30 ms) + game build on the render thread (PM sent it back once for the in-game load race; `InGameLoadRaceTest`). Clean merge.
+- 2026-12-02 · MERGE · R-92 @ cf7fa977, folded · seasons 1909-11; validate 0 errors. CLAIM R-94 seasons 1913-15.
