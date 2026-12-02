@@ -205,19 +205,38 @@ public final class CommitteeManager {
             return;
         }
         for (Club club : game.getAllClubs()) {
-            if (club == null) {
-                continue;
-            }
-            ClubCommittee c = club.getCommittee();
-            if (c != null && c.getMembers().isEmpty()) {
-                // FIX-RED3: a committee with nobody on it (a damaged or older save) would vote nothing: seated again
-                Log.warn(Log.ENGINE_GAME, "CommitteeManager", "the committee of " + club.getName()
-                        + " had no members: seated from its seed");
-                seatMembers(game, club, c, root);
-            } else {
-                ensure(game, club, root);
+            if (club != null) {
+                seat(game, club, root, false);
             }
         }
+    }
+
+    /**
+     * FIX-RED4: the club's committee for a wage vote, made there when the club has none (a club joining mid-career,
+     * a test fixture) or seated again when it is empty, with a warning; the root is the game's own (its seed), so the
+     * members are those the setup or the first day would make.
+     */
+    public static ClubCommittee seated(SaveGame game, Club club) {
+        RandomSource root = game != null && game.getSeed() != null ? RandomSource.seeded(game.getSeed())
+                : DatabaseLoader.getRandom();
+        return seat(game, club, root, true);
+    }
+
+    /** The club's committee, made ({@link #ensure}) or an empty one seated again (FIX-RED3), with a warning. */
+    static ClubCommittee seat(SaveGame game, Club club, RandomSource root, boolean warnMissing) {
+        ClubCommittee c = club.getCommittee();
+        if (c != null && c.getMembers().isEmpty()) {
+            // FIX-RED3: a committee with nobody on it (a damaged or older save) would vote nothing: seated again
+            Log.warn(Log.ENGINE_GAME, "CommitteeManager", "the committee of " + club.getName()
+                    + " had no members: seated from its seed");
+            seatMembers(game, club, c, root);
+            return c;
+        }
+        if (c == null && warnMissing) {
+            Log.warn(Log.ENGINE_GAME, "CommitteeManager", "a wage vote at " + club.getName()
+                    + " found no committee: made from its seed");
+        }
+        return ensure(game, club, root);
     }
 
     /** @return the club's committee, made on its first day (seeded members) */
@@ -241,7 +260,8 @@ public final class CommitteeManager {
                 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
             country = DatabaseLoader.getInstance().getCountryByDataId("england");
         }
-        int thisYear = game.getGameDate().getYear();
+        int thisYear = game != null && game.getGameDate() != null ? game.getGameDate().getYear()
+                : 1888; // a bare club with no game (a forecast): the first season's year
         int men = 4 + rng.nextInt(3); // president, treasurer, 2-4 committee men
         for (int i = 0; i < men; i++) {
             CommitteeMember m = new CommitteeMember();

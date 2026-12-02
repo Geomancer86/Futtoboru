@@ -63,9 +63,14 @@ public final class Committee {
         if (club == null) {
             return new WageDecision(false, false, 0, 0, band);
         }
+        if (committee == null || committee.getMembers().isEmpty()) {
+            // FIX-RED4: a club reaching its first vote without a committee (a fixture, a club joining mid-career) or
+            // with an empty one gets it here, seated from the same seed as at the setup; never an empty vote
+            committee = CommitteeManager.seated(game, club);
+        }
         double excess = Math.max(weekly.subtract(band).divide(band, 4, RoundingMode.HALF_UP).doubleValue(), 0)
                 + overMeans;
-        int confidence = committee != null ? committee.getConfidence() : 50;
+        int confidence = committee.getConfidence();
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         // a year of the extra wage the club can carry: easier; a club in debt: harder
         double money = balance.signum() < 0 ? -0.25
@@ -73,14 +78,6 @@ public final class Committee {
         double mood = (confidence - 50) / 100.0 - excess + money;
         int yes = 0;
         int no = 0;
-        if (committee == null || committee.getMembers().isEmpty()) {
-            // FIX-RED2: every club has its committee from the new game's setup (CommitteeManager.ensureAll); a vote
-            // without one is a bug, never a silent 0-1. Tests fail on it; the game refuses without claiming a vote.
-            assert false : "a wage vote at " + club.getName() + " with no committee";
-            com.rndmodgames.futtoboru.system.Log.error(com.rndmodgames.futtoboru.system.Log.ENGINE_GAME, "Committee",
-                    "a wage vote at " + club.getName() + " with no committee: refused, no vote");
-            return new WageDecision(false, false, 0, 0, band);
-        }
         for (CommitteeMember member : committee.getMembers()) {
             if (member.getGenerosity() + mood >= 0.5) {
                 yes++;
