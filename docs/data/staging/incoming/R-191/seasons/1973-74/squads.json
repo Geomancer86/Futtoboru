@@ -1,0 +1,118 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "tommy-smith-1945",
+      "alec-lindsay-1948",
+      "phil-thompson-1954",
+      "peter-cormack-1946",
+      "emlyn-hughes-1947",
+      "kevin-keegan-1951",
+      "brian-hall-1946",
+      "steve-heighway-1947",
+      "john-toshack-1949",
+      "ian-callaghan-1942",
+      "chris-lawler-1943"
+    ],
+    "ground": "anfield",
+    "notes": "R-191: the XI of the 1974 FA Cup final (Bill Shankly; Emlyn Hughes captain); substitute Chris Lawler (No. 12) not used. Winners 3-0 v Newcastle United, Wembley, 4 May 1974 (Keegan 57', 88', Heighway 74'). Event fa-1974-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "willie-mcfaul-1943",
+      "frank-clark-1943",
+      "alan-kennedy-1954",
+      "terry-mcdermott-1951",
+      "pat-howard-1947",
+      "bobby-moncur-1945",
+      "jimmy-smith-1947",
+      "tommy-cassidy-1950",
+      "malcolm-macdonald-1950",
+      "john-tudor-1946",
+      "terry-hibbitt-1947",
+      "tommy-gibb-1944"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-191: the XI of the 1974 FA Cup final (Joe Harvey; Bobby Moncur captain) plus substitute Tommy Gibb (on for Jimmy Smith, 75'). Lost 0-3 v Liverpool. Event fa-1974-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "keith-macrae-1951",
+      "glyn-pardoe-1946",
+      "willie-donachie-1951",
+      "mike-doyle-1946",
+      "tommy-booth-1949",
+      "tony-towers-1952",
+      "mike-summerbee-1942",
+      "colin-bell-1946",
+      "francis-lee-1944",
+      "denis-law-1940",
+      "rodney-marsh-1944",
+      "frank-carrodus-1949"
+    ],
+    "ground": "maine-road",
+    "notes": "R-191: the XI of the 1974 League Cup final (Ron Saunders; Mike Summerbee captain; the page prints it under the Wolves heading, assigned by scorers) plus the named substitute Frank Carrodus (no minute printed). Lost 1-2 v Wolverhampton Wanderers (Bell 59'). Staged club id ardwick = Manchester City. Event press-1974-0302-football-league-cup-final-wolverhampton-wanderers-manchester-city."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "gary-pierce-1951",
+      "geoff-palmer-1954",
+      "derek-parkin-1948",
+      "mike-bailey-1942",
+      "frank-munro-1947",
+      "john-mcalle-1950",
+      "kenny-hibbitt-1951",
+      "alan-sunderland-1953",
+      "john-richards-1950",
+      "derek-dougan-1938",
+      "dave-wagstaffe-1943",
+      "barry-powell-1954"
+    ],
+    "ground": "molineux",
+    "notes": "R-191: the XI of the 1974 League Cup final (Bill McGarry; Mike Bailey captain) plus substitute Barry Powell (on for Dave Wagstaffe, 83'). Winners 2-1 v Manchester City, Wembley, 2 March 1974 (Hibbitt 44', Richards 85'). Core club id wolverhampton-wanderers. Event press-1974-0302-football-league-cup-final-wolverhampton-wanderers-manchester-city."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "pat-jennings-1945",
+      "ray-evans-1949",
+      "terry-naylor-1948",
+      "john-pratt-1948",
+      "mike-england-1941",
+      "phil-beal-1945",
+      "chris-mcgrath-1954",
+      "steve-perryman-1951",
+      "martin-chivers-1945",
+      "martin-peters-1943",
+      "ralph-coates-1946",
+      "mike-dillon-1952",
+      "phil-holder-1952"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-191: the XI of both legs of the 1974 UEFA Cup final (Bill Nicholson; Martin Peters captain; XIs printed under swapped headings in both legs, assigned by managers and captains); Mike Dillon on for Phil Beal (81') in the first leg, Phil Holder on for John Pratt (77') in the second. Drew 2-2 at White Hart Lane (England 39', own goal 64') and lost 0-2 in Rotterdam: Feyenoord won 4-2 on aggregate. Event press-1974-0529-uefa-cup-final-feyenoord-tottenham-hotspur."
+  },
+  {
+    "club": "feyenoord",
+    "players": [
+      "eddy-treijtel-1946",
+      "wim-rijsbergen-1952",
+      "joop-van-daele-1947",
+      "rinus-israel-1942",
+      "harry-vos-1946",
+      "lex-schoenmaker-1947",
+      "wim-jansen-1946",
+      "peter-ressel-1945",
+      "theo-de-jong-1947",
+      "willem-van-hanegem-1944",
+      "jorgen-kristensen-1946",
+      "mladen-ramljak-1945",
+      "johan-boskamp-1948",
+      "henk-wery-1865-2"
+    ],
+    "notes": "R-191: the first-leg XI of the 1974 UEFA Cup final (Wiel Coerver; Rinus Israël captain); in the second leg Mladen Ramljak played in place of Willem van Hanegem, with Johan Boskamp on for Kristensen (76') and Henk Wery on for Boskamp (86'). Winners 4-2 on aggregate (van Hanegem 43', de Jong 85' at White Hart Lane; Rijsbergen 43', Ressel 84' in Rotterdam). Event press-1974-0529-uefa-cup-final-feyenoord-tottenham-hotspur."
+  }
+]

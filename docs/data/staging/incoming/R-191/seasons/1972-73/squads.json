@@ -1,0 +1,116 @@
+[
+  {
+    "club": "sunderland",
+    "players": [
+      "jimmy-montgomery-1943",
+      "dick-malone-1947",
+      "ron-guthrie-1944",
+      "micky-horswill-1953",
+      "david-watson-1946",
+      "richie-pitt-1951",
+      "bobby-kerr-1947",
+      "billy-hughes-1948",
+      "vic-halom-1943",
+      "ian-porterfield-1946",
+      "dennis-tueart-1949",
+      "david-young-1945"
+    ],
+    "ground": "roker-park",
+    "notes": "R-191: the XI of the 1973 FA Cup final (Bob Stokoe; Bobby Kerr captain), a Second Division club; substitute David Young (No. 12) not used. Winners 1-0 v Leeds United, Wembley, 5 May 1973 (Porterfield 32'). Event fa-1973-cup-final-sunderland-leeds-united."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "david-harvey-1948",
+      "paul-reaney-1944",
+      "trevor-cherry-1948",
+      "billy-bremner-1942",
+      "paul-madeley-1944",
+      "norman-hunter-1943",
+      "peter-lorimer-1946",
+      "allan-clarke-1946",
+      "mick-jones-1945",
+      "johnny-giles-1940",
+      "eddie-gray-1948",
+      "terry-yorath-1950"
+    ],
+    "ground": "elland-road",
+    "notes": "R-191: the XI of the 1973 FA Cup final (Don Revie; Billy Bremner captain) plus substitute Terry Yorath (on for Eddie Gray, 75'). Lost 0-1 v Sunderland. Event fa-1973-cup-final-sunderland-leeds-united."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "pat-jennings-1945",
+      "joe-kinnear-1946",
+      "cyril-knowles-1944",
+      "john-pratt-1948",
+      "mike-england-1941",
+      "phil-beal-1945",
+      "alan-gilzean-1938",
+      "steve-perryman-1951",
+      "martin-chivers-1945",
+      "martin-peters-1943",
+      "jimmy-pearce-1947",
+      "ralph-coates-1946"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-191: the XI of the 1973 League Cup final (Bill Nicholson; Martin Peters captain) plus substitute Ralph Coates (on for John Pratt, 25'; scored the winner, 72'). Winners 1-0 v Norwich City, Wembley, 3 March 1973. Event press-1973-0303-football-league-cup-final-tottenham-hotspur-norwich-city."
+  },
+  {
+    "club": "norwich-city",
+    "players": [
+      "kevin-keelan-1941",
+      "clive-payne-1950",
+      "geoff-butler-1947",
+      "dave-stringer-1944",
+      "duncan-forbes-1941",
+      "max-briggs-1948",
+      "doug-livermore-1947",
+      "jim-blair-1947",
+      "david-cross-1950",
+      "graham-paddon-1950",
+      "terry-anderson-1944",
+      "trevor-howard-1865"
+    ],
+    "notes": "R-191: the XI of the 1973 League Cup final (Ron Saunders; Duncan Forbes captain) plus substitute Trevor Howard (on for Jim Blair, 82'). Lost 0-1 v Tottenham Hotspur. No staged ground (Carrow Road). Event press-1973-0303-football-league-cup-final-tottenham-hotspur-norwich-city."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "chris-lawler-1943",
+      "larry-lloyd-1948",
+      "tommy-smith-1945",
+      "alec-lindsay-1948",
+      "emlyn-hughes-1947",
+      "peter-cormack-1946",
+      "ian-callaghan-1942",
+      "kevin-keegan-1951",
+      "john-toshack-1949",
+      "steve-heighway-1947",
+      "brian-hall-1946",
+      "phil-boersma-1949"
+    ],
+    "ground": "anfield",
+    "notes": "R-191: the XI of both legs of the 1973 UEFA Cup final (Bill Shankly; Tommy Smith captain); Brian Hall on for Heighway (83') at Anfield, Phil Boersma on for Heighway (77') in Mönchengladbach. Winners 3-2 on aggregate: 3-0 at Anfield (Keegan 21', 32', Lloyd 61'), 0-2 away. Event press-1973-0523-uefa-cup-final-liverpool-borussia-monchengladbach."
+  },
+  {
+    "club": "borussia-monchengladbach",
+    "players": [
+      "wolfgang-kleff-1946",
+      "heinz-michallik-1947",
+      "rainer-bonhof-1952",
+      "gunter-netzer-1944",
+      "berti-vogts-1946",
+      "herbert-wimmer-1944",
+      "dietmar-danner-1950",
+      "christian-kulik-1952",
+      "henning-jensen-1949",
+      "bernd-rupp-1942",
+      "jupp-heynckes-1945",
+      "allan-simonsen-1952",
+      "ulrich-surau-1952"
+    ],
+    "notes": "R-191: the first-leg XI of the 1973 UEFA Cup final at Anfield (Hennes Weisweiler; Günter Netzer captain) with Allan Simonsen (on 82'); in the second leg Ulrich Surau replaced Michallik in the XI as printed (the page's second-leg headings are swapped). Lost 2-3 on aggregate (Heynckes 29', 40' in the second leg). Event press-1973-0523-uefa-cup-final-liverpool-borussia-monchengladbach."
+  }
+]
