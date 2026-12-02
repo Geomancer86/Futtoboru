@@ -1,0 +1,258 @@
+package com.rndmodgames.futtoboru.screens;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.lang.reflect.Proxy;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.math.Vector2;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.Group;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.ScrollPane;
+import com.badlogic.gdx.scenes.scene2d.ui.SelectBox;
+import com.badlogic.gdx.scenes.scene2d.utils.Layout;
+import com.badlogic.gdx.utils.viewport.ScreenViewport;
+import com.kotcrab.vis.ui.VisUI;
+import com.rndmodgames.components.DateOfBirthSelectBox;
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
+
+/**
+ * PT1-01 / PT1-02, headless (no window, no GL: a no-op GL and batch stand in): the New career screen at 1280x720 and
+ * 1920x1080 (and the 960x540 a 1920x1080 window gives at 2x) with the longest country and town names of the data.
+ * Nothing scrolls sideways, the root's children and the "Your career" panel stay inside the stage, and the form's
+ * select boxes stay left of the panel.
+ */
+@Tag("slow")
+class NewCareerScreenLayoutTest extends BaseTest {
+
+    private static final float EPS = 0.5f;
+    private static final int[][] SIZES = { { 1280, 720 }, { 1920, 1080 }, { 960, 540 } };
+
+    private static boolean loadedVisUi;
+
+    @BeforeAll
+    static void noOpGl() {
+        GL20 gl = (GL20) Proxy.newProxyInstance(GL20.class.getClassLoader(), new Class<?>[] { GL20.class },
+                (proxy, method, args) -> defaultOf(method.getReturnType()));
+        Gdx.gl = gl;
+        Gdx.gl20 = gl;
+        if (!VisUI.isLoaded()) {
+            VisUI.load(Gdx.files.internal("skin/tixel.json"));
+            loadedVisUi = true;
+        }
+    }
+
+    @AfterAll
+    static void dropGl() {
+        if (loadedVisUi) {
+            VisUI.dispose(false);
+        }
+        Gdx.gl = null;
+        Gdx.gl20 = null;
+    }
+
+    private static Object defaultOf(Class<?> type) {
+        if (type == boolean.class) {
+            return false;
+        }
+        if (type == int.class) {
+            return 0;
+        }
+        if (type == float.class) {
+            return 0f;
+        }
+        if (type == long.class) {
+            return 0L;
+        }
+        if (type == double.class) {
+            return 0d;
+        }
+        if (type == String.class) {
+            return "";
+        }
+        return null;
+    }
+
+    private static Stage stage() {
+        Batch batch = (Batch) Proxy.newProxyInstance(Batch.class.getClassLoader(), new Class<?>[] { Batch.class },
+                (proxy, method, args) -> defaultOf(method.getReturnType()));
+        return new Stage(new ScreenViewport(), batch);
+    }
+
+    @Test
+    void longNamesNeverScrollSideways() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            List<Country> countries = application.getSession().database().getCountries();
+            NewCareerBuilder builder = new NewCareerBuilder(application);
+            Country longestCountry = null;
+            Country longestTownCountry = null;
+            String longestTown = "";
+            Country argentina = null;
+            for (Country country : countries) {
+                if (longestCountry == null
+                        || country.getCommonName().length() > longestCountry.getCommonName().length()) {
+                    longestCountry = country;
+                }
+                for (String town : builder.towns(country)) {
+                    if (town.length() > longestTown.length()) {
+                        longestTown = town;
+                        longestTownCountry = country;
+                    }
+                }
+                if ("Argentina".equals(country.getCommonName())) {
+                    argentina = country;
+                }
+            }
+            assertNotNull(longestCountry);
+
+            List<Runnable> picks = new ArrayList<>();
+            final Country c1 = longestCountry;
+            picks.add(() -> screen.placeOfBirth().selectCountry(c1));
+            if (longestTownCountry != null) {
+                final Country c2 = longestTownCountry;
+                final String town = longestTown;
+                picks.add(() -> {
+                    screen.placeOfBirth().selectCountry(c2);
+                    assertTrue(screen.placeOfBirth().selectPlace(town));
+                });
+            }
+            if (argentina != null) {
+                final Country c3 = argentina;
+                picks.add(() -> {
+                    screen.placeOfBirth().selectCountry(c3);
+                    screen.placeOfBirth().selectPlace("Córdoba");
+                });
+            }
+
+            for (int[] size : SIZES) {
+                for (Runnable pick : picks) {
+                    screen.buildStepNow(NewCareerScreen.MANAGER, true);
+                    pick.run();
+                    String where = size[0] + "x" + size[1] + " " + screen.placeOfBirth().getSelectedCountry() + " / "
+                            + screen.placeOfBirth().getSelectedState();
+                    assertFits(screen.stage(), size, where, true);
+                }
+                for (int step = 0; step < NewCareerScreen.STEPS; step++) {
+                    screen.buildStepNow(step, step == NewCareerScreen.MANAGER);
+                    assertFits(screen.stage(), size, size[0] + "x" + size[1] + " step " + step, false);
+                }
+            }
+        } finally {
+            screen.dispose();
+        }
+    }
+
+    @Test
+    void dateBoxesOfferOnlyRealDatesInTheLanguageOrder() {
+        DateOfBirthSelectBox us = new DateOfBirthSelectBox(Locale.US, 1888);
+        assertEquals(3, us.getChildren().size);
+        assertTrue(us.getChildren().get(1) instanceof SelectBox);
+        assertEquals("month", us.order().get(0));
+        assertEquals("day", new DateOfBirthSelectBox(Locale.UK, 1888).order().get(0));
+
+        assertEquals(1828, us.years()[0]);
+        assertEquals(1868, us.years()[1]);
+        assertEquals(LocalDate.of(1858, 1, 1), us.getDate()); // 30 at the start
+
+        us.setDate(LocalDate.of(1860, 2, 29));
+        assertEquals(29, us.dayCount());
+        assertEquals("29/02/1860", us.getText()); // what NewCareerBuilder parses
+        us.setDate(LocalDate.of(1861, 2, 1));
+        assertEquals(28, us.dayCount());
+        us.setDate(LocalDate.of(1861, 1, 31));
+        us.setDate(LocalDate.of(1861, 4, 1));
+        assertEquals(30, us.dayCount());
+        assertEquals(LocalDate.of(1861, 4, 1), us.getDate());
+        assertTrue(NewCareerBuilder.parseBirthDate(us.getText()) != null);
+
+        us.setCareerStartYear(1891); // 1861 still offered: kept
+        assertEquals(1831, us.years()[0]);
+        assertEquals(LocalDate.of(1861, 4, 1), us.getDate());
+        us.reset();
+        assertEquals(LocalDate.of(1861, 1, 1), us.getDate());
+    }
+
+    /** lays the stage out at this size and checks nothing reaches past its right edge or scrolls sideways */
+    private static void assertFits(Stage stage, int[] size, String where, boolean form) {
+        stage.getViewport().update(size[0], size[1], true);
+        assertEquals(size[0], stage.getWidth(), EPS);
+        for (int i = 0; i < 3; i++) {
+            validate(stage.getRoot());
+        }
+        ScrollPane overflow = null;
+        for (Actor child : stage.getRoot().getChildren()) {
+            if (child instanceof ScrollPane) {
+                overflow = (ScrollPane) child;
+            }
+        }
+        assertNotNull(overflow, where);
+        assertEquals(0f, overflow.getMaxX(), EPS, where + ": the screen scrolls sideways");
+        assertFalse(overflow.isScrollX(), where + ": horizontal scroll bar");
+        Group root = (Group) overflow.getActor();
+        assertTrue(root.getWidth() <= stage.getWidth() + EPS, where + ": root " + root.getWidth());
+        for (Actor child : root.getChildren()) {
+            assertTrue(child.getX() + child.getWidth() <= root.getWidth() + EPS,
+                    where + ": " + child + " ends at " + (child.getX() + child.getWidth()));
+        }
+        Actor summary = root.findActor("summary");
+        assertNotNull(summary, where);
+        float summaryLeft = left(summary);
+        assertTrue(summaryLeft + summary.getWidth() <= stage.getWidth() + EPS,
+                where + ": Your career ends at " + (summaryLeft + summary.getWidth()));
+        if (form) {
+            List<SelectBox<?>> boxes = new ArrayList<>();
+            collect(root, boxes);
+            assertTrue(boxes.size() >= 4, where + ": date and place boxes");
+            for (SelectBox<?> box : boxes) {
+                if (box.isVisible()) {
+                    assertTrue(left(box) + box.getWidth() <= summaryLeft + EPS,
+                            where + ": " + box.getSelected() + " box ends at " + (left(box) + box.getWidth()));
+                }
+            }
+        }
+    }
+
+    private static float left(Actor actor) {
+        return actor.localToStageCoordinates(new Vector2(0, 0)).x;
+    }
+
+    private static void validate(Actor actor) {
+        if (actor instanceof Layout) {
+            ((Layout) actor).validate();
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                validate(child);
+            }
+        }
+    }
+
+    private static void collect(Actor actor, List<SelectBox<?>> out) {
+        if (actor instanceof SelectBox) {
+            out.add((SelectBox<?>) actor);
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                collect(child, out);
+            }
+        }
+    }
+}
