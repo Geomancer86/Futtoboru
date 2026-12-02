@@ -1,0 +1,32 @@
+{
+ "club": {
+  "cardiff-city": {
+   "hook": "The Welsh club that lost a title by 0.024 of a goal and then took the Cup out of England.",
+   "history": [
+    "The club began as Riverside A.F.C. in 1899 and moved into Ninian Park on 1 September 1910. Elected to the Football League in 1920, they won promotion to the First Division in 1921 and in 1923-24 finished level on points with Huddersfield Town, losing the title on goal average by 0.024 after Len Davies's penalty was saved on the last day. They lost the 1925 FA Cup final 1-0 to Sheffield United and won the Cup in 1927."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cardiff_City_F.C.",
+    "https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season"
+   ]
+  },
+  "new-brighton": {
+   "hook": "The Rakers, formed from a bankrupt club, came into the Third Division North in 1923.",
+   "history": [
+    "New Brighton A.F.C. was formed in 1921 from the bankrupt South Liverpool club, played at Sandheys Park off Rake Lane, spent two seasons in the Lancashire Combination and was elected to the Third Division North in 1923 when it grew to 22 clubs. They finished third in 1924-25, five points behind Darlington."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_Brighton_A.F.C._(1921)",
+    "https://en.wikipedia.org/wiki/Sandheys_Park"
+   ]
+  }
+ },
+ "person": {
+  "herbert-chapman-1878": {
+   "bio": "Born at Kiveton Park on 19 January 1878, Chapman managed Northampton Town, Leeds City and Huddersfield Town, where he won the FA Cup in 1922 and the First Division in 1923-24 and 1924-25. In June 1925 he joined Arsenal for 2,000 pounds a year, twice his Huddersfield pay, and won two more League titles and the 1930 FA Cup there. He died of pneumonia at Hendon on 6 January 1934.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Herbert_Chapman"
+   ]
+  }
+ }
+}
