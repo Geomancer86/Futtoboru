@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "press-1895-french-champion-standard-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-french-champion-standard-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: USFSA championship 1895: Standard AC champion. Standard AC won the second championship, 3-1 against White Rovers in Paris (fr table; the fr page also says the championship had a donated trophy from 1895, the James Gordon Bennett cup)."
+  },
+  {
+    "id": "press-1896-french-champion-club-francais",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-french-champion-club-francais",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Club_fran%C3%A7ais"
+    ],
+    "notes": "R-100: USFSA championship 1896: Club français champion. Club français won the USFSA championship, now a league of nine Paris clubs meeting once on neutral ground (January to April): eight wins in eight matches (Club français page). White Rovers are named runner-up on the fr table. RC France finished fourth of nine in 1897, their first competition."
+  },
+  {
+    "id": "press-1897-french-champion-standard-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-french-champion-standard-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Racing_Club_de_France_(football)"
+    ],
+    "notes": "R-100: USFSA championship 1897: Standard AC champion. Standard AC champion, 3-2 in a play-off against White Rovers (fr table). RC France finished fourth of nine."
+  },
+  {
+    "id": "press-1898-french-champion-standard-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-french-champion-standard-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: USFSA championship 1898: Standard AC champion. Standard AC champion, 3-2 in a play-off against Club français (fr table)."
+  },
+  {
+    "id": "press-1899-french-champion-le-havre-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-04-15",
+    "effective": "1899-04-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-french-champion-le-havre-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://en.wikipedia.org/wiki/Le_Havre_AC"
+    ],
+    "notes": "R-100: USFSA championship 1899: Le Havre AC champion. Le Havre AC, first club from outside Paris to win, awarded the title without a match: the knockout of regional champions (Club français, Iris Club lillois, Le Havre AC) was scheduled for 15 April 1899 at the Parc des Princes; the ball was lost, the Lille match moved to Amiens where Lille forfeited through illness, and Club français refused to meet Le Havre, which had qualified without playing. The USFSA counted Paris as forfeiting. 1899 is the first year the competition opened to the provinces."
+  },
+  {
+    "id": "press-1900-french-champion-le-havre-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-05-06",
+    "effective": "1900-05-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-french-champion-le-havre-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://en.wikipedia.org/wiki/Le_Havre_AC"
+    ],
+    "notes": "R-100: USFSA championship 1900: Le Havre AC champion. Le Havre AC beat Club français 1-0 at Bécon-les-Bruyeres (Courbevoie), 6 May 1900, a re-match of the forfeited 1899 final, winning on the pitch."
+  },
+  {
+    "id": "press-1901-french-champion-standard-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-04-01",
+    "effective": "1901-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-french-champion-standard-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: USFSA championship 1901: Standard AC champion. Standard AC beat Le Havre AC: first match 1-1 after extra time at Bécon-les-Bruyeres, replay won 6-1 at the Stade de Sanvic, Le Havre. Dates conflict between the page sections (14 April 1901 is given for the first match in one and the replay in the other; day kept only as a placeholder)."
+  },
+  {
+    "id": "press-1902-french-champion-rc-roubaix",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-french-champion-rc-roubaix",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Racing_Club_de_France_(football)"
+    ],
+    "notes": "R-100: USFSA championship 1902: RC Roubaix champion. RC Roubaix, first title, beat RC France 4-3 after extra time at Bécon-les-Bruyeres (fr table; a second reading of the same page gave 3-3 after extra time, settled in a third extra period: score unsure). RC France had won the Paris championship for the first time."
+  },
+  {
+    "id": "press-1903-french-champion-rc-roubaix",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-french-champion-rc-roubaix",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Racing_Club_de_France_(football)"
+    ],
+    "notes": "R-100: USFSA championship 1903: RC Roubaix champion. RC Roubaix beat RC France 3-1 in Lille after a 2-2 draw (a.e.t.) at the Parc des Princes; the competition now had nine clubs."
+  },
+  {
+    "id": "press-1904-french-champion-rc-roubaix",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-french-champion-rc-roubaix",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: USFSA championship 1904: RC Roubaix champion. RC Roubaix beat United SC 4-2 in Lille for a third title in a row."
+  },
+  {
+    "id": "press-1905-french-champion-gallia-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-16",
+    "effective": "1905-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-french-champion-gallia-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Gallia_Club_(Paris)"
+    ],
+    "notes": "R-100: USFSA championship 1905: Gallia Club champion. Gallia Club (Paris) beat RC Roubaix 1-0 after two extra periods of 30 minutes, 16 April 1905, Parc des Princes (Raymond Jouve); thirteen clubs entered."
+  },
+  {
+    "id": "press-1906-french-champion-rc-roubaix",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-01-01",
+    "effective": "1906-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-french-champion-rc-roubaix",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Cercle_athl%C3%A9tique_de_Paris"
+    ],
+    "notes": "R-100: USFSA championship 1906: RC Roubaix champion. RC Roubaix beat CA Paris 4-1 at Tourcoing."
+  },
+  {
+    "id": "press-1907-french-champion-rc-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-01-01",
+    "effective": "1907-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-french-champion-rc-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Racing_Club_de_France_(football)"
+    ],
+    "notes": "R-100: USFSA championship 1907: RC France champion. RC France beat RC Roubaix 3-2 at the Parc des Princes, coming back from 2-0 down with an English hat-trick by Astley; beat Saint-Servan 5-0 and Marseille 3-1 on the way; captain Pierre Allemane."
+  },
+  {
+    "id": "press-1908-french-champion-rc-roubaix",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-01-01",
+    "effective": "1908-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-french-champion-rc-roubaix",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: USFSA championship 1908: RC Roubaix champion. RC Roubaix beat RC France 2-1 at Tourcoing; eighteen clubs entered, the largest field before the war."
+  },
+  {
+    "id": "press-1909-french-champion-stade-helvetique",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-french-champion-stade-helvetique",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Stade_helv%C3%A9tique_de_Marseille"
+    ],
+    "notes": "R-100: USFSA championship 1909: Stade helvétique champion. Stade helvétique de Marseille, two years old, beat CA Paris 3-2 at the Stade du Matin, Colombes, after trailing at half-time."
+  },
+  {
+    "id": "press-1910-french-champion-us-tourquennoise",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-05-01",
+    "effective": "1910-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-french-champion-us-tourquennoise",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://en.wikipedia.org/wiki/US_Tourcoing"
+    ],
+    "notes": "R-100: USFSA championship 1910: US tourquennoise champion. US tourquennoise (Tourcoing) beat Stade helvétique 7-2 at the Parc des Princes on 1 May 1910 (date from the en US Tourcoing page)."
+  },
+  {
+    "id": "press-1911-french-champion-stade-helvetique",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-01",
+    "effective": "1911-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-french-champion-stade-helvetique",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: USFSA championship 1911: Stade helvétique champion. Stade helvétique beat RC France 3-2 at Marseille (Stade de l'Huveaune per the championship page) for a second title."
+  },
+  {
+    "id": "press-1912-french-champion-stade-raphaelois",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-01-01",
+    "effective": "1912-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-french-champion-stade-raphaelois",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: USFSA championship 1912: Stade raphaëlois champion. Stade raphaëlois, champion of the Côte d'Azur, beat AS française 2-1 after two extra periods at the Stade du Matin, Colombes."
+  },
+  {
+    "id": "press-1913-french-champion-stade-helvetique",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-french-champion-stade-helvetique",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Stade_helv%C3%A9tique_de_Marseille"
+    ],
+    "notes": "R-100: USFSA championship 1913: Stade helvétique champion. Stade helvétique beat FC rouennais 1-0 after extra time at the Stade des Bruyeres, Rouen (about 6,000 spectators per one summary of the page); Louis Mouren scored."
+  },
+  {
+    "id": "press-1914-french-champion-olympique-lillois",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-01-01",
+    "effective": "1914-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-french-champion-olympique-lillois",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: USFSA championship 1914: Olympique lillois champion. Olympique lillois beat Olympique de Cette 3-0 at the Stade de la Légion Saint-Michel, Paris: the last pre-war title. Olympique lillois then entered the Trophée de France as USFSA champion."
+  },
+  {
+    "id": "press-1898-coupe-dewar-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-08-01",
+    "effective": "1898-08-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-coupe-dewar-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar announced in the USFSA bulletin: a knockout cup given by 'Sheriff' Dewar (an Irish industrialist; first name or title is uncertain) as a counterpart to the Coupe Manier, open to all clubs without restriction, including British players often excluded from official USFSA and FSAF competitions. Played at the end of the season by Parisian clubs; a club kept the trophy after three wins in a row or four in all (the page gives five in one place)."
+  },
+  {
+    "id": "press-1899-coupe-dewar-standard-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-coupe-dewar-standard-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1899: Standard AC beat United SC 1-0 at Île Saint-Germain."
+  },
+  {
+    "id": "press-1900-coupe-dewar-club-francais",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-04-09",
+    "effective": "1900-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-coupe-dewar-club-francais",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1900: Club français beat United SC 2-1 at Haras de Suresnes. One source credits United SC instead (disputed winner)."
+  },
+  {
+    "id": "press-1901-coupe-dewar-standard-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-03-31",
+    "effective": "1901-03-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-coupe-dewar-standard-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1901: Standard AC beat RC France 3-0 at Place Collange, Levallois-Perret."
+  },
+  {
+    "id": "press-1902-coupe-dewar-standard-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-coupe-dewar-standard-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1902: Standard AC beat United SC 1-0 at Place Collange, Levallois-Perret."
+  },
+  {
+    "id": "press-1903-coupe-dewar-united-sc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-coupe-dewar-united-sc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1903: United SC beat Club français 4-3 a.e.t. at Le Vésinet."
+  },
+  {
+    "id": "press-1904-coupe-dewar-standard-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-coupe-dewar-standard-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1904: Standard AC beat RC France 2-1 at the FC Paris ground, Joinville-le-Pont. Standard AC kept the first trophy after a fourth win."
+  },
+  {
+    "id": "press-1905-coupe-dewar-rc-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-16",
+    "effective": "1905-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-coupe-dewar-rc-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1905: RC France beat US parisienne awarded by forfeit at Parc des Princes (final fixed for 16 April 1905). US parisienne had fielded a man who had played for FC Paris in the quarter-final; the Paris committee of the USFSA gave the match to RC France."
+  },
+  {
+    "id": "press-1906-coupe-dewar-rc-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-01-01",
+    "effective": "1906-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-coupe-dewar-rc-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1906: RC France beat Gallia Club 2-1 at Charentonneau, Maisons-Alfort."
+  },
+  {
+    "id": "press-1907-coupe-dewar-rc-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-01-01",
+    "effective": "1907-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-coupe-dewar-rc-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1907: RC France beat Olympique lillois 2-0 (press also 4-0) at Charentonneau, Maisons-Alfort. Olympique lillois, the only provincial entrant ever, was the finalist. RC France kept the second trophy after three wins in a row (1905-07). A third trophy was put up but never awarded."
+  },
+  {
+    "id": "press-1908-coupe-dewar-ca-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-01-01",
+    "effective": "1908-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-coupe-dewar-ca-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1908: CA Paris beat AS française 2-1 at Hippodrome de Vincennes."
+  },
+  {
+    "id": "press-1909-coupe-dewar-gallia-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-coupe-dewar-gallia-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1909: Gallia Club beat AS française 5-0 at Charentonneau, Maisons-Alfort. From 1909 clubs often sent reserves or withdrew and the press gave the cup little room."
+  },
+  {
+    "id": "press-1910-coupe-dewar-ca-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-01-01",
+    "effective": "1910-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-coupe-dewar-ca-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1910: CA Paris beat Gallia Club 3-1 at Charentonneau, Maisons-Alfort. A record 14 clubs entered. The LFA left the USFSA that year and its clubs stopped entering."
+  },
+  {
+    "id": "press-1911-coupe-dewar-ca-xive",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-01",
+    "effective": "1911-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-coupe-dewar-ca-xive",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1911: CA XIVe beat US Clichy 1-0 at Stade de Colombes."
+  },
+  {
+    "id": "press-1912-coupe-dewar-rc-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-01-01",
+    "effective": "1912-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-coupe-dewar-rc-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1912: RC France beat Club français 3-1 at Stade de Colombes."
+  },
+  {
+    "id": "press-1913-coupe-dewar-ca-xive",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-coupe-dewar-ca-xive",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1913: CA XIVe beat Club français 4-2 at Stade de Colombes."
+  },
+  {
+    "id": "press-1914-coupe-dewar-ca-xive",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-01-01",
+    "effective": "1914-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-coupe-dewar-ca-xive",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Coupe Dewar 1914: CA XIVe beat US Clichy 5-1 at Stade de la rue Olivier-de-Serres, Paris."
+  },
+  {
+    "id": "press-1907-cfi-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-03-23",
+    "effective": "1907-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-cfi-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Comité français interfédéral (CFI) founded by Charles Simon (president of the Étoile des Deux Lacs, secretary general of the FGSPF), seated at the FGSPF, 5 place Saint-Thomas-d'Aquin, Paris, to challenge the USFSA: it grouped the football fédérations except the USFSA and the FSAF (FCAF, FAA, FASO, FCALSE, FGSPF) and individual associations (over 400 members). It ran the Trophée de France."
+  },
+  {
+    "id": "press-1908-usfsa-leaves-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-06-07",
+    "effective": "1908-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-usfsa-leaves-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: The USFSA resigned from FIFA on 7 June 1908 in solidarity with the English amateur body; the CFI took its place, applying on 13 Feb 1909 and being approved on 18 May 1910. USFSA players could not be selected for the national team between 1908 and 1913 (the CFI chose France's side)."
+  },
+  {
+    "id": "press-1910-cfi-fifa-recognised",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-05-18",
+    "effective": "1910-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-cfi-fifa-recognised",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: FIFA approved the Comité français interfédéral (CFI) on 18 May 1910 as the French body, which alone handled the national team and international matches from then; the USFSA remained outside until 1913."
+  },
+  {
+    "id": "press-1910-lfa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-08-27",
+    "effective": "1910-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-lfa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Ligue_de_football_association",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Ligue de football association (LFA) founded on 27 August 1910 by four clubs that broke from the USFSA because it refused to join the CFI: Cercle athlétique de Paris, Red Star Amical Club, Union sportive suisse de Paris and Paris Star (named: Georges Caizac, Mac Cabe, Vaury, Henri Beau, Robert Desmarets, Michel Fontaine). Jules Rimet left Red Star's presidency to become its first president. 36 clubs by 1911; it joined the CFI (1912); in 1913-14 its Paris championship had three series of 12, 20 and 36 clubs; the winner played the Trophée de France."
+  },
+  {
+    "id": "press-1911-lfa-champion-ca-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-01",
+    "effective": "1911-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-lfa-champion-ca-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Cercle_athl%C3%A9tique_de_Paris",
+      "https://fr.wikipedia.org/wiki/Ligue_de_football_association"
+    ],
+    "notes": "R-100: LFA championship 1911 (first complete season): CA Paris champion (also Trophée de France winner, 1-0 Étoile des Deux Lacs)."
+  },
+  {
+    "id": "press-1912-lfa-champion-red-star",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-01-01",
+    "effective": "1912-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-lfa-champion-red-star",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Red_Star_FC",
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: LFA championship 1912: Red Star champion (also Trophée de France runner-up, 1-3 v Étoile des Deux Lacs at Arcueil)."
+  },
+  {
+    "id": "press-1913-lfa-champion-ca-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-lfa-champion-ca-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Cercle_athl%C3%A9tique_de_Paris",
+      "https://fr.wikipedia.org/wiki/Ligue_de_football_association"
+    ],
+    "notes": "R-100: LFA championship 1913: CA Paris champion (also Trophée de France winner, 2-1 VGA Médoc at Mérignac)."
+  },
+  {
+    "id": "press-1913-usfsa-asks-to-join-cfi",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-usfsa-asks-to-join-cfi",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: The USFSA asked to join the CFI, its rival; from 1913 it entered its champion in the Trophée de France (Stade helvétique declared forfeit in 1913 and FC rouennais, the beaten finalist, took its place; lost 2-1 to VGA Médoc in the semi-final on 12 May 1913). The sources do not describe a formal agreement."
+  },
+  {
+    "id": "press-1905-fgspf-champion-etoile-des-deux-lacs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-fgspf-champion-etoile-des-deux-lacs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1905: Étoile des Deux Lacs beat CS Maisons-Laffitte by forfeit. The FGSPF football championship was run as a league-style competition until 1921; the page gives no round format or number of teams (another page cites 64 teams entered by 1906)."
+  },
+  {
+    "id": "press-1906-fgspf-champion-etoile-des-deux-lacs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-01-01",
+    "effective": "1906-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-fgspf-champion-etoile-des-deux-lacs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1906: Étoile des Deux Lacs beat Notre-Dame de Toutes-Grâces 5-2 at Rennes."
+  },
+  {
+    "id": "press-1907-fgspf-champion-etoile-des-deux-lacs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-01-01",
+    "effective": "1907-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-fgspf-champion-etoile-des-deux-lacs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1907: Étoile des Deux Lacs beat Cadets de Bretagne 11-1 at Rennes."
+  },
+  {
+    "id": "press-1908-fgspf-champion-patronage-olier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-01-01",
+    "effective": "1908-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-fgspf-champion-patronage-olier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1908: Patronage Olier beat Cadets de Bretagne 8-0 at Rennes."
+  },
+  {
+    "id": "press-1909-fgspf-champion-bons-gars-bordeaux",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-fgspf-champion-bons-gars-bordeaux",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1909: Bons Gars Bordeaux beat AJ Auxerre 5-1 at Gentilly."
+  },
+  {
+    "id": "press-1910-fgspf-champion-patronage-olier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-01-01",
+    "effective": "1910-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-fgspf-champion-patronage-olier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1910: Patronage Olier beat Bons Gars Bordeaux 11-0 at Bordeaux."
+  },
+  {
+    "id": "press-1911-fgspf-champion-etoile-des-deux-lacs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-01",
+    "effective": "1911-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-fgspf-champion-etoile-des-deux-lacs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1911: Étoile des Deux Lacs beat Étoile sportive Mont-de-Marsan 5-1 at Paris (Bagatelle)."
+  },
+  {
+    "id": "press-1912-fgspf-champion-etoile-des-deux-lacs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-01-01",
+    "effective": "1912-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-fgspf-champion-etoile-des-deux-lacs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1912: Étoile des Deux Lacs beat Bons Gars Bordeaux 6-2 at Bordeaux."
+  },
+  {
+    "id": "press-1913-fgspf-champion-etoile-des-deux-lacs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-fgspf-champion-etoile-des-deux-lacs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1913: Étoile des Deux Lacs beat Bons Gars Bordeaux 5-1 at Arcueil."
+  },
+  {
+    "id": "press-1914-fgspf-champion-patronage-olier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-01-01",
+    "effective": "1914-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-fgspf-champion-patronage-olier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: FGSPF (patronages) championship 1914: Patronage Olier beat Bons Gars Bordeaux 3-1 at Paris."
+  },
+  {
+    "id": "press-1907-trophee-de-france-etoile-des-deux-lacs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-05-09",
+    "effective": "1907-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-trophee-de-france-etoile-des-deux-lacs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: Trophée de France 1907 (CFI): Étoile des Deux Lacs won, beating FC Simiotin Bordeaux 8-3 at Bordeaux. The first edition, run by the new CFI; 9 May 1907 is the only date the page gives."
+  },
+  {
+    "id": "press-1908-trophee-de-france-patronage-olier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-01-01",
+    "effective": "1908-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-trophee-de-france-patronage-olier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: Trophée de France 1908 (CFI): Patronage Olier won, beating SM Puteaux 3-0 at Livry-Gargan."
+  },
+  {
+    "id": "press-1909-trophee-de-france-ja-saint-ouen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-trophee-de-france-ja-saint-ouen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: Trophée de France 1909 (CFI): JA Saint-Ouen won without a final (AS Bons Gars Bordeaux (forfeited, no final))."
+  },
+  {
+    "id": "press-1910-trophee-de-france-patronage-olier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-01-01",
+    "effective": "1910-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-trophee-de-france-patronage-olier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: Trophée de France 1910 (CFI): Patronage Olier won, beating CA Vitry 2-0 at Charenton-le-Pont."
+  },
+  {
+    "id": "press-1911-trophee-de-france-ca-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-01",
+    "effective": "1911-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-trophee-de-france-ca-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: Trophée de France 1911 (CFI): CA Paris won, beating Étoile des Deux Lacs 1-0 at Charenton-le-Pont."
+  },
+  {
+    "id": "press-1912-trophee-de-france-etoile-des-deux-lacs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-01-01",
+    "effective": "1912-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-trophee-de-france-etoile-des-deux-lacs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: Trophée de France 1912 (CFI): Étoile des Deux Lacs won, beating Red Star 3-1 at Arcueil."
+  },
+  {
+    "id": "press-1913-trophee-de-france-ca-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-trophee-de-france-ca-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Trophée de France 1913 (CFI): CA Paris won, beating VGA Médoc 2-1 at Stade du Jard, Mérignac (Bordeaux)."
+  },
+  {
+    "id": "press-1914-trophee-de-france-olympique-lillois",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-04-26",
+    "effective": "1914-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-trophee-de-france-olympique-lillois",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Trophée de France 1914 (CFI): Olympique lillois won, beating VGA Médoc 4-1 at Charenton-le-Pont. Olympique lillois (USFSA champion) beat FEC Levallois (LFA) 4-1 in the semi-final on 19 April 1914. The USFSA had joined the competition in 1913."
+  },
+  {
+    "id": "press-1892-club-francais-recognised",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-09-13",
+    "effective": "1892-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-club-francais-recognised",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Club_fran%C3%A7ais"
+    ],
+    "notes": "R-100: Club français recognised by prefectoral decree (13 Sep 1892), first pitch 'La Ligue' in the Bois de Boulogne (March 1892)."
+  },
+  {
+    "id": "press-1897-red-star-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-02-21",
+    "effective": "1897-02-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-red-star-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Red_Star_FC"
+    ],
+    "notes": "R-100: Red Star Club Français founded in a Parisian café by Jules Rimet and Ernest Weber (21 February 1897; statutes signed and sent to the USFSA, inaugurated 12 March 1897); first president Jean de Piessac, Rimet from midway through the year."
+  },
+  {
+    "id": "press-1897-parc-des-princes-opened",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-07-18",
+    "effective": "1897-07-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-parc-des-princes-opened",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    ],
+    "notes": "R-100: The original Parc des Princes opened on 18 July 1897 as an open-air cycling velodrome (3,200 seats); the first football match there was on 26 December 1897 (Club français 3-1 English Ramblers, about 500)."
+  },
+  {
+    "id": "press-1899-om-named",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-08-31",
+    "effective": "1899-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-om-named",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympique_de_Marseille"
+    ],
+    "notes": "R-100: Olympique de Marseille takes its name (infobox date 31 August 1899); the omnisport club had been Football Club de Marseille from 1892 under René Dufaure de Montmirail; USFSA affiliation 1898, football from 1902."
+  },
+  {
+    "id": "press-1901-stade-rennais-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-03-10",
+    "effective": "1901-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-stade-rennais-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+    ],
+    "notes": "R-100: Stade Rennais founded on 10 March 1901 by former students living in Brittany; its first match two weeks later was a 6-0 defeat by FC Rennais; merger with FC Rennais on 4 May 1904."
+  },
+  {
+    "id": "press-1904-stade-huveaune-om",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-stade-huveaune-om",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
+      "https://fr.wikipedia.org/wiki/Stade_de_l%27Huveaune"
+    ],
+    "notes": "R-100: Olympique de Marseille plays at its own Stade de l'Huveaune from 1904 (to 1937); first Championnat du Littoral won that year."
+  },
+  {
+    "id": "press-1905-ca-paris-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-ca-paris-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Cercle_athl%C3%A9tique_de_Paris",
+      "https://en.wikipedia.org/wiki/Cercle_Athl%C3%A9tique_de_Paris"
+    ],
+    "notes": "R-100: Football Club de Paris becomes Cercle athlétique de Paris after merging with the US du XIIe and the Paris Athletic Club (president Michel Fontaine; the en page gives 1906); Charentonneau ground."
+  },
+  {
+    "id": "press-1907-stade-helvetique-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-11-06",
+    "effective": "1907-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-stade-helvetique-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Stade_helv%C3%A9tique_de_Marseille"
+    ],
+    "notes": "R-100: Stade helvétique de Marseille registered on 6 November 1907 by 'Les Jeunes' of the Swiss community's Cercle helvétique (the Société suisse had played since 1905)."
+  },
+  {
+    "id": "press-1907-stade-du-matin-colombes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-01-01",
+    "effective": "1907-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-stade-du-matin-colombes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Stade_olympique_Yves-du-Manoir"
+    ],
+    "notes": "R-100: Stade du Matin opens at Colombes (Le Matin and the hippodrome's racing society), for athletics, rugby and football; USFSA finals 1909 and 1912 and France v Belgium (12 April 1908) played there."
+  },
+  {
+    "id": "press-1909-stade-bauer-opened",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-10-24",
+    "effective": "1909-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-stade-bauer-opened",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Stade_Bauer",
+      "https://en.wikipedia.org/wiki/Red_Star_FC"
+    ],
+    "notes": "R-100: Red Star's Stade de Paris (Stade Bauer) at Saint-Ouen inaugurated on 24 October 1909 (25 October on the Red Star page)."
+  },
+  {
+    "id": "press-1912-route-de-lorient-opened",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-09-15",
+    "effective": "1912-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-route-de-lorient-opened",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+    ],
+    "notes": "R-100: Stade Rennais opens the Stade de la Route de Lorient (today Roazhon Park) on 15 September 1912 against the SA du Lycée de Rennes; inaugurated in October v Racing Club de France before 3,000."
+  },
+  {
+    "id": "press-1905-0212-france-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-02-12",
+    "effective": "1905-02-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-0212-france-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905",
+      "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    ],
+    "notes": "R-100: France 1-0 Switzerland: friendly at the Parc des Princes, Paris (500 present). Cyprès 60'. Referee John Lewis. France XI: Guichard (US parisienne); Canelle (capt., Club français), Verlet (FC Paris); Wilkes (Le Havre AC), Allemane (RC France), Nicolaï (United SC); Mesnier (CA Paris), Royet (US parisienne), Garnier (Club français), Cyprès (CA Paris), Filez (US tourquennoise). France's first home international and first win (the Parc des Princes page gives the same date)."
+  },
+  {
+    "id": "press-1906-1101-france-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-11-01",
+    "effective": "1906-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-1101-france-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1906"
+    ],
+    "notes": "R-100: France 0-15 England amateurs: friendly at the Parc des Princes, Paris (1,500 present). England: S. C. Harris 7 (15', 18', 43', 49', 51', 57', 83'), V. J. Woodward 4, S. Day 2, J. Raine, P. Farnfield. Referee Alex Guillon. No XI for this match on the page. A photo caption names nine of the French XI (Sartorius, Baton, Royet, Moigneu, François, Allemane, Cyprès, Schubart, Verbrugghe); no full XI. France's heaviest defeat on record at the time."
+  },
+  {
+    "id": "press-1908-0308-switzerland-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-03-08",
+    "effective": "1908-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0308-switzerland-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1908"
+    ],
+    "notes": "R-100: Switzerland 1-2 France: friendly at the Parc des Sports, Geneva. France: Sartorius 60', François 70'; Switzerland: Frenken 41'. Referee Herbert Patrick Devitte. No XI for this match on the page."
+  },
+  {
+    "id": "press-1908-0323-england-amateurs-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-03-23",
+    "effective": "1908-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0323-england-amateurs-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1908"
+    ],
+    "notes": "R-100: England amateurs 12-0 France: friendly at Park Royal Ground, London. England: Jordan 6 (16', 32', 40', 48', 58', 89'), Woodward 3, Hawkes, Berry, Raine. Referee Thomas Kyle. No XI for this match on the page."
+  },
+  {
+    "id": "press-1908-0510-netherlands-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-05-10",
+    "effective": "1908-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0510-netherlands-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1908"
+    ],
+    "notes": "R-100: Netherlands 4-1 France: friendly at the Sparta ground on the Avenue du Prince, Rotterdam. Netherlands: Snethlage 2 (22', 76'), Thomée 24', Akkersdijk 60'; France: François 75'. Referee Joseph Brauburger. No XI for this match on the page."
+  },
+  {
+    "id": "press-1908-1019-denmark-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-10-19",
+    "effective": "1908-10-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-1019-denmark-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1908"
+    ],
+    "notes": "R-100: Denmark 9-0 France: Olympic Games match at White City Stadium, London (Olympic Games, quarter-final). Denmark: Middelboe 2, Wolfhagen 4, H. Bohr 2, S. Nielsen. Referee Thomas Kyle. No XI for this match on the page."
+  },
+  {
+    "id": "press-1908-1022-denmark-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-10-22",
+    "effective": "1908-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-1022-denmark-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1908"
+    ],
+    "notes": "R-100: Denmark 17-1 France: Olympic Games match at White City Stadium, London (Olympic Games, semi-final). Denmark: S. Nielsen 10 (3', 4', 6', 39', 46', 48', 52', 64', 66', 76'), Wolfhagen 4, Lindgren 2, Middelboe; France: Sartorius 16'. Referee Thomas Campbell. No XI for this match on the page. Denmark's record win in an official match."
+  },
+  {
+    "id": "press-1909-0522-france-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-05-22",
+    "effective": "1909-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0522-france-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: France 0-11 England amateurs: friendly at the Stade de la FGSPF, Gentilly (390 present). England: Woodward, Stapley 2, Porter 3, Wright, Raine 2, Fayers 2 (the page lists 12 scorer entries for 11 goals). Referee Joseph Brauburger. No XI for this match on the page."
+  },
+  {
+    "id": "press-1910-0416-england-amateurs-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-16",
+    "effective": "1910-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-0416-england-amateurs-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+    ],
+    "notes": "R-100: England amateurs 10-1 France: friendly at the Goldstone Ground, Hove. England: Wilson 4, Steer 4, Kerry, Chapman; France: Tousset 87'. Referee Christiaan Jacobus Groothoff. No XI for this match on the page."
+  },
+  {
+    "id": "press-1911-0101-france-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-01",
+    "effective": "1911-01-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0101-france-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: France 0-3 Hungary: friendly at Charentonneau, Maisons-Alfort. Hungary: Schlosser-Lakatos 3 (10', 30', 49'). Referee Charles Barette. No XI for this match on the page. Hungary's first match against France."
+  },
+  {
+    "id": "press-1911-0323-france-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-03-23",
+    "effective": "1911-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0323-france-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: France 0-3 England amateurs: friendly at the Stade de Saint-Ouen (Stade Bauer). England: Healey 30', Hoare 60' (pen.), 75'. Referee René Wolters. No XI for this match on the page."
+  },
+  {
+    "id": "press-1911-0409-france-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-09",
+    "effective": "1911-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0409-france-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: France 2-2 Italy: friendly at the Stade de Saint-Ouen (Stade Bauer). France: Maës 14', 40'; Italy: Rampini 29', Boiocchi 79'. Referee Charles Barette. No XI for this match on the page."
+  },
+  {
+    "id": "press-1911-0423-switzerland-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-23",
+    "effective": "1911-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0423-switzerland-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: Switzerland 5-2 France: friendly at the Parc des Sports, Geneva. Switzerland: Sydler 5', Rubli 22', 26', Wyss 31', 32'; France: Mesnier 69', Maës 70'. Referee Herbert Patrick Devitte. No XI for this match on the page."
+  },
+  {
+    "id": "press-1911-1029-luxembourg-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-10-29",
+    "effective": "1911-10-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-1029-luxembourg-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: Luxembourg 1-4 France: friendly at the Racing Club stadium, Luxembourg. France: Viallemonteil 26', Mesnier 32', 80' (pen.), Gravier 85'; Luxembourg: Elter 15'. Referee Raphael van Praag. No XI for this match on the page. France's first match against Luxembourg and first away win of the season."
+  },
+  {
+    "id": "press-1912-0218-france-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-02-18",
+    "effective": "1912-02-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0218-france-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: France 4-1 Switzerland: friendly at the Stade de Saint-Ouen (2,626 present). France: Mesnier 50', Triboulet 60', Maës 70', Viallemonteil 83'; Switzerland: Wyss 86'. Referee Charles Barette. No XI for this match on the page."
+  },
+  {
+    "id": "press-1912-0317-italy-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-03-17",
+    "effective": "1912-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0317-italy-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: Italy 3-4 France: friendly at the Place d'Armes ground, Turin (6,000 present). France: Maës 10', 38', 66', Mesnier 52'; Italy: Rampini 24', 58', Cevenini 47'. Referee John Stark. No XI for this match on the page. Maës's hat-trick won it; half-time 1-2 (the page prints 3-4 with Italy first)."
+  },
+  {
+    "id": "press-1913-0112-france-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-12",
+    "effective": "1913-01-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0112-france-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913"
+    ],
+    "notes": "R-100: France 1-0 Italy: friendly at the Stade de Saint-Ouen. France: Maës 35'. Referee Herbert James Willing. No XI for this match on the page. France's first win over Italy."
+  },
+  {
+    "id": "press-1913-0227-france-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-02-27",
+    "effective": "1913-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0227-france-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913"
+    ],
+    "notes": "R-100: France 1-4 England amateurs: friendly at (venue not given on the page). France: Poullain 75'; England: Berry 16', 64', Hoare 40', 54'. Referee Maurice Goossens. No XI for this match on the page."
+  },
+  {
+    "id": "press-1913-0309-switzerland-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-03-09",
+    "effective": "1913-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0309-switzerland-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913"
+    ],
+    "notes": "R-100: Switzerland 1-4 France: friendly at the Parc des Sports, Geneva. France: Montagne 13', Eloy 16', 83', R. Dubly 67'; Switzerland: Rubli 7'. Referee Herbert Patrick Devitte. No XI for this match on the page."
+  },
+  {
+    "id": "press-1913-0420-france-luxembourg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-20",
+    "effective": "1913-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0420-france-luxembourg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913"
+    ],
+    "notes": "R-100: France 8-0 Luxembourg: friendly at the Stade de Saint-Ouen. France: Maës 5 (28', 56', 68', 86', 88'), Poullain 30', F. Romano 78', Ducret 83'. Referee Alphonse Istace. No XI for this match on the page. Maës's five goals and France's biggest win before the war."
+  },
+  {
+    "id": "press-1914-0208-luxembourg-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-02-08",
+    "effective": "1914-02-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0208-luxembourg-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Luxembourg 5-4 France: friendly at the Racing Club stadium, Luxembourg (5,000 present). Luxembourg: Massard 4, Bernard 47'; France: Ducret, Triboulet (minutes not given), Bard 13', Géronimi 41'. Referee Maurice Goossens. No XI for this match on the page."
+  },
+  {
+    "id": "press-1914-0308-france-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-03-08",
+    "effective": "1914-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0308-france-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: France 2-2 Switzerland: friendly at the Stade de Saint-Ouen (4,000 present). France: Devic 46', Gastiger 85'; Switzerland: Schreyer 39', Albicker 88'. Referee John Howcroft. No XI for this match on the page."
+  },
+  {
+    "id": "press-1914-0531-hungary-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-05-31",
+    "effective": "1914-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0531-hungary-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Hungary 5-1 France: friendly at the Route d'Üllői stadium, Budapest (14,000 present). Hungary: Bodnár 3 (35', 77', 85'), Payer 60', Pataki 75'; France: Brouzes 1'. Referee Heinrich Retschury. No XI for this match on the page. France's last match before the war."
+  }
+]
