@@ -38,3 +38,18 @@
 1. England 1929-30 to 1931-32: Arsenal's first title (1930-31), the 1930 Cup (Chapman), Sheffield Wednesday back-to-back, Newcastle 1932 "over the line" final, Dean's later years; with the Wembley Wizards 1928 (Scotland 5-1 England) as an international event.
 2. Squads for the 1926-29 champions (Newcastle 1927, Everton 1928, Wednesday 1929, Middlesbrough 1927 and 1929, Manchester City 1928) from other sources (club heritage sites, englandfootballonline, Wikidata per club).
 3. Births and nationalities for the 16 placeholders and the Welsh/Scottish/Irish men on the Cardiff, Arsenal and Portsmouth lists (Wikipedia player pages, Welsh Football Data Archive).
+
+## Fold (R-111, 2026-12-02)
+- `incoming/R-111/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 84 new, 0 identical, 1 differing, 0 squads unioned
+- `places.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926-27/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927-28/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928-29/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `stan-davies-1898` differs from the top-level record (top-level kept, sources/notes merged)

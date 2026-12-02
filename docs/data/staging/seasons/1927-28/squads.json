@@ -1,0 +1,82 @@
+[
+  {
+    "club": "cardiff-city",
+    "players": [
+      "jim-baillie-1902",
+      "george-blackburn-1899",
+      "fred-castle-1902",
+      "ernie-curtis-1907",
+      "len-davies-1899",
+      "willie-davies-1900",
+      "tom-farquharson-1899",
+      "hughie-ferguson-1898",
+      "billy-hardy-1865",
+      "joe-hillier-1865",
+      "sam-irving-1893",
+      "john-jennings-1865",
+      "fred-keenor-1894",
+      "frank-matson-1905",
+      "george-mclachlan-1902",
+      "albert-miles-1865",
+      "jerry-murphy-1907",
+      "jimmy-nelson-1901",
+      "tom-sloan-1900",
+      "potter-smith-1865",
+      "billy-thirlaway-1896",
+      "harry-wake-1901",
+      "fred-warren-1907",
+      "tom-watson-1902"
+    ],
+    "ground": "ninian-park",
+    "notes": "R-111: the 24 men of the Wikipedia season page's player statistics table (all competitions); manager Fred Stewart; 1927 FA Cup holders (Charity Shield winners 1927). Source: https://en.wikipedia.org/wiki/1927%E2%80%9328_Cardiff_City_F.C._season"
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "ned-barkas-1901",
+      "george-brown-1903",
+      "willie-campbell-1900",
+      "billy-carr-1905",
+      "laurie-cumming-1905",
+      "johnny-dent-1903",
+      "roy-goodall-1902",
+      "alex-jackson-1905",
+      "bob-kelly-1893",
+      "tommy-meads-1900",
+      "billy-mercer-1892",
+      "bill-pickering-1901",
+      "harry-raw-1903",
+      "levi-redfern-1905",
+      "jimmy-smailes-1907",
+      "billy-smith-1865-2",
+      "norman-smith-1897",
+      "bon-spence-1899",
+      "david-steele-1894",
+      "clem-stephenson-1865",
+      "hugh-turner-1904",
+      "sam-wadsworth-1896",
+      "george-wilson-1905",
+      "tom-wilson-1865-2"
+    ],
+    "ground": "leeds-road",
+    "notes": "R-111: the 24 men of the Wikipedia season page's appearances table (League + FA Cup); manager Jack Chaplin; runners-up to Everton (51 points) and 1928 FA Cup finalists; includes the XI of the 21 April 1928 final (Mercer, Goodall, Barkas, Redfern, T. Wilson, Steele, Jackson, Kelly, Brown, Stephenson, B. Smith; captain Stephenson). Source: https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season"
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "jock-crawford-1901",
+      "jock-hutton-1898",
+      "herbert-jones-1896",
+      "harry-healless-1893",
+      "willie-rankin-1865",
+      "austen-campbell-1901",
+      "george-thornewell-1865",
+      "syd-puddefoot-1894",
+      "jack-roscamp-1901",
+      "tommy-mclean-1908",
+      "arthur-rigby-1900"
+    ],
+    "ground": "ewood-park",
+    "notes": "R-111: the XI of the 21 April 1928 FA Cup final only (not a squad list); captain Harry Healless; manager Bob Crompton; won 3-1. Headings swapped on the page, assigned by the scorers Roscamp and McLean. Source: https://en.wikipedia.org/wiki/1928_FA_Cup_final"
+  }
+]

@@ -4117,6 +4117,26 @@
         "https://en.wikipedia.org/wiki/FC_Wacker_M%C3%BCnchen",
         "https://en.wikipedia.org/wiki/1922_German_football_championship"
       ]
+    },
+    "torquay-united": {
+      "hook": "The Gulls, made from a merger, reached the League in 1927 and began at the bottom.",
+      "history": [
+        "Torquay United took their present form in 1921 when the town's rival clubs merged, and played at Plainmoor from the start. Champions of the Southern League's western division in 1926-27, they were elected to the Third Division South in 1927, drew their first match 1-1 before 11,625 and ended the season bottom with 103 goals against, but were re-elected."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Torquay_United_F.C.",
+        "https://en.wikipedia.org/wiki/Plainmoor"
+      ]
+    },
+    "carlisle-united": {
+      "hook": "Elected in 1928 over Durham City, they finished eighth in their first League year.",
+      "history": [
+        "Carlisle United grew out of Shaddongate United and took their name in 1904, playing at Brunton Park from 1909. In 1928 they were elected to the Third Division North in place of Durham City (33 votes to 11), beat Accrington Stanley 3-2 on the opening day and finished eighth, with Jimmy McConnell scoring 42 goals."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlisle_United_F.C.",
+        "https://en.wikipedia.org/wiki/Brunton_Park"
+      ]
     }
   },
   "person": {
@@ -4326,6 +4346,19 @@
         "https://en.wikipedia.org/wiki/Vittorio_Pozzo",
         "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Categoria",
         "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+      ]
+    },
+    "hughie-gallacher-1903": {
+      "bio": "Born at Bellshill on 2 February 1903, Gallacher joined Newcastle United from Airdrie for 6,500 pounds in December 1925 and, as captain in 1926-27, scored 36 League goals in 38 matches as Newcastle won the title. He won 20 caps and scored 24 goals for Scotland, among them the 5-1 win over England at Wembley in 1928 (the 'Wembley Wizards'), and died at Gateshead on 11 June 1957.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hughie_Gallacher"
+      ]
+    },
+    "dixie-dean-1907": {
+      "bio": "Born at Birkenhead on 22 January 1907, Dean played for Tranmere Rovers and, from 1925, Everton. In 1927-28 he scored 60 League goals, 60 of Everton's 102, a record that still stands, the 60th a header against Arsenal on 5 May 1928 on the last day of the season; Everton won the title. He won 16 England caps (18 goals), and had survived a fractured skull in a motorcycle crash in the summer of 1926.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dixie_Dean",
+        "https://en.wikipedia.org/wiki/1927%E2%80%9328_in_English_football"
       ]
     }
   }

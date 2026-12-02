@@ -3696,5 +3696,27 @@
       "https://de.wikipedia.org/wiki/Stadion_am_Rothenbaum"
     ],
     "notes": "The page is a disambiguation entry only (tennis stadium or former football ground); no opening year, capacity or HSV link read. The link to HSV rests on the batch brief, not on a source."
+  },
+  {
+    "id": "plainmoor",
+    "name": "Plainmoor",
+    "opened": 1921,
+    "description": "Torquay United's ground in Torquay, in use since 1921 (shared earlier with Torquay Athletic RFC); a wooden grandstand from Buckfastleigh racecourse was put up for the club's first League season in 1927.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plainmoor",
+      "https://en.wikipedia.org/wiki/Torquay_United_F.C."
+    ],
+    "notes": "R-111: capacity 6,200 at present (about 3,000 seated); record 21,908 (Huddersfield Town, FA Cup fourth round, 29 January 1955). The 1920s capacity and rent are not on the pages; the land is owned by the local council (undated)."
+  },
+  {
+    "id": "brunton-park",
+    "name": "Brunton Park",
+    "opened": 1909,
+    "description": "Carlisle United's ground since 2 September 1909 (opened with a match v Newcastle United), after the Duke of Devonshire evicted the club from Devonshire Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunton_Park",
+      "https://en.wikipedia.org/wiki/Carlisle_United_F.C."
+    ],
+    "notes": "R-111: certified capacity 17,949 now (once 27,500); record 27,603 (Middlesbrough, FA Cup fifth round, 7 February 1970); the original wooden grandstand burned down in 1953. The 1920s capacity, rent and landlord are not on the pages."
   }
 ]

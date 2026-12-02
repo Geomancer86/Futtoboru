@@ -98080,11 +98080,12 @@
     "id": "alex-finney-1865",
     "firstName": "Alex",
     "lastName": "Finney",
-    "born": "1865",
+    "born": "1902-03-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q2832942"
     ],
     "notes": "R-104: named on https://en.wikipedia.org/wiki/1923_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
   },
@@ -104080,9 +104081,10 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=111",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=112",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=113",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=114"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=114",
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season"
     ],
-    "notes": "R-110: Wales caps in the Home Championship 1919-20 to 1920-21 (6): 14 Feb 1920 v Ireland (The Oval, Belfast) for Preston North End; 26 Feb 1920 v Scotland (Ninian Park, Cardiff) for Preston North End; 15 Mar 1920 v England (Highbury, London) for Preston North End; 12 Feb 1921 v Scotland (Pittodrie, Aberdeen) for Everton; 14 Mar 1921 v England (Ninian Park, Cardiff) for Everton; 9 Apr 1921 v Ireland (Vetch Field, Swansea) for Everton. Name as printed: Stan Davies. Clubs named in the cap sources: Everton, Preston North End. Birth 1898-04-24 from Wikidata (https://www.wikidata.org/wiki/Q7597610, SPARQL, exact name + footballer); identification by name, club and era.",
+    "notes": "R-110: Wales caps in the Home Championship 1919-20 to 1920-21 (6): 14 Feb 1920 v Ireland (The Oval, Belfast) for Preston North End; 26 Feb 1920 v Scotland (Ninian Park, Cardiff) for Preston North End; 15 Mar 1920 v England (Highbury, London) for Preston North End; 12 Feb 1921 v Scotland (Pittodrie, Aberdeen) for Everton; 14 Mar 1921 v England (Ninian Park, Cardiff) for Everton; 9 Apr 1921 v Ireland (Vetch Field, Swansea) for Everton. Name as printed: Stan Davies. Clubs named in the cap sources: Everton, Preston North End. Birth 1898-04-24 from Wikidata (https://www.wikidata.org/wiki/Q7597610, SPARQL, exact name + footballer); identification by name, club and era. R-111: birth 1898-04-24 from Wikidata (https://www.wikidata.org/wiki/Q7597610, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one.",
     "knownAs": "Stan Davies"
   },
   {
@@ -106166,5 +106168,1106 @@
     "confidence": "placeholder",
     "sources": [],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Germany forward, 1925 (Sweden, Finland); Wikidata has three footballers of the name (Q213017 born 1901-08-11 in Kiel; Q213247 born 1901 or 1905-05-10) and none was matched to a club."
+  },
+  {
+    "id": "jim-baillie-1902",
+    "firstName": "Jim",
+    "lastName": "Baillie",
+    "born": "1902-06-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q56812125"
+    ],
+    "notes": "R-111: birth 1902-06-08 from Wikidata (https://www.wikidata.org/wiki/Q56812125, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "fred-castle-1902",
+    "firstName": "Fred",
+    "lastName": "Castle",
+    "born": "1902-04-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q60791067"
+    ],
+    "notes": "R-111: birth 1902-04-10 from Wikidata (https://www.wikidata.org/wiki/Q60791067, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "ernie-curtis-1907",
+    "firstName": "Ernie",
+    "lastName": "Curtis",
+    "born": "1907-06-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5394444"
+    ],
+    "notes": "R-111: birth 1907-06-10 from Wikidata (https://www.wikidata.org/wiki/Q5394444, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "hughie-ferguson-1898",
+    "firstName": "Hughie",
+    "lastName": "Ferguson",
+    "born": "1898-03-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q3142353"
+    ],
+    "notes": "R-111: birth 1898-03-02 from Wikidata (https://www.wikidata.org/wiki/Q3142353, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: printed on the season page."
+  },
+  {
+    "id": "tommy-hampson-1898",
+    "firstName": "Tommy",
+    "lastName": "Hampson",
+    "born": "1898-05-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7819491"
+    ],
+    "notes": "R-111: birth 1898-05-02 from Wikidata (https://www.wikidata.org/wiki/Q7819491, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "sam-irving-1893",
+    "firstName": "Sam",
+    "lastName": "Irving",
+    "born": "1893-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7407682"
+    ],
+    "notes": "R-111: birth 1893-08-02 from Wikidata (https://www.wikidata.org/wiki/Q7407682, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "john-jennings-1865",
+    "firstName": "John",
+    "lastName": "Jennings",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "frank-matson-1905",
+    "firstName": "Frank",
+    "lastName": "Matson",
+    "born": "1905-11-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5488213"
+    ],
+    "notes": "R-111: birth 1905-11-21 from Wikidata (https://www.wikidata.org/wiki/Q5488213, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-mclachlan-1902",
+    "firstName": "George",
+    "lastName": "McLachlan",
+    "born": "1902-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q3101754"
+    ],
+    "notes": "R-111: birth 1902-09-21 from Wikidata (https://www.wikidata.org/wiki/Q3101754, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "tom-pirie-1896",
+    "firstName": "Tom",
+    "lastName": "Pirie",
+    "born": "1896-12-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q27661929"
+    ],
+    "notes": "R-111: birth 1896-12-09 from Wikidata (https://www.wikidata.org/wiki/Q27661929, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "percy-richards-1906",
+    "firstName": "Percy",
+    "lastName": "Richards",
+    "born": "1906-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q60686093"
+    ],
+    "notes": "R-111: birth 1906-01-01 from Wikidata (https://www.wikidata.org/wiki/Q60686093, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "tom-sloan-1900",
+    "firstName": "Tom",
+    "lastName": "Sloan",
+    "born": "1900-09-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7817610"
+    ],
+    "notes": "R-111: birth 1900-09-11 from Wikidata (https://www.wikidata.org/wiki/Q7817610, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "sam-smith-1904",
+    "firstName": "Sam",
+    "lastName": "Smith",
+    "born": "1904-11-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7408174"
+    ],
+    "notes": "R-111: birth 1904-11-14 from Wikidata (https://www.wikidata.org/wiki/Q7408174, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "potter-smith-1865",
+    "firstName": "Potter",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "billy-thirlaway-1896",
+    "firstName": "Billy",
+    "lastName": "Thirlaway",
+    "born": "1896-10-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4913381"
+    ],
+    "notes": "R-111: birth 1896-10-10 from Wikidata (https://www.wikidata.org/wiki/Q4913381, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-tysoe-1865",
+    "firstName": "George",
+    "lastName": "Tysoe",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "tom-watson-1902",
+    "firstName": "Tom",
+    "lastName": "Watson",
+    "born": "1902-10-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q1322367"
+    ],
+    "notes": "R-111: birth 1902-10-04 from Wikidata (https://www.wikidata.org/wiki/Q1322367, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "joe-hillier-1865",
+    "firstName": "Joe",
+    "lastName": "Hillier",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Cardiff_City_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "albert-miles-1865",
+    "firstName": "Albert",
+    "lastName": "Miles",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Cardiff_City_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jerry-murphy-1907",
+    "firstName": "Jerry",
+    "lastName": "Murphy",
+    "born": "1907-03-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q60686009"
+    ],
+    "notes": "R-111: birth 1907-03-16 from Wikidata (https://www.wikidata.org/wiki/Q60686009, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "fred-warren-1907",
+    "firstName": "Fred",
+    "lastName": "Warren",
+    "born": "1907-12-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5496506"
+    ],
+    "notes": "R-111: birth 1907-12-23 from Wikidata (https://www.wikidata.org/wiki/Q5496506, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "francis-harris-1908",
+    "firstName": "Francis",
+    "lastName": "Harris",
+    "born": "1908-04-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5481230"
+    ],
+    "notes": "R-111: birth 1908-04-05 from Wikidata (https://www.wikidata.org/wiki/Q5481230, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "thomas-helsby-1865",
+    "firstName": "Thomas",
+    "lastName": "Helsby",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "emlyn-john-1865",
+    "firstName": "Emlyn",
+    "lastName": "John",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-mcgrath-1907",
+    "firstName": "Jimmy",
+    "lastName": "McGrath",
+    "born": "1907-03-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6200776"
+    ],
+    "notes": "R-111: birth 1907-03-04 from Wikidata (https://www.wikidata.org/wiki/Q6200776, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "frank-moss-1865-2",
+    "firstName": "Frank",
+    "lastName": "Moss",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-munro-1905",
+    "firstName": "Jimmy",
+    "lastName": "Munro",
+    "born": "1905-05-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q60686003"
+    ],
+    "notes": "R-111: birth 1905-05-20 from Wikidata (https://www.wikidata.org/wiki/Q60686003, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "walter-robbins-1910",
+    "firstName": "Walter",
+    "lastName": "Robbins",
+    "born": "1910-11-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q7965980"
+    ],
+    "notes": "R-111: birth 1910-11-24 from Wikidata (https://www.wikidata.org/wiki/Q7965980, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "william-roberts-1907",
+    "firstName": "William",
+    "lastName": "Roberts",
+    "born": "1907-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q10433484"
+    ],
+    "notes": "R-111: birth 1907-01-01 from Wikidata (https://www.wikidata.org/wiki/Q10433484, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "matt-robinson-1907",
+    "firstName": "Matt",
+    "lastName": "Robinson",
+    "born": "1907-04-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6789252"
+    ],
+    "notes": "R-111: birth 1907-04-21 from Wikidata (https://www.wikidata.org/wiki/Q6789252, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "william-shaw-1897",
+    "firstName": "William",
+    "lastName": "Shaw",
+    "born": "1897-10-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q19666335"
+    ],
+    "notes": "R-111: birth 1897-10-03 from Wikidata (https://www.wikidata.org/wiki/Q19666335, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Cardiff_City_F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "billy-carr-1905",
+    "firstName": "Billy",
+    "lastName": "Carr",
+    "born": "1905-03-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q4912326"
+    ],
+    "notes": "R-111: birth 1905-03-07 from Wikidata (https://www.wikidata.org/wiki/Q4912326, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Huddersfield_Town_A.F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "johnny-dent-1903",
+    "firstName": "Johnny",
+    "lastName": "Dent",
+    "born": "1903-01-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10421881"
+    ],
+    "notes": "R-111: birth 1903-01-31 from Wikidata (https://www.wikidata.org/wiki/Q10421881, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Huddersfield_Town_A.F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "tommy-meads-1900",
+    "firstName": "Tommy",
+    "lastName": "Meads",
+    "born": "1900-11-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q7819696"
+    ],
+    "notes": "R-111: birth 1900-11-02 from Wikidata (https://www.wikidata.org/wiki/Q7819696, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Huddersfield_Town_A.F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "hugh-turner-1904",
+    "firstName": "Hugh",
+    "lastName": "Turner",
+    "born": "1904-08-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5932931"
+    ],
+    "notes": "R-111: birth 1904-08-06 from Wikidata (https://www.wikidata.org/wiki/Q5932931, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1926%E2%80%9327_Huddersfield_Town_A.F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "willie-campbell-1900",
+    "firstName": "Willie",
+    "lastName": "Campbell",
+    "born": "1900-01-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q8021411"
+    ],
+    "notes": "R-111: birth 1900-01-01 from Wikidata (https://www.wikidata.org/wiki/Q8021411, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: printed on the season page."
+  },
+  {
+    "id": "laurie-cumming-1905",
+    "firstName": "Laurie",
+    "lastName": "Cumming",
+    "born": "1905-04-10",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6501541"
+    ],
+    "notes": "R-111: birth 1905-04-10 from Wikidata (https://www.wikidata.org/wiki/Q6501541, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: printed on the season page."
+  },
+  {
+    "id": "bill-pickering-1901",
+    "firstName": "Bill",
+    "lastName": "Pickering",
+    "born": "1901-11-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4910493"
+    ],
+    "notes": "R-111: birth 1901-11-01 from Wikidata (https://www.wikidata.org/wiki/Q4910493, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "levi-redfern-1905",
+    "firstName": "Levi",
+    "lastName": "Redfern",
+    "born": "1905-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6535490"
+    ],
+    "notes": "R-111: birth 1905-02-18 from Wikidata (https://www.wikidata.org/wiki/Q6535490, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-smailes-1907",
+    "firstName": "Jimmy",
+    "lastName": "Smailes",
+    "born": "1907-06-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6201297"
+    ],
+    "notes": "R-111: birth 1907-06-09 from Wikidata (https://www.wikidata.org/wiki/Q6201297, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-wilson-1905",
+    "firstName": "George",
+    "lastName": "Wilson",
+    "born": "1905-05-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5546409"
+    ],
+    "notes": "R-111: birth 1905-05-23 from Wikidata (https://www.wikidata.org/wiki/Q5546409, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927%E2%80%9328_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: printed on the season page."
+  },
+  {
+    "id": "dai-evans-1902",
+    "firstName": "Dai",
+    "lastName": "Evans",
+    "born": "1902-01-28",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5208994"
+    ],
+    "notes": "R-111: birth 1902-01-28 from Wikidata (https://www.wikidata.org/wiki/Q5208994, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season. Nationality: printed on the season page."
+  },
+  {
+    "id": "billy-fogg-1903",
+    "firstName": "Billy",
+    "lastName": "Fogg",
+    "born": "1903-03-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q4912552"
+    ],
+    "notes": "R-111: birth 1903-03-09 from Wikidata (https://www.wikidata.org/wiki/Q4912552, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "wilf-lewis-1903",
+    "firstName": "Wilf",
+    "lastName": "Lewis",
+    "born": "1903-07-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q8001666"
+    ],
+    "notes": "R-111: birth 1903-07-01 from Wikidata (https://www.wikidata.org/wiki/Q8001666, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season. Nationality: printed on the season page."
+  },
+  {
+    "id": "jimmy-naylor-1901",
+    "firstName": "Jimmy",
+    "lastName": "Naylor",
+    "born": "1901-03-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10422574"
+    ],
+    "notes": "R-111: birth 1901-03-02 from Wikidata (https://www.wikidata.org/wiki/Q10422574, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-roughton-1909",
+    "firstName": "George",
+    "lastName": "Roughton",
+    "born": "1909-05-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5544071"
+    ],
+    "notes": "R-111: birth 1909-05-11 from Wikidata (https://www.wikidata.org/wiki/Q5544071, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928%E2%80%9329_Huddersfield_Town_A.F.C._season. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "dan-lewis-1902",
+    "firstName": "Dan",
+    "lastName": "Lewis",
+    "born": "1902-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q351615"
+    ],
+    "notes": "R-111: birth 1902-12-11 from Wikidata (https://www.wikidata.org/wiki/Q351615, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "andy-kennedy-1897",
+    "firstName": "Andy",
+    "lastName": "Kennedy",
+    "born": "1897-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4760889"
+    ],
+    "notes": "R-111: birth 1897-09-01 from Wikidata (https://www.wikidata.org/wiki/Q4760889, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "alf-baker-1898",
+    "firstName": "Alf",
+    "lastName": "Baker",
+    "born": "1898-04-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q2291801"
+    ],
+    "notes": "R-111: birth 1898-04-27 from Wikidata (https://www.wikidata.org/wiki/Q2291801, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jack-butler-1894",
+    "firstName": "Jack",
+    "lastName": "Butler",
+    "born": "1894-08-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q603955"
+    ],
+    "notes": "R-111: birth 1894-08-14 from Wikidata (https://www.wikidata.org/wiki/Q603955, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "bob-john-1899",
+    "firstName": "Bob",
+    "lastName": "John",
+    "born": "1899-02-03",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q595372"
+    ],
+    "notes": "R-111: birth 1899-02-03 from Wikidata (https://www.wikidata.org/wiki/Q595372, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: printed on the season page."
+  },
+  {
+    "id": "joe-hulme-1904",
+    "firstName": "Joe",
+    "lastName": "Hulme",
+    "born": "1904-08-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q603466"
+    ],
+    "notes": "R-111: birth 1904-08-26 from Wikidata (https://www.wikidata.org/wiki/Q603466, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-brain-1900",
+    "firstName": "Jimmy",
+    "lastName": "Brain",
+    "born": "1900-09-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q1376001"
+    ],
+    "notes": "R-111: birth 1900-09-11 from Wikidata (https://www.wikidata.org/wiki/Q1376001, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "billy-blyth-1895",
+    "firstName": "Billy",
+    "lastName": "Blyth",
+    "born": "1895-06-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q2899668"
+    ],
+    "notes": "R-111: birth 1895-06-17 from Wikidata (https://www.wikidata.org/wiki/Q2899668, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "syd-hoar-1895",
+    "firstName": "Syd",
+    "lastName": "Hoar",
+    "born": "1895-11-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7659693"
+    ],
+    "notes": "R-111: birth 1895-11-28 from Wikidata (https://www.wikidata.org/wiki/Q7659693, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1927_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jock-crawford-1901",
+    "firstName": "Jock",
+    "lastName": "Crawford",
+    "born": "1901-01-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4934890"
+    ],
+    "notes": "R-111: birth 1901-01-04 from Wikidata (https://www.wikidata.org/wiki/Q4934890, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jock-hutton-1898",
+    "firstName": "Jock",
+    "lastName": "Hutton",
+    "born": "1898-10-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6240546"
+    ],
+    "notes": "R-111: birth 1898-10-29 from Wikidata (https://www.wikidata.org/wiki/Q6240546, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: printed on the season page."
+  },
+  {
+    "id": "herbert-jones-1896",
+    "firstName": "Herbert",
+    "lastName": "Jones",
+    "born": "1896-09-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5734745"
+    ],
+    "notes": "R-111: birth 1896-09-03 from Wikidata (https://www.wikidata.org/wiki/Q5734745, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "harry-healless-1893",
+    "firstName": "Harry",
+    "lastName": "Healless",
+    "born": "1893-02-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5722818"
+    ],
+    "notes": "R-111: birth 1893-02-10 from Wikidata (https://www.wikidata.org/wiki/Q5722818, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "willie-rankin-1865",
+    "firstName": "Willie",
+    "lastName": "Rankin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1928_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "austen-campbell-1901",
+    "firstName": "Austen",
+    "lastName": "Campbell",
+    "born": "1901-05-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4822859"
+    ],
+    "notes": "R-111: birth 1901-05-05 from Wikidata (https://www.wikidata.org/wiki/Q4822859, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-thornewell-1865",
+    "firstName": "George",
+    "lastName": "Thornewell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1928_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "syd-puddefoot-1894",
+    "firstName": "Syd",
+    "lastName": "Puddefoot",
+    "born": "1894-10-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4342035"
+    ],
+    "notes": "R-111: birth 1894-10-17 from Wikidata (https://www.wikidata.org/wiki/Q4342035, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jack-roscamp-1901",
+    "firstName": "Jack",
+    "lastName": "Roscamp",
+    "born": "1901-08-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q1677184"
+    ],
+    "notes": "R-111: birth 1901-08-08 from Wikidata (https://www.wikidata.org/wiki/Q1677184, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "tommy-mclean-1908",
+    "firstName": "Tommy",
+    "lastName": "McLean",
+    "born": "1908-03-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6207404"
+    ],
+    "notes": "R-111: birth 1908-03-30 from Wikidata (https://www.wikidata.org/wiki/Q6207404, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: printed on the season page."
+  },
+  {
+    "id": "arthur-rigby-1900",
+    "firstName": "Arthur",
+    "lastName": "Rigby",
+    "born": "1900-06-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4800137"
+    ],
+    "notes": "R-111: birth 1900-06-07 from Wikidata (https://www.wikidata.org/wiki/Q4800137, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1928_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "fred-kean-1898",
+    "firstName": "Fred",
+    "lastName": "Kean",
+    "born": "1898-12-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5495643"
+    ],
+    "notes": "R-111: birth 1898-12-10 from Wikidata (https://www.wikidata.org/wiki/Q5495643, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jim-mcclelland-1903",
+    "firstName": "Jim",
+    "lastName": "McClelland",
+    "born": "1903-05-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6200747"
+    ],
+    "notes": "R-111: birth 1903-05-11 from Wikidata (https://www.wikidata.org/wiki/Q6200747, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "harold-blackmore-1904",
+    "firstName": "Harold",
+    "lastName": "Blackmore",
+    "born": "1904-05-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q16012201"
+    ],
+    "notes": "R-111: birth 1904-05-13 from Wikidata (https://www.wikidata.org/wiki/Q16012201, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-gibson-1865",
+    "firstName": "George",
+    "lastName": "Gibson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1929_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "willie-cook-1906",
+    "firstName": "Willie",
+    "lastName": "Cook",
+    "born": "1906-03-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q8021440"
+    ],
+    "notes": "R-111: birth 1906-03-11 from Wikidata (https://www.wikidata.org/wiki/Q8021440, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jock-gilfillan-1898",
+    "firstName": "Jock",
+    "lastName": "Gilfillan",
+    "born": "1898-09-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6207340"
+    ],
+    "notes": "R-111: birth 1898-09-29 from Wikidata (https://www.wikidata.org/wiki/Q6207340, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: printed on the season page."
+  },
+  {
+    "id": "alec-mackie-1903",
+    "firstName": "Alec",
+    "lastName": "Mackie",
+    "born": "1903-02-23",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4714203"
+    ],
+    "notes": "R-111: birth 1903-02-23 from Wikidata (https://www.wikidata.org/wiki/Q4714203, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: printed on the season page."
+  },
+  {
+    "id": "thomas-bell-1865",
+    "firstName": "Thomas",
+    "lastName": "Bell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1929_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-nichol-1903",
+    "firstName": "Jimmy",
+    "lastName": "Nichol",
+    "born": "1903-04-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6200955"
+    ],
+    "notes": "R-111: birth 1903-04-07 from Wikidata (https://www.wikidata.org/wiki/Q6200955, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "johnny-mcilwaine-1904",
+    "firstName": "Johnny",
+    "lastName": "McIlwaine",
+    "born": "1904-06-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6267246"
+    ],
+    "notes": "R-111: birth 1904-06-12 from Wikidata (https://www.wikidata.org/wiki/Q6267246, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "david-thackeray-1865",
+    "firstName": "David",
+    "lastName": "Thackeray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1929_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "fred-forward-1899",
+    "firstName": "Fred",
+    "lastName": "Forward",
+    "born": "1899-09-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q10507963"
+    ],
+    "notes": "R-111: birth 1899-09-08 from Wikidata (https://www.wikidata.org/wiki/Q10507963, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jack-smith-1898",
+    "firstName": "Jack",
+    "lastName": "Smith",
+    "born": "1898-10-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6115223"
+    ],
+    "notes": "R-111: birth 1898-10-28 from Wikidata (https://www.wikidata.org/wiki/Q6115223, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: defaults to England unless a page prints one."
+  },
+  {
+    "id": "jack-weddle-1865",
+    "firstName": "Jack",
+    "lastName": "Weddle",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1929_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "david-watson-1865-2",
+    "firstName": "David",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1929_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "fred-cook-1865",
+    "firstName": "Fred",
+    "lastName": "Cook",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_FA_Cup_final"
+    ],
+    "notes": "R-111: named on https://en.wikipedia.org/wiki/1929_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "hughie-gallacher-1903",
+    "firstName": "Hughie",
+    "lastName": "Gallacher",
+    "born": "1903-02-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Gallacher",
+      "https://www.wikidata.org/wiki/Q958040",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ],
+    "notes": "R-111: birth 1903-02-02 from Wikidata (https://www.wikidata.org/wiki/Q958040, exact name + club in his club list); named on https://en.wikipedia.org/wiki/Hughie_Gallacher. Nationality: printed on the season page. Born Bellshill 2 February 1903, died Gateshead 11 June 1957; Newcastle captain in 1926-27 (36 League goals in 38 matches); 20 Scotland caps, 24 goals; Wembley Wizards 1928."
+  },
+  {
+    "id": "dixie-dean-1907",
+    "firstName": "Dixie",
+    "lastName": "Dean",
+    "born": "1907-01-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dixie_Dean",
+      "https://www.wikidata.org/wiki/Q316323",
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+    ],
+    "notes": "R-111: birth 1907-01-22 from Wikidata (https://www.wikidata.org/wiki/Q316323, exact name + club in his club list); named on https://en.wikipedia.org/wiki/Dixie_Dean. Nationality: defaults to England unless a page prints one. Born Birkenhead 22 January 1907; Tranmere Rovers 1923-25, Everton 1925-37; 60 League goals in 39 matches in 1927-28 (63 in all competitions); 16 England caps, 18 goals (debut 12 February 1927 v Wales)."
   }
 ]
