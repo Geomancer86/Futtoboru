@@ -1,0 +1,26 @@
+[
+  {
+    "id": "colchester-united",
+    "name": "Colchester United",
+    "fullName": "Colchester United Football Club",
+    "country": "england",
+    "founded": 1937,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colchester_United_F.C."
+    ],
+    "notes": "R-136: founded March 1937 (infobox); 'The U's'; blue and white striped shirts with white shorts. Joined the Southern League; champions 1938-39; second to Merthyr Tydfil on goal average in 1949-50 and elected to the Third Division South for 1950-51. Layer Road built in 1910 (no opening date on the page); record home attendance 19,072 v Reading, FA Cup first round, 27 November 1948 (abandoned after 35 minutes in thick fog)."
+  },
+  {
+    "id": "scunthorpe-united",
+    "name": "Scunthorpe & Lindsey United",
+    "fullName": "Scunthorpe & Lindsey United Football Club",
+    "country": "england",
+    "founded": 1899,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+    ],
+    "notes": "R-136: formed in 1899 as Scunthorpe United; merged with North Lindsey United in 1910 to become Scunthorpe & Lindsey United ('& Lindsey' dropped in 1958); joined the Midland League in 1912 and turned professional; Midland League champions 1926-27 and 1938-39, runners-up 1947-48; accepted into the Third Division North in 1950 'ahead of Workington and Wigan Athletic'; first League match v Shrewsbury Town. Nickname 'The Iron' (also 'The Nuts' early on). Old Show Ground 1899-1988."
+  }
+]

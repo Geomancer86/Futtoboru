@@ -1,0 +1,33 @@
+[
+  {
+    "id": "layer-road-colchester",
+    "name": "Layer Road",
+    "description": "Colchester United's ground, built in 1910 (the page gives no opening date); Colchester United's home until the Community Stadium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colchester_United_F.C."
+    ],
+    "notes": "R-136: record 19,072 v Reading (FA Cup first round, 27 Nov 1948, abandoned after 35 minutes in fog); capacity cut to 4,900 after the Bradford City and Heysel disasters. Coordinates not read.",
+    "opened": 1910,
+    "ownedByClub": true
+  },
+  {
+    "id": "old-show-ground-scunthorpe",
+    "name": "Old Show Ground",
+    "description": "Scunthorpe United's home from 1899 to 1988 (Glanford Park opened in 1988).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+    ],
+    "notes": "R-136: record 23,935 v Portsmouth (FA Cup fourth round, 30 January 1954); opening date and capacity not on the page. Coordinates not read.",
+    "opened": 1899
+  },
+  {
+    "id": "gay-meadow-shrewsbury",
+    "name": "Gay Meadow",
+    "description": "Shrewsbury Town's ground from 1910 to 2007.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C."
+    ],
+    "notes": "R-136: the club page gives 1910 as the move there and no exact opening date, capacity or record; earlier grounds: Racecourse, Monkmoor (1886-89), Ambler's Field, Copthorne (1889-93, staged as amblers-field-shrewsbury), Sutton Lane, Sutton Farm (1893-95), Barracks Ground, Copthorne (1895-1910). Over 14,000 attended a match v Exeter City on 17 May 1979 (not called a record). Coordinates not read.",
+    "opened": 1910
+  }
+]
