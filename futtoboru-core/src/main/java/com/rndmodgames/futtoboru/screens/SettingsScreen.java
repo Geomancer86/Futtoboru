@@ -529,6 +529,20 @@ public class SettingsScreen implements Screen {
         });
     }
 
+    /** TEST-01 screen sweep: the stage, the number of tabs, and a tab built at once (not posted) */
+    Stage stage() {
+        return stage;
+    }
+
+    int tabCount() {
+        return tabs.size();
+    }
+
+    void showTabNow(int index) {
+        tab = index;
+        build();
+    }
+
     /** Restore this tab: its defaults are shown (pending, Apply puts them in use) */
     private void restoreTab() {
         model.restoreTab(tabs.get(tab));

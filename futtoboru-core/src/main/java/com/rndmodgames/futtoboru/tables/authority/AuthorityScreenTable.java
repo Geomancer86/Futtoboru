@@ -162,9 +162,9 @@ public class AuthorityScreenTable extends VisTable {
     /** one body: its name, what it does, how many circulars it has sent. */
     private VisTable bodyRow(String body, int circulars) {
         VisTable t = new VisTable();
-        VisLabel name = new VisLabel(text(BODY_KEY + body));
+        VisLabel name = wrapped(new VisLabel(text(BODY_KEY + body)));
         name.setColor(UiTheme.color("text.heading"));
-        t.add(name).width(UiTheme.size("col.xwide")).left().top();
+        t.add(name).width(UiTheme.size("col.wide")).left().top();
         VisLabel role = new VisLabel(text(ROLE_KEY + body));
         role.setWrap(true);
         t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).left().top();
@@ -278,12 +278,13 @@ public class AuthorityScreenTable extends VisTable {
             if (r.getKind() == null) {
                 continue;
             }
-            t.add(CompetitionUi.dim(text(BODY_KEY + r.getBody()))).width(UiTheme.size("col.xwide")).left();
-            t.add(new VisLabel(text(RULE_KEY + r.getKind().dataId()))).width(UiTheme.size("col.club") * 1.6f).left();
-            t.add(CompetitionUi.dim(text(APPLIES_KEY + (r.getAppliesTo() == null ? "all" : r.getAppliesTo()))))
-                .width(UiTheme.size("col.long")).left();
-            t.add(new VisLabel(ruleFigure(r))).width(UiTheme.size("col.wide")).left();
-            t.add(CompetitionUi.dim(LanguageModLoader.format("authority_rule_since", GameFormat.mediumDate(r.getFrom())))).left();
+            // TEST-01: wrapped columns (five fixed ones ran 150 px past a 1280x720 window)
+            t.add(wrapped(CompetitionUi.dim(text(BODY_KEY + r.getBody())))).width(UiTheme.size("col.wide")).left().top();
+            t.add(wrapped(new VisLabel(text(RULE_KEY + r.getKind().dataId())))).width(UiTheme.size("col.club")).left().top();
+            t.add(wrapped(CompetitionUi.dim(text(APPLIES_KEY + (r.getAppliesTo() == null ? "all" : r.getAppliesTo())))))
+                .width(UiTheme.size("col.long")).left().top();
+            t.add(wrapped(new VisLabel(ruleFigure(r)))).width(UiTheme.size("col.long")).left().top();
+            t.add(CompetitionUi.dim(LanguageModLoader.format("authority_rule_since", GameFormat.mediumDate(r.getFrom())))).left().top();
             t.row();
             shown++;
         }
@@ -291,6 +292,11 @@ public class AuthorityScreenTable extends VisTable {
             t.add(CompetitionUi.dim(text("authority_no_rules"))).row();
         }
         return t;
+    }
+
+    private static VisLabel wrapped(VisLabel label) {
+        label.setWrap(true);
+        return label;
     }
 
     /** the number a rule carries (days, miles, years, money), or "" */

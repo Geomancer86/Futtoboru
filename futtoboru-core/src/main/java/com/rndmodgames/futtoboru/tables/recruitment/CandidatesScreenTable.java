@@ -296,7 +296,8 @@ public class CandidatesScreenTable extends VisTable {
             if (v.committee().wage() == CandidateOpinions.Wage.OVER) {
                 committee.setColor(UiTheme.color("state.warning"));
             }
-            rows.add(committee).left().top().width(UiTheme.size("col.wide"));
+            // TEST-01: narrower committee column and the actions stacked (the row ran 50 px past a 1280x720 window)
+            rows.add(committee).left().top().width(UiTheme.size("col.label"));
             // R-05: who tipped him
             ShortlistEntry entry = r.entry();
             VisLabel tip = new VisLabel(v.tipped() ? CandidateSourcesText.suggestedBy(entry)
@@ -320,6 +321,7 @@ public class CandidatesScreenTable extends VisTable {
                 });
                 actions.add(add).left();
             }
+            actions.row();
             actions.add(CompareCard.button(() -> {
                 comparing = p.getId() != null && p.getId().equals(comparing) ? null : p.getId();
                 updateDynamicComponents();

@@ -9,6 +9,7 @@ import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
@@ -52,6 +53,11 @@ public class PersonDetailsScreenTable extends VisTable {
 
     public void setMenuManager(MainMenuManager menuManager) {
         this.menuManager = menuManager;
+    }
+
+    /** TEST-01: a card's paragraph, narrow enough for two cards side by side in a 1280x720 window */
+    private static float paragraph() {
+        return UiTheme.size("col.xwide");
     }
 
     /** rebuilds the page from the save: it is shown each time the entry is opened */
@@ -98,7 +104,7 @@ public class PersonDetailsScreenTable extends VisTable {
         pair(card, "current_job", PersonDisplay.postName(p, owner));
         if (!d.hasClub()) {
             pair(card, "current_club", LanguageModLoader.getValue("person_no_club"));
-            Cards.paragraph(card, LanguageModLoader.getValue("pd_no_club_note"), UiTheme.size("text.wrap.narrow")).colspan(2);
+            Cards.paragraph(card, LanguageModLoader.getValue("pd_no_club_note"), paragraph()).colspan(2);
             card.row();
             return card;
         }
@@ -124,7 +130,7 @@ public class PersonDetailsScreenTable extends VisTable {
     private VisTable recordCard(ManagerDetailsData d) {
         VisTable card = Cards.card("pd_record");
         if (!d.hasClub()) {
-            Cards.paragraph(card, LanguageModLoader.getValue("pd_no_record"), UiTheme.size("text.wrap.narrow")).colspan(2);
+            Cards.paragraph(card, LanguageModLoader.getValue("pd_no_record"), paragraph()).colspan(2);
             card.row();
             return card;
         }
@@ -151,7 +157,7 @@ public class PersonDetailsScreenTable extends VisTable {
         }
         pair(card, "pd_titles", String.valueOf(d.titles));
         if (d.seasons.isEmpty()) {
-            Cards.paragraph(card, LanguageModLoader.getValue("pd_career_none"), UiTheme.size("text.wrap.narrow")).colspan(2);
+            Cards.paragraph(card, LanguageModLoader.getValue("pd_career_none"), paragraph()).colspan(2);
             card.row();
             return card;
         }
@@ -171,7 +177,8 @@ public class PersonDetailsScreenTable extends VisTable {
 
     private VisTable linksCard(ManagerDetailsData d) {
         VisTable card = Cards.card("pd_links");
-        VisTable buttons = new VisTable(true);
+        // TEST-01: the links wrap onto more rows (in one row they pushed both columns past the window at 1280x720)
+        FlowGrid buttons = new FlowGrid(UiTheme.size("col.wide"), 0f, UiTheme.space("xs"));
         for (MenuEntries.MenuEntry entry : MenuEntries.forProfession(d.hasClub())) {
             if (NO_LINK.contains(entry.screen()) || entry.screen() == GameScreenId.HOME) {
                 continue;
@@ -185,9 +192,9 @@ public class PersonDetailsScreenTable extends VisTable {
                     }
                 }
             });
-            buttons.add(button).left().minWidth(UiTheme.size("col.long"));
+            buttons.addActor(button);
         }
-        card.add(buttons).left();
+        card.add(buttons).left().growX();
         return card;
     }
 
