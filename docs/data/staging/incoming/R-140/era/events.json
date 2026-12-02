@@ -1,0 +1,1201 @@
+[
+  {
+    "id": "press-1940-ambrosiana-inter-champion-1940",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-06-30",
+    "effective": "1940-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-ambrosiana-inter-champion-1940",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_Serie_A"
+    ],
+    "notes": "R-140: Ambrosiana-Inter won the 1939-40 Serie A (their fifth title) with 44 points from 30 matches (20-4-6, 56-23), ahead of Bologna (41) and Juventus (36). Liguria and Modena were relegated (Fiorentina, Napoli and Liguria all finished on 24 points; the page marks Liguria and Modena (R)). Top scorer Aldo Boffi (Milano), 24 goals. Goal average (not goal difference) was used for equal points. Season dates and the champion's coach are not on the page. Table (club W-D-L GF-GA Pts; 16 clubs x 30 matches; every row checked in code: W+D+L = P, 2W+D = points, points descending; goals for = goals against = 625; wins 184, losses 184): 1 Ambrosiana-Inter 20-4-6 56-23 44; 2 Bologna 16-9-5 44-23 41; 3 Juventus 15-6-9 45-40 36; 4 Lazio 12-11-7 44-36 35; 5 Genova 1893 14-5-11 56-47 33; 6 Torino 13-7-10 47-41 33; 7 Roma 11-7-12 28-31 29; 8 Milano 10-8-12 46-38 28; 9 Novara 12-3-15 27-35 27; 10 Venezia 10-7-13 34-46 27; 11 Bari 9-9-12 33-46 27; 12 Triestina 10-6-14 38-43 26; 13 Fiorentina 9-6-15 37-48 24; 14 Napoli 9-6-15 26-41 24; 15 Liguria 7-10-13 25-44 24; 16 Modena 7-8-15 39-43 22"
+  },
+  {
+    "id": "press-1941-bologna-champion-1941",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-06-30",
+    "effective": "1941-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-bologna-champion-1941",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Serie_A"
+    ],
+    "notes": "R-140: Bologna won the 1940-41 Serie A (their sixth title) with 39 points (16-7-7, 60-37), ahead of Ambrosiana-Inter (35), Milano and Fiorentina (34). Novara and Bari were relegated. Top scorer Ettore Puricelli (Bologna), 22 goals. Napoli 0-2 Lazio was decided by the FIGC (page note). Goal average for equal points; no season dates or coach on the page. Table (club W-D-L GF-GA Pts; 16 clubs x 30 matches; every row checked in code: W+D+L = P, 2W+D = points, points descending; goals for = goals against = 733; wins 166, losses 166): 1 Bologna 16-7-7 60-37 39; 2 Ambrosiana-Inter 14-7-9 52-42 35; 3 Milano 12-10-8 55-34 34; 4 Fiorentina 14-6-10 60-49 34; 5 Juventus 12-8-10 50-47 32; 6 Atalanta 11-9-10 45-38 31; 7 Torino 11-8-11 54-50 30; 8 Napoli 11-8-11 41-48 30; 9 Triestina 9-11-10 43-39 29; 10 Genova 1893 10-9-11 46-44 29; 11 Roma 9-11-10 48-46 29; 12 Venezia 8-13-9 39-44 29; 13 Livorno 9-10-11 40-51 28; 14 Lazio 7-13-10 38-42 27; 15 Novara 8-11-11 31-38 27; 16 Bari 5-7-18 31-84 17"
+  },
+  {
+    "id": "press-1942-roma-champion-1942",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-06-30",
+    "effective": "1942-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-roma-champion-1942",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941%E2%80%9342_Serie_A"
+    ],
+    "notes": "R-140: Roma won the 1941-42 Serie A, their first title, with 42 points (16-10-4, 55-21), ahead of Torino (39) and Venezia (38). Napoli and Modena were relegated. Top scorer Aldo Boffi (Milano), 22 goals. Per the Grande Torino page Ferruccio Novo signed Mazzola and Loik (from Venezia) after a 1941-42 Torino loss to Venezia. Table (club W-D-L GF-GA Pts; 16 clubs x 30 matches; every row checked in code: W+D+L = P, 2W+D = points, points descending; goals for = goals against = 687; wins 175, losses 175): 1 Roma 16-10-4 55-21 42; 2 Torino 16-7-7 60-39 39; 3 Venezia 15-8-7 40-25 38; 4 Genova 1893 13-11-6 53-35 37; 5 Lazio 14-9-7 55-37 37; 6 Juventus 12-8-10 47-41 32; 7 Bologna 12-5-13 50-37 29; 8 Triestina 8-13-9 29-32 29; 9 Fiorentina 11-5-14 51-50 27; 10 Milano 10-7-13 53-53 27; 11 Liguria 10-7-13 39-56 27; 12 Ambrosiana-Inter 7-12-11 31-47 26; 13 Atalanta 8-8-14 34-47 24; 14 Livorno 9-6-15 35-57 24; 15 Napoli 8-7-15 32-51 23; 16 Modena 6-7-17 23-59 19"
+  },
+  {
+    "id": "press-1943-torino-champion-1943",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-06-30",
+    "effective": "1943-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-torino-champion-1943",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_Serie_A"
+    ],
+    "notes": "R-140: Torino won the 1942-43 Serie A, their second title (page: 2nd title), with 44 points (20-4-6, 68-31), one ahead of Livorno (43) and seven ahead of Juventus Cisitalia (37). The bottom of the table is four clubs on 24 or 25 points or fewer: the page marks Triestina (13th) for a relegation tie-breaker, states that Bari were relegated to Serie B after it, and marks Liguria (16th, 21 points) (T) without stating their fate. Top scorer Silvio Piola (Lazio), 21 goals. Torino also won the Coppa Italia (4-0 v Venezia, 30 May 1943): the first league and cup double in Italy. The 1943-44 national championship was not played (war); relegations were annulled after the war. Table (club W-D-L GF-GA Pts; 16 clubs x 30 matches; every row checked in code: W+D+L = P, 2W+D = points, points descending; goals for = goals against = 742; wins 185, losses 185): 1 Torino 20-4-6 68-31 44; 2 Livorno 18-7-5 52-34 43; 3 Juventus Cisitalia 16-5-9 75-55 37; 4 Ambrosiana-Inter 15-4-11 53-38 34; 5 Genova 1893 14-5-11 59-53 33; 6 Bologna 12-5-13 53-39 29; 7 Fiorentina 12-5-13 55-61 29; 8 Milano 10-9-11 39-44 29; 9 Lazio 10-8-12 56-59 28; 10 Atalanta 11-6-13 34-44 28; 11 Roma 12-4-14 36-50 28; 12 Vicenza 8-9-13 36-44 25; 13 Triestina 5-14-11 32-40 24; 14 Venezia 8-8-14 34-46 24; 15 Bari 7-10-13 24-38 24; 16 Liguria 7-7-16 36-66 21"
+  },
+  {
+    "id": "press-1944-campionato-alta-italia-spezia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-06-30",
+    "effective": "1944-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-campionato-alta-italia-spezia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Campionato_Alta_Italia",
+      "https://en.wikipedia.org/wiki/Torino_FC"
+    ],
+    "notes": "R-140: the 1943-44 northern championship (Campionato Alta Italia), organised by the northern FIGC in Milan during the war, which the FIGC recognised as an honorary title only in 2002. Regional qualifying groups (Piedmont and Liguria, Lombardy, Veneto, Venezia Giulia, Emilia; Tuscany's qualifier Lucchese was excluded after the Allied advance, Lazio after the liberation of Rome) fed semi-final groups A, B and C, then a three-club final round. Spezia, entering as the firefighters' side (VV.FF. Spezia, whose players needed fire-brigade status from the local command to travel), skipped the semi-finals when Lucchese withdrew. Torino played as Torino FIAT, on FIAT papers. Final round (club P W-D-L GF-GA Pts, checked in code: goals for = goals against = 12, points = 2W+D): 1 VV.FF. Spezia 2 1-1-0 3-2 3; 2 Torino FIAT 2 1-0-1 6-4 2; 3 Venezia 2 0-1-1 3-6 1. Results: Venezia 1-1 Spezia; Spezia 2-1 Torino FIAT; Torino FIAT 5-2 Venezia. Dates and venues of the matches are not on the page. The federation first meant to call the winner champion of Italy, then, under political pressure, said Spezia would receive no scudetto; Spezia wears a unique tricolour badge since 2002. Torino's own page counts the five titles of 1942-1949 without it. Wording kept neutral: wartime sport under the northern federation, not a judgment."
+  },
+  {
+    "id": "press-1946-torino-champion-1946",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-06-30",
+    "effective": "1946-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-torino-champion-1946",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_Italian_football_championship",
+      "https://it.wikipedia.org/wiki/Divisione_Nazionale_1945-1946",
+      "https://en.wikipedia.org/wiki/Grande_Torino"
+    ],
+    "notes": "R-140: after the war the 1945-46 championship was split in two: Serie A Alta Italia (14 northern clubs, 26 matches) and a mixed Serie A-B Centro-Sud (11 clubs, 20 matches); the top four of the north and top four of the centre-south (Torino, Inter, Juventus, Milan after a play-off v Brescia, 2-1 a.e.t. at Modena on 24 April 1946; Napoli, Bari, Roma, Pro Livorno) played a final round of eight clubs, 14 matches each. Torino won it (22 points; 11-0-3, 43-14), one point ahead of Juventus (21), and top scorer Guglielmo Gabetto (Torino) scored 22 (the Italian page's introduction). The Grande Torino page counts the title among the five but notes it is not counted in Serie A statistics. On the last day Torino scored nine v Pro Livorno at the Filadelfia. 1945-46 Alta Italia (club W-D-L GF-GA Pts; 14 clubs x 26 matches; checked in code: W+D+L = P, 2W+D = points, points non-increasing; goals for = goals against = 455; wins = losses = 137): 1 Torino 19-4-3 65-18 42; 2 Internazionale 17-5-4 52-21 39; 3 Juventus 13-9-4 52-23 35; 4 Milan 12-6-8 38-36 30; 5 Brescia 12-6-8 38-33 30; 6 Modena 8-10-8 24-22 26; 7 Bologna 11-4-11 30-33 26; 8 Triestina 8-7-11 23-32 23; 9 Atalanta 7-7-12 21-28 21; 10 Andrea Doria 7-7-12 25-35 21; 11 Vicenza 8-4-14 28-38 20; 12 Genoa 6-7-13 21-46 19; 13 Venezia 4-9-13 19-37 17; 14 Sampierdarenese 5-5-16 19-53 15. 1945-46 Centro-Sud (club W-D-L GF-GA Pts; 11 clubs x 20 matches; checked in code: W+D+L = P, 2W+D = points, points non-increasing; goals for = goals against = 256; wins = losses = 82): 1 Napoli 11-6-3 28-10 28; 2 Bari 13-2-5 31-21 28; 3 Roma 10-7-3 28-17 27; 4 Pro Livorno 10-6-4 30-15 26; 5 Fiorentina 10-3-7 32-16 23; 6 Pescara 6-6-8 27-26 18; 7 Lazio 6-5-9 19-19 17; 8 Palermo 6-5-9 16-23 17; 9 Salernitana 5-4-11 20-32 14; 10 Siena 2-9-9 13-36 13; 11 Anconitana 3-3-14 12-41 9. 1945-46 Final (club W-D-L GF-GA Pts; 8 clubs x 14 matches; checked in code: W+D+L = P, 2W+D = points, points non-increasing; goals for = goals against = 173; wins = losses = 47): 1 Torino 11-0-3 43-14 22; 2 Juventus 9-3-2 31-8 21; 3 Milan 7-2-5 25-16 16; 4 Internazionale 6-2-6 20-16 14; 5 Napoli 5-3-6 19-27 13; 6 Roma 4-3-7 16-22 11; 7 Pro Livorno 4-2-8 13-35 10; 8 Bari 1-3-10 6-35 5. Napoli won the Centro-Sud group on goal ratio (equal 28 points with Bari) and Napoli were promoted to Serie A; Bari took the final-round place. Dates of the matches other than the 21 and 24 April play-offs are not printed."
+  },
+  {
+    "id": "press-1947-torino-champion-1947",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-06-30",
+    "effective": "1947-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-torino-champion-1947",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Serie_A"
+    ],
+    "notes": "R-140: Torino won the 1946-47 Serie A, a 20-club league of 38 matches, their fourth title (the page count), with 63 points from 38 (28-7-3, 104-35), ten ahead of Juventus (53). Top scorer Valentino Mazzola (Torino), 29 goals. Brescia and Venezia were relegated (Triestina last on 18 points were readmitted for political reasons concerning Yugoslavia, page note). Source Panini. On 11 May 1947 Italy beat Hungary 3-2 in Turin with ten Torino men in the XI. Table (club W-D-L GF-GA Pts; 20 clubs x 38 matches; every row checked in code: W+D+L = P, 2W+D = points, points descending; goals for = goals against = 1064; wins 283, losses 283): 1 Torino 28-7-3 104-35 63; 2 Juventus 22-9-7 83-38 53; 3 Modena 21-9-8 45-24 51; 4 Milan 19-12-7 75-52 50; 5 Bologna 15-9-14 42-41 39; 6 Vicenza 16-7-15 53-57 39; 7 Bari 16-6-16 33-48 38; 8 Napoli 14-9-15 50-59 37; 9 Atalanta 11-15-12 40-52 37; 10 Internazionale 13-10-15 59-54 36; 11 Sampdoria 14-8-16 56-52 36; 12 Genoa 13-10-15 53-53 36; 13 Lazio 12-12-14 56-56 36; 14 Alessandria 13-9-16 59-60 35; 15 Livorno 9-15-14 49-55 33; 16 Roma 12-9-17 41-56 33; 17 Fiorentina 10-12-16 46-69 32; 18 Brescia 10-11-17 45-58 31; 19 Venezia 10-7-21 43-66 27; 20 Triestina 5-8-25 32-79 18"
+  },
+  {
+    "id": "press-1948-torino-champion-1948",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-06-30",
+    "effective": "1948-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-torino-champion-1948",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Serie_A"
+    ],
+    "notes": "R-140: Torino won the 1947-48 Serie A, their fifth title (the page count), with 65 points from 40 (29-7-4, 125-33), 16 ahead of the three clubs on 49 (Milan, Juventus, Triestina, listed as guests (G)). Napoli, Salernitana, Alessandria and Vicenza were relegated. Top scorer Giampiero Boniperti (Juventus), 27 goals (the page; Torino's own record: 125 goals, described there as the most in one season in the top five European leagues; 21 matches unbeaten; a 10-0 home win over Alessandria; 19 wins in 20 home games). Source Panini. Page quirks as printed: Napoli GF 50, GA 46 with 12-10-18. Table (club W-D-L GF-GA Pts; 21 clubs x 40 matches; every row checked in code: W+D+L = P, 2W+D = points, points descending; goals for = goals against = 1200; wins 320, losses 320): 1 Torino 29-7-4 125-33 65; 2 Milan 21-7-12 76-48 49; 3 Juventus 19-11-10 74-48 49; 4 Triestina 17-15-8 51-42 49; 5 Atalanta 16-12-12 48-41 44; 6 Modena 16-12-12 45-40 44; 7 Fiorentina 18-5-17 49-55 41; 8 Pro Patria 17-6-17 65-66 40; 9 Bologna 14-12-14 51-52 40; 10 Lazio 13-13-14 54-55 39; 11 Bari 14-10-16 38-60 38; 12 Internazionale 16-5-19 67-60 37; 13 Genoa 15-7-18 68-65 37; 14 Sampdoria 13-10-17 68-63 36; 15 Livorno 11-14-15 45-62 36; 16 Lucchese 12-12-16 46-82 36; 17 Roma 13-9-18 54-69 35; 18 Napoli 12-10-18 50-46 34; 19 Salernitana 13-8-19 46-63 34; 20 Alessandria 11-9-20 49-75 31; 21 Vicenza 10-6-24 31-75 26"
+  },
+  {
+    "id": "press-1949-torino-champion-1949",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-05-06",
+    "effective": "1949-05-06",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-torino-champion-1949",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Serie_A"
+    ],
+    "notes": "R-140: Torino were declared champions of the 1948-49 Serie A on 6 May 1949, two days after the Superga air disaster (at the request of rival clubs), their sixth title (the page count). The final table shows Torino on 60 points from 38 (25-10-3, 78-34), five ahead of Internazionale (55). The last four matches were played by the Torino youth side (see the Superga event). Top scorer Istvan Nyers (Internazionale), 26 goals. Modena and Livorno were relegated (the FIGC chose two relegations only); the page marks Torino for the 1949 Latin Cup. The page prints wins 280 against losses 281 over the division (one row of the page is off, rows themselves add up). Table (club W-D-L GF-GA Pts; 20 clubs x 38 matches; every row checked in code: W+D+L = P, 2W+D = points, points descending; goals for = goals against = 1110; wins 280, losses 281; DEFECT ON THE PAGE: W 280 != L 281): 1 Torino 25-10-3 78-34 60; 2 Internazionale 22-11-5 85-39 55; 3 Milan 21-8-9 83-52 50; 4 Juventus 18-8-12 64-47 44; 5 Sampdoria 16-9-13 74-63 41; 6 Bologna 11-18-9 53-46 40; 7 Genoa 14-12-12 51-51 40; 8 Lucchese 14-10-14 55-55 38; 9 Triestina 13-12-13 59-59 38; 10 Fiorentina 15-8-15 51-60 38; 11 Palermo 14-8-16 57-58 36; 12 Padova 12-12-14 45-64 36; 13 Lazio 11-12-15 60-62 34; 14 Roma 12-8-18 47-57 32; 15 Novara 12-7-19 52-74 31; 16 Atalanta 11-9-18 40-58 31; 17 Pro Patria 11-8-19 51-61 30; 18 Bari 10-10-18 30-50 30; 19 Modena 9-11-18 36-49 29; 20 Livorno 9-8-21 39-71 26"
+  },
+  {
+    "id": "press-1950-juventus-champion-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-30",
+    "effective": "1950-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-juventus-champion-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Serie_A"
+    ],
+    "notes": "R-140: Juventus won the 1949-50 Serie A, their eighth title, with 62 points from 38 (28-6-4, 100-43), five ahead of Milan (57, 118 goals scored). Top scorer Gunnar Nordahl (Milan), 35. Bari and Venezia were relegated. Footnote: no major Italian club could join the 1950 Latin Cup because of the clash with the 1950 World Cup. Source Panini. Table (club W-D-L GF-GA Pts; 20 clubs x 38 matches; every row checked in code: W+D+L = P, 2W+D = points, points descending; goals for = goals against = 1265; wins 296, losses 296): 1 Juventus 28-6-4 100-43 62; 2 Milan 27-3-8 118-45 57; 3 Internazionale 21-7-10 99-60 49; 4 Lazio 18-10-10 67-43 46; 5 Fiorentina 18-8-12 76-57 44; 6 Torino 17-7-14 80-76 41; 7 Como 15-11-12 59-59 41; 8 Atalanta 17-6-15 66-60 40; 9 Triestina 14-12-12 50-59 40; 10 Padova 13-9-16 61-65 35; 11 Pro Patria 11-12-15 50-61 34; 12 Genoa 13-8-17 45-64 34; 13 Sampdoria 13-7-18 62-70 33; 14 Palermo 13-7-18 47-64 33; 15 Bologna 8-16-14 54-63 32; 16 Lucchese 11-10-17 65-79 32; 17 Novara 11-9-18 51-64 31; 18 Roma 12-7-19 52-70 31; 19 Bari 11-7-20 38-74 29; 20 Venezia 5-6-27 25-89 16"
+  },
+  {
+    "id": "press-1949-0504-superga-air-disaster",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-05-04",
+    "effective": "1949-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0504-superga-air-disaster",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Superga_air_disaster",
+      "https://it.wikipedia.org/wiki/Tragedia_di_Superga",
+      "https://en.wikipedia.org/wiki/Grande_Torino",
+      "https://en.wikipedia.org/wiki/Valentino_Mazzola",
+      "https://en.wikipedia.org/wiki/Torino_FC"
+    ],
+    "notes": "R-140: the Superga air disaster. Wednesday 4 May 1949 a Fiat G.212 CP (I-ELCE, Avio Linee Italiane) flew Torino home from Lisbon (departed 09:40, Barcelona 13:00-14:50, then Turin) after a friendly with Benfica on 3 May at the Estadio Nacional (Jamor), Lisbon (the Italian page gives 4-3 to the Lisbon side, with Ossola, Bongiorni and Menti scoring for Torino; the English pages give no score). At 17:03 the aircraft hit the retaining wall at the back of the Basilica of Superga on the hill above Turin in low cloud, showers and about 40 m visibility; all 31 aboard (27 passengers, 4 crew) died. Pilot Lt Col Pierluigi Meroni. Dead: 18 players Valerio Bacigalupo, Aldo Ballarin, Dino Ballarin, Emile Bongiorni, Eusebio Castigliano, Rubens Fadini, Guglielmo Gabetto, Ruggero Grava, Giuseppe Grezar, Ezio Loik, Virgilio Maroso, Danilo Martelli, Valentino Mazzola (captain), Romeo Menti, Piero Operto, Franco Ossola, Mario Rigamonti, Julius Schubert; technical director Erno Egri Erbstein and coach Leslie Lievesley; masseur Ottavio Cortina (Corina on the English page); general manager Arnaldo Agnisetta (Egidio on the Italian page), travel organiser Andrea Bonaiuti, escort Ippolito Civalleri; journalists Renato Casalbore (Tuttosport), Renato Tosatti (Gazzetta del Popolo), Luigi Cavallero (La Nuova Stampa); crew Pierluigi Meroni, Cesare Biancardi (Bianciardi on the Italian page), Celestino D'Inca, Antonio Pangrazi. Torino were proclaimed 1948-49 Serie A champions on 6 May 1949 at the request of rival clubs; the funeral was in Turin on 6 May (Italian page) with half a million lining the streets (English page). For the four remaining league matches Torino fielded their youth team and the opponents Genoa, Palermo, Sampdoria and Fiorentina fielded youth sides too (Italian page; dates and scores not printed). Other Italian clubs were asked to lend a player to Torino the next season; the Italy team went to the 1950 World Cup by ship. Eight of the 18 players, two coaches and Casalbore lie in Turin's Cimitero Monumentale; the Museo del Grande Torino opened in Grugliasco on 4 May 2008. Cause: controlled flight into terrain in low visibility (English page); the Torino page adds a faulty altimeter. Torino were unbeaten at the Filadelfia (100 matches from 17 Jan 1943 to Superga). Men staged: the 18 players, Egri Erbstein, Lievesley."
+  },
+  {
+    "id": "press-1936-0611-coppa-italia-final-torino-alessandria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-06-11",
+    "effective": "1936-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0611-coppa-italia-final-torino-alessandria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Coppa_Italia"
+    ],
+    "notes": "R-140: 1936 Coppa Italia final, 11 June 1936, 16:00, Stadio Luigi Ferraris, Genoa: Torino 5-1 Alessandria (Remo Galli 8' and 70', Onesto Silano 20' and 76', Pietro Buscaglia 57'; Giovanni Riccardi 14'). Attendance 10,000; referee Raffaele Mastellari. Torino's first Coppa Italia. Line-ups not on the page."
+  },
+  {
+    "id": "press-1937-0606-coppa-italia-final-genova-roma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-06-06",
+    "effective": "1937-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0606-coppa-italia-final-genova-roma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Coppa_Italia"
+    ],
+    "notes": "R-140: 1937 Coppa Italia final, 6 June 1937, Stadio Comunale Giovanni Berta, Florence: Genova 1893 1-0 Roma (Torti 79'). Referee Francesco Mattea. Attendance and line-ups not on the page."
+  },
+  {
+    "id": "press-1938-0508-coppa-italia-final-juventus-torino",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-05-08",
+    "effective": "1938-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0508-coppa-italia-final-juventus-torino",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Coppa_Italia"
+    ],
+    "notes": "R-140: 1938 Coppa Italia final, two legs, referee Raffaele Mastellari in both. First leg 1 May 1938, 15:30, Stadio Filadelfia, Turin: Torino 1-3 Juventus (D'Odorico 35'; Bellini 24' and 85', De Filippis 72'), attendance 14,957. Second leg 8 May 1938, Stadio Benito Mussolini, Turin: Juventus 2-1 Torino (Gabetto 28' and 38'; Baldi III 20'), attendance 9,091. Juventus won 5-2 on aggregate, their first Coppa Italia. Line-ups not on the page."
+  },
+  {
+    "id": "press-1939-0518-coppa-italia-final-ambrosiana-inter-novara",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-05-18",
+    "effective": "1939-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0518-coppa-italia-final-ambrosiana-inter-novara",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Coppa_Italia"
+    ],
+    "notes": "R-140: 1939 Coppa Italia final, 18 May 1939, Stadio Nazionale PNF, Rome: Ambrosiana-Inter 2-1 Novara (P. Ferraris 8', Frossi 26'; Romano 59'). Ambrosiana-Inter's first Coppa Italia. Attendance, referee and line-ups not on the page."
+  },
+  {
+    "id": "press-1940-0615-coppa-italia-final-fiorentina-genova",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-06-15",
+    "effective": "1940-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0615-coppa-italia-final-fiorentina-genova",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_Coppa_Italia",
+      "https://en.wikipedia.org/wiki/1940_Coppa_Italia_final"
+    ],
+    "notes": "R-140: 1940 Coppa Italia final, 15 June 1940, Stadio Giovanni Berta, Florence: Fiorentina 1-0 Genova 1893 (Mario Celoria 26'), Fiorentina's first Coppa Italia. Attendance and referee not on the pages. The final's own page prints two XIs under unlabelled headings; they are assigned here by the scorer: Celoria is in the first list, which is therefore Fiorentina's (manager printed Giuseppe Galluzzi); the second list is Genova 1893's (manager printed William Garbutt). Fiorentina XI (position as printed; Celoria goalscorer): GK Luigi Griffanti; DF Giorgio Da Costa; DF Carlo Piccardi; MF Giuseppe Bigogno; MF Mario Celoria; MF Giacinto Ellena; MF Arrigo Morselli; MF Gipo Poggi; FW Giuseppe Baldini; FW Romeo Menti; FW Giuliano Tagliasacchi. Genova 1893 XI: GK Carlo Ceresoli; DF Michele Borelli; DF Sergio Marchi; DF Giorgio Michelini; DF Vittorio Sardelli; MF Mario Genta; MF Giacomo Neri; FW Bruno Arcari; FW Sergio Bertoni; FW Elisio Gabardo; FW Tomás Garibaldi. Elisio Gabardo is printed as Brazil, Tomas Garibaldi as Argentina. The assignment of coaches to clubs is the page's list order, not a separate statement."
+  },
+  {
+    "id": "press-1941-0615-coppa-italia-final-venezia-roma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-06-15",
+    "effective": "1941-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0615-coppa-italia-final-venezia-roma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Coppa_Italia"
+    ],
+    "notes": "R-140: 1941 Coppa Italia final, two legs. First leg 8 June 1941, Stadio Nazionale, Rome: Roma 3-3 Venezia (Amadei 14', 16', 19'; Mazzola 37', Diotalevi 64', Alberti 68'), referee Renzo Curradi. Second leg 15 June 1941, Stadio Pier Luigi Penzo, Venice: Venezia 1-0 Roma (Loik 73'), referee Raffaele Scorzoni. Venezia won 4-3 on aggregate, their first Coppa Italia, with Valentino Mazzola and Ezio Loik, who joined Torino in 1942. Attendances and line-ups not on the page."
+  },
+  {
+    "id": "press-1942-0628-coppa-italia-final-juventus-milano",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-06-28",
+    "effective": "1942-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0628-coppa-italia-final-juventus-milano",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941%E2%80%9342_Coppa_Italia"
+    ],
+    "notes": "R-140: 1942 Coppa Italia final, two legs. First leg 21 June 1942, San Siro, Milan: Milano 1-1 Juventus (Cappello 83'; Bellini 37'), referee Generoso Dattilo. Second leg 28 June 1942, Stadio Benito Mussolini, Turin: Juventus 4-1 Milano (Lushta 29', 69', 71'; V. Sentimenti 34' pen.; Boffi 56'), referee Giovanni Galeati. Juventus won 5-2 on aggregate, their second Coppa Italia. Attendances and line-ups not on the page."
+  },
+  {
+    "id": "press-1943-0530-coppa-italia-final-torino-venezia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-05-30",
+    "effective": "1943-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-0530-coppa-italia-final-torino-venezia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_Coppa_Italia"
+    ],
+    "notes": "R-140: 1943 Coppa Italia final, 30 May 1943, 16:00, San Siro, Milan: Torino 4-0 Venezia (Franco Ossola 22' and 48', Pietro Ferraris II 46', Valentino Mazzola 52'). Referee Giuseppe Zelocchi. Torino's second Coppa Italia, completing the league and cup double of 1942-43. Attendance and line-ups not on the page; the three scorers are the men a source places in Torino's side."
+  },
+  {
+    "id": "press-1939-0326-italy-v-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-03-26",
+    "effective": "1939-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0326-italy-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1939-03-26: Italy 3-2 Germany, Stadio Comunale Giovanni Berta, Florence, Friendly, attendance 25,000, referee Louis Baert (Belgium). Scorers: Italy: Piola 9', 48'; Biavati 35'. Germany: Hahnemann 28', Janes 80'."
+  },
+  {
+    "id": "press-1939-0604-yugoslavia-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-06-04",
+    "effective": "1939-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0604-yugoslavia-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1939-06-04: Yugoslavia 1-2 Italy, Stadion Beogradski SK, Belgrade, Friendly, attendance 35,000, referee John Langenus (Belgium). Scorers: Yugoslavia: Petrovic 64'. Italy: Piola 35', Colaussi 61'. Yugoslavia is not scoped (no country slug in use for it in the staged events)."
+  },
+  {
+    "id": "press-1939-0608-hungary-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-06-08",
+    "effective": "1939-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0608-hungary-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1939-06-08: Hungary 1-3 Italy, Ullo ut stadium, Budapest, Friendly, attendance 36,000, referee Thomas Thompson (England). Scorers: Hungary: Kiszely 77'. Italy: Piola 2', Colaussi 59', 65'."
+  },
+  {
+    "id": "press-1939-0611-romania-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-06-11",
+    "effective": "1939-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0611-romania-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1939-06-11: Romania 0-1 Italy, Stadionul Oficiul National de Educatie Fizica, Bucharest, Friendly, attendance 28,000, referee Alois Beranek (Austria). Scorers: Italy: Colaussi 32'."
+  },
+  {
+    "id": "press-1939-0720-finland-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-07-20",
+    "effective": "1939-07-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0720-finland-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1939-07-20: Finland 2-3 Italy, Helsinki Olympic Stadium, Friendly, attendance 15,547, referee Ivan Eklind (Sweden). Scorers: Finland: Lehtonen 21', Weckstrom 41'. Italy: Piola 12', 28', 84'."
+  },
+  {
+    "id": "press-1939-1112-switzerland-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-11-12",
+    "effective": "1939-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-1112-switzerland-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1939-11-12: Switzerland 3-1 Italy, Hardturm, Zurich, Friendly, attendance 10,000, referee Louis Baert (Belgium). Scorers: Switzerland: Monnard, Aeby (2). Italy: Puricelli."
+  },
+  {
+    "id": "press-1939-1126-germany-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-11-26",
+    "effective": "1939-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-1126-germany-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1939-11-26: Germany 5-2 Italy, Olympiastadion, Berlin, Friendly, attendance 70,000, referee Pedro Escartin (Spain). Scorers: Germany: Binder (3), Lehner, Conen. Italy: Neri, Demaria (pen.)."
+  },
+  {
+    "id": "press-1940-0303-italy-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-03-03",
+    "effective": "1940-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0303-italy-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1940-03-03: Italy 1-1 Switzerland, Turin, Friendly, attendance 40,805, referee Alois Beranek (Austria). Scorers: Italy: Corbelli. Switzerland: Bickel."
+  },
+  {
+    "id": "press-1940-0414-italy-v-romania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-04-14",
+    "effective": "1940-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0414-italy-v-romania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1940-04-14: Italy 2-1 Romania, Rome, Friendly, attendance 25,000, referee Alois Beranek (Austria). Scorers: Italy: Biavati, Piola. Romania: Baratky."
+  },
+  {
+    "id": "press-1940-0505-italy-v-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-05-05",
+    "effective": "1940-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0505-italy-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1940-05-05: Italy 3-2 Germany, San Siro, Milan, Friendly, attendance 65,000, referee Mihaly Ivanicsics (Hungary). Scorers: Italy: Colaussi, Bertoni, Biavati. Germany: Binder (2)."
+  },
+  {
+    "id": "press-1940-1201-italy-v-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-12-01",
+    "effective": "1940-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-1201-italy-v-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1940-12-01: Italy 1-1 Hungary, Stadio Luigi Ferraris, Genoa, Friendly, attendance 30,000, referee Peco Bauwens (Germany). Scorers: Italy: Trevisan. Hungary: Bodola."
+  },
+  {
+    "id": "press-1942-0405-italy-v-croatia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-04-05",
+    "effective": "1942-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0405-italy-v-croatia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1942-04-05: Italy 4-0 Croatia, Stadio Luigi Ferraris, Genoa, Friendly, attendance 25,000, referee Helmut Finck (Germany). Scorers: Italy: Gabetto, Ferraris, Biavati, Grezar (pen.). Croatia is the Independent State of Croatia (1941-45), staged as croatia."
+  },
+  {
+    "id": "press-1942-0419-italy-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-04-19",
+    "effective": "1942-04-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0419-italy-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1942-04-19: Italy 4-0 Spain, San Siro, Milan, Friendly, attendance 55,000, referee Peco Bauwens (Germany). Scorers: Italy: V. Mazzola, Ferraris, Piola, Loik."
+  },
+  {
+    "id": "press-1945-1111-switzerland-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-11-11",
+    "effective": "1945-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-1111-switzerland-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1945-11-11: Switzerland 4-4 Italy, Hardturm, Zurich, Friendly, attendance 23,000, referee Victor Sdez (France). Scorers: Switzerland: Amado (3), Aeby. Italy: Piola, Loik, Biavati (2)."
+  },
+  {
+    "id": "press-1946-1201-italy-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-12-01",
+    "effective": "1946-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-1201-italy-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1946-12-01: Italy 3-2 Austria, San Siro, Milan, Friendly, attendance 53,000, referee Eugenio Scherz (Switzerland). Scorers: Italy: Castigliano, V. Mazzola, Piola. Austria: Epp, Stojaspal."
+  },
+  {
+    "id": "press-1947-0427-italy-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-27",
+    "effective": "1947-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0427-italy-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1947-04-27: Italy 5-2 Switzerland, Stadio Comunale, Florence, Friendly, attendance 48,000, referee Johann Beck (Austria). Scorers: Italy: V. Mazzola, Loik, Menti (3). Switzerland: Fatton, Bocquet (pen.)."
+  },
+  {
+    "id": "press-1947-0511-italy-v-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-05-11",
+    "effective": "1947-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0511-italy-v-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)",
+      "https://en.wikipedia.org/wiki/Grande_Torino"
+    ],
+    "notes": "R-140: Italy match, 1947-05-11: Italy 3-2 Hungary, Stadio Comunale, Turin, Friendly, attendance 73,000, referee Paul von Wartburg (Switzerland). Scorers: Italy: Gabetto (2), Loik. Hungary: Szusza, Puskas (pen.). Italy XI (the Grande Torino page: ten Torino men and only Sentimenti of Juventus, in the goalkeeper's place; the page lists the ten men in this order, positions not printed): Lucidio Sentimenti (Juventus); Aldo Ballarin; Virgilio Maroso; Mario Rigamonti; Giuseppe Grezar; Eusebio Castigliano; Romeo Menti; Valentino Mazzola (captain from 1947 per his page); Pietro Ferraris (Ferraris II); Ezio Loik; Guglielmo Gabetto. Valentino Mazzola played; Italy are listed by that page as having fielded ten Torino players at once. Source for the XI: en.wikipedia Grande Torino (a fan-edited page with maintenance banners); not cross-checked against a match report. Venue per the results page: Stadio Comunale, Turin (the Filadelfia was the Torino ground)."
+  },
+  {
+    "id": "press-1947-1109-austria-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-11-09",
+    "effective": "1947-11-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1109-austria-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1947-11-09: Austria 5-1 Italy, Praterstadion, Vienna, Friendly, attendance 60,000, referee Jan Roskota (Czechoslovakia). Scorers: Austria: Korner, Ocwirk, Brinek Jr. (2), Stojaspal. Italy: Carapellese."
+  },
+  {
+    "id": "press-1947-1214-italy-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-12-14",
+    "effective": "1947-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1214-italy-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1947-12-14: Italy 3-1 Czechoslovakia, Stadio della Vittoria, Bari, Friendly, attendance 60,000, referee Alois Beranek (Austria). Scorers: Italy: Menti, Gabetto, Carapellese. Czechoslovakia: Riha."
+  },
+  {
+    "id": "press-1948-0404-france-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-04",
+    "effective": "1948-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0404-france-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1948-04-04: France 1-3 Italy, Stade Olympique Yves-du-Manoir, Colombes, Friendly, attendance 60,074, referee Arthur Edward Ellis (England). Scorers: France: Baratte (pen.). Italy: Carapellese (2), Gabetto."
+  },
+  {
+    "id": "press-1948-0802-italy-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-08-02",
+    "effective": "1948-08-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0802-italy-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1948-08-02: Italy 9-0 United States, Griffin Park, Brentford, 1948 Olympics, first round, attendance 20,000, referee Charles de la Salle (France). Scorers: Italy: Pernigo (4), Stellin (pen.), Turconi, Cavigioli (2), Caprile."
+  },
+  {
+    "id": "press-1948-0805-denmark-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-08-05",
+    "effective": "1948-08-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0805-denmark-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1948-08-05: Denmark 5-3 Italy, Arsenal Stadium, Highbury, 1948 Olympics, quarter-final, attendance 25,000, referee William Ling (England). Scorers: Denmark: Hansen (4), Ploger. Italy: Cavigioli, Caprile, Pernigo."
+  },
+  {
+    "id": "press-1949-0227-italy-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-02-27",
+    "effective": "1949-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0227-italy-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1949-02-27: Italy 4-1 Portugal, Stadio Luigi Ferraris, Genoa, Friendly, attendance 60,000, referee Victor Sdez (France). Scorers: Italy: Menti, Carapellese, V. Mazzola, Maroso. Portugal: Lourenco."
+  },
+  {
+    "id": "press-1949-0327-spain-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-03-27",
+    "effective": "1949-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0327-spain-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1949-03-27: Spain 1-3 Italy, Estadio Chamartin, Madrid, Friendly, attendance 80,000, referee William Ling (England). Scorers: Spain: Gainza (pen.). Italy: Lorenzi, Carapellese, Amadei."
+  },
+  {
+    "id": "press-1949-0522-italy-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-05-22",
+    "effective": "1949-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0522-italy-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1949-05-22: Italy 3-1 Austria, Stadio Comunale, Florence, 1948-53 Central European International Cup, attendance 85,000, referee Jean Lutz (Switzerland). Scorers: Italy: Cappello, Amadei, Boniperti. Austria: Huber."
+  },
+  {
+    "id": "press-1949-0612-hungary-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-12",
+    "effective": "1949-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0612-hungary-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1949-06-12: Hungary 1-1 Italy, Megyeri uti stadium, Budapest, 1948-53 Central European International Cup, attendance 45,000, referee William Evans (England). Scorers: Hungary: Deak. Italy: Carapellese."
+  },
+  {
+    "id": "press-1950-0305-italy-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-03-05",
+    "effective": "1950-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0305-italy-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1950-03-05: Italy 3-1 Belgium, Stadio Comunale, Bologna, Friendly, attendance 60,000, referee Alois Beranek (Austria). Scorers: Italy: Muccinelli (38', 53'), Amadei (63'). Belgium: Chaves (14')."
+  },
+  {
+    "id": "press-1950-0402-austria-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-02",
+    "effective": "1950-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0402-austria-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-140: Italy match, 1950-04-02: Austria 1-0 Italy, Ernst-Happel-Stadion, Vienna, 1948-53 Central European International Cup, attendance 63,000, referee Henry Pearce (England). Scorers: Austria: Melchior (52')."
+  },
+  {
+    "id": "press-1950-0625-sweden-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-25",
+    "effective": "1950-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0625-sweden-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_3"
+    ],
+    "notes": "R-140: Italy match, 1950-06-25: Sweden 3-2 Italy, Estadio do Pacaembu, Sao Paulo, 1950 FIFA World Cup, Group 3, attendance 36,502, referee Jean Lutz (Switzerland). Scorers: Sweden: Jeppson (25', 68'), Andersson (33'). Italy: Carapellese (7'), Muccinelli (75'). Italy XI (position as printed): GK Lucidio Sentimenti; RB Attilio Giovannini; CB Carlo Parola; LB Zeffiro Furiassi; RH Carlo Annovazzi; LH Augusto Magli; OR Ermes Muccinelli; IR Giampiero Boniperti; CF Gino Cappello; IL Aldo Campatelli; OL Riccardo Carapellese (captain). Manager Ferruccio Novo (technical commission chairman). Sweden XI (manager George Raynor): Kalle Svensson; Lennart Samuelsson; Knut Nordahl; Erik Nilsson (c); Sune Andersson; Ingvar Gard; Stig Sundqvist; Karl-Erik Palmer; Hasse Jeppson; Lennart Skoglund; Stellan Nilsson. Source: en.wikipedia 1950 FIFA World Cup Group 3 (kick-off 15:00 BRT, Estadio do Pacaembu)."
+  },
+  {
+    "id": "press-1950-0702-italy-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-02",
+    "effective": "1950-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0702-italy-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1930%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_3"
+    ],
+    "notes": "R-140: Italy match, 1950-07-02: Italy 2-0 Paraguay, Estadio do Pacaembu, Sao Paulo, 1950 FIFA World Cup, Group 3, attendance 25,811, referee Arthur Ellis (England). Scorers: Italy: Carapellese (12'), Pandolfini (62'). Italy XI (position as printed): GK Giuseppe Moro; RB Osvaldo Fattori; CB Ivano Blason; LB Zeffiro Furiassi; RH Leandro Remondini; LH Giacomo Mari; OR Ermes Muccinelli; IR Egisto Pandolfini; CF Gino Cappello; IL Amedeo Amadei; OL Riccardo Carapellese (captain). Manager Ferruccio Novo. Paraguay XI (manager Manuel Fleitas Solich): Marcelino Vargas; Alberto Gonzalez; Casiano Cespedes; Manuel Gavilan; Victoriano Leguizamon; Castor Cantero; Enrique Avalos; Atilio Lopez; Dario Jara Saguier; Cesar Lopez Fretes (c); Leongino Unzaim. Source: en.wikipedia 1950 FIFA World Cup Group 3 (kick-off 15:00 BRT)."
+  }
+]
