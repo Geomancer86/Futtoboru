@@ -494,30 +494,6 @@
     "notes": "R-265: Estudiantes (LP) 0-0 LDU Quito at Estadio Centenario, Quilmes, 8 September 2010 (21:15 UTC-3); LDU Quito win 2-1 on aggregate and the Recopa. Goals: none. Referee Carlos Simon (Brazil); attendance 24,000. Cards: none printed. Starting XIs as printed with shirt numbers (not staged); coaches not printed. Estudiantes (LP) XI: César Taborda, Germán Ré, Gabriel Mercado, Federico Fernández, Marcos Rojo, Juan Sebastián Verón, Rodrigo Braña, Leandro Benítez, Enzo Pérez, Leandro González, Gastón Fernández. LDU Quito XI: José Francisco Cevallos, Paúl Ambrosi, Jorge Guagua, Ulises de la Cruz, Néicer Reasco, Norberto Araujo, Diego Calderón, Patricio Urrutia, William Araujo, Hernán Barcos, Carlos Luna."
   },
   {
-    "id": "press-20071210-fifa-club-world-cup-2007-quarter-final-boca-juniors-v-waitakere-united",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "2007-12-10",
-    "effective": "2007-12-10",
-    "dateCertainty": "day",
-    "scope": {
-      "countries": [
-        "argentina",
-        "new-zealand"
-      ]
-    },
-    "effects": [],
-    "message": {
-      "key": "era.press-20071210-fifa-club-world-cup-2007-quarter-final-boca-juniors-v-waitakere-united",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup"
-    ],
-    "notes": "R-265: Boca Juniors 2-1 Waitakere United, quarter-final, Toyota Stadium, Toyota, 10 December 2007 (per the page bracket). Scorers, kick-off, referee and attendance are not given on the page."
-  },
-  {
     "id": "press-20071212-fifa-club-world-cup-2007-semi-final-etoile-du-sahel-v-boca-juniors",
     "kind": "authority",
     "authority": "press",
@@ -1015,7 +991,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup"
     ],
-    "notes": "R-265: Milan won the 2007 FIFA Club World Cup, 4-2 over Boca Juniors in the final (Yokohama, 16 December 2007); Urawa Red Diamonds third (2-2 with Étoile du Sahel, 4-2 on penalties, 16 December), Étoile du Sahel fourth. Matches as printed: play-off 7 December National Stadium Tokyo Sepahan 3-1 Waitakere United (Emad 3', 4', Abu Al-Hail 47'; Waitakere: Aghili 74' own goal; referee Marco Rodríguez; 24,788); quarter-final 9 December Tokyo Étoile du Sahel 1-0 Pachuca (Narry 85'; Mark Shield; 34,934); quarter-final 10 December Toyota Sepahan 1-3 Urawa Red Diamonds (Karimi 80'; Nagai 32', Washington 54', Aghili 70' own goal; Coffi Codjia; 33,263); quarter-final 10 December Toyota Boca Juniors 2-1 Waitakere United (no details on the page); semi-final 12 December Tokyo Étoile du Sahel 0-1 Boca Juniors (Cardozo 37'; Claus Bo Larsen; 37,255); semi-final 13 December Yokohama Urawa Red Diamonds 0-1 Milan (Seedorf 68'; Jorge Larrionda; 67,005); third place 16 December Yokohama Étoile du Sahel 2-2 Urawa Red Diamonds (Ben Frej 5' pen., Chermiti 75'; Washington 35', 70'; Peter O'Leary; 53,363). Final line-ups are on the staged final event. (R-265; the page prints no tournament header read)"
+    "notes": "R-265: Milan won the 2007 FIFA Club World Cup, 4-2 over Boca Juniors in the final (Yokohama, 16 December 2007); Urawa Red Diamonds third (2-2 with Étoile du Sahel, 4-2 on penalties, 16 December), Étoile du Sahel fourth. Matches as printed: play-off 7 December National Stadium Tokyo Sepahan 3-1 Waitakere United (Emad 3', 4', Abu Al-Hail 47'; Waitakere: Aghili 74' own goal; referee Marco Rodríguez; 24,788); quarter-final 9 December Tokyo Étoile du Sahel 1-0 Pachuca (Narry 85'; Mark Shield; 34,934); quarter-final 10 December Toyota Sepahan 1-3 Urawa Red Diamonds (Karimi 80'; Nagai 32', Washington 54', Aghili 70' own goal; Coffi Codjia; 33,263); (the fetched bracket text also listed a quarter-final Boca Juniors 2-1 Waitakere United on 10 December; Waitakere United had lost the 7 December play-off to Sepahan and the South American champion enters at the semi-final, so that line is a reading error of the page summary and is not staged); semi-final 12 December Tokyo Étoile du Sahel 0-1 Boca Juniors (Cardozo 37'; Claus Bo Larsen; 37,255); semi-final 13 December Yokohama Urawa Red Diamonds 0-1 Milan (Seedorf 68'; Jorge Larrionda; 67,005); third place 16 December Yokohama Étoile du Sahel 2-2 Urawa Red Diamonds (Ben Frej 5' pen., Chermiti 75'; Washington 35', 70'; Peter O'Leary; 53,363). Final line-ups are on the staged final event. (R-265; the page prints no tournament header read)"
   },
   {
     "id": "press-20081221-manchester-united-champions-fifa-club-world-cup-2008",
@@ -2002,5 +1978,373 @@
       "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica"
     ],
     "notes": "R-265: Copa América 2007 final: Brazil 3-0 Argentina at Estadio José Pachencho Romero (José Encarnación Romero), Maracaibo, 15 July 2007 (17:05 UTC-4). Goals: Júlio Baptista 4', Roberto Ayala 40' (own goal; Argentina), Dani Alves 69' (Brazil). Referee Carlos Amarilla (Paraguay); assistants Wálter Rial (Uruguay) and Luis Sánchez (Venezuela), fourth official Manuel Andarcia (Venezuela) (es page); attendance 40,000 (en page), 42,000 (es page), 44,000 (es tournament page). Cards: Doni 51', Alex 37', Gilberto 54', Júlio Baptista 68', Josué 82' (yellow; Brazil); Mascherano 44', Tevez 75' (yellow; Argentina). Shirt numbers differ between the en and es pages for Doni (12 and 1); the XIs agree. Brazil XI (coach Dunga): Doni, Maicon, Alex, Juan (captain), Gilberto, Mineiro, Josué, Elano (off 34'), Júlio Baptista, Robinho (off 90'), Vágner Love (off 90'); substitutes: Dani Alves (on 34'), Fernando (on 90'), Diego (on 90'). Argentina XI (coach Alfio Basile): Roberto Abbondanzieri, Javier Zanetti, Roberto Ayala (captain), Gabriel Milito, Gabriel Heinze, Esteban Cambiasso (off 59'), Javier Mascherano, Juan Sebastián Verón (off 67'), Lionel Messi, Juan Román Riquelme, Carlos Tevez; substitutes: Pablo Aimar (on 59'), Lucho González (on 67'). "
+  },
+  {
+    "id": "press-20071231-argentina-clausura-2007-san-lorenzo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-31",
+    "effective": "2007-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071231-argentina-clausura-2007-san-lorenzo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2006-07_(Argentina)"
+    ],
+    "notes": "R-265: Clausura 2007: champion San Lorenzo (14th title as printed), runner-up Boca Juniors (39 points); top scorer Martín Palermo 11; the page gives only the whole season dates (4 August 2006 to 17 June 2007), not the Clausura dates; no title decider (San Lorenzo won on the table). The page says Newell's Old Boys lost three points for disturbances on Clausura matchday 2; the Clausura row (22 points) shows no deduction, the penalty is in the overall standings. Final table (columns: team, played, W-D-L, GF:GA, points): 1. San Lorenzo 19 14-3-2 34:17 45; 2. Boca Juniors 19 11-6-2 38:20 39; 3. Estudiantes (LP) 19 10-7-2 28:17 37; 4. River Plate 19 9-6-4 26:16 33; 5. Arsenal 19 8-6-5 31:24 30; 6. Lanús 19 7-7-5 24:19 28; 7. Colón 19 7-7-5 28:24 28; 8. Argentinos Juniors 19 6-8-5 21:17 26; 9. Vélez Sarsfield 19 7-5-7 22:26 26; 10. Godoy Cruz 19 7-4-8 24:22 25; 11. Independiente 19 6-7-6 23:24 25; 12. Rosario Central 19 7-3-9 17:21 24; 13. Racing Club 19 5-8-6 28:30 23; 14. Newell's Old Boys 19 6-4-9 21:30 22; 15. Nueva Chicago 19 5-6-8 19:28 21; 16. Banfield 19 5-4-10 22:30 19; 17. Belgrano 19 4-6-9 24:27 18; 18. Gimnasia y Esgrima (LP) 19 4-5-10 19:28 17; 19. Gimnasia y Esgrima (J) 19 4-5-10 11:22 17; 20. Quilmes 19 3-3-13 18:36 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20071231-argentina-apertura-2007-lanus-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-31",
+    "effective": "2007-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071231-argentina-apertura-2007-lanus-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2007-08_(Argentina)"
+    ],
+    "notes": "R-265: Apertura 2007: champion Lanús (first title), runner-up Tigre (34 points); top scorer Germán Denis 18; dates not given for the tournament alone (season 3 August 2007 to 22 June 2008); no deductions printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Lanús 19 11-5-3 34:21 38; 2. Tigre 19 10-4-5 28:20 34; 3. Banfield 19 10-2-7 22:21 32; 4. Boca Juniors 19 9-4-6 32:18 31; 5. Argentinos Juniors 19 9-4-6 29:20 31; 6. Estudiantes (LP) 19 8-6-5 27:19 30; 7. Huracán 19 8-6-5 24:22 30; 8. San Lorenzo 19 8-5-6 29:27 29; 9. Independiente 19 8-4-7 33:23 28; 10. Vélez Sarsfield 19 8-3-8 25:25 27; 11. Newell's Old Boys 19 8-3-8 16:22 27; 12. Arsenal 19 7-5-7 19:24 26; 13. Racing Club 19 7-4-8 23:24 25; 14. River Plate 19 6-5-8 31:33 23; 15. Colón 19 6-4-9 19:22 22; 16. Olimpo 19 6-4-9 18:24 22; 17. Gimnasia y Esgrima (J) 19 5-5-9 22:31 20; 18. Gimnasia y Esgrima (LP) 19 5-4-10 15:27 19; 19. San Martín (SJ) 19 5-3-11 18:29 18; 20. Rosario Central 19 2-8-9 21:33 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20081231-argentina-clausura-2008-river-plate-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-31",
+    "effective": "2008-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081231-argentina-clausura-2008-river-plate-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2007-08_(Argentina)"
+    ],
+    "notes": "R-265: Clausura 2008: champion River Plate (35th title overall as printed), runner-up Boca Juniors (39 points; Estudiantes (LP) also 39, third on goal difference); top scorer Darío Cvitanich 13; dates not given for the tournament alone (season ended 22 June 2008); no deductions printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 19 13-4-2 29:13 43; 2. Boca Juniors 19 11-6-2 33:15 39; 3. Estudiantes (LP) 19 11-6-2 29:16 39; 4. San Lorenzo 19 11-2-6 30:21 35; 5. Vélez Sarsfield 19 9-5-5 24:17 32; 6. Independiente 19 8-7-4 25:15 31; 7. Argentinos Juniors 19 9-3-7 23:24 30; 8. Newell's Old Boys 19 8-5-6 21:19 29; 9. Rosario Central 19 7-6-6 26:23 27; 10. Arsenal 19 7-4-8 22:25 25; 11. Colón 19 6-5-8 25:27 23; 12. Banfield 19 6-4-9 36:36 22; 13. Huracán 19 5-7-7 15:17 22; 14. Tigre 19 6-4-9 24:37 22; 15. Olimpo 19 6-2-11 21:32 20; 16. Lanús 19 5-3-11 26:39 18; 17. Gimnasia y Esgrima (LP) 19 4-5-10 19:26 17; 18. San Martín (SJ) 19 5-2-12 20:30 17; 19. Gimnasia y Esgrima (J) 19 2-9-8 20:28 15; 20. Racing Club 19 2-9-8 14:22 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20081223-argentina-apertura-2008-boca-juniors-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-23",
+    "effective": "2008-12-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081223-argentina-apertura-2008-boca-juniors-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2008-09_(Argentina)"
+    ],
+    "notes": "R-265: Apertura 2008: champion Boca Juniors, which won a three-team play-off with Tigre and San Lorenzo (all on 39 points): 17 December Tigre 1-2 San Lorenzo, 20 December San Lorenzo 1-3 Boca Juniors, 23 December Boca Juniors 0-1 Tigre; the page does not state the runner-up (Tigre second in the play-off table, San Lorenzo third); top scorer José Sand 15; season began 8 August 2008; no deductions printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Boca Juniors 19 12-3-4 33:21 39; 2. Tigre 19 12-3-4 31:19 39; 3. San Lorenzo 19 12-3-4 34:17 39; 4. Lanús 19 11-4-4 34:23 37; 5. Newell's Old Boys 19 8-7-4 26:18 31; 6. Arsenal 19 8-4-7 26:27 28; 7. Estudiantes (LP) 19 8-4-7 24:25 28; 8. Gimnasia y Esgrima (LP) 19 6-9-4 17:15 27; 9. Vélez Sarsfield 19 7-5-7 22:27 26; 10. Colón 19 5-8-6 29:25 23; 11. Argentinos Juniors 19 5-8-6 25:26 23; 12. Godoy Cruz 19 6-5-8 25:28 23; 13. Banfield 19 5-8-6 18:21 23; 14. Racing Club 19 5-7-7 19:22 22; 15. Gimnasia y Esgrima (J) 19 6-3-10 19:31 21; 16. San Martín (T) 19 5-5-9 15:18 20; 17. Huracán 19 5-5-9 18:29 20; 18. Independiente 19 4-6-9 15:23 18; 19. Rosario Central 19 4-3-12 20:26 15; 20. River Plate 19 2-8-9 20:29 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20091231-argentina-clausura-2009-velez-sarsfield-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-31",
+    "effective": "2009-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091231-argentina-clausura-2009-velez-sarsfield-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2008-09_(Argentina)"
+    ],
+    "notes": "R-265: Clausura 2009: champion Vélez Sarsfield (40 points), second Huracán (38; the page does not call it runner-up); top scorer José Sand 13; tournament dates not given (season ended 5 July 2009); no deductions or title decider printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Vélez Sarsfield 19 11-7-1 29:13 40; 2. Huracán 19 12-2-5 35:19 38; 3. Lanús 19 12-2-5 32:26 38; 4. Colón 19 10-4-5 29:19 34; 5. Racing Club 19 8-6-5 23:21 30; 6. Estudiantes (LP) 19 8-5-6 22:18 29; 7. Gimnasia y Esgrima (LP) 19 7-7-5 23:21 28; 8. River Plate 19 7-6-6 24:25 27; 9. Godoy Cruz 19 7-5-7 23:26 26; 10. Rosario Central 19 7-4-8 23:21 25; 11. San Lorenzo 19 7-3-9 27:26 24; 12. Banfield 19 6-5-8 25:25 23; 13. Tigre 19 6-5-8 24:25 23; 14. Boca Juniors 19 6-4-9 22:25 22; 15. Newell's Old Boys 19 4-9-6 21:22 21; 16. Independiente 19 6-3-10 22:36 21; 17. San Martín (T) 19 5-5-9 20:23 20; 18. Arsenal 19 4-6-9 19:30 18; 19. Gimnasia y Esgrima (J) 19 4-5-10 15:24 17; 20. Argentinos Juniors 19 2-9-8 19:32 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20091231-argentina-apertura-2009-banfield-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-31",
+    "effective": "2009-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091231-argentina-apertura-2009-banfield-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2009-10_(Argentina)"
+    ],
+    "notes": "R-265: Apertura 2009: champion Banfield (41 points), runner-up Newell's Old Boys (39); top scorer Santiago Silva 14; the page gives only the whole championship dates (21 August 2009 to 16 May 2010); no deductions or title decider printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Banfield 19 12-5-2 25:11 41; 2. Newell's Old Boys 19 12-3-4 26:15 39; 3. Colón 19 10-4-5 27:16 34; 4. Independiente 19 10-4-5 30:20 34; 5. Vélez Sarsfield 19 10-4-5 29:21 34; 6. Argentinos Juniors 19 8-8-3 29:20 32; 7. San Lorenzo 19 9-5-5 28:20 32; 8. Estudiantes (LP) 19 9-4-6 28:19 31; 9. Lanús 19 8-7-4 26:17 31; 10. Rosario Central 19 8-7-4 21:14 31; 11. Boca Juniors 19 7-6-6 28:24 27; 12. Arsenal 19 7-6-6 20:24 27; 13. Atlético Tucumán 19 6-4-9 24:32 22; 14. River Plate 19 5-6-8 23:26 21; 15. Chacarita Juniors 19 5-4-10 18:25 19; 16. Racing Club 19 4-5-10 17:26 17; 17. Godoy Cruz 19 3-7-9 18:28 16; 18. Gimnasia y Esgrima (LP) 19 3-4-12 16:29 13; 19. Huracán 19 2-5-12 12:34 11; 20. Tigre 19 2-2-15 18:42 8 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20101231-argentina-clausura-2010-argentinos-juniors-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-31",
+    "effective": "2010-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101231-argentina-clausura-2010-argentinos-juniors-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2009-10_(Argentina)"
+    ],
+    "notes": "R-265: Clausura 2010: champion Argentinos Juniors (41 points), runner-up Estudiantes (LP) (40); top scorer Mauro Boselli 13; the page gives only the whole championship dates (21 August 2009 to 16 May 2010); no deductions or title decider printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Argentinos Juniors 19 12-5-2 35:23 41; 2. Estudiantes (LP) 19 12-4-3 33:14 40; 3. Godoy Cruz 19 11-4-4 28:14 37; 4. Independiente 19 10-4-5 25:18 34; 5. Banfield 19 9-5-5 24:16 32; 6. Newell's Old Boys 19 8-6-5 32:18 30; 7. Lanús 19 8-5-6 25:23 29; 8. Racing Club 19 9-2-8 21:22 29; 9. Vélez Sarsfield 19 7-6-6 25:20 27; 10. Huracán 19 7-5-7 21:22 26; 11. Tigre 19 7-3-9 28:26 24; 12. Gimnasia y Esgrima (LP) 19 6-6-7 21:29 24; 13. River Plate 19 6-4-9 16:21 22; 14. Colón 19 4-9-6 20:32 21; 15. San Lorenzo 19 6-2-11 16:21 20; 16. Boca Juniors 19 5-5-9 28:35 20; 17. Rosario Central 19 3-10-6 12:19 19; 18. Arsenal 19 5-4-10 19:33 19; 19. Chacarita Juniors 19 4-1-14 22:33 13; 20. Atlético Tucumán 19 1-10-8 14:26 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20101231-argentina-apertura-2010-estudiantes-lp-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-31",
+    "effective": "2010-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101231-argentina-apertura-2010-estudiantes-lp-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2010-11_(Argentina)"
+    ],
+    "notes": "R-265: Apertura 2010: champion Estudiantes (LP) (45 points), runner-up Vélez Sarsfield (43); top scorers Santiago Silva and Denis Stracqualursi 11 each; began 6 August 2010, end date not on the page; no deductions or title decider printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Estudiantes (LP) 19 14-3-2 32:8 45; 2. Vélez Sarsfield 19 13-4-2 33:9 43; 3. Arsenal 19 9-5-5 22:19 32; 4. River Plate 19 8-7-4 21:18 31; 5. Godoy Cruz 19 7-8-4 32:25 29; 6. Racing Club 19 8-5-6 25:18 29; 7. Lanús 19 8-4-7 20:25 28; 8. All Boys 19 7-5-7 24:23 26; 9. Newell's Old Boys 19 6-8-5 13:12 26; 10. Colón 19 7-5-7 21:29 26; 11. Tigre 19 7-4-8 24:24 25; 12. Boca Juniors 19 7-4-8 20:20 25; 13. Argentinos Juniors 19 6-6-7 22:21 24; 14. San Lorenzo 19 6-6-7 18:20 24; 15. Banfield 19 4-8-7 20:19 20; 16. Quilmes 19 4-7-8 14:23 19; 17. Olimpo 19 5-3-11 18:26 18; 18. Huracán 19 4-4-11 16:33 16; 19. Gimnasia y Esgrima (LP) 19 3-6-10 13:23 15; 20. Independiente 19 2-8-9 13:26 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20071202-brazil-brasileiro-2007-serie-a-sao-paulo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-02",
+    "effective": "2007-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071202-brazil-brasileiro-2007-serie-a-sao-paulo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2007_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-265: Campeonato Brasileiro Série A 2007: champion São Paulo (5th title, four rounds early), runner-up Santos; 12 May to 2 December 2007; top scorer Josiel (Paraná) 20 goals; relegated Corinthians, Paraná, Juventude, América de Natal; no deducted points shown on the page (América de Natal 17 points as printed). Final table (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 38 23-8-7 55:19 77; 2. Santos 38 19-5-14 57:47 62; 3. Flamengo 38 17-10-11 55:49 61; 4. Fluminense 38 16-13-9 57:39 61; 5. Cruzeiro 38 18-6-14 73:59 60; 6. Grêmio 38 17-7-14 44:43 58; 7. Palmeiras 38 16-10-12 48:47 58; 8. Atlético Mineiro 38 15-10-13 63:51 55; 9. Botafogo 38 14-13-11 62:58 55; 10. Vasco da Gama 38 15-9-14 58:47 54; 11. Internacional 38 15-9-14 49:44 54; 12. Atlético Paranaense 38 14-12-12 51:50 54; 13. Figueirense 38 14-11-13 57:56 53; 14. Sport 38 14-9-15 54:55 51; 15. Náutico 38 14-7-17 66:63 49; 16. Goiás 38 13-6-19 49:62 45; 17. Corinthians 38 10-14-14 40:50 44; 18. Paraná 38 11-8-19 42:64 41; 19. Juventude 38 11-8-19 43:65 41; 20. América de Natal 38 4-5-29 24:80 17 [checked in code: rows failing a check are kept as printed and flagged: sum GF 1047 != sum GA 1048; each row GF minus GA equals the printed goal difference, so the printed table itself does not sum]"
+  },
+  {
+    "id": "press-20081207-brazil-brasileiro-2008-serie-a-sao-paulo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-07",
+    "effective": "2008-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081207-brazil-brasileiro-2008-serie-a-sao-paulo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2008_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-265: Campeonato Brasileiro Série A 2008: champion São Paulo (6th title), runner-up Grêmio; 10 May to 7 December 2008; top scorers Keirrison (Coritiba), Kléber Pereira (Santos) and Washington (Fluminense) 21 goals each; relegated Figueirense, Vasco da Gama, Portuguesa, Ipatinga; no deducted points shown on the page. Final table (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 38 21-12-5 66:36 75; 2. Grêmio 38 21-9-8 59:35 72; 3. Cruzeiro 38 21-4-13 59:44 67; 4. Palmeiras 38 19-8-11 55:45 65; 5. Flamengo 38 18-10-10 67:48 64; 6. Internacional 38 15-9-14 48:47 54; 7. Botafogo 38 15-8-15 51:44 53; 8. Goiás 38 14-11-13 57:47 53; 9. Coritiba 38 14-11-13 55:48 53; 10. Vitória 38 15-7-16 48:44 52; 11. Sport 38 14-10-14 48:45 52; 12. Atlético Mineiro 38 12-12-14 50:61 48; 13. Atlético Paranaense 38 12-9-17 45:54 45; 14. Fluminense 38 11-12-15 49:48 45; 15. Santos 38 11-12-15 44:53 45; 16. Náutico 38 11-11-16 44:54 44; 17. Figueirense 38 11-11-16 49:72 44; 18. Vasco da Gama 38 11-7-20 56:72 40; 19. Portuguesa 38 9-11-18 48:70 38; 20. Ipatinga 38 9-8-21 37:66 35 [checked in code: rows failing a check are kept as printed and flagged: sum GF 1035 != sum GA 1033; each row GF minus GA equals the printed goal difference, so the printed table itself does not sum]"
+  },
+  {
+    "id": "press-20091206-brazil-brasileiro-2009-serie-a-flamengo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-06",
+    "effective": "2009-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091206-brazil-brasileiro-2009-serie-a-flamengo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2009_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-265: Campeonato Brasileiro Série A 2009: champion Flamengo (5th title), runner-up Internacional; 9 May to 6 December 2009; top scorers Adriano (Flamengo) and Diego Tardelli (Atlético Mineiro) 19 goals each; relegated Coritiba, Santo André, Náutico, Sport; no deducted points noted on the page. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 38 19-10-9 58:44 67; 2. Internacional 38 19-8-11 65:44 65; 3. São Paulo 38 18-11-9 57:42 65; 4. Cruzeiro 38 18-8-12 58:53 62; 5. Palmeiras 38 17-11-10 58:45 62; 6. Avaí 38 15-12-11 61:52 57; 7. Atlético Mineiro 38 16-8-14 55:56 56; 8. Grêmio 38 15-10-13 67:46 55; 9. Goiás 38 15-10-13 64:65 55; 10. Corinthians 38 14-10-14 50:54 52; 11. Grêmio Barueri 38 12-13-13 59:52 49; 12. Santos 38 12-13-13 58:58 49; 13. Vitória 38 13-9-16 51:57 48; 14. Athletico Paranaense 38 13-9-16 42:49 48; 15. Botafogo 38 11-14-13 52:58 47; 16. Fluminense 38 11-13-14 49:56 46; 17. Coritiba 38 12-9-17 48:60 45; 18. Santo André 38 11-8-19 46:61 41; 19. Náutico 38 10-8-20 48:71 38; 20. Sport 38 7-10-21 48:71 31 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20101205-brazil-brasileiro-2010-serie-a-fluminense-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-05",
+    "effective": "2010-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101205-brazil-brasileiro-2010-serie-a-fluminense-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2010_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-265: Campeonato Brasileiro Série A 2010: champion Fluminense (3rd title; 1-0 over Guarani in the last round), runner-up Cruzeiro; 8 May (first round played 9 May) to 5 December 2010; top scorer Jonas (Grêmio) 23 goals; relegated Grêmio Prudente, Goiás, Guarani, Vitória (Vitória lost the tie-break to Atlético-GO on fewer wins); Grêmio Prudente 28 points after a 3-point deduction (31 before) for fielding a suspended player as printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 38 20-11-7 62:36 71; 2. Cruzeiro 38 20-9-9 53:38 69; 3. Corinthians 38 19-11-8 65:41 68; 4. Grêmio 38 17-12-9 68:43 63; 5. Atlético Paranaense 38 17-9-12 43:45 60; 6. Botafogo 38 14-17-7 54:42 59; 7. Internacional 38 16-10-12 48:41 58; 8. Santos 38 15-11-12 63:50 56; 9. São Paulo 38 15-10-13 54:54 55; 10. Palmeiras 38 12-14-12 42:43 50; 11. Vasco da Gama 38 11-16-11 43:45 49; 12. Ceará 38 10-17-11 35:44 47; 13. Atlético Mineiro 38 13-6-19 52:64 45; 14. Flamengo 38 9-17-12 41:44 44; 15. Avaí 38 11-10-17 49:58 43; 16. Atlético Goianiense 38 11-9-18 51:57 42; 17. Vitória 38 9-15-14 42:48 42; 18. Guarani 38 8-13-17 33:53 37; 19. Goiás 38 8-9-21 41:68 33; 20. Grêmio Prudente 38 7-10-21 39:64 28 [checked in code: rows failing a check are kept as printed and flagged: Grêmio Prudente 3W+D=31 printed 28]"
+  },
+  {
+    "id": "press-20081231-uruguay-2007-08-aggregate-defensor-sporting-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-31",
+    "effective": "2008-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081231-uruguay-2007-08-aggregate-defensor-sporting-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007%E2%80%9308_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-265: 2007-08 Uruguayan Primera División: champion Defensor Sporting (4th title) after winning the semi-final over Peñarol (1-2 on aggregate as printed) and finishing first in the aggregate table; the page names no runner-up (Peñarol won the Clausura and lost the semi-final); Apertura standings through 9 December 2007, Clausura and aggregate through 1 June 2008, the Liguilla Pre-Libertadores first-place tiebreaker Nacional 1-0 Defensor Sporting on 27 July 2008 (Nacional took Uruguay 1 for the Copa Libertadores, Defensor Sporting Uruguay 2); top scorers Richard Porta (River Plate) and Christian Stuani (Danubio) 19 each; no deductions listed (Juventud, Cerro and Fénix had their relegation-table statistics doubled because they were promoted); relegated Fénix, Miramar Misiones and Progreso; table source RSSSF as cited on the page. The exact title-decider date is not on the page. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Defensor Sporting 30 21-3-6 67:37 66; 2. River Plate 30 19-4-7 85:44 61; 3. Nacional 30 16-7-7 52:33 55; 4. Peñarol 30 16-6-8 61:38 54; 5. Rampla Juniors 30 13-8-9 34:44 47; 6. Danubio 30 13-7-10 58:47 46; 7. Montevideo Wanderers 30 13-5-12 44:51 44; 8. Liverpool 30 12-7-11 55:45 43; 9. Juventud 30 10-10-10 30:29 40; 10. Cerro 30 9-10-11 30:39 37; 11. Tacuarembó 30 9-7-14 33:50 34; 12. Fénix 30 7-11-12 33:39 32; 13. Central Español 30 9-5-16 38:52 32; 14. Progreso 30 9-2-19 37:68 29; 15. Miramar Misiones 30 8-3-19 27:47 27; 16. Bella Vista 30 6-5-19 31:52 23 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20070707-paraguay-apertura-2007-sportivo-luqueno-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-07",
+    "effective": "2007-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070707-paraguay-apertura-2007-sportivo-luqueno-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2007"
+    ],
+    "notes": "R-265: Apertura 2007: champion Sportivo Luqueño, second Cerro Porteño (43 points; the page does not call it runner-up); 16 February to 7 July 2007; top scorer César Cáceres Cañete (Sportivo Luqueño) 13; no deductions mentioned. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Sportivo Luqueño 22 14-5-3 45:22 47; 2. Cerro Porteño 22 13-4-5 42:18 43; 3. Libertad 22 11-7-4 30:16 40; 4. Olimpia 22 10-8-4 29:21 38; 5. 3 de Febrero 22 8-6-8 23:25 30; 6. Nacional 22 6-8-8 25:23 26; 7. Tacuary 22 7-5-10 20:32 26; 8. Sportivo Trinidense 22 6-6-10 24:39 24; 9. Sol de América 22 5-8-9 19:29 23; 10. 12 de Octubre 22 6-5-11 27:38 23; 11. 2 de Mayo 22 4-9-9 24:32 21; 12. Guaraní 22 3-7-12 26:39 16 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20071202-paraguay-clausura-2007-libertad-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-02",
+    "effective": "2007-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071202-paraguay-clausura-2007-libertad-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2007"
+    ],
+    "notes": "R-265: Clausura 2007: champion Libertad, second Cerro Porteño (49 points); 3 August to 2 December 2007; top scorer Fabio Ramos (Nacional) 15; the overall title final Libertad v Sportivo Luqueño is staged separately (first leg 9 December 1-1 at Feliciano Cáceres, second leg 14 December Libertad 2-0 at Defensores del Chaco as printed); no deductions mentioned. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 22 17-4-1 36:14 55; 2. Cerro Porteño 22 15-4-3 52:21 49; 3. Olimpia 22 11-5-6 33:23 38; 4. Sol de América 22 9-7-6 32:24 34; 5. Nacional 22 9-7-6 37:30 34; 6. 12 de Octubre 22 7-5-10 23:29 26; 7. Guaraní 22 6-7-9 24:27 25; 8. Tacuary 22 6-7-9 25:29 25; 9. Sportivo Trinidense 22 5-9-8 15:18 24; 10. Sportivo Luqueño 22 5-4-13 24:41 19; 11. 3 de Febrero 22 5-4-13 21:41 19; 12. 2 de Mayo 22 2-7-13 16:41 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20071214-paraguay-2007-final-libertad-v-sportivo-luqueno",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-14",
+    "effective": "2007-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071214-paraguay-2007-final-libertad-v-sportivo-luqueno",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2007"
+    ],
+    "notes": "R-265: Paraguayan championship 2007 final between the Apertura champion Sportivo Luqueño and the Clausura champion Libertad (as printed): first leg 9 December 2007 at Feliciano Cáceres (Luque) 1-1, second leg 14 December 2007 at Defensores del Chaco (Asunción) Libertad 2-0 (the second-leg line gives Libertad 2-0 and the page text says Libertad won the title over Sportivo Luqueño, the runner-up; scorers not read). Aggregate Libertad 3-1."
   }
 ]
