@@ -3923,5 +3923,14 @@
     "notes": "Built 1911; listed capacity 15,000 (the present figure; the page gives no 1930s capacity or exact opening date).",
     "opened": 1911,
     "capacity": 15000
+  },
+  {
+    "id": "recreation-ground-aldershot",
+    "name": "Recreation Ground (Aldershot)",
+    "description": "Home of Aldershot F.C. throughout its Football League years (1932-92), later shared with Aldershot Town.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aldershot_F.C."
+    ],
+    "notes": "R-119: the page gives no opening date or coordinates for the ground (the 7,100 capacity printed on the Aldershot Town page applies to the present club), so none is recorded."
   }
 ]

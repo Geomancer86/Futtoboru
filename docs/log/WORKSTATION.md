@@ -426,3 +426,4 @@
 - 2026-12-02 · BUG · from FIX-CORNERS: defenders throw in over their own goal line (~15 corners in 10 matches); long clearances roll dead over the far goal line (~57 goal kicks/match). CLAIM · ws/FIX-DEADBALL.
 - 2026-12-02 · MERGE · R-118 @ eab946e6, folded · South America 1931-35; validate 0 errors. CLAIM R-119 England 1932-35. Queued R-120.
 - 2026-12-02 · MERGE · R-115 @ 41e74aa1, folded · Germany 1926-33; validate 0 errors. CLAIM R-120 1934 World Cup + 1936 Olympics.
+- 2026-12-02 · MERGE · R-119 @ 865ca670, folded · England 1932-35 + Charity Shields; validate 0 errors. CLAIM R-121 England 1935-38. Queued R-122 Central Europe + Mitropa, R-123 Western Europe (after R-120 lands).

@@ -26,3 +26,14 @@
 1. England 1935-36 to 1937-38: Arsenal's 1936 Cup (Allison), Sunderland 1936-37, Charity Shield 1936-38, Aldershot and the Third Division tables.
 2. Full-season squads for Arsenal 1932-35, Everton 1932-33, Manchester City 1933-34 from club-heritage pages or Wikipedia player-season pages.
 3. Wembley internationals 1932-35 (England v Italy "Battle of Highbury", 14 Nov 1934).
+
+## Fold (R-119, 2026-12-02)
+- `incoming/R-119/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 27 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 37 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932-33/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933-34/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934-35/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -1,0 +1,38 @@
+[
+  {
+    "club": "ardwick",
+    "players": [
+      "frank-swift-1913",
+      "laurie-barnett-1893",
+      "bill-dale-1905",
+      "matt-busby-1909",
+      "sam-cowan-1901",
+      "jackie-bray-1909",
+      "ernie-toseland-1905",
+      "bobby-marshall-1903",
+      "alec-herd-1911",
+      "eric-brook-1907",
+      "fred-tilson-1903"
+    ],
+    "ground": "maine-road",
+    "notes": "R-119: the XI of the 1934 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1934_FA_Cup_final ; Manchester City (staged as ardwick), Cup winners, manager Wilf Wild; Cowan captain; 5th in the First Division."
+  },
+  {
+    "club": "portsmouth",
+    "players": [
+      "jock-gilfillan-1898",
+      "alec-mackie-1903",
+      "billy-smith-1865-3",
+      "jimmy-nichol-1903",
+      "jimmy-allen-1909",
+      "david-thackeray-1865",
+      "fred-worrall-1910",
+      "jack-smith-1898",
+      "jack-weddle-1865",
+      "jimmy-easson-1906",
+      "septimus-rutherford-1907"
+    ],
+    "ground": "fratton-park",
+    "notes": "R-119: the XI of the 1934 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1934_FA_Cup_final ; manager Jack Tinn; Allen captain; 10th in the First Division."
+  }
+]

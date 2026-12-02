@@ -34,5 +34,40 @@
     ],
     "notes": "R-115: XI of the 1933 final (1933-06-11; https://en.wikipedia.org/wiki/1933_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1932/33). Eleven men of the final only, not a full season squad.",
     "ground": "glueckauf-kampfbahn-gelsenkirchen"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "ted-sagar-1910",
+      "billy-cook-1909",
+      "warney-cresswell-1897",
+      "cliff-britton-1909",
+      "tommy-white-1908",
+      "jock-thomson-1906",
+      "albert-geldard-1914",
+      "jimmy-dunn-1900",
+      "dixie-dean-1907",
+      "tommy-johnson-1901",
+      "jimmy-stein-1904"
+    ],
+    "ground": "goodison-park",
+    "notes": "R-119: the XI of the 1933 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1933_FA_Cup_final ; Cup winners; secretary-manager Thomas H. McIntosh; Dean captain."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "len-langford-1899",
+      "sid-cann-1911",
+      "bill-dale-1905",
+      "jackie-bray-1909",
+      "sam-cowan-1901",
+      "matt-busby-1909",
+      "ernie-toseland-1905",
+      "bobby-marshall-1903",
+      "alec-herd-1911",
+      "eric-brook-1907"
+    ],
+    "ground": "maine-road",
+    "notes": "R-119: the XI of the 1933 FA Cup final (10 of 11: the page's inside-left, printed Jimmy McMullan, is not linked, see RESEARCH_R_119.md) only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1933_FA_Cup_final ; Manchester City (staged as ardwick), manager Wilf Wild; Cowan captain; 16th in the First Division."
   }
 ]
