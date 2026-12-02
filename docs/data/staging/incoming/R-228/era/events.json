@@ -2930,5 +2930,1101 @@
    "https://en.wikipedia.org/wiki/1994_CAF_Cup"
   ],
   "notes": "R-228: CAF Cup 1994 final, second leg, 3 December 1994 (Primeiro de Maio listed first, 0-3 as printed; home and away, venue and scorers not printed). The first leg (date not printed) was 1-0 to Primeiro de Maio (Angola) as printed; aggregate 1-3. Bendel Insurance (Nigeria) won their first title."
+ },
+ {
+  "id": "press-1991-mexico-primera-1990-91-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-06-01",
+  "effective": "1991-06-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-mexico-primera-1990-91-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1990-91: twenty clubs in four groups of five, 38 matches each, two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 America 38-15-13-10 61:53 43 ; 2 Morelia 38-10-15-13 48:51 35 ; 3 Necaxa 38-12-11-15 61:71 35 ; 4 Tecos 38-10-13-15 43:51 33 ; 5 Santos 38-6-14-18 35:53 26 | Group 2: 1 UNAM 38-25-5-8 67:30 55 ; 2 Cruz Azul 38-15-15-8 47:38 45 ; 3 Veracruz 38-15-10-13 59:55 40 ; 4 Toluca 38-12-14-12 53:50 38 ; 5 Correcaminos 38-10-15-13 35:46 35 | Group 3: 1 Guadalajara 38-10-21-7 43:36 41 ; 2 Puebla 38-14-11-13 40:43 39 ; 3 UANL 38-12-12-14 45:49 36 ; 4 Queretaro 38-8-14-16 49:57 30 ; 5 Irapuato 38-7-12-19 38:72 26 | Group 4: 1 Monterrey 38-19-9-10 62:42 47 ; 2 U. de G. 38-16-11-11 47:40 43 ; 3 Leon 38-16-9-13 55:42 41 ; 4 Atlas 38-15-10-13 38:32 40 ; 5 Cobras 38-9-14-15 38:53 32. Checked in code: every row W+D+L = P and 2W+D = Pts; total GF 964 = total GA. Group 3 last, Irapuato, relegated; champions UNAM (3rd title as printed); UNAM and America to the CONCACAF Champions' Cup. The page prints no top scorer. The liguilla bracket is garbled on the page (UNAM, Puebla, America and Guadalajara shown in bold as advancing); only the final is staged. Exact date not printed. The English page does not label an Invierno and a Verano tournament for this season (one group stage and one playoff)."
+ },
+ {
+  "id": "press-1992-mexico-primera-1991-92-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-06-07",
+  "effective": "1992-06-07",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-mexico-primera-1991-92-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1991-92: twenty clubs in four groups of five, 38 matches each, two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 UNAM 38-15-14-9 53:41 44 ; 2 Veracruz 38-16-8-14 53:44 40 ; 3 Atlas 38-9-17-12 37:38 35 ; 4 Tecos 38-8-13-17 35:47 29 ; 5 Cobras 38-5-10-23 33:60 20 | Group 2: 1 Guadalajara 38-13-19-6 41:31 45 ; 2 Puebla 38-13-15-10 44:42 41 ; 3 Correcaminos 38-14-12-12 47:43 40 ; 4 Monterrey 38-12-13-13 41:49 37 ; 5 Queretaro 38-9-13-16 37:50 31 | Group 3: 1 Necaxa 38-16-14-8 67:46 46 ; 2 Leon 38-15-15-8 47:38 45 ; 3 Cruz Azul 38-15-14-9 60:52 44 ; 4 Toluca 38-13-12-13 47:49 38 ; 5 Santos 38-12-10-16 42:51 34 | Group 4: 1 Atlante 38-19-12-7 65:47 50 ; 2 America 38-13-14-11 46:45 40 ; 3 UANL 38-14-11-13 53:51 39 ; 4 Morelia 38-10-15-13 41:47 35 ; 5 U. de G. 38-8-11-19 42:60 27. Checked in code: every row W+D+L = P and 2W+D = Pts; total GF 931 = total GA. Atlante topped the groups with 50 points; champions Leon (5th title as printed). The page prints no top scorer. The repechaje line is partly scrambled on the page (America 2-0 and 0-4 Cruz Azul; UAT 2-1 and 1-4 Veracruz as printed) and the quarter- and semi-finals cannot be assigned, so only the final is staged. The English page does not label an Invierno and a Verano tournament for this season (one group stage and one playoff)."
+ },
+ {
+  "id": "press-1993-mexico-primera-1992-93-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-05-29",
+  "effective": "1993-05-29",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-mexico-primera-1992-93-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992%E2%80%9393_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1992-93: twenty clubs in four groups of five, 38 matches each, two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 Atlante 38-14-13-11 66:55 41 ; 2 Veracruz 38-14-9-15 56:56 37 ; 3 Santos 38-7-14-17 34:61 28 ; 4 Queretaro 38-10-7-21 30:54 27 ; 5 Correcaminos 38-6-12-20 27:55 24 | Group 2: 1 Necaxa 38-23-8-7 76:43 54 ; 2 America 38-18-11-9 51:46 47 ; 3 Tecos 38-15-16-7 43:32 46 ; 4 Puebla 38-16-11-11 58:56 43 ; 5 Morelia 38-8-14-16 43:61 30 | Group 3: 1 Cruz Azul 38-17-10-11 70:45 44 ; 2 UANL 38-14-16-8 57:52 44 ; 3 Atlas 38-12-13-13 48:50 37 ; 4 Guadalajara 38-11-11-16 43:54 33 ; 5 U. de G. 38-8-14-16 35:54 30 | Group 4: 1 Leon 38-17-13-8 64:38 47 ; 2 Monterrey 38-15-15-8 51:39 45 ; 3 UNAM 38-17-10-11 70:53 44 ; 4 Toluca 38-9-14-15 49:50 32 ; 5 Pachuca 38-10-7-21 39:56 27. Checked in code: every row W+D+L = P and 2W+D = Pts; total GF 1010 = total GA. Pachuca relegated; champions Atlante (2nd title as printed). The page prints no top scorer. Repechaje as printed: Veracruz 1-1 and 0-1 Tecos; UANL 3-0 and 1-4 UNAM (scores quoted as printed). The quarter-final and semi-final scores are not cleanly readable and are not staged. The English page does not label an Invierno and a Verano tournament for this season (one group stage and one playoff)."
+ },
+ {
+  "id": "press-1994-mexico-primera-1993-94-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-30",
+  "effective": "1994-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-mexico-primera-1993-94-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1993-94: twenty clubs in four groups of five, 38 matches each, two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 Santos 38-16-13-9 58:56 45 ; 2 Necaxa 38-12-15-11 54:52 39 ; 3 Puebla 38-9-16-13 41:49 34 ; 4 UANL 38-7-16-15 34:58 30 ; 5 U. de G. 38-8-13-17 39:60 29 | Group 2: 1 Atlante 38-19-4-15 78:59 42 ; 2 Morelia 38-14-11-13 64:65 39 ; 3 UNAM 38-15-8-15 57:46 38 ; 4 Leon 38-14-10-14 47:50 38 ; 5 Queretaro 38-6-15-17 38:60 27 | Group 3: 1 Cruz Azul 38-18-12-8 62:33 48 ; 2 Toluca 38-18-10-10 54:32 46 ; 3 America 38-17-6-15 67:51 40 ; 4 Veracruz 38-12-10-16 50:65 34 ; 5 Correcaminos 38-6-15-17 36:53 27 | Group 4: 1 Tecos 38-17-17-4 49:26 51 ; 2 Atlas 38-16-11-11 55:40 43 ; 3 Guadalajara 38-15-13-10 44:34 43 ; 4 Monterrey 38-12-12-14 56:71 36 ; 5 Toros Neza-Hidalgo 38-10-11-17 46:69 31. Checked in code: every row W+D+L = P and 2W+D = Pts; total GF 1029 = total GA. Queretaro relegated by the relegation table; champions Tecos (1st title). Top goalscorer Carlos Hermosillo, 27 goals. Relegation table as printed (pos team pts Pld average GD): 16 Morelia 104 114 0.9123 -25 ; 17 Toros Neza-Hidalgo 31 38 0.8158 -23 ; 18 UAT 91 114 0.7982 -37 ; 19 U. de G. 86 114 0.7544 -58 ; 20 Queretaro 85 114 0.7456 -59. The English page does not label an Invierno and a Verano tournament for this season (one group stage and one playoff)."
+ },
+ {
+  "id": "press-1991-mexico-primera-1990-91-final-america-unam",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-06-01",
+  "effective": "1991-06-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-mexico-primera-1990-91-final-america-unam",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1990-91 final, two legs (dates, venues and scorers not printed; the date is a placeholder): America 3-2 UNAM (first leg) and UNAM 1-0 America (second leg; the bracket prints it as 0-1). Aggregate 3-3, UNAM champions on away goals as the bracket marks. UNAM's 3rd title."
+ },
+ {
+  "id": "press-1992-0604-mexico-primera-1991-92-final-first-leg-puebla-leon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-06-04",
+  "effective": "1992-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0604-mexico-primera-1991-92-final-first-leg-puebla-leon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1991-92 final, first leg, 4 June 1992, Estadio Cuauhtemoc, Puebla: Puebla 0-0 Leon."
+ },
+ {
+  "id": "press-1992-0607-mexico-primera-1991-92-final-second-leg-leon-puebla",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-06-07",
+  "effective": "1992-06-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0607-mexico-primera-1991-92-final-second-leg-leon-puebla",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1991-92 final, second leg, 7 June 1992, Nou Camp, Leon: Leon 2-0 Puebla after extra time. Goals as printed: Carlos Turrubiates 105, Aurelio Rivera 112 (own goal). Leon won 2-0 on aggregate, their 5th title as printed."
+ },
+ {
+  "id": "press-1993-0526-mexico-primera-1992-93-final-first-leg-atlante-monterrey",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-05-26",
+  "effective": "1993-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0526-mexico-primera-1992-93-final-first-leg-atlante-monterrey",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992%E2%80%9393_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1992-93 final, first leg, 26 May 1993, Estadio Azteca, Mexico City: Atlante 1-0 Monterrey. Goal: Daniel Guzman 54. Att. 70,000."
+ },
+ {
+  "id": "press-1993-0529-mexico-primera-1992-93-final-second-leg-monterrey-atlante",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-05-29",
+  "effective": "1993-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0529-mexico-primera-1992-93-final-second-leg-monterrey-atlante",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992%E2%80%9393_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1992-93 final, second leg, 29 May 1993, Estadio Tecnologico, Monterrey: Monterrey 0-3 Atlante. Goals: Wilson Graniolatti 40, Daniel Guzman 76, 86 (Atlante). Att. 35,000. Atlante won 4-0 on aggregate, their 2nd title as printed."
+ },
+ {
+  "id": "press-1994-0406-mexico-primera-1993-94-liguilla-repechaje-quarter-finals-semi-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-06",
+  "effective": "1994-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0406-mexico-primera-1993-94-liguilla-repechaje-quarter-finals-semi-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1993-94 playoff (legs as printed, first leg then second leg). Repechaje: Morelia 2-2 Guadalajara (7 April) and Guadalajara 2-3 Morelia (10 April), Morelia won 5-4 on aggregate; Necaxa 0-2 America (6 April) and America 2-2 Necaxa (10 April), America won 4-2. Quarter-finals: Morelia 0-3 Tecos (13 April) and Tecos 3-0 Morelia (16 April), Tecos 6-0; America 1-1 Cruz Azul (13 April) and Cruz Azul 1-2 America (17 April), America 3-2; Atlas 1-0 Santos Laguna (13 April) and Santos Laguna 3-1 Atlas (17 April), Santos Laguna 3-2; Atlante 1-1 Toluca (14 April) and Toluca 3-2 Atlante (17 April), Toluca 4-3. Semi-finals: America 2-3 Tecos (20 April) and Tecos 1-2 America (23 April), aggregate 4-4, Tecos advanced on league position as the page says; Santos Laguna 2-0 Toluca (21 April) and Toluca 1-0 Santos Laguna (24 April), the page labels the result 'Santos Laguna won 1-2 on aggregate', which conflicts with the scores (2-1 by the scores). Which side hosted each leg is as the fetch read of the page gave it."
+ },
+ {
+  "id": "press-1994-0427-mexico-primera-1993-94-final-first-leg-santos-laguna-tecos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-27",
+  "effective": "1994-04-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0427-mexico-primera-1993-94-final-first-leg-santos-laguna-tecos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1993-94 final, first leg, 27 April 1994, Torreon: Santos Laguna 1-0 Tecos. Goal: Adomaitis 81 (pen.)."
+ },
+ {
+  "id": "press-1994-0430-mexico-primera-1993-94-final-second-leg-tecos-santos-laguna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-30",
+  "effective": "1994-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0430-mexico-primera-1993-94-final-second-leg-tecos-santos-laguna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexican Primera Division 1993-94 final, second leg, 30 April 1994, Zapopan: Tecos 2-0 Santos Laguna after extra time. Goals: Jesus Gomez (own goal) 22, Donizete 97 (Tecos). Tecos won 2-1 on aggregate and their first title."
+ },
+ {
+  "id": "press-1991-0628-gold-cup-1991-group-a-canada-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-06-28",
+  "effective": "1991-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0628-gold-cup-1991-group-a-canada-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group A, 1991-06-28: Canada 2-4 Honduras at Memorial Coliseum, Los Angeles. Goals: Mitchell 66, 80 (Canada); Bennett 28 pen., Espinoza 34, Calix 41, Flores 51 (Honduras). Att. 13,374. Ref. Arturo Angeles (United States)."
+ },
+ {
+  "id": "press-1991-0628-gold-cup-1991-group-a-mexico-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-06-28",
+  "effective": "1991-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0628-gold-cup-1991-group-a-mexico-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group A, 1991-06-28: Mexico 4-1 Jamaica at Memorial Coliseum, Los Angeles. Goals: Galindo 28, 54 pen., Zague 36, Hermosillo 58 (Mexico); Reid 39 (Jamaica). Att. 13,374. Ref. Arlington Success (Antigua and Barbuda)."
+ },
+ {
+  "id": "press-1991-0630-gold-cup-1991-group-a-jamaica-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-06-30",
+  "effective": "1991-06-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0630-gold-cup-1991-group-a-jamaica-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group A, 1991-06-30: Jamaica 0-5 Honduras at Memorial Coliseum, Los Angeles. Goals: Calix 27, 51, Anariba 31, Bennett 69, Yearwood 89 (Honduras). Att. 45,797. Ref. Errol Forbes (Trinidad and Tobago)."
+ },
+ {
+  "id": "press-1991-0630-gold-cup-1991-group-a-canada-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-06-30",
+  "effective": "1991-06-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0630-gold-cup-1991-group-a-canada-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group A, 1991-06-30: Canada 1-3 Mexico at Memorial Coliseum, Los Angeles. Goals: Lowery 83 (Canada); Hermosillo 3, de la Torre 40, Galindo 89 pen. (Mexico). Att. 45,797. Ref. Ronald Gutierrez (Costa Rica)."
+ },
+ {
+  "id": "press-1991-0702-gold-cup-1991-group-a-jamaica-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-02",
+  "effective": "1991-07-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0702-gold-cup-1991-group-a-jamaica-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group A, 1991-07-02: Jamaica 2-3 Canada at Memorial Coliseum, Los Angeles. Goals: Wright 42, Reid 63 (Jamaica); Mitchell 34, Miller 54, Limniatis 60 (Canada). Att. 36,703. Ref. Jose Carlos Ortiz (El Salvador)."
+ },
+ {
+  "id": "press-1991-0702-gold-cup-1991-group-a-mexico-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-02",
+  "effective": "1991-07-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0702-gold-cup-1991-group-a-mexico-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group A, 1991-07-02: Mexico 1-1 Honduras at Memorial Coliseum, Los Angeles. Goals: Hermosillo 57 (Mexico); Anariba 9 (Honduras). Att. 36,703. Ref. Jay Majid (United States)."
+ },
+ {
+  "id": "press-1991-0629-gold-cup-1991-group-b-costa-rica-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-06-29",
+  "effective": "1991-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0629-gold-cup-1991-group-b-costa-rica-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group B, 1991-06-29: Costa Rica 2-0 Guatemala at Rose Bowl, Pasadena. Goals: R. Gomez 14, Flores 17 (Costa Rica). Att. 18,435. Ref. Mike Siefert (Canada)."
+ },
+ {
+  "id": "press-1991-0629-gold-cup-1991-group-b-united-states-trinidad-and-tobago",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-06-29",
+  "effective": "1991-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0629-gold-cup-1991-group-b-united-states-trinidad-and-tobago",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group B, 1991-06-29: United States 2-1 Trinidad and Tobago at Rose Bowl, Pasadena. Goals: Murray 85, Balboa 87 (United States); Lewis 67 (Trinidad and Tobago). Att. 18,435. Ref. Jose Carlos Ortiz (El Salvador)."
+ },
+ {
+  "id": "press-1991-0701-gold-cup-1991-group-b-trinidad-and-tobago-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-01",
+  "effective": "1991-07-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "trinidad-and-tobago",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0701-gold-cup-1991-group-b-trinidad-and-tobago-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group B, 1991-07-01: Trinidad and Tobago 2-1 Costa Rica at Rose Bowl, Pasadena. Goals: Lewis 38, Thomas 89 (Trinidad and Tobago); Medford 6 (Costa Rica). Att. 6,344. Ref. Jose Antonio Garza (Mexico)."
+ },
+ {
+  "id": "press-1991-0701-gold-cup-1991-group-b-guatemala-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-01",
+  "effective": "1991-07-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0701-gold-cup-1991-group-b-guatemala-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group B, 1991-07-01: Guatemala 0-3 United States at Rose Bowl, Pasadena. Goals: Murray 11, Quinn 46, Wynalda 52 (United States). Att. 6,344. Ref. Arlington Success (Antigua and Barbuda)."
+ },
+ {
+  "id": "press-1991-0703-gold-cup-1991-group-b-trinidad-and-tobago-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-03",
+  "effective": "1991-07-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "trinidad-and-tobago",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0703-gold-cup-1991-group-b-trinidad-and-tobago-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group B, 1991-07-03: Trinidad and Tobago 0-1 Guatemala at Memorial Coliseum, Los Angeles. Goals: Espel 89 (Guatemala). Att. 36,703. Ref. Jose Fuentes (Honduras)."
+ },
+ {
+  "id": "press-1991-0703-gold-cup-1991-group-b-united-states-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-03",
+  "effective": "1991-07-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0703-gold-cup-1991-group-b-united-states-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Group B, 1991-07-03: United States 3-2 Costa Rica at Memorial Coliseum, Los Angeles. Goals: Vermes 6, Perez 49 pen., Marchena 59 own goal (United States); Arguedas 30, Jara 33 (Costa Rica). Att. 36,703. Ref. Arturo Brizio Carter (Mexico)."
+ },
+ {
+  "id": "press-1991-0705-gold-cup-1991-semi-final-honduras-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-05",
+  "effective": "1991-07-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0705-gold-cup-1991-semi-final-honduras-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Semi-final, 1991-07-05: Honduras 2-0 Costa Rica at Memorial Coliseum, Los Angeles. Goals: Bennett 37, Flores 79 (Honduras). Att. 41,103. Ref. Arturo Angeles (United States)."
+ },
+ {
+  "id": "press-1991-0705-gold-cup-1991-semi-final-united-states-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-05",
+  "effective": "1991-07-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0705-gold-cup-1991-semi-final-united-states-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Semi-final, 1991-07-05: United States 2-0 Mexico at Memorial Coliseum, Los Angeles. Goals: Doyle 48, Vermes 64 (United States). Att. 41,103. Ref. Jose Carlos Ortiz (El Salvador)."
+ },
+ {
+  "id": "press-1991-0707-gold-cup-1991-third-place-play-off-mexico-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-07",
+  "effective": "1991-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0707-gold-cup-1991-third-place-play-off-mexico-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Third-place play-off, 1991-07-07: Mexico 2-0 Costa Rica at Memorial Coliseum, Los Angeles. Goals: Farfan 9, Galindo 89 (Mexico). Att. 39,873. Ref. Errol Forbes (Trinidad and Tobago). Line-ups as printed for the third-place play-off (the page's headers for this match look mismatched; the fetch read assigned each list to its team by scorers and names). Mexico (manager Luis Fernando Tena): XI Adrian Chavez (GK); Juan Hernandez, Efrain Herrera, Felix Cruz, Hector Esparza; Missael Espinoza, Carlos Munoz (captain, off 74), Gonzalo Farfan, Benjamin Galindo; Carlos Hermosillo, Luis Roberto Alves (Zague); substitutes Pablo Larios, Roberto Ruiz Esparza, Jose Manuel de la Torre, Paul Moreno, Jorge Davalos (on 74), Guillermo Munoz, Luis Garcia. Costa Rica (manager Rolando Villalobos): XI Luis Gabelo Conejo (GK); Vladimir Quesada (off 19), Roger Flores (captain), Ronald Gonzalez (booked 31), Ricardo Chacon; Hector Marchena, Austin Berry, Oscar Ramirez (off 57), Floyd Guthrie; Juan Carlos Arguedas, Hernan Medford; substitutes Roger Gomez, Claudio Jara, Carlos Velasquez, Leonidas Flores, Norman Gomez, Edwin Salazar, Pedro Cubillo, Mauricio Montero."
+ },
+ {
+  "id": "press-1991-0707-gold-cup-1991-final-honduras-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-07",
+  "effective": "1991-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0707-gold-cup-1991-final-honduras-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (United States, 28 June to 7 July 1991), Final, 1991-07-07: Honduras 0-0 United States at Memorial Coliseum, Los Angeles. Goals: no goals after extra time; the United States won the penalty shoot-out 4-3 (the page lists it as 3-4 with Honduras first). Kicks as printed: Honduras scored Castro, Flores, Vallejo, missed Anariba, Yearwood, Zapata, Calix, Espinoza; United States scored Balboa, Caligiuri, Kinnear, Clavijo (the winning kick), missed Vermes, Perez, Eck, Quinn (the list has eight kicks for each side, five Honduras misses and four United States misses, which does not look like a normal shoot-out; quoted as printed without an order). Att. 39,873. Ref. Arturo Brizio Carter (Mexico). Line-ups for the final are not printed in the section read."
+ },
+ {
+  "id": "press-1991-0707-gold-cup-1991-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-07",
+  "effective": "1991-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "honduras",
+    "mexico",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0707-gold-cup-1991-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1991 CONCACAF Gold Cup (the first, hosted by the United States; Los Angeles and Pasadena) final standings as printed: champions United States (first title, on penalties), runners-up Honduras, third Mexico (2-0 over Costa Rica), fourth Costa Rica. Top scorer Benjamin Galindo (Mexico) 4 goals; best player Tony Meola (United States); 16 matches, 50 goals, attendance 397,124 as printed. Group tables recomputed in code from the staged scores (2 points a win; pos team P-W-D-L GF:GA Pts; order by points, goal difference, goals for): Group A: Honduras 3-2-1-0 10:3 5 ; Mexico 3-2-1-0 8:3 5 ; Canada 3-1-0-2 6:9 2 ; Jamaica 3-0-0-3 3:12 0 | Group B: United States 3-3-0-0 8:3 6 ; Costa Rica 3-1-0-2 5:5 2 ; Trinidad and Tobago 3-1-0-2 3:4 2 ; Guatemala 3-1-0-2 1:5 2. They agree with the printed tables in points and goals (the printed Group A has Honduras ahead of Mexico on goal difference, 5 points each; Group B United States 6, then Costa Rica, Trinidad and Tobago and Guatemala 2 points each). Goalscorers as printed: 4 Galindo; 3 Mitchell, Bennett, Calix, Hermosillo; 2 Anariba, Flores, Reid, Lewis, Murray, Vermes."
+ },
+ {
+  "id": "press-1993-0710-gold-cup-1993-group-a-honduras-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-10",
+  "effective": "1993-07-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0710-gold-cup-1993-group-a-honduras-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group A, 1993-07-10: Honduras 5-1 Panama at Cotton Bowl, Dallas. Goals: Gayle 25, Bennett 51, 69 pen., 82, Pineda Chacon 54 (Honduras); Julio 29 (Panama). Att. 11,642. Ref. Rodrigo Badilla (Costa Rica)."
+ },
+ {
+  "id": "press-1993-0710-gold-cup-1993-group-a-united-states-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-10",
+  "effective": "1993-07-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0710-gold-cup-1993-group-a-united-states-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group A, 1993-07-10: United States 1-0 Jamaica at Cotton Bowl, Dallas. Goals: Wynalda 67 (United States). Att. 11,642. Ref. Berny Ulloa (Costa Rica)."
+ },
+ {
+  "id": "press-1993-0714-gold-cup-1993-group-a-jamaica-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-14",
+  "effective": "1993-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0714-gold-cup-1993-group-a-jamaica-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group A, 1993-07-14: Jamaica 3-1 Honduras at Cotton Bowl, Dallas. Goals: Jarrett 28, Davis 48, Boyd 77 (Jamaica); Bennett 19 pen. (Honduras). Att. 13,771. Ref. Arturo Brizio Carter (Mexico)."
+ },
+ {
+  "id": "press-1993-0714-gold-cup-1993-group-a-united-states-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-14",
+  "effective": "1993-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0714-gold-cup-1993-group-a-united-states-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group A, 1993-07-14: United States 2-1 Panama at Cotton Bowl, Dallas. Goals: Wynalda 68, Dooley 74 (United States); Piggott 32 (Panama). Att. 13,771. Ref. Roberto Parisius (Suriname)."
+ },
+ {
+  "id": "press-1993-0717-gold-cup-1993-group-a-jamaica-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-17",
+  "effective": "1993-07-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0717-gold-cup-1993-group-a-jamaica-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group A, 1993-07-17: Jamaica 1-1 Panama at Cotton Bowl, Dallas. Goals: Davis 76 (Jamaica); Mendieta 50 pen. (Panama). Att. 18,527. Ref. Antonio Marrufo (Mexico)."
+ },
+ {
+  "id": "press-1993-0717-gold-cup-1993-group-a-united-states-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-17",
+  "effective": "1993-07-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0717-gold-cup-1993-group-a-united-states-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group A, 1993-07-17: United States 1-0 Honduras at Cotton Bowl, Dallas. Goals: Lalas 29 (United States). Att. 18,527. Ref. Robert Sawtell (Canada)."
+ },
+ {
+  "id": "press-1993-0711-gold-cup-1993-group-b-canada-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-11",
+  "effective": "1993-07-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0711-gold-cup-1993-group-b-canada-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group B, 1993-07-11: Canada 1-1 Costa Rica at Estadio Azteca, Mexico City. Goals: Dasovic 43 (Canada); Myers 81 (Costa Rica). Att. 17,000. Ref. Mark Forde (Brazil)."
+ },
+ {
+  "id": "press-1993-0711-gold-cup-1993-group-b-mexico-martinique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-11",
+  "effective": "1993-07-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0711-gold-cup-1993-group-b-mexico-martinique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group B, 1993-07-11: Mexico 9-0 Martinique at Estadio Azteca, Mexico City. Goals: Zague 10, 21, 40, 52, 81, 84, 90, R. Ramirez 40, Hernandez 90+1 (Mexico). Att. 82,300. Ref. Jose Alvarado (El Salvador)."
+ },
+ {
+  "id": "press-1993-0715-gold-cup-1993-group-b-canada-martinique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-15",
+  "effective": "1993-07-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0715-gold-cup-1993-group-b-canada-martinique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group B, 1993-07-15: Canada 2-2 Martinique at Estadio Azteca, Mexico City. Goals: Aunger 25, Bunbury 43 (Canada); Gertrude 53, Fondelot 86 (Martinique). Att. 31,000. Ref. Argelio Sabillon (Honduras)."
+ },
+ {
+  "id": "press-1993-0715-gold-cup-1993-group-b-mexico-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-15",
+  "effective": "1993-07-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0715-gold-cup-1993-group-b-mexico-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group B, 1993-07-15: Mexico 1-1 Costa Rica at Estadio Azteca, Mexico City. Goals: Delgado 74 own goal (Mexico); Cayasso 31 (Costa Rica). Att. 92,350. Ref. Ramesh Ramdhan (Trinidad and Tobago)."
+ },
+ {
+  "id": "press-1993-0718-gold-cup-1993-group-b-costa-rica-martinique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-18",
+  "effective": "1993-07-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0718-gold-cup-1993-group-b-costa-rica-martinique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group B, 1993-07-18: Costa Rica 3-1 Martinique at Estadio Azteca, Mexico City. Goals: Myers 27, Cayasso 69, 85 (Costa Rica); Tinmar 60 pen. (Martinique). Att. 59,000. Ref. Majid Jay (United States)."
+ },
+ {
+  "id": "press-1993-0718-gold-cup-1993-group-b-mexico-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-18",
+  "effective": "1993-07-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0718-gold-cup-1993-group-b-mexico-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Group B, 1993-07-18: Mexico 8-0 Canada at Estadio Azteca, Mexico City. Goals: Rodriguez 4, 67, Mora 24, 31, Zague 34, 38, Salvador 82, 85 (Mexico). Att. 100,000. Ref. Raul Dominguez (United States)."
+ },
+ {
+  "id": "press-1993-0721-gold-cup-1993-semi-final-united-states-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-21",
+  "effective": "1993-07-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0721-gold-cup-1993-semi-final-united-states-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Semi-final, 1993-07-21: United States 1-0 Costa Rica at Cotton Bowl, Dallas. Goals: Kooiman 103 (United States); after extra time, golden goal. Att. 15,826. Ref. Ramesh Ramdhan (Trinidad and Tobago)."
+ },
+ {
+  "id": "press-1993-0722-gold-cup-1993-semi-final-mexico-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-22",
+  "effective": "1993-07-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0722-gold-cup-1993-semi-final-mexico-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Semi-final, 1993-07-22: Mexico 6-1 Jamaica at Estadio Azteca, Mexico City. Goals: Salvador 9, 18, 34, Mora 14, Zague 51, Ambriz 55 (Mexico); Wright 17 (Jamaica). Att. 110,000. Ref. Juan Escobar (Guatemala)."
+ },
+ {
+  "id": "press-1993-0725-gold-cup-1993-third-place-play-off-costa-rica-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-25",
+  "effective": "1993-07-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0725-gold-cup-1993-third-place-play-off-costa-rica-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Third-place play-off, 1993-07-25: Costa Rica 1-1 Jamaica at Estadio Azteca, Mexico City. Goals: Guthrie 10 (Costa Rica); Jarret 89 (Jamaica); no shoot-out, third place shared. Att. 110,000. Ref. Mark Forde (Brazil)."
+ },
+ {
+  "id": "press-1993-0725-gold-cup-1993-final-mexico-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-25",
+  "effective": "1993-07-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0725-gold-cup-1993-final-mexico-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup (United States and Mexico, 10 to 25 July 1993; Group A at the Cotton Bowl, Dallas, Group B and the final rounds at the Estadio Azteca), Final, 1993-07-25: Mexico 4-0 United States at Estadio Azteca, Mexico City. Goals: Ambriz 12, Zague 71, Cantu 80 (Mexico); Armstrong 31 own goal (United States). Att. 120,000. Ref. Robert Sawtell (Canada). Line-ups not printed in the section read. Mexico won their first Gold Cup."
+ },
+ {
+  "id": "press-1993-0725-gold-cup-1993-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-25",
+  "effective": "1993-07-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "united-states",
+    "costa-rica",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0725-gold-cup-1993-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: 1993 CONCACAF Gold Cup final standings as printed: champions Mexico (first Gold Cup title), runners-up United States, third place shared by Costa Rica and Jamaica (1-1 after extra time, no shoot-out). Top scorer Zague (Luis Roberto Alves, Mexico) 11 goals; best player Ramon Ramirez (Mexico). Group tables recomputed in code from the staged scores (2 points a win; pos team P-W-D-L GF:GA Pts; Martinique is staged under the country slug france, its governing country): Group A: United States 3-3-0-0 4:1 6 ; Jamaica 3-1-1-1 4:3 3 ; Honduras 3-1-0-2 6:5 2 ; Panama 3-0-1-2 3:8 1 | Group B: Mexico 3-2-1-0 18:1 5 ; Costa Rica 3-1-2-0 5:3 4 ; Canada 3-0-2-1 3:11 2 ; Martinique 3-0-1-2 3:14 1. They agree with the printed tables in points and goals."
  }
 ]
