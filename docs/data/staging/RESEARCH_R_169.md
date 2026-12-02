@@ -30,3 +30,20 @@ All 16 tables: W+D+L = 42 (46 for the Thirds and Fourths; 44 for the 1961-62 Fou
 1. England 1962-63 to 1965-66 (Ramsey's first matches, 1966 prelude, FA Cup finals 1963-66 with XIs, Home Championship).
 2. Wage and transfer markers 1958-62: Denis Law, Jimmy Greaves to AC Milan, Haynes's wage, Bury and Leicester price lists; PFA 1960-61 strike ballot (the League vote date) from a page that prints them.
 3. The Third/Fourth Division clubs of 1958-62 as staged clubs (Peterborough United, Accrington, Gateshead, Workington) with grounds.
+
+## Fold (R-169, 2026-12-02)
+- `incoming/R-169/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 55 new, 0 identical, 3 differing, 0 squads unioned
+- `people.json`: 74 new, 0 identical, 4 differing, 0 squads unioned
+- `seasons/1958-59/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1959-60/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1960-61/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1961-62/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - era/events.json: `press-1958-1004-northern-ireland-v-england` differs from the top-level record (top-level kept, sources/notes merged)
+  - era/events.json: `press-1958-1022-england-v-ussr` differs from the top-level record (top-level kept, sources/notes merged)
+  - era/events.json: `press-1958-1126-england-v-wales` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `derek-dougan-1938` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-brown-1931` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `maurice-norman-1934` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bobby-smith-1933` differs from the top-level record (top-level kept, sources/notes merged)

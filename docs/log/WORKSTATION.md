@@ -493,3 +493,4 @@
 - 2026-12-02 · MERGE · R-166 @ 90d48652, folded · continental Europe 1954-58; validate 0 errors. CLAIM R-169 England 1958-62.
 - 2026-12-02 · MERGE · R-167 @ ece7f18c, folded (5 corrections) · 1958 World Cup; validate 0 errors. CLAIM R-170 South America 1959-62.
 - 2026-12-02 · MERGE · R-168 @ dd069c66, folded · rest of the world 1950-58; validate 0 errors. CLAIM R-171 Scotland/Wales/Ireland 1958-62.
+- 2026-12-02 · MERGE · R-169 @ 7a4888eb, folded · England 1958-62; England-Sweden 1959 marked unverified; validate 0 errors. CLAIM R-172 continental Europe 1958-62.
