@@ -320,6 +320,8 @@ shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, 
 
 `discipline/rules.json` (pack level, `discipline-rule`: `id`, `value`, `confidence`; ids 1097-1111), all `placeholder`: the rate (`man-week-rate`, `low-spirits-weight`, `first-month-days`), the answer (`reply-days`, `low-spirits-below`, `lenient`, `accept-gain`, `out-spirits`), the fine band (`fine-min`, `fine-max`, `fine-step`, `repeat-days`) and the offence-kind weights (`kind-absence`, `kind-late-train`, `kind-drink`; kinds sourced in kind). Read by `DisciplineCases` (DIS-01). Save: `SaveGame.disciplineCases`, `Player.suspendedUntil`, `Match.homeOutIds/awayOutIds` (all optional).
 
+`contracts/advice.json` (pack level, `advice-rule`: `id`, `value`, `confidence`; ids 1112-1150), all `placeholder`: the retained-list advice (RET-02b). Trainer thresholds (`form-*`, `*-share`, `age-*`, `condition-poor-below`, `long-injury-days`, `spirits-low-below`) and weights (`w-<reason>`), his verdict cuts (`trainer-keep-from`, `trainer-cheap-from`, `cheap-wage-share`); committee thresholds (`wage-low-upto`, `wage-high-from`, `crowd-*-tier`) and weights that only order its reasons (its verdict is `CommitteeView`, the 1 May rule). Read by `engine/contracts/RetainedAdvice`.
+
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
 |---|---|---|---|---|---|

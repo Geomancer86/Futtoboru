@@ -73,6 +73,8 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          "spirits-rule",
          # DIS-01 discipline rules
          "discipline-rule",
+         # RET-02b retained-list advice weights
+         "advice-rule",
          # R-03 candidate pool regions (DATA_MODEL.md "Recruitment and languages")
          "pool-region",
          # R-05 candidate sources: newspapers for adverts, Scottish agents (DATA_MODEL.md "Recruitment and languages")
@@ -339,6 +341,8 @@ SPECS = {
                      "sources": ("strs", True), "notes": ("str", False)},
     "discipline_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "notes": ("str", False)},
+    "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -364,6 +368,7 @@ PACK_FILES = {
     "committee/rules.json": ("committee_rule", "committee-rule"),
     "morale/rules.json": ("spirits_rule", "spirits-rule"),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
+    "contracts/advice.json": ("advice_rule", "advice-rule"),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "training/activities.json": ("training_activity", "training-activity"),
