@@ -793,6 +793,75 @@
   "notes": "R-241: Flamengo won the 1999 Copa Mercosur (their first title) over Palmeiras, 7-6 on aggregate (27 July to 20 December 1999; 20 teams from 5 associations). Final, first leg, 16 December 1999, Maracanã, Rio de Janeiro: Flamengo 4-3 Palmeiras; goals Juan 6', Caio 70', 75', Reinaldo 85' (Flamengo); Junior Baiano 43', Asprilla 68', Paulo Nunes 73' (Palmeiras); attendance 13,414; referee Wilson de Souza Mendonça. Second leg, 20 December 1999, Parque Antárctica, São Paulo: Palmeiras 3-3 Flamengo; goals Arce 21' (pen.), 58', Paulo Nunes 66' (Palmeiras); Caio 46', Rodrigo Mendes 56', Lê 83' (Flamengo); attendance 32,000; referee Luciano Almeida. No kick-off times printed; the page lists no playoff or third-place match and prints the aggregate only in the second-leg table."
  },
  {
+  "id": "press-19991222-corinthians-champions-campeonato-brasileiro-1999-serie-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-22",
+  "effective": "1999-12-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991222-corinthians-champions-campeonato-brasileiro-1999-serie-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_1999_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-241: Corinthians won the Campeonato Brasileiro 1999 Série A; runner-up Atlético Mineiro; top scorer Guilherme, Atlético Mineiro (28 goals). 24 July to 22 December 1999; Corinthians' third title (3rd as printed). Relegated to Série B 2000: Gama, Paraná, Juventude, Botafogo-SP. First stage as printed (São Paulo, Botafogo and Internacional carry a footnote about the 'Caso Sandro Hiroshi' tribunal decision). Final: 12 December 1999 (19:10) Mineirão, Belo Horizonte, Atlético Mineiro 3-2 Corinthians (Guilherme 15', 27', 44'; Vampeta 39'; Luizão 69'; attendance 78,382); 19 December 1999 (18:10) Morumbi, São Paulo, Corinthians 2-0 Atlético Mineiro (Luizão 28', 59'; referee Márcio Rezende de Freitas); play-off 22 December 1999, Morumbi, Corinthians 0-0 Atlético Mineiro (Belletti, Atlético Mineiro, sent off 83'; referee Carlos Eugênio Simon); the page excerpt does not state the tiebreak criterion that gave Corinthians the title. Quarter-final and semi-final scores are printed in a bracket that the fetch result could not map to legs; not staged. Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. Corinthians 21 14-2-5 49:31 44; 2. Cruzeiro 21 12-6-3 46:32 42; 3. Vasco da Gama 21 10-6-5 33:23 36; 4. Ponte Preta 21 10-5-6 23:16 35; 5. São Paulo 21 11-1-9 35:24 34; 6. Vitória 21 10-4-7 31:33 34; 7. Atlético Mineiro 21 10-3-8 39:30 33; 8. Guarani 21 10-3-8 31:22 33; 9. Atlético Paranaense 21 9-4-8 36:31 31; 10. Palmeiras 21 8-7-6 36:23 31; 11. Santos 21 8-6-7 25:26 30; 12. Flamengo 21 9-2-10 30:33 29; 13. Coritiba 21 7-8-6 31:29 29; 14. Botafogo 21 8-2-11 23:37 26; 15. Gama 21 7-5-9 24:29 26; 16. Internacional 21 7-3-11 18:26 24; 17. Paraná 21 6-6-9 23:29 24; 18. Grêmio 21 6-4-11 24:43 22; 19. Juventude 21 5-7-9 18:32 22; 20. Botafogo-SP 21 5-6-10 27:38 21; 21. Portuguesa 21 4-6-11 27:31 18; 22. Sport 21 3-8-10 14:25 17; Checks in code: W+D+L = P, 3W+D = points and sum GF = sum GA hold for every row."
+ },
+ {
+  "id": "press-19991231-boca-juniors-champions-argentina-torneo-clausura-1999",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-31",
+  "effective": "1999-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991231-boca-juniors-champions-argentina-torneo-clausura-1999",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1998-99_(Argentina)"
+  ],
+  "notes": "R-241: Boca Juniors won the Argentina Torneo Clausura 1999; runner-up River Plate; top scorer José Luis Calderón (17 goals). The page gives only the dates of the whole 1998-99 championship (7 August 1998 to 21 June 1999), not the Clausura's; Boca Juniors' 18th professional title (24th overall). Season relegation: Huracán and Platense. Colón had three points deducted at the end of the tournament (incidents on matchday 7). Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. Boca Juniors 19 13-5-1 35:11 44; 2. River Plate 19 11-4-4 37:19 37; 3. San Lorenzo 19 10-6-3 33:19 36; 4. Rosario Central 19 9-5-5 24:20 32; 5. Independiente 19 8-5-6 32:26 29; 6. Unión 19 8-5-6 29:27 29; 7. Newell's Old Boys 19 7-6-6 30:22 27; 8. Gimnasia y Esgrima (LP) 19 7-5-7 28:32 26; 9. Belgrano 19 6-7-6 20:20 25; 10. Gimnasia y Esgrima (J) 19 7-4-8 28:37 25; 11. Argentinos Juniors 19 6-6-7 20:23 24; 12. Colón 19 6-8-5 28:22 23; 13. Vélez Sarsfield 19 5-7-7 21:24 22; 14. Racing Club 19 6-4-9 20:32 22; 15. Estudiantes (LP) 19 4-9-6 18:18 21; 16. Talleres (C) 19 4-8-7 23:26 20; 17. Lanús 19 5-5-9 23:28 20; 18. Platense 19 4-5-10 16:30 17; 19. Ferro Carril Oeste 19 2-9-8 8:18 15; 20. Huracán 19 2-6-11 15:35 12; Checks in code: Colón: 3W+D = 26 against printed 23 points; sum of goals for 488 against goals against 489 (kept as printed, not corrected)."
+ },
+ {
+  "id": "press-19991231-river-plate-champions-argentina-torneo-apertura-1999",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-31",
+  "effective": "1999-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991231-river-plate-champions-argentina-torneo-apertura-1999",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1999-00_(Argentina)"
+  ],
+  "notes": "R-241: River Plate won the Argentina Torneo Apertura 1999; runner-up Rosario Central; top scorer Javier Saviola (15 goals). The page gives no dates for the tournament alone (the 1999-00 season ran from 6 August 1999 to 17 July 2000) and no runner-up label (second in the table: Rosario Central). Points deducted per the page for incidents: San Lorenzo, Vélez Sarsfield, Instituto and Belgrano (3 each). Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. River Plate 19 13-5-1 45:21 44; 2. Rosario Central 19 14-1-4 34:18 43; 3. Boca Juniors 19 12-5-2 36:15 41; 4. San Lorenzo 19 10-6-3 30:15 33; 5. Talleres (C) 19 9-4-6 38:31 31; 6. Racing Club 19 7-9-3 27:22 30; 7. Vélez Sarsfield 19 8-6-5 28:17 27; 8. Chacarita Juniors 19 6-7-6 38:33 25; 9. Independiente 19 6-7-6 19:21 25; 10. Estudiantes (LP) 19 6-5-8 29:33 23; 11. Lanús 19 7-2-10 23:30 23; 12. Gimnasia y Esgrima (LP) 19 4-9-6 28:28 21; 13. Newell's Old Boys 19 5-6-8 27:27 21; 14. Argentinos Juniors 19 4-9-6 20:22 21; 15. Unión 19 5-6-8 24:30 21; 16. Instituto 19 5-7-7 23:30 19; 17. Colón 19 5-4-10 20:28 19; 18. Belgrano 19 5-5-9 25:37 17; 19. Gimnasia y Esgrima (J) 19 2-3-14 17:43 9; 20. Ferro Carril Oeste 19 1-6-12 14:44 9; Checks in code: San Lorenzo: 3W+D = 36 against printed 33 points; Vélez Sarsfield: 3W+D = 30 against printed 27 points; Instituto: 3W+D = 22 against printed 19 points; Belgrano: 3W+D = 20 against printed 17 points (kept as printed, not corrected)."
+ },
+ {
   "id": "press-20000614-copa-libertadores-2000-final-first-leg-boca-juniors-v-palmeiras",
   "kind": "authority",
   "authority": "press",
@@ -948,6 +1017,75 @@
    "https://en.wikipedia.org/wiki/2000_Copa_Mercosur"
   ],
   "notes": "R-241: Vasco da Gama won the 2000 Copa Mercosur (their first title) over Palmeiras (1 August to 20 December 2000; 20 teams from 5 associations; 75 matches, 239 goals; top scorer Romário, 11 goals). The final went to three matches. First leg, 6 December 2000, São Januário, Rio de Janeiro: Vasco da Gama 2-0 Palmeiras (Juninho Pernambucano 45', Romário 77'); attendance 25,000; referee Márcio Rezende de Freitas. Second leg, 12 December 2000, Parque Antárctica, São Paulo: Palmeiras 1-0 Vasco da Gama (Neném 21'); attendance 20,000; referee Oscar Roberto Godói; the page notes that a third match had to be played. Third match, 20 December 2000 (21:45), Parque Antárctica, São Paulo: Palmeiras 3-4 Vasco da Gama; goals Arce 36' (pen.), Magrão 37', Tuta 45+1' (Palmeiras); Vasco da Gama goals at 59' (pen.) and 69' (pen.) with the scorers not named on the page, Juninho Paulista 86', Romário 93'; attendance 30,000; referee Márcio Rezende de Freitas. The page prints no aggregate for the final (the legs give Vasco da Gama 6-5 over the three matches); the page carries citation-needed tags and relies on one source."
+ },
+ {
+  "id": "press-20001231-river-plate-champions-argentina-torneo-clausura-2000",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-31",
+  "effective": "2000-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001231-river-plate-champions-argentina-torneo-clausura-2000",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1999-00_(Argentina)"
+  ],
+  "notes": "R-241: River Plate won the Argentina Torneo Clausura 2000; runner-up Independiente; top scorer Esteban Fuertes (17 goals). The page gives no dates for the tournament alone and no runner-up label (second in the table: Independiente). Points deducted per the page for incidents: Boca Juniors and Lanús (3 each). Season relegation (average table): Ferro Carril Oeste and Gimnasia y Esgrima (J) went down directly; Instituto lost its play-off against Almagro; Belgrano drew 4-4 on aggregate with Quilmes and stayed up on sporting advantage. Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. River Plate 19 12-6-1 44:17 42; 2. Independiente 19 11-3-5 42:25 36; 3. Colón 19 11-3-5 38:26 36; 4. San Lorenzo 19 11-3-5 27:15 36; 5. Newell's Old Boys 19 10-4-5 32:21 34; 6. Vélez Sarsfield 19 9-7-3 28:18 34; 7. Boca Juniors 19 10-6-3 38:17 33; 8. Unión 19 9-2-8 28:40 29; 9. Gimnasia y Esgrima (LP) 19 8-4-7 28:33 28; 10. Talleres (C) 19 7-6-6 21:22 27; 11. Lanús 19 8-4-7 32:22 25; 12. Instituto 19 6-7-6 28:29 25; 13. Rosario Central 19 6-5-8 25:26 23; 14. Belgrano 19 6-4-9 28:31 22; 15. Chacarita Juniors 19 5-5-9 20:30 20; 16. Argentinos Juniors 19 4-6-9 21:36 18; 17. Estudiantes (LP) 19 3-7-9 21:30 16; 18. Racing Club 19 3-6-10 22:29 15; 19. Gimnasia y Esgrima (J) 19 2-4-13 15:34 10; 20. Ferro Carril Oeste 19 2-2-15 9:46 8; Checks in code: Boca Juniors: 3W+D = 36 against printed 33 points; Lanús: 3W+D = 28 against printed 25 points (kept as printed, not corrected)."
+ },
+ {
+  "id": "press-20001231-boca-juniors-champions-argentina-torneo-apertura-2000",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-31",
+  "effective": "2000-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001231-boca-juniors-champions-argentina-torneo-apertura-2000",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2000-01_(Argentina)"
+  ],
+  "notes": "R-241: Boca Juniors won the Argentina Torneo Apertura 2000; runner-up River Plate; top scorer Juan Pablo Ángel (13 goals). The page gives no dates for the tournament alone (the 2000-01 season ran from 28 July 2000 to 11 June 2001) and no runner-up label (second in the table: River Plate); Boca Juniors' 19th professional-era Apertura title as printed. Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. Boca Juniors 19 12-5-2 35:19 41; 2. River Plate 19 10-7-2 41:24 37; 3. Gimnasia y Esgrima (LP) 19 11-4-4 36:29 37; 4. Talleres (C) 19 11-3-5 31:21 36; 5. San Lorenzo 19 10-4-5 33:18 34; 6. Vélez Sarsfield 19 7-8-4 26:20 29; 7. Estudiantes (LP) 19 7-8-4 22:17 29; 8. Huracán 19 6-9-4 26:21 27; 9. Chacarita Juniors 19 8-3-8 19:24 27; 10. Colón 19 7-5-7 29:23 26; 11. Unión 19 6-8-5 23:21 26; 12. Rosario Central 19 6-6-7 28:31 24; 13. Newell's Old Boys 19 5-9-5 18:23 24; 14. Independiente 19 6-5-8 24:23 23; 15. Lanús 19 5-6-8 24:26 21; 16. Belgrano 19 3-8-8 22:31 17; 17. Argentinos Juniors 19 2-8-9 18:28 14; 18. Almagro 19 2-7-10 18:31 13; 19. Los Andes 19 3-3-13 21:46 12; 20. Racing Club 19 1-8-10 12:30 11; Checks in code: W+D+L = P, 3W+D = points and sum GF = sum GA hold for every row."
+ },
+ {
+  "id": "press-20010118-vasco-da-gama-champions-copa-joao-havelange-2000-modulo-azul-first-phase",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-01-18",
+  "effective": "2001-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20010118-vasco-da-gama-champions-copa-joao-havelange-2000-modulo-azul-first-phase",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Copa_Jo%C3%A3o_Havelange"
+  ],
+  "notes": "R-241: Vasco da Gama won the Copa João Havelange 2000 (Módulo Azul first phase); runner-up São Caetano; top scorer Adhemar, São Caetano (22 goals). 29 July 2000 to 18 January 2001, the national championship of the year (116 clubs in four modules Azul, Amarelo, Verde, Branco; 1,065 matches, 2,970 goals, 2.79 a match; attendance 3,810,180, 11,546 a match); Vasco da Gama's fourth national title as printed; São Caetano started in the Módulo Amarelo and, in the final phase, eliminated Fluminense, Palmeiras and Grêmio (page text). Módulo Azul: 25 clubs, single round robin, top 12 to the final phase; Módulo Amarelo: 36 clubs in two groups of 18, top 8 of each to a knock-out phase, whose winner Paraná and finalist São Caetano went to the final phase and Remo took the third place after a play-off with Paysandu (12 November 2000 Remo 3-2 Paysandu; 19 November 2000 Paysandu 1-1 Remo, both at the Mangueirão, Belém); the knock-out scores of the Amarelo bracket and the final-phase legs (including the final between Vasco da Gama and São Caetano) were not readable in the fetch result; not staged. Table below: Módulo Azul first phase as printed. Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. Cruzeiro 24 12-9-3 46:27 45; 2. Sport 24 12-6-6 46:27 42; 3. Fluminense 24 12-6-6 45:31 42; 4. Goiás 24 11-8-5 41:29 41; 5. Vasco da Gama 24 11-6-7 36:37 39; 6. São Paulo 24 10-9-5 46:35 39; 7. Ponte Preta 24 11-5-8 49:37 38; 8. Atlético Paranaense 24 11-5-8 32:28 38; 9. Internacional 24 10-8-6 34:25 38; 10. Grêmio 24 10-7-7 37:31 37; 11. Palmeiras 24 10-7-7 29:30 37; 12. Bahia 24 10-6-8 32:31 36; 13. Guarani 24 9-8-7 29:29 35; 14. Santos 24 9-6-9 38:31 33; 15. Flamengo 24 9-6-9 42:37 33; 16. Botafogo 24 9-5-10 31:35 32; 17. Portuguesa 24 9-5-10 34:43 32; 18. Vitória 24 9-4-11 44:40 31; 19. América Mineiro 24 7-6-11 26:35 27; 20. Atlético Mineiro 24 7-6-11 31:42 27; 21. Juventude 24 7-5-12 27:36 26; 22. Gama 24 6-4-14 22:39 22; 23. Coritiba 24 5-6-13 26:35 21; 24. Corinthians 24 4-4-16 26:46 16; 25. Santa Cruz 24 3-7-14 18:51 16; Checks in code: W+D+L = P, 3W+D = points and sum GF = sum GA hold for every row."
  },
  {
   "id": "press-20010620-copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juniors",
@@ -1744,6 +1882,75 @@
   "notes": "R-241: Millonarios (Colombia) won the 2001 Copa Merconorte (their first title) over Emelec, on penalties after two 1-1 draws (31 July to 20 December 2001; 16 teams from 7 associations; 50 matches, 146 goals, 2.92 per match; top scorer Otilino Tenorio, Ecuador, 7 goals). First leg, 13 December 2001 (20:10 UTC-5), Estadio Nemesio Camacho, Bogotá: Millonarios 1-1 Emelec; goals Carlos Castro 76' (Millonarios), Otilino Tenorio 75' (Emelec); referee Luis Solórzano (Venezuela). Second leg, 20 December 2001 (19:10 UTC-5), Estadio George Capwell, Guayaquil: Emelec 1-1 Millonarios; goals Otilino Tenorio 50' (Emelec), Luis Eduardo Zapata 19' (Millonarios); referee Gilberto Hidalgo (Peru). Penalties: the page prints 1-3; shooters listed Carlos Hidalgo (missed), Otilino Tenorio (missed), Augusto Porozo (scored), Jhon Cagua (missed) for Emelec and Harold Rivera (missed), Alexander Orrego (scored), Carlos Castro (scored), Carlos Gutiérrez (scored) for Millonarios; the lists are not labelled by team on the page, and four-a-side lists do not give the printed 1-3 (as printed, not reconciled). No attendances printed; the page prints no aggregate line for the final."
  },
  {
+  "id": "press-20011223-athletico-paranaense-champions-campeonato-brasileiro-2001-serie-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-23",
+  "effective": "2001-12-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011223-athletico-paranaense-champions-campeonato-brasileiro-2001-serie-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2001_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-241: Athletico Paranaense won the Campeonato Brasileiro 2001 Série A; runner-up São Caetano; top scorer Romário, Vasco da Gama (21 goals). 1 August to 23 December 2001; Athletico Paranaense's first title (the page says the club; named Athletico Paranaense). Relegated: Santa Cruz, América Mineiro, Botafogo-SP, Sport. The top eight of the 28-club first stage went to the knock-outs; the bracket text is jumbled in the fetch result (only São Caetano 0-0 Bahia after extra time, São Caetano through on the better campaign, and Fluminense 3-2 Ponte Preta after extra time are legible); not staged. Final: 16 December 2001 (19:10) Arena da Baixada, Curitiba, Athletico Paranaense 4-2 São Caetano (Ilan 4', Alex Mineiro 55', 80', 90+2' pen.; Mancini 31', Marcos Paulo 53'; attendance 31,740; referee Carlos Eugênio Simon); 23 December 2001 (18:10) Anacleto Campanella, São Caetano do Sul, São Caetano 0-1 Athletico Paranaense (Alex Mineiro 67'; attendance 20,000; referee Carlos Eugênio Simon). Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. São Caetano 27 18-5-4 48:25 59; 2. Atlético Paranaense 27 15-6-6 58:40 51; 3. Fluminense 27 14-9-4 44:29 51; 4. Atlético Mineiro 27 15-4-8 50:34 49; 5. Grêmio 27 14-5-8 39:29 47; 6. Ponte Preta 27 13-8-6 53:48 47; 7. São Paulo 27 13-7-7 48:34 46; 8. Bahia 27 13-6-8 43:38 45; 9. Internacional 27 12-4-11 38:40 40; 10. Goiás 27 12-3-12 38:32 39; 11. Vasco da Gama 27 10-9-8 57:36 39; 12. Palmeiras 27 12-2-13 40:47 38; 13. Portuguesa 27 11-4-12 31:33 37; 14. Paraná 27 11-3-13 35:37 36; 15. Santos 27 9-9-9 37:32 36; 16. Vitória 27 9-9-9 33:37 36; 17. Coritiba 27 9-8-10 31:32 35; 18. Corinthians 27 9-7-11 46:45 34; 19. Guarani 27 9-6-12 29:45 33; 20. Gama 27 8-9-10 40:34 33; 21. Cruzeiro 27 9-5-13 36:43 32; 22. Juventude 27 6-12-9 29:37 30; 23. Botafogo 27 8-5-14 41:51 29; 24. Flamengo 27 8-5-14 25:38 29; 25. Santa Cruz 27 7-6-14 31:50 27; 26. América Mineiro 27 6-7-14 32:46 25; 27. Botafogo-SP 27 6-7-14 23:41 25; 28. Sport 27 5-4-18 24:46 19; Checks in code: W+D+L = P, 3W+D = points and sum GF = sum GA hold for every row."
+ },
+ {
+  "id": "press-20011231-san-lorenzo-champions-argentina-torneo-clausura-2001",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-31",
+  "effective": "2001-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011231-san-lorenzo-champions-argentina-torneo-clausura-2001",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2000-01_(Argentina)"
+  ],
+  "notes": "R-241: San Lorenzo won the Argentina Torneo Clausura 2001; runner-up River Plate; top scorer Bernardo Romeo (15 goals). The page gives no dates for the tournament alone and no runner-up label (second in the table: River Plate); San Lorenzo's 10th professional-era Clausura title as printed. Los Andes had three points deducted at the end of the tournament (footnote). Season relegation (average table): Los Andes and Almagro; promotions: Instituto 0-0 and 1-1 Argentinos Juniors (13 and 16 June, Argentinos stayed up on sporting advantage), Quilmes 1-0 and Belgrano 1-0 (13 and 16 June, Belgrano stayed up on sporting advantage). Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. San Lorenzo 19 15-2-2 43:17 47; 2. River Plate 19 13-2-4 48:27 41; 3. Boca Juniors 19 8-6-5 29:26 30; 4. Argentinos Juniors 19 8-5-6 27:22 29; 5. Racing Club 19 7-8-4 21:20 29; 6. Chacarita Juniors 19 8-5-6 21:25 29; 7. Huracán 19 8-4-7 28:28 28; 8. Vélez Sarsfield 19 7-6-6 25:24 27; 9. Estudiantes (LP) 19 7-6-6 23:24 27; 10. Almagro 19 7-5-7 27:27 26; 11. Talleres (C) 19 7-4-8 23:23 25; 12. Newell's Old Boys 19 7-3-9 27:28 24; 13. Colón 19 6-5-8 21:27 23; 14. Lanús 19 6-4-9 28:30 22; 15. Unión 19 5-5-9 32:36 20; 16. Belgrano 19 5-5-9 18:26 20; 17. Independiente 19 5-4-10 18:21 19; 18. Gimnasia y Esgrima (LP) 19 4-6-9 22:28 18; 19. Los Andes 19 5-6-8 24:32 18; 20. Rosario Central 19 4-5-10 24:38 17; Checks in code: Los Andes: 3W+D = 21 against printed 18 points (kept as printed, not corrected)."
+ },
+ {
+  "id": "press-20011231-racing-club-champions-argentina-torneo-apertura-2001",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-31",
+  "effective": "2001-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011231-racing-club-champions-argentina-torneo-apertura-2001",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2001-02_(Argentina)"
+  ],
+  "notes": "R-241: Racing Club won the Argentina Torneo Apertura 2001; runner-up River Plate; top scorer Martín Cardetti (17 goals). The page gives no dates for the tournament alone (the 2001-02 season ran from 17 August 2001 to 19 May 2002); Racing Club's 16th title overall as printed. Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. Racing Club 19 12-6-1 34:17 42; 2. River Plate 19 12-5-2 51:16 41; 3. Boca Juniors 19 9-6-4 41:27 33; 4. Colón 19 8-8-3 24:16 32; 5. San Lorenzo 19 8-7-4 28:22 31; 6. Estudiantes (LP) 19 7-6-6 27:28 27; 7. Gimnasia y Esgrima (LP) 19 7-6-6 30:35 27; 8. Chacarita Juniors 19 6-8-5 28:24 26; 9. Belgrano 19 6-8-5 17:18 26; 10. Independiente 19 7-5-7 26:28 26; 11. Argentinos Juniors 19 7-4-8 22:27 25; 12. Lanús 19 7-4-8 21:28 25; 13. Nueva Chicago 19 7-3-9 26:33 24; 14. Newell's Old Boys 19 6-5-8 29:28 23; 15. Vélez Sarsfield 19 5-7-7 27:30 22; 16. Rosario Central 19 5-5-9 18:26 20; 17. Unión 19 3-9-7 23:25 18; 18. Banfield 19 4-6-9 16:24 18; 19. Huracán 19 3-5-11 22:39 14; 20. Talleres (C) 19 4-1-14 18:37 13; Checks in code: W+D+L = P, 3W+D = points and sum GF = sum GA hold for every row."
+ },
+ {
   "id": "press-20020124-san-lorenzo-champions-copa-mercosur-2001",
   "kind": "authority",
   "authority": "press",
@@ -1901,5 +2108,74 @@
    "https://en.wikipedia.org/wiki/2002_Copa_Sudamericana"
   ],
   "notes": "R-241: San Lorenzo won the 2002 Copa Sudamericana, the first edition (their first title), over Atlético Nacional, 4-0 on aggregate (28 August to 11 December 2002; 21 teams from 9 associations). First leg, 27 November 2002 (19:10 UTC-3), Estadio Atanasio Girardot, Medellín: Atlético Nacional 0-4 San Lorenzo; goals Saja 2' (pen.), Michelini 25', Romagnoli 52', Astudillo 67'; attendance 45,000; referee Márcio Rezende (Brazil). Second leg, 11 December 2002 (21:10 UTC-3), Estadio Pedro Bidegain, Buenos Aires: San Lorenzo 0-0 Atlético Nacional; attendance 40,779; referee Epifanio González (Paraguay). No line-ups, assistants or fourth officials printed; the match-report links on the page are dead."
+ },
+ {
+  "id": "press-20021215-santos-champions-campeonato-brasileiro-2002-serie-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-15",
+  "effective": "2002-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20021215-santos-champions-campeonato-brasileiro-2002-serie-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2002_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-241: Santos won the Campeonato Brasileiro 2002 Série A; runner-up Corinthians; top scorer Luís Fabiano (São Paulo) and Rodrigo Fabri (Grêmio), 19 goals each. 10 August to 15 December 2002; Santos' seventh title as printed (finished eighth in the first stage). Relegated to Série B 2003: Portuguesa, Palmeiras, Gama, Botafogo. Quarter-final and semi-final legs are not reconstructable from the fetch result (the page text says Santos beat São Paulo, Grêmio and Corinthians along the way); not staged. Final: 8 December 2002 Morumbi, São Paulo, Santos 2-0 Corinthians (Alberto 15', Renato 89'; attendance 58,534; referee Antônio Pereira da Silva); 15 December 2002 Morumbi, Corinthians 2-3 Santos (Deivid 75', Anderson 84'; Robinho 37' pen., Elano 88', Léo 90+2'; attendance 74,592; referee Carlos Eugênio Simon); aggregate Santos 5-2. Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. São Paulo 25 16-4-5 57:35 52; 2. São Caetano 25 14-5-6 42:28 47; 3. Corinthians 25 12-7-6 37:35 43; 4. Juventude 25 12-5-8 34:30 41; 5. Grêmio 25 11-8-6 39:29 41; 6. Atlético Mineiro 25 12-4-9 49:43 40; 7. Fluminense 25 12-4-9 43:46 40; 8. Santos 25 11-6-8 46:36 39; 9. Cruzeiro 25 11-6-8 40:39 39; 10. Vitória 25 11-4-10 46:42 37; 11. Coritiba 25 11-3-11 34:34 36; 12. Goiás 25 10-6-9 42:39 36; 13. Ponte Preta 25 10-4-11 35:34 34; 14. Atlético Paranaense 25 9-7-9 39:33 34; 15. Vasco da Gama 25 10-3-12 37:38 33; 16. Guarani 25 9-6-10 32:35 33; 17. Figueirense 25 9-4-12 34:43 31; 18. Flamengo 25 8-6-11 38:39 30; 19. Bahia 25 8-6-11 35:37 30; 20. Paysandu 25 9-2-14 35:46 29; 21. Internacional 25 7-8-10 36:37 29; 22. Paraná 25 8-4-13 37:42 28; 23. Portuguesa 25 7-6-12 26:40 27; 24. Palmeiras 25 6-9-10 37:46 27; 25. Gama 25 7-4-14 30:39 25; 26. Botafogo 25 6-7-12 24:39 25; Checks in code: W+D+L = P, 3W+D = points and sum GF = sum GA hold for every row."
+ },
+ {
+  "id": "press-20021231-river-plate-champions-argentina-torneo-clausura-2002",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-31",
+  "effective": "2002-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20021231-river-plate-champions-argentina-torneo-clausura-2002",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2001-02_(Argentina)"
+  ],
+  "notes": "R-241: River Plate won the Argentina Torneo Clausura 2002; runner-up Gimnasia y Esgrima (LP); top scorer Fernando Cavenaghi (15 goals). The page gives no dates for the tournament alone; River Plate's 32nd title overall as printed. Season relegation (average table): Belgrano (Córdoba) and Argentinos Juniors; promotions: Huracán (Tres Arroyos) 1-2 Lanús (23 May) and Lanús 1-1 Huracán (26 May), Lanús stayed up 3-2; Gimnasia y Esgrima (Concepción del Uruguay) 3-1 Unión (23 May) and Unión 3-0 (26 May), Unión stayed up 4-3. Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. River Plate 19 13-4-2 39:13 43; 2. Gimnasia y Esgrima (LP) 19 11-4-4 33:23 37; 3. Boca Juniors 19 10-5-4 25:17 35; 4. Huracán 19 9-3-7 27:24 30; 5. Banfield 19 8-6-5 21:19 30; 6. Racing Club 19 8-5-6 19:17 29; 7. Newell's Old Boys 19 8-4-7 25:25 28; 8. Estudiantes (LP) 19 7-6-6 34:27 27; 9. Vélez Sarsfield 19 7-5-7 27:20 26; 10. Lanús 19 6-8-5 20:18 26; 11. San Lorenzo 19 6-8-5 24:23 26; 12. Colón 19 6-6-7 24:23 24; 13. Nueva Chicago 19 6-6-7 16:21 24; 14. Chacarita Juniors 19 4-9-6 23:24 21; 15. Unión 19 5-6-8 20:27 21; 16. Rosario Central 19 5-5-9 20:26 20; 17. Argentinos Juniors 19 5-5-9 20:32 20; 18. Belgrano 19 5-3-11 16:24 18; 19. Talleres (C) 19 5-2-12 14:30 17; 20. Independiente 19 3-6-10 14:28 15; Checks in code: W+D+L = P, 3W+D = points and sum GF = sum GA hold for every row."
+ },
+ {
+  "id": "press-20021231-independiente-champions-argentina-torneo-apertura-2002",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-31",
+  "effective": "2002-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20021231-independiente-champions-argentina-torneo-apertura-2002",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2002-03_(Argentina)"
+  ],
+  "notes": "R-241: Independiente won the Argentina Torneo Apertura 2002; runner-up Boca Juniors; top scorer Andrés Silvera (16 goals). The page gives no dates for the tournament alone (infobox: season from 28 July 2002; text: 26 July 2002) and no runner-up label (second in the table: Boca Juniors); Independiente's 16th title overall (14th in the professional era per the infobox). Final table (columns: team, played, W-D-L, GF:GA; points not repeated, as printed they equal 3W+D unless flagged): 1. Independiente 19 13-4-2 48:19 43; 2. Boca Juniors 19 12-4-3 32:15 40; 3. River Plate 19 11-3-5 35:23 36; 4. Chacarita Juniors 19 9-3-7 19:21 30; 5. Vélez Sarsfield 19 8-4-7 23:19 28; 6. Racing Club 19 8-4-7 28:28 28; 7. Colón 19 7-7-5 26:26 28; 8. Arsenal 19 7-6-6 29:25 27; 9. San Lorenzo 19 7-6-6 28:25 27; 10. Newell's Old Boys 19 7-6-6 23:22 27; 11. Lanús 19 6-8-5 21:24 26; 12. Banfield 19 6-7-6 21:17 25; 13. Rosario Central 19 7-4-8 36:34 25; 14. Unión 19 6-5-8 26:28 23; 15. Talleres (C) 19 5-8-6 23:27 23; 16. Gimnasia y Esgrima (LP) 19 4-8-7 18:24 20; 17. Olimpo 19 5-5-9 20:30 20; 18. Nueva Chicago 19 3-6-10 20:29 15; 19. Estudiantes (LP) 19 4-3-12 21:36 15; 20. Huracán 19 2-5-12 17:42 11; Checks in code: W+D+L = P, 3W+D = points and sum GF = sum GA hold for every row."
  }
 ]
