@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.contracts.FollowAdvice;
 import com.rndmodgames.futtoboru.engine.contracts.RetainedAdvice;
 import com.rndmodgames.futtoboru.engine.contracts.RetainedListState;
+import com.rndmodgames.futtoboru.engine.contracts.RetainedTerms;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
@@ -54,6 +55,11 @@ import com.rndmodgames.localization.LanguageModLoader;
  * {@link AdviceWords}), marked where they disagree; the trainer's word on his quality in words and stars (D46); and
  * the two bulk presses "Follow the trainer" / "Follow the committee" ({@link FollowAdvice}). The closed register shows
  * the trainer's word only.
+ * RET-02d: on the open list every press visibly does something. Each row offers only the presses of its state
+ * ({@link RetainedTerms}: Offer what he asks, Offer other terms, Change terms, Withdraw, Meet his terms, Let him go,
+ * Keep him after all) and says its state in a sentence; the terms panel shows the selected man's ask on the band bar,
+ * the year's cost, the change to the wage bill and his likely answer in a word; the header counts and the status strip
+ * name every change; Send carries its count.
  */
 public class RetainedListScreenTable extends VisTable {
 
@@ -65,6 +71,8 @@ public class RetainedListScreenTable extends VisTable {
     /** RET-02c: the advice on each man of the list, by contract, for the build under way */
     private final Map<PlayerContract, RetainedAdvice.Advice> advice = new IdentityHashMap<>();
     private ClubJudges judges;
+    /** RET-02d: the man the terms panel shows */
+    private PlayerContract selected;
     /** the advice reasons a voice shows (the design: one or two) */
     static final int REASONS_SHOWN = 2;
 
@@ -100,7 +108,8 @@ public class RetainedListScreenTable extends VisTable {
             buildRegister(manager, save, season, listState); // RET-02a: no control that cannot press
             return;
         }
-        boolean open = true;
+        List<PlayerContract> ending = manager.endingContracts(currentClub);
+        selected = pickSelected(ending);
 
         VisLabel title = new VisLabel(LanguageModLoader.format("contracts_retained_list_title",
                 ContractCalendar.seasonName(season + 1)));
@@ -110,43 +119,61 @@ public class RetainedListScreenTable extends VisTable {
         this.addSeparator(); // U-20: a hairline under the title, as the other screens
         this.row();
 
-        String state = LanguageModLoader.format("contracts_list_open",
-                ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate()));
-        VisLabel stateLabel = new VisLabel(state);
+        // RET-02d header: the deadline, the counts and the money line, all moved by every press
+        LocalDate today = save.getGameDate().toLocalDate();
+        LocalDate end = ContractCalendar.seasonEnd(season).toLocalDate();
+        VisLabel stateLabel = new VisLabel(LanguageModLoader.format("retained_open_deadline",
+                ContractManager.formatDate(end), Math.max(0, java.time.temporal.ChronoUnit.DAYS.between(today, end))));
         stateLabel.setColor(UiTheme.color("state.positive"));
         this.add(stateLabel).left().row();
 
-        VisLabel hint = new VisLabel(text("contracts_list_hint"));
+        RetainedTerms.Counts counts = RetainedTerms.counts(ending);
+        VisLabel countsLabel = new VisLabel(LanguageModLoader.format("retained_open_counts", counts.toDecide(),
+                counts.ready(), counts.sent(), counts.settled()));
+        countsLabel.setName("header-counts");
+        this.add(countsLabel).left().row();
+
+        VisLabel bill = new VisLabel(LanguageModLoader.format("retained_open_bill",
+                Money.format(ContractTerms.wageBill(currentClub, false)), ContractCalendar.seasonName(season + 1),
+                Money.format(RetainedTerms.billAsListStands(currentClub, season))));
+        bill.setName("bill-line");
+        this.add(bill).left().row();
+
+        VisLabel hint = new VisLabel(text("retained_open_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.add(hint).left().width(UiTheme.size("text.wrap")).row();
 
-        this.add(new VisLabel(LanguageModLoader.format("contracts_wage_bill",
-                Money.format(ContractTerms.wageBill(currentClub, false)),
-                Money.format(ContractTerms.wageBill(currentClub, true))))).left().row();
-
         this.add(bulkBar(manager)).left().row();
 
-        buildRows(manager, open);
+        buildRows(manager, ending);
         VisScrollPane scroll = UiScroll.vertical(rows);
         scroll.setFadeScrollBars(false);
         this.add(scroll).grow().row();
 
-        VisTextButton send = new VisTextButton(text("contracts_send_terms"), UiTheme.style("button.primary"));
-        send.setDisabled(!open);
+        this.add(termsPanel(manager, season)).left().row();
+
+        int ready = counts.ready();
+        VisTextButton send = new VisTextButton(ready > 0 ? LanguageModLoader.format("retained_send_count", ready)
+                : text("retained_send_none"), UiTheme.style("button.primary"));
+        send.setName("send");
         send.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 int sent = manager.sendTerms(currentClub);
                 updateDynamicComponents();
-                statusLabel.setColor(UiTheme.color(sent > 0 ? "state.positive" : "text.secondary"));
-                statusLabel.setText(sent > 0 ? LanguageModLoader.format("contracts_terms_sent", sent)
+                status(sent > 0, sent > 0 ? LanguageModLoader.format("contracts_terms_sent", sent)
                         : text("contracts_nothing_to_send"));
             }
         });
         VisTable bottom = new VisTable(true);
         bottom.add(send).left();
+        statusLabel.setName("status");
         statusLabel.setWrap(true);
+        if (statusLabel.getText().length() == 0) {
+            statusLabel.setColor(UiTheme.color("text.muted"));
+            statusLabel.setText(text("retained_status_idle"));
+        }
         bottom.add(statusLabel).left().width(UiTheme.size("text.wrap"));
         this.add(bottom).left().row();
         this.align(Align.top);
@@ -233,17 +260,14 @@ public class RetainedListScreenTable extends VisTable {
         return name;
     }
 
-    private void buildRows(ContractManager manager, boolean open) {
+    private void buildRows(ContractManager manager, List<PlayerContract> ending) {
         rows.clear();
         String[] headers = { "contracts_col_name", "contracts_col_position", "contracts_col_age", "contracts_col_type",
-                "contracts_col_now", "retained_asks", "contracts_col_decision", "contracts_col_offer", "contracts_col_summer",
-                "contracts_col_reply" };
+                "contracts_col_now", "retained_asks", "contracts_col_decision" };
         for (String h : headers) {
-            // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
             rows.add(new VisLabel(text(h))).left();
         }
         rows.row();
-        List<PlayerContract> ending = manager.endingContracts(currentClub);
         if (ending.isEmpty()) {
             rows.add(new VisLabel(text("contracts_list_empty"))).colspan(headers.length).left();
             return;
@@ -254,7 +278,7 @@ public class RetainedListScreenTable extends VisTable {
                 continue;
             }
             BigDecimal asks = asking(manager, p);
-            addRow(manager, p, c, open, asks);
+            addRow(manager, p, c, asks, headers.length);
             RetainedAdvice.Advice a = advice.get(c);
             if (a != null) {
                 rows.add(adviceCell(p, a, asks)).colspan(headers.length).left().padBottom(UiTheme.space("sm")).row();
@@ -281,92 +305,326 @@ public class RetainedListScreenTable extends VisTable {
         return LanguageModLoader.format("retained_refused", why);
     }
 
-    private void addRow(ContractManager manager, Player p, PlayerContract c, boolean open, BigDecimal asking) {
-        boolean accepted = c.getAnswer() == PlayerContract.Answer.ACCEPTED;
-        boolean waiting = ContractManager.isSentAndWaiting(c);
-        boolean retained = c.getRetain() == PlayerContract.Retain.RETAINED;
-        boolean editable = open && !accepted && !waiting;
-
+    /**
+     * RET-02d: one man, the state table of RETAINED_LIST.md 3.2: his facts and the presses his state offers (no
+     * disabled control: a state with nothing to press shows none), then the state in a sentence.
+     */
+    private void addRow(ContractManager manager, Player p, PlayerContract c, BigDecimal asking, int columns) {
+        LocalDate today = game.getSession().getGame().getGameDate().toLocalDate();
         rows.add(nameLink(p)).left().width(UiTheme.size("col.label"));
         rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
                 .left();
-        rows.add(new VisLabel(String.valueOf(ContractTerms.age(p, game.getSession().getGame().getGameDate().toLocalDate()))))
-                .left();
+        rows.add(new VisLabel(String.valueOf(ContractTerms.age(p, today)))).left();
         rows.add(new VisLabel(text(ContractType.labelKey(c.getContractType())))).left();
         rows.add(new VisLabel(ContractManager.terms(c))).left();
         rows.add(new VisLabel(c.isAmateur() || asking.signum() <= 0 ? text("contracts_terms_amateur_short")
                 : Money.format(asking))).left();
 
-        // decision
-        VisTable decision = new VisTable(true);
-        String decidedKey = retained ? "contracts_retained"
-                : c.getRetain() == PlayerContract.Retain.NOT_RETAINED ? "contracts_not_retained" : "contracts_undecided";
-        VisLabel decided = new VisLabel(LanguageModLoader.getValue(decidedKey));
-        decided.setColor(UiTheme.color(retained ? "state.positive"
-                : c.getRetain() == PlayerContract.Retain.NOT_RETAINED ? "state.negative" : "text.secondary"));
-        decision.add(decided).left().width(UiTheme.size("col.long"));
-        VisTextButton retain = new VisTextButton(text("contracts_retain"));
-        retain.setDisabled(!editable || retained);
-        retain.addListener(change(() -> manager.retain(c)));
-        VisTextButton release = new VisTextButton(text("contracts_release"));
-        release.setDisabled(!editable || c.getRetain() == PlayerContract.Retain.NOT_RETAINED);
-        release.addListener(new ChangeListener() { // BUG-06: asks first
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                if (release.isDisabled()) {
-                    return;
-                }
-                SpendConfirm.release(release.getStage(),
-                        p.getPerson().getName() + " " + p.getPerson().getLastname(), () -> {
-                            manager.release(c);
-                            updateDynamicComponents();
-                        });
-            }
-        });
-        decision.add(retain);
-        decision.add(release);
-        rows.add(decision).left();
-
-        // offer
-        VisTable offer = new VisTable(true);
-        boolean canOffer = editable && retained && !c.isAmateur();
-        VisTextButton less = new VisTextButton(text("contracts_less"));
-        less.setDisabled(!canOffer);
-        less.addListener(change(() -> manager.changeOfferedWage(currentClub, c, -1)));
-        VisTextButton more = new VisTextButton(text("contracts_more"));
-        more.setDisabled(!canOffer);
-        more.addListener(change(() -> manager.changeOfferedWage(currentClub, c, 1)));
-        String offered = !retained ? "-" : c.isAmateur() ? text("contracts_terms_amateur_short")
-                : Money.format(c.getOfferedWage());
-        offer.add(less);
-        offer.add(new VisLabel(offered)).width(UiTheme.size("col.value"));
-        offer.add(more);
-        rows.add(offer).left();
-
-        VisCheckBox summer = new VisCheckBox(text("contracts_summer_short"));
-        com.rndmodgames.futtoboru.ui.UiTooltips.term(summer, "contracts_summer_short"); // QOL-06
-        summer.setChecked(retained && c.getOfferedSummerWage() != null && c.getOfferedSummerWage().signum() > 0);
-        summer.setDisabled(!canOffer);
-        summer.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                if (summer.isDisabled()) {
-                    return;
-                }
-                manager.setOfferedSummerPay(currentClub, c, summer.isChecked());
-                updateDynamicComponents();
-            }
-        });
-        rows.add(summer).left();
-
-        String reply = accepted ? "contracts_reply_state_accepted"
-                : c.getAnswer() == PlayerContract.Answer.DECLINED ? "contracts_reply_state_declined"
-                        : waiting ? "contracts_reply_state_waiting" : "contracts_reply_state_none";
-        VisLabel replyLabel = new VisLabel(replyText(c, asking, text(reply)));
-        replyLabel.setColor(UiTheme.color(accepted ? "state.positive"
-                : c.getAnswer() == PlayerContract.Answer.DECLINED ? "state.negative" : "text.secondary"));
-        rows.add(replyLabel).left();
+        VisTable buttons = new VisTable(true);
+        buttons.setName("actions");
+        int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
+        for (RetainedTerms.Action action : RetainedTerms.actions(c, more)) {
+            buttons.add(actionButton(manager, p, c, action)).left();
+        }
+        rows.add(buttons).left();
         rows.row();
+
+        RetainedTerms.RowState state = RetainedTerms.stateOf(c);
+        VisLabel sentence = new VisLabel(rowSentence(p, c, asking, today));
+        sentence.setName("row-state");
+        sentence.setWrap(true);
+        sentence.setColor(UiTheme.color(stateColour(state)));
+        rows.add(sentence).colspan(columns).left().width(UiTheme.size("text.wrap")).row();
+    }
+
+    /** The row's sentence for his state ("Offer ready: 28s a week, 14s in summer. Likely answer: may refuse.") */
+    String rowSentence(Player p, PlayerContract c, BigDecimal asking, LocalDate today) {
+        int season = contracts().runningSeason(game.getSession().getGame());
+        switch (RetainedTerms.stateOf(c)) {
+            case DRAFTED:
+                return LanguageModLoader.format("retained_row_drafted", offerTerms(c),
+                        text(RetainedTerms.likelyKey(RetainedTerms.chance(c, asking, ContractTerms.age(p, today)))));
+            case SENT:
+                return LanguageModLoader.format("retained_row_sent",
+                        ContractManager.formatDate(c.getOfferSentDate().toLocalDate()));
+            case ACCEPTED:
+                return LanguageModLoader.format("retained_row_accepted", ContractCalendar.seasonName(season + 1),
+                        offerTerms(c));
+            case DECLINED:
+                return replyText(c, asking, text("contracts_reply_state_declined"));
+            case NOT_RETAINED:
+                return LanguageModLoader.format("retained_row_not_retained",
+                        ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate()));
+            default:
+                RetainedAdvice.Advice a = advice.get(c);
+                return a == null ? text("retained_row_undecided_plain")
+                        : LanguageModLoader.format("retained_row_undecided",
+                                AdviceWords.verdict(a.committee().verdict(), a.committee().wage()));
+        }
+    }
+
+    private static String stateColour(RetainedTerms.RowState s) {
+        switch (s) {
+            case ACCEPTED:
+            case DRAFTED:
+                return "state.positive";
+            case DECLINED:
+            case NOT_RETAINED:
+                return "state.negative";
+            default:
+                return "text.secondary";
+        }
+    }
+
+    /** The terms offered in words: "30s a week, 15s in summer", "30s a week" or "Expenses only" */
+    static String offerTerms(PlayerContract c) {
+        if (c.isAmateur()) {
+            return text("contracts_terms_amateur_short");
+        }
+        BigDecimal wage = c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage();
+        BigDecimal summer = c.getOfferedSummerWage() != null ? c.getOfferedSummerWage() : c.getSummerWage();
+        return summer != null && summer.signum() > 0
+                ? LanguageModLoader.format("contracts_terms_summer", Money.format(wage), Money.format(summer))
+                : LanguageModLoader.format("contracts_terms", Money.format(wage));
+    }
+
+    /** One press of the state table: it changes the man, redraws the list and names the change in the status strip */
+    private VisTextButton actionButton(ContractManager manager, Player p, PlayerContract c,
+            RetainedTerms.Action action) {
+        VisTextButton button = new VisTextButton(text(action.key()));
+        button.setName(action.id());
+        String man = lastName(p);
+        button.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                switch (action) {
+                    case OFFER_ASKING:
+                        manager.offerAsking(currentClub, c);
+                        selected = c;
+                        afterPress(true, LanguageModLoader.format("retained_status_offer", man, offerTerms(c),
+                                nextSeason(), nextBill()));
+                        break;
+                    case OFFER_OTHER:
+                        manager.retain(c);
+                        selected = c;
+                        afterPress(true, LanguageModLoader.format("retained_status_terms_open", man, offerTerms(c),
+                                nextSeason(), nextBill()));
+                        break;
+                    case CHANGE_TERMS:
+                        selected = c;
+                        afterPress(true, LanguageModLoader.format("retained_status_change", man));
+                        break;
+                    case WITHDRAW:
+                        manager.withdraw(c);
+                        afterPress(false, LanguageModLoader.format("retained_status_withdrawn", man, nextSeason(),
+                                nextBill()));
+                        break;
+                    case MEET_TERMS:
+                        int added = manager.meetHisTerms(currentClub, c);
+                        selected = c;
+                        afterPress(added > 0, LanguageModLoader.format("retained_status_met", man,
+                                Money.format(ContractBand.ofShillings(added)), offerTerms(c), nextSeason(),
+                                nextBill()));
+                        break;
+                    case KEEP_AFTER_ALL:
+                        manager.retain(c);
+                        selected = c;
+                        afterPress(true, LanguageModLoader.format("retained_status_kept", man, offerTerms(c),
+                                nextSeason(), nextBill()));
+                        break;
+                    case LET_GO:
+                        SpendConfirm.release(button.getStage(), // BUG-06: asks first
+                                p.getPerson().getName() + " " + p.getPerson().getLastname(), () -> {
+                                    manager.release(c);
+                                    afterPress(false, LanguageModLoader.format("retained_status_let_go", man,
+                                            ContractManager.formatDate(ContractCalendar
+                                                    .seasonEnd(manager.runningSeason(game.getSession().getGame()))
+                                                    .toLocalDate()),
+                                            nextSeason(), nextBill()));
+                                });
+                        break;
+                    default:
+                        break;
+                }
+            }
+        });
+        return button;
+    }
+
+    /** Redraws the list, then writes the change in the status strip */
+    private void afterPress(boolean positive, String line) {
+        updateDynamicComponents();
+        status(positive, line);
+    }
+
+    private void status(boolean positive, String line) {
+        statusLabel.setColor(UiTheme.color(positive ? "state.positive" : "text.secondary"));
+        statusLabel.setText(line);
+    }
+
+    private String nextSeason() {
+        return ContractCalendar.seasonName(contracts().runningSeason(game.getSession().getGame()) + 1);
+    }
+
+    private String nextBill() {
+        return Money.format(RetainedTerms.billAsListStands(currentClub,
+                contracts().runningSeason(game.getSession().getGame())));
+    }
+
+    private static String lastName(Player p) {
+        return p.getPerson() != null ? p.getPerson().getLastname() : "";
+    }
+
+    // ------------------------------------------------------------------------------------------ RET-02d terms
+
+    /** The man the terms panel shows: the one last pressed, else the first with a draft or a refusal, else the first */
+    private PlayerContract pickSelected(List<PlayerContract> ending) {
+        for (PlayerContract c : ending) {
+            if (c == selected) {
+                return c;
+            }
+        }
+        for (PlayerContract c : ending) {
+            if (RetainedTerms.termsEditable(c)) {
+                return c;
+            }
+        }
+        return ending.isEmpty() ? null : ending.get(0);
+    }
+
+    /**
+     * The terms panel for the selected man: the band bar with his ask and the wage offered, the wage stepper and the
+     * summer switch (only when his terms can change, else the reason in a line), the year's cost, the change to his
+     * weekly pay and the wage bill, and his likely answer in a word (the chance only with "Show figures").
+     */
+    private VisTable termsPanel(ContractManager manager, int season) {
+        VisTable panel = Cards.card();
+        panel.setName("terms-panel");
+        PlayerContract c = selected;
+        Player p = c != null ? ContractManager.playerOf(currentClub, c) : null;
+        if (p == null) {
+            panel.add(new VisLabel(text("retained_terms_none"))).left();
+            return panel;
+        }
+        LocalDate today = game.getSession().getGame().getGameDate().toLocalDate();
+        BigDecimal asks = asking(manager, p);
+        VisLabel name = PerceptionCard.strong(LanguageModLoader.format("retained_terms_for",
+                p.getPerson().getName() + " " + p.getPerson().getLastname()));
+        name.setName("terms-name");
+        panel.add(name).left().colspan(2).row();
+
+        RetainedTerms.RowState state = RetainedTerms.stateOf(c);
+        if (c.isAmateur()) {
+            panel.add(new VisLabel(LanguageModLoader.format("retained_terms_amateur",
+                    Money.format(c.getWeeklyExpenses())))).left().colspan(2).row();
+        } else {
+            BandBar bar = new BandBar(RetainedTerms.marks(manager.bandOf(currentClub, season + 1), asks, c));
+            panel.add(bar).left();
+            VisLabel askLine = new VisLabel(LanguageModLoader.format("retained_terms_ask", Money.format(asks),
+                    Money.format(c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage())));
+            askLine.setName("terms-ask");
+            panel.add(askLine).left().padLeft(UiTheme.space("sm")).row();
+        }
+
+        if (RetainedTerms.termsEditable(c)) {
+            VisTable stepper = new VisTable(true);
+            VisTextButton less = new VisTextButton(text("contracts_less"));
+            less.setName("wage-less");
+            less.addListener(termsChange(() -> manager.changeOfferedWage(currentClub, c, -1), p, c));
+            VisTextButton more = new VisTextButton(text("contracts_more"));
+            more.setName("wage-more");
+            more.addListener(termsChange(() -> manager.changeOfferedWage(currentClub, c, 1), p, c));
+            VisLabel offered = new VisLabel(Money.format(c.getOfferedWage()));
+            offered.setName("terms-offer");
+            stepper.add(less);
+            stepper.add(offered).width(UiTheme.size("col.value"));
+            stepper.add(more);
+            VisCheckBox summer = new VisCheckBox(text("contracts_summer_short"));
+            summer.setName("summer");
+            com.rndmodgames.futtoboru.ui.UiTooltips.term(summer, "contracts_summer_short"); // QOL-06
+            summer.setChecked(c.getOfferedSummerWage() != null && c.getOfferedSummerWage().signum() > 0);
+            summer.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    manager.setOfferedSummerPay(currentClub, c, summer.isChecked());
+                    afterPress(true, LanguageModLoader.format("retained_status_offer", lastName(p), offerTerms(c),
+                            nextSeason(), nextBill()));
+                }
+            });
+            stepper.add(summer).padLeft(UiTheme.space("sm"));
+            panel.add(stepper).left().colspan(2).row();
+        } else {
+            VisLabel why = new VisLabel(text(lockedKey(state, c)));
+            why.setName("terms-why");
+            why.setColor(UiTheme.color("text.muted"));
+            panel.add(why).left().colspan(2).row();
+        }
+
+        if (state != RetainedTerms.RowState.NOT_RETAINED) {
+            BigDecimal summer = c.getOfferedSummerWage() != null ? c.getOfferedSummerWage() : c.getSummerWage();
+            VisLabel cost = new VisLabel(LanguageModLoader.format("retained_terms_cost",
+                    Money.format(RetainedTerms.yearCost(c)),
+                    Money.format(c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage()),
+                    Money.format(summer != null ? summer : BigDecimal.ZERO)));
+            cost.setName("terms-cost");
+            panel.add(cost).left().colspan(2).row();
+            panel.add(new VisLabel(changeLine(c, season))).left().colspan(2).row();
+        }
+        if (state == RetainedTerms.RowState.UNDECIDED || state == RetainedTerms.RowState.DRAFTED
+                || state == RetainedTerms.RowState.DECLINED || state == RetainedTerms.RowState.SENT) {
+            double chance = RetainedTerms.chance(c, asks, ContractTerms.age(p, today));
+            String word = text(RetainedTerms.likelyKey(chance));
+            String line = com.rndmodgames.futtoboru.system.GameOptions.showFigures()
+                    ? LanguageModLoader.format("retained_terms_likely_figure", word, Math.round(chance * 100))
+                    : LanguageModLoader.format("retained_terms_likely", word);
+            VisLabel likely = new VisLabel(line);
+            likely.setName("terms-likely");
+            likely.setColor(UiTheme.color(RetainedTerms.likelyKey(chance).endsWith("refuse")
+                    || RetainedTerms.likelyKey(chance).endsWith("doubtful") ? "state.warning" : "state.positive"));
+            panel.add(likely).left().colspan(2).row();
+        }
+        return panel;
+    }
+
+    /** "3s a week more than he has now; the wage bill for 1889-90 stands at £14 2s a week." */
+    private String changeLine(PlayerContract c, int season) {
+        BigDecimal change = RetainedTerms.weeklyChange(c);
+        String bill = Money.format(RetainedTerms.billAsListStands(currentClub, season));
+        String next = ContractCalendar.seasonName(season + 1);
+        if (change.signum() == 0) {
+            return LanguageModLoader.format("retained_terms_same", next, bill);
+        }
+        return LanguageModLoader.format(change.signum() > 0 ? "retained_terms_more" : "retained_terms_less",
+                Money.format(change.abs()), next, bill);
+    }
+
+    /** Why the panel offers no stepper: undecided, with him, settled, let go, or an amateur */
+    private static String lockedKey(RetainedTerms.RowState state, PlayerContract c) {
+        if (c.isAmateur()) {
+            return "retained_terms_why_amateur";
+        }
+        switch (state) {
+            case SENT:
+                return "retained_terms_why_sent";
+            case ACCEPTED:
+                return "retained_terms_why_accepted";
+            case NOT_RETAINED:
+                return "retained_terms_why_let_go";
+            default:
+                return "retained_terms_why_undecided";
+        }
+    }
+
+    /** The stepper's presses: change the wage, redraw, and say what the offer is now */
+    private ChangeListener termsChange(Runnable action, Player p, PlayerContract c) {
+        return new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                action.run();
+                afterPress(true, LanguageModLoader.format("retained_status_offer", lastName(p), offerTerms(c),
+                        nextSeason(), nextBill()));
+            }
+        };
     }
 
     // ------------------------------------------------------------------------------------------ RET-02c advice
@@ -514,20 +772,6 @@ public class RetainedListScreenTable extends VisTable {
         label.setWrap(true);
         label.setColor(UiTheme.color(colour));
         return label;
-    }
-
-    /** A button listener that runs the change and redraws the list */
-    private ChangeListener change(Runnable action) {
-        return new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                if (actor instanceof VisTextButton && ((VisTextButton) actor).isDisabled()) {
-                    return;
-                }
-                action.run();
-                updateDynamicComponents();
-            }
-        };
     }
 
     private static String text(String key) {

@@ -24,6 +24,8 @@ import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.engine.fans.FanMeter;
+import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
@@ -36,6 +38,7 @@ import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.futtoboru.ui.GroundArt;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -99,6 +102,11 @@ public class MatchPreviewScreenTable extends VisTable {
 
     /** BUG-03: the match chosen in the Calendar (null: the next playable one) */
     private Match selectedMatch;
+
+    /** MD-01b: true while the hub's step 1 card (the other side) is open in place of the hub */
+    private boolean showingOpposition;
+    /** MD-01b: the match whose opposition card was read (step 1 is done for it) */
+    private Match oppositionRead;
     
     // Dynamic Components
     VisTable mainTable = new VisTable(true);
@@ -114,6 +122,28 @@ public class MatchPreviewScreenTable extends VisTable {
     /** BUG-03: the next build shows this match (null: the club's next playable match). */
     public void setSelectedMatch(Match match) {
         this.selectedMatch = match;
+        this.showingOpposition = false; // MD-01b: a new showing of the preview starts on the hub
+    }
+
+    /**
+     * MD-01b: Back (the mouse's Back button, Esc, the card's own button) on the opposition card closes it and shows
+     * the hub again.
+     *
+     * @return true when the card was open (Back is handled), false otherwise
+     */
+    public boolean closeOpposition() {
+        if (!showingOpposition) {
+            return false;
+        }
+        showingOpposition = false;
+        Log.info(Log.UI_MENU, "MatchPreview", "Back to the match from the other side");
+        updateDynamicComponents();
+        return true;
+    }
+
+    /** @return true while the opposition card is open */
+    public boolean isShowingOpposition() {
+        return showingOpposition;
     }
 
     public void updateDynamicComponents() {
@@ -167,8 +197,17 @@ public class MatchPreviewScreenTable extends VisTable {
         TeamSheet homeSheet = TeamSheets.preview(match, home, true, save, game.random());
         TeamSheet awaySheet = TeamSheets.preview(match, away, false, save, game.random());
 
+        // MD-01b: the other side as the player's club sees it (null when the player's club is neither side)
+        OppositionData.Card opposition = opposition(match, home, homeSheet, away, awaySheet);
+        if (showingOpposition && opposition != null) {
+            oppositionRead = match;
+            buildOpposition(opposition);
+            return;
+        }
+        showingOpposition = false;
+
         // MD-01a: the day's hub (four steps with their state), then the main buttons
-        buildHub(match, home, homeSheet, away, awaySheet);
+        buildHub(match, home, homeSheet, away, awaySheet, opposition);
         buildButtons(future);
 
         // PT-C01-3: who is the stronger side, in the committee's eyes, with each side's place and form
@@ -274,13 +313,19 @@ public class MatchPreviewScreenTable extends VisTable {
 
     /** Prefix of the names of the hub's step buttons (the step's enum name follows), for the headless flow test. */
     public static final String HUB_STEP_NAME = "hub-step-";
+    /** Prefix of the names of the hub's step state words (the step's enum name follows). */
+    public static final String HUB_STATE_NAME = "hub-state-";
+    /** Name of the opposition card, and of its "Back to the match" button. */
+    public static final String OPPOSITION_NAME = "hub-opposition";
+    public static final String OPPOSITION_BACK_NAME = "hub-opposition-back";
 
     /**
      * MD-01a (PT1-07): the strip of the four steps for the player's side, each with its title (the button that opens
      * it), its state in a word and one line. A step still coming is disabled with a tooltip. Nothing when the player's
      * club is neither side.
      */
-    private void buildHub(Match match, Club home, TeamSheet homeSheet, Club away, TeamSheet awaySheet) {
+    private void buildHub(Match match, Club home, TeamSheet homeSheet, Club away, TeamSheet awaySheet,
+            OppositionData.Card opposition) {
         SaveGame save = game.getSession().getGame();
         Club mine = save.getCurrentClub();
         if (mine == null || (mine != home && mine != away)) {
@@ -301,7 +346,10 @@ public class MatchPreviewScreenTable extends VisTable {
         String style = sheet != null ? LanguageModLoader.getValue(ordersStyleKey(sheet.getStyle())) : null;
         VisTable strip = new VisTable(true);
         boolean changed = CaptainOrders.changedSince(sheet, match);
-        for (MatchHub.StepView view : MatchHub.steps(check, night, captain, confirmed, changed, shape, style)) {
+        MatchHub.StepView otherSide = MatchHub.otherSide(opposition != null ? opposition.hubLine() : null,
+                oppositionRead == match);
+        for (MatchHub.StepView view : MatchHub.steps(otherSide, check, night, captain, confirmed, changed, shape,
+                style)) {
             strip.add(stepCard(view)).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
         }
         this.row();
@@ -497,8 +545,9 @@ public class MatchPreviewScreenTable extends VisTable {
             case TO_DO -> "state.warning";
             case COMING -> "text.secondary";
         }));
+        state.setName(HUB_STATE_NAME + view.step().name());
         card.add(state).left().padTop(UiTheme.space("xs")).row();
-        VisLabel line = new VisLabel(LanguageModLoader.format(view.lineKey(), view.args().toArray()));
+        VisLabel line = new VisLabel(OppositionData.render(new OppositionData.Text(view.lineKey(), view.args())));
         line.setWrap(true);
         if (view.state() == MatchHub.State.COMING) {
             line.setColor(UiTheme.color("text.secondary"));
@@ -517,7 +566,132 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         if (menu != null && step == MatchHub.Step.TEAM_SHEET) {
             menu.openTeamSheet();
+        } else if (step == MatchHub.Step.OTHER_SIDE) {
+            showingOpposition = true;
+            updateDynamicComponents();
         }
+    }
+
+    /**
+     * MD-01b: the card of the other side for the player's club (its trainer's and observers' eyes, ClubJudges), or
+     * null when the player's club is neither side. Reads the game only: no draw.
+     */
+    private OppositionData.Card opposition(Match match, Club home, TeamSheet homeSheet, Club away,
+            TeamSheet awaySheet) {
+        SaveGame save = game.getSession().getGame();
+        Club mine = save.getCurrentClub();
+        if (mine == null || (mine != home && mine != away)) {
+            return null;
+        }
+        Club other = mine == home ? away : home;
+        TeamSheet sheet = mine == home ? awaySheet : homeSheet;
+        ClubJudges judges = ClubJudges.of(save, mine, Futtoboru.randomOf(game));
+        return OppositionData.of(judges, match, other, sheet, id -> {
+            Club c = save.getClubById(id);
+            return c != null ? c.getName() : null;
+        }, p -> FanMeter.tierOf(p, other));
+    }
+
+    /**
+     * MD-01b (MATCH_DAY.md 1.4): the opposition card in place of the hub, under the header: a "Back to the match"
+     * bar, their eleven in its shape with our view of each man (a word and stars, as precise as our eyes), shape and
+     * style, form, their last why line, the men to fear and the men out. Reading it marks step 1 done.
+     */
+    private void buildOpposition(OppositionData.Card card) {
+        VisTable bar = new VisTable(true);
+        bar.setBackground(CompetitionUi.card());
+        VisTextButton back = new VisTextButton(LanguageModLoader.getValue("hub_back_to_match"),
+                UiTheme.style("button.primary"));
+        back.setName(OPPOSITION_BACK_NAME);
+        back.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                closeOpposition();
+            }
+        });
+        bar.add(back).left().pad(UiTheme.space("xs"));
+        bar.add(CompetitionUi.dim(LanguageModLoader.getValue("hub_back_note"))).left().growX();
+        this.row();
+        this.add(bar).growX().top();
+
+        VisTable body = new VisTable(true);
+        body.setName(OPPOSITION_NAME);
+        body.setBackground(CompetitionUi.card());
+        body.pad(UiTheme.space("sm"));
+        body.top().left();
+        VisLabel title = new VisLabel(LanguageModLoader.format("opp_title", card.clubName()));
+        title.setFontScale(UiTheme.fontScale("subheading"));
+        title.setColor(UiTheme.color("text.heading"));
+        body.add(title).left().colspan(2).row();
+        if (card.shape() != null) {
+            VisLabel shape = new VisLabel(LanguageModLoader.format("opp_shape_style", card.shape().label(),
+                    LanguageModLoader.getValue(card.style().labelKey())));
+            UiTooltips.tip(shape, card.style().tipKey());
+            body.add(shape).left().colspan(2).row();
+        }
+
+        VisTable left = new VisTable(true);
+        left.top().left();
+        left.add(section("opp_eleven")).left().colspan(4).row();
+        if (card.eleven().isEmpty()) {
+            left.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_eleven_none"))).left().colspan(4).row();
+        }
+        for (OppositionData.Man man : card.eleven()) {
+            VisLabel pos = new VisLabel(LanguageModLoader.getValue(man.slot().labelKey()));
+            pos.setColor(UiTheme.color("text.secondary"));
+            left.add(pos).left().width(UiTheme.size("preview.col.pos"));
+            left.add(new VisLabel(man.player() != null ? name(man.player())
+                    : LanguageModLoader.getValue("preview_empty_place"))).left()
+                    .width(UiTheme.size("preview.col.name"));
+            if (man.view().seen()) {
+                left.add(PerceptionCard.strong(LanguageModLoader.getValue(man.wordKey()))).left();
+            } else {
+                VisLabel none = new VisLabel(LanguageModLoader.getValue(man.wordKey()));
+                none.setColor(UiTheme.color("text.muted"));
+                left.add(none).left();
+            }
+            left.add(PerceptionCard.stars(man.view())).left();
+            left.row();
+        }
+        left.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_eleven_note"))).left().colspan(4)
+                .padTop(UiTheme.space("xs")).row();
+
+        VisTable right = new VisTable(true);
+        right.top().left();
+        right.add(section("opp_form")).left().row();
+        right.add(wrapped(OppositionData.render(card.form()), "text.primary")).left().growX().row();
+        for (OppositionData.Text t : card.results()) {
+            right.add(wrapped(OppositionData.render(t), "text.secondary")).left().growX().row();
+        }
+        right.add(section("opp_why_heading")).left().padTop(UiTheme.space("sm")).row();
+        right.add(wrapped(card.why() != null ? OppositionData.render(card.why())
+                : LanguageModLoader.getValue("opp_why_none"), "text.primary")).left().growX().row();
+        right.add(section("opp_fear")).left().padTop(UiTheme.space("sm")).row();
+        for (OppositionData.Text t : card.toFear()) {
+            right.add(wrapped(OppositionData.render(t), "text.primary")).left().growX().row();
+        }
+        right.add(section("opp_out")).left().padTop(UiTheme.space("sm")).row();
+        for (OppositionData.Text t : card.out()) {
+            right.add(wrapped(OppositionData.render(t), "text.primary")).left().growX().row();
+        }
+
+        body.add(left).top().left().padRight(UiTheme.space("md"));
+        body.add(right).top().left().width(UiTheme.size("col.xwide"));
+        this.row();
+        this.add(body).center().top().pad(UiTheme.space("sm"));
+    }
+
+    private static VisLabel section(String key) {
+        VisLabel l = new VisLabel(LanguageModLoader.getValue(key));
+        l.setColor(UiTheme.color("text.heading"));
+        return l;
+    }
+
+    private static VisLabel wrapped(String text, String colour) {
+        VisLabel l = new VisLabel(text);
+        l.setWrap(true);
+        l.setColor(UiTheme.color(colour));
+        return l;
     }
 
     /** Watch (new engine), Play match. */

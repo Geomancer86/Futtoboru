@@ -2572,5 +2572,13 @@
     ],
     "notes": "R-90: Andrew Wilson, Scotland forward at Sheffield Wednesday 1900-1920 (list row); the keep id has the same page and day (10 Dec).",
     "applied": true
+  },
+  {
+    "keep": "william-townley-1866",
+    "drop": "william-townley-1865",
+    "confidence": "probable",
+    "core": true,
+    "sources": [],
+    "notes": "R-95: staged placeholder likely the core William Townley (Blackburn; coach in Germany); unconfirmed"
   }
 ]

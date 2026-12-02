@@ -149,6 +149,29 @@ class MatchHubFlowTest {
             assertNotNull(buttonWithText(screen.stage().getRoot(), LanguageModLoader.getValue("preview_play_match")),
                     "Play match on the hub");
 
+            // MD-01b step 1: the other side opens in place and comes back, by its bar and by Back; read, it is done
+            assertEquals(LanguageModLoader.getValue("hub_state_to_do"), stateText(screen, MatchHub.Step.OTHER_SIDE),
+                    "step 1 is to do until its card is read");
+            for (int round = 1; round <= 2; round++) {
+                press(stepButton(screen, MatchHub.Step.OTHER_SIDE));
+                frame(screen);
+                assertEquals(GameScreenId.MATCH_PREVIEW, current(), "round " + round + ": the card is in place");
+                Actor card = screen.stage().getRoot().findActor(MatchPreviewScreenTable.OPPOSITION_NAME);
+                assertNotNull(card, "round " + round + ": the opposition card");
+                assertNull(stepButton(screen, MatchHub.Step.OTHER_SIDE), "the card replaces the hub");
+                assertTrue(countStars((Group) card) >= 11, "a word and stars for each of their eleven");
+                if (round == 1) {
+                    press((Button) screen.stage().getRoot().findActor(MatchPreviewScreenTable.OPPOSITION_BACK_NAME));
+                } else {
+                    assertTrue(menu.goBack(), "Back closes the card");
+                }
+                frame(screen);
+                assertHub(screen, "round " + round + " back from the other side");
+                assertNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.OPPOSITION_NAME));
+                assertEquals(LanguageModLoader.getValue("hub_state_done"),
+                        stateText(screen, MatchHub.Step.OTHER_SIDE), "read: step 1 is done");
+            }
+
             // the steps still coming: disabled with a tooltip, a press opens nothing
             for (MatchHub.Step step : MatchHub.Step.values()) {
                 if (!step.coming()) {
@@ -365,6 +388,24 @@ class MatchHubFlowTest {
 
     private static Button stepButton(MainGameScreen screen, MatchHub.Step step) {
         return screen.stage().getRoot().findActor(MatchPreviewScreenTable.HUB_STEP_NAME + step.name());
+    }
+
+    private static String stateText(MainGameScreen screen, MatchHub.Step step) {
+        Actor a = screen.stage().getRoot().findActor(MatchPreviewScreenTable.HUB_STATE_NAME + step.name());
+        assertNotNull(a, "state of " + step);
+        return ((com.kotcrab.vis.ui.widget.VisLabel) a).getText().toString();
+    }
+
+    private static int countStars(Group group) {
+        List<Actor> all = new ArrayList<>();
+        collect(group, all);
+        int n = 0;
+        for (Actor a : all) {
+            if (a instanceof com.rndmodgames.futtoboru.tables.recruitment.StarRating) {
+                n++;
+            }
+        }
+        return n;
     }
 
     /** a press as the player makes it: a disabled button does nothing */

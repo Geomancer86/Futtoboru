@@ -29,16 +29,17 @@ class MatchHubTests {
     }
 
     @Test
-    void fourStepsInOrderAndTheTeamSheetAndOrdersOpenForNow() {
-        List<StepView> steps = MatchHub.steps(full(), false, "Ross", false, false, "2-3-5", "dribbling game");
+    void fourStepsInOrderAndTheFirstThreeOpen() {
+        List<StepView> steps = MatchHub.steps(MatchHub.otherSide(null, false), full(), false, "Ross", false, false,
+                "2-3-5", "dribbling game");
         assertEquals(List.of(Step.OTHER_SIDE, Step.TEAM_SHEET, Step.CAPTAIN_ORDERS, Step.WORD_TO_MEN),
                 steps.stream().map(StepView::step).toList());
         for (StepView v : steps) {
-            if (v.step() == Step.TEAM_SHEET || v.step() == Step.CAPTAIN_ORDERS) {
-                assertTrue(v.opens());
+            if (v.step() != Step.WORD_TO_MEN) {
+                assertTrue(v.opens(), v.step() + " opens");
                 continue;
             }
-            assertEquals(State.COMING, v.state(), v.step() + " is still coming (MD-01b/d)");
+            assertEquals(State.COMING, v.state(), v.step() + " is still coming (MD-01d)");
             assertFalse(v.opens(), "a coming step never opens: disabled with a tooltip");
             assertTrue(v.lineKey().startsWith("hub_coming_"), v.lineKey());
         }
@@ -73,6 +74,17 @@ class MatchHubTests {
         StepView out = MatchHub.orders(check(11, 16, List.of(4), false, List.of()), true, false, "R", "", "x");
         assertEquals(State.WARNING, out.state());
         assertEquals("hub_sheet_out_of_position", out.lineKey());
+    }
+
+    @Test
+    void theOtherSideIsToDoUntilItsCardIsRead() {
+        OppositionData.Text line = OppositionData.Text.of("hub_other_side_line", "Preston", "2-3-5", "x", "y");
+        StepView before = MatchHub.otherSide(line, false);
+        assertEquals(State.TO_DO, before.state());
+        assertEquals("hub_other_side_line", before.lineKey());
+        assertEquals(line.args(), before.args());
+        assertEquals(State.DONE, MatchHub.otherSide(line, true).state());
+        assertEquals("hub_other_side_none", MatchHub.otherSide(null, true).lineKey());
     }
 
     @Test

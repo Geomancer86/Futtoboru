@@ -56,6 +56,35 @@ class ScoreboardTest {
         assertEquals(UiTheme.color(Scoreboard.NO_KIT), Scoreboard.chipColour(null));
     }
 
+    /** MD-01f: two like shirts, or two unknown (grey) ones, still give two distinct chips; unlike ones are kept */
+    @Test
+    void chipsAreAlwaysToldApart() {
+        Color[] grey = Scoreboard.distinctChips(null, null);
+        assertTrue(far(grey[0], grey[1]), grey[0] + " / " + grey[1]);
+        Color red = new Color(0.8f, 0.1f, 0.1f, 1f);
+        Color[] reds = Scoreboard.distinctChips(red, new Color(0.78f, 0.12f, 0.1f, 1f));
+        assertEquals(red, reds[0], "the home side keeps its colour");
+        assertTrue(far(reds[0], reds[1]), reds[0] + " / " + reds[1]);
+        Color blue = new Color(0.1f, 0.2f, 0.8f, 1f);
+        Color[] apart = Scoreboard.distinctChips(red, blue);
+        assertEquals(blue, apart[1], "unlike colours stay as they are");
+    }
+
+    /** MD-01f: a strip fitted to a narrower card is no wider than the card */
+    @Test
+    void stripFitsANarrowCard() {
+        float card = 610f;
+        float name = Scoreboard.nameWidthFor(card);
+        assertTrue(Scoreboard.preferredWidth(name) <= card + 0.5f, "strip " + Scoreboard.preferredWidth(name));
+        assertEquals(UiTheme.size("scoreboard.name.w"), Scoreboard.nameWidthFor(5000f), 0f);
+        assertEquals(Scoreboard.preferredWidth(), Scoreboard.preferredWidth(UiTheme.size("scoreboard.name.w")), 0.01f);
+    }
+
+    private static boolean far(Color a, Color b) {
+        return com.rndmodgames.futtoboru.match.ecs.view.KitColours.distance(Color.rgb888(a),
+                Color.rgb888(b)) >= com.rndmodgames.futtoboru.match.ecs.view.KitColours.CLASH_DISTANCE;
+    }
+
     @Test
     void stripUsesTheTickerPaperAndInk() {
         Color paper = UiTheme.color(Scoreboard.PAPER);

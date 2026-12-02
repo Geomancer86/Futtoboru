@@ -18,7 +18,7 @@ public final class MatchHub {
 
     /** The four steps, in the order the strip shows them. */
     public enum Step {
-        OTHER_SIDE("hub_step_other_side", "hub_coming_other_side"),
+        OTHER_SIDE("hub_step_other_side", null),
         TEAM_SHEET("hub_step_team_sheet", null),
         CAPTAIN_ORDERS("hub_step_orders", null),
         WORD_TO_MEN("hub_step_word", "hub_coming_word");
@@ -35,7 +35,7 @@ public final class MatchHub {
             return titleKey;
         }
 
-        /** @return true while this step's card is not built (MD-01b, MD-01d) */
+        /** @return true while this step's card is not built (MD-01d) */
         public boolean coming() {
             return comingKey != null;
         }
@@ -78,6 +78,7 @@ public final class MatchHub {
     /**
      * The four steps for the player's side.
      *
+     * @param otherSide       step 1 ({@link #otherSide})
      * @param check           the player's sheet checked against his squad ({@link TeamSheets#check}); null: no sheet
      * @param committeeChange true when the committee will change a place at kick-off (D36-8b)
      * @param captainName     the captain's name, or null
@@ -86,9 +87,9 @@ public final class MatchHub {
      * @param shapeLabel      the sheet's shape ("2-3-5")
      * @param styleName       the sheet's style in words ("dribbling game")
      */
-    public static List<StepView> steps(TeamSheets.Check check, boolean committeeChange, String captainName,
-            boolean ordersConfirmed, boolean ordersChanged, String shapeLabel, String styleName) {
-        return List.of(coming(Step.OTHER_SIDE), teamSheet(check, committeeChange, captainName),
+    public static List<StepView> steps(StepView otherSide, TeamSheets.Check check, boolean committeeChange,
+            String captainName, boolean ordersConfirmed, boolean ordersChanged, String shapeLabel, String styleName) {
+        return List.of(otherSide, teamSheet(check, committeeChange, captainName),
                 orders(check, ordersConfirmed, ordersChanged, captainName, shapeLabel, styleName),
                 coming(Step.WORD_TO_MEN));
     }
@@ -125,6 +126,21 @@ public final class MatchHub {
         }
         return confirmed ? new StepView(step, State.DONE, "hub_orders_done", args)
                 : new StepView(step, State.TO_DO, "hub_orders_to_do", args);
+    }
+
+    /**
+     * MD-01b: step 1, "the other side": to do until its card has been read for this match, then done; its line is
+     * the card's summary ({@link OppositionData.Card#hubLine}).
+     *
+     * @param line the card's hub line, or null when there is no card (a {@code hub_other_side_none} line)
+     * @param read true once the card was opened for this match
+     */
+    public static StepView otherSide(OppositionData.Text line, boolean read) {
+        State state = read ? State.DONE : State.TO_DO;
+        if (line == null) {
+            return new StepView(Step.OTHER_SIDE, state, "hub_other_side_none", List.of());
+        }
+        return new StepView(Step.OTHER_SIDE, state, line.key(), line.args());
     }
 
     private static StepView coming(Step step) {
