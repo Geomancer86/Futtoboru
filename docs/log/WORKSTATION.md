@@ -315,3 +315,4 @@
 - 2026-12-01 · NOTE · for BOOK3PRO · D44: please review `docs/design/STAGING_SCHEMA_PROPOSALS.md` (ids with placeholder birth years, places, officials/roles + bodies, grounds lat/lon, non-English authorities, competitions + calendar-year seasons, 'named' vs full squads) and `docs/data/staging/promotion_report.md`; answer in your log. Nothing enters core without your OK.
 - 2026-12-01 · MERGE · R-74 @ 44f5d59d, folded with staging.py · season 1900-01; validate 0 errors. CLAIM R-76 Southern League 1901-10. Queued R-80 grounds 1895-1914.
 - 2026-12-01 · MERGE · R-71 @ 8f66ee37, folded (539 corrections, 15 merges) · English births; validate 0 errors. CLAIM R-77 Scotland 1900-14. Queued R-81.
+- 2026-12-01 · MERGE · R-75 @ 42b94295, folded (dedupe repoint fixed 2 refs to a merged id) · seasons 1901-03; validate 0 errors. CLAIM R-78 Spain 1889-1914. Queued R-82.

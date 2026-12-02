@@ -32,9 +32,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
-      "https://en.wikipedia.org/wiki/Newton_Heath_L%26YR_F.C."
+      "https://en.wikipedia.org/wiki/Newton_Heath_L%26YR_F.C.",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League"
     ],
-    "notes": "Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath; later Manchester United. No nickname given in the sources read, so none is staged. | 1890-91 lane: Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath, Manchester. Football Alliance member 1889-92. Later Manchester United (not modelled here)."
+    "notes": "Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath; later Manchester United. No nickname given in the sources read, so none is staged. | 1890-91 lane: Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath, Manchester. Football Alliance member 1889-92. Later Manchester United (not modelled here). R-75: renamed Manchester United on 24 April 1902 (see event press-1902-newton-heath-become-manchester-united); the staged club id stays newton-heath. Second Division 1901-02 15th (28 points), 1902-03 as Manchester United 5th (38 points)."
   },
   {
     "id": "sunderland",
@@ -91,9 +93,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Burton_United_F.C."
     ],
-    "notes": "Founded 1871; founder member of the Combination in 1890, then in the Football Alliance (5th in 1891-92); founder member of the League's Second Division in 1892; merged with Burton Wanderers in 1901 to form Burton United. Origin not given by the source."
+    "notes": "Founded 1871; founder member of the Combination in 1890, then in the Football Alliance (5th in 1891-92); founder member of the League's Second Division in 1892; merged with Burton Wanderers in 1901 to form Burton United. Origin not given by the source. R-75: 18th and last in 1900-01 (20 points); merged with Burton Wanderers in summer 1901 into Burton United (staged as burton-united), which took the Swifts' League place and Peel Croft ground."
   },
   {
     "id": "lincoln-city",
@@ -1494,9 +1497,10 @@
     "origin": "works",
     "sources": [
       "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
-      "https://rsssf.org/tablese/engmidlandhist.html"
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League"
     ],
-    "notes": "Founded September 1879 by Albert Jenkins, a Great Northern Railway works fitter; Town Moor/Racecourse, then the Intake Ground from 1885-86; professional 1885. Midland League 1891-92 (6th); won the Sheffield and Hallamshire Cup 1891-92 beating Sheffield United 2-1."
+    "notes": "Founded September 1879 by Albert Jenkins, a Great Northern Railway works fitter; Town Moor/Racecourse, then the Intake Ground from 1885-86; professional 1885. Midland League 1891-92 (6th); won the Sheffield and Hallamshire Cup 1891-92 beating Sheffield United 2-1. R-75: elected to the Football League Second Division in 1901 (in place of New Brighton Tower), 7th in 1901-02 (34 points, their best League finish) and 16th in 1902-03 (25 points); failed re-election in 1903 and went back to the Midland League (11th of 18 in 1903-04), replaced by Bradford City. Voted back for 1904-05."
   },
   {
     "id": "leicester-fosse",
@@ -4875,5 +4879,31 @@
       "https://en.wikipedia.org/wiki/Sir_Thomas_Lipton_Trophy"
     ],
     "notes": "R-73: County Durham mining village side, founded 1893, nickname West; won the Sir Thomas Lipton Trophy in Turin in 1909 (2-0 Winterthur) and 1911 (6-1 Juventus) and kept it. The club folded in 1912 and was reconstituted as West Auckland Town in 1914. Present ground Darlington Road (capacity 2,000); the 1909-11 ground not read."
+  },
+  {
+    "id": "bradford-city",
+    "name": "Bradford City",
+    "fullName": "Bradford City Association Football Club",
+    "founded": 1903,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-75: formed in 1903 (meetings called by James Whyte, sub-editor of the Bradford Observer, with FA representatives and officials at Manningham, a rugby league side); the Manningham club changed to association football at its 23rd annual meeting, four days after the meetings, and Bradford City took over Valley Parade and the claret and amber colours. Elected to the Football League Second Division in 1903 (in place of Doncaster Rovers) without having played a game. First manager Robert Campbell (appointed 20 June 1903); first League season 1903-04, 10th. No squad is staged here (the 1903-04 season is another batch)."
+  },
+  {
+    "id": "burton-united",
+    "name": "Burton United",
+    "fullName": "Burton United Football Club",
+    "founded": 1901,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_United_F.C.",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League"
+    ],
+    "notes": "R-75: formed in 1901 by the merger of Burton Swifts and Burton Wanderers; took the Swifts' place in the Football League Second Division and moved into the Swifts' ground, Peel Croft. League member 1901-07 (10th in 1901-02, 13th in 1902-03; never above 10th; bottom in 1906-07, replaced by Fulham). Merged with Burton All Saints in 1910. The page gives no exact dates for the merger."
   }
 ]
