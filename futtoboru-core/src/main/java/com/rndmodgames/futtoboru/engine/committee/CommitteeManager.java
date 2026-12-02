@@ -222,6 +222,19 @@ public final class CommitteeManager {
         return seat(game, club, root, true);
     }
 
+    /**
+     * FIX-RED6: the members {@link #ensure} would seat at the club, from a fresh source on the game's seed: nothing
+     * stored, no stream drawn. Empty when there is no game seed (a preview makes no one up).
+     */
+    static List<CommitteeMember> previewMembers(SaveGame game, Club club) {
+        if (game == null || game.getSeed() == null || club == null) {
+            return List.of();
+        }
+        ClubCommittee scratch = new ClubCommittee();
+        seatMembers(game, club, scratch, RandomSource.seeded(game.getSeed()));
+        return scratch.getMembers();
+    }
+
     /** The club's committee, made ({@link #ensure}) or an empty one seated again (FIX-RED3), with a warning. */
     static ClubCommittee seat(SaveGame game, Club club, RandomSource root, boolean warnMissing) {
         ClubCommittee c = club.getCommittee();

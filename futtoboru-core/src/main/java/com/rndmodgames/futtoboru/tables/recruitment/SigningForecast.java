@@ -45,7 +45,8 @@ public final class SigningForecast {
 
     /** @return the forecast for a professional wage of {@code weeklyPence} offered to the man */
     public static Forecast of(SaveGame game, Club club, Player man, int weeklyPence, LocalDate day) {
-        Committee.WageDecision vote = Committee.approveWage(club, Shortlists.pounds(weeklyPence));
+        // FIX-RED6: a preview of the vote Signings.send holds (the means count too): nothing made or stored
+        Committee.WageDecision vote = Committee.previewWage(game, club, Shortlists.pounds(weeklyPence), true);
         int about = about(estimatedAsk(game, club, man, day));
         return new Forecast(voteKey(vote), vote.yes(), vote.no(), about, likelyKey(weeklyPence, about));
     }
