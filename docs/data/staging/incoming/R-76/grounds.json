@@ -1,0 +1,109 @@
+[
+  {
+    "id": "craven-cottage",
+    "name": "Craven Cottage",
+    "description": "Fulham's ground beside the Thames at Putney Reach, on the site of the 1780 cottage built by the 6th Baron Craven (home of Edward Bulwer-Lytton) that burned down in May 1888. The club bought the overgrown land in 1894 and took two years to make it fit; the first stand was four wooden blocks of about 250 seats each, called the rabbit hutch. Archibald Leitch redesigned it in 1905 (pavilion and Stevenage Road Stand) after the London County Council tried to close it in 1904.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage",
+      "https://en.wikipedia.org/wiki/Fulham_F.C."
+    ],
+    "notes": "R-76: first gate-money match v Minerva, Middlesex Senior Cup, 10 Oct 1896 (the club page says it began playing there in 1896); Leitch scheme cost 15,000 pounds, a record then; court case Jan 1905. Capacity 1896-1905 not given (about 1,000 seats in the first stand); no record crowd before 1910. Earlier grounds 1879-96: Mud Pond (Star Road), Lillie Road, Ranelagh House, Barn Elms, Parsons Green, Half Moon Putney, Captain James Field. Coordinates 51.475, -0.2217.",
+    "opened": 1896
+  },
+  {
+    "id": "goldstone-ground",
+    "name": "Goldstone Ground",
+    "description": "Hove ground on part of Goldstone Farm, Old Shoreham Road, opposite Hove Park (named for a rock in the park). Hove FC played the first recorded match there on 7 Sep 1901; Brighton & Hove Albion first played there 22 Feb 1902 and made it their permanent home the next season, sharing with Hove FC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goldstone_Ground",
+      "https://en.wikipedia.org/wiki/History_of_Brighton_%26_Hove_Albion_F.C."
+    ],
+    "notes": "R-76: club used the Hove County Ground first (history page). No capacity or stands before 1910 on the page (18,203 at closure in 1997; record 36,747 on 27 Dec 1958). Lease or rent not stated. Coordinates 50.8381, -0.1741 (50 50 17 N, 0 10 27 W).",
+    "opened": 1902
+  },
+  {
+    "id": "county-ground-northampton",
+    "name": "County Ground, Northampton",
+    "capacity": 6500,
+    "description": "Northampton Town's ground on Abington Avenue, shared with Northamptonshire County Cricket Club (the cricket ground dates from 1885; the county played first-class cricket there from 5 June 1905). The football side had only three stands because the cricket outfield took the fourth.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+      "https://en.wikipedia.org/wiki/Northampton_Town_F.C."
+    ],
+    "notes": "R-76: football from 1897 to 1994 (last match 12 Oct 1994); capacity 6,500 on the page (a later figure); stands and record crowd not given. Coordinates 52.2481, -0.8711.",
+    "opened": 1897
+  },
+  {
+    "id": "newmarket-road-norwich",
+    "name": "Newmarket Road, Norwich",
+    "description": "Norwich City's first ground, 1902-08. Record 10,366 for the FA Cup second-round tie with Sheffield Wednesday in 1908; a dispute over the renting terms drove the club out that year.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+    ],
+    "notes": "R-76: opening date not given (first match 6 Sep 1902 v Harwich & Parkeston); capacity not given.",
+    "opened": 1902,
+    "ownedByClub": false
+  },
+  {
+    "id": "the-nest-norwich",
+    "name": "The Nest, Rosary Road",
+    "description": "Norwich City's ground 1908-35, built in a disused quarry (often called a chalk pit) off Rosary Road. First match a friendly on 1 Sep 1908 (2-1 v Fulham, about 3,000); first competitive match 12 Sep 1908 (0-0 v Portsmouth). Gradually improved; 12,000-14,000 crowds were usual after 1920.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Nest_(football_ground)",
+      "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+    ],
+    "notes": "R-76: no capacity, rent or lease given. Record 25,037 v Sheffield Wednesday (FA Cup, 16 Feb 1935, lost 1-0); last match 4 May 1935 (2-2 v Swansea Town); then Carrow Road. Coordinates 52.6297, 1.3103.",
+    "opened": 1908
+  },
+  {
+    "id": "home-park-plymouth",
+    "name": "Home Park, Plymouth",
+    "description": "An oval bowl and cinder track in Plymouth used by Devonport Albion RFC (1893-94) and Plymouth rugby (1894-99) before the Argyle Athletic Club took the lease in 1901 (first event an athletics meeting, Whit Monday 1901); Clarence Spooner pushed for football. At the first competitive match (5 Sep 1903) it had one wooden grandstand for 2,000 and banking on the other three sides.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Home_Park",
+      "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C."
+    ],
+    "notes": "R-76: first competitive football v Northampton Town 5 Sep 1903 (2-0, 4,438). Total capacity for the period not given; freehold bought only in Dec 2006. Coordinates 50.3881, -4.1508.",
+    "opened": 1901,
+    "ownedByClub": false
+  },
+  {
+    "id": "the-nest-croydon",
+    "name": "The Nest, Selhurst",
+    "description": "Croydon Common's ground from 1908 (later Crystal Palace's ground around 1917-18); no opening date on the page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Croydon_Common_F.C."
+    ],
+    "notes": "R-76: capacity and opening day not given; the club page ties the move to the 1908 promotion year.",
+    "opened": 1908
+  },
+  {
+    "id": "highfield-road-coventry",
+    "name": "Highfield Road",
+    "description": "Coventry City's ground from 1899 for 106 years, built new that year; earlier Dowells Field (1884) and Stoke Road (1887).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coventry_City_F.C."
+    ],
+    "notes": "R-76: capacity not read.",
+    "opened": 1899
+  },
+  {
+    "id": "st-james-park-exeter",
+    "name": "St James Park, Exeter",
+    "description": "Exeter United's former ground, taken over by Exeter City on the 1904 merger; first competitive match there 10 Sep 1904 (2-1 v 110th Battery RA, 600).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Exeter_City_F.C."
+    ],
+    "notes": "R-76: opening year, capacity and ownership not given."
+  },
+  {
+    "id": "roots-hall-field-southend",
+    "name": "Roots Hall Field, Prittlewell",
+    "description": "Southend United's first ground, taken on a seven-year lease in 1906 (August 1906 prospectus); not the stadium the club bought in 1952.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_United_F.C."
+    ],
+    "notes": "R-76: capacity not given.",
+    "opened": 1906
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "press-1902-portsmouth-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-04-01",
+    "effective": "1902-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-portsmouth-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southern_Football_League"
+    ],
+    "notes": "Portsmouth won Division One in 1901-02 (20-7-3, 67-24, 47 points), five clear of Tottenham Hotspur and Southampton (42 each): their first title. Fulham won Division Two (13-0-3, 51-19, 26), lost the test 3-0 at Reading to Swindon Town, who stayed up; Grays United drew 1-1 with Brentford but again refused extra time. New: Northampton Town and Wellingborough (Midland League), Brentford up; Brighton & Hove Albion and West Hampstead in Division Two. Day is a placeholder."
+  },
+  {
+    "id": "press-1903-southampton-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-04-01",
+    "effective": "1903-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-southampton-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Southern_Football_League"
+    ],
+    "notes": "Southampton won Division One 1902-03 (20-8-2, 83-20, 48 points) from Reading (45) and Portsmouth (41): the fifth title. Fulham and Brighton & Hove Albion finished level on 15 points in Division Two. Tests 27 Apr 1903: Brentford 7-2 Fulham (Fulham went up anyway, Division One growing to 18) and Watford 3-5 Brighton (the two swapped divisions). Brentford last with 5 points; Millwall Athletic became Millwall."
+  },
+  {
+    "id": "press-1904-southampton-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-04-01",
+    "effective": "1904-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-southampton-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Southern_Football_League"
+    ],
+    "notes": "Southampton won again in 1903-04 (22-6-6, 75-30, 50 points; the sixth title) from Tottenham (43), Bristol Rovers and Portsmouth (42). Plymouth Argyle elected to Division One; Fulham and Brighton promoted; Watford won Division Two (18-2-0, 70-15, 38). Kettering resigned after relegation; reserve sides entered Division Two for the first time."
+  },
+  {
+    "id": "press-1905-bristol-rovers-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-01",
+    "effective": "1905-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-bristol-rovers-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Southern_Football_League"
+    ],
+    "notes": "Bristol Rovers won their first title in 1904-05 (20-8-6, 74-36, 48 points), five clear of Reading and Southampton (43 each). Wellingborough resigned last with 13 points. Fulham's reserves won Division Two."
+  },
+  {
+    "id": "press-1906-fulham-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-04-01",
+    "effective": "1906-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-fulham-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Southern_Football_League"
+    ],
+    "notes": "Fulham won Division One 1905-06 (19-12-3, 44-15, 50 points; three defeats in 34) from Southampton (45) and Portsmouth (43): their first title. Crystal Palace (19-4-1, 66-14, 42) and Leyton (38) won promotion from Division Two; Norwich City newly elected. No Southern League club applied to the Football League."
+  },
+  {
+    "id": "press-1907-fulham-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-04-01",
+    "effective": "1907-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-fulham-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
+    ],
+    "notes": "Fulham won a second title in 1906-07 (20-13-5, 58-32, 53 points; 38 matches) from Portsmouth (51) and Brighton & Hove Albion (45); Northampton Town were last with 19 points. Southend United won Division Two (14-5-3, 33 points)."
+  },
+  {
+    "id": "press-1908-qpr-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-01",
+    "effective": "1908-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-qpr-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League"
+    ],
+    "notes": "Queens Park Rangers won their only Southern League title in 1907-08 (21-9-8, 82-57, 51 points) from Plymouth Argyle (49) and Millwall (46). Bradford Park Avenue newly elected to Division One; Croydon Common and Brighton & Hove Albion II elected to Division Two; the reserve sides left Division Two. Southend United won Division Two again."
+  },
+  {
+    "id": "press-1909-northampton-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-01",
+    "effective": "1909-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-northampton-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Northampton_Town_F.C."
+    ],
+    "notes": "Northampton Town won the 1908-09 title under Herbert Chapman (25-5-10, 90-45, 55 points) from Swindon Town (49) and Southampton (48), their first. They lost the Charity Shield 2-0 to Newcastle United at The Oval. Division One had 21 clubs (Exeter City and Coventry City newly elected); Croydon Common won Division Two (10-0-2, 67-14)."
+  },
+  {
+    "id": "press-1910-brighton-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-01",
+    "effective": "1910-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-brighton-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C."
+    ],
+    "notes": "Brighton & Hove Albion won Division One 1909-10 (23-13-6, 69-28, 59 points) from Swindon (54) and QPR (51), their first title; they then beat Football League champions Aston Villa for the 1910 Charity Shield. Croydon Common and Reading went down; Stoke won Division Two A (10-0-0, 48-9) and Hastings & St Leonards Division Two B; the page notes the Division Two A goal figures are inaccurate."
+  },
+  {
+    "id": "press-1905-clapton-orient-elected-football-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-06-01",
+    "effective": "1905-06-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-clapton-orient-elected-football-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+    ],
+    "notes": "Clapton Orient, 8th in Southern League Division Two in 1904-05 and the only Southern League club to apply, was elected to the Football League Second Division with 1 vote when the League grew from 36 to 40 clubs; other candidates Leeds City 25, Port Vale 21, Chelsea 20, Hull City 18, Stockport County 3, plus Burton United and Doncaster Rovers (no counts). All unsuccessful candidates but Doncaster were elected. Month is a placeholder."
+  },
+  {
+    "id": "press-1907-fulham-elected-football-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-06-01",
+    "effective": "1907-06-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-fulham-elected-football-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Fulham_F.C.",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League"
+    ],
+    "notes": "Fulham, Southern League champions 1905-06 and 1906-07, were elected to the Football League Second Division for 1907-08, taking the place of Burton United (as the 1906-07 Southern League page says; no vote counts found; the 1907-08 League page lists Lincoln City as failing re-election). First League season: lost 1-0 at home to Hull City in September 1907, won 1-0 at Derby's Baseball Ground days later, finished fourth, three points short of promotion. In the 1908 FA Cup they won 8-3 at Luton, then lost 6-0 to Newcastle in the semi-final, still a semi-final record. Month a placeholder."
+  },
+  {
+    "id": "press-1908-tottenham-elected-football-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-06-01",
+    "effective": "1908-06-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-tottenham-elected-football-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League"
+    ],
+    "notes": "Tottenham Hotspur, 7th in the 1907-08 Southern League, were elected to the Football League Second Division with Bradford Park Avenue (the League page says they replaced Lincoln City and Stoke); QPR, the Southern League champions, applied but withdrew. Spurs finished second in 1908-09 (51 points) and were promoted at once. Exeter City took Spurs' place in the Southern League. No vote counts found; month a placeholder."
+  },
+  {
+    "id": "press-1908-bradford-park-avenue-elected-football-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-06-01",
+    "effective": "1908-06-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-bradford-park-avenue-elected-football-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League"
+    ],
+    "notes": "Bradford Park Avenue, newly elected to Southern League Division One for 1907-08 (13th), were elected to the Football League Second Division in 1908 and finished 16th in 1908-09. Month a placeholder."
+  },
+  {
+    "id": "press-1901-brighton-and-hove-albion-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-06-24",
+    "effective": "1901-06-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-brighton-and-hove-albion-formed",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Brighton_%26_Hove_Albion_F.C."
+    ],
+    "notes": "Brighton & Hove Albion formed on 24 June 1901 (as Brighton & Hove United, at once renamed), replacing the defunct Brighton & Hove Rangers in the Southern League; Division Two 1901-02 (third, 11-0-5, 34-17). First played at the Hove County Ground, then the Goldstone Ground from 22 Feb 1902."
+  },
+  {
+    "id": "press-1902-norwich-city-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-06-17",
+    "effective": "1902-06-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-norwich-city-formed",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norwich_City_F.C."
+    ],
+    "notes": "Norwich City formed at a meeting at the Criterion Cafe on 17 June 1902; first match 6 Sep 1902 v Harwich & Parkeston at Newmarket Road; Norfolk & Suffolk League 1902-03."
+  },
+  {
+    "id": "press-1905-crystal-palace-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-09-10",
+    "effective": "1905-09-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-crystal-palace-formed",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
+    ],
+    "notes": "The professional Crystal Palace club was formed on 10 Sep 1905 under Edmund Goodman, with Sydney Bourne first chairman, and entered Southern League Division Two, which it won at once. Unrelated to the amateur club of 1861."
+  },
+  {
+    "id": "press-1906-southend-united-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-05-19",
+    "effective": "1906-05-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-southend-united-formed",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_United_F.C."
+    ],
+    "notes": "Southend United formed on 19 May 1906 at the Blue Boar Hotel (landlord Oliver Trigg), with Bob Jack as player-manager-secretary; elected to Southern League Division Two, which they won in 1906-07 and 1907-08."
+  }
+]

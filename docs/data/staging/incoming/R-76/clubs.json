@@ -1,0 +1,336 @@
+[
+  {
+    "id": "northampton-town",
+    "name": "Northampton Town",
+    "fullName": "Northampton Town Football Club",
+    "country": "england",
+    "founded": 1897,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northampton_Town_F.C.",
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
+    ],
+    "notes": "R-76: founded 6 Mar 1897 (infobox says 9 Mar) by local school teachers and the solicitor A. J. \"Pat\" Darnell at the Princess Royal Inn, Wellingborough Road; first called Northampton FC, renamed Town after objections from the rugby club. Northants League (champions in the second of two seasons), two seasons in the Midland League, then Southern League Division One from 1901-02 (11th, 53-65). County Ground from 1897 (shared with the county cricket club from 1905). Herbert Chapman player-manager 1907-12 and champions 1908-09 (25-5-10, 90-45, 55 points); lost the 1909 Charity Shield 2-0 to Newcastle United at The Oval. Last of 20 in 1906-07 but not relegated; fourth in 1909-10."
+  },
+  {
+    "id": "brighton-and-hove-albion",
+    "name": "Brighton & Hove Albion",
+    "fullName": "Brighton & Hove Albion Football Club",
+    "country": "england",
+    "founded": 1901,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Brighton_%26_Hove_Albion_F.C.",
+      "https://en.wikipedia.org/wiki/Goldstone_Ground",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: formed 24 June 1901 as Brighton & Hove United and quickly renamed Brighton & Hove Albion, taking the place of the defunct Brighton & Hove Rangers in the Southern League (table-only record brighton-united is a different club, to 1900). First at the Hove County Ground, then the Goldstone Ground from 1902 (first club match there 22 Feb 1902, permanent home from 1902-03). Division Two 1901-02 (third), 1902-03 (second on goal average to Fulham; won the 5-3 test at Watford, promoted), Division One 1903-10; champions 1909-10 (23-13-6, 69-28, 59 points) and as such won the 1910 FA Charity Shield against Aston Villa. Elected to the Football League only in 1920."
+  },
+  {
+    "id": "crystal-palace",
+    "name": "Crystal Palace",
+    "fullName": "Crystal Palace Football Club",
+    "country": "england",
+    "founded": 1905,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
+    ],
+    "notes": "R-76: the professional club was formed 10 Sep 1905 under Edmund Goodman (Sydney Bourne first chairman) on the Crystal Palace Company grounds in Sydenham (staged ground crystal-palace-ground); an unrelated amateur Crystal Palace FC dated from 1861. Southern League Division Two champions 1905-06 (19-4-1, 66-14, 42 points) and promoted; 1906-07 Division One 19th of 20 (not relegated); fourth in 1907-08. Beat holders Wolves in the 1909 FA Cup, the first non-League side to knock out the holders; left the Palace grounds in 1915 for Herne Hill and later The Nest in Croydon (about 1917-18). Football League 1920."
+  },
+  {
+    "id": "norwich-city",
+    "name": "Norwich City",
+    "fullName": "Norwich City Football Club",
+    "country": "england",
+    "founded": 1902,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norwich_City_F.C.",
+      "https://en.wikipedia.org/wiki/The_Nest_(football_ground)",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
+    ],
+    "notes": "R-76: formed after a meeting at the Criterion Cafe, Norwich, on 17 June 1902; first match 6 Sep 1902 v Harwich & Parkeston at Newmarket Road; Norfolk & Suffolk League 1902-03. Declared professional by an FA commission and ousted from the amateur game in 1905, then elected to the Southern League later that year (Division One from 1906-07: seventh). Citizens, light blue and white; \"Canaries\" from an April 1905 Eastern Daily Press interview with manager John Bowman, yellow shirts by 1907-08 (the page is inconsistent on the year). A rent dispute at Newmarket Road (record 10,366 v Sheffield Wednesday, FA Cup 1908) sent the club in 1908 to The Nest, Rosary Road; lost 10-2 at Swindon in 1908."
+  },
+  {
+    "id": "plymouth-argyle",
+    "name": "Plymouth Argyle",
+    "fullName": "Plymouth Argyle Football Club",
+    "country": "england",
+    "founded": 1886,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C.",
+      "https://en.wikipedia.org/wiki/Home_Park",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League"
+    ],
+    "notes": "R-76: founded 1886 as Argyle Football Club (first match 16 Oct 1886, lost 2-0 to Caxton); name from Argyle Terrace or the Argyle Tavern (uncertain). Ceased 1894, revived 1897 within the Argyle Athletic Club; at Home Park from 1901 (the Athletic Club took the lease; first event an athletics meeting at Whit Monday 1901). Fully professional and Plymouth Argyle from 1903 under Bob Jack; Southern League Division One from 1903-04 (ninth, newly elected); first pro match 1 Sep 1903 (2-0 v West Ham United), first home match 5 Sep 1903 (2-0 v Northampton Town, 4,438). Runners-up 1907-08 (19-11-8, 49 points); Southern League champions only in 1912-13. Green and white."
+  },
+  {
+    "id": "southend-united",
+    "name": "Southend United",
+    "fullName": "Southend United Football Club",
+    "country": "england",
+    "founded": 1906,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_United_F.C.",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: founded 19 May 1906 at the Blue Boar Hotel (landlord Oliver Trigg called the meeting); player-manager-secretary Bob Jack; seven-year lease of Roots Hall Field, Prittlewell (not the later stadium bought in 1952). Southern League Division Two champions 1906-07 (14-5-3, 58-23, 33) and again 1907-08 (13-3-2, 47-16, 29), promoted in 1908; Division One 12th in 1908-09 and 20th of 22 in 1909-10. Jack left in 1910 for George Molyneux. Football League 1920."
+  },
+  {
+    "id": "coventry-city",
+    "name": "Coventry City",
+    "fullName": "Coventry City Football Club",
+    "country": "england",
+    "founded": 1883,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coventry_City_F.C.",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: founded 13 Aug 1883 as Singers FC by William Stanley and seven colleagues of the Singer cycle works at the Lord Aylesford Inn, Hillfields (George Singer first president). Dowells Field 1884, Stoke Road Ground 1887, Highfield Road from 1899; professional 1892; Birmingham & District League 1894; Coventry City from 1898; limited company July 1907. Elected to Southern League Division One in 1908 (20th of 21 in 1908-09 with 34 points; eighth in 1909-10 of 22); second-season FA Cup quarter-final. Relegated from the Southern League in 1914, Football League 1919."
+  },
+  {
+    "id": "exeter-city",
+    "name": "Exeter City",
+    "fullName": "Exeter City Association Football Club",
+    "country": "england",
+    "founded": 1904,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Exeter_City_F.C.",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: formed 1904 by the merger of Exeter United and St Sidwell's United (the infobox says 1901); first competitive match 10 Sep 1904, 2-1 v 110th Battery RA at St James Park (600), East Devon League then Plymouth & District League for three seasons. Limited company, full-time professional and elected to the Southern League in 1908 (replacing Tottenham Hotspur, who went up to the Football League); sixth in 1908-09 (18-6-16), 18th in 1909-10. Record FA Cup win 14-0 v Weymouth, 3 Oct 1908. Red and white stripes from 12 Nov 1910 (v West Ham, 0-0), after green and white. Toured Brazil in 1914."
+  },
+  {
+    "id": "clapton-orient",
+    "name": "Clapton Orient",
+    "fullName": "Clapton Orient Football Club",
+    "country": "england",
+    "founded": 1881,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C.",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Southern_Football_League"
+    ],
+    "notes": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton)."
+  },
+  {
+    "id": "croydon-common",
+    "name": "Croydon Common",
+    "fullName": "Croydon Common Football Club",
+    "country": "england",
+    "founded": 1897,
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Croydon_Common_F.C.",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: formed 1897 as an amateur church side; turned professional 1907 and joined Southern League Division Two (1907-08 third). Moved in 1908 to The Nest, Selhurst (later Crystal Palace's ground; no opening date given); champions of Division Two in 1908-09 (10-0-2, 67-14, 20 points) and promoted (the club page ties the promotion to 1908; the season tables show it after 1908-09); 21st of 22 in 1909-10 and relegated. Wound up in 1917, the only First Division side not to return after the war."
+  },
+  {
+    "id": "leyton",
+    "name": "Leyton",
+    "fullName": "Leyton Football Club",
+    "country": "england",
+    "founded": 1868,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_F.C.",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Southern_Football_League"
+    ],
+    "notes": "R-76: club dating from 1868 (disbanded several times); South Essex League 1895-96 and 1899-1900, Essex Senior Cup winners 1896-97 to 1902-03, London Senior Cup 1903-04. In Southern League Division Two 1905-06: second (16-6-2, 61-18, 38) and promoted with Crystal Palace; Division One 1906-10: 13th, 19th, 13th, 10th. The page gives no ground or name history for these years."
+  },
+  {
+    "id": "bradford-park-avenue",
+    "name": "Bradford Park Avenue",
+    "fullName": "Bradford Park Avenue Association Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League"
+    ],
+    "notes": "R-76: newly elected to Southern League Division One for 1907-08 (13th, 12-12-14), then elected to the Football League Second Division in 1908 with Tottenham Hotspur (16th in 1908-09). Founding and ground not read."
+  },
+  {
+    "id": "wellingborough",
+    "name": "Wellingborough",
+    "fullName": "Wellingborough Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Elected from the Midland League in 1901 with Northampton Town; Division One 1901-05 (14th, 14th, 14th, 18th of 18 with 5 wins in 1904-05); resigned and relegated in 1905. Not the grammar-school side."
+  },
+  {
+    "id": "west-hampstead",
+    "name": "West Hampstead",
+    "fullName": "West Hampstead Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Newly elected to Division Two 1901-02 (fifth); left at the end of the season (the page is ambiguous)."
+  },
+  {
+    "id": "southern-united",
+    "name": "Southern United",
+    "fullName": "Southern United Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Division Two 1905-06 (sixth, 8-7-9); resigned at the end of the season."
+  },
+  {
+    "id": "hastings-and-st-leonards",
+    "name": "Hastings & St Leonards United",
+    "fullName": "Hastings & St Leonards United Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Elected 1905 as St Leonards United (seventh, 1905-06); renamed Hastings & St Leonards United at the end of that season; fifth 1906-07, fourth 1907-08, second 1908-09 (Division Two), champions of Division Two B 1909-10 and left the league at the season's end."
+  },
+  {
+    "id": "tunbridge-wells-rangers",
+    "name": "Tunbridge Wells Rangers",
+    "fullName": "Tunbridge Wells Rangers Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Elected from the Kent League for 1906-07 (sixth); sixth again in 1907-08, then relegated and resigned."
+  },
+  {
+    "id": "salisbury-city",
+    "name": "Salisbury City",
+    "fullName": "Salisbury City Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Division Two 1906-10 (seventh in 1906-07, seventh in 1907-08, sixth in 1908-09, fourth in Division Two A 1909-10)."
+  },
+  {
+    "id": "royal-engineers-aldershot",
+    "name": "Royal Engineers Aldershot",
+    "fullName": "Royal Engineers (Aldershot) Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Elected to Division Two 1906-07 (11th of 12); resigned afterwards."
+  },
+  {
+    "id": "depot-battalion-re",
+    "name": "Depot Battalion Royal Engineers",
+    "fullName": "Depot Battalion Royal Engineers Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Division Two 1908-09 (third of seven, 8-1-3); left the league at the season's end."
+  },
+  {
+    "id": "2nd-grenadier-guards",
+    "name": "2nd Grenadier Guards",
+    "fullName": "2nd Battalion Grenadier Guards Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Division Two 1908-09 (fourth of seven); resigned."
+  },
+  {
+    "id": "south-farnborough-athletic",
+    "name": "South Farnborough Athletic",
+    "fullName": "South Farnborough Athletic Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Division Two 1908-09 (fifth of seven) and Division Two B 1909-10 (fifth); resigned."
+  },
+  {
+    "id": "ton-pentre",
+    "name": "Ton Pentre",
+    "fullName": "Ton Pentre Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Division Two A 1909-10 (second to Stoke, 4-2-4)."
+  },
+  {
+    "id": "merthyr-town",
+    "name": "Merthyr Town",
+    "fullName": "Merthyr Town Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Division Two A 1909-10 (third, nine matches)."
+  },
+  {
+    "id": "aberdare",
+    "name": "Aberdare",
+    "fullName": "Aberdare Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Division Two A 1909-10 (last, seven matches); left at the season's end."
+  },
+  {
+    "id": "burton-united",
+    "name": "Burton United",
+    "fullName": "Burton United Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Division Two A 1909-10 (fifth, six matches); resigned. The 1906-07 page says Fulham took its Football League place."
+  },
+  {
+    "id": "peterborough-city",
+    "name": "Peterborough City",
+    "fullName": "Peterborough City Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Newly elected to Division Two B 1909-10 (fourth, 4-2-4); left at the season's end."
+  },
+  {
+    "id": "romford",
+    "name": "Romford",
+    "fullName": "Romford Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
+    ],
+    "notes": "R-76: table-only record. Newly elected to Division Two B 1909-10 (last, nine matches, no points); resigned."
+  }
+]
