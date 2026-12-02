@@ -1,0 +1,93 @@
+[
+  {
+    "id": "partick-thistle",
+    "name": "Partick Thistle",
+    "fullName": "Partick Thistle Football Club",
+    "founded": 1876,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Partick_Thistle_F.C."
+    ],
+    "notes": "Formed 1876 in the then independent burgh of Partick, first recorded match a February win over Valencia at Overnewton Park. Moved 'from home to home' (Kelvingrove, Jordanvale, Muirpark, Inchview; no dates read), so no ground is staged for 1888-92. Joined the Scottish Football Alliance in 1891 (not the Scottish League of 1890); first honour the Second Division 1897. Blue with red and white trimmings until 1900. Nicknames The Jags, The Maryhill Magyars. Capped men: William Paul (1889, 1890), John McCorkindale (1891). Origin 'other' is an interpretation."
+  },
+  {
+    "id": "east-stirlingshire",
+    "name": "East Stirlingshire",
+    "fullName": "East Stirlingshire Football Club",
+    "founded": 1881,
+    "country": "scotland",
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
+    ],
+    "notes": "Founded as Bainsford Britannia (infobox 1 October 1880; official formation 1881) by the Bainsford Bluebonnets cricket club, Falkirk; took its present name after its first match in August 1881. Nickname The Shire. Stirlingshire Cup winners four years running from the first final (a 9-0 win v Falkirk in 1888); Scottish Cup quarter-finals 1888-89 and 1890-91; regional leagues 1891-99 (Midland League, Central Combination); elected to the Scottish League second tier in 1900-01. Black and white hoops from 1882. Capped men: Humphrey Jones (Wales, 1889-90), Archibald Ritchie (Scotland, 1891)."
+  },
+  {
+    "id": "chester",
+    "name": "Chester",
+    "fullName": "Chester Football Club",
+    "founded": 1885,
+    "country": "england",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester_City_F.C."
+    ],
+    "notes": "Formed August 1885 by the merger of Chester Rovers and Old King's Scholars at Faulkner Street. Only friendlies and cup ties for the first years; joined The Combination in 1890. This is the 1885 club (the page names no nickname for this era). Capped men for Wales: Bob Lee Roberts and Sam Jones (1890), Ben Lewis (1891)."
+  },
+  {
+    "id": "kilbirnie",
+    "name": "Kilbirnie",
+    "fullName": "Kilbirnie Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilbirnie"
+    ],
+    "notes": "Ayrshire (North Ayrshire) club of the 1880s that supplied Frank Watt to Scotland in 1889, 1890 and 1891 (also Queen's Park and Rangers). Founding date, ground and history not sourced: the Wikipedia page of Kilbirnie Ladeside (founded 1901) is a different, later junior club. Name-only record."
+  },
+  {
+    "id": "montrose",
+    "name": "Montrose",
+    "fullName": "Montrose Football Club",
+    "founded": 1879,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montrose_F.C."
+    ],
+    "notes": "Association rules adopted at the annual meeting of 13 October 1879 (earlier clubs 1871 and 8 September 1877); first match v Arbroath Wanderers 8 November 1879 (lost 0-4). Links Park (present ground) from 1887 on land rented from the Auld Kirk. Scottish Cup debut 1887 (7-5 at Broughty); beat Aberdeen by 1890; first trophy the Forfarshire Cup in 1892 (5-3 v Dundee East End). Joined the Scottish League only in 1923. Nickname The Gable Endies. Alexander Keiller (spelt Keillor on the page) was the first Montrose man capped (1891); George Bowman capped 1892."
+  },
+  {
+    "id": "hurlford",
+    "name": "Hurlford",
+    "fullName": "Hurlford Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hurlford",
+      "https://en.wikipedia.org/wiki/Hurlford_United_F.C."
+    ],
+    "notes": "Ayrshire village club of the 1880s-90s, supplier of David Black (Scotland, 1889) and Thomas Hamilton (1891). Founding and ground not sourced; Hurlford United (page infobox 1912, Blair Park) is a later club and is not claimed as its successor. Name-only record."
+  },
+  {
+    "id": "builth",
+    "name": "Builth",
+    "fullName": "Builth Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Builth_Wells"
+    ],
+    "notes": "Breconshire (Builth Wells) club that supplied the forward Edmund Gwynne Howell to Wales in 1890 and 1891. The Wikipedia page of Builth Wells names only the modern Builth Wells F.C.; no founding date or ground for the 1888-92 club was found. Name-only record."
+  },
+  {
+    "id": "kettering",
+    "name": "Kettering",
+    "fullName": "Kettering Football Club",
+    "founded": 1872,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
+    ],
+    "notes": "Founded 1872 as Kettering FC; first at North Park, then Green Lane (move date not given), Rockingham Road only from 1897. Joined the Midland League in 1892 per its own page (R-08 listed 1891-92); champions 1895-96. Nickname The Poppies. Won the Northamptonshire Senior Cup in 1883-84. Albert Peters and Harry Dixon played for Kettering in a Rest XI v Leicester Fosse (R-33). No capped man 1888-92 was found for Kettering; the club is staged as asked."
+  }
+]
