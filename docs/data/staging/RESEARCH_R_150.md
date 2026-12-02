@@ -33,3 +33,21 @@ Great Britain 1948: Busby is the manager on both pages (his person record matt-b
 1. The 1952 teams' squads not read (Brazil, Italy, Austria, Denmark, Poland, Turkey, Egypt, Great Britain) and the 1948 teams without squads (Italy, Netherlands, France, Turkey, Austria) with their clubs.
 2. The 1954 World Cup (Switzerland) with XIs, Hungary's Golden Team lost final.
 3. The missing men and clubs of the gap list: Vasas, Dorogi Bányász, Vojvodina, Spartak Subotica, VVS Moscow, Dinamo Tbilisi, Zenit Leningrad (1952 USSR men), and the Finnish places.
+
+## Fold (R-150, 2026-12-02)
+- `incoming/R-150/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 43 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 137 new, 0 identical, 5 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948/squads.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952/squads.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `gunnar-gren-1920` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `nils-liedholm-1922` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bertil-nordahl-1917` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gunnar-nordahl-1921` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `stig-nystrom-1919` differs from the top-level record (top-level kept, sources/notes merged)

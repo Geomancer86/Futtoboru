@@ -474,3 +474,4 @@
 - 2026-12-02 · MERGE · R-147 @ 726bd089 (Spain 1940-50) and R-146 @ a32f4947 (Western Europe 1935-50), folded; validate 0 errors. CLAIM R-149 Scandinavia 1900-50, R-150 Olympics 1948+1952.
 - 2026-12-02 · MERGE · R-148 @ ab42b935, folded (47 corrections, 3 merges) · births sweep 3; Wikidata births ceiling reached, sweeps stopped; validate 0 errors. CLAIM R-151 Portugal 1914-50.
 - 2026-12-02 · MERGE · R-149 @ 1a3da4df, folded · Scandinavia 1900-50; sports-strike event marked unverified; validate 0 errors. CLAIM R-152 North and Central America 1900-50.
+- 2026-12-02 · MERGE · R-150 @ 09650be9, folded · Olympics 1948 + 1952; validate 0 errors. CLAIM R-153 Eastern Europe 1914-50.

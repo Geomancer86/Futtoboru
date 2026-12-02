@@ -80263,5 +80263,35 @@
       "https://en.wikipedia.org/wiki/Arthur_Cartlidge"
     ],
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1948-0802-italy-v-united-states",
+    "field": "notes",
+    "new": "R-140: Italy match, 1948-08-02: Italy 9-0 United States, Griffin Park, Brentford, 1948 Olympics, first round, attendance 20,000, referee Charles de la Salle (France). Scorers: Italy: Pernigo (4), Stellin (pen.), Turconi, Cavigioli (2), Caprile. | R-150 (en.wikipedia 'Football at the 1948 Summer Olympics'): first round, Griffin Park, Brentford; scorers with minutes: Pernigo 2', 57', 88', 90'; Stellin 25' (pen.); Turconi 46'; Cavigioli 72', 87'; Caprile 90'. No line-ups printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1948-0805-denmark-v-italy",
+    "field": "notes",
+    "new": "R-140: Italy match, 1948-08-05: Denmark 5-3 Italy, Arsenal Stadium, Highbury, 1948 Olympics, quarter-final, attendance 25,000, referee William Ling (England). Scorers: Denmark: Hansen (4), Ploger. Italy: Cavigioli, Caprile, Pernigo. | R-150: quarter-final, Arsenal Stadium (Highbury); scorers with minutes: Denmark: John Hansen 30', 53', 74', 82'; Pløger 84'; Italy: Cavigioli 49'; Caprile 67'; Pernigo 81' (the Swedish page prints Caprile 50', 67'). Denmark then lost the semi-final 4-2 to Sweden and won bronze, beating Great Britain 5-3. No line-ups printed. Source: en.wikipedia 'Football at the 1948 Summer Olympics'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1948-0726-netherlands-v-ireland",
+    "field": "notes",
+    "new": "R-139: Netherlands 3-1 Ireland, 1948-07-26, Portsmouth (England) (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Olympic Games preliminary round. Goals: Netherlands: Wilkes 1' and 74', Roosenburg 11'; Ireland: O'Kelly 52'. Attendance 8,000; referee Reader (England). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played. | R-150: preliminary round, Fratton Park, Portsmouth, 8,000, referee George Reader (Great Britain); scorers: Netherlands: Wilkes 1', 74'; Roosenburg 11'; Ireland: 'Smith' 52' on the en page, Brendan O'Kelly 52' on the Swedish page (as R-139). The Netherlands lost the first round to Great Britain 4-3 after extra time (31 July). Source: en.wikipedia 'Football at the 1948 Summer Olympics'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+    ],
+    "applied": true
   }
 ]

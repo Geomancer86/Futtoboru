@@ -161058,9 +161058,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q110111",
-      "https://en.wikipedia.org/wiki/Gunnar_Nordahl"
+      "https://en.wikipedia.org/wiki/Gunnar_Nordahl",
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
-    "notes": "R-149: born in Hörnefors, died 15 September 1995 in Alghero; Hörnefors IF 1937-40, Degerfors IF 1940-44, IFK Norrköping 1944-49 (top scorer of Allsvenskan 1942-43, 1944-45, 1945-46 and 1947-48), AC Milan 1949-56 (from 22 January 1949), Roma 1956-58, Karlstad BIK 1959-60; 33 caps and 43 goals for Sweden 1942-48; Olympic gold 1948."
+    "notes": "R-149: born in Hörnefors, died 15 September 1995 in Alghero; Hörnefors IF 1937-40, Degerfors IF 1940-44, IFK Norrköping 1944-49 (top scorer of Allsvenskan 1942-43, 1944-45, 1945-46 and 1947-48), AC Milan 1949-56 (from 22 January 1949), Roma 1956-58, Karlstad BIK 1959-60; 33 caps and 43 goals for Sweden 1942-48; Olympic gold 1948. R-150: Sweden 1948 Olympic football squad (main), club printed 'IFK Norrköping'; birth as printed on the squads page."
   },
   {
     "id": "bertil-nordahl-1917",
@@ -161071,9 +161072,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q183274",
-      "https://en.wikipedia.org/wiki/Bertil_Nordahl"
+      "https://en.wikipedia.org/wiki/Bertil_Nordahl",
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
-    "notes": "R-149: born in Hörnefors, died 1 December 1998 in Degerfors; Hörnefors IF 1936-42, Degerfors IF 1942-49, Atalanta 1949-51, Degerfors IF 1951-52; 15 caps 1945-48; Olympic gold 1948. Brother of Knut and Gunnar."
+    "notes": "R-149: born in Hörnefors, died 1 December 1998 in Degerfors; Hörnefors IF 1936-42, Degerfors IF 1942-49, Atalanta 1949-51, Degerfors IF 1951-52; 15 caps 1945-48; Olympic gold 1948. Brother of Knut and Gunnar. R-150: Sweden 1948 Olympic football squad (main), club printed 'Degerfors IF'; birth as printed on the squads page."
   },
   {
     "id": "gunnar-gren-1920",
@@ -161084,9 +161086,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q314511",
-      "https://en.wikipedia.org/wiki/Gre-No-Li"
+      "https://en.wikipedia.org/wiki/Gre-No-Li",
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
-    "notes": "R-149: Allsvenskan top scorer 1946-47 (18 goals, IFK Göteborg); left IFK Göteborg in 1949 for AC Milan (Gre-No-Li)."
+    "notes": "R-149: Allsvenskan top scorer 1946-47 (18 goals, IFK Göteborg); left IFK Göteborg in 1949 for AC Milan (Gre-No-Li). R-150: Sweden 1948 Olympic football squad (main), club printed 'IFK Göteborg'; birth as printed on the squads page."
   },
   {
     "id": "nils-liedholm-1922",
@@ -161097,9 +161100,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q312633",
-      "https://en.wikipedia.org/wiki/Gre-No-Li"
+      "https://en.wikipedia.org/wiki/Gre-No-Li",
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
-    "notes": "R-149: joined AC Milan in summer 1949 with Gren (Gre-No-Li); captained Milan 1956-61 per the en Gre-No-Li page."
+    "notes": "R-149: joined AC Milan in summer 1949 with Gren (Gre-No-Li); captained Milan 1956-61 per the en Gre-No-Li page. R-150: Sweden 1948 Olympic football squad (main), club printed 'IFK Norrköping'; birth as printed on the squads page."
   },
   {
     "id": "filip-johansson-1902",
@@ -161175,9 +161179,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q361736",
-      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Allsvenskan"
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
-    "notes": "R-149: IK Brage, top scorer of Allsvenskan 1940-41 with 17 goals."
+    "notes": "R-149: IK Brage, top scorer of Allsvenskan 1940-41 with 17 goals. R-150: Sweden 1948 Olympic football squad (stand-by), club printed 'Djurgårdens IF'; birth as printed on the squads page."
   },
   {
     "id": "ove-andersson-1916",
@@ -161253,5 +161258,1649 @@
       "https://en.wikipedia.org/wiki/1938%E2%80%9339_Allsvenskan"
     ],
     "notes": "R-149: Örgryte IS, joint top scorer of Allsvenskan 1938-39 with 16 goals; no Wikidata footballer with this exact English label was found, birth year is the 1865 placeholder."
+  },
+  {
+    "id": "henry-carlsson-1917",
+    "firstName": "Henry",
+    "lastName": "Carlsson",
+    "born": "1917-10-29",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1948 Olympic football squad (main), club printed 'AIK'; birth as printed on the squads page."
+  },
+  {
+    "id": "borje-leander-1918",
+    "firstName": "Börje",
+    "lastName": "Leander",
+    "born": "1918-03-07",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1948 Olympic football squad (main), club printed 'AIK'; birth as printed on the squads page."
+  },
+  {
+    "id": "kjell-rosen-1921",
+    "firstName": "Kjell",
+    "lastName": "Rosén",
+    "born": "1921-04-24",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1948 Olympic football squad (main), club printed 'Malmö FF'; birth as printed on the squads page."
+  },
+  {
+    "id": "birger-rosengren-1917",
+    "firstName": "Birger",
+    "lastName": "Rosengren",
+    "born": "1917-10-29",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1948 Olympic football squad (main), club printed 'IFK Norrköping'; birth as printed on the squads page."
+  },
+  {
+    "id": "par-bengtsson-1921",
+    "firstName": "Pär",
+    "lastName": "Bengtsson",
+    "born": "1921-07-21",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1948 Olympic football squad (stand-by), club printed 'IF Elfsborg'; birth as printed on the squads page."
+  },
+  {
+    "id": "rune-emanuelsson-1923",
+    "firstName": "Rune",
+    "lastName": "Emanuelsson",
+    "born": "1923-10-08",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1948 Olympic football squad (stand-by), club printed 'IFK Göteborg'; birth as printed on the squads page."
+  },
+  {
+    "id": "john-hansen-1924",
+    "firstName": "John",
+    "lastName": "Hansen",
+    "born": "1924-06-24",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'BK Frem'; birth as printed on the squads page."
+  },
+  {
+    "id": "karl-aage-hansen-1921",
+    "firstName": "Karl Aage",
+    "lastName": "Hansen",
+    "born": "1921-07-04",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'AB'; birth as printed on the squads page."
+  },
+  {
+    "id": "ivan-jensen-1922",
+    "firstName": "Ivan",
+    "lastName": "Jensen",
+    "born": "1922-11-10",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'AB'; birth as printed on the squads page."
+  },
+  {
+    "id": "viggo-jensen-1921",
+    "firstName": "Viggo",
+    "lastName": "Jensen",
+    "born": "1921-03-29",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'Esbjerg fB'; birth as printed on the squads page."
+  },
+  {
+    "id": "knud-lundberg-1920",
+    "firstName": "Knud",
+    "lastName": "Lundberg",
+    "born": "1920-05-14",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'AB'; birth as printed on the squads page."
+  },
+  {
+    "id": "eigil-nielsen-1918",
+    "firstName": "Eigil",
+    "lastName": "Nielsen",
+    "born": "1918-09-15",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'KB'; birth as printed on the squads page."
+  },
+  {
+    "id": "knud-b-rge-overgaard-1918",
+    "firstName": "Knud Børge",
+    "lastName": "Overgaard",
+    "born": "1918-03-21",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'B 93'; birth as printed on the squads page."
+  },
+  {
+    "id": "axel-pilmark-1925",
+    "firstName": "Axel",
+    "lastName": "Pilmark",
+    "born": "1925-11-23",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'KB'; birth as printed on the squads page."
+  },
+  {
+    "id": "johannes-pl-ger-1922",
+    "firstName": "Johannes",
+    "lastName": "Pløger",
+    "born": "1922-04-03",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'BK Frem'; birth as printed on the squads page."
+  },
+  {
+    "id": "carl-aage-pr-st-1922",
+    "firstName": "Carl Aage",
+    "lastName": "Præst",
+    "born": "1922-02-26",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'ØB'; birth as printed on the squads page."
+  },
+  {
+    "id": "holger-seebach-1922",
+    "firstName": "Holger",
+    "lastName": "Seebach",
+    "born": "1922-03-17",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'AB'; birth as printed on the squads page."
+  },
+  {
+    "id": "j-rgen-leschly-s-rensen-1922",
+    "firstName": "Jørgen Leschly",
+    "lastName": "Sørensen",
+    "born": "1922-09-24",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'Odense Boldklub'; birth as printed on the squads page."
+  },
+  {
+    "id": "dion-rnvold-1921",
+    "firstName": "Dion",
+    "lastName": "Ørnvold",
+    "born": "1921-10-17",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (main), club printed 'KB'; birth as printed on the squads page."
+  },
+  {
+    "id": "knud-bastrup-birk-1919",
+    "firstName": "Knud",
+    "lastName": "Bastrup-Birk",
+    "born": "1919-12-12",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (stand-by), club printed 'AB'; birth as printed on the squads page."
+  },
+  {
+    "id": "hans-colberg-1921",
+    "firstName": "Hans",
+    "lastName": "Colberg",
+    "born": "1921-12-14",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (stand-by), club printed 'BK Frem'; birth as printed on the squads page."
+  },
+  {
+    "id": "edvin-hansen-1920",
+    "firstName": "Edvin",
+    "lastName": "Hansen",
+    "born": "1920-01-21",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (stand-by), club printed 'Køge BK'; birth as printed on the squads page."
+  },
+  {
+    "id": "j-rgen-wagner-hansen-1925",
+    "firstName": "Jørgen Wagner",
+    "lastName": "Hansen",
+    "born": "1925-09-15",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (stand-by), club printed 'KB'; birth as printed on the squads page."
+  },
+  {
+    "id": "erik-kuld-jensen-1925",
+    "firstName": "Erik Kuld",
+    "lastName": "Jensen",
+    "born": "1925-06-10",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (stand-by), club printed 'AGF'; birth as printed on the squads page."
+  },
+  {
+    "id": "ove-jensen-1919",
+    "firstName": "Ove",
+    "lastName": "Jensen",
+    "born": "1919-11-07",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (stand-by), club printed 'B 93'; birth as printed on the squads page."
+  },
+  {
+    "id": "per-knudsen-1925",
+    "firstName": "Per",
+    "lastName": "Knudsen",
+    "born": "1925-06-02",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (stand-by), club printed 'AGF'; birth as printed on the squads page."
+  },
+  {
+    "id": "poul-petersen-1921",
+    "firstName": "Poul",
+    "lastName": "Petersen",
+    "born": "1921-04-11",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (stand-by), club printed 'AB'; birth as printed on the squads page."
+  },
+  {
+    "id": "erling-s-rensen-1920",
+    "firstName": "Erling",
+    "lastName": "Sørensen",
+    "born": "1920-10-29",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Denmark 1948 Olympic football squad (stand-by), club printed 'BK Frem'; birth as printed on the squads page."
+  },
+  {
+    "id": "andy-aitken-1919",
+    "firstName": "Andy",
+    "lastName": "Aitken",
+    "born": "1919-10-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Queen's Park'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "bill-amor-1919",
+    "firstName": "Bill",
+    "lastName": "Amor",
+    "born": "1919-11-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Reading'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "john-boyd-1926",
+    "firstName": "John",
+    "lastName": "Boyd",
+    "born": "1926-09-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Queen's Park'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "angus-carmichael-1925",
+    "firstName": "Angus",
+    "lastName": "Carmichael",
+    "born": "1925-06-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Queen's Park'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "frank-donovan-1919",
+    "firstName": "Frank",
+    "lastName": "Donovan",
+    "born": "1919-02-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Pembroke Borough'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "eric-fright-1917",
+    "firstName": "Eric",
+    "lastName": "Fright",
+    "born": "1917-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Bromley'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "bob-hardisty-1921",
+    "firstName": "Bob",
+    "lastName": "Hardisty",
+    "born": "1921-12-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Darlington'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "thomas-hopper-1915",
+    "firstName": "Thomas",
+    "lastName": "Hopper",
+    "born": "1915-04-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Bromley'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "dennis-kelleher-1918",
+    "firstName": "Dennis",
+    "lastName": "Kelleher",
+    "born": "1918-11-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Barnet'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "eric-lee-1922",
+    "firstName": "Eric",
+    "lastName": "Lee",
+    "born": "1922-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Chester City'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "gwyn-manning-1915",
+    "firstName": "Gwyn",
+    "lastName": "Manning",
+    "born": "1915-08-19",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Troedyrhiw'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "kevin-mcalinden-1913",
+    "firstName": "Kevin",
+    "lastName": "McAlinden",
+    "born": "1913-11-17",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Belfast Celtic'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "douglas-mcbain-1924",
+    "firstName": "Douglas",
+    "lastName": "McBain",
+    "born": "1924-09-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Queen of the South'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "james-mccoll-1924",
+    "firstName": "James",
+    "lastName": "McColl",
+    "born": "1924-11-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Queen's Park'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "harold-mcilvenny-1922",
+    "firstName": "Harold",
+    "lastName": "McIlvenny",
+    "born": "1922-10-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Bradford Park Avenue'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "charles-neale-1917",
+    "firstName": "Charles",
+    "lastName": "Neale",
+    "born": "1917-02-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Walton & Hersham'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "jack-rawlings-1923",
+    "firstName": "Jack",
+    "lastName": "Rawlings",
+    "born": "1923-06-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Enfield'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "ronnie-simpson-1930",
+    "firstName": "Ronnie",
+    "lastName": "Simpson",
+    "born": "1930-10-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Queen's Park'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "david-letham-1922",
+    "firstName": "David",
+    "lastName": "Letham",
+    "born": "1922-05-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (stand-by), club printed 'Queen's Park'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "ronald-phipps-1865",
+    "firstName": "Ronald",
+    "lastName": "Phipps",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (stand-by), club printed 'Barnet'; birth as printed on the squads page (none printed: 1865 placeholder). Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "doug-smith-1865",
+    "firstName": "Doug",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Great Britain 1948 Olympic football squad (stand-by), club printed 'Barry AFC'; birth as printed on the squads page (none printed: 1865 placeholder). Great Britain is staged under the country of his club; nationality not read."
+  },
+  {
+    "id": "miroslav-brozovic-1917",
+    "firstName": "Miroslav",
+    "lastName": "Brozović",
+    "born": "1917-08-26",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (main), club printed 'Partizan'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "zvonimir-cimermancic-1917",
+    "firstName": "Zvonimir",
+    "lastName": "Cimermančić",
+    "born": "1917-08-26",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (main), club printed 'Dinamo Zagreb'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "ljubomir-lovric-1920",
+    "firstName": "Ljubomir",
+    "lastName": "Lovrić",
+    "born": "1920-05-28",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (main), club printed 'Red Star Belgrade'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "franjo-sostaric-1919",
+    "firstName": "Franjo",
+    "lastName": "Šoštarić",
+    "born": "1919-08-01",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (main), club printed 'Partizan'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "franjo-wolfl-1918",
+    "firstName": "Franjo",
+    "lastName": "Wölfl",
+    "born": "1918-05-18",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (main), club printed 'Dinamo Zagreb'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "ivan-jazbinsek-1914",
+    "firstName": "Ivan",
+    "lastName": "Jazbinšek",
+    "born": "1914-08-09",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (stand-by), club printed 'Dinamo Zagreb'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "ratko-kacijan-1917",
+    "firstName": "Ratko",
+    "lastName": "Kacijan",
+    "born": "1917-01-18",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (stand-by), club printed 'Dinamo Zagreb'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "frane-matosic-1918",
+    "firstName": "Frane",
+    "lastName": "Matošić",
+    "born": "1918-11-25",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (stand-by), club printed 'Hajduk Split'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "aleksandar-petrovic-1914",
+    "firstName": "Aleksandar",
+    "lastName": "Petrović",
+    "born": "1914-09-08",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (stand-by), club printed 'Red Star Belgrade'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "josip-takac-1919",
+    "firstName": "Josip",
+    "lastName": "Takač",
+    "born": "1919-09-14",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1948 Olympic football squad (stand-by), club printed 'Spartak Subotica'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "jozsef-bozsik-1925",
+    "firstName": "József",
+    "lastName": "Bozsik",
+    "born": "1925-11-28",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Budapest Honvéd FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "laszlo-budai-1928",
+    "firstName": "László",
+    "lastName": "Budai",
+    "born": "1928-07-19",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Budapest Honvéd FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "jeno-buzanszky-1925",
+    "firstName": "Jenő",
+    "lastName": "Buzánszky",
+    "born": "1925-05-04",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Dorogi Bányász'; birth as printed on the squads page."
+  },
+  {
+    "id": "lajos-csordas-1932",
+    "firstName": "Lajos",
+    "lastName": "Csordás",
+    "born": "1932-10-06",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Vasas SC'; birth as printed on the squads page."
+  },
+  {
+    "id": "zoltan-czibor-1929",
+    "firstName": "Zoltán",
+    "lastName": "Czibor",
+    "born": "1929-08-23",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Csepel SC'; birth as printed on the squads page."
+  },
+  {
+    "id": "jeno-dalnoki-1932",
+    "firstName": "Jenő",
+    "lastName": "Dálnoki",
+    "born": "1932-12-12",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Ferencvárosi TC'; birth as printed on the squads page."
+  },
+  {
+    "id": "gyula-grosics-1926",
+    "firstName": "Gyula",
+    "lastName": "Grosics",
+    "born": "1926-02-04",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Budapest Honvéd FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "nandor-hidegkuti-1922",
+    "firstName": "Nándor",
+    "lastName": "Hidegkuti",
+    "born": "1922-03-03",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'MTK Hungária FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "sandor-kocsis-1929",
+    "firstName": "Sándor",
+    "lastName": "Kocsis",
+    "born": "1929-09-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Budapest Honvéd FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "imre-kovacs-1921",
+    "firstName": "Imre",
+    "lastName": "Kovács",
+    "born": "1921-11-26",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'MTK Hungária FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "mihaly-lantos-1928",
+    "firstName": "Mihály",
+    "lastName": "Lantos",
+    "born": "1928-09-29",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'MTK Hungária FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "gyula-lorant-1923",
+    "firstName": "Gyula",
+    "lastName": "Lóránt",
+    "born": "1923-02-06",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Budapest Honvéd FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "peter-palotas-1929",
+    "firstName": "Péter",
+    "lastName": "Palotás",
+    "born": "1929-06-27",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'MTK Hungária FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "ferenc-puskas-1927",
+    "firstName": "Ferenc",
+    "lastName": "Puskás",
+    "born": "1927-04-02",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'Budapest Honvéd FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "jozsef-zakarias-1924",
+    "firstName": "József",
+    "lastName": "Zakariás",
+    "born": "1924-03-25",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (main), club printed 'MTK Hungária FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "janos-borzsei-1921",
+    "firstName": "János",
+    "lastName": "Börzsei",
+    "born": "1921-10-09",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (stand-by), club printed 'Újpest FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "sandor-geller-1925",
+    "firstName": "Sándor",
+    "lastName": "Gellér",
+    "born": "1925-07-12",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (stand-by), club printed 'MTK Hungária FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "geza-henni-1926",
+    "firstName": "Géza",
+    "lastName": "Henni",
+    "born": "1926",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (stand-by), club printed 'Újpest FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "ferenc-szojka-1931",
+    "firstName": "Ferenc",
+    "lastName": "Szojka",
+    "born": "1931",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (stand-by), club printed 'Salgótarjáni BTC'; birth as printed on the squads page."
+  },
+  {
+    "id": "janos-varga-1932",
+    "firstName": "János",
+    "lastName": "Varga",
+    "born": "1932-05-19",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Hungary 1952 Olympic football squad (stand-by), club printed 'Dorogi FC'; birth as printed on the squads page."
+  },
+  {
+    "id": "vujadin-boskov-1931",
+    "firstName": "Vujadin",
+    "lastName": "Boškov",
+    "born": "1931-05-16",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'Vojvodina'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "vladimir-conc-1928",
+    "firstName": "Vladimir",
+    "lastName": "Čonč",
+    "born": "1928-01-13",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'Lokomotiva'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "tomislav-crnkovic-1929",
+    "firstName": "Tomislav",
+    "lastName": "Crnković",
+    "born": "1929-06-17",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'Dinamo Zagreb'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "dusan-cvetkovic-1924",
+    "firstName": "Dušan",
+    "lastName": "Cvetković",
+    "born": "1924",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'BSK Beograd'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "milorad-diskic-1925",
+    "firstName": "Milorad",
+    "lastName": "Diskić",
+    "born": "1925",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'Red Star Belgrade'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "slavko-lustica-1923",
+    "firstName": "Slavko",
+    "lastName": "Luštica",
+    "born": "1923-01-11",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'Hajduk Split'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "zdravko-rajkov-1927",
+    "firstName": "Zdravko",
+    "lastName": "Rajkov",
+    "born": "1927-12-05",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'Vojvodina'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "branko-zebec-1929",
+    "firstName": "Branko",
+    "lastName": "Zebec",
+    "born": "1929-05-17",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'Partizan'; birth as printed on the squads page. Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "branko-kralj-1865",
+    "firstName": "Branko",
+    "lastName": "Kralj",
+    "born": "1865",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'none printed'; birth as printed on the squads page (none printed: 1865 placeholder). Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "nikola-radovic-1865",
+    "firstName": "Nikola",
+    "lastName": "Radović",
+    "born": "1865",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Yugoslavia 1952 Olympic football squad (squad), club printed 'none printed'; birth as printed on the squads page (none printed: 1865 placeholder). Yugoslavia is staged as serbia (proposal 8)."
+  },
+  {
+    "id": "olof-ahlund-1920",
+    "firstName": "Olof",
+    "lastName": "Åhlund",
+    "born": "1920-08-22",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1952 Olympic football squad (squad), club printed 'Degerfors IF'; birth as printed on the squads page."
+  },
+  {
+    "id": "sylve-bengtsson-1930",
+    "firstName": "Sylve",
+    "lastName": "Bengtsson",
+    "born": "1930-07-02",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1952 Olympic football squad (squad), club printed 'Helsingborgs IF'; birth as printed on the squads page."
+  },
+  {
+    "id": "yngve-brodd-1930",
+    "firstName": "Yngve",
+    "lastName": "Brodd",
+    "born": "1930-06-09",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1952 Olympic football squad (squad), club printed 'Örebro SK'; birth as printed on the squads page."
+  },
+  {
+    "id": "bengt-gustavsson-1928",
+    "firstName": "Bengt",
+    "lastName": "Gustavsson",
+    "born": "1928-01-13",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1952 Olympic football squad (squad), club printed 'IFK Norrköping'; birth as printed on the squads page."
+  },
+  {
+    "id": "holger-hansson-1927",
+    "firstName": "Holger",
+    "lastName": "Hansson",
+    "born": "1927-01-26",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1952 Olympic football squad (squad), club printed 'IFK Göteborg'; birth as printed on the squads page."
+  },
+  {
+    "id": "gosta-lindh-1924",
+    "firstName": "Gösta",
+    "lastName": "Lindh",
+    "born": "1924-02-08",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1952 Olympic football squad (squad), club printed 'Örebro SK'; birth as printed on the squads page."
+  },
+  {
+    "id": "gosta-lofgren-1923",
+    "firstName": "Gösta",
+    "lastName": "Löfgren",
+    "born": "1923-08-29",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1952 Olympic football squad (squad), club printed 'Motala AIF'; birth as printed on the squads page."
+  },
+  {
+    "id": "gosta-sandberg-1932",
+    "firstName": "Gösta",
+    "lastName": "Sandberg",
+    "born": "1932-08-06",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Sweden 1952 Olympic football squad (squad), club printed 'Djurgårdens IF'; birth as printed on the squads page."
+  },
+  {
+    "id": "hans-eberle-1925",
+    "firstName": "Hans",
+    "lastName": "Eberle",
+    "born": "1925-09-28",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'SSV Ulm 1846'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "kurt-ehrmann-1922",
+    "firstName": "Kurt",
+    "lastName": "Ehrmann",
+    "born": "1922-06-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'Karlsruher FV'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "erich-gleixner-1920",
+    "firstName": "Erich",
+    "lastName": "Gleixner",
+    "born": "1920-04-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'VfL Osnabrück'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "ludwig-hinterstocker-1931",
+    "firstName": "Ludwig",
+    "lastName": "Hinterstocker",
+    "born": "1931-04-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'FC Traunstein'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "herbert-jager-1926",
+    "firstName": "Herbert",
+    "lastName": "Jäger",
+    "born": "1926-02-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'Cronenberger SC'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "karl-klug-1925",
+    "firstName": "Karl",
+    "lastName": "Klug",
+    "born": "1925-04-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'Spielvereinigung Sterkrade 06/07'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "matthias-mauritz-1924",
+    "firstName": "Matthias",
+    "lastName": "Mauritz",
+    "born": "1924-11-13",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'Fortuna Düsseldorf'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "alfred-post-1926",
+    "firstName": "Alfred",
+    "lastName": "Post",
+    "born": "1926-08-20",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'Rheydter Spielverein'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "herbert-schafer-1927",
+    "firstName": "Herbert",
+    "lastName": "Schäfer",
+    "born": "1927-08-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'Sportfreunde Siegen'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "rudolf-schonbeck-1919",
+    "firstName": "Rudolf",
+    "lastName": "Schönbeck",
+    "born": "1919-08-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'FC St. Pauli'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "willi-schroder-1928",
+    "firstName": "Willi",
+    "lastName": "Schröder",
+    "born": "1928-12-28",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'ATSV 1860 Bremen'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "kurt-sommerlatt-1928",
+    "firstName": "Kurt",
+    "lastName": "Sommerlatt",
+    "born": "1928-12-25",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'Karlsruher FC Phönix'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "georg-stollenwerk-1930",
+    "firstName": "Georg",
+    "lastName": "Stollenwerk",
+    "born": "1930-12-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'Düren 99'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "johann-zeitler-1927",
+    "firstName": "Johann",
+    "lastName": "Zeitler",
+    "born": "1927-04-30",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (main), club printed 'VfB Bayreuth'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "josef-bensch-1920",
+    "firstName": "Josef",
+    "lastName": "Bensch",
+    "born": "1920-06-29",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (stand-by), club printed 'TuS Lübbecke'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "georg-bogert-1928",
+    "firstName": "Georg",
+    "lastName": "Bogert",
+    "born": "1928-09-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (stand-by), club printed 'VfR Wormatia Worms'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "walter-brech-1927",
+    "firstName": "Walter",
+    "lastName": "Brech",
+    "born": "1927-01-31",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (stand-by), club printed 'TuS Konz'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "hannes-kirk-1924",
+    "firstName": "Hannes",
+    "lastName": "Kirk",
+    "born": "1924-03-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (stand-by), club printed 'SV Werder Bremen'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "gert-schuster-1865",
+    "firstName": "Gert",
+    "lastName": "Schuster",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (stand-by), club printed '1. FC Eislingen'; birth as printed on the squads page (none printed: 1865 placeholder). West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "heinz-wittig-1921",
+    "firstName": "Heinz",
+    "lastName": "Wittig",
+    "born": "1921-12-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: West Germany 1952 Olympic football squad (stand-by), club printed 'VfL Neustadt bei Coburg'; birth as printed on the squads page. West Germany is staged as germany (no core country)."
+  },
+  {
+    "id": "anatoli-bashashkin-1924",
+    "firstName": "Anatoli",
+    "lastName": "Bashashkin",
+    "born": "1924-02-23",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'CDSA Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "konstantin-beskov-1920",
+    "firstName": "Konstantin",
+    "lastName": "Beskov",
+    "born": "1920-11-18",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'Dynamo Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "vsevolod-bobrov-1922",
+    "firstName": "Vsevolod",
+    "lastName": "Bobrov",
+    "born": "1922-12-01",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'VVS Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "avtandil-chkuaseli-1931",
+    "firstName": "Avtandil",
+    "lastName": "Chkuaseli",
+    "born": "1931-12-31",
+    "country": "georgia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'Dinamo Tbilisi'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "avtandil-gogoberidze-1922",
+    "firstName": "Avtandil",
+    "lastName": "Gogoberidze",
+    "born": "1922-08-03",
+    "country": "georgia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'Dinamo Tbilisi'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "anatoli-ilyin-1931",
+    "firstName": "Anatoli",
+    "lastName": "Ilyin",
+    "born": "1931-06-27",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'Spartak Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "leonid-ivanov-1921",
+    "firstName": "Leonid",
+    "lastName": "Ivanov",
+    "born": "1921-07-25",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'Zenit Leningrad'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "konstantin-krizhevsky-1926",
+    "firstName": "Konstantin",
+    "lastName": "Krizhevsky",
+    "born": "1926-02-20",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'VVS Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "fridrikh-maryutin-1924",
+    "firstName": "Fridrikh",
+    "lastName": "Maryutin",
+    "born": "1924-10-07",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'Zenit Leningrad'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "igor-netto-1930",
+    "firstName": "Igor",
+    "lastName": "Netto",
+    "born": "1930-01-09",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'Spartak Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "valentin-nikolayev-1921",
+    "firstName": "Valentin",
+    "lastName": "Nikolayev",
+    "born": "1921-08-16",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'CDSA Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "yuri-nyrkov-1924",
+    "firstName": "Yuri",
+    "lastName": "Nyrkov",
+    "born": "1924-07-29",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'CDSA Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "aleksandr-petrov-1925",
+    "firstName": "Aleksandr",
+    "lastName": "Petrov",
+    "born": "1925-09-27",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'CDSA Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "aleksandr-tenyagin-1927",
+    "firstName": "Aleksandr",
+    "lastName": "Tenyagin",
+    "born": "1927-08-22",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'Dynamo Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "vasili-trofimov-1919",
+    "firstName": "Vasili",
+    "lastName": "Trofimov",
+    "born": "1919-01-07",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (main), club printed 'Dynamo Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "giorgi-antadze-1920",
+    "firstName": "Giorgi",
+    "lastName": "Antadze",
+    "born": "1920-09-09",
+    "country": "georgia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (stand-by), club printed 'Dinamo Tbilisi'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "agustin-gomez-pagola-1922",
+    "firstName": "Agustín",
+    "lastName": "Gómez Pagóla",
+    "born": "1922-11-18",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (stand-by), club printed 'Torpedo Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "vladimir-nikanorov-1917",
+    "firstName": "Vladimir",
+    "lastName": "Nikanorov",
+    "born": "1917-07-14",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (stand-by), club printed 'CDSA Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "vladimir-margania-1928",
+    "firstName": "Vladimir",
+    "lastName": "Margania",
+    "born": "1928-02-08",
+    "country": "georgia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (stand-by), club printed 'Dinamo Tbilisi'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "vladimir-zyablikov-1925",
+    "firstName": "Vladimir",
+    "lastName": "Zyablikov",
+    "born": "1925-07-05",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-150: Soviet Union 1952 Olympic football squad (stand-by), club printed 'Dynamo Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
   }
 ]
