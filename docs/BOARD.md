@@ -25,6 +25,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PT-FIX-RECRUIT (playtest, D31): counter-offer for a tempted player does nothing; "Offer trial" is always greyed — recruitment/negotiation logic+enablement (NegotiationScreenTable, TrialControl, Trials, Signings) | WORKSTATION | `ws/PT-FIX-RECRUIT` | 2026-12-02 |
 | PT-FIX-STATS (playtest, D31): legacy post-match Match Statistics — middle labels overrun the away/right column (MatchResultScreenTable / MatchStatsTable) | WORKSTATION | `ws/PT-FIX-STATS` | 2026-12-02 |
 | PT-FIX-MENU-GOALS (playtest top-3 #1, D31): main-menu top-bar goal art has skewed perspective — fix (MainMenuManager + menu art) | WORKSTATION | `ws/PT-FIX-MENU-GOALS` | 2026-12-02 |
+| DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
