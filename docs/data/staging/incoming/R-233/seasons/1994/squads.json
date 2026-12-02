@@ -61,9 +61,32 @@
   "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },
  {
+  "club": "bayer-04-leverkusen",
+  "players": [
+   "paulo-sergio-1969",
+   "ulf-kirsten-1965"
+  ],
+  "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
   "club": "as-troyes-savinienne",
   "players": [
    "georges-mouyeme-1971"
+  ],
+  "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "athletic-club-bilbao",
+  "players": [
+   "julen-guerrero-1974"
+  ],
+  "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "cd-tenerife",
+  "players": [
+   "felipe-minambres-1965",
+   "fernando-redondo-1969"
   ],
   "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },
@@ -77,9 +100,51 @@
   "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },
  {
+  "club": "seongnam-fc",
+  "players": [
+   "lee-jong-hwa-1963",
+   "ko-jeong-woon-1966",
+   "an-ik-soo-1965"
+  ],
+  "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "fc-seoul",
+  "players": [
+   "kim-pan-keun-1966",
+   "choi-dae-shik-1965",
+   "park-chul-woo-1965"
+  ],
+  "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "busan-ipark",
+  "players": [
+   "park-jung-bae-1967",
+   "ha-seok-ju-1968"
+  ],
+  "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
   "club": "sanfrecce-hiroshima",
   "players": [
    "noh-jung-yoon-1971"
+  ],
+  "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "pohang-steelers",
+  "players": [
+   "cho-jin-ho-1971",
+   "choi-moon-sik-1971"
+  ],
+  "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "sporting-clube-de-portugal",
+  "players": [
+   "ivaylo-yordanov-1968",
+   "krasimir-balakov-1966"
   ],
   "notes": "R-233: men of the 1994 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1994; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },

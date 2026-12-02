@@ -119,5 +119,148 @@
    "https://en.wikipedia.org/wiki/Ulsan_HD_FC"
   ],
   "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "bundesstadion-suedstadt",
+  "name": "Bundesstadion Suedstadt (Datenpol Arena)",
+  "capacity": 10600,
+  "ownedByClub": false,
+  "description": "Home ground of Admira Wacker as its club page prints it, capacity 10,600 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Admira_Wacker_M%C3%B6dling"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "millerntor-stadion",
+  "name": "Millerntor-Stadion",
+  "capacity": 29546,
+  "ownedByClub": false,
+  "description": "Home ground of St. Pauli as its club page prints it, capacity 29,546 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_St._Pauli"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadio-giovanni-zini",
+  "name": "Stadio Giovanni Zini",
+  "capacity": 15191,
+  "ownedByClub": false,
+  "description": "Home ground of Cremonese as its club page prints it, capacity 15,191 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._Cremonese"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "parkstad-limburg-stadion",
+  "name": "Parkstad Limburg Stadion",
+  "capacity": 19979,
+  "ownedByClub": false,
+  "description": "Home ground of Roda JC as its club page prints it, capacity 19,979 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roda_JC_Kerkrade"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "bayarena",
+  "name": "BayArena",
+  "capacity": 30210,
+  "ownedByClub": false,
+  "description": "Home ground of Bayer Leverkusen as its club page prints it, capacity 30,210 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "estadio-heliodoro-rodriguez-lopez",
+  "name": "Estadio Heliodoro Rodriguez Lopez",
+  "capacity": 22824,
+  "ownedByClub": false,
+  "description": "Home ground of Tenerife as its club page prints it, capacity 22,824 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CD_Tenerife"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "san-mames-stadium",
+  "name": "San Mames Stadium",
+  "capacity": 53289,
+  "ownedByClub": false,
+  "description": "Home ground of Athletic Bilbao as its club page prints it, capacity 53,289 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "busan-gudeok-stadium",
+  "name": "Busan Gudeok Stadium",
+  "capacity": 12349,
+  "ownedByClub": false,
+  "description": "Home ground of Daewoo Royals as its club page prints it, capacity 12,349 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Busan_IPark"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "pohang-steel-yard",
+  "name": "Pohang Steel Yard",
+  "capacity": 15546,
+  "ownedByClub": false,
+  "description": "Home ground of POSCO Atoms as its club page prints it, capacity 15,546 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pohang_Steelers"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "seoul-world-cup-stadium",
+  "name": "Seoul World Cup Stadium",
+  "capacity": 66704,
+  "ownedByClub": false,
+  "description": "Home ground of LG Cheetahs as its club page prints it, capacity 66,704 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Seoul"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "tancheon-stadium",
+  "name": "Tancheon Stadium",
+  "capacity": 16146,
+  "ownedByClub": false,
+  "description": "Home ground of Ilhwa Chunma as its club page prints it, capacity 16,146 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seongnam_FC"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "rashid-stadium-dubai",
+  "name": "Rashid Stadium",
+  "capacity": 8015,
+  "ownedByClub": false,
+  "description": "Home ground of Al-Ahli as its club page prints it, capacity 8,015 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Ahli_Club_(Dubai)"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "al-maktoum-stadium",
+  "name": "Al Maktoum Stadium",
+  "capacity": 15058,
+  "ownedByClub": false,
+  "description": "Home ground of Al-Nasr as its club page prints it, capacity 15,058 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Dubai)"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
  }
 ]

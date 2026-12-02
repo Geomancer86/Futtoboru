@@ -129,6 +129,146 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Ulsan_HD_FC"
    ]
+  },
+  "udinese-calcio": {
+   "hook": "Udine's black-and-whites, a gymnastics society of 1896 whose football club dates from 1911.",
+   "history": [
+    "Udinese dates to 30 November 1896, when it was set up as the Societa Udinese di Ginnastica e Scherma; its football club was founded on 5 July 1911 as Associazione del Calcio Udine. It became Associazione Sportiva Udinese in 1919, Associazione Calcio Udinese in 1925 and Udinese Calcio in 1978.",
+    "The page lists Serie B titles in 1924-25, 1955-56 and 1978-79, the Anglo-Italian Cup of 1978, the Mitropa Cup of 1979-80 and the Intertoto Cup of 2000. Home ground: Stadio Friuli (capacity 25,132)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Udinese_Calcio"
+   ]
+  },
+  "fc-admira-wacker": {
+   "hook": "The Südstadt club formed in 1971 when SK Admira of 1905 merged with SC Wacker.",
+   "history": [
+    "SK Admira was founded on 17 June 1905 in Jedlesee, Vienna, and moved to Suedstadt in 1967; it won eight Austrian championships, five cups and one Supercup. SC Wacker, from Vienna's Meidling district, won the 1946-47 championship and cup.",
+    "The two merged in 1971 as Admira/Wacker, and VfB Moedling joined in 1997. The club was later called FC Trenkwalder Admira and FC Flyeralarm Admira before it became Admira Wacker again on 1 July 2024. Home ground: Bundesstadion Suedstadt (capacity 10,600)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Admira_Wacker_M%C3%B6dling"
+   ]
+  },
+  "fc-st-pauli": {
+   "hook": "Hamburg's St. Pauli district club, kicking since 1899 and official since 1910.",
+   "history": [
+    "St. Pauli began in 1899 as an informal football group inside Hamburg-St. Pauli Turnverein 1862 and was officially set up on 15 May 1910 as St. Pauli TV; a separate football side called St. Pauli was formed in 1924.",
+    "It reached the national championship semi-final in 1948, losing 2-3 to 1. FC Nuernberg, and has had several Bundesliga spells. Its stadium was named Wilhelm Koch-Stadium in 1970 and Millerntor-Stadion again in 1999 (capacity 29,546)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_St._Pauli"
+   ]
+  },
+  "us-cremonese": {
+   "hook": "The grey-reds of Cremona, founded in 1903 and Anglo-Italian Cup winners in 1993.",
+   "history": [
+    "Unione Sportiva Cremonese was founded on 24 March 1903 at the osteria Varesina in Cremona and adopted its grey-red colours in 1914. In 1926 it finished second in Group B behind Juventus, its best league finish.",
+    "It entered Serie A in 1929-30, was promoted back to the top flight in 1984 and 1990, and won the 1992-93 Anglo-Italian Cup with a 3-1 final win over Derby County. Home ground: Stadio Giovanni Zini (capacity 15,191)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/U.S._Cremonese"
+   ]
+  },
+  "roda-jc-kerkrade": {
+   "hook": "The Kerkrade miners' club, merged in 1962 from Rapid JC and Roda Sport.",
+   "history": [
+    "Roda JC was founded on 27 June 1962 by the merger of Rapid JC and Roda Sport. Roda Sport had been formed in 1954 from SV Kerkrade (1926) and SV Bleijerheide (1914), and Rapid JC in 1954 from Rapid '54 and Juliana (1910).",
+    "The page lists the Eerste Divisie title of 1972-73, the KNVB Cup in 1996-97 and 1999-2000, and a runner-up place in the Eredivisie in 1994-95; Rapid JC had won the league in 1955-56. Home ground: Parkstad Limburg Stadion (capacity 19,979)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roda_JC_Kerkrade"
+   ]
+  },
+  "bayer-04-leverkusen": {
+   "hook": "The Bayer works side of Leverkusen, UEFA Cup winners in 1988 and DFB-Pokal winners in 1993.",
+   "history": [
+    "Bayer 04 Leverkusen was founded on 1 July 1904 by employees of the Bayer paint factory and was a department of TSV Bayer 04 Leverkusen until the football department separated in 1999. It reached the Bundesliga in 1979.",
+    "Its first honour in the top flight was the 1988 UEFA Cup and its first domestic honour the 1993 DFB-Pokal; in 2024 it won its first Bundesliga title. Home ground: BayArena (capacity 30,210)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen"
+   ]
+  },
+  "cd-tenerife": {
+   "hook": "The Canary Islands club of Santa Cruz, founded in 1922 and UEFA Cup semi-finalist in 1997.",
+   "history": [
+    "Club Deportivo Tenerife was founded on 8 August 1922. It was promoted to La Liga for the first time in 1961 and relegated at once, then returned to the top flight in 1989 and stayed about ten years.",
+    "It finished fifth in 1992-93 and reached the UEFA Cup semi-finals in 1996-97, losing to Schalke 04. Home ground: Estadio Heliodoro Rodriguez Lopez (capacity 22,824)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/CD_Tenerife"
+   ]
+  },
+  "athletic-club-bilbao": {
+   "hook": "Bilbao's red-and-whites, founded in 1898, who sign only Basque-born or Basque-trained players.",
+   "history": [
+    "British workers and Basque students who had studied in Britain brought football to Bilbao; the founders began playing at Lamiako in 1898 and the club took the English spelling Athletic Club when it was formalised in 1901. It won the first Copa del Rey in 1903.",
+    "It was a founding member of La Liga in 1928 and won the league in 1930-31 under Fred Pentland and 1935-36 under William Garbutt. A 1941 decree made it Atletico Bilbao for a time. It won the league in 1982-83 under Javier Clemente and a league and cup double in 1983-84. Since 1911 it has signed only players native to or trained in the Basque Country. Home ground: San Mames (capacity 53,289)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+   ]
+  },
+  "busan-ipark": {
+   "hook": "The Daewoo Royals of Busan, K League champions in 1984, 1987, 1991 and 1997.",
+   "history": [
+    "The club was founded on 22 November 1979 as a semi-professional team of Saehan Motors, was called Daewoo FC from 1980 and Daewoo Royals from 1983 to 1995, and was one of the five original members of the K League.",
+    "It won the K League in 1984, 1987, 1991 and 1997 and the Asian Club Championship in 1985-86, and played in the top division from 1983 to 2015. Home ground: Busan Gudeok Stadium (capacity 12,349)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Busan_IPark"
+   ]
+  },
+  "pohang-steelers": {
+   "hook": "The steelworks club of Pohang, founded in 1973 and K League champions in 1986, 1988 and 1992.",
+   "history": [
+    "The club was founded on 1 April 1973 as Pohang Iron & Steel Company FC and is still owned by POSCO. It was later known as the Dolphins and the Atoms and as Pohang Atoms in 1995.",
+    "It won the K League in 1986, 1988, 1992, 2007 and 2013 and the AFC Champions League in 1996-97, 1997-98 and 2009. Home ground: Pohang Steel Yard (capacity 15,546)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pohang_Steelers"
+   ]
+  },
+  "fc-seoul": {
+   "hook": "Founded in 1983 by the Lucky-Goldstar Group, the LG Cheetahs of the K League.",
+   "history": [
+    "The club was founded on 22 December 1983 by the Lucky-Goldstar Group as Lucky-Goldstar Hwangso, with Chungcheong Province as its home area, and won the league in 1985. After moving to Seoul in 1989 it became LG Cheetahs.",
+    "It moved to Anyang in 1996 under the K League decentralisation policy and returned to Seoul in 2004; it won the K League in 2000 and its first league and cup double in 2010. Home ground since 2004: Seoul World Cup Stadium (capacity 66,704)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Seoul"
+   ]
+  },
+  "seongnam-fc": {
+   "hook": "Ilhwa Chunma, founded in Seoul in 1989 and K League champions from 1993.",
+   "history": [
+    "Ilhwa Chunma Football Club was founded in Seoul on 18 March 1989 at a ceremony in the Sheraton Walkerhill Hotel. It won its first K League title in 1993 and seven in all, the latest in 2006.",
+    "It moved to Cheonan in 1996 and to Seongnam in 2000, and became Seongnam FC when the city took it over in 2013. It won the Asian Champions Cup in 1995 and the AFC Champions League in 2010. Home ground: Tancheon Stadium (capacity 16,146)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seongnam_FC"
+   ]
+  },
+  "shabab-al-ahli-dubai": {
+   "hook": "Dubai's Al Ahli, UAE champions in 1974-75 and 1975-76, merged into Shabab Al Ahli in 2017.",
+   "history": [
+    "The page gives 1958 as the year Al Ahli Club began and says it was set up in 1970 when two local teams merged. It won the UAE Pro League in 1974-75, 1975-76 and 1979-80 and holds the record of 11 UAE President's Cups.",
+    "A 2017 merger with Al Shabab and Dubai CSC gave the name Shabab Al Ahli. Home ground: Rashid Stadium (infobox capacity 8,015; the stadium section says 12,000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al-Ahli_Club_(Dubai)"
+   ]
+  },
+  "al-nasr-sc-dubai": {
+   "hook": "Dubai's Al-Nasr, founded in 1945, the oldest club in UAE football.",
+   "history": [
+    "Al-Nasr Sport Club was founded in 1945 in Al Ghubaiba, Dubai, and is described as the oldest club in UAE football. It won the UAE Pro League in 1977-78, 1978-79 and 1985-86.",
+    "It also won the UAE President's Cup in 1984-85, 1985-86 and 1988-89 and the Federation Cup in 1987-88. Home ground: Al Maktoum Stadium (capacity 15,058)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Dubai)"
+   ]
   }
  }
 }

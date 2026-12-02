@@ -153,5 +153,172 @@
    "https://en.wikipedia.org/wiki/Ulsan_HD_FC"
   ],
   "notes": "R-233: Founded 6 December 1983 as Hyundai Horang-i (no founding city printed; original franchise area Incheon and Gyeonggi Province); joined the K League in 1984; moved to Ulsan in 1990; later Ulsan Hyundai FC and, from December 2023, Ulsan HD. Nickname Horang-i (Tigers). The squads page prints 'Horangi'."
+ },
+ {
+  "id": "udinese-calcio",
+  "name": "Udinese",
+  "fullName": "Udinese Calcio",
+  "founded": 1896,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Udinese_Calcio"
+  ],
+  "notes": "R-233: Founded 30 November 1896 as the Societa Udinese di Ginnastica e Scherma; the football club Associazione del Calcio Udine dates from 5 July 1911 (no founding place printed beyond Udine). Names: A.S. Udinese 1919, A.C. Udinese 1925, Udinese Calcio 1978. Nicknames I Bianconeri, I Friulani, Le Zebrette."
+ },
+ {
+  "id": "fc-admira-wacker",
+  "name": "Admira Wacker",
+  "fullName": "Fussballclub Admira Wacker",
+  "founded": 1905,
+  "country": "austria",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Admira_Wacker_M%C3%B6dling"
+  ],
+  "notes": "R-233: SK Admira founded 17 June 1905 in the Jedlesee district of Vienna; SC Wacker (Meidling, Vienna) merged with it in 1971 to form Admira/Wacker; VfB Moedling joined in 1997. Based in Maria Enzersdorf, Moedling District. The page gives Wacker's founding year as 1907 and 1908. Nicknames Admiraner, Suedstaedter."
+ },
+ {
+  "id": "fc-st-pauli",
+  "name": "St. Pauli",
+  "fullName": "Fussball-Club St. Pauli von 1910",
+  "founded": 1910,
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_St._Pauli"
+  ],
+  "notes": "R-233: Founded 15 May 1910 (St. Pauli TV); football began in 1899 as an informal group within Hamburg-St. Pauli Turnverein 1862; a separate football side called St. Pauli was formed in 1924. Hamburg, St. Pauli district. Nicknames Kiezkicker, Freibeuter der Liga."
+ },
+ {
+  "id": "us-cremonese",
+  "name": "Cremonese",
+  "fullName": "Unione Sportiva Cremonese",
+  "founded": 1903,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._Cremonese"
+  ],
+  "notes": "R-233: Founded 24 March 1903 at the osteria Varesina, Cremona. Nicknames La Cremo, I Grigiorossi, Le Tigri, I Violini."
+ },
+ {
+  "id": "roda-jc-kerkrade",
+  "name": "Roda JC",
+  "fullName": "Sportvereniging Roda Juliana Combinatie Kerkrade",
+  "founded": 1962,
+  "country": "netherlands",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roda_JC_Kerkrade"
+  ],
+  "notes": "R-233: Founded 27 June 1962 by the merger of Rapid JC and Roda Sport (Roda Sport formed 1954 from SV Kerkrade 1926 and SV Bleijerheide 1914; Rapid JC formed 1954 from Rapid '54 and Juliana 1910). Kerkrade. Nicknames De Koempels, De Trots van het Zuiden, De Limburgers."
+ },
+ {
+  "id": "bayer-04-leverkusen",
+  "name": "Bayer Leverkusen",
+  "fullName": "Bayer 04 Leverkusen",
+  "founded": 1904,
+  "country": "germany",
+  "origin": "works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen"
+  ],
+  "notes": "R-233: Founded 1 July 1904 by employees of the Bayer paint factory (now the pharmaceutical company); formerly a department of TSV Bayer 04 Leverkusen, football split off in 1999. Leverkusen. Nicknames Die Werkself, Die Schwarzroten."
+ },
+ {
+  "id": "cd-tenerife",
+  "name": "Tenerife",
+  "fullName": "Club Deportivo Tenerife",
+  "founded": 1922,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CD_Tenerife"
+  ],
+  "notes": "R-233: Founded 8 August 1922 (no founding place printed); Santa Cruz de Tenerife. Nicknames Tete, Chicharreros, Tinerfenos, Blanquiazules."
+ },
+ {
+  "id": "athletic-club-bilbao",
+  "name": "Athletic Bilbao",
+  "fullName": "Athletic Club",
+  "founded": 1898,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+  ],
+  "notes": "R-233: Founded 18 July 1898 (founders began playing at Lamiako in 1898; no founding place printed); adopted the English spelling Athletic Club when formalised in 1901; renamed Atletico Bilbao after a 1941 decree of Franco and later reverted. Bilbao. Nicknames Lehoiak, Zuri-Gorriak. Signing policy limited to players native to or trained in the Basque Country, followed since 1911. Not the early-name Athletic Club de Madrid."
+ },
+ {
+  "id": "busan-ipark",
+  "name": "Daewoo Royals",
+  "fullName": "Busan IPark Football Club",
+  "founded": 1979,
+  "country": "south-korea",
+  "origin": "works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Busan_IPark"
+  ],
+  "notes": "R-233: Founded 22 November 1979 by Saehan Motors as a semi-professional team (no founding place printed). Names: Saehan Motors FC 1979-80, Daewoo FC 1980-82, Daewoo Royals 1983-95, Pusan Daewoo Royals 1996-2000, Pusan i.cons 2000-02, Busan I'Cons 2002-05, Busan I'Park 2005-11. One of the five original K League members."
+ },
+ {
+  "id": "pohang-steelers",
+  "name": "POSCO Atoms",
+  "fullName": "Pohang Steelers",
+  "founded": 1973,
+  "country": "south-korea",
+  "origin": "works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pohang_Steelers"
+  ],
+  "notes": "R-233: Founded 1 April 1973 as Pohang Iron & Steel Company FC (no founding place printed); later Pohang Iron & Steel Dolphins, Atoms and Pohang Atoms (1995); POSCO still owns it. The page does not print the name 'POSCO Atoms' (it prints 'original POSCO FC'); the squads page's 'POSCO Atoms' is matched by name."
+ },
+ {
+  "id": "fc-seoul",
+  "name": "LG Cheetahs",
+  "fullName": "Football Club Seoul",
+  "founded": 1983,
+  "country": "south-korea",
+  "origin": "works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Seoul"
+  ],
+  "notes": "R-233: Founded 22 December 1983 by the Lucky-Goldstar Group as Lucky-Goldstar Hwangso FC (hometown Chungcheong Province); moved to Seoul in 1989 and became LG Cheetahs (1990 in the lead, 1991 in the history section); to Anyang in 1996; back to Seoul in 2004."
+ },
+ {
+  "id": "seongnam-fc",
+  "name": "Ilhwa Chunma",
+  "fullName": "Seongnam Football Club",
+  "founded": 1989,
+  "country": "south-korea",
+  "origin": "works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seongnam_FC"
+  ],
+  "notes": "R-233: Founded 18 March 1989 as Ilhwa Chunma Football Club in Seoul (ceremony at the Sheraton Walkerhill Hotel); Cheonan Ilhwa Chunma after 1996, Seongnam Ilhwa Chunma after 2000, Seongnam FC from the 2013 city takeover."
+ },
+ {
+  "id": "shabab-al-ahli-dubai",
+  "name": "Al-Ahli",
+  "fullName": "Shabab Al Ahli Club (Al Ahli Club of Dubai)",
+  "country": "united-arab-emirates",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Ahli_Club_(Dubai)"
+  ],
+  "notes": "R-233: Page read: Shabab Al-Ahli Dubai. The infobox gives 1958 as the founding year as Al Ahli Club and 2017 as the year it became Shabab Al Ahli Club; the history section says it was set up in 1970 when two local teams merged (no founding place printed); a 2017 merger with Al Shabab and Dubai CSC gave the present name. The 1990 squads page prints 'Al-Ahli (UAE)'; the 1994 'Al-Ahli' (no country) is not staged here."
+ },
+ {
+  "id": "al-nasr-sc-dubai",
+  "name": "Al-Nasr",
+  "fullName": "Al-Nasr Sport Club (Dubai)",
+  "founded": 1945,
+  "country": "united-arab-emirates",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Dubai)"
+  ],
+  "notes": "R-233: Founded 1945 in Al Ghubaiba, Dubai; described as the oldest club in UAE football."
  }
 ]
