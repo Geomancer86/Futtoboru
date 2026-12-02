@@ -272,3 +272,4 @@
 - 2026-12-01 · MERGE · R-34 @ d599b093, folded (47 corrections) · londonhearts 1888-95: 296 men, squads to 1894-95; validate_staging 0 errors. CLAIM R-38 `ws/R-R-38` single-cap clubs.
 - 2026-12-01 · MERGE · R-37 @ 90ad3e68, folded (4 corrections) · 1892-93 squads rebuilt from allowed sources; validate_staging 0 errors. NOTE: birth dates taken from national-football-teams.com in FOLD-02/SQUADS-02 (before the site added its bot check) were fetched normally and stay; only R-31's bypass content was dropped. CLAIM R-39 `ws/R-R-39`.
 - 2026-12-01 · MERGE · R-36 @ 18dce014, folded (4 corrections) · Argentina 1906-10 internationals, champions 1901-10; validate_staging 0 errors. CLAIM R-40 `ws/R-R-40`.
+- 2026-12-01 · MERGE · R-38 @ ff83e9ee, folded (3 corrections) · 18 single-cap clubs; validate_staging 0 errors. CLAIM R-41 `ws/R-R-41` Blue Correspondent pass.

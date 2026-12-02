@@ -1473,6 +1473,170 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
       ]
+    },
+    "falkirk": {
+      "hook": "Los Bairns de Brockville",
+      "history": [
+        "El Falkirk se fundó en 1876 y se afilió a la federación escocesa en 1878. Pasó por Hope Street, Randyford Park y Blinkbonny Park antes de instalarse en Brockville Park a mediados de la década de 1880, y ganó la primera Stirlingshire Cup en 1883. Sus colores azul marino y blanco datan de 1882. Jock Drummond jugó con Escocia contra Irlanda en marzo de 1892 como hombre del Falkirk."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Falkirk_F.C."
+      ]
+    },
+    "arbroath": {
+      "hook": "Los Red Lichties",
+      "history": [
+        "El Arbroath se fundó el 1 de julio de 1878 y ganó la primera Forfarshire Cup en 1883. El 12 de septiembre de 1885 venció 36-0 al Bon Accord en la Copa de Escocia, aún la mayor victoria del fútbol de primer nivel. Jugaba en Gayfield y vestía de granate. El portero Ned Doig defendió la portería de Escocia contra Irlanda en marzo de 1889."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arbroath_F.C."
+      ]
+    },
+    "ayr": {
+      "hook": "El Ayr antes del Ayr United",
+      "history": [
+        "El Ayr se formó en 1879 al unirse el Ayr Thistle y el Ayr Academicals. Jugó en Springvale Park, luego en Beresford Park, y en 1888 se mudó a Somerset Park, que conservó hasta la fusión de 1910 con el Ayr Parkhouse, que dio lugar al Ayr United. James Logan, del Ayr, jugó con Escocia contra Gales en marzo de 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayr_F.C."
+      ]
+    },
+    "dumbarton-athletic": {
+      "hook": "El otro club de Dumbarton",
+      "history": [
+        "El Dumbarton Athletic se fundó en 1881, quizá entre los obreros del astillero Denny, y jugaba en St James' Park, en Glasgow Road. Su mejor Copa de Escocia llegó a cuartos de final en 1888-89, y Alex Latta jugó con Escocia contra Inglaterra ese abril. El 8 de agosto de 1889 el club se unió a su vecino mayor, el Dumbarton, que asumió sus deudas de 168 libras."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dumbarton_Athletic_F.C."
+      ]
+    },
+    "newmilns": {
+      "hook": "Newmilns: el club de Hughie Wilson en el valle del Irvine",
+      "history": [
+        "El Newmilns, pueblo textil del valle del Irvine en Ayrshire, fue el club de Hughie Wilson, que ganó su primera internacionalidad con Escocia desde allí, contra Gales en marzo de 1890, y después fichó por el Sunderland. Poco más se sabe del club en estos años."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newmilns"
+      ]
+    },
+    "wynnstay": {
+      "hook": "Wynnstay: un nombre de Ruabon en una alineación",
+      "history": [
+        "Wynnstay es el nombre que figura junto al lateral William P. Jones en el equipo de Gales que perdió 5-0 ante Escocia en Paisley en marzo de 1890. Toma su nombre de la finca de Wynnstay, en Ruabon, donde jugaba el Druids. No se sabe nada más del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Druids_F.C."
+      ]
+    },
+    "llanberis": {
+      "hook": "Llanberis y su portero doctor",
+      "history": [
+        "El Llanberis se fundó en 1890, entre otros por el doctor Robert Mills-Roberts, que había sido portero del Preston North End y de Gales antes de graduarse en medicina. Jugó con Gales contra Inglaterra en Wrexham en marzo de 1892 como hombre del Llanberis."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Llanberis_F.C."
+      ]
+    },
+    "limavady-united": {
+      "hook": "Limavady: un equipo copero del condado de Londonderry",
+      "history": [
+        "El club de fútbol de Limavady se formó en 1884 por la fusión del Alexander y el Limavady Wanderers, jugaba en Scroggy Field y llegó a la final de la Copa de Irlanda en 1885 y 1886, perdiendo ambas ante el Distillery. Se mantuvo fuera de la Liga irlandesa por el coste de los viajes. George Forbes fue internacional con Irlanda desde Limavady en marzo de 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Limavady_F.C.",
+        "https://en.wikipedia.org/wiki/Limavady_United_F.C."
+      ]
+    },
+    "linthouse": {
+      "hook": "Linthouse: los primeros campeones de la Alliance",
+      "history": [
+        "El Linthouse nació de un club de atletismo en 1881 y jugaba de azul marino en Langlands Park, en el límite sur de Govan. En 1891 ayudó a fundar la Alianza de Fútbol Escocesa y ganó su primer título en 1891-92. William Bowie fue internacional con Escocia desde el Linthouse en marzo de 1891. El club se disolvió en 1900."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Linthouse_F.C."
+      ]
+    },
+    "royal-albert": {
+      "hook": "Royal Albert de Larkhall",
+      "history": [
+        "El Royal Albert se formó en 1878 en Larkhall con dos equipos de mina cuyo dueño bautizó el club con el nombre de su barco. En Raploch Park, 5.000 personas vieron la eliminatoria de 1890-91 de la Copa de Escocia contra el Celtic. El 6 de junio de 1891 jugó el primer partido en que se pitó un penalti, en Airdrie, y James McLuggage lo marcó. John Clelland fue su único internacional absoluto con Escocia, en marzo de 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
+      ]
+    },
+    "moffat": {
+      "hook": "Moffat: un club amateur de la frontera",
+      "history": [
+        "El Moffat se fundó en 1880 y jugaba en el campo de cricket de Well Village. Varios clérigos locales ocuparon cargos en el club. Ganó la Churchill Cup en 1888 y 1890 y llegó a la quinta ronda de la Copa de Escocia en 1889-90, donde cayó ante el Dundee East End tras un partido de desempate. Siguió siendo amateur mientras el juego se profesionalizaba. James Fraser jugó con Escocia desde el Moffat en marzo de 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moffat_F.C."
+      ]
+    },
+    "dykebar": {
+      "hook": "Dykebar de Paisley",
+      "history": [
+        "El Dykebar se fundó en 1879 pero solo compitió desde 1885-86. Alquilaba Thistle Park, el campo de cricket del Paisley Thistle, y reunió unos 5.000 espectadores en un partido de Copa de Escocia contra el St Mirren en 1888-89. William Paul jugó con Escocia desde el Dykebar en marzo de 1891. Los problemas de dinero y el coste de alquilar un campo de cricket acabaron con el club en 1895."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dykebar_F.C."
+      ]
+    },
+    "lancing-old-boys": {
+      "hook": "Old Lancing: los antiguos alumnos de un colegio",
+      "history": [
+        "El Lancing College, en Sussex, fundado en 1848, tuvo su propio código de fútbol desde 1856, y sus antiguos alumnos jugaban al fútbol asociación en clubes propios. Harry Hammond, un hombre de Lancing en Oxford, figura por el Lancing Old Boys en el equipo de Inglaterra que perdió 3-2 ante Escocia en el Oval en abril de 1889. No se ha encontrado nada más del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lancing_College",
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+      ]
+    },
+    "dublin-university": {
+      "hook": "El club de fútbol de Trinity",
+      "history": [
+        "El Dublin University se formó en 1883 por estudiantes del Trinity College y es el club de fútbol asociación más antiguo que sigue vivo en la República. Entró en la Copa de Irlanda en 1883-84 y llegó a semifinales en 1885-86, donde el Distillery lo venció 4-0. Manliffe Goodbody jugó con Irlanda contra Inglaterra en marzo de 1889. En 1892 el club ayudó a fundar la Asociación de Fútbol de Leinster."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dublin_University_A.F.C."
+      ]
+    },
+    "magherafelt": {
+      "hook": "Magherafelt: el club de Arthur Gaussen",
+      "history": [
+        "El Magherafelt, en el condado de Londonderry, es el club que figura junto a Arthur Gaussen cuando Irlanda perdió 6-1 ante Inglaterra en Anfield en marzo de 1889. No se ha encontrado nada del club en estos años."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Magherafelt"
+      ]
+    },
+    "st-columbs-court": {
+      "hook": "St Columb's Court de Derry",
+      "history": [
+        "El St Columb's Court se formó en Derry en 1886, se afilió a la federación irlandesa en 1888 y jugaba de rojo en su campo de Lone Moor Road. James Wilton fue internacional con Irlanda desde el club en 1889 y 1890, y Robert Stewart en 1890. El Court ganó la Copa del Condado de Londonderry en 1890-91 y 1891-92."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Columb%27s_Court_F.C."
+      ]
+    },
+    "wellington-park": {
+      "hook": "Wellington Park de Belfast",
+      "history": [
+        "El Wellington Park surgió del Rugby Lacrosse Club en 1882, vestía de blanco y jugó en Stranmillis, Eglantine y Colin View. Llegó a la final de la Copa de Irlanda en 1884, que perdió 5-0 ante el Distillery, y se disolvió en 1887. John Gibb, citado como hombre del Wellington Park, jugó con Irlanda contra Escocia en marzo de 1889."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wellington_Park_F.C._(Northern_Ireland)"
+      ]
+    },
+    "wellingborough-grammar-school": {
+      "hook": "Un maestro de Wellingborough",
+      "history": [
+        "El Wellingborough Grammar School, en Northamptonshire, era donde enseñaba John Challen. Jugó con Gales contra Inglaterra en Wrexham en marzo de 1890, anotado como miembro del personal del colegio, y también jugó con los Corinthians. No se sabe nada de un equipo del colegio o del profesorado."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wellingborough_School"
+      ]
     }
   },
   "person": {

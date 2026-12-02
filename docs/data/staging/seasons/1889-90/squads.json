@@ -883,5 +883,36 @@
       "john-potter-1865"
     ],
     "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188909071.html, https://londonhearts.com/scores/games/188910051.html, https://londonhearts.com/scores/games/188912071.html, https://londonhearts.com/scores/games/189001181.html, https://londonhearts.com/scores/games/189004051.html"
+  },
+  {
+    "club": "newmilns",
+    "players": [
+      "hughie-wilson-1869"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "wynnstay",
+    "ground": "wynnstay-park",
+    "players": [
+      "william-p-jones-1865"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "st-columbs-court",
+    "ground": "lone-moor-road",
+    "players": [
+      "james-wilton-1868",
+      "robert-stewart-1868"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "wellingborough-grammar-school",
+    "players": [
+      "john-challen-1863"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
   }
 ]

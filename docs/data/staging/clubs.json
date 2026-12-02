@@ -1853,9 +1853,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Welsh_Cup",
       "https://www.rsssf.org/tablesw/wal1890.html",
-      "https://www.rsssf.org/tablesw/wal1891.html"
+      "https://www.rsssf.org/tablesw/wal1891.html",
+      "https://en.wikipedia.org/wiki/Rhostyllen"
     ],
-    "notes": "Village club near Wrexham. Welsh Cup 1888-89: beat Corwen 8-1, Vale of Llangollen 3-3/2-1, lost 4-0 to Wrexham in round three (replay). 1889-90 lost 7-0 to Chirk. 1890-91 third in the Welsh Senior League, beat Wrexham Hibernians 5-3, lost 2-1 to Chirk. Allen Pugh (Rhostyllen) was in goal for Wales v Scotland, 15 April 1889. Table-only record."
+    "notes": "Village club near Wrexham. Welsh Cup 1888-89: beat Corwen 8-1, Vale of Llangollen 3-3/2-1, lost 4-0 to Wrexham in round three (replay). 1889-90 lost 7-0 to Chirk. 1890-91 third in the Welsh Senior League, beat Wrexham Hibernians 5-3, lost 2-1 to Chirk. Allen Pugh (Rhostyllen) was in goal for Wales v Scotland, 15 April 1889. Table-only record. | R-38: Allen Pugh, capped v Scotland on 15 Apr 1889 (first Wales cap, kept goal until Sam Gillam replaced him after about 20 minutes: the first substitution in international football), is staged in the 1888-89 squad. The Rhostyllen village page names no football club."
   },
   {
     "id": "rhos",
@@ -1864,9 +1865,10 @@
     "country": "wales",
     "sources": [
       "https://www.rsssf.org/tablesw/wal1891.html",
-      "https://rsssf.org/tablesw/wal1892.html"
+      "https://rsssf.org/tablesw/wal1892.html",
+      "https://en.wikipedia.org/wiki/Rhosllannerchrugog"
     ],
-    "notes": "Rhosllanerchrugog club, Welsh Senior League runners-up 1890-91. Welsh Cup 1890-91 beat Corwen 2-0, lost 2-1 to Chirk (Johnstown); 1891-92 beat Llangollen Rovers 6-1 and Druids 2-1, lost 3-1 to Wrexham. Table-only record."
+    "notes": "Rhosllanerchrugog club, Welsh Senior League runners-up 1890-91. Welsh Cup 1890-91 beat Corwen 2-0, lost 2-1 to Chirk (Johnstown); 1891-92 beat Llangollen Rovers 6-1 and Druids 2-1, lost 3-1 to Wrexham. Table-only record. | R-38: Bob Roberts is named 'Rhosllanerchrugog' in the Wales XI v Ireland of 7 Feb 1891 (staged as bob-roberts-1864, who appears in the Bolton and Preston casts too). The village page (Rhosllanerchrugog, 53.011 N 3.052 W) lists a book on its football, 'From Pit to Pitch'; no club founding date found."
   },
   {
     "id": "davenham",
@@ -2828,9 +2830,11 @@
     "country": "scotland",
     "sources": [
       "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C.",
-      "https://londonhearts.com/scores/games/188911091.html"
+      "https://londonhearts.com/scores/games/188911091.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18910321.html"
     ],
-    "notes": "R-34 minimal record: The club's official history gives 1878, disputed; recent research says formed 6 Aug 1880 (Wikipedia). 1880 used. Needed as a Hearts opponent in 1889-95; ground, history and origins not researched."
+    "notes": "R-34 minimal record: The club's official history gives 1878, disputed; recent research says formed 6 Aug 1880 (Wikipedia). 1880 used. Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-38: James 'Jock' Hepburn, capped v Wales on 21 Mar 1891 (Scotland XI of that match), was an Alloa Athletic man; staged in the 1890-91 squad as james-hepburn-1865 (the R-34 placeholder james-hepburn-1865-2 in the 1889-90 squad may be the same man; unchecked)."
   },
   {
     "id": "dundee",
@@ -2894,5 +2898,214 @@
       "https://londonhearts.com/scores/games/189211261.html"
     ],
     "notes": "R-34 minimal record: Claims 1884; Wikipedia notes the date cannot be substantiated from contemporary accounts. Needed as a Hearts opponent in 1889-95; ground, history and origins not researched."
+  },
+  {
+    "id": "falkirk",
+    "name": "Falkirk",
+    "fullName": "Falkirk Football Club",
+    "country": "scotland",
+    "founded": 1876,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Falkirk_F.C."
+    ],
+    "notes": "R-38: founded 1876 (some sources 1877; the club uses 1876), joined the SFA in 1878. Grounds: Hope Street (first, later the Brockville site), Randyford Park from 1878, Blinkbonny Park 1881-83, Brockville Park from 1884 (the page also says 1885). First strip thin blue and white hoops, navy and white from 1882. Won the first Stirlingshire Cup (1883). Nickname The Bairns. Jock Drummond, capped v Ireland 19 Mar 1892, was a Falkirk man."
+  },
+  {
+    "id": "arbroath",
+    "name": "Arbroath",
+    "fullName": "Arbroath Football Club",
+    "country": "scotland",
+    "founded": 1878,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arbroath_F.C."
+    ],
+    "notes": "R-38: founded 1 July 1878; first Forfarshire Cup winners 1883; beat Bon Accord 36-0 in the Scottish Cup on 12 Sep 1885 (Jocky Petrie 13), a world record; Northern League winners 1891-92. Original ground Lesser Gayfield, near the present Gayfield Park (opening year not on the page). Nicknames The Red Lichties, The Smokies; maroon. Ned Doig, capped v Ireland 9 Mar 1889, was an Arbroath goalkeeper."
+  },
+  {
+    "id": "ayr",
+    "name": "Ayr",
+    "fullName": "Ayr Football Club",
+    "country": "scotland",
+    "founded": 1879,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayr_F.C."
+    ],
+    "notes": "R-38: Ayr FC, founded 1879 by the merger of Ayr Thistle and Ayr Academicals; Springvale Park 1879-84, Beresford Park 1884-88, Somerset Park from 1888 (merged with Ayr Parkhouse into Ayr United in 1910). First Scottish Cup entry 1879-80. James Logan, capped v Wales 21 Mar 1891, was an Ayr man (name as printed in the cap source)."
+  },
+  {
+    "id": "dumbarton-athletic",
+    "name": "Dumbarton Athletic",
+    "fullName": "Dumbarton Athletic Football Club",
+    "country": "scotland",
+    "founded": 1881,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumbarton_Athletic_F.C."
+    ],
+    "notes": "R-38: founded 1881 (perhaps at the Denny shipyard); St James' Park on Glasgow Road, Burnside Park 1885-86, back to St James' Park from 1887-88; Scottish Cup quarter-finalists 1888-89; won the Greenock Charity Cup 1887-88. Dissolved 8 Aug 1889 when it merged into Dumbarton (took over debts of 168 pounds). Alex Latta, capped v Scotland 13 Apr 1889, was its man."
+  },
+  {
+    "id": "newmilns",
+    "name": "Newmilns",
+    "fullName": "Newmilns Football Club",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newmilns"
+    ],
+    "notes": "R-38: Ayrshire (Irvine Valley) club; Hugh 'Lalty' Wilson was capped from it v Wales on 22 Mar 1890 (London Hearts) before joining Sunderland in 1890. The Newmilns page names only later clubs (Vesuvius AFC); founding date, ground and history of the 1890 club not found. Name-only record."
+  },
+  {
+    "id": "wynnstay",
+    "name": "Wynnstay",
+    "fullName": "Wynnstay Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Druids_F.C."
+    ],
+    "notes": "R-38: Ruabon club named for the Wynnstay estate (Wynnstay Park is Druids' ground, staged as wynnstay-park); William P. Jones is listed 'Wynnstay' in the Wales v Scotland line-up of 22 Mar 1890 (he is otherwise Druids). Whether Wynnstay was a separate club or a name for Druids' side is not shown by any source read: name-only record."
+  },
+  {
+    "id": "llanberis",
+    "name": "Llanberis",
+    "fullName": "Llanberis Football Club",
+    "country": "wales",
+    "founded": 1890,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llanberis_F.C."
+    ],
+    "notes": "R-38: founded 1890 (the page names Dr Robert Herbert Mills-Roberts, ex-Preston and Wales goalkeeper, among its founders); plays at Ffordd Padarn today (no period ground source). Mills-Roberts was capped from Llanberis v England on 5 Mar 1892."
+  },
+  {
+    "id": "limavady-united",
+    "name": "Limavady United",
+    "fullName": "Limavady United Football Club",
+    "country": "ireland",
+    "founded": 1884,
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limavady_F.C.",
+      "https://en.wikipedia.org/wiki/Limavady_United_F.C."
+    ],
+    "notes": "R-38: the cap source for 21 Mar 1891 names George Forbes 'Limavady United'. The period club of the town was Limavady FC (formed 13 Oct 1884 from Alexander FC and Limavady Wanderers; Scroggy Field; Irish Cup finalists 1885 and 1886; ceased c.1902), which lists Forbes among its six capped men; the present Limavady United dates from c.1955. Staged under the cap-source name; identity with Limavady FC is probable, not proved."
+  },
+  {
+    "id": "linthouse",
+    "name": "Linthouse",
+    "fullName": "Linthouse Football Club",
+    "country": "scotland",
+    "founded": 1881,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Linthouse_F.C."
+    ],
+    "notes": "R-38: Govan club founded 1881 out of an athletics club; navy blue; Langlands Park (south edge of Govan), moved to Govandale Park in 1894; a founder of the Scottish Football Alliance in 1891 and its first champions (1891-92); dissolved 1900. William Bowie, capped v Ireland 28 Mar 1891, was a Linthouse man."
+  },
+  {
+    "id": "royal-albert",
+    "name": "Royal Albert",
+    "fullName": "Royal Albert Football Club",
+    "country": "scotland",
+    "founded": 1878,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
+    ],
+    "notes": "R-38: Larkhall club founded 1878 by the merger of two pit sides owned by a Capt. Johns, who named it after his boat; Raploch Park (record 5,000 v Celtic in the 1890-91 Scottish Cup, fifth round). Played in the first penalty kick in football, v Airdrieonians on 6 Jun 1891 (James McLuggage scored it). John Clelland was its only full Scotland cap (v Ireland 28 Mar 1891). Senior club wound up 1927."
+  },
+  {
+    "id": "moffat",
+    "name": "Moffat",
+    "fullName": "Moffat Football Club",
+    "country": "scotland",
+    "founded": 1880,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moffat_F.C."
+    ],
+    "notes": "R-38: Dumfriesshire club founded 1880; Scottish Cup from 1881-82; Churchill Cup 1888 and 1890, Southern Counties Charity Cup 1888; beat the 5th Kirkcudbrightshire Rifle Volunteers in 1889-90 and lost a fifth-round replay to Dundee East End; stayed amateur and declined by 1893; played on the Well Village Cricket Field, Ballplay Road. James Fraser, capped v Ireland 28 Mar 1891, was a Moffat man."
+  },
+  {
+    "id": "dykebar",
+    "name": "Dykebar",
+    "fullName": "Dykebar Football Club",
+    "country": "scotland",
+    "founded": 1879,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dykebar_F.C."
+    ],
+    "notes": "R-38: Paisley club founded 1879, first competitive season 1885-86, SFA member 1887; Thistle Park (Paisley Thistle cricket ground) from Oct 1885, earlier Greenhill; 'fully 5,000' v St Mirren in the 1888-89 Scottish Cup; best Cup run 1887-88 (beat Morton 5-2, third round); Renfrewshire Cup semi-finalists 1889-90. Dissolved 1895 after money troubles. William Paul (b. 1867), capped v Ireland 28 Mar 1891, was its man."
+  },
+  {
+    "id": "lancing-old-boys",
+    "name": "Lancing Old Boys",
+    "fullName": "Lancing Old Boys Football Club",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancing_College",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "R-38: old boys of Lancing College (founded 1848, West Sussex; own football code from 1856). Harry Hammond is named 'Oxford University/Lancing Old Boys/Corinthians' in the England v Scotland line-up of 13 Apr 1889. No page for a Lancing Old Boys (Old Lancing) football club was found: founding date and ground unknown. Name-only record.",
+    "origin": "old-boys"
+  },
+  {
+    "id": "dublin-university",
+    "name": "Dublin University",
+    "fullName": "Dublin University Football Club",
+    "country": "ireland",
+    "founded": 1883,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dublin_University_A.F.C."
+    ],
+    "notes": "R-38: founded 1883 by Trinity College Dublin students, oldest surviving association club in the Republic; first match v Dublin Association 7 Nov 1883 (lost 0-4); played Belfast Athletic at College Park 30 Nov 1883 (lost 0-6, first Belfast-Dublin match); Irish Cup semi-final 1885-86 (lost 0-4 to Distillery); Dublin Association disbanded 1890; founder of the Leinster FA 27 Oct 1892. Manliffe Goodbody, capped v England 2 Mar 1889, was its man."
+  },
+  {
+    "id": "magherafelt",
+    "name": "Magherafelt",
+    "fullName": "Magherafelt Football Club",
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magherafelt"
+    ],
+    "notes": "R-38: County Londonderry town club; Arthur Gaussen is 'Magharafelt' (sic) in the England v Ireland line-up of 2 Mar 1889. The Magherafelt page names only the modern Magherafelt Sky Blues; founding date, ground and history of the 1889 club not found. Name-only record."
+  },
+  {
+    "id": "st-columbs-court",
+    "name": "St Columb's Court",
+    "fullName": "St Columb's Court Football Club",
+    "country": "ireland",
+    "founded": 1886,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Columb%27s_Court_F.C."
+    ],
+    "notes": "R-38: Derry club formed 1886 (first match a defeat by a Limavady reserve XI), a founder of the County Derry FA and in the IFA from 1888; red shirts; first ground Lone Moor Road (Celtic Park 1894-1900, Brandywell from 1900); won the County Londonderry Cup 1890-91 and 1891-92; one Irish League season (1901-02); defunct by June 1960. Capped men: James Wilton (1889, 1890) and Robert Stewart (1890)."
+  },
+  {
+    "id": "wellington-park",
+    "name": "Wellington Park",
+    "fullName": "Wellington Park Football Club",
+    "country": "ireland",
+    "founded": 1882,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellington_Park_F.C._(Northern_Ireland)"
+    ],
+    "notes": "R-38: Belfast club formed 1882 by members of the Rugby Lacrosse Club; white jerseys; grounds Stranmillis 1882-85, Eglantine 1885-86, Colin View 1886-87; Irish Cup finalists 1884 (lost 0-5 to Distillery); wound up at the end of 1886-87 and reformed as a rugby club (folded 1890). John Gibb is named 'Wellington Park' in the cap sources of 9 Mar 1889, two seasons after the club's end per its page: source conflict, kept as printed."
+  },
+  {
+    "id": "wellingborough-grammar-school",
+    "name": "Wellingborough Grammar School",
+    "fullName": "Wellingborough Grammar School",
+    "country": "england",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellingborough_School"
+    ],
+    "notes": "R-38: school in Wellingborough, Northamptonshire (founded 1595); John Challen, a Corinthian and master on the school staff, is listed 'Wellingborough G.S. staff' for Wales v England on 15 Mar 1890. The school page has no football history: school team, not a club, with no founding date for football. Name-only record."
   }
 ]

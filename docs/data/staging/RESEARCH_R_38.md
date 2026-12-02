@@ -26,3 +26,17 @@ Wikipedia pages (plain fetch tool): Falkirk F.C., Arbroath F.C., Ayr F.C., Dumba
 ## Next
 1. Vision of Britain 1891 populations for Arbroath, Ayr, Larkhall, Moffat, Derry, Dublin, Wellingborough, Lancing, Llanberis.
 2. Welsh Soccer Archive / Scottish football history group pages for Newmilns, Wynnstay and the Irish village clubs.
+
+## Fold (R-38, 2026-12-01)
+- `incoming/R-38/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1891-92/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
