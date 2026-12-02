@@ -1,0 +1,1106 @@
+[
+ {
+  "id": "press-1999-0523-netherlands-eredivisie-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-23",
+  "effective": "1999-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0523-netherlands-eredivisie-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Eredivisie"
+  ],
+  "notes": "R-246: Eredivisie  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Feyenoord 34-25-5-4 76:38 80 [(C)]; 2. Willem II 34-20-5-9 69:46 65; 3. PSV 34-17-10-7 87:55 61; 4. Vitesse Arnhem 34-18-7-9 61:44 61; 5. Roda JC 34-17-9-8 59:40 60; 6. Ajax 34-16-9-9 73:41 57; 7. SC Heerenveen 34-14-12-8 53:41 54; 8. FC Twente 34-13-13-8 51:45 52; 9. AZ 34-12-12-10 52:60 48; 10. Fortuna Sittard 34-12-8-14 49:56 44; 11. NEC 34-10-9-15 42:56 39; 12. FC Utrecht 34-10-8-16 54:64 38; 13. De Graafschap 34-8-12-14 40:57 36; 14. MVV 34-7-11-16 42:63 32; 15. Cambuur 34-7-11-16 37:64 32; 16. RKC Waalwijk 34-6-9-19 41:62 27; 17. Sparta 34-7-5-22 37:71 26; 18. NAC Breda 34-4-11-19 41:61 23 [(R)]. Champions Feyenoord; NAC Breda relegated; top scorer Ruud van Nistelrooy 31 goals (club not printed). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0530-portugal-primeira-divisao-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-30",
+  "effective": "1999-05-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0530-portugal-primeira-divisao-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Primeira_Divis%C3%A3o"
+  ],
+  "notes": "R-246: Primeira Divisao  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Porto 34-24-7-3 85:26 79 [(C)]; 2. Boavista 34-20-11-3 57:29 71; 3. Benfica 34-19-8-7 71:29 65; 4. Sporting CP 34-17-12-5 64:32 63; 5. Vitoria de Setubal 34-15-8-11 37:38 53; 6. Uniao de Leiria 34-14-10-10 36:29 52; 7. Vitoria de Guimaraes 34-14-8-12 53:41 50; 8. Estrela da Amadora 34-11-12-11 33:40 45; 9. Braga 34-10-12-12 38:50 42; 10. Maritimo 34-10-11-13 44:45 41; 11. Farense 34-10-9-15 39:54 39; 12. Salgueiros 34-7-17-10 45:55 38; 13. Campomaiorense 34-10-7-17 41:51 37; 14. Alverca 34-8-11-15 36:50 35; 15. Rio Ave 34-8-11-15 26:47 35; 16. Beira-Mar 34-6-15-13 36:53 33 [(R)]; 17. Chaves 34-5-10-19 39:70 25 [(R)]; 18. Academica 34-4-9-21 30:70 21 [(R)]. Champions Porto; Beira-Mar, Chaves and Academica relegated; top scorer Mario Jardel 36 goals (Porto). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: sum GF 810 != sum GA 809. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0516-belgium-first-division-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-16",
+  "effective": "1999-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0516-belgium-first-division-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Belgian_First_Division"
+  ],
+  "notes": "R-246: First Division  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Genk 34-22-7-5 74:38 73 [(C)]; 2. Club Brugge 34-22-5-7 65:38 71; 3. Anderlecht 34-21-7-6 76:39 70; 4. Mouscron 34-19-9-6 76:47 66; 5. Lokeren 34-17-6-11 69:61 57; 6. Standard Liege 34-17-3-14 55:47 54; 7. Lierse 34-16-6-12 72:47 54; 8. Gent 34-14-10-10 55:59 52; 9. Sint-Truiden 34-14-9-11 52:46 51; 10. Germinal Ekeren 34-14-7-13 48:46 49; 11. Harelbeke 34-10-11-13 44:46 41; 12. Westerlo 34-11-7-16 56:62 40; 13. Eendracht Aalst 34-9-8-17 48:66 35; 14. Charleroi 34-7-11-16 40:54 32; 15. Beveren 34-8-6-20 33:60 30; 16. Lommel 34-7-7-20 33:56 28; 17. Kortrijk 34-6-7-21 49:81 25 [(R)]; 18. Oostende 34-4-10-20 27:79 22 [(R)]. Champions Racing Genk; Kortrijk and Oostende relegated; top scorer Jan Koller 24 goals (Lokeren). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0604-greece-alpha-ethniki-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-04",
+  "effective": "1995-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0604-greece-alpha-ethniki-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Alpha_Ethniki"
+  ],
+  "notes": "R-246: Alpha Ethniki  1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Panathinaikos 34-26-5-3 83:21 83 [(C)]; 2. Olympiacos 34-20-7-7 69:31 67; 3. PAOK 34-20-5-9 55:29 65; 4. Apollon Athens 34-20-3-11 61:37 63; 5. AEK Athens 34-17-11-6 61:33 62; 6. Iraklis 34-18-8-8 55:36 62; 7. Aris 34-19-5-10 46:34 62; 8. Skoda Xanthi 34-14-8-12 52:55 50; 9. OFI 34-15-4-15 40:38 49; 10. Edessaikos 34-13-3-18 45:54 42; 11. AEL 34-11-7-16 41:46 40; 12. Athinaikos 34-10-10-14 29:35 40; 13. Ethnikos Piraeus 34-10-9-15 38:48 39; 14. Panionios 34-10-6-18 35:56 36; 15. Ionikos 34-9-7-18 26:48 34; 16. Doxa Drama 34-8-5-21 28:71 29 [(R)]; 17. Levadiakos 34-5-5-24 23:67 20 [(R)]; 18. Kavala 34-5-4-25 27:75 19 [(R)]. Champions Panathinaikos; Doxa Drama, Levadiakos and Kavala relegated; top scorer Krzysztof Warzycha 29 goals (Panathinaikos). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0514-netherlands-eredivisie-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-14",
+  "effective": "2000-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0514-netherlands-eredivisie-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Eredivisie"
+  ],
+  "notes": "R-246: Eredivisie  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. PSV 34-27-3-4 105:24 84 [(C)]; 2. Heerenveen 34-21-5-8 65:36 68; 3. Feyenoord 34-18-10-6 66:42 64; 4. Vitesse Arnhem 34-18-9-7 67:43 63; 5. Ajax 34-18-7-9 72:51 61; 6. FC Twente 34-16-12-6 57:37 60; 7. AZ 34-17-4-13 69:59 55; 8. Roda JC 34-16-7-11 62:53 55; 9. Willem II 34-13-9-12 55:65 48; 10. FC Utrecht 34-14-4-16 55:61 46; 11. RKC Waalwijk 34-12-6-16 44:67 42; 12. Fortuna Sittard 34-10-8-16 47:54 38; 13. Sparta Rotterdam 34-11-4-19 48:75 37; 14. De Graafschap 34-8-9-17 41:60 33; 15. NEC 34-7-6-21 35:62 27; 16. MVV 34-6-7-21 38:68 25 [(R)]; 17. Cambuur 34-6-7-21 35:66 25 [(R)]; 18. Den Bosch 34-4-11-19 36:74 23 [(R)]. Champions PSV; MVV, Cambuur and Den Bosch relegated; top scorer Ruud van Nistelrooy 29 goals (PSV). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0531-netherlands-eredivisie-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-31",
+  "effective": "2001-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0531-netherlands-eredivisie-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Eredivisie"
+  ],
+  "notes": "R-246: Eredivisie  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. PSV Eindhoven 34-25-8-1 73:23 83 [(C)]; 2. Feyenoord 34-21-3-10 67:37 66; 3. Ajax 34-18-7-9 85:43 61; 4. Roda JC Kerkrade 34-17-8-9 59:41 59; 5. Utrecht 34-17-8-9 58:43 59; 6. Vitesse 34-16-11-7 56:43 59; 7. RKC Waalwijk 34-16-11-7 48:36 59; 8. Willem II 34-14-9-11 60:50 51; 9. NAC Breda 34-13-10-11 41:40 49; 10. Heerenveen 34-11-14-9 51:42 47; 11. Twente 34-10-11-13 47:60 41; 12. NEC Nijmegen 34-9-13-12 42:53 40; 13. AZ 34-9-8-17 45:63 35; 14. Groningen 34-8-9-17 36:56 33; 15. De Graafschap 34-9-4-21 44:66 31; 16. Fortuna Sittard 34-8-7-19 31:64 31; 17. Sparta Rotterdam 34-6-7-21 42:72 25; 18. RBC Roosendaal 34-4-2-28 37:90 14 [(R)]. Champions PSV; RBC Roosendaal relegated; top scorer Mateja Kezman 24 goals (club not printed). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0505-netherlands-eredivisie-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-05",
+  "effective": "2002-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0505-netherlands-eredivisie-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Eredivisie"
+  ],
+  "notes": "R-246: Eredivisie  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Ajax 34-22-7-5 73:34 73 [(C)]; 2. PSV 34-20-8-6 77:32 68; 3. Feyenoord 34-19-7-8 68:29 64; 4. sc Heerenveen 34-17-9-8 57:27 60; 5. Vitesse Arnhem 34-16-12-6 45:34 60; 6. NAC 34-15-9-10 55:52 54; 7. FC Utrecht 34-14-9-11 60:51 51; 8. RKC Waalwijk 34-14-6-14 49:44 48; 9. NEC 34-13-6-15 38:59 45; 10. AZ 34-12-7-15 43:45 43; 11. Willem II 34-10-13-11 54:61 43; 12. FC Twente 34-10-12-12 41:41 42; 13. Roda JC 34-11-8-15 33:45 41; 14. De Graafschap 34-10-7-17 43:55 37; 15. FC Groningen 34-10-7-17 40:59 37; 16. FC Den Bosch 34-8-9-17 40:55 33 [(R)]; 17. Sparta 34-4-12-18 26:75 24 [(R)]; 18. Fortuna Sittard 34-3-8-23 27:71 17 [(R)]. Champions Ajax; Den Bosch, Sparta and Fortuna Sittard relegated; top scorer Pierre van Hooijdonk 24 goals (club not printed). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0505-portugal-primeira-liga-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-05",
+  "effective": "2002-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0505-portugal-primeira-liga-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Primeira_Liga"
+  ],
+  "notes": "R-246: Primeira Liga  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sporting CP 34-22-9-3 74:25 75 [(C)]; 2. Boavista 34-21-7-6 53:20 70; 3. Porto 34-21-5-8 66:34 68; 4. Benfica 34-17-12-5 66:37 63; 5. Belenenses 34-17-6-11 54:44 57; 6. Maritimo 34-17-5-12 48:35 56; 7. Uniao de Leiria 34-15-10-9 52:35 55; 8. Pacos de Ferreira 34-12-10-12 41:44 46; 9. Vitoria de Guimaraes 34-11-9-14 35:41 42; 10. Braga 34-10-12-12 43:43 42; 11. Beira-Mar 34-10-9-15 48:56 39; 12. Gil Vicente 34-10-8-16 42:56 38; 13. Vitoria de Setubal 34-9-11-14 40:46 38; 14. Santa Clara 34-9-10-15 32:46 37; 15. Varzim 34-8-8-18 27:55 32; 16. Salgueiros 34-8-6-20 29:71 30 [(R)]; 17. Farense 34-7-7-20 29:63 28 [(R)]; 18. Alverca 34-7-6-21 39:67 27 [(R)]. Champions Sporting CP; Salgueiros, Farense and Alverca relegated; top scorer Mario Jardel 42 goals (Sporting CP). Season end 5 May 2002 in the infobox, 6 May 2002 in the body text; the infobox date is used. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0511-belgium-first-division-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-11",
+  "effective": "2000-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0511-belgium-first-division-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Belgian_First_Division"
+  ],
+  "notes": "R-246: First Division  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Anderlecht 34-22-9-3 86:36 75 [(C)]; 2. Club Brugge 34-21-4-9 70:32 67; 3. Gent 34-20-3-11 78:54 63; 4. Mouscron 34-16-9-9 67:45 57; 5. Standard Liege 34-18-2-14 66:52 56; 6. Westerlo 34-16-8-10 73:66 56; 7. Germinal Beerschot 34-16-7-11 56:45 55; 8. Genk 34-16-6-12 63:59 54; 9. Lierse 34-15-7-12 65:47 52; 10. Sporting Lokeren 34-12-11-11 56:58 47; 11. Mechelen 34-12-5-17 47:77 41; 12. Eendracht Aalst 34-11-4-19 53:72 37; 13. Sint-Truiden 34-10-7-17 41:65 37; 14. Harelbeke 34-10-5-19 56:72 35; 15. Beveren 34-9-8-17 51:69 35; 16. Charleroi 34-7-10-17 42:62 31; 17. Geel 34-5-13-16 32:60 28 [(R)]; 18. Lommel 34-5-12-17 35:66 27 [(R)]. Champions Anderlecht; Geel and Lommel relegated; top scorers Ole Martin Arst (Gent) and Toni Brogno (Westerlo), 30 goals each. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0520-belgium-first-division-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-20",
+  "effective": "2001-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0520-belgium-first-division-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Belgian_First_Division"
+  ],
+  "notes": "R-246: First Division  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Anderlecht 34-25-8-1 88:25 83 [(C)]; 2. Club Brugge 34-23-9-2 83:24 78; 3. Standard Liege 34-16-12-6 71:44 60; 4. Sporting Lokeren 34-16-9-9 58:41 57; 5. Gent 34-16-9-9 61:49 57; 6. Germinal Beerschot 34-17-3-14 62:53 54; 7. Mouscron 34-15-8-11 63:49 53; 8. Westerlo 34-15-8-11 61:53 53; 9. Charleroi 34-14-5-15 51:65 47; 10. Lierse 34-12-7-15 44:51 43; 11. Genk 34-11-9-14 45:51 42; 12. Antwerp 34-11-7-16 38:45 40; 13. Sint-Truiden 34-9-8-17 44:54 35; 14. Beveren 34-9-8-17 30:64 35; 15. La Louviere 34-6-12-16 32:56 30; 16. Eendracht Aalst 34-7-8-19 33:65 29; 17. Harelbeke 34-8-4-22 36:79 28 [(R)]; 18. Mechelen 34-4-10-20 40:72 22 [(R)]. Champions Anderlecht; Harelbeke and Mechelen relegated; top scorer Tomasz Radzinski 23 goals (Anderlecht). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0505-belgium-first-division-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-05",
+  "effective": "2002-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0505-belgium-first-division-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Belgian_First_Division"
+  ],
+  "notes": "R-246: First Division  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Genk 34-20-12-2 85:43 72 [(C)]; 2. Club Brugge 34-22-4-8 74:41 70; 3. Anderlecht 34-18-12-4 71:37 66; 4. Gent 34-16-10-8 62:51 58; 5. Standard Liege 34-15-12-7 57:38 57; 6. Mouscron 34-17-5-12 68:40 56; 7. Sporting Lokeren 34-15-10-9 43:33 55; 8. Sint-Truiden 34-16-5-13 52:47 53; 9. Germinal Beerschot 34-11-16-7 68:51 49; 10. Molenbeek 34-13-5-16 50:59 44 [(R)]; 11. La Louviere 34-12-8-14 41:52 44; 12. Charleroi 34-11-6-17 40:63 39; 13. Lommel 34-10-9-15 54:66 39; 14. Westerlo 34-9-9-16 49:61 36; 15. Lierse 34-9-8-17 55:65 35; 16. Antwerp 34-7-10-17 47:67 31; 17. Eendracht Aalst 34-4-9-21 32:73 21 [(R)]; 18. Beveren 34-2-8-24 30:91 14. Champions Genk; the page text names Molenbeek and Eendracht Aalst as relegated (the table marks (R) on Molenbeek in 10th place and on Aalst in 17th, none on Beveren in 18th, as printed); top scorer Wesley Sonck 30 goals (Genk). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0514-portugal-primeira-liga-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-14",
+  "effective": "2000-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0514-portugal-primeira-liga-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Primeira_Liga"
+  ],
+  "notes": "R-246: Primeira Liga  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sporting CP 34-23-8-3 57:22 77 [(C)]; 2. Porto 34-22-7-5 66:26 73; 3. Benfica 34-21-6-7 58:33 69; 4. Boavista 34-16-7-11 40:31 55; 5. Gil Vicente 34-14-11-9 48:34 53; 6. Maritimo 34-13-11-10 42:36 50; 7. Vitoria de Guimaraes 34-14-6-14 48:43 48; 8. Estrela da Amadora 34-10-15-9 40:35 45; 9. Braga 34-12-7-15 44:45 43; 10. Leiria 34-10-12-12 31:35 42; 11. Alverca 34-11-8-15 39:48 41; 12. Belenenses 34-9-13-12 36:38 40; 13. Campomaiorense 34-10-6-18 31:51 36; 14. Farense 34-8-11-15 35:60 35; 15. Salgueiros 34-9-7-18 30:49 34; 16. Vitoria de Setubal 34-9-6-19 25:49 33 [(R)]; 17. Rio Ave 34-8-9-17 34:54 33 [(R)]; 18. Santa Clara 34-7-10-17 35:50 31 [(R)]. Champions Sporting CP; Vitoria de Setubal, Rio Ave and Santa Clara relegated; top scorer Mario Jardel 37 goals (Porto). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0527-portugal-primeira-liga-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-27",
+  "effective": "2001-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0527-portugal-primeira-liga-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Primeira_Liga"
+  ],
+  "notes": "R-246: Primeira Liga  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Boavista 34-23-8-3 63:22 77 [(C)]; 2. Porto 34-24-4-6 73:27 76; 3. Sporting CP 34-19-5-10 56:37 62; 4. Braga 34-16-9-9 58:48 57; 5. Uniao de Leiria 34-15-11-8 46:41 56; 6. Benfica 34-15-9-10 54:44 54; 7. Belenenses 34-14-10-10 43:36 52; 8. Beira-Mar 34-14-7-13 45:49 49; 9. Pacos de Ferreira 34-12-12-10 47:39 48; 10. Salgueiros 34-13-4-17 41:55 43; 11. Maritimo 34-12-7-15 34:37 43; 12. Alverca 34-12-7-15 45:52 43; 13. Farense 34-10-9-15 37:47 39; 14. Gil Vicente 34-10-7-17 34:41 37; 15. Vitoria de Guimaraes 34-9-9-16 41:49 36; 16. Campomaiorense 34-7-11-16 29:58 32 [(R)]; 17. Desportivo das Aves 34-4-10-20 31:68 22 [(R)]; 18. Estrela da Amadora 34-4-7-23 30:57 19 [(R)]. Champions Boavista (their first title); Campomaiorense, Desportivo das Aves and Estrela da Amadora relegated; top scorer Pena 22 goals (Porto). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0529-greece-alpha-ethniki-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-29",
+  "effective": "1996-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0529-greece-alpha-ethniki-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Alpha_Ethniki"
+  ],
+  "notes": "R-246: Alpha Ethniki  1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Panathinaikos 34-26-5-3 72:22 83 [(C)]; 2. AEK Athens 34-25-6-3 87:22 81; 3. Olympiacos 34-19-8-7 66:34 65; 4. Iraklis 34-17-7-10 51:39 58; 5. OFI 34-17-6-11 57:52 57; 6. Skoda Xanthi 34-12-11-11 53:47 47; 7. Aris 34-12-10-12 45:47 46; 8. Ionikos 34-12-10-12 44:50 46; 9. Edessaikos 34-12-8-14 50:59 44 [[a]]; 10. Athinaikos 34-12-8-14 33:47 44 [[a]]; 11. Apollon Athens 34-11-7-16 49:48 40 [[b]]; 12. Paniliakos 34-10-10-14 46:51 40 [[b]]; 13. Kalamata 34-9-12-13 41:46 39; 14. PAOK 34-10-11-13 42:46 38 [[c]]; 15. Panachaiki 34-10-6-18 27:47 36; 16. AEL 34-9-7-18 32:64 34 [(R)]; 17. Panionios 34-8-5-21 35:59 29 [(R)]; 18. Ethnikos Piraeus 34-5-3-26 40:90 18 [(R)]. Champions Panathinaikos; AEL, Panionios and Ethnikos Piraeus relegated; top scorer Vasilios Tsiartas 26 goals (AEK Athens). Footnote letters [a] [b] [c] are as printed, their text was not given. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: PAOK Pts 38 vs 3W+D=41 (flag: [c]). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0525-greece-alpha-ethniki-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-25",
+  "effective": "1997-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0525-greece-alpha-ethniki-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Alpha_Ethniki"
+  ],
+  "notes": "R-246: Alpha Ethniki  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Olympiacos 34-26-6-2 72:14 84 [(C)]; 2. AEK Athens 34-22-6-6 75:28 72; 3. OFI 34-20-6-8 51:28 66; 4. PAOK 34-19-9-6 53:28 66; 5. Panathinaikos 34-20-4-10 60:25 64; 6. Kavala 34-16-7-11 42:43 55; 7. Paniliakos 34-13-6-15 39:49 45; 8. Ionikos 34-12-8-14 40:47 44; 9. Apollon Athens 34-12-6-16 39:42 42; 10. Veria 34-11-8-15 33:33 41; 11. Kalamata 34-10-11-13 34:50 41; 12. Athinaikos 34-11-7-16 41:59 40; 13. Iraklis 34-11-6-17 41:54 39; 14. Skoda Xanthi 34-10-9-15 53:59 39; 15. Panachaiki 34-9-12-13 31:38 39; 16. Aris 34-9-11-14 32:48 35 [(R)[a]]; 17. Edessaikos 34-7-7-20 38:61 28 [(R)]; 18. Kastoria 34-1-5-28 13:81 8 [(R)]. Champions Olympiacos; Aris, Edessaikos and Kastoria relegated; top scorer Alexis Alexandris 23 goals (Olympiacos). Footnote [a] as printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: Aris Pts 35 vs 3W+D=38 (flag: (R)[a]). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0518-greece-alpha-ethniki-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-18",
+  "effective": "1998-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0518-greece-alpha-ethniki-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Alpha_Ethniki"
+  ],
+  "notes": "R-246: Alpha Ethniki  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Olympiacos 34-29-1-4 88:27 88 [(C)]; 2. Panathinaikos 34-28-1-5 90:24 85; 3. AEK Athens 34-22-8-4 61:30 74; 4. PAOK 34-21-7-6 74:41 70; 5. Ionikos 34-18-8-8 46:31 62; 6. Iraklis 34-14-9-11 49:45 51; 7. OFI 34-15-4-15 45:53 49; 8. Skoda Xanthi 34-13-6-15 52:52 45; 9. Veria 34-12-6-16 38:48 42; 10. Apollon Athens 34-10-6-18 37:51 36; 11. Panionios 34-10-6-18 41:54 36; 12. Paniliakos 34-9-9-16 41:54 36; 13. Kavala 34-10-5-19 40:58 35; 14. Proodeftiki 34-9-7-18 35:57 34; 15. Ethnikos Piraeus 34-10-3-21 27:51 33; 16. Panachaiki 34-9-5-20 29:62 32 [(R)]; 17. Kalamata 34-7-8-19 27:50 29 [(R)]; 18. Athinaikos 34-6-9-19 23:55 27 [(R)]. Champions Olympiacos; Panachaiki, Kalamata and Athinaikos relegated; top scorer Krzysztof Warzycha 32 goals (Panathinaikos). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0530-greece-alpha-ethniki-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-30",
+  "effective": "1999-05-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0530-greece-alpha-ethniki-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Alpha_Ethniki"
+  ],
+  "notes": "R-246: Alpha Ethniki  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Olympiacos 34-27-4-3 82:22 85 [(C)]; 2. AEK Athens 34-23-6-5 71:27 75; 3. Panathinaikos 34-23-5-6 66:36 74; 4. PAOK 34-19-5-10 52:31 62; 5. Ionikos 34-17-9-8 64:36 60 [[a]]; 6. Aris 34-19-3-12 53:43 60 [[a]]; 7. Skoda Xanthi 34-16-8-10 44:33 56; 8. OFI 34-16-3-15 50:44 51; 9. Iraklis 34-13-8-13 54:45 47; 10. Kavala 34-12-6-16 46:62 42; 11. Ethnikos Asteras 34-11-7-16 40:58 40; 12. Proodeftiki 34-10-9-15 28:37 39; 13. Paniliakos 34-11-5-18 37:54 38; 14. Apollon Athens 34-9-9-16 42:62 36; 15. Panionios 34-9-5-20 42:58 32 [[b]]; 16. Panelefsiniakos 34-7-11-16 25:49 32 [(R) [b]]; 17. Veria 34-6-5-23 20:55 23 [(R)]; 18. Ethnikos Piraeus 34-0-8-26 17:81 8 [(R)]. Champions Olympiacos; Panelefsiniakos, Veria and Ethnikos Piraeus relegated; top scorer Demis Nikolaidis 22 goals (AEK Athens). Footnote letters [a] [b] as printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0528-greece-alpha-ethniki-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-28",
+  "effective": "2000-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0528-greece-alpha-ethniki-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Alpha_Ethniki"
+  ],
+  "notes": "R-246: Alpha Ethniki  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Olympiacos 34-30-2-2 86:18 92 [(C)]; 2. Panathinaikos 34-28-4-2 92:24 88; 3. AEK Athens 34-20-6-8 69:39 66; 4. OFI 34-18-9-7 60:44 63; 5. PAOK 34-15-10-9 64:44 55; 6. Iraklis 34-15-5-14 58:58 50 [[a]]; 7. Aris 34-14-8-12 50:46 50 [[a]]; 8. Panionios 34-14-3-17 50:63 45; 9. Kalamata 34-12-8-14 41:57 44; 10. Ionikos 34-10-11-13 40:50 41 [[b]]; 11. Skoda Xanthi 34-11-8-15 36:43 41 [[b]]; 12. Ethnikos Asteras 34-12-5-17 33:50 41 [[b]]; 13. Paniliakos 34-12-4-18 44:48 40; 14. Panachaiki 34-9-12-13 37:47 39; 15. Kavala 34-8-6-20 33:66 30 [(R)]; 16. Proodeftiki 34-7-7-20 27:55 28 [(R)]; 17. Apollon Athens 34-6-6-22 30:59 24 [(R)]; 18. Trikala 34-5-6-23 35:74 21 [(R)]. Champions Olympiacos; Kavala, Proodeftiki, Apollon Athens and Trikala relegated; top scorer Dimitris Nalitzis 24 goals (PAOK). Footnote letters [a] [b] as printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0527-greece-alpha-ethniki-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-27",
+  "effective": "2001-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0527-greece-alpha-ethniki-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Alpha_Ethniki"
+  ],
+  "notes": "R-246: Alpha Ethniki  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Olympiacos 30-25-3-2 84:22 78 [(C)]; 2. Panathinaikos 30-20-6-4 61:20 66; 3. AEK Athens 30-19-4-7 61:34 61; 4. PAOK 30-14-9-7 66:48 51; 5. Iraklis 30-14-4-12 45:40 46; 6. Ionikos 30-12-8-10 46:46 44; 7. Aris 30-13-5-12 37:41 44; 8. Skoda Xanthi 30-11-5-14 24:37 38; 9. Panionios 30-9-9-12 39:42 36; 10. Ethnikos Asteras 30-9-7-14 34:52 34; 11. Panachaiki 30-9-6-15 39:56 33 [(O)]; 12. OFI 30-8-9-13 39:49 33 [(O)]; 13. PAS Giannina 30-8-9-13 40:53 33 [(R)]; 14. Paniliakos 30-7-8-15 26:46 29 [(R)]; 15. Kalamata 30-4-9-17 39:66 21 [(R)]; 16. Athinaikos 30-5-5-20 37:65 20 [(R)]. Champions Olympiacos (16 clubs, 30 games); PAS Giannina, Paniliakos, Kalamata and Athinaikos relegated; top scorer Alexis Alexandris 20 goals (Olympiacos). (O) as printed beside Panachaiki and OFI, text not given. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0508-greece-alpha-ethniki-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-08",
+  "effective": "2002-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0508-greece-alpha-ethniki-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Alpha_Ethniki"
+  ],
+  "notes": "R-246: Alpha Ethniki  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Olympiacos 26-17-7-2 69:30 58 [(C)]; 2. AEK Athens 26-19-1-6 65:28 58; 3. Panathinaikos 26-16-7-3 53:25 55; 4. PAOK 26-14-6-6 55:45 48; 5. Skoda Xanthi 26-12-6-8 34:26 42; 6. Iraklis 26-9-9-8 32:35 36; 7. Panionios 26-8-11-7 37:33 35; 8. OFI 26-9-6-11 32:35 33; 9. Aris 26-7-8-11 25:34 29; 10. Egaleo 26-7-5-14 27:46 26; 11. Akratitos 26-6-5-15 29:41 23; 12. Ionikos 26-5-7-14 21:47 22; 13. Panachaiki 26-3-9-14 26:55 18; 14. Ethnikos Asteras 26-4-5-17 19:44 17 [(R)]. Champions Olympiacos (14 clubs, 26 games, 58 points level with AEK Athens, as printed); Ethnikos Asteras relegated; top scorer Alexis Alexandris 19 goals (Olympiacos). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0531-turkey-1-lig-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-31",
+  "effective": "1999-05-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0531-turkey-1-lig-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_1.Lig"
+  ],
+  "notes": "R-246: 1.Lig  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Galatasaray 34-23-9-2 85:30 78 [(C)]; 2. Besiktas 34-23-8-3 58:27 77; 3. Fenerbahce 34-22-6-6 84:29 72; 4. Trabzonspor 34-17-7-10 48:37 58; 5. Kocaelispor 34-14-8-12 44:37 50; 6. Antalyaspor 34-14-7-13 46:47 49; 7. Gaziantepspor 34-12-12-10 51:48 48; 8. Genclerbirligi 34-12-10-12 49:47 46; 9. Istanbulspor 34-12-7-15 48:55 43; 10. Samsunspor 34-11-8-15 38:53 41; 11. Altay 34-11-7-16 46:59 40; 12. Bursaspor 34-11-6-17 51:69 39; 13. Erzurumspor 34-10-9-15 40:64 39; 14. MKE Ankaragucu 34-10-8-16 45:55 38; 15. Adanaspor 34-10-8-16 37:53 38; 16. Sakaryaspor 34-9-8-17 44:52 35 [(R)]; 17. Canakkale Dardanelspor 34-8-8-18 35:49 32 [(R)]; 18. Kardemir Karabukspor 34-5-8-21 26:64 23 [(R)]. Champions Galatasaray; Sakaryaspor, Canakkale Dardanelspor and Kardemir Karabukspor relegated; top scorer Hakan Sukur 19 goals (Galatasaray). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0531-turkey-1-lig-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-31",
+  "effective": "2000-05-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0531-turkey-1-lig-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_1.Lig"
+  ],
+  "notes": "R-246: 1.Lig  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Galatasaray 34-24-7-3 77:23 79 [(C)]; 2. Besiktas 34-23-6-5 74:27 75; 3. Gaziantepspor 34-17-11-6 49:27 62; 4. Fenerbahce 34-17-10-7 59:44 61; 5. Genclerbirligi 34-16-8-10 57:47 56; 6. Trabzonspor 34-15-8-11 47:41 53; 7. Samsunspor 34-16-4-14 51:43 52; 8. Denizlispor 34-13-8-13 55:57 47; 9. Adanaspor 34-13-6-15 51:55 45; 10. Bursaspor 34-12-6-16 51:63 42; 11. Antalyaspor 34-11-8-15 42:58 41; 12. Kocaelispor 34-11-7-16 44:58 40; 13. MKE Ankaragucu 34-9-12-13 45:56 39; 14. Erzurumspor 34-10-8-16 40:61 38; 15. Istanbulspor 34-8-13-13 38:43 37; 16. Altay 34-10-7-17 34:43 37 [(R)]; 17. Goztepe 34-7-5-22 26:54 26 [(R)]; 18. Vanspor 34-4-6-24 38:78 18 [(R)]. Champions Galatasaray; Altay, Goztepe and Vanspor relegated; top scorer Serkan Aykut 30 goals (Samsunspor). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0531-turkey-1-lig-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-31",
+  "effective": "2001-05-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0531-turkey-1-lig-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_1.Lig"
+  ],
+  "notes": "R-246: 1.Lig  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Fenerbahce 34-24-4-6 82:39 76 [(C)]; 2. Galatasaray 34-23-4-7 77:35 73; 3. Gaziantepspor 34-20-8-6 67:40 68; 4. Besiktas 34-19-7-8 68:48 64; 5. Trabzonspor 34-17-7-10 69:52 58; 6. MKE Ankaragucu 34-16-8-10 65:59 56; 7. Yimpas Yozgatspor 34-13-10-11 55:46 49; 8. Samsunspor 34-13-9-12 55:52 48; 9. Caykur Rizespor 34-13-7-14 45:43 46; 10. Genclerbirligi 34-14-4-16 44:53 46; 11. Denizlispor 34-12-9-13 53:56 45; 12. Istanbulspor 34-12-8-14 47:58 44; 13. Kocaelispor 34-10-11-13 56:60 41; 14. Bursaspor 34-11-7-16 55:60 40; 15. Antalyaspor 34-9-9-16 45:64 36; 16. Siirt Jet-PA Spor 34-6-6-22 47:81 24 [(R)]; 17. Erzurumspor 34-5-6-23 36:80 21 [(R)]; 18. Adanaspor 34-2-10-22 51:91 16 [(R)]. Champions Fenerbahce; Siirt Jet-PA Spor, Erzurumspor and Adanaspor relegated; top scorer Okan Yilmaz 23 goals (Bursaspor). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0617-switzerland-nationalliga-a-qualification-round-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-17",
+  "effective": "1995-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0617-switzerland-nationalliga-a-qualification-round-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A qualification round 1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 2 points a win by the fit of the numbers): 1. Grasshopper Club 22-13-5-4 36:21 31 [advance to championship round]; 2. Lugano 22-8-9-5 30:17 25; 3. Aarau 22-8-9-5 34:22 25; 4. Xamax 22-9-6-7 33:31 24; 5. Lausanne-Sport 22-8-8-6 34:35 24; 6. Sion 22-10-3-9 32:37 23; 7. Basel 22-6-8-8 18:15 20; 8. Luzern 22-7-6-9 22:31 20; 9. Zurich 22-4-11-7 23:27 19 [promotion/relegation round]; 10. Servette 22-6-6-10 26:31 18; 11. St. Gallen 22-4-10-8 20:28 18; 12. Young Boys 22-6-5-11 24:37 17. Qualification round, 12 clubs, 22 games, two points a win; the top eight went on to the championship round with half their points (rounded up) as a bonus, the last four to the promotion/relegation round with Nationalliga B clubs. Top scorer Petar Aleksandrov (Xamax) 27 goals. Nationalliga B and the 1. Liga relegation round not staged. Table checked in code (W+D+L = P, Pts = 2W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0617-switzerland-nationalliga-a-championship-round-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-17",
+  "effective": "1995-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0617-switzerland-nationalliga-a-championship-round-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A championship round 1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Grasshopper Club 14-9-3-2 25:13 37 [Swiss champions]; 2. Lugano 14-6-5-3 25:17 30; 3. Xamax 14-6-4-4 27:20 28; 4. Aarau 14-5-4-5 17:16 27; 5. Luzern 14-5-5-4 14:18 25; 6. Sion 14-5-2-7 24:25 24 [Swiss Cup winners]; 7. Basel 14-7-0-7 20:19 24; 8. Lausanne-Sport 14-1-1-12 11:35 15. Champions Grasshopper Club (Champions League 1995-96); Sion Swiss Cup winners. Points include half the qualification points (rounded up) as printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0630-switzerland-nationalliga-a-qualification-round-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-30",
+  "effective": "1996-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0630-switzerland-nationalliga-a-qualification-round-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A qualification round 1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Grasshopper Club 22-13-4-5 38:22 43 [advance to championship round]; 2. Sion 22-13-3-6 37:28 42; 3. Xamax 22-12-5-5 40:24 41; 4. Luzern 22-11-7-4 36:25 40; 5. Basel 22-9-3-10 23:29 30; 6. Servette 22-7-7-8 28:28 28; 7. Aarau 22-7-6-9 36:27 27; 8. St. Gallen 22-6-9-7 26:24 27; 9. Lausanne-Sport 22-6-9-7 25:25 27 [promotion/relegation round]; 10. Lugano 22-5-6-11 21:42 21; 11. Zurich 22-4-6-12 17:32 18; 12. Young Boys 22-4-5-13 14:35 17. Qualification round, 12 clubs, 22 games; top eight to the championship round with half the points (rounded up) as a bonus. Top scorers Viorel Moldovan and Petar Aleksandrov 27 goals each. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0630-switzerland-nationalliga-a-championship-round-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-30",
+  "effective": "1996-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0630-switzerland-nationalliga-a-championship-round-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A championship round 1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Grasshopper Club 14-8-6-0 26:7 52 [Swiss champions]; 2. Sion 14-8-2-4 20:14 47 [Swiss Cup winners]; 3. Xamax 14-5-7-2 21:16 43; 4. Aarau 14-7-4-3 23:18 39; 5. Luzern 14-4-3-7 23:19 35; 6. Basel 14-3-4-7 11:20 28; 7. Servette 14-2-5-7 18:25 25; 8. St. Gallen 14-2-3-9 11:34 23. Champions Grasshopper Club (Champions League 1996-97); Sion Swiss Cup winners. Points include the halved qualification bonus as printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0630-switzerland-nationalliga-a-qualification-round-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-30",
+  "effective": "1997-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0630-switzerland-nationalliga-a-qualification-round-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A qualification round 1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Xamax 22-12-8-2 36:20 44; 2. Grasshopper Club 22-10-9-3 42:27 39; 3. Sion 22-9-10-3 33:21 37; 4. Aarau 22-9-8-5 21:14 35; 5. Lausanne-Sports 22-9-7-6 35:32 34; 6. St. Gallen 22-6-10-6 20:26 28; 7. Zurich 22-6-9-7 24:25 27; 8. Basel 22-5-11-6 32:32 26; 9. Servette 22-5-9-8 24:25 24; 10. Luzern 22-4-11-7 27:32 23; 11. Lugano 22-2-9-11 14:32 15; 12. Young Boys 22-3-3-16 17:39 12. Qualification round, 12 clubs, 22 games; top eight to the championship round with half the points (rounded up) as a bonus. Top scorer Viorel Moldovan 27 goals (club not printed). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0630-switzerland-nationalliga-a-championship-round-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-30",
+  "effective": "1997-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0630-switzerland-nationalliga-a-championship-round-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A championship round 1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sion 14-9-3-2 18:10 49; 2. Xamax 14-6-6-2 22:14 46; 3. Grasshopper Club 14-7-4-3 37:18 45; 4. Lausanne-Sports 14-8-2-4 20:16 43; 5. Aarau 14-3-4-7 17:22 31; 6. St. Gallen 14-3-4-7 13:26 27; 7. Zurich 14-1-7-6 9:18 24; 8. Basel 14-3-2-9 16:28 24. Champions Sion; Young Boys and Lugano relegated from the Nationalliga A. Points include the halved qualification bonus as printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0630-switzerland-nationalliga-a-qualification-round-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-30",
+  "effective": "1998-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0630-switzerland-nationalliga-a-qualification-round-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A qualification round 1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Grasshopper Club 22-14-4-4 59:23 46; 2. Lausanne-Sport 22-12-6-4 45:27 42; 3. Servette 22-11-6-5 45:33 39; 4. Aarau 22-10-5-7 38:31 35; 5. St. Gallen 22-7-9-6 38:34 30; 6. Zurich 22-7-9-6 31:28 30; 7. Sion 22-7-9-6 30:27 30; 8. Luzern 22-7-8-7 26:28 29; 9. Xamax 22-7-5-10 37:39 26; 10. Kriens 22-5-7-10 23:41 22; 11. Basel 22-5-4-13 28:46 19; 12. Etoile Carouge 22-1-6-15 20:63 9. Qualification round, 12 clubs, 22 games; top eight to the championship round with half the points (rounded up) as a bonus. Top scorer Shabani Nonda 24 goals (club not printed). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0630-switzerland-nationalliga-a-championship-round-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-30",
+  "effective": "1998-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0630-switzerland-nationalliga-a-championship-round-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A championship round 1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Grasshopper Club 14-11-1-2 39:16 57; 2. Servette 14-5-6-3 18:15 41; 3. Lausanne-Sport 14-5-4-5 17:17 40; 4. Zurich 14-6-5-3 27:17 38; 5. Sion 14-6-4-4 23:21 37; 6. St. Gallen 14-4-5-5 12:17 32; 7. Aarau 14-1-4-9 13:27 25; 8. Luzern 14-1-5-8 10:29 23. Champions Grasshopper Club; Etoile Carouge and Kriens relegated. Points include the halved qualification bonus as printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0630-switzerland-nationalliga-a-qualification-round-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-30",
+  "effective": "1999-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0630-switzerland-nationalliga-a-qualification-round-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A qualification round 1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Servette 22-12-8-2 38:24 44; 2. Grasshopper Club 22-11-5-6 37:25 38; 3. Zurich 22-10-8-4 33:21 38; 4. Lausanne-Sport 22-10-8-4 36:33 38; 5. Xamax 22-7-11-4 30:23 32; 6. Basel 22-8-4-10 21:34 28; 7. Luzern 22-6-9-7 26:25 27; 8. St. Gallen 22-7-6-9 31:31 27; 9. Sion 22-5-8-9 22:36 23; 10. Lugano 22-5-7-10 35:43 22; 11. Young Boys 22-4-7-11 33:34 19; 12. Aarau 22-3-7-12 28:41 16. Qualification round, 12 clubs, 22 games; top eight to the championship round with half the points (rounded up) as a bonus. Top scorer Alexandre Rey 19 goals (club not printed). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0630-switzerland-nationalliga-a-championship-round-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-30",
+  "effective": "1999-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0630-switzerland-nationalliga-a-championship-round-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A championship round 1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Servette 14-7-3-4 19:14 46; 2. Grasshopper Club 14-8-3-3 31:11 46; 3. Lausanne-Sport 14-8-2-4 28:20 45; 4. Zurich 14-7-2-5 24:15 42; 5. Basel 14-5-4-5 18:19 33; 6. Xamax 14-2-6-6 12:27 28; 7. Luzern 14-4-2-8 13:27 28; 8. St. Gallen 14-2-4-8 13:25 24. Champions Servette (46 points level with Grasshopper Club, as printed); Sion and Young Boys relegated. Points include the halved qualification bonus as printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0630-switzerland-nationalliga-a-qualification-round-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-30",
+  "effective": "2000-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0630-switzerland-nationalliga-a-qualification-round-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A qualification round 1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. St. Gallen 22-13-6-3 42:25 45 [advance to championship round]; 2. Basel 22-9-10-3 31:21 37; 3. Lausanne-Sport 22-9-9-4 35:25 36; 4. Grasshopper Club 22-9-7-6 40:25 34; 5. Yverdon-Sport 22-7-9-6 28:25 30; 6. Xamax 22-7-7-8 34:33 28; 7. Luzern 22-8-4-10 28:29 28; 8. Servette 22-8-4-10 32:36 28; 9. Zurich 22-6-8-8 21:29 26 [promotion/relegation round]; 10. Aarau 22-7-5-10 30:42 26; 11. Lugano 22-5-6-11 27:34 21; 12. Delemont 22-4-5-13 24:48 17. Qualification round, 12 clubs, 22 games; top eight to the championship round. Top scorer Charles Amoah 25 goals (club not printed). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0630-switzerland-nationalliga-a-championship-round-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-30",
+  "effective": "2000-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0630-switzerland-nationalliga-a-championship-round-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A championship round 1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. St. Gallen 14-9-4-1 33:14 54 [(C)]; 2. Lausanne-Sport 14-8-2-4 22:13 44; 3. Basel 14-5-6-3 16:16 40; 4. Grasshopper Club 14-5-5-4 30:26 37; 5. Luzern 14-5-2-7 17:30 31; 6. Servette 14-4-5-5 25:21 31; 7. Xamax 14-4-3-7 25:29 29; 8. Yverdon-Sport 14-2-1-11 16:35 22. Champions St. Gallen (Champions League third qualifying round); Delemont relegated. Points include the halved qualification bonus as printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0531-turkey-super-lig-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-31",
+  "effective": "2002-05-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0531-turkey-super-lig-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_S%C3%BCper_Lig"
+  ],
+  "notes": "R-246: Super Lig  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Galatasaray 34-24-6-4 75:31 78 [(C)]; 2. Fenerbahce 34-24-3-7 70:31 75; 3. Besiktas 34-18-8-8 69:39 62; 4. MKE Ankaragucu 34-15-8-11 72:58 53; 5. Denizlispor 34-12-12-10 65:52 48; 6. Gaziantepspor 34-13-9-12 57:52 48; 7. Goztepe A.S. 34-12-9-13 38:56 45; 8. Genclerbirligi 34-11-12-11 47:51 45; 9. Istanbulspor 34-12-8-14 33:38 44; 10. Bursaspor 34-13-5-16 48:60 44; 11. Kocaelispor 34-12-7-15 45:60 43; 12. Diyarbakirspor 34-10-10-14 41:50 40; 13. Malatyaspor 34-11-7-16 34:50 40; 14. Trabzonspor 34-11-7-16 49:60 40; 15. Samsunspor 34-10-8-16 32:43 38; 16. Caykur Rizespor 34-9-10-15 43:51 37 [(R)]; 17. Antalyaspor 34-9-10-15 46:61 37 [(R)]; 18. Yimpas Yozgatspor 34-6-9-19 46:67 27 [(R)]. Champions Galatasaray; Caykur Rizespor, Antalyaspor and Yimpas Yozgatspor relegated; top scorers Ilhan Mansiz (Besiktas) and Arif Erdem (Galatasaray) 21 goals each. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0630-switzerland-nationalliga-a-qualification-round-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-30",
+  "effective": "2001-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0630-switzerland-nationalliga-a-qualification-round-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A qualification round 2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Lugano 22-12-6-4 33:16 42; 2. St. Gallen 22-11-7-4 43:18 40; 3. Grasshopper 22-11-3-8 46:25 36; 4. Lausanne-Sport 22-11-2-9 37:34 35; 5. Basel 22-10-4-8 42:36 34; 6. Servette 22-9-6-7 34:26 33; 7. Sion 22-9-5-8 27:31 32; 8. Zurich 22-8-7-7 36:29 31; 9. Aarau 22-6-6-10 31:43 24; 10. Yverdon-Sport 22-5-6-11 27:43 21; 11. Neuchatel Xamax 22-6-2-14 21:53 20; 12. Luzern 22-5-4-13 27:50 19. Qualification round, 12 clubs, 22 games; top eight to the championship playoff. Top scorers Stephane Chapuisat and Christian Gimenez 21 goals each. The page says the regular season ended 10 December and names Yverdon-Sport as relegated in the infobox. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0630-switzerland-nationalliga-a-championship-playoff-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-30",
+  "effective": "2001-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0630-switzerland-nationalliga-a-championship-playoff-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A championship playoff 2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Grasshopper 14-8-4-2 29:14 46 [(C)]; 2. Lugano 14-5-5-4 24:19 41; 3. St. Gallen 14-6-2-6 23:28 40; 4. Basel 14-4-8-2 18:16 37; 5. Servette 14-5-5-4 26:19 37; 6. Lausanne-Sport 14-4-3-7 15:27 33; 7. Sion 14-4-4-6 16:22 32; 8. Zurich 14-3-3-8 12:18 28. Champions Grasshopper Club Zurich (their 26th title). Points include the halved qualification bonus as printed; the Champions League and UEFA Cup places are not staged. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0630-switzerland-nationalliga-a-qualification-round-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-06-30",
+  "effective": "2002-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0630-switzerland-nationalliga-a-qualification-round-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A qualification round 2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Basel 22-13-4-5 52:37 43; 2. Lugano 22-11-5-6 39:33 38; 3. Grasshopper Club 22-11-4-7 50:33 37; 4. St. Gallen 22-9-8-5 38:32 35; 5. Servette 22-9-7-6 36:29 34; 6. Sion 22-10-3-9 40:29 33; 7. Young Boys 22-8-7-7 35:28 31; 8. Zurich 22-7-9-6 24:27 30; 9. Aarau 22-7-6-9 28:25 27; 10. Neuchatel Xamax 22-6-7-9 28:36 25; 11. Lausanne-Sport 22-4-4-14 24:49 16; 12. Luzern 22-3-4-15 23:59 13. Qualification round, 12 clubs, 22 games; top eight to the championship round with half the points (rounded up) as a bonus. Top scorers Christian Gimenez and Richard Nunez 28 goals each. Season end date not printed. The page's infobox names Aarau and Luzern as relegated while the summarised table marks (R) on Lugano and Sion in the championship round; both as printed, unresolved. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0630-switzerland-nationalliga-a-championship-round-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-06-30",
+  "effective": "2002-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0630-switzerland-nationalliga-a-championship-round-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Nationalliga_A"
+  ],
+  "notes": "R-246: Nationalliga A championship round 2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Basel 14-11-0-3 36:16 55 [(C)]; 2. Grasshopper Club 14-7-5-2 28:17 45; 3. Lugano 14-7-2-5 23:19 42 [(R)]; 4. Servette 14-6-3-5 25:23 38; 5. Zurich 14-6-2-6 14:17 35; 6. St. Gallen 14-4-4-6 18:20 34; 7. Young Boys 14-4-3-7 18:25 31; 8. Sion 14-1-1-12 10:35 21 [(R)]. Champions Basel. Points include the halved qualification bonus as printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0630-austria-bundesliga-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-30",
+  "effective": "1995-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0630-austria-bundesliga-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Austrian_Football_Bundesliga"
+  ],
+  "notes": "R-246: Bundesliga  1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 2 points a win by the fit of the numbers): 1. Austria Salzburg 36-15-17-4 48:24 47; 2. Sturm Graz 36-18-11-7 58:41 47; 3. Rapid Wien 36-19-8-9 63:50 46; 4. Austria Wien 36-16-11-9 58:38 43; 5. Tirol Innsbruck 36-15-10-11 61:44 40; 6. Linzer ASK 36-14-11-11 51:44 39; 7. Admira/Wacker 36-11-11-14 48:55 33; 8. Vorwarts Steyr 36-9-11-16 40:49 29; 9. FC Linz 36-5-10-21 33:81 20; 10. VfB Modling 36-4-8-24 28:62 16. Champions Austria Salzburg (47 points level with Sturm Graz, as printed); VfB Modling relegated directly and FC Linz lost the play-off 0-3 to SV Ried; top scorer Souleyman Sane 20 goals (Tirol Innsbruck). Season end date not printed. Table checked in code (W+D+L = P, Pts = 2W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0630-austria-bundesliga-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-30",
+  "effective": "1996-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0630-austria-bundesliga-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Austrian_Football_Bundesliga"
+  ],
+  "notes": "R-246: Bundesliga  1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rapid Wien 36-22-7-7 68:38 73 [(C)]; 2. Sturm Graz 36-20-7-9 61:35 67; 3. Tirol Innsbruck 36-18-8-10 64:40 62; 4. Grazer AK 36-14-15-7 46:36 57; 5. Austria Wien 36-14-9-13 42:35 51; 6. LASK Linz 36-13-9-14 36:35 48; 7. Ried 36-11-14-11 47:53 47; 8. Austria Salzburg 36-10-14-12 53:51 44; 9. Admira/Wacker 36-7-13-16 35:61 34 [(O)]; 10. Vorwarts Steyr 36-0-6-30 25:93 6 [(R)]. Champions Rapid Wien; Vorwarts Steyr relegated; Admira/Wacker (O) as printed; top scorer Ivica Vastic 20 goals (Sturm Graz). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0630-austria-bundesliga-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-30",
+  "effective": "1997-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0630-austria-bundesliga-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Austrian_Football_Bundesliga"
+  ],
+  "notes": "R-246: Bundesliga  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Austria Salzburg 36-19-12-5 54:25 69 [(C)]; 2. Rapid Wien 36-18-12-6 69:36 66; 3. Sturm Graz 36-14-13-9 50:31 55; 4. Tirol Innsbruck 36-16-7-13 49:40 55; 5. Grazer AK 36-11-14-11 39:42 47; 6. Austria Wien 36-12-10-14 41:51 46; 7. LASK Linz 36-9-17-10 38:47 44; 8. Ried 36-12-6-18 44:59 42; 9. FC Linz 36-6-13-17 30:47 31 [(R)]; 10. Admira/Wacker 36-6-10-20 35:71 28 [(O)]. Champions Austria Salzburg; FC Linz relegated (merged with LASK after the season); Admira/Wacker (O) as printed; top scorer Rene Wagner 21 goals (Rapid Wien). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0630-austria-bundesliga-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-30",
+  "effective": "1998-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0630-austria-bundesliga-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Austrian_Football_Bundesliga"
+  ],
+  "notes": "R-246: Bundesliga  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sturm Graz 36-24-9-3 80:28 81 [(C)]; 2. Rapid Wien 36-18-8-10 42:36 62; 3. Grazer AK 36-18-7-11 53:33 61; 4. Austria Salzburg 36-16-8-12 48:33 56; 5. LASK Linz 36-17-4-15 67:58 55; 6. Tirol Innsbruck 36-12-12-12 49:51 48; 7. Austria Wien 36-10-10-16 39:54 40; 8. Ried 36-10-9-17 42:55 39; 9. Austria Lustenau 36-6-14-16 38:59 32; 10. Admira Wacker Modling 36-5-7-24 34:85 22 [(R)]. Champions Sturm Graz; Admira Wacker Modling relegated; top scorer Geir Frigard 23 goals (LASK Linz). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0630-austria-bundesliga-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-30",
+  "effective": "1999-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0630-austria-bundesliga-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Austrian_Football_Bundesliga"
+  ],
+  "notes": "R-246: Bundesliga  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sturm Graz 36-23-4-9 72:32 73; 2. Rapid Wien 36-19-13-4 50:25 70; 3. Grazer AK 36-20-5-11 46:29 65; 4. Austria Salzburg 36-15-12-9 55:40 57; 5. LASK Linz 36-17-6-13 53:44 57; 6. Tirol Innsbruck 36-15-10-11 49:41 55; 7. Austria Wien 36-13-11-12 41:44 50; 8. Ried 36-8-8-20 25:47 32; 9. Austria Lustenau 36-4-11-21 24:61 23; 10. Vorwarts Steyr 36-3-6-27 29:81 12. Champions Sturm Graz; Vorwarts Steyr relegated (the summarised page names a deduction of 3 points for failing licence criteria; the table's Pts are kept as printed and the check below reports the difference); top scorer Eduard Glieder 22 goals (Austria Salzburg). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: Vorwarts Steyr Pts 12 vs 3W+D=15. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0630-austria-bundesliga-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-30",
+  "effective": "2000-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0630-austria-bundesliga-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Austrian_Football_Bundesliga"
+  ],
+  "notes": "R-246: Bundesliga  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Tirol Innsbruck 36-24-5-7 54:30 77 [(C)]; 2. Sturm Graz 36-22-8-6 77:32 74; 3. Rapid Wien 36-20-6-10 59:29 66; 4. Austria Wien 36-16-6-14 49:44 54; 5. Ried 36-15-8-13 56:39 53; 6. Austria Salzburg 36-12-10-14 39:45 46; 7. Grazer AK 36-12-6-18 41:62 42; 8. LASK Linz 36-10-9-17 41:49 39; 9. Bregenz 36-10-5-21 39:73 35; 10. Austria Lustenau 36-4-7-25 22:74 19 [(R)]. Champions Tirol Innsbruck; Austria Lustenau relegated; top scorer Ivica Vastic 32 goals (Sturm Graz). Points rule printed: points, goal difference, goals scored. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0630-austria-bundesliga-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-30",
+  "effective": "2001-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0630-austria-bundesliga-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Austrian_Football_Bundesliga"
+  ],
+  "notes": "R-246: Bundesliga  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. FC Tirol Innsbruck 36-20-8-8 63:31 68 [(C)]; 2. Rapid Wien 36-16-12-8 62:36 60; 3. Grazer AK 36-16-9-11 49:40 57; 4. Sturm Graz 36-16-7-13 58:44 55; 5. Austria Wien 36-14-8-14 47:43 50; 6. Austria Salzburg 36-13-10-13 49:45 49; 7. Ried 36-13-9-14 51:52 48; 8. Bregenz 36-10-8-18 40:67 38; 9. Admira Wacker Modling 36-8-12-16 29:63 36; 10. LASK Linz 36-8-9-19 43:70 33 [(R)]. Champions FC Tirol Innsbruck; LASK Linz relegated; top scorer Radoslaw Gilewicz 22 goals (Tirol Innsbruck). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0630-austria-bundesliga-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-06-30",
+  "effective": "2002-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0630-austria-bundesliga-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Austrian_Football_Bundesliga"
+  ],
+  "notes": "R-246: Bundesliga  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Tirol Innsbruck 36-23-6-7 63:20 75 [(C, R)]; 2. Sturm Graz 36-18-11-7 68:42 65; 3. Grazer AK 36-17-12-7 69:39 63; 4. Austria Wien 36-14-11-11 53:38 53; 5. Karnten 36-14-8-14 40:52 50; 6. Austria Salzburg 36-13-10-13 42:40 49; 7. Bregenz 36-12-9-15 51:70 45; 8. Rapid Wien 36-11-10-15 37:49 43; 9. Ried 36-9-9-18 37:54 36; 10. Admira Wacker Modling 36-3-6-27 25:81 15. Champions FC Tirol Innsbruck (marked C, R as printed; the page names Tirol Innsbruck as relegated to the West League); top scorer Ronald Brunmayr 27 goals (Grazer AK). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ }
+]
