@@ -40,6 +40,13 @@ public final class Trials {
     static final String[] WORDS = { "trial_mark_1", "trial_mark_2", "trial_mark_3", "trial_mark_4", "trial_mark_5" };
     /** the band edges in tenths for the words above */
     static final int[] EDGES = { 45, 55, 65, 75 };
+    /** D46: the same edges as the cuts of the mark's stars (a star and its word never disagree) */
+    public static final double[] STAR_CUTS = { 45, 55, 65, 75 };
+
+    /** D46: a mark in tenths as exact stars: the paper's mark, the same to every judge */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating markStars(int tenths) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(tenths, STAR_CUTS);
+    }
 
     private Trials() {
     }
@@ -223,7 +230,9 @@ public final class Trials {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("trial_letter_title", who));
         m.setPlainTextMessage(LanguageModLoader.format("trial_letter_body", who,
-                LanguageModLoader.getValue(wordsKey(t.getMarkTenths())), String.join(", ", judges)));
+                com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.withText(
+                        LanguageModLoader.getValue(wordsKey(t.getMarkTenths())), markStars(t.getMarkTenths())),
+                String.join(", ", judges)));
         m.setMessageTime(match.getMatchDateTime() != null ? match.getMatchDateTime() : game.getGameDate());
         m.setActionData(club.getId());
         m.setActionScreen(GameScreenId.SHORTLIST);

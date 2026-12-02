@@ -118,6 +118,12 @@ public class CommitteeScreenTable extends VisTable {
         supporters.add(Cards.prose(com.rndmodgames.futtoboru.engine.fans.Supporters.line(
                 club.getSupporters() != null ? club.getSupporters() : new com.rndmodgames.futtoboru.data.SupportersMood(),
                 3), "text.primary")).left().width(UiTheme.size("text.wrap")).row();
+        // D46: their mood as stars (exact: the crowd is heard at the gate); the figure only with "Show figures"
+        int mood = club.getSupporters() != null ? club.getSupporters().getMood()
+                : com.rndmodgames.futtoboru.data.SupportersMood.EVEN;
+        supporters.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.fans.Supporters.bandKey(mood)),
+                com.rndmodgames.futtoboru.engine.fans.Supporters.stars(mood), String.valueOf(mood), false)).left().row();
         add(supporters).colspan(2).top().left().growX().pad(gap).row();
 
         // COM-01: a motion to the committee, one a month; the minute book keeps each vote by name

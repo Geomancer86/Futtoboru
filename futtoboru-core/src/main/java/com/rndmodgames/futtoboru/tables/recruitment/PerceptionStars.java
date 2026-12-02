@@ -156,6 +156,27 @@ public final class PerceptionStars {
         return !r.seen() ? "perceive_stars_none" : r.exact() ? "perceive_stars_exact" : "perceive_stars_range";
     }
 
+    /**
+     * D46: a rating in the words of a letter ("3 stars", "2 to 4 stars"), or empty when the rating is unseen or the
+     * "Show figures" dial is on words only. Letters are text, so this is how their stars are told.
+     */
+    public static String text(Rating r) {
+        if (r == null || !r.seen() || !com.rndmodgames.futtoboru.system.GameOptions.showStars()) {
+            return "";
+        }
+        return r.exact()
+                ? com.rndmodgames.localization.LanguageModLoader.format("stars_text_exact", starsText(r.lo()))
+                : com.rndmodgames.localization.LanguageModLoader.format("stars_text_range", starsText(r.lo()),
+                        starsText(r.hi()));
+    }
+
+    /** D46: a word with the stars of a letter after it ("a good player (4 stars)"); the word alone when none show */
+    public static String withText(String word, Rating r) {
+        String stars = text(r);
+        return stars.isEmpty() ? word
+                : com.rndmodgames.localization.LanguageModLoader.format("stars_in_words", word, stars);
+    }
+
     /** @return half stars as shown text: "3", "2.5" (in the language's decimal mark) */
     public static String starsText(int halves) {
         return com.rndmodgames.localization.GameFormat.decimal(halves / 2.0, halves % 2 == 0 ? 0 : 1);

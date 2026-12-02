@@ -194,7 +194,10 @@ public final class WatchTrips {
             }
             String conf = Perception.confidenceKey(ranges, keeper);
             body = LanguageModLoader.format("watch_trip_letter_body", role, t.getName(), who,
-                    LanguageModLoader.getValue(LEVEL_KEY + CandidateOpinions.level(ability)),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.withText(
+                            LanguageModLoader.getValue(LEVEL_KEY + CandidateOpinions.level(ability)),
+                            com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(
+                                    CandidateOpinions.abilityRange(ranges, keeper), CandidateOpinions.LEVEL_CUTS)),
                     conf != null ? LanguageModLoader.getValue(conf) : "?", words.toString());
         }
         Message m = new Message();

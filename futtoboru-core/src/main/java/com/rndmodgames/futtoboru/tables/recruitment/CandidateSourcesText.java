@@ -89,6 +89,19 @@ final class CandidateSourcesText {
         return capital(LanguageModLoader.getValue(LEVEL_KEYS[o.level()]));
     }
 
+    /**
+     * D46: the stars of the trainer's level, as precise as his own view: the width of his range is his doubt, the
+     * cuts are the level words' (a star and its word never disagree); none when he has not seen the man
+     */
+    static PerceptionStars.Rating levelStars(java.util.Map<Perception.Attr, Perception.Range> ranges, boolean keeper) {
+        return PerceptionStars.onScale(CandidateOpinions.abilityRange(ranges, keeper), CandidateOpinions.LEVEL_CUTS);
+    }
+
+    /** D46: the stars of one judge's rating of the man (his own range); none when his range is not kept */
+    static PerceptionStars.Rating judgeStars(CandidateOpinions.Judge j) {
+        return PerceptionStars.onScale(j.ability(), CandidateOpinions.LEVEL_CUTS);
+    }
+
     /** PT1-04: the rest of his line: "A fair idea: a rare turn of speed"; empty when he has not seen him */
     static String trainerDetail(CandidateOpinions.Opinion o, java.util.Map<Perception.Attr, Perception.Range> ranges,
             com.rndmodgames.futtoboru.data.Player p) {
@@ -122,18 +135,28 @@ final class CandidateSourcesText {
     static String judgeLines(java.util.List<CandidateOpinions.Judge> judges) {
         StringBuilder sb = new StringBuilder();
         for (CandidateOpinions.Judge j : judges) {
-            StringBuilder words = new StringBuilder();
-            for (String key : j.phraseKeys()) {
-                words.append(words.length() == 0 ? "" : LanguageModLoader.getValue("perceive_join"))
-                        .append(LanguageModLoader.getValue(key));
-            }
-            sb.append('\n').append(LanguageModLoader.format("opinion_judge",
-                    LanguageModLoader.getValue(PerceptionCard.roleKey(j.role())), words.toString()));
+            sb.append('\n').append(judgeLine(j));
         }
         if (CandidateOpinions.disagree(judges)) {
-            sb.append('\n').append(LanguageModLoader.getValue("opinion_disagree"));
+            sb.append('\n').append(disagreeLine(judges));
         }
         return sb.toString();
+    }
+
+    /** "Trainer: fast, good wind." */
+    static String judgeLine(CandidateOpinions.Judge j) {
+        StringBuilder words = new StringBuilder();
+        for (String key : j.phraseKeys()) {
+            words.append(words.length() == 0 ? "" : LanguageModLoader.getValue("perceive_join"))
+                    .append(LanguageModLoader.getValue(key));
+        }
+        return LanguageModLoader.format("opinion_judge",
+                LanguageModLoader.getValue(PerceptionCard.roleKey(j.role())), words.toString());
+    }
+
+    /** the doubt line when two judges differ by two levels or more, or empty */
+    static String disagreeLine(java.util.List<CandidateOpinions.Judge> judges) {
+        return CandidateOpinions.disagree(judges) ? LanguageModLoader.getValue("opinion_disagree") : "";
     }
 
     private static String capital(String s) {

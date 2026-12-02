@@ -19,6 +19,8 @@ public final class CandidateOpinions {
 
     /** mean attribute centre under which a man is level 1..4 (above the last, level 5) */
     static final float[] LEVELS = { 8f, 10f, 12f, 14f };
+    /** D46: the level cuts as doubles, the cuts of the stars of a level's word (a star and its word never disagree) */
+    public static final double[] LEVEL_CUTS = { 8, 10, 12, 14 };
     /** how many men carry the "Recommended" marker, at most */
     public static final int RECOMMENDED_MAX = 3;
     /** the lowest trainer level a man needs to be recommended */
@@ -74,6 +76,29 @@ public final class CandidateOpinions {
             }
         }
         return n == 0 ? null : (float) (sum / n);
+    }
+
+    /**
+     * D46: the range of the ability an observer holds of a man: the mean of the lows, highs and centres of the
+     * attributes that matter (keeper group for a keeper); {@link Perception#UNSEEN} when he has seen none. Its width is
+     * the observer's doubt, so the stars of the level follow his certainty.
+     */
+    public static Range abilityRange(Map<Attr, Range> ranges, boolean keeper) {
+        double lo = 0;
+        double hi = 0;
+        double centre = 0;
+        int n = 0;
+        for (Map.Entry<Attr, Range> e : ranges.entrySet()) {
+            Range r = e.getValue();
+            boolean counts = keeper ? e.getKey().group() == Group.KEEPER : e.getKey().group() != Group.KEEPER;
+            if (counts && r != null && r.seen()) {
+                lo += r.lo();
+                hi += r.hi();
+                centre += r.centre();
+                n++;
+            }
+        }
+        return n == 0 ? Perception.UNSEEN : Perception.seen((float) (lo / n), (float) (hi / n), (float) (centre / n));
     }
 
     /** @return 0 for null (not seen), else 1..5 */
@@ -153,7 +178,11 @@ public final class CandidateOpinions {
     }
 
     /** One judge's word on a man: who, how high he rates him, the period phrases ({@code perceive_*} keys). */
-    public record Judge(String role, String name, int level, List<String> phraseKeys) {
+    public record Judge(String role, String name, int level, List<String> phraseKeys, Range ability) {
+        /** a judge whose range is not kept (no stars) */
+        public Judge(String role, String name, int level, List<String> phraseKeys) {
+            this(role, name, level, phraseKeys, Perception.UNSEEN);
+        }
     }
 
     /** @return each observer who has watched or heard of the man, with his own words */
@@ -165,7 +194,7 @@ public final class CandidateOpinions {
             }
             Float a = ability(v.ranges(), keeper);
             out.add(new Judge(v.observer().role(), v.observer().name(), level(a),
-                    Perception.phraseKeys(v.ranges(), keeper)));
+                    Perception.phraseKeys(v.ranges(), keeper), abilityRange(v.ranges(), keeper)));
         }
         return out;
     }
