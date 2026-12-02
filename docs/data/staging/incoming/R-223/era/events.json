@@ -3872,5 +3872,618 @@
       "https://en.wikipedia.org/wiki/1989_CONCACAF_Championship"
     ],
     "notes": "R-223: 1989 CONCACAF Championship (19 March to 19 November 1989), the qualifying competition for the 1990 World Cup: one summary line, matches not staged here. Five teams reached the final round-robin (after a two-stage process from April 1988): 1 Costa Rica 8-5-1-2 10:6 11; 2 United States 8-4-3-1 6:3 11; 3 Trinidad and Tobago 8-3-3-2 7:5 9; 4 Guatemala 6-1-1-4 4:7 3; 5 El Salvador 6-0-2-4 2:8 2 (as printed; points at two for a win). Costa Rica and the United States qualified for the 1990 World Cup. 18 matches, 29 goals (1.61 a match); top scorers on two goals Evaristo Coronado, Juan Arnoldo Cayasso, Leonidas Flores (Costa Rica), Raul Chacon, Julio Rodas (Guatemala), Leonson Lewis, Kerry Jamerson, Philibert Jones (Trinidad and Tobago)."
+  },
+  {
+    "id": "press-1987-japan-jsl-1986-87-division-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-03-15",
+    "effective": "1987-03-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-japan-jsl-1986-87-division-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986%E2%80%931987_Japan_Soccer_League"
+    ],
+    "notes": "R-223: Japan Soccer League Division 1 1986-87 (pos team P-W-D-L GF:GA Pts, as printed; 2 points a win): 1 Yomiuri 22-11-7-4 35:18 29 ; 2 Nippon Kokan 22-11-7-4 30:17 29 ; 3 Mitsubishi Motors 22-9-10-3 23:14 28 ; 4 Furukawa Electric 22-10-6-6 26:17 26 ; 5 Nissan 22-10-4-8 35:24 24 ; 6 Yanmar Diesel 22-8-8-6 21:22 24 ; 7 Mazda 22-6-11-5 17:17 23 ; 8 Fujita Engineering 22-8-6-8 24:22 22 ; 9 Honda 22-6-8-8 20:24 20 ; 10 Yamaha Motors 22-3-11-8 11:22 17 ; 11 Matsushita Electric 22-5-6-11 23:38 16 ; 12 Hitachi 22-1-4-17 13:43 6. Checked in code: every row W+D+L = P and 2 x W + D = Pts; total GF 278, total GA 278 (equal). Champions Yomiuri (3rd title as printed; entered the 1987 Asian Club Championship); Matsushita Electric and Hitachi relegated to the Second Division; top scorer Toshio Matsuura (14). Yomiuri and Nippon Kokan level on 29 points. The page does not state the points per win; the table agrees with 2."
+  },
+  {
+    "id": "press-1988-japan-jsl-1987-88-division-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-15",
+    "effective": "1988-03-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-japan-jsl-1987-88-division-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987%E2%80%931988_Japan_Soccer_League"
+    ],
+    "notes": "R-223: Japan Soccer League Division 1 1987-88 (pos team P-W-D-L GF:GA Pts, as printed; 2 points a win): 1 Yamaha Motors 22-12-10-0 27:10 34 ; 2 Nippon Kokan 22-13-4-5 25:13 30 ; 3 Mitsubishi Motors 22-12-5-5 27:15 29 ; 4 Nissan 22-10-5-7 27:20 25 ; 5 Yomiuri 22-8-8-6 23:17 24 ; 6 Yanmar Diesel 22-7-10-5 22:19 24 ; 7 Furukawa Electric 22-6-9-7 17:16 21 ; 8 Honda 22-6-8-8 19:22 20 ; 9 Fujita Engineering 22-6-6-10 16:20 18 ; 10 Sumitomo 22-5-5-12 17:32 15 ; 11 Mazda 22-2-9-11 8:18 13 ; 12 Toyota Motors 22-3-5-14 10:36 11. Checked in code: every row W+D+L = P and 2 x W + D = Pts; total GF 238, total GA 238 (equal). Champions Yamaha Motors (1st title as printed; 1988-89 Asian Club Championship), runners-up Nippon Kokan; top scorer Toshio Matsuura (Nippon Kokan, 11). The table's relegation label sits after Mazda in the flattened text, so it is not clear whether Toyota Motors (last) is also marked relegated. Points per win not stated; the table agrees with 2."
+  },
+  {
+    "id": "press-1989-japan-jsl-1988-89-division-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-03-15",
+    "effective": "1989-03-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-japan-jsl-1988-89-division-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988%E2%80%931989_Japan_Soccer_League"
+    ],
+    "notes": "R-223: Japan Soccer League Division 1 1988-89 (pos team P-W-D-L GF:GA Pts, as printed; 3 points a win): 1 Nissan 22-14-4-4 32:17 46 ; 2 ANA Club 22-12-4-6 37:22 40 ; 3 Yamaha Motors 22-12-3-7 31:21 39 ; 4 Fujita Engineering 22-10-6-6 34:20 36 ; 5 Yomiuri 22-8-8-6 25:23 32 ; 6 Furukawa Electric 22-8-5-9 21:19 29 ; 7 Matsushita Electric 22-8-5-9 26:30 29 ; 8 Yanmar Diesel 22-7-7-8 23:22 28 ; 9 Honda 22-7-6-9 20:23 27 ; 10 Nippon Kokan 22-3-10-9 17:31 19 ; 11 Sumitomo 22-4-7-11 12:37 19 ; 12 Mitsubishi Motors 22-1-11-10 14:27 14. Checked in code: every row W+D+L = P and 3 x W + D = Pts; total GF 292, total GA 292 (equal). Champions Nissan (1st title as printed; 1989-90 Asian Club Championship), runners-up ANA Club; Sumitomo and Mitsubishi Motors relegated to the Second Division; top scorer Adilson (11, Yamaha Motors). The page says a three-points-for-a-win format was adopted for the First Division only."
+  },
+  {
+    "id": "press-1990-japan-jsl-1989-90-division-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-15",
+    "effective": "1990-03-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-japan-jsl-1989-90-division-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989%E2%80%931990_Japan_Soccer_League"
+    ],
+    "notes": "R-223: Japan Soccer League Division 1 1989-90 (pos team P-W-D-L GF:GA Pts, as printed; 3 points a win): 1 Nissan 22-14-5-3 44:26 47 ; 2 Yomiuri 22-13-7-2 38:16 46 ; 3 ANA Club 22-11-7-4 34:19 40 ; 4 Furukawa Electric 22-10-8-4 25:16 38 ; 5 Yamaha Motors 22-9-7-6 23:19 34 ; 6 Honda 22-10-2-10 32:29 32 ; 7 Yanmar Diesel 22-6-9-7 20:23 27 ; 8 Nippon Kokan 22-5-9-8 16:32 24 ; 9 Toshiba 22-4-8-10 20:28 20 ; 10 Matsushita Electric 22-4-7-11 24:31 19 ; 11 Fujita Engineering 22-4-5-13 17:30 17 ; 12 Hitachi 22-3-4-15 12:36 13. Checked in code: every row W+D+L = P and 3 x W + D = Pts; total GF 305, total GA 305 (equal). Champions Nissan (2nd title as printed; 1990-91 Asian Club Championship); Fujita Engineering (the text names Fujita Industries) and Hitachi relegated; top scorer Renato (Nissan, 17). The page does not state the points per win; the table agrees with 3."
+  },
+  {
+    "id": "press-1987-turkey-1-lig-1986-87-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-05-15",
+    "effective": "1987-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-turkey-1-lig-1986-87-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986%E2%80%931987_1.Lig"
+    ],
+    "notes": "R-223: Turkish 1. Lig 1986-87 final table (pos team P-W-D-L GF:GA Pts, as printed; 2 points a win): 1 Galatasaray 36-23-8-5 55:24 54 ; 2 Besiktas 36-23-7-6 67:26 53 ; 3 Samsunspor 36-19-11-6 56:22 49 ; 4 Trabzonspor 36-18-13-5 49:21 49 ; 5 Fenerbahce 36-13-13-10 46:39 39 ; 6 Malatyaspor 36-17-5-14 39:35 39 ; 7 Denizlispor 36-11-14-11 41:35 36 ; 8 Altay 36-13-10-13 46:47 36 ; 9 Eskisehirspor 36-10-14-12 35:31 34 ; 10 MKE Ankaragucu 36-12-10-14 37:43 34 ; 11 Zonguldakspor 36-9-15-12 29:35 33 ; 12 Genclerbirligi 36-8-17-11 32:39 33 ; 13 Caykur Rizespor 36-13-7-16 37:57 33 ; 14 Sariyer 36-11-10-15 42:39 32 ; 15 Boluspor 36-9-14-13 38:51 32 ; 16 Kocaelispor 36-10-11-15 39:50 31 ; 17 Bursaspor 36-10-8-18 29:40 28 ; 18 Antalyaspor 36-8-8-20 37:68 24 ; 19 Diyarbakirspor 36-4-7-25 22:74 15. Checked in code: every row W+D+L = P and 2 x W + D = Pts; total GF 776, total GA 776 (equal). Champions Galatasaray (7th title as printed); Antalyaspor and Diyarbakirspor relegated; top scorer Tanju Colak (25). Points per win not stated; the table agrees with 2."
+  },
+  {
+    "id": "press-1988-turkey-1-lig-1987-88-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-05-15",
+    "effective": "1988-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-turkey-1-lig-1987-88-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987%E2%80%931988_1.Lig"
+    ],
+    "notes": "R-223: Turkish 1. Lig 1987-88 final table (pos team P-W-D-L GF:GA Pts, as printed; 3 points a win): 1 Galatasaray 38-27-9-2 86:35 90 ; 2 Besiktas 38-22-12-4 68:29 78 ; 3 Malatyaspor 38-17-11-10 64:61 62 ; 4 Samsunspor 38-17-9-12 43:41 60 ; 5 Bursaspor 38-17-6-15 63:56 57 ; 6 Trabzonspor 38-16-9-13 57:51 57 ; 7 Karsiyaka 38-13-17-8 43:34 56 ; 8 Fenerbahce 38-15-10-13 45:43 55 ; 9 Sariyer 38-12-16-10 60:51 52 ; 10 Adana Demirspor 38-16-4-18 59:64 52 ; 11 Sakaryaspor 38-14-9-15 54:67 51 ; 12 Altay 38-13-9-16 60:57 48 ; 13 MKE Ankaragucu 38-11-13-14 46:47 46 ; 14 Boluspor 38-13-7-18 45:52 46 ; 15 Eskisehirspor 38-11-13-14 45:53 46 ; 16 Caykur Rizespor 38-13-7-18 37:56 46 ; 17 Denizlispor 38-12-9-17 35:48 45 ; 18 Kocaelispor 38-6-16-16 44:61 34 ; 19 Genclerbirligi 38-7-9-22 41:65 30 ; 20 Zonguldakspor 38-6-9-23 37:61 27. Checked in code: every row W+D+L = P and 3 x W + D = Pts; total GF 1032, total GA 1032 (equal). Champions Galatasaray (8th title as printed); Denizlispor, Kocaelispor, Genclerbirligi and Zonguldakspor relegated; top scorer Tanju Colak (39). The page says this was the first season with 3 points for a win (2 before)."
+  },
+  {
+    "id": "press-1989-turkey-1-lig-1988-89-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-05-15",
+    "effective": "1989-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-turkey-1-lig-1988-89-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988%E2%80%931989_1.Lig"
+    ],
+    "notes": "R-223: Turkish 1. Lig 1988-89 final table (pos team P-W-D-L GF:GA Pts, as printed; 3 points a win): 1 Fenerbahce 36-29-6-1 103:27 93 ; 2 Besiktas 36-25-8-3 81:21 83 ; 3 Galatasaray 36-20-9-7 76:31 69 ; 4 Sariyer 36-21-5-10 70:43 68 ; 5 Trabzonspor 36-19-7-10 59:38 64 ; 6 MKE Ankaragucu 36-17-9-10 53:41 60 ; 7 Boluspor 36-15-7-14 48:43 52 ; 8 Konyaspor 36-14-4-18 43:59 46 ; 9 Bursaspor 36-12-8-16 42:53 44 ; 10 Sakaryaspor 36-12-8-16 43:57 44 ; 11 Karsiyaka 36-11-10-15 50:54 43 ; 12 Malatyaspor 36-11-10-15 59:68 43 ; 13 Adanaspor 36-11-9-16 53:56 42 ; 14 Adana Demirspor 36-12-6-18 51:73 42 ; 15 Altay 36-11-8-17 46:58 41 ; 16 Eskisehirspor 36-11-8-17 38:57 41 ; 17 Caykur Rizespor 36-9-8-19 36:65 35 ; 18 Kahramanmarasspor 36-4-11-21 22:71 23 ; 19 Samsunspor 36-4-7-25 12:70 19. Checked in code: every row W+D+L = P and 3 x W + D = Pts; total GF 985, total GA 985 (equal). Champions Fenerbahce (12th title as printed); Eskisehirspor, Caykur Rizespor and Kahramanmarasspor relegated; top scorer Aykut Kocaman (29). Points per win not printed; the table agrees with 3."
+  },
+  {
+    "id": "press-1990-turkey-1-lig-1989-90-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-05-15",
+    "effective": "1990-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-turkey-1-lig-1989-90-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989%E2%80%931990_1.Lig"
+    ],
+    "notes": "R-223: Turkish 1. Lig 1989-90 final table (pos team P-W-D-L GF:GA Pts, as printed; 3 points a win): 1 Besiktas 34-23-6-5 77:20 75 ; 2 Fenerbahce 34-22-4-8 70:38 70 ; 3 Trabzonspor 34-20-8-6 58:28 68 ; 4 Galatasaray 34-19-6-9 59:26 63 ; 5 Sariyer 34-16-11-7 52:37 59 ; 6 Bursaspor 34-13-8-13 46:45 47 ; 7 Konyaspor 34-13-7-14 41:42 46 ; 8 Karsiyaka 34-14-4-16 47:50 46 ; 9 MKE Ankaragucu 34-13-7-14 32:42 46 ; 10 Zeytinburnuspor 34-13-6-15 39:39 45 ; 11 Genclerbirligi 34-11-12-11 50:51 45 ; 12 Adanaspor 34-12-9-13 48:53 45 ; 13 Boluspor 34-11-12-11 32:39 45 ; 14 Malatyaspor 34-12-8-14 43:46 44 ; 15 Altay 34-9-8-17 38:57 35 ; 16 Samsunspor 34-7-6-21 24:50 27 ; 17 Adana Demirspor 34-5-8-21 30:83 23 ; 18 Sakaryaspor 34-5-6-23 33:73 21. Checked in code: every row W+D+L = P and 3 x W + D = Pts; total GF 819, total GA 819 (equal). Champions Besiktas (8th title as printed); Malatyaspor, Altay, Samsunspor, Adana Demirspor and Sakaryaspor relegated; top scorer Feyyaz Ucar (28). Points per win not printed; the table agrees with 3. Tie-breaks as printed: points, goal difference, goals scored."
+  },
+  {
+    "id": "press-1987-israel-liga-leumit-1986-87-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-05-15",
+    "effective": "1987-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-israel-liga-leumit-1986-87-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986%E2%80%931987_Liga_Leumit"
+    ],
+    "notes": "R-223: Israeli Liga Leumit 1986-87 final table (pos team P-W-D-L GF:GA Pts, as printed; 3 points a win): 1 Beitar Jerusalem 30-19-9-2 59:27 66 ; 2 Bnei Yehuda 30-11-18-1 37:25 51 ; 3 Maccabi Tel Aviv 30-12-11-7 43:25 47 ; 4 Hapoel Lod 30-11-12-7 35:21 45 ; 5 Shimshon Tel Aviv 30-10-15-5 33:20 45 ; 6 Maccabi Petah Tikva 30-11-12-7 29:21 45 ; 7 Maccabi Netanya 30-12-8-10 30:30 44 ; 8 Hapoel Kfar Saba 30-11-9-10 44:40 42 ; 9 Maccabi Haifa 30-9-12-9 35:28 39 ; 10 Hapoel Petah Tikva 30-9-11-10 31:30 38 ; 11 Hapoel Be'er Sheva 30-7-15-8 20:19 36 ; 12 Hapoel Tel Aviv 30-6-16-8 20:22 34 ; 13 Beitar Tel Aviv 30-7-13-10 33:39 34 ; 14 Maccabi Yavne 30-6-12-12 28:35 30 ; 15 Maccabi Jaffa 30-4-10-16 23:48 22 ; 16 Beitar Netanya 30-3-1-26 22:92 10. Checked in code: every row W+D+L = P and 3 x W + D = Pts; total GF 522, total GA 522 (equal). Champions Beitar Jerusalem (1st title as printed); Maccabi Yavne, Maccabi Jaffa and Beitar Netanya relegated; top scorer Eli Yani (Hapoel Kfar Saba, 16). No deductions noted; the table agrees with 3 points a win (not stated on the page)."
+  },
+  {
+    "id": "press-1988-israel-liga-leumit-1987-88-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-05-15",
+    "effective": "1988-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-israel-liga-leumit-1987-88-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987%E2%80%931988_Liga_Leumit"
+    ],
+    "notes": "R-223: Israeli Liga Leumit 1987-88 final standings (top and bottom play-off groups) (pos team P-W-D-L GF:GA Pts, as printed; 3 points a win): Top play-off: 1 Hapoel Tel Aviv 33-19-9-5 43:23 66 ; 2 Maccabi Netanya 33-16-12-5 56:35 60 ; 3 Hapoel Be'er Sheva 33-13-13-7 33:22 52 ; 4 Shimshon Tel Aviv 33-13-11-9 35:33 50 ; 5 Hapoel Petah Tikva 33-12-10-11 47:41 46 ; 6 Hapoel Kfar Saba 33-11-12-10 33:31 45 ; 7 Beitar Tel Aviv 33-9-13-11 38:40 40 ; 8 Tzafririm Holon 33-9-13-11 32:34 40 | Bottom play-off: 1 Maccabi Haifa 31-13-8-10 56:33 47 ; 2 Bnei Yehuda 31-11-11-9 28:23 44 ; 3 Beitar Jerusalem 31-10-9-12 38:42 39 ; 4 Maccabi Tel Aviv 31-8-12-11 43:43 36 ; 5 Hapoel Lod 31-3-9-19 17:69 18 ; 6 Maccabi Petah Tikva 31-3-8-20 19:49 17. Checked in code: every row W+D+L = P and 3 x W + D = Pts. Champions Hapoel Tel Aviv (10th title as printed); Hapoel Lod and Maccabi Petah Tikva relegated; top scorer Zahi Armeli (25). No deductions noted. Points per win not stated; the table agrees with 3."
+  },
+  {
+    "id": "press-1989-israel-liga-leumit-1988-89-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-05-15",
+    "effective": "1989-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-israel-liga-leumit-1988-89-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988%E2%80%931989_Liga_Leumit"
+    ],
+    "notes": "R-223: Israeli Liga Leumit 1988-89 final standings (top and bottom play-off groups) (pos team P-W-D-L GF:GA Pts, as printed; 3 points a win): Top play-off: 1 Maccabi Haifa 31-15-14-2 49:19 57 ; 2 Hapoel Petah Tikva 31-15-11-5 36:20 54 ; 3 Maccabi Netanya 31-14-10-7 36:33 52 ; 4 Beitar Tel Aviv 31-13-9-9 34:27 48 ; 5 Hapoel Be'er Sheva 31-11-10-10 22:29 43 ; 6 Shimshon Tel Aviv 31-9-13-9 28:25 40 | Bottom play-off: 1 Hapoel Jerusalem 33-12-11-10 28:27 46 ; 2 Maccabi Tel Aviv 33-11-11-11 44:44 42 ; 3 Beitar Jerusalem 33-12-6-15 42:44 42 ; 4 Hapoel Kfar Saba 33-10-11-12 33:38 41 ; 5 Bnei Yehuda 33-8-14-11 31:29 38 ; 6 Hapoel Tiberias 33-9-5-19 31:52 32 ; 7 Tzafririm Holon 33-7-9-17 30:39 28 ; 8 Hapoel Tel Aviv 33-8-8-17 33:51 28. Checked in code: mismatches as printed: Hapoel Petah Tikva 3W+D=56 not Pts=54. Champions Maccabi Haifa (3rd title as printed); Hapoel Tiberias, Tzafririm Holon and Hapoel Tel Aviv relegated to Liga Artzit; top scorer Benny Tabak (18). Deductions printed for breaking budget rules: Maccabi Haifa 2, Hapoel Jerusalem 1, Maccabi Tel Aviv 2, Tzafririm Holon 2, Hapoel Tel Aviv 4. Hapoel Petah Tikva and Beitar Tel Aviv marked for the Intertoto Cup (as printed)."
+  },
+  {
+    "id": "press-1990-israel-liga-leumit-1989-90-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-05-15",
+    "effective": "1990-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-israel-liga-leumit-1989-90-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989%E2%80%931990_Liga_Leumit"
+    ],
+    "notes": "R-223: Israeli Liga Leumit 1989-90 final standings (top and bottom play-off groups) (pos team P-W-D-L GF:GA Pts, as printed; 3 points a win): Top play-off: 1 Bnei Yehuda 32-17-11-4 48:24 62 ; 2 Hapoel Petah Tikva 32-16-10-6 40:21 58 ; 3 Maccabi Haifa 32-14-8-10 40:29 50 ; 4 Maccabi Tel Aviv 32-14-6-12 48:44 48 ; 5 Beitar Tel Aviv 32-10-8-14 35:46 38 ; 6 Hapoel Kfar Saba 32-10-6-16 28:41 36 | Bottom play-off: 1 Maccabi Netanya 32-9-12-11 31:31 39 ; 2 Hapoel Jerusalem 32-9-12-11 29:35 39 ; 3 Hapoel Be'er Sheva 32-8-14-10 29:33 38 ; 4 Beitar Jerusalem 32-10-8-14 20:25 38 ; 5 Hapoel Ramat Gan 32-8-12-12 24:34 36 ; 6 Shimshon Tel Aviv 32-7-13-12 23:32 34. Checked in code: every row W+D+L = P and 3 x W + D = Pts. Champions Bnei Yehuda (1st title as printed); Hapoel Ramat Gan and Shimshon Tel Aviv relegated to Liga Artzit; top scorer Uri Malmilian (16, Maccabi Tel Aviv). Points per win not stated; the table agrees with 3."
+  },
+  {
+    "id": "press-1986-1221-african-cup-of-champions-clubs-1986-final-zamalek-africa-sports",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1986-12-21",
+    "effective": "1986-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1986-1221-african-cup-of-champions-clubs-1986-final-zamalek-africa-sports",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-223: African Cup of Champions Clubs 1986 final: Zamalek (Egypt) won their second title. First leg 28 November 1986, Cairo International Stadium: Zamalek 2-0 Africa Sports (Ayman Younes 45', 48'). Second leg 21 December 1986, Stade Felix Houphouet-Boigny, Abidjan: Africa Sports 2-0 Zamalek (Ignace Guede Gba, minute not given; Rufin Lue 58' pen.). 2-2 on aggregate; the penalty shoot-out is listed as 2-4 (Zamalek won) but the page's kick-by-kick markers are ambiguous. Attendances not given. Semi-finals: Canon Yaounde 2-3 Zamalek (2-1, 0-2); Nkana Red Devils 1-1 Africa Sports (1-1, 0-0; Africa Sports on away goals)."
+  },
+  {
+    "id": "press-1987-1218-african-cup-of-champions-clubs-1987-final-al-hilal-al-ahly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-12-18",
+    "effective": "1987-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sudan",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-1218-african-cup-of-champions-clubs-1987-final-al-hilal-al-ahly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-223: African Cup of Champions Clubs 1987 final: Al Ahly (Egypt) won their second title. First leg 29 November 1987, Khartoum Stadium: Al-Hilal (Sudan) 0-0 Al Ahly. Second leg 18 December 1987, Cairo International Stadium: Al Ahly 2-0 Al-Hilal (Jamal Thaalab 5' own goal, Shawky 43'). Attendances not listed. Semi-finals: Al Ahly 2-1 Asante Kotoko on aggregate (2-0, 0-1); Al-Hilal 1-1 Canon Yaounde on aggregate (1-0, 0-1), Al-Hilal 4-1 on penalties."
+  },
+  {
+    "id": "press-1988-1209-african-cup-of-champions-clubs-1988-final-iwuanyanwu-nationale-entente-setif",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-09",
+    "effective": "1988-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1209-african-cup-of-champions-clubs-1988-final-iwuanyanwu-nationale-entente-setif",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-223: African Cup of Champions Clubs 1988 final: Entente de Setif (Algeria) won their first title, 4-1 on aggregate. First leg 26 November 1988, Liberty Stadium, Ibadan (25,000): Iwuanyanwu Nationale (Nigeria) 1-0 Setif (Ozogula 29'). Second leg 9 December 1988, Stade 17 Juin 1962, Constantine (55,000): Setif 4-0 Iwuanyanwu Nationale (Zorgane 50', Rahmani 52', Uwe 85' own goal, Bendjaballah 87'). Semi-finals: Setif 2-2 Al Ahly (legs 2-0, 0-2; Setif 4-2 on penalties); Iwuanyanwu Nationale 5-5 FAR Rabat (legs 4-1, 1-4; 5-3 on penalties)."
+  },
+  {
+    "id": "press-1989-1215-african-cup-of-champions-clubs-1989-final-raja-ca-mc-oran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-12-15",
+    "effective": "1989-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-1215-african-cup-of-champions-clubs-1989-final-raja-ca-mc-oran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-223: African Cup of Champions Clubs 1989 final: Raja CA (Morocco) won their first CAF club title, beating MC Oran (Algeria). First leg 3 December 1989, 17:00, Stade Mohamed V, Casablanca (50,000): Raja 1-0 MC Oran (Diagne 50'; ref. Badara Sene, Senegal). Second leg 15 December 1989, 16:00, Stade du 19 Juin (Stade Ahmed Zabana), Oran (45,000): MC Oran 1-0 Raja (Sebbah 43' pen.; ref. Mohamed Hafez, Egypt). 1-1 on aggregate; Raja won the shoot-out 4-2 (Raja: Diagne, Khalif, Kadmiri, Madih scored; MC Oran: Sebbah scored, Benhalima missed, Maroc scored, Bott missed); the page's closing line gives the final 2-1 on aggregate. Semi-finals: Nkana Red Devils 3-5 MC Oran (22 October 1989, Scriveners Stadium, Kitwe: Nkana 1-0, K. Malitoli 22', att. 10,000; 5 November, Stade Habib Bouakeul, Oran: MC Oran 5-2, Foussi 17', 20', Sebbah 49', Meziane 55', 87'; Chambeshi 11', 69'; att. 20,000); Raja 4-2 Tonnerre Yaounde (20 October, Stade Mohamed V: 2-0, Ould Mou two; 5 November, Stade Ahmadou Ahidjo, Yaounde: 2-2, Diagne two for Raja, Tonnerre scorers not known). Top scorer Mourad Meziane (Algeria) 5; 69 matches, 153 goals (2.22 a match)."
+  },
+  {
+    "id": "press-1990-1222-african-cup-of-champions-clubs-1990-final-js-kabylie-nkana-red-devils",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-12-22",
+    "effective": "1990-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1222-african-cup-of-champions-clubs-1990-final-js-kabylie-nkana-red-devils",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-223: African Cup of Champions Clubs 1990 final: JS Kabylie (Algeria) won their second title. First leg 30 November 1990, Stade du 5 Juillet, Algiers (65,000): JS Kabylie 1-0 Nkana Red Devils (Rahmouni 47' pen.; ref. Badara Sene, Senegal). Second leg 22 December 1990, Independence Stadium, Lusaka (35,000): Nkana 1-0 JS Kabylie (Bwalya 80' pen.; ref. Idrissa Sarr, Mauritania); JS Kabylie won the shoot-out 5-3. Semi-finals: Asante Kotoko 1-2 JS Kabylie (1-0, 0-2); Nkana 2-0 Iwuanyanwu Nationale (1-0, 1-0)."
+  },
+  {
+    "id": "press-1986-african-cup-winners-cup-1986-final-al-ahly-sogara",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1986-12-15",
+    "effective": "1986-12-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1986-african-cup-winners-cup-1986-final-al-ahly-sogara",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_African_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-223: African Cup Winners' Cup 1986 final: Al Ahly (Egypt) won their third title (as printed), 3-2 on aggregate over AS Sogara (Gabon): Al Ahly 3-0 Sogara and Al Ahly 0-2 Sogara as the page prints the legs (home order, dates, venues, scorers and attendances not printed; the month is a placeholder). Semi-finals: Al Ahly 1-1 Ismaily on aggregate (0-0, 1-1; Al Ahly on away goals); CS Hammam-Lif 0-3 Sogara (0-0, 0-3)."
+  },
+  {
+    "id": "press-1987-african-cup-winners-cup-1987-final-gor-mahia-esperance",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-12-15",
+    "effective": "1987-12-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "kenya",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-african-cup-winners-cup-1987-final-gor-mahia-esperance",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_African_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-223: African Cup Winners' Cup 1987 final: Gor Mahia (Kenya) won their first title over Esperance (Tunisia): legs 2-2 and 1-1 as the page prints them (home order not given), 3-3 on aggregate, Gor Mahia on away goals. Dates, venues, scorers and attendances not printed (month placeholder). Semi-finals: Abiola Babes 1-2 Esperance (1-0, 0-2); Dragons de l'Oueme 2-3 Gor Mahia (0-0, 2-3)."
+  },
+  {
+    "id": "press-1988-african-cup-winners-cup-1988-final-ranchers-bees-ca-bizerte",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-15",
+    "effective": "1988-12-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-african-cup-winners-cup-1988-final-ranchers-bees-ca-bizerte",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-223: African Cup Winners' Cup 1988 final: CA Bizertin (Tunisia) won their first title, 1-0 on aggregate over Ranchers Bees (Nigeria): legs 0-0 and 0-1 as printed (home order not given). Dates, venues, scorers and attendances not printed (month placeholder). Semi-finals: Diamant Yaounde 1-3 CA Bizerte (1-0, 0-3); Inter Club 1-2 Ranchers Bees (1-0, 0-2)."
+  },
+  {
+    "id": "press-1989-african-cup-winners-cup-1989-final-al-merrikh-bendel-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-12-15",
+    "effective": "1989-12-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sudan",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-african-cup-winners-cup-1989-final-al-merrikh-bendel-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_African_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-223: African Cup Winners' Cup 1989 final: Al-Merrikh (Sudan) won their first title, 1-0 on aggregate over Bendel United (Nigeria): legs 1-0 and 0-0 as printed (home order not given). Dates, venues, scorers and attendances not printed (month placeholder). Semi-finals: Bendel United 4-1 FC BFV (4-1, 0-0); Al-Merrikh 2-1 Gor Mahia on aggregate (0-1, 2-0) as printed."
+  },
+  {
+    "id": "press-1990-1208-african-cup-winners-cup-1990-final-bcc-lions-club-africain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-12-08",
+    "effective": "1990-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1208-african-cup-winners-cup-1990-final-bcc-lions-club-africain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-223: African Cup Winners' Cup 1990 final: BCC Lions (Nigeria) won their first title, 4-1 on aggregate over Club Africain (Tunisia). First leg 24 November 1990, Surulere National Stadium, Lagos (30,000): BCC Lions 3-0 Club Africain (Edema Fuludu 38' pen., Agum 84', Igwilo 89'). Second leg 8 December 1990, Stade El Menzah, Tunis (50,000): Club Africain 1-1 BCC Lions (Lofti Mhaissi 77'; Angwe 36'). Semi-finals: Al-Merrikh 1-1 Club Africain (3-4 on penalties); Desportivo Maputo 3-7 BCC Lions (2-1, 1-6)."
+  },
+  {
+    "id": "press-1986-1230-asian-club-championship-1986-final-round-furukawa-electric-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1986-12-30",
+    "effective": "1986-12-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "saudi-arabia",
+        "china",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1986-1230-asian-club-championship-1986-final-round-furukawa-electric-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_Asian_Club_Championship"
+    ],
+    "notes": "R-223: Asian Club Championship 1986 final round (a four-team round robin, all matches at the Prince Faisal bin Fahd Sports City Stadium, Riyadh; attendances and penalties not printed): 26 Dec Al-Talaba (Iraq) 2-2 Liaoning (China) (scorer '?' 3' for Al-Talaba; Wang Jun 18', Ma Lin for Liaoning, minute not printed); 26 Dec Al-Hilal (Saudi Arabia) 3-4 Furukawa Electric (Japan); 28 Dec Furukawa Electric 2-0 Al-Talaba; 28 Dec Al-Hilal 2-1 Liaoning (two Al-Hilal goals at 35' and 68' with the scorer printed as '?'; Ma Lin 70'); 30 Dec Furukawa Electric 1-0 Liaoning; 30 Dec Al-Hilal 2-1 Al-Talaba. Table recomputed from the six scores, every row agrees (2 points a win): 1 Furukawa Electric 3-3-0-0 7:3 6; 2 Al-Hilal 3-2-0-1 7:6 4; 3 Liaoning 3-0-1-2 3:5 1; 4 Al-Talaba 3-0-1-2 3:6 1. Champions Furukawa Electric (the later JEF United Chiba), the first Japanese club to win the Asian Club Championship; Al-Hilal runners-up. Earlier group and second-round results are on the page and were not staged."
+  },
+  {
+    "id": "press-1987-asian-club-championship-1987-final-walkover-yomiuri-al-hilal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-12-15",
+    "effective": "1987-12-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-asian-club-championship-1987-final-walkover-yomiuri-al-hilal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Asian_Club_Championship"
+    ],
+    "notes": "R-223: Asian Club Championship 1987: Yomiuri (Japan, later Tokyo Verdy) won their first title when the final against Al-Hilal (Saudi Arabia) was awarded as a walkover: Al-Hilal could not field a team because nine of its starters were called up to the Saudi national team's preparation camp, which clashed with the date of the first leg (dates and venues not printed; month placeholder). Group A (Riyadh): Al-Hilal 4 points, Al Rasheed 2, Bangkok Bank 0. Group B (Kuala Lumpur): Yomiuri 4 points (2 wins), Federal Territory 4 (1 win, 2 draws), Kazma 3, China (August 1) 1."
+  },
+  {
+    "id": "press-1989-0408-asian-club-championship-1988-89-final-al-rasheed-al-sadd",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-04-08",
+    "effective": "1989-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-0408-asian-club-championship-1988-89-final-al-rasheed-al-sadd",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988%E2%80%9389_Asian_Club_Championship"
+    ],
+    "notes": "R-223: Asian Club Championship 1988-89 final: Al-Sadd (Qatar) won their first Asian title on away goals over Al-Rasheed (Iraq), 3-3 on aggregate. First leg 31 March 1989, Al-Shaab Stadium, Baghdad (10,000): Al-Rasheed 3-2 Al-Sadd (Radhi 20', Abdul-Kadhim 24', 35'; Salman 56', Ghanim 85'). Second leg 8 April 1989, Jassim bin Hamad Stadium, Doha (5,000): Al-Sadd 1-0 Al-Rasheed (Salman 82'). Semi-final groups: A Al-Rasheed (5 points), Guangdong Wanbao, Kazma SC, Mohun Bagan; B Al-Sadd (10), Al-Ettifaq (7), April 25 (4), Mohammedan SC (4), Pahang FA (3). Six qualifying groups (Al-Rasheed, Al-Sadd, Al-Futowa, Al-Ansar; Al-Ettifaq, Kazma SC, Sharjah FC, Fanja, West Riffa; Mohun Bagan, Fanja, Crescent Textile Mills, Kathmandu SC; Mohammedan SC, Persepolis, Saunders SC; Royal Thai Air Force, Pahang FA, Niac Mitra, Geylang International, Bandaran KB; April 25, Guangdong Wanbao, Yamaha Motors, South China, Wa Seng) as printed, with Fanja listed twice."
+  },
+  {
+    "id": "press-1990-0429-asian-club-championship-1989-90-final-nissan-yokohama-liaoning",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-04-29",
+    "effective": "1990-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0429-asian-club-championship-1989-90-final-nissan-yokohama-liaoning",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989%E2%80%9390_Asian_Club_Championship"
+    ],
+    "notes": "R-223: Asian Club Championship 1989-90 final: Liaoning (China) won their first title, 3-2 on aggregate over Nissan Yokohama (Japan). First leg 22 April 1990, Mitsuzawa Stadium, Yokohama: Nissan Yokohama 1-2 Liaoning. Second leg 29 April 1990 (venue not listed): Liaoning 1-1 Nissan Yokohama. Scorers, attendances and penalties not printed. Group winners went straight to the final: Group A Nissan Yokohama (4 points, unbeaten in two matches), Group B Liaoning (5 points, two wins and a draw)."
   }
 ]
