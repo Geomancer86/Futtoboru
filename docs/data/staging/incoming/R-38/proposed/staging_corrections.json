@@ -1,0 +1,36 @@
+[
+  {
+    "kind": "club",
+    "id": "alloa-athletic",
+    "field": "notes",
+    "old": "R-34 minimal record: The club's official history gives 1878, disputed; recent research says formed 6 Aug 1880 (Wikipedia). 1880 used. Needed as a Hearts opponent in 1889-95; ground, history and origins not researched.",
+    "new": "R-34 minimal record: The club's official history gives 1878, disputed; recent research says formed 6 Aug 1880 (Wikipedia). 1880 used. Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-38: James 'Jock' Hepburn, capped v Wales on 21 Mar 1891 (Scotland XI of that match), was an Alloa Athletic man; staged in the 1890-91 squad as james-hepburn-1865 (the R-34 placeholder james-hepburn-1865-2 in the 1889-90 squad may be the same man; unchecked).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18910321.html"
+    ],
+    "notes": "R-38 enrichment of a minimal staged record"
+  },
+  {
+    "kind": "club",
+    "id": "rhos",
+    "field": "notes",
+    "old": "Rhosllanerchrugog club, Welsh Senior League runners-up 1890-91. Welsh Cup 1890-91 beat Corwen 2-0, lost 2-1 to Chirk (Johnstown); 1891-92 beat Llangollen Rovers 6-1 and Druids 2-1, lost 3-1 to Wrexham. Table-only record.",
+    "new": "Rhosllanerchrugog club, Welsh Senior League runners-up 1890-91. Welsh Cup 1890-91 beat Corwen 2-0, lost 2-1 to Chirk (Johnstown); 1891-92 beat Llangollen Rovers 6-1 and Druids 2-1, lost 3-1 to Wrexham. Table-only record. | R-38: Bob Roberts is named 'Rhosllanerchrugog' in the Wales XI v Ireland of 7 Feb 1891 (staged as bob-roberts-1864, who appears in the Bolton and Preston casts too). The village page (Rhosllanerchrugog, 53.011 N 3.052 W) lists a book on its football, 'From Pit to Pitch'; no club founding date found.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhosllannerchrugog"
+    ],
+    "notes": "R-38 enrichment of a minimal staged record"
+  },
+  {
+    "kind": "club",
+    "id": "rhostyllen-victoria",
+    "field": "notes",
+    "old": "Village club near Wrexham. Welsh Cup 1888-89: beat Corwen 8-1, Vale of Llangollen 3-3/2-1, lost 4-0 to Wrexham in round three (replay). 1889-90 lost 7-0 to Chirk. 1890-91 third in the Welsh Senior League, beat Wrexham Hibernians 5-3, lost 2-1 to Chirk. Allen Pugh (Rhostyllen) was in goal for Wales v Scotland, 15 April 1889. Table-only record.",
+    "new": "Village club near Wrexham. Welsh Cup 1888-89: beat Corwen 8-1, Vale of Llangollen 3-3/2-1, lost 4-0 to Wrexham in round three (replay). 1889-90 lost 7-0 to Chirk. 1890-91 third in the Welsh Senior League, beat Wrexham Hibernians 5-3, lost 2-1 to Chirk. Allen Pugh (Rhostyllen) was in goal for Wales v Scotland, 15 April 1889. Table-only record. | R-38: Allen Pugh, capped v Scotland on 15 Apr 1889 (first Wales cap, kept goal until Sam Gillam replaced him after about 20 minutes: the first substitution in international football), is staged in the 1888-89 squad. The Rhostyllen village page names no football club.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhostyllen"
+    ],
+    "notes": "R-38 enrichment of a minimal staged record"
+  }
+]

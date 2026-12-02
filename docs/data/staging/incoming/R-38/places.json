@@ -1,0 +1,170 @@
+[
+  {
+    "id": "arbroath",
+    "name": "Arbroath",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arbroath"
+    ],
+    "notes": "Angus (Forfarshire); home of Arbroath FC. No 1891 census figure on the page, so none is staged.",
+    "lat": 56.561,
+    "lon": -2.586
+  },
+  {
+    "id": "ayr",
+    "name": "Ayr",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayr"
+    ],
+    "notes": "Ayrshire; home of Ayr FC (Somerset Park). No 1891 census figure on the page, so none is staged.",
+    "lat": 55.458,
+    "lon": -4.629
+  },
+  {
+    "id": "larkhall",
+    "name": "Larkhall",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larkhall"
+    ],
+    "notes": "Lanarkshire mining town; home of Royal Albert FC (Raploch Park). No 1891 census figure on the page, so none is staged.",
+    "lat": 55.737,
+    "lon": -3.972
+  },
+  {
+    "id": "moffat",
+    "name": "Moffat",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moffat,_Dumfries_and_Galloway"
+    ],
+    "notes": "Dumfriesshire; home of Moffat FC. The page gives 1,413 for 1841 only. No 1891 figure, so none is staged.",
+    "lat": 55.332,
+    "lon": -3.442
+  },
+  {
+    "id": "newmilns",
+    "name": "Newmilns",
+    "kind": "village",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newmilns"
+    ],
+    "notes": "East Ayrshire, Irvine Valley; home of Newmilns club of Hugh Wilson. No 1891 census figure on the page, so none is staged.",
+    "lat": 55.608,
+    "lon": -4.329
+  },
+  {
+    "id": "llanberis",
+    "name": "Llanberis",
+    "kind": "village",
+    "area": "wales-west",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llanberis"
+    ],
+    "notes": "Caernarfonshire; home of Llanberis FC. No 1891 census figure on the page, so none is staged.",
+    "lat": 53.119,
+    "lon": -4.131
+  },
+  {
+    "id": "limavady",
+    "name": "Limavady",
+    "kind": "town",
+    "area": "ulster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limavady"
+    ],
+    "notes": "County Londonderry; home of Limavady FC (Scroggy Field). No 1891 census figure on the page, so none is staged.",
+    "lat": 55.053,
+    "lon": -6.946
+  },
+  {
+    "id": "magherafelt",
+    "name": "Magherafelt",
+    "kind": "town",
+    "area": "ulster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magherafelt"
+    ],
+    "notes": "County Londonderry; club of Arthur Gaussen. No 1891 census figure on the page, so none is staged.",
+    "lat": 54.75,
+    "lon": -6.61
+  },
+  {
+    "id": "derry",
+    "name": "Derry",
+    "kind": "city",
+    "area": "ulster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derry"
+    ],
+    "notes": "Londonderry; home of St Columb's Court FC. No 1891 census figure on the page, so none is staged.",
+    "lat": 54.9975,
+    "lon": -7.32
+  },
+  {
+    "id": "dublin",
+    "name": "Dublin",
+    "kind": "city",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dublin"
+    ],
+    "notes": "Home of Dublin University FC (College Park, Trinity College). No 1891 census figure on the page, so none is staged.",
+    "lat": 53.35,
+    "lon": -6.26028
+  },
+  {
+    "id": "wellingborough",
+    "name": "Wellingborough",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellingborough"
+    ],
+    "notes": "Northamptonshire; Wellingborough Grammar School (now Wellingborough School) is on London Road. No 1891 census figure on the page, so none is staged.",
+    "lat": 52.30278,
+    "lon": -0.69444
+  },
+  {
+    "id": "lancing",
+    "name": "Lancing",
+    "kind": "village",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancing,_West_Sussex"
+    ],
+    "notes": "West Sussex; Lancing College (founded 1848), whose old boys formed Lancing Old Boys. No 1891 census figure on the page, so none is staged.",
+    "lat": 50.832,
+    "lon": -0.319
+  }
+]
