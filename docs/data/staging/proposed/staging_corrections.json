@@ -81440,5 +81440,30 @@
       "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "packie-bonner-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1960-05-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q371002",
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final"
+    ],
+    "notes": "R-217: Wikidata exact label 'Packie Bonner', a footballer whose club list holds Celtic and the Republic of Ireland national side.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "packie-bonner-1865",
+    "field": "country",
+    "old": "scotland",
+    "new": "ireland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q371002"
+    ],
+    "notes": "R-217: goalkeeper of the Republic of Ireland at Euro 1988 (Celtic club).",
+    "applied": true
   }
 ]

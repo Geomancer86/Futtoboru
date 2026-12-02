@@ -31,3 +31,13 @@ All 20 tables: W+D+L = games, wins x points + draws (less printed deductions) = 
 1. Wales XIs and referees 1986-90 from welshsoccerarchive.co.uk, Northern Ireland and Republic of Ireland XIs, and the Wales / Ireland matches of January-June 1990.
 2. Later rounds of the 1987-88 to 1989-90 European competitions for Scottish, Welsh and Irish clubs (read each competition page past offset 200000), and Hearts' 1989-90 and Dundee United's 1987-88 ties.
 3. Scotland squads 1986-90 for Aberdeen, Dundee United, Celtic, Rangers, Hearts from club-season pages.
+
+## Fold (R-217, 2026-12-02)
+- `incoming/R-217/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 168 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 62 new, 0 identical, 3 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `frank-mcavennie-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dariusz-dziekanowski-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dave-langan-1957` differs from the top-level record (top-level kept, sources/notes merged)

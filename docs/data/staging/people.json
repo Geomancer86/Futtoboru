@@ -239895,9 +239895,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q5229148",
-      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19861015.html"
     ],
-    "notes": "R-211: birth 1957-02-15 from Wikidata Q5229148 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+    "notes": "R-211: birth 1957-02-15 from Wikidata Q5229148 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86. R-217: birth 1957-02-15 from Wikidata Q5229148 (exact English label, footballer, a club of the page in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1986 (printed David Francis Langan; Republic of Ireland v Scotland)."
   },
   {
     "id": "dave-watson-1961",
@@ -242240,11 +242241,13 @@
     "id": "packie-bonner-1865",
     "firstName": "Packie",
     "lastName": "Bonner",
-    "born": "1865",
-    "country": "scotland",
+    "born": "1960-05-24",
+    "country": "ireland",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982%E2%80%9383_Scottish_League_Cup"
+      "https://en.wikipedia.org/wiki/1982%E2%80%9383_Scottish_League_Cup",
+      "https://www.wikidata.org/wiki/Q371002",
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final"
     ],
     "notes": "R-212: named in a staged R-212 Celtic line-up; the Wikidata query returned no birth under this exact name, so 1865 is a placeholder (Burnley precedent). Country set from the club."
   },
@@ -246299,9 +246302,11 @@
     "country": "poland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q597893",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
     ],
-    "notes": "R-215: 1986 FIFA World Cup squad of Poland (shirt 21, club Legia Warsaw, Poland; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-215: 1986 FIFA World Cup squad of Poland (shirt 21, club Legia Warsaw, Poland; birth date as printed on the squads page). Country = the national team. R-217: birth 1962-09-30 from Wikidata Q597893 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1989-90."
   },
   {
     "id": "dariusz-kubicki-1963",
@@ -246647,9 +246652,11 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q2440505",
+      "https://en.wikipedia.org/wiki/1988_Scottish_Cup_final"
     ],
-    "notes": "R-215: 1986 FIFA World Cup squad of Scotland (shirt 16, club West Ham United, England; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-215: 1986 FIFA World Cup squad of Scotland (shirt 16, club West Ham United, England; birth date as printed on the squads page). Country = the national team. R-217: birth 1959-11-22 from Wikidata Q2440505 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1988 Scottish Cup final."
   },
   {
     "id": "franky-van-der-elst-1961",
@@ -249266,5 +249273,811 @@
       "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
     ],
     "notes": "R-215: 1986 FIFA World Cup squad of Hungary (shirt 14, club Zalaegerszeg, Hungary; birth date as printed on the squads page). Country = the national team."
+  },
+  {
+    "id": "jim-mcinally-1964",
+    "firstName": "Jim",
+    "lastName": "McInally",
+    "born": "1964-02-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2464816",
+      "https://en.wikipedia.org/wiki/1987_UEFA_Cup_final"
+    ],
+    "notes": "R-217: birth 1964-02-19 from Wikidata Q2464816 (exact English label, footballer, a club of the page in his Wikidata club list: Dundee United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Dundee United (1987 Scottish Cup and UEFA Cup finals, Scotland 1987)."
+  },
+  {
+    "id": "ian-wilson-1958",
+    "firstName": "Ian",
+    "lastName": "Wilson",
+    "born": "1958-03-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3147339",
+      "https://www.londonhearts.com/scotland/games/19870526.html"
+    ],
+    "notes": "R-217: birth 1958-03-27 from Wikidata Q3147339 (exact English label, footballer, a club of the page in his Wikidata club list: Leicester City F.C.; Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Leicester City 1987, Everton 1987-88 (Scotland)."
+  },
+  {
+    "id": "steve-clarke-1963",
+    "firstName": "Steve",
+    "lastName": "Clarke",
+    "born": "1963-08-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q379535",
+      "https://www.londonhearts.com/scotland/games/19870909.html"
+    ],
+    "notes": "R-217: birth 1963-08-29 from Wikidata Q379535 (exact English label, footballer, a club of the page in his Wikidata club list: Chelsea F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Chelsea 1987-88 (printed Stevie Clarke; Scotland)."
+  },
+  {
+    "id": "john-collins-1968",
+    "firstName": "John",
+    "lastName": "Collins",
+    "born": "1968-01-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q720921",
+      "https://www.londonhearts.com/scotland/games/19880217.html"
+    ],
+    "notes": "R-217: birth 1968-01-31 from Wikidata Q720921 (exact English label, footballer, a club of the page in his Wikidata club list: Hibernian F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Hibernian 1988-90 (Scotland)."
+  },
+  {
+    "id": "robert-fleck-1965",
+    "firstName": "Robert",
+    "lastName": "Fleck",
+    "born": "1965-08-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2534845",
+      "https://en.wikipedia.org/wiki/1986_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1965-08-11 from Wikidata Q2534845 (exact English label, footballer, a club of the page in his Wikidata club list: Norwich City F.C.; Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1986-87, Norwich City 1990 (Scotland)."
+  },
+  {
+    "id": "gary-mcallister-1964",
+    "firstName": "Gary",
+    "lastName": "McAllister",
+    "born": "1964-12-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q353678",
+      "https://www.londonhearts.com/scotland/games/19900425.html"
+    ],
+    "notes": "R-217: birth 1964-12-25 from Wikidata Q353678 (exact English label, footballer, a club of the page in his Wikidata club list: Leicester City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Leicester City 1990 (Scotland)."
+  },
+  {
+    "id": "campbell-money-1960",
+    "firstName": "Campbell",
+    "lastName": "Money",
+    "born": "1960-08-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5028122",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1960-08-31 from Wikidata Q5028122 (exact English label, footballer, a club of the page in his Wikidata club list: St. Mirren F.C.). Country is the nation of his club or national side (nationality not read). Seen at: St Mirren 1987 Scottish Cup final."
+  },
+  {
+    "id": "neil-cooper-1958",
+    "firstName": "Neil",
+    "lastName": "Cooper",
+    "born": "1958-08-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6988423",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1958-08-12 from Wikidata Q6988423 (exact English label, footballer, a club of the page in his Wikidata club list: St. Mirren F.C.). Country is the nation of his club or national side (nationality not read). Seen at: St Mirren 1987 Scottish Cup final."
+  },
+  {
+    "id": "david-winnie-1966",
+    "firstName": "David",
+    "lastName": "Winnie",
+    "born": "1966-10-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q174326",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1966-10-26 from Wikidata Q174326 (exact English label, footballer, a club of the page in his Wikidata club list: St. Mirren F.C.). Country is the nation of his club or national side (nationality not read). Seen at: St Mirren 1987 Scottish Cup final."
+  },
+  {
+    "id": "tony-fitzpatrick-1956",
+    "firstName": "Tony",
+    "lastName": "Fitzpatrick",
+    "born": "1956-03-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2442535",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1956-03-03 from Wikidata Q2442535 (exact English label, footballer, a club of the page in his Wikidata club list: St. Mirren F.C.). Country is the nation of his club or national side (nationality not read). Seen at: St Mirren 1987 Scottish Cup final."
+  },
+  {
+    "id": "paul-lambert-1969",
+    "firstName": "Paul",
+    "lastName": "Lambert",
+    "born": "1969-08-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q246724",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1969-08-07 from Wikidata Q246724 (exact English label, footballer, a club of the page in his Wikidata club list: St. Mirren F.C.). Country is the nation of his club or national side (nationality not read). Seen at: St Mirren 1987 Scottish Cup final."
+  },
+  {
+    "id": "david-bowman-1964",
+    "firstName": "David",
+    "lastName": "Bowman",
+    "born": "1964-03-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2634877",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1964-03-10 from Wikidata Q2634877 (exact English label, footballer, a club of the page in his Wikidata club list: Dundee United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Dundee United 1987-88 (cup finals)."
+  },
+  {
+    "id": "ian-cameron-1966",
+    "firstName": "Ian",
+    "lastName": "Cameron",
+    "born": "1966-08-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5981099",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1966-08-24 from Wikidata Q5981099 (exact English label, footballer, a club of the page in his Wikidata club list: St. Mirren F.C.). Country is the nation of his club or national side (nationality not read). Seen at: St Mirren 1987 Scottish Cup final."
+  },
+  {
+    "id": "brian-hamilton-1967",
+    "firstName": "Brian",
+    "lastName": "Hamilton",
+    "born": "1967-08-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10451765",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1967-08-05 from Wikidata Q10451765 (exact English label, footballer, a club of the page in his Wikidata club list: St. Mirren F.C.). Country is the nation of his club or national side (nationality not read). Seen at: St Mirren 1987 Scottish Cup final."
+  },
+  {
+    "id": "kenny-mcdowall-1963",
+    "firstName": "Kenny",
+    "lastName": "McDowall",
+    "born": "1963-07-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3195229",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1963-07-29 from Wikidata Q3195229 (exact English label, footballer, a club of the page in his Wikidata club list: St. Mirren F.C.). Country is the nation of his club or national side (nationality not read). Seen at: St Mirren 1987 Scottish Cup final."
+  },
+  {
+    "id": "ian-durrant-1966",
+    "firstName": "Ian",
+    "lastName": "Durrant",
+    "born": "1966-10-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3147256",
+      "https://en.wikipedia.org/wiki/1986_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1966-10-29 from Wikidata Q3147256 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1986-89."
+  },
+  {
+    "id": "derek-whyte-1968",
+    "firstName": "Derek",
+    "lastName": "Whyte",
+    "born": "1968-08-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2419432",
+      "https://en.wikipedia.org/wiki/1986_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1968-08-31 from Wikidata Q2419432 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1986-90."
+  },
+  {
+    "id": "derek-ferguson-1967",
+    "firstName": "Derek",
+    "lastName": "Ferguson",
+    "born": "1967-07-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3023716",
+      "https://en.wikipedia.org/wiki/1986_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1967-07-31 from Wikidata Q3023716 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1986-88."
+  },
+  {
+    "id": "kevin-gallacher-1966",
+    "firstName": "Kevin",
+    "lastName": "Gallacher",
+    "born": "1966-11-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q520644",
+      "https://en.wikipedia.org/wiki/1987_UEFA_Cup_final"
+    ],
+    "notes": "R-217: birth 1966-11-23 from Wikidata Q520644 (exact English label, footballer, a club of the page in his Wikidata club list: Dundee United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Dundee United 1987-90."
+  },
+  {
+    "id": "ian-ferguson-1967",
+    "firstName": "Ian",
+    "lastName": "Ferguson",
+    "born": "1967-03-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3147261",
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1967-03-15 from Wikidata Q3147261 (exact English label, footballer, a club of the page in his Wikidata club list: St. Mirren F.C.; Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: St Mirren 1987 Scottish Cup final, Rangers 1988-89 (the St Mirren and Rangers midfielder)."
+  },
+  {
+    "id": "stuart-mccall-1964",
+    "firstName": "Stuart",
+    "lastName": "McCall",
+    "born": "1964-06-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q706113",
+      "https://www.londonhearts.com/scotland/games/19900328.html"
+    ],
+    "notes": "R-217: birth 1964-06-10 from Wikidata Q706113 (exact English label, footballer, a club of the page in his Wikidata club list: Everton F.C.; Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1990 (Scotland)."
+  },
+  {
+    "id": "chris-morris-1963",
+    "firstName": "Chris",
+    "lastName": "Morris",
+    "born": "1963-12-24",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2547938",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1988_Group_2"
+    ],
+    "notes": "R-217: birth 1963-12-24 from Wikidata Q2547938 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1988-89; Republic of Ireland at Euro 1988."
+  },
+  {
+    "id": "mick-mccarthy-1959",
+    "firstName": "Mick",
+    "lastName": "McCarthy",
+    "born": "1959-02-07",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q437925",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1988_Group_2"
+    ],
+    "notes": "R-217: birth 1959-02-07 from Wikidata Q437925 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.; Manchester City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1988-89; Manchester City 1986; Republic of Ireland at Euro 1988."
+  },
+  {
+    "id": "allen-mcknight-1964",
+    "firstName": "Allen",
+    "lastName": "McKnight",
+    "born": "1964-01-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4731775",
+      "https://en.wikipedia.org/wiki/1988_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1964-01-27 from Wikidata Q4731775 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1988 Scottish Cup final."
+  },
+  {
+    "id": "anton-rogan-1966",
+    "firstName": "Anton",
+    "lastName": "Rogan",
+    "born": "1966-03-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2857034",
+      "https://en.wikipedia.org/wiki/1988_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1966-03-25 from Wikidata Q2857034 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1988-90."
+  },
+  {
+    "id": "billy-mckinlay-1969",
+    "firstName": "Billy",
+    "lastName": "McKinlay",
+    "born": "1969-04-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q773304",
+      "https://en.wikipedia.org/wiki/1988_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1969-04-22 from Wikidata Q773304 (exact English label, footballer, a club of the page in his Wikidata club list: Dundee United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Dundee United 1988 Scottish Cup final."
+  },
+  {
+    "id": "mixu-paatelainen-1967",
+    "firstName": "Mixu",
+    "lastName": "Paatelainen",
+    "born": "1967-02-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q555595",
+      "https://en.wikipedia.org/wiki/1988_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1967-02-03 from Wikidata Q555595 (exact English label, footballer, a club of the page in his Wikidata club list: Dundee United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Dundee United 1988 Scottish Cup final."
+  },
+  {
+    "id": "steve-fulton-1970",
+    "firstName": "Steve",
+    "lastName": "Fulton",
+    "born": "1970-08-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7612601",
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1970-08-10 from Wikidata Q7612601 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1989 Scottish Cup final."
+  },
+  {
+    "id": "mark-walters-1964",
+    "firstName": "Mark",
+    "lastName": "Walters",
+    "born": "1964-06-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q762449",
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1964-06-02 from Wikidata Q762449 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1988-90."
+  },
+  {
+    "id": "paul-mason-1963",
+    "firstName": "Paul",
+    "lastName": "Mason",
+    "born": "1963-09-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2541464",
+      "https://en.wikipedia.org/wiki/1989_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1963-09-03 from Wikidata Q2541464 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1989-90."
+  },
+  {
+    "id": "kevin-drinkell-1960",
+    "firstName": "Kevin",
+    "lastName": "Drinkell",
+    "born": "1960-06-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6396188",
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1960-06-18 from Wikidata Q6396188 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1988-89."
+  },
+  {
+    "id": "stuart-munro-1962",
+    "firstName": "Stuart",
+    "lastName": "Munro",
+    "born": "1962-09-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7626878",
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1962-09-15 from Wikidata Q7626878 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1986-90."
+  },
+  {
+    "id": "mel-sterland-1961",
+    "firstName": "Mel",
+    "lastName": "Sterland",
+    "born": "1961-10-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1334680",
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1961-10-01 from Wikidata Q1334680 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1989 Scottish Cup final."
+  },
+  {
+    "id": "theo-snelders-1963",
+    "firstName": "Theo",
+    "lastName": "Snelders",
+    "born": "1963-12-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q81196",
+      "https://en.wikipedia.org/wiki/1989_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1963-12-07 from Wikidata Q81196 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1988-90."
+  },
+  {
+    "id": "david-robertson-1968",
+    "firstName": "David",
+    "lastName": "Robertson",
+    "born": "1968-10-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3018705",
+      "https://en.wikipedia.org/wiki/1989_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1968-10-17 from Wikidata Q3018705 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1988-90."
+  },
+  {
+    "id": "brian-irvine-1965",
+    "firstName": "Brian",
+    "lastName": "Irvine",
+    "born": "1965-05-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2924925",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1965-05-24 from Wikidata Q2924925 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1988-90."
+  },
+  {
+    "id": "paul-elliott-1964",
+    "firstName": "Paul",
+    "lastName": "Elliott",
+    "born": "1964-03-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1110321",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1964-03-18 from Wikidata Q1110321 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1990 Scottish Cup final."
+  },
+  {
+    "id": "mike-galloway-1965",
+    "firstName": "Mike",
+    "lastName": "Galloway",
+    "born": "1965-05-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3313313",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1965-05-30 from Wikidata Q3313313 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.; Heart of Midlothian F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1990 Scottish Cup final; Hearts 1988-89 UEFA Cup."
+  },
+  {
+    "id": "dariusz-wdowczyk-1962",
+    "firstName": "Dariusz",
+    "lastName": "Wdowczyk",
+    "born": "1962-09-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q932537",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1962-09-25 from Wikidata Q932537 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1990 Scottish Cup final."
+  },
+  {
+    "id": "tommy-coyne-1962",
+    "firstName": "Tommy",
+    "lastName": "Coyne",
+    "born": "1962-11-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2626994",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1962-11-14 from Wikidata Q2626994 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1990 Scottish Cup final."
+  },
+  {
+    "id": "eoin-jess-1970",
+    "firstName": "Eoin",
+    "lastName": "Jess",
+    "born": "1970-12-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q537726",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1970-12-13 from Wikidata Q537726 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1989-90."
+  },
+  {
+    "id": "brian-grant-1964",
+    "firstName": "Brian",
+    "lastName": "Grant",
+    "born": "1964-06-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4963876",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1964-06-19 from Wikidata Q4963876 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1989-90."
+  },
+  {
+    "id": "graham-watson-1970",
+    "firstName": "Graham",
+    "lastName": "Watson",
+    "born": "1970-09-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20877344",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1970-09-11 from Wikidata Q20877344 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1990 Scottish Cup final."
+  },
+  {
+    "id": "ted-mcminn-1962",
+    "firstName": "Ted",
+    "lastName": "McMinn",
+    "born": "1962-09-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7693509",
+      "https://en.wikipedia.org/wiki/1986_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1962-09-28 from Wikidata Q7693509 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1986 League Cup final."
+  },
+  {
+    "id": "dave-macfarlane-1967",
+    "firstName": "Dave",
+    "lastName": "MacFarlane",
+    "born": "1967-01-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5229240",
+      "https://en.wikipedia.org/wiki/1986_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1967-01-16 from Wikidata Q5229240 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1986 League Cup final."
+  },
+  {
+    "id": "tony-shepherd-1966",
+    "firstName": "Tony",
+    "lastName": "Shepherd",
+    "born": "1966-11-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7823396",
+      "https://en.wikipedia.org/wiki/1986_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1966-11-16 from Wikidata Q7823396 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1986 League Cup final."
+  },
+  {
+    "id": "owen-archdeacon-1966",
+    "firstName": "Owen",
+    "lastName": "Archdeacon",
+    "born": "1966-03-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7114385",
+      "https://en.wikipedia.org/wiki/1986_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1966-03-04 from Wikidata Q7114385 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1986 League Cup final."
+  },
+  {
+    "id": "nicky-walker-1962",
+    "firstName": "Nicky",
+    "lastName": "Walker",
+    "born": "1962-09-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2457343",
+      "https://en.wikipedia.org/wiki/1987_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1962-09-29 from Wikidata Q2457343 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1987 League Cup final."
+  },
+  {
+    "id": "john-mcgregor-1963",
+    "firstName": "John",
+    "lastName": "McGregor",
+    "born": "1963-01-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6247857",
+      "https://en.wikipedia.org/wiki/1987_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1963-01-05 from Wikidata Q6247857 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1987 League Cup final."
+  },
+  {
+    "id": "avi-cohen-1956",
+    "firstName": "Avi",
+    "lastName": "Cohen",
+    "born": "1956-11-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q457868",
+      "https://en.wikipedia.org/wiki/1987_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1956-11-14 from Wikidata Q457868 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1987 League Cup final."
+  },
+  {
+    "id": "willie-falconer-1966",
+    "firstName": "Willie",
+    "lastName": "Falconer",
+    "born": "1966-05-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3569073",
+      "https://en.wikipedia.org/wiki/1987_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1966-05-04 from Wikidata Q3569073 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1987 League Cup final."
+  },
+  {
+    "id": "ian-mccall-1964",
+    "firstName": "Ian",
+    "lastName": "McCall",
+    "born": "1964-09-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5982260",
+      "https://en.wikipedia.org/wiki/1989_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1964-09-30 from Wikidata Q5982260 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1989 League Cup final."
+  },
+  {
+    "id": "willem-van-der-ark-1963",
+    "firstName": "Willem",
+    "lastName": "van der Ark",
+    "born": "1963-11-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2839589",
+      "https://en.wikipedia.org/wiki/1989_Scottish_League_Cup_final"
+    ],
+    "notes": "R-217: birth 1963-11-13 from Wikidata Q2839589 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1989 League Cup final."
+  },
+  {
+    "id": "hans-gillhaus-1963",
+    "firstName": "Hans",
+    "lastName": "Gillhaus",
+    "born": "1963-11-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1337178",
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1963-11-05 from Wikidata Q1337178 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1990 Scottish Cup final."
+  },
+  {
+    "id": "dave-beaumont-1963",
+    "firstName": "Dave",
+    "lastName": "Beaumont",
+    "born": "1963-12-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5228317",
+      "https://en.wikipedia.org/wiki/1987_UEFA_Cup_final"
+    ],
+    "notes": "R-217: birth 1963-12-10 from Wikidata Q5228317 (exact English label, footballer, a club of the page in his Wikidata club list: Dundee United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Dundee United 1987 UEFA Cup final."
+  },
+  {
+    "id": "tony-cascarino-1962",
+    "firstName": "Tony",
+    "lastName": "Cascarino",
+    "born": "1962-09-01",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q470729",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1988_Group_2"
+    ],
+    "notes": "R-217: birth 1962-09-01 from Wikidata Q470729 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.; Millwall F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Republic of Ireland at Euro 1988 (substitute)."
+  },
+  {
+    "id": "henry-smith-1956",
+    "firstName": "Henry",
+    "lastName": "Smith",
+    "born": "1956-03-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q952477",
+      "https://www.londonhearts.com/scotland/games/19880217.html"
+    ],
+    "notes": "R-217: birth 1956-03-10 from Wikidata Q952477 (exact English label, footballer, a club of the page in his Wikidata club list: Heart of Midlothian F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Hearts 1988 (Scotland v Saudi Arabia)."
+  },
+  {
+    "id": "andy-walker-1965",
+    "firstName": "Andy",
+    "lastName": "Walker",
+    "born": "1965-04-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2849185",
+      "https://en.wikipedia.org/wiki/1988_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1965-04-06 from Wikidata Q2849185 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1988-89."
+  },
+  {
+    "id": "peter-grant-1965",
+    "firstName": "Peter",
+    "lastName": "Grant",
+    "born": "1965-08-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3067879",
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final"
+    ],
+    "notes": "R-217: birth 1965-08-30 from Wikidata Q3067879 (exact English label, footballer, a club of the page in his Wikidata club list: Celtic F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Celtic 1989-90."
+  },
+  {
+    "id": "john-clark-1964",
+    "firstName": "John",
+    "lastName": "Clark",
+    "born": "1964-09-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1699619",
+      "https://en.wikipedia.org/wiki/1987_UEFA_Cup_final"
+    ],
+    "notes": "R-217: birth 1964-09-22 from Wikidata Q1699619 (exact English label, footballer, a club of the page in his Wikidata club list: Dundee United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Dundee United 1987-90."
+  },
+  {
+    "id": "billy-abercrombie-1865",
+    "firstName": "Billy",
+    "lastName": "Abercrombie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Scottish_Cup_final"
+    ],
+    "notes": "R-217: St Mirren captain in the 1987 Scottish Cup final; the Wikidata query returned no footballer under 'Billy Abercrombie' or 'Bill Abercrombie', so 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alan-mcinally-1865",
+    "firstName": "Alan",
+    "lastName": "McInally",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q122798",
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19890530.html"
+    ],
+    "notes": "R-217: Celtic 1986 League Cup final, Scotland 1989-90 (Aston Villa, Bayern Munich). Wikidata Q122798 (club list holds Celtic, Aston Villa, Bayern Munich, Scotland) carries two birth dates, 1963-02-10 and 1967-01-01, so no single birth is staged; 1865 is a placeholder (Burnley precedent)."
   }
 ]
