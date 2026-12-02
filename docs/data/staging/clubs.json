@@ -14829,5 +14829,890 @@
       "https://pt.wikipedia.org/wiki/União_São_João_Esporte_Clube"
     ],
     "notes": "R-238: founded 14 January 1981 by Hermínio Ometto, owner of Usina São João; based in Araras, São Paulo (the page does not say it was founded there); colours green and white chosen to represent sugarcane and sugar; nicknames Verdão, Verdão de Araras. Série C 1988; Série B 1996 (back in the Série A, relegated again at the end of the following season); Paulista A2 1987. 1995 hosted Fenerbahçe; 1997 Rogério Ceni scored his first professional goal at its stadium from a free kick. Ground Estádio Doutor Hermínio Ometto, opened 18 May 1988, capacity not printed. No renames printed."
+  },
+  {
+    "id": "urawa-red-diamonds",
+    "name": "Urawa Red Diamonds",
+    "fullName": "Urawa Red Diamonds",
+    "founded": 1950,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Urawa_Red_Diamonds"
+    ],
+    "notes": "R-240: Founded 1950 as Mitsubishi Motors FC (Mitsubishi Heavy Industries, first in Kobe; no exact date printed). Mitsubishi Urawa Football Club from April 1992 (the page gives January and February 1996 for the change to Urawa Red Diamonds). Saitama; JSL Division 2 champions and promoted in 1990; one of the J.League 'Original Ten' in 1993, bottom of the table in its first two seasons; relegated in 1999."
+  },
+  {
+    "id": "cerezo-osaka",
+    "name": "Cerezo Osaka",
+    "fullName": "Cerezo Osaka",
+    "founded": 1957,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cerezo_Osaka"
+    ],
+    "notes": "R-240: Founded 1957 as Yanmar Diesel SC, the Yanmar company team (no exact date printed); original member of the Japan Soccer League in 1965; renamed Cerezo Osaka in 1994 after a public contest. Relegated from JSL Division 1 in 1990, in the JFL from 1992, not in the J.League at the 1993 start; won the JFL in 1994 and played J1 from 1995; lost the 1995 Emperor's Cup final to Bellmare Hiratsuka. Hometowns Osaka and Sakai."
+  },
+  {
+    "id": "kashiwa-reysol",
+    "name": "Kashiwa Reysol",
+    "fullName": "Kashiwa Reysol",
+    "founded": 1940,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kashiwa_Reysol"
+    ],
+    "notes": "R-240: Founded 1940 as the company team of Hitachi, Ltd. (Hitachi SC, Kodaira, Tokyo; no exact date printed); moved to Kashiwa, Chiba, in 1986; renamed Kashiwa Reysol in 1993. Not a J.League founder: JFL Division 1 from 1992, second in 1994, promoted to J1 for 1995; Hristo Stoichkov signed in 1998. Ground Sankyo Frontier Kashiwa Stadium (opened 1985; capacity 15,900 in the infobox, about 15,000 in the text)."
+  },
+  {
+    "id": "vissel-kobe",
+    "name": "Vissel Kobe",
+    "fullName": "Vissel Kobe",
+    "founded": 1966,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vissel_Kobe"
+    ],
+    "notes": "R-240: Founded 1966 as Kawasaki Steel SS (the semi-professional Kawasaki Steel Soccer Club, Kurashiki, Okayama; no exact date printed). Became Vissel Kobe under a 1995 agreement between the city of Kobe and Kawasaki Steel; began in the JFL in 1994 (Daiei, the planned investor, withdrew after the Great Hanshin earthquake), second in 1996, J.League top division from 1997. Ground Noevir Stadium Kobe (capacity 30,134 in the infobox, 30,132 seats in the text), used from 2001."
+  },
+  {
+    "id": "kyoto-sanga",
+    "name": "Kyoto Sanga",
+    "fullName": "Kyoto Sanga Football Club",
+    "founded": 1922,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kyoto_Sanga_FC"
+    ],
+    "notes": "R-240: Founded 1922 as Kyoto Shiko Club (no exact date or founder printed); Kyoto Purple Sanga from 1993 when it turned professional with Kyocera and Nintendo sponsorship; Kyoto Sanga from 2007; joined the J.League in 1996. Based in Kyoto, ground in Kameoka (Sanga Stadium by Kyocera, capacity 21,600, moved to on 11 January 2020)."
+  },
+  {
+    "id": "avispa-fukuoka",
+    "name": "Avispa Fukuoka",
+    "fullName": "Avispa Fukuoka",
+    "founded": 1982,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Avispa_Fukuoka"
+    ],
+    "notes": "R-240: Founded 1982 as Chuo Bohan SC by workers of the security firm Chuo Bohan in Fujieda, Shizuoka (no exact date printed); Fujieda Blux, Fukuoka Blux (1994), then Avispa Fukuoka. Moved to Fukuoka in 1994, JFL champions 1995 and in the J.League from 1996 (15th); bottom in 1997 and 1998 but not relegated; first J.League Cup won on 4 November 2023."
+  },
+  {
+    "id": "hokkaido-consadole-sapporo",
+    "name": "Consadole Sapporo",
+    "fullName": "Hokkaido Consadole Sapporo",
+    "founded": 1935,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hokkaido_Consadole_Sapporo"
+    ],
+    "notes": "R-240: Founded 1935 as Toshiba Horikawa-cho Soccer Club (no exact date printed); Toshiba SC from 1980; Consadole Sapporo in 1996 when ownership passed from Toshiba to Hokkaido Football Club plc; Hokkaido Consadole Sapporo from 2016. 4th in JSL Division 1 in 1990 and 1991, dropped into the JFL in 1992, JFL champions 1997, in the J.League in 1998 (14th of 18, then the first J.League club relegated). Sapporo Dome (capacity 38,794)."
+  },
+  {
+    "id": "jef-united-chiba",
+    "name": "JEF United Chiba",
+    "fullName": "JEF United Ichihara Chiba",
+    "founded": 1946,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JEF_United_Chiba"
+    ],
+    "notes": "R-240: Founded 1946 as Furukawa Electric SC (company team; no exact date printed); merged in 1991 with JR East's company team as East Japan JR Furukawa FC; JEF United Ichihara in 1993; JEF United Chiba from 1 February 2005. Original member of the J.League in 1993 (built around Pierre Littbarski); won the 1986-87 Asian Club Championship; struggled in 1998-2000. Fukuda Denshi Arena (capacity 19,781, opened in the 2005 season)."
+  },
+  {
+    "id": "shonan-bellmare",
+    "name": "Shonan Bellmare",
+    "fullName": "Shonan Bellmare",
+    "founded": 1968,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shonan_Bellmare"
+    ],
+    "notes": "R-240: Founded 1968 as Towa Real Estate SC in Nasu, Tochigi (no exact date printed); Fujita Kogyo SC (1975), Bellmare Hiratsuka (1993), Shonan Bellmare (2000). JSL Division 1 titles 1977, 1979, 1981; relegated 1990; JSL Division 2 winners 1991-92 (not accepted by the J.League then); JFL Division 1 winners 1993 and admitted; Emperor's Cup 1994; Asian Cup Winners' Cup 1995 (Hidetoshi Nakata joined in 1995); relegated in 1999 when Fujita left. Lemon Gas Stadium Hiratsuka (capacity 15,380)."
+  },
+  {
+    "id": "tokyo-verdy",
+    "name": "Tokyo Verdy",
+    "fullName": "Tokyo Verdy Football Club",
+    "founded": 1969,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tokyo_Verdy"
+    ],
+    "notes": "R-240: Founded 1 October 1969 as Yomiuri FC (Yomiuri Group and NTV; Matsutaro Shoriki signed the plan before his death in 1969, Yuzuru Nozu asked him). Won the last two JSL titles as Yomiuri (1990-91, 1991-92), the first two J.League titles as Verdy Kawasaki (1993, 1994) and the 1996 Emperor's Cup; Tokyo Verdy 1969 from 2001 after moving to Chofu; 15th of 17 in 1997, when Nippon Television took full ownership. Ajinomoto Stadium (capacity 49,970)."
+  },
+  {
+    "id": "toros-neza",
+    "name": "Toros Neza",
+    "fullName": "Neza Fútbol Club",
+    "founded": 1991,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Toros_Neza"
+    ],
+    "notes": "R-240: Founded 20 May 1991 as Toros UTN (founder not printed); Nezahualcoyotl, State of Mexico. Segunda Division 1992-93; in 1993-94 took Pachuca's Primera place and played its last 14 home games as Toros Hidalgo in Pachuca; renamed Toros Neza in 1994-95. Primera runner-up Verano 1997 (lost the final to Guadalajara), Copa Mexico runner-up 1996-97; dissolved in 2000 or 2002 (the page is inconsistent), returned as Neza FC in 2011. Estadio Municipal Claudio Suarez, Texcoco (capacity 4,000)."
+  },
+  {
+    "id": "cf-pachuca",
+    "name": "Pachuca",
+    "fullName": "Club de Fútbol Pachuca",
+    "founded": 1892,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.F._Pachuca"
+    ],
+    "notes": "R-240: Founded 1 November 1892 as Pachuca Football Club by workers of the Real del Monte y Pachuca mining company (Francis Rule and Alfred C. Crowle named as promoters); Pachuca Athletic Club 1895; refounded 1960 as Club de Futbol Pachuca. Segunda Division winners 1991-92; relegated 1992-93; Primera A champions 1995-96 and promoted but relegated after 1996-97; Invierno 1997 and the 1997-98 ascenso title returned it to the top flight in 1998; first league title Invierno 1999. Estadio Hidalgo (capacity 25,922, inaugurated 14 February 1993)."
+  },
+  {
+    "id": "celaya-fc",
+    "name": "Celaya",
+    "fullName": "Celaya Fútbol Club",
+    "founded": 1954,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Celaya"
+    ],
+    "notes": "R-240: Founded 7 February 1954 by Miguel Iriarte Montes, its first president; Celaya, Guanajuato. Real Celaya 1991-1994; Tercera Division champions 1990-91; best Primera finish 4th in 1995-96 (Emilio Butragueno top scorer, 14 goals). Estadio Miguel Aleman Valdes (capacity 23,182, opened 1954). The page says it was dissolved on 23 July 2026 after a franchise sale in April 2026."
+  },
+  {
+    "id": "atletico-morelia",
+    "name": "Morelia",
+    "fullName": "Club Atlético Morelia",
+    "founded": 1924,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monarcas_Morelia"
+    ],
+    "notes": "R-240: Founded 21 November 1924 as Oro Morelia (founder not printed); Club Deportivo Morelia 1950, Club Atletico Morelia July 1974, Monarcas Morelia 1999; TV Azteca bought it in 1996. Michoacan. Liga MX title Invierno 2000. In June 2020 the Monarcas franchise was moved to Mazatlan; the page says the club acquired the Monarcas brand and history in June 2024. Estadio Morelos (opened 9 April 1989; capacity 35,000 in the infobox, 45,000 in the text)."
+  },
+  {
+    "id": "cd-veracruz",
+    "name": "Veracruz",
+    "fullName": "Club Deportivo Veracruz",
+    "founded": 1943,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiburones_Rojos_de_Veracruz"
+    ],
+    "notes": "R-240: Founded 9 April 1943 (infobox; 'around April 1943' in the text) by the merger of Iberia de Cordoba and Veracruz Sporting Club; Tiburones Rojos. Liga Mayor champions 1945-46 and 1949-50, Copa Mexico 1947-48. 1990-91 missed the playoffs; 1994-95 lost the Copa Mexico final 0-2 to Necaxa; last with nine points in 1996-97; relegated in 1997-98 with 14 points. Sold after 1983-84 and moved to Merida as Venados de Yucatan; the page gives two different fates for 2013 and disaffiliation in 2019. Estadio Luis 'Pirata' Fuente (capacity 28,703)."
+  },
+  {
+    "id": "suwon-samsung-bluewings",
+    "name": "Suwon Samsung Bluewings",
+    "fullName": "Suwon Samsung Bluewings Football Club",
+    "founded": 1995,
+    "country": "south-korea",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Suwon_Samsung_Bluewings"
+    ],
+    "notes": "R-240: Founded 15 December 1995 by Samsung Electronics; joined the K League in 1996 as its ninth member, runners-up in the 1996 play-off under Kim Ho, K League champions 1998; 1997-98 Asian Cup Winners' Cup runners-up. Suwon Sports Complex (11,808 seats) 1995-2001, then Suwon World Cup Stadium (capacity 44,031, completed May 2001)."
+  },
+  {
+    "id": "persepolis-fc",
+    "name": "Persepolis",
+    "fullName": "Persepolis Football Club",
+    "founded": 1963,
+    "country": "iran",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Persepolis_F.C."
+    ],
+    "notes": "R-240: Founded November 1963 as Persepolis Amateur (Bowling) team and 21 March 1967 as the Persepolis football team, by Ali Abdo; Tehran. Renamed Azadi in 1986 and Pirouzi on 16 February 1987; officially Persepolis again from 10 April 2012. Four league titles and two Hazfi Cups in the 1990s (1995-96 and 1996-97 named); Asian Cup Winners' Cup 1990-91; withdrew from the 1997-98 National League for Asian Champions' Cup duties and lost that year's semi-final to Dalian Wanda. Azadi Stadium (capacity 78,116; club there since 1973)."
+  },
+  {
+    "id": "al-nassr-fc",
+    "name": "Al-Nassr",
+    "fullName": "Al-Nassr Football Club",
+    "founded": 1955,
+    "country": "saudi-arabia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Nassr_FC"
+    ],
+    "notes": "R-240: Founded 24 October 1955 by the Al-Ja'ba brothers; Riyadh. Saudi Premier League titles 1993-94 and 1994-95 (and nine others); 1990 King's Cup; GCC Club Championship 1996 and 1997; 1997-98 Federation Cup and Asian Cup Winners' Cup (beat Suwon Samsung Bluewings in 1998); 1998 Asian Super Cup. Al-Awwal Park (King Saud University Stadium; capacity 25,000)."
+  },
+  {
+    "id": "dalian-shide",
+    "name": "Dalian Wanda",
+    "fullName": "Dalian Shide Football Club",
+    "founded": 1955,
+    "country": "china",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dalian_Shide"
+    ],
+    "notes": "R-240: Founded 1955 as the amateur Dalian Shipyards (founder not printed); Dalian Football Club 1983-92, Dalian Hualu 1993, Dalian Wanda from 8 March 1994, Dalian Wanda Shide 1999, Dalian Shide 2000-2012; dissolved 30 November 2012 (taken over by Aerbin Group). Fully professional from 3 July 1992; Jia-A League titles 1994, 1996 (unbeaten), 1997 and 1998; 1997-98 Asian Club Championship runners-up. Jinzhou Stadium (capacity 30,776 in the infobox, 31,000 in the text; used from 1997)."
+  },
+  {
+    "id": "albany-capitals",
+    "name": "Albany Capitals",
+    "fullName": "Albany Capitals",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albany_Capitals"
+    ],
+    "notes": "R-240: Albany, New York; joined the third American Soccer League in 1988 (ASL 1988-89), then the APSL in 1990 when the ASL merged with the Western Soccer League (APSL 1990-91). Home Bleecker Stadium (capacity not printed). The page prints no founding date and no honours; categories say disestablished 1991."
+  },
+  {
+    "id": "ue-figueres",
+    "name": "Figueres",
+    "fullName": "Unió Esportiva Figueres",
+    "founded": 1919,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UE_Figueres"
+    ],
+    "notes": "R-240: Founded 13 April 1919 in Figueres, Catalonia; refounded in August 2007 after the principal shareholder moved the club to Castelldefels on 27 June 2007. In the Segunda Division (second tier): 12th in 1989-90, 7th in 1990-91. Estadi Municipal de Vilatenim (9,472 seats)."
+  },
+  {
+    "id": "washington-stars",
+    "name": "Washington Stars",
+    "fullName": "Washington Stars",
+    "founded": 1987,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Washington_Stars"
+    ],
+    "notes": "R-240: Founded 1987 as F.C. Washington, renamed Washington Stars in 1988; Fairfax, Virginia; ASL 1988-89, APSL 1990; played at Fairfax High School and W.T. Woodson High School stadiums (capacity not printed); merged into the Maryland Bays after the 1990 season."
+  },
+  {
+    "id": "sporting-toulon-var",
+    "name": "Sporting Toulon Var",
+    "fullName": "Sporting Club Toulon",
+    "founded": 1944,
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sporting_Toulon_Var"
+    ],
+    "notes": "R-240: Founded 1944 in Toulon; the page is titled Sporting Toulon Var (renamed so when reformed administratively in 1999-2000; merged with SC Toulon-Le Las in 2016 and became Sporting Club Toulon again). Ligue 2 winners 1983, 5th in the league in 1988, relegated in 1993, did not finish 1998-99 (liquidation); National winners 1996. Stade Bon Rencontre (capacity 8,200)."
+  },
+  {
+    "id": "cs-cartagines",
+    "name": "Cartaginés",
+    "fullName": "Club Sport Cartaginés Deportiva S.A.",
+    "founded": 1906,
+    "country": "costa-rica",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.S._Cartagin%C3%A9s"
+    ],
+    "notes": "R-240: Founded 1 July 1906 in Cartago; called Americano from 1914 until 1921. Primera Division titles 1923, 1936, 1940 and 2022; Costa Rican Cup 1963, 1984, 2014, 2015, 2022; CONCACAF Champions' Cup 1994 (Copa Interamericana runner-up 1994). Relegated 1982, won the Segunda in 1983 and stayed up afterwards, so top flight around 1990. Estadio Jose Rafael 'Fello' Meza Ivankovich (capacity 13,500)."
+  },
+  {
+    "id": "petrolul-ploiesti",
+    "name": "Petrolul Ploiești",
+    "fullName": "Asociația Clubul Sportiv Petrolul 52",
+    "founded": 1924,
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Petrolul_Ploie%C8%99ti"
+    ],
+    "notes": "R-240: Founded 31 December 1924 as Juventus Bucuresti (late 1924 per the text); Ploiesti since 1952; Petrolul Ploiesti from 1957 (briefly FC Ploiesti in 1991). Divizia A champions 1929-30, 1957-58, 1958-59, 1965-66; Cupa Romaniei 1962-63, 1994-95, 2012-13. Promoted in 1989; 4th in 1989-90 and into the UEFA Cup. Ilie Oana Stadium (capacity 15,073, opened September 2011)."
+  },
+  {
+    "id": "mfk-vitkovice",
+    "name": "Vítkovice",
+    "fullName": "MFK Vítkovice",
+    "founded": 1919,
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_V%C3%ADtkovice"
+    ],
+    "notes": "R-240: Founded 1919 as SK Slavoj Vitkovice in Vitkovice, Ostrava; TJ Vitkovice from 1979; FC Vitkovice Kovkor 1993; merged with Kovona Karvina as FC Karvina-Vitkovice in 1994 and split again in 1995; MFK Vitkovice since 2012. Czechoslovak First League champions 1985-86; UEFA Cup quarter-finals 1987-88; 9th in 1989-90. Mestsky stadion (capacity 15,163 for football)."
+  },
+  {
+    "id": "fk-dac-1904",
+    "name": "DAC Dunajská Streda",
+    "fullName": "FK DAC 1904",
+    "founded": 1904,
+    "country": "slovakia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_DAC_1904_Dunajsk%C3%A1_Streda"
+    ],
+    "notes": "R-240: Founded 1904 as Dunaszerdahelyi Atletikai Club (DSE 1908, DAC 1920, many renames, FK DAC 1904 in 2000). Czechoslovak and Slovak Cup winners 1987, 1. SNL winners 1984-85; Czechoslovak First League debut 1985-86; 14th in 1989-90 under Anton Dragun, 4th in 1990-91. MOL Arena (capacity 12,700)."
+  },
+  {
+    "id": "fk-inter-bratislava",
+    "name": "Inter Bratislava",
+    "fullName": "Futbalový Klub Inter Bratislava a.s.",
+    "founded": 1940,
+    "country": "slovakia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter_Bratislava"
+    ],
+    "notes": "R-240: Founded 1 July 1940 as SK Apollo (the Apollo refinery, later Slovnaft); TJ Internacional Slovnaft ZTS Bratislava from 1986 after merging with ZTS Petrzalka; AUSK Inter Slovnaft 1991; FK Inter Bratislava 2004. Czechoslovak champions 1958-59; 3rd in 1989-90 and Slovak Cup winners 1989-90; Slovak league 1999-2000 and 2000-01; Mitropa Cup 1968-69. Stadion Pasienky (capacity 11,591 in the infobox, 13,295 in the stadium's own article)."
+  },
+  {
+    "id": "fc-banik-ostrava",
+    "name": "Baník Ostrava",
+    "fullName": "Football Club Baník Ostrava, a.s.",
+    "founded": 1922,
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ban%C3%ADk_Ostrava"
+    ],
+    "notes": "R-240: Founded 8 September 1922 as SK Slezska Ostrava; FC Banik Ostrava from 1990; league champions 1975-76, 1979-80, 1980-81 and 2003-04; Czechoslovak Cup 1972-73, 1977-78, 1990-91; Mitropa Cup 1988, Mitropa Super Cup 1989; runners-up in 1989-90. Home ground Bazaly (1959-2015); the page's infobox prints Mestsky stadion (capacity 15,123), which is not staged as a ground here."
+  },
+  {
+    "id": "gyori-eto-fc",
+    "name": "Győri ETO",
+    "fullName": "Győri Egyetértés Torna Osztály Futball Club",
+    "founded": 1904,
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gy%C5%91ri_ETO_FC"
+    ],
+    "notes": "R-240: Founded 1904 as Gyori Vagongyar ETO; many renames (Rába ETO 1965, Győri ETO FC 1985, Rába ETO FC Győr 1992, Győri ETO FC 1994). Hungarian champions 1963, 1981-82, 1982-83, 2012-13; Magyar Kupa 1965, 1966, 1967, 1978-79; European Cup semi-finals 1964-65. The page gives no status for 1990. ETO Park (opened 2008 per the text; capacity 15,600 in the infobox, 16,000 in the text)."
+  },
+  {
+    "id": "fc-volendam",
+    "name": "Volendam",
+    "fullName": "Football Club Volendam",
+    "founded": 1920,
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Volendam"
+    ],
+    "notes": "R-240: Founded as Victoria on 1 June 1920 (RKSV Volendam 1923; FC Volendam 1977, the professional club). Eerste Divisie winners 1958-59, 1960-61, 1966-67, 1969-70, 1986-87, 2007-08, 2024-25; KNVB Cup runners-up 1957-58 and 1994-95; Eredivisie 6th in 1989-90 (39 points). Kras Stadion (capacity 6,984)."
+  },
+  {
+    "id": "sv-meppen",
+    "name": "Meppen",
+    "fullName": "Sportverein Meppen 1912 e.V.",
+    "founded": 1912,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Meppen"
+    ],
+    "notes": "R-240: Founded 29 November 1912 as Amisia Meppen; TuS Meppen 1912 (1920); SV Meppen 1912 (1921). Oberliga Nord (III) 1987; in the 2. Bundesliga from 1987 to 1998; Lower Saxony Cup 1999, 2021, 2024. Hansch-Arena (capacity 13,241; the page says construction finished 1924; Emslandstadion from 1992, Hansch-Arena from a 2014 sponsorship)."
+  },
+  {
+    "id": "us-creteil",
+    "name": "Créteil",
+    "fullName": "Union Sportive Créteil",
+    "founded": 1936,
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/US_Cr%C3%A9teil-Lusitanos"
+    ],
+    "notes": "R-240: Founded 1936 in Creteil, a south-eastern suburb of Paris; merged with the Creteil multi-sport club in 1985 and with Lusitanos (Saint-Maur-des-Fossés) in 2002, then dropped Lusitanos in March 2025. Division 3 champions 1988; Division 4 1987 and 2019; Championnat National 2013. The page prints no status for 1990. Stade Dominique Duvauchelle (capacity 12,150; moved there in 1983)."
+  },
+  {
+    "id": "stade-lavallois",
+    "name": "Stade Lavallois",
+    "fullName": "Stade Lavallois Mayenne Football Club",
+    "founded": 1902,
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Lavallois"
+    ],
+    "notes": "R-240: Founded 17 July 1902 in Laval; Division 2 around 1990 after relegation in 1989 following 13 years in the top flight; Coupe de la Ligue 1982 and 1984; Division d'Honneur West 1963-64; Championnat National 2021-22. Stade Francis Le Basser (capacity 11,107)."
+  },
+  {
+    "id": "cs-chenois",
+    "name": "Chênois",
+    "fullName": "Club Sportif Chênois",
+    "founded": 1907,
+    "country": "switzerland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CS_Ch%C3%AAnois"
+    ],
+    "notes": "R-240: Founded 1907 as FC Thonex in Thonex (Geneva), current name from 1924. Stade des Trois-Chene (capacity 8,000). The page prints no honours and no status for 1990."
+  },
+  {
+    "id": "la-roche-vendee-football",
+    "name": "La Roche Vendée",
+    "fullName": "Vendée Foot Club La Roche-sur-Yon",
+    "founded": 1947,
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Roche_VF"
+    ],
+    "notes": "R-240: The page La Roche VF prints Vendee Foot Club La Roche-sur-Yon, founded 1947, renamed in 2025 from La Roche Vendee Football; Stade Henri Desgranges (capacity 10,000). The page does not say whether this is the club the 1990 squads page calls La Roche Vendee, and prints no honours or 1990 status."
+  },
+  {
+    "id": "royal-charleroi-sc",
+    "name": "Charleroi",
+    "fullName": "Royal Charleroi Sporting Club",
+    "founded": 1904,
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/R._Charleroi_S.C."
+    ],
+    "notes": "R-240: Founded 1 January 1904 (matricule 22); Royal Charleroi Sporting Club from 1929. First Division runners-up 1968-69; Cup runners-up 1977-78 and 1992-93; back in the First Division in 1985 after relegation in 1979-80, so top flight around 1990. Stade du Pays de Charleroi (capacity 15,000; the ground baptised in 1939, renamed from Stade du Mambourg on 24 May 1999)."
+  },
+  {
+    "id": "dinamo-minsk",
+    "name": "Dinamo Minsk",
+    "fullName": "Football Club Dinamo Minsk",
+    "founded": 1927,
+    "country": "belarus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dynamo_Minsk"
+    ],
+    "notes": "R-240: Founded 18 June 1927 in Minsk; Spartak Minsk 1954, Belarus Minsk 1959, Dinamo again 1962. Soviet Top League champions 1982 (third 1954, 1963, 1983), the only Byelorussian SSR club in that league; Belarusian champions from 1992. Dinamo Stadium (capacity 22,000 in the infobox, 22,246 in the lead). The page does not print the 1990 season."
+  },
+  {
+    "id": "ad-ramonense",
+    "name": "Ramonense",
+    "fullName": "Asociación Deportiva Ramonense",
+    "founded": 1953,
+    "country": "costa-rica",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.D._Ramonense"
+    ],
+    "notes": "R-240: Founded 5 April 1953 in San Ramon, Alajuela. Promoted to the Primera Division in 1967, 1992 and 2003; relegated from the top tier in 1988, so likely second tier around 1990 (the page does not say). Estadio Guillermo Vargas Roldan (capacity 5,000 in the infobox, 3,500 in the stadium section)."
+  },
+  {
+    "id": "ad-limonense",
+    "name": "Limonense",
+    "fullName": "Asociación Deportiva Limonense",
+    "founded": 1961,
+    "country": "costa-rica",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.D._Limonense"
+    ],
+    "notes": "R-240: Founded 10 July 1961 in Limon; Primera Division debut 1964 and more than 20 years at the top level; Primera runners-up 1981; Segunda champions 1971 and 1998; leased to a businessman and renamed Limon F.C. in 2009. Estadio Juan Goban (capacity 3,000 in the infobox, 2,349 in the text; reopened September 2010). The page gives no 1990 status."
+  },
+  {
+    "id": "osters-if",
+    "name": "Östers IF",
+    "fullName": "Östers Idrottsförening",
+    "founded": 1930,
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%96sters_IF"
+    ],
+    "notes": "R-240: Founded 20 April 1930 as Osters Fotbollforening in Vaxjo; Osters IF from 1932. Allsvenskan winners 1968, 1978, 1980, 1981; Division 1 Sodra winners 1989; Svenska Cupen 1976-77 and runner-up in 1990-91; Hans Backe manager 1989-94. The page prints no status for 1990. Spiris Arena (capacity 12,000; inaugurated August 2012)."
+  },
+  {
+    "id": "al-shaab-csc",
+    "name": "Al-Shaab",
+    "fullName": "Al-Shaab Cultural & Sports Club",
+    "founded": 1974,
+    "country": "united-arab-emirates",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Shaab_CSC"
+    ],
+    "notes": "R-240: Founded 1974 in Sharjah; UAE Division One 1992-93 and 1997-98; President's Cup and Super Cup 1993; merged with Sharjah FC in 2017 (listed as dissolved). Khalid bin Mohammed Stadium (capacity 5,000). The 1990 squads page prints 'Al Shaab' with country UAE; the page prints no status for 1990."
+  },
+  {
+    "id": "al-shabab-al-arabi-dubai",
+    "name": "Al Shabab",
+    "fullName": "Al Shabab Al Arabi Club",
+    "founded": 1958,
+    "country": "united-arab-emirates",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Shabab_Al_Arabi_Club_Dubai"
+    ],
+    "notes": "R-240: Founded 1958 in Dubai (Al Mamzar); UAE Pro League 1989-90, 1994-95, 2007-08; President's Cup 1980-81, 1989-90, 1993-94, 1996-97; GCC Champions League 1992; merged with Dubai CSC into Al Ahli in 2017 (listed as dissolved). Maktoum bin Rashid Al Maktoum Stadium (capacity 12,000). The 1990 squads page prints 'Al Shabab' with country UAE: matched by name, country and the 1989-90 league title (the page does not itself link them)."
+  },
+  {
+    "id": "fk-buducnost-podgorica",
+    "name": "Budućnost",
+    "fullName": "Fudbalski Klub Budućnost Podgorica",
+    "founded": 1925,
+    "country": "montenegro",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Budu%C4%87nost_Podgorica"
+    ],
+    "notes": "R-240: Founded 12 June 1925 as RSK Zora in Podgorica (Budućnost from 1928; Crna Gora 1937-41); known as Budućnost Titograd in the communist era (the city was Titograd). 26 seasons in the Yugoslav First League 1946-92; Balkans Cup runner-up 1990-91; Yugoslav Cup runner-up 1964-65 and 1976-77; Montenegrin First League from 2007-08. Stadion pod Goricom (capacity 11,080)."
+  },
+  {
+    "id": "jeju-united",
+    "name": "Jeju United",
+    "fullName": "Jeju SK Football Club",
+    "founded": 1982,
+    "country": "south-korea",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jeju_United_FC"
+    ],
+    "notes": "R-240: Founded 17 December 1982 as Yukong FC (the Yukong Elephants), a founding member of the Korean Super League, based in the Incheon and Gyeonggi area in 1987-90; 4th of 6 in 1990; K League champions 1989; Bucheon Yukong then Bucheon SK in 1996; Jeju United in 2006 after moving to Jeju; Jeju SK in 2025. Jeju World Cup Stadium (capacity 29,791)."
+  },
+  {
+    "id": "sc-beira-mar",
+    "name": "Beira-Mar",
+    "fullName": "Sport Clube Beira-Mar",
+    "founded": 1922,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.C._Beira-Mar"
+    ],
+    "notes": "R-240: Founded 31 December 1922 (infobox) or 1 January 1922 (history section), Aveiro. Taca de Portugal winners 1998-99 (runners-up 1990-91); back in the Primeira Divisao in 1988, best league finish 6th in 1990-91; Segunda Liga 2005-06 and 2009-10. Estadio Municipal de Aveiro (capacity 32,830)."
+  },
+  {
+    "id": "ghazl-el-mahalla",
+    "name": "Ghazl El Mahalla",
+    "fullName": "Ghazl El Mahalla Sporting Club",
+    "founded": 1936,
+    "country": "egypt",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghazl_El_Mahalla_SC"
+    ],
+    "notes": "R-240: Founded 1 October 1936 in El Mahalla El Kubra; Egyptian Premier League champions 1972-73; African Cup of Champions Clubs runners-up 1974; 46 seasons in the Premier League, decline from 1994-95 (12th). Ghazl El Mahalla Stadium (capacity 14,564; the page says established 1947). The page prints no status for 1990."
+  },
+  {
+    "id": "milwaukee-wave",
+    "name": "Milwaukee Wave",
+    "fullName": "Milwaukee Wave",
+    "founded": 1984,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milwaukee_Wave"
+    ],
+    "notes": "R-240: Indoor soccer club founded 3 August 1984 in Milwaukee, Wisconsin; AISA 1984-85 to 1989-90, NPSL II 1990-91 to 2000-01, then MISL II, XSL, MISL III and MASL; seven championships (NPSL 1997-98, 1999-2000, 2000-01; MISL 2004-05, 2010-11, 2011-12; MASL 2018-19). UW-Milwaukee Panther Arena (capacity 9,500)."
+  },
+  {
+    "id": "baltimore-blast",
+    "name": "Baltimore Blast",
+    "fullName": "Baltimore Blast",
+    "founded": 1980,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baltimore_Blast"
+    ],
+    "notes": "R-240: The page prints the original Blast as a Major Indoor Soccer League club 1980-1992 (it folded with the original MISL in 1992) and the present club as founded in 1992 as the Baltimore Spirit and renamed Blast on 10 July 1998; the lead says 'founding in 1980' while the infobox says 1992. The squads page's 1990 man belongs to the original club. The page gives no 1990 arena."
+  },
+  {
+    "id": "real-santa-barbara",
+    "name": "Real Santa Barbara",
+    "fullName": "Real Santa Barbara",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Santa_Barbara"
+    ],
+    "notes": "R-240: Santa Barbara, California; Western Soccer League 1989 (3rd, South), then the APSL's 1990 season in the WSL South (4th; lost in the first round of the playoffs). The page prints no founding date, ground or honours."
+  },
+  {
+    "id": "portland-timbers-wsl",
+    "name": "Portland Timbers (1985-90)",
+    "fullName": "F.C. Portland / Portland Timbers",
+    "founded": 1985,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portland_Timbers_(1985%E2%80%931990)"
+    ],
+    "notes": "R-240: Founded 1985 as F.C. Portland, Portland, Oregon; Western Alliance Challenge Series 1985, Western Soccer Alliance 1986-88, Western Soccer League 1989, APSL 1990; played at Civic Stadium (capacity not printed); dissolved 1990. Individual honours: 1987 MVP Brent Goulet, 1989 MVP Kasey Keller. Not the NASL Portland Timbers (staged as portland-timbers-nasl), which the page lists among similarly named teams."
+  },
+  {
+    "id": "los-angeles-heat",
+    "name": "Los Angeles Heat",
+    "fullName": "Los Angeles Heat",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Los_Angeles_Heat"
+    ],
+    "notes": "R-240: Torrance, California (West High School); Western Soccer Alliance 1986-88, Western Soccer League 1989 (2nd, South), APSL 1990 (2nd in the WSL South, lost the WSL final); folded in early 1991 after low attendance and no suitable stadium following a planned move to Orange County. The page prints no founding date, capacity or honours."
+  },
+  {
+    "id": "fc-brasov-1936",
+    "name": "Brașov",
+    "fullName": "FC Brașov",
+    "founded": 1936,
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Bra%C8%99ov"
+    ],
+    "notes": "R-240: The page FC Brasov covers three clubs; the original, called 'FC Brasov (1936)' on Marian Ivan's page (club 1991-94), is printed as founded 1936 and dissolved 2017, and the 2021 club may use its logo, brand and records. The page prints no ground, honours or 1990-94 status."
+  },
+  {
+    "id": "ud-logrones",
+    "name": "Logroñés",
+    "fullName": "Club Deportivo Logroñés S.A.D.",
+    "founded": 1940,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CD_Logro%C3%B1%C3%A9s"
+    ],
+    "notes": "R-240: Founded 30 May 1940 in Logrono, La Rioja; dissolved 7 August 2009. In La Liga: 16th in 1993-94 and 20th in 1994-95. Estadio Las Gaunas (capacity 16,000)."
+  },
+  {
+    "id": "gimcheon-sangmu",
+    "name": "Sangmu",
+    "fullName": "Gimcheon Sangmu Football Club",
+    "founded": 1984,
+    "country": "south-korea",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gimcheon_Sangmu_FC"
+    ],
+    "notes": "R-240: Founded 1984 as Sangmu FC, the sports division of the Republic of Korea Armed Forces (conscripted players; no foreign signings, no Asian competitions); Gwangju Sangmu 2002-2010, Sangju Sangmu 2011-2020, Gimcheon Sangmu from 2021. Semi-professional league winners including 1984 and 1994 Spring; K League 2 winners 2013, 2015, 2021, 2023. Gimcheon Stadium (capacity 25,000)."
+  },
+  {
+    "id": "deportes-temuco",
+    "name": "Deportes Temuco",
+    "fullName": "Club de Deportes Temuco S.A.D.P.",
+    "founded": 1960,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportes_Temuco"
+    ],
+    "notes": "R-240: Founded 22 February 1960 as Deportes Temuco (re-formed 20 March 1965 after a merger with Green Cross; Green Cross-Temuco until 1984); Temuco, Araucania. Primera B 1991, 2001, 2015-16; in the first level 1992-98 (so around 1994). Estadio Municipal German Becker (capacity 18,100 in the infobox, 18,500 in the text)."
+  },
+  {
+    "id": "yokohama-f-marinos",
+    "name": "Yokohama Marinos",
+    "fullName": "Yokohama F. Marinos",
+    "founded": 1972,
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yokohama_F._Marinos"
+    ],
+    "notes": "R-240: Founded 1972 as Nissan Motor FC (Nissan Motors Football Club); registered with the J.League as Yokohama Marinos in 1992; 'Yokohama F. Marinos' from 1999 after a technical and financial merger with Yokohama Flugels (staged as yokohama-flugels), which went bankrupt. Won the JSL in 1988 and 1989, JSL Cup 1988-90, Emperor's Cup 1991 and 1992, Asian Cup Winners' Cup 1991-92 and 1992-93, first J.League title 1995. Nissan Stadium (capacity 72,327)."
+  },
+  {
+    "id": "op-pirin-blagoevgrad",
+    "name": "Pirin Blagoevgrad",
+    "fullName": "Футболен клуб Пирин АД",
+    "founded": 1922,
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OFC_Pirin_Blagoevgrad"
+    ],
+    "notes": "R-240: Blagoevgrad; founded 1922 per the infobox (the lead says the present club was founded in 2008 after a merger, with FC Pirin of 1922 as predecessor); Second League winners 1972-73, 1981-82, 1983-84, 2006-07, 2020-21; Bulgarian Cup runners-up 1981, 1992, 1994 and 2009; FC Pirin had played more than 20 top-flight seasons. Stadion Hristo Botev (capacity 8,000 in the infobox, 7,500 in the lead)."
+  },
+  {
+    "id": "fc-mulhouse",
+    "name": "Mulhouse",
+    "fullName": "Football Club de Mulhouse",
+    "founded": 1893,
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Mulhouse"
+    ],
+    "notes": "R-240: Founded 1893 as FC Mulhausen in Mulhouse; FC Mulhouse after the First World War; FC Mulhouse Sud-Alsace in the early 1990s; second tier around 1994 until relegation in 1998; bankrupted in 1999 and reorganised as an amateur side the next season. Stade de l'Ill (capacity 7,871)."
+  },
+  {
+    "id": "apollon-smyrnis",
+    "name": "Apollon Smyrnis",
+    "fullName": "Apollon Smyrnis Football Club",
+    "founded": 1891,
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apollon_Smyrnis_F.C."
+    ],
+    "notes": "R-240: Founded 1891 in Smyrna; re-established in Athens in 1923; also called Apollon Athens. In the top flight in 1993-94 (13th); Beta Ethniki 1969-70, 1972-73, 1974-75, 2012-13, 2016-17; Greek Cup finalist 1995-96. Georgios Kamaras Stadium (14,200 seats, inaugurated 17 October 1948)."
+  },
+  {
+    "id": "kv-kortrijk",
+    "name": "Kortrijk",
+    "fullName": "Koninklijke Voetbalclub Kortrijk",
+    "founded": 1901,
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.V._Kortrijk"
+    ],
+    "notes": "R-240: Founded 1901 per the infobox as SC Courtraisien (the text says 1971, after the merger with Stade Kortrijk, with roots in 1901); Koninklijke Kortrijk Sport from 1951; KV Kortrijk from 1971. Returned to the top flight in 1991-92; Second Division winners 1905-06 and 2007-08; Cup runners-up 2011-12. Guldensporenstadion (capacity 9,399)."
+  },
+  {
+    "id": "ik-start",
+    "name": "Start",
+    "fullName": "Idrettsklubben Start",
+    "founded": 1905,
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IK_Start"
+    ],
+    "notes": "R-240: Founded 19 September 1905 in Kristiansand; Eliteserien winners 1978 and 1980, third in 1991 and 1992; the page says the years since 1995 were turbulent and prints no 1994 status. Sor Arena (capacity 14,563; the ground opened 2007)."
+  },
+  {
+    "id": "tromso-il",
+    "name": "Tromsø",
+    "fullName": "Tromsø Idrettslag",
+    "founded": 1920,
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Troms%C3%B8_IL"
+    ],
+    "notes": "R-240: Founded 15 September 1920 in Tromso as Tromso Turnforenings Fotballag; Tromso IL from 1932. Held the top division 1986-2001 (runners-up 1990, third 1989); Norwegian Cup 1986 and 1996. Romssa Arena (capacity 6,691 in the infobox, 6,801 in the lead)."
+  },
+  {
+    "id": "lb-chateauroux",
+    "name": "Châteauroux",
+    "fullName": "La Berrichonne de Châteauroux",
+    "founded": 1916,
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/LB_Ch%C3%A2teauroux"
+    ],
+    "notes": "R-240: Founded 1916 in Chateauroux; Division 2 champions 1996-97, Championnat National 2016-17, Coupe de France runners-up 2003-04. Stade Gaston Petit (capacity 17,173). The page prints no status for 1994."
+  },
+  {
+    "id": "msv-duisburg",
+    "name": "MSV Duisburg",
+    "fullName": "Meidericher Spielverein 02 e. V. Duisburg",
+    "founded": 1902,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MSV_Duisburg"
+    ],
+    "notes": "R-240: Founded 2 June 1902 as Meidericher Spielverein; Meidericher SV until 1966-67, MSV Duisburg from 1967. Bundesliga runners-up 1963-64; DFB-Pokal finalists 1965-66, 1974-75, 1997-98, 2010-11; in the 1993-94 Bundesliga (9th), relegated the next season. MSV-Arena (31,364). Rachid Azzouzi's page prints MSV Duisburg for 1989-95, matching the 1994 squads page's 'Duisburg'."
+  },
+  {
+    "id": "cp-merida",
+    "name": "Mérida",
+    "fullName": "Club Polideportivo Mérida",
+    "founded": 1912,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CP_M%C3%A9rida"
+    ],
+    "notes": "R-240: Founded 28 December 1912 as Sportiva Emeritense; CP Merida 1985-2000; dissolved 11 September 2000 over serious debts. Segunda Division: 9th in 1993-94, 1st in 1994-95 and promoted. Estadio Romano (capacity 14,600). Iliyan Kiryakov's page prints CP Merida for 1993-94."
+  },
+  {
+    "id": "olympique-club-de-khouribga",
+    "name": "Khouribga",
+    "fullName": "Olympique Club de Khouribga",
+    "founded": 1923,
+    "country": "morocco",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympic_Club_de_Khouribga"
+    ],
+    "notes": "R-240: Founded 13 June 1923 in Khouribga; first entered the top division in 1982-83; Moroccan Cup runners-up 1981, 1994, 1995 and 2005, winners 2006 and 2015; league champions 2007; Arab Cup Winners' Cup 1996. Phosphate Stadium (capacity 10,000). The page's text also says a 1989 title that its honours list omits."
+  },
+  {
+    "id": "mouloudia-oujda",
+    "name": "Mouloudia Oujda",
+    "fullName": "Mouloudia Club of Oujda",
+    "founded": 1946,
+    "country": "morocco",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mouloudia_Oujda"
+    ],
+    "notes": "R-240: Founded 16 March 1946 in Oujda; Moroccan league (GNF 1) champions 1975; Moroccan Cup 1957, 1958, 1960, 1962; Super Cup 1958, 1960; GNF 2 winners 1950, 1993, 2003, 2018. Honor Stadium (capacity 35,000). The page prints no status for 1994."
+  },
+  {
+    "id": "sc-farense",
+    "name": "Farense",
+    "fullName": "Sporting Clube Farense",
+    "founded": 1910,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.C._Farense"
+    ],
+    "notes": "R-240: Founded 1 April 1910 in Faro, Algarve; in the Primeira Divisao around 1994 (8th in 1993-94, 5th in 1994-95); Segunda Divisao 1939-40 and 1982-83; Terceira Divisao 2011-12. Estadio de Sao Luis (capacity 7,000)."
+  },
+  {
+    "id": "al-taee-fc",
+    "name": "Al-Ta'ee",
+    "fullName": "Al-Tai Football Club",
+    "founded": 1961,
+    "country": "saudi-arabia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Ta%27ee_FC"
+    ],
+    "notes": "R-240: Founded 23 July 1961 in Hail; Saudi First Division champions 1984-85, 1994-95 and 2000-01; Prince Faisal bin Fahd Cup winners 1993-94. Prince Abdulaziz bin Musaed Sports City Stadium (capacity 12,250). The page gives no single statement of its 1994 status."
+  },
+  {
+    "id": "al-ettifaq-club",
+    "name": "Al-Ettifaq",
+    "fullName": "Al-Ettifaq Club",
+    "founded": 1945,
+    "country": "saudi-arabia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Ettifaq_FC"
+    ],
+    "notes": "R-240: Founded 1945 in Dammam; Saudi Premier League champions 1982-83 and 1986-87 (runners-up 1987-88, 1991-92); King's Cup 1968 and 1985; Federation Cup 1990-91; GCC Champions League 1983 and 1988; Arab Club Champions Cup 1984 and 1988. Al-Ettifaq Club Stadium (capacity 12,924). The page prints no status for 1994."
+  },
+  {
+    "id": "al-ittihad-jeddah",
+    "name": "Al-Ittihad",
+    "fullName": "Al-Ittihad Saudi Football Club",
+    "founded": 1927,
+    "country": "saudi-arabia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Jeddah)"
+    ],
+    "notes": "R-240: Founded 26 December 1927 in Jeddah; Saudi Premier League titles 1958-59, 1959-60, 1960-61, 1963-64, 1981-82, 1996-97, 1998-99 and later; 7th in 1993-94 (29 points) and 7th in 1994-95; Asian Cup Winners' Cup 1999; Asian Champions League 2004 and 2005. King Abdullah Sports City Stadium (66,345; Prince Abdullah Al-Faisal Sports City 27,000)."
+  },
+  {
+    "id": "club-blooming",
+    "name": "Blooming",
+    "fullName": "Club Social, Cultural y Deportivo Blooming",
+    "founded": 1946,
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Blooming"
+    ],
+    "notes": "R-240: Founded 1 May 1946 in Santa Cruz de la Sierra; Bolivian Primera Division 1984, 1998, 1999, 2005-A and 2009-C; first division around 1994 with severe financial problems and strikes, relegated for the first time in 1995. Estadio Ramon Tahuichi Aguilera (38,000 seats)."
+  },
+  {
+    "id": "eintracht-trier",
+    "name": "Eintracht Trier",
+    "fullName": "SV Eintracht-Trier 05 e. V.",
+    "founded": 1905,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Eintracht_Trier_05"
+    ],
+    "notes": "R-240: Founded 11 March 1905 as Trier FC per one passage, 11 March 1948 as SV Eintracht Trier 05 per another (the 1948 merger of Westmark 05 and Eintracht Trier 06); Oberliga Sudwest (tier III) champions 1987, 1993 and 1994, promoted to the Regionalliga for 1994-95. Moselstadion (capacity 10,256, built 1934)."
   }
 ]
