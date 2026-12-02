@@ -104,8 +104,10 @@ public final class Poaching {
             if (rng.nextDouble() >= AI_APPROACH_A_WEEK) {
                 continue;
             }
-            if (rival.getPlayers().size() >= ContractManager.bandOf(game, rival, poolSeason).getSquadSize()) {
-                continue; // no room for another man
+            boolean full = rival.getPlayers().size() >= ContractManager.bandOf(game, rival, poolSeason).getSquadSize();
+            List<Player> spare = OpenToOffers.listed(rival);
+            if (full && spare.isEmpty()) {
+                continue; // no room for another man, and none to replace
             }
             List<Player> men = new ArrayList<>();
             Map<Long, Club> homes = new HashMap<>();
@@ -131,8 +133,25 @@ public final class Poaching {
                 continue;
             }
             ClubJudges judges = ClubJudges.of(game, rival, root);
+            // SQD-03b: a club looks only at men it could pay (at the least a rival offers), not the whole market
+            men.removeIf(m -> !canPay(game, rival, (int) Math.ceil(Math.max(1,
+                    ContractBand.shillings(homes.get(m.getId()).getContractForPlayer(m.getId()).getWeeklyWage()))
+                    * RAISE_MIN), day));
+            if (men.isEmpty()) {
+                continue;
+            }
             men.sort(Comparator.comparingDouble((Player p) -> -judges.ability(p)).thenComparing(Player::getId));
             Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
+            if (full) {
+                // SQD-03b: a full club replaces a man it lists, and only by one its judges rate better
+                double weakest = Double.MAX_VALUE;
+                for (Player s : spare) {
+                    weakest = Math.min(weakest, judges.ability(s));
+                }
+                if (judges.ability(p) <= weakest) {
+                    continue;
+                }
+            }
             Club own = homes.get(p.getId());
             int wage = ContractBand.shillings(own.getContractForPlayer(p.getId()).getWeeklyWage());
             int offered = (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble()));

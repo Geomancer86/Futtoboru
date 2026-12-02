@@ -88,6 +88,13 @@ public final class GameplayRun {
     public final List<String> seasonLines = new ArrayList<>();
     public final List<Integer> dismissalsBySeason = new ArrayList<>();
     public int moved;
+    /** SQD-03b: AI-to-AI approaches made, of them men who left or were let go, and the most men listed at once */
+    public int aiApproaches;
+    public int aiMoves;
+    public int aiLetGo;
+    public int aiMostListed;
+    private final Set<Long> aiSeen = new HashSet<>();
+    private final Set<Long> aiSettled = new HashSet<>();
     public int released;
     public int stayed;
     public int joined;
@@ -207,6 +214,37 @@ public final class GameplayRun {
         return true;
     }
 
+    /** SQD-03b: counts the approaches between AI clubs (kept a while after they settle) and the men listed */
+    private void countAiApproaches() {
+        SaveGame g = bot.game();
+        for (com.rndmodgames.futtoboru.data.recruitment.Approach a : g.getApproaches()) {
+            Club own = g.getClubById(a.getOwnClub());
+            Club rival = g.getClubById(a.getClub());
+            if (own == null || rival == null || own.getId().equals(g.getCurrentClub().getId())
+                    || rival.getId().equals(g.getCurrentClub().getId())) {
+                continue;
+            }
+            if (aiSeen.add(a.getId())) {
+                aiApproaches++;
+            }
+            if (!a.isOpen() && aiSettled.add(a.getId())) {
+                if (a.isReleased()) {
+                    aiLetGo++;
+                }
+                if (com.rndmodgames.futtoboru.data.recruitment.Approach.LEFT.equals(a.getStatus())) {
+                    aiMoves++;
+                }
+            }
+        }
+        if (bot.today().getDayOfWeek() == DayOfWeek.TUESDAY) {
+            int listed = 0;
+            for (Club c : ContractManager.uniqueClubs(g)) {
+                listed += com.rndmodgames.futtoboru.engine.recruitment.OpenToOffers.listed(c).size();
+            }
+            aiMostListed = Math.max(aiMostListed, listed);
+        }
+    }
+
     private void day() {
         SaveGame before = bot.game();
         LocalDate today = bot.today();
@@ -219,6 +257,7 @@ public final class GameplayRun {
         }
         dayMillis.put(today, ms);
         humanMatches(today);
+        countAiApproaches();
         days++;
         if (ms > slowestDay) {
             slowestDay = ms;
@@ -539,6 +578,8 @@ public final class GameplayRun {
         out.add(String.format(Locale.ROOT, "- signings: %d recruitment letters, %d offers (%d meeting his ask), %d signed, "
                 + "%d registered, %d refused, %d voted down; approaches %d countered, %d let go", a.recruitmentLetters,
                 a.offersMade, a.asksMet, a.signed, a.registrations, a.refusals, a.votedDown, a.counters, a.letGo));
+        out.add("- AI-to-AI approaches: " + aiApproaches + " made, " + aiMoves + " moves, " + aiLetGo
+                + " let go, most men listed at once " + aiMostListed);
         out.add("- dismissals by season: " + dismissalsBySeason + ", running season "
                 + bot.app.getGameEngine().getContractManager().runningSeason(bot.game()) + ", next action "
                 + bot.app.getGameEngine().getNextGameAction() + ", contracts season " + bot.game().getContractsSeason()
