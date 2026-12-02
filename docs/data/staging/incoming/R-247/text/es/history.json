@@ -219,6 +219,86 @@
    "sources": [
     "https://es.wikipedia.org/wiki/Club_Atlético_Rentistas"
    ]
+  },
+  "llaneros-de-guanare": {
+   "hook": "Los llaneros de Guanare.",
+   "history": [
+    "Llaneros de Guanare se fundó en Guanare el 5 de agosto de 1985 y llegó a la primera venezolana en 1986-87, de la que descendió tras una temporada. Una victoria en la repesca ante Unión Deportivo Falcón lo devolvió a primera para 1992-93.",
+    "Pasó décadas entre las dos divisiones y ganó la Segunda División en 1995-96, 1998-99, 2010-11 y 2018. Juega en el Estadio Rafael Calles Pinto y la página recoge su desaparición en 2022."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Llaneros_de_Guanare_Fútbol_Club"
+   ]
+  },
+  "carabobo-futbol-club": {
+   "hook": "El club granate de Valencia, renacido del Valencia FC en 1997.",
+   "history": [
+    "El Carabobo Fútbol Club se creó el 26 de febrero de 1997 en Valencia, cuando el Valencia Fútbol Club, de 1964 y en dificultades, cambió de nombre con apoyo regional y privado para mantener el fútbol profesional en Carabobo. Empezó en segunda división y en mayo ya estaba de vuelta en primera.",
+    "Pasó dos décadas entre las divisiones, llegó a la Copa Libertadores en 2017 y ganó el Apertura 2024, su primer título oficial. Viste de granate y juega en el Polideportivo Misael Delgado."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Carabobo_Fútbol_Club"
+   ]
+  },
+  "cortulua-futbol-club": {
+   "hook": "El club rojiverde de Tuluá, ganador del Apertura 2001.",
+   "history": [
+    "El Cortuluá nació como idea de aficionados de Tuluá encabezados por el ex jugador paraguayo Hernando Acosta, con fecha del 12 de noviembre de 1967. Se reactivó en 1991 como Corporación Club Deportivo Tuluá en la segunda categoría y subió en 1993 con Humberto Ortiz.",
+    "Ganó el Torneo Apertura 2001, que lo llevó a la Copa Libertadores 2002, y la Primera B en 2009. Tras el descenso de 2022 se mudó a Palmira y en enero de 2024 pasó a ser Internacional Fútbol Club de Palmira."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cortuluá"
+   ]
+  },
+  "cd-maldonado": {
+   "hook": "Las rayas verdirrojas de Maldonado, en primera desde 1999.",
+   "history": [
+    "El Deportivo Maldonado se fundó el 25 de agosto de 1928 como Batacazo Football Club y pasó a ser Club Deportivo Maldonado en 1932, con las mismas rayas verdes y rojas. Ganó seis títulos departamentales y once de la Liga Capital de Maldonado antes de afiliarse a la AUF en 1994.",
+    "Se hizo profesional en 1995, ascendió en 1998 pese a perder la repesca en los penales ante Rampla Juniors, jugó en Primera desde 1999 y fue segundo de la Liguilla Pre-Libertadores 2003. Juega en el Estadio Domingo Burgueño Miguel, inaugurado en 1994."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+   ]
+  },
+  "cd-provincial-osorno": {
+   "hook": "El club chileno más austral en una Copa Sudamericana.",
+   "history": [
+    "Provincial Osorno se fundó el 5 de junio de 1983, cuando la federación invitó a Osorno a entrar a la segunda división. Ascendió en 1990, ganó otra vez la segunda en 1992 y jugó seis temporadas seguidas en primera desde 1993, con un sexto puesto en 1996.",
+    "En 2003 jugó la Copa Sudamericana, un récord para un club chileno tan austral. Las deudas lo llevaron a la expulsión del fútbol profesional en 2012 y en diciembre se fundó un club nuevo."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Provincial_Osorno"
+   ]
+  },
+  "cd-puerto-montt": {
+   "hook": "Los albiverdes de Puerto Montt.",
+   "history": [
+    "Deportes Puerto Montt se fundó el 6 de mayo de 1983, después de que una comisión estudiara llevar el fútbol profesional a la ciudad. Pasó sus primeros años luchando contra el descenso en segunda división y llegó a primera en 1996 como subcampeón de la Primera B.",
+    "Descendió en 2001, volvió en 2002 como campeón de la Primera B y se quedó unos cinco años. Tras caer a tercera en 2012 ganó la Segunda División Profesional en 2014-15 y de nuevo en 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Puerto_Montt"
+   ]
+  },
+  "cd-cobresal": {
+   "hook": "El club minero de El Salvador, campeón de la Copa Chile en 1987.",
+   "history": [
+    "Cobresal se fundó el 5 de mayo de 1979 en el pueblo minero de El Salvador, en la región de Atacama, y jugó su primer partido el 14 de julio de 1979, con un 3-2 sobre Incabus. Se hizo profesional en 1980.",
+    "Ganó la segunda división en 1983, llegó a primera en 1984 y fue segundo ese año y en 1988, y ganó la Copa Chile de 1987. Su primer título de primera llegó en el Clausura 2015, que lo llevó a la Copa Libertadores 2016."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_de_Deportes_Cobresal"
+   ]
+  },
+  "cd-wanka": {
+   "hook": "El club pesquero de Chimbote que acabó como Wanka de Huancayo.",
+   "history": [
+    "El club nació el 26 de octubre de 1969 en Chimbote como Ovación Miraflores, se fusionó con el sindicato pesquero SIPESA en 1981 y ganó la etapa zonal de 1992, que lo llevó a primera para 1993. Llegó a la Copa Conmebol 1993, donde lo eliminó el Atlético Mineiro.",
+    "Pasó a ser Deportivo Pesquero en 1996, cuando el sindicato retiró su apoyo, se mudó a Huancayo en 2000 como Deportivo Wanka y luego a Cerro de Pasco, y la página lo da por desaparecido en 2008."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+   ]
   }
  }
 }

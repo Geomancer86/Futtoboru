@@ -366,5 +366,172 @@
    "https://es.wikipedia.org/wiki/Club_Atlético_Rentistas"
   ],
   "notes": "R-247: founded 26 March 1933 in the Cerrito de la Victoria district of Montevideo by local youths; Emilio Pronzolino proposed the name; no former names printed; red. Joined the AUF in 1947; Segunda División 1971; top flight 1972-80 and 1989-92; Complejo Rentistas (capacity 10,600) opened 2 August 1998; runner-up of the 1998 Clausura and qualified for the Copa Conmebol, which it declined; Apertura 2020 champion. First 100,000 of 104,960 characters read."
+ },
+ {
+  "id": "llaneros-de-guanare",
+  "name": "Llaneros de Guanare",
+  "fullName": "Llaneros de Guanare Escuela de Fútbol",
+  "founded": 1985,
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Llaneros_de_Guanare_Fútbol_Club"
+  ],
+  "notes": "R-247: founded 5 August 1985 in Guanare, Portuguesa state; no former names printed (the R-243 tables print 'Llaneros de Guanare FC'); home kit white with yellow side stripes. Ground Estadio Rafael Calles Pinto, capacity 13,000 (infobox; 'at least about 7,000' in the text), opened 1984 (infobox). First top-flight season 1986-87 (relegated), back for 1992-93 after a play-off against Unión Deportivo Falcón; Segunda División 1995-96, 1998-99, 2010-11 and 2018; Segunda runner-up 1991-92; promoted for 2011-12; in 2019 a first international place, a 3-point FIFA deduction and a relegation over player debts; the infobox lists its disappearance in 2022 without detail."
+ },
+ {
+  "id": "carabobo-futbol-club",
+  "name": "Carabobo",
+  "fullName": "Carabobo Fútbol Club",
+  "founded": 1997,
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Carabobo_Fútbol_Club"
+  ],
+  "notes": "R-247: founded 26 February 1997 in Valencia, Carabobo, when an extraordinary assembly renamed the former top-flight side Valencia Fútbol Club (the page dates Valencia FC to 1964; the R-243 tables print 'Valencia FC' once) after financial trouble; it started in the second division in March 1997 under José 'Pepito' Hernández and was promoted in May. Maroon (vinotinto, granate) with white trim. Ground Polideportivo Misael Delgado, capacity 10,400, opened 1964 (the page links the year to the national games). Relegated 2000-01 and 2011-12, promoted 2002 and 2012-13; Copa Sudamericana 2004 and 2015; first Libertadores in 2017 (page: 2018 first win); Apertura 2024 champion, its first title. First 100,000 of 157,043 characters read. No separate record for Valencia FC (1964): the page presents Carabobo as its continuation.",
+  "nameHistory": [
+   {
+    "name": "Valencia Fútbol Club",
+    "from": 1964,
+    "to": 1997,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Carabobo_Fútbol_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cortulua-futbol-club",
+  "name": "Cortuluá",
+  "fullName": "Cortuluá Fútbol Club",
+  "founded": 1967,
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Cortuluá"
+  ],
+  "notes": "R-247: the page dates the club to 12 November 1967 in Tuluá, Valle del Cauca, from an idea of enthusiasts led by the former Paraguayan player and coach Hernando Acosta; revived in 1991 as Corporación Club Deportivo Tuluá in the second tier; promoted in 1993 under Humberto Ortiz. Red, green and white. Ground Estadio 12 de Octubre, capacity 16,000, opened 1967. Won the 2001 Apertura (qualifying for the 2002 Libertadores, group stage) and the 2009 Primera B; relegated after 2022; in January 2024 it was renamed Internacional Fútbol Club de Palmira (a 2023 plan to call it Yumbo Industriales was not carried out). First 100,000 of 163,001 characters read.",
+  "nameHistory": [
+   {
+    "name": "Corporación Club Deportivo Tuluá",
+    "from": 1991,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Cortuluá"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cd-maldonado",
+  "name": "Deportivo Maldonado",
+  "fullName": "Club Deportivo Maldonado",
+  "founded": 1928,
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+  ],
+  "notes": "R-247: founded 25 August 1928 in Maldonado as Batacazo Football Club; Club Deportivo Maldonado from 1932; briefly Club Deportivo Maldonado Punta del Este in 2004. Green and red vertical stripes. Ground Estadio Domingo Burgueño Miguel ('El Campus de Maldonado'), capacity 30,152 (infobox; 23,000 in the text), opened 21 July 1994. Joined the AUF in 1994, professional in 1995 (second club from outside Montevideo), lost the 1998 play-off to Rampla Juniors on penalties but was promoted by an AUF tender, Primera in 1999, second in the 2003 Liguilla Pre-Libertadores, relegated 2004, back 2020, third in 2022 and in the 2023 Libertadores, relegated 2024, promoted 2025. No AUF national title. Not the Argentine staged maldonado-athletic-club. First 100,000 of 117,229 characters read.",
+  "nameHistory": [
+   {
+    "name": "Batacazo Football Club",
+    "from": 1928,
+    "to": 1932,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+    ]
+   },
+   {
+    "name": "Club Deportivo Maldonado Punta del Este",
+    "from": 2004,
+    "to": 2004,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cd-provincial-osorno",
+  "name": "Provincial Osorno",
+  "fullName": "Club Deportivo Provincial Osorno",
+  "founded": 1983,
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Provincial_Osorno"
+  ],
+  "notes": "R-247: founded 5 June 1983 in Osorno after the national body invited the city to enter the professional second division; blue and white. Ground Estadio Municipal Rubén Marcos Peralta, capacity 12,000, opening date not printed. Promoted 1990, second division again 1992, six straight top-flight seasons 1993-98 (best sixth in 1996); Copa Sudamericana 2003; sociedad anónima 2006-07; Primera B 2007; relegated 2008; expelled from professional football in 2012 over debts, and a new club founded that December (page names the provisional name Club Deportivo y de Desarrollo Provincial Osorno, and Club de Deportes Provincial Osorno and Provincial Osorno S.A.D.P. as later forms). First 100,000 of 134,291 characters read."
+ },
+ {
+  "id": "cd-puerto-montt",
+  "name": "Puerto Montt",
+  "fullName": "Club de Deportes Puerto Montt",
+  "founded": 1983,
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportes_Puerto_Montt"
+  ],
+  "notes": "R-247: founded 6 May 1983 in Puerto Montt after a commission studied professional football for the city; second division debut 1983; promoted 1996 as Primera B runner-up, relegated 2001, back in 2002 as Primera B champion, about five years in the top flight until 2007; Segunda División Profesional 2014-15 and 2025. Nicknames Albiverdes, Delfines, Hijos del Temporal; crest white, green and blue (shirt colours not described in words); no former names printed. Ground Estadio Regional de Chinquihue, capacity 10,000, opening date not printed. First 100,000 of 208,131 characters read."
+ },
+ {
+  "id": "cd-cobresal",
+  "name": "Cobresal",
+  "fullName": "Club de Deportes Cobresal",
+  "founded": 1979,
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_de_Deportes_Cobresal"
+  ],
+  "notes": "R-247: founded 5 May 1979 (committee formed April 1979) in the mining town of El Salvador, commune of Diego de Almagro, Atacama; first match 14 July 1979, 3-2 over Incabus; 1979 debut kit a green shirt with white shorts and socks (current colours not named); no former names printed. Ground Estadio El Cobre, capacity 12,000, opening date not printed. Professional from 1980, Segunda División 1983, Primera División 1984 (runner-up 1984 and 1988, and 2023), Copa Chile 1987, Primera B 1998, Clausura 2015 (first top-flight title, Libertadores 2016), relegated 2017, back 2018. First 100,000 of 157,574 characters read."
+ },
+ {
+  "id": "cd-wanka",
+  "name": "Deportivo Wanka",
+  "fullName": "Club Deportivo Wanka",
+  "founded": 1969,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+  ],
+  "notes": "R-247: one club under several names, all printed in the R-243 Peru tables as 'Deportivo Sipesa', 'Deportivo Pesquero' and 'Deportivo Wanka': founded 26 October 1969 in the Miraflores district of Chimbote as Club Ovación Miraflores (the lead and infobox say Huancayo); Club Ovación SIPESA 1981-1992 after merging with the SIPESA fishing union; Club Deportivo SIPESA 1992-1995 (the text says 1996); Club Deportivo Pesquero 1996-2000 when the union withdrew; Club Deportivo Wanka 2000-2004 (table) in Huancayo, later in Cerro de Pasco, where a disputed relegation was annulled by a constitutional court in 2008 and the page lists 2008 as its disappearance. Green; ground Estadio Huancayo, capacity 20,000, opened 1962. Won the 1992 zonal stage and promotion for 1993; 1993 Copa Conmebol, out against Atlético Mineiro. Page title tried: Club_Deportivo_Pesquero. First 100,000 of 153,585 characters read.",
+  "nameHistory": [
+   {
+    "name": "Club Ovación Miraflores",
+    "from": 1969,
+    "to": 1981,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+    ]
+   },
+   {
+    "name": "Club Ovación SIPESA",
+    "from": 1981,
+    "to": 1992,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+    ]
+   },
+   {
+    "name": "Club Deportivo SIPESA",
+    "from": 1992,
+    "to": 1996,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+    ]
+   },
+   {
+    "name": "Club Deportivo Pesquero",
+    "from": 1996,
+    "to": 2000,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+    ]
+   }
+  ]
  }
 ]

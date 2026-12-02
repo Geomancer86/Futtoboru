@@ -219,6 +219,86 @@
    "sources": [
     "https://es.wikipedia.org/wiki/Club_Atlético_Rentistas"
    ]
+  },
+  "llaneros-de-guanare": {
+   "hook": "The plainsmen of Guanare.",
+   "history": [
+    "Llaneros de Guanare was founded in Guanare on 5 August 1985 and reached the Venezuelan top flight in 1986-87, going down after one season. A play-off win over Unión Deportivo Falcón took it back for 1992-93.",
+    "It moved between the divisions for decades, winning the Segunda División in 1995-96, 1998-99, 2010-11 and 2018. It plays at the Estadio Rafael Calles Pinto, and the page lists its disappearance in 2022."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Llaneros_de_Guanare_Fútbol_Club"
+   ]
+  },
+  "carabobo-futbol-club": {
+   "hook": "Valencia's maroon club, reborn from Valencia FC in 1997.",
+   "history": [
+    "Carabobo Fútbol Club was created on 26 February 1997 in Valencia when the failing Valencia Fútbol Club, dating from 1964, was renamed with regional and private backing to keep professional football in Carabobo. It began in the second division and was back in the top flight by May.",
+    "It moved between the divisions for two decades, reached the Copa Libertadores in 2017 and won the Apertura 2024, its first official title. It wears maroon and plays at the Polideportivo Misael Delgado."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Carabobo_Fútbol_Club"
+   ]
+  },
+  "cortulua-futbol-club": {
+   "hook": "Tuluá's red-green club, 2001 Apertura winner.",
+   "history": [
+    "Cortuluá began as an idea of football enthusiasts in Tuluá led by the former Paraguayan player Hernando Acosta, dated 12 November 1967. It was revived in 1991 as Corporación Club Deportivo Tuluá in the second tier and went up in 1993 under Humberto Ortiz.",
+    "It won the 2001 Torneo Apertura, which took it to the 2002 Copa Libertadores, and the Primera B in 2009. After relegation in 2022 it moved to Palmira and in January 2024 became Internacional Fútbol Club de Palmira."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cortuluá"
+   ]
+  },
+  "cd-maldonado": {
+   "hook": "The green-and-red stripes of Maldonado, top flight from 1999.",
+   "history": [
+    "Deportivo Maldonado was founded on 25 August 1928 as Batacazo Football Club and became Club Deportivo Maldonado in 1932, keeping its green and red stripes. It won six departmental titles and eleven Maldonado capital league titles before joining the AUF in 1994.",
+    "It turned professional in 1995, was promoted in 1998 after losing a play-off on penalties to Rampla Juniors, played in the Primera División from 1999 and was second in the 2003 Liguilla Pre-Libertadores. It plays at the Estadio Domingo Burgueño Miguel, opened in 1994."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+   ]
+  },
+  "cd-provincial-osorno": {
+   "hook": "The southernmost Chilean club in a Copa Sudamericana.",
+   "history": [
+    "Provincial Osorno was founded on 5 June 1983 when the national football body invited Osorno to enter the second division. It was promoted in 1990, won the second division again in 1992 and played six straight top-flight seasons from 1993, finishing sixth in 1996.",
+    "In 2003 it played the Copa Sudamericana, a record for so southern a Chilean club. Debts led to its expulsion from professional football in 2012 and a new club was founded that December."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Provincial_Osorno"
+   ]
+  },
+  "cd-puerto-montt": {
+   "hook": "The Albiverdes of Puerto Montt.",
+   "history": [
+    "Deportes Puerto Montt was founded on 6 May 1983 after a commission studied bringing professional football to the city. It spent its early years fighting relegation in the second division and reached the top flight in 1996 as Primera B runner-up.",
+    "It went down in 2001, came back in 2002 as Primera B champion and stayed about five years. After falling to the third tier in 2012 it won the Segunda División Profesional in 2014-15 and again in 2025."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Puerto_Montt"
+   ]
+  },
+  "cd-cobresal": {
+   "hook": "The miners' club of El Salvador, Copa Chile winner in 1987.",
+   "history": [
+    "Cobresal was founded on 5 May 1979 in the mining town of El Salvador, in the Atacama region, and played its first match on 14 July 1979, a 3-2 win over Incabus. It turned professional in 1980.",
+    "It won the second division in 1983, reached the first in 1984, finishing second that year and in 1988, and won the 1987 Copa Chile. Its first top-flight title came in the Clausura 2015, which took it to the 2016 Copa Libertadores."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_de_Deportes_Cobresal"
+   ]
+  },
+  "cd-wanka": {
+   "hook": "The fishermen's club of Chimbote that became Wanka of Huancayo.",
+   "history": [
+    "The club began on 26 October 1969 in Chimbote as Ovación Miraflores, merged with the SIPESA fishing union in 1981 and won the 1992 zonal stage, which took it into the top flight for 1993. It reached the 1993 Copa Conmebol, where Atlético Mineiro knocked it out.",
+    "It became Deportivo Pesquero in 1996 when the union withdrew its money, moved to Huancayo in 2000 as Deportivo Wanka and later to Cerro de Pasco, and disappears from the page in 2008."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+   ]
   }
  }
 }
