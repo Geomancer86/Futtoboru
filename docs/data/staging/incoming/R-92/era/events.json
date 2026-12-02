@@ -1,0 +1,244 @@
+[
+ {
+  "id": "press-1910-aston-villa-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1910-04-01",
+  "effective": "1910-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-aston-villa-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League",
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Aston_Villa_F.C._season"
+  ],
+  "notes": "Aston Villa won the 1909-10 First Division with 53 points (23 won, 7 drawn, 8 lost, 84-42), five ahead of Liverpool: the sixth English title in their history (the page counts six). 38 games each. Chelsea (19th, 29) and Bolton Wanderers (20th, 24) relegated. Full table as printed (W-D-L GF-GA Pts): 1 Aston Villa 23-7-8 84-42 53 (champions); 2 Liverpool 21-6-11 78-57 48; 3 Blackburn Rovers 18-9-11 73-55 45; 4 Newcastle United 19-7-12 70-56 45; 5 Manchester United 19-7-12 69-61 45; 6 Sheffield United 16-10-12 62-41 42; 7 Bradford City 17-8-13 64-47 42; 8 Sunderland 18-5-15 66-51 41; 9 Notts County 15-10-13 67-59 40; 10 Everton 16-8-14 51-56 40; 11 The Wednesday 15-9-14 60-63 39; 12 Preston North End 15-5-18 52-58 35; 13 Bury 12-9-17 62-66 33; 14 Nottingham Forest 11-11-16 54-72 33; 15 Tottenham Hotspur 11-10-17 53-69 32; 16 Bristol City 12-8-18 45-60 32; 17 Middlesbrough 11-9-18 56-73 31; 18 Woolwich Arsenal 11-9-18 37-67 31; 19 Chelsea 11-7-20 47-70 29 (relegated); 20 Bolton Wanderers 9-6-23 44-71 24 (relegated). Villa then met Southern League champions Brighton and Hove Albion in the Charity Shield (see press-1910-charity-shield-brighton-aston-villa). Month only: the title date is not on the page."
+ },
+ {
+  "id": "press-1910-manchester-city-second-division-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1910-04-01",
+  "effective": "1910-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-manchester-city-second-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League",
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Manchester_City_F.C._season"
+  ],
+  "notes": "Manchester City won the 1909-10 Second Division (their third title as the page counts) with 54 points (23-8-7, 81-40) and went up with runners-up Oldham Athletic (53; Hull City and Derby County also finished on 53 and missed out on goal average). 38 games each. Grimsby Town (19th, 24) failed re-election; Birmingham (20th, 23) were re-elected. Lincoln City, the new club of the season, finished 15th. Full table as printed (W-D-L GF-GA Pts): 1 Manchester City 23-8-7 81-40 54 (champions, promoted); 2 Oldham Athletic 23-7-8 79-39 53 (promoted); 3 Hull City 23-7-8 80-46 53; 4 Derby County 22-9-7 72-47 53; 5 Leicester Fosse 20-4-14 79-58 44; 6 Glossop 18-7-13 64-57 43; 7 Fulham 14-13-11 51-43 41; 8 Wolverhampton Wanderers 17-6-15 64-63 40; 9 Barnsley 16-7-15 62-59 39; 10 Bradford (Park Avenue) 17-4-17 64-59 38; 11 West Bromwich Albion 16-5-17 58-56 37; 12 Blackpool 14-8-16 50-52 36; 13 Stockport County 13-8-17 50-47 34; 14 Burnley 14-6-18 62-61 34; 15 Lincoln City 10-11-17 42-69 31; 16 Clapton Orient 12-6-20 37-60 30; 17 Leeds City 10-7-21 46-80 27; 18 Gainsborough Trinity 10-6-22 33-75 26; 19 Grimsby Town 9-6-23 50-77 24 (failed re-election); 20 Birmingham 8-7-23 42-78 23 (re-elected). The page marks the Second Division table 'citation needed'. Month only: the title date is not on the page."
+ },
+ {
+  "id": "press-1910-huddersfield-town-elected-to-football-league",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1910-06-13",
+  "effective": "1910-06-13",
+  "dateCertainty": "day",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-huddersfield-town-elected-to-football-league",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Huddersfield_Town_A.F.C._season",
+   "https://en.wikipedia.org/wiki/Huddersfield_Town_A.F.C.",
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League"
+  ],
+  "notes": "Huddersfield Town (founded 15 Aug 1908, North Eastern League then Midland League; ground Leeds Road, rebuilt on plans by Archibald Leitch to hold 34,000 with a 4,000-seat stand) were elected to the Second Division on 13 June 1910. The 1910-11 season page quotes The Times: 'Birmingham keep their place and Grimsby Town have to give way to Huddersfield Town'. No vote counts are printed. The division stayed at 20 clubs; Town finished 13th in 1910-11 (13-8-17, 57-58, 34 points)."
+ },
+ {
+  "id": "league-1910-promotion-relegation-reelection",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1910-06-01",
+  "effective": "1910-06-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.league-1910-promotion-relegation-reelection",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League",
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League",
+   "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+  ],
+  "notes": "End of 1909-10: First Division Chelsea and Bolton Wanderers relegated, Second Division Manchester City (champions) and Oldham Athletic promoted. Second Division bottom three faced re-election: Grimsby Town (19th, 24 points) failed and dropped to the Midland League (Grimsby page: 'failing re-election in 1910 and falling to the Midland League'); Birmingham (20th, 23) were re-elected; Huddersfield Town were elected in Grimsby's place (see press-1910-huddersfield-town-elected-to-football-league). Lincoln City, back since 1909, finished 15th. No vote counts on the pages read; June 1910 is the month (the election day itself is the separate Huddersfield event)."
+ },
+ {
+  "id": "press-1911-manchester-united-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1911-04-01",
+  "effective": "1911-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-manchester-united-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League",
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Manchester_United_F.C._season"
+  ],
+  "notes": "Manchester United won the 1910-11 First Division with 52 points (22-8-8, 72-40), one ahead of Aston Villa (51): their second title. 38 games each. Bristol City (19th, 27) and Nottingham Forest (20th, 25) relegated (the page's infobox lists only Lincoln City as relegated, which conflicts with its First Division table; the table is followed). Full table as printed (W-D-L GF-GA Pts): 1 Manchester United 22-8-8 72-40 52 (champions); 2 Aston Villa 22-7-9 69-41 51; 3 Sunderland 15-15-8 67-48 45; 4 Everton 19-7-12 50-36 45; 5 Bradford City 20-5-13 51-42 45; 6 The Wednesday 17-8-13 47-48 42; 7 Oldham Athletic 16-9-13 44-41 41; 8 Newcastle United 15-10-13 61-43 40; 9 Sheffield United 15-8-15 49-43 38; 10 Woolwich Arsenal 13-12-13 41-49 38; 11 Notts County 14-10-14 37-45 38; 12 Blackburn Rovers 13-11-14 62-54 37; 13 Liverpool 15-7-16 53-53 37; 14 Preston North End 12-11-15 40-49 35; 15 Tottenham Hotspur 13-6-19 52-63 32; 16 Middlesbrough 11-10-17 49-63 32; 17 Manchester City 9-13-16 43-58 31; 18 Bury 9-11-18 43-71 29; 19 Bristol City 11-5-22 43-66 27 (relegated); 20 Nottingham Forest 9-7-22 55-75 25 (relegated). United then met Southern League champions Swindon Town in the 1911 Charity Shield (see press-1911-charity-shield-manchester-united-swindon-town). Month only: the title date is not on the page."
+ },
+ {
+  "id": "press-1911-west-bromwich-albion-second-division-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1911-04-01",
+  "effective": "1911-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-west-bromwich-albion-second-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League"
+  ],
+  "notes": "West Bromwich Albion won the 1910-11 Second Division with 53 points (22-9-7, 67-41), two ahead of Bolton Wanderers (51); both promoted. 38 games each. Barnsley (19th, 28) were re-elected; Lincoln City (20th, 24) failed re-election. Huddersfield Town, in their first League season, finished 13th. Full table as printed (W-D-L GF-GA Pts): 1 West Bromwich Albion 22-9-7 67-41 53 (champions, promoted); 2 Bolton Wanderers 21-9-8 69-40 51 (promoted); 3 Chelsea 20-9-9 71-35 49; 4 Clapton Orient 19-7-12 44-35 45; 5 Hull City 14-16-8 55-39 44; 6 Derby County 17-8-13 73-52 42; 7 Blackpool 16-10-12 49-38 42; 8 Burnley 13-15-10 45-45 41; 9 Wolverhampton Wanderers 15-8-15 51-52 38; 10 Fulham 15-7-16 52-48 37; 11 Leeds City 15-7-16 58-56 37; 12 Bradford (Park Avenue) 14-9-15 53-55 37; 13 Huddersfield Town 13-8-17 57-58 34; 14 Glossop 13-8-17 48-62 34; 15 Leicester Fosse 14-5-19 52-62 33; 16 Birmingham 12-8-18 42-64 32; 17 Stockport County 11-8-19 47-79 30; 18 Gainsborough Trinity 9-11-18 37-55 29; 19 Barnsley 7-14-17 52-62 28 (re-elected); 20 Lincoln City 7-10-21 28-72 24 (failed re-election). The page marks the table 'citation needed'. Month only: the title date is not on the page."
+ },
+ {
+  "id": "league-1911-promotion-relegation-reelection",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1911-06-01",
+  "effective": "1911-06-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.league-1911-promotion-relegation-reelection",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Football_League",
+   "https://en.wikipedia.org/wiki/Lincoln_City_F.C.",
+   "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+  ],
+  "notes": "End of 1910-11: First Division Bristol City and Nottingham Forest relegated; Second Division West Bromwich Albion (champions) and Bolton Wanderers promoted. Barnsley (19th) re-elected; Lincoln City (20th, 24 points) failed re-election (Lincoln page: failed re-election in 1911; the Midland League is implied, not named). Grimsby Town, Midland League champions at the first attempt, replaced Lincoln City at the re-election vote (Grimsby page; it gives no year, so 1911 is inferred from the Lincoln page and the division staying at 20 clubs, and the 1910-11 League page names Grimsby nowhere). No vote counts or meeting date on the pages read (month placeholder)."
+ },
+ {
+  "id": "press-1910-fa-cup-final-newcastle-united-barnsley",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1910-04-23",
+  "effective": "1910-04-23",
+  "dateCertainty": "day",
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-fa-cup-final-newcastle-united-barnsley",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910_FA_Cup_final"
+  ],
+  "notes": "1910 FA Cup final, the 39th. First match 23 April 1910, Crystal Palace, 15:30, attendance 77,747, referee J. T. Ibbotson: Barnsley 1-1 Newcastle United (Harry Tufnell 37th; Jock Rutherford 83rd, header). Replay 28 April 1910, Goodison Park, attendance 60,000, referee Ibbotson: Newcastle United 2-0 Barnsley, both goals Albert Shepherd (52nd, 62nd penalty). The Manchester Guardian thought Everton's ground unfair to Barnsley, who had knocked Everton out in the semi-final. Lord Derby presented the Cup. Barnsley (manager Arthur Fairclough): Fred Mearns; Dickie Downs, Harry Ness; Bob Glendenning, Tommy Boyle (captain), George Utley; Wilfred Bartrop, Harry Tufnell, George Lillycrop, Ernie Gadsby, Tom Forman (same XI in the replay). Newcastle United (secretary-manager Frank Watt), first match: Jimmy Lawrence; Bill McCracken, Tony Whitson; Colin Veitch (captain), Wilf Low, Peter McWilliam; Jock Rutherford, James Howie, Albert Shepherd, Sandy Higgins, George Wilson; replay: Jack Carr for the injured Whitson. The page prints the two blocks under swapped team headings; assigned by the scorers and managers. Barnsley's route: R1 1-1 Blackpool, replay 6-0; R2 4-0 at Bristol Rovers; R3 1-0 West Bromwich Albion; R4 1-0 Queens Park Rangers (Bartrop); semi-final 0-0 Everton (Elland Road), replay 3-0 (Old Trafford; Gadsby, Tufnell, Forman). Newcastle's route: R1 1-1 Stoke City, replay 2-1; R2 4-0 Fulham; R3 3-1 Blackburn Rovers; R4 3-0 Leicester Fosse; semi-final 2-0 Swindon Town (White Hart Lane)."
+ },
+ {
+  "id": "press-1911-fa-cup-final-bradford-city-newcastle-united",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1911-04-22",
+  "effective": "1911-04-22",
+  "dateCertainty": "day",
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-fa-cup-final-bradford-city-newcastle-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911_FA_Cup_final"
+  ],
+  "notes": "1911 FA Cup final. First match 22 April 1911, Crystal Palace, attendance 69,068, referee John Pearson: Bradford City 0-0 Newcastle United. Replay 26 April 1911, Old Trafford, attendance 66,646, referee Pearson: Bradford City 1-0 Newcastle United, Jimmy Speirs 15th minute (header, after an error by goalkeeper Jimmy Lawrence). Bradford City's only major honour. The trophy Speirs lifted was a new one, made by the Bradford jewellers Fattorini's. Bradford City (manager Peter O'Rourke), final: Mark Mellors; Robert Campbell, David Taylor; George Robinson, Willie Gildea, Jimmy McDonald; Peter Logan, Jimmy Speirs (captain), Frank O'Rourke, Archie Devine, Frank Thompson; replay: Bob Torrance for Gildea (who never played for City again). Newcastle United (the directors' committee picked the side), both matches: Jimmy Lawrence; Billy McCracken, Tony Whitson; Colin Veitch (captain), Wilf Low, David Willis; Jock Rutherford, George Jobey, Jimmy Stewart, Sandy Higgins, George Wilson. The page prints the blocks under swapped headings; assigned by Speirs (Bradford captain), Gildea and Torrance. Long injuries to Albert Shepherd and Peter McWilliam hurt Newcastle. Bradford's route: R1 1-0 at New Brompton; R2 2-1 Norwich City; R3 1-0 Grimsby Town; R4 1-0 Burnley; semi-final 3-0 Blackburn Rovers (Bramall Lane). Newcastle's route: R1 6-1 Bury; R2 1-1 Northampton Town, replay 1-0; R3 3-2 Hull City; R4 4-0 Derby County; semi-final 3-0 Chelsea (St Andrew's)."
+ },
+ {
+  "id": "press-1910-charity-shield-brighton-aston-villa",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1910-09-05",
+  "effective": "1910-09-05",
+  "dateCertainty": "day",
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-charity-shield-brighton-aston-villa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910_FA_Charity_Shield"
+  ],
+  "notes": "1910 FA Charity Shield (the third), 5 September 1910, Stamford Bridge, attendance 13,000: Brighton and Hove Albion (Southern League champions 1909-10, manager Jack Robson) 1-0 Aston Villa (League champions, manager George Ramsay). Charlie Webb (an amateur) scored the 72nd minute goal. The only one of the five Shields of 1908-12 won by the Southern League side; the page calls Brighton 'Champions of all England'. Brighton: Bob Whiting; Fred Blackman, Joe Leeming; Billy Booth, Joe McGhie, Jack Haworth; Bert Longstaff, Jimmy Coleman, Billy Jones, Charlie Webb, Bill Hastings. Aston Villa: Arthur Cartlidge; Tom Lyons, Alf Miles; George Tranter, Chris Buckley, George Hunter; Charlie Wallace, Joe Walters, Billy Gerrish, Joe Bache, Bert Hall. The page prints the blocks under swapped headings; assigned by the scorer and managers. No referee on the page."
+ },
+ {
+  "id": "press-1911-charity-shield-manchester-united-swindon-town",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1911-09-25",
+  "effective": "1911-09-25",
+  "dateCertainty": "day",
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-charity-shield-manchester-united-swindon-town",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911_FA_Charity_Shield"
+  ],
+  "notes": "1911 FA Charity Shield, 25 September 1911, Stamford Bridge, attendance 10,000: Manchester United (League champions, manager Ernest Mangnall) 8-4 Swindon Town (Southern League champions, manager Sam Allen). The highest-scoring Shield; Harold Halse's six goals are a Shield record and a United record. United: Halse 6, Sandy Turnbull, George Wall. Swindon: Harold Fleming, Freddie Wheatcroft, Billy Tout, Bob Jefferson. Proceeds went to the Titanic survivors. Manchester United: Hugh Edmonds; Leslie Hofton, George Stacey; Dick Duckworth, Charlie Roberts, Alex Bell; Billy Meredith, Mickey Hamill, Harold Halse, Sandy Turnbull, George Wall. Swindon Town: Len Skiller; Harry Kay, Billy Tout; Frank Handley, Charlie Bannister, Billy Silto; Bob Jefferson, Harold Fleming, Freddie Wheatcroft, Archie Bown, Sammy Lamb. The page does not label the blocks by team; assigned by scorers and known clubs. No referee on the page."
+ }
+]
