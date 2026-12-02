@@ -1,0 +1,2145 @@
+[
+ {
+  "id": "press-1918-0512-hungary-v-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1918-05-12",
+  "effective": "1918-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1918-0512-hungary-v-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1918-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 2-1 Switzerland (page order), MTK-pálya, Budapest, 1918-05-12. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 16000; referee Heinrich Retschury (AUT). Scorers (as printed, minutes): HUN: Schaffer 57', Schlosser 77'. SUI: Keller 55'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1921-1106-hungary-v-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-11-06",
+  "effective": "1921-11-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-1106-hungary-v-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1921-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 4-2 Sweden (page order), FTC-pálya, Budapest, 1921-11-06. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 35000; referee Marcus Boas (NED). Scorers (as printed, minutes): HUN: Orth 15', 49', 54', Schlosser 72'. SWE: N. Carlsson 71' (pen.), H. Karlson 86'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1921-1218-hungary-v-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-12-18",
+  "effective": "1921-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-1218-hungary-v-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1921-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 1-0 Poland (page order), MTK-pálya, Budapest, 1921-12-18. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 8000; referee Karl Grätz (TCH). Scorers (as printed, minutes): HUN: Szabó 18'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1922-0514-poland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-05-14",
+  "effective": "1922-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0514-poland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1922-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Poland 0-3 Hungary (page order), Kraków, 1922-05-14. Bracketed score on the page (read as half-time, page order) 0-2. Attendance 20000; referee Karl Grätz (TCH). Scorers (as printed, minutes): HUN: Seiden 20', Solti 42', 77'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1922-0615-hungary-v-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-06-15",
+  "effective": "1922-06-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0615-hungary-v-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1922-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 1-1 Switzerland (page order), FTC-pálya, Budapest, 1922-06-15. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 15000; referee Heinrich Retschury (AUT). Scorers (as printed, minutes): HUN: Blum 63'. SUI: Merkt 19'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1922-0709-sweden-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-07-09",
+  "effective": "1922-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0709-sweden-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1922-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Sweden 1-1 Hungary (page order), Stockholm, 1922-07-09. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 15000; referee Peder Christian Andersen (DEN). Scorers (as printed, minutes): SWE: Fogl III 44' (own goal, as printed). HUN: Hirzer 77'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1922-0713-finland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-07-13",
+  "effective": "1922-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "finland",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0713-finland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1922-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Finland 1-5 Hungary (page order), Helsinki, 1922-07-13. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 5000; referee Arthur Björklund (SWE). Scorers (as printed, minutes): FIN: Kelin 56'. HUN: Schwarz 22', 83', Fogl II 64' (pen.), Pataki 79', 81'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1923-0311-switzerland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-03-11",
+  "effective": "1923-03-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0311-switzerland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1923-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Switzerland 1-6 Hungary (page order), Lausanne, 1923-03-11. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 10000; referee Johannes Mutters (NED). Scorers (as printed, minutes): SUI: Abegglen II 75'. HUN: Molnár 4', 57'; Orth 55', 77'; Hirzer 63', 65'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1923-0819-hungary-v-finland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-08-19",
+  "effective": "1923-08-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "finland",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0819-hungary-v-finland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1923-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 3-1 Finland (page order), Üllői út (Albert Flórián Stadion), Budapest, 1923-08-19. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 16000; referee Max Seemann (AUT). Scorers (as printed, minutes): HUN: Braun 50' (pen.), 53'; Hirzer 86'. FIN: Linna 37'. The year page prints no line-ups. Note: a footnote on the page says other sources give 18 August."
+ },
+ {
+  "id": "press-1923-1028-hungary-v-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-10-28",
+  "effective": "1923-10-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-1028-hungary-v-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1923-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 2-1 Sweden (page order), Üllői út (Albert Flórián Stadion), Budapest, 1923-10-28. Bracketed score on the page (read as half-time, page order) 2-1. Attendance 35000; referee Wilhelm Schmieger (AUT). Scorers (as printed, minutes): HUN: Eisenhoffer 11', 36'. Detter 2' (team not marked on the page; Sweden inferred from the score). The year page prints no line-ups."
+ },
+ {
+  "id": "press-1924-0518-switzerland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-05-18",
+  "effective": "1924-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0518-switzerland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1924-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Switzerland 4-2 Hungary (page order), Young Fellows-pálya, Zürich, 1924-05-18. Bracketed score on the page (read as half-time, page order) 2-0. Attendance 18000; referee John Fowler (ENG). Scorers (as printed, minutes): SUI: Abegglen II 20', Sturzenegger 32', 54', Pollitz 47'. HUN: Braun 66' (pen.), Opata 72'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1924-0526-hungary-v-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-05-26",
+  "effective": "1924-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0526-hungary-v-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1924-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Olympic Games (Paris), first round: Hungary 5-0 Poland (page order), Bergeyre-pálya, Paris, 1924-05-26. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 7000; referee Johannes Mutters (NED). Scorers (as printed, minutes): HUN: Eisenhoffer 15', Hirzer 51', 58', Opata 70', 72'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1924-0529-egypt-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-05-29",
+  "effective": "1924-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0529-egypt-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1924-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Olympic Games (Paris), second round: Egypt 3-0 Hungary (page order), Stade-Paris pálya, Paris, 1924-05-29. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 8000; referee Luis Colina Álvarez (ESP). Scorers (as printed, minutes): EGY: Jeken 4', Husszein 53', Riad 57'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1924-0604-france-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-06-04",
+  "effective": "1924-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0604-france-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1924-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): France 0-1 Hungary (page order), Le Havre, 1924-06-04. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 5000; referee Félix Herren (SUI). Scorers (as printed, minutes): HUN: Eisenhoffer 25'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1924-0831-hungary-v-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-08-31",
+  "effective": "1924-08-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0831-hungary-v-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1924-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 4-0 Poland (page order), FTC-pálya, Budapest, 1924-08-31. Bracketed score on the page (read as half-time, page order) 3-0. Attendance 25000; referee Heinrich Plhak (AUT). Scorers (as printed, minutes): HUN: Karasiak 31' (own goal, as printed), Takács 38', 40', Orth 59'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1925-0325-hungary-v-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-03-25",
+  "effective": "1925-03-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0325-hungary-v-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1925-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 5-0 Switzerland (page order), MTK-pálya, Budapest, 1925-03-25. Bracketed score on the page (read as half-time, page order) 2-0. Attendance 32000; referee Josip Fabris (YUG). Scorers (as printed, minutes): HUN: Takács 14', Molnár 43', 79' (pen.), Jeny 84', 87'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1925-0521-hungary-v-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-05-21",
+  "effective": "1925-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0521-hungary-v-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1925-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 1-3 Belgium (page order), MTK-pálya, Budapest, 1925-05-21. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 20000; referee Jacques Hirrle (SUI). Scorers (as printed, minutes): BEL: Houet 10', Adams 65', Y. Thys 81'. HUN: Jeny 87'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1925-0712-sweden-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-07-12",
+  "effective": "1925-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0712-sweden-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1925-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Sweden 6-2 Hungary (page order), Stockholm, 1925-07-12. Bracketed score on the page (read as half-time, page order) 3-1. Attendance 18000; referee Sophus Hansen (DEN). Scorers (as printed, minutes): SWE: F. Johansson 3', 19', 26', 49'; S. Rydell 62'; Kaufeldt 79'. HUN: Takács 51', 61'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1925-0719-poland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-07-19",
+  "effective": "1925-07-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0719-poland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1925-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Poland 0-2 Hungary (page order), Wisła-pálya, Kraków, 1925-07-19. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 8000; referee Erwin Braun (AUT). Scorers (as printed, minutes): HUN: Winkler 59', Holzbauer 78'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1925-1011-czechoslovakia-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-10-11",
+  "effective": "1925-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-1011-czechoslovakia-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1925-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Czechoslovakia 2-0 Hungary (page order), Sparta-pálya, Prague, 1925-10-11. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 30000; referee Heinrich Retschury (AUT). Scorers (as printed, minutes): TCH: Perner 49', Dvoracek 77'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1926-0214-belgium-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-02-14",
+  "effective": "1926-02-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0214-belgium-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1926-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Belgium 0-2 Hungary (page order), Daring Club-pálya, Brussels, 1926-02-14. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 28000; referee Johannes Mutters (NED). Scorers (as printed, minutes): HUN: Pipa 51', Rémay III 77'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1926-0606-hungary-v-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-06-06",
+  "effective": "1926-06-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0606-hungary-v-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1926-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 2-1 Czechoslovakia (page order), FTC-pálya, Budapest, 1926-06-06. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 30000; referee Giovanni Mauro (ITA). Scorers (as printed, minutes): HUN: Takács 31', Kohut 66'. TCH: Silny 38'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1926-0820-hungary-v-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-08-20",
+  "effective": "1926-08-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0820-hungary-v-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1926-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 4-1 Poland (page order), MTK-pálya, Budapest, 1926-08-20. Bracketed score on the page (read as half-time, page order) 3-0. Attendance 9000; referee Josip Fabris (YUG). Scorers (as printed, minutes): HUN: Kautzky 9', Horváth 31', Fogl II 42', Senkey 58'. POL: Stalinksy 38' (as printed; the footnote says the squad lists spell it differently). The year page prints no line-ups."
+ },
+ {
+  "id": "press-1926-1114-hungary-v-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-11-14",
+  "effective": "1926-11-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-1114-hungary-v-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1926-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 3-1 Sweden (page order), FTC-pálya, Budapest, 1926-11-14. Bracketed score on the page (read as half-time, page order) 2-0. Attendance 35000; referee Erwin Braun (AUT). Scorers (as printed, minutes): HUN: Braun 4', Opata 30', Kohut 67'. SWE: T. Svensson 86'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1926-1226-portugal-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-12-26",
+  "effective": "1926-12-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-1226-portugal-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1926-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Portugal 3-3 Hungary (page order), Porto, 1926-12-26. Bracketed score on the page (read as half-time, page order) 2-0. Attendance 10000; referee José Llovera Mas (ESP). Scorers (as printed, minutes): HUN: Holzbauer ?', ?', Braun ?' (minutes not printed). The year page prints no line-ups. Note: the page says the MLSZ made this match official in 2002."
+ },
+ {
+  "id": "press-1927-0410-hungary-v-yugoslavia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-04-10",
+  "effective": "1927-04-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-0410-hungary-v-yugoslavia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1927-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 3-0 Yugoslavia (page order), FTC-pálya, Budapest, 1927-04-10. Bracketed score on the page (read as half-time, page order) 2-0. Attendance 12000; referee Heinrich Retschury (AUT). Scorers (as printed, minutes): HUN: Siklóssy 24', Orth 34', P. Szabó 90'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1927-0424-czechoslovakia-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-04-24",
+  "effective": "1927-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-0424-czechoslovakia-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1927-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Czechoslovakia 4-1 Hungary (page order), Sparta-pálya, Prague, 1927-04-24. Bracketed score on the page (read as half-time, page order) 3-1. Attendance 22000; referee Joseph Zwicker (AUT). Scorers (as printed, minutes): TCH: Puc 17', K. Steiner 25' (pen.), F. Swoboda 37', Silny 50'. HUN: Mészáros 42'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1927-0612-hungary-v-france",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-06-12",
+  "effective": "1927-06-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-0612-hungary-v-france",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1927-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 13-1 France (page order), FTC-pálya, Budapest, 1927-06-12. Bracketed score on the page (read as half-time, page order) 6-0. Attendance 20000; referee Heinrich Retschury (AUT). Scorers (as printed, minutes): Takács 17', 41', 60', 79', 83', 85'; Orth 25', 26'; Skvarek 30', 88'; Kohut 32', 62'; Dewaquez 78' (own goal), 80' (the page does not mark the teams clearly). The year page prints no line-ups."
+ },
+ {
+  "id": "press-1927-1009-hungary-v-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-10-09",
+  "effective": "1927-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-1009-hungary-v-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1927-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 1-2 Czechoslovakia (page order), MTK-pálya (Hidegkuti Nándor Stadion), Budapest, 1927-10-09. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 40000; referee Erwin Braun (AUT). Scorers (as printed, minutes): Kohut; Podrazil; Silny (no minutes; the page does not mark the teams clearly). The year page prints no line-ups. Note: the page says the MLSZ made this match official in 2002."
+ },
+ {
+  "id": "press-1928-0325-italy-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1928-03-25",
+  "effective": "1928-03-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-0325-italy-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1928-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Italy 4-3 Hungary (page order), Nazionale PNF Stadion, Rome, 1928-03-25. Bracketed score on the page (read as half-time, page order) 0-2. Attendance 25000; referee Peco Bauwens (GER). Scorers (as printed, minutes): ITA: L. Conti 48', 75', Rossetti 58', Libonatti 85'. HUN: Kohut 13', Hirzer 44', Takács 76'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1928-0422-hungary-v-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1928-04-22",
+  "effective": "1928-04-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-0422-hungary-v-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1928-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 2-0 Czechoslovakia (page order), FTC-pálya, Budapest, 1928-04-22. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 38000; referee Raphaël van Praag (BEL). Scorers (as printed, minutes): HUN: Hirzer 18' (pen.), Kohut 76'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1928-1101-hungary-v-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1928-11-01",
+  "effective": "1928-11-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-1101-hungary-v-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1928-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 3-1 Switzerland (page order), FTC-pálya, Budapest, 1928-11-01. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 20000; referee Albino Carraro (ITA). Scorers (as printed, minutes): HUN: Turay 36', Hirzer 49', Ströck 53'. SUI: Weiler II 80'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1929-0224-france-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1929-02-24",
+  "effective": "1929-02-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-0224-france-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1929-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): France 3-0 Hungary (page order), Paris, 1929-02-24. Attendance 20000; referee Paul Ruoff (SUI). Scorers (as printed, minutes): FRA: Banide 24', Nicolas 25', Lieb 34'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1929-0414-switzerland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1929-04-14",
+  "effective": "1929-04-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-0414-switzerland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1929-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Switzerland 4-5 Hungary (page order), Bern, 1929-04-14. Bracketed score on the page (read as half-time, page order) 2-1. Attendance 19000; referee Stanley Rous (ENG). Scorers (as printed, minutes): SUI: Weiler I 2', Abegglen III 26', 66', Abegglen II 78'. HUN: Widmer 8' (own goal, as printed), Takács 51', 76', Toldi 56', Hirzer 73'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1929-0908-czechoslovakia-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1929-09-08",
+  "effective": "1929-09-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-0908-czechoslovakia-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1929-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Czechoslovakia 1-1 Hungary (page order), Prague, 1929-09-08. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 28000; referee Paul Ruoff (SUI). Scorers (as printed, minutes): TCH: F. Svoboda 4'. HUN: Kalmár 89'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1930-0413-switzerland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1930-04-13",
+  "effective": "1930-04-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1930-0413-switzerland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1930-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Switzerland 2-2 Hungary (page order), Basel, 1930-04-13. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 20000; referee Albert Prince-Cox (ENG). Scorers (as printed, minutes): SUI: Baumeister 7', Ramseyer 65'. HUN: Toldi 37', 63'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1930-0501-czechoslovakia-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1930-05-01",
+  "effective": "1930-05-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1930-0501-czechoslovakia-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1930-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Czechoslovakia 1-1 Hungary (page order), Prague, 1930-05-01. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 30000; referee Lauritz Andersen (DEN). Scorers (as printed, minutes): TCH: A. Hojer 73' (pen.). HUN: Hirzer 3'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1930-0511-hungary-v-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1930-05-11",
+  "effective": "1930-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1930-0511-hungary-v-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1930-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 0-5 Italy (page order), FTC-pálya, Budapest, 1930-05-11. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 40000; referee Peco Bauwens (GER). Scorers (as printed, minutes): ITA: Meazza 17', 65', 68', Magnozzi 71', Constantino 84'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1930-0608-hungary-v-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1930-06-08",
+  "effective": "1930-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1930-0608-hungary-v-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1930-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 6-2 Netherlands (page order), FTC-pálya, Budapest, 1930-06-08. Bracketed score on the page (read as half-time, page order) 3-0. Attendance 14000; referee Peco Bauwens (GER). Scorers (as printed, minutes): HUN: Turay 15', 56', Avar 40', 44', 69' (pen.), Toldi 53'. NED: Van der Heyden 48', Landaal 90'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1930-1026-hungary-v-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1930-10-26",
+  "effective": "1930-10-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1930-1026-hungary-v-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1930-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 1-1 Czechoslovakia (page order), MTK-pálya, Budapest, 1930-10-26. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 12000; referee Peco Bauwens (GER). Scorers (as printed, minutes): HUN: Titkos 30'. TCH: Saltys 48'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1931-0322-czechoslovakia-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-03-22",
+  "effective": "1931-03-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-0322-czechoslovakia-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1931-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Czechoslovakia 3-3 Hungary (page order), Sparta-pálya, Prague, 1931-03-22. Bracketed score on the page (read as half-time, page order) 2-2. Attendance 30000; referee Peco Bauwens (GER). Scorers (as printed, minutes): TCH: F. Svoboda 35', 66', Junek 45'. HUN: Avar 11', 33', 53'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1931-0412-hungary-v-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-04-12",
+  "effective": "1931-04-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-0412-hungary-v-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1931-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Hungary 6-2 Switzerland (page order), MTK-pálya, Budapest, 1931-04-12. Bracketed score on the page (read as half-time, page order) 2-2. Attendance 25000; referee Rinaldo Barlassina (ITA). Scorers (as printed, minutes): HUN: Avar 3', 71', 87'; P. Szabó 35' (pen.); Kalmár 75'; Táncos 76'. SUI: Abegglen III 4', 8'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1931-0521-yugoslavia-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-05-21",
+  "effective": "1931-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-0521-yugoslavia-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1931-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Yugoslavia 3-2 Hungary (page order), BSK-pálya, Belgrade, 1931-05-21. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 14000; referee Emil Göbel (AUT). Scorers (as printed, minutes): YUG: Tirnanics 19', Hitrec 55' (pen.), Lemesics 83'. HUN: Avar 35', 50'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1931-0920-hungary-v-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-09-20",
+  "effective": "1931-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-0920-hungary-v-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1931-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 3-0 Czechoslovakia (page order), FTC-pálya, Budapest, 1931-09-20. Bracketed score on the page (read as half-time, page order) 3-0. Attendance 20000; referee Peco Bauwens (GER). Scorers (as printed, minutes): HUN: Turay 10', Avar 16', Kalmár 32'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1931-1108-hungary-v-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-11-08",
+  "effective": "1931-11-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-1108-hungary-v-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1931-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 3-1 Sweden (page order), FTC-pálya, Budapest, 1931-11-08. Bracketed score on the page (read as half-time, page order) 2-1. Attendance 13000; referee Rinaldo Barlassina (ITA). Scorers (as printed, minutes): HUN: Spitz 3', Avar 34', 56'. SWE: Rydell 9'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1931-1213-italy-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-12-13",
+  "effective": "1931-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-1213-italy-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1931-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Italy 3-2 Hungary (page order), Campo Torino, Turin, 1931-12-13. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 35000; referee René Mercet (SUI). Scorers (as printed, minutes): ITA: Libonatti 22', Orsi 58', Cesarini 90'. HUN: Avar 54', 62'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1932-0219-egypt-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1932-02-19",
+  "effective": "1932-02-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1932-0219-egypt-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1932-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Egypt 0-0 Hungary (page order), Cairo, 1932-02-19. Attendance 6500; referee Rinaldo Barlassina (ITA). The year page prints no line-ups."
+ },
+ {
+  "id": "press-1932-0320-czechoslovakia-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1932-03-20",
+  "effective": "1932-03-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1932-0320-czechoslovakia-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1932-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Czechoslovakia 1-3 Hungary (page order), Sparta-pálya, Prague, 1932-03-20. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 27000; referee Sophus Hansen (DEN). Scorers (as printed, minutes): TCH: Silny 51'. HUN: Turay 64', Závodi 65', Toldi 66'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1932-0508-hungary-v-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1932-05-08",
+  "effective": "1932-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1932-0508-hungary-v-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1932-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Hungary 1-1 Italy (page order), MTK-pálya, Budapest, 1932-05-08. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 40000; referee Sophus Hansen (DEN). Scorers (as printed, minutes): HUN: Toldi 45' (pen.). ITA: Costantino 4'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1932-0619-switzerland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1932-06-19",
+  "effective": "1932-06-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1932-0619-switzerland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1932-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Switzerland 3-1 Hungary (page order), Bern, 1932-06-19. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 20000; referee Stanley Rous (ENG). Scorers (as printed, minutes): SUI: von Kanel 47', Passello 64', Abegglen III 81'. HUN: Weiler 79' (own goal, as printed). The year page prints no line-ups."
+ },
+ {
+  "id": "press-1932-0918-hungary-v-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1932-09-18",
+  "effective": "1932-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1932-0918-hungary-v-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1932-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Hungary 2-1 Czechoslovakia (page order), FTC-pálya, Budapest, 1932-09-18. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 25000; referee Otto Ohlsson (SWE). Scorers (as printed, minutes): HUN: Toldi 78', Titkos 81'. TCH: Puc 73'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1932-1127-italy-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1932-11-27",
+  "effective": "1932-11-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1932-1127-italy-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1932-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Italy 4-2 Hungary (page order), San Siro Stadion, Milan, 1932-11-27. Bracketed score on the page (read as half-time, page order) 2-1. Attendance 32000; referee William Bangerter (SUI). Scorers (as printed, minutes): ITA: Orsi 26', 35', Meazza 52', Ferrari 79'. HUN: Bihámy 40' (pen.), Markos 85'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1933-0129-portugal-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1933-01-29",
+  "effective": "1933-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-0129-portugal-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1933-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Portugal 1-0 Hungary (page order), Lisbon, 1933-01-29. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 15000; referee Ramón Melcón (ESP). Scorers (as printed, minutes): POR: G. Silva 57'. The year page prints no line-ups. Note: the page says the MLSZ made this match official in 2002."
+ },
+ {
+  "id": "press-1933-0305-netherlands-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1933-03-05",
+  "effective": "1933-03-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-0305-netherlands-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1933-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Netherlands 1-2 Hungary (page order), Amsterdam, 1933-03-05. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 30000; referee John Langenus (BEL). Scorers (as printed, minutes): NED: Van den Broek 24'. HUN: Bihámy 37', Teleki 73'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1933-0319-hungary-v-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1933-03-19",
+  "effective": "1933-03-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-0319-hungary-v-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1933-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 2-0 Czechoslovakia (page order), MTK-pálya, Budapest, 1933-03-19. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 25000; referee William Bangerter (SUI). Scorers (as printed, minutes): HUN: Turay 22', Cseh 71'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1933-0702-sweden-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1933-07-02",
+  "effective": "1933-07-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-0702-sweden-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1933-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Sweden 5-2 Hungary (page order), Stockholm, 1933-07-02. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 20000; referee Sophus Hansen (DEN). Scorers (as printed, minutes): SWE: E. Persson I 46', Karlsson 53', Korányi I 58' (own goal, as printed), Nilsson 62', Kroon 89'. HUN: Sárosi 20', Toldi 57'. The year page prints no line-ups. Note: the page prints half-time 1-0 although only one goal is listed before the 46th minute."
+ },
+ {
+  "id": "press-1933-0917-hungary-v-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1933-09-17",
+  "effective": "1933-09-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-0917-hungary-v-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1933-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Hungary 3-0 Switzerland (page order), MTK-pálya, Budapest, 1933-09-17. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 17000; referee Hans Frankenstein (AUT). Scorers (as printed, minutes): HUN: Avar 7', 77', Minelli 66' (own goal, as printed). The year page prints no line-ups."
+ },
+ {
+  "id": "press-1933-1022-hungary-v-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1933-10-22",
+  "effective": "1933-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-1022-hungary-v-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1933-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Hungary 0-1 Italy (page order), FTC-pálya, Budapest, 1933-10-22. Attendance 38000; referee Stanley Rous (ENG). Scorers (as printed, minutes): ITA: Borel II 31'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1934-0114-germany-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-01-14",
+  "effective": "1934-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-0114-germany-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1934-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Germany 3-1 Hungary (page order), Frankfurt am Main, 1934-01-14. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 40000; referee Louis Baert (BEL). Scorers (as printed, minutes): GER: Bíró 16' (own goal, as printed), Conen 52', Stubb 80'. HUN: Polgár 29' (pen.). The year page prints no line-ups."
+ },
+ {
+  "id": "press-1934-0325-bulgaria-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-03-25",
+  "effective": "1934-03-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-0325-bulgaria-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1934-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): 1934 World Cup qualifier: Bulgaria 1-4 Hungary (page order), Sofia, 1934-03-25. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 15000; referee Denis Xifandu (ROU). Scorers (as printed, minutes): BUL: Bajkusev 27'. HUN: Sárosi 29', P. Szabó 61' (pen.), Toldi 88', Markos 89'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1934-0429-czechoslovakia-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-04-29",
+  "effective": "1934-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-0429-czechoslovakia-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1934-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Czechoslovakia 2-2 Hungary (page order), Prague, 1934-04-29. Bracketed score on the page (read as half-time, page order) 2-1. Attendance 35000; referee Francesco Mattea (ITA). Scorers (as printed, minutes): TCH: Sobotka 2', Puc 42'. HUN: Sárosi 30', 56'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1934-0429-hungary-v-bulgaria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-04-29",
+  "effective": "1934-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-0429-hungary-v-bulgaria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1934-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): 1934 World Cup qualifier: Hungary 4-1 Bulgaria (page order), MTK-pálya, Budapest, 1934-04-29. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 10000; referee Hans Frankenstein (AUT). Scorers (as printed, minutes): HUN: P. Szabó 9', 58', Solti 61', 73'. BUL: Todorov 62'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1934-1209-italy-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-12-09",
+  "effective": "1934-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-1209-italy-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1934-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Italy 4-2 Hungary (page order), San Siro Stadion, Milan, 1934-12-09. Bracketed score on the page (read as half-time, page order) 2-2. Attendance 42000; referee Alois Beranek (AUT). Scorers (as printed, minutes): ITA: Guaita 27', 37', Ferrari 63', Meazza 83'. HUN: Sárosi 18', Avar 39'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1934-1216-ireland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-12-16",
+  "effective": "1934-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-1216-ireland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1934-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Ireland 2-4 Hungary (page order), Dalymount Park, Dublin, 1934-12-16. Bracketed score on the page (read as half-time, page order) 1-2. Attendance 25000; referee John Langenus (BEL). Scorers (as printed, minutes): IRL: Donelly 36', Bermingham 62' (pen.). HUN: Avar 19', 85', Vincze 30', Markos 86'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1935-0414-switzerland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1935-04-14",
+  "effective": "1935-04-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-0414-switzerland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1935-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Switzerland 6-2 Hungary (page order), Zürich, 1935-04-14. Bracketed score on the page (read as half-time, page order) 4-0. Attendance 30000; referee Walter Lewington (ENG). Scorers (as printed, minutes): SUI: Jaeck 8', Kielholz 21', 35', 59', Abegglen III 40', 65'. HUN: Cseh II 61', 72' (pen.). The year page prints no line-ups."
+ },
+ {
+  "id": "press-1935-0922-hungary-v-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1935-09-22",
+  "effective": "1935-09-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-0922-hungary-v-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1935-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Hungary 1-0 Czechoslovakia (page order), MTK-pálya, Budapest, 1935-09-22. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 22000; referee John Langenus (BEL). Scorers (as printed, minutes): HUN: Markos 60'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1935-1110-hungary-v-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1935-11-10",
+  "effective": "1935-11-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-1110-hungary-v-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1935-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 6-1 Switzerland (page order), FTC-pálya, Budapest, 1935-11-10. Bracketed score on the page (read as half-time, page order) 3-0. Attendance 16000; referee Rinaldo Barlassina (ITA). Scorers (as printed, minutes): HUN: Cseh II 21', Toldi 39', Vincze 44', 90', Sárosi 66', 82'. SUI: Abegglen III 72'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1935-1124-italy-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1935-11-24",
+  "effective": "1935-11-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-1124-italy-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1935-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Italy 2-2 Hungary (page order), Stadio Civico Arena, Milan, 1935-11-24. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 45000; referee Hans Wütherich (SUI). Scorers (as printed, minutes): ITA: Colaussi 70', Ferrari 71'. HUN: Sárosi 43', 78'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1936-0315-hungary-v-germany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1936-03-15",
+  "effective": "1936-03-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1936-0315-hungary-v-germany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1936-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 3-2 Germany (page order), MTK-pálya, Budapest, 1936-03-15. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 33000; referee Augustin Krist (TCH). Scorers (as printed, minutes): HUN: Titkos 14', Cseh II 63', Sárosi 83'. GER: Urban 29', Lenz 57'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1936-0531-hungary-v-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1936-05-31",
+  "effective": "1936-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1936-0531-hungary-v-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1936-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 1-2 Italy (page order), MTK-pálya, Budapest, 1936-05-31. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 32000; referee Adolf Miesz (AUT). Scorers (as printed, minutes): HUN: Turay 70'. ITA: Pasinati 31', Meazza 77'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1936-1004-romania-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1936-10-04",
+  "effective": "1936-10-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1936-1004-romania-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1936-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Romania 1-2 Hungary (page order), Bucharest, 1936-10-04. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 35000; referee John Langenus (BEL). Scorers (as printed, minutes): ROU: Bindea 22'. HUN: Lázár 65', Toldi 83'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1936-1018-czechoslovakia-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1936-10-18",
+  "effective": "1936-10-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1936-1018-czechoslovakia-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1936-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Czechoslovakia 5-2 Hungary (page order), Sparta-pálya, Prague, 1936-10-18. Bracketed score on the page (read as half-time, page order) 2-2. Attendance 20000; referee Walter Lewington (ENG). Scorers (as printed, minutes): TCH: Kloc 27', 30', 82', Boucek 79', Kopeczky 87'. HUN: Titkos 7', Toldi 33'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1937-0411-switzerland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1937-04-11",
+  "effective": "1937-04-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1937-0411-switzerland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1937-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Switzerland 1-5 Hungary (page order), Basel, 1937-04-11. Bracketed score on the page (read as half-time, page order) 0-2. Attendance 22000; referee John Langenus (BEL). Scorers (as printed, minutes): SUI: G. Aeby 58'. HUN: Sárosi 26', Zsengellér 41', 59', 70', Dudás 77'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1937-0425-italy-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1937-04-25",
+  "effective": "1937-04-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1937-0425-italy-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1937-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Italy 2-0 Hungary (page order), Benito Mussolini Stadion, Turin, 1937-04-25. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 35000; referee William Bangerter (SUI). Scorers (as printed, minutes): ITA: Colaussi 33', Frossi 81'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1937-0509-hungary-v-yugoslavia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1937-05-09",
+  "effective": "1937-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1937-0509-hungary-v-yugoslavia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1937-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Hungary 1-1 Yugoslavia (page order), MTK-pálya, Budapest, 1937-05-09. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 16000; referee Rinaldo Barlassina (ITA). Scorers (as printed, minutes): HUN: Cseh II 60'. YUG: Lesnik 42'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1937-0919-hungary-v-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1937-09-19",
+  "effective": "1937-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1937-0919-hungary-v-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1937-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Hungary 8-3 Czechoslovakia (page order), MTK-pálya, Budapest, 1937-09-19. Bracketed score on the page (read as half-time, page order) 2-2. Attendance 27000; referee Peco Bauwens (GER). Scorers (as printed, minutes): HUN: Zsengellér 15', Sárosi 34', 51', 60', 62', 77', 80', 85'. TCH: Riha 21', Rulc 26', Nejedly 65'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1937-1114-hungary-v-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1937-11-14",
+  "effective": "1937-11-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1937-1114-hungary-v-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1937-ben"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): Európa-kupa (Central European International Cup): Hungary 2-0 Switzerland (page order), FTC-pálya, Budapest, 1937-11-14. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 10000; referee Mika Popović (YUG). Scorers (as printed, minutes): HUN: Sárosi 3', Toldi 63'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1938-0109-portugal-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1938-01-09",
+  "effective": "1938-01-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1938-0109-portugal-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1938-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Portugal 4-0 Hungary (page order), Lisbon, 1938-01-09. Bracketed score on the page (read as half-time, page order) 2-0. Attendance 10000; referee Georges Capdeville (FRA). Scorers (as printed, minutes): POR: Espirito Santo 14', Joao Cruz 15', 75', Soreiro 48'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1938-0116-luxembourg-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1938-01-16",
+  "effective": "1938-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "luxembourg"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1938-0116-luxembourg-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1938-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Luxembourg 0-6 Hungary (page order), Luxembourg, 1938-01-16. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 10000; referee Peco Bauwens (GER). Scorers (as printed, minutes): HUN: Szendrődi 15', 59', 82'; Kállai 73'; Zsengellér 75' (pen.); Miklósi 80'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1938-0320-germany-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1938-03-20",
+  "effective": "1938-03-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1938-0320-germany-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1938-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Germany 1-1 Hungary (page order), Nürnberg, 1938-03-20. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 53000; referee John Langenus (BEL). Scorers (as printed, minutes): GER: Siffling 29'. HUN: Toldi 49'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1938-0325-hungary-v-greece",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1938-03-25",
+  "effective": "1938-03-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1938-0325-hungary-v-greece",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1938-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): 1938 World Cup qualifier: Hungary 11-1 Greece (page order), MTK-pálya, Budapest, 1938-03-25. Bracketed score on the page (read as half-time, page order) 7-0. Attendance 14000; referee Denis Xifandu (ROU). Scorers (as printed, minutes): HUN: Zsengellér 15', 23' (pen.), 25', 67', 85'; Titkos 18', 79'; Vincze 30'; Nemes 37', 41', 51'. GRE: Makrisz 90'. The year page prints no line-ups."
+ },
+ {
+  "id": "press-1938-1207-scotland-v-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1938-12-07",
+  "effective": "1938-12-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1938-1207-scotland-v-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1938-ban"
+  ],
+  "notes": "R-137 (hu.wikipedia year page): International (friendly): Scotland 3-1 Hungary (page order), Ibrox Park, Glasgow, 1938-12-07. Bracketed score on the page (read as half-time, page order) 3-0. Attendance 20000; referee Harold Nattrass (ENG). Scorers (as printed, minutes): SCO: Walker 19' (pen.), Black 29', Gillick 31'. HUN: Sárosi 72' (pen.). The year page prints no line-ups."
+ },
+ {
+  "id": "press-1939-gauliga-ostmark-champions-admira-wien",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1939-01-01",
+  "effective": "1939-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1939-gauliga-ostmark-champions-admira-wien",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Gauliga_Ostmark_1938/39",
+   "https://de.wikipedia.org/wiki/Gauliga_Ostmark"
+  ],
+  "notes": "R-137 (de.wikipedia season page): Gauliga Ostmark 1938-39: champion SK Admira Wien. Final table as printed (club, played-won-drawn-lost, goals scored:conceded, points recomputed from W-D-L under the two-points rule because the fetched points column was garbled): 1. SK Admira Wien 18-12-4-2 62:20 28:8; 2. SC Wacker Wien 18-12-2-4 52:27 26:10; 3. SK Rapid Wien 18-11-3-4 60:29 25:11; 4. Wiener Sport-Club 18-10-4-4 50:28 24:12; 5. First Vienna FC 1894 18-9-4-5 47:37 22:14; 6. FK Austria Wien 18-9-3-6 55:40 21:15; 7. SV Amateure Fiat Wien 18-6-3-9 47:50 15:21; 8. Grazer SC 18-5-1-12 34:53 11:25; 9. SK Amateure Steyr 18-2-0-16 22:75 4:32; 10. RB Wacker Wiener Neustadt 18-2-0-16 17:87 4:32. Ten clubs, each playing the others twice (90 matches, 446 goals); the page describes the competition as held in annexed Austria. Top scorer Franz Binder (SK Rapid Wien), 27 goals. SK Admira Wien won its seventh title and, as Gaumeister, entered the German championship 1938-39: the page says Admira won its group, beat Hamburger SV in the semi-final and met FC Schalke 04 in the final (Schalke were German champions). Relegated: Grazer SC, SK Amateure Steyr, RB Wacker Wiener Neustadt. Below the league the Bezirksklassen (Wien A and B, Ost, Sued, West) formed the second tier; the Tyrolean clubs played a separate Kreisliga Tirol that was abandoned early with no title."
+ },
+ {
+  "id": "press-1940-gauliga-ostmark-champions-rapid-wien",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1940-01-01",
+  "effective": "1940-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1940-gauliga-ostmark-champions-rapid-wien",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Sportbereichsklasse_Ostmark_1939/40",
+   "https://de.wikipedia.org/wiki/Gauliga_Ostmark"
+  ],
+  "notes": "R-137 (de.wikipedia season page): Gauliga Ostmark (page title: Sportbereichsklasse Ostmark) 1939-40: champion SK Rapid Wien. Final table as printed (club, played-won-drawn-lost, goals scored:conceded, points recomputed from W-D-L under the two-points rule because the fetched points column was garbled): 1. SK Rapid Wien 14-9-2-3 50:24 20:8; 2. SC Wacker Wien 14-8-1-5 43:31 17:11; 3. Wiener Sport-Club 14-6-4-4 36:23 16:12; 4. First Vienna FC 1894 14-7-2-5 36:35 16:12; 5. SK Admira Wien 14-6-3-5 33:36 15:13; 6. FK Austria Wien 14-6-0-8 37:42 12:16; 7. FC Wien 14-4-1-9 24:43 9:19; 8. SV Amateure Fiat Wien 14-3-1-10 36:61 7:21. Eight clubs (56 matches, 295 goals), the second season of the league. SK Rapid Wien won the title; the page counts it as Rapid's 13th Austrian championship because the Gau titles were later counted as Austrian titles. Top scorer not stated. Rapid reached the German championship semi-final (lost 1-2 after extra time to Dresdner SC) and won the third-place replay against Waldhof Mannheim. SV Amateure Fiat Wien (8th) were relegated; the club merged with Floridsdorfer AC, promoted for 1940-41. Tyrolean clubs again played a separate Kreisliga Tirol (two matches before it was abandoned)."
+ },
+ {
+  "id": "press-1941-gauliga-ostmark-champions-rapid-wien",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1941-01-01",
+  "effective": "1941-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1941-gauliga-ostmark-champions-rapid-wien",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Sportbereichsklasse_Ostmark_1940/41",
+   "https://de.wikipedia.org/wiki/Gauliga_Ostmark"
+  ],
+  "notes": "R-137 (de.wikipedia season page): Gauliga Ostmark (page title: Sportbereichsklasse Ostmark) 1940-41: champion SK Rapid Wien. Final table as printed (club, played-won-drawn-lost, goals scored:conceded, points recomputed from W-D-L under the two-points rule because the fetched points column was garbled): 1. SK Rapid Wien 18-12-4-2 82:29 28:8; 2. SC Wacker Wien 18-10-4-4 60:33 24:12; 3. First Vienna FC 1894 18-11-2-5 52:33 24:12; 4. FK Austria Wien 18-10-2-6 56:22 22:14; 5. SK Admira Wien 18-8-5-5 56:46 21:15; 6. Wiener Sport-Club 18-7-4-7 47:37 18:18; 7. FC Wien 18-6-5-7 32:40 17:19; 8. Floridsdorfer AC 18-7-3-8 40:60 17:19; 9. Grazer SC 18-4-1-13 26:62 9:27; 10. Linzer ASK 18-0-0-18 17:106 0:36. Ten clubs (90 matches, 468 goals). SK Rapid Wien won a second straight title (the page: its 14th Austrian championship overall); top scorer Franz Binder (Rapid), 27 goals in 18 games. Rapid won the German championship 1940-41, beating FC Schalke 04 in the final in Berlin. Relegated: Grazer SC and Linzer ASK; SK Sturm Graz won the promotion round for 1941-42."
+ },
+ {
+  "id": "press-1942-gauliga-donau-alpenland-champions-first-vienna-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1942-01-01",
+  "effective": "1942-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1942-gauliga-donau-alpenland-champions-first-vienna-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Sportbereichsklasse_Donau-Alpenland_1941/42",
+   "https://de.wikipedia.org/wiki/Gauliga_Ostmark"
+  ],
+  "notes": "R-137 (de.wikipedia season page): Gauliga Donau-Alpenland (page title: Sportbereichsklasse Donau-Alpenland) 1941-42: champion First Vienna FC 1894. Final table as printed (club, played-won-drawn-lost, goals scored:conceded, points recomputed from W-D-L under the two-points rule because the fetched points column was garbled): 1. First Vienna FC 1894 16-11-3-2 51:26 25:7; 2. FC Wien 16-8-5-3 45:23 21:11; 3. SK Rapid Wien 16-8-3-5 39:30 19:13; 4. FK Austria Wien 16-5-7-4 34:25 17:15; 5. Floridsdorfer AC 16-7-3-6 39:50 17:15; 6. SC Wacker Wien 16-7-2-7 42:39 16:16; 7. Wiener Sport-Club 16-6-3-7 43:38 15:17; 8. SK Admira Wien 16-5-3-8 43:40 13:19; 9. Post SV Wien 16-0-1-15 10:75 1:31. The league is named Donau-Alpenland from this season on the page. It began with ten clubs; SK Sturm Graz withdrew in February 1942 after 11 games and those games were annulled, so the table lists nine clubs. First Vienna FC 1894 won its first Gau title (the page: its third Austrian championship overall); top scorers Franz Jelinek (Wiener Sport-Club) and Ernst Reitermaier (SC Wacker Wien), 20 goals each. In the German championship 1941-42 Vienna lost the final 0-2 to FC Schalke 04. Post SV Wien (last) were relegated; Wiener AC and SG Reichsbahn Wien won the promotion round."
+ },
+ {
+  "id": "press-1943-gauliga-donau-alpenland-champions-first-vienna-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1943-01-01",
+  "effective": "1943-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1943-gauliga-donau-alpenland-champions-first-vienna-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Sportbereichsklasse_Donau-Alpenland_1942/43",
+   "https://de.wikipedia.org/wiki/Gauliga_Ostmark"
+  ],
+  "notes": "R-137 (de.wikipedia season page): Gauliga Donau-Alpenland (page title: Sportbereichsklasse Donau-Alpenland) 1942-43: champion First Vienna FC 1894. Final table as printed (club, played-won-drawn-lost, goals scored:conceded, points recomputed from W-D-L under the two-points rule because the fetched points column was garbled): 1. First Vienna FC 1894 20-13-4-3 87:56 30:10; 2. Wiener AC 20-10-5-5 45:29 25:15; 3. Floridsdorfer AC 20-11-3-6 61:41 25:15; 4. Wiener Sport-Club 20-10-5-5 55:44 25:15; 5. FK Austria Wien 20-11-2-7 53:52 24:16; 6. SK Rapid Wien 20-10-2-8 65:53 22:18; 7. FC Wien 20-7-4-9 48:49 18:22; 8. SC Wacker Wien 20-5-7-8 32:40 17:23; 9. SG Reichsbahn Wien 20-6-5-9 38:38 17:23; 10. SK Admira Wien 20-6-4-10 38:42 16:24; 11. SK Sturm Graz 20-0-1-19 21:99 1:39. Eleven clubs (Sturm Graz returned); the page says the number was set to drop back to ten. First Vienna FC 1894 defended the title (its fourth Austrian championship overall); top scorer Karl Kerbach (Floridsdorfer AC), 31 goals in 20 games. In the German championship Vienna lost the semi-final 1-2 to FV Saarbruecken and the third-place match 1-4 to Holstein Kiel (26 June 1943). Relegated: SK Admira Wien, SK Sturm Graz, SG Reichsbahn Wien; Wacker Wien and Reichsbahn Wien finished level on points for 8th place and Wacker won the play-off 2-1."
+ },
+ {
+  "id": "press-1944-gauliga-donau-alpenland-champions-first-vienna-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1944-01-01",
+  "effective": "1944-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1944-gauliga-donau-alpenland-champions-first-vienna-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Sportbereichsklasse_Donau-Alpenland_1943/44",
+   "https://de.wikipedia.org/wiki/Gauliga_Ostmark"
+  ],
+  "notes": "R-137 (de.wikipedia season page): Gauliga Donau-Alpenland (page title: Sportbereichsklasse Donau-Alpenland) 1943-44: champion First Vienna FC 1894. Final table as printed (club, played-won-drawn-lost, goals scored:conceded, points recomputed from W-D-L under the two-points rule because the fetched points column was garbled): 1. First Vienna FC 1894 16-13-1-2 76:27 27:5; 2. Floridsdorfer AC 16-9-4-3 43:33 22:10; 3. Wiener AC 16-7-2-7 35:37 16:16; 4. FC Wien 16-6-4-6 30:34 16:16; 5. FK Austria Wien 16-8-0-8 35:41 16:16; 6. LSV Markersdorf 16-6-3-7 43:45 15:17; 7. SK Rapid Wien 16-5-3-8 37:42 13:19; 8. SC Wacker Wien 16-4-2-10 30:51 10:22; 9. Wiener Sport-Club 16-4-1-11 26:45 9:23. Ten clubs, 90 matches scheduled and 72 played (355 goals); SK Amateure Steyr withdrew in April 1944 and its results were annulled, so the table lists nine clubs. First Vienna FC 1894 won again (the page: its fifth Austrian title); top scorer Karl Decker (Vienna), 32 goals in 16 games. In the German championship 1943-44 Vienna beat MSV Bruenn 6-3 and STC Hirschberg 5-0 and lost the quarter-final 2-3 at Dresdner SC. LSV Markersdorf was dissolved after the season, so last-placed Wiener Sport-Club avoided relegation. Styria played its own Gauliga Steiermark and Tyrol a separate Kreisliga Tirol."
+ },
+ {
+  "id": "press-1945-gauliga-donau-alpenland-abandoned",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1945-01-01",
+  "effective": "1945-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1945-gauliga-donau-alpenland-abandoned",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Sportbereichsklasse_Donau-Alpenland_1944/45",
+   "https://de.wikipedia.org/wiki/Gauliga_Ostmark"
+  ],
+  "notes": "R-137 (de.wikipedia season page): Gauliga Donau-Alpenland 1944-45, seventh season of the league: play was halted as the war progressed; the top league played only nine matchdays in autumn 1944 and the championship was abandoned, no champion declared (the Gauliga Ostmark page lists the German championship 1944-45 as abandoned because of the war). Table at the abandonment as printed (club, played-won-drawn-lost, goals scored:conceded, points recomputed from W-D-L; the conceded figure of FC Wien was garbled in the fetched text and is left as ?): 1. SK Rapid Wien 9-6-2-1 35:12 14:4; 2. SC Wacker Wien 9-6-2-1 26:14 14:4; 3. First Vienna FC 1894 9-6-1-2 35:18 13:5; 4. FC Wien 9-5-1-3 21:? 11:7; 5. Floridsdorfer AC 9-5-1-3 18:13 11:7; 6. SK Admira Wien 9-4-1-4 17:20 9:9; 7. Wiener Sport-Club 9-2-1-6 14:26 5:13; 8. Wiener AC 9-2-1-6 16:34 5:13; 9. FK Austria Wien 9-2-0-7 15:19 4:14; 10. SC Rapid Oberlaa 9-1-0-8 8:41 2:16. SK Rapid Wien led ahead of SC Wacker Wien on goal difference with equal points. After Steyr and Markersdorf withdrew the year before, the league was again limited to Vienna clubs; SC Rapid Oberlaa replaced Steyr after a promotion play-off; SK Admira Wien had returned from relegation. The Vienna 1. Klasse Nord was abandoned in December 1944 and the Sued in February 1945, the promotion round was never played; the Burgenland, Salzburg, Tyrol and Vorarlberg leagues held no championship, and Carinthia, Lower Austria, Upper Austria and Styria played partial seasons that were also abandoned."
+ }
+]
