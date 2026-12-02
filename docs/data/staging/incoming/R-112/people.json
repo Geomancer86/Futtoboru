@@ -1,0 +1,3031 @@
+[
+  {
+    "id": "angel-bossio-1905",
+    "firstName": "Ángel",
+    "lastName": "Bossio",
+    "born": "1905-05-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q251533"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (GK, club printed 'Talleres (RE)'); 1928 Olympic squad of Argentina (club printed 'Talleres (BA)'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-botasso-1908",
+    "firstName": "Juan",
+    "lastName": "Botasso",
+    "born": "1908-10-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q553344"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (GK, club printed 'Argentino de Quilmes'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "roberto-cherro-1907",
+    "firstName": "Roberto",
+    "lastName": "Cherro",
+    "born": "1907-02-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q455364"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Boca Juniors'); 1928 Olympic squad of Argentina (club printed 'Boca Juniors'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alberto-chividini-1907",
+    "firstName": "Alberto",
+    "lastName": "Chividini",
+    "born": "1907-02-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q667911"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (DF, club printed 'Central Norte'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "attilio-demaria-1909",
+    "firstName": "Attilio",
+    "lastName": "Demaría",
+    "born": "1909-03-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q517922"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Estudiantil Porteño'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jose-della-torre-1906",
+    "firstName": "José",
+    "lastName": "Della Torre",
+    "born": "1906-03-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q924366"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (DF, club printed 'Racing'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-evaristo-1902",
+    "firstName": "Juan",
+    "lastName": "Evaristo",
+    "born": "1902-06-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q715466"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (MF, club printed 'Sportivo Palermo'); 1928 Olympic squad of Argentina (club printed 'Sp. Palermo'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mario-evaristo-1908",
+    "firstName": "Mario",
+    "lastName": "Evaristo",
+    "born": "1908-12-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q553564"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Boca Juniors'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "manuel-ferreira-1905",
+    "firstName": "Manuel",
+    "lastName": "Ferreira",
+    "born": "1905-10-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q732682"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Estudiantes de La Plata'); 1928 Olympic squad of Argentina (club printed 'Estudiantes (LP)'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luis-monti-1901",
+    "firstName": "Luis",
+    "lastName": "Monti",
+    "born": "1901-05-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q315333"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (MF, club printed 'San Lorenzo'); 1928 Olympic squad of Argentina (club printed 'San Lorenzo'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ramon-muttis-1899",
+    "firstName": "Ramón",
+    "lastName": "Muttis",
+    "born": "1899-03-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q536236"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (DF, club printed 'Boca Juniors'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rodolfo-orlandini-1905",
+    "firstName": "Rodolfo",
+    "lastName": "Orlandini",
+    "born": "1905-01-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q511036"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (MF, club printed 'Sportivo Buenos Aires'); 1928 Olympic squad of Argentina (club printed 'Sp. Buenos Aires'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "fernando-paternoster-1903",
+    "firstName": "Fernando",
+    "lastName": "Paternoster",
+    "born": "1903-05-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q206672"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (DF, club printed 'Racing'); 1928 Olympic squad of Argentina (club printed 'Racing'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "natalio-perinetti-1900",
+    "firstName": "Natalio",
+    "lastName": "Perinetti",
+    "born": "1900-12-28",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q974356"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Racing'); 1928 Olympic squad of Argentina (club printed 'Racing'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlos-peucelle-1908",
+    "firstName": "Carlos",
+    "lastName": "Peucelle",
+    "born": "1908-09-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q465954"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Sportivo Buenos Aires'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "edmundo-piaggio-1905",
+    "firstName": "Edmundo",
+    "lastName": "Piaggio",
+    "born": "1905-10-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (DF, club printed 'Lanús'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alejandro-scopelli-1908",
+    "firstName": "Alejandro",
+    "lastName": "Scopelli",
+    "born": "1908-05-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q704298"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Estudiantes de La Plata'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlos-spadaro-1902",
+    "firstName": "Carlos",
+    "lastName": "Spadaro",
+    "born": "1902-02-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q1043251"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Lanús'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "guillermo-stabile-1905",
+    "firstName": "Guillermo",
+    "lastName": "Stábile",
+    "born": "1905-01-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q309645"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Huracán'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arico-suarez-1908",
+    "firstName": "Arico",
+    "lastName": "Suárez",
+    "born": "1908-06-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (MF, club printed 'Boca Juniors'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "francisco-varallo-1910",
+    "firstName": "Francisco",
+    "lastName": "Varallo",
+    "born": "1910-02-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q10131"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (FW, club printed 'Gimnasia y Esgrima La Plata'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adolfo-zumelzu-1902",
+    "firstName": "Adolfo",
+    "lastName": "Zumelzú",
+    "born": "1902-01-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q365224"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Argentina (MF, club printed 'Sportivo Palermo'); 1928 Olympic squad of Argentina (club printed 'Sp. Palermo'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-aguilera-1903",
+    "firstName": "Juan",
+    "lastName": "Aguilera",
+    "born": "1903-10-23",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (FW, club printed 'Audax Italiano'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "guillermo-arellano-1908",
+    "firstName": "Guillermo",
+    "lastName": "Arellano",
+    "born": "1908-08-21",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (FW, club printed 'Colo-Colo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernesto-chaparro-1901",
+    "firstName": "Ernesto",
+    "lastName": "Chaparro",
+    "born": "1901-01-04",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (DF, club printed 'Colo-Colo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arturo-coddou-1905",
+    "firstName": "Arturo",
+    "lastName": "Coddou",
+    "born": "1905-01-14",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (MF, club printed 'Lord Cochrane'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "roberto-cortes-1905",
+    "firstName": "Roberto",
+    "lastName": "Cortés",
+    "born": "1905-02-02",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (GK, club printed 'Colo-Colo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "cesar-espinoza-1908",
+    "firstName": "César",
+    "lastName": "Espinoza",
+    "born": "1908-05-31",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (GK, club printed 'CD Santiago'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "victor-morales-1905",
+    "firstName": "Víctor",
+    "lastName": "Morales",
+    "born": "1905-05-10",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (DF, club printed 'Colo-Colo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "horacio-munoz-1896",
+    "firstName": "Horacio",
+    "lastName": "Muñoz",
+    "born": "1896-05-18",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (DF, club printed 'Fernández Vial'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tomas-ojeda-1910",
+    "firstName": "Tomás",
+    "lastName": "Ojeda",
+    "born": "1910-04-20",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (FW, club printed 'Boca Juniors Antofagasta'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "guillermo-riveros-1902",
+    "firstName": "Guillermo",
+    "lastName": "Riveros",
+    "born": "1902-02-10",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (DF, club printed 'La Cruz'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "guillermo-saavedra-1903",
+    "firstName": "Guillermo",
+    "lastName": "Saavedra",
+    "born": "1903-11-05",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (MF, club printed 'Colo-Colo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlos-schneeberger-1902",
+    "firstName": "Carlos",
+    "lastName": "Schneeberger",
+    "born": "1902-06-21",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (FW, club printed 'Colo-Colo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "guillermo-subiabre-1903",
+    "firstName": "Guillermo",
+    "lastName": "Subiabre",
+    "born": "1903-02-25",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (FW, club printed 'Colo-Colo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arturo-torres-1906",
+    "firstName": "Arturo",
+    "lastName": "Torres",
+    "born": "1906-10-20",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (MF, club printed 'Colo-Colo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "casimiro-torres-1905",
+    "firstName": "Casimiro",
+    "lastName": "Torres",
+    "born": "1905-03-04",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (MF, club printed 'Everton'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlos-vidal-1902",
+    "firstName": "Carlos",
+    "lastName": "Vidal",
+    "born": "1902-02-22",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (FW, club printed 'Lota Schwager'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "eberardo-villalobos-1908",
+    "firstName": "Eberardo",
+    "lastName": "Villalobos",
+    "born": "1908-04-01",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Chile (FW, club printed 'Rangers'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "numa-andoire-1908",
+    "firstName": "Numa",
+    "lastName": "Andoire",
+    "born": "1908-03-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (DF, club printed 'Nice'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "marcel-capelle-1904",
+    "firstName": "Marcel",
+    "lastName": "Capelle",
+    "born": "1904-02-23",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (DF, club printed 'RC Paris'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "augustin-chantrel-1908",
+    "firstName": "Augustin",
+    "lastName": "Chantrel",
+    "born": "1908-07-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (MF, club printed 'CASG Paris'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "edmond-delfour-1907",
+    "firstName": "Edmond",
+    "lastName": "Delfour",
+    "born": "1907-11-01",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (MF, club printed 'RC Paris'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "celestin-delmer-1907",
+    "firstName": "Célestin",
+    "lastName": "Delmer",
+    "born": "1907-02-15",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (MF, club printed 'Amiens'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "marcel-langiller-1908",
+    "firstName": "Marcel",
+    "lastName": "Langiller",
+    "born": "1908-06-02",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (FW, club printed 'Excelsior Roubaix'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-laurent-1906",
+    "firstName": "Jean",
+    "lastName": "Laurent",
+    "born": "1906-12-30",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (DF, club printed 'Sochaux'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lucien-laurent-1907",
+    "firstName": "Lucien",
+    "lastName": "Laurent",
+    "born": "1907-12-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q315286"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (FW, club printed 'Sochaux'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernest-liberati-1908",
+    "firstName": "Ernest",
+    "lastName": "Libérati",
+    "born": "1908-03-22",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (FW, club printed 'Amiens'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "andre-maschinot-1903",
+    "firstName": "André",
+    "lastName": "Maschinot",
+    "born": "1903-06-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (FW, club printed 'Sochaux'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "etienne-mattler-1905",
+    "firstName": "Étienne",
+    "lastName": "Mattler",
+    "born": "1905-12-25",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (DF, club printed 'Sochaux'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "marcel-pinel-1908",
+    "firstName": "Marcel",
+    "lastName": "Pinel",
+    "born": "1908-07-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (FW, club printed 'Red Star'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "andre-tassin-1902",
+    "firstName": "André",
+    "lastName": "Tassin",
+    "born": "1902-02-23",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (GK, club printed 'RC Paris'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alex-thepot-1906",
+    "firstName": "Alex",
+    "lastName": "Thépot",
+    "born": "1906-07-30",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (GK, club printed 'Red Star'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "emile-veinante-1907",
+    "firstName": "Émile",
+    "lastName": "Veinante",
+    "born": "1907-06-12",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (FW, club printed 'RC Paris'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alexandre-villaplane-1904",
+    "firstName": "Alexandre",
+    "lastName": "Villaplane",
+    "born": "1904-12-24",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of France (MF, club printed 'RC Paris'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "efrain-amezcua-1907",
+    "firstName": "Efraín",
+    "lastName": "Amézcua",
+    "born": "1907-08-03",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (MF, club printed 'Atlante'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "oscar-bonfiglio-1905",
+    "firstName": "Óscar",
+    "lastName": "Bonfiglio",
+    "born": "1905-10-05",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (GK, club printed 'Marte'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-carreno-1907",
+    "firstName": "Juan",
+    "lastName": "Carreño",
+    "born": "1907-08-14",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (FW, club printed 'Atlante'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jesus-castro-1908",
+    "firstName": "Jesús",
+    "lastName": "Castro",
+    "born": "1908-10-16",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (FW, club printed 'Deportivo Mexico'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rafael-garza-1896",
+    "firstName": "Rafael",
+    "lastName": "Garza",
+    "born": "1896-12-13",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (DF, club printed 'Club América'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "francisco-garza-1904",
+    "firstName": "Francisco",
+    "lastName": "Garza",
+    "born": "1904-03-14",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (DF, club printed 'Club América'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "roberto-gayon-1905",
+    "firstName": "Roberto",
+    "lastName": "Gayón",
+    "born": "1905-01-01",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (FW, club printed 'Club América'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hilario-lopez-1907",
+    "firstName": "Hilario",
+    "lastName": "López",
+    "born": "1907-11-18",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (FW, club printed 'Marte'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "dionisio-mejia-1907",
+    "firstName": "Dionisio",
+    "lastName": "Mejía",
+    "born": "1907-01-06",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (FW, club printed 'Atlante'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "felipe-olivares-1905",
+    "firstName": "Felipe",
+    "lastName": "Olivares",
+    "born": "1905-02-05",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (FW, club printed 'Atlante'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luis-perez-1906",
+    "firstName": "Luis",
+    "lastName": "Pérez",
+    "born": "1906-08-25",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (FW, club printed 'Necaxa'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "raymundo-rodriguez-1905",
+    "firstName": "Raymundo",
+    "lastName": "Rodríguez",
+    "born": "1905-04-15",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (MF, club printed 'Marte'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "felipe-rosas-1910",
+    "firstName": "Felipe",
+    "lastName": "Rosas",
+    "born": "1910-02-05",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (MF, club printed 'Atlante'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "manuel-rosas-1912",
+    "firstName": "Manuel",
+    "lastName": "Rosas",
+    "born": "1912-04-17",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (DF, club printed 'Atlante'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jose-ruiz-1904",
+    "firstName": "José",
+    "lastName": "Ruíz",
+    "born": "1904",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (FW, club printed 'Necaxa'); only the birth year is printed. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfredo-sanchez-1904",
+    "firstName": "Alfredo",
+    "lastName": "Sánchez",
+    "born": "1904-05-28",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (MF, club printed 'Club América'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "isidoro-sota-1902",
+    "firstName": "Isidoro",
+    "lastName": "Sota",
+    "born": "1902-02-04",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Mexico (GK, club printed 'Club América'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "milorad-arsenijevic-1906",
+    "firstName": "Milorad",
+    "lastName": "Arsenijević",
+    "born": "1906-06-06",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (MF, club printed 'OFK Beograd'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ivan-bek-1909",
+    "firstName": "Ivan",
+    "lastName": "Bek",
+    "born": "1909-10-29",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (FW, club printed 'Sète'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "momcilo-okic-1911",
+    "firstName": "Momčilo",
+    "lastName": "Đokić",
+    "born": "1911-02-27",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (MF, club printed 'SK Jugoslavija'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "branislav-hrnjicek-1908",
+    "firstName": "Branislav",
+    "lastName": "Hrnjiček",
+    "born": "1908-06-05",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (MF, club printed 'SK Jugoslavija'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "milutin-ivkovic-1906",
+    "firstName": "Milutin",
+    "lastName": "Ivković",
+    "born": "1906-03-03",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (DF, club printed 'FK BASK'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "milovan-jaksic-1909",
+    "firstName": "Milovan",
+    "lastName": "Jakšić",
+    "born": "1909-09-21",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (GK, club printed 'FK BASK'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "blagoje-marjanovic-1907",
+    "firstName": "Blagoje",
+    "lastName": "Marjanović",
+    "born": "1907-09-09",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (FW, club printed 'OFK Beograd'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bozidar-markovic-1910",
+    "firstName": "Božidar",
+    "lastName": "Marković",
+    "born": "1910-01-19",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (FW, club printed 'FK Vojvodina'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "dragoslav-mihajlovic-1906",
+    "firstName": "Dragoslav",
+    "lastName": "Mihajlović",
+    "born": "1906-12-13",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (DF, club printed 'OFK Beograd'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "dragutin-najdanovic-1908",
+    "firstName": "Dragutin",
+    "lastName": "Najdanović",
+    "born": "1908-04-15",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (FW, club printed 'OFK Beograd'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "branislav-sekulic-1906",
+    "firstName": "Branislav",
+    "lastName": "Sekulić",
+    "born": "1906-10-29",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (FW, club printed 'Club Français'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "teofilo-spasojevic-1909",
+    "firstName": "Teofilo",
+    "lastName": "Spasojević",
+    "born": "1909-01-21",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (MF, club printed 'SK Jugoslavija'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ljubisa-stefanovic-1910",
+    "firstName": "Ljubiša",
+    "lastName": "Stefanović",
+    "born": "1910-01-04",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (MF, club printed 'Sète'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "milan-stojanovic-1911",
+    "firstName": "Milan",
+    "lastName": "Stojanović",
+    "born": "1911-12-28",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (GK, club printed 'OFK Beograd'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "aleksandar-tirnanic-1910",
+    "firstName": "Aleksandar",
+    "lastName": "Tirnanić",
+    "born": "1910-07-15",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (FW, club printed 'OFK Beograd'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "dragomir-tosic-1909",
+    "firstName": "Dragomir",
+    "lastName": "Tošić",
+    "born": "1909-11-08",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (DF, club printed 'OFK Beograd'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ore-vujadinovic-1909",
+    "firstName": "Đorđe",
+    "lastName": "Vujadinović",
+    "born": "1909-11-29",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Yugoslavia (FW, club printed 'OFK Beograd'); Kingdom of Yugoslavia player; core has no Yugoslavia country, serbia used (birthplace not read). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "araken-1905",
+    "firstName": "",
+    "lastName": "Araken",
+    "born": "1905-07-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'Flamengo'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Araken"
+  },
+  {
+    "id": "benedicto-1906",
+    "firstName": "",
+    "lastName": "Benedicto",
+    "born": "1906-10-30",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'Botafogo'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Benedicto"
+  },
+  {
+    "id": "brilhante-1904",
+    "firstName": "",
+    "lastName": "Brilhante",
+    "born": "1904-11-05",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (DF, club printed 'Vasco da Gama'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Brilhante"
+  },
+  {
+    "id": "carvalho-leite-1912",
+    "firstName": "",
+    "lastName": "Carvalho Leite",
+    "born": "1912-06-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'Botafogo'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Carvalho Leite"
+  },
+  {
+    "id": "fausto-1905",
+    "firstName": "",
+    "lastName": "Fausto",
+    "born": "1905-01-28",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (DF, club printed 'Vasco da Gama'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Fausto"
+  },
+  {
+    "id": "fernando-1906",
+    "firstName": "",
+    "lastName": "Fernando",
+    "born": "1906-03-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (MF, club printed 'Fluminense'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Fernando"
+  },
+  {
+    "id": "fortes-1901",
+    "firstName": "",
+    "lastName": "Fortes",
+    "born": "1901-09-09",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (MF, club printed 'Fluminense'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Fortes"
+  },
+  {
+    "id": "hermogenes-1908",
+    "firstName": "",
+    "lastName": "Hermógenes",
+    "born": "1908-11-04",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (DF, club printed 'America-RJ'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Hermógenes"
+  },
+  {
+    "id": "italia-1907",
+    "firstName": "",
+    "lastName": "Itália",
+    "born": "1907-05-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (DF, club printed 'Vasco da Gama'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Itália"
+  },
+  {
+    "id": "ivan-mariz-1910",
+    "firstName": "Ivan",
+    "lastName": "Mariz",
+    "born": "1910-01-16",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (MF, club printed 'Fluminense'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "joel-1904",
+    "firstName": "",
+    "lastName": "Joel",
+    "born": "1904-05-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (GK, club printed 'America-RJ'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Joel"
+  },
+  {
+    "id": "manoelzinho-1907",
+    "firstName": "",
+    "lastName": "Manoelzinho",
+    "born": "1907-08-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'Ypiranga-RJ'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Manoelzinho"
+  },
+  {
+    "id": "moderato-1902",
+    "firstName": "",
+    "lastName": "Moderato",
+    "born": "1902-07-14",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'Flamengo'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Moderato"
+  },
+  {
+    "id": "nilo-1903",
+    "firstName": "",
+    "lastName": "Nilo",
+    "born": "1903-04-03",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'Botafogo'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Nilo"
+  },
+  {
+    "id": "oscarino-1907",
+    "firstName": "",
+    "lastName": "Oscarino",
+    "born": "1907-01-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (MF, club printed 'Ypiranga-RJ'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Oscarino"
+  },
+  {
+    "id": "pamplona-1904",
+    "firstName": "",
+    "lastName": "Pamplona",
+    "born": "1904-03-24",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (MF, club printed 'Botafogo'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Pamplona"
+  },
+  {
+    "id": "poly-1907",
+    "firstName": "",
+    "lastName": "Poly",
+    "born": "1907-12-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'Americano (RJ)'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Poly"
+  },
+  {
+    "id": "preguinho-1905",
+    "firstName": "",
+    "lastName": "Preguinho",
+    "born": "1905-02-08",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'Fluminense'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Preguinho"
+  },
+  {
+    "id": "russinho-1902",
+    "firstName": "",
+    "lastName": "Russinho",
+    "born": "1902-12-18",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'Vasco da Gama'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Russinho"
+  },
+  {
+    "id": "teophilo-1900",
+    "firstName": "",
+    "lastName": "Teóphilo",
+    "born": "1900-04-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (FW, club printed 'São Cristóvão'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Teóphilo"
+  },
+  {
+    "id": "velloso-1908",
+    "firstName": "",
+    "lastName": "Velloso",
+    "born": "1908-09-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (GK, club printed 'Fluminense'); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Velloso"
+  },
+  {
+    "id": "ze-luiz-1904",
+    "firstName": "Zé",
+    "lastName": "Luiz",
+    "born": "1904-11-16",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Brazil (DF, club printed 'São Cristóvão'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mario-alborta-1910",
+    "firstName": "Mario",
+    "lastName": "Alborta",
+    "born": "1910-09-19",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (FW, club printed 'Club Bolívar'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-argote-1907",
+    "firstName": "Juan",
+    "lastName": "Argote",
+    "born": "1907-01-06",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (MF, club printed 'Oruro Royal'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jesus-bermudez-1902",
+    "firstName": "Jesús",
+    "lastName": "Bermúdez",
+    "born": "1902-01-24",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (GK, club printed 'Oruro Royal'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "miguel-brito-1901",
+    "firstName": "Miguel",
+    "lastName": "Brito",
+    "born": "1901-06-13",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (MF, club printed 'Oruro Royal'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jose-bustamante-1907",
+    "firstName": "José",
+    "lastName": "Bustamante",
+    "born": "1907",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (FW, club printed 'Bolívar Nimbles'); only the birth year is printed. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "casiano-chavarria-1901",
+    "firstName": "Casiano",
+    "lastName": "Chavarría",
+    "born": "1901-08-03",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (DF, club printed 'Calavera La Paz'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "segundo-durandal-1912",
+    "firstName": "Segundo",
+    "lastName": "Durandal",
+    "born": "1912-03-17",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (DF, club printed 'Club San José'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rene-fernandez-1906",
+    "firstName": "René",
+    "lastName": "Fernández",
+    "born": "1906-01-01",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (FW, club printed 'Alianza Oruro'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gumercindo-gomez-1907",
+    "firstName": "Gumercindo",
+    "lastName": "Gómez",
+    "born": "1907-01-21",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (FW, club printed 'Oruro Royal'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "diogenes-lara-1903",
+    "firstName": "Diógenes",
+    "lastName": "Lara",
+    "born": "1903-04-06",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (MF, club printed 'Club Bolívar'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rafael-mendez-1904",
+    "firstName": "Rafael",
+    "lastName": "Méndez",
+    "born": "1904",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (FW, club printed 'Universitario de La Paz'); only the birth year is printed. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "miguel-murillo-1898",
+    "firstName": "Miguel",
+    "lastName": "Murillo",
+    "born": "1898-03-24",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (GK, club printed 'Club Bolívar'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "constantino-noya-1865",
+    "firstName": "Constantino",
+    "lastName": "Noya",
+    "born": "1865",
+    "country": "bolivia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (MF, club printed 'Oruro Royal'); no birth printed: 1865 placeholder (Burnley precedent). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "eduardo-reyes-ortiz-1907",
+    "firstName": "Eduardo",
+    "lastName": "Reyes Ortiz",
+    "born": "1907-01-01",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (FW, club printed 'The Strongest'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luis-reyes-1911",
+    "firstName": "Luis",
+    "lastName": "Reyes",
+    "born": "1911-06-05",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (DF, club printed 'Universitario de La Paz'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "renato-sainz-1899",
+    "firstName": "Renato",
+    "lastName": "Sáinz",
+    "born": "1899-12-14",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (MF, club printed 'The Strongest'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jorge-valderrama-1906",
+    "firstName": "Jorge",
+    "lastName": "Valderrama",
+    "born": "1906-12-12",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Bolivia (MF, club printed 'Oruro Royal'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "peregrino-anselmo-1902",
+    "firstName": "Peregrino",
+    "lastName": "Anselmo",
+    "born": "1902-04-30",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (FW, club printed 'Peñarol'); 1928 Olympic squad of Uruguay (club printed 'Peñarol'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "enrique-ballestrero-1905",
+    "firstName": "Enrique",
+    "lastName": "Ballestrero",
+    "born": "1905-01-18",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q371717"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (GK, club printed 'Rampla Juniors'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-carlos-calvo-1906",
+    "firstName": "Juan Carlos",
+    "lastName": "Calvo",
+    "born": "1906-06-26",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (FW, club printed 'Miramar Misiones'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "miguel-capuccini-1904",
+    "firstName": "Miguel",
+    "lastName": "Capuccini",
+    "born": "1904-01-05",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (GK, club printed 'Peñarol'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hector-castro-1904",
+    "firstName": "Héctor",
+    "lastName": "Castro",
+    "born": "1904-11-29",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q32411"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (FW, club printed 'Nacional'); 1928 Olympic squad of Uruguay (club printed 'Nacional'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pablo-dorado-1908",
+    "firstName": "Pablo",
+    "lastName": "Dorado",
+    "born": "1908-06-22",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q357405"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (FW, club printed 'Bella Vista'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lorenzo-fernandez-1900",
+    "firstName": "Lorenzo",
+    "lastName": "Fernández",
+    "born": "1900-05-20",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q446891"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (MF, club printed 'Peñarol'); 1928 Olympic squad of Uruguay (club printed 'Capurro'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alvaro-gestido-1907",
+    "firstName": "Álvaro",
+    "lastName": "Gestido",
+    "born": "1907-05-17",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q463746"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (MF, club printed 'Peñarol'); 1928 Olympic squad of Uruguay (club printed 'Peñarol'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "santos-iriarte-1902",
+    "firstName": "Santos",
+    "lastName": "Iriarte",
+    "born": "1902-11-02",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (FW, club printed 'Racing Club'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernesto-mascheroni-1907",
+    "firstName": "Ernesto",
+    "lastName": "Mascheroni",
+    "born": "1907-11-21",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q721969"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (DF, club printed 'Olimpia'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "angel-melogno-1905",
+    "firstName": "Ángel",
+    "lastName": "Melogno",
+    "born": "1905-03-22",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (MF, club printed 'Bella Vista'); 1928 Olympic squad of Uruguay (club printed 'Bella Vista'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "conduelo-piriz-1905",
+    "firstName": "Conduelo",
+    "lastName": "Píriz",
+    "born": "1905-06-17",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q972898"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (MF, club printed 'Nacional'); 1928 Olympic squad of Uruguay (club printed 'Nacional'); birth also on Wikidata; the 1928 squads page prints 'Juan Piriz, 17 May 1902, Nacional'; read here as the same man (Wikidata: Conduelo Píriz, 17 Jul 1905); birth of the 1930 page kept (17 Jun 1905), conflict listed in RESEARCH. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "emilio-recoba-1904",
+    "firstName": "Emilio",
+    "lastName": "Recoba",
+    "born": "1904-11-03",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (DF, club printed 'Nacional'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlos-riolfo-1905",
+    "firstName": "Carlos",
+    "lastName": "Riolfo",
+    "born": "1905-11-05",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Uruguay (MF, club printed 'Peñarol'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "stefan-barbu-1908",
+    "firstName": "Ștefan",
+    "lastName": "Barbu",
+    "born": "1908-03-02",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (FW, club printed 'Gloria Arad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rudolf-burger-1908",
+    "firstName": "Rudolf",
+    "lastName": "Bürger",
+    "born": "1908-10-31",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (DF, club printed 'Chinezul Timișoara'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "iosif-czako-1906",
+    "firstName": "Iosif",
+    "lastName": "Czako",
+    "born": "1906-06-11",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (DF, club printed 'Banatul Timișoara'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adalbert-desu-1909",
+    "firstName": "Adalbert",
+    "lastName": "Deșu",
+    "born": "1909-03-24",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (FW, club printed 'Banatul Timișoara'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfred-eisenbeisser-1908",
+    "firstName": "Alfred",
+    "lastName": "Eisenbeisser",
+    "born": "1908-04-07",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (MF, club printed 'Dragoș Vodă Cernăuți'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "nicolae-kovacs-1911",
+    "firstName": "Nicolae",
+    "lastName": "Kovács",
+    "born": "1911-12-29",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (FW, club printed 'Banatul Timișoara'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ion-lapusneanu-1908",
+    "firstName": "Ion",
+    "lastName": "Lăpușneanu",
+    "born": "1908-12-08",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (GK, club printed 'Sportul Studențesc'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "laszlo-raffinsky-1905",
+    "firstName": "László",
+    "lastName": "Raffinsky",
+    "born": "1905-04-23",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (MF, club printed 'Juventus București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "corneliu-robe-1908",
+    "firstName": "Corneliu",
+    "lastName": "Robe",
+    "born": "1908-05-23",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (MF, club printed 'Olympia București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "constantin-stanciu-1907",
+    "firstName": "Constantin",
+    "lastName": "Stanciu",
+    "born": "1907-09-24",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (FW, club printed 'Venus București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adalbert-steiner-1907",
+    "firstName": "Adalbert",
+    "lastName": "Steiner",
+    "born": "1907-01-24",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (DF, club printed 'CA Timișoara'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ilie-subaseanu-1906",
+    "firstName": "Ilie",
+    "lastName": "Subășeanu",
+    "born": "1906-06-06",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (FW, club printed 'Olympia București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "emerich-vogl-1905",
+    "firstName": "Emerich",
+    "lastName": "Vogl",
+    "born": "1905-08-12",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (DF, club printed 'Juventus București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rudolf-wetzer-1901",
+    "firstName": "Rudolf",
+    "lastName": "Wetzer",
+    "born": "1901-03-17",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (FW, club printed 'Juventus București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "samuel-zauber-1901",
+    "firstName": "Samuel",
+    "lastName": "Zauber",
+    "born": "1901-01-09",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Romania (GK, club printed 'Maccabi București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "eduardo-astengo-1909",
+    "firstName": "Eduardo",
+    "lastName": "Astengo",
+    "born": "1909-06-26",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (MF, club printed 'Universitario de Deportes'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlos-cilloniz-1910",
+    "firstName": "Carlos",
+    "lastName": "Cillóniz",
+    "born": "1910-07-01",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (MF, club printed 'Universitario de Deportes'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mario-de-las-casas-1901",
+    "firstName": "Mario",
+    "lastName": "de las Casas",
+    "born": "1901-01-31",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (DF, club printed 'Lawn Tennis'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alberto-denegri-1906",
+    "firstName": "Alberto",
+    "lastName": "Denegri",
+    "born": "1906-08-07",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (MF, club printed 'Universitario de Deportes'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arturo-fernandez-1910",
+    "firstName": "Arturo",
+    "lastName": "Fernández",
+    "born": "1910-02-03",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (DF, club printed 'Universitario de Deportes'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "placido-galindo-1906",
+    "firstName": "Plácido",
+    "lastName": "Galindo",
+    "born": "1906-03-09",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (MF, club printed 'Universitario de Deportes'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "domingo-garcia-1904",
+    "firstName": "Domingo",
+    "lastName": "García",
+    "born": "1904-11-30",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (MF, club printed 'Alianza Lima'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jose-maria-lavalle-1911",
+    "firstName": "José María",
+    "lastName": "Lavalle",
+    "born": "1911-06-05",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (FW, club printed 'Alianza Lima'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "julio-lores-1908",
+    "firstName": "Julio",
+    "lastName": "Lores",
+    "born": "1908-09-15",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (FW, club printed 'Necaxa'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "antonio-maquilon-1902",
+    "firstName": "Antonio",
+    "lastName": "Maquilón",
+    "born": "1902-11-29",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (DF, club printed 'Tarapacá Ferroviario'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "demetrio-neyra-1908",
+    "firstName": "Demetrio",
+    "lastName": "Neyra",
+    "born": "1908-12-15",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (FW, club printed 'Alianza Lima'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pablo-pacheco-1908",
+    "firstName": "Pablo",
+    "lastName": "Pacheco",
+    "born": "1908-06-22",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (FW, club printed 'Universitario de Deportes'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jorge-pardon-1905",
+    "firstName": "Jorge",
+    "lastName": "Pardon",
+    "born": "1905-03-04",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (GK, club printed 'Sporting Tabaco'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "julio-quintana-1904",
+    "firstName": "Julio",
+    "lastName": "Quintana",
+    "born": "1904-07-13",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (MF, club printed 'Alianza Lima'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lizardo-rodriguez-nue-1910",
+    "firstName": "Lizardo",
+    "lastName": "Rodríguez Nue",
+    "born": "1910-08-30",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (FW, club printed 'Sport Progreso'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jorge-sarmiento-1900",
+    "firstName": "Jorge",
+    "lastName": "Sarmiento",
+    "born": "1900-11-02",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (FW, club printed 'Alianza Lima'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alberto-soria-1906",
+    "firstName": "Alberto",
+    "lastName": "Soria",
+    "born": "1906-03-10",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (DF, club printed 'Alianza Lima'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luis-de-souza-1908",
+    "firstName": "Luis",
+    "lastName": "de Souza",
+    "born": "1908-10-06",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (FW, club printed 'Universitario de Deportes'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-valdivieso-1910",
+    "firstName": "Juan",
+    "lastName": "Valdivieso",
+    "born": "1910-05-06",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (GK, club printed 'Alianza Lima'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alejandro-villanueva-1908",
+    "firstName": "Alejandro",
+    "lastName": "Villanueva",
+    "born": "1908-06-04",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Peru (FW, club printed 'Alianza Lima'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "andy-auld-1900",
+    "firstName": "Andy",
+    "lastName": "Auld",
+    "born": "1900-04-30",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (MF, club printed 'Providence'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mike-bookie-1904",
+    "firstName": "Mike",
+    "lastName": "Bookie",
+    "born": "1904-09-12",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (FW, club printed 'Cleveland Slavia'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jim-brown-1908",
+    "firstName": "Jim",
+    "lastName": "Brown",
+    "born": "1908-12-31",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (FW, club printed 'New York Giants'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jimmy-douglas-1898",
+    "firstName": "Jimmy",
+    "lastName": "Douglas",
+    "born": "1898-01-12",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (GK, club printed 'New York Nationals'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tom-florie-1897",
+    "firstName": "Tom",
+    "lastName": "Florie",
+    "born": "1897-09-06",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (FW, club printed 'New Bedford Whalers'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jimmy-gallagher-1901",
+    "firstName": "Jimmy",
+    "lastName": "Gallagher",
+    "born": "1901-06-07",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (MF, club printed 'New York Nationals'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "james-gentle-1904",
+    "firstName": "James",
+    "lastName": "Gentle",
+    "born": "1904-07-21",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (FW, club printed 'Philadelphia Field Club'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "billy-gonsalves-1908",
+    "firstName": "Billy",
+    "lastName": "Gonsalves",
+    "born": "1908-08-10",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (FW, club printed 'Fall River'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bart-mcghee-1899",
+    "firstName": "Bart",
+    "lastName": "McGhee",
+    "born": "1899-04-30",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (FW, club printed 'New York Nationals'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "george-moorhouse-1901",
+    "firstName": "George",
+    "lastName": "Moorhouse",
+    "born": "1901-04-04",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (DF, club printed 'New York Giants'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arnie-oliver-1907",
+    "firstName": "Arnie",
+    "lastName": "Oliver",
+    "born": "1907-05-22",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (FW, club printed 'Lucitania Recreation'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bert-patenaude-1909",
+    "firstName": "Bert",
+    "lastName": "Patenaude",
+    "born": "1909-11-04",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (FW, club printed 'Fall River'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "philip-slone-1907",
+    "firstName": "Philip",
+    "lastName": "Slone",
+    "born": "1907-01-20",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (MF, club printed 'New York Giants'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "raphael-tracey-1904",
+    "firstName": "Raphael",
+    "lastName": "Tracey",
+    "born": "1904-02-06",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (FW, club printed 'Ben Millers'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frank-vaughn-1902",
+    "firstName": "Frank",
+    "lastName": "Vaughn",
+    "born": "1902-02-18",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (DF, club printed 'Ben Millers'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alexander-wood-1907",
+    "firstName": "Alexander",
+    "lastName": "Wood",
+    "born": "1907-06-12",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of the United States (DF, club printed 'Detroit Holley Carburetor'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "francisco-aguirre-1907",
+    "firstName": "Francisco",
+    "lastName": "Aguirre",
+    "born": "1907-11-30",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (MF, club printed 'Olimpia'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pedro-benitez-1901",
+    "firstName": "Pedro",
+    "lastName": "Benítez",
+    "born": "1901-01-12",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (GK, club printed 'Libertad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "santiago-benitez-1906",
+    "firstName": "Santiago",
+    "lastName": "Benítez",
+    "born": "1906",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (MF, club printed 'Olimpia'); only the birth year is printed. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "delfin-benitez-caceres-1910",
+    "firstName": "Delfín",
+    "lastName": "Benítez Cáceres",
+    "born": "1910-09-24",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Libertad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "saguier-carreras-1865",
+    "firstName": "",
+    "lastName": "Saguier Carreras",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Sportivo Luqueño'); no birth printed: 1865 placeholder (Burnley precedent); known by one name only (as printed; full name not read). Birth from the en.wikipedia squads page.",
+    "knownAs": "Saguier Carreras"
+  },
+  {
+    "id": "eustacio-chamorro-1865",
+    "firstName": "Eustacio",
+    "lastName": "Chamorro",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (DF, club printed 'Presidente Hayes'); no birth printed: 1865 placeholder (Burnley precedent). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "modesto-denis-1898",
+    "firstName": "Modesto",
+    "lastName": "Denis",
+    "born": "1898-06-15",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (GK, club printed 'Nacional'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "eusebio-diaz-1898",
+    "firstName": "Eusebio",
+    "lastName": "Díaz",
+    "born": "1898-06-21",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (MF, club printed 'Guaraní'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "diogenes-dominguez-1902",
+    "firstName": "Diógenes",
+    "lastName": "Domínguez",
+    "born": "1902",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Sportivo Luqueño'); only the birth year is printed. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "romildo-etcheverry-1906",
+    "firstName": "Romildo",
+    "lastName": "Etcheverry",
+    "born": "1906-11-15",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (MF, club printed 'Olimpia'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "diego-florentin-1865",
+    "firstName": "Diego",
+    "lastName": "Florentín",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (MF, club printed 'River Plate'); no birth printed: 1865 placeholder (Burnley precedent). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "salvador-flores-1906",
+    "firstName": "Salvador",
+    "lastName": "Flores",
+    "born": "1906",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (DF, club printed 'Cerro Porteño'); only the birth year is printed. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tranquilino-garcete-1907",
+    "firstName": "Tranquilino",
+    "lastName": "Garcete",
+    "born": "1907",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (MF, club printed 'Libertad'); only the birth year is printed. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "aurelio-gonzalez-1905",
+    "firstName": "Aurelio",
+    "lastName": "González",
+    "born": "1905-09-25",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Olimpia'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jose-miracca-1903",
+    "firstName": "José",
+    "lastName": "Miracca",
+    "born": "1903-09-23",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (DF, club printed 'Nacional'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lino-nessi-1905",
+    "firstName": "Lino",
+    "lastName": "Nessi",
+    "born": "1905-09-23",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Libertad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "quiterio-olmedo-1901",
+    "firstName": "Quiterio",
+    "lastName": "Olmedo",
+    "born": "1901-05-22",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (DF, club printed 'Nacional'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "amadeo-ortega-1865",
+    "firstName": "Amadeo",
+    "lastName": "Ortega",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'River Plate'); no birth printed: 1865 placeholder (Burnley precedent). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bernabe-rivera-1865",
+    "firstName": "Bernabé",
+    "lastName": "Rivera",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Sportivo Luqueño'); no birth printed: 1865 placeholder (Burnley precedent). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gerardo-romero-1905",
+    "firstName": "Gerardo",
+    "lastName": "Romero",
+    "born": "1905-11-30",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Libertad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luis-vargas-pena-1905",
+    "firstName": "Luis",
+    "lastName": "Vargas Peña",
+    "born": "1905-04-23",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Olimpia'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jacinto-villalba-1914",
+    "firstName": "Jacinto",
+    "lastName": "Villalba",
+    "born": "1914-09-19",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Cerro Porteño'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ferdinand-adams-1903",
+    "firstName": "Ferdinand",
+    "lastName": "Adams",
+    "born": "1903-05-03",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (FW, club printed 'Anderlecht'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arnold-badjou-1909",
+    "firstName": "Arnold",
+    "lastName": "Badjou",
+    "born": "1909-06-25",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (GK, club printed 'Daring Club'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pierre-braine-1900",
+    "firstName": "Pierre",
+    "lastName": "Braine",
+    "born": "1900-10-26",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (MF, club printed 'Beerschot'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alexis-chantraine-1901",
+    "firstName": "Alexis",
+    "lastName": "Chantraine",
+    "born": "1901-03-16",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (MF, club printed 'RFC Liège'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-de-bie-1892",
+    "firstName": "Jean",
+    "lastName": "De Bie",
+    "born": "1892-05-09",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (GK, club printed 'Racing Bruxelles'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-de-clercq-1905",
+    "firstName": "Jean",
+    "lastName": "De Clercq",
+    "born": "1905-05-17",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (MF, club printed 'Antwerp'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "henri-de-deken-1907",
+    "firstName": "Henri",
+    "lastName": "De Deken",
+    "born": "1907-08-03",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (DF, club printed 'Antwerp'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gerard-delbeke-1898",
+    "firstName": "Gérard",
+    "lastName": "Delbeke",
+    "born": "1898-08-01",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (MF, club printed 'FC Brugeois'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jan-diddens-1906",
+    "firstName": "Jan",
+    "lastName": "Diddens",
+    "born": "1906-09-14",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (FW, club printed 'RC de Malines'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "august-hellemans-1907",
+    "firstName": "August",
+    "lastName": "Hellemans",
+    "born": "1907-06-21",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (MF, club printed 'RFC Malinois'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "nicolas-hoydonckx-1900",
+    "firstName": "Nicolas",
+    "lastName": "Hoydonckx",
+    "born": "1900-12-29",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (DF, club printed 'FC Excelsior Hasselt'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jacques-moeschal-1900",
+    "firstName": "Jacques",
+    "lastName": "Moeschal",
+    "born": "1900-09-06",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (FW, club printed 'Racing Bruxelles'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "theodore-nouwens-1908",
+    "firstName": "Théodore",
+    "lastName": "Nouwens",
+    "born": "1908-02-17",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (DF, club printed 'RC de Malines'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "andre-saeys-1911",
+    "firstName": "André",
+    "lastName": "Saeys",
+    "born": "1911-02-20",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (FW, club printed 'CS Brugeois'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "louis-versyp-1908",
+    "firstName": "Louis",
+    "lastName": "Versyp",
+    "born": "1908-12-05",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (FW, club printed 'FC Brugeois'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bernard-voorhoof-1910",
+    "firstName": "Bernard",
+    "lastName": "Voorhoof",
+    "born": "1910-05-10",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-112: 1930 World Cup squad of Belgium (FW, club printed 'Liersche'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "saul-calandra-1904",
+    "firstName": "Saúl",
+    "lastName": "Calandra",
+    "born": "1904-10-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Estudiantes (LP)'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfredo-carricaberry-1900",
+    "firstName": "Alfredo",
+    "lastName": "Carricaberry",
+    "born": "1900-10-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'San Lorenzo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "octavio-diaz-1900",
+    "firstName": "Octavio",
+    "lastName": "Díaz",
+    "born": "1900-10-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Rosario Central'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "enrique-gainzarain-1904",
+    "firstName": "Enrique",
+    "lastName": "Gainzarain",
+    "born": "1904-12-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Ferro Carril Oeste'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alberto-helman-1865",
+    "firstName": "Alberto",
+    "lastName": "Helman",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Estudiantes (SdE)'); no birth printed: 1865 placeholder (Burnley precedent). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "segundo-luna-1902",
+    "firstName": "Segundo",
+    "lastName": "Luna",
+    "born": "1902-04-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Club Atlético Mitre'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pedro-ochoa-1900",
+    "firstName": "Pedro",
+    "lastName": "Ochoa",
+    "born": "1900-02-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Racing'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "raimundo-orsi-1901",
+    "firstName": "Raimundo",
+    "lastName": "Orsi",
+    "born": "1901-12-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q265697"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Independiente'); birth also on Wikidata. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "feliciano-perducca-1901",
+    "firstName": "Feliciano",
+    "lastName": "Perducca",
+    "born": "1901-06-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Boca Alumni'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luis-weihmuller-1902",
+    "firstName": "Luis",
+    "lastName": "Weihmuller",
+    "born": "1902-08-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Sp. Palermo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-arremon-1899",
+    "firstName": "Juan",
+    "lastName": "Arremón",
+    "born": "1899-02-08",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Uruguay (club printed 'Peñarol'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "venancio-bartibas-1865",
+    "firstName": "Venancio",
+    "lastName": "Bartibás",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Uruguay (club printed 'Central Español'); no birth printed: 1865 placeholder (Burnley precedent). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rene-borjas-1897",
+    "firstName": "René",
+    "lastName": "Borjas",
+    "born": "1897-12-23",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Uruguay (club printed 'Montevideo Wanderers'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adhemar-canavesi-1903",
+    "firstName": "Adhemar",
+    "lastName": "Canavesi",
+    "born": "1903-08-18",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Uruguay (club printed 'Bella Vista'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "roberto-figueroa-1906",
+    "firstName": "Roberto",
+    "lastName": "Figueroa",
+    "born": "1906-03-20",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-112: 1928 Olympic squad of Uruguay (club printed 'Montevideo Wanderers'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "john-langenus-1891",
+    "firstName": "John",
+    "lastName": "Langenus",
+    "born": "1891-12-09",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Langenus"
+    ],
+    "notes": "R-112: Joannes Julianus 'John' Langenus, born Antwerp 9 Dec 1891, died Antwerp 1 Oct 1952; referee. Refereed the 1928 Olympic first-round Netherlands-Uruguay and the bronze-medal match, and the 1930 World Cup final (Uruguay 4-2 Argentina, 30 Jul 1930) plus the Argentina-United States semi-final; also the 1934 and 1938 World Cups. Birth from his en.wikipedia article; Wikidata label lookup by name found nothing."
+  }
+]
