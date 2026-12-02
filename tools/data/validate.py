@@ -1301,6 +1301,25 @@ def check_engine_ticks(data, where: str, rep: Report, refs: list):
         if not isinstance(tuning, dict) or not all(
                 isinstance(k, str) and "." in k and is_num(v) for k, v in tuning.items()):
             rep.error(w, "`tuning` must map parameter paths (`ai.shotRangeM`) to numbers")
+        bands = r.get("aiBands", [])
+        if not isinstance(bands, list) or not all(isinstance(b, dict) for b in bands):
+            rep.error(w, "`aiBands` must be a list of {withinM, every} (E-19e)")
+        elif bands:
+            last = 0
+            for k, b in enumerate(bands):
+                if set(b) - {"withinM", "every"}:
+                    rep.error(w, f"aiBands[{k}]: unknown fields {sorted(set(b) - {'withinM', 'every'})}")
+                every = b.get("every")
+                if not isinstance(every, int) or isinstance(every, bool) or not 1 <= every <= 10:
+                    rep.error(w, f"aiBands[{k}]: `every` must be an integer 1..10")
+                within = b.get("withinM")
+                if k < len(bands) - 1:
+                    if not is_num(within) or within <= last:
+                        rep.error(w, f"aiBands[{k}]: `withinM` must be ascending metres")
+                    else:
+                        last = within
+                elif within is not None:
+                    rep.error(w, "aiBands: the last band has no `withinM` (everyone beyond)")
         thinks = r.get("thinksPerCycle", 1)
         if not is_int(thinks) or thinks < 1 or (is_int(r.get("thinkEveryTicks")) and thinks > r["thinkEveryTicks"]):
             rep.error(w, "`thinksPerCycle` must be a whole number 1..thinkEveryTicks")
@@ -1309,7 +1328,7 @@ def check_engine_ticks(data, where: str, rep: Report, refs: list):
         check_sourced(r, w, rep)
         for k in r:
             if k not in ("use", "competition", "tickHz", "ballSubsteps", "thinkEveryTicks", "thinksPerCycle", "confidence",
-                         "sources", "notes", "tuning"):
+                         "sources", "notes", "tuning", "aiBands"):
                 rep.error(w, f"unknown field `{k}`")
     for need in (("watched", None), ("unwatched", None)):
         if need not in seen:

@@ -119,12 +119,16 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         int from = (int) ((tick - back) % history);
         int phase = (int) (tick % think);
         int stagger = 0;
+        boolean banded = p.banded();
         for (int i = 0; i < n; i++) {
             int sum = phase + stagger; // (tick + i) % think == 0: both terms are below think
             stagger = stagger + 1 == think ? 0 : stagger + 1;
             if (!PhysicsParams.thinksAt(sum >= think ? sum - think : sum, think, thinks)
                     || injury[i] != null && injury[i].isOff()) {
                 continue;
+            }
+            if (banded && !AiParams.bandThinks(tick, i, think, p.bandEvery(d2(body[i], ball)))) {
+                continue; // E-19e: far from the ball, he re-reads the field less often
             }
             refresh(i, past[from], pastBall[from], tick - back);
         }
@@ -167,6 +171,13 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
             pc.vx[j] = snap[4 * j + 2] + u(r) * v;
             pc.vy[j] = snap[4 * j + 3] + u(r) * v;
         }
+    }
+
+    /** E-19e: square distance from a man to the true ball (the same in perception and decision this tick). */
+    static double d2(BodyComponent b, BallComponent ball) {
+        double dx = b.x - ball.x;
+        double dy = b.y - ball.y;
+        return dx * dx + dy * dy;
     }
 
     /** Uniform noise with unit standard deviation. */

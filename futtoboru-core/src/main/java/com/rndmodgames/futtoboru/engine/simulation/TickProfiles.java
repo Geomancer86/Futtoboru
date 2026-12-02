@@ -21,10 +21,18 @@ import com.rndmodgames.futtoboru.match.ecs.TickProfile;
  * A profile may carry its own calibration ({@code tuning}: parameter path to value, e.g. {@code "ai.shotRangeM": 25}),
  * applied on top of the engine's parameters whenever a match runs at that clock, a replay included (§6: a coarser
  * profile is calibrated separately).
+ *
+ * E-19e: a profile may also give {@code aiBands}, perception and decision rates by distance to the ball
+ * ({@code [{"withinM": 20, "every": 1}, ..., {"every": 3}]}: ascending ranges, the last one without a range), set on
+ * {@code AiParams.bandWithinM} / {@code bandEvery} for that clock.
  */
 public final class TickProfiles {
 
     public static final String RESOURCE = "gamedata/core/engine/ticks.json";
+
+    /** Keys of the {@code aiBands} in a profile's tuning map (range and rate of band k). */
+    static final String BAND_WITHIN = "aiBands.withinM.";
+    static final String BAND_EVERY = "aiBands.every.";
 
     private final TickProfile watched;
     private final TickProfile unwatchedDefault;
@@ -82,10 +90,18 @@ public final class TickProfiles {
                     throw new IllegalArgumentException("ticks.json: unknown use `" + use + "`");
                 }
                 JsonValue t = r.get("tuning");
-                if (t != null && t.child != null) {
+                JsonValue bands = r.get("aiBands");
+                if ((t != null && t.child != null) || (bands != null && bands.child != null)) {
                     Map<String, Double> values = new LinkedHashMap<>();
-                    for (JsonValue v = t.child; v != null; v = v.next) {
+                    for (JsonValue v = t == null ? null : t.child; v != null; v = v.next) {
                         values.put(v.name, v.asDouble());
+                    }
+                    int k = 0;
+                    for (JsonValue v = bands == null ? null : bands.child; v != null; v = v.next, k++) {
+                        if (v.has("withinM")) {
+                            values.put(BAND_WITHIN + k, v.getDouble("withinM"));
+                        }
+                        values.put(BAND_EVERY + k, (double) v.getInt("every"));
                     }
                     Map<String, Double> before = tuning.putIfAbsent(p, Collections.unmodifiableMap(values));
                     if (before != null && !before.equals(values)) {
@@ -119,7 +135,24 @@ public final class TickProfiles {
         if (t.isEmpty() && profile.equals(TickProfile.of(base))) {
             return base;
         }
-        return base.withTicks(profile).withTuning(t);
+        Map<String, Double> plain = new LinkedHashMap<>();
+        java.util.List<Double> within = new java.util.ArrayList<>();
+        java.util.List<Integer> every = new java.util.ArrayList<>();
+        for (Map.Entry<String, Double> e : t.entrySet()) {
+            if (e.getKey().startsWith(BAND_WITHIN)) {
+                within.add(e.getValue());
+            } else if (e.getKey().startsWith(BAND_EVERY)) {
+                every.add((int) Math.round(e.getValue()));
+            } else {
+                plain.put(e.getKey(), e.getValue());
+            }
+        }
+        PhysicsParams p = base.withTicks(profile).withTuning(plain);
+        if (!every.isEmpty()) {
+            p = p.withAiBands(within.stream().mapToDouble(Double::doubleValue).toArray(),
+                    every.stream().mapToInt(Integer::intValue).toArray());
+        }
+        return p;
     }
 
     private static String readResource(String path) {

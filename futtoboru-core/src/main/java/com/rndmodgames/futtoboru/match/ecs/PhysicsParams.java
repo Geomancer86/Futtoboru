@@ -240,6 +240,15 @@ public final class PhysicsParams {
         return p.validate();
     }
 
+    /** E-19e: a copy with the AI's perception and decision rates by distance to the ball (see {@code AiParams}). */
+    public PhysicsParams withAiBands(double[] withinM, int[] every) {
+        PhysicsParams p = copy();
+        p.ai = shallow(ai, new AiParams());
+        p.ai.bandWithinM = withinM.clone();
+        p.ai.bandEvery = every.clone();
+        return p.validate();
+    }
+
     private static void set(PhysicsParams p, String path, double value) {
         try {
             Object target = p;
