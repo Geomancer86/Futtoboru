@@ -199,7 +199,7 @@ class LawsWorldTest {
      * update only in a PR that changes laws, officials, action, ball or body physics on purpose (and bump
      * EcsMatchEngine.ENGINE_VERSION).
      */
-    static final long GOLDEN_LAWS_MATCH = 0x6eedd088dc88f354L; // E-20 (ecs-0.8): injury rate cut to a fifth
+    static final long GOLDEN_LAWS_MATCH = 0xe2404ebc93ac65d5L; // FIX-CORNERS (ecs-0.13): balls turn off bodies in their path
 
     @Test
     void scriptedMatchUnderTheLawsIsDeterministicAndPinned() {
