@@ -15,7 +15,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane: QOL-13 sort and filter on the job board, match history and the gate book (PARITY mid; December plan exhausted) | WORKSTATION | `ws/QOL-13` | 2026-12-02 |
 | WS lane: QOL-14 the letter tray: search inside it, file a letter away | WORKSTATION | `ws/QOL-14` | 2026-12-02 |
 | WS lane: RET-02g the world's April: AI clubs decide through RetainedAdvice; "Not retained elsewhere"; committee memory for a decision against advice | WORKSTATION | `ws/RET-02g` | 2026-12-02 |
-| WS fix: FIX-RED5 develop: RecruitmentGameTests "a second save is the same text"; EconomySeasonTests £0.75 unexplained (old-westminsters), class ~8 min untagged | WORKSTATION | `ws/FIX-RED5` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 
