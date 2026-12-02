@@ -80,6 +80,9 @@ public class Club implements Serializable {
      */
     private ClubCommittee committee;
 
+    /** FAN-01: the supporters' mood and its last causes ({@code engine.fans.Supporters}); optional in saves. */
+    private SupportersMood supporters;
+
     /** G-09: the club's training ({@code engine.training.Training#of}); optional in saves. */
     private ClubTraining training;
     
@@ -347,6 +350,15 @@ public class Club implements Serializable {
 
     public void setCommittee(ClubCommittee committee) {
         this.committee = committee;
+    }
+
+    /** FAN-01: the supporters' mood, or null before the first weekly judgement. */
+    public SupportersMood getSupporters() {
+        return supporters;
+    }
+
+    public void setSupporters(SupportersMood supporters) {
+        this.supporters = supporters;
     }
 
     /** G-09: the training (week plan, intensity, special weeks, reports), or null before the first game day. */

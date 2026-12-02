@@ -94,7 +94,7 @@ public final class WeeklyPaper {
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
                 "paper_tp_big_win", "paper_tp_derby", "paper_gates", "paper_gate_row", "paper_gate_total",
-                "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_elsewhere",
+                "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere",
                 "paper_else_signing", "paper_else_dismissed", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_authority", "paper_authority_row", "msg_date"));
         for (int d = 1; d <= 7; d++) {
@@ -415,6 +415,10 @@ public final class WeeklyPaper {
             CommitteeMover mover = c.getMovers().get(0);
             out.append(t("paper_committee_why", t("committee_mover_" + mover.getCause(), moverMatch(own, mover))))
                     .append('\n');
+        }
+        if (own.getSupporters() != null) { // FAN-01
+            out.append(t("paper_supporters",
+                    com.rndmodgames.futtoboru.engine.fans.Supporters.line(own.getSupporters(), 2))).append('\n');
         }
     }
 
