@@ -971,5 +971,236 @@
       "https://en.wikipedia.org/wiki/Johnny_Darroch"
     ],
     "notes": "R-81: Johnny Darroch page is in both the Sheffield Wednesday and Bury categories; the extract names no club, so probable"
+  },
+  {
+    "keep": "bernard-battles-1865",
+    "drop": "barney-battles-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barney_Battles"
+    ],
+    "squads": [
+      {
+        "season": "1897-98",
+        "club": "liverpool"
+      }
+    ],
+    "notes": "R-79: one man. The only Barney/Bernard Battles of the 1890s is Barney Battles Sr. (1875-1905, Scottish international); Jr. was born in 1905. Both records carry the birth 1875-01-13. Conflict to settle by hand: R-45 puts the man at Dundee in 1897-98, R-65 at Liverpool.",
+    "applied": true
+  },
+  {
+    "keep": "bernard-battles-1865",
+    "drop": "barney-battles-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barney_Battles",
+      "https://en.wikipedia.org/wiki/1899_Scottish_Cup_final"
+    ],
+    "squads": [
+      {
+        "season": "1898-99",
+        "club": "celtic"
+      },
+      {
+        "season": "1899-1900",
+        "club": "celtic"
+      }
+    ],
+    "notes": "R-79: the Celtic man of the 1899 Scottish Cup final: Sr. is the only Battles of the time (Jr. born 1905).",
+    "applied": true
+  },
+  {
+    "keep": "tommy-niblo-1865",
+    "drop": "tom-niblo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Niblo"
+    ],
+    "squads": [
+      {
+        "season": "1899-1900",
+        "club": "newcastle-united"
+      }
+    ],
+    "notes": "R-79: Thomas Bruce Niblo, born 24 Sep 1878 Dunfermline; Newcastle United 1898-1902 and 1907-08 (his page); the squad entry is Newcastle 1899-1900.",
+    "applied": true
+  },
+  {
+    "keep": "tommy-niblo-1865",
+    "drop": "tommy-niblo-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Niblo"
+    ],
+    "squads": [
+      {
+        "season": "1901-02",
+        "club": "aston-villa"
+      },
+      {
+        "season": "1902-03",
+        "club": "aston-villa"
+      }
+    ],
+    "notes": "R-79: Niblo was at Aston Villa 1902-04 (his page); the 1901-02 Villa entry is the same man named on the page for that season (he joined in 1902, so the entry may belong to 1902-03 only).",
+    "applied": true
+  },
+  {
+    "keep": "john-campbell-1865-2",
+    "drop": "johnny-campbell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1877)"
+    ],
+    "squads": [
+      {
+        "season": "1898-99",
+        "club": "rangers"
+      },
+      {
+        "season": "1899-1900",
+        "club": "rangers"
+      },
+      {
+        "season": "1900-01",
+        "club": "rangers"
+      },
+      {
+        "season": "1901-02",
+        "club": "rangers"
+      }
+    ],
+    "notes": "R-79: John Campbell, born 2 Oct 1877 Glasgow: Rangers 1898-1902, Hibernian 1903-05, four Scotland caps 1899-1901 (his page; the 11-0 v Ireland of 23 Feb 1901 is the R-67 cap of johnny-campbell-1865). john-campbell-1872 is the Celtic/Aston Villa man and his page has no Rangers spell: the three Rangers caps of 1899 that R-61 put on john-campbell-1872 (18 Mar v Wales, 25 Mar v Ireland, 8 Apr v England) belong to this Rangers man (see the note corrections of R-79).",
+    "applied": true
+  },
+  {
+    "keep": "harry-johnson-1876",
+    "drop": "harry-johnson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Johnson_(footballer,_born_1876)",
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    ],
+    "squads": [
+      {
+        "season": "1898-99",
+        "club": "sheffield-united"
+      },
+      {
+        "season": "1900-01",
+        "club": "sheffield-united"
+      },
+      {
+        "season": "1901-02",
+        "club": "sheffield-united"
+      }
+    ],
+    "notes": "R-79: Harry Johnson of Sheffield United (inside forward of the 1899 final; his page has no other Johnson at the club).",
+    "applied": true
+  },
+  {
+    "keep": "harry-johnson-1876",
+    "drop": "william-johnson-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Johnson_(footballer,_born_1876)"
+    ],
+    "squads": [
+      {
+        "season": "1897-98",
+        "club": "sheffield-united"
+      },
+      {
+        "season": "1902-03",
+        "club": "sheffield-united"
+      }
+    ],
+    "notes": "R-79: Harry Johnson is William Harrison Johnson (his page: full name William Harrison Johnson, Sheffield United from 1895, 242 League games). The London Hearts line-up of 1897-98 prints \"William Johnson\" at Sheffield United; no second Johnson is known at the club, but the match page was not re-read, so probable."
+  },
+  {
+    "keep": "george-arthur-bridgett-1882",
+    "drop": "arthur-bridgett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Bridgett"
+    ],
+    "squads": [
+      {
+        "season": "1902-03",
+        "club": "stoke"
+      }
+    ],
+    "notes": "R-79: Arthur Bridgett (Stoke, then Sunderland; England 1908-09 caps staged by R-79 on george-arthur-bridgett-1882).",
+    "applied": true
+  },
+  {
+    "keep": "benjamin-warren-1879",
+    "drop": "ben-warren-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben_Warren_(footballer)"
+    ],
+    "squads": [
+      {
+        "season": "1902-03",
+        "club": "derby-county"
+      }
+    ],
+    "notes": "R-79: Ben Warren of Derby County (the 1902-03 FA Cup final XI), later Chelsea; England caps 1906-11.",
+    "applied": true
+  },
+  {
+    "keep": "joe-bache-1880",
+    "drop": "joe-bache-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Bache"
+    ],
+    "squads": [
+      {
+        "season": "1900-01",
+        "club": "aston-villa"
+      },
+      {
+        "season": "1901-02",
+        "club": "aston-villa"
+      },
+      {
+        "season": "1902-03",
+        "club": "aston-villa"
+      }
+    ],
+    "notes": "R-79: Joe Bache of Aston Villa (born 8 Feb 1880 per the staged record), England caps 1903-11.",
+    "applied": true
+  },
+  {
+    "keep": "vivian-woodward-1865",
+    "drop": "vivian-woodward-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vivian_Woodward"
+    ],
+    "squads": [
+      {
+        "season": "1900-01",
+        "club": "tottenham-hotspur"
+      }
+    ],
+    "notes": "R-79: Vivian Woodward of Tottenham (b. 3 Jun 1879); his Spurs career begins in 1901, so the 1900-01 entry (R-74) may be early; no other Woodward at the club."
+  },
+  {
+    "keep": "jimmy-windridge-1882",
+    "drop": "jimmy-windridge-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Windridge"
+    ],
+    "squads": [
+      {
+        "season": "1902-03",
+        "club": "small-heath"
+      }
+    ],
+    "notes": "R-79: Jimmy Windridge, born 21 Oct 1882, began at Small Heath (1902-05) before Chelsea; id jimmy-windridge-1882 is created by R-79 (apply after the fold)."
   }
 ]

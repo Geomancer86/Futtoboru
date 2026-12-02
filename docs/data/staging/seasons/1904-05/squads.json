@@ -1,0 +1,530 @@
+[
+  {
+    "club": "aston-villa",
+    "players": [
+      "billy-george-1865",
+      "billy-brawn-1865",
+      "joe-bache-1880",
+      "billy-garraty-1865",
+      "alex-leake-1865-2",
+      "freddie-miles-1865",
+      "joe-pearson-1865",
+      "jack-windmill-1865",
+      "harry-hampton-1865",
+      "albert-hall-1865",
+      "howard-spencer-1875",
+      "albert-wilkes-1865",
+      "billy-matthews-1865",
+      "josiah-gray-1865",
+      "walter-brown-1865-2",
+      "alf-wood-1865-3",
+      "willie-clarke-1865",
+      "albert-evans-1865",
+      "micky-noon-1865",
+      "george-johnson-1865",
+      "jimmy-cantrell-1865",
+      "harry-cooch-1865",
+      "mart-watkins-1865-2",
+      "watty-corbett-1865"
+    ],
+    "notes": "R-82: Wikipedia season page appearance list (no table: names, flags, apps; positions not given); manager George Ramsay, Howard Spencer and Joe Bache shared the captaincy; the page lists Freddie Miles as Alf Miles (the 1905 Cup final page prints Alf Miles, Bert Hall for Albert Hall). Plus the 1905 FA Cup final XI (15 April 1905). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season, https://en.wikipedia.org/wiki/1905_FA_Cup_final",
+    "ground": "villa-park"
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "john-edmondson-1865",
+      "jack-hillman-1865",
+      "james-buchan-1865-2",
+      "herbert-burgess-1883",
+      "tommy-hynds-1865",
+      "george-dorsett-1865",
+      "jimmy-bannister-1865",
+      "frank-booth-1865",
+      "billie-gillespie-1865",
+      "lot-jones-1865",
+      "billy-meredith-1874",
+      "irvine-thornley-1865",
+      "sandy-turnbull-1865",
+      "john-christie-1865-2",
+      "sammy-frost-1865",
+      "george-livingstone-1865-3",
+      "billy-holmes-1865",
+      "willie-mcoustra-1865",
+      "joe-moffatt-1865-2",
+      "frank-norgrove-1865",
+      "frank-pearson-1865",
+      "fred-threlfall-1865"
+    ],
+    "notes": "R-82: Manchester City (club id ardwick): Wikipedia season page table (League + FA Cup apps; manager Tom Maley, home ground Hyde Road; captain not stated). Skipped as not full names: R. Dearden and McMahon. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season",
+    "ground": "hyde-road"
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "nat-robinson-1865",
+      "john-glover-1865-2",
+      "ambrose-hartwell-1865",
+      "frank-stokes-1865-2",
+      "billy-beer-1865",
+      "jack-bird-1865",
+      "jim-dougherty-1865",
+      "harry-howard-1865-2",
+      "alfred-sellman-1865",
+      "walter-wigmore-1865-2",
+      "oakey-field-1865",
+      "benny-green-1865",
+      "charles-harvey-1865",
+      "billy-jones-1865",
+      "thomas-jones-1865",
+      "bob-mcroberts-1865",
+      "charlie-tickle-1865",
+      "freddie-wilcox-1865",
+      "jimmy-windridge-1865"
+    ],
+    "notes": "R-82: Small Heath: Wikipedia season page table (League + FA Cup apps; secretary-manager Alf Jones; captain and nationality not stated); ground printed Coventry Road, staged as muntz-street. Charlie Athersmith skipped (0 total apps in the table; the page text disagrees with its own row). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season",
+    "ground": "muntz-street"
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "john-carlin-1865",
+      "tom-chorlton-1865",
+      "jack-cox-1865",
+      "ned-doig-1866",
+      "billy-dunlop-1865-2",
+      "george-fleming-1865",
+      "jimmy-garside-1865",
+      "arthur-goddard-1865",
+      "joe-hewitt-1865",
+      "jack-hughes-1865-2",
+      "george-latham-1881",
+      "dickie-morris-1865",
+      "david-murray-1865",
+      "jack-parkinson-1865-2",
+      "maurice-parry-1865",
+      "alex-raisbeck-1865",
+      "sam-raybould-1865",
+      "robbie-robinson-1865",
+      "alf-west-1865",
+      "charlie-wilson-1865"
+    ],
+    "notes": "R-82: Liverpool: Wikipedia season page table (total apps; manager Tom Watson; captain not stated). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season",
+    "ground": "anfield"
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "arthur-box-1865",
+      "harry-cotton-1865",
+      "william-cope-1865",
+      "james-hamilton-1865-4",
+      "thomas-reaney-1865",
+      "william-bradbury-1865",
+      "albert-cook-1865",
+      "harry-croxton-1865",
+      "joseph-holyhead-1865",
+      "vic-horrocks-1865",
+      "ben-jones-1865",
+      "sam-whittingham-1865",
+      "dick-allman-1865",
+      "george-bowen-1865-2",
+      "adrian-capes-1865-2",
+      "robert-carter-1865",
+      "bert-eardley-1865",
+      "william-loverseed-1865",
+      "harry-mountford-1865",
+      "george-price-1865",
+      "enoch-rowley-1865",
+      "william-thomas-1865-2",
+      "edward-williams-1865",
+      "ernest-mullineux-1865",
+      "dick-evans-1865",
+      "tom-simpson-1865"
+    ],
+    "notes": "R-82: Burslem Port Vale: Wikipedia season page table (total apps; manager-secretary Sam Gleaves; captain not stated; Athletic Ground, Cobridge); includes the three men marked departed. Skipped: W. Edwards (initial). Flags blank for Thomas Reaney, Enoch Rowley, William Thomas, Edward Williams and Tom Simpson. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season",
+    "ground": "athletic-ground-cobridge"
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "harry-moger-1865-2",
+      "bob-valentine-1865",
+      "tommy-blackstock-1865",
+      "bob-bonthron-1865",
+      "john-fitchett-1865",
+      "vince-hayes-1865",
+      "dick-holden-1865",
+      "alex-bell-1865",
+      "alex-downie-1865",
+      "dick-duckworth-1865",
+      "billy-griffiths-1865",
+      "charlie-roberts-1865",
+      "sandy-robertson-1865",
+      "jack-allan-1865",
+      "tommy-arkesden-1865",
+      "clem-beddow-1865",
+      "billy-grassam-1865-2",
+      "william-hartwell-1865",
+      "george-lyons-1865",
+      "charles-mackie-1865-2",
+      "jack-peddie-1865-2",
+      "alex-robertson-1865-4",
+      "alf-schofield-1865-2",
+      "harry-williams-1865-2",
+      "dick-wombwell-1865"
+    ],
+    "notes": "R-82: Manchester United (club id newton-heath): Wikipedia season page squad table (League + FA Cup apps; manager Ernest Mangnall; Bank Street ground; captain Jack Peddie). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season",
+    "ground": "bank-street-clayton"
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "jack-parkinson-1865",
+      "tom-wolstenholme-1865",
+      "edgar-chadwick-1865-2",
+      "jack-scott-1865",
+      "bob-birkett-1865",
+      "edward-threlfall-1865",
+      "arthur-hull-1865",
+      "robert-hogg-1865",
+      "hugh-morgan-1865-3",
+      "marshall-mcewan-1865",
+      "john-waddington-1865",
+      "alfie-kearns-1865-2",
+      "tom-pratt-1865",
+      "lawrence-cook-1865",
+      "alfred-jolly-1865",
+      "joe-dorrington-1865",
+      "bob-crewdson-1865",
+      "alfred-gittins-1865",
+      "fred-heywood-1865-2",
+      "john-jones-1865",
+      "james-reilly-1865"
+    ],
+    "notes": "R-82: Blackpool: Wikipedia season page appearance table (League + FA Cup apps; no manager, captain, positions or nationalities on the page; Bloomfield Road is the club's permanent home from the start of 1901-02 per the Bloomfield Road page). Skipped: W. Lowe and J. Gow (initials). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season",
+    "ground": "bloomfield-road"
+  },
+  {
+    "club": "hull-city",
+    "players": [
+      "george-cook-1865-2",
+      "jimmy-whitehouse-1865-2",
+      "mark-andrews-1865",
+      "george-brooks-1865",
+      "michael-carney-1865",
+      "harry-davies-1865-2",
+      "walter-goodin-1865",
+      "tom-jones-1865",
+      "ambrose-langley-1865-2",
+      "joe-leiper-1865",
+      "bill-martin-1865",
+      "andrew-raisbeck-1865-2",
+      "billy-thornton-1865",
+      "fred-wolfe-1865",
+      "peter-howe-1865",
+      "oscar-mackrill-1865",
+      "jack-manning-1865",
+      "george-rushton-1865-2",
+      "george-spence-1865",
+      "harry-wilkinson-1865-2"
+    ],
+    "notes": "R-82: Hull City's first season (friendlies and the FA Cup only; not yet in the League): Wikipedia season page squad table (name, position, nationality; no appearances printed; captain Tom Jones; no manager). First match 1 September 1904 at the Boulevard, Hull F.C.'s ground. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season, https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+    "ground": "the-boulevard-hull"
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "jimmy-lawrence-1865",
+      "andrew-mccombie-1876",
+      "jack-carr-1865",
+      "alex-gardner-1865",
+      "andy-aitken-1865",
+      "peter-mcwilliam-1865",
+      "jock-rutherford-1865",
+      "james-howie-1865-2",
+      "bill-appleyard-1865",
+      "colin-veitch-1865",
+      "bert-gosnell-1880"
+    ],
+    "notes": "R-82: Newcastle United: the XI named on the 1905 FA Cup final page (15 April 1905; manager Frank Watt, captain Colin Veitch). Not a full squad. Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1905_FA_Cup_final",
+    "ground": "st-james-park-newcastle"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "jack-taylor-1865",
+      "walter-balmer-1865",
+      "jack-crelley-1865",
+      "jimmy-settle-1875",
+      "walter-abbott-1865-2",
+      "jack-sharp-1865",
+      "tom-booth-1874",
+      "sandy-young-1865",
+      "bob-balmer-1865",
+      "harry-makepeace-1865",
+      "thomas-mcdermott-1865-3",
+      "harold-hardman-1882",
+      "billy-scott-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players",
+    "ground": "goodison-park"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "dick-jackson-1865",
+      "james-farquhar-1865",
+      "billy-hogg-1865",
+      "jimmy-watson-1865",
+      "jimmy-gemmell-1865",
+      "dusty-rhodes-1865",
+      "arthur-bridgett-1865-2",
+      "george-holley-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players",
+    "ground": "roker-park"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "walter-bennett-1865",
+      "arthur-brown-1865",
+      "william-foulke-1874",
+      "rab-howell-1865",
+      "harry-johnson-1876",
+      "john-lang-1865",
+      "joe-lievesley-1865",
+      "bert-lipsham-1865",
+      "ernest-needham-1873"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players",
+    "ground": "bramall-lane"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "bill-bartlett-1865",
+      "frank-bradshaw-1865",
+      "harry-burton-1865",
+      "harry-chapman-1865",
+      "tommy-crawshaw-1865",
+      "harry-davis-1873"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+    "ground": "owlerton-hillsborough"
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "bob-crompton-1865",
+      "fred-blackburn-1865",
+      "sammy-mcclure-1865",
+      "arnie-whittaker-1865",
+      "willie-mciver-1865",
+      "adam-bowman-1865",
+      "billy-bradshaw-1865",
+      "bob-evans-1865",
+      "sam-wolstenholme-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players",
+    "ground": "ewood-park"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "walter-white-1865",
+      "sam-marsh-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
+    "ground": "burnden-park"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "peter-mcbride-1877",
+      "harry-wilcox-1865-2",
+      "dicky-bond-1865",
+      "percy-smith-1865",
+      "james-wilson-1865-3"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players",
+    "ground": "deepdale"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "john-dick-1865",
+      "jimmy-jackson-1865-2",
+      "archie-cross-1865",
+      "jimmy-ashcroft-1865",
+      "tommy-briercliffe-1865",
+      "bill-gooing-1865",
+      "tim-coleman-1865",
+      "roddy-mceachrane-1865",
+      "percy-sands-1865",
+      "archie-gray-1865",
+      "david-neave-1865",
+      "charlie-satterthwaite-1865-2"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players",
+    "ground": "manor-ground-plumstead"
+  },
+  {
+    "club": "notts-county",
+    "players": [
+      "percy-humphreys-1880",
+      "albert-iremonger-1865",
+      "teddy-emberton-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players",
+    "ground": "trent-bridge"
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "horace-pike-1869",
+      "frank-forman-1865",
+      "alf-spouncer-1865",
+      "grenville-morris-1877",
+      "harry-linacre-1865",
+      "sammy-timmins-1865",
+      "billy-shearman-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players",
+    "ground": "city-ground-nottingham"
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "billy-annis-1865",
+      "tom-baddeley-1865-2",
+      "jackery-jones-1865",
+      "tommy-lunn-1865",
+      "jack-miller-1865",
+      "billy-wooldridge-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players",
+    "ground": "molineux"
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "david-smith-1865-3",
+      "andy-davidson-1865",
+      "joseph-cassidy-1865-2",
+      "abraham-jones-1865",
+      "tim-williamson-1884",
+      "john-hogg-1865-2",
+      "sam-aitken-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players",
+    "ground": "ayresome-park"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "jesse-pennington-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players",
+    "ground": "the-hawthorns"
+  },
+  {
+    "club": "stoke",
+    "players": [
+      "tom-holford-1865",
+      "james-bradley-1865",
+      "george-baddeley-1865",
+      "charlie-burgess-1865",
+      "leigh-richmond-roose-1865",
+      "alf-smith-1865-2",
+      "mart-watkins-1865",
+      "albert-sturgess-1865",
+      "ross-fielding-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players",
+    "ground": "victoria-ground"
+  },
+  {
+    "club": "bury",
+    "players": [
+      "george-ross-1865",
+      "jack-plant-1871",
+      "archie-montgomery-1865-2",
+      "joe-leeming-1865",
+      "charles-sagar-1865",
+      "billy-wood-1865",
+      "billy-richards-1865",
+      "frank-thorpe-1865",
+      "john-johnston-1865",
+      "jimmy-lindsay-1865-2"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bury_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players",
+    "ground": "gigg-lane"
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "fred-barron-1865",
+      "arthur-bell-1865",
+      "arthur-dixon-1865",
+      "billy-green-1865",
+      "doug-macfarlane-1865",
+      "hugh-moffat-1865",
+      "dick-smith-1865-2"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players",
+    "ground": "turf-moor"
+  },
+  {
+    "club": "bristol-city",
+    "players": [
+      "billy-jones-1865-2",
+      "peter-chambers-1865",
+      "harry-clay-1865",
+      "billy-tuft-1865",
+      "dick-wombwell-1865-2",
+      "sam-gilligan-1865",
+      "arthur-spear-1865",
+      "harry-thickett-1865-2"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players",
+    "ground": "ashton-gate"
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "alf-nelmes-1865",
+      "bert-morley-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players",
+    "ground": "blundell-park"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "george-fraser-1865",
+      "corkie-blow-1865",
+      "tommy-wield-1865",
+      "william-watson-1865-2",
+      "richard-hood-1865",
+      "billy-simpson-1865",
+      "freddy-simpson-1865",
+      "dennis-odonnell-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players",
+    "ground": "sincil-bank"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "walter-robinson-1865",
+      "bob-pollock-1865",
+      "james-blessington-1865-2",
+      "billy-bannister-1865",
+      "jimmy-durrant-1865"
+    ],
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players",
+    "ground": "filbert-street"
+  }
+]

@@ -328,3 +328,5 @@
 - 2026-12-02 · CLAIM · ws/CAL-01b, ws/MD-02-viewer1 (D45), ws/RET-02a.
 - 2026-12-02 · BUG · found in the sitting-1c launch log: every generated player is aged 20 at a new game (also in the 4fdd58f6 log); PersonGenerator draws 16-45, so something later overrides or misreads. CLAIM ws/FIX-AGES (Opus).
 - 2026-12-02 · MERGE · R-81 @ d2e693dd, folded (318 corrections, 1 merge) · English births; validate 0 errors. CLAIM R-83 Hearts 1904-14.
+- 2026-12-02 · MERGE · R-79 @ 24582af6, folded (105 corrections, 9 merges) · Home Championship 1906-14: British internationals complete 1888-1914; validate 0 errors. CLAIM R-84 Spain 2. Queued R-85, R-86.
+- 2026-12-02 · MERGE · R-82 @ a7393cdb, folded (9 corrections) · seasons 1903-05; validate 0 errors. NOTE: lane used curl only to probe ~80 Wikipedia URLs for existence (no content used); brief already says fetch tool only. CLAIM R-85 identity fixes + births.
