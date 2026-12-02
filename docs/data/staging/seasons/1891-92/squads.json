@@ -808,5 +808,60 @@
       "ernest-nuttall-1865"
     ],
     "notes": "Midland League 11th. FA Cup 1st qualifying round v Small Heath 3 Oct 1891: scorers Nuttall and 'Herrod' (https://leicestershirefootballarchive.com/wp-content/uploads/2025/04/1891-92-FA-Cup.pdf); Herrod = Bob Herrod (signed Sept 1891, Wikipedia), identity by name only. Played at Aylestone Road (Grace Road) before Filbert Street (Oct 1891)."
+  },
+  {
+    "club": "corinthians",
+    "players": [
+      "gh-cotterill-1868",
+      "arthur-henfrey-1867",
+      "arthur-dunn-1860-2",
+      "anthony-hossack-1867",
+      "w-winckworth-1870",
+      "r-gosling-1868",
+      "rupert-sandilands-1868"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "kilmarnock",
+    "ground": "rugby-park-1877",
+    "players": [
+      "james-campbell-1869",
+      "david-mcpherson-1872",
+      "james-orr-1871"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "mossend-swifts",
+    "ground": "mossend-park",
+    "players": [
+      "david-ellis-1865"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "old-etonians",
+    "players": [
+      "arthur-dunn-1860-2",
+      "r-gosling-1868"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "queens-park",
+    "ground": "hampden-park-1884",
+    "players": [
+      "thomas-robertson-1863",
+      "walter-arnott-1861",
+      "william-gulliland-1871",
+      "donald-sillars-1868",
+      "thomas-waddell-1870",
+      "william-sellar-1864",
+      "andrew-baird-1866",
+      "william-lambie-1873",
+      "james-hamilton-1869"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
   }
 ]

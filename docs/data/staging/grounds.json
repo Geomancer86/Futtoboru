@@ -975,5 +975,35 @@
       "https://en.wikipedia.org/wiki/Gresty_Road"
     ],
     "notes": "R-23: capacity, landlord and rent not given. The present Gresty Road opened 1906 (10,153 all-seated today)."
+  },
+  {
+    "id": "rugby-park-1877",
+    "name": "Rugby Park (old)",
+    "opened": 1872,
+    "description": "Kilmarnock's ground off Dundonald Road: named Rugby Park in November 1872, left in April 1874 for The Grange, back at about the same field in December 1877 and used until 1899, when the club moved to the present site; the old field is now under Charles Street. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rugby_Park"
+    ],
+    "notes": "R-29: The Grange 1874-76 and 1877 and Holm Quarry (single games) were the other early venues; Wards Park is thought the earliest. Capacity, landlord and rent not stated."
+  },
+  {
+    "id": "mossend-park",
+    "name": "Mossend Park",
+    "opened": 1888,
+    "description": "Mossend Swifts' ground in the West Lothian shale village of Mossend from 1888 until the 1903 merger; the club played at Burnvale Park before. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
+    ],
+    "notes": "R-29: no capacity, landlord or rent found."
+  },
+  {
+    "id": "cresswell-park",
+    "name": "Cresswell Park",
+    "opened": 1887,
+    "description": "Dumfries ground of Queen of the South Wanderers 1887-89 (after Nunholm 1879-86 and Caledonian Park 1886-87); the club was expelled by the Scottish FA in 1889. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Queen_of_the_South_Wanderers_F.C."
+    ],
+    "notes": "R-29: no capacity found."
   }
 ]

@@ -135,5 +135,61 @@
       "claude-lambie-1868"
     ],
     "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188903161.html, https://londonhearts.com/scores/games/188905041.html"
+  },
+  {
+    "club": "corinthians",
+    "players": [
+      "william-moon-1868",
+      "percy-walters-1863",
+      "arthur-walters-1864",
+      "fred-dewhurst-1863",
+      "harry-daft-1866",
+      "harry-hammond-1865",
+      "tinsley-lindley-1865",
+      "charles-wreford-brown-1866"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "mossend-swifts",
+    "players": [
+      "robert-boyd-1867"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "oxford-university",
+    "players": [
+      "harry-hammond-1865",
+      "charles-wreford-brown-1866"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "queen-of-the-south-wanderers",
+    "ground": "cresswell-park",
+    "players": [
+      "david-calderhead-1864"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "queens-park",
+    "ground": "hampden-park-1884",
+    "players": [
+      "thomas-robertson-1863",
+      "robert-smellie-1867",
+      "walter-arnott-1861",
+      "william-berry-1867",
+      "allan-stewart-1865"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "ulster",
+    "players": [
+      "james-watson-1855"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
   }
 ]
