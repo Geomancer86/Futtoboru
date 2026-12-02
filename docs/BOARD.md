@@ -26,8 +26,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PT-FIX-MENU-GOALS (playtest top-3 #1, D31): main-menu top-bar goal art has skewed perspective — fix (MainMenuManager + menu art) | WORKSTATION | `ws/PT-FIX-MENU-GOALS` | 2026-12-02 |
 | DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
 | DELEG-01 (producer HIGH): build the INBOX_DELEGATION December slice — Recruitment + Friendly categories, InboxDelegate.choose chooser (word+stars), on-letter "Hand to…" + standing policy, answered-thread stamp, Responsibilities card on person page; additive, no save bump; player path only | WORKSTATION | `ws/DELEG-01` | 2026-12-02 |
-| E-19b-a ECS ContactSystem broad phase (231 pair tests/tick → grid); goldens bit-identical (D45, ENG-PROF hotspot 5) | BOOK3PRO | `b3/E-19b-a` | 2026-12-02 |
-| E-21-FACE viewer: players face their running direction, not all one way (playtest bug queued by WS for the engine session) | BOOK3PRO | `b3/E-21-FACE` | 2026-12-02 |
+| E-19b-c ECS PerceptionSystem: snapshot copy only when read, cheaper noise calls; bit-identical (ENG-PROF hotspot 3) | BOOK3PRO | `b3/E-19b-c` | 2026-12-02 |
+| E-21-PUSH engine: downed/injured men are not pushed or run through (playtest bug queued by WS); goldens re-pinned on purpose | BOOK3PRO | `b3/E-21-PUSH` | 2026-12-02 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 
