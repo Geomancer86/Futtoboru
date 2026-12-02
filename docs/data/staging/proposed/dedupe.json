@@ -6456,5 +6456,25 @@
     ],
     "notes": "PM (R-199 flag): same River Plate forward Oscar Más, born 1946.",
     "applied": true
+  },
+  {
+    "keep": "uli-hoeness-1952",
+    "drop": "uli-hoene-1952",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uli_Hoene%C3%9F"
+    ],
+    "notes": "PM (R-201 flag): Uli Hoeneß, same birth 5 Jan 1952; the second id is a transliteration slip.",
+    "applied": true
+  },
+  {
+    "keep": "dino-zoff-1942",
+    "drop": "dino-zoff-italy-euro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dino_Zoff"
+    ],
+    "notes": "PM (R-201 flag): Dino Zoff, born 28 Feb 1942; the Euro placeholder is the same man.",
+    "applied": true
   }
 ]

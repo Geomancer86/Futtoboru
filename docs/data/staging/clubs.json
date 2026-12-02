@@ -12920,5 +12920,41 @@
       "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
     ],
     "notes": "R-199: founded 20 September 1947 in Huaral from a neighbourhood team formed by young men who met at Nicolás Pintado's home and called themselves 'Club Unión' because most lived on Unión Street. Ground Estadio Julio Lores Colán, 6,000, named after Julio Lores, who played for Peru at the 1930 World Cup. Peruvian champions in 1976 (first title, the first club outside Lima and Callao to win) and 1989, runner-up in 1974. Copa Libertadores: the page says it qualified in 1975 and 1977 'after winning the First Division' and went out in the first round both times (the 1975 first round group 5: Universitario, Peñarol, Montevideo Wanderers, Unión Huaral last on 3 points; 1977 group 5: second with 6 points, Portuguesa first), reaching the second round in 1990. The champion list read for 1975 names Alianza Lima as 1975 champion, so the page's qualification wording is unsure for 1975."
+  },
+  {
+    "id": "saint-etienne",
+    "name": "Saint-Étienne",
+    "fullName": "AS Saint-Étienne",
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-201: French club, runners-up in the 1975-76 European Cup (0-1 v Bayern, Hampden Park, 12 May 1976; manager Robert Herbin) and French champions 1974-75 and 1975-76. Founding date not on the pages read."
+  },
+  {
+    "id": "twente",
+    "name": "Twente",
+    "fullName": "FC Twente",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_UEFA_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-201: Dutch club, runners-up in the 1974-75 UEFA Cup (0-0 and 1-5 v Gladbach; manager Antoine Kohn). Founding date not on the pages read."
+  },
+  {
+    "id": "bastia",
+    "name": "Bastia",
+    "fullName": "SEC Bastia",
+    "country": "france",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_UEFA_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-201: Corsican club, runners-up in the 1977-78 UEFA Cup (0-0 and 0-3 v PSV; manager Pierre Cahuzac); Wikidata label SC Bastia. Founding date not on the pages read."
   }
 ]

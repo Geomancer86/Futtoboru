@@ -93,5 +93,81 @@
       "danner-1865"
     ],
     "notes": "R-199: men printed in the XI or as substitutes of Intercontinental Cup 1977, first leg (played 1978) (not a full club squad). Season key follows the club's own season (1977-78)."
+  },
+  {
+    "club": "rsc-anderlecht",
+    "players": [
+      "nico-de-bree-1944",
+      "gilbert-van-binst-1951",
+      "hugo-broos-1952",
+      "johnny-dusbaba-1956",
+      "jean-thissen-1946",
+      "franky-vercauteren-1956",
+      "francois-van-der-elst-1954",
+      "arie-haan-1948",
+      "benny-nielsen-1951",
+      "ludo-coeck-1955",
+      "rob-rensenbrink-1947",
+      "jean-dockx-1941"
+    ],
+    "notes": "R-201: Raymond Goethals; XI of the 1978 Cup Winners' Cup final (4-0 v Austria Wien, Paris, 3 May 1978; Rensenbrink captain); Jean Dockx on for Vercauteren 87'. Event press-1978-0503-european-cup-winners-cup-final-1977-78-anderlecht-v-austria-wien."
+  },
+  {
+    "club": "fk-austria-wien",
+    "players": [
+      "hubert-baumgartner-1955",
+      "robert-sara-1946",
+      "erich-obermayer-1953",
+      "ernst-baumeister-1957",
+      "karl-daxbacher-1953",
+      "josef-sara-1954",
+      "thomas-parits-1946",
+      "herbert-prohaska-1955",
+      "hans-pirkner-1946",
+      "felix-gasselich-1955",
+      "julio-morales-1945",
+      "alberto-martinez-1865",
+      "fritz-drazan-1957"
+    ],
+    "notes": "R-201: Hermann Stessl; XI of the 1978 Cup Winners' Cup final (lost 0-4 to Anderlecht; Robert Sara captain); Alberto Martinez on for Daxbacher 60', Fritz Drazan on for Morales 74'. Event press-1978-0503-european-cup-winners-cup-final-1977-78-anderlecht-v-austria-wien."
+  },
+  {
+    "club": "psv-eindhoven",
+    "players": [
+      "jan-van-beveren-1948",
+      "kees-krijgh-1950",
+      "adrie-van-kraay-1953",
+      "ernie-brandts-1956",
+      "huub-stevens-1953",
+      "harry-lubse-1951",
+      "jan-poortvliet-1955",
+      "willy-van-de-kerkhof-1951",
+      "rene-van-de-kerkhof-1951",
+      "willy-van-der-kuijlen-1946",
+      "gerrie-deijkers-1946",
+      "nick-deacy-1953"
+    ],
+    "notes": "R-201: Kees Rijvers; men of the two 1978 UEFA Cup final XIs and substitute (0-0 at Bastia 26 April, 3-0 at Eindhoven 9 May 1978; Van der Kuijlen captain). Event press-1978-0509-uefa-cup-final-1977-78-psv-eindhoven-v-bastia."
+  },
+  {
+    "club": "bastia",
+    "players": [
+      "pierrick-hiard-1955",
+      "jean-louis-cazes-1951",
+      "andre-guesdon-1948",
+      "charles-orlanducci-1951",
+      "andre-burkhard-1950",
+      "felix-lacuesta-1958",
+      "jean-francois-larios-1956",
+      "claude-papi-1949",
+      "johnny-rep-1951",
+      "abdelkrim-merry-1955",
+      "yves-mariot-1948",
+      "francois-felix-1949",
+      "paul-marchioni-1955",
+      "marc-weller-1951",
+      "jean-marie-de-zerbi-1959"
+    ],
+    "notes": "R-201: Pierre Cahuzac; men of the two 1978 UEFA Cup final XIs and substitutes (lost 0-3 on aggregate; Orlanducci captain). Event press-1978-0509-uefa-cup-final-1977-78-psv-eindhoven-v-bastia."
   }
 ]

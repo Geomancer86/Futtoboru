@@ -129,7 +129,7 @@
       "rainer-zobel-1948",
       "conny-torstensson-1949",
       "franz-roth-1946",
-      "uli-hoene-1952",
+      "uli-hoeness-1952",
       "gerd-muller-1945",
       "jupp-kapellmann-1949",
       "klaus-wunder-1950",
@@ -139,5 +139,81 @@
       "hugo-robl-1865"
     ],
     "notes": "R-198: the XI and named substitutes of the European Cup final 1975 (Bayern Munich) as printed on https://en.wikipedia.org/wiki/1975_European_Cup_final."
+  },
+  {
+    "club": "dynamo-kyiv",
+    "players": [
+      "yevhen-rudakov-1942",
+      "anatoliy-konkov-1949",
+      "viktor-matviyenko-1948",
+      "mykhaylo-fomenko-1948",
+      "stefan-reshko-1947",
+      "volodymyr-troshkin-1947",
+      "vladimir-muntyan-1946",
+      "volodymyr-onyshchenko-1949",
+      "viktor-kolotov-1949",
+      "leonid-buryak-1953",
+      "oleg-blokhin-1952"
+    ],
+    "notes": "R-201: Valeriy Lobanovskyi; XI of the 1975 Cup Winners' Cup final (3-0 v Ferencvaros, Basel, 14 May 1975; Kolotov captain); no substitutes printed. Event press-1975-0514-european-cup-winners-cup-final-1974-75-dynamo-kyiv-v-ferencvaros."
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "istvan-geczi-1944",
+      "gyozo-martos-1949",
+      "miklos-pataki-1944",
+      "istvan-megyesi-1949",
+      "istvan-juhasz-1945",
+      "tibor-rab-1955",
+      "ferenc-szabo-1865",
+      "tibor-nyilasi-1955",
+      "janos-mate-1948",
+      "jozsef-mucha-1951",
+      "istvan-magyar-1955",
+      "tibor-onhausz-1955"
+    ],
+    "notes": "R-201: Jeno Dalnoki; XI of the 1975 Cup Winners' Cup final (lost 0-3 to Dynamo Kyiv, Basel; Geczi captain); Tibor Onhausz on for Nyilasi 60'. Event press-1975-0514-european-cup-winners-cup-final-1974-75-dynamo-kyiv-v-ferencvaros."
+  },
+  {
+    "club": "borussia-monchengladbach",
+    "players": [
+      "wolfgang-kleff-1946",
+      "berti-vogts-1946",
+      "ulrich-surau-1952",
+      "hans-jurgen-wittkamp-1947",
+      "rainer-bonhof-1952",
+      "uli-stielike-1954",
+      "allan-simonsen-1952",
+      "herbert-wimmer-1944",
+      "henning-jensen-1949",
+      "dietmar-danner-1950",
+      "christian-kulik-1952",
+      "karl-del-haye-1955",
+      "frank-schaffer-1952",
+      "hans-klinkhammer-1953",
+      "horst-koppel-1948",
+      "jupp-heynckes-1945"
+    ],
+    "notes": "R-201: Hennes Weisweiler; men of the two 1975 UEFA Cup final XIs and substitutes (0-0 at Dusseldorf 7 May, 5-1 at Enschede 21 May 1975; Vogts captain). Event press-1975-0521-uefa-cup-final-1974-75-borussia-monchengladbach-v-twente."
+  },
+  {
+    "club": "twente",
+    "players": [
+      "volkmar-gross-1948",
+      "kees-van-ierssel-1945",
+      "epi-drost-1945",
+      "jaap-bos-1865",
+      "frans-thijssen-1952",
+      "niels-overweg-1948",
+      "kick-van-der-vall-1946",
+      "kalle-oranen-1865",
+      "jan-jeuring-1865",
+      "theo-pahlplatz-1947",
+      "johan-zuidema-1948",
+      "eddy-achterberg-1947",
+      "arnold-muhren-1951"
+    ],
+    "notes": "R-201: Antoine Kohn; men of the two 1975 UEFA Cup final XIs and substitutes (lost 0-5 on aggregate to Gladbach; Epi Drost captain). Event press-1975-0521-uefa-cup-final-1974-75-borussia-monchengladbach-v-twente."
   }
 ]

@@ -36,3 +36,15 @@ Every tie and final with an English, Scottish, Welsh or Irish club (Leeds 1975, 
 1. Cup Winners' Cup and UEFA Cup 1974-75 to 1977-78 non-British ties round by round; Eastern European league tables 1974-78.
 2. National cup finals 1975-78 with XIs (DFB-Pokal, Copa del Rey, Coppa Italia, Coupe de France, KNVB Cup, Taca de Portugal, Belgian Cup).
 3. Euro 1976 squads page (national-team men with Wikidata births) and full club squads for Gladbach 1975-77, Bayern 1975-77, Saint-Etienne 1975-76, Juventus 1976-77.
+
+## Fold (R-201, 2026-12-02)
+- `incoming/R-201/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 199 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 109 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1974-75/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1975-76/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1976-77/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1977-78/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `udo-horsmann-1952` differs from the top-level record (top-level kept, sources/notes merged)
