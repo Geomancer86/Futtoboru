@@ -36,3 +36,17 @@ Copa Aldao: not played 1921 (Peñarol no-show), 1922 (Nacional no-show), 1925 (U
 1. Brazil, Chile and Paraguay men of the 1921-25 XIs via pt Wikipedia Copa América pages (full names), then Corinthians, Paulistano, Palestra Itália, Flamengo, Fluminense and Vasco squads with Wikidata births; Paulista and Carioca match-level line-ups.
 2. Uruguay: Peñarol, Wanderers, Universal, Lito, Liverpool, Belgrano 1915-25 men from Wikipedia player lists (es "Anexo:Jugadores"), Uruguay's 1925 Nacional tour, the FUF season pages, the Copa Aldao and Copa de Honor dates.
 3. Argentina 1921-25: El Porvenir, Tiro Federal, Belgrano de Rosario, Del Plata, Alvear, Sportivo Palermo, Dock Sud, Temperley club records; Argentine Copa de Competencia and Copa Jockey Club finals.
+
+## Fold (R-103, 2026-12-02)
+- `incoming/R-103/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 77 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 97 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921/squads.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1922/squads.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923/squads.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924/squads.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
