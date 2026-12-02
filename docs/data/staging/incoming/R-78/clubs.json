@@ -1,0 +1,310 @@
+[
+  {
+    "id": "recreativo-de-huelva",
+    "name": "Recreativo de Huelva",
+    "fullName": "Huelva Recreation Club",
+    "founded": 1889,
+    "country": "spain",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreativo_de_Huelva"
+    ],
+    "notes": "Founded 18 December 1889 as the Huelva Recreation Club for Rio Tinto Company staff and Huelva's British colony; oldest club in Spain. First president Charles Wilson Adam, driving force Dr William Alexander Mackay (president 1896-1924 except 1903). Played Sevilla on 8 March 1890. Campo del Velodromo (1892). 1906 Copa del Rey: two matches, both lost. The page records no formal rename."
+  },
+  {
+    "id": "sevilla-fc",
+    "name": "Sevilla",
+    "fullName": "Sevilla Foot-ball Club",
+    "founded": 1890,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sevilla_FC"
+    ],
+    "notes": "Founded 25 January 1890 by British expatriates; first president the Scot Edward Farquharson Johnston, first captain Hugh MacColl, first secretary Isaias White Jr. (his house at Calle Bailén 41 was the first home). Statutes registered 14 October 1905 under president José Luis Gallegos Arnosa (a registration, not a refounding, per the page). First Copa de Sevilla won 1912."
+  },
+  {
+    "id": "athletic-club",
+    "name": "Athletic Club",
+    "fullName": "Athletic Club",
+    "founded": 1898,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+    ],
+    "notes": "Club's own founding date 18 July 1898 (Juan Astorquia and six Basque students practising football at Lamiako); formalised 1901 at the Café García as 'Athletic Club' (English spelling), first president Luis Márquez, Astorquia captain, Alfred Mills vice-captain (only foreign-born founder). Absorbed Bilbao FC 24 March 1903. Copa del Rey 1903, 1904 (awarded), 1910 (UECF), 1911, 1914; lost 1905, 1906, 1913 (FECF); the 1902 Copa de la Coronación and the 1907 final were played as the combined Club Bizcaya. Grounds: Lamiako hippodrome (1901-10), Jolaseta (1910-13), San Mamés from 1913."
+  },
+  {
+    "id": "bilbao-fc",
+    "name": "Bilbao FC",
+    "fullName": "Bilbao Football Club",
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+      "https://en.wikipedia.org/wiki/Pichichi_(footballer)"
+    ],
+    "notes": "Rival Bilbao club, absorbed by Athletic on 24 March 1903 (en Athletic page); Pichichi is listed at Bilbao FC in 1910-11 on his own page, which conflicts with a 1903 absorption (probably a separate or revived side; unsure). Founding year not read."
+  },
+  {
+    "id": "fc-barcelona",
+    "name": "FC Barcelona",
+    "fullName": "Foot-Ball Club Barcelona",
+    "founded": 1899,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Barcelona",
+      "https://en.wikipedia.org/wiki/Joan_Gamper"
+    ],
+    "notes": "Founded 29 November 1899 as Foot-Ball Club Barcelona after Hans (Joan) Gamper's advertisement of 22 October 1899 in Los Deportes; meeting at the Gimnasio Solé, 11-12 founders (Swiss, Catalan, German, English). First president Walter Wild (1899-1900). Campionat de Catalunya 1901-02, 1904-05, 1908-09, 1909-10, 1910-11, 1912-13 (claim); Copa del Rey 1910 (FECF), 1912, 1913 (UECF). Camp de la Indústria from 14 March 1909. Gamper president 1908-09, 1910-13 and later."
+  },
+  {
+    "id": "rcd-espanyol",
+    "name": "Espanyol",
+    "fullName": "Sociedad Española de Football",
+    "founded": 1900,
+    "country": "spain",
+    "origin": "other",
+    "nameHistory": [
+      {
+        "name": "Club Español de Fútbol",
+        "from": 1901,
+        "to": 1909,
+        "sources": [
+          "https://en.wikipedia.org/wiki/RCD_Espanyol"
+        ]
+      },
+      {
+        "name": "Club Deportivo Español",
+        "from": 1910,
+        "to": 1911,
+        "sources": [
+          "https://en.wikipedia.org/wiki/RCD_Espanyol"
+        ]
+      },
+      {
+        "name": "Real Club Deportivo Español",
+        "from": 1912,
+        "to": 1913,
+        "sources": [
+          "https://en.wikipedia.org/wiki/RCD_Espanyol"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/RCD_Espanyol"
+    ],
+    "notes": "Founded 28 October 1900 by Ángel Rodríguez Ruiz, a University of Barcelona engineering student, as Sociedad Española de Football; Club Español de Fútbol from 1901. Won the Campionat de Catalunya 1902-03 (Copa Macaya) and 1903-04 and 1911-12. Suspended activity in 1906; refounded 27 December 1908 from X Sporting Club merged with the Spanish Jiu-Jitsu Club; Club Deportivo Español 1910 (blue and white); Real Club Deportivo Español 1912 after royal patronage. Copa del Rey finalist 1911 (lost to Athletic). The 1914 finalist FC Espanya de Barcelona is treated as a different club (fc-espanya-barcelona); the en Copa lists write 'Español' for 1911 and 'Espanya' for 1914."
+  },
+  {
+    "id": "madrid-fc",
+    "name": "Madrid FC",
+    "fullName": "Madrid Football Club",
+    "founded": 1902,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+    ],
+    "notes": "Grew out of Sky Football (1897), dissidents forming a club renamed Madrid Football Club in 1901; officially founded 6 March 1902 under a board led by Juan Padrós (Julián Palacios recognised as first president). White shirts after the English Corinthians. Presidents: Juan Padrós 1902-04, Carlos Padrós 1904-08, Adolfo Meléndez from 1908. Copa del Rey 1905, 1906, 1907, 1908; finalist 1903. Signed the Spanish federation founding agreement 4 January 1909 (Madrid page). Campo de O'Donnell from 1912. 'Real' only after 1920."
+  },
+  {
+    "id": "real-sociedad",
+    "name": "Real Sociedad",
+    "fullName": "Sociedad de Football de San Sebastián",
+    "founded": 1909,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Sociedad"
+    ],
+    "notes": "Founded 7 September 1909 (en page); the 1913 UECF finalist (lost 2-1 in the play-off to Barcelona). The 1909 Copa winner Club Ciclista de San Sebastián is a separate club (the page counts the 1909 cup in Real Sociedad's honours: unsure how). The 1905 Copa side was the San Sebastián Recreation Club. Name history before 1910 not read."
+  },
+  {
+    "id": "san-sebastian-recreation-club",
+    "name": "San Sebastián Recreation Club",
+    "fullName": "San Sebastián Recreation Club",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Copa_del_Rey"
+    ],
+    "notes": "Third team of the 1905 Copa del Rey (Madrid FC beat it 3-0 on 16 April; Athletic declined the other game). Founding year not read."
+  },
+  {
+    "id": "club-ciclista-san-sebastian",
+    "name": "Club Ciclista de San Sebastián",
+    "fullName": "Club Ciclista de San Sebastián",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey"
+    ],
+    "notes": "1909 Copa del Rey winner, 3-1 over Español de Madrid on 8 April 1909 (McGuinness, Simmons, Sena); first title. Its quarrel with invited clubs split the 1910 Copa into two competitions (en 1910 page). Founding year not read."
+  },
+  {
+    "id": "arenas-club-getxo",
+    "name": "Arenas Club",
+    "fullName": "Arenas Foot-ball Club",
+    "founded": 1909,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arenas_Club_de_Getxo"
+    ],
+    "notes": "Founded 1 July 1909 as Arenas Foot-ball Club in Las Arenas (Getxo); Club Arenas from 1912. Youth had played at Lamiako since 1901; Copa Athletic juvenile winners 1903; Campeonato Norte from 1912; moved to Jolaseta (Neguri) in 1914. Cup final 1917, winner 1919 (outside this batch). The page names no founders."
+  },
+  {
+    "id": "racing-club-irun",
+    "name": "Racing Club de Irún",
+    "fullName": "Racing Club de Irún",
+    "founded": 1908,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Uni%C3%B3n"
+    ],
+    "notes": "Founded 1908 (Real Unión page; 1907 in another reading, unsure). FECF Copa del Rey winner in 1913: 2-2 a.e.t. then 1-0 over Athletic at O'Donnell on 22-23 March (Retegui). Merged with Irún Sporting Club on 15 May 1915 to form Real Unión; played at Costorbe and Amute 1910-26."
+  },
+  {
+    "id": "irun-sporting-club",
+    "name": "Irún Sporting Club",
+    "fullName": "Irún Foot-Ball Club",
+    "founded": 1902,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Uni%C3%B3n",
+      "https://en.wikipedia.org/wiki/Royal_Spanish_Football_Federation"
+    ],
+    "notes": "Founded 1902 as Irún Foot-Ball Club, renamed Irún Sporting Club 1907 (Real Unión page). Early member of the 1909 federation (RFEF page). Lost the 1912 semi-final 4-2 to Sociedad Gimnástica. Merged with Racing Club de Irún in 1915."
+  },
+  {
+    "id": "real-union",
+    "name": "Real Unión",
+    "fullName": "Real Unión Club de Irún",
+    "founded": 1915,
+    "country": "spain",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Uni%C3%B3n"
+    ],
+    "notes": "Formed 15 May 1915 by the merger of Irún Sporting Club and Racing Club de Irún (after the 1889-1914 window; staged because the brief names it and the 1913 Copa is counted among its honours). Pichichi's page names Real Unión as the opponent of the San Mamés opening in 1913 (a pre-merger side; unsure)."
+  },
+  {
+    "id": "club-espanol-de-madrid",
+    "name": "Club Español de Madrid",
+    "fullName": "Club Español de Madrid",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1909_Copa_del_Rey"
+    ],
+    "notes": "Madrid club; its chairman Ceferino Avecilla also led the Madrid association in 1904. Awarded a disputed 1904 Copa semi-win and the final slot (the final itself scratched, Athletic awarded the cup); lost the 1909 Copa final 3-1 to Club Ciclista (Giralt), and the 1910 FECF group 3-2 to Barcelona. Not the Barcelona club Español. Founding year not read."
+  },
+  {
+    "id": "madrid-moderno",
+    "name": "Madrid-Moderno",
+    "fullName": "Madrid-Moderno",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Copa_del_Rey"
+    ],
+    "notes": "Madrid club eliminated by default in the 1904 Copa after a 5-5 draw with Español de Madrid on 19 March. Founding year not read."
+  },
+  {
+    "id": "x-sporting-club",
+    "name": "X Sporting Club",
+    "fullName": "X Sporting Club",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campionat_de_Catalunya",
+      "https://en.wikipedia.org/wiki/RCD_Espanyol"
+    ],
+    "notes": "Barcelona club, Catalan champion 1905-06, 1906-07 and 1907-08; most of Espanyol's players joined it in 1906; merged with the Spanish Jiu-Jitsu Club in December 1908 to refound Espanyol. Declined the 1908 Copa for economic reasons."
+  },
+  {
+    "id": "hispania-ac",
+    "name": "Hispania AC",
+    "fullName": "Hispania Athletic Club",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campionat_de_Catalunya"
+    ],
+    "notes": "Barcelona club of Alfons Macaya, who offered the Copa Macaya (December 1900); runner-up of the first Campionat de Catalunya 1901-02 and in 1902-03 (lost the 3-1 play-off to Espanyol). Founding year not read."
+  },
+  {
+    "id": "fc-internacional-barcelona",
+    "name": "FC Internacional",
+    "fullName": "Foot-Ball Club Internacional",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campionat_de_Catalunya"
+    ],
+    "notes": "Barcelona club: third in 1902-03, runner-up 1903-04 to 1905-06 of the Campionat de Catalunya."
+  },
+  {
+    "id": "catala-sc",
+    "name": "Català SC",
+    "fullName": "Català Sport Club",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campionat_de_Catalunya",
+      "https://en.wikipedia.org/wiki/Camp_de_la_Ind%C3%BAstria"
+    ],
+    "notes": "Barcelona club; the opponent at the opening of the Camp de la Indústria on 14 March 1909; runner-up of the 1910-11 Catalan championship."
+  },
+  {
+    "id": "fc-espanya-barcelona",
+    "name": "FC Espanya",
+    "fullName": "Foot-Ball Club Espanya (España FC)",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campionat_de_Catalunya",
+      "https://en.wikipedia.org/wiki/1914_Copa_del_Rey"
+    ],
+    "notes": "Barcelona club (España FC / FC Espanya de Barcelona): Catalan champion 1912-13 and runner-up 1908-09 and 1911-12; lost the 1912 Copa semi-final 3-0 to Barcelona and the 1914 final 2-1 to Athletic. Distinct from Espanyol (unsure: see RESEARCH)."
+  },
+  {
+    "id": "sociedad-gimnastica-madrid",
+    "name": "Sociedad Gimnástica",
+    "fullName": "Sociedad Gimnástica Española",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1914_Copa_del_Rey"
+    ],
+    "notes": "Madrid-based club (Centre region in 1914): 1912 Copa finalist (lost 2-0 to Barcelona), beat Irún Sporting 4-2 in the semi-final; lost the 1914 semi-final to España FC. Founding year not read."
+  },
+  {
+    "id": "vasconia-sc",
+    "name": "Vasconia SC",
+    "fullName": "Vasconia Sport Club",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey"
+    ],
+    "notes": "San Sebastián club, runner-up of the 1910 UECF Copa (lost 1-0 to Athletic, 20 March 1910; McGuinness scored twice v Madrid FC)."
+  },
+  {
+    "id": "real-vigo-sporting",
+    "name": "Real Vigo Sporting",
+    "fullName": "Vigo Sporting",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908_Copa_del_Rey"
+    ],
+    "notes": "Galician club, runner-up of the 1908 Copa del Rey (lost 2-1 to Madrid FC, 12 April 1908; Posada 85')."
+  },
+  {
+    "id": "deportivo-la-coruna",
+    "name": "Deportivo La Coruña",
+    "fullName": "Real Club Deportivo de La Coruña",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey"
+    ],
+    "notes": "Galician club in the 1910 FECF Copa group in Madrid (lost 5-0 to Barcelona and 1-0 to Español de Madrid). Founding year not read."
+  }
+]

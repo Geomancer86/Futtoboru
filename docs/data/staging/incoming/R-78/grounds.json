@@ -1,0 +1,131 @@
+[
+  {
+    "id": "campo-del-velodromo-huelva",
+    "name": "Campo del Velódromo",
+    "opened": 1892,
+    "description": "Huelva Recreation Club's ground opposite the Hotel Colón on the Seville road, built under Mackay and Adam; called the first sports venue built in Spain for football. Opened 20 August 1892 with events for the IV Centenary of the Discovery of America.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreativo_de_Huelva"
+    ],
+    "notes": "Capacity and rent not read."
+  },
+  {
+    "id": "hipodromo-de-tablada-sevilla",
+    "name": "Hipódromo de Tablada",
+    "description": "Seville racecourse where Sevilla and Huelva Recreation Club met on 8 March 1890, called the first official football match in Spain (the Huelva page says Huelva lost 2-0 at Tablada; the Sevilla page says Sevilla hosted and won 2-0). The return was on 7 April 1890 in Huelva, 2-1 for Huelva.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreativo_de_Huelva",
+      "https://en.wikipedia.org/wiki/Sevilla_FC"
+    ],
+    "notes": "Opening date not read; the pages differ on who was the host."
+  },
+  {
+    "id": "hipodromo-de-lamiako",
+    "name": "Hipódromo de Lamiako",
+    "description": "Hippodrome at Lamiako, on the Bilbao estuary: Athletic's ground 1901-10 and the early home of organised football in Biscay; Las Arenas youth also played on the Lamiako fields from 1901.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+      "https://en.wikipedia.org/wiki/San_Mam%C3%A9s_Stadium",
+      "https://en.wikipedia.org/wiki/Arenas_Club_de_Getxo"
+    ],
+    "notes": "Opening date not read; the municipality is not given by the pages read."
+  },
+  {
+    "id": "campo-de-jolaseta-getxo",
+    "name": "Campo de Jolaseta",
+    "description": "Ground at Neguri (Getxo) where Athletic played 1910-13 and where the 1911 Copa final was held (spelled Josaleta in the Copa pages); Arenas Club moved there in 1914.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Mam%C3%A9s_Stadium",
+      "https://en.wikipedia.org/wiki/1911_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/Arenas_Club_de_Getxo"
+    ],
+    "notes": "Spellings Josaleta/Jolaseta both appear; capacity not read."
+  },
+  {
+    "id": "san-mames-1913",
+    "name": "San Mamés",
+    "opened": 1913,
+    "description": "Athletic Bilbao's ground from 1913, designed by Manuel María Smith. Inaugural match on 21 August 1913 against Real Unión (Pichichi scored the first goal). Used until 2013.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+      "https://en.wikipedia.org/wiki/Pichichi_(footballer)",
+      "https://en.wikipedia.org/wiki/San_Mam%C3%A9s_Stadium"
+    ],
+    "notes": "Capacity in 1913 not read; the dedicated 1913 stadium page returned 404."
+  },
+  {
+    "id": "camp-de-la-industria-barcelona",
+    "name": "Camp de la Indústria",
+    "opened": 1909,
+    "description": "FC Barcelona's ground in Carrer de la Indústria (Eixample), opened 14 March 1909 against Català SC; called the first with grandstands and the best in the city. Hosted the 1912 final and the 1913 UECF final and replays. Left in 1922 for Les Corts.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Camp_de_la_Ind%C3%BAstria",
+      "https://en.wikipedia.org/wiki/FC_Barcelona",
+      "https://en.wikipedia.org/wiki/1912_Copa_del_Rey"
+    ],
+    "notes": "Capacity conflict: about 1,500 seats expanded to 6,000 in 1916 (stadium page) against 8,000 in 1909 (Barcelona page); left blank."
+  },
+  {
+    "id": "hotel-casanovas-barcelona",
+    "name": "Hotel Casanovas",
+    "description": "First home ground of FC Barcelona, secured by president Walter Wild (1899-1900).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Wild"
+    ],
+    "notes": "Walter Wild page only; opening and location not read."
+  },
+  {
+    "id": "hipodromo-de-madrid",
+    "name": "Hipódromo de Madrid",
+    "description": "Madrid racecourse that hosted the Copa del Rey finals of 1903 (Athletic 3-2 Madrid FC, 8 April), 1906 (Madrid 4-1 Athletic, 10 April) and 1907 (Madrid 1-0 Bizcaya, 30 March, 6,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Copa_del_Rey_finals",
+      "https://en.wikipedia.org/wiki/1903_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1907_Copa_del_Rey"
+    ],
+    "notes": "Opening date and exact site not read; Madrid FC's own early grounds are not named on its page."
+  },
+  {
+    "id": "tiro-de-pichon-madrid",
+    "name": "Tiro de Pichón",
+    "description": "Madrid shooting ground that hosted the 1904 Copa matches, the 1905 final (Madrid 1-0 Athletic, 18 April) and the 1910 FECF group (24-26 May).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1905_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey"
+    ],
+    "notes": "Opening date not read."
+  },
+  {
+    "id": "campo-de-odonnell-madrid",
+    "name": "Campo de O'Donnell",
+    "description": "Madrid ground (Estadio O'Donnell) of the finals of 1908 and 1909 and the 1913 FECF Copa (16-23 March); Madrid FC's home from 1912.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1909_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1913_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+    ],
+    "notes": "Opening date not read."
+  },
+  {
+    "id": "campo-de-ondarreta-san-sebastian",
+    "name": "Campo de Ondarreta",
+    "description": "San Sebastián ground of the 1910 UECF Copa (19-21 March 1910: Athletic, Vasconia, Madrid FC).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/List_of_Copa_del_Rey_finals"
+    ],
+    "notes": "Opening date not read."
+  },
+  {
+    "id": "campo-de-costorbe-irun",
+    "name": "Campo de Costorbe",
+    "description": "Irún ground, host of the 10 May 1914 Copa final (Athletic 2-1 España FC, referee Rowland); Racing and later Real Unión played at Costorbe and Amute from 1910 to 1926.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/Real_Uni%C3%B3n"
+    ],
+    "notes": "Opening date not read."
+  }
+]
