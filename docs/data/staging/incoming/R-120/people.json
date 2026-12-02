@@ -1,0 +1,4753 @@
+[
+  {
+    "id": "jaroslav-boucek-1912",
+    "firstName": "Jaroslav",
+    "lastName": "Bouček",
+    "born": "1912-11-13",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Sparta Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jaroslav-burgr-1906",
+    "firstName": "Jaroslav",
+    "lastName": "Burgr",
+    "born": "1906-03-07",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Sparta Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "stefan-cambal-1908",
+    "firstName": "Štefan",
+    "lastName": "Čambal",
+    "born": "1908-12-17",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-ctyroky-1906",
+    "firstName": "Josef",
+    "lastName": "Čtyřoký",
+    "born": "1906-09-30",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Sparta Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ferdinand-daucik-1910",
+    "firstName": "Ferdinand",
+    "lastName": "Daučík",
+    "born": "1910-05-31",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'ČsŠK Bratislava'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frantisek-junek-1907",
+    "firstName": "František",
+    "lastName": "Junek",
+    "born": "1907-01-17",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "geza-kalocsay-1913",
+    "firstName": "Géza",
+    "lastName": "Kalocsay",
+    "born": "1913-05-30",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Sparta Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "vlastimil-kopecky-1912",
+    "firstName": "Vlastimil",
+    "lastName": "Kopecký",
+    "born": "1912-10-14",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-kostalek-1909",
+    "firstName": "Josef",
+    "lastName": "Košťálek",
+    "born": "1909-08-31",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Sparta Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rudolf-krcil-1906",
+    "firstName": "Rudolf",
+    "lastName": "Krčil",
+    "born": "1906-03-05",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "oldrich-nejedly-1909",
+    "firstName": "Oldřich",
+    "lastName": "Nejedlý",
+    "born": "1909-12-25",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Sparta Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "cestmir-patzel-1914",
+    "firstName": "Čestmír",
+    "lastName": "Patzel",
+    "born": "1914-12-02",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Teplitzer FK'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frantisek-planicka-1904",
+    "firstName": "František",
+    "lastName": "Plánička",
+    "born": "1904-06-02",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "antonin-puc-1907",
+    "firstName": "Antonín",
+    "lastName": "Puč",
+    "born": "1907-05-16",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-silny-1902",
+    "firstName": "Josef",
+    "lastName": "Silný",
+    "born": "1902-01-23",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Nîmes'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adolf-simpersky-1909",
+    "firstName": "Adolf",
+    "lastName": "Šimperský",
+    "born": "1909-08-05",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jiri-sobotka-1911",
+    "firstName": "Jiří",
+    "lastName": "Sobotka",
+    "born": "1911-06-06",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "erich-srbek-1908",
+    "firstName": "Erich",
+    "lastName": "Srbek",
+    "born": "1908-06-04",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Sparta Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frantisek-sterc-1912",
+    "firstName": "František",
+    "lastName": "Šterc",
+    "born": "1912-01-27",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Židenice'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frantisek-svoboda-1906",
+    "firstName": "František",
+    "lastName": "Svoboda",
+    "born": "1906-08-05",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "antonin-vodicka-1907",
+    "firstName": "Antonín",
+    "lastName": "Vodička",
+    "born": "1907-03-01",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ladislav-zenisek-1904",
+    "firstName": "Ladislav",
+    "lastName": "Ženíšek",
+    "born": "1904-03-07",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of czechoslovakia (club printed 'Slavia Prague'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-bican-1913",
+    "firstName": "Josef",
+    "lastName": "Bican",
+    "born": "1913-09-25",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Rapid Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "georg-braun-1907",
+    "firstName": "Georg",
+    "lastName": "Braun",
+    "born": "1907-02-22",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Wiener AC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "franz-cisar-1908",
+    "firstName": "Franz",
+    "lastName": "Cisar",
+    "born": "1908-11-28",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Wiener AC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "friederich-franzl-1905",
+    "firstName": "Friederich",
+    "lastName": "Franzl",
+    "born": "1905-03-06",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Wiener SC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-hassmann-1910",
+    "firstName": "Josef",
+    "lastName": "Hassmann",
+    "born": "1910-05-21",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'First Vienna'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "leopold-hofmann-1905",
+    "firstName": "Leopold",
+    "lastName": "Hofmann",
+    "born": "1905-10-31",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'First Vienna'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "johann-horvath-1903",
+    "firstName": "Johann",
+    "lastName": "Horvath",
+    "born": "1903-05-20",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'First Vienna'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "anton-janda-1904",
+    "firstName": "Anton",
+    "lastName": "Janda",
+    "born": "1904-05-01",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Admira Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "matthias-kaburek-1911",
+    "firstName": "Matthias",
+    "lastName": "Kaburek",
+    "born": "1911-02-09",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Rapid Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "peter-platzer-1910",
+    "firstName": "Peter",
+    "lastName": "Platzer",
+    "born": "1910-05-29",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Admira Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rudolf-raftl-1911",
+    "firstName": "Rudolf",
+    "lastName": "Raftl",
+    "born": "1911-02-07",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Rapid Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "anton-schall-1907",
+    "firstName": "Anton",
+    "lastName": "Schall",
+    "born": "1907-06-22",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Admira Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "willibald-schmaus-1911",
+    "firstName": "Willibald",
+    "lastName": "Schmaus",
+    "born": "1911-06-16",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'First Vienna'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "karl-sesta-1906",
+    "firstName": "Karl",
+    "lastName": "Sesta",
+    "born": "1906-03-18",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Wiener AC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "matthias-sindelar-1903",
+    "firstName": "Matthias",
+    "lastName": "Sindelar",
+    "born": "1903-02-10",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Austria Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-smistik-1905",
+    "firstName": "Josef",
+    "lastName": "Smistik",
+    "born": "1905-11-28",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Rapid Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-stroh-1913",
+    "firstName": "Josef",
+    "lastName": "Stroh",
+    "born": "1913-03-05",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Austria Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "johann-urbanek-1910",
+    "firstName": "Johann",
+    "lastName": "Urbanek",
+    "born": "1910-10-10",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Admira Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rudolf-viertl-1902",
+    "firstName": "Rudolf",
+    "lastName": "Viertl",
+    "born": "1902-11-12",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Austria Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "franz-wagner-1911",
+    "firstName": "Franz",
+    "lastName": "Wagner",
+    "born": "1911-09-23",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Rapid Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hans-walzhofer-1906",
+    "firstName": "Hans",
+    "lastName": "Walzhofer",
+    "born": "1906-03-23",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Wacker Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "karl-zischek-1910",
+    "firstName": "Karl",
+    "lastName": "Zischek",
+    "born": "1910-08-28",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of austria (club printed 'Wacker Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernesto-albarracin-1907",
+    "firstName": "Ernesto",
+    "lastName": "Albarracín",
+    "born": "1907-09-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Sportivo Buenos Aires'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ramon-astudillo-1865",
+    "firstName": "Ramón",
+    "lastName": "Astudillo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Colón de Santa Fe'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "ernesto-belis-1909",
+    "firstName": "Ernesto",
+    "lastName": "Belis",
+    "born": "1909-02-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Defensores de Belgrano'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "enrique-chimento-1865",
+    "firstName": "Enrique",
+    "lastName": "Chimento",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Barracas Central'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "alfredo-devincenzi-1911",
+    "firstName": "Alfredo",
+    "lastName": "Devincenzi",
+    "born": "1911-01-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Estudiantil Porteño'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hector-freschi-1911",
+    "firstName": "Héctor",
+    "lastName": "Freschi",
+    "born": "1911-05-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Sarmiento'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alberto-galateo-1912",
+    "firstName": "Alberto",
+    "lastName": "Galateo",
+    "born": "1912-03-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Unión de Santa Fe'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "angel-grippa-1914",
+    "firstName": "Ángel",
+    "lastName": "Grippa",
+    "born": "1914-03-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Sportivo Alsina'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "roberto-iraneta-1915",
+    "firstName": "Roberto",
+    "lastName": "Irañeta",
+    "born": "1915-03-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Gimnasia y Esgrima de Mendoza'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luis-izzeta-1865",
+    "firstName": "Luis",
+    "lastName": "Izzeta",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Defensores de Belgrano'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "arcadio-lopez-1910",
+    "firstName": "Arcadio",
+    "lastName": "López",
+    "born": "1910-09-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Sportivo Buenos Aires'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfonso-lorenzo-1865",
+    "firstName": "Alfonso",
+    "lastName": "Lorenzo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Barracas Central'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "jose-nehin-1905",
+    "firstName": "José",
+    "lastName": "Nehin",
+    "born": "1905-10-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Sportivo Desamparados'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-pedevilla-1909",
+    "firstName": "Juan",
+    "lastName": "Pedevilla",
+    "born": "1909-06-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Estudiantil Porteño'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "francisco-perez-1865",
+    "firstName": "Francisco",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Almagro'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "francisco-rua-1911",
+    "firstName": "Francisco",
+    "lastName": "Rúa",
+    "born": "1911-02-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Sportivo Dock Sud'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "constantino-urbieta-sosa-1907",
+    "firstName": "Constantino",
+    "lastName": "Urbieta Sosa",
+    "born": "1907-08-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Godoy Cruz'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "federico-wilde-1909",
+    "firstName": "Federico",
+    "lastName": "Wilde",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Unión de Santa Fe'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arnold-badjou-1909-r120",
+    "firstName": "Arnold",
+    "lastName": "Badjou",
+    "born": "1909-06-26",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal Daring Club Molenbeek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "desire-bourgeois-1908",
+    "firstName": "Désiré",
+    "lastName": "Bourgeois",
+    "born": "1908-12-13",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal FC Malinois'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-brichaut-1911",
+    "firstName": "Jean",
+    "lastName": "Brichaut",
+    "born": "1911-07-29",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Standard Liège'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-capelle-1913",
+    "firstName": "Jean",
+    "lastName": "Capelle",
+    "born": "1913-10-26",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Standard Liège'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-claessens-1908",
+    "firstName": "Jean",
+    "lastName": "Claessens",
+    "born": "1908-06-18",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Union Saint-Gilloise'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "francois-devries-1913",
+    "firstName": "François",
+    "lastName": "Devries",
+    "born": "1913-08-21",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal Antwerp FC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "laurent-grimmonprez-1902",
+    "firstName": "Laurent",
+    "lastName": "Grimmonprez",
+    "born": "1902-12-14",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal Racing Club de Gand'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "august-hellemans-1907-r120",
+    "firstName": "August",
+    "lastName": "Hellemans",
+    "born": "1907-09-14",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal FC Malinois'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "albert-heremans-1906",
+    "firstName": "Albert",
+    "lastName": "Heremans",
+    "born": "1906-04-13",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal Daring Club Molenbeek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "constant-joacim-1908",
+    "firstName": "Constant",
+    "lastName": "Joacim",
+    "born": "1908-03-03",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal Berchem Sport'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "robert-lamoot-1911",
+    "firstName": "Robert",
+    "lastName": "Lamoot",
+    "born": "1911-03-18",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal Daring Club Molenbeek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "francois-ledent-1908",
+    "firstName": "François",
+    "lastName": "Ledent",
+    "born": "1908-07-04",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Standard Liège'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jules-pappaert-1905",
+    "firstName": "Jules",
+    "lastName": "Pappaert",
+    "born": "1905-11-05",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Union Saint-Gilloise'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frans-peeraer-1913",
+    "firstName": "Frans",
+    "lastName": "Peeraer",
+    "born": "1913-02-15",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal Antwerp FC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "victor-putmans-1914",
+    "firstName": "Victor",
+    "lastName": "Putmans",
+    "born": "1914-05-29",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royale Union Hutoise'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "charles-simons-1906",
+    "firstName": "Charles",
+    "lastName": "Simons",
+    "born": "1906-04-10",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal Antwerp FC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "philibert-smellinckx-1911",
+    "firstName": "Philibert",
+    "lastName": "Smellinckx",
+    "born": "1911-01-17",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Union Saint-Gilloise'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "joseph-van-ingelgem-1912",
+    "firstName": "Joseph",
+    "lastName": "Van Ingelgem",
+    "born": "1912-01-23",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Royal Daring Club Molenbeek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "andre-vandewyer-1909",
+    "firstName": "André",
+    "lastName": "Vandewyer",
+    "born": "1909-06-21",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Union Saint-Gilloise'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "felix-welkenhuysen-1908",
+    "firstName": "Félix",
+    "lastName": "Welkenhuysen",
+    "born": "1908-12-12",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of belgium (club printed 'Union Saint-Gilloise'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ariel-1910",
+    "firstName": "",
+    "lastName": "Ariel",
+    "born": "1910-02-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Botafogo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Ariel"
+  },
+  {
+    "id": "armandinho-1911",
+    "firstName": "",
+    "lastName": "Armandinho",
+    "born": "1911-03-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'São Paulo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Armandinho"
+  },
+  {
+    "id": "attila-1910",
+    "firstName": "",
+    "lastName": "Áttila",
+    "born": "1910-12-16",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Botafogo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Áttila"
+  },
+  {
+    "id": "canalli-1907",
+    "firstName": "",
+    "lastName": "Canalli",
+    "born": "1907-03-12",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Botafogo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Canalli"
+  },
+  {
+    "id": "domingos-da-guia-1912",
+    "firstName": "Domingos",
+    "lastName": "da Guia",
+    "born": "1912-11-19",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Vasco da Gama'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "germano-1911",
+    "firstName": "",
+    "lastName": "Germano",
+    "born": "1911-03-14",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Botafogo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Germano"
+  },
+  {
+    "id": "luisinho-1911",
+    "firstName": "",
+    "lastName": "Luisinho",
+    "born": "1911-03-29",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'São Paulo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Luisinho"
+  },
+  {
+    "id": "gabriel-fernando-bile-1906",
+    "firstName": "Gabriel Fernando",
+    "lastName": "Bilé",
+    "born": "1906-03-15",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Ypiranga SP'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "leonidas-1913",
+    "firstName": "",
+    "lastName": "Leônidas",
+    "born": "1913-11-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Vasco da Gama'); birth from the en.wikipedia squads page.",
+    "knownAs": "Leônidas"
+  },
+  {
+    "id": "luiz-luz-1909",
+    "firstName": "Luiz",
+    "lastName": "Luz",
+    "born": "1909-11-29",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Americano-RS'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "martim-1911",
+    "firstName": "",
+    "lastName": "Martim",
+    "born": "1911-03-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Botafogo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Martim"
+  },
+  {
+    "id": "octacilio-1909",
+    "firstName": "",
+    "lastName": "Octacílio",
+    "born": "1909-11-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Botafogo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Octacílio"
+  },
+  {
+    "id": "patesko-1910",
+    "firstName": "",
+    "lastName": "Patesko",
+    "born": "1910-11-12",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Nacional (URU)'); birth from the en.wikipedia squads page.",
+    "knownAs": "Patesko"
+  },
+  {
+    "id": "pedrosa-1913",
+    "firstName": "",
+    "lastName": "Pedrosa",
+    "born": "1913-07-08",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Botafogo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Pedrosa"
+  },
+  {
+    "id": "sylvio-hoffmann-1908",
+    "firstName": "Sylvio",
+    "lastName": "Hoffmann",
+    "born": "1908-05-15",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'São Paulo'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tinoco-1904",
+    "firstName": "",
+    "lastName": "Tinoco",
+    "born": "1904-12-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Vasco da Gama'); birth from the en.wikipedia squads page.",
+    "knownAs": "Tinoco"
+  },
+  {
+    "id": "tunga-1908",
+    "firstName": "",
+    "lastName": "Tunga",
+    "born": "1908-12-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Palestra Itália'); birth from the en.wikipedia squads page.",
+    "knownAs": "Tunga"
+  },
+  {
+    "id": "waldyr-1912",
+    "firstName": "",
+    "lastName": "Waldyr",
+    "born": "1912-03-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Botafogo'); birth from the en.wikipedia squads page.",
+    "knownAs": "Waldyr"
+  },
+  {
+    "id": "mohammed-bakhati-1865",
+    "firstName": "Mohammed",
+    "lastName": "Bakhati",
+    "born": "1865",
+    "country": "egypt",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Zamalek'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "hassan-el-far-1912",
+    "firstName": "Hassan",
+    "lastName": "El-Far",
+    "born": "1912-05-21",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Zamalek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mahmoud-el-nigero-1865",
+    "firstName": "Mahmoud",
+    "lastName": "El-Nigero",
+    "born": "1865",
+    "country": "egypt",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Cairo Shourta Police'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "ali-el-kaf-1906",
+    "firstName": "Ali",
+    "lastName": "El-Kaf",
+    "born": "1906-06-15",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Zamalek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "yacout-el-soury-1865",
+    "firstName": "Yacout",
+    "lastName": "El-Soury",
+    "born": "1865",
+    "country": "egypt",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al-Ittihad'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "mahmoud-mokhtar-1907",
+    "firstName": "Mahmoud",
+    "lastName": "Mokhtar",
+    "born": "1907-12-23",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al Ahly'); birth from the en.wikipedia squads page.",
+    "knownAs": "El-Tetsh"
+  },
+  {
+    "id": "aziz-fahmy-1865",
+    "firstName": "Aziz",
+    "lastName": "Fahmy",
+    "born": "1865",
+    "country": "egypt",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al Ahly'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "abdulrahman-fawzi-1909",
+    "firstName": "Abdulrahman",
+    "lastName": "Fawzi",
+    "born": "1909-08-11",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al-Masry AC Port Said'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ahmed-halim-ibrahim-1910",
+    "firstName": "Ahmed",
+    "lastName": "Halim Ibrahim",
+    "born": "1910-02-10",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Zamalek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hamidu-1865",
+    "firstName": "",
+    "lastName": "Hamidu",
+    "born": "1865",
+    "country": "egypt",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al-Olympi Alexandria'); birth from the en.wikipedia squads page. No birth printed: placeholder year.",
+    "knownAs": "Hamidu"
+  },
+  {
+    "id": "mohammed-hassan-1905",
+    "firstName": "Mohammed",
+    "lastName": "Hassan",
+    "born": "1905-02-05",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al-Masry AC Port Said'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hafez-kasseb-1865",
+    "firstName": "Hafez",
+    "lastName": "Kasseb",
+    "born": "1865",
+    "country": "egypt",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al-Olympi Alexandria'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "mohamed-latif-1909",
+    "firstName": "Mohamed",
+    "lastName": "Latif",
+    "born": "1909-10-23",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Zamalek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "labib-mahmoud-1865",
+    "firstName": "Labib",
+    "lastName": "Mahmoud",
+    "born": "1865",
+    "country": "egypt",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al Ahly'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "mustafa-mansour-1914",
+    "firstName": "Mustafa",
+    "lastName": "Mansour",
+    "born": "1914-08-02",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al Ahly'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "kamel-mosaoud-1914",
+    "firstName": "Kamel",
+    "lastName": "Mosaoud",
+    "born": "1914-08-02",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al Ahly'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ismail-rafaat-1912",
+    "firstName": "Ismail",
+    "lastName": "Rafaat",
+    "born": "1912-03-12",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Zamalek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hassan-raghab-1909",
+    "firstName": "Hassan",
+    "lastName": "Raghab",
+    "born": "1909-01-01",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al-Ittihad'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mostafa-taha-1910",
+    "firstName": "Mostafa",
+    "lastName": "Taha",
+    "born": "1910-03-23",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Zamalek'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "moustafa-helmi-youssef-1911",
+    "firstName": "Moustafa",
+    "lastName": "Helmi Youssef",
+    "born": "1911-06-11",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of egypt (club printed 'Al-Masry AC Port Said'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "joseph-alcazar-1911",
+    "firstName": "Joseph",
+    "lastName": "Alcazar",
+    "born": "1911-06-15",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Marseille'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfred-aston-1912",
+    "firstName": "Alfred",
+    "lastName": "Aston",
+    "born": "1912-05-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Red Star Paris'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "georges-beaucourt-1912",
+    "firstName": "Georges",
+    "lastName": "Beaucourt",
+    "born": "1912-04-15",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Olympique Lillois'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "roger-courtois-1912",
+    "firstName": "Roger",
+    "lastName": "Courtois",
+    "born": "1912-05-30",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Sochaux'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "robert-defosse-1909",
+    "firstName": "Robert",
+    "lastName": "Défossé",
+    "born": "1909-06-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Olympique Lillois'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "louis-gabrillargues-1914",
+    "firstName": "Louis",
+    "lastName": "Gabrillargues",
+    "born": "1914-06-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Sète'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "joseph-gonzales-1907",
+    "firstName": "Joseph",
+    "lastName": "Gonzales",
+    "born": "1907-02-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Fives'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "fritz-keller-1913",
+    "firstName": "Fritz",
+    "lastName": "Keller",
+    "born": "1913-08-21",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Strasbourg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pierre-korb-1908",
+    "firstName": "Pierre",
+    "lastName": "Korb",
+    "born": "1908-04-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Mulhouse'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "noel-lietaer-1908",
+    "firstName": "Noël",
+    "lastName": "Liétaer",
+    "born": "1908-11-17",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Excelsior Roubaix'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rene-llense-1913",
+    "firstName": "René",
+    "lastName": "Llense",
+    "born": "1913-07-14",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Sète'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jacques-mairesse-1905",
+    "firstName": "Jacques",
+    "lastName": "Mairesse",
+    "born": "1905-02-27",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Red Star Paris'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-nicolas-1913",
+    "firstName": "Jean",
+    "lastName": "Nicolas",
+    "born": "1913-06-09",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Rouen'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "roger-rio-1913",
+    "firstName": "Roger",
+    "lastName": "Rio",
+    "born": "1913-02-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Rouen'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jules-vandooren-1908",
+    "firstName": "Jules",
+    "lastName": "Vandooren",
+    "born": "1908-12-30",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Olympique Lillois'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "georges-verriest-1909",
+    "firstName": "Georges",
+    "lastName": "Verriest",
+    "born": "1909-07-15",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of france (club printed 'Excelsior Roubaix'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "willy-busch-1907",
+    "firstName": "Willy",
+    "lastName": "Busch",
+    "born": "1907-01-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'TuS Duisburg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "edmund-conen-1914",
+    "firstName": "Edmund",
+    "lastName": "Conen",
+    "born": "1914-11-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'FV Saarbrücken'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "franz-dienert-1900",
+    "firstName": "Franz",
+    "lastName": "Dienert",
+    "born": "1900-01-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'VfB Mühlburg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "matthias-heidemann-1912",
+    "firstName": "Matthias",
+    "lastName": "Heidemann",
+    "born": "1912-02-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'Werder Bremen'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hans-jakob-1908",
+    "firstName": "Hans",
+    "lastName": "Jakob",
+    "born": "1908-06-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'Jahn Regensburg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "paul-janes-1912-r120",
+    "firstName": "Paul",
+    "lastName": "Janes",
+    "born": "1912-03-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'Fortuna Düsseldorf'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernst-lehner-1912",
+    "firstName": "Ernst",
+    "lastName": "Lehner",
+    "born": "1912-11-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'TSV Schwaben Augsburg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rudolf-noack-1913",
+    "firstName": "Rudolf",
+    "lastName": "Noack",
+    "born": "1913-03-20",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'SV Hamburg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hans-schwartz-1913",
+    "firstName": "Hans",
+    "lastName": "Schwartz",
+    "born": "1913-03-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'Viktoria Hamburg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "otto-siffling-1912",
+    "firstName": "Otto",
+    "lastName": "Siffling",
+    "born": "1912-08-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'Waldhof Mannheim'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-streb-1912",
+    "firstName": "Josef",
+    "lastName": "Streb",
+    "born": "1912-04-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'Wacker München'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "paul-zielinski-1911",
+    "firstName": "Paul",
+    "lastName": "Zielinski",
+    "born": "1911-11-20",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of germany (club printed 'Union Hamborn'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "istvan-avar-1905",
+    "firstName": "István",
+    "lastName": "Avar",
+    "born": "1905-05-30",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Újpest'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sandor-biro-1911",
+    "firstName": "Sándor",
+    "lastName": "Bíró",
+    "born": "1911-08-19",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Hungária'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "janos-dudas-1911",
+    "firstName": "János",
+    "lastName": "Dudás",
+    "born": "1911-02-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Hungária'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gyula-futo-1908",
+    "firstName": "Gyula",
+    "lastName": "Futó",
+    "born": "1908-12-29",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Újpest'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jozsef-hada-1911",
+    "firstName": "József",
+    "lastName": "Háda",
+    "born": "1911-03-02",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Ferencváros'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tibor-kemeny-1913",
+    "firstName": "Tibor",
+    "lastName": "Kemény",
+    "born": "1913-03-05",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Ferencváros'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gyula-lazar-1911",
+    "firstName": "Gyula",
+    "lastName": "Lázár",
+    "born": "1911-01-24",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Ferencváros'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "imre-markos-1908",
+    "firstName": "Imre",
+    "lastName": "Markos",
+    "born": "1908-06-09",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Bocskai'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "istvan-palotas-1908",
+    "firstName": "István",
+    "lastName": "Palotás",
+    "born": "1908-03-05",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Bocskai'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gyula-polgar-1912",
+    "firstName": "Gyula",
+    "lastName": "Polgár",
+    "born": "1912-02-08",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Ferencváros'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gyorgy-sarosi-1912",
+    "firstName": "György",
+    "lastName": "Sárosi",
+    "born": "1912-09-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Ferencváros'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rezso-somlai-1911",
+    "firstName": "Rezső",
+    "lastName": "Somlai",
+    "born": "1911-05-22",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Kispest'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "laszlo-sternberg-1905",
+    "firstName": "László",
+    "lastName": "Sternberg",
+    "born": "1905-05-28",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Újpest'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "antal-szabo-1910",
+    "firstName": "Antal",
+    "lastName": "Szabó",
+    "born": "1910-09-04",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Hungária'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gabor-p-szabo-1902",
+    "firstName": "Gábor P.",
+    "lastName": "Szabó",
+    "born": "1902-10-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Újpest'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "antal-szalay-1912",
+    "firstName": "Antal",
+    "lastName": "Szalay",
+    "born": "1912-03-12",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Újpest'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gyorgy-szucs-1912",
+    "firstName": "György",
+    "lastName": "Szűcs",
+    "born": "1912-04-23",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Újpest'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "istvan-tamassy-1906",
+    "firstName": "István",
+    "lastName": "Tamássy",
+    "born": "1906-06-30",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Újpest'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pal-teleki-1906",
+    "firstName": "Pál",
+    "lastName": "Teleki",
+    "born": "1906-03-05",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Bocskai'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "geza-toldi-1909",
+    "firstName": "Géza",
+    "lastName": "Toldi",
+    "born": "1909-02-11",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Ferencváros'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jozsef-vago-1906",
+    "firstName": "József",
+    "lastName": "Vágó",
+    "born": "1906-06-30",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Bocskai'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jeno-vincze-1908",
+    "firstName": "Jenő",
+    "lastName": "Vincze",
+    "born": "1908-11-20",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of hungary (club printed 'Bocskai'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luigi-allemandi-1903",
+    "firstName": "Luigi",
+    "lastName": "Allemandi",
+    "born": "1903-11-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Ambrosiana-Inter'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pietro-arcari-1909",
+    "firstName": "Pietro",
+    "lastName": "Arcari",
+    "born": "1909-12-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Milan'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luigi-bertolini-1904",
+    "firstName": "Luigi",
+    "lastName": "Bertolini",
+    "born": "1904-09-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "felice-borel-1914",
+    "firstName": "Felice",
+    "lastName": "Borel",
+    "born": "1914-04-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "armando-castellazzi-1904",
+    "firstName": "Armando",
+    "lastName": "Castellazzi",
+    "born": "1904-10-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Ambrosiana-Inter'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "giuseppe-cavanna-1905",
+    "firstName": "Giuseppe",
+    "lastName": "Cavanna",
+    "born": "1905-09-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Napoli'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gianpiero-combi-1902",
+    "firstName": "Gianpiero",
+    "lastName": "Combi",
+    "born": "1902-11-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "giovanni-ferrari-1907",
+    "firstName": "Giovanni",
+    "lastName": "Ferrari",
+    "born": "1907-12-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "attilio-ferraris-1904",
+    "firstName": "Attilio",
+    "lastName": "Ferraris",
+    "born": "1904-03-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Roma'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "enrique-guaita-1910",
+    "firstName": "Enrique",
+    "lastName": "Guaita",
+    "born": "1910-07-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Enrique_Guaita"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Roma'); birth from the en.wikipedia squads page. Born Lucas González, Argentina; Argentine-born Italy international (oriundo): Estudiantes de La Plata 1931-33, Roma 1933-35, scored the only goal of the 1934 semi-final v Austria (Wikipedia: Enrique Guaita)."
+  },
+  {
+    "id": "anfilogino-guarisi-1905",
+    "firstName": "Anfilogino",
+    "lastName": "Guarisi",
+    "born": "1905-12-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Lazio'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "guido-masetti-1907",
+    "firstName": "Guido",
+    "lastName": "Masetti",
+    "born": "1907-11-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Roma'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "giuseppe-meazza-1910",
+    "firstName": "Giuseppe",
+    "lastName": "Meazza",
+    "born": "1910-08-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Ambrosiana-Inter'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "eraldo-monzeglio-1906",
+    "firstName": "Eraldo",
+    "lastName": "Monzeglio",
+    "born": "1906-06-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Bologna'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mario-pizziolo-1909",
+    "firstName": "Mario",
+    "lastName": "Pizziolo",
+    "born": "1909-12-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Fiorentina'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mario-varglien-1905",
+    "firstName": "Mario",
+    "lastName": "Varglien",
+    "born": "1905-12-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "wim-anderiesen-1903",
+    "firstName": "Wim",
+    "lastName": "Anderiesen",
+    "born": "1903-11-27",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Ajax'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "beb-bakhuys-1909",
+    "firstName": "Beb",
+    "lastName": "Bakhuys",
+    "born": "1909-04-16",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'ZAC Zwolle'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jan-graafland-1909",
+    "firstName": "Jan",
+    "lastName": "Graafland",
+    "born": "1909-08-21",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'HBS Craeyenhout'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "leo-halle-1903",
+    "firstName": "Leo",
+    "lastName": "Halle",
+    "born": "1903-02-17",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Go Ahead Eagles Deventer'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "wim-langendaal-1909",
+    "firstName": "Wim",
+    "lastName": "Langendaal",
+    "born": "1909-04-13",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Xerxes Rotterdam'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "kees-mijnders-1912",
+    "firstName": "Kees",
+    "lastName": "Mijnders",
+    "born": "1912-09-28",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'DFC Dordrecht'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jaap-mol-1912",
+    "firstName": "Jaap",
+    "lastName": "Mol",
+    "born": "1912-02-03",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Kooger FC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "toon-oprinsen-1910",
+    "firstName": "Toon",
+    "lastName": "Oprinsen",
+    "born": "1910-11-25",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'NOAD Breda'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bas-paauwe-1911",
+    "firstName": "Bas",
+    "lastName": "Paauwe",
+    "born": "1911-10-04",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Feijenoord'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "henk-pellikaan-1910",
+    "firstName": "Henk",
+    "lastName": "Pellikaan",
+    "born": "1910-11-10",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Longa Tilburg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arend-schoemaker-1911",
+    "firstName": "Arend",
+    "lastName": "Schoemaker",
+    "born": "1911-11-08",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Quick Den Haag'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "kick-smit-1911",
+    "firstName": "Kick",
+    "lastName": "Smit",
+    "born": "1911-11-03",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'HFC Haarlem'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gejus-van-der-meulen-1903",
+    "firstName": "Gejus",
+    "lastName": "van der Meulen",
+    "born": "1903-01-23",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Koninklijke HFC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jan-van-diepenbeek-1903",
+    "firstName": "Jan",
+    "lastName": "van Diepenbeek",
+    "born": "1903-08-05",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Ajax'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "puck-van-heel-1904",
+    "firstName": "Puck",
+    "lastName": "van Heel",
+    "born": "1904-01-21",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Feijenoord'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adri-van-male-1910",
+    "firstName": "Adri",
+    "lastName": "van Male",
+    "born": "1910-10-07",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Feijenoord'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "joop-van-nellen-1910",
+    "firstName": "Joop",
+    "lastName": "van Nellen",
+    "born": "1910-03-15",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'DHC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sjef-van-run-1904",
+    "firstName": "Sjef",
+    "lastName": "van Run",
+    "born": "1904-01-12",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'PSV'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "leen-vente-1911",
+    "firstName": "Leen",
+    "lastName": "Vente",
+    "born": "1911-05-14",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Neptunus Rotterdam'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "manus-vrauwdeunt-1915",
+    "firstName": "Manus",
+    "lastName": "Vrauwdeunt",
+    "born": "1915-04-29",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Feijenoord'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mauk-weber-1914",
+    "firstName": "Mauk",
+    "lastName": "Weber",
+    "born": "1914-03-01",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'ADO Den Haag'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frank-wels-1909",
+    "firstName": "Frank",
+    "lastName": "Wels",
+    "born": "1909-02-21",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of netherlands (club printed 'Unitas Gorinchem'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gheorghe-albu-1909",
+    "firstName": "Gheorghe",
+    "lastName": "Albu",
+    "born": "1909-09-12",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Venus București'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "iuliu-baratky-1910",
+    "firstName": "Iuliu",
+    "lastName": "Baratky",
+    "born": "1910-05-14",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Crișana Oradea'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "silviu-bindea-1912",
+    "firstName": "Silviu",
+    "lastName": "Bindea",
+    "born": "1912-10-24",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Ripensia Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "iuliu-bodola-1912",
+    "firstName": "Iuliu",
+    "lastName": "Bodola",
+    "born": "1912-02-26",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'CAO Oradea'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gheorghe-ciolac-1908",
+    "firstName": "Gheorghe",
+    "lastName": "Ciolac",
+    "born": "1908-08-10",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Ripensia Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alexandru-cuedan-1910",
+    "firstName": "Alexandru",
+    "lastName": "Cuedan",
+    "born": "1910-09-26",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Rapid București'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "vasile-deheleanu-1910",
+    "firstName": "Vasile",
+    "lastName": "Deheleanu",
+    "born": "1910-08-12",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Ripensia Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "stefan-dobay-1909",
+    "firstName": "Ștefan",
+    "lastName": "Dobay",
+    "born": "1909-09-26",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Ripensia Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gusztav-juhasz-1911",
+    "firstName": "Gusztáv",
+    "lastName": "Juhász",
+    "born": "1911-12-19",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Petrolul Ploiești'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "istvan-klimek-1913",
+    "firstName": "István",
+    "lastName": "Klimek",
+    "born": "1913-04-15",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'ILSA Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "stanislav-konrad-1913",
+    "firstName": "Stanislav",
+    "lastName": "Konrad",
+    "born": "1913-10-23",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'CA Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rudolf-kotormany-1911",
+    "firstName": "Rudolf",
+    "lastName": "Kotormány",
+    "born": "1911-01-23",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Ripensia Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jozsef-moravetz-1911",
+    "firstName": "József",
+    "lastName": "Moravetz",
+    "born": "1911-01-14",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'RGM Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adalbert-pullock-1907",
+    "firstName": "Adalbert",
+    "lastName": "Püllöck",
+    "born": "1907-04-06",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Crișana Oradea'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sandor-schwartz-1909",
+    "firstName": "Sándor",
+    "lastName": "Schwartz",
+    "born": "1909-01-18",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Ripensia Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gratian-sepi-1910",
+    "firstName": "Grațian",
+    "lastName": "Sepi",
+    "born": "1910-12-30",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Universitatea Cluj'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lazar-sfera-1909",
+    "firstName": "Lazăr",
+    "lastName": "Sfera",
+    "born": "1909-04-29",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Venus București'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "karoly-weichelt-1906",
+    "firstName": "Károly",
+    "lastName": "Weichelt",
+    "born": "1906-03-02",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'CAO Oradea'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "vilmos-zombori-1906",
+    "firstName": "Vilmos",
+    "lastName": "Zombori",
+    "born": "1906-01-11",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Ripensia Timișoara'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "crisant-bosch-1907",
+    "firstName": "Crisant",
+    "lastName": "Bosch",
+    "born": "1907-12-26",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Espanyol'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "campanal-i-1912",
+    "firstName": "",
+    "lastName": "Campanal I",
+    "born": "1912-02-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Sevilla'); birth from the en.wikipedia squads page.",
+    "knownAs": "Campanal I"
+  },
+  {
+    "id": "chacho-1911",
+    "firstName": "",
+    "lastName": "Chacho",
+    "born": "1911-04-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Deportivo La Coruña'); birth from the en.wikipedia squads page.",
+    "knownAs": "Chacho"
+  },
+  {
+    "id": "leonardo-cilaurren-1912",
+    "firstName": "Leonardo",
+    "lastName": "Cilaurren",
+    "born": "1912-11-05",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Athletic Bilbao'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ciriaco-1904",
+    "firstName": "",
+    "lastName": "Ciriaco",
+    "born": "1904-08-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Real Madrid'); birth from the en.wikipedia squads page.",
+    "knownAs": "Ciriaco"
+  },
+  {
+    "id": "fede-1912",
+    "firstName": "",
+    "lastName": "Fede",
+    "born": "1912-10-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Sevilla'); birth from the en.wikipedia squads page.",
+    "knownAs": "Fede"
+  },
+  {
+    "id": "guillermo-gorostiza-1909",
+    "firstName": "Guillermo",
+    "lastName": "Gorostiza",
+    "born": "1909-02-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Athletic Bilbao'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hilario-1905",
+    "firstName": "",
+    "lastName": "Hilario",
+    "born": "1905-12-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Real Madrid'); birth from the en.wikipedia squads page.",
+    "knownAs": "Hilario"
+  },
+  {
+    "id": "jose-iraragorri-1912",
+    "firstName": "José",
+    "lastName": "Iraragorri",
+    "born": "1912-03-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Athletic Bilbao'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lafuente-1907",
+    "firstName": "",
+    "lastName": "Lafuente",
+    "born": "1907-12-31",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Athletic Bilbao'); birth from the en.wikipedia squads page.",
+    "knownAs": "Lafuente"
+  },
+  {
+    "id": "isidro-langara-1912",
+    "firstName": "Isidro",
+    "lastName": "Lángara",
+    "born": "1912-05-25",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Real Oviedo'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "simon-lecue-1912",
+    "firstName": "Simón",
+    "lastName": "Lecue",
+    "born": "1912-02-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Real Betis'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luis-marin-sabater-1906",
+    "firstName": "Luis",
+    "lastName": "Marín Sabater",
+    "born": "1906-09-04",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Atlético Madrid'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jose-muguerza-1911",
+    "firstName": "José",
+    "lastName": "Muguerza",
+    "born": "1911-09-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Athletic Bilbao'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-jose-nogues-1909",
+    "firstName": "Juan José",
+    "lastName": "Nogués",
+    "born": "1909-03-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Barcelona'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jacinto-quincoces-1905",
+    "firstName": "Jacinto",
+    "lastName": "Quincoces",
+    "born": "1905-07-17",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Real Madrid'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pedro-sole-1905",
+    "firstName": "Pedro",
+    "lastName": "Solé",
+    "born": "1905-05-07",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Espanyol'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "marti-ventolra-1906",
+    "firstName": "Martí",
+    "lastName": "Ventolrà",
+    "born": "1906-12-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Barcelona'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ramon-zabalo-1910",
+    "firstName": "Ramón",
+    "lastName": "Zabalo",
+    "born": "1910-06-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of spain (club printed 'Barcelona'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernst-andersson-1909",
+    "firstName": "Ernst",
+    "lastName": "Andersson",
+    "born": "1909-03-26",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'IFK Göteborg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "otto-andersson-1910",
+    "firstName": "Otto",
+    "lastName": "Andersson",
+    "born": "1910-05-07",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'Örgryte IS'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sven-andersson-1907",
+    "firstName": "Sven",
+    "lastName": "Andersson",
+    "born": "1907-02-14",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'AIK'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "nils-axelsson-1906",
+    "firstName": "Nils",
+    "lastName": "Axelsson",
+    "born": "1906-01-18",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'Hälsingborgs IF'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lennart-bunke-1912",
+    "firstName": "Lennart",
+    "lastName": "Bunke",
+    "born": "1912-04-03",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'Hälsingborgs IF'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rune-carlsson-1909",
+    "firstName": "Rune",
+    "lastName": "Carlsson",
+    "born": "1909-10-01",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'IFK Eskilstuna'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "victor-carlund-1906",
+    "firstName": "Victor",
+    "lastName": "Carlund",
+    "born": "1906-02-05",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'Örgryte IS'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gosta-dunker-1905",
+    "firstName": "Gösta",
+    "lastName": "Dunker",
+    "born": "1905-09-16",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'Sandvikens IF'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ragnar-gustavsson-1907",
+    "firstName": "Ragnar",
+    "lastName": "Gustavsson",
+    "born": "1907-09-28",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'GAIS'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carl-erik-holmberg-1906",
+    "firstName": "Carl-Erik",
+    "lastName": "Holmberg",
+    "born": "1906-07-17",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'Örgryte IS'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sture-hult-1910",
+    "firstName": "Sture",
+    "lastName": "Hult",
+    "born": "1910-10-19",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'IFK Eskilstuna'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gunnar-jansson-1907",
+    "firstName": "Gunnar",
+    "lastName": "Jansson",
+    "born": "1907-07-17",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'Gefle IF'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sven-jonasson-1909",
+    "firstName": "Sven",
+    "lastName": "Jonasson",
+    "born": "1909-07-09",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'IF Elfsborg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tore-keller-1905",
+    "firstName": "Tore",
+    "lastName": "Keller",
+    "born": "1905-01-04",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'IK Sleipner'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "knut-kroon-1906",
+    "firstName": "Knut",
+    "lastName": "Kroon",
+    "born": "1906-06-19",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'Hälsingborgs IF'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "harry-lundahl-1905",
+    "firstName": "Harry",
+    "lastName": "Lundahl",
+    "born": "1905-10-16",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'IFK Eskilstuna'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gunnar-olsson-1908",
+    "firstName": "Gunnar",
+    "lastName": "Olsson",
+    "born": "1908-07-19",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'GAIS'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "anders-rydberg-1903",
+    "firstName": "Anders",
+    "lastName": "Rydberg",
+    "born": "1903-03-03",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'IFK Göteborg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "nils-rosen-1902",
+    "firstName": "Nils",
+    "lastName": "Rosén",
+    "born": "1902-05-22",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'Hälsingborgs IF'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arvid-thorn-1906",
+    "firstName": "Arvid",
+    "lastName": "Thörn",
+    "born": "1906-10-29",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'IFK Grängesberg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "eivar-widlund-1905",
+    "firstName": "Eivar",
+    "lastName": "Widlund",
+    "born": "1905-06-15",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of sweden (club printed 'AIK'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "andre-abegglen-1909",
+    "firstName": "André",
+    "lastName": "Abegglen",
+    "born": "1909-03-07",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Grasshopper'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "renato-bizzozero-1912",
+    "firstName": "Renato",
+    "lastName": "Bizzozero",
+    "born": "1912-09-07",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Lugano'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "joseph-bossi-1911",
+    "firstName": "Joseph",
+    "lastName": "Bossi",
+    "born": "1911-08-29",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Bern'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "albert-buche-1911",
+    "firstName": "Albert",
+    "lastName": "Büche",
+    "born": "1911",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Nordstern Basel'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "otto-buhler-1865",
+    "firstName": "Otto",
+    "lastName": "Bühler",
+    "born": "1865",
+    "country": "switzerland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Grasshopper'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "ernst-frick-1865",
+    "firstName": "Ernst",
+    "lastName": "Frick",
+    "born": "1865",
+    "country": "switzerland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Luzern'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "louis-gobet-1908",
+    "firstName": "Louis",
+    "lastName": "Gobet",
+    "born": "1908-10-28",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Bern'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "albert-guinchard-1914",
+    "firstName": "Albert",
+    "lastName": "Guinchard",
+    "born": "1914-11-10",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Servette'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "erwin-hochstrasser-1865",
+    "firstName": "Erwin",
+    "lastName": "Hochsträsser",
+    "born": "1865",
+    "country": "switzerland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Lausanne-Sport'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "willy-huber-1913",
+    "firstName": "Willy",
+    "lastName": "Huber",
+    "born": "1913-12-17",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Grasshopper'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernst-hufschmid-1913",
+    "firstName": "Ernst",
+    "lastName": "Hufschmid",
+    "born": "1913-02-04",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Basel'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "fernand-jaccard-1907",
+    "firstName": "Fernand",
+    "lastName": "Jaccard",
+    "born": "1907-10-08",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'La Tour-de-Peilz'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfred-jack-1911",
+    "firstName": "Alfred",
+    "lastName": "Jäck",
+    "born": "1911-08-02",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Basel'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "willy-jaggi-1906",
+    "firstName": "Willy",
+    "lastName": "Jäggi",
+    "born": "1906-07-28",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Lausanne-Sport'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "leopold-kielholz-1911",
+    "firstName": "Leopold",
+    "lastName": "Kielholz",
+    "born": "1911-06-09",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Servette'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "edmond-loichot-1865",
+    "firstName": "Edmond",
+    "lastName": "Loichot",
+    "born": "1865",
+    "country": "switzerland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Servette'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "severino-minelli-1909",
+    "firstName": "Severino",
+    "lastName": "Minelli",
+    "born": "1909-09-06",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Grasshopper'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arnoldo-ortelli-1913",
+    "firstName": "Arnoldo",
+    "lastName": "Ortelli",
+    "born": "1913-08-05",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Lugano'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "raymond-passello-1905",
+    "firstName": "Raymond",
+    "lastName": "Passello",
+    "born": "1905-01-12",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Servette'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frank-sechehaye-1907",
+    "firstName": "Frank",
+    "lastName": "Séchehaye",
+    "born": "1907-11-03",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Servette'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "willy-von-kanel-1909",
+    "firstName": "Willy",
+    "lastName": "von Känel",
+    "born": "1909-10-30",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Bienne-Biel'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "walter-weiler-1903",
+    "firstName": "Walter",
+    "lastName": "Weiler",
+    "born": "1903-12-04",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Grasshopper'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tom-amrhein-1911",
+    "firstName": "Tom",
+    "lastName": "Amrhein",
+    "born": "1911-03-09",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Baltimore Canton'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ed-czerkiewicz-1912",
+    "firstName": "Ed",
+    "lastName": "Czerkiewicz",
+    "born": "1912-07-08",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Pawtucket Rangers'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "walter-dick-1905",
+    "firstName": "Walter",
+    "lastName": "Dick",
+    "born": "1905-09-20",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Pawtucket Rangers'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "aldo-donelli-1907",
+    "firstName": "Aldo",
+    "lastName": "Donelli",
+    "born": "1907-07-22",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Pittsburgh Curry Silver Tops'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bill-fiedler-1910",
+    "firstName": "Bill",
+    "lastName": "Fiedler",
+    "born": "1910-01-10",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Philadelphia German-Americans'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "al-harker-1910",
+    "firstName": "Al",
+    "lastName": "Harker",
+    "born": "1910-04-11",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Philadelphia German-Americans'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "julius-hjulian-1903",
+    "firstName": "Julius",
+    "lastName": "Hjulian",
+    "born": "1903-03-15",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Chicago Wonderbolts'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "william-lehman-1901",
+    "firstName": "William",
+    "lastName": "Lehman",
+    "born": "1901-12-20",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'St. Louis Stix, Baer & Fuller'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tom-lynch-1865",
+    "firstName": "Tom",
+    "lastName": "Lynch",
+    "born": "1865",
+    "country": "united-states",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Brooklyn Celtic'); birth from the en.wikipedia squads page. No birth printed: placeholder year."
+  },
+  {
+    "id": "joe-martinelli-1916",
+    "firstName": "Joe",
+    "lastName": "Martinelli",
+    "born": "1916-08-22",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Pawtucket Rangers'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "willie-mclean-1904",
+    "firstName": "Willie",
+    "lastName": "McLean",
+    "born": "1904-01-27",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'St. Louis Stix, Baer & Fuller'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "george-moorhouse-1901-r120",
+    "firstName": "George",
+    "lastName": "Moorhouse",
+    "born": "1901-05-04",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'New York Americans'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "werner-nilsen-1904",
+    "firstName": "Werner",
+    "lastName": "Nilsen",
+    "born": "1904-02-24",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'St. Louis Stix, Baer & Fuller'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "peter-pietras-1908",
+    "firstName": "Peter",
+    "lastName": "Pietras",
+    "born": "1908-04-21",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Philadelphia German-Americans'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "herman-rapp-1908",
+    "firstName": "Herman",
+    "lastName": "Rapp",
+    "born": "1908-12-06",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Philadelphia German-Americans'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "francis-ryan-1908",
+    "firstName": "Francis",
+    "lastName": "Ryan",
+    "born": "1908-01-10",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 World Cup squad of united states (club printed 'Philadelphia German-Americans'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "giuseppe-baldo-1914",
+    "firstName": "Giuseppe",
+    "lastName": "Baldo",
+    "born": "1914-07-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'S.S. Lazio'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sergio-bertoni-1915",
+    "firstName": "Sergio",
+    "lastName": "Bertoni",
+    "born": "1915-09-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'A.C. Pisa'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlo-biagi-1904",
+    "firstName": "Carlo",
+    "lastName": "Biagi",
+    "born": "1904-04-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'A.C. Pisa'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "giulio-cappelli-1911",
+    "firstName": "Giulio",
+    "lastName": "Cappelli",
+    "born": "1911-03-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'U.S. V.P. Viareggio'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfredo-foni-1911",
+    "firstName": "Alfredo",
+    "lastName": "Foni",
+    "born": "1911-01-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "annibale-frossi-1911",
+    "firstName": "Annibale",
+    "lastName": "Frossi",
+    "born": "1911-08-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'A.S. Ambrosiana-Inter'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "francesco-gabriotti-1914",
+    "firstName": "Francesco",
+    "lastName": "Gabriotti",
+    "born": "1914-08-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'S.S. Lazio'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ugo-locatelli-1916",
+    "firstName": "Ugo",
+    "lastName": "Locatelli",
+    "born": "1916-02-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'A.S. Ambrosiana-Inter'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "libero-marchini-1914",
+    "firstName": "Libero",
+    "lastName": "Marchini",
+    "born": "1914-10-31",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'U.S. Lucchese-Libertas'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfonso-negro-1915",
+    "firstName": "Alfonso",
+    "lastName": "Negro",
+    "born": "1915-07-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'A.C. Fiorentina'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "achille-piccini-1911",
+    "firstName": "Achille",
+    "lastName": "Piccini",
+    "born": "1911-10-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'A.C. Fiorentina'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pietro-rava-1916",
+    "firstName": "Pietro",
+    "lastName": "Rava",
+    "born": "1916-01-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "luigi-scarabello-1916",
+    "firstName": "Luigi",
+    "lastName": "Scarabello",
+    "born": "1916-06-17",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'A.C. Spezia'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bruno-venturini-1911",
+    "firstName": "Bruno",
+    "lastName": "Venturini",
+    "born": "1911-09-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'A.C. Sampierdarenese'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mario-gianni-1902",
+    "firstName": "Mario",
+    "lastName": "Gianni",
+    "born": "1902-11-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Sestrese'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlo-girometta-1913",
+    "firstName": "Carlo",
+    "lastName": "Girometta",
+    "born": "1913-11-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Piacenza'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adolfo-giuntoli-1913",
+    "firstName": "Adolfo",
+    "lastName": "Giuntoli",
+    "born": "1913-05-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Alessandria'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mario-nicolini-1912",
+    "firstName": "Mario",
+    "lastName": "Nicolini",
+    "born": "1912-06-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Livorno'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lamberto-petri-1910",
+    "firstName": "Lamberto",
+    "lastName": "Petri",
+    "born": "1910-01-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Bologna'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sandro-puppo-1918",
+    "firstName": "Sandro",
+    "lastName": "Puppo",
+    "born": "1918-01-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Piacenza'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "corrado-tamietti-1914",
+    "firstName": "Corrado",
+    "lastName": "Tamietti",
+    "born": "1914-01-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Brescia'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "paolo-vannucci-1913",
+    "firstName": "Paolo",
+    "lastName": "Vannucci",
+    "born": "1913-09-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of italy (club printed 'Pisa'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "franz-fuchsberger-1910",
+    "firstName": "Franz",
+    "lastName": "Fuchsberger",
+    "born": "1910-09-28",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'SV Urfahr'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "max-hofmeister-1913",
+    "firstName": "Max",
+    "lastName": "Hofmeister",
+    "born": "1913-03-22",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'WSV Donawitz'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "eduard-kainberger-1911",
+    "firstName": "Eduard",
+    "lastName": "Kainberger",
+    "born": "1911-11-20",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'Salzburger AK 1914'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "karl-kainberger-1912",
+    "firstName": "Karl",
+    "lastName": "Kainberger",
+    "born": "1912-12-01",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'Salzburger AK 1914'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "martin-kargl-1912",
+    "firstName": "Martin",
+    "lastName": "Kargl",
+    "born": "1912-12-30",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'SC Kores Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-kitzmuller-1912",
+    "firstName": "Josef",
+    "lastName": "Kitzmüller",
+    "born": "1912-06-21",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'SK Admira Linz'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "anton-krenn-1911",
+    "firstName": "Anton",
+    "lastName": "Krenn",
+    "born": "1911-04-18",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'Polizei SV Wien'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernst-kunz-1912",
+    "firstName": "Ernst",
+    "lastName": "Künz",
+    "born": "1912-02-23",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'FC Lustenau 07'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adolf-laudon-1912",
+    "firstName": "Adolf",
+    "lastName": "Laudon",
+    "born": "1912-12-13",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'Salzburger AK 1914'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "franz-mandl-1916",
+    "firstName": "Franz",
+    "lastName": "Mandl",
+    "born": "1916-08-04",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'First Vienna FC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "klement-steinmetz-1915",
+    "firstName": "Klement",
+    "lastName": "Steinmetz",
+    "born": "1915-03-23",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'Kapfenberger SV'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "karl-wahlmuller-1913",
+    "firstName": "Karl",
+    "lastName": "Wahlmüller",
+    "born": "1913-10-22",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'SV Urfahr'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "walter-werginz-1913",
+    "firstName": "Walter",
+    "lastName": "Werginz",
+    "born": "1913-02-18",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'Klagenfurter AC'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernst-bacher-1909",
+    "firstName": "Ernst",
+    "lastName": "Bacher",
+    "born": "1909-08-23",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'Salzburger AK 1914'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "leo-schaffelhofer-1906",
+    "firstName": "Leo",
+    "lastName": "Schaffelhofer",
+    "born": "1906-04-13",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of austria (club printed 'Linzer ASK'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "robert-bernard-1913",
+    "firstName": "Robert",
+    "lastName": "Bernard",
+    "born": "1913-03-13",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'VfR Schweinfurt'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "heinz-ditgens-1914",
+    "firstName": "Heinz",
+    "lastName": "Ditgens",
+    "born": "1914-07-14",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'Borussia Mönchengladbach'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "franz-elbern-1910",
+    "firstName": "Franz",
+    "lastName": "Elbern",
+    "born": "1910-11-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'SV Beuel 06'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "josef-gauchel-1916",
+    "firstName": "Josef",
+    "lastName": "Gauchel",
+    "born": "1916-09-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'TuS Neuendorf'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "august-lenz-1910",
+    "firstName": "August",
+    "lastName": "Lenz",
+    "born": "1910-11-29",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'Borussia Dortmund'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "paul-mehl-1912-r120",
+    "firstName": "Paul",
+    "lastName": "Mehl",
+    "born": "1912-04-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'Fortuna Düsseldorf'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "wilhelm-simetsreiter-1915",
+    "firstName": "Wilhelm",
+    "lastName": "Simetsreiter",
+    "born": "1915-03-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'FC Bayern Munich'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adolf-urban-1914",
+    "firstName": "Adolf",
+    "lastName": "Urban",
+    "born": "1914-01-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'FC Schalke 04'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rudolf-gellesch-1914",
+    "firstName": "Rudolf",
+    "lastName": "Gellesch",
+    "born": "1914-05-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'FC Schalke 04'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "andreas-munkert-1908",
+    "firstName": "Andreas",
+    "lastName": "Munkert",
+    "born": "1908-03-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed '1. FC Nürnberg'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "wilhelm-sold-1911",
+    "firstName": "Wilhelm",
+    "lastName": "Sold",
+    "born": "1911-04-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'FV Saarbrücken'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jakob-eckert-1916",
+    "firstName": "Jakob",
+    "lastName": "Eckert",
+    "born": "1916-10-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'Wormatia Worms'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "willy-jurissen-1912",
+    "firstName": "Willy",
+    "lastName": "Jürissen",
+    "born": "1912-05-13",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of germany (club printed 'Rot-Weiß Oberhausen'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arne-brustad-1912",
+    "firstName": "Arne",
+    "lastName": "Brustad",
+    "born": "1912-04-14",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Lyn'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "nils-eriksen-1911",
+    "firstName": "Nils",
+    "lastName": "Eriksen",
+    "born": "1911-03-05",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Odd'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "odd-frantzen-1913",
+    "firstName": "Odd",
+    "lastName": "Frantzen",
+    "born": "1913-01-20",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Hardy'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sverre-hansen-1913",
+    "firstName": "Sverre",
+    "lastName": "Hansen",
+    "born": "1913-06-23",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Fram Larvik'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rolf-holmberg-1914",
+    "firstName": "Rolf",
+    "lastName": "Holmberg",
+    "born": "1914-08-24",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Odd'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "oivind-holmsen-1912",
+    "firstName": "Øivind",
+    "lastName": "Holmsen",
+    "born": "1912-04-28",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Lyn'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "fredrik-horn-1916",
+    "firstName": "Fredrik",
+    "lastName": "Horn",
+    "born": "1916-06-08",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Lyn'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "magnar-isaksen-1910",
+    "firstName": "Magnar",
+    "lastName": "Isaksen",
+    "born": "1910-10-13",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Lyn'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "henry-johansen-1904",
+    "firstName": "Henry",
+    "lastName": "Johansen",
+    "born": "1904-07-21",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Vålerengen'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jorgen-juve-1906",
+    "firstName": "Jørgen",
+    "lastName": "Juve",
+    "born": "1906-11-22",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Lyn'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "reidar-kvammen-1914",
+    "firstName": "Reidar",
+    "lastName": "Kvammen",
+    "born": "1914-07-23",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Viking'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alf-martinsen-1911",
+    "firstName": "Alf",
+    "lastName": "Martinsen",
+    "born": "1911-12-29",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Lillestrøm'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "magdalon-monsen-1910",
+    "firstName": "Magdalon",
+    "lastName": "Monsen",
+    "born": "1910-04-19",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Hardy'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frithjof-ulleberg-1911",
+    "firstName": "Frithjof",
+    "lastName": "Ulleberg",
+    "born": "1911-09-10",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of norway (club printed 'Lyn'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jorge-alcalde-1916",
+    "firstName": "Jorge",
+    "lastName": "Alcalde",
+    "born": "1916-11-26",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of peru (club printed 'Sport Boys'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "teodoro-alcalde-1913",
+    "firstName": "Teodoro",
+    "lastName": "Alcalde",
+    "born": "1913-09-20",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of peru (club printed 'Sport Boys'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "segundo-castillo-1913",
+    "firstName": "Segundo",
+    "lastName": "Castillo",
+    "born": "1913-07-17",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of peru (club printed 'Sport Boys'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "teodoro-fernandez-1913",
+    "firstName": "Teodoro",
+    "lastName": "Fernández",
+    "born": "1913-05-20",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of peru (club printed 'Universitario de Deportes'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "orestes-jordan-1913",
+    "firstName": "Orestes",
+    "lastName": "Jordán",
+    "born": "1913-11-21",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of peru (club printed 'Universitario de Deportes'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adelfo-magallanes-1913",
+    "firstName": "Adelfo",
+    "lastName": "Magallanes",
+    "born": "1913-08-29",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of peru (club printed 'Alianza Lima'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jose-morales-1909",
+    "firstName": "José",
+    "lastName": "Morales",
+    "born": "1909-10-30",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of peru (club printed 'Alianza Lima'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlos-tovar-1915",
+    "firstName": "Carlos",
+    "lastName": "Tovar",
+    "born": "1915-04-02",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of peru (club printed 'Universitario de Deportes'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "spirydion-albanski-1907",
+    "firstName": "Spirydion",
+    "lastName": "Albański",
+    "born": "1907-10-04",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Pogoń Lwów'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "franciszek-cebulak-1906",
+    "firstName": "Franciszek",
+    "lastName": "Cebulak",
+    "born": "1906-09-16",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Legia Warsaw'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ewald-dytko-1914",
+    "firstName": "Ewald",
+    "lastName": "Dytko",
+    "born": "1914-10-18",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Dąb Katowice'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hubert-gad-1914",
+    "firstName": "Hubert",
+    "lastName": "Gad",
+    "born": "1914-08-15",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Śląsk Świętochłowice'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "antoni-galecki-1906",
+    "firstName": "Antoni",
+    "lastName": "Gałecki",
+    "born": "1906-06-04",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'ŁKS Łódź'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "wilhelm-gora-1916",
+    "firstName": "Wilhelm",
+    "lastName": "Góra",
+    "born": "1916-01-18",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Cracovia'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "walerian-kisielinski-1907",
+    "firstName": "Walerian",
+    "lastName": "Kisieliński",
+    "born": "1907-03-01",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Polonia Warsaw'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jozef-kotlarczyk-1907",
+    "firstName": "Józef",
+    "lastName": "Kotlarczyk",
+    "born": "1907-02-13",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Wisła Kraków'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "henryk-martyna-1907",
+    "firstName": "Henryk",
+    "lastName": "Martyna",
+    "born": "1907-11-14",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Legia Warsaw'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "michal-matyas-1910",
+    "firstName": "Michał",
+    "lastName": "Matyas",
+    "born": "1910-09-28",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Pogoń Lwów'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "walenty-musielak-1913",
+    "firstName": "Walenty",
+    "lastName": "Musielak",
+    "born": "1913-02-07",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'HCP Poznań'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "teodor-peterek-1910",
+    "firstName": "Teodor",
+    "lastName": "Peterek",
+    "born": "1910-11-07",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Ruch Chorzów'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ryszard-piec-1913",
+    "firstName": "Ryszard",
+    "lastName": "Piec",
+    "born": "1913-08-17",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Naprzód Lipiny'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "friedrich-scherfke-1909",
+    "firstName": "Friedrich",
+    "lastName": "Scherfke",
+    "born": "1909-09-07",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Warta Poznań'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "wladyslaw-szczepaniak-1910",
+    "firstName": "Władysław",
+    "lastName": "Szczepaniak",
+    "born": "1910-05-19",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Polonia Warsaw'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jan-wasiewicz-1911",
+    "firstName": "Jan",
+    "lastName": "Wasiewicz",
+    "born": "1911-01-06",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Pogoń Lwów'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gerard-wodarz-1913",
+    "firstName": "Gerard",
+    "lastName": "Wodarz",
+    "born": "1913-08-10",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Ruch Chorzów'); birth from the en.wikipedia squads page."
+  }
+]

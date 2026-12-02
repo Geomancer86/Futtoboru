@@ -1,0 +1,48 @@
+[
+  {
+    "kind": "person",
+    "id": "luis-monti-1901",
+    "field": "notes",
+    "old": "R-112: 1930 World Cup squad of Argentina (MF, club printed 'San Lorenzo'); 1928 Olympic squad of Argentina (club printed 'San Lorenzo'); birth also on Wikidata. Birth from the en.wikipedia squads page. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). San Lorenzo; 1927 Copa América (not the staged Feliciano Monti).",
+    "new": "R-112: 1930 World Cup squad of Argentina (MF, club printed 'San Lorenzo'); 1928 Olympic squad of Argentina (club printed 'San Lorenzo'); birth also on Wikidata. Birth from the en.wikipedia squads page. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). San Lorenzo; 1927 Copa América (not the staged Feliciano Monti). | R-120: 1934 World Cup: Italy centre-half in the final (oriundo; en.wikipedia: born Buenos Aires 15 May 1901, Argentina 16 caps incl. the 1930 final, joined Juventus 1930 with Italian citizenship, Italy 18 caps 1932-36, eligible through Romagnol descent).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Monti",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: note added."
+  },
+  {
+    "kind": "person",
+    "id": "raimundo-orsi-1901",
+    "field": "notes",
+    "old": "R-112: 1928 Olympic squad of Argentina (club printed 'Independiente'); birth also on Wikidata. Birth from the en.wikipedia squads page. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Independiente (albicelestes, 1927 v Peru).",
+    "new": "R-112: 1928 Olympic squad of Argentina (club printed 'Independiente'); birth also on Wikidata. Birth from the en.wikipedia squads page. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Independiente (albicelestes, 1927 v Peru). | R-120: 1934 World Cup: Italy outside-left, scored the equaliser in the final (oriundo; en.wikipedia: born Avellaneda 2 December 1901, 1928 Olympic silver with Argentina, Juventus from 1928-29, Italy 35 caps 13 goals 1929-35; also played for both national teams).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raimundo_Orsi",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: note added."
+  },
+  {
+    "kind": "person",
+    "id": "vittorio-pozzo-1886",
+    "field": "notes",
+    "old": "R-107: Head coach of the 1924 Olympic squad. Wikidata holds 2 and 12 March 1886; 2 March used.",
+    "new": "R-107: Head coach of the 1924 Olympic squad. Wikidata holds 2 and 12 March 1886; 2 March used. | R-120: coach of Italy 1929-48 (95 matches): World Cup 1934 and 1938, Olympic gold 1936 (en.wikipedia: born Turin 2 March 1886, died Turin 21 December 1968).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vittorio_Pozzo"
+    ],
+    "notes": "R-120: note added."
+  },
+  {
+    "kind": "person",
+    "id": "john-langenus-1891",
+    "field": "notes",
+    "old": "R-112: Joannes Julianus 'John' Langenus, born Antwerp 9 Dec 1891, died Antwerp 1 Oct 1952; referee. Refereed the 1928 Olympic first-round Netherlands-Uruguay and the bronze-medal match, and the 1930 World Cup final (Uruguay 4-2 Argentina, 30 Jul 1930) plus the Argentina-United States semi-final; also the 1934 and 1938 World Cups. Birth from his en.wikipedia article; Wikidata label lookup by name found nothing.",
+    "new": "R-112: Joannes Julianus 'John' Langenus, born Antwerp 9 Dec 1891, died Antwerp 1 Oct 1952; referee. Refereed the 1928 Olympic first-round Netherlands-Uruguay and the bronze-medal match, and the 1930 World Cup final (Uruguay 4-2 Argentina, 30 Jul 1930) plus the Argentina-United States semi-final; also the 1934 and 1938 World Cups. Birth from his en.wikipedia article; Wikidata label lookup by name found nothing. | R-120: refereed Czechoslovakia 2-1 Romania in Trieste on 27 May 1934 (round of 16).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "R-120: note added."
+  }
+]
