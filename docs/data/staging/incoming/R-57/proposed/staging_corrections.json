@@ -1,0 +1,96 @@
+[
+  {
+    "kind": "person",
+    "id": "gilbert-hime-1865",
+    "field": "born",
+    "new": "1887-11-02",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Gilbert_Hime"
+    ],
+    "notes": "pt Wikipedia 'Gilbert Leon Hime', born Rio 2 Nov 1887, died São Paulo 14 Aug 1957, an attacker in the 1900s; the staged man is the Botafogo forward of 1907 (same name, id assumed identical).",
+    "old": "1865"
+  },
+  {
+    "kind": "person",
+    "id": "gilbert-hime-1865",
+    "field": "firstName",
+    "new": "Gilbert Leon",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Gilbert_Hime"
+    ],
+    "notes": "Full name per pt Wikipedia.",
+    "old": "Gilbert"
+  },
+  {
+    "kind": "person",
+    "id": "oswaldo-gomes-1865",
+    "field": "notes",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Fluminense star of the era (8 Carioca titles). R-57: pt Wikipedia gives death 5 Jul 1963, Rio; scored the first goal in Brazil's history (28') v Exeter City on 21 Jul 1914 and played in the Copa Roca XI (27 Sep); in 1911 his dispute with Fluminense players sent many to Flamengo (Flamengo history page).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Oswaldo_Gomes",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_Clube_de_Regatas_do_Flamengo"
+    ],
+    "notes": "Notes extended."
+  },
+  {
+    "kind": "ground",
+    "id": "campo-da-rua-guanabara-laranjeiras",
+    "field": "notes",
+    "new": "Capacity not sourced for this period. The 1919 concrete stadium held 18,000. The Fluminense page says the club played at Laranjeiras from 1904. R-57: hosted Brazil 2-0 Exeter City on 21 Jul 1914 (the national team's first match, called Estádio das Laranjeiras on the match pages), Fluminense-Paysandu's invitation; used for the Carioca matches of 1908-12 (opener Paissandu 1-10 Fluminense, 3 May 1908; clincher 2-0 v America 1911).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Brasil_2%E2%80%930_Exeter_City_(1914)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1908",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1911"
+    ],
+    "notes": "Ground use 1908-14.",
+    "old": "Capacity not sourced for this period. The 1919 concrete stadium held 18,000. The Fluminense page says the club played at Laranjeiras from 1904."
+  },
+  {
+    "kind": "ground",
+    "id": "parque-antarctica-paulista-sao-paulo",
+    "field": "notes",
+    "new": "Location and capacity not read. R-57: all matches of the 1913 and 1914 LPF championships were played there (Corinthians clinched the 1914 title there, 8 Nov); the 1909 playoff Athletica 2-1 Paulistano was there (5 Dec 1909). Palestra Itália bought the park's land (150,000 m2) from Companhia Antarctica Paulista on 26 Apr 1920.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_Sociedade_Esportiva_Palmeiras"
+    ],
+    "notes": "Ground use 1909-20.",
+    "old": "Location and capacity not read."
+  },
+  {
+    "kind": "ground",
+    "id": "velodromo-paulistano-sao-paulo",
+    "field": "notes",
+    "new": "Capacity about 2,000, later 5,000 (undated). Used as Internacional's home in 1902 per the league page. R-57: all 29 matches of 1907, 23 of 24 in 1911, all of 1912, all APEA 1913-14 matches were played there; heirs announced its sale on 11 Jul 1910 and Paulistano kept the lease to the end of 1915.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(APEA)",
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano"
+    ],
+    "notes": "Ground use 1907-14.",
+    "old": "Capacity about 2,000, later 5,000 (undated). Used as Internacional's home in 1902 per the league page."
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-copa-julio-roca-brazil",
+    "field": "notes",
+    "new": "Copa Julio Roca, Gimnasia y Esgrima ground, Buenos Aires: Argentina 0-1 Brazil. Referee and attendance not printed by albicelestes.com. Scorers: Rubens Salles (Brazil, no minute printed). Argentina (albicelestes, clubs as printed, names in printed order, goalkeeper first): Diomedes Bernasconi (Estudiantes LP); Francisco Crespo (Tigre), Carlos Izaguirre (Porteno); Juan Jose Lamas (Estudiantes LP), Carlos Galup Lanus (Estudiantes LP), Roberto Leonardi (Estudiantes LP); Ricardo Naon (Estudiantes LP), Antonio Piaggio (Porteno), Juan Jose Rithner (Porteno), Ernesto Sande (Independiente), Santiago Sayanes (Gimnasia y Esgrima BA). Brazil (no clubs printed): Arthur Friedenreich, Silveyra Arnaldo, Barto, Silvio Lagreca, Marcos, Millon, Gustavo Nery, Oswaldo Gomes, Pernambuco, Pindaro, Rubens Salles. Argentine side as printed, alphabetical, no positions; no minute for the goal. R-57 (pt Wikipedia 'Copa Roca de 1914'): attendance 17,200; referee Alberto Borgerth (Brazil); scorer Rubens Salles 13'; Leonardi's second-half equaliser was disallowed for handball after Argentina's captain admitted it. Brazil with clubs as printed, coaches Sylvio Lagreca and Rubens Sales: Marcos (Fluminense); Nery (Flamengo), Píndaro (Flamengo); Rubens Sales, captain (Paulistano), Pernambuco (Fluminense), Lagreca (AA São Bento); Millon (Paulistano), Osvaldo (Fluminense), Bartô (Fluminense), Friedenreich (Ypiranga), Arnaldo (Paulistano). Argentina (coach Rithner): Rithner (Porteño, captain), Bernasconi, Lanús, Naón, Leonardi (all Estudiantes), Sande (Independiente), Crespo (Tigre), Izaguirre (Porteño), Lamas (Estudiantes), Sayanes (GEBA), Piaggio (Porteño); the two pages differ in the Argentine names (albicelestes has Lamas, Galup Lanús, Rithner, Sande...), so the albicelestes names stay above.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Copa_Roca_de_1914"
+    ],
+    "notes": "Copa Roca XI with clubs and referee added from pt Wikipedia."
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-argentina-v-brazil-friendly",
+    "field": "notes",
+    "new": "Friendly, Gimnasia y Esgrima ground, Buenos Aires: Argentina 3-0 Brazil. Referee and attendance not printed by albicelestes.com. Scorers: Carlos Izaguirre 41 and 65, Aquiles Molfino 57 (Argentina). Argentina (albicelestes, clubs as printed, names in printed order, goalkeeper first): Mariano Aldea (Hispano Argentino); Francisco Crespo (Tigre), Roberto Gonzalez Escarra (Porteno); Carlos Izaguirre (Porteno), Juan Jose Lamas (Estudiantes LP), Roberto Leonardi (Estudiantes LP); Aquiles Molfino (Gimnasia y Esgrima BA), Carlos Muttoni (Independiente), Antonio Piaggio (Porteno), Arturo Reparaz (Gimnasia y Esgrima BA), Santiago Sayanes (Gimnasia y Esgrima BA). Brazil (no clubs printed): Arthur Friedenreich, Silveyra Arnaldo, Barto, Silvio Lagreca, Marcos, Millon, Gustavo Nery, Octavio Egydio, Oswaldo Gomes, Pernambuco, Pindaro. First Argentina v Brazil match on the albicelestes pages. The Argentine XI is printed in alphabetical order, no positions; Brazil names as printed (surname forms). R-57: the pt Wikipedia Copa Roca page calls this 20 Sep game Brazil's first international match (0-3) and says Brazil fielded several reserves because of travel problems, Rubens Salles among them.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Copa_Roca_de_1914",
+      "https://pt.wikipedia.org/wiki/Cronologia_da_hist%C3%B3ria_do_futebol_no_Brasil"
+    ],
+    "notes": "Friendly context added."
+  }
+]
