@@ -1,0 +1,121 @@
+[
+  {
+    "club": "west-ham-united",
+    "players": [
+      "phil-parkes-1950",
+      "ray-stewart-1959",
+      "frank-lampard-1948",
+      "billy-bonds-1946",
+      "alvin-martin-1958",
+      "alan-devonshire-1956",
+      "paul-allen-1962",
+      "stuart-pearson-1949",
+      "david-cross-1950",
+      "trevor-brooking-1948",
+      "geoff-pike-1956",
+      "paul-brush-1958"
+    ],
+    "ground": "boleyn-ground-upton-park",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1979-80 as printed on https://en.wikipedia.org/wiki/1980_FA_Cup_final."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "pat-jennings-1945",
+      "pat-rice-1949",
+      "john-devine-1958",
+      "brian-talbot-1953",
+      "david-oleary-1958",
+      "willie-young-1951",
+      "liam-brady-1956",
+      "alan-sunderland-1953",
+      "frank-stapleton-1956",
+      "david-price-1955",
+      "graham-rix-1957",
+      "sammy-nelson-1949",
+      "john-hollins-1946"
+    ],
+    "ground": "highbury",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1979-80 as printed on https://en.wikipedia.org/wiki/1980_European_Cup_Winners%27_Cup_final, https://en.wikipedia.org/wiki/1980_FA_Cup_final."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "paul-bradshaw-1956",
+      "geoff-palmer-1954",
+      "derek-parkin-1948",
+      "peter-daniel-1955",
+      "emlyn-hughes-1947",
+      "george-berry-1865",
+      "kenny-hibbitt-1951",
+      "willie-carr-1950",
+      "andy-gray-1955",
+      "john-richards-1950",
+      "mel-eves-1956",
+      "colin-brazier-1957"
+    ],
+    "ground": "molineux",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1979-80 as printed on https://en.wikipedia.org/wiki/1980_Football_League_Cup_final."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "peter-shilton-1949",
+      "viv-anderson-1956",
+      "frank-gray-1954",
+      "john-mcgovern-1949",
+      "david-needham-1949",
+      "kenny-burns-1953",
+      "martin-o-neill-1952",
+      "ian-bowyer-1951",
+      "garry-birtles-1956",
+      "trevor-francis-1954",
+      "john-robertson-1953",
+      "john-ohare-1946",
+      "larry-lloyd-1948",
+      "gary-mills-1961",
+      "bryn-gunn-1958",
+      "jimmy-montgomery-1943"
+    ],
+    "ground": "city-ground-nottingham",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1979-80 as printed on https://en.wikipedia.org/wiki/1980_European_Cup_final, https://en.wikipedia.org/wiki/1980_Football_League_Cup_final."
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "rudi-kargus-1952",
+      "ivan-buljan-1949",
+      "peter-nogly-1947",
+      "ditmar-jakobs-1953",
+      "manfred-kaltz-1953",
+      "holger-hieronymus-1959",
+      "felix-magath-1953",
+      "caspar-memering-1953",
+      "kevin-keegan-1951",
+      "willi-reimann-1949",
+      "jurgen-milewski-1957",
+      "horst-hrubesch-1951"
+    ],
+    "ground": "volksparkstadion-hamburg",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1979-80 as printed on https://en.wikipedia.org/wiki/1980_European_Cup_final."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "carlos-santiago-pereira-1865",
+      "jose-carrete-1865",
+      "manuel-botubot-1865",
+      "ricardo-arias-1865",
+      "miguel-tendillo-1961",
+      "daniel-solsona-1952",
+      "enrique-saura-1954",
+      "rainer-bonhof-1952",
+      "mario-kempes-1954",
+      "javier-subirats-1957",
+      "pablo-rodriguez-1955",
+      "angel-castellanos-1865"
+    ],
+    "ground": "mestalla-valencia",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1979-80 as printed on https://en.wikipedia.org/wiki/1980_European_Cup_Winners%27_Cup_final."
+  }
+]

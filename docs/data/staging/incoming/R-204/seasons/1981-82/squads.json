@@ -1,0 +1,108 @@
+[
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "ray-clemence-1948",
+      "chris-hughton-1958",
+      "paul-miller-1959",
+      "paul-price-1954",
+      "micky-hazard-1960",
+      "steve-perryman-1951",
+      "graham-roberts-1959",
+      "steve-archibald-1956",
+      "tony-galvin-1956",
+      "glenn-hoddle-1957",
+      "garth-crooks-1958",
+      "garry-brooke-1960",
+      "osvaldo-ardiles-1952",
+      "ricardo-villa-1952"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_FA_Cup_final, https://en.wikipedia.org/wiki/1982_Football_League_Cup_final."
+  },
+  {
+    "club": "queens-park-rangers",
+    "players": [
+      "peter-hucker-1959",
+      "terry-fenwick-1959",
+      "ian-gillard-1950",
+      "gary-waddock-1962",
+      "bob-hazell-1959",
+      "glenn-roeder-1955",
+      "tony-currie-1950",
+      "mike-flanagan-1952",
+      "clive-allen-1961",
+      "simon-stainrod-1959",
+      "john-gregory-1954",
+      "gary-micklewhite-1961",
+      "warren-neill-1962",
+      "steve-burke-1960"
+    ],
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_FA_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "bruce-grobbelaar-1957",
+      "phil-neal-1951",
+      "mark-lawrenson-1957",
+      "alan-kennedy-1954",
+      "ronnie-whelan-1961",
+      "phil-thompson-1954",
+      "kenny-dalglish-1951",
+      "sammy-lee-1959",
+      "ian-rush-1961",
+      "terry-mcdermott-1951",
+      "graeme-souness-1953",
+      "david-johnson-1951"
+    ],
+    "ground": "anfield",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_Football_League_Cup_final."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "jimmy-rimmer-1948",
+      "kenny-swain-1952",
+      "gary-williams-1960",
+      "allan-evans-1956",
+      "ken-mcnaught-1955",
+      "dennis-mortimer-1952",
+      "des-bremner-1952",
+      "gary-shaw-1961",
+      "peter-withe-1951",
+      "gordon-cowans-1958",
+      "tony-morley-1954",
+      "nigel-spink-1958",
+      "pat-heard-1960",
+      "andy-blair-1959",
+      "david-geddis-1958",
+      "colin-gibson-1960"
+    ],
+    "ground": "villa-park",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_European_Cup_final."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "manfred-muller-1947",
+      "wolfgang-dremmler-1954",
+      "udo-horsmann-1952",
+      "hans-weiner-1950",
+      "klaus-augenthaler-1957",
+      "wolfgang-kraus-1953",
+      "bernd-durnberger-1953",
+      "paul-breitner-1951",
+      "dieter-hoeness-1953",
+      "reinhold-mathy-1962",
+      "karl-heinz-rummenigge-1955",
+      "gunter-guttler-1961",
+      "kurt-niedermayer-1955",
+      "walter-junghans-1958",
+      "hans-pflugler-1960",
+      "asgeir-sigurvinsson-1955"
+    ],
+    "ground": "olympiastadion-munich",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_European_Cup_final."
+  }
+]

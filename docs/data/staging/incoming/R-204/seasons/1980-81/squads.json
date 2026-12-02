@@ -1,0 +1,146 @@
+[
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "milija-aleksic-1951",
+      "chris-hughton-1958",
+      "paul-miller-1959",
+      "graham-roberts-1959",
+      "steve-perryman-1951",
+      "ricardo-villa-1952",
+      "osvaldo-ardiles-1952",
+      "steve-archibald-1956",
+      "tony-galvin-1956",
+      "glenn-hoddle-1957",
+      "garth-crooks-1958",
+      "garry-brooke-1960"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1980-81 as printed on https://en.wikipedia.org/wiki/1981_FA_Cup_final."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "joe-corrigan-1948",
+      "ray-ranson-1960",
+      "bobby-mcdonald-1955",
+      "nicky-reid-1960",
+      "paul-power-1953",
+      "tommy-caton-1962",
+      "dave-bennett-1959",
+      "gerry-gow-1952",
+      "steve-mackenzie-1961",
+      "tommy-hutchison-1947",
+      "kevin-reeves-1957",
+      "tony-henry-1957",
+      "dennis-tueart-1949"
+    ],
+    "ground": "maine-road",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1980-81 as printed on https://en.wikipedia.org/wiki/1981_FA_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "phil-neal-1951",
+      "alan-kennedy-1954",
+      "colin-irwin-1957",
+      "ray-kennedy-1951",
+      "alan-hansen-1955",
+      "kenny-dalglish-1951",
+      "sammy-lee-1959",
+      "steve-heighway-1947",
+      "terry-mcdermott-1951",
+      "graeme-souness-1953",
+      "jimmy-case-1954",
+      "phil-thompson-1954",
+      "ian-rush-1961",
+      "david-johnson-1951",
+      "steve-ogrizovic-1957",
+      "richard-money-1955",
+      "howard-gayle-1958"
+    ],
+    "ground": "anfield",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1980-81 as printed on https://en.wikipedia.org/wiki/1981_European_Cup_final, https://en.wikipedia.org/wiki/1981_Football_League_Cup_final."
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "phil-parkes-1950",
+      "ray-stewart-1959",
+      "frank-lampard-1948",
+      "billy-bonds-1946",
+      "alvin-martin-1958",
+      "alan-devonshire-1956",
+      "jimmy-neighbour-1950",
+      "paul-goddard-1959",
+      "david-cross-1950",
+      "trevor-brooking-1948",
+      "geoff-pike-1956",
+      "stuart-pearson-1949"
+    ],
+    "ground": "boleyn-ground-upton-park",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1980-81 as printed on https://en.wikipedia.org/wiki/1981_Football_League_Cup_final."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "agustin-1865",
+      "rafael-garcia-cortes-1958",
+      "jose-antonio-camacho-1955",
+      "uli-stielike-1954",
+      "andres-sabido-1957",
+      "vicente-del-bosque-1950",
+      "juanito-1954",
+      "angel-1865",
+      "santillana-1952",
+      "antonio-garcia-navajas-1958",
+      "laurie-cunningham-1956",
+      "francisco-pineda-1959",
+      "miguel-angel-1865",
+      "isidoro-san-jose-1955",
+      "isidro-real-madrid-1865",
+      "francisco-garcia-hernandez-1954"
+    ],
+    "ground": "nuevo-chamartin-madrid-1947",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1980-81 as printed on https://en.wikipedia.org/wiki/1981_European_Cup_final."
+  },
+  {
+    "club": "ipswich-town",
+    "players": [
+      "paul-cooper-1953",
+      "mick-mills-1949",
+      "steve-mccall-1960",
+      "frans-thijssen-1952",
+      "russell-osman-1959",
+      "terry-butcher-1958",
+      "john-wark-1957",
+      "arnold-muhren-1951",
+      "paul-mariner-1953",
+      "alan-brazil-1959",
+      "eric-gates-1955"
+    ],
+    "ground": "portman-road",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1980-81 as printed on https://en.wikipedia.org/wiki/1981_UEFA_Cup_final."
+  },
+  {
+    "club": "az-67",
+    "players": [
+      "eddy-treijtel-1946",
+      "richard-van-der-meer-1865",
+      "ronald-spelbos-1954",
+      "john-metgod-1958",
+      "hugo-hovenkamp-1950",
+      "jan-peters-1954",
+      "jos-jonker-1865",
+      "peter-arntz-1953",
+      "kees-kist-1952",
+      "kristen-nygaard-1949",
+      "pier-tol-1958",
+      "kurt-welzl-1954",
+      "hans-reijnders-1955",
+      "rick-talan-1865"
+    ],
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1980-81 as printed on https://en.wikipedia.org/wiki/1981_UEFA_Cup_final."
+  }
+]
