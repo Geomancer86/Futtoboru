@@ -279,3 +279,4 @@
 - 2026-12-01 · MERGE · R-43 @ 883cc0ca, folded · 1893-95 English squads; Spiksley dedupe; validate_staging 0 errors. CLAIM R-45 `ws/R-R-45` Hearts 1896-98.
 - 2026-12-01 · MERGE · R-42 @ 9258b9da, folded (9 corrections) · Argentina 1911-14, clubs, Uruguayan men; validate_staging 0 errors. CLAIM R-46 `ws/R-R-46`.
 - 2026-12-01 · MERGE · R-44 @ 5035d17f, folded (178 corrections) · 79 births via Wikipedia categories; validate_staging 0 errors. CLAIM R-47 `ws/R-R-47` Argentina 9.
+- 2026-12-01 · MERGE · R-46 @ 8531ad09, folded · thin; Everton 1894-95 ground fixed to Goodison; validate_staging 0 errors. CLAIM R-48 `ws/R-R-48` Uruguay 3.

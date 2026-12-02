@@ -440,5 +440,12 @@
     ],
     "notes": "R-43: same man (Wednesday)",
     "applied": true
+  },
+  {
+    "keep": "tom-mcinnes-1869",
+    "drop": "thomas-mcinness-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-46: lane says same man (Everton 1894-95); no source given"
   }
 ]

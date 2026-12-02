@@ -16578,11 +16578,12 @@
     "id": "george-ross-1865",
     "firstName": "George",
     "lastName": "Ross",
-    "born": "1865",
+    "born": "1869-11-29",
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://playupliverpool.com/1892/04/23/bury-v-blackburn-rovers-2-0-lancashire-cup-final-april-23-1892"
+      "https://playupliverpool.com/1892/04/23/bury-v-blackburn-rovers-2-0-lancashire-cup-final-april-23-1892",
+      "https://en.wikipedia.org/wiki/George_Ross_(footballer,_born_1869)"
     ],
     "notes": "Bury, Lancashire Cup final 23 April 1892. No birth year found; 1865 placeholder."
   },
@@ -23335,11 +23336,12 @@
     "id": "bob-petrie-1865",
     "firstName": "Bob",
     "lastName": "Petrie",
-    "born": "1865",
-    "country": "england",
+    "born": "1874-10-25",
+    "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://londonhearts.com/scores/games/189411121.html"
+      "https://londonhearts.com/scores/games/189411121.html",
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
@@ -23371,11 +23373,12 @@
     "id": "bob-ferrier-1865",
     "firstName": "Bob",
     "lastName": "Ferrier",
-    "born": "1865",
-    "country": "england",
+    "born": "1872-08-14",
+    "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://londonhearts.com/scores/games/189411121.html"
+      "https://londonhearts.com/scores/games/189411121.html",
+      "https://en.wikipedia.org/wiki/Bob_Ferrier_(Scottish_footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
@@ -27502,5 +27505,56 @@
       "https://en.wikipedia.org/wiki/Uruguay_national_football_team_results_(1902%E2%80%931939)"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Uruguay half v Argentina 15 Aug 1906 and 15 Aug 1909. No Wikipedia birth found in es/en/pl (page missing or 'unknown')."
+  },
+  {
+    "id": "harry-millar-1873",
+    "firstName": "Harry",
+    "lastName": "Millar",
+    "born": "1873-08-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Millar_(footballer)",
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-46: Bury 1894-98 (list, page). Born Paisley."
+  },
+  {
+    "id": "joe-clegg-1869",
+    "firstName": "Joseph",
+    "lastName": "Clegg",
+    "born": "1869-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Clegg",
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-46: Bury 1894-99 (list, page). Born Burnley."
+  },
+  {
+    "id": "tommy-davidson-1873",
+    "firstName": "Thomas",
+    "lastName": "Davidson",
+    "born": "1873-04-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)",
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-46: Bury 1894-1900 (list, page). Born West Calder."
+  },
+  {
+    "id": "joe-taylor-1865",
+    "firstName": "Joe",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-46: Burnley 1893-1907 per the list (352 apps); no player page found, birth unknown (1865 placeholder, Burnley precedent)."
   }
 ]

@@ -346,9 +346,10 @@
       "tom-nicol-1870",
       "jimmy-hill-1865",
       "tom-mclintock-1865",
-      "archie-livingstone-1872"
+      "archie-livingstone-1872",
+      "joe-taylor-1865"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Burnley XIs v Everton 9 Oct, 27 Nov 1893, Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Burnley list: Bowes 1891-1901, Nicol 1891-96, Hill 1889-97, McLintock 1893-1903, Livingstone 1893-1900); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html"
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Burnley XIs v Everton 9 Oct, 27 Nov 1893, Feb 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Burnley list: Bowes 1891-1901, Nicol 1891-96, Hill 1889-97, McLintock 1893-1903, Livingstone 1893-1900); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/february1894.html R-46: list row 1893-1907. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
   },
   {
     "club": "west-bromwich-albion",
@@ -418,9 +419,12 @@
       "harry-brandon-1865",
       "bob-brown-1870",
       "alec-brady-1865-2",
-      "fred-spiksley-1870"
+      "fred-spiksley-1870",
+      "jack-earp-1865",
+      "jimmy-jamieson-1865-2"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wednesday XIs v Everton 6 Nov and 23 Dec 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Wednesday list: Allan 1891-97, H. Brandon 1891-98, Brown 1892-94, Brady 1892-99; Spiksley per his page 1891-1903); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html"
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wednesday XIs v Everton 6 Nov and 23 Dec 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Wednesday list: Allan 1891-97, H. Brandon 1891-98, Brown 1892-94, Brady 1892-99; Spiksley per his page 1891-1903); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/november1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html R-46: list rows 1893-1900 and 1893-1898 (Wednesday list, second half). Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+    "ground": "olive-grove"
   },
   {
     "club": "stoke",
@@ -436,5 +440,41 @@
       "billy-dickson-1866"
     ],
     "notes": "R-43: men named in the opposing XIs printed for Everton matches (Stoke XIs v Everton 29 Jan, 3 Mar, 9 Apr 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Stoke list: Clare 1883-97, Eccles 1890-1900, Brodie 1889-97, Rowley 1887-96, Christie 1889-94, Naughton 1890-95, Schofield 1891-99, W. Dickson 1892-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/january1894.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html, https://www.bluecorrespondent.co.uk/1893-94/april1894.html"
+  },
+  {
+    "club": "everton",
+    "ground": "goodison-park",
+    "players": [
+      "bob-kelso-1863",
+      "alf-milward-1865",
+      "edgar-chadwick-1869",
+      "johnny-holt-1865",
+      "david-jardine-1867",
+      "alex-latta-1867",
+      "charlie-parry-1869",
+      "fred-geary-1868",
+      "jack-bell-1868",
+      "dickie-boyle-1869",
+      "jack-southworth-1866",
+      "richard-williams-1865",
+      "william-seymour-stewart-1865"
+    ],
+    "notes": "R-46: men a Wikipedia list row gives (full name) with a career span covering the season; not a full squad. Southworth 1893-94 and Williams 1891-94 per list. Sources: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+  },
+  {
+    "club": "bury",
+    "ground": "gigg-lane",
+    "players": [
+      "jack-plant-1871"
+    ],
+    "notes": "R-46: Wikipedia list gives Bury 1890-98 (page: signed 1890); the list rows of the 1894 arrivals start 1894, so only Plant is staged for 1893-94. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, https://en.wikipedia.org/wiki/Jack_Plant"
+  },
+  {
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "players": [
+      "harry-daft-1866"
+    ],
+    "notes": "R-46: list row 1888-1894. Sources: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players"
   }
 ]

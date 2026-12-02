@@ -25,3 +25,15 @@ Validated with `python tools/data/validate_staging.py --incoming R-46`: 0 errors
 ## Next
 1. Wikipedia 25-99 appearance list pages (where they exist) for the same clubs.
 2. Everton 1893-94 XIs from bluecorrespondent (Everton lines per report) to confirm the list-span men.
+
+## Fold (R-46, 2026-12-01)
+- `incoming/R-46/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `people.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 3 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1894-95/squads.json`: 1 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1893-94/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `everton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
