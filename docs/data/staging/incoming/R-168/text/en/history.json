@@ -1,0 +1,115 @@
+{
+  "club": {
+    "atlas-guadalajara": {
+      "hook": "Guadalajara's red-and-black club, founded in a bar in 1916, champions of Mexico for the first time in 1950-51.",
+      "history": [
+        "Atlas were founded on 15 August 1916 in a bar in Guadalajara, and took red and black from Ampleforth College, whose patron, St Lawrence, became the club's patron too. They are known as Los Rojinegros, Los Zorros and La Academia.",
+        "Their first Copa México came in 1945-46 against Atlante, a second in 1949-50, and in 1950-51 they won the league for the first time with twelve wins in 22 matches. Two years later, after a 4-0 loss to Tampico, they were relegated, and came back up the following season."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atlas_F.C."
+      ]
+    },
+    "deportivo-toluca": {
+      "hook": "The Diablos Rojos of Toluca, promoted in 1953 and Copa México winners in 1956.",
+      "history": [
+        "Toluca were founded on 12 February 1917 by local businessmen and sports enthusiasts. Their early kit was white shirts with blue shorts; red and white became the main colours in 1929, and they are the Diablos Rojos.",
+        "After the Campo del Tívoli (1921-1952) they moved to the Campo Patria, where today's stadium was inaugurated on 8 August 1954. Toluca joined the Segunda División for 1950-51, won it on 18 January 1953 with a 3-3 draw v Irapuato, made their Primera debut on 9 August 1953 with a 2-1 win over Atlante and won the Copa México on 27 May 1956, beating Irapuato 2-1."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Toluca_F.C."
+      ]
+    },
+    "marte-mexico-city": {
+      "hook": "The soldiers' club of Mexico City that moved to Cuernavaca and won the 1953-54 league.",
+      "history": [
+        "Marte were founded in Mexico City in 1928, with a first squad made up mostly of Mexican soldiers. They played in the amateur Primera Fuerza from 1928 to 1943 and won its 1928-29 title.",
+        "They stayed in the Primera División until 1955. In 1953 they moved to Cuernavaca, and in 1953-54 they won the league and, in 1954, the Campeón de Campeones. The club was dissolved soon after, refounded in 1992 as Marte Morelos and dissolved again in 2001."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Deportivo_Marte"
+      ]
+    },
+    "tersana-sc": {
+      "hook": "A club of the Maritime Administration, founded under the British protectorate, runners-up to Al Ahly in 1949-50.",
+      "history": [
+        "Tersana Sporting Club was established in 1921, while Egypt was a British protectorate, by the English Major E. W. Slaughter, its first president. It was formed mainly for staff of the Maritime Administration, now the Ministry of Irrigation, which gave it its name.",
+        "The club won the Egypt Cup in 1923 and 1929 and the Sultan Hussein Cup in 1928 and 1930. It was based first in Bulaq, then Agouza, and in 1958 moved to Mit Okba. Tersana finished level with Al Ahly in 1949-50 and lost the title play-off 2-1."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tersana_SC"
+      ]
+    },
+    "maccabi-tel-aviv": {
+      "hook": "Founded in Jaffa in 1906, the dominant side of early Israeli football and champions five times in 1949-58.",
+      "history": [
+        "Maccabi Tel Aviv began in 1906 in Jaffa as the HaRishon Le Zion-Yafo Association, and took its present name in 1909, when the city of Tel Aviv was established. In 1922 it became the first Jewish football club to enter local competitions.",
+        "Between 1949-50 and 1957-58 the club won the league five times, in 1949-50, 1951-52, 1953-54, 1955-56 and 1957-58, and the State Cup in 1954, beating Maccabi Netanya 4-0 for its first double, and in 1958, beating Hapoel Haifa 2-0."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maccabi_Tel_Aviv_F.C."
+      ]
+    },
+    "hapoel-petah-tikva": {
+      "hook": "The first club from outside Tel Aviv to win the Israeli league, in 1954-55.",
+      "history": [
+        "Hapoel Petah Tikva date their club to 1926, with the football division established in 1934. They reached the second division in 1938 and played their first top-flight season in 1941-42, two years after building a new stadium on Abarbanel Street.",
+        "In 1954-55, under coach Moshe Varon, they became the first club from outside Tel Aviv to win the league. They were runners-up in 1955-56, 1956-57 and 1957-58, and won their first State Cup in 1957, beating Maccabi Jaffa 2-1."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Petah_Tikva_F.C."
+      ]
+    }
+  },
+  "person": {
+    "ad-diba-1927": {
+      "bio": "Ad-Diba, born on 17 November 1927, played for Al-Ittihad Alexandria and Egypt. He scored the winning goal in the 1957 semi-final v Sudan and all four in the 4-0 final v Ethiopia (2', 7', 68', 89'), finishing as top scorer with five and best player of the first Africa Cup of Nations.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q255204",
+        "https://en.wikipedia.org/wiki/1957_Africa_Cup_of_Nations"
+      ]
+    },
+    "raafat-attia-1934": {
+      "bio": "Raafat Attia, born on 6 February 1934, played for Al-Ittihad Alexandria and Egypt. On 10 February 1957 he scored the first goal in Africa Cup of Nations history, a penalty after 21 minutes in Egypt's 2-1 semi-final win over Sudan.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7278381",
+        "https://en.wikipedia.org/wiki/1957_Africa_Cup_of_Nations"
+      ]
+    },
+    "hanafy-bastan-1922": {
+      "bio": "Hanafy Bastan, born on 6 January 1922, was a Zamalek defender and captain of the Egypt side that won the first Africa Cup of Nations in Khartoum in February 1957; the tournament page shows him holding the trophy.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5646832",
+        "https://en.wikipedia.org/wiki/1957_Africa_Cup_of_Nations"
+      ]
+    },
+    "nahum-stelmach-1936": {
+      "bio": "Nahum Stelmach, born on 19 July 1936, was Israel's forward at the first AFC Asian Cup in Hong Kong in September 1956: he scored in each of Israel's three matches (once against Hong Kong, once against South Korea and twice against South Vietnam) and finished as top scorer with four goals.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2704548",
+        "https://en.wikipedia.org/wiki/1956_AFC_Asian_Cup"
+      ]
+    },
+    "toshio-iwatani-1925": {
+      "bio": "Toshio Iwatani, born on 24 October 1925, scored both goals, at 40 and 45 minutes, in Japan's 2-0 win over Afghanistan in the bronze medal match of the 1951 Asian Games in New Delhi, and was one of the tournament's four top scorers.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2535911",
+        "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games"
+      ]
+    },
+    "ramang-1924": {
+      "bio": "Ramang, born on 24 April 1924, played for Indonesia at the 1954 Asian Games in Manila: he scored against Japan (5-3), twice against India (4-0) and in the 4-5 bronze medal match against Burma.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7288968",
+        "https://en.wikipedia.org/wiki/Football_at_the_1954_Asian_Games"
+      ]
+    },
+    "pansanttom-venkatesh-1926": {
+      "bio": "Pansanttom Venkatesh, born on 8 September 1926, scored for India in the 3-0 quarter-final win over Indonesia (45') and the 3-0 semi-final win over Afghanistan (10') at the 1951 Asian Games in New Delhi, where India won the gold medal, and finished among the four top scorers.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q16962583",
+        "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games"
+      ]
+    }
+  }
+}

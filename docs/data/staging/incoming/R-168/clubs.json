@@ -1,0 +1,74 @@
+[
+  {
+    "id": "atlas-guadalajara",
+    "name": "Atlas",
+    "fullName": "Atlas Fútbol Club",
+    "founded": 1916,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atlas_F.C."
+    ],
+    "notes": "R-168: founded 15 August 1916 in a bar in Guadalajara, Jalisco; red and black, from Ampleforth College whose patron St Lawrence also became the club's; nicknames Los Rojinegros, Los Zorros, La Academia. Copa México 1945-46 (beat Atlante) and 1949-50, the 1946 Supercup (3-2 v Veracruz), first league title 1950-51 (12 wins in 22), relegated about two years later after a 4-0 loss to Tampico (the page gives no season; the 1953-54 table shows Atlas last) and back up the next season. No stadium before 1958 on the page (Estadio Jalisco dated 31 January 1960)."
+  },
+  {
+    "id": "deportivo-toluca",
+    "name": "Toluca",
+    "fullName": "Deportivo Toluca Fútbol Club",
+    "founded": 1917,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Toluca_F.C."
+    ],
+    "notes": "R-168: founded 12 February 1917 by local businessmen and sports enthusiasts (the page names no street); nicknames Diablos Rojos, Los Escarlatas; early kit white with blue shorts, red and white primary from 1929. Grounds: a pitch on today's Paseo Colón, the Presa de Gachupines grounds (1919), Campo del Tívoli (1921-1952), Campo Patria from 1952 (inaugurated 8 August 1954, today's Nemesio Diez stadium, nicknamed La Bombonera). Joined the Segunda División for 1950-51 (18 January 1950), clinched its title and promotion with a 3-3 draw v Irapuato on 18 January 1953, debut in the Primera 9 August 1953 (2-1 v Atlante), first Copa México on 27 May 1956 (2-1 v Irapuato)."
+  },
+  {
+    "id": "marte-mexico-city",
+    "name": "Marte",
+    "fullName": "Club Deportivo Marte",
+    "founded": 1928,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Deportivo_Marte"
+    ],
+    "notes": "R-168: founded in Mexico City in 1928, an early squad mainly of Mexican soldiers; Primera Fuerza 1928-1943 (won the 1928-29 title), then the Primera División until 1955; moved to Cuernavaca, Morelos, in 1953; won the 1953-54 league and the Campeón de Campeones in 1954. The page says the club was dissolved three years after 1953 (so 1956), which conflicts with the 1955 end of its top-flight years (the staged 1954-55 table shows Marte last and relegated). Refounded in 1992 as Marte Morelos, dissolved again in 2001."
+  },
+  {
+    "id": "tersana-sc",
+    "name": "Tersana",
+    "fullName": "Tersana Sporting Club",
+    "founded": 1921,
+    "country": "egypt",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tersana_SC"
+    ],
+    "notes": "R-168: established in 1921, under the British protectorate, by the English Major E. W. Slaughter, its first president; formed mainly for staff of the Maritime Administration (now the Ministry of Irrigation), hence the name; first based in Bulaq, then Agouza, and in 1958 at Mit Okba (the page also spells it 'Meet Okba'). Sultan Hussein Cup 1928 and 1930, Egypt Cup 1923 and 1929; league runners-up 1948-49 and 1949-50 (the latter level on 23 points with Al Ahly, losing the 2 June 1950 play-off). Home ground Mit Okba Stadium, Giza, capacity 15,000 (current; not a ground of 1950-58). The page gives no founding place."
+  },
+  {
+    "id": "maccabi-tel-aviv",
+    "name": "Maccabi Tel Aviv",
+    "fullName": "Maccabi Tel Aviv Football Club",
+    "founded": 1906,
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maccabi_Tel_Aviv_F.C."
+    ],
+    "notes": "R-168: founded in 1906 in Jaffa as the HaRishon Le Zion-Yafo Association, renamed Maccabi Tel Aviv in 1909 when the city of Tel Aviv was established; in 1922 the first Jewish football club in local competitions. League titles 1949-50, 1951-52, 1953-54, 1955-56 and 1957-58; State Cup 1954 (4-0 v Maccabi Netanya, with the league the club's first double) and 1958 (2-0 v Hapoel Haifa). Grounds on the page: Palms Ground 1923-1926, Maccabi Ground 1926-1935, Maccabiah Stadium 1935-1969; Bloomfield only from 1969."
+  },
+  {
+    "id": "hapoel-petah-tikva",
+    "name": "Hapoel Petah Tikva",
+    "fullName": "Hapoel Petah Tikva Football Club",
+    "founded": 1934,
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hapoel_Petah_Tikva_F.C."
+    ],
+    "notes": "R-168: the page says the club was founded in 1926 with its football division 'established in 1934' (infobox 1934); second division 1938, first top-flight season 1941-42 after a new stadium on Abarbanel Street; lost the 1945 Cup final 0-1 to Hapoel Tel Aviv; first league title 1954-55 (the first club from outside Tel Aviv to win it, coach Moshe Varon); first State Cup in 1957 (2-1 v Maccabi Jaffa; the honours table says 1956-57). Grounds on the page: Old Hapoel Ground 1935-1940, Hapoel Ground 1940-1967. The page names no founding location."
+  }
+]
