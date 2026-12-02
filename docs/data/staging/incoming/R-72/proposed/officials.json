@@ -1,0 +1,786 @@
+[
+  {
+    "id": "robert-guerin-1876-fifa-president-1904-05-23",
+    "person": "robert-guerin-1876",
+    "club": "fifa",
+    "role": "president",
+    "from": "1904-05-23",
+    "until": "1906-06-04",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_presidents_of_FIFA",
+      "https://en.wikipedia.org/wiki/Robert_Gu%C3%A9rin"
+    ]
+  },
+  {
+    "id": "daniel-burley-woolfall-1852-fifa-president-1906-06-04",
+    "person": "daniel-burley-woolfall-1852",
+    "club": "fifa",
+    "role": "president",
+    "from": "1906-06-04",
+    "until": "1918-10-24",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_presidents_of_FIFA",
+      "https://en.wikipedia.org/wiki/Daniel_Burley_Woolfall"
+    ]
+  },
+  {
+    "id": "louis-muhlinghaus-1870-fifa-secretary-1904-05-23",
+    "person": "louis-muhlinghaus-1870",
+    "club": "fifa",
+    "role": "secretary and treasurer (general secretary)",
+    "from": "1904-05-23",
+    "until": "1906",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Muhlinghaus",
+      "https://en.wikipedia.org/wiki/List_of_presidents_of_FIFA"
+    ]
+  },
+  {
+    "id": "cornelis-hirschman-1877-fifa-secretary-1906",
+    "person": "cornelis-hirschman-1877",
+    "club": "fifa",
+    "role": "secretary general",
+    "from": "1906",
+    "until": "1931",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_presidents_of_FIFA",
+      "https://en.wikipedia.org/wiki/Cornelis_August_Wilhelm_Hirschman"
+    ]
+  },
+  {
+    "id": "victor-schneider-1865-fifa-vice-president-1904-05-23",
+    "person": "victor-schneider-1865",
+    "club": "fifa",
+    "role": "vice-president",
+    "from": "1904-05-23",
+    "until": "",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ]
+  },
+  {
+    "id": "cornelis-hirschman-1877-fifa-vice-president-1904-05-23",
+    "person": "cornelis-hirschman-1877",
+    "club": "fifa",
+    "role": "vice-president",
+    "from": "1904-05-23",
+    "until": "1906",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ]
+  },
+  {
+    "id": "ludvig-sylow-1865-fifa-assistant-1904-05-23",
+    "person": "ludvig-sylow-1865",
+    "club": "fifa",
+    "role": "assistant to the secretary",
+    "from": "1904-05-23",
+    "until": "",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ]
+  },
+  {
+    "id": "edouard-de-laveleye-1865-fifa-honorary-1905-04",
+    "person": "edouard-de-laveleye-1865",
+    "club": "fifa",
+    "role": "honorary member (first)",
+    "from": "1905-04",
+    "until": "",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ]
+  },
+  {
+    "id": "john-james-bentley-1860-football-league-president-1894",
+    "person": "john-james-bentley-1860",
+    "club": "football-league",
+    "role": "president",
+    "from": "1894",
+    "until": "1910",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Bentley_(football_manager)"
+    ]
+  },
+  {
+    "id": "john-mckenna-1855-football-league-president-1917",
+    "person": "john-mckenna-1855",
+    "club": "football-league",
+    "role": "president",
+    "from": "1917",
+    "until": "1936-03-22",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McKenna"
+    ]
+  },
+  {
+    "id": "daniel-burley-woolfall-1852-fa-treasurer-",
+    "person": "daniel-burley-woolfall-1852",
+    "club": "fa",
+    "role": "treasurer (dates not given)",
+    "from": "",
+    "until": "",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Burley_Woolfall"
+    ]
+  },
+  {
+    "id": "john-james-bentley-1860-fa-vice-president-",
+    "person": "john-james-bentley-1860",
+    "club": "fa",
+    "role": "vice-president",
+    "from": "",
+    "until": "",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Bentley_(football_manager)"
+    ]
+  },
+  {
+    "id": "ted-robbins-1865-football-association-of-wales-secretary-1909",
+    "person": "ted-robbins-1865",
+    "club": "football-association-of-wales",
+    "role": "secretary",
+    "from": "1909",
+    "until": "1946",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ]
+  },
+  {
+    "id": "samuel-llewelyn-kenrick-1847-football-association-of-wales-chairman-1897",
+    "person": "samuel-llewelyn-kenrick-1847",
+    "club": "football-association-of-wales",
+    "role": "chairman (returned to guide the association through a crisis)",
+    "from": "1897",
+    "until": "",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ]
+  },
+  {
+    "id": "alexander-h-thompson-1865-irish-football-association-president-1909",
+    "person": "alexander-h-thompson-1865",
+    "club": "irish-football-association",
+    "role": "president",
+    "from": "1909",
+    "until": "1912",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ]
+  },
+  {
+    "id": "hugh-hegan-1865-irish-football-association-president-1912",
+    "person": "hugh-hegan-1865",
+    "club": "irish-football-association",
+    "role": "president",
+    "from": "1912",
+    "until": "1914",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ]
+  },
+  {
+    "id": "heinrich-strehblow-1865-austrian-football-association-president-1904",
+    "person": "heinrich-strehblow-1865",
+    "club": "austrian-football-association",
+    "role": "president",
+    "from": "1904",
+    "until": "1906",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ]
+  },
+  {
+    "id": "ignaz-abeles-1865-austrian-football-association-president-1906",
+    "person": "ignaz-abeles-1865",
+    "club": "austrian-football-association",
+    "role": "president",
+    "from": "1906",
+    "until": "1907",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ]
+  },
+  {
+    "id": "adolf-wallner-1865-austrian-football-association-president-1907",
+    "person": "adolf-wallner-1865",
+    "club": "austrian-football-association",
+    "role": "president",
+    "from": "1907",
+    "until": "1914",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ]
+  },
+  {
+    "id": "ignaz-abeles-1865-austrian-football-association-president-1914",
+    "person": "ignaz-abeles-1865",
+    "club": "austrian-football-association",
+    "role": "president (second term)",
+    "from": "1914",
+    "until": "",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ]
+  },
+  {
+    "id": "mario-vicary-1865-italian-football-federation-president-1898",
+    "person": "mario-vicary-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1898",
+    "until": "1905",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "giovanni-silvestri-1865-italian-football-federation-president-1905",
+    "person": "giovanni-silvestri-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1905",
+    "until": "1907",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "emilio-balbiano-di-belgioioso-1865-italian-football-federation-president-1907",
+    "person": "emilio-balbiano-di-belgioioso-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1907",
+    "until": "1909",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "luigi-bosisio-1865-italian-football-federation-president-1909",
+    "person": "luigi-bosisio-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1909",
+    "until": "1910",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "felice-radice-1865-italian-football-federation-president-1910",
+    "person": "felice-radice-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1910",
+    "until": "1911",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "emilio-valvassori-1865-italian-football-federation-president-1911",
+    "person": "emilio-valvassori-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1911",
+    "until": "1911",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "alfonso-ferrero-de-gubernatis-ventimiglia-1865-italian-football-federation-president-1911",
+    "person": "alfonso-ferrero-de-gubernatis-ventimiglia-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1911",
+    "until": "1912",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "vittorio-rignon-1865-italian-football-federation-president-1912",
+    "person": "vittorio-rignon-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1912",
+    "until": "1913",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "luigi-de-rossi-1865-italian-football-federation-president-1913",
+    "person": "luigi-de-rossi-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1913",
+    "until": "1914",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "carlo-montu-1865-italian-football-federation-president-1914",
+    "person": "carlo-montu-1865",
+    "club": "italian-football-federation",
+    "role": "president",
+    "from": "1914",
+    "until": "1915",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ]
+  },
+  {
+    "id": "geza-jasz-1865-hungarian-football-federation-president-1901",
+    "person": "geza-jasz-1865",
+    "club": "hungarian-football-federation",
+    "role": "president",
+    "from": "1901",
+    "until": "1902",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ]
+  },
+  {
+    "id": "viktor-rakosi-1865-hungarian-football-federation-president-1902",
+    "person": "viktor-rakosi-1865",
+    "club": "hungarian-football-federation",
+    "role": "president",
+    "from": "1902",
+    "until": "1902",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ]
+  },
+  {
+    "id": "kajetan-banovits-1865-hungarian-football-federation-president-1903",
+    "person": "kajetan-banovits-1865",
+    "club": "hungarian-football-federation",
+    "role": "president",
+    "from": "1903",
+    "until": "1906",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ]
+  },
+  {
+    "id": "bela-karpati-1865-hungarian-football-federation-president-1907",
+    "person": "bela-karpati-1865",
+    "club": "hungarian-football-federation",
+    "role": "president",
+    "from": "1907",
+    "until": "1909",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ]
+  },
+  {
+    "id": "gyorgy-szacellary-1865-hungarian-football-federation-president-1909",
+    "person": "gyorgy-szacellary-1865",
+    "club": "hungarian-football-federation",
+    "role": "president",
+    "from": "1909",
+    "until": "1916",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ]
+  },
+  {
+    "id": "ferdinand-hueppe-1865-german-football-association-president-1900",
+    "person": "ferdinand-hueppe-1865",
+    "club": "german-football-association",
+    "role": "president",
+    "from": "1900",
+    "until": "1904",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/German_Football_Association"
+    ]
+  },
+  {
+    "id": "friedrich-wilhelm-nohe-1865-german-football-association-president-1904",
+    "person": "friedrich-wilhelm-nohe-1865",
+    "club": "german-football-association",
+    "role": "president",
+    "from": "1904",
+    "until": "1905",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/German_Football_Association"
+    ]
+  },
+  {
+    "id": "gottfried-hinze-1865-german-football-association-president-1905",
+    "person": "gottfried-hinze-1865",
+    "club": "german-football-association",
+    "role": "president",
+    "from": "1905",
+    "until": "1925",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/German_Football_Association"
+    ]
+  },
+  {
+    "id": "walter-flander-1865-finnish-football-association-president-1907",
+    "person": "walter-flander-1865",
+    "club": "finnish-football-association",
+    "role": "president",
+    "from": "1907",
+    "until": "1908",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ]
+  },
+  {
+    "id": "john-catani-1865-finnish-football-association-president-1909",
+    "person": "john-catani-1865",
+    "club": "finnish-football-association",
+    "role": "president",
+    "from": "1909",
+    "until": "1909",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ]
+  },
+  {
+    "id": "uno-westerholm-1865-finnish-football-association-president-1910",
+    "person": "uno-westerholm-1865",
+    "club": "finnish-football-association",
+    "role": "president",
+    "from": "1910",
+    "until": "1911",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ]
+  },
+  {
+    "id": "carolus-lindberg-1865-finnish-football-association-president-1912",
+    "person": "carolus-lindberg-1865",
+    "club": "finnish-football-association",
+    "role": "president",
+    "from": "1912",
+    "until": "1912",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ]
+  },
+  {
+    "id": "walter-qvist-1865-finnish-football-association-president-1913",
+    "person": "walter-qvist-1865",
+    "club": "finnish-football-association",
+    "role": "president",
+    "from": "1913",
+    "until": "1917",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ]
+  },
+  {
+    "id": "isak-benjaminsen-1865-football-association-of-norway-president-1902",
+    "person": "isak-benjaminsen-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1902",
+    "until": "1903",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "emil-wettergreen-1865-football-association-of-norway-president-1903",
+    "person": "emil-wettergreen-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1903",
+    "until": "1904",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "arthur-nordlie-1865-football-association-of-norway-president-1904",
+    "person": "arthur-nordlie-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1904",
+    "until": "1905",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "sverre-strand-1865-football-association-of-norway-president-1905",
+    "person": "sverre-strand-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1905",
+    "until": "1906",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "hw-benneche-1865-football-association-of-norway-president-1906",
+    "person": "hw-benneche-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1906",
+    "until": "1907",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "carl-frolich-hanssen-1865-football-association-of-norway-president-1908",
+    "person": "carl-frolich-hanssen-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1908",
+    "until": "1909",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "arthur-nordlie-1865-football-association-of-norway-president-1909",
+    "person": "arthur-nordlie-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1909",
+    "until": "1910",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "cfb-schoyen-1865-football-association-of-norway-president-1910",
+    "person": "cfb-schoyen-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1910",
+    "until": "1913",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "johannes-jordell-1865-football-association-of-norway-president-1913",
+    "person": "johannes-jordell-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1913",
+    "until": "1914",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "carl-frolich-hanssen-1865-football-association-of-norway-president-1914",
+    "person": "carl-frolich-hanssen-1865",
+    "club": "football-association-of-norway",
+    "role": "president",
+    "from": "1914",
+    "until": "1915",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ]
+  },
+  {
+    "id": "florencio-martinez-de-hoz-1865-argentine-association-football-league-president-1906",
+    "person": "florencio-martinez-de-hoz-1865",
+    "club": "argentine-association-football-league",
+    "role": "president (AFA list)",
+    "from": "1906",
+    "until": "1906",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ]
+  },
+  {
+    "id": "emilio-hansen-1865-argentine-association-football-league-president-1907",
+    "person": "emilio-hansen-1865",
+    "club": "argentine-association-football-league",
+    "role": "president (AFA list)",
+    "from": "1907",
+    "until": "1908",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ]
+  },
+  {
+    "id": "hugo-wilson-1865-argentine-association-football-league-president-1909",
+    "person": "hugo-wilson-1865",
+    "club": "argentine-association-football-league",
+    "role": "president (AFA list)",
+    "from": "1909",
+    "until": "1914",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ]
+  },
+  {
+    "id": "william-leslie-poole-1866-uruguay-association-football-league-president-1901",
+    "person": "william-leslie-poole-1866",
+    "club": "uruguay-association-football-league",
+    "role": "president (AUF list)",
+    "from": "1901",
+    "until": "1901",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ]
+  },
+  {
+    "id": "jorge-clulow-1865-uruguay-association-football-league-president-1903",
+    "person": "jorge-clulow-1865",
+    "club": "uruguay-association-football-league",
+    "role": "president (AUF list)",
+    "from": "1903",
+    "until": "1904",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ]
+  },
+  {
+    "id": "felix-ortiz-de-taranco-1865-uruguay-association-football-league-president-1905",
+    "person": "felix-ortiz-de-taranco-1865",
+    "club": "uruguay-association-football-league",
+    "role": "president (AUF list)",
+    "from": "1905",
+    "until": "1905",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ]
+  },
+  {
+    "id": "jorge-clulow-1865-uruguay-association-football-league-president-1906",
+    "person": "jorge-clulow-1865",
+    "club": "uruguay-association-football-league",
+    "role": "president (AUF list)",
+    "from": "1906",
+    "until": "1906",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ]
+  },
+  {
+    "id": "hector-rivadavia-gomez-1865-uruguay-association-football-league-president-1907",
+    "person": "hector-rivadavia-gomez-1865",
+    "club": "uruguay-association-football-league",
+    "role": "president (AUF list)",
+    "from": "1907",
+    "until": "1912",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ]
+  },
+  {
+    "id": "abelardo-vescovi-1865-uruguay-association-football-league-president-1913",
+    "person": "abelardo-vescovi-1865",
+    "club": "uruguay-association-football-league",
+    "role": "president (AUF list)",
+    "from": "1913",
+    "until": "1914",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ]
+  },
+  {
+    "id": "pedro-charter-1865-uruguay-association-football-league-president-1900",
+    "person": "pedro-charter-1865",
+    "club": "uruguay-association-football-league",
+    "role": "president (AUF list)",
+    "from": "1900",
+    "until": "1900",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ]
+  },
+  {
+    "id": "carlos-rowland-1865-uruguay-association-football-league-president-1902",
+    "person": "carlos-rowland-1865",
+    "club": "uruguay-association-football-league",
+    "role": "president (AUF list)",
+    "from": "1902",
+    "until": "1902",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ]
+  },
+  {
+    "id": "alvaro-zamith-1865-federacao-brasileira-de-sports-president-1915",
+    "person": "alvaro-zamith-1865",
+    "club": "federacao-brasileira-de-sports",
+    "role": "president",
+    "from": "1915",
+    "until": "1916",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazilian_Football_Confederation"
+    ]
+  }
+]
