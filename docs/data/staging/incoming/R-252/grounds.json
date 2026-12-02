@@ -466,5 +466,148 @@
   "notes": "R-252: capacity 34,164, opened 2011 as printed; Central Stadium of the Black Sea Shipping Company until 2012; coordinates not read.",
   "capacity": 34164,
   "opened": 2011
+ },
+ {
+  "id": "rostov-arena",
+  "name": "Rostov Arena",
+  "description": "Ground of Rostov, capacity 45,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Rostov"
+  ],
+  "notes": "R-252: capacity 45,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 45000
+ },
+ {
+  "id": "central-stadium-novorossiysk",
+  "name": "Central Stadium Novorossiysk",
+  "description": "Ground of Chernomorets Novorossiysk, capacity 12,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+  ],
+  "notes": "R-252: capacity 12,500 as printed; opening not printed; coordinates not read.",
+  "capacity": 12500
+ },
+ {
+  "id": "ternopil-city-stadium",
+  "name": "Ternopil City Stadium",
+  "description": "Ground of Nyva Ternopil, capacity 15,150 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+  ],
+  "notes": "R-252: named for Roman Shukhevych, capacity 15,150 as printed; opening not printed; coordinates not read.",
+  "capacity": 15150
+ },
+ {
+  "id": "osir-stadium-olsztyn",
+  "name": "OSiR Stadium",
+  "description": "Ground of Stomil Olsztyn, capacity 16,800 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+  ],
+  "notes": "R-252: capacity 16,800 as printed; opening not printed; coordinates not read.",
+  "capacity": 16800
+ },
+ {
+  "id": "farul-stadium-constanta",
+  "name": "Stadionul Farul",
+  "description": "Ground of Farul Constanța, capacity 15,520 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+  ],
+  "notes": "R-252: opened 1955 with 15,520 seats as printed; coordinates not read.",
+  "capacity": 15520,
+  "opened": 1955
+ },
+ {
+  "id": "zaglebie-lubin-stadium",
+  "name": "Zagłębie Lubin Stadium",
+  "description": "Ground of Zagłębie Lubin, capacity 16,100 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+  ],
+  "notes": "R-252: capacity 16,100 as printed; opening not printed; coordinates not read.",
+  "capacity": 16100
+ },
+ {
+  "id": "zemun-stadium",
+  "name": "Zemun Stadium",
+  "description": "Ground of Zemun, capacity 9,600 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Zemun"
+  ],
+  "notes": "R-252: opened 1962, up to 9,600 as printed in the text; the infobox names Stadium Dragan Dzajic (4,000); coordinates not read.",
+  "capacity": 9600,
+  "opened": 1962
+ },
+ {
+  "id": "lokomotiv-stadium-nizhny-novgorod",
+  "name": "Lokomotiv Stadium Nizhny Novgorod",
+  "description": "Ground of Lokomotiv Nizhny Novgorod, capacity 17,856 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+  ],
+  "notes": "R-252: capacity 17,856 as printed; opening not printed; coordinates not read.",
+  "capacity": 17856
+ },
+ {
+  "id": "metalurh-stadium-donetsk",
+  "name": "Metalurh Stadium Donetsk",
+  "description": "Ground of Metalurh Donetsk, capacity 5,094 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Metalurh_Donetsk"
+  ],
+  "notes": "R-252: capacity 5,094 in the infobox, used until 2014; opening not printed; coordinates not read.",
+  "capacity": 5094
+ },
+ {
+  "id": "butovsky-vorskla-stadium-poltava",
+  "name": "Butovsky Vorskla Stadium",
+  "description": "Ground of Vorskla Poltava, capacity 24,795 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+  ],
+  "notes": "R-252: capacity 24,795 as printed; club there since 1955, reconstructed 1968-75 and 1995-2000; opening not printed; coordinates not read.",
+  "capacity": 24795
+ },
+ {
+  "id": "poznan-stadium",
+  "name": "Poznań Stadium",
+  "description": "Ground of Lech Poznań, capacity 42,837 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+  ],
+  "notes": "R-252: capacity 42,837 as printed; opening not printed; coordinates not read.",
+  "capacity": 42837
+ },
+ {
+  "id": "stadion-krygiera-szczecin",
+  "name": "Stadion Floriana Krygiera",
+  "description": "Ground of Pogoń Szczecin, capacity 21,163 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+  ],
+  "notes": "R-252: capacity 21,163 as printed; opening not printed; coordinates not read.",
+  "capacity": 21163
+ },
+ {
+  "id": "stadion-milan-sredanovic-kula",
+  "name": "Stadion Milan Sredanović",
+  "description": "Ground of Hajduk Kula, capacity 5,973 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hajduk_Kula"
+  ],
+  "notes": "R-252: capacity 5,973 as printed; opening not printed; coordinates not read.",
+  "capacity": 5973
+ },
+ {
+  "id": "cukaricki-stadium-belgrade",
+  "name": "Čukarički Stadium",
+  "description": "Ground of Čukarički, capacity 4,070 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki"
+  ],
+  "notes": "R-252: Stadion na Banovom brdu, opened 1969, capacity 4,070 all-seated as printed; coordinates not read.",
+  "capacity": 4070,
+  "opened": 1969
  }
 ]

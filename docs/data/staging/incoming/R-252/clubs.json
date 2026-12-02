@@ -1514,5 +1514,666 @@
     ]
    }
   ]
+ },
+ {
+  "id": "fc-rostov",
+  "name": "Rostov",
+  "fullName": "Football Club Rostov",
+  "country": "russia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Rostov"
+  ],
+  "notes": "R-252: page prints founded 10 May 1930 as Selmashstroy, Rostov-on-Don; Selmash 1936, Traktor 1941, Torpedo 1953, Rostselmash from 1958, current name 2003 (the Rostselmash of the 1994-2002 tables). Russian Cup 2013-14, league runners-up 2015-16, National Football League 2008. Rostov Arena capacity 45,000, opening not printed. First 100,000 of 114,779 characters read.",
+  "founded": 1930,
+  "nameHistory": [
+   {
+    "name": "Selmashstroy",
+    "from": 1930,
+    "to": 1936,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Rostov"
+    ]
+   },
+   {
+    "name": "Selmash",
+    "from": 1936,
+    "to": 1941,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Rostov"
+    ]
+   },
+   {
+    "name": "Traktor",
+    "from": 1941,
+    "to": 1953,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Rostov"
+    ]
+   },
+   {
+    "name": "Torpedo",
+    "from": 1953,
+    "to": 1958,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Rostov"
+    ]
+   },
+   {
+    "name": "Rostselmash",
+    "from": 1958,
+    "to": 2003,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Rostov"
+    ]
+   },
+   {
+    "name": "Rostov",
+    "from": 2003,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Rostov"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-chernomorets-novorossiysk",
+  "name": "Chernomorets Novorossiysk",
+  "fullName": "Football Club Chernomorets Novorossiysk",
+  "country": "russia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+  ],
+  "notes": "R-252: page prints founded 1907 as a football section of the Olympia sports club, Novorossiysk; Cement 1960-69 and 1978-91, Trud 1970-77, Gekris 1992-93. First Division 1994, sixth in the Top Division 1997 and 2000 (the 2000 finish qualified for the 2001-02 UEFA Cup); not currently active in national competitions per the page. Central Stadium capacity 12,500, opening not printed.",
+  "founded": 1907,
+  "nameHistory": [
+   {
+    "name": "Cement Novorossiysk",
+    "from": 1960,
+    "to": 1970,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+    ]
+   },
+   {
+    "name": "Trud Novorossiysk",
+    "from": 1970,
+    "to": 1978,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+    ]
+   },
+   {
+    "name": "Cement Novorossiysk",
+    "from": 1978,
+    "to": 1992,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+    ]
+   },
+   {
+    "name": "Gekris Novorossiysk",
+    "from": 1992,
+    "to": 1993,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+    ]
+   },
+   {
+    "name": "Chernomorets Novorossiysk",
+    "from": 1993,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pfc-nyva-ternopil",
+  "name": "Nyva Ternopil",
+  "fullName": "Ternopil Professional Football Club Nyva",
+  "country": "ukraine",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+  ],
+  "notes": "R-252: page prints founded 23 July 1978 as Nyva Pidhaitsi; Nyva Berezhany 1982-84, Nyva Ternopil 1984-2016, PFC Nyva Ternopil from 2016 (withdrew from professional competition in 2016 and was re-established). Second League 2008-09 and 2019-20. Roman Shukhevych Ternopil stadium capacity 15,150, opening not printed. First 100,000 of 135,802 characters read.",
+  "founded": 1978,
+  "nameHistory": [
+   {
+    "name": "Nyva Pidhaitsi",
+    "from": 1978,
+    "to": 1982,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+    ]
+   },
+   {
+    "name": "Nyva Berezhany",
+    "from": 1982,
+    "to": 1984,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+    ]
+   },
+   {
+    "name": "Nyva Ternopil",
+    "from": 1984,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "stomil-olsztyn",
+  "name": "Stomil Olsztyn",
+  "fullName": "Stomil Olsztyn",
+  "country": "poland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+  ],
+  "notes": "R-252: page prints founded 15 July 1945 as OKS Warmiak, Olsztyn; OKS 1945 Olsztyn 2004-12. Ekstraklasa sixth place 1995-96; Polish Cup quarter-finalists 1998-99 and 2000-01. OSiR Stadium capacity 16,800, opening not printed.",
+  "founded": 1945,
+  "nameHistory": [
+   {
+    "name": "OKS Warmiak",
+    "from": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+    ]
+   },
+   {
+    "name": "OKS Stomil Olsztyn",
+    "from": 1945,
+    "to": 2004,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+    ]
+   },
+   {
+    "name": "OKS 1945 Olsztyn",
+    "from": 2004,
+    "to": 2012,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fcv-farul-constanta",
+  "name": "Farul Constanța",
+  "fullName": "FCV Farul Constanța",
+  "country": "romania",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+  ],
+  "notes": "R-252: page prints founded 12 November 1920 as SPM Constanta, Constanta; Farul 1958-72, FC Constanta 1972-88, Farul from 1988; the page also covers a 2016 bankruptcy and a 2021 merger with Viitorul, and credits the 2016-17 title to Viitorul (the club of the 1994-2002 tables is the older Farul). Cupa Romaniei 2018-19, Intertoto runners-up 2006. Farul Stadium opened 1955, 15,520 seats; the infobox ground is the Gheorghe Hagi Academy stadium (4,554). First 100,000 of 214,919 characters read.",
+  "founded": 1920,
+  "nameHistory": [
+   {
+    "name": "SPM Constanța",
+    "from": 1920,
+    "to": 1946,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+    ]
+   },
+   {
+    "name": "Locomotiva Constanța",
+    "from": 1949,
+    "to": 1958,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+    ]
+   },
+   {
+    "name": "Farul Constanța",
+    "from": 1958,
+    "to": 1972,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+    ]
+   },
+   {
+    "name": "FC Constanța",
+    "from": 1972,
+    "to": 1988,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+    ]
+   },
+   {
+    "name": "Farul Constanța",
+    "from": 1988,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zaglebie-lubin",
+  "name": "Zagłębie Lubin",
+  "fullName": "Zagłębie Lubin Spółka Akcyjna",
+  "country": "poland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+  ],
+  "notes": "R-252: page prints founded 10 September 1945 as OMTUR Lubin; Zawisza from March 1946, Gwardia 1949, Spojnia 1951, Gornik 1961, MKS Zaglebie Lubin 1966. Ekstraklasa 1990-91 and 2006-07, I liga 1984-85, 1988-89, 2014-15, Polish Cup runners-up 2004-05, 2005-06, 2013-14, Super Cup 2007. Zaglebie Lubin Stadium capacity 16,100, opening not printed (the page title was fetched with a percent-encoded spelling after a plain title returned 404). First 100,000 of 111,871 characters read.",
+  "founded": 1945,
+  "nameHistory": [
+   {
+    "name": "OMTUR Lubin",
+    "from": 1945,
+    "to": 1946,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+    ]
+   },
+   {
+    "name": "Zawisza Lubin",
+    "from": 1946,
+    "to": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+    ]
+   },
+   {
+    "name": "Gwardia Lubin",
+    "from": 1949,
+    "to": 1951,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+    ]
+   },
+   {
+    "name": "Spójnia Lubin",
+    "from": 1951,
+    "to": 1953,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+    ]
+   },
+   {
+    "name": "Zawisza Lubin",
+    "from": 1953,
+    "to": 1961,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+    ]
+   },
+   {
+    "name": "Górnik Lubin",
+    "from": 1961,
+    "to": 1966,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+    ]
+   },
+   {
+    "name": "Zagłębie Lubin",
+    "from": 1966,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fk-zemun",
+  "name": "Zemun",
+  "fullName": "Fudbalski klub Zemun",
+  "country": "serbia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Zemun"
+  ],
+  "notes": "R-252: page prints founded 1946 (infobox), Zemun, Belgrade; earlier names Maksim Divnic, Sremac, Sparta, Jedinstvo, Galenika; FK Zemun from 1 January 1985. Yugoslav Second League 1981-82 East and 1988-89; Serbian Cup runners-up 2007-08. Infobox ground Stadium Dragan Dzajic (Ub) capacity 4,000; the text says Zemun Stadium opened 1962, up to 9,600. First 100,000 of 101,700 characters read.",
+  "founded": 1946,
+  "nameHistory": [
+   {
+    "name": "Sremac Zemun",
+    "from": 1946,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Zemun"
+    ]
+   },
+   {
+    "name": "Galenika Zemun",
+    "from": 1946,
+    "to": 1985,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Zemun"
+    ]
+   },
+   {
+    "name": "Zemun",
+    "from": 1985,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Zemun"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-lokomotiv-nizhny-novgorod",
+  "name": "Lokomotiv Nizhny Novgorod",
+  "fullName": "Football Club Lokomotiv Nizhny Novgorod",
+  "country": "russia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+  ],
+  "notes": "R-252: page prints founded 1916, Nizhny Novgorod; Chervonka 1918-22, Spartak 1923-30, Tyaga 1931, Zheleznodorozhniki 1932-35, Lokomotiv 1936-2002, Lokomotiv-NN from 2002; dissolved 2019 (infobox). Only honour printed: European Railways Cup 1991. Lokomotiv Stadium capacity 17,856, opening not printed.",
+  "founded": 1916,
+  "nameHistory": [
+   {
+    "name": "Chervonka",
+    "from": 1918,
+    "to": 1923,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+    ]
+   },
+   {
+    "name": "Spartak Nizhny Novgorod",
+    "from": 1923,
+    "to": 1931,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+    ]
+   },
+   {
+    "name": "Zheleznodorozhniki",
+    "from": 1932,
+    "to": 1936,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+    ]
+   },
+   {
+    "name": "Lokomotiv Nizhny Novgorod",
+    "from": 1936,
+    "to": 2002,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+    ]
+   },
+   {
+    "name": "Lokomotiv-NN",
+    "from": 2002,
+    "to": 2019,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-metalurh-donetsk",
+  "name": "Metalurh Donetsk",
+  "fullName": "Football Club Metalurh Donetsk",
+  "country": "ukraine",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Metalurh_Donetsk"
+  ],
+  "notes": "R-252: page prints founded 17 June 1996 in Donetsk (roots in Prometei Shakhtarsk, Medita 1993, Shakhtar Shakhtarsk); bankrupt July 2015 (infobox dissolved 10 July, text 11 July). First League 1996-97, Ukrainian Cup runners-up 2009-10 and 2011-12. Metalurh Stadium (until 2014) capacity 5,094 infobox, opening not printed; 2014-15 at Obolon Arena, Kyiv. First 100,000 characters read.",
+  "founded": 1996
+ },
+ {
+  "id": "fc-vorskla-poltava",
+  "name": "Vorskla Poltava",
+  "fullName": "Football Club Vorskla Poltava",
+  "country": "ukraine",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+  ],
+  "notes": "R-252: page prints founded 1955 as Kolhospnyk, Poltava; Kolos, Silbud and Budivelnyk 1968-72, Vorskla from 1984 (revived), Vorskla-Naftogaz 2003-05. Ukrainian Cup 2008-09; Premier League third 1996-97 and 2017-18; First League 1995-96. Butovsky Vorskla Stadium capacity 24,795, played there since 1955, reconstructed 1968-75 and 1995-2000, opening not printed. First 100,000 of 178,665 characters read.",
+  "founded": 1955,
+  "nameHistory": [
+   {
+    "name": "Kolhospnyk Poltava",
+    "from": 1955,
+    "to": 1960,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+    ]
+   },
+   {
+    "name": "Kolos Poltava",
+    "from": 1960,
+    "to": 1984,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+    ]
+   },
+   {
+    "name": "Vorskla Poltava",
+    "from": 1984,
+    "to": 2003,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+    ]
+   },
+   {
+    "name": "Vorskla-Naftogaz Poltava",
+    "from": 2003,
+    "to": 2005,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+    ]
+   },
+   {
+    "name": "Vorskla Poltava",
+    "from": 2005,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lech-poznan",
+  "name": "Lech Poznań",
+  "fullName": "Kolejowy Klub Sportowy Lech Poznań",
+  "country": "poland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+  ],
+  "notes": "R-252: page prints founded 19 March 1922 as KS Lutnia Debiec, Poznan; names include KKS Lech Poznan 1957-94, PKP Lech Poznan 1994-98, WKP Lech Poznan 1998-2006. Ekstraklasa titles 1982-83, 1983-84, 1989-90, 1991-92, 1992-93, 2009-10, 2014-15, 2021-22, 2024-25, 2025-26; Polish Cup 1981-82, 1983-84, 1987-88, 2003-04, 2008-09; Super Cup 1990, 1992, 2004, 2009, 2015, 2016, 2026. Poznan Stadium capacity 42,837, opening not printed. First 100,000 of 286,960 characters read.",
+  "founded": 1922,
+  "nameHistory": [
+   {
+    "name": "KS Lutnia Dębiec",
+    "from": 1920,
+    "to": 1922,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+    ]
+   },
+   {
+    "name": "TS Liga Dębiec",
+    "from": 1922,
+    "to": 1925,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+    ]
+   },
+   {
+    "name": "KS KPW Poznań",
+    "from": 1930,
+    "to": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+    ]
+   },
+   {
+    "name": "Kolejarz Poznań",
+    "from": 1949,
+    "to": 1957,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+    ]
+   },
+   {
+    "name": "KKS Lech Poznań",
+    "from": 1957,
+    "to": 1994,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+    ]
+   },
+   {
+    "name": "PKP Lech Poznań",
+    "from": 1994,
+    "to": 1998,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+    ]
+   },
+   {
+    "name": "WKP Lech Poznań",
+    "from": 1998,
+    "to": 2006,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+    ]
+   },
+   {
+    "name": "KKS Lech Poznań",
+    "from": 2006,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pogon-szczecin",
+  "name": "Pogoń Szczecin",
+  "fullName": "Pogoń Szczecin Spółka Akcyjna",
+  "country": "poland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+  ],
+  "notes": "R-252: page prints founded 21 April 1948 as KS Sztorm, Szczecin; Zwiazkowiec 1949, Kolejarz 1950, Pogon from autumn 1955. No title; Ekstraklasa runners-up 1986-87 and 2000-01, third 1983-84, 2020-21, 2021-22; Polish Cup runners-up 1980-81, 1981-82, 2009-10, 2023-24, 2024-25. Stadion Floriana Krygiera capacity 21,163, opening not printed. First 100,000 of 142,029 characters read.",
+  "founded": 1948,
+  "nameHistory": [
+   {
+    "name": "Sztorm Szczecin",
+    "from": 1948,
+    "to": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+    ]
+   },
+   {
+    "name": "Związkowiec Szczecin",
+    "from": 1949,
+    "to": 1950,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+    ]
+   },
+   {
+    "name": "Kolejarz Szczecin",
+    "from": 1950,
+    "to": 1955,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+    ]
+   },
+   {
+    "name": "Pogoń Szczecin",
+    "from": 1955,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fk-hajduk-kula",
+  "name": "Hajduk Kula",
+  "fullName": "Fudbalski Klub Hajduk Kula",
+  "country": "serbia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hajduk_Kula"
+  ],
+  "notes": "R-252: page prints founded 1925 as SK Hajduk, Kula, dissolved 2013; names include Radnicki 1926, JSK 1938, Jedinstvo, Hajduk again 1949, Hajduk Rodic M&B Kula in the early 1990s; best league finish fourth in the 1996-97 First League of FR Yugoslavia; no honours list. Stadion Milan Sredanovic capacity 5,973, opening not printed.",
+  "founded": 1925,
+  "nameHistory": [
+   {
+    "name": "SK Hajduk Kula",
+    "from": 1925,
+    "to": 1926,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hajduk_Kula"
+    ]
+   },
+   {
+    "name": "Radnički Kula",
+    "from": 1926,
+    "to": 1938,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hajduk_Kula"
+    ]
+   },
+   {
+    "name": "JSK Kula",
+    "from": 1938,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hajduk_Kula"
+    ]
+   },
+   {
+    "name": "Hajduk Kula",
+    "from": 1949,
+    "to": 2013,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hajduk_Kula"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fk-cukaricki",
+  "name": "Čukarički",
+  "fullName": "Fudbalski Klub Čukarički",
+  "country": "serbia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki"
+  ],
+  "notes": "R-252: page prints founded 4 July 1926 as Cukaricki SK, Cukarica municipality, Belgrade; FK Cukaricki from 1948, Cukaricki Stankom after the early 2000s. Serbian Cup 2014-15, runners-up 2022-23; third in the SuperLiga five times. Cukaricki Stadium (Banovo brdo) opened 1969, capacity 4,070 all-seated. First 100,000 of 116,004 characters read.",
+  "founded": 1926,
+  "nameHistory": [
+   {
+    "name": "Čukarički SK",
+    "from": 1926,
+    "to": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki"
+    ]
+   },
+   {
+    "name": "Čukarički",
+    "from": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki"
+    ]
+   }
+  ]
  }
 ]

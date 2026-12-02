@@ -479,6 +479,146 @@
    "sources": [
     "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
    ]
+  },
+  "fc-rostov": {
+   "hook": "Rostselmash of Rostov-on-Don, renamed Rostov in 2003.",
+   "history": [
+    "The club was founded on 10 May 1930 in Rostov-on-Don as Selmashstroy and was called Rostselmash from 1958 until 2003, when it took the name FC Rostov.",
+    "It won the Russian Cup in 2013-14 and was league runner-up in 2015-16."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Rostov"
+   ]
+  },
+  "fc-chernomorets-novorossiysk": {
+   "hook": "The Black Sea port club that was sixth in the Russian top flight in 1997 and 2000.",
+   "history": [
+    "Chernomorets was founded in 1907 in Novorossiysk as a football section of the Olympia sports club, and the page calls it the oldest association football club of the city. It plays at the Central Stadium, capacity 12,500.",
+    "It won the Russian First Division in 1994 and finished sixth in the Top Division in 1997 and 2000, which qualified it for the 2001-02 UEFA Cup."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+   ]
+  },
+  "pfc-nyva-ternopil": {
+   "hook": "The Ternopil club founded in 1978 as Nyva Pidhaitsi.",
+   "history": [
+    "Nyva was founded on 23 July 1978 as Nyva Pidhaitsi, played as Nyva Berezhany from 1982 and as Nyva Ternopil from 1984. Its Ternopil stadium holds 15,150.",
+    "It won the Ukrainian Second League in 2008-09 and 2019-20; the club withdrew from professional football in 2016 and was re-established as PFC Nyva Ternopil."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+   ]
+  },
+  "stomil-olsztyn": {
+   "hook": "The Olsztyn club that finished sixth in the Polish league in 1996.",
+   "history": [
+    "Stomil Olsztyn was founded on 15 July 1945 in Olsztyn as OKS Warmiak and played as OKS 1945 Olsztyn from 2004 to 2012. Its OSiR Stadium holds 16,800.",
+    "Its best Ekstraklasa finish was sixth in 1995-96, and it reached the Polish Cup quarter-finals in 1998-99 and 2000-01."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+   ]
+  },
+  "fcv-farul-constanta": {
+   "hook": "The Black Sea port club of Constanța, later merged with Viitorul.",
+   "history": [
+    "Farul was founded on 12 November 1920 in Constanța as SPM Constanța and has been called Farul since 1988, after FC Constanța from 1972 to 1988. Its traditional Farul Stadium opened in 1955 with 15,520 seats.",
+    "The page records a merger with Viitorul in 2021 and credits the club with the 2018-19 Romanian Cup and the 2022-23 league title."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+   ]
+  },
+  "zaglebie-lubin": {
+   "hook": "The copper-belt club of Lubin, Polish champion in 1991.",
+   "history": [
+    "Zagłębie Lubin was founded on 10 September 1945 in Lubin as OMTUR Lubin and took the name MKS Zagłębie Lubin in 1966. Its stadium holds 16,100.",
+    "It won the Polish league in 1990-91 and 2006-07 and lost the Polish Cup finals of 2004-05, 2005-06 and 2013-14."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+   ]
+  },
+  "fk-zemun": {
+   "hook": "The Zemun club that played as Galenika until 1985.",
+   "history": [
+    "FK Zemun dates to 1946 in Zemun, Belgrade, and was named Galenika Zemun before it became FK Zemun on 1 January 1985. Its Zemun Stadium opened in 1962.",
+    "It won the Yugoslav Second League in 1981-82 (East) and 1988-89 and lost the Serbian Cup final of 2007-08."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Zemun"
+   ]
+  },
+  "fc-lokomotiv-nizhny-novgorod": {
+   "hook": "The railwaymen's club of Nizhny Novgorod, dissolved in 2019.",
+   "history": [
+    "The club was founded in 1916 in Nizhny Novgorod and carried the name Lokomotiv from 1936 to 2002 and Lokomotiv-NN afterwards. Its Lokomotiv Stadium holds 17,856.",
+    "It won the European Railways Cup in 1991 and was dissolved in 2019."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+   ]
+  },
+  "fc-metalurh-donetsk": {
+   "hook": "The Donetsk club founded in 1996 that went bankrupt in 2015.",
+   "history": [
+    "Metalurh Donetsk was founded on 17 June 1996 in Donetsk out of the Shakhtar Shakhtarsk side, won the Ukrainian First League in 1996-97 and lost the Ukrainian Cup finals of 2009-10 and 2011-12.",
+    "It played at the Metalurh Stadium, capacity 5,094, until 2014 and went bankrupt in July 2015."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Metalurh_Donetsk"
+   ]
+  },
+  "fc-vorskla-poltava": {
+   "hook": "The Poltava club that was third in the 1997 Ukrainian league and won the cup in 2009.",
+   "history": [
+    "Vorskla was founded in 1955 in Poltava as Kolhospnyk and took the name Vorskla in 1984. Its Butovsky Vorskla Stadium holds 24,795.",
+    "It finished third in the Ukrainian Premier League in 1996-97 and 2017-18 and won the Ukrainian Cup in 2008-09."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+   ]
+  },
+  "lech-poznan": {
+   "hook": "The railwaymen's club of Poznań, Polish champion in 1992 and 1993.",
+   "history": [
+    "Lech was founded on 19 March 1922 in Poznań as KS Lutnia Dębiec and was named PKP Lech Poznań from 1994 to 1998 and WKP Lech Poznań from 1998 to 2006. Its Poznań Stadium holds 42,837.",
+    "It won the Polish league in 1982-83, 1983-84, 1989-90, 1991-92 and 1992-93 among ten titles and the Polish Cup in 1981-82, 1983-84, 1987-88, 2003-04 and 2008-09."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+   ]
+  },
+  "pogon-szczecin": {
+   "hook": "The Szczecin club that was Polish league runner-up in 2001.",
+   "history": [
+    "Pogoń Szczecin was founded on 21 April 1948 in Szczecin as Sztorm and has carried the name Pogoń since autumn 1955. Its stadium, named for Floriano Krygier, holds 21,163.",
+    "It was Ekstraklasa runner-up in 1986-87 and 2000-01 and lost the Polish Cup finals of 1980-81, 1981-82 and 2009-10."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+   ]
+  },
+  "fk-hajduk-kula": {
+   "hook": "The Kula club that finished fourth in the Yugoslav league in 1997.",
+   "history": [
+    "Hajduk Kula was founded in 1925 in Kula as SK Hajduk and played at the Stadion Milan Sredanović, capacity 5,973. It was dissolved in 2013.",
+    "Its best league finish was fourth in the 1996-97 First League of FR Yugoslavia."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hajduk_Kula"
+   ]
+  },
+  "fk-cukaricki": {
+   "hook": "The Čukarica club of Belgrade, Serbian cup winners in 2015.",
+   "history": [
+    "Čukarički was founded on 4 July 1926 in the Čukarica municipality of Belgrade as Čukarički SK. Its stadium at Banovo brdo opened in 1969 and holds 4,070.",
+    "It won the Serbian Cup in 2014-15 and lost the final of 2022-23."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki"
+   ]
   }
  }
 }
