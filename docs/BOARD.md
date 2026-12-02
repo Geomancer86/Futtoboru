@@ -17,7 +17,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS fix: PT1-14 red square on the venue (friendly v Chatham Town) | WORKSTATION | `ws/PT1-14-venue` | 2026-12-02 |
 | WS test: TEST-01 headless screen sweep: every in-game screen built at 1280x720 and 2560x1440 on a seeded game, no exception, nothing past an edge (D46) | WORKSTATION | `ws/TEST-01-sweep` | 2026-12-02 |
 | MOR-04 a word with a man: praise, warn, promise a place; promises remembered in the minute book (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/MOR-04` | 2026-12-02 |
-| SQD-03 open to offers: a circular names the men you would let go; AI clubs approach each other's men (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/SQD-03` | 2026-12-02 |
+| SQD-03b AI-to-AI approaches actually happen in a real season (League squads start above the band size; measure + fix) | BOOK3PRO | `b3/SQD-03b` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
