@@ -1,0 +1,626 @@
+[
+  {
+    "kind": "person",
+    "id": "eduardo-berizzo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1969-11-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eduardo_Berizzo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Eduardo Berizzo' (footballer, club list holds Newell's Old Boys) b. 1969-11-13; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "fernando-gamboa-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1970-10-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Gamboa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Fernando Gamboa' (footballer, club list holds Newell's Old Boys) b. 1970-10-28; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "julio-saldana-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1967-11-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Julio_Salda%C3%B1a",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Julio Saldaña' (footballer, club list holds Newell's Old Boys) b. 1967-11-14; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "ruben-martinez-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1964-11-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Mart%C3%ADnez_(footballer,_born_1964)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Rubén Martínez' (footballer, club list holds Club Social y Deportivo Colo-Colo) b. 1964-11-27; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "ronaldo-luiz-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1966-08-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronaldo_Luiz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Ronaldo Luiz' (footballer, club list holds São Paulo FC) b. 1966-08-14; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "sergio-vazquez-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1965-11-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergio_V%C3%A1zquez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Sergio Vázquez' (footballer, club list holds Club Deportivo Universidad Católica) b. 1965-11-23; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "leonel-contreras-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1961-08-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leonel_Contreras",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Leonel Contreras' (footballer, club list holds Club Deportivo Universidad Católica) b. 1961-08-30; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "andres-romero-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1967-05-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Romero_(Chilean_footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Andrés Romero' (footballer, club list holds Club Deportivo Universidad Católica) b. 1967-05-11; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-lopez-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1969-03-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_L%C3%B3pez_(footballer,_born_1969)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Daniel López' (footballer, club list holds Club Deportivo Universidad Católica) b. 1969-03-06; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "raimundo-tupper-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1969-01-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raimundo_Tupper",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Raimundo Tupper' (footballer, club list holds Club Deportivo Universidad Católica) b. 1969-01-07; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-lunari-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1970-02-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ricardo_Lunari",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Ricardo Lunari' (footballer, club list holds Newell's Old Boys and Club Deportivo Universidad Católica) b. 1970-02-06; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "fabian-garfagnoli-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1970-08-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabi%C3%A1n_Garfagnoli",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Fabián Garfagnoli' (footballer, club list holds Newell's Old Boys) b. 1970-08-17; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "roberto-trotta-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1969-01-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roberto_Trotta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Roberto Trotta' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1969-01-28; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "jose-luis-chilavert-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1965-07-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Chilavert",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'José Luis Chilavert' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1965-07-27; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "victor-sotomayor-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1968-01-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Sotomayor",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Víctor Sotomayor' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1968-01-21; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "christian-bassedas-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1973-02-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Bassedas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Christian Bassedas' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1973-02-16; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "mario-lepe-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1965-03-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Lepe",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Mario Lepe' (footballer, club list holds Club Deportivo Universidad Católica) b. 1965-03-25; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "nelson-parraguez-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1971-04-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nelson_Parraguez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Nelson Parraguez' (footballer, club list holds Club Deportivo Universidad Católica) b. 1971-04-05; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "jose-cardozo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1971-03-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Saturnino_Cardozo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'José Cardozo' (footballer, club list holds Club Deportivo Universidad Católica) b. 1971-03-19; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "flavio-zandona-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1967-04-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flavio_Zandon%C3%A1",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Flavio Zandoná' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1967-04-08; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "juan-carlos-almada-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1965-08-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Carlos_Almada",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Juan Carlos Almada' (footballer, club list holds Club Deportivo Universidad Católica) b. 1965-08-15; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "mauricio-pellegrino-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1971-10-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauricio_Pellegrino",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Mauricio Pellegrino' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1971-10-05; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "juninho-paulista-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1973-02-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juninho_Paulista",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Juninho Paulista' (footballer, club list holds São Paulo FC) b. 1973-02-22; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "jose-oscar-flores-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1971-05-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turu_Flores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'José Oscar Flores' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1971-05-16; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "junior-baiano-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1970-03-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J%C3%BAnior_Baiano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Júnior Baiano' (footballer, club list holds São Paulo FC) b. 1970-03-14; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "marcelo-gomez-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1970-12-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcelo_G%C3%B3mez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Marcelo Gómez' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1970-12-08; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "omar-asad-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1971-04-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Omar_Asad",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Omar Asad' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1971-04-09; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "zvonko-milojevic-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1971-08-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zvonko_Milojevi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Zvonko Milojević' (footballer, club list holds FK Crvena zvezda) b. 1971-08-30; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "dusko-radinovic-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1963-02-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Du%C5%A1ko_Radinovi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Duško Radinović' (footballer, club list holds FK Crvena zvezda) b. 1963-02-08; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "roberto-pompei-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1970-03-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roberto_Pompei",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Roberto Pompei' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1970-03-14; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "hector-almandoz-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1969-01-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/H%C3%A9ctor_Almandoz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Héctor Almandoz' (footballer, club list holds Club Atlético Vélez Sarsfield) b. 1969-01-17; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "vladimir-jugovic-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1969-08-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vladimir_Jugovi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Vladimir Jugović' (footballer, club list holds FK Crvena zvezda) b. 1969-08-30; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "sinisa-mihajlovic-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1969-02-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sini%C5%A1a_Mihajlovi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Siniša Mihajlović' (footballer, club list holds FK Crvena zvezda) b. 1969-02-20; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "guillermo-amor-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1967-12-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guillermo_Amor",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Guillermo Amor' (footballer, club list holds FC Barcelona) b. 1967-12-04; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "pep-guardiola-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1971-01-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pep_Guardiola",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Pep Guardiola' (footballer, club list holds FC Barcelona) b. 1971-01-18; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "hristo-stoichkov-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1966-02-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Hristo Stoichkov' (footballer, club list holds FC Barcelona) b. 1966-02-08; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-ferrer-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1970-06-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Ferrer",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Albert Ferrer' (footballer, club list holds FC Barcelona) b. 1970-06-06; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "txiki-begiristain-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1964-08-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Txiki_Begiristain",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Txiki Begiristain' (footballer, club list holds FC Barcelona) b. 1964-08-12; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "vlada-stosic-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1965-01-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vlada_Sto%C5%A1i%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Vlada Stošić' (footballer, club list holds FK Crvena zvezda) b. 1965-01-31; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "ilija-najdoski-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1964-03-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ilija_Najdoski",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Ilija Najdoski' (footballer, club list holds FK Crvena zvezda) b. 1964-03-26; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "milorad-ratkovic-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1964-10-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milorad_Ratkovi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Milorad Ratković' (footballer, club list holds FK Crvena zvezda) b. 1964-10-15; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "goran-vasilijevic-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1965-08-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goran_Vasilijevi%C4%87",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Goran Vasilijević' (footballer, club list holds FK Crvena zvezda) b. 1965-08-27; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-dabrowski-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1961-03-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ricardo_Dabrowski",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Ricardo Dabrowski' (footballer, club list holds Club Social y Deportivo Colo-Colo) b. 1961-03-28; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "christian-panucci-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1973-04-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Panucci",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Christian Panucci' (footballer, club list holds AC Milan) b. 1973-04-12; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "alessandro-orlando-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1970-06-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alessandro_Orlando",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Alessandro Orlando' (footballer, club list holds AC Milan) b. 1970-06-01; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "marcel-desailly-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1968-09-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcel_Desailly",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Marcel Desailly' (footballer, club list holds AC Milan) b. 1968-09-07; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "zvonimir-boban-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1968-10-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zvonimir_Boban",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Zvonimir Boban' (footballer, club list holds AC Milan) b. 1968-10-08; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "demetrio-albertini-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1971-08-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Demetrio_Albertini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Demetrio Albertini' (footballer, club list holds AC Milan) b. 1971-08-23; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "sebastiano-rossi-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1964-07-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sebastiano_Rossi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Sebastiano Rossi' (footballer, club list holds AC Milan) b. 1964-07-20; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "miguel-angel-nadal-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1966-07-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Nadal",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Miguel Ángel Nadal' (footballer, club list holds FC Barcelona) b. 1966-07-28; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "jon-andoni-goikoetxea-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1965-10-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jon_Andoni_Goikoetxea",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Jon Andoni Goikoetxea' (footballer, club list holds FC Barcelona) b. 1965-10-21; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  },
+  {
+    "kind": "person",
+    "id": "mauricio-pochettino-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1972-03-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauricio_Pochettino",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-229: Wikidata row for 'Mauricio Pochettino' (footballer, club list holds Newell's Old Boys) b. 1972-03-02; the Wikipedia article is linked; the club matches the man's staged R-226 squad (name + club; birth place not read)."
+  }
+]
