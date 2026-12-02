@@ -1,0 +1,28 @@
+[
+  {
+    "id": "newcastle-united",
+    "name": "Newcastle United",
+    "fullName": "Newcastle United Football Club",
+    "founded": 1892,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
+      "https://londonhearts.com/scores/games/189704171.html"
+    ],
+    "notes": "R-45 minimal record: Wikipedia traces the club to a team formed by Stanley Cricket Club of Byker on 15 November 1881 (renamed Newcastle East End in 1882; staged as newcastle-east-end). West End was dissolved in 1892 and East End took over St James' Park lease in May 1892; the name Newcastle United was agreed in December 1892. Second Division from 1893-94; promoted to the First Division for 1898-99 (elected after the test matches). Opponent in Hearts' friendly of 17 April 1897; ground and history not researched here."
+  },
+  {
+    "id": "lochee-united",
+    "name": "Lochee United",
+    "fullName": "Lochee United Football Club",
+    "founded": 1890,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lochee_United_F.C._(1890)",
+      "https://londonhearts.com/scores/games/189801081.html"
+    ],
+    "notes": "R-45 minimal record: senior club of Lochee, Dundee, founded after a meeting on 17 September 1890 at the Weavers' Hall; St Margaret's Park (Loon's Road, opened 1896); nicknames the United and the Queen's Park of the North; dissolved 1909 after losing its ground to Lochee Harp. Reached the Scottish Cup first round in 1897-98 and lost 8-0 at home to Hearts (8 January 1898). Not the modern Lochee United (1892). The London Hearts page prints no Lochee team."
+  }
+]
