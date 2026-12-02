@@ -1,0 +1,62 @@
+[
+ {
+  "id": "olaria-rio",
+  "name": "Olaria",
+  "fullName": "Olaria Atlético Clube",
+  "founded": 1915,
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Olaria_Atl%C3%A9tico_Clube"
+  ],
+  "notes": "R-138: founded 1 July 1915 as Olaria Futebol Clube at the house of Captain Alfredo de Oliveira in the Olaria neighbourhood of Rio de Janeiro (Rua Filomena Nunes 202, now 796); renamed Olaria Atlético Clube in 1920 when it moved from black and white to blue and white; nicknamed Azulão. Back in the Carioca first division in 1947, the year its Rua Bariri ground opened. The pt page is the only page read."
+ },
+ {
+  "id": "ciclista-lima",
+  "name": "Ciclista Lima",
+  "fullName": "Club Ciclista Lima",
+  "founded": 1896,
+  "country": "peru",
+  "origin": "merger",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Ciclista_Lima"
+  ],
+  "notes": "R-138: founded 22 December 1896 in Lima as Unión Ciclista Peruana (president Pedro de Osma), cycling then baseball; merged in 1927 with the Association Football Club (founded 1897), whose black and white it took. Last in 1940 and out of the top flight; Segunda champion 1946 and promoted to the 1947 Primera (fourth in 1947, relegated after 1948 per the Primera tables). The es page is the only page read."
+ },
+ {
+  "id": "cerro-montevideo",
+  "name": "Cerro",
+  "fullName": "Club Atlético Cerro",
+  "founded": 1922,
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Cerro"
+  ],
+  "notes": "R-138: constituted 1 December 1922 at the old Café Panizza (Grecia and China streets) in the Villa del Cerro, Montevideo, after the football split, led by Lorenzo Mendilaharzu; registered with the FUF on 18 April 1923; white and sky blue (the colours came from the defunct Oriental). Won the 'B' in 1946 and made its Primera debut in 1947. The es page is the only page read."
+ },
+ {
+  "id": "danubio-montevideo",
+  "name": "Danubio",
+  "fullName": "Danubio Fútbol Club",
+  "founded": 1932,
+  "country": "uruguay",
+  "origin": "school",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Danubio_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-138: founded 1 March 1932 in the Curva de Maroñas, Montevideo, by children of the Escuela Pública República de Nicaragua (the Lazaroff brothers; the name was suggested by their Bulgarian-born mother); white and black. Enrolled with the AUF on 8 March 1941, debuted in the Primera B on 4 June 1944, promoted in 1947 and played its first Primera match on 25 April 1948 against Peñarol (Torneo Competencia). The es page is the only page read."
+ },
+ {
+  "id": "xv-de-novembro-piracicaba",
+  "name": "XV de Piracicaba",
+  "fullName": "Esporte Clube XV de Novembro (Piracicaba)",
+  "founded": 1913,
+  "country": "brazil",
+  "origin": "merger",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Esporte_Clube_XV_de_Novembro_(Piracicaba)"
+  ],
+  "notes": "R-138: founded 15 November 1913 in Piracicaba by the merger of the teams of the Pousa and Guerrini families, with dentist and National Guard captain Carlos Wingeter as president (named after the Proclamation of the Republic); black and white. Won the 1948 Paulista Second Division (first Second Division champion to be promoted) and made its first-division debut in 1949. The pt page is the only page read."
+ }
+]
