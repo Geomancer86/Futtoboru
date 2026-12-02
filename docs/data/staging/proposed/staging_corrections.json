@@ -11248,5 +11248,697 @@
     ],
     "notes": "R-38 enrichment of a minimal staged record",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "michael-dunbar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1863-10-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Dunbar"
+    ],
+    "notes": "Cartvale, Cowlairs, Hibernian, Celtic inside right; later Celtic director.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "michael-dunbar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Dunbar"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-meehan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-02-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+    ],
+    "notes": "Born Broxburn; Hibernian 1893-95, Sunderland 1895-96 per Wikipedia (the staged Hibernian 1892-93 entry is a season earlier; identity probable).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-meehan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "pat-murray-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-05-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pat_Murray_(footballer)"
+    ],
+    "notes": "Hibernian, Scotland international.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "pat-murray-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pat_Murray_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "nicol-smith-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-12-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicol_Smith"
+    ],
+    "notes": "Rangers full-back; died 1905.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "nicol-smith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicol_Smith"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "neilly-gibson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-02-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neilly_Gibson"
+    ],
+    "notes": "Rangers, Partick Thistle; Scotland international.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "neilly-gibson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neilly_Gibson"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-curran-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-03-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Curran_(footballer)"
+    ],
+    "notes": "Celtic (1894 Scottish Cup final, league title), then Liverpool 1894-95.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-curran-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Curran_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-donnelly-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "notes": "Born Magherafelt (Ireland); Vale of Clyde, Hibernian, Clyde, Celtic, Belfast Celtic, Liverpool (1896). Year only on the page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-donnelly-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-donnelly-1865",
+    "field": "country",
+    "old": "scotland",
+    "new": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "notes": "Born Magherafelt per Wikipedia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bernard-breslin-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-05-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernard_Breslin"
+    ],
+    "notes": "Hibernian; Scotland 1 cap 1897. Page names Hibernian seasons 1901-03 only, so the staged 1888-89 entry looks wrong (a 14-year-old); 1893-95 entries possible.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bernard-breslin-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernard_Breslin"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-kennedy-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kennedy_(footballer,_born_1873)"
+    ],
+    "notes": "Glossop, Hibernian, Stoke; Scotland 1 cap. Year only; identity with the staged John Kennedy is probable (Jack/John).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-kennedy-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kennedy_(footballer,_born_1873)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-smith-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-11-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Smith_(footballer,_born_1873)"
+    ],
+    "notes": "Lincoln City, St Mirren, Third Lanark, Swindon Town; died 1908. The Rangers alec-smith-1865 is NOT this man by the page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-smith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Smith_(footballer,_born_1873)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-wylie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-11-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Wylie_(footballer)"
+    ],
+    "notes": "Scottish inside left, died 1902; page names no clubs, identity probable (St Mirren).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-wylie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Wylie_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-taylor-brash-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-01-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Brash"
+    ],
+    "notes": "Right winger; St Mirren, signed for Sheffield Wednesday July 1894, won the 1896 FA Cup.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-taylor-brash-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Brash"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-turnbull-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-12-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Turnbull_(footballer)"
+    ],
+    "notes": "Centre forward; Burnley, Blackburn Rovers, Rangers (years not stated; Third Lanark category member).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-turnbull-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Turnbull_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alan-maxwell-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-04-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Maxwell"
+    ],
+    "notes": "Born Motherwell; Cambuslang 1890-91, Everton 1891-93, Darwen, Stoke, St Bernard's 1897-98; 1893 FA Cup final.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alan-maxwell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Maxwell"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jock-smith-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-12-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Smith_(footballer,_born_1865)"
+    ],
+    "notes": "Born Kilmarnock; Newcastle East End 1888-89, Sunderland 1889-92 (1891-92 title), Liverpool, Wednesday, Newcastle United; known as Jock Smith.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jock-smith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Smith_(footballer,_born_1865)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jock-smith-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Smith_(footballer,_born_1865)"
+    ],
+    "notes": "Born Kilmarnock, Scotland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-dale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Dale_(footballer)"
+    ],
+    "notes": "John \"Jimmy\" Dale, born Audley, Staffordshire (older sources Motherwell); Sunderland 1893-94 without a first-team game, Stoke 1894-95. Birth quarter July 1870 (some sources 1869); country england kept.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-dale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Dale_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-dalton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Dalton_(footballer)"
+    ],
+    "notes": "James Joseph Dalton, born Ireland; Sunderland 1891-94.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-dalton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Dalton_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-dalton-1865",
+    "field": "country",
+    "old": "england",
+    "new": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Dalton_(footballer)"
+    ],
+    "notes": "Irish per his page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alexander-lowson-keillor-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-10-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Keillor"
+    ],
+    "notes": "Born Dundee; Montrose, Dundee from 1893, Scotland 6 caps.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alexander-lowson-keillor-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Keillor"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-longair-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-07-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Longair"
+    ],
+    "notes": "Born Dundee; \"Plum\", Dundee, Scotland 1894, Newton Heath Feb 1895.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-longair-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Longair"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alexander-gilligan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Gilligan"
+    ],
+    "notes": "Dundee from 1893, Bolton Wanderers. Year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alexander-gilligan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Gilligan"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-sawers-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-06-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers"
+    ],
+    "notes": "Blackburn Rovers, Stoke, Dundee; the Clyde william-sawers-1865 is a different man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-sawers-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-stewart-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-09-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Stewart_(footballer)"
+    ],
+    "notes": "Third Lanark category member; page gives birth only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-stewart-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Stewart_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-alexander-bowman-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-06-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
+    ],
+    "notes": "Born Montrose; Montrose, Third Lanark, Scotland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-alexander-bowman-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-cleland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-10-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+    ],
+    "notes": "Third Lanark category member; page gives birth only (the St Bernard's james-cleland-1865-2 is not shown to be him).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-cleland-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-ellis-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-05-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Ellis_(footballer)"
+    ],
+    "notes": "Mossend Swifts, Third Lanark, Leith Athletic.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-ellis-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Ellis_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-mccracken-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-10-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)"
+    ],
+    "notes": "Chesterfield Town, Middlesbrough, Nottingham Forest; Third Lanark category member (staged Third Lanark 1889-90).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-mccracken-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-stevenson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-05-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Stevenson_(footballer,_born_1869)"
+    ],
+    "notes": "Third Lanark category member; first captain of Thames Ironworks. Probable only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-stevenson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Stevenson_(footballer,_born_1869)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lawrence-bell-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-12-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+    ],
+    "notes": "The Wednesday and Bolton Wanderers; Third Lanark category member. The Dumbarton lawrence-bell-1865 is not shown to be him.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lawrence-bell-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-cassidy-1872",
+    "field": "born",
+    "old": "1872-07-17",
+    "new": "1872-07-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)"
+    ],
+    "notes": "Born Dalziel, Lanarkshire; Motherwell Athletic, Blythe, Newton Heath 1893, Celtic return 1895. Wikipedia date differs from the staged 17 Jul 1872 (mufcinfo); left for review.",
+    "applied": true
   }
 ]

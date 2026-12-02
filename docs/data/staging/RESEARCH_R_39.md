@@ -22,3 +22,9 @@ Batch title lookups (`Name_(footballer)` guesses) and Third Lanark/Hibernian cat
 ## Next
 1. Wikipedia category lists (Everton, Sunderland, Hearts, Celtic, Rangers) with a name filter for the remaining placeholders; the first 500 members per category only were not paged.
 2. Ask a Scottish-football site for John Divers' birth.
+
+## Fold (R-39, 2026-12-01)
+- `incoming/R-39/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `proposed/dedupe.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 60 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -274,3 +274,4 @@
 - 2026-12-01 · MERGE · R-36 @ 18dce014, folded (4 corrections) · Argentina 1906-10 internationals, champions 1901-10; validate_staging 0 errors. CLAIM R-40 `ws/R-R-40`.
 - 2026-12-01 · MERGE · R-38 @ ff83e9ee, folded (3 corrections) · 18 single-cap clubs; validate_staging 0 errors. CLAIM R-41 `ws/R-R-41` Blue Correspondent pass.
 - 2026-12-01 · MERGE · R-41 @ f6e5db99, folded · notes only (no new records). CLAIM R-42 `ws/R-R-42` Argentina 8.
+- 2026-12-01 · MERGE · R-39 @ 910c1fc5, folded (60 corrections, 6 dedupes) · Scottish births; PM removed 2 squad entries contradicted by the men's own pages; validate_staging 0 errors. CLAIM R-43.
