@@ -27,3 +27,12 @@ Validated: `python tools/data/staging.py validate --incoming R-245` -> 0 errors.
 1. Read the 1998 squads wikitext again for the 291 reused men and check their printed clubs against staged ids.
 2. Coordinates, opening years and 1998 grounds for the 67 grounds.
 3. 1998 domestic seasons for the new clubs (Tunisia, Iran, South Africa, Jamaica).
+
+## Fold (R-245, 2026-12-02)
+- `incoming/R-245/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 71 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 67 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1998/squads.json`: 99 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 71 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 71 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
