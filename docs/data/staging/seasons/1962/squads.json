@@ -54,5 +54,39 @@
       "jose-aguas-1930"
     ],
     "notes": "R-170: men printed in the XIs of 1962 Intercontinental Cup (not a full club squad). Calendar-year season 1962."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-araquistain-1937",
+      "marquitos-1933",
+      "jose-santamaria-1929",
+      "vicente-miera-1940",
+      "isidro-real-madrid-1865",
+      "pachin-1938",
+      "justo-tejada-1933",
+      "luis-del-sol-1935",
+      "alfredo-di-stefano-1926",
+      "ferenc-puskas-1927",
+      "paco-gento-1933"
+    ],
+    "notes": "R-172: the XI of the 1962 Copa del Generalisimo final only (2-1 v Sevilla; the page lists the squad without marking starters; 11 names); manager Miguel Munoz; Paco Gento captain. Source: https://en.wikipedia.org/wiki/1962_Copa_del_General%C3%ADsimo_final"
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "salvador-mut-1936",
+      "juan-manuel-tartilan-1938",
+      "marcelino-campanal-sevilla-1865",
+      "jose-luque-sevilla-1865",
+      "manuel-ruiz-sosa-1937",
+      "ignacio-achucarro-1936",
+      "enrique-mateos-1934",
+      "jose-manuel-moya-1939",
+      "jose-luis-areta-1933",
+      "jose-carlos-dieguez-1936",
+      "juan-bautista-aguero-1935"
+    ],
+    "notes": "R-172: the XI of the 1962 Copa del Generalisimo final only (1-2 v Real Madrid; the page lists the squad without marking starters; 11 names); manager Antonio Barrios; Salvador Mut captain. Source: https://en.wikipedia.org/wiki/1962_Copa_del_General%C3%ADsimo_final"
   }
 ]

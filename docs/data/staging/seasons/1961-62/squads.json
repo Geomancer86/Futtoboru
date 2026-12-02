@@ -92,5 +92,73 @@
       "thor-beck-1865"
     ],
     "notes": "R-171: men named in the XIs of the final(s) printed in press-1962-0421-scottish-cup-final-rangers-st-mirren (final-only lists, not a squad)."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "costa-pereira-benfica-1865",
+      "mario-joao-1935",
+      "germano-benfica-1865",
+      "angelo-martins-1930",
+      "domiciano-cavem-1932",
+      "fernando-cruz-1940",
+      "jose-augusto-1937",
+      "eusebio-1942",
+      "jose-aguas-1930",
+      "mario-coluna-1935",
+      "antonio-simoes-1943"
+    ],
+    "notes": "R-172: the XI of the 1962 European Cup final only (5-3 v Real Madrid; not the whole squad); manager Bela Guttmann; Jose Aguas captain. Source: https://en.wikipedia.org/wiki/1962_European_Cup_final"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-araquistain-1937",
+      "pedro-casado-1937",
+      "vicente-miera-1940",
+      "felo-real-madrid-1865",
+      "jose-santamaria-1929",
+      "pachin-1938",
+      "justo-tejada-1933",
+      "luis-del-sol-1935",
+      "alfredo-di-stefano-1926",
+      "ferenc-puskas-1927",
+      "paco-gento-1933"
+    ],
+    "notes": "R-172: the XI of the 1962 European Cup final only (3-5 v Benfica; not the whole squad); manager Miguel Munoz; Paco Gento captain. Source: https://en.wikipedia.org/wiki/1962_European_Cup_final"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "edgardo-madinabeytia-1932",
+      "feliciano-rivilla-1936",
+      "isacio-calleja-1936",
+      "ramiro-atletico-madrid-1865",
+      "chuzo-atletico-madrid-1865",
+      "jesus-glaria-1942",
+      "miguel-jones-1938",
+      "adelardo-rodriguez-1939",
+      "jorge-mendonca-atletico-madrid-1865",
+      "joaquin-peiro-1936",
+      "enrique-collar-1934"
+    ],
+    "notes": "R-172: the XI of the first 1962 Cup Winners' Cup final only (1-1 a.e.t. at Hampden Park; not the whole squad; in the replay Jorge Griffa replaced Chuzo); manager Jose Villalonga; Enrique Collar captain. Source: https://en.wikipedia.org/wiki/1962_European_Cup_Winners%27_Cup_final"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "giuliano-sarti-1933",
+      "amilcare-ferretti-fiorentina-1865",
+      "sergio-castelletti-1937",
+      "piero-gonfiantini-1937",
+      "alberto-orzan-1931",
+      "claudio-rimbaldo-1932",
+      "kurt-hamrin-1934",
+      "can-bartu-1936",
+      "lucio-dellangelo-1938",
+      "aurelio-milani-1934",
+      "gianfranco-petris-1936"
+    ],
+    "notes": "R-172: the XI of the first 1962 Cup Winners' Cup final only (1-1 a.e.t.; not the whole squad); manager Ferruccio Valcareggi; Alberto Orzan captain. Source: https://en.wikipedia.org/wiki/1962_European_Cup_Winners%27_Cup_final"
   }
 ]

@@ -34,9 +34,14 @@
       "ferenc-puskas-1927",
       "manolin-bueno-1865",
       "chus-herrera-1865",
-      "francisco-gento-1865"
+      "francisco-gento-1865",
+      "rogelio-antonio-dominguez-1931",
+      "pantaleon-real-madrid-1865",
+      "miche-real-madrid-1865",
+      "chus-herrera-real-madrid-1865",
+      "paco-gento-1933"
     ],
-    "notes": "R-170: men printed in the XIs of 1960 Intercontinental Cup (not a full club squad). Calendar-year season 1960."
+    "notes": "R-170: men printed in the XIs of 1960 Intercontinental Cup (not a full club squad). Calendar-year season 1960. R-172: the XI of the 1960 Copa del Generalisimo final only (1-3 v Atletico Madrid; not the whole squad); manager Miguel Munoz; Zarraga captain. Source: https://en.wikipedia.org/wiki/1960_Copa_del_General%C3%ADsimo_final"
   },
   {
     "club": "olimpia-asuncion",
@@ -73,5 +78,22 @@
       "cruz-1865"
     ],
     "notes": "R-170: men printed in the XIs of 1960 Taça Brasil final (not a full club squad). Calendar-year season 1960."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "edgardo-madinabeytia-1932",
+      "feliciano-rivilla-1936",
+      "alberto-callejo-1932",
+      "alvarito-atletico-madrid-1865",
+      "ramiro-atletico-madrid-1865",
+      "chuzo-atletico-madrid-1865",
+      "polo-atletico-madrid-1865",
+      "adelardo-rodriguez-1939",
+      "miguel-jones-1938",
+      "joaquin-peiro-1936",
+      "enrique-collar-1934"
+    ],
+    "notes": "R-172: the XI of the 1960 Copa del Generalisimo final only (3-1 v Real Madrid; not the whole squad); manager Jose Villalonga; Enrique Collar captain. Source: https://en.wikipedia.org/wiki/1960_Copa_del_General%C3%ADsimo_final"
   }
 ]

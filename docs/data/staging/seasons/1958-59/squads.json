@@ -101,5 +101,73 @@
       "tommy-ewing-1937"
     ],
     "notes": "R-171: men named in the XIs of the final(s) printed in press-1958-1025-scottish-league-cup-final-hearts-partick-thistle (final-only lists, not a squad)."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "rogelio-antonio-dominguez-1931",
+      "marquitos-1933",
+      "jose-santamaria-1929",
+      "jose-maria-zarraga-1930",
+      "juan-santisteban-1936",
+      "antonio-ruiz-real-madrid-1865",
+      "raymond-kopa-1931",
+      "enrique-mateos-1934",
+      "alfredo-di-stefano-1926",
+      "hector-rial-1928",
+      "paco-gento-1933"
+    ],
+    "notes": "R-172: the XI of the 1959 European Cup final only (2-0 v Reims; not the whole squad); manager Luis Carniglia; Jose Maria Zarraga captain. Page order. Source: https://en.wikipedia.org/wiki/1959_European_Cup_final"
+  },
+  {
+    "club": "stade-de-reims",
+    "players": [
+      "dominique-colonna-1928",
+      "bruno-rodzik-1935",
+      "robert-jonquet-1925",
+      "raoul-giraudo-1932",
+      "armand-penverne-1926",
+      "michel-leblond-1932",
+      "robert-lamartine-1935",
+      "rene-bliard-1932",
+      "just-fontaine-1933",
+      "roger-piantoni-1931",
+      "jean-vincent-1930"
+    ],
+    "notes": "R-172: the XI of the 1959 European Cup final only (not the whole squad); manager Albert Batteux; Robert Jonquet captain. Source: https://en.wikipedia.org/wiki/1959_European_Cup_final"
+  },
+  {
+    "club": "eintracht-frankfurt",
+    "players": [
+      "egon-loy-1931",
+      "hans-walter-eigenbrodt-1935",
+      "hermann-hofer-1865",
+      "dieter-stinka-1937",
+      "friedel-lutz-1939",
+      "hans-weilbacher-1933",
+      "richard-kress-1925",
+      "istvan-sztani-eintracht-frankfurt-1865",
+      "eckehard-feigenspan-1935",
+      "dieter-lindner-1939",
+      "alfred-pfaff-1926"
+    ],
+    "notes": "R-172: the XI of the 1959 German final only (5-3 a.e.t. v Kickers Offenbach; not the whole squad); coach Paul Osswald. Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1958/59"
+  },
+  {
+    "club": "kickers-offenbach",
+    "players": [
+      "walter-zimmermann-1929",
+      "karl-waldmann-1935",
+      "alfred-schultheis-1936",
+      "willi-keim-1927",
+      "heinz-lichtl-1931",
+      "ernst-wade-1934",
+      "engelbert-kraus-1934",
+      "hermann-nuber-1935",
+      "siegfried-gast-1938",
+      "gerhard-kaufhold-1928",
+      "helmut-preisendorfer-1927"
+    ],
+    "notes": "R-172: the XI of the 1959 German final only (not the whole squad); coach Bogdan Cuvaj. Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1958/59"
   }
 ]

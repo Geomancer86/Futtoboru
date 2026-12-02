@@ -37,3 +37,28 @@ Intercontinental Cup (R-170); every tie of Tottenham (staged) and of Scottish cl
 1. Club records for 1. FC Koln, 1. FC Nurnberg and Granada CF, then their final XIs (already in the event notes) as squads; Soviet 1960 and 1961 tables from a single-table source.
 2. Domestic cups 1958-62 (Coppa Italia, Coupe de France, Taca de Portugal, Belgian and Dutch cups) and the Mitropa and Latin Cup.
 3. The 1962-63 season: Juventus-Inter-Milan Serie A, the 1962 World Cup aftermath (excluded here), the Fairs Cup 1962 final legs.
+
+## Fold (R-172, 2026-12-02)
+- `incoming/R-172/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 88 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 130 new, 0 identical, 10 differing, 0 squads unioned
+- `seasons/1958-59/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1959-60/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1959/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1960-61/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1960/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1961-62/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1961/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1962/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `pachin-1938` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-maria-vidal-1935` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `canario-1934` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `luis-del-sol-1935` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fernando-cruz-1940` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-augusto-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mario-coluna-1935` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `domiciano-cavem-1932` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `eusebio-1942` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `antonio-simoes-1943` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1960/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)

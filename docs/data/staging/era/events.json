@@ -142141,5 +142141,2285 @@
       "https://en.wikipedia.org/wiki/1961%E2%80%9362_Turkish_National_League"
     ],
     "notes": "R-174: Turkish National League (Milli Lig) 1961-62: 20 clubs, 38 matches each. Galatasaray champions (their first league title); no relegation: Hacettepe and Beyoğluspor were promoted to 1962-63 through the Baraj games, in which the clubs finishing 18th to 20th had to play. Top scorer Fikri Elma 22. No dates on the page. Final table as printed (pos team P-W-D-L GF:GA Pts; the page does not state the points system, the rows fit two for a win): 1 Galatasaray 38-23-11-4 52:18 57; 2 Fenerbahçe 38-23-7-8 64:30 53; 3 Beşiktaş 38-16-16-6 48:24 48; 4 Altay 38-18-10-10 44:35 46; 5 Karşıyaka 38-17-8-13 46:51 42; 6 Gençlerbirliği 38-16-9-13 57:47 41; 7 Göztepe 38-12-17-9 46:42 41; 8 Altınordu 38-14-13-11 48:53 41; 9 Kasımpaşa 38-12-15-11 44:41 39; 10 PTT 38-11-14-13 45:50 36; 11 MKE Ankaragücü 38-11-13-14 45:39 35; 12 Feriköy 38-10-14-14 31:36 34; 13 İstanbulspor 38-9-16-13 36:42 34; 14 Beykoz 38-9-15-14 43:52 33; 15 Karagümrük 38-10-12-16 38:45 32; 16 Yeşildirek 38-10-12-16 40:53 32; 17 İzmirspor 38-9-14-15 32:44 32; 18 Vefa 38-11-9-18 29:48 31; 19 Ankara Demirspor 38-9-12-17 42:52 30; 20 Şeker Hilal 38-6-11-21 27:55 23. Checked in code: every row W+D+L = P and 2W+D = Pts, and total GF = total GA (857)."
+  },
+  {
+    "id": "press-1959-serie-a-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-serie-a-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_Serie_A"
+    ],
+    "notes": "R-172: 1958-59 Serie A: champions Milan. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 897): 1 Milan 34-20-12-2 84-32 52; 2 Fiorentina 34-20-9-5 95-35 49; 3 Internazionale 34-20-6-8 77-41 46; 4 Juventus 34-16-10-8 74-51 42; 5 Sampdoria 34-15-8-11 50-44 38; 6 Roma 34-12-11-11 57-41 35; 7 Vicenza 34-13-8-13 41-41 34; 8 Padova 34-13-8-13 50-52 34; 9 Napoli 34-9-16-9 39-50 34; 10 Bologna 34-10-11-13 47-53 31; 11 Bari 34-9-12-13 38-49 30; 12 Genoa 34-10-10-14 44-62 30; 13 Lazio 34-10-10-14 37-54 30; 14 Alessandria 34-8-12-14 33-57 28; 15 Udinese 34-8-11-15 32-59 27; 16 SPAL 34-8-10-16 29-48 26; 17 Triestina 34-6-11-17 34-56 23; 18 Torino 34-6-11-17 36-72 23. Milan champions (the page names no manager); top scorer Antonio Valentin Angelillo (Internazionale) 33; Triestina and Torino relegated; Juventus won the 1958-59 Coppa Italia; 306 matches, 897 goals. Positions 7 (Vicenza, Padova, Napoli on 34), 11 (Bari, Genoa, Lazio on 30) and 17 (Triestina, Torino on 23) are ties on points in the printed order. Season end date not printed: staged 1959-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-serie-a-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-30",
+    "effective": "1960-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-serie-a-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_Serie_A"
+    ],
+    "notes": "R-172: 1959-60 Serie A: champions Juventus. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points except as noted, points are in order, wins = losses, goals for = goals against = 792): 1 Juventus 34-25-5-4 92-33 55; 2 Fiorentina 34-20-7-7 68-31 47; 3 Milan 34-17-10-7 56-37 44; 4 Internazionale 34-14-12-8 55-43 40; 5 Bologna 34-14-8-12 50-42 36; 6 Padova 34-14-8-12 50-46 36; 7 SPAL 34-12-12-10 45-50 36; 8 Sampdoria 34-11-13-10 41-46 35; 9 Roma 34-13-8-13 53-53 34; 10 Vicenza 34-11-10-13 39-42 32; 11 Atalanta 34-9-13-12 31-39 31; 12 Lazio 34-9-12-13 32-45 30; 13 Bari 34-9-11-14 32-42 29; 14 Napoli 34-8-13-13 33-48 29; 15 Udinese 34-6-16-12 39-54 28; 16 Palermo 34-6-15-13 27-40 27; 17 Alessandria 34-5-15-14 28-51 25; 18 Genoa 34-4-10-20 21-50 0. Juventus champions (11th title; the page names no manager); top scorer Omar Sivori (Juventus) 28; Palermo, Alessandria and Genoa relegated; the season introduced a third relegation place; Genoa lost 18 points over a bribery case (the table prints 0; 4 wins and 10 draws are 18 points raw) with a further 10 the next season, reduced to 7 on appeal; Inter and Roma invited to the Inter-Cities Fairs Cup. Points are as printed (a deduction is noted in the champion line). Season end date not printed: staged 1960-06-30, season certainty."
+  },
+  {
+    "id": "press-1961-serie-a-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-30",
+    "effective": "1961-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-serie-a-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Serie_A",
+      "https://en.wikipedia.org/wiki/1961_Ballon_d%27Or"
+    ],
+    "notes": "R-172: 1960-61 Serie A: champions Juventus. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 814): 1 Juventus 34-22-5-7 80-42 49; 2 Milan 34-18-9-7 65-39 45; 3 Internazionale 34-18-8-8 73-39 44; 4 Sampdoria 34-17-7-10 54-51 41; 5 Roma 34-16-7-11 58-46 39; 6 Padova 34-16-6-12 47-40 38; 7 Fiorentina 34-13-11-10 46-34 37; 8 Catania 34-15-6-13 45-44 36; 9 Bologna 34-10-11-13 44-51 31; 10 Atalanta 34-9-13-12 35-41 31; 11 Vicenza 34-10-11-13 35-46 31; 12 Torino 34-9-12-13 34-41 30; 13 SPAL 34-10-10-14 39-50 30; 14 Lecco 34-10-9-15 33-49 29; 15 Udinese 34-9-11-14 39-53 29; 16 Bari 34-9-11-14 27-38 29; 17 Napoli 34-7-11-16 30-47 25; 18 Lazio 34-5-8-21 30-63 18. Juventus champions (12th title; the page names no manager); top scorer Sergio Brighenti (Sampdoria) 27; Torino, Lecco and Catania were promoted from Serie B; Bari, Lecco and Udinese finished level on 29, a tie-breaker was played (Bari 2-4 Lecco, Bari 0-0 Udinese, Lecco 3-3 Udinese) and Bari went down with Napoli and Lazio; Roma qualified for the Fairs Cup as holders; 306 matches, 814 goals. Omar Sivori of Juventus won the 1961 Ballon d Or (46 points; Luis Suarez of Barcelona 40, Johnny Haynes of Fulham 22). Season end date not printed: staged 1961-06-30, season certainty."
+  },
+  {
+    "id": "press-1962-serie-a-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-serie-a-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Serie_A"
+    ],
+    "notes": "R-172: 1961-62 Serie A: champions Milan. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 770): 1 Milan 34-24-5-5 83-36 53; 2 Internazionale 34-19-10-5 59-31 48; 3 Fiorentina 34-19-8-7 57-32 46; 4 Bologna 34-19-7-8 57-41 45; 5 Roma 34-18-8-8 61-35 44; 6 Atalanta 34-13-12-9 39-38 38; 7 Torino 34-12-12-10 42-40 36; 8 Palermo 34-13-9-12 30-35 35; 9 Mantova 34-12-8-14 42-42 32; 10 Sampdoria 34-9-12-13 32-40 30; 11 Catania 34-9-12-13 30-45 30; 12 Venezia 34-8-13-13 35-41 29; 13 Juventus 34-10-9-15 48-56 29; 14 Vicenza 34-8-11-15 29-43 27; 15 SPAL 34-9-9-16 30-50 27; 16 Padova 34-7-9-18 29-49 23; 17 Lecco 34-6-11-17 30-53 23; 18 Udinese 34-6-5-23 37-63 17. Milan champions (8th title; the page names no manager); top scorers Jose Altafini (Milan) and Aurelio Milani (Fiorentina) 22 each; Padova, Lecco and Udinese relegated; Venezia, Mantova and Palermo promoted; qualified for the European Cup; the page cites Panini Almanacco Illustrato del Calcio. Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1959-la-liga-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-04-30",
+    "effective": "1959-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-la-liga-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_La_Liga"
+    ],
+    "notes": "R-172: 1958-59 Primera Division: champions Barcelona. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 775): 1 Barcelona 30-24-3-3 96-26 51; 2 Real Madrid 30-21-5-4 89-29 47; 3 Atletico Bilbao 30-17-2-11 72-33 36; 4 Valencia 30-13-7-10 47-41 33; 5 Atletico Madrid 30-13-6-11 58-48 32; 6 Real Betis 30-14-4-12 54-53 32; 7 Espanyol 30-11-7-12 42-45 29; 8 Osasuna 30-12-4-14 44-59 28; 9 Zaragoza 30-12-4-14 47-60 28; 10 Real Sociedad 30-9-10-11 32-33 28; 11 Oviedo 30-11-5-14 31-49 27; 12 Sevilla 30-12-2-16 44-58 26; 13 Granada 30-11-4-15 30-43 26; 14 Las Palmas 30-10-4-16 43-69 24; 15 Real Gijon 30-7-6-17 25-70 20; 16 Celta Vigo 30-4-5-21 21-59 13. Barcelona champions (7th title; coach Helenio Herrera, from the Copa final page); season 14 September 1958 to 19 April 1959, 240 matches, 775 goals; Pichichi Alfredo Di Stefano (Real Madrid) 23, Ferenc Puskas 21; Real Gijon and Celta Vigo relegated, Granada and Las Palmas won the relegation play-offs; Real Madrid entered the European Cup as holders. Season end date not printed: staged 1959-04-30, season certainty."
+  },
+  {
+    "id": "press-1960-la-liga-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-04-30",
+    "effective": "1960-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-la-liga-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_La_Liga"
+    ],
+    "notes": "R-172: 1959-60 Primera Division: champions Barcelona. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 807): 1 Barcelona 30-22-2-6 86-28 46; 2 Real Madrid 30-21-4-5 92-36 46; 3 Atletico Bilbao 30-19-1-10 74-45 39; 4 Sevilla 30-16-4-10 63-44 36; 5 Atletico Madrid 30-15-3-12 59-40 33; 6 Oviedo 30-13-7-10 38-51 33; 7 Real Betis 30-15-3-12 42-53 33; 8 Espanyol 30-11-8-11 33-29 30; 9 Valencia 30-11-6-13 37-33 28; 10 Elche 30-11-5-14 41-64 27; 11 Zaragoza 30-10-5-15 49-58 25; 12 Granada 30-10-5-15 38-52 25; 13 Valladolid 30-11-3-16 48-61 25; 14 Real Sociedad 30-10-3-17 41-61 23; 15 Osasuna 30-8-2-20 42-75 18; 16 Las Palmas 30-5-3-22 24-77 13. Barcelona champions (8th title) level on 46 points with Real Madrid; season 13 September 1959 to 17 April 1960; Pichichi Ferenc Puskas (Real Madrid) 25, Eulogio Martinez (Barcelona) 23; Osasuna and Las Palmas relegated, Valladolid and Real Sociedad won the play-offs; Real Madrid 11-2 Elche was the biggest home win, Barcelona 8-0 Las Palmas the biggest away win; Barcelona also qualified for the Fairs Cup. Season end date not printed: staged 1960-04-30, season certainty."
+  },
+  {
+    "id": "press-1961-la-liga-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-04-30",
+    "effective": "1961-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-la-liga-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_La_Liga"
+    ],
+    "notes": "R-172: 1960-61 Primera Division: champions Real Madrid. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 755): 1 Real Madrid 30-24-4-2 89-25 52; 2 Atletico Madrid 30-17-6-7 57-35 40; 3 Zaragoza 30-12-9-9 54-53 33; 4 Barcelona 30-13-6-11 62-47 32; 5 Valencia 30-11-10-9 46-42 32; 6 Real Betis 30-11-8-11 42-44 30; 7 Atletico Bilbao 30-12-6-12 42-41 30; 8 Real Sociedad 30-10-10-10 37-46 30; 9 Mallorca 30-12-4-14 38-41 28; 10 Espanyol 30-12-3-15 46-46 27; 11 Sevilla 30-9-9-12 42-46 27; 12 Real Santander 30-11-4-15 42-47 26; 13 Oviedo 30-10-6-14 39-54 26; 14 Elche 30-9-7-14 48-75 25; 15 Valladolid 30-11-3-16 39-52 25; 16 Granada 30-5-7-18 32-61 17. Real Madrid champions (the page names no manager); season 11 September 1960 to 30 April 1961, 240 matches, 755 goals; Pichichi Ferenc Puskas 28; Valladolid and Granada relegated, Oviedo and Elche won the play-offs; Real Madrid 8-0 Elche the biggest home win, Barcelona 8-2 Granada the highest-scoring match. Season end date not printed: staged 1961-04-30, season certainty."
+  },
+  {
+    "id": "press-1962-la-liga-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-04-01",
+    "effective": "1962-04-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-la-liga-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_La_Liga"
+    ],
+    "notes": "R-172: 1961-62 Primera Division: champions Real Madrid. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 761): 1 Real Madrid 30-19-5-6 58-24 43; 2 Barcelona 30-18-4-8 81-46 40; 3 Atletico Madrid 30-15-6-9 50-36 36; 4 Zaragoza 30-15-5-10 70-51 35; 5 Atletico Bilbao 30-12-8-10 52-38 32; 6 Sevilla 30-12-7-11 48-45 31; 7 Valencia 30-12-7-11 50-50 31; 8 Elche 30-10-9-11 52-52 29; 9 Real Betis 30-10-8-12 39-51 28; 10 Oviedo 30-10-7-13 27-47 27; 11 Osasuna 30-11-5-14 30-47 27; 12 Mallorca 30-10-7-13 54-59 27; 13 Espanyol 30-8-10-12 45-55 26; 14 Real Santander 30-11-4-15 35-54 26; 15 Real Sociedad 30-9-5-16 37-49 23; 16 Tenerife 30-6-7-17 33-57 19. Real Madrid champions (the page names no manager); season 2 September 1961 to 1 April 1962, 240 matches, 761 goals; Pichichi Juan Seminario (Zaragoza) 25, Evaristo (Barcelona) and Ferenc Puskas 20 each; Tenerife made their top-flight debut; Espanyol, Real Santander, Real Sociedad and Tenerife marked relegated, Espanyol lost the play-off 1-2 on aggregate to Valladolid and Real Santander 1-3 to Malaga (the page shows Valladolid and Malaga in bold). Season end date not printed: staged 1962-04-01, season certainty."
+  },
+  {
+    "id": "press-1959-primeira-divisao-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-primeira-divisao-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-172: 1958-59 Primeira Divisao: champions Porto. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 691): 1 Porto 26-17-7-2 81-22 41; 2 Benfica 26-17-7-2 78-20 41; 3 Belenenses 26-16-6-4 65-27 38; 4 Sporting CP 26-12-7-7 50-28 31; 5 Vitoria de Guimaraes 26-13-3-10 59-55 29; 6 Vitoria de Setubal 26-11-5-10 53-64 27; 7 Braga 26-9-6-11 48-51 24; 8 Sporting da Covilha 26-9-4-13 43-65 22; 9 Lusitano de Evora 26-8-5-13 40-49 21; 10 Academica 26-8-5-13 45-46 21; 11 CUF Barreiro 26-8-5-13 34-55 21; 12 Barreirense 26-7-3-16 39-62 17; 13 Caldas 26-5-6-15 33-76 16; 14 Torreense 26-5-5-16 23-71 15. Porto champions on 41 points level with Benfica (the page names no coach or top scorer); Barreirense, Caldas and Torreense relegated. Season end date not printed: staged 1959-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-primeira-divisao-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-30",
+    "effective": "1960-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-primeira-divisao-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-172: 1959-60 Primeira Divisao: champions Benfica. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 609): 1 Benfica 26-20-5-1 75-27 45; 2 Sporting CP 26-19-5-2 82-20 43; 3 Belenenses 26-15-6-5 58-25 36; 4 Porto 26-13-4-9 48-36 30; 5 CUF Barreiro 26-10-5-11 36-39 25; 6 Academica 26-8-9-9 40-41 25; 7 Vitoria de Guimaraes 26-8-7-11 47-43 23; 8 Leixoes 26-8-7-11 48-56 23; 9 Sporting da Covilha 26-8-6-12 32-49 22; 10 Lusitano de Evora 26-6-9-11 32-55 21; 11 Atletico 26-7-7-12 34-46 21; 12 Braga 26-6-8-12 24-39 20; 13 Vitoria de Setubal 26-5-8-13 26-52 18; 14 Boavista 26-4-4-18 27-81 12. Benfica champions (the page names no coach or top scorer); Vitoria de Setubal and Boavista relegated. Season end date not printed: staged 1960-06-30, season certainty."
+  },
+  {
+    "id": "press-1961-primeira-divisao-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-30",
+    "effective": "1961-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-primeira-divisao-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-172: 1960-61 Primeira Divisao: champions Benfica. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 596): 1 Benfica 26-22-2-2 92-21 46; 2 Sporting CP 26-19-4-3 61-19 42; 3 Porto 26-14-5-7 51-28 33; 4 Vitoria de Guimaraes 26-14-2-10 48-44 30; 5 Belenenses 26-12-4-10 45-37 28; 6 CUF Barreiro 26-10-6-10 38-28 26; 7 Academica 26-10-6-10 31-29 26; 8 Leixoes 26-10-3-13 38-44 23; 9 Sporting da Covilha 26-8-5-13 27-55 21; 10 Atletico CP 26-8-5-13 35-54 21; 11 Lusitano de Evora 26-9-3-14 29-51 21; 12 Salgueiros 26-8-4-14 34-64 20; 13 Braga 26-8-3-15 41-62 19; 14 Barreirense 26-3-2-21 26-60 8. Benfica champions (the page names no coach); top scorer Jose Aguas (Benfica) 27; Braga and Barreirense relegated. Season end date not printed: staged 1961-06-30, season certainty."
+  },
+  {
+    "id": "press-1962-primeira-divisao-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-primeira-divisao-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-172: 1961-62 Primeira Divisao: champions Sporting CP. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 617): 1 Sporting CP 26-19-5-2 66-17 43; 2 Porto 26-18-5-3 57-16 41; 3 Benfica 26-14-8-4 69-38 36; 4 CUF Barreiro 26-14-5-7 44-34 33; 5 Belenenses 26-12-7-7 51-35 31; 6 Atletico CP 26-11-4-11 41-42 26; 7 Leixoes 26-10-3-13 47-55 23; 8 Olhanense 26-8-6-12 33-41 22; 9 Vitoria de Guimaraes 26-9-4-13 44-47 22; 10 Academica de Coimbra 26-9-4-13 44-54 22; 11 Beira-Mar 26-8-5-13 43-61 21; 12 Lusitano de Evora 26-9-2-15 31-42 20; 13 Sporting da Covilha 26-6-5-15 30-48 17; 14 Salgueiros 26-2-3-21 17-87 7. Sporting CP champions (the page names no coach); top scorer Azumir Verissimo (Porto) 23; Beira-Mar, Sporting da Covilha and Salgueiros relegated; Benfica, the European Cup holders, finished third. Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1959-division-1-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-division-1-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_French_Division_1"
+    ],
+    "notes": "R-172: 1958-59 Division 1: champions Nice. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 1257): 1 Nice 38-24-8-6 80-38 56; 2 Nimes 38-21-11-6 75-40 53; 3 Racing Paris 38-18-13-7 84-47 49; 4 Reims 38-19-10-9 84-59 48; 5 Sochaux 38-17-9-12 70-64 43; 6 Saint-Etienne 38-16-8-14 68-73 40; 7 Angers 38-13-13-12 66-58 39; 8 Monaco 38-14-11-13 52-51 39; 9 Lyon 38-16-7-15 62-68 39; 10 Sedan 38-12-14-12 65-53 38; 11 Strasbourg 38-14-10-14 65-76 38; 12 Rennes 38-13-10-15 61-61 36; 13 Valenciennes 38-13-10-15 53-63 36; 14 Toulouse 38-12-11-15 59-59 35; 15 Limoges 38-12-10-16 48-57 34; 16 Lens 38-12-8-18 56-66 32; 17 Nancy 38-10-9-19 58-79 29; 18 Lille 38-9-11-18 56-78 29; 19 Ales 38-8-8-22 45-83 24; 20 Marseille 38-6-11-21 50-84 23. Nice champions (coach Jean Luciano per the squad section); top scorer Thadee Cisowski (Racing Paris) 30; Nancy, Lille, Ales and Marseille relegated; the page tags its standings citation needed. Season end date not printed: staged 1959-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-division-1-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-30",
+    "effective": "1960-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-division-1-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_French_Division_1"
+    ],
+    "notes": "R-172: 1959-60 Division 1: champions Reims. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 1277): 1 Reims 38-26-8-4 109-46 60; 2 Nimes 38-22-9-7 78-43 53; 3 Racing Paris 38-19-11-8 118-56 49; 4 Monaco 38-19-7-12 70-45 45; 5 Toulouse 38-19-6-13 74-61 44; 6 Lens 38-18-8-12 55-57 44; 7 Le Havre 38-15-12-11 63-68 42; 8 Valenciennes 38-16-8-14 65-60 40; 9 Nice 38-17-6-15 71-74 40; 10 Limoges 38-14-10-14 46-46 38; 11 Sedan 38-12-13-13 62-62 37; 12 Saint-Etienne 38-12-12-14 62-65 36; 13 Angers 38-13-10-15 60-67 36; 14 Stade Francais 38-14-6-18 59-70 34; 15 Rennes 38-13-7-18 47-59 33; 16 Lyon 38-10-11-17 41-52 31; 17 Sochaux 38-8-11-19 40-67 27; 18 Strasbourg 38-9-7-22 55-92 25; 19 Toulon 38-9-7-22 50-85 25; 20 Bordeaux 38-7-7-24 52-102 21. Reims champions (the page names no coach); top scorer Just Fontaine (Reims) 28; Sochaux, Strasbourg, Toulon and Bordeaux relegated. Season end date not printed: staged 1960-06-30, season certainty."
+  },
+  {
+    "id": "press-1961-division-1-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-30",
+    "effective": "1961-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-division-1-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_French_Division_1"
+    ],
+    "notes": "R-172: 1960-61 Division 1: champions Monaco. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 1196): 1 Monaco 38-26-5-7 77-42 57; 2 Racing Paris 38-23-10-5 93-57 56; 3 Reims 38-23-4-11 78-44 50; 4 Rouen 38-21-4-13 56-42 46; 5 Saint-Etienne 38-16-11-11 60-54 43; 6 Nimes 38-17-8-13 70-61 42; 7 Angers 38-16-8-14 64-56 40; 8 Nancy 38-13-13-12 55-52 39; 9 Sedan 38-15-8-15 64-63 38; 10 Lens 38-14-9-15 50-54 37; 11 Le Havre 38-13-10-15 61-62 36; 12 Toulouse 38-13-10-15 49-58 36; 13 Nice 38-13-8-17 66-73 34; 14 Rennes 38-12-10-16 52-59 34; 15 Lyon 38-13-8-17 60-71 34; 16 Stade Francais 38-12-8-18 52-59 32; 17 Grenoble 38-8-15-15 47-55 31; 18 Limoges 38-11-8-19 55-69 30; 19 Valenciennes 38-12-6-20 35-57 30; 20 Troyes-Savinienne 38-5-5-28 52-108 15. Monaco champions (the page names no coach); top scorer Roger Piantoni (Reims) 28; Grenoble, Limoges, Valenciennes and Troyes-Savinienne relegated. Season end date not printed: staged 1961-06-30, season certainty."
+  },
+  {
+    "id": "press-1962-division-1-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-division-1-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_French_Division_1"
+    ],
+    "notes": "R-172: 1961-62 Division 1: champions Reims. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 1192): 1 Reims 38-21-6-11 83-60 48; 2 Racing Paris 38-21-6-11 86-63 48; 3 Nimes 38-21-5-12 68-60 47; 4 Nancy 38-16-12-10 52-46 44; 5 Sedan 38-16-11-11 63-49 43; 6 Monaco 38-17-9-12 65-57 43; 7 Lens 38-19-4-15 67-52 42; 8 Montpellier 38-15-9-14 69-64 39; 9 Rouen 38-14-10-14 57-56 38; 10 Stade Francais 38-13-12-13 58-57 38; 11 Toulouse 38-16-6-16 62-61 38; 12 Rennes 38-13-12-13 58-63 38; 13 Nice 38-16-6-16 53-64 38; 14 Angers 38-13-10-15 56-59 36; 15 Strasbourg 38-12-10-16 45-54 34; 16 Lyon 38-13-7-18 57-62 33; 17 Saint-Etienne 38-10-10-18 55-60 30; 18 Sochaux 38-8-12-18 55-69 28; 19 Le Havre 38-7-14-17 34-57 28; 20 Metz 38-9-9-20 49-79 27. Reims champions level on 48 points with Racing Paris (the page names no coach); top scorer Sekou Toure (Montpellier) 25; Saint-Etienne, Sochaux, Le Havre and Metz relegated. Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1959-eredivisie-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-eredivisie-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_Eredivisie"
+    ],
+    "notes": "R-172: 1958-59 Eredivisie: champions Sparta. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 1188): 1 Sparta 34-20-11-3 83-30 51; 2 Rapid JC 34-20-8-6 64-34 48; 3 Fortuna 54 34-17-10-7 56-47 44; 4 DOS 34-17-9-8 86-46 43; 5 Feijenoord 34-17-7-10 84-54 41; 6 Ajax 34-15-7-12 77-63 37; 7 SC Enschede 34-15-7-12 67-59 37; 8 MVV 34-12-13-9 64-59 37; 9 VVV 03 34-13-10-11 71-65 36; 10 PSV 34-12-9-13 61-60 33; 11 NAC 34-13-6-15 72-72 32; 12 Elinkwijk 34-11-8-15 55-57 30; 13 ADO 34-9-10-15 63-84 28; 14 Blauw-Wit 34-9-8-17 62-79 26; 15 DWS 34-8-10-16 54-80 26; 16 Willem II 34-10-5-19 60-98 25; 17 NOAD 34-6-8-20 55-90 20; 18 SHS 34-7-4-23 54-111 18. Sparta Rotterdam champions (the page names no coach); top scorer Leo Canjels (NAC) 34; NOAD and SHS relegated. Season end date not printed: staged 1959-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-eredivisie-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-30",
+    "effective": "1960-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-eredivisie-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_Eredivisie"
+    ],
+    "notes": "R-172: 1959-60 Eredivisie: champions Ajax. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 1132): 1 Ajax 34-22-6-6 109-44 50; 2 Feijenoord 34-20-10-4 94-32 50; 3 PSV 34-18-9-7 72-48 45; 4 DOS 34-18-4-12 75-57 40; 5 NAC 34-15-9-10 56-53 39; 6 VVV 03 34-12-12-10 57-60 36; 7 Sparta 34-14-6-14 53-52 34; 8 Willem II 34-11-11-12 65-69 33; 9 SC Enschede 34-14-4-16 81-76 32; 10 DWS 34-13-6-15 51-59 32; 11 Rapid JC 34-10-12-12 46-55 32; 12 ADO 34-13-5-16 62-68 31; 13 MVV 34-13-5-16 60-69 31; 14 Fortuna 54 34-11-8-15 67-81 30; 15 Elinkwijk 34-9-11-14 37-48 29; 16 Blauw-Wit 34-12-5-17 53-82 29; 17 Volendam 34-10-3-21 54-88 23; 18 Sittardia 34-5-6-23 40-91 16. Ajax champions level on 50 points with Feijenoord (the page names no coach); top scorer Henk Groot (Ajax) 38; Blauw-Wit (lost the relegation play-off to Elinkwijk), Volendam and Sittardia relegated. Season end date not printed: staged 1960-06-30, season certainty."
+  },
+  {
+    "id": "press-1961-eredivisie-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-30",
+    "effective": "1961-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-eredivisie-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Eredivisie"
+    ],
+    "notes": "R-172: 1960-61 Eredivisie: champions Feijenoord. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 1083): 1 Feijenoord 34-24-5-5 100-40 53; 2 Ajax 34-22-7-5 102-51 51; 3 VVV 03 34-18-6-10 77-47 42; 4 Sparta 34-16-9-9 71-54 41; 5 DOS 34-15-9-10 71-49 39; 6 GVAV 34-15-8-11 57-51 38; 7 PSV 34-14-9-11 74-59 37; 8 DWS 34-11-13-10 59-49 35; 9 NAC 34-15-4-15 59-64 34; 10 Willem II 34-13-6-15 53-71 32; 11 ADO 34-15-2-17 59-78 32; 12 SC Enschede 34-12-6-16 52-63 30; 13 Rapid JC 34-11-7-16 42-54 29; 14 MVV 34-10-8-16 45-70 28; 15 Fortuna 54 34-8-10-16 52-69 26; 16 Elinkwijk 34-11-3-20 43-72 25; 17 Alkmaar 54 34-6-12-16 39-61 24; 18 NOAD 34-4-8-22 28-81 16. Feijenoord champions (the page names no coach); top scorer Henk Groot (Ajax) 41; Alkmaar 54 and NOAD relegated, Elinkwijk also went down after losing the play-off 7-8 on aggregate to De Volewijckers. Season end date not printed: staged 1961-06-30, season certainty."
+  },
+  {
+    "id": "press-1962-eredivisie-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-eredivisie-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Eredivisie"
+    ],
+    "notes": "R-172: 1961-62 Eredivisie: champions Feijenoord. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 1075): 1 Feijenoord 34-20-10-4 88-35 50; 2 PSV 34-21-7-6 85-43 49; 3 Blauw-Wit 34-16-9-9 71-54 41; 4 Ajax 34-16-7-11 80-59 39; 5 NAC 34-15-8-11 60-49 38; 6 MVV 34-12-12-10 55-46 36; 7 Volendam 34-15-4-15 69-76 34; 8 Willem II 34-14-5-15 63-52 33; 9 Sparta 34-12-9-13 46-50 33; 10 DOS 34-10-12-12 61-62 32; 11 De Volewijckers 34-13-6-15 68-87 32; 12 Fortuna 54 34-11-9-14 57-61 31; 13 GVAV 34-8-14-12 48-61 30; 14 SC Enschede 34-11-8-15 55-69 30; 15 ADO 34-9-11-14 58-69 29; 16 DWS 34-7-14-13 38-63 28; 17 VVV 03 34-10-7-17 38-62 27; 18 Rapid JC 34-6-8-20 35-77 20. Feijenoord champions (the page names no coach); top scorer Dick Tol (Volendam) 27; DWS, VVV 03 and Rapid JC relegated. Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1959-belgian-first-division-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-belgian-first-division-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_Belgian_First_Division"
+    ],
+    "notes": "R-172: 1958-59 First Division: champions RSC Anderlecht. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 838): 1 RSC Anderlecht 30-19-6-5 72-23 44; 2 RFC de Liege 30-19-5-6 55-28 43; 3 Standard Liege 30-16-10-4 64-31 42; 4 Beerschot 30-14-9-7 57-39 37; 5 La Gantoise 30-14-5-11 65-38 33; 6 Royal Antwerp 30-14-5-11 60-43 33; 7 Waterschei 30-12-8-10 47-43 32; 8 Lierse 30-12-7-11 58-53 31; 9 Union Saint-Gilloise 30-13-4-13 64-64 30; 10 Berchem Sport 30-9-10-11 47-61 28; 11 ROC de Charleroi 30-10-6-14 50-68 26; 12 Beringen 30-10-5-15 46-66 25; 13 Verviers 30-8-7-15 30-49 23; 14 Sint-Truiden 30-8-6-16 50-77 22; 15 Tournai 30-5-7-18 37-83 17; 16 Tilleur 30-6-2-22 36-72 14. Anderlecht champions (the page names no coach or top scorer); Tournai relegated, Tilleur 16th; the page tags its table citation needed. Season end date not printed: staged 1959-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-belgian-first-division-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-30",
+    "effective": "1960-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-belgian-first-division-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_Belgian_First_Division"
+    ],
+    "notes": "R-172: 1959-60 First Division: champions Lierse. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 753): 1 Lierse 30-16-6-8 57-40 38; 2 Anderlecht 30-16-5-9 69-42 37; 3 Waterschei 30-13-9-8 52-39 35; 4 Beerschot 30-15-4-11 65-46 34; 5 RFC Liege 30-10-12-8 43-35 32; 6 Union Saint-Gilloise 30-11-10-9 58-56 32; 7 Standard Liege 30-12-8-10 54-48 32; 8 Antwerp 30-13-6-11 60-50 32; 9 La Gantoise 30-12-6-12 48-46 30; 10 ROC Charleroi 30-12-5-13 38-48 29; 11 Daring Club Bruxelles 30-10-7-13 37-44 27; 12 Sint-Truiden 30-10-7-13 39-51 27; 13 Club Brugge 30-10-6-14 37-53 26; 14 Verviers 30-8-9-13 25-37 25; 15 Berchem Sport 30-9-7-14 36-56 25; 16 Beringen 30-7-5-18 35-62 19. Lierse champions (the page names no coach or top scorer); Berchem Sport and Beringen relegated. Season end date not printed: staged 1960-06-30, season certainty."
+  },
+  {
+    "id": "press-1961-belgian-first-division-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-30",
+    "effective": "1961-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-belgian-first-division-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Belgian_First_Division"
+    ],
+    "notes": "R-172: 1960-61 First Division: champions Standard Liege. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 696): 1 Standard Liege 30-18-9-3 67-25 45; 2 RFC de Liege 30-15-11-4 50-25 41; 3 Anderlecht 30-15-7-8 56-28 37; 4 Beerschot 30-13-7-10 47-38 33; 5 Daring Club Bruxelles 30-13-7-10 42-44 33; 6 Waterschei 30-13-6-11 49-39 32; 7 Sint-Truiden 30-12-7-11 32-33 31; 8 Club Brugge 30-9-11-10 45-50 29; 9 Royal Antwerp 30-11-7-12 46-46 29; 10 Eendracht Alost 30-9-10-11 47-63 28; 11 La Gantoise 30-10-8-12 49-43 28; 12 Lierse 30-10-8-12 45-58 28; 13 ROC de Charleroi 30-6-14-10 27-42 26; 14 Union Saint-Gilloise 30-10-3-17 41-57 23; 15 Verviers 30-5-9-16 27-51 19; 16 Patro Eisden 30-6-6-18 26-54 18. Standard Liege champions (the page names no coach or top scorer); Verviers relegated, Patro Eisden 16th. Season end date not printed: staged 1961-06-30, season certainty."
+  },
+  {
+    "id": "press-1962-belgian-first-division-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-belgian-first-division-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Belgian_First_Division"
+    ],
+    "notes": "R-172: 1961-62 First Division: champions RSC Anderlecht. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 712): 1 RSC Anderlecht 30-21-7-2 75-29 49; 2 Standard Liege 30-18-4-8 57-31 40; 3 Royal Antwerp 30-15-10-5 67-43 40; 4 RFC de Liege 30-13-10-7 34-24 36; 5 Club Brugge 30-13-9-8 41-34 35; 6 Daring Club Bruxelles 30-11-8-11 46-47 30; 7 La Gantoise 30-11-7-12 41-48 29; 8 Sint-Truiden 30-9-9-12 50-45 27; 9 Beerschot 30-8-11-11 32-36 27; 10 Union Saint-Gilloise 30-10-6-14 36-39 26; 11 Lierse 30-10-6-14 49-58 26; 12 Diest 30-9-7-14 40-52 25; 13 ROC de Charleroi 30-8-9-13 37-39 25; 14 Cercle Brugge 30-9-6-15 39-64 24; 15 Waterschei 30-8-8-14 43-61 24; 16 Eendracht Alost 30-6-5-19 25-62 17. Anderlecht champions (the page names no coach or top scorer); Eendracht Alost relegated. Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1959-austria-staatsliga-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-austria-staatsliga-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1958/59"
+    ],
+    "notes": "R-172: 1958-59 Staatsliga A: champions Wiener Sport-Club. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 824): 1 Wiener Sport-Club 26-20-6-0 104-35 46; 2 SK Rapid Wien 26-21-2-3 102-29 44; 3 First Vienna FC 26-13-6-7 63-41 32; 4 FK Austria Wien 26-12-7-7 63-47 31; 5 Wiener AC 26-12-6-8 56-45 30; 6 1. Simmeringer SC 26-10-6-10 63-58 26; 7 Grazer AK 26-11-3-12 46-61 25; 8 SC Wacker Wien 26-10-3-13 57-61 23; 9 Kremser SC 26-8-6-12 49-51 22; 10 WSV Donawitz 26-9-3-14 63-91 21; 11 Linzer ASK 26-9-3-14 46-68 21; 12 SK Admira Wien 26-8-3-15 55-63 19; 13 Kapfenberger SV 26-5-6-15 32-68 16; 14 SC Olympia 33 26-2-4-20 25-106 8. Wiener Sport-Club champions (coach Johann Pesser); top scorer Erich Hof (Sport-Club) 32; Kapfenberger SV and Olympia 33 relegated. The page prints Sport-Club goals as 104:350 and points as 46:60; goal difference +69 needs 104:35 and 20 wins and 6 draws are 46, so those two cells are corrected. Season end date not printed: staged 1959-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-austria-staatsliga-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-30",
+    "effective": "1960-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-austria-staatsliga-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1959/60"
+    ],
+    "notes": "R-172: 1959-60 Staatsliga A: champions SK Rapid Wien. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 782): 1 SK Rapid Wien 26-18-6-2 87-32 42; 2 Wiener Sport-Club 26-17-4-5 71-35 38; 3 Wiener AC 26-17-4-5 74-43 38; 4 First Vienna FC 26-17-4-5 81-50 38; 5 FK Austria Wien 26-12-6-8 67-49 30; 6 1. Simmeringer SC 26-11-6-9 51-49 28; 7 Linzer ASK 26-9-8-9 54-57 26; 8 SC Wacker Wien 26-7-6-13 47-57 20; 9 1. Wiener Neustaedter SC 26-6-8-12 49-79 20; 10 Grazer AK 26-7-5-14 45-55 19; 11 SV Austria Salzburg 26-5-9-12 42-67 19; 12 Kremser SC 26-6-6-14 44-65 18; 13 WSV Donawitz 26-7-3-16 39-73 17; 14 SK Admira Wien 26-3-5-18 31-71 11. Rapid Wien champions (trainer Robert Koerner); top scorer Friedrich Cejka (Wiener AC) 28; Donawitz and Admira went down by position, Kremser SC lost the relegation play-off to FC Dornbirn 1913. The page prints goals with a trailing zero on the goals-against side (087:320); read as 87:32. Season end date not printed: staged 1960-06-30, season certainty."
+  },
+  {
+    "id": "press-1961-austria-staatsliga-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-30",
+    "effective": "1961-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-austria-staatsliga-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1960/61"
+    ],
+    "notes": "R-172: 1960-61 Staatsliga A: champions FK Austria Wien. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 731): 1 FK Austria Wien 26-17-5-4 68-31 39; 2 First Vienna FC 26-13-6-7 63-41 32; 3 Wiener AC 26-13-6-7 60-41 32; 4 Wiener Sport-Club 26-13-6-7 71-52 32; 5 Grazer AK 26-11-8-7 53-37 30; 6 SK Rapid Wien 26-13-4-9 49-42 30; 7 Linzer ASK 26-11-6-9 56-50 28; 8 1. Wiener Neustaedter SC 26-10-5-11 58-67 25; 9 SV Stickstoff Linz 26-9-6-11 53-58 24; 10 1. Simmeringer SC 26-7-7-12 42-52 21; 11 1. Schwechater SC 26-8-5-13 37-49 21; 12 SV Austria Salzburg 26-8-4-14 45-54 20; 13 SC Wacker Wien 26-6-8-12 39-56 20; 14 FC Dornbirn 1913 26-3-4-19 37-101 10. Austria Wien champions (trainer Karl Schlechta); top scorer Horst Nemec (Austria Wien) 31; Wacker Wien named as relegated, the page does not mark the second club (Dornbirn finished last). Austria Wien goals printed 068:310, read as 68:31 (goal difference +37). Season end date not printed: staged 1961-06-30, season certainty."
+  },
+  {
+    "id": "press-1962-austria-staatsliga-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-austria-staatsliga-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1961/62"
+    ],
+    "notes": "R-172: 1961-62 Staatsliga A: champions FK Austria Wien. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 660): 1 FK Austria Wien 26-19-4-3 65-23 42; 2 Linzer ASK 26-16-6-4 69-40 38; 3 SK Admira Wien 26-16-4-6 56-34 36; 4 Wiener Sport-Club 26-12-8-6 58-39 32; 5 SK Rapid Wien 26-12-7-7 58-32 31; 6 Wiener AC 26-11-5-10 47-37 27; 7 Grazer AK 26-10-7-9 43-42 27; 8 SV Stickstoff Linz 26-10-6-10 47-50 26; 9 1. Simmeringer SC 26-7-10-9 37-62 24; 10 1. Schwechater SC 26-9-5-12 50-68 23; 11 First Vienna FC 26-8-5-13 44-44 21; 12 Kapfenberger SV 26-5-6-15 29-53 16; 13 1. Wiener Neustaedter SC 26-4-5-17 30-57 13; 14 Salzburger AK 1914 26-1-6-19 27-79 8. Austria Wien champions (trainer Karl Schlechta); top scorer Horst Nemec (Austria Wien) 24; Salzburger AK 1914 named as relegated, Kapfenberg and Wiener Neustadt were 12th and 13th. Austria Wien goals printed 65:230, read as 65:23 (goal difference +42 from 19 wins). Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1959-swiss-nationalliga-a-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-swiss-nationalliga-a-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1958/59"
+    ],
+    "notes": "R-172: 1958-59 Nationalliga A: champions BSC Young Boys. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 689): 1 BSC Young Boys 26-16-6-4 79-42 38; 2 FC Grenchen 26-12-8-6 57-39 32; 3 FC Zuerich 26-14-2-10 55-45 30; 4 Grasshopper Club Zuerich 26-12-6-8 63-54 30; 5 Lausanne-Sports 26-11-7-8 40-41 29; 6 FC Basel 26-11-5-10 54-48 27; 7 FC La Chaux-de-Fonds 26-8-10-8 44-44 26; 8 FC Luzern 26-8-10-8 40-45 26; 9 Servette FC Geneve 26-10-4-12 70-58 24; 10 FC Chiasso 26-10-4-12 48-61 24; 11 FC Lugano 26-6-11-9 27-33 23; 12 AC Bellinzona 26-8-6-12 38-57 22; 13 Urania Geneve Sport 26-6-7-13 41-50 19; 14 Young Fellows Zuerich 26-5-4-17 33-72 14. Young Boys champions (the page names no coach or top scorer); Urania Geneve and Young Fellows Zurich relegated to the NLB. Season end date not printed: staged 1959-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-swiss-nationalliga-a-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-30",
+    "effective": "1960-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-swiss-nationalliga-a-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1959/60"
+    ],
+    "notes": "R-172: 1959-60 Nationalliga A: champions BSC Young Boys. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 726): 1 BSC Young Boys 26-20-2-4 86-44 42; 2 FC Biel-Bienne 26-14-8-4 61-38 36; 3 FC La Chaux-de-Fonds 26-14-4-8 71-51 32; 4 FC Zuerich 26-13-5-8 64-44 31; 5 FC Luzern 26-11-5-10 65-62 27; 6 FC Winterthur 26-12-3-11 40-40 27; 7 Servette FC Geneve 26-8-9-9 46-39 25; 8 Grasshopper Club Zuerich 26-8-8-10 54-61 24; 9 FC Chiasso 26-8-7-11 39-57 23; 10 FC Basel 26-6-10-10 46-55 22; 11 FC Grenchen 26-8-5-13 51-48 21; 12 Lausanne-Sports 26-7-7-12 41-74 21; 13 FC Lugano 26-6-6-14 34-52 18; 14 AC Bellinzona 26-4-7-15 28-61 15. Young Boys champions again (the page names no coach or top scorer); Lugano and Bellinzona relegated. The goals-against column prints a stray trailing zero (440); the printed goal difference settles it (86-44). Season end date not printed: staged 1960-06-30, season certainty."
+  },
+  {
+    "id": "press-1961-swiss-nationalliga-a-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-30",
+    "effective": "1961-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-swiss-nationalliga-a-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1960/61"
+    ],
+    "notes": "R-172: 1960-61 Nationalliga A: champions Servette FC Geneve. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 726): 1 Servette FC Geneve 26-23-0-3 77-29 46; 2 BSC Young Boys 26-15-6-5 70-37 36; 3 FC Zuerich 26-15-5-6 74-43 35; 4 FC Grenchen 26-12-6-8 68-49 30; 5 FC Basel 26-13-2-11 42-36 28; 6 Grasshopper Club Zuerich 26-10-6-10 60-53 26; 7 FC La Chaux-de-Fonds 26-11-4-11 65-64 26; 8 FC Luzern 26-9-6-11 37-45 24; 9 Lausanne-Sports 26-9-5-12 57-58 23; 10 FC Biel-Bienne 26-8-7-11 43-47 23; 11 Young Fellows Zuerich 26-8-6-12 48-63 22; 12 FC Fribourg 26-7-6-13 30-55 20; 13 FC Winterthur 26-8-1-17 33-66 17; 14 FC Chiasso 26-2-4-20 22-81 8. Servette champions (coach Jean Snella; 23 wins in 26); the page names no top scorer; Winterthur and Chiasso relegated. Goals against print a stray trailing zero on every row (290 for Servette); the printed goal differences settle each one. Season end date not printed: staged 1961-06-30, season certainty."
+  },
+  {
+    "id": "press-1962-swiss-nationalliga-a-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-swiss-nationalliga-a-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1961/62"
+    ],
+    "notes": "R-172: 1961-62 Nationalliga A: champions Servette FC Geneve. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 741): 1 Servette FC Geneve 26-18-4-4 93-30 40; 2 Lausanne-Sports 26-15-5-6 63-38 35; 3 FC La Chaux-de-Fonds 26-16-2-8 72-45 34; 4 Grasshopper Club Zuerich 26-12-7-7 61-52 31; 5 BSC Young Boys 26-13-3-10 61-51 29; 6 FC Luzern 26-11-6-9 45-38 28; 7 FC Basel 26-10-8-8 51-54 28; 8 FC Biel-Bienne 26-7-10-9 45-49 24; 9 FC Zuerich 26-8-6-12 53-57 22; 10 FC Lugano 26-6-10-10 32-60 22; 11 FC Grenchen 26-7-7-12 39-59 21; 12 Young Fellows Zuerich 26-7-6-13 53-63 20; 13 FC Schaffhausen 26-6-7-13 40-65 19; 14 FC Fribourg 26-2-7-17 33-80 11. Servette champions (coach Jean Snella); the page names no top scorer; Schaffhausen and Fribourg relegated. Servette goals against print 300 (stray trailing zero); goal difference +63 gives 93-30. Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1959-nb-i-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-nb-i-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-172: 1958-59 Nemzeti Bajnoksag I: champions Csepel SC. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points except as noted, points are in order, wins = losses, goals for = goals against = 476): 1 Csepel SC 26-14-6-6 56-25 34; 2 MTK Budapest 26-15-4-7 45-26 34; 3 Budapest Honved 26-13-7-6 46-25 33; 4 Vasas SC 26-12-9-5 30-22 33; 5 Ujpesti Dozsa 26-12-7-7 50-38 31; 6 Tatabanya 26-12-7-7 39-31 31; 7 Ferencvarosi TC 26-10-8-8 37-37 28; 8 Salgotarjani BTC 26-8-9-9 30-37 25; 9 Diosgyori VTK 26-6-10-10 28-35 22; 10 Szombathelyi Haladas 26-8-8-10 26-39 22; 11 Dorogi 26-5-11-10 33-40 21; 12 BVSC Budapest 26-6-6-14 26-39 18; 13 Miskolci VSC 26-4-9-13 15-46 17; 14 Gyori ETO 26-3-7-16 15-36 13. Csepel champions on 34 points level with MTK (the page names no coach); top scorers Robert Kisuczky (Csepel), Tivadar Monostori (Dorog) and Lajos Tichy (Honved) 15 each; the page footnotes Szombathelyi Haladas with 2 points deducted and a question mark. Points are as printed (a deduction is noted in the champion line). Season end date not printed: staged 1959-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-nb-i-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-30",
+    "effective": "1960-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-nb-i-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-172: 1959-60 Nemzeti Bajnoksag I: champions Ujpesti Dozsa. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 528): 1 Ujpesti Dozsa 26-17-6-3 52-26 40; 2 FTC 26-14-7-5 56-31 35; 3 Vasas SC 26-12-8-6 44-29 32; 4 MTK 26-10-9-7 47-35 29; 5 Diosgyori VTK 26-10-7-9 35-30 27; 6 Tatabanyai Banyasz 26-10-7-9 33-32 27; 7 Budapest Honved 26-9-7-10 48-44 25; 8 Szegedi EAC 26-9-7-10 33-37 25; 9 Salgotarjani BTC 26-7-9-10 31-34 23; 10 Dorogi Banyasz 26-6-11-9 32-43 23; 11 Pecsi Dozsa 26-8-7-11 35-52 23; 12 Csepel 26-8-4-14 23-40 20; 13 Haladas 26-6-7-13 32-47 19; 14 BVSC 26-3-10-13 27-48 16. Ujpesti Dozsa champions (the page names no coach); top scorer Florian Albert (Ferencvaros) 27; Haladas marked relegated to NB II. Season end date not printed: staged 1960-06-30, season certainty."
+  },
+  {
+    "id": "press-1961-nb-i-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-30",
+    "effective": "1961-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-nb-i-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-172: 1960-61 Nemzeti Bajnoksag I: champions Vasas SC. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 571): 1 Vasas SC 26-15-8-3 59-24 38; 2 Ujpesti Dozsa 26-14-6-6 51-30 34; 3 MTK Budapest 26-13-6-7 53-42 32; 4 Ferencvarosi TC 26-13-5-8 56-34 31; 5 Salgotarjani BTC 26-13-5-8 44-33 31; 6 Szegedi EAC 26-9-11-6 39-44 29; 7 Tatabanya 26-9-9-8 33-33 27; 8 Gyori ETO 26-9-7-10 43-31 25; 9 Budapest Honved 26-7-10-9 41-43 24; 10 Csepel SC 26-6-10-10 24-39 22; 11 Pecsi Dozsa 26-6-9-11 34-42 21; 12 Dorog 26-6-7-13 36-50 19; 13 Debreceni VSC 26-7-5-14 33-61 19; 14 Diosgyori VTK 26-3-6-17 25-65 12. Vasas champions (the page names no coach); top scorers Florian Albert (Ferencvaros) and Lajos Tichy (Honved) 21 each. Season end date not printed: staged 1961-06-30, season certainty."
+  },
+  {
+    "id": "press-1962-nb-i-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-nb-i-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-172: 1961-62 Nemzeti Bajnoksag I: champions Vasas SC. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 551): 1 Vasas SC 26-17-4-5 55-27 38; 2 Ujpesti Dozsa 26-15-6-5 57-30 36; 3 Ferencvarosi TC 26-13-7-6 45-26 33; 4 Tatabanya 26-12-7-7 39-28 31; 5 MTK Budapest 26-11-6-9 55-44 28; 6 Dorog 26-10-7-9 32-34 27; 7 Budapest Honved 26-10-6-10 43-39 26; 8 Pecsi Dozsa 26-9-4-13 34-40 22; 9 Szegedi EAC 26-6-10-10 30-38 22; 10 Gyori ETO 26-6-10-10 30-44 22; 11 Salgotarjani BTC 26-6-9-11 33-40 21; 12 Komloi Banyasz 26-7-7-12 31-44 21; 13 Ozdi Kohasz 26-9-3-14 37-62 21; 14 Csepel SC 26-5-6-15 30-55 16. Vasas champions again (the page names no coach); top scorer Lajos Tichy (Honved) 23. Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1959-yugoslav-first-league-champions-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-yugoslav-first-league-champions-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_Yugoslav_First_League"
+    ],
+    "notes": "R-172: 1958-59 Prva Liga: champions Red Star Belgrade. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances, 2W+D = points, points are in order, wins = losses; goals for 402 against 401 (page defect)): 1 Red Star Belgrade 22-14-3-5 50-19 31; 2 Partizan 22-14-3-5 39-29 31; 3 Vojvodina 22-13-4-5 47-22 30; 4 Radnicki Beograd 22-9-4-9 35-27 22; 5 Dinamo Zagreb 22-9-4-9 35-28 22; 6 Velez 22-10-2-10 35-38 22; 7 Hajduk Split 22-7-7-8 33-35 21; 8 Rijeka 22-8-4-10 29-44 20; 9 Buducnost 22-7-5-10 25-41 19; 10 Sarajevo 22-7-4-11 25-36 18; 11 Zeljeznicar 22-7-3-12 26-35 17; 12 Vardar 22-4-3-15 23-47 11. Red Star Belgrade champions on 31 points level with Partizan (the page names no coach); top scorer Bora Kostic (Red Star) 25; Zeljeznicar and Vardar relegated. The page table sums to 402 goals for and 401 against (one cell differs by one); not corrected. Season end date not printed: staged 1959-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-yugoslav-first-league-champions-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-30",
+    "effective": "1960-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-yugoslav-first-league-champions-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_Yugoslav_First_League"
+    ],
+    "notes": "R-172: 1959-60 Prva Liga: champions Red Star Belgrade. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 409): 1 Red Star Belgrade 22-15-3-4 47-25 33; 2 Dinamo Zagreb 22-14-4-4 48-20 32; 3 Partizan 22-11-5-6 49-29 27; 4 Vojvodina 22-10-7-5 36-22 27; 5 Hajduk Split 22-10-6-6 47-26 26; 6 Sarajevo 22-9-5-8 35-39 23; 7 OFK Belgrade 22-7-7-8 28-30 21; 8 Rijeka 22-7-4-11 30-52 18; 9 Radnicki Beograd 22-5-7-10 31-38 17; 10 Velez 22-5-7-10 27-39 17; 11 Buducnost 22-4-4-14 16-40 12; 12 Sloboda Tuzla 22-3-5-14 15-49 11. Red Star Belgrade champions (the page names no coach); top scorer Bora Kostic (Red Star) 19; Buducnost and Sloboda Tuzla relegated. Season end date not printed: staged 1960-06-30, season certainty."
+  },
+  {
+    "id": "press-1961-yugoslav-first-league-champions-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-30",
+    "effective": "1961-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-yugoslav-first-league-champions-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Yugoslav_First_League"
+    ],
+    "notes": "R-172: 1960-61 Prva Liga: champions Partizan. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 398): 1 Partizan 22-15-2-5 53-23 32; 2 Red Star Belgrade 22-13-5-4 38-21 31; 3 Hajduk Split 22-13-4-5 34-22 30; 4 Dinamo Zagreb 22-10-7-5 36-27 27; 5 Vojvodina 22-10-3-9 32-29 23; 6 OFK Belgrade 22-8-7-7 30-30 23; 7 Rijeka 22-10-2-10 32-36 22; 8 Sarajevo 22-6-6-10 33-39 18; 9 Velez 22-5-7-10 27-39 17; 10 Vardar 22-6-5-11 21-36 17; 11 RNK Split 22-5-6-11 29-38 16; 12 Radnicki Beograd 22-4-0-18 33-58 8. Partizan champions (coach Stjepan Bobek); top scorers Zoran Prljincevic (Radnicki Beograd) and Todor Veselinovic (Vojvodina) 16 each; RNK Split and Radnicki Beograd relegated. Season end date not printed: staged 1961-06-30, season certainty."
+  },
+  {
+    "id": "press-1962-yugoslav-first-league-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-yugoslav-first-league-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Yugoslav_First_League"
+    ],
+    "notes": "R-172: 1961-62 Prva Liga: champions Partizan. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 376): 1 Partizan 22-13-5-4 42-22 31; 2 Vojvodina 22-9-8-5 30-25 26; 3 Dinamo Zagreb 22-10-5-7 36-23 25; 4 Red Star Belgrade 22-9-6-7 35-25 24; 5 Hajduk Split 22-8-8-6 30-30 24; 6 OFK Belgrade 22-7-8-7 37-28 22; 7 Sarajevo 22-6-10-6 37-40 22; 8 Rijeka 22-5-12-5 17-21 22; 9 Velez 22-7-6-9 29-35 20; 10 Novi Sad 22-7-5-10 27-40 19; 11 Vardar 22-7-4-11 30-37 18; 12 Borac Banja Luka 22-3-5-14 26-50 11. Partizan champions again (coach Stjepan Bobek); top scorer Drazan Jerkovic (Dinamo Zagreb) 16; Vardar and Borac Banja Luka relegated. Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1959-soviet-top-league-champions-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-31",
+    "effective": "1959-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-soviet-top-league-champions-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Soviet_Top_League"
+    ],
+    "notes": "R-172: 1959 Class A: champions Dynamo Moscow. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 384 (the page prints one 22-club table for 1959)): 1 Dynamo Moscow 22-13-5-4 42-21 31; 2 Lokomotiv Moscow 22-12-5-5 42-25 29; 3 Dynamo Tbilisi 22-12-3-7 48-33 27; 4 SKA Rostov-on-Don 22-11-4-7 37-31 26; 5 Torpedo Moscow 22-11-3-8 27-23 25; 6 Spartak Moscow 22-8-8-6 32-28 24; 7 Dynamo Kiev 22-6-8-8 26-33 20; 8 Zenit Leningrad 22-8-4-10 29-38 20; 9 CSK MO Moscow 22-8-3-11 29-27 19; 10 Moldova Kishinyov 22-6-5-11 22-45 17; 11 Krylia Sovetov Kuybyshev 22-6-1-15 26-37 13; 12 Shakhtyor Stalino 22-4-5-13 24-43 13. Dynamo Moscow champions (the page names no coach); top scorer Zaur Kaloyev (Dinamo Tbilisi) 16; the page attributes the table to RSSSF and tags the results grid citation needed. Season end date not printed: staged 1959-12-31, season certainty."
+  },
+  {
+    "id": "press-1959-ddr-oberliga-champions-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-31",
+    "effective": "1959-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-ddr-oberliga-champions-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/DDR-Fu%C3%9Fball-Oberliga_1959"
+    ],
+    "notes": "R-172: 1959 DDR-Oberliga: champions SC Wismut Karl-Marx-Stadt. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 476): 1 SC Wismut Karl-Marx-Stadt 26-17-5-4 44-25 39; 2 ASK Vorwaerts Berlin 26-13-9-4 49-24 35; 3 SC Dynamo Berlin 26-14-5-7 46-26 33; 4 SC Empor Rostock 26-10-9-7 36-26 29; 5 SC Motor Jena 26-10-9-7 29-27 29; 6 SC Fortschritt Weissenfels 26-10-7-9 36-39 27; 7 SC Aktivist Brieske-Senftenberg 26-8-8-10 36-30 24; 8 BSG Motor Zwickau 26-9-6-11 30-32 24; 9 SC Lokomotive Leipzig 26-8-8-10 28-36 24; 10 BSG Chemie Zeitz 26-9-6-11 42-52 24; 11 SC Rotation Leipzig 26-6-10-10 31-40 22; 12 SC Einheit Dresden 26-4-11-11 23-42 19; 13 SC Turbine Erfurt 26-6-6-14 27-45 18; 14 BSG Lokomotive Stendal 26-4-9-13 19-32 17. SC Wismut Karl-Marx-Stadt champions (coach Gerhard Hofmann); top scorer Bernd Bauchspiess (Chemie Zeitz) 18; Turbine Erfurt and Lokomotive Stendal relegated. The page prints a stray trailing zero on every goals-against value (250 for Wismut) and points as 39:13; the printed goal differences settle the goals and the first figure is the points. Season end date not printed: staged 1959-12-31, season certainty."
+  },
+  {
+    "id": "press-1960-ddr-oberliga-champions-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-31",
+    "effective": "1960-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-ddr-oberliga-champions-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/DDR-Fu%C3%9Fball-Oberliga_1960"
+    ],
+    "notes": "R-172: 1960 DDR-Oberliga: champions ASK Vorwaerts Berlin. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points, points are in order, wins = losses, goals for = goals against = 590): 1 ASK Vorwaerts Berlin 26-19-3-4 73-28 41; 2 SC Dynamo Berlin 26-12-8-6 44-27 32; 3 SC Lokomotive Leipzig 26-12-8-6 37-31 32; 4 BSG Motor Zwickau 26-13-5-8 37-33 31; 5 SC Wismut Karl-Marx-Stadt 26-14-2-10 40-32 30; 6 SC Empor Rostock 26-11-7-8 46-36 29; 7 SC Aufbau Magdeburg 26-12-3-11 47-59 27; 8 SC Motor Jena 26-9-6-11 55-43 24; 9 SC Aktivist Brieske-Senftenberg 26-8-8-10 35-39 24; 10 SC Rotation Leipzig 26-9-5-12 39-39 23; 11 SC Chemie Halle 26-8-6-12 37-42 22; 12 SC Einheit Dresden 26-7-7-12 30-51 21; 13 BSG Chemie Zeitz 26-7-6-13 43-61 20; 14 SC Fortschritt Weissenfels 26-0-8-18 27-69 8. ASK Vorwaerts Berlin champions (coach Harald Seeger); top scorer Bernd Bauchspiess (Chemie Zeitz) 25; Chemie Zeitz and Fortschritt Weissenfels relegated. Goals-against print a stray trailing zero (280 for 28); points print as 41:11 (first figure used). Season end date not printed: staged 1960-12-31, season certainty."
+  },
+  {
+    "id": "press-1962-ddr-oberliga-champions-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-06-30",
+    "effective": "1962-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-ddr-oberliga-champions-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/DDR-Fu%C3%9Fball-Oberliga_1961/62"
+    ],
+    "notes": "R-172: 1961-62 DDR-Oberliga: champions ASK Vorwaerts Berlin. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances (W+D+L = games), 2W+D = points except as noted, points are in order, wins = losses, goals for = goals against = 851): 1 ASK Vorwaerts Berlin 39-21-8-10 69-49 50; 2 SC Empor Rostock 39-20-7-12 70-43 47; 3 SC Dynamo Berlin 39-18-9-12 72-64 45; 4 SC Motor Jena 39-15-13-11 77-60 43; 5 BSG Motor Zwickau 39-16-9-14 59-66 41; 6 SC Lokomotive Leipzig 39-15-10-14 67-57 40; 7 SC Wismut Karl-Marx-Stadt 39-13-14-12 60-48 38; 8 SC Rotation Leipzig 39-11-16-12 57-57 38; 9 SC Aufbau Magdeburg 39-16-5-18 59-63 37; 10 SC Turbine Erfurt 39-13-9-17 66-69 35; 11 SC Chemie Halle 39-11-12-16 53-66 34; 12 SC Aktivist Brieske-Senftenberg 39-10-13-16 45-53 33; 13 SC Einheit Dresden 39-9-14-16 48-73 32; 14 BSG Lokomotive Stendal 39-12-7-20 49-83 31. ASK Vorwaerts Berlin champions (coach Harald Seeger); top scorer Arthur Bialas (Empor Rostock) 23; Einheit Dresden and Lokomotive Stendal relegated; 39 matches each (the league was a transitional spring-to-spring season); Wismut lost two points (13 wins and 14 draws are 40, printed 38). Goals-against print a stray trailing zero (490 for 49); points print as 50:28 (first figure used). Points are as printed (a deduction is noted in the champion line). Season end date not printed: staged 1962-06-30, season certainty."
+  },
+  {
+    "id": "press-1960-soviet-top-league-champions-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-31",
+    "effective": "1960-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-soviet-top-league-champions-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960_Soviet_Top_League"
+    ],
+    "notes": "R-172: 1960 Soviet Class A: champions Torpedo Moscow (it topped the round-2 table of the page, 6 wins, 2 draws and 2 losses in ten games, 17-9, 14 points; Dynamo Kyiv and Dynamo Moscow next on 11). The page prints no single full-season table (two rounds, 22 clubs), so none is staged. Top scorer Zaur Kaloyev (Dinamo Tbilisi) 20; Krylia Sovetov Kuybyshev relegated (worst-placed Russian club), Shakhtyor Stalino won the relegation play-off 2-1 on aggregate over Metalurh Zaporizhia. The page cites RSSSF. Season end date not printed: staged 31 December, season certainty."
+  },
+  {
+    "id": "press-1961-soviet-top-league-champions-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-31",
+    "effective": "1961-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-soviet-top-league-champions-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_Soviet_Top_League"
+    ],
+    "notes": "R-172: 1961 Soviet Class A: champions Dynamo Kyiv (30 games: 18 wins, 9 draws, 3 losses, 58-28, 45 points). The page prints a split table (positions 1-10 over 30 games and 11-22 over 32 games in the second round), so only the champion's line is staged. Next: Torpedo Moscow 19-3-8 68-35 41, Spartak Moscow 16-8-6 57-34 40, CSKA 16-6-8, Lokomotiv 13-12-5. Top scorer Gennadi Gusarov (Torpedo Moscow) 22; Trud Voronezh and Kalev Tallinn relegated; Admiralteets Leningrad disbanded and replaced by Dynamo Leningrad. The page cites RSSSF. Season end date not printed: staged 31 December, season certainty."
+  },
+  {
+    "id": "press-1958-1015-european-cup-preliminary-round-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-10-15",
+    "effective": "1958-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france",
+        "austria",
+        "spain",
+        "sweden",
+        "germany",
+        "romania",
+        "bulgaria",
+        "turkey",
+        "greece",
+        "luxembourg",
+        "denmark",
+        "portugal",
+        "netherlands",
+        "poland",
+        "hungary",
+        "czech-republic",
+        "italy",
+        "finland",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-1015-european-cup-preliminary-round-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_European_Cup"
+    ],
+    "notes": "R-172: 1958-59 European Cup, preliminary round (Real Madrid held the cup and had a bye, as did Wolverhampton Wanderers, HPS Helsinki and CDNA Sofia). Ties (aggregate): Standard Liege 6-3 Hearts (skipped here, Scottish club, R-171); Besiktas v Olympiacos walkover (Greece withdrew for political reasons); Young Boys v Manchester United walkover (the Football League did not let United play); Dinamo Zagreb 2-2 Dukla Prague (10 Sep 1958, 25,000; Liposinovic 2; Borovicka, Brumovsky) and Dukla 2-1 (1 Oct 1958, Prague; Dvorak, Vacenovsky; Gaspert), Dukla through 4-3; Jeunesse Esch 1-2 IFK Goteborg (14 Sep 1958; May; N. Johansson, B. Johansson), Goteborg 0-1 Esch (30 Sep 1958, 21,435; May), a play-off at Nya Ullevi on 15 Oct 1958 (11,780): IFK Goteborg 5-1 Esch (Andersson 37', Berndtsson 59', 85', B. Johansson 68', N. Johansson 80'; Meurisse 5'); Ards 1-4 Reims (14 Sep 1958, Belfast, 20,000; Lawry; Fontaine 4) and Reims 6-2 Ards (8 Oct 1958, 19,509; Piantoni 2, Fontaine 2, Bliard 2; Lawther, Quee), Reims 10-3; Wismut Karl-Marx-Stadt 4-2 Petrolul Ploiesti (17 Sep 1958, Aue, 12,000; Troger, Viertel 2, S. Kaiser; Dridea 2), Petrolul 2-0 (28 Sep 1958, 25,000; Fronea, Marinescu) and a play-off won by Wismut 4-0 (12 Oct 1958, Kiev, 40,000; Zink, Troger 2, Wolf); Atletico Madrid 8-0 Drumcondra (17 Sep 1958, 50,000; Peiro 2, Vava 2, Collar 2, Mendonca 2) and Drumcondra 1-5 Atletico (1 Oct 1958; Fullam pen.; Peiro 2, Csoka, Collar, Vava), Atletico 13-1; Polonia Bytom 6-0 MTK on aggregate (Bytom 0-3 in the page's order, Sandor, Palotas 2 with one penalty, and MTK 3-0 in Budapest; Molnar, Palotas 2); KB Copenhagen 3-0 Schalke 04 (26 Aug 1958; Birkeland 2, Krog) and Schalke 5-2 KB (18 Sep 1958, Gelsenkirchen, 30,000; Klodt 2, Sadlowski, Nowak, Brocker; Andersen 2), 5-5, then a play-off at Enschede (27,000, referee Leo Horn) Schalke 3-1 KB (Klodt 57', 86', Nowak 66'; Krahmer 90'); Juventus 3-1 Wiener Sport-Club (24 Sep 1958, Turin, 40,000; Sivori 3; Horak) and Wiener SC 7-0 Juventus (1 Oct 1958, Vienna, 35,000; Skerlan, Hamerl 4, Hof 2, one penalty), Wiener SC 8-3; VV DOS 3-4 Sporting CP (1 Oct 1958, Utrecht, 20,000; Temming pen., Van der Linden, Luiten; Ivson 2, Hugo, Vasques) and Sporting 2-1 DOS (8 Oct 1958, Lisbon, 40,000; Ivson 2; Krommert), Sporting 6-4."
+  },
+  {
+    "id": "press-1958-1231-european-cup-first-round-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-12-31",
+    "effective": "1958-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium",
+        "portugal",
+        "austria",
+        "hungary",
+        "switzerland",
+        "spain",
+        "bulgaria",
+        "sweden",
+        "germany",
+        "france",
+        "finland",
+        "turkey",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-1231-european-cup-first-round-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_European_Cup"
+    ],
+    "notes": "R-172: 1958-59 European Cup, first round (aggregate; legs): Sporting CP 2-6 Standard Liege (2-3; 0-3); Wiener Sport-Club 3-2 Dukla Prague (3-1; 0-1); MTK 2-6 Young Boys (1-2; 1-4); Atletico Madrid 2-2 CDNA Sofia (2-1; 0-1), play-off in Geneva won by Atletico 3-1 after extra time; IFK Goteborg 2-6 Wismut Karl-Marx-Stadt (2-2; 0-4); Wolverhampton Wanderers 3-4 Schalke 04 (2-2; 1-2); Real Madrid 3-1 Besiktas (2-0 at home; 1-1 away); Reims 7-0 HPS Helsinki (4-0; 3-0). Dates, venues and scorers of the first round are not on the page chunk read."
+  },
+  {
+    "id": "press-1959-0513-european-cup-quarter-finals-and-semi-finals-1958-59",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-05-13",
+    "effective": "1959-05-13",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france",
+        "spain",
+        "germany",
+        "austria",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0513-european-cup-quarter-finals-and-semi-finals-1958-59",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_European_Cup"
+    ],
+    "notes": "R-172: 1958-59 European Cup. Quarter-finals (aggregate; legs): Standard Liege 2-3 Reims (2-0; 0-3); Atletico Madrid 4-1 Schalke 04 (3-0; 1-1); Wiener Sport-Club 1-7 Real Madrid (0-0; 1-7); Young Boys 2-2 Wismut Karl-Marx-Stadt (2-2; 0-0), play-off won by Young Boys 2-1. Semi-finals: Young Boys 1-3 Reims (1-0; 0-3); Real Madrid 2-2 Atletico Madrid (2-1 at home; 0-1 away), play-off in Zaragoza won by Real Madrid 2-1. The page names Scottish referee Jack Mowat for a semi-final leg. Dates of the rounds are not on the page chunk read; staged on the last printed date of the semi-finals' season (the final followed on 3 June)."
+  },
+  {
+    "id": "press-1959-0603-european-cup-final-real-madrid-reims",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-03",
+    "effective": "1959-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0603-european-cup-final-real-madrid-reims",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1958%E2%80%9359_European_Cup"
+    ],
+    "notes": "R-172: European Cup final, 3 June 1959, 18:00, Neckarstadion (Stuttgart), 72,000, referee Albert Dusch (West Germany): Real Madrid 2-0 Reims (Mateos 1', Di Stefano 47'). Real Madrid (manager Luis Carniglia; Jose Maria Zarraga captain): Rogelio Dominguez; Marquitos; Jose Santamaria; Zarraga; Juan Santisteban; Antonio Ruiz; Raymond Kopa; Enrique Mateos; Alfredo Di Stefano; Hector Rial; Paco Gento. Reims (Albert Batteux; Robert Jonquet captain): Dominique Colonna; Bruno Rodzik; Robert Jonquet; Raoul Giraudo; Armand Penverne; Michel Leblond; Robert Lamartine; Rene Bliard; Just Fontaine; Roger Piantoni; Jean Vincent. The page's headings over the two XIs are scrambled; assigned by managers and scorers, in the page's numbered order. Real Madrid's fourth European Cup. Route: Real Madrid (bye) beat Besiktas 3-1, Wiener Sport-Club 7-1 and Atletico Madrid 2-2 (play-off 2-1 in Zaragoza); Reims beat Ards 10-3, HPS 7-0, Standard Liege 3-2 and Young Boys 3-1."
+  },
+  {
+    "id": "press-1959-1007-european-cup-preliminary-round-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-10-07",
+    "effective": "1959-10-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "ireland",
+        "spain",
+        "bulgaria",
+        "austria",
+        "romania",
+        "sweden",
+        "czech-republic",
+        "poland",
+        "luxembourg",
+        "greece",
+        "italy",
+        "turkey",
+        "hungary",
+        "germany",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1007-european-cup-preliminary-round-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_European_Cup"
+    ],
+    "notes": "R-172: 1959-60 European Cup, preliminary round (byes: Real Madrid as holders, Sparta Rotterdam, Young Boys, Boldklubben 1909, Red Star Belgrade). Nice 3-2 Shamrock Rovers (26 Aug 1959, Nice, 13,369; Nurenberg pen., Foix 2; Hamilton, Tuohy), Shamrock Rovers 1-1 Nice (23 Sep 1959, Dalymount Park, 35,000; Hennessy; Faivre), Nice 4-3; CDNA Sofia 2-2 Barcelona (3 Sep 1959, 55,000; Rakarov, Kolev; Segarra, Martinez), Barcelona 6-2 CDNA (23 Sep 1959, Camp Nou, 80,000; Kubala 3 with two penalties, Evaristo 3; Milanov, Martinov), Barcelona 8-4; Wiener Sport-Club 0-0 Petrolul (9 Sep 1959, 50,000), Petrolul 1-2 Wiener SC (16 Sep 1959, Ploiesti; Badulescu; Horak 2), Wiener SC 2-1; Linfield 2-1 IFK Goteborg (9 Sep 1959, Windsor Park, 40,000; Milburn 2; Johansson), Goteborg 6-1 Linfield (23 Sep 1959, 10,475; Ohlsson 5, Johansson; Dickson), Goteborg 7-3; Jeunesse Esch 5-0 LKS Lodz (9 Sep 1959; Theis, May, Schaack, Meurisse 2), LKS 2-1 Esch (23 Sep 1959; Szymborski 2, one penalty; Jann), Esch 6-2; Cervena Hviezda Bratislava 2-1 Porto (10 Sep 1959, 35,000; Gajdos, Scherer; Teixeira), Porto 0-2 Bratislava (29 Sep 1959, 60,000; Kacani, Dolinsky), Bratislava 4-1; Olympiacos 2-2 Milan (13 Sep 1959, Athens, 20,954; Papazoglou, Yfantis; Altafini 2), Milan 3-1 Olympiacos (23 Sep 1959, San Siro, 19,894; Danova 3; Psihos), Milan 5-3; Fenerbahce 1-1 Csepel (13 Sep 1959, Istanbul, 26,432; Bartu; Kisuczky), Csepel 2-3 Fenerbahce (23 Sep 1959, Budapest, 45,000; Ughy, Nemeth; Kucukandonyadis, Has, Kalkavan), Fenerbahce 4-3; Vorwarts Berlin 2-1 Wolverhampton Wanderers (30 Sep 1959, East Berlin, 65,000; Noldner, Kohle; Broadbent) and Wolves 2-0 Vorwarts (7 Oct 1959, Molineux, 55,547; Mason, Broadbent), Wolves 3-2; Eintracht Frankfurt v Kuopion Palloseura walkover (Kuopio withdrew). Rangers 7-2 Anderlecht is skipped (Scottish club, R-171)."
+  },
+  {
+    "id": "press-1959-1223-european-cup-first-round-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-23",
+    "effective": "1959-12-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "ireland",
+        "austria",
+        "denmark",
+        "netherlands",
+        "sweden",
+        "italy",
+        "germany",
+        "switzerland",
+        "czech-republic",
+        "serbia",
+        "england",
+        "turkey",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1223-european-cup-first-round-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_European_Cup"
+    ],
+    "notes": "R-172: 1959-60 European Cup, first round (leg 1; leg 2; play-off; venue, attendance, referee as printed): Real Madrid 7-0 Jeunesse Esch (21 Oct 1959, Bernabeu, 59,447, Campanati) and Esch 2-5 Real Madrid (4 Nov, Stade Municipal, 20,000, Orlandini), 12-2; Boldklubben 1909 0-3 Wiener SC (21 Oct, Odense, 18,000) and Wiener SC 2-2 B1909 (4 Nov, Vienna, 9,000), 2-5; Sparta Rotterdam 3-1 IFK Goteborg (25 Oct, Rotterdam, 17,000) and Goteborg 3-1 Sparta (5 Nov, 6,881), play-off at Bremen on 25 Nov won by Sparta 3-1 (8,000, referee Dusch); Milan 0-2 Barcelona (4 Nov, San Siro, 54,000, Lequesne) and Barcelona 5-1 Milan (25 Nov, Camp Nou, 70,000, Guigue), 1-7; Young Boys 1-4 Eintracht Frankfurt (4 Nov, Wankdorf, 33,322) and Frankfurt 1-1 Young Boys (25 Nov, Waldstadion, 30,800), 2-5; Red Star Belgrade 1-1 Wolverhampton Wanderers (11 Nov, Stadion JNA, 40,000, Ommerborn) and Wolves 3-0 Red Star (24 Nov, Molineux, 55,519, Asmussen), 1-4; Fenerbahce 2-1 Nice (19 Nov, Istanbul, 29,656) and Nice 2-1 Fenerbahce (3 Dec, Stade du Ray, 15,824), 3-3, play-off in Geneva on 23 Dec won by Nice 5-1 (9,166, Wyssling). Rangers v Cervena Hviezda Bratislava is skipped (R-171)."
+  },
+  {
+    "id": "press-1960-0316-european-cup-quarter-finals-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-03-16",
+    "effective": "1960-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "spain",
+        "england",
+        "germany",
+        "austria",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0316-european-cup-quarter-finals-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_European_Cup"
+    ],
+    "notes": "R-172: 1959-60 European Cup, quarter-finals (leg 1; leg 2): Nice 3-2 Real Madrid (4 Feb 1960, Stade du Ray, 21,422, da Costa) and Real Madrid 4-0 Nice (2 Mar, Bernabeu, 100,000, Rosa Gouveia), Real Madrid 6-3; Barcelona 4-0 Wolverhampton Wanderers (10 Feb, Camp Nou, 80,000, Versyp) and Wolves 2-5 Barcelona (2 Mar, Molineux, 55,535, Van Nuffel), Barcelona 9-2; Eintracht Frankfurt 2-1 Wiener SC (3 Mar, Waldstadion, 32,867, Guinnard) and Wiener SC 1-1 Frankfurt (16 Mar, Praterstadion, 47,423, Huber), 3-2. Sparta Rotterdam v Rangers (3-3 aggregate, play-off at Highbury) is skipped (Scottish club, R-171)."
+  },
+  {
+    "id": "press-1960-0427-european-cup-semi-finals-1959-60",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-04-27",
+    "effective": "1960-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0427-european-cup-semi-finals-1959-60",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_European_Cup"
+    ],
+    "notes": "R-172: 1959-60 European Cup, semi-finals: Real Madrid 3-1 Barcelona (21 Apr 1960, Bernabeu, 120,000, referee Leafe, England) and Barcelona 1-3 Real Madrid (27 Apr, Camp Nou, 80,000, Ellis, England), Real Madrid 6-2 (Barcelona were the Spanish champions of 1959). Eintracht Frankfurt v Rangers (6-1 and 6-3) is skipped (Scottish club, R-171) apart from the aggregate 12-4 that put Frankfurt in the final."
+  },
+  {
+    "id": "press-1960-0518-european-cup-final-real-madrid-eintracht-frankfurt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-18",
+    "effective": "1960-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0518-european-cup-final-real-madrid-eintracht-frankfurt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1959%E2%80%9360_European_Cup"
+    ],
+    "notes": "R-172: European Cup final, 18 May 1960, 19:30, Hampden Park (Glasgow), 127,621, referee Jack Mowat (Scotland): Eintracht Frankfurt 3-7 Real Madrid (Kress 18', Stein 72', 75'; Di Stefano 27', 30', 73', Puskas 45+1', 56' pen., 60', 71'). Real Madrid (manager Miguel Munoz; Jose Maria Zarraga captain): Rogelio Dominguez; Marquitos; Pachin; Jose Maria Vidal; Jose Santamaria; Zarraga; Canario; Luis del Sol; Alfredo Di Stefano; Ferenc Puskas; Paco Gento. Eintracht Frankfurt (manager Paul Osswald; Hans Weilbacher captain): Egon Loy; Friedel Lutz; Hermann Hofer; Hans Weilbacher; Hans-Walter Eigenbrodt; Dieter Stinka; Richard Kress; Dieter Lindner; Erwin Stein; Alfred Pfaff; Erich Meier. The page says Di Stefano and Puskas scored the first hat-tricks in a final and that the score and crowd are records. Real Madrid's fifth consecutive European Cup. Route: Real Madrid (bye) beat Jeunesse Esch 12-2, Nice 6-3 and Barcelona 6-2; Frankfurt beat Kuopio (walkover), Young Boys 5-2, Wiener SC 3-2 and Rangers 12-4."
+  },
+  {
+    "id": "press-1960-1012-european-cup-preliminary-round-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-10-12",
+    "effective": "1960-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "serbia",
+        "hungary",
+        "norway",
+        "netherlands",
+        "denmark",
+        "poland",
+        "italy",
+        "bulgaria",
+        "finland",
+        "sweden",
+        "austria",
+        "turkey",
+        "switzerland",
+        "ireland",
+        "romania",
+        "czech-republic",
+        "germany",
+        "france",
+        "luxembourg",
+        "spain",
+        "belgium",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-1012-european-cup-preliminary-round-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup"
+    ],
+    "notes": "R-172: 1960-61 European Cup, preliminary round (byes: Real Madrid, Burnley, Panathinaikos, Hamburger SV). Hearts 1-2 Benfica and Benfica 3-0 Hearts is skipped (Scottish club, R-171; Benfica went through 5-1). Red Star Belgrade 1-2 Ujpesti Dozsa (28 Sep 1960, Stadion JNA, 20,000; Toplak; Gorocs, Kuharszki) and Ujpest 3-0 Red Star (12 Oct, Budapest, 15,000; Borsanyi, Pataki, Gorocs), Ujpest 5-1; Fredrikstad 4-3 Ajax (31 Aug 1960, 7,500; Olsen, Kristoffersen, Pedersen, Borgen; C. Groot 2, Swart) and Ajax 0-0 Fredrikstad (7 Sep, Amsterdam, 35,000), Fredrikstad 4-3; AGF 3-0 Legia Warsaw (21 Sep, Aarhus, 10,268; Amdisen, Kjaer, Jensen) and Legia 1-0 AGF (5 Oct, Warsaw, 10,642; Nowak), AGF 3-1; Juventus 2-0 CDNA Sofia (21 Sep, Turin, 20,168; Lojodice, Sivori) and CDNA 4-1 Juventus (12 Oct, Sofia, 31,629; Kovachev 2, Panayotov, Tsanev; Nicole), CDNA 4-3 (referee Gottfried Dienst); IFK Helsingfors 1-3 IFK Malmo (1 Sep, Helsinki, 1,555) and Malmo 2-1 Helsingfors (28 Sep, 5,202), Malmo 5-2; Rapid Wien 4-0 Besiktas (14 Sep, Vienna, 30,000; Aki own goal, Dienst, Glechner pen., Bertalan) and Besiktas 1-0 Rapid (28 Sep, Istanbul, 17,268; Ozatac), Rapid 4-1; Limerick 0-5 Young Boys (31 Aug, Thomond Park, 8,000; Wechselberger 2, Schneider, Durr, Meier) and Young Boys 4-2 Limerick (5 Oct, Wankdorf, 21,000; Allemann, Schneider 2, Durr; Lynam, O'Reilly), Young Boys 9-2; CCA Bucharest v Spartak Hradec Kralove walkover (CCA withdrew); Glenavon v Wismut Karl-Marx-Stadt walkover (Glenavon withdrew); Reims 6-1 Jeunesse Esch (7 Sep, Reims, 8,150; Vincent, Rustichelli, Dubaele 3, Piantoni; Meurisse) and Esch 0-5 Reims (5 Oct, Esch, 7,265; Vincent, Moreau, Heinen own goal, Rustichelli 2), Reims 11-1; Barcelona 2-0 Lierse (28 Sep, Camp Nou, 42,068; Czibor, Luis Suarez) and Lierse 0-3 Barcelona (5 Oct, Anderlecht, 19,110; Villaverde, Evaristo 2), Barcelona 5-0."
+  },
+  {
+    "id": "press-1960-1221-european-cup-first-round-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-21",
+    "effective": "1960-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "hungary",
+        "denmark",
+        "norway",
+        "austria",
+        "germany",
+        "sweden",
+        "bulgaria",
+        "spain",
+        "czech-republic",
+        "greece",
+        "england",
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-1221-european-cup-first-round-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup"
+    ],
+    "notes": "R-172: 1960-61 European Cup, first round: Benfica 6-2 Ujpesti Dozsa (6 Nov 1960, Lisbon, 55,000, Schicker; Cavem, Aguas 2, Jose Augusto, Santana 2; Gorocs, Szusza) and Ujpest 2-1 Benfica (30 Nov, Budapest, 35,000, Guinnard; Halapi, Szusza; Santana), Benfica 7-4; AGF 3-0 Fredrikstad (19 Oct, Aarhus, 9,123; Amdisen, Overby, Jensen) and Fredrikstad 0-1 AGF (26 Oct, Oslo, 10,334; Overby), AGF 4-0; Rapid Wien 3-1 Wismut Karl-Marx-Stadt (9 Nov, Vienna, 25,000, Grandain; Dienst, Milanovic, Hanappi; Wagner) and Wismut 2-0 Rapid (23 Nov, Aue; Bamberger, Zink), 3-3, play-off at Basel on 21 Dec won by Rapid 1-0 (Flogel 4'; 10,000, Dienst); IFK Malmo 1-0 CDNA Sofia (2 Nov, Malmo, 7,707; Karlsson) and CDNA 1-1 Malmo (13 Nov, Sofia, 52,000; Tsanev; Olofsson), Malmo 2-1; Real Madrid 2-2 Barcelona (9 Nov, Madrid, 84,358, Ellis; Mateos, Gento; Suarez 2, one penalty) and Barcelona 2-1 Real Madrid (23 Nov, Camp Nou, 90,000, Leafe; Verges, Evaristo; Canario), Barcelona 4-3; Spartak Hradec Kralove 1-0 Panathinaikos (6 Nov, 25,000; Sonka) and 0-0 (7 Dec, Athens, 22,000), 1-0; Burnley 2-0 Reims (16 Nov, Turf Moor, 37,404; Robson, McIlroy) and Reims 3-2 Burnley (30 Nov, Paris, 36,831; Piantoni, Rodzik 2; Robson, Connelly), Burnley 4-3; Young Boys 0-5 Hamburger SV (2 Nov, Bern, 45,000; Sturmer 2, Seeler 2, Neisner) and Hamburg 3-3 Young Boys (27 Nov, 45,000; Sturmer, Dorfel, Walker own goal; Bigler pen., Meier, Schneiter), Hamburg 8-3."
+  },
+  {
+    "id": "press-1961-0403-european-cup-quarter-finals-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-04-03",
+    "effective": "1961-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "denmark",
+        "austria",
+        "sweden",
+        "spain",
+        "czech-republic",
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0403-european-cup-quarter-finals-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup"
+    ],
+    "notes": "R-172: 1960-61 European Cup, quarter-finals: Benfica 3-1 AGF (8 Mar 1961, Lisbon, 57,100; Aguas 2, Jose Augusto pen.; Amdisen) and AGF 1-4 Benfica (30 Mar, Aarhus, 22,577; Jensen; Jose Augusto 2, Aguas, Santana), Benfica 7-2; Rapid Wien 2-0 IFK Malmo (22 Mar, Vienna, 12,000; Dienst, Bertalan) and Malmo 0-2 Rapid (3 Apr, 18,842; Bertalan, Flogel), Rapid 4-0; Barcelona 4-0 Spartak Hradec Kralove (8 Mar, Camp Nou, 70,000; Tejada 2, Evaristo, Kubala pen.) and Hradec 1-1 Barcelona (15 Mar, Prague, 45,000; Zikan; Suarez), Barcelona 5-1; Burnley 3-1 Hamburger SV (18 Jan, Turf Moor, 46,237; Pilkington 2, Robson; Dorfel) and Hamburg 4-1 Burnley (15 Mar, 74,000; Sturmer, Seeler 2, Dorfel; Harris), Hamburg 5-4."
+  },
+  {
+    "id": "press-1961-0504-european-cup-semi-finals-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-04",
+    "effective": "1961-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "austria",
+        "spain",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0504-european-cup-semi-finals-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup"
+    ],
+    "notes": "R-172: 1960-61 European Cup, semi-finals: Benfica 3-0 Rapid Wien (26 Apr 1961, Lisbon, 65,000, Howley; Coluna, Aguas, Cavem) and Rapid 1-1 Benfica (4 May, Vienna, 63,000, Leafe; Skocik; Aguas), Benfica 4-1; Barcelona 1-0 Hamburger SV (12 Apr, Camp Nou, 48,000, Van Nuffel; Evaristo) and Hamburg 2-1 Barcelona (26 Apr, 71,000, Versyp; Wulf, Seeler; Kocsis), 2-2, play-off in Brussels on 3 May 1961 won by Barcelona 1-0 (Evaristo 42'; 44,000, Sorensen)."
+  },
+  {
+    "id": "press-1961-0531-european-cup-final-barcelona-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-31",
+    "effective": "1961-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0531-european-cup-final-barcelona-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup"
+    ],
+    "notes": "R-172: European Cup final, 31 May 1961, 19:00, Wankdorf Stadium (Bern), 26,732, referee Gottfried Dienst (Switzerland): Barcelona 2-3 Benfica (Kocsis 21', Czibor 75'; Aguas 31', Ramallets own goal 32', Coluna 55'). Barcelona (manager Enrique Orizaola; Antoni Ramallets captain): Antoni Ramallets; Foncho (Alfonso Rodriguez Salas); Enric Gensana; Sigfrid Gracia; Marti Verges; Jesus Garay; Laszlo Kubala; Sandor Kocsis; Evaristo; Luis Suarez; Zoltan Czibor. Benfica (Bela Guttmann; Jose Aguas captain): Costa Pereira; Mario Joao; Germano (Germano de Figueiredo); Angelo Martins; Jose Neto; Fernando Cruz; Jose Augusto; Santana; Jose Aguas; Mario Coluna; Domiciano Cavem. The page says the semi-final was the first time a Portuguese team reached that stage; Barcelona had knocked out Real Madrid, the five-time holders, in the first round. Route: Benfica (bye) beat Ujpest 7-4, AGF 7-2 and Rapid Wien 4-1; Barcelona beat Real Madrid 4-3, Hradec Kralove 5-1 and Hamburger SV (2-2, play-off 1-0 in Brussels)."
+  },
+  {
+    "id": "press-1961-0927-european-cup-preliminary-round-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-09-27",
+    "effective": "1961-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "austria",
+        "germany",
+        "ireland",
+        "switzerland",
+        "malta",
+        "bulgaria",
+        "czech-republic",
+        "sweden",
+        "netherlands",
+        "poland",
+        "belgium",
+        "norway",
+        "portugal",
+        "serbia",
+        "greece",
+        "italy",
+        "luxembourg",
+        "denmark",
+        "spain",
+        "hungary",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0927-european-cup-preliminary-round-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup"
+    ],
+    "notes": "R-172: 1961-62 European Cup, preliminary round (byes: Benfica as holders, Haka, Fenerbahce). Steaua Bucharest 0-0 Austria Wien (21 Sep 1961, 41,743) and Austria 2-0 Steaua (28 Sep, Vienna), Austria 2-0; Nurnberg 5-0 Drumcondra (23 Aug, 30,645; Muller, Strehl 2, Gettinger 2) and Drumcondra 1-4 Nurnberg (13 Sep, Dublin, 10,997; Fullam; Strehl 4), Nurnberg 9-1; Servette 5-0 Hibernians (6 Sep, Geneva, 14,739; Robbiani 2, Nemeth, Georgy 2 with a penalty) and Hibernians 1-2 Servette (20 Sep, Gzira), Servette 7-1 (Malta's first European Cup entry); CDNA Sofia 4-4 Dukla Prague (6 Sep, Sofia, 23,000) and Dukla 2-1 CDNA (13 Sep, Prague, 13,142), Dukla 6-5; IFK Goteborg 0-3 Feyenoord (6 Sep, Gothenburg, 5,431) and Feyenoord 8-2 Goteborg (13 Sep, Rotterdam, 33,577), Feyenoord 11-2; Gornik Zabrze v Tottenham Hotspur is skipped (R-171 and already staged); Standard Liege 2-1 Fredrikstad (6 Sep, Liege, 23,546) and Fredrikstad 0-2 Standard (20 Sep, Oslo, 25,074; Claessen 2), Standard 4-1; Vorwarts Berlin 3-0 Linfield (30 Aug, Berlin, 15,626; Kohle 2, Wirth) and the second leg at Windsor Park (28 Sep) cancelled, Vorwarts 3-0; Sporting CP 1-1 Partizan (13 Sep, Lisbon, 16,302) and Partizan 2-0 Sporting (20 Sep, Belgrade, 19,755), Partizan 3-1; Panathinaikos 1-1 Juventus (20 Sep, Athens, 23,904) and Juventus 2-1 Panathinaikos (27 Sep, Turin), Juventus 3-2; Spora Luxembourg 0-6 Boldklubben 1913 (7 Sep, 3,000) and B1913 9-2 Spora (13 Sep, Odense, 9,643), B1913 15-2; Vasas 0-2 Real Madrid (6 Sep, Budapest, 85,000; Tejada 2) and Real Madrid 3-1 Vasas (20 Sep, Madrid, 70,000; Di Stefano 2, Tejada), Real Madrid 5-1. Monaco 2-3 Rangers and Rangers 3-2 Monaco is skipped (Scottish club, R-171)."
+  },
+  {
+    "id": "press-1961-1203-european-cup-first-round-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-03",
+    "effective": "1961-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey",
+        "germany",
+        "austria",
+        "portugal",
+        "switzerland",
+        "czech-republic",
+        "netherlands",
+        "denmark",
+        "spain",
+        "serbia",
+        "italy",
+        "belgium",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-1203-european-cup-first-round-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup"
+    ],
+    "notes": "R-172: 1961-62 European Cup, first round (leg 1; leg 2): Fenerbahce 1-2 Nurnberg (18 Oct 1961, Istanbul) and Nurnberg 1-0 Fenerbahce (3 Dec, Nuremberg), Nurnberg 3-1; Austria Wien 1-1 Benfica (31 Oct, Vienna) and Benfica 5-1 Austria (8 Nov, Lisbon), Benfica 6-2; Servette 4-3 Dukla Prague (5 Nov, Geneva) and Dukla 2-0 Servette (22 Nov, Prague), Dukla 5-4; Boldklubben 1913 0-3 Real Madrid (18 Oct, Odense) and Real Madrid 9-0 B1913 (25 Oct, Madrid), Real Madrid 12-0; Partizan 1-2 Juventus (8 Nov, Belgrade) and Juventus 5-0 Partizan (15 Nov, Turin), Juventus 7-1; Standard Liege 5-1 Haka (24 Oct, Liege) and Haka 0-2 Standard (2 Nov, Valkeakoski), Standard 7-1. Feyenoord v Tottenham Hotspur and Vorwarts Berlin v Rangers are skipped (R-171)."
+  },
+  {
+    "id": "press-1962-0412-european-cup-quarter-finals-and-semi-finals-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-04-12",
+    "effective": "1962-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "portugal",
+        "czech-republic",
+        "spain",
+        "italy",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0412-european-cup-quarter-finals-and-semi-finals-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup"
+    ],
+    "notes": "R-172: 1961-62 European Cup. Quarter-finals: Nurnberg 3-1 Benfica (1 Feb 1962) and Benfica 6-0 Nurnberg (22 Feb), Benfica 7-3; Juventus 0-1 Real Madrid (14 Feb) and Real Madrid 0-1 Juventus (21 Feb), play-off in Paris on 28 Feb: Real Madrid 3-1 Juventus; Standard Liege 4-1 Rangers and Rangers 2-0 Standard are skipped (R-171, Standard 4-3 on aggregate); Dukla Prague v Tottenham Hotspur skipped. Semi-finals: Real Madrid 4-0 Standard Liege (22 Mar, Madrid) and Standard 0-2 Real Madrid (12 Apr, Liege), Real Madrid 6-0; Benfica v Tottenham Hotspur is skipped (staged: Benfica 4-3)."
+  },
+  {
+    "id": "press-1962-0502-european-cup-final-benfica-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-05-02",
+    "effective": "1962-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0502-european-cup-final-benfica-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup"
+    ],
+    "notes": "R-172: European Cup final, 2 May 1962, 19:30, Olympisch Stadion (Amsterdam), 61,257, referee Leo Horn (Netherlands): Benfica 5-3 Real Madrid (Aguas 25', Cavem 33', Coluna 50', Eusebio 64' pen. and 67' (the final page prints 67', the season page 69'); Puskas 18', 23', 39'). Benfica (manager Bela Guttmann; Jose Aguas captain): Costa Pereira; Mario Joao; Germano; Angelo Martins; Domiciano Cavem; Fernando Cruz; Jose Augusto; Eusebio; Jose Aguas; Mario Coluna; Antonio Simoes. Real Madrid (Miguel Munoz; Paco Gento captain): Jose Araquistain; Pedro Casado; Vicente Miera; Felo; Jose Santamaria; Pachin; Justo Tejada; Luis del Sol; Alfredo Di Stefano; Ferenc Puskas; Paco Gento. Puskas scored a hat-trick for the losers; Eusebio's first cup final. Route: Benfica (bye) beat Austria Wien 6-2, Nurnberg 7-3 and Tottenham Hotspur 4-3 (skipped, staged); Real Madrid beat Vasas 5-1, B1913 12-0, Juventus (1-1 and 3-1 play-off in Paris) and Standard Liege 6-0."
+  },
+  {
+    "id": "press-1959-0621-copa-del-generalisimo-final-barcelona-granada",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-21",
+    "effective": "1959-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0621-copa-del-generalisimo-final-barcelona-granada",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1959",
+      "https://en.wikipedia.org/wiki/1959_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-172: Copa del Generalisimo final, 21 June 1959, 18:45, Santiago Bernabeu (Madrid), 90,000, referee Manuel Asensi: Barcelona 4-1 Granada (Eulogio Martinez 2', Kocsis 10', 76', Tejada 67'; Granada's goal Arsenio 58' on the Spanish page, Ramon Carranza 58' on the English page). Barcelona (manager Helenio Herrera; Joan Segarra captain): Pedro Estrems; Ferran Olivella; Rodri (Francisco Rodriguez Garcia); Sigfrid Gracia; Enric Gensana; Joan Segarra; Justo Tejada; Sandor Kocsis; Eulogio Martinez; Luis Suarez; Ramon Villaverde. Granada (manager Jeno Kalmar; Vicente Diaz captain): Rafael Piris; Jose Becerril; Vicente Diaz; Manuel Larrabeiti; Ramoni; Jose Maria Pellejero; Juan Vazquez; Ramon Carranza; Loren; Juan Armando Benavidez; Arsenio Iglesias. The English page's markup puts a Granada label before the first XI; assigned by the manager and scorer lines. Semi-finals (7 and 14 June 1959): Granada 1-0 Valencia, Valencia 1-0 Granada (1-1, Granada won the tie-break 3-1); Real Madrid v Barcelona 2-4 and 1-3 as printed (Barcelona 7-3 on aggregate). Barcelona had won La Liga the same season (staged)."
+  },
+  {
+    "id": "press-1960-0626-copa-del-generalisimo-final-atletico-madrid-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-26",
+    "effective": "1960-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0626-copa-del-generalisimo-final-atletico-madrid-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-172: Copa del Generalisimo final, 26 June 1960, 19:00, Santiago Bernabeu (Madrid), 100,000, referee Felix Birigay: Atletico Madrid 3-1 Real Madrid (Collar 51', Jones 76', Peiro 86'; Puskas 20'). Atletico Madrid (manager Jose Villalonga; Enrique Collar captain): Edgardo Madinabeytia; Feliciano Rivilla; Alberto Callejo; Alvarito; Ramiro; Chuzo; Polo; Adelardo Rodriguez; Miguel Jones; Joaquin Peiro; Enrique Collar. Real Madrid (Miguel Munoz; Jose Maria Zarraga captain): Rogelio Dominguez; Pantaleon; Jose Santamaria; Miche; Jose Maria Vidal; Zarraga; Chus Herrera; Luis del Sol; Alfredo Di Stefano; Ferenc Puskas; Francisco Gento. The English page's team headings are misplaced; assigned by scorers and managers. Semi-finals (16 and 19 June 1960): Athletic Bilbao 3-0 Real Madrid and Real Madrid 8-1 Athletic (8-4 on aggregate); Atletico 8-0 Elche and Elche 2-1 Atletico (9-2)."
+  },
+  {
+    "id": "press-1961-0702-copa-del-generalisimo-final-atletico-madrid-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-07-02",
+    "effective": "1961-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0702-copa-del-generalisimo-final-atletico-madrid-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-172: Copa del Generalisimo final, 2 July 1961, 20:30, Santiago Bernabeu (Madrid), 120,000: Atletico Madrid 3-2 Real Madrid (Peiro 20', 46', Mendonca 69'; Puskas 9', Di Stefano 82'). Referee: Vicente Lloris on the Spanish page and the English infobox, Vicente Llopis in the English match box. Atletico Madrid (manager Jose Villalonga; Enrique Collar captain): Edgardo Madinabeytia; Feliciano Rivilla; Jorge Griffa; Isacio Calleja; Ramiro; Alberto Callejo; Miguel Jones; Adelardo Rodriguez; Jorge Mendonca; Joaquin Peiro; Enrique Collar. Real Madrid (Miguel Munoz; Paco Gento captain): Jose Vicente Train; Marquitos; Jose Santamaria; Pedro Casado; Jose Maria Vidal; Pachin; Enrique Mateos; Luis del Sol; Alfredo Di Stefano; Ferenc Puskas; Paco Gento. Semi-finals (18 and 25 June 1961): Real Madrid 7-1 Betis and Betis 4-1 Real Madrid (8-5); Valladolid 3-1 Atletico and Atletico 3-0 Valladolid (4-3 Atletico)."
+  },
+  {
+    "id": "press-1962-0708-copa-del-generalisimo-final-real-madrid-sevilla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-08",
+    "effective": "1962-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0708-copa-del-generalisimo-final-real-madrid-sevilla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-172: Copa del Generalisimo final, 8 July 1962, 20:30, Santiago Bernabeu (Madrid), 90,000, referee Jose Castineira: Real Madrid 2-1 Sevilla (Puskas 76' pen. and 90'; Dieguez 47'). Real Madrid (manager Miguel Munoz; Paco Gento captain): Jose Araquistain; Marquitos; Jose Santamaria; Vicente Miera; Isidro; Pachin; Justo Tejada; Luis del Sol; Alfredo Di Stefano; Ferenc Puskas; Francisco Gento. Sevilla (manager Antonio Barrios; Salvador Mut captain): Salvador Mut; Juan Manuel Tartilan; Marcelino Campanal; Jose Luque; Manuel Ruiz Sosa; Ignacio Achucarro; Enrique Mateos; Jose Manuel Moya; Jose Luis Areta; Jose Carlos Dieguez; Juan Bautista Aguero. The English page does not mark starters, so these are the squads as listed (11 each). Semi-finals (24 June and 1 July 1962): Valencia 2-2 Sevilla and Sevilla 3-0 Valencia (5-2); Zaragoza 1-2 Real Madrid and Real Madrid 4-1 Zaragoza (6-2)."
+  },
+  {
+    "id": "press-1959-0628-german-final-eintracht-frankfurt-kickers-offenbach",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-28",
+    "effective": "1959-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0628-german-final-eintracht-frankfurt-kickers-offenbach",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1958/59"
+    ],
+    "notes": "R-172: German championship final, Sunday 28 June 1959, Olympiastadion (Berlin), 75,000, referee Erich Asmussen (Flensburg): Eintracht Frankfurt 5-3 Kickers Offenbach after extra time (2-2 at half-time and after 90 minutes; Sztani 1', 108', Feigenspan 14', 92', 119'; Kraus 8', Preisendorfer 23', Gast 110'). Eintracht Frankfurt (coach Paul Osswald): Egon Loy; Hans-Walter Eigenbrodt; Hermann Hofer; Dieter Stinka; Friedel Lutz; Hans Weilbacher; Richard Kress; Istvan Sztani; Eckehard Feigenspan; Dieter Lindner; Alfred Pfaff. Kickers Offenbach (Bogdan Cuvaj): Walter Zimmermann; Karl Waldmann; Alfred Schultheis; Willi Keim; Heinz Lichtl; Ernst Wade; Engelbert Kraus; Hermann Nuber; Siegfried Gast; Gerhard Kaufhold; Helmut Preisendorfer. Eight clubs in the final round: Frankfurt (Oberliga Sud champions) and Offenbach (runners-up), Hamburger SV (Nord), Werder Bremen (qualifier winners over Borussia Neunkirchen, 6-3 on 3 May), Westfalia Herne (West), 1. FC Koln (West runners-up), FK Pirmasens (Sudwest), SC Tasmania 1900 Berlin (Berlin). Group 1: Frankfurt 12 points (26-11), Koln 5 (10-14), Pirmasens 4 (16-18), Bremen 3 (12-21). Group 2: Offenbach 9 (14-9), HSV 8 (13-8), Herne 4 (8-13), Tasmania 3 (6-11)."
+  },
+  {
+    "id": "press-1960-0625-german-final-hamburger-sv-1-fc-koln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-25",
+    "effective": "1960-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0625-german-final-hamburger-sv-1-fc-koln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1959/60"
+    ],
+    "notes": "R-172: German championship final, Saturday 25 June 1960, Waldstadion (Frankfurt), 71,000, referee Josef Kandlbinder (Regensburg): Hamburger SV 3-2 1. FC Koln (0-0 at half-time; Uwe Seeler 53', 86', Gert Dorfel 81'; Christian Breuer 53', Christian Muller 85'). Hamburger SV (coach Gunter Mahlmann): Horst Schnoor; Erwin Piechowiak; Gerhard Krug; Jurgen Werner; Jochenfritz Meinke; Dieter Seeler; Klaus Neisner; Horst Dehn; Uwe Seeler; Klaus Sturmer; Gert Dorfel. 1. FC Koln (Oswald Pfau): Fritz Ewert; Georg Stollenwerk; Karl-Heinz Schnellinger; Josef Rohrig; Leo Wilden; Hans Sturm; Helmut Rahn; Christian Breuer; Christian Muller; Hans Schafer; Karl-Heinz Thielen. Group 1 (14 May to 18 June 1960): HSV 9-3 points, Karlsruher SC 7-5, Borussia Neunkirchen 5-7, Westfalia Herne 3-9 (HSV 6-0 Neunkirchen, Karlsruhe 4-3 HSV, Herne 3-4 HSV, Karlsruhe 5-4 Herne). Group 2: Koln 9-3, Werder Bremen 8-4, Tasmania 6-6, Pirmasens 1-11 (Koln 4-0 Pirmasens, Bremen 5-2 Koln, Bremen 6-4 Pirmasens, Tasmania 5-2 Pirmasens). The page has no semi-finals: the two group winners met in the final."
+  },
+  {
+    "id": "press-1961-0624-german-final-1-fc-nurnberg-borussia-dortmund",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-24",
+    "effective": "1961-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0624-german-final-1-fc-nurnberg-borussia-dortmund",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1960/61"
+    ],
+    "notes": "R-172: German championship final, Saturday 24 June 1961, Niedersachsenstadion (Hannover), 82,000, referee Gerhard Schulenburg (Hamburg): 1. FC Nurnberg 3-0 Borussia Dortmund (2-0 at half-time; Kurt Haseneder 6', Heini Muller 44', Heinz Strehl 67'). 1. FC Nurnberg (coach Herbert Widmayer): Roland Wabra; Paul Derbfuss; Helmut Hilpert; Josef Zenger; Ferdinand Wenauer; Stefan Reisch; Gustav Flachenecker; Max Morlock; Heinz Strehl; Heini Muller; Kurt Haseneder. Borussia Dortmund (Max Merkel): Heinrich Kwiatkowski; Wilhelm Burgsmuller; Rolf Thiemann; Dieter Kurrat; Lothar Geisler; Wolfgang Peters; Alfred Kelbassa; Aki Schmidt; Jurgen Schutz; Timo Konietzka; Gerhard Cyliax (the page prints goalkeeper, defence, then forwards in two lines; positions not given). Group 1 (20 May to 18 June 1961): Dortmund 7-5 points, Eintracht Frankfurt 7-5 (Dortmund first on goal ratio 1.58 against 1.44), Hamburger SV 6-6, 1. FC Saarbrucken 4-8 (Dortmund 7-2 HSV, Dortmund 5-2 at HSV on 20 May). Group 2: Nurnberg 10-2, Werder Bremen 6-6, Koln 5-7, Hertha BSC 3-9. No semi-finals."
+  },
+  {
+    "id": "press-1962-0512-german-final-1-fc-koln-1-fc-nurnberg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-05-12",
+    "effective": "1962-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0512-german-final-1-fc-koln-1-fc-nurnberg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1961/62"
+    ],
+    "notes": "R-172: German championship final, Saturday 12 May 1962, Olympiastadion (Berlin), 82,700, referee Albert Dusch (Kaiserslautern): 1. FC Koln 4-0 1. FC Nurnberg (2-0 at half-time; Hans Schafer 22', Ernst-Gunter Habig 26', 49', Fritz Pott 71'). 1. FC Koln (coach Zlatko Cajkovski): Fritz Ewert; Fritz Pott; Karl-Heinz Schnellinger; Matthias Hemmersbach; Leo Wilden; Hans Sturm; Karl-Heinz Thielen; Ernst-Gunter Habig; Christian Muller; Hans Schafer; Christian Breuer. 1. FC Nurnberg (Herbert Widmayer): Roland Wabra; Paul Derbfuss; Helmut Hilpert; Josef Zenger; Ferdinand Wenauer; Stefan Reisch; Gustav Flachenecker; Max Morlock; Heinz Strehl; Reinhold Gettinger; Richard Albrecht. The page does not label the first XI; assigned to Koln by its scorers. Qualifying match (14 April 1962, Hannover): Schalke 04 4-1 Werder Bremen after extra time (1-1, 0-0). Group 1 (6 points: Nurnberg 8-4 goals, Tasmania 3, Schalke 3 (5-6), Neunkirchen 0): Tasmania 1-2 Nurnberg, Schalke 3-2 Neunkirchen, Nurnberg 3-2 Neunkirchen, Tasmania 1-1 Schalke, Nurnberg 3-1 Schalke, Neunkirchen 0-1 Tasmania. Group 2: Koln 6-0 (14-1), Eintracht Frankfurt 4-2, Hamburger SV 2-4, FK Pirmasens 0-6 (Koln 10-0 Pirmasens, Frankfurt 8-1 Pirmasens, HSV 6-3 at Pirmasens, Koln 3-1 at Frankfurt, Koln 1-0 HSV, Frankfurt 2-1 at HSV). The 1961-62 final round was played in a short block in April and May 1962."
+  },
+  {
+    "id": "press-1960-0811-cup-winners-cup-preliminary-round-vorwarts-brno",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-08-11",
+    "effective": "1960-08-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0811-cup-winners-cup-preliminary-round-vorwarts-brno",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-172: 1960-61 Cup Winners' Cup (the first), preliminary round: ASK Vorwarts Berlin 2-1 Ruda Hvezda Brno (1 Aug 1960, Stadion der Freundschaft, Frankfurt (Oder), 8,000, referee Fritz Seipelt; Kohle 42', Noldner 48'; Bubnik 77') and Brno 2-0 Vorwarts (11 Aug, Stadion Za Luzankami, 15,000, Erich Steiner; Bubnik 31', Kolacek 43'), Brno 3-2. Rangers v Ferencvaros (the other preliminary tie) is skipped (Scottish club, R-171)."
+  },
+  {
+    "id": "press-1961-0412-cup-winners-cup-quarter-finals-and-semi-final-1960-61",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-04-12",
+    "effective": "1961-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "serbia",
+        "austria",
+        "england",
+        "switzerland",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0412-cup-winners-cup-quarter-finals-and-semi-final-1960-61",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-172: 1960-61 Cup Winners' Cup. Quarter-finals: Ruda Hvezda Brno 0-0 Dinamo Zagreb (28 Sep 1960, Stadion Za Luzankami, 7,000, Istvan Zsolt) and Zagreb 2-0 Brno (30 Nov, Maksimir, 11,500, Dorogi; Matus 10', Jerkovic 15'), Zagreb 2-0; Austria Wien 2-0 Wolverhampton Wanderers (12 Oct, Franz Horr Stadium, 20,000, Dusch; Riegler 71', Huschek 86') and Wolves 5-0 Austria (30 Nov, Molineux, 31,699, Gulde; Kirkham 1', 26', Mason 35', Broadbent 70', 72'), Wolves 5-2; FC Luzern 0-3 Fiorentina (23 Nov, Allmend, 11,000, Tschenscher; Petris 32', Hamrin 35', 81') and Fiorentina 6-2 Luzern (28 Dec, Comunale, 5,000, Obtulovic; Antoninho 28', 52', 75', Hamrin 33' pen., 46', Milan 38'; Frey 43', Hahn 55'), Fiorentina 9-2. Semi-final: Fiorentina 3-0 Dinamo Zagreb (22 Mar 1961, Comunale, 5,000, Kandlbinder; Antoninho 40', da Costa 69', Lazzotti 80') and Zagreb 2-1 Fiorentina (12 Apr, Maksimir, 20,000, Kment; Matus 15', Haramincic 18'; Petris 50'), Fiorentina 4-2. Borussia Monchengladbach v Rangers and Rangers v Wolves are skipped (Scottish club, R-171). Fiorentina won the cup against Rangers; the two final legs (17 and 27 May 1961) are staged by R-171 and not repeated here."
+  },
+  {
+    "id": "press-1961-1219-cup-winners-cup-preliminary-round-and-first-round-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-19",
+    "effective": "1961-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "germany",
+        "switzerland",
+        "portugal",
+        "ireland",
+        "england",
+        "spain",
+        "france",
+        "austria",
+        "bulgaria",
+        "malta",
+        "hungary",
+        "netherlands",
+        "czech-republic",
+        "italy",
+        "luxembourg",
+        "romania",
+        "denmark",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-1219-cup-winners-cup-preliminary-round-and-first-round-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-172: 1961-62 Cup Winners' Cup (Dunfermline, Rangers and Tottenham ties are R-171 and skipped). Preliminary round: Swansea Town 2-2 Motor Jena (16 Oct 1961, Linz, referee Seipelt; Reynolds 16', Nurse 70' pen.; Lange 14', R. Ducke 32') and Jena 5-1 Swansea (18 Oct, Jena, Leo Horn; Muller 15', 26', Lange 61', P. Ducke 75', R. Ducke 80'; Reynolds 8'), Jena 7-3; La Chaux-de-Fonds 6-2 Leixoes (7 Sep, 3,194; Antenen, Sommerlatt, Bertschi 2, Jager 2; Oliveirinha 2) and Leixoes 5-0 La Chaux-de-Fonds (5 Oct, Matosinhos, 3,747; Osvaldo Silva 2, Oliveirinha 2, Ventura), Leixoes 7-6; Glenavon 1-4 Leicester City (13 Sep, Lurgan; Jones; Walsh 2, Appleton, Keyworth) and Leicester 3-1 Glenavon (27 Sep; Wills, Keyworth, McIlmoyle; Wilson), Leicester 7-2; Sedan 2-3 Atletico Madrid (13 Sep, Sedan; Hatchi, Fulgenzi; Collar, Adelardo, Mendonca) and Atletico 4-1 Sedan (27 Sep, Madrid; Peiro 2, Mendonca, Adelardo; Salaber), Atletico 7-3; Rapid Wien 0-0 Spartak Varna (13 Sep, Vienna) and Varna 2-5 Rapid (27 Sep; Kostov 2; Schmid 2, Skocik, Flogel, Milanovic), Rapid 5-2; Floriana 2-5 Ujpest Dozsa (17 Sep, Gzira; Cauchi 2; Gorocs, Rossi, Kuharszki 2, Solymosi) and Ujpest 10-2 Floriana (27 Sep, Budapest; Gorocs 4, Solymosi 4, Kuharszki 2; Dalli, Cauchi), Ujpest 15-4. First round: Motor Jena 7-0 Alliance Dudelange (17 Dec 1961, Jena; Kirsch 2, Muller, Lange 2, P. Ducke, own goal) and Dudelange 2-2 Jena (19 Dec, Erfurt), Jena 9-2; Leixoes 1-1 Progresul Bucharest (23 Nov, Lisbon, 7,226) and Progresul 0-1 Leixoes (30 Nov; Silva 61'), Leixoes 2-1; Werder Bremen 2-0 AGF (25 Oct, Bremen; Barth 7', Schutz 76') and AGF 2-3 Bremen (1 Nov), Bremen 5-2; Leicester City 1-1 Atletico Madrid (25 Oct, Leicester; Keyworth 56'; Mendonca 89') and Atletico 2-0 Leicester (15 Nov; Collar 60' pen., Jones 75'), Atletico 3-1; Olympiacos 2-3 Dynamo Zilina (22 Nov) and Zilina 1-0 Olympiacos (30 Nov; Pisarik 16'), Zilina 4-2; Fiorentina 3-1 Rapid Wien and Rapid 2-6 Fiorentina (22 Nov, Vienna), Fiorentina 9-3; Ajax 2-1 Ujpest and Ujpest 3-1 Ajax (29 Nov), Ujpest 4-3; Dunfermline v Vardar is skipped."
+  },
+  {
+    "id": "press-1962-0411-cup-winners-cup-quarter-finals-and-semi-finals-1961-62",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-04-11",
+    "effective": "1962-04-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "portugal",
+        "spain",
+        "czech-republic",
+        "italy",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0411-cup-winners-cup-quarter-finals-and-semi-finals-1961-62",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-172: 1961-62 Cup Winners' Cup. Quarter-finals: Motor Jena 1-1 Leixoes (22 Feb 1962, Jena, 14,273, Kusak; Marx 89'; M. Oliveira 44') and Leixoes 1-3 Jena (25 Feb, Gera, 9,738, Fencl; Osvaldo Silva 56'; Kirsch 8', Lange 59', Schreier 80'), Jena 4-2; Werder Bremen 1-1 Atletico Madrid (17 Jan, Bremen; Soya 85'; Jones 71'; referee Raeymaeckers) and Atletico 3-1 Bremen (28 Feb, Madrid; Jagielski own goal 2', Peiro 30', Adelardo 61'; Schroder 37'; Gulde), Atletico 4-2; Dynamo Zilina 3-2 Fiorentina (21 Feb, Zilina; Jakubcik 7', 63', Majernik 42'; Milani 50', Dell'Angelo 85'; Tschenscher) and Fiorentina 2-0 Zilina (27 Feb, Florence; Ferretti 38', Hamrin 41'; Seipelt), Fiorentina 4-3; Ujpest v Dunfermline skipped (Ujpest 5-3). Semi-finals: Motor Jena 0-1 Atletico Madrid (28 Mar, Jena, 27,500, Lundell; Peiro 61') and Atletico 4-0 Jena (11 Apr, Malmo, 8,000, Van Nuffel; Mendonca 14', 60', Jones 18', 54'; the second leg was moved to Malmo because Jena's players were refused visas), Atletico 5-0; Fiorentina 2-0 Ujpest (21 Mar, Florence, 4,143, John Kelly; Hamrin 6', 47') and Ujpest 0-1 Fiorentina (11 Apr, Budapest, 21,277, Mayer; Bartu 56'), Fiorentina 3-0."
+  },
+  {
+    "id": "press-1962-0510-cup-winners-cup-final-atletico-madrid-fiorentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-05-10",
+    "effective": "1962-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0510-cup-winners-cup-final-atletico-madrid-fiorentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_European_Cup_Winners%27_Cup_final",
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-172: 1961-62 Cup Winners' Cup final, 10 May 1962, 19:00, Hampden Park (Glasgow), 29,066 (27,000 on the season page), referee Tom Wharton (Scotland): Atletico Madrid 1-1 Fiorentina after extra time (Peiro 11'; Hamrin 27'). Atletico Madrid (manager Jose Villalonga; Enrique Collar captain): Edgardo Madinabeytia; Feliciano Rivilla; Isacio Calleja; Ramiro; Chuzo; Jesus Glaria; Miguel Jones; Adelardo Rodriguez; Jorge Mendonca; Joaquin Peiro; Enrique Collar. Fiorentina (Ferruccio Valcareggi; Alberto Orzan captain): Giuliano Sarti; Amilcare Ferretti; Sergio Castelletti; Piero Gonfiantini; Alberto Orzan; Claudio Rimbaldo; Kurt Hamrin; Can Bartu; Lucio Dell'Angelo; Aurelio Milani; Gianfranco Petris. Replay, 5 September 1962, 16:30, Neckarstadion (Stuttgart), 38,120 (38,000 on the season page), referee Kurt Tschenscher (West Germany): Atletico Madrid 3-0 Fiorentina (Jones 8', Mendonca 27', Peiro 59'). Atletico (same XI with Jorge Griffa for Chuzo): Madinabeytia; Rivilla; Calleja; Ramiro; Griffa; Glaria; Jones; Adelardo; Mendonca; Peiro; Collar. Fiorentina (Valcareggi): Enrico Albertosi; Enzo Robotti; Sergio Castelletti; Saul Malatrasi; Alberto Orzan; Rino Marchesi; Kurt Hamrin; Gianfranco Petris; Amilcare Ferretti; Lucio Dell'Angelo; Aurelio Milani. The page lists the XIs without marking starters (11 names each). The replay fell in the 1962-63 season's first weeks but belongs to this edition."
+  },
+  {
+    "id": "press-1959-0930-inter-cities-fairs-cup-1958-60-first-round-and-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-09-30",
+    "effective": "1959-09-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany",
+        "italy",
+        "england",
+        "serbia",
+        "spain",
+        "switzerland",
+        "hungary",
+        "denmark",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0930-inter-cities-fairs-cup-1958-60-first-round-and-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9360_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-172: Inter-Cities Fairs Cup 1958-60 (city teams were representative XIs). First round (leg 1; leg 2; aggregate): Union Saint-Gilloise 6-1 Leipzig XI (29 Oct 1958, Brussels; van den Berg 2, van Cauwelaert 2, van Dormael 2; Scherbarth) and Leipzig 1-0 Union (4 Mar 1959), Union 6-2; Hannover 96 1-3 Roma (9 Nov 1958; Kellermann; Tasso 2, da Costa) and Roma 1-1 Hannover (7 Jan 1959; da Costa; Gollnow), Roma 4-2; Cologne XI 2-2 Birmingham City (14 Oct 1958, Mungersdorf; Brungs, Pfeiffer; Neal, Hooper...) and Birmingham 2-0 Cologne (11 Nov, St Andrew's; Larkin, Taylor), Birmingham 4-2; Zagreb XI 4-2 Ujpesti Dozsa (26 Nov 1958, Maksimir; Jerkovic 3, own goal) and Ujpest 1-0 Zagreb (3 Dec, Budapest; Szini), Zagreb 4-3; Copenhagen XI 1-3 Chelsea (30 Sep 1958; Gronemann; Greaves 3) and Chelsea 4-1 Copenhagen (4 Nov, Stamford Bridge; Greaves, Harrison, Nicholas, Sillett...), Chelsea 7-2; Belgrade XI 6-1 Lausanne-Sport (24 Sep 1958, Omladinski; Kostic 3, Milutinovic 2, Rudinski...) and Lausanne 3-5 Belgrade (22 Oct; Stalder 2, Jonsson...), Belgrade 11-4; Basel XI 1-2 Barcelona (12 Nov 1958; Hugi II; Czibor 2) and Barcelona 5-2 Basel (6 Jan 1959, Camp Nou; Villaverde, Evaristo 2, Gonzalez, Gensana; Hosp, Burger), Barcelona 7-3; Inter 7-0 Lyon (10 Dec 1958, Arena Civica; Firmani 4, Angelillo 2, Lindskog) and Lyon 1-1 Inter (14 Jan 1959; Cossou), Inter 8-1. Quarter-finals: Union Saint-Gilloise 2-0 Roma (22 Apr 1959) and Roma 1-1 Union (13 May), Union 3-1; Birmingham 1-0 Zagreb XI (6 May, St Andrew's) and Zagreb 3-3 Birmingham (24 May; Dvornic 2, Gaspert; Larkin 3, Hooper), Birmingham 4-3; Chelsea 1-0 Belgrade XI (29 Apr; Brabrook) and Belgrade 4-1 Chelsea (13 May; Petakovic, Mihajlovic 2, Kostic), Belgrade 4-2; Barcelona 4-0 Inter (7 May, Camp Nou, 50,000; E. Martinez 3, Ribelles, Villaverde...) and Inter 2-4 Barcelona (30 Sep 1959, San Siro, 30,000; Firmani, Mereghetti; Barcelona four), Barcelona 8-2."
+  },
+  {
+    "id": "press-1960-0504-inter-cities-fairs-cup-1958-60-semi-finals-and-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-04",
+    "effective": "1960-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england",
+        "serbia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0504-inter-cities-fairs-cup-1958-60-semi-finals-and-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958%E2%80%9360_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-172: Inter-Cities Fairs Cup 1958-60. Semi-finals: Union Saint-Gilloise 2-4 Birmingham City (7 Oct 1959, Brussels; Janssens 2; Gordon 3, Larkin) and Birmingham 4-2 Union (11 Nov, St Andrew's; Hooper 2, Taylor, Barrett...), Birmingham 8-4; Belgrade XI 1-1 Barcelona (28 Oct, Belgrade; Kostic; Evaristo) and Barcelona 3-1 Belgrade (9 Dec, Camp Nou; Evaristo 2, Kubala, Martinez...), Barcelona 4-2. Final: Birmingham City 0-0 Barcelona (29 Mar 1960, St Andrew's, 40,524) and Barcelona 4-1 Birmingham City (4 May 1960, Camp Nou, 70,000, referee Lucien van Nuffel for both legs; Martinez, Czibor 2, Coll; Hooper), Barcelona 4-1 on aggregate; Barcelona won the first Fairs Cup."
+  },
+  {
+    "id": "press-1961-0503-inter-cities-fairs-cup-1960-61-to-the-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-03",
+    "effective": "1961-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "germany",
+        "serbia",
+        "denmark",
+        "england",
+        "hungary",
+        "spain",
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0503-inter-cities-fairs-cup-1960-61-to-the-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-172: Inter-Cities Fairs Cup 1960-61 (Hibernian ties skipped, Scottish club, R-171: the Lausanne walkover, Barcelona v Hibernian 4-4 and 2-3, Hibernian v Roma 2-2, 3-3 and the 0-6 play-off on 27 May 1961). First round: Inter 8-2 Hannover 96 (13 Sep 1960, San Siro) and Hannover 1-6 Inter (5 Oct), Inter 14-3; Leipzig XI 5-2 Belgrade XI (11 Sep, Leipzig; Heydenreich 2, Frenzel, Krause, Trolitzsch; Kovacevic, Mihajlovic) and Belgrade 4-1 Leipzig (19 Oct; Tasic, Mihajlovic 2, Prljincevic pen.; Stiller), 6-6, play-off at Budapest on 9 Nov (Belgrade 2-0 Leipzig; Skoblar, Kostic, referee Ferdinand Marschall); KB 8-1 Basel XI (19 Oct, Copenhagen; Petersen 3, Clausen, J. Sorensen 3, O. Sorensen; Hugi II) and Basel 3-3 KB (26 Oct), KB 11-4; Birmingham City 3-2 Ujpest (16 Oct, St Andrew's; Gordon 2, Astall; Gorocs 2) and Ujpest 1-2 Birmingham (26 Oct, Budapest; Szusza; Rudd, Singer), Birmingham 5-3; Zagreb XI 1-1 Barcelona (12 Oct, Maksimir; Villaverde, Gensana own goal as printed) and Barcelona 4-3 Zagreb (19 Oct, Camp Nou; Luis Suarez, Martinez, Gensana, Czibor; Lamza, Markovic, Pasic), Barcelona 5-4; Lyon 1-3 Cologne XI (12 Oct, Gerland; Roubaud pen.; Muller, Ruhl, Schwier) and Cologne 1-2 Lyon (19 Oct; Sturm; Gardon, N'Jo Lea), Cologne 4-3; Union Saint-Gilloise 0-0 Roma (4 Oct, Brussels) and Roma 4-1 Union (1 Nov, Olimpico; Giuliano, Menichelli, Manfredini, Lojacono; Dirickx pen.), Roma 4-1. Quarter-finals: Inter 5-0 Belgrade XI (1 Mar 1961, San Siro; Morbello, Bicicli 2, Firmani 2) and Belgrade 1-0 Inter (8 Mar; Skoblar), Inter 5-1; KB 4-4 Birmingham City (23 Nov 1960, Copenhagen; Ravn, Clausen 2, Torstensen; Gordon 2, Singer 2) and Birmingham 5-0 KB (7 Dec, St Andrew's; Stubbs 2, Harris, Hellawell, Bloomfield), Birmingham 9-4; Cologne XI 0-2 Roma (18 Jan, Mungersdorf; Manfredini, Stollenwerk own goal) and Roma 0-2 Cologne (8 Feb; Kremer, Schnellinger), 2-2, play-off at Rome on 1 Mar: Roma 4-1 Cologne (Manfredini 2, Lojacono, Pestrin; Muller). Semi-final: Inter 1-2 Birmingham City (19 Apr, San Siro; Firmani; Harris, Balleri own goal) and Birmingham 2-1 Inter (3 May, St Andrew's; Harris 2; Masiero), Birmingham 4-2."
+  },
+  {
+    "id": "press-1961-1011-inter-cities-fairs-cup-final-birmingham-city-roma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-10-11",
+    "effective": "1961-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-1011-inter-cities-fairs-cup-final-birmingham-city-roma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-172: Inter-Cities Fairs Cup 1960-61 final: Birmingham City 2-2 Roma (27 Sep 1961, St Andrew's, 21,005, referee Bob Davidson (Scotland); Hellawell 78', Orritt 85'; Manfredini 30', 56') and Roma 2-0 Birmingham City (11 Oct 1961, Stadio Olimpico, 60,000, referee Pierre Schwinte (France); Farmer own goal 56', Pestrin 90'), Roma 4-2 on aggregate. Roma, who had beaten Hibernian 6-0 in a semi-final play-off (that tie is skipped, R-171) won the cup in the 1961-62 season's autumn. No line-ups printed."
+  },
+  {
+    "id": "press-1961-1223-inter-cities-fairs-cup-1961-62-first-and-second-rounds",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-23",
+    "effective": "1961-12-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "germany",
+        "italy",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-1223-inter-cities-fairs-cup-1961-62-first-and-second-rounds",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-172: Inter-Cities Fairs Cup 1961-62 (Hearts and Hibernian ties skipped, R-171: Union Saint-Gilloise v Hearts 1-3, 0-2; Hibernian v Belenenses 3-3, 3-1; Inter 1-0 and 4-0 Hearts; Red Star Belgrade 4-0 and 1-0 Hibernian). First round: Valencia 2-0 Nottingham Forest (13 Sep 1961) and Forest 1-5 Valencia (4 Oct), Valencia 7-1; Koln 4-2 Inter (27 Sep) and Inter 2-0 Koln (11 Oct), 4-4, Inter won the play-off 5-3 (25 Oct); Milan 0-0 Novi Sad XI (30 Aug) and Novi Sad 2-0 Milan (20 Sep), Novi Sad 2-0; Strasbourg 1-3 MTK (13 Sep) and MTK 10-2 Strasbourg (4 Oct), MTK 13-3; Spartak Brno 2-2 Leipzig XI (27 Sep) and Leipzig 4-1 Brno (4 Oct), Leipzig 6-3; Hannover 96 0-1 Espanyol (13 Sep) and Espanyol 2-0 Hannover (27 Sep), Espanyol 3-0; Basel XI 1-1 Red Star Belgrade (4 Sep) and Red Star 4-1 Basel (27 Sep), Red Star 5-2; Lyon 4-2 Sheffield Wednesday (12 Sep) and Sheffield Wednesday 5-2 Lyon (4 Oct, Hillsborough; Dobson pen. and 78', Salen 6', Djorkaeff 81'), Sheffield Wednesday 7-6; West Berlin XI 1-0 Barcelona (20 Sep) and Barcelona 3-0 West Berlin (27 Sep, Camp Nou; Evaristo 2, Zaldua), Barcelona 3-1; Copenhagen XI 2-7 Dinamo Zagreb (7 Sep) and Zagreb 2-2 Copenhagen (Remete, Markovic; Rasmussen, Andersen), Zagreb 9-4. Second round: Valencia 4-3 Lausanne-Sport (23 Dec 1961, Mestalla; Ribelles pen. and 39', Coll, Waldo; Vonlanden pen., Glisovic 2; the other leg not on the chunk read), 4-3 on aggregate as printed; Novi Sad XI 10-3 Iraklis (Iraklis 2-1 on 26 Oct 1961; Novi Sad 9-1 on 15 Nov, Radovic 3, Pavlic 3, Aleksic, Mijatovic 2); MTK 3-3 Leipzig XI (MTK 3-0 on 6 Nov, Povazsai 2, Sandor; Leipzig 3-0 on 22 Nov, Frenzel 2, Engelhardt), MTK won the play-off 2-0 (30 Nov, Budapest; Sandor, Bodor); Espanyol 5-2 Birmingham City (15 Nov, Barcelona; Castanos, Carranza, Camps 3; Bloomfield, Harris pen.) and Birmingham 1-0 Espanyol (6 Dec; Auld), Espanyol 5-3; Sheffield Wednesday 4-0 Roma (29 Nov, Hillsborough; Fantham, Young...) and Roma 0-1 Sheffield Wednesday (13 Dec, Rome; Swan own goal 80' as printed), Sheffield Wednesday 4-1 as printed; Barcelona 5-1 Dinamo Zagreb (13 Dec, Camp Nou; Pereda, Evaristo 3, Kocsis; Jerkovic) and Zagreb 2-2 Barcelona (20 Dec, Maksimir; Lamza 2; Evaristo, Zaballa), Barcelona 7-3."
+  },
+  {
+    "id": "press-1962-0501-inter-cities-fairs-cup-1961-62-quarter-finals-and-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-05-01",
+    "effective": "1962-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy",
+        "hungary",
+        "serbia",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0501-inter-cities-fairs-cup-1961-62-quarter-finals-and-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-172: Inter-Cities Fairs Cup 1961-62. Quarter-finals: Valencia 2-0 Inter (14 Feb 1962, Mestalla, 56,000; Guillot, Waldo) and Inter 3-3 Valencia (21 Mar, San Siro; Bettini 2, Suarez pen.; Chicao, Recaman, Ficha), Valencia 5-3; Novi Sad XI 1-4 MTK (11 Feb) and MTK 2-1 Novi Sad (18 Feb, Budapest; Molnar, Bodor; Milic), MTK 6-2 as printed (the page's scorer lines are ambiguous); Espanyol 2-1 Red Star Belgrade (1 Feb, Barcelona; Camps 2; Stipic) and Red Star 5-0 Espanyol (14 Mar, Belgrade; Sekularac 2, Munoz own goal, Galic, Stipic), Red Star 6-2; Sheffield Wednesday 3-2 Barcelona (28 Feb, Hillsborough, 52,353; Fantham 2, Finney; Villaverde, Evaristo) and Barcelona 2-0 Sheffield Wednesday (28 Mar, Camp Nou, 75,000; Evaristo, Kocsis), Barcelona 4-3. Semi-finals: Valencia 3-0 MTK (24 Apr 1962, Mestalla; Guillot, Coll, Waldo) and MTK 3-7 Valencia (1 May, Budapest; Machos 2, Bodor; Nunez 3, Guillot 2, Waldo 2), Valencia 10-3; Red Star Belgrade 0-2 Barcelona (17 Apr, Belgrade; Zaldua, Pereda) and Barcelona 4-1 Red Star (24 Apr, Camp Nou; Kocsis, Zaldua 2, Gonzalez pen.; Maravic pen.), Barcelona 6-1. The final (Valencia 6-2 and 1-1 Barcelona, 8 and 12 September 1962) belongs to the 1962-63 season and is not staged here."
+  },
+  {
+    "id": "press-1959-0630-european-nations-cup-1960-qualifying-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-06-30",
+    "effective": "1959-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary",
+        "france",
+        "greece",
+        "romania",
+        "turkey",
+        "norway",
+        "austria",
+        "bulgaria",
+        "germany",
+        "portugal",
+        "poland",
+        "spain",
+        "denmark",
+        "czech-republic",
+        "serbia",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0630-european-nations-cup-1960-qualifying-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1960_qualifying",
+      "https://en.wikipedia.org/wiki/1960_European_Nations%27_Cup"
+    ],
+    "notes": "R-172: first European Nations' Cup (1958-60), qualifying round of 16, two legs (aggregate; leg 1; leg 2; the page prints no leg dates, venues, attendances or scorers; the Soviet Union v Hungary opener was on 28 September 1958 and Greece went out on 3 December 1958): Soviet Union 4-1 Hungary (3-1; 1-0); France 8-2 Greece (7-1; 1-1); Romania 3-2 Turkey (3-0; 0-2); Norway 2-6 Austria (0-1; 2-5); Yugoslavia 3-1 Bulgaria (2-0; 1-1); East Germany 2-5 Portugal (0-2; 2-3); Poland 2-7 Spain (2-4; 0-3); Denmark 3-7 Czechoslovakia (2-2; 1-5). The England, Scotland, Wales and Northern Ireland sides did not enter; the Republic of Ireland v Czechoslovakia preliminary tie (2-4 on aggregate) is skipped. Staged on the last known date of the round's season (month certainty)."
+  },
+  {
+    "id": "press-1960-0529-european-nations-cup-1960-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-29",
+    "effective": "1960-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "austria",
+        "portugal",
+        "serbia",
+        "romania",
+        "czech-republic",
+        "spain",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0529-european-nations-cup-1960-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1960_qualifying",
+      "https://en.wikipedia.org/wiki/1960_European_Nations%27_Cup"
+    ],
+    "notes": "R-172: first European Nations' Cup, quarter-finals (aggregate; leg 1; leg 2): France 9-4 Austria (5-2; 4-2), qualified 27 March 1960; Portugal 3-6 Yugoslavia (2-1; 1-5), qualified 22 May 1960; Romania 0-5 Czechoslovakia (0-2; 0-3), qualified 29 May 1960; Spain v Soviet Union walkover (Spain refused to travel to the Soviet Union; both legs cancelled), the Soviet Union qualified 28 May 1960. The page gives no reason for Spain's refusal beyond the travel to the Soviet Union. The four finalists: France (hosts), Yugoslavia, Soviet Union, Czechoslovakia."
+  },
+  {
+    "id": "press-1960-0706-european-nations-cup-1960-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-07-06",
+    "effective": "1960-07-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "serbia",
+        "czech-republic",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0706-european-nations-cup-1960-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960_European_Nations%27_Cup"
+    ],
+    "notes": "R-172: first European Nations' Cup finals in France, semi-finals, 6 July 1960: France 4-5 Yugoslavia (20:00, Parc des Princes, Paris, 26,370, referee Gaston Grandain (Belgium); Vincent 12', Heutte 43', 62', Wisniewski 53'; Galic 11', Zanetic 55', Knez 75', Jerkovic 78', 79'; France led 4-2 after 62 minutes and Yugoslavia scored three times in the last 15) and Czechoslovakia 0-3 Soviet Union (21:30, Stade Velodrome, Marseille, 25,184, Cesare Jonni (Italy); Ivanov 34', 56', Ponedelnik 66'). Squads (from the squads page): France (Albert Batteux) - Lamia, Taillandier; Chorda, Herbin, Jonquet (captain), Rodzik, Siatka, Wendling; Ferrier, Marcel, Muller; Douis, Heutte, Sauvage, Stievenard, Vincent, Wisniewski. Czechoslovakia (Rudolf Vytlacil) - Javorek, Schrojf; Novak (captain), Popluhar, Safranek, Tichy; Buberník, Masopust, Moravcik, Pluskal; V. Bubnik, Dolinsky, Kvasnak, Molnar, Pavlovic, Vacenovsky, Vojta. No XIs are printed for the semi-finals or the third-place match."
+  },
+  {
+    "id": "press-1960-0709-european-nations-cup-1960-third-place-czechoslovakia-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-07-09",
+    "effective": "1960-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0709-european-nations-cup-1960-third-place-czechoslovakia-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960_European_Nations%27_Cup"
+    ],
+    "notes": "R-172: European Nations' Cup 1960 third-place match, 9 July 1960, 21:30, Stade Velodrome (Marseille), 9,438, referee Cesare Jonni (Italy): Czechoslovakia 2-0 France (V. Bubnik 58', Pavlovic 88'). No XIs printed."
+  },
+  {
+    "id": "press-1960-0710-european-nations-cup-final-soviet-union-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-07-10",
+    "effective": "1960-07-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0710-european-nations-cup-final-soviet-union-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960_European_Nations%27_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_European_Nations%27_Cup",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1960_squads"
+    ],
+    "notes": "R-172: European Nations' Cup final, 10 July 1960, 20:30, Parc des Princes (Paris), 17,966, referee Arthur Ellis (England): Soviet Union 2-1 Yugoslavia after extra time (Galic 43'; Metreveli 49', Ponedelnik 113'). The page says video analysis cannot settle whether Galic's goal was an own goal by Igor Netto; Galic is credited. Soviet Union (manager Gavriil Kachalin; Igor Netto captain): Lev Yashin; Givi Chokheli; Anatoli Maslyonkin; Anatoly Krutikov; Yuriy Voynov; Igor Netto; Slava Metreveli; Valentin Ivanov; Viktor Ponedelnik; Valentin Bubukin; Mikheil Meskhi. Yugoslavia (managers Ljubomir Lovric, Dragomir Nikolic and Aleksandar Tirnanic; Bora Kostic captain): Blagoje Vidinic; Vladimir Durkovic; Jovan Miladinovic; Fahrudin Jusufi; Ante Zanetic; Zeljko Perusic; Zeljko Matus; Dragoslav Sekularac; Drazan Jerkovic; Milan Galic; Bora Kostic. The Soviet Union's first major title. Yugoslavia is staged under the period country serbia and the Soviet Union under russia."
   }
 ]
