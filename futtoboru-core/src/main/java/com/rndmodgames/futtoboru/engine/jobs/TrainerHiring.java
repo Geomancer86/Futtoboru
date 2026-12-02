@@ -329,8 +329,13 @@ public final class TrainerHiring {
 
     /** @return the bundle key of a man's quality in period words (the trainer scale) */
     public static String skillKey(Person man) {
+        return Training.trainerKey(skillOf(man));
+    }
+
+    /** @return the skill behind a man's trainer words (his physical judgement; the middle of the scale without one) */
+    public static int skillOf(Person man) {
         StaffJudgement j = man != null ? man.getJudgement() : null;
-        return Training.trainerKey(j != null ? j.getPhysical() : (StaffJudgement.MIN + StaffJudgement.MAX) / 2);
+        return j != null ? j.getPhysical() : (StaffJudgement.MIN + StaffJudgement.MAX) / 2;
     }
 
     /** "Name, 41 years: a capable trainer, who likes a fast man. Asks 30s 5d a week." */

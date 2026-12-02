@@ -89,7 +89,7 @@ public class MyApplicationsScreenTable extends VisTable {
         applicationsListTable.add(Cards.header(LanguageModLoader.getValue("table_club"))).width(UiTheme.size("col.wide"));
         applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.label"));
         applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_status"))).width(UiTheme.size("col.label"));
-        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_match_percent"))).width(UiTheme.size("col.number"));
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_match_percent"))).left().minWidth(UiTheme.size("col.number"));
         applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_actions"))).width(UiTheme.size("col.long"));
         applicationsListTable.row();
         applicationsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
@@ -116,9 +116,17 @@ public class MyApplicationsScreenTable extends VisTable {
             // U-20 lane D: the state as a chip (offer green, refused red, waiting amber)
             applicationsListTable.add(StatusChip.of(application.getStatus())).left();
             
-            applicationsListTable.add(new VisLabel(
-                application.getMatchPercentage() != null ? application.getMatchPercentage() + "%" : LanguageModLoader.getValue("not_available")
-            )).width(UiTheme.size("col.number"));
+            // STARS-02 (D46): the fit to the post in words and stars; the percentage only with "Show figures" on
+            Integer fit = application.getMatchPercentage();
+            if (fit != null) {
+                applicationsListTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                        LanguageModLoader.getValue(JobBoardData.fitKey(fit)), JobBoardData.fitStars(fit),
+                        LanguageModLoader.format("jobs_fit_figure", fit), false)).left()
+                        .minWidth(UiTheme.size("col.number"));
+            } else {
+                applicationsListTable.add(new VisLabel(LanguageModLoader.getValue("not_available")))
+                        .minWidth(UiTheme.size("col.number"));
+            }
             
             // If an offer is waiting for an answer, add button to view offer (J-01: not for a lapsed one)
             final com.rndmodgames.futtoboru.data.jobs.JobOpening finalJobOpening = jobOpening; // Make final for inner class

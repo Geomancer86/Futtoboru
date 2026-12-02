@@ -76,8 +76,17 @@ public class CommitteeScreenTable extends VisTable {
         Cards.fact(standing, LanguageModLoader.getValue("committee_secretary"), secretary != null
                 ? (secretary.getName() + " " + secretary.getLastname()).trim()
                 : LanguageModLoader.getValue("committee_secretary_none"));
-        chipRow(standing, LanguageModLoader.getValue("committee_confidence"),
-                LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())), confidenceColour(c.getConfidence()));
+        // STARS-02 (D46): the confidence word as a chip and its stars (they tell him in so many words: exact)
+        VisLabel confidenceLabel = new VisLabel(LanguageModLoader.getValue("committee_confidence"));
+        confidenceLabel.setColor(UiTheme.color("text.secondary"));
+        standing.add(confidenceLabel).left().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
+        VisTable confidence = new VisTable();
+        confidence.add(new StatusChip(LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())),
+                confidenceColour(c.getConfidence()))).left().padRight(UiTheme.space("xs"));
+        confidence.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(
+                com.rndmodgames.futtoboru.tables.person.ManagerDetailsData.confidenceStars(c.getConfidence()))).left();
+        standing.add(confidence).left().expandX();
+        standing.row();
         String warnings = c.getWarnings() >= 2 ? "committee_warnings_final"
                 : c.getWarnings() == 1 ? "committee_warnings_one" : "committee_warnings_none";
         chipRow(standing, LanguageModLoader.getValue("committee_warnings"), LanguageModLoader.getValue(warnings),

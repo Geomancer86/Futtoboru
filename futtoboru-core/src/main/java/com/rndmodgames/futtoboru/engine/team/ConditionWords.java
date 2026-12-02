@@ -18,6 +18,11 @@ public final class ConditionWords {
     public static final double FIT_FROM = 70;
     /** placeholder (D30): at or above this a man is tired; below it, jaded */
     public static final double TIRED_FROM = 55;
+    /**
+     * STARS-02 (D46): the four cuts of the condition's stars: fresh five, fit four, tired three, jaded two, and one
+     * star under 40 (the jaded word holds one and two stars).
+     */
+    public static final double[] STAR_CUTS = { 40, TIRED_FROM, FIT_FROM, FRESH_FROM };
 
     /** The four words, best first. */
     public enum Word {

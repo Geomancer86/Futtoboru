@@ -90,6 +90,28 @@ public final class PerceptionStars {
         return new Rating(true, h, h);
     }
 
+    /**
+     * STARS-02 (D46): a range on any scale cut by four rising {@code cuts} (a side's strength, a trainer's skill by
+     * hearsay...) as stars as precise as its observer: the range moved onto the attribute scale, then read like a
+     * perceived attribute ({@link #of(Perception.Range)}); unseen is no opinion.
+     */
+    public static Rating onScale(Perception.Range r, double[] cuts) {
+        if (r == null || !r.seen()) {
+            return NONE;
+        }
+        return of(Perception.seen(toAttributeScale(r.lo(), cuts), toAttributeScale(r.hi(), cuts),
+                toAttributeScale(r.centre(), cuts)));
+    }
+
+    /** STARS-02 (D46): whole stars (1..5) everyone sees alike (a tier the crowd gives a man); 0 or less = no opinion */
+    public static Rating whole(int stars) {
+        if (stars <= 0) {
+            return NONE;
+        }
+        int h = Math.max(MIN_HALVES, Math.min(MAX_HALVES, stars * 2));
+        return new Rating(true, h, h);
+    }
+
     /** @return the band (1..5) of a value cut by four rising {@code cuts}: the index of its word */
     public static int band(double value, double[] cuts) {
         int band = 1;

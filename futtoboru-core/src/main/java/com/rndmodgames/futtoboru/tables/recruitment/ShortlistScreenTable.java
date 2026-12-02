@@ -22,6 +22,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.recruitment.Advert;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
@@ -42,6 +43,7 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -226,11 +228,20 @@ public class ShortlistScreenTable extends VisTable {
             rows.add(by).left();
             rows.add(new VisLabel(e.getSince() != null ? GameFormat.mediumDate(e.getSince().toLocalDate()) : "-"))
                     .left();
-            VisLabel view = new VisLabel(PerceptionCard.summary(Perception.report(save, p, game.random()).consensus(),
-                    p, game.getSession().isPerceptionNumbers()));
-            view.setColor(UiTheme.color("text.secondary"));
-            view.setWrap(true); // U-20: wrapped, so the offer and the buttons stay on screen
-            rows.add(view).left().width(UiTheme.size("col.wide"));
+            // STARS-02 (D46): the club view per area in words and stars (as sure as the club is), the figures behind
+            // the numbers toggle
+            java.util.Map<Perception.Attr, Perception.Range> consensus = Perception.report(save, p, game.random())
+                    .consensus();
+            if (game.getSession().isPerceptionNumbers()) {
+                VisLabel view = new VisLabel(PerceptionCard.summary(consensus, p, true));
+                view.setColor(UiTheme.color("text.secondary"));
+                view.setWrap(true); // U-20: wrapped, so the offer and the buttons stay on screen
+                rows.add(view).left().width(UiTheme.size("col.wide"));
+            } else {
+                VisTable view = PerceptionCard.areas(consensus, p.getPosition() == Position.GOALKEEPER, false);
+                UiTooltips.tipText(view, PerceptionCard.summary(consensus, p, false));
+                rows.add(view).left();
+            }
             Offer last = Signings.lastOffer(save, currentClub.getId(), e.getPlayer());
             VisTable offerCell = new VisTable(true);
             if (last != null) {

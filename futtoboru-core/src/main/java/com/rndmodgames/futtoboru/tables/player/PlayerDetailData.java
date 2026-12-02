@@ -237,6 +237,21 @@ public final class PlayerDetailData {
         return gap >= TREND_GAP ? Trend.IMPROVING : gap <= -TREND_GAP ? Trend.GOING_BACK : Trend.STEADY;
     }
 
+    /**
+     * STARS-02 (D46): the word under the last-ratings bars: the word of their mean (null when there are none), so the
+     * graph reads in words, never a figure.
+     */
+    public static MarkWord sparkWord(List<Double> marks) {
+        if (marks == null || marks.isEmpty()) {
+            return null;
+        }
+        double sum = 0;
+        for (double m : marks) {
+            sum += m;
+        }
+        return markWord(sum / marks.size());
+    }
+
     /** @return his last {@link #FORM} marks, oldest first (matches with no stored mark are skipped) */
     public static List<Double> lastMarks(Club club, Player player) {
         List<Double> marks = new ArrayList<>();

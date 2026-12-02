@@ -179,8 +179,8 @@ public class PlayersListTable extends VisTable {
             this.add(TeamSheetEditor.condition(player)).left();
             // G-02: injury mark + days out (empty when available)
             this.add(injuryCell(player)).width(UiTheme.size("table.squad.injury"));
-            // G-10: fan-love tier marker (0-5), shown as the tier number in the tier colour
-            this.add(fanMarker(r.fan())).width(UiTheme.size("table.squad.fan"));
+            // G-10, STARS-02: fan-love tier (0-5) as the crowd's stars, the tier word on hover
+            this.add(fanMarker(r.fan())).left().minWidth(UiTheme.size("table.squad.fan"));
             this.add(TeamSheetEditor.spirits(player)).left();
             for (Attribute a : ATTRIBUTES) {
                 addAttributeCell(player, a.change(), a.value().apply(player));
@@ -294,11 +294,19 @@ public class PlayersListTable extends VisTable {
         }
     }
 
-    /** G-10: the tier of a player at his club as a small coloured number. */
-    private static VisLabel fanMarker(int tier) {
-        VisLabel label = new VisLabel(String.valueOf(tier));
-        label.setColor(UiTheme.color(com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.fanTierColor(tier)));
-        return label;
+    /**
+     * G-10: the tier of a player at his club. STARS-02 (D46): as the crowd's stars, the tier word on hover ("Crowd
+     * idol"), never its number; unknown to the crowd is no stars.
+     */
+    private static com.badlogic.gdx.scenes.scene2d.Actor fanMarker(int tier) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(tier)),
+                fanStars(tier));
+    }
+
+    /** STARS-02: a fan-love tier (0-5) as the crowd's stars: one a tier, none when the crowd does not know him */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating fanStars(int tier) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(tier);
     }
 
     /**

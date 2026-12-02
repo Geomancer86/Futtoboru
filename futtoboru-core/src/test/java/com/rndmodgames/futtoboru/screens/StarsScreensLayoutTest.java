@@ -192,6 +192,115 @@ class StarsScreensLayoutTest {
         }
     }
 
+    /**
+     * STARS-02 (D46): the second batch: the preview's side strength (our view of each eleven, not the truth), the
+     * condition, spirits and fan love of the squad list, the player detail's spirits, fan love and last-ratings
+     * caption, the shortlist's club view, the Training screen's trainer and condition, the Committee's confidence and
+     * the fit of an application: stars, with words, and no figure.
+     */
+    @Test
+    void theSecondBatchJudgesInWordsAndStars() {
+        Club mine = game.getCurrentClub();
+        int squad = mine.getPlayers().size();
+        List<String> findings = new ArrayList<>();
+        // a candidate on the shortlist, and an application with its fit, for the two lists to show a row
+        com.rndmodgames.futtoboru.data.Player listed = null;
+        for (com.rndmodgames.futtoboru.data.recruitment.Candidate c : game.getCandidates()) {
+            if (c != null && c.getPlayer() != null && c.getPlayer().getId() != null
+                    && c.getPlayer().getPerson() != null) {
+                listed = c.getPlayer();
+                break;
+            }
+        }
+        assertNotNull(listed, "a candidate in the pools");
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.add(game, mine, listed, game.getGameDate());
+        com.rndmodgames.futtoboru.data.jobs.JobApplication applied = null;
+        if (!game.getActiveJobOpenings().isEmpty()) {
+            applied = new com.rndmodgames.futtoboru.data.jobs.JobApplication(game.getOwner(),
+                    game.getActiveJobOpenings().get(0));
+            applied.setId(Long.MAX_VALUE - 7);
+            applied.setMatchPercentage(73);
+            game.getAllApplications().add(applied);
+        }
+        UiScale.setSetting(1f);
+        UiScale.setSystemScale(1f);
+        graphics.set(2560, 1440);
+        MainGameScreen screen = new MainGameScreen(application);
+        try {
+            screen.resize(2560, 1440);
+            screen.render(1 / 60f);
+
+            // the match preview: 22 men and the two sides
+            Match next = nextMatch(mine);
+            assertNotNull(next, "Preston have a match to come");
+            List<Actor> preview = open(screen, m -> m.showMatchPreview(next));
+            expectStars(findings, "match preview", preview, 24, true);
+            noFigure(findings, "match preview", preview);
+            expectWords(findings, "match preview", preview, Set.of(word("preview_strength_weak"),
+                    word("preview_strength_ordinary"), word("preview_strength_good"), word("preview_strength_strong"),
+                    word("preview_strength_great"), word("perceive_no_opinion")), 2);
+
+            // the squad list: thirteen attributes, condition, spirits and fan love a man
+            List<Actor> shown = open(screen, m -> m.openMenuEntry(GameScreenId.MAIN_SQUAD));
+            expectStars(findings, "squad", shown, 15 * squad, true);
+            noFigure(findings, "squad", inside(shown, "PlayersListTable"));
+            for (Label l : labels(inside(shown, "PlayersListTable"))) {
+                if (l.getText().toString().matches("^[0-5]$")) {
+                    findings.add("squad: a fan tier number shows: \"" + l.getText() + "\"");
+                    break;
+                }
+            }
+
+            // our own man: spirits and fan love with stars, the last ratings labelled in words
+            List<Actor> detail = open(screen, m -> {
+                m.setSelectedPlayer(mine.getPlayers().get(0));
+                m.setActiveMainScreen(GameScreenId.PLAYER_DETAIL);
+            });
+            expectStars(findings, "player detail", detail, 2, false);
+            noFigure(findings, "player detail", detail);
+            boolean caption = labels(detail).stream().anyMatch(l -> l.getText().toString()
+                    .equals(word("player_spark_none")) || l.getText().toString().contains(" ("));
+            if (!caption) {
+                findings.add("player detail: the last ratings have no words");
+            }
+
+            // the shortlist: the club view per area in words and stars
+            List<Actor> shortlist = open(screen, m -> m.setActiveMainScreen(GameScreenId.SHORTLIST));
+            expectStars(findings, "shortlist", shortlist, 3, false);
+            noFigure(findings, "shortlist", shortlist);
+
+            // Training: the trainer (if any) and the squad's condition
+            List<Actor> training = open(screen, m -> m.setActiveMainScreen(GameScreenId.TRAINING));
+            expectStars(findings, "training", training, 1, false);
+            noFigure(findings, "training", training);
+
+            // the Committee: the confidence chip and its stars
+            List<Actor> committee = open(screen, m -> m.setActiveMainScreen(GameScreenId.COMMITTEE));
+            expectStars(findings, "committee", committee, 1, false);
+
+            // My applications: the fit in words and stars, never "73%"
+            if (applied != null) {
+                List<Actor> applications = open(screen, m -> m.setActiveMainScreen(GameScreenId.MY_APPLICATIONS));
+                expectStars(findings, "my applications", applications, 1, false);
+                expectWords(findings, "my applications", applications, Set.of(word("jobs_fit_4")), 1);
+                for (Label l : labels(applications)) {
+                    if (l.getText().toString().contains("%")) {
+                        findings.add("my applications: a percentage shows: \"" + l.getText() + "\"");
+                    }
+                }
+            }
+        } finally {
+            screen.dispose();
+            com.rndmodgames.futtoboru.engine.recruitment.Shortlists.remove(game, mine, listed.getId());
+            if (applied != null) {
+                game.getAllApplications().remove(applied);
+            }
+        }
+        if (!findings.isEmpty()) {
+            fail(findings.size() + " finding(s):\n  " + String.join("\n  ", findings));
+        }
+    }
+
     /** with "Show figures" on, the figure comes back beside the word (the debug view keeps numbers) */
     @Test
     void showFiguresBringsTheFigureBack() {
