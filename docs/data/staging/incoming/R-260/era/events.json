@@ -3232,7 +3232,7 @@
   "dateCertainty": "day",
   "scope": {
    "countries": [
-    "martinique",
+    "france",
     "united-states"
    ]
   },
@@ -3257,7 +3257,7 @@
   "scope": {
    "countries": [
     "el-salvador",
-    "martinique"
+    "france"
    ]
   },
   "effects": [],
@@ -3481,7 +3481,7 @@
     "honduras",
     "guatemala",
     "el-salvador",
-    "martinique"
+    "france"
    ]
   },
   "effects": [],
