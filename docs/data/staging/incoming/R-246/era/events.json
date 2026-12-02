@@ -1102,5 +1102,948 @@
    "https://en.wikipedia.org/wiki/2001%E2%80%9302_Austrian_Football_Bundesliga"
   ],
   "notes": "R-246: Bundesliga  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Tirol Innsbruck 36-23-6-7 63:20 75 [(C, R)]; 2. Sturm Graz 36-18-11-7 68:42 65; 3. Grazer AK 36-17-12-7 69:39 63; 4. Austria Wien 36-14-11-11 53:38 53; 5. Karnten 36-14-8-14 40:52 50; 6. Austria Salzburg 36-13-10-13 42:40 49; 7. Bregenz 36-12-9-15 51:70 45; 8. Rapid Wien 36-11-10-15 37:49 43; 9. Ried 36-9-9-18 37:54 36; 10. Admira Wacker Modling 36-3-6-27 25:81 15. Champions FC Tirol Innsbruck (marked C, R as printed; the page names Tirol Innsbruck as relegated to the West League); top scorer Ronald Brunmayr 27 goals (Grazer AK). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1994-1231-denmark-superliga-autumn-1994-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1231-denmark-superliga-autumn-1994-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Danish_Superliga"
+  ],
+  "notes": "R-246: Superliga autumn 1994 1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 2 points a win by the fit of the numbers): 1. Brondby IF 18-12-3-3 41:19 27; 2. Aalborg BK 18-12-2-4 44:25 26; 3. Odense BK 18-10-4-4 31:21 24; 4. Lyngby FC 18-6-7-5 34:27 19; 5. Silkeborg IF 18-5-7-6 21:23 17; 6. Naestved IF 18-5-7-6 26:31 17; 7. FC Kobenhavn 18-6-4-8 30:34 16; 8. Aarhus GF 18-5-5-8 21:35 15; 9. Ikast FS 18-3-5-10 22:29 11; 10. BK Fremad Amager 18-4-0-14 21:47 8. Autumn 1994 stage, 10 clubs, 18 games; relegated Fremad Amager; top scorer Erik Bo Andersen 24 goals (Aalborg BK). The autumn stage end date is not printed. Table checked in code (W+D+L = P, Pts = 2W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0630-denmark-superliga-spring-1995-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-30",
+  "effective": "1995-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0630-denmark-superliga-spring-1995-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Danish_Superliga"
+  ],
+  "notes": "R-246: Superliga spring 1995 1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Aalborg BK 14-7-4-3 30:13 31; 2. Brondby IF 14-6-3-5 21:18 29; 3. Silkeborg IF 14-6-3-5 23:16 24; 4. Aarhus GF 14-7-2-5 21:23 24; 5. Naestved IF 14-5-4-5 21:22 23; 6. FC Kobenhavn 14-5-4-5 21:28 22; 7. Lyngby FC 14-5-1-8 20:28 21; 8. Odense BK 14-3-3-8 17:26 21. Champions Aalborg BK (first eight clubs played a spring championship round of 14 games with part of their autumn points as a bonus; the table is the spring stage as printed, points include the carried bonus); BK Fremad Amager relegated; top scorer Erik Bo Andersen 24 goals (Aalborg BK). Season end date not printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0527-denmark-superliga-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-27",
+  "effective": "1996-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0527-denmark-superliga-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Danish_Superliga"
+  ],
+  "notes": "R-246: Superliga  1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Brondby IF 33-20-7-6 71:32 67 [Champion]; 2. Aarhus GF 33-18-12-3 61:28 66; 3. Odense BK 33-17-9-7 57:33 60; 4. Lyngby FC 33-14-11-8 61:35 53; 5. Aalborg BK 33-15-6-12 57:38 51; 6. Silkeborg IF 33-14-7-12 44:42 49; 7. FC Kobenhavn 33-13-9-11 48:49 48; 8. Viborg FF 33-9-11-13 48:67 38; 9. Vejle BK 33-8-9-16 34:50 33; 10. Herfolge BK 33-6-9-18 41:62 27; 11. Ikast FS 33-5-10-18 28:63 25 [Relegated]; 12. Naestved IF 33-5-8-20 29:80 23 [Relegated]. Champions Brondby IF; Ikast FS and Naestved IF relegated; top scorer Thomas Thorninger 20 goals (Aarhus GF). 12 clubs, 33 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0615-denmark-superliga-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-15",
+  "effective": "1997-06-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0615-denmark-superliga-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Danish_Superliga"
+  ],
+  "notes": "R-246: Superliga  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Brondby IF 33-20-8-5 64:39 68 [(C)]; 2. Vejle BK 33-14-12-7 57:38 54; 3. Aarhus GF 33-14-10-9 75:51 52; 4. Herfolge BK 33-15-7-11 46:42 52; 5. Aalborg BK 33-12-11-10 46:40 47; 6. Silkeborg IF 33-10-15-8 51:55 45; 7. Odense BK 33-11-8-14 59:61 41; 8. FC Kobenhavn 33-10-11-12 35:43 41; 9. Lyngby FC 33-10-10-13 50:61 40; 10. AB Copenhagen 33-8-12-13 56:62 36; 11. Viborg FF 33-6-11-16 31:58 29 [(R)]; 12. Hvidovre IF 33-5-11-17 39:59 26 [(R)]. Champions Brondby IF; Viborg FF and Hvidovre IF relegated; top scorer Miklos Molnar 26 goals (Lyngby FC). 12 clubs, 33 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0601-denmark-superliga-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-01",
+  "effective": "1998-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0601-denmark-superliga-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Danish_Superliga"
+  ],
+  "notes": "R-246: Superliga  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Brondby IF 33-24-4-5 81:33 76 [(C)]; 2. Silkeborg IF 33-17-12-4 55:31 63; 3. FC Kobenhavn 33-18-7-8 66:48 61; 4. Vejle BK 33-16-4-13 53:51 52; 5. AB Copenhagen 33-13-8-12 61:52 47; 6. Lyngby FC 33-13-6-14 53:62 45; 7. Aalborg BK 33-12-8-13 54:48 44; 8. Aarhus GF 33-11-10-12 53:52 43; 9. Herfolge BK 33-9-7-17 44:69 34; 10. Aarhus Fremad 33-9-6-18 51:73 33; 11. Ikast FS 33-8-5-20 51:86 29 [(R)]; 12. Odense BK 33-6-7-20 40:57 25 [(R)]. Champions Brondby IF; Ikast FS and Odense BK relegated; top scorer Ebbe Sand 28 goals (Brondby IF). 12 clubs, 33 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0616-denmark-superliga-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-16",
+  "effective": "1999-06-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0616-denmark-superliga-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Danish_Superliga"
+  ],
+  "notes": "R-246: Superliga  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Aalborg BK 33-17-13-3 65:37 64 [(C)]; 2. Brondby IF 33-19-4-10 73:37 61; 3. AB Copenhagen 33-17-5-11 49:36 56; 4. Lyngby FC 33-14-10-9 55:60 52; 5. Herfolge BK 33-12-11-10 44:36 47; 6. Vejle BK 33-14-5-14 54:48 47; 7. FC Kobenhavn 33-12-10-11 55:52 46; 8. Viborg FF 33-13-5-15 61:59 44; 9. Silkeborg IF 33-10-14-9 52:53 44; 10. Aarhus GF 33-11-10-12 45:55 43; 11. Aarhus Fremad 33-7-8-18 51:73 29 [(R)]; 12. Boldklubben 1893 33-3-3-27 22:80 12 [(R)]. Champions Aalborg BK; Aarhus Fremad and B 1893 relegated; top scorer Heine Fernandez 23 goals (Viborg FF). 12 clubs, 33 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0528-denmark-superliga-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-28",
+  "effective": "2000-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0528-denmark-superliga-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Danish_Superliga"
+  ],
+  "notes": "R-246: Superliga  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Herfolge BK 33-16-8-9 52:49 56; 2. Brondby IF 33-15-9-9 56:37 54; 3. AB Copenhagen 33-14-10-9 52:35 52; 4. Viborg FF 33-15-7-11 56:50 52; 5. Aalborg BK 33-12-13-8 57:40 49; 6. Silkeborg IF 33-13-10-10 49:33 49; 7. Lyngby FC 33-14-5-14 51:55 47; 8. FC Kobenhavn 33-12-8-13 44:37 44; 9. Odense BK 33-11-10-12 42:44 43; 10. Aarhus GF 33-9-9-15 36:55 36; 11. Vejle BK 33-7-11-15 38:68 32; 12. Esbjerg fB 33-8-4-21 40:70 28. Champions Herfolge BK; Vejle BK and Esbjerg fB relegated; top scorer Peter Lassen 16 goals (Silkeborg IF). 12 clubs, 33 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0613-denmark-superliga-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-13",
+  "effective": "2001-06-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0613-denmark-superliga-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Danish_Superliga"
+  ],
+  "notes": "R-246: Superliga  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. FC Kobenhavn 33-17-12-4 55:27 63; 2. Brondby IF 33-17-7-9 71:42 58; 3. Silkeborg IF 33-15-11-7 49:36 56; 4. FC Midtjylland 33-14-11-8 54:43 53; 5. Aalborg BK 33-13-10-10 51:49 49; 6. Viborg FF 33-13-7-13 52:42 46; 7. Odense BK 33-13-7-13 49:45 46; 8. Aarhus GF 33-13-5-15 54:58 44; 9. Lyngby BK 33-12-8-13 40:53 44; 10. AB Copenhagen 33-8-15-10 43:41 39; 11. Herfolge BK 33-7-9-17 41:65 30; 12. Haderslev FK/HFK Sonderjylland 33-1-8-24 30:88 11. Champions FC Kobenhavn; Herfolge BK and HFK Sonderjylland relegated; top scorer Peter Graulund 21 goals (Brondby IF). 12 clubs, 33 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0516-denmark-superliga-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-16",
+  "effective": "2002-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0516-denmark-superliga-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Danish_Superliga"
+  ],
+  "notes": "R-246: Superliga  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Brondby IF 33-20-9-4 74:28 69; 2. FC Kobenhavn 33-20-9-4 62:25 69; 3. FC Midtjylland 33-16-9-8 47:27 57; 4. Aalborg BK 33-16-6-11 52:45 54; 5. AB Copenhagen 33-13-11-9 48:38 50; 6. Odense BK 33-13-10-10 56:51 49; 7. Esbjerg fB 33-13-6-14 42:44 45; 8. Viborg FF 33-10-11-12 46:45 41; 9. Silkeborg IF 33-8-8-17 41:50 32; 10. Aarhus GF 33-7-10-16 42:56 31; 11. Vejle BK 33-6-10-17 38:72 28; 12. Lyngby BK 33-2-9-22 25:92 15. Champions Brondby IF (69 points level with FC Kobenhavn, as printed); Vejle BK and Lyngby BK relegated; top scorer Peter Madsen 22 goals (Brondby IF). 12 clubs, 33 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1994-1031-sweden-allsvenskan-1994-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-10-31",
+  "effective": "1994-10-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1031-sweden-allsvenskan-1994-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_Allsvenskan"
+  ],
+  "notes": "R-246: Allsvenskan  1994 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. IFK Goteborg 26-16-6-4 54:28 54; 2. Orebro SK 26-15-7-4 62:30 52; 3. Malmo FF 26-14-7-5 51:33 49; 4. IFK Norrkoping 26-13-8-5 52:22 47; 5. Osters IF 26-13-6-7 48:30 45; 6. AIK 26-11-6-9 42:41 39; 7. Halmstads BK 26-10-8-8 41:39 38; 8. Degerfors IF 26-8-8-10 28:37 32; 9. Helsingborgs IF 26-9-5-12 30:46 32; 10. Trelleborgs FF 26-7-9-10 25:40 30; 11. Vastra Frolunda 26-7-6-13 30:33 27; 12. Hammarby IF 26-5-7-14 28:44 22; 13. Landskrona BoIS 26-4-5-17 22:59 17; 14. BK Hacken 26-2-8-16 27:58 14. Champions IFK Goteborg; Landskrona BoIS and BK Hacken relegated; top scorer Niclas Kindvall 23 goals (IFK Norrkoping). Season end date not printed. Calendar-year season. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-1031-sweden-allsvenskan-1995-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-10-31",
+  "effective": "1995-10-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1031-sweden-allsvenskan-1995-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Allsvenskan"
+  ],
+  "notes": "R-246: Allsvenskan  1995 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. IFK Goteborg 26-12-10-4 43:20 46 [(C)]; 2. Helsingborgs IF 26-12-6-8 42:36 42; 3. Halmstads BK 26-11-8-7 41:32 41; 4. Malmo FF 26-9-12-5 32:28 39; 5. Orebro SK 26-10-8-8 35:29 38; 6. Djurgardens IF 26-10-8-8 33:33 38; 7. Orgryte IS 26-9-8-9 22:26 35; 8. AIK 26-7-11-8 34:34 32; 9. Degerfors IF 26-7-11-8 32:45 32; 10. Trelleborgs FF 26-7-10-9 32:30 31; 11. Osters IF 26-5-13-8 41:41 28 [(O)]; 12. IFK Norrkoping 26-7-7-12 28:44 28 [(O)]; 13. Hammarby IF 26-6-8-12 33:40 26 [(R)]; 14. Vastra Frolunda 26-5-10-11 35:45 25 [(R)]. Champions IFK Goteborg; Hammarby IF and Vastra Frolunda relegated (Osters IF and IFK Norrkoping marked (O) as printed); top scorer Niklas Skoog 17 goals (Vastra Frolunda). Season end date not printed. Calendar-year season. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-1031-sweden-allsvenskan-1996-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-31",
+  "effective": "1996-10-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1031-sweden-allsvenskan-1996-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_Allsvenskan"
+  ],
+  "notes": "R-246: Allsvenskan  1996 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. IFK Goteborg 26-17-5-4 61:23 56; 2. Malmo FF 26-13-7-6 33:26 46; 3. Helsingborgs IF 26-13-5-8 39:26 44; 4. AIK 26-12-7-7 36:23 43; 5. Orebro SK 26-13-3-10 34:29 42; 6. Osters IF 26-10-6-10 37:39 36; 7. Halmstads BK 26-9-8-9 34:37 35; 8. IFK Norrkoping 26-9-7-10 31:29 34; 9. Degerfors IF 26-9-7-10 34:41 34; 10. Orgryte IS 26-8-7-11 27:30 31; 11. Umea FC 26-8-6-12 35:45 30; 12. Trelleborgs FF 26-9-3-14 33:48 30; 13. Djurgardens IF 26-8-3-15 28:43 27; 14. IK Oddevold 26-5-4-17 20:43 19. Champions IFK Goteborg; Djurgardens IF and IK Oddevold relegated, Umea FC after play-offs (the page says; the play-off ties are not staged); top scorer Andreas Andersson 19 goals (IFK Goteborg). Season end date not printed. Calendar-year season. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-1031-sweden-allsvenskan-1997-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-31",
+  "effective": "1997-10-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1031-sweden-allsvenskan-1997-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Allsvenskan"
+  ],
+  "notes": "R-246: Allsvenskan  1997 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Halmstads BK 26-17-1-8 49:27 52; 2. IFK Goteborg 26-14-7-5 50:32 49; 3. Malmo FF 26-12-10-4 48:28 46; 4. Orebro SK 26-13-7-6 43:34 46; 5. Orgryte IS 26-12-7-7 34:29 43; 6. Helsingborgs IF 26-10-11-5 40:28 41; 7. IF Elfsborg 26-12-5-9 45:35 41; 8. AIK 26-9-10-7 38:26 37; 9. IFK Norrkoping 26-7-7-12 27:36 28; 10. Trelleborgs FF 26-8-4-14 32:48 28; 11. Osters IF 26-4-11-11 28:44 23 [(O)]; 12. Vasteras SK 26-6-5-15 26:49 23 [(R)]; 13. Degerfors IF 26-4-8-14 29:47 20 [(R)]; 14. Panos Ljungskile SK 26-5-5-16 31:57 20 [(R)]. Champions Halmstads BK; Vasteras SK (after play-offs), Degerfors IF and Ljungskile SK relegated; top scorer Mats Lilienberg 14 goals (Halmstads BK; joint with Christer Mattiasson of IF Elfsborg and Dan Sahlin of Orebro SK). Season end date not printed. Calendar-year season. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-1031-sweden-allsvenskan-1998-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-10-31",
+  "effective": "1998-10-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1031-sweden-allsvenskan-1998-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_Allsvenskan"
+  ],
+  "notes": "R-246: Allsvenskan  1998 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. AIK 26-11-13-2 25:15 46; 2. Helsingborgs IF 26-12-8-6 43:28 44; 3. Hammarby IF 26-11-9-6 39:34 42; 4. Halmstads BK 26-12-5-9 42:40 41; 5. Vastra Frolunda 26-10-8-8 29:31 38; 6. Orebro SK 26-10-6-10 35:38 36; 7. IFK Norrkoping 26-9-8-9 43:35 35; 8. IFK Goteborg 26-9-8-9 27:29 35; 9. Malmo FF 26-9-6-11 35:30 33; 10. IF Elfsborg 26-8-9-9 36:33 33; 11. Trelleborgs FF 26-8-8-10 31:35 32; 12. Orgryte IS 26-7-7-12 35:36 28; 13. BK Hacken 26-7-6-13 27:46 27; 14. Osters IF 26-5-7-14 26:43 22. Champions AIK; BK Hacken and Osters IF relegated; top scorer Arild Stavrum 18 goals (Helsingborgs IF). Season end date not printed. Calendar-year season. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-1030-sweden-allsvenskan-1999-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-30",
+  "effective": "1999-10-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1030-sweden-allsvenskan-1999-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Allsvenskan"
+  ],
+  "notes": "R-246: Allsvenskan  1999 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Helsingborgs IF 26-17-3-6 44:24 54 [C]; 2. AIK 26-16-5-5 42:14 53; 3. Halmstads BK 26-14-6-6 43:22 48; 4. Orgryte IS 26-11-10-5 41:23 43; 5. IFK Norrkoping 26-11-6-9 41:36 39; 6. IFK Goteborg 26-11-5-10 27:33 38; 7. Vastra Frolunda 26-9-7-10 30:33 34; 8. Trelleborgs FF 26-9-6-11 39:47 33; 9. IF Elfsborg 26-9-5-12 41:48 32; 10. Hammarby IF 26-8-5-13 32:42 29; 11. Kalmar FF 26-8-4-14 27:41 28 [R (play-offs)]; 12. Orebro SK 26-8-3-15 24:36 27 [O]; 13. Malmo FF 26-7-4-15 30:48 25 [R]; 14. Djurgardens IF 26-5-9-12 27:41 24 [R]. Champions Helsingborgs IF; Kalmar FF (after play-offs), Malmo FF and Djurgardens IF relegated; Orebro SK marked O as printed; top scorer Marcus Allback 15 goals (Orgryte IS). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-1104-sweden-allsvenskan-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-04",
+  "effective": "2000-11-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1104-sweden-allsvenskan-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Allsvenskan"
+  ],
+  "notes": "R-246: Allsvenskan  2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Halmstads BK 26-16-4-6 47:24 52 [(C)]; 2. Helsingborgs IF 26-14-4-8 51:30 46; 3. AIK 26-13-6-7 38:30 45; 4. IFK Goteborg 26-12-8-6 46:33 44; 5. IF Elfsborg 26-13-4-9 43:37 43; 6. Trelleborgs FF 26-10-8-8 30:28 38; 7. Orgryte IS 26-11-4-11 32:32 37; 8. Hammarby IF 26-10-6-10 34:38 36; 9. IFK Norrkoping 26-8-11-7 40:31 35; 10. Orebro SK 26-9-6-11 44:40 33; 11. GIF Sundsvall 26-7-8-11 34:42 29; 12. BK Hacken 26-4-13-9 40:52 25 [(O)]; 13. GAIS 26-4-8-14 26:43 20 [(R)]; 14. Vastra Frolunda 26-3-6-17 17:62 15 [(R)]. Champions Halmstads BK; GAIS and Vastra Frolunda relegated, BK Hacken in the relegation play-offs (O as printed); top scorer Fredrik Berglund 18 goals (IF Elfsborg). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-1027-sweden-allsvenskan-2001-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-27",
+  "effective": "2001-10-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1027-sweden-allsvenskan-2001-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Allsvenskan"
+  ],
+  "notes": "R-246: Allsvenskan  2001 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Hammarby IF 26-14-6-6 45:28 48 [(C)]; 2. Djurgardens IF 26-13-8-5 36:24 47; 3. AIK 26-12-9-5 45:29 45; 4. IFK Goteborg 26-12-8-6 41:31 44; 5. Helsingborgs IF 26-11-9-6 47:29 42; 6. Orgryte IS 26-10-9-7 36:33 39; 7. Halmstads BK 26-10-8-8 50:31 38; 8. Orebro SK 26-8-9-9 48:44 33; 9. Malmo FF 26-9-5-12 39:46 32; 10. IF Elfsborg 26-9-3-14 31:51 30; 11. GIF Sundsvall 26-7-8-11 28:37 29; 12. IFK Norrkoping 26-7-8-11 29:40 29 [(O)]; 13. BK Hacken 26-5-9-12 35:50 24 [(R)]; 14. Trelleborgs FF 26-3-5-18 25:62 14 [(R)]. Champions Hammarby IF (their first title); BK Hacken and Trelleborgs FF relegated, IFK Norrkoping won the relegation play-off (O as printed); top scorer Stefan Selakovic 15 goals (Halmstads BK). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1994-1016-norway-premier-league-tippeligaen-1994-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-10-16",
+  "effective": "1994-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1016-norway-premier-league-tippeligaen-1994-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_Norwegian_Premier_League"
+  ],
+  "notes": "R-246: Premier League (Tippeligaen)  1994 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rosenborg 22-15-4-3 70:23 49 [(C)]; 2. Lillestrom 22-12-5-5 42:23 41; 3. Viking 22-11-6-5 41:26 39; 4. Start 22-9-8-5 42:22 35; 5. Kongsvinger 22-11-2-9 38:35 35; 6. Brann 22-9-4-9 38:46 31; 7. Tromso 22-7-7-8 22:28 28; 8. Ham-Kam 22-7-5-10 34:46 26; 9. VIF Fotball 22-5-7-10 32:40 22; 10. Bodo/Glimt 22-5-7-10 30:46 22; 11. Sogndal 22-6-4-12 19:40 22 [(R)]; 12. Stromsgodset 22-4-3-15 22:55 15 [(R)]. Champions Rosenborg; Sogndal and Stromsgodset relegated; top scorer Harald Martin Brattbakk 17 goals (Rosenborg). 12 clubs, 22 games. Calendar-year season. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-1022-norway-premier-league-tippeligaen-1995-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-10-22",
+  "effective": "1995-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1022-norway-premier-league-tippeligaen-1995-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Norwegian_Premier_League"
+  ],
+  "notes": "R-246: Premier League (Tippeligaen)  1995 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rosenborg 26-19-5-2 78:29 62; 2. Molde 26-14-5-7 60:47 47; 3. Bodo/Glimt 26-12-7-7 65:43 43; 4. Lillestrom 26-11-8-7 50:36 41; 5. Viking 26-12-4-10 55:42 40; 6. Tromso 26-11-5-10 53:42 38; 7. VIF Fotball 26-11-6-9 47:44 37; 8. Start 26-11-1-14 51:52 34; 9. Stabaek 26-9-6-11 36:40 33; 10. Brann 26-9-5-12 40:50 32; 11. Kongsvinger 26-7-8-11 37:54 29; 12. Hodd 26-8-4-14 38:57 28; 13. Ham-Kam 26-8-3-15 33:66 27; 14. Strindheim 26-4-5-17 36:77 17. Champions Rosenborg; Hodd, Ham-Kam and Strindheim relegated; top scorer Harald Martin Brattbakk 26 goals (Rosenborg). 14 clubs, 26 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: VIF Fotball Pts 37 vs 3W+D=39. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-1020-norway-premier-league-tippeligaen-1996-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-20",
+  "effective": "1996-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1020-norway-premier-league-tippeligaen-1996-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_Norwegian_Premier_League"
+  ],
+  "notes": "R-246: Premier League (Tippeligaen)  1996 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rosenborg 26-18-5-3 82:26 59 [(C)]; 2. Lillestrom 26-13-7-6 54:36 46; 3. Viking 26-12-7-7 50:32 43; 4. Brann 26-11-9-6 64:50 42; 5. Tromso 26-11-8-7 46:41 41; 6. Stabaek 26-9-9-8 47:45 36; 7. Kongsvinger 26-9-7-10 38:48 34; 8. Molde 26-9-6-11 45:38 33; 9. Skeid 26-10-2-14 33:59 32; 10. Bodo/Glimt 26-9-4-13 44:49 31; 11. Stromsgodset 26-8-5-13 40:59 29; 12. Moss 26-7-8-11 28:47 29 [(R)]; 13. Valerenga 26-6-10-10 30:40 28 [(R)]; 14. Start 26-5-3-18 37:71 18 [(R)]. Champions Rosenborg; Moss, Start and Valerenga relegated; top scorer Harald Martin Brattbakk 28 goals (Rosenborg). 14 clubs, 26 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: sum GF 638 != sum GA 641. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-1019-norway-premier-league-tippeligaen-1997-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-19",
+  "effective": "1997-10-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1019-norway-premier-league-tippeligaen-1997-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Norwegian_Premier_League"
+  ],
+  "notes": "R-246: Premier League (Tippeligaen)  1997 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rosenborg 26-18-7-1 87:20 61 [(C)]; 2. Brann 26-15-5-6 59:37 50; 3. Stromsgodset 26-14-4-8 58:44 46; 4. Molde 26-13-6-7 47:36 45; 5. Stabaek 26-13-4-9 33:35 43; 6. Kongsvinger 26-11-5-10 43:48 38; 7. Bodo/Glimt 26-10-7-9 39:34 37; 8. Viking 26-8-10-8 42:34 34; 9. Haugesund 26-9-5-12 31:38 32; 10. Lillestrom 26-9-5-12 34:43 32; 11. Sogndal 26-8-5-13 34:56 29; 12. Tromso 26-6-10-10 37:44 28 [(O)]; 13. Lyn 26-4-5-17 28:58 17 [(R)]; 14. Skeid 26-3-4-19 27:72 13 [(R)]. Champions Rosenborg; Lyn and Skeid relegated, Tromso in the relegation play-offs (O as printed); top scorer Sigurd Rushfeldt 25 goals (Rosenborg). 14 clubs, 26 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-1025-norway-premier-league-tippeligaen-1998-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-10-25",
+  "effective": "1998-10-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1025-norway-premier-league-tippeligaen-1998-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_Norwegian_Premier_League"
+  ],
+  "notes": "R-246: Premier League (Tippeligaen)  1998 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rosenborg 26-20-3-3 79:23 63 [(C)]; 2. Molde 26-16-6-4 70:34 54; 3. Stabaek 26-16-5-5 63:29 53; 4. Viking 26-14-4-8 66:44 46; 5. Bodo/Glimt 26-9-9-8 47:47 36; 6. Brann 26-9-8-9 44:39 35; 7. Valerenga 26-10-3-13 44:48 33; 8. Lillestrom 26-9-6-11 41:49 33; 9. Moss 26-10-2-14 36:55 32; 10. Stromsgodset 26-9-5-12 40:61 32; 11. Tromso 26-7-7-12 39:48 28; 12. Kongsvinger 26-7-5-14 35:59 26 [(O)]; 13. Haugesund 26-6-5-15 41:55 23 [(R)]; 14. Sogndal 26-4-4-18 26:80 16 [(R)]. Champions Rosenborg; Sogndal and Haugesund relegated, Kongsvinger in the relegation play-offs (O as printed); top scorer Sigurd Rushfeldt 27 goals (Rosenborg). 14 clubs, 26 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-1024-norway-premier-league-tippeligaen-1999-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-24",
+  "effective": "1999-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1024-norway-premier-league-tippeligaen-1999-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Norwegian_Premier_League"
+  ],
+  "notes": "R-246: Premier League (Tippeligaen)  1999 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rosenborg 26-18-2-6 75:33 56; 2. Molde 26-16-2-8 49:37 50; 3. Brann 26-16-1-9 45:40 49; 4. Lillestrom 26-15-3-8 60:41 48; 5. Stabaek 26-14-4-8 58:49 46; 6. Tromso 26-13-5-8 70:46 44; 7. Odd Grenland 26-12-3-11 42:48 39; 8. Viking 26-11-3-12 51:48 36; 9. Bodo/Glimt 26-10-4-12 52:54 34; 10. Moss 26-9-2-15 39:46 29; 11. Valerenga 26-8-4-14 40:53 28; 12. Stromsgodset 26-7-3-16 46:68 24; 13. Skeid 26-7-2-17 36:75 23; 14. Kongsvinger 26-6-2-18 34:59 20. Champions Rosenborg; Stromsgodset, Skeid and Kongsvinger relegated; top scorer Rune Lange 23 goals (Tromso). 14 clubs, 26 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-1022-norway-premier-league-tippeligaen-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-22",
+  "effective": "2000-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1022-norway-premier-league-tippeligaen-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Norwegian_Premier_League"
+  ],
+  "notes": "R-246: Premier League (Tippeligaen)  2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rosenborg 26-16-6-4 61:26 54; 2. Brann 26-14-5-7 53:40 47; 3. Viking 26-13-6-7 51:39 45; 4. Tromso 26-13-5-8 51:46 44; 5. Stabaek 26-12-6-8 59:33 42; 6. Lillestrom 26-11-7-8 42:29 40; 7. Molde 26-11-7-8 46:47 40; 8. Odd Grenland 26-11-5-10 40:31 38; 9. Moss 26-8-8-10 38:44 32; 10. Bodo/Glimt 26-6-10-10 48:59 28; 11. Bryne 26-7-6-13 32:60 27; 12. Valerenga 26-5-9-12 32:44 24; 13. Start 26-5-6-15 40:66 21; 14. Haugesund 26-5-4-17 33:62 19. Champions Rosenborg; Valerenga, Start and Haugesund relegated; top scorer Thorstein Helstad 18 goals (Brann). 14 clubs, 26 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-1028-norway-premier-league-tippeligaen-2001-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-28",
+  "effective": "2001-10-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1028-norway-premier-league-tippeligaen-2001-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Norwegian_Premier_League"
+  ],
+  "notes": "R-246: Premier League (Tippeligaen)  2001 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rosenborg 26-17-6-3 71:30 57 [(C)]; 2. Lillestrom 26-17-5-4 64:33 56; 3. Viking 26-14-7-5 43:29 49; 4. Stabaek 26-14-3-9 45:39 45; 5. Molde 26-13-5-8 54:41 44; 6. Odd Grenland 26-12-6-8 50:40 42; 7. Brann 26-12-5-9 63:48 41; 8. Sogndal 26-9-5-12 45:61 32; 9. Bodo/Glimt 26-7-8-11 45:47 29; 10. Moss 26-9-2-15 35:48 29; 11. Lyn 26-6-8-12 40:49 26; 12. Bryne 26-6-4-16 33:61 22 [(O)]; 13. Stromsgodset 26-3-10-13 40:73 19 [(R)]; 14. Tromso 26-4-4-18 23:52 16 [(R)]. Champions Rosenborg (56 and 57 points: the champion leads Lillestrom by one); Stromsgodset and Tromso relegated, Bryne in the relegation play-offs (O as printed); top scorers Thorstein Helstad (Brann), Frode Johnsen (Rosenborg) and Clayton Zane (Lillestrom) 17 goals each. 14 clubs, 26 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1994-1130-russia-top-league-1994-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-11-30",
+  "effective": "1994-11-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1130-russia-top-league-1994-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_Russian_Top_League"
+  ],
+  "notes": "R-246: Top League  1994 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 2 points a win by the fit of the numbers): 1. Spartak Moscow 30-21-8-1 73:21 50; 2. Dynamo Moscow 30-13-13-4 55:35 39; 3. Lokomotiv Moscow 30-12-12-6 49:28 36; 4. Rotor Volgograd 30-10-16-4 39:23 36; 5. Spartak Vladikavkaz 30-11-11-8 32:34 33; 6. KAMAZ Naberezhnye Chelny 30-11-9-10 38:38 31; 7. Tekstilshchik Kamyshin 30-12-6-12 32:36 30; 8. Lokomotiv N.N. 30-11-8-11 34:34 30; 9. Zhemchuzhina Sochi 30-8-11-11 44:48 27; 10. CSKA Moscow 30-8-10-12 30:32 26; 11. Torpedo Moscow 30-7-12-11 28:37 26; 12. Dynamo-Gazovik Tyumen 30-7-10-13 24:49 24; 13. Krylia Sovetov Samara 30-6-12-12 30:51 24; 14. Uralmash Yekaterinburg 30-7-9-14 33:49 23; 15. Dynamo Stavropol 30-6-11-13 25:34 23; 16. Lada-Togliatti 30-6-10-14 24:41 22. Champions Spartak Moscow; Dynamo Stavropol and Lada-Togliatti relegated; top scorer Igor Simutenkov 21 goals (Dynamo Moscow, as of 6 November 1994). Calendar-year season; season end date not printed. Table checked in code (W+D+L = P, Pts = 2W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-1130-russia-top-league-1995-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-11-30",
+  "effective": "1995-11-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1130-russia-top-league-1995-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Russian_Top_League"
+  ],
+  "notes": "R-246: Top League  1995 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Spartak-Alania Vladikavkaz 30-22-5-3 63:21 71 [(C)]; 2. Lokomotiv Moscow 30-20-5-5 52:23 65; 3. Spartak Moscow 30-19-6-5 76:26 63; 4. Dynamo Moscow 30-16-8-6 45:29 56; 5. Torpedo Moscow 30-16-7-7 40:30 55; 6. CSKA Moscow 30-16-5-9 56:34 53; 7. Rotor Volgograd 30-11-7-12 62:49 40; 8. Uralmash Yekaterinburg 30-12-3-15 43:47 39; 9. KAMAZ Naberezhnye Chelny 30-10-8-12 34:30 38; 10. Tekstilshchik Kamyshin 30-9-7-14 37:41 34; 11. Chernomorets Novorossiysk 30-10-2-18 32:62 32; 12. Lokomotiv N.N. 30-6-11-13 28:42 29; 13. Rostselmash 30-8-4-18 35:56 28; 14. Zhemchuzhina Sochi 30-8-4-18 36:69 28; 15. Krylia Sovetov Samara 30-6-8-16 34:65 26; 16. Dynamo-Gazovik Tyumen 30-3-6-21 28:77 15 [(R)]. Champions Spartak-Alania Vladikavkaz; Dynamo-Gazovik Tyumen relegated; top scorer Oleg Veretennikov 25 goals (Rotor, as of 26 October 1995). Calendar-year season; season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-1116-russia-top-league-1996-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-16",
+  "effective": "1996-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1116-russia-top-league-1996-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_Russian_Top_League"
+  ],
+  "notes": "R-246: Top League  1996 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Spartak Moscow 34-21-9-4 70:34 72 [(C)]; 2. Alania Vladikavkaz 34-22-6-6 64:35 72; 3. Rotor Volgograd 34-21-7-6 58:27 70; 4. Dynamo Moscow 34-20-7-7 60:35 67; 5. CSKA Moscow 34-20-6-8 58:35 66; 6. Lokomotiv Moscow 34-15-10-9 46:31 55; 7. Baltika Kaliningrad 34-12-10-12 44:35 46; 8. Lokomotiv N.N. 34-13-6-15 39:50 45; 9. Krylia Sovetov Samara 34-12-9-13 31:38 45; 10. Zenit St. Petersburg 34-13-4-17 32:37 43; 11. Rostselmash 34-11-8-15 58:60 41; 12. Torpedo-Luzhniki Moscow 34-10-11-13 42:51 41; 13. Chernomorets Novorossiysk 34-11-6-17 38:51 39; 14. KAMAZ-Chally Naberezhnye Chelny 34-10-6-18 43:57 36; 15. Zhemchuzhina Sochi 34-10-6-18 38:57 36; 16. Uralmash Yekaterinburg 34-8-9-17 38:57 33 [(R)]; 17. Energiya-Tekstilshchik Kamyshin 34-4-12-18 25:48 24 [(R)]; 18. Lada-Togliatti 34-4-6-24 18:64 18 [(R)]. Spartak Moscow and Alania Vladikavkaz level on 72 points; the page says Spartak won a championship play-off 2-1 on 16 November 1996 (champion Spartak Moscow, not staged as a separate match here). Uralmash Yekaterinburg, Energiya-Tekstilshchik Kamyshin and Lada-Togliatti relegated; top scorer Aleksandr Maslov 23 goals (Rostselmash, as of 3 November 1996). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-1130-russia-top-league-1997-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-11-30",
+  "effective": "1997-11-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1130-russia-top-league-1997-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Russian_Top_League"
+  ],
+  "notes": "R-246: Top League  1997 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Spartak Moscow 34-22-7-5 67:30 73 [(C)]; 2. Rotor Volgograd 34-20-8-6 54:27 68; 3. Dynamo Moscow 34-19-11-4 50:20 68; 4. Shinnik Yaroslavl 34-15-10-9 38:35 55; 5. Lokomotiv Moscow 34-15-9-10 47:37 54; 6. Chernomorets Novorossiysk 34-13-14-7 40:26 53; 7. Krylia Sovetov Samara 34-14-7-13 32:30 49; 8. Zenit St. Petersburg 34-13-10-11 28:29 49; 9. Baltika Kaliningrad 34-11-16-7 38:33 49; 10. Alania Vladikavkaz 34-14-4-16 52:42 46; 11. Torpedo Moscow 34-13-6-15 50:46 45; 12. CSKA Moscow 34-11-9-14 31:42 42; 13. Rostselmash 34-9-14-11 34:38 41; 14. Zhemchuzhina Sochi 34-11-7-16 38:51 40; 15. Tyumen 34-9-7-18 28:46 34; 16. Fakel Voronezh 34-7-5-22 25:49 26 [(R)]; 17. Lokomotiv N.N. 34-6-5-23 26:60 23 [(R)]; 18. KAMAZ Naberezhnye Chelny 34-8-3-23 38:75 21 [(R)]. Champions Spartak Moscow; Fakel Voronezh, Lokomotiv N.N. and KAMAZ Naberezhnye Chelny relegated; top scorer Oleg Veretennikov 22 goals (Rotor, as of 9 November 1997). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: KAMAZ Naberezhnye Chelny Pts 21 vs 3W+D=27 (flag: (R)). Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-1130-russia-top-division-1998-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-30",
+  "effective": "1998-11-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1130-russia-top-division-1998-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_Russian_Top_Division"
+  ],
+  "notes": "R-246: Top Division  1998 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Spartak Moscow 30-17-8-5 58:27 59 [(C)]; 2. CSKA Moscow 30-17-5-8 50:22 56; 3. Lokomotiv Moscow 30-16-7-7 45:28 55; 4. Rotor Volgograd 30-12-12-6 52:37 48; 5. Zenit St. Petersburg 30-12-11-7 42:25 47; 6. Rostselmash 30-11-11-8 42:38 44; 7. Uralan Elista 30-12-6-12 39:41 42; 8. Alania Vladikavkaz 30-11-7-12 46:39 40; 9. Dynamo Moscow 30-8-15-7 31:30 39; 10. Chernomorets Novorossiysk 30-9-11-10 38:38 38; 11. Torpedo Moscow 30-9-10-11 38:34 37; 12. Krylia Sovetov Samara 30-9-8-13 25:37 35; 13. Zhemchuzhina Sochi 30-9-8-13 31:48 35; 14. Shinnik Yaroslavl 30-9-8-13 30:40 35; 15. Baltika Kaliningrad 30-7-11-12 32:43 32 [(R)]; 16. Tyumen 30-2-2-26 17:89 8 [(R)]. Champions Spartak Moscow; Baltika Kaliningrad and Tyumen relegated; top scorer Oleg Veretennikov 22 goals (Rotor, as of 30 October 1998). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-1130-russia-top-division-1999-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-30",
+  "effective": "1999-11-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1130-russia-top-division-1999-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Russian_Top_Division"
+  ],
+  "notes": "R-246: Top Division  1999 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Spartak Moscow 30-22-6-2 75:24 72 [(C)]; 2. Lokomotiv Moscow 30-20-5-5 62:30 65; 3. CSKA Moscow 30-15-10-5 56:29 55; 4. Torpedo Moscow 30-13-11-6 38:33 50; 5. Dynamo Moscow 30-12-8-10 44:41 44; 6. Alania Vladikavkaz 30-12-7-11 54:45 43; 7. Rostselmash 30-11-8-11 32:37 41; 8. Zenit St. Petersburg 30-9-12-9 36:34 39; 9. Uralan Elista 30-10-6-14 27:34 36; 10. Saturn 30-8-10-12 30:38 34; 11. Lokomotiv N.N. 30-9-6-15 33:48 33; 12. Krylia Sovetov Samara 30-8-7-15 39:49 31; 13. Rotor Volgograd 30-7-10-13 36:51 31; 14. Chernomorets Novorossiysk 30-7-8-15 30:49 29; 15. Zhemchuzhina Sochi 30-5-11-14 29:55 26 [(R)]; 16. Shinnik Yaroslavl 30-5-9-16 21:45 24 [(R)]. Champions Spartak Moscow; Zhemchuzhina Sochi and Shinnik Yaroslavl relegated; top scorer Georgi Demetradze 21 goals (Alania). Season end date not printed. The summary read the first 100,000 characters of the page. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-1130-russia-top-division-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-30",
+  "effective": "2000-11-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1130-russia-top-division-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Russian_Top_Division"
+  ],
+  "notes": "R-246: Top Division  2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Spartak Moscow 30-23-1-6 69:30 70 [(C)]; 2. Lokomotiv Moscow 30-18-8-4 50:20 62; 3. Torpedo Moscow 30-16-7-7 42:29 55; 4. Anzhi Makhachkala 30-15-7-8 44:31 52; 5. Dynamo Moscow 30-14-8-8 45:35 50; 6. Chernomorets Novorossiysk 30-13-10-7 47:28 49; 7. Zenit St. Petersburg 30-13-8-9 38:26 47; 8. CSKA Moscow 30-12-5-13 45:39 41; 9. Saturn 30-10-10-10 26:29 40; 10. Alania Vladikavkaz 30-10-8-12 34:36 38; 11. Rotor Volgograd 30-8-8-14 35:54 32; 12. Rostselmash 30-6-14-10 24:27 32; 13. Fakel Voronezh 30-6-12-12 25:45 30; 14. Krylia Sovetov Samara 30-8-5-17 25:45 29; 15. Lokomotiv N.N. 30-3-9-18 16:47 18 [(R)]; 16. Uralan Elista 30-2-6-22 17:61 12 [(R)]. Champions Spartak Moscow; Lokomotiv N.N. and Uralan Elista relegated; top scorer Dmitri Loskov 15 goals (Lokomotiv Moscow). Season end date not printed. The summary read the first 100,000 characters of the page. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-1130-russia-top-division-2001-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-11-30",
+  "effective": "2001-11-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1130-russia-top-division-2001-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Russian_Top_Division"
+  ],
+  "notes": "R-246: Top Division  2001 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Spartak Moscow 30-17-9-4 56:30 60 [(C)]; 2. Lokomotiv Moscow 30-16-8-6 53:24 56; 3. Zenit St. Petersburg 30-16-8-6 52:35 56; 4. Torpedo Moscow 30-15-7-8 53:42 52; 5. Krylia Sovetov Samara 30-14-7-9 38:23 49; 6. Saturn 30-13-8-9 45:22 47; 7. CSKA Moscow 30-12-11-7 39:30 47; 8. Sokol Saratov 30-12-5-13 31:42 41; 9. Dynamo Moscow 30-10-8-12 43:51 38; 10. Rotor Volgograd 30-8-8-14 38:42 32; 11. Rostselmash 30-8-8-14 29:43 32; 12. Alania Vladikavkaz 30-8-8-14 31:47 32; 13. Anzhi Makhachkala 30-7-11-12 28:34 32; 14. Torpedo-ZIL Moscow 30-7-10-13 22:35 31; 15. Fakel Voronezh 30-8-4-18 30:53 28 [(R)]; 16. Chernomorets Novorossiysk 30-5-8-17 19:54 23 [(R)]. Champions Spartak Moscow; Fakel Voronezh and Chernomorets Novorossiysk relegated; top scorer Dmitri Vyazmikin 18 goals (Torpedo Moscow). Season end date not printed. The summary read the first 100,000 characters of the page. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0623-ukraine-premier-league-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-23",
+  "effective": "1995-06-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0623-ukraine-premier-league-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Ukrainian_Premier_League"
+  ],
+  "notes": "R-246: Premier League  1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dynamo Kyiv 34-25-8-1 87:24 83 [(C)]; 2. Chornomorets Odesa 34-22-7-5 62:29 73; 3. Dnipro Dnipropetrovsk 34-19-8-7 60:33 65; 4. Shakhtar Donetsk 34-18-8-8 52:29 62; 5. Tavriya Simferopol 34-17-8-9 61:37 59; 6. Kryvbas Kryvyi Rih 34-13-9-12 35:30 48; 7. Torpedo Zaporizhzhia 34-15-3-16 49:49 48; 8. Karpaty Lviv 34-12-9-13 32:36 45; 9. Metalurh Zaporizhzhia 34-11-10-13 47:42 43; 10. Kremin Kremenchuk 34-12-6-16 42:54 42; 11. Prykarpattya Ivano-Frankivsk 34-11-8-15 40:52 41; 12. Nyva Ternopil 34-11-5-18 40:44 38; 13. SC Mykolaiv 34-11-5-18 33:59 38; 14. Nyva Vinnytsia 34-10-7-17 38:51 37; 15. Volyn Lutsk 34-11-3-20 29:58 36; 16. Zorya-MALS Luhansk 34-10-5-19 35:70 35; 17. Temp Shepetivka 34-10-4-20 31:41 34 [(R)]; 18. Veres Rivne 34-8-7-19 28:63 31 [(R)]. Champions Dynamo Kyiv; Temp Shepetivka and Veres Rivne relegated; top scorer Arsen Avakov 21 goals (Torpedo Zaporizhzhia). The summary read the first 100,000 characters of the page. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0617-ukraine-premier-league-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-17",
+  "effective": "1996-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0617-ukraine-premier-league-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Ukrainian_Premier_League"
+  ],
+  "notes": "R-246: Premier League  1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dynamo Kyiv 34-24-7-3 65:17 79; 2. Chornomorets Odesa 34-22-7-5 56:25 73; 3. Dnipro Dnipropetrovsk 34-19-6-9 65:34 63; 4. CSKA-Borysfen Kyiv 34-15-11-8 47:27 56; 5. Metalurh Zaporizhzhia 34-16-4-14 49:42 52; 6. Zirka-NIBAS Kirovohrad 34-14-8-12 37:33 50; 7. Torpedo Zaporizhzhia 34-15-3-16 40:46 48; 8. Karpaty Lviv 34-12-10-12 39:39 46; 9. Kremin Kremenchuk 34-14-4-16 46:56 46; 10. Shakhtar Donetsk 34-13-6-15 44:43 45; 11. Prykarpattya Ivano-Frankivsk 34-12-8-14 49:49 44; 12. Tavriya Simferopol 34-12-8-14 46:46 44; 13. Nyva Ternopil 34-13-3-18 37:42 42; 14. Kryvbas Kryvyi Rih 34-11-9-14 43:52 42; 15. Nyva Vinnytsia 34-11-7-16 28:36 40; 16. SC Mykolaiv 34-10-8-16 37:53 38; 17. Volyn Lutsk 34-9-7-18 34:58 34; 18. Zorya Luhansk 34-4-4-26 16:80 16. Champions Dynamo Kyiv; Volyn Lutsk, Zorya Luhansk and SC Mykolaiv relegated; top scorer Timerlan Huseinov 20 goals (Chornomorets Odesa). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0623-ukraine-premier-league-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-23",
+  "effective": "1997-06-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0623-ukraine-premier-league-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Ukrainian_Premier_League"
+  ],
+  "notes": "R-246: Premier League  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dynamo Kyiv 30-23-4-3 69:20 73 [(C)]; 2. Shakhtar Donetsk 30-19-5-6 72:28 62; 3. Vorskla Poltava 30-17-7-6 50:26 58; 4. Dnipro Dnipropetrovsk 30-14-13-3 48:19 55; 5. Karpaty Lviv 30-15-7-8 36:23 52; 6. Tavriya Simferopol 30-13-5-12 36:46 44; 7. Chornomorets Odesa 30-12-6-12 36:31 42; 8. Metalurh Zaporizhzhia 30-12-5-13 48:44 41; 9. Nyva Ternopil 30-11-6-13 34:37 39; 10. Zirka-NIBAS Kirovohrad 30-11-3-16 31:55 36; 11. CSKA Kyiv 30-9-8-13 33:35 35; 12. Kryvbas Kryvyi Rih 30-9-6-15 24:48 33; 13. Prykarpattya Ivano-Frankivsk 30-8-7-15 33:49 31; 14. Torpedo Zaporizhzhia 30-8-5-17 25:56 29; 15. Kremin Kremenchuk 30-7-3-20 28:57 24 [(R)]; 16. Nyva Vinnytsia 30-4-6-20 19:48 18 [(R)]. Champions Dynamo Kyiv; Nyva Vinnytsia and Kremin Kremenchuk relegated; top scorer Oleh Matviiv 21 goals (Shakhtar Donetsk). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0620-ukraine-premier-league-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-20",
+  "effective": "1998-06-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0620-ukraine-premier-league-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Ukrainian_Premier_League"
+  ],
+  "notes": "R-246: Premier League  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dynamo Kyiv 30-23-3-4 70:15 72; 2. Shakhtar Donetsk 30-20-7-3 61:25 67; 3. Karpaty Lviv 30-16-9-5 36:20 57; 4. Dnipro Dnipropetrovsk 30-17-4-9 47:27 55; 5. Vorskla Poltava 30-15-4-11 41:46 49; 6. Metalurh Donetsk 30-11-7-12 28:27 40; 7. Nyva Ternopil 30-12-4-14 37:39 40; 8. Kryvbas Kryvyi Rih 30-10-9-11 34:33 39; 9. Metalurh Zaporizhzhia 30-10-7-13 40:44 37; 10. Prykarpattya Ivano-Frankivsk 30-8-9-13 33:41 33; 11. Zirka Kirovohrad 30-9-6-15 27:48 33; 12. Metalurh Mariupol 30-8-9-13 27:48 33; 13. CSKA Kyiv 30-9-6-15 30:35 33; 14. Tavriya Simferopol 30-8-9-13 35:41 33; 15. Chornomorets Odesa 30-8-8-14 31:39 32; 16. Torpedo Zaporizhzhia 30-2-7-21 20:69 13. Champions Dynamo Kyiv; Torpedo Zaporizhzhia and Chornomorets Odesa relegated; top scorer Serhii Rebrov 22 goals (Dynamo Kyiv). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0625-ukraine-premier-league-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-25",
+  "effective": "1999-06-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0625-ukraine-premier-league-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Ukrainian_Premier_League"
+  ],
+  "notes": "R-246: Premier League  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dynamo Kyiv 30-23-5-2 75:17 74; 2. Shakhtar Donetsk 30-20-5-5 70:25 65; 3. Kryvbas Kryvyi Rih 30-16-11-3 43:18 59; 4. Karpaty Lviv 30-15-10-5 54:34 55; 5. Metalurh Mariupol 30-14-6-10 35:27 48; 6. Metalist Kharkiv 30-14-5-11 31:32 47; 7. CSKA Kyiv 30-11-10-9 37:35 43; 8. Metalurh Zaporizhzhia 30-12-6-12 46:43 42; 9. Tavriya Simferopol 30-10-7-13 33:39 37; 10. Vorskla Poltava 30-10-5-15 36:43 35; 11. Zirka Kirovohrad 30-9-7-14 31:40 34; 12. Dnipro Dnipropetrovsk 30-9-5-16 28:46 32; 13. Nyva Ternopil 30-8-7-15 29:41 31; 14. Metalurh Donetsk 30-7-7-16 27:51 28; 15. Prykarpattya Ivano-Frankivsk 30-6-6-18 24:59 24; 16. SC Mykolaiv 30-2-6-22 18:67 12. Champions Dynamo Kyiv; SC Mykolaiv relegated; top scorer Andriy Shevchenko 18 goals (Dynamo Kyiv). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0620-ukraine-premier-league-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-20",
+  "effective": "2000-06-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0620-ukraine-premier-league-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Ukrainian_Premier_League"
+  ],
+  "notes": "R-246: Premier League  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dynamo Kyiv 30-27-3-0 85:18 84; 2. Shakhtar Donetsk 30-21-3-6 60:16 66; 3. Kryvbas Kryvyi Rih 30-18-6-6 54:30 60; 4. Vorskla Poltava 30-14-7-9 50:34 49; 5. Metalist Kharkiv 30-12-8-10 41:39 44; 6. Metalurh Zaporizhzhia 30-12-8-10 43:35 44; 7. Metalurh Donetsk 30-11-10-9 39:35 43; 8. Metalurh Mariupol 30-13-3-14 49:48 42; 9. Karpaty Lviv 30-12-4-14 39:38 40; 10. CSKA Kyiv 30-9-8-13 31:36 35; 11. Dnipro Dnipropetrovsk 30-8-9-13 26:52 33; 12. Nyva Ternopil 30-7-10-13 40:57 31; 13. Tavriya Simferopol 30-7-8-15 32:51 29; 14. Prykarpattya Ivano-Frankivsk 30-7-8-15 27:47 29 [(R)]; 15. Chornomorets Odesa 30-6-8-16 20:50 26 [(R)]; 16. Zirka Kirovohrad 30-0-9-21 16:66 9 [(R)]. Champions Dynamo Kyiv; Chornomorets Odesa, Zirka Kirovohrad and Prykarpattya Ivano-Frankivsk relegated; top scorer Maksim Shatskikh 20 goals (Dynamo Kyiv). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0619-ukraine-premier-league-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-19",
+  "effective": "2001-06-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0619-ukraine-premier-league-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Ukrainian_Premier_League"
+  ],
+  "notes": "R-246: Premier League  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dynamo Kyiv 26-20-4-2 58:17 64 [(C)]; 2. Shakhtar Donetsk 26-19-6-1 71:21 63; 3. Dnipro Dnipropetrovsk 26-17-4-5 37:18 55; 4. Metalurh Mariupol 26-13-4-9 35:26 43; 5. Metalurh Donetsk 26-11-9-6 30:24 42; 6. CSKA Kyiv 26-10-10-6 30:23 40; 7. Tavriya Simferopol 26-8-9-9 24:31 33; 8. Metalurh Zaporizhzhia 26-8-8-10 27:31 32; 9. Metalist Kharkiv 26-8-7-11 27:37 31; 10. Karpaty Lviv 26-9-3-14 33:42 30; 11. Kryvbas Kryvyi Rih 26-6-6-14 22:36 24; 12. Vorskla Poltava 26-6-5-15 16:29 23; 13. Stal Alchevsk 26-3-6-17 19:49 15 [(R)]; 14. Nyva Ternopil 26-2-3-21 20:65 9 [(R)]. Champions Dynamo Kyiv; Stal Alchevsk and Nyva Ternopil relegated; top scorer Andriy Vorobei 21 goals (Shakhtar Donetsk). 14 clubs, 26 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0630-ukraine-premier-league-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-06-30",
+  "effective": "2002-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0630-ukraine-premier-league-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Ukrainian_Premier_League"
+  ],
+  "notes": "R-246: Premier League  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Shakhtar Donetsk 26-20-6-0 49:10 66; 2. Dynamo Kyiv 26-20-5-1 62:9 65; 3. Metalurh Donetsk 26-12-6-8 38:28 42; 4. Metalurh Zaporizhzhia 26-11-7-8 25:22 40; 5. Metalist Kharkiv 26-11-7-8 35:36 40; 6. Dnipro Dnipropetrovsk 26-11-7-8 30:20 40; 7. Tavriya Simferopol 26-8-6-12 27:36 30; 8. Karpaty Lviv 26-7-8-11 19:31 29; 9. Kryvbas Kryvyi Rih 26-6-10-10 28:40 28; 10. Illichivets Mariupol 26-6-8-12 29:42 26; 11. Vorskla Poltava 26-6-7-13 19:33 25; 12. Arsenal Kyiv 26-6-5-15 18:28 23; 13. Polihraftekhnika 26-5-8-13 21:39 23; 14. Zakarpattia Uzhhorod 26-5-6-15 23:49 21 [(R)]. Champions Shakhtar Donetsk (first title; 66 points to Dynamo Kyiv 65); Zakarpattia Uzhhorod relegated; top scorer Serhiy Shyshchenko 12 goals (Metalurh Donetsk). 14 clubs, 26 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
  }
 ]
