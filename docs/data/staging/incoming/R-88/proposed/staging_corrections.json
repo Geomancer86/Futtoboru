@@ -1,0 +1,4714 @@
+[
+  {
+    "kind": "person",
+    "id": "jack-peddie-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-03-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Peddie"
+    ],
+    "notes": "R-88: Birth 1876-03-03 per https://en.wikipedia.org/wiki/Jack_Peddie."
+  },
+  {
+    "kind": "person",
+    "id": "jack-peddie-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "jack-peddie-1865-2",
+    "field": "notes",
+    "old": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1906-07, 1907-08); full name as printed (single-letter initials dropped). Birth from his Wikipedia page (1876-03-03); identification by club and years, not by name alone.",
+    "new": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1906-07, 1907-08); full name as printed (single-letter initials dropped). Birth from his Wikipedia page (1876-03-03); identification by club and years, not by name alone. R-88: Birth 1876-03-03 per https://en.wikipedia.org/wiki/Jack_Peddie.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Peddie"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-low-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-03-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Low_(footballer,_born_1894)"
+    ],
+    "notes": "R-88: Birth 1894-03-09 per https://en.wikipedia.org/wiki/James_Low_(footballer,_born_1894)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-low-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-low-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1894-03-09 per https://en.wikipedia.org/wiki/James_Low_(footballer,_born_1894).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Low_(footballer,_born_1894)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "willie-wilson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Wilson_(footballer,_born_1894)"
+    ],
+    "notes": "R-88: Birth 1894 per https://en.wikipedia.org/wiki/Willie_Wilson_(footballer,_born_1894) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "willie-wilson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "willie-wilson-1865",
+    "field": "notes",
+    "old": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1912-13, 1913-14); full name as printed (single-letter initials dropped). Birth from his Wikipedia page (1894); identification by club and years, not by name alone.",
+    "new": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1912-13, 1913-14); full name as printed (single-letter initials dropped). Birth from his Wikipedia page (1894); identification by club and years, not by name alone. R-88: Birth 1894 per https://en.wikipedia.org/wiki/Willie_Wilson_(footballer,_born_1894) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Wilson_(footballer,_born_1894)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-anderson-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881)"
+    ],
+    "notes": "R-88: Birth 1881 per https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881) (year only; page names Dunfermline Athletic, Heart of Midlothian, Falkirk)."
+  },
+  {
+    "kind": "person",
+    "id": "john-anderson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-anderson-1865-3",
+    "field": "notes",
+    "old": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: heart-of-midlothian 1901-02, 1902-03, 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): john-anderson-1865.",
+    "new": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: heart-of-midlothian 1901-02, 1902-03, 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): john-anderson-1865. R-88: Birth 1881 per https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881) (year only; page names Dunfermline Athletic, Heart of Midlothian, Falkirk).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-anderson-1865-4",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881)"
+    ],
+    "notes": "R-88: Birth 1881 per https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881) (year only; page names Dunfermline Athletic, Heart of Midlothian, Falkirk)."
+  },
+  {
+    "kind": "person",
+    "id": "john-anderson-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-anderson-1865-4",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1905-06, 1906-07, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1905-06, 1906-07, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1881 per https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881) (year only; page names Dunfermline Athletic, Heart of Midlothian, Falkirk).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "tom-gilchrist-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-12-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885-12-29 per https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer) (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-gilchrist-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "tom-gilchrist-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-12-29 per https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer) (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "tom-gilchrist-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-12-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885-12-29 per https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer) (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-gilchrist-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "tom-gilchrist-1865-2",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (rangers; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (rangers; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-12-29 per https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer) (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-gilchrist-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-12-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885-12-29 per https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer) (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-gilchrist-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-gilchrist-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-12-29 per https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer) (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-gilchrist-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-12-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885-12-29 per https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer) (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-gilchrist-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-gilchrist-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-12-29 per https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer) (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "peter-kerr-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-06-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Kerr_(footballer,_born_1891)"
+    ],
+    "notes": "R-88: Birth 1891-06-20 per https://en.wikipedia.org/wiki/Peter_Kerr_(footballer,_born_1891)."
+  },
+  {
+    "kind": "person",
+    "id": "peter-kerr-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "peter-kerr-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1891-06-20 per https://en.wikipedia.org/wiki/Peter_Kerr_(footballer,_born_1891).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Kerr_(footballer,_born_1891)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-hendren-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-07-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Hendren_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885-07-17 per https://en.wikipedia.org/wiki/James_Hendren_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "james-hendren-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-hendren-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-07-17 per https://en.wikipedia.org/wiki/James_Hendren_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Hendren_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-gordon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-01-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Gordon_(Scottish_footballer)"
+    ],
+    "notes": "R-88: Birth 1886-01-12 per https://en.wikipedia.org/wiki/John_Gordon_(Scottish_footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "john-gordon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-gordon-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886-01-12 per https://en.wikipedia.org/wiki/John_Gordon_(Scottish_footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Gordon_(Scottish_footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-grieve-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Grieve"
+    ],
+    "notes": "R-88: Birth 1887 per https://en.wikipedia.org/wiki/Jock_Grieve (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "john-grieve-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-grieve-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887 per https://en.wikipedia.org/wiki/Jock_Grieve (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Grieve"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "henry-mccann-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henry_McCann"
+    ],
+    "notes": "R-88: Birth 1887 per https://en.wikipedia.org/wiki/Henry_McCann (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "henry-mccann-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "henry-mccann-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887 per https://en.wikipedia.org/wiki/Henry_McCann (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henry_McCann"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "samuel-fleming-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-09-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samuel_Fleming"
+    ],
+    "notes": "R-88: Birth 1891-09-29 per https://en.wikipedia.org/wiki/Samuel_Fleming."
+  },
+  {
+    "kind": "person",
+    "id": "samuel-fleming-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "samuel-fleming-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1891-09-29 per https://en.wikipedia.org/wiki/Samuel_Fleming.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samuel_Fleming"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-findlay-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-01-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Findlay"
+    ],
+    "notes": "R-88: Birth 1881-01-02 per https://en.wikipedia.org/wiki/Tom_Findlay (page names Kilmarnock, Motherwell, Port Glasgow Athletic (Hibernian by category))."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-findlay-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-findlay-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1881-01-02 per https://en.wikipedia.org/wiki/Tom_Findlay (page names Kilmarnock, Motherwell, Port Glasgow Athletic (Hibernian by category)).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Findlay"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-findlay-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-01-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Findlay"
+    ],
+    "notes": "R-88: Birth 1881-01-02 per https://en.wikipedia.org/wiki/Tom_Findlay (page names Kilmarnock, Motherwell, Port Glasgow Athletic)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-findlay-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-findlay-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1881-01-02 per https://en.wikipedia.org/wiki/Tom_Findlay (page names Kilmarnock, Motherwell, Port Glasgow Athletic).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Findlay"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "duncan-ritchie-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-02-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncan_Ritchie_(footballer,_born_1886)"
+    ],
+    "notes": "R-88: Birth 1886-02-17 per https://en.wikipedia.org/wiki/Duncan_Ritchie_(footballer,_born_1886)."
+  },
+  {
+    "kind": "person",
+    "id": "duncan-ritchie-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "duncan-ritchie-1865-2",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (hibernian; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (hibernian; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886-02-17 per https://en.wikipedia.org/wiki/Duncan_Ritchie_(footballer,_born_1886).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncan_Ritchie_(footballer,_born_1886)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-rollo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Rollo_(footballer)"
+    ],
+    "notes": "R-88: Birth 1887 per https://en.wikipedia.org/wiki/Robert_Rollo_(footballer) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-rollo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-rollo-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (hibernian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (hibernian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887 per https://en.wikipedia.org/wiki/Robert_Rollo_(footballer) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Rollo_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "matthew-paterson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-03-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Paterson_(footballer,_born_1888)"
+    ],
+    "notes": "R-88: Birth 1888-03-19 per https://en.wikipedia.org/wiki/Matt_Paterson_(footballer,_born_1888)."
+  },
+  {
+    "kind": "person",
+    "id": "matthew-paterson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "matthew-paterson-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1909-10, 1910-11, 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1909-10, 1910-11, 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-03-19 per https://en.wikipedia.org/wiki/Matt_Paterson_(footballer,_born_1888).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Paterson_(footballer,_born_1888)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-wilson-1865-4",
+    "field": "born",
+    "old": "1865",
+    "new": "1890",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Wilson_(Hibernian_footballer)"
+    ],
+    "notes": "R-88: Birth 1890 per https://en.wikipedia.org/wiki/Bobby_Wilson_(Hibernian_footballer) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-wilson-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-wilson-1865-4",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (hibernian; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (hibernian; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1890 per https://en.wikipedia.org/wiki/Bobby_Wilson_(Hibernian_footballer) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Wilson_(Hibernian_footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "bobby-templeton-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1894",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1894)"
+    ],
+    "notes": "R-88: Birth 1894 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1894) (year only; Hibernian only on the page)."
+  },
+  {
+    "kind": "person",
+    "id": "bobby-templeton-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "bobby-templeton-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1894 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1894) (year only; Hibernian only on the page).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1894)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-morton-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-08-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Morton_(footballer,_born_1885)"
+    ],
+    "notes": "R-88: Birth 1885-08-22 per https://en.wikipedia.org/wiki/James_Morton_(footballer,_born_1885)."
+  },
+  {
+    "kind": "person",
+    "id": "james-morton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-morton-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-08-22 per https://en.wikipedia.org/wiki/James_Morton_(footballer,_born_1885).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Morton_(footballer,_born_1885)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-allan-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Allan_(footballer,_born_1880)"
+    ],
+    "notes": "R-88: Birth 1880 per https://en.wikipedia.org/wiki/William_Allan_(footballer,_born_1880) (year only; page names East Stirlingshire, Falkirk, Hibernian)."
+  },
+  {
+    "kind": "person",
+    "id": "william-allan-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-allan-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1909-10, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (hibernian; 1909-10, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880 per https://en.wikipedia.org/wiki/William_Allan_(footballer,_born_1880) (year only; page names East Stirlingshire, Falkirk, Hibernian).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Allan_(footballer,_born_1880)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-allan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Allan_(footballer,_born_1880)"
+    ],
+    "notes": "R-88: Birth 1880 per https://en.wikipedia.org/wiki/William_Allan_(footballer,_born_1880) (year only; page names East Stirlingshire, Falkirk, Hibernian)."
+  },
+  {
+    "kind": "person",
+    "id": "william-allan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-allan-1865",
+    "field": "notes",
+    "old": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: falkirk 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): bill-allan-1865.",
+    "new": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: falkirk 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): bill-allan-1865. R-88: Birth 1880 per https://en.wikipedia.org/wiki/William_Allan_(footballer,_born_1880) (year only; page names East Stirlingshire, Falkirk, Hibernian).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Allan_(footballer,_born_1880)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-quinn-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-07-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Quinn_(footballer,_born_1878)"
+    ],
+    "notes": "R-88: Birth 1878-07-08 per https://en.wikipedia.org/wiki/Jimmy_Quinn_(footballer,_born_1878)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-quinn-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-quinn-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1905-06, 1906-07, 1907-08, 1908-09, 1910-11, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1905-06, 1906-07, 1907-08, 1908-09, 1910-11, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1878-07-08 per https://en.wikipedia.org/wiki/Jimmy_Quinn_(footballer,_born_1878).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Quinn_(footballer,_born_1878)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "davie-adams-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-05-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davey_Adams"
+    ],
+    "notes": "R-88: Birth 1883-05-14 per https://en.wikipedia.org/wiki/Davey_Adams."
+  },
+  {
+    "kind": "person",
+    "id": "davie-adams-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "davie-adams-1865",
+    "field": "notes",
+    "old": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: celtic 1902-03, 1903-04.",
+    "new": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: celtic 1902-03, 1903-04. R-88: Birth 1883-05-14 per https://en.wikipedia.org/wiki/Davey_Adams.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davey_Adams"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "alec-mcnair-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-12-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_McNair"
+    ],
+    "notes": "R-88: Birth 1882-12-24 per https://en.wikipedia.org/wiki/Alec_McNair."
+  },
+  {
+    "kind": "person",
+    "id": "alec-mcnair-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "alec-mcnair-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1906-07, 1907-08, 1908-09, 1909-10, 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1906-07, 1907-08, 1908-09, 1909-10, 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1882-12-24 per https://en.wikipedia.org/wiki/Alec_McNair.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_McNair"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "willie-kivlichan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-03-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Kivlichan"
+    ],
+    "notes": "R-88: Birth 1886-03-11 per https://en.wikipedia.org/wiki/Willie_Kivlichan (page names Rangers, Celtic)."
+  },
+  {
+    "kind": "person",
+    "id": "willie-kivlichan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "willie-kivlichan-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1907-08, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. Merged duplicate william-kivlichan-1865. R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1907-08, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. Merged duplicate william-kivlichan-1865. R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886-03-11 per https://en.wikipedia.org/wiki/Willie_Kivlichan (page names Rangers, Celtic).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Kivlichan"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-browning-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-11-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Browning_(footballer,_born_1888)"
+    ],
+    "notes": "R-88: Birth 1888-11-29 per https://en.wikipedia.org/wiki/John_Browning_(footballer,_born_1888)."
+  },
+  {
+    "kind": "person",
+    "id": "john-browning-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-browning-1865",
+    "field": "notes",
+    "old": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Celtic. Clubs named in the cap sources: Celtic. No birth year found, 1865 is a placeholder (Burnley precedent). R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Celtic. Clubs named in the cap sources: Celtic. No birth year found, 1865 is a placeholder (Burnley precedent). R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-11-29 per https://en.wikipedia.org/wiki/John_Browning_(footballer,_born_1888).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Browning_(footballer,_born_1888)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "charles-shaw-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-09-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Shaw_(footballer,_born_1885)"
+    ],
+    "notes": "R-88: Birth 1885-09-21 per https://en.wikipedia.org/wiki/Charlie_Shaw_(footballer,_born_1885)."
+  },
+  {
+    "kind": "person",
+    "id": "charles-shaw-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "charles-shaw-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-09-21 per https://en.wikipedia.org/wiki/Charlie_Shaw_(footballer,_born_1885).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Shaw_(footballer,_born_1885)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-mccoll-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-12-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_McColl_(footballer,_born_1892)"
+    ],
+    "notes": "R-88: Birth 1892-12-14 per https://en.wikipedia.org/wiki/Jimmy_McColl_(footballer,_born_1892)."
+  },
+  {
+    "kind": "person",
+    "id": "james-mccoll-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-mccoll-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1892-12-14 per https://en.wikipedia.org/wiki/Jimmy_McColl_(footballer,_born_1892).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_McColl_(footballer,_born_1892)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "edward-garry-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-03-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Garry"
+    ],
+    "notes": "R-88: Birth 1885-03-07 per https://en.wikipedia.org/wiki/Ted_Garry."
+  },
+  {
+    "kind": "person",
+    "id": "edward-garry-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "edward-garry-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (celtic; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (celtic; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-03-07 per https://en.wikipedia.org/wiki/Ted_Garry.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Garry"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "donald-mcleod-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-05-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_McLeod_(footballer)"
+    ],
+    "notes": "R-88: Birth 1882-05-28 per https://en.wikipedia.org/wiki/Donald_McLeod_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "donald-mcleod-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "donald-mcleod-1865",
+    "field": "notes",
+    "old": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: celtic 1902-03, 1903-04. | R-67: Scotland caps in the Home Championship 1900-01 to 1905-06 (4): 18 Mar 1905 v Ireland (Celtic Park, Glasgow) for Celtic; 3 Mar 1906 v Wales (Tynecastle Park, Edinburgh) for Celtic; 17 Mar 1906 v Ireland (Dalymount Park, Dublin) for Celtic; 7 Apr 1906 v England (Hampden Park, Glasgow) for Celtic.",
+    "new": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: celtic 1902-03, 1903-04. | R-67: Scotland caps in the Home Championship 1900-01 to 1905-06 (4): 18 Mar 1905 v Ireland (Celtic Park, Glasgow) for Celtic; 3 Mar 1906 v Wales (Tynecastle Park, Edinburgh) for Celtic; 17 Mar 1906 v Ireland (Dalymount Park, Dublin) for Celtic; 7 Apr 1906 v England (Hampden Park, Glasgow) for Celtic. R-88: Birth 1882-05-28 per https://en.wikipedia.org/wiki/Donald_McLeod_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_McLeod_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-mcatee-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-07-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_McAtee"
+    ],
+    "notes": "R-88: Birth 1888-07-02 per https://en.wikipedia.org/wiki/Andrew_McAtee."
+  },
+  {
+    "kind": "person",
+    "id": "andrew-mcatee-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-mcatee-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-07-02 per https://en.wikipedia.org/wiki/Andrew_McAtee.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_McAtee"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "peter-johnstone-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-12-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Johnstone_(footballer)"
+    ],
+    "notes": "R-88: Birth 1887-12-30 per https://en.wikipedia.org/wiki/Peter_Johnstone_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "peter-johnstone-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "peter-johnstone-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1909-10, 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1909-10, 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-12-30 per https://en.wikipedia.org/wiki/Peter_Johnstone_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Johnstone_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-munro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-03-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dan_Munro"
+    ],
+    "notes": "R-88: Birth 1887-03-02 per https://en.wikipedia.org/wiki/Dan_Munro."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-munro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-munro-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-03-02 per https://en.wikipedia.org/wiki/Dan_Munro.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dan_Munro"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "david-hamilton-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-01-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Hamilton"
+    ],
+    "notes": "R-88: Birth 1882-01-31 per https://en.wikipedia.org/wiki/Davie_Hamilton."
+  },
+  {
+    "kind": "person",
+    "id": "david-hamilton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "david-hamilton-1865-2",
+    "field": "notes",
+    "old": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: celtic 1901-02, 1902-03, 1903-04.",
+    "new": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: celtic 1901-02, 1902-03, 1903-04. R-88: Birth 1882-01-31 per https://en.wikipedia.org/wiki/Davie_Hamilton.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Hamilton"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-mcateer-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-03-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McAteer"
+    ],
+    "notes": "R-88: Birth 1876-03-30 per https://en.wikipedia.org/wiki/Tom_McAteer (page names Bolton, Dundee, Clyde, Celtic)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-mcateer-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-mcateer-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1876-03-30 per https://en.wikipedia.org/wiki/Tom_McAteer (page names Bolton, Dundee, Clyde, Celtic).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McAteer"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-mcmaster-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-01-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McMaster_(footballer,_born_1893)"
+    ],
+    "notes": "R-88: Birth 1893-01-04 per https://en.wikipedia.org/wiki/John_McMaster_(footballer,_born_1893)."
+  },
+  {
+    "kind": "person",
+    "id": "john-mcmaster-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-mcmaster-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1893-01-04 per https://en.wikipedia.org/wiki/John_McMaster_(footballer,_born_1893).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McMaster_(footballer,_born_1893)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-donaldson-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-11-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Donaldson_(Scottish_footballer)"
+    ],
+    "notes": "R-88: Birth 1886-11-08 per https://en.wikipedia.org/wiki/Andrew_Donaldson_(Scottish_footballer) (page names Motherwell, Airdrieonians, Celtic, Third Lanark)."
+  },
+  {
+    "kind": "person",
+    "id": "andrew-donaldson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-donaldson-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886-11-08 per https://en.wikipedia.org/wiki/Andrew_Donaldson_(Scottish_footballer) (page names Motherwell, Airdrieonians, Celtic, Third Lanark).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Donaldson_(Scottish_footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-donaldson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-11-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Donaldson_(Scottish_footballer)"
+    ],
+    "notes": "R-88: Birth 1886-11-08 per https://en.wikipedia.org/wiki/Andrew_Donaldson_(Scottish_footballer) (page names Motherwell, Airdrieonians, Celtic, Third Lanark)."
+  },
+  {
+    "kind": "person",
+    "id": "andrew-donaldson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-donaldson-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886-11-08 per https://en.wikipedia.org/wiki/Andrew_Donaldson_(Scottish_footballer) (page names Motherwell, Airdrieonians, Celtic, Third Lanark).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Donaldson_(Scottish_footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-black-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-09-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Black_(footballer)"
+    ],
+    "notes": "R-88: Birth 1882-09-05 per https://en.wikipedia.org/wiki/William_Black_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "william-black-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-black-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1882-09-05 per https://en.wikipedia.org/wiki/William_Black_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Black_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-weir-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-08-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Weir_(footballer,_born_1887)"
+    ],
+    "notes": "R-88: Birth 1887-08-23 per https://en.wikipedia.org/wiki/Jimmy_Weir_(footballer,_born_1887)."
+  },
+  {
+    "kind": "person",
+    "id": "james-weir-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-weir-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1908-09, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1908-09, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-08-23 per https://en.wikipedia.org/wiki/Jimmy_Weir_(footballer,_born_1887).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Weir_(footballer,_born_1887)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-young-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-01-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Young_(footballer,_born_1882)"
+    ],
+    "notes": "R-88: Birth 1882-01-10 per https://en.wikipedia.org/wiki/James_Young_(footballer,_born_1882)."
+  },
+  {
+    "kind": "person",
+    "id": "james-young-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-young-1865-3",
+    "field": "notes",
+    "old": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: celtic 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): james-young-1865. | R-67: Scotland caps in the Home Championship 1900-01 to 1905-06 (1): 17 Mar 1906 v Ireland (Dalymount Park, Dublin) for Celtic.",
+    "new": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: celtic 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): james-young-1865. | R-67: Scotland caps in the Home Championship 1900-01 to 1905-06 (1): 17 Mar 1906 v Ireland (Dalymount Park, Dublin) for Celtic. R-88: Birth 1882-01-10 per https://en.wikipedia.org/wiki/James_Young_(footballer,_born_1882).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Young_(footballer,_born_1882)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "patrick-travers-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-05-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddy_Travers"
+    ],
+    "notes": "R-88: Birth 1883-05-28 per https://en.wikipedia.org/wiki/Paddy_Travers (page names Barnsley, Clyde (Celtic and Aberdeen by category))."
+  },
+  {
+    "kind": "person",
+    "id": "patrick-travers-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "patrick-travers-1865-3",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (celtic; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (celtic; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1883-05-28 per https://en.wikipedia.org/wiki/Paddy_Travers (page names Barnsley, Clyde (Celtic and Aberdeen by category)).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddy_Travers"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "patrick-travers-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-05-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddy_Travers"
+    ],
+    "notes": "R-88: Birth 1883-05-28 per https://en.wikipedia.org/wiki/Paddy_Travers (page names Barnsley, Clyde (Celtic and Aberdeen by category))."
+  },
+  {
+    "kind": "person",
+    "id": "patrick-travers-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "patrick-travers-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1910-11, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1910-11, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1883-05-28 per https://en.wikipedia.org/wiki/Paddy_Travers (page names Barnsley, Clyde (Celtic and Aberdeen by category)).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddy_Travers"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-templeton-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-03-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-templeton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-templeton-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-templeton-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-03-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-templeton-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-templeton-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880-03-29 per https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880) (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-gordon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-07-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Gordon_(footballer,_born_1888)"
+    ],
+    "notes": "R-88: Birth 1888-07-23 per https://en.wikipedia.org/wiki/Jimmy_Gordon_(footballer,_born_1888)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-gordon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-gordon-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1907-08, 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1907-08, 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-07-23 per https://en.wikipedia.org/wiki/Jimmy_Gordon_(footballer,_born_1888).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Gordon_(footballer,_born_1888)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "george-livingstone-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-05-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Livingstone"
+    ],
+    "notes": "R-88: Birth 1876-05-05 per https://en.wikipedia.org/wiki/George_Livingstone (page names Heart of Midlothian, Celtic, Rangers, Sunderland, Liverpool, Manchester City, Manchester United)."
+  },
+  {
+    "kind": "person",
+    "id": "george-livingstone-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "george-livingstone-1865-3",
+    "field": "notes",
+    "old": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1907-08, 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1907-08, 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1876-05-05 per https://en.wikipedia.org/wiki/George_Livingstone (page names Heart of Midlothian, Celtic, Rangers, Sunderland, Liverpool, Manchester City, Manchester United).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Livingstone"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-may-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-04-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-88: Birth 1878-04-15 per https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878) (page names Abercorn, Derby County, Rangers, Morton)."
+  },
+  {
+    "kind": "person",
+    "id": "john-may-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-may-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1904-05, 1905-06, 1907-08, 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1904-05, 1905-06, 1907-08, 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1878-04-15 per https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878) (page names Abercorn, Derby County, Rangers, Morton).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-bowie-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-07-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Bowie_(footballer)"
+    ],
+    "notes": "R-88: Birth 1888-07-09 per https://en.wikipedia.org/wiki/James_Bowie_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "james-bowie-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-bowie-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-07-09 per https://en.wikipedia.org/wiki/James_Bowie_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Bowie_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-galt-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-08-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Galt"
+    ],
+    "notes": "R-88: Birth 1885-08-11 per https://en.wikipedia.org/wiki/Jimmy_Galt."
+  },
+  {
+    "kind": "person",
+    "id": "james-galt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-galt-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1906-07, 1909-10, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1906-07, 1909-10, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-08-11 per https://en.wikipedia.org/wiki/Jimmy_Galt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Galt"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "herbert-lock-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-01-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Lock"
+    ],
+    "notes": "R-88: Birth 1887-01-21 per https://en.wikipedia.org/wiki/Herbert_Lock."
+  },
+  {
+    "kind": "person",
+    "id": "herbert-lock-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "herbert-lock-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1909-10, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1909-10, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-01-21 per https://en.wikipedia.org/wiki/Herbert_Lock.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Lock"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "billy-hogg-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-05-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Hogg"
+    ],
+    "notes": "R-88: Birth 1879-05-29 per https://en.wikipedia.org/wiki/Billy_Hogg."
+  },
+  {
+    "kind": "person",
+    "id": "billy-hogg-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "billy-hogg-1865",
+    "field": "notes",
+    "old": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1909-10, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1909-10, 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1879-05-29 per https://en.wikipedia.org/wiki/Billy_Hogg.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Hogg"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "alec-craig-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-04-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Craig_(footballer)"
+    ],
+    "notes": "R-88: Birth 1886-04-02 per https://en.wikipedia.org/wiki/Alex_Craig_(footballer) (born Ireland per the page; page names Rangers, Greenock Morton)."
+  },
+  {
+    "kind": "person",
+    "id": "alec-craig-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "alec-craig-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886-04-02 per https://en.wikipedia.org/wiki/Alex_Craig_(footballer) (born Ireland per the page; page names Rangers, Greenock Morton).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Craig_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "archie-kyle-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-07-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Kyle"
+    ],
+    "notes": "R-88: Birth 1883-07-13 per https://en.wikipedia.org/wiki/Archie_Kyle (page names Rangers, Blackburn Rovers, Hamilton Academical)."
+  },
+  {
+    "kind": "person",
+    "id": "archie-kyle-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "archie-kyle-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1904-05, 1905-06, 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1904-05, 1905-06, 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1883-07-13 per https://en.wikipedia.org/wiki/Archie_Kyle (page names Rangers, Blackburn Rovers, Hamilton Academical).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Kyle"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "joe-hendry-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Hendry_(footballer)"
+    ],
+    "notes": "R-88: Birth 1886 per https://en.wikipedia.org/wiki/Joe_Hendry_(footballer) (year only; page names Rangers, Morton, Third Lanark)."
+  },
+  {
+    "kind": "person",
+    "id": "joe-hendry-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "joe-hendry-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886 per https://en.wikipedia.org/wiki/Joe_Hendry_(footballer) (year only; page names Rangers, Morton, Third Lanark).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Hendry_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "willie-reid-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-05-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Reid_(footballer,_born_1884)"
+    ],
+    "notes": "R-88: Birth 1884-05-03 per https://en.wikipedia.org/wiki/Willie_Reid_(footballer,_born_1884)."
+  },
+  {
+    "kind": "person",
+    "id": "willie-reid-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "willie-reid-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1909-10, 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1909-10, 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1884-05-03 per https://en.wikipedia.org/wiki/Willie_Reid_(footballer,_born_1884).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Reid_(footballer,_born_1884)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-jackson-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-09-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+    ],
+    "notes": "R-88: Birth 1875-09-15 per https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875) (Rangers by category)."
+  },
+  {
+    "kind": "person",
+    "id": "james-jackson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-jackson-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1875-09-15 per https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875) (Rangers by category).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-steel-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-05-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Steel"
+    ],
+    "notes": "R-88: Birth 1884-05-02 per https://en.wikipedia.org/wiki/Danny_Steel (page names Rangers, Tottenham Hotspur, Third Lanark, Dumbarton, Clapton Orient)."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-steel-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-steel-1865-2",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (rangers; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (rangers; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1884-05-02 per https://en.wikipedia.org/wiki/Danny_Steel (page names Rangers, Tottenham Hotspur, Third Lanark, Dumbarton, Clapton Orient).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Steel"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-stark-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Stark_(footballer)"
+    ],
+    "notes": "R-88: Birth 1880 per https://en.wikipedia.org/wiki/James_Stark_(footballer) (year only; page names Rangers, Chelsea, Morton)."
+  },
+  {
+    "kind": "person",
+    "id": "james-stark-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-stark-1865",
+    "field": "notes",
+    "old": "R-50: named in the printed line-up of the London Hearts match page(s) cited (rangers, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). | R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (2): 15 Mar 1909 v Ireland (Ibrox Park, Glasgow) for Rangers; 3 Apr 1909 v England (The Crystal Palace, London) for Rangers.",
+    "new": "R-50: named in the printed line-up of the London Hearts match page(s) cited (rangers, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). | R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (2): 15 Mar 1909 v Ireland (Ibrox Park, Glasgow) for Rangers; 3 Apr 1909 v England (The Crystal Palace, London) for Rangers. R-88: Birth 1880 per https://en.wikipedia.org/wiki/James_Stark_(footballer) (year only; page names Rangers, Chelsea, Morton).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Stark_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "tom-sinclair-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Sinclair_(footballer)"
+    ],
+    "notes": "R-88: Birth 1880 per https://en.wikipedia.org/wiki/Tom_Sinclair_(footballer) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-sinclair-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "tom-sinclair-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (rangers; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880 per https://en.wikipedia.org/wiki/Tom_Sinclair_(footballer) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Sinclair_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-brownlie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-05-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Brownlie"
+    ],
+    "notes": "R-88: Birth 1885-05-15 per https://en.wikipedia.org/wiki/Jimmy_Brownlie."
+  },
+  {
+    "kind": "person",
+    "id": "james-brownlie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-brownlie-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1906-07, 1907-08, 1909-10, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1906-07, 1907-08, 1909-10, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-05-15 per https://en.wikipedia.org/wiki/Jimmy_Brownlie.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Brownlie"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-kidd-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-08-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kidd_(Scottish_footballer)"
+    ],
+    "notes": "R-88: Birth 1884-08-27 per https://en.wikipedia.org/wiki/Jack_Kidd_(Scottish_footballer) (born Glasgow; page names Third Lanark, Birmingham)."
+  },
+  {
+    "kind": "person",
+    "id": "john-kidd-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-kidd-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1905-06, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1905-06, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1884-08-27 per https://en.wikipedia.org/wiki/Jack_Kidd_(Scottish_footballer) (born Glasgow; page names Third Lanark, Birmingham).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kidd_(Scottish_footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "george-ferguson-lennon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-05-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Lennon_(footballer)"
+    ],
+    "notes": "R-88: Birth 1889-05-24 per https://en.wikipedia.org/wiki/George_Lennon_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "george-ferguson-lennon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "george-ferguson-lennon-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (third-lanark; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (third-lanark; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1889-05-24 per https://en.wikipedia.org/wiki/George_Lennon_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Lennon_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-carmichael-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1885",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Carmichael_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885 per https://en.wikipedia.org/wiki/Robert_Carmichael_(footballer) (year only; page names Sunderland, St Mirren, Oldham Athletic, Third Lanark, Clyde, Dumbarton)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-carmichael-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-carmichael-1865-2",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (third-lanark; 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (third-lanark; 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885 per https://en.wikipedia.org/wiki/Robert_Carmichael_(footballer) (year only; page names Sunderland, St Mirren, Oldham Athletic, Third Lanark, Clyde, Dumbarton).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Carmichael_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-ferguson-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1891",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Ferguson_(footballer,_born_1891)"
+    ],
+    "notes": "R-88: Birth 1891 per https://en.wikipedia.org/wiki/John_Ferguson_(footballer,_born_1891) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "john-ferguson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-ferguson-1865-3",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (third-lanark; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (third-lanark; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1891 per https://en.wikipedia.org/wiki/John_Ferguson_(footballer,_born_1891) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Ferguson_(footballer,_born_1891)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-ferguson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-10-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Ferguson_(footballer,_born_1884)"
+    ],
+    "notes": "R-88: Birth 1884-10-02 per https://en.wikipedia.org/wiki/Robert_Ferguson_(footballer,_born_1884) (page names Liverpool; Third Lanark by category)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-ferguson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-ferguson-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1907-08, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1907-08, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1884-10-02 per https://en.wikipedia.org/wiki/Robert_Ferguson_(footballer,_born_1884) (page names Liverpool; Third Lanark by category).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Ferguson_(footballer,_born_1884)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "harry-washington-mountford-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-05-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Mountford"
+    ],
+    "notes": "R-88: Birth 1884-05-17 per https://en.wikipedia.org/wiki/Harry_Mountford."
+  },
+  {
+    "kind": "person",
+    "id": "harry-washington-mountford-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "harry-washington-mountford-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (third-lanark; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (third-lanark; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1884-05-17 per https://en.wikipedia.org/wiki/Harry_Mountford.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Mountford"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-orr-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-01-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Orr_(footballer)"
+    ],
+    "notes": "R-88: Birth 1891-01-26 per https://en.wikipedia.org/wiki/Robert_Orr_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-orr-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-orr-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1891-01-26 per https://en.wikipedia.org/wiki/Robert_Orr_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Orr_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-richardson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Richardson_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885 per https://en.wikipedia.org/wiki/James_Richardson_(footballer) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "james-richardson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-richardson-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (third-lanark; 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885 per https://en.wikipedia.org/wiki/James_Richardson_(footballer) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Richardson_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-burton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Burton_(footballer)"
+    ],
+    "notes": "R-88: Birth 1884 per https://en.wikipedia.org/wiki/Andy_Burton_(footballer) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "andrew-burton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-burton-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1884 per https://en.wikipedia.org/wiki/Andy_Burton_(footballer) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Burton_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-joyce-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-04-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Joyce"
+    ],
+    "notes": "R-88: Birth 1877-04-08 per https://en.wikipedia.org/wiki/Bill_Joyce (page names Bolton Wanderers, Burton United, Thames Ironworks, West Ham United, Morton, Tottenham Hotspur, Portsmouth, Motherwell)."
+  },
+  {
+    "kind": "person",
+    "id": "william-joyce-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-joyce-1865-2",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (motherwell; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (motherwell; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1877-04-08 per https://en.wikipedia.org/wiki/Bill_Joyce (page names Bolton Wanderers, Burton United, Thames Ironworks, West Ham United, Morton, Tottenham Hotspur, Portsmouth, Motherwell).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Joyce"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "donald-colman-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-08-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Colman"
+    ],
+    "notes": "R-88: Birth 1878-08-14 per https://en.wikipedia.org/wiki/Donald_Colman (page names Aberdeen)."
+  },
+  {
+    "kind": "person",
+    "id": "donald-colman-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "donald-colman-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1878-08-14 per https://en.wikipedia.org/wiki/Donald_Colman (page names Aberdeen).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Colman"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "donald-colman-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-08-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Colman"
+    ],
+    "notes": "R-88: Birth 1878-08-14 per https://en.wikipedia.org/wiki/Donald_Colman (page names Aberdeen)."
+  },
+  {
+    "kind": "person",
+    "id": "donald-colman-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "donald-colman-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1909-10, 1910-11, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1909-10, 1910-11, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1878-08-14 per https://en.wikipedia.org/wiki/Donald_Colman (page names Aberdeen).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Colman"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-findlay-1865-4",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-03-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Findlay_(footballer)"
+    ],
+    "notes": "R-88: Birth 1877-03-29 per https://en.wikipedia.org/wiki/Robert_Findlay_(footballer) (page names Kilmarnock, Celtic, Dundee, Motherwell, Hamilton Academical, Port Glasgow Athletic, St Bernard's)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-findlay-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-findlay-1865-4",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (dundee; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (dundee; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1877-03-29 per https://en.wikipedia.org/wiki/Robert_Findlay_(footballer) (page names Kilmarnock, Celtic, Dundee, Motherwell, Hamilton Academical, Port Glasgow Athletic, St Bernard's).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Findlay_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "colin-michael-kenneth-hampton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-09-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Hampton"
+    ],
+    "notes": "R-88: Birth 1888-09-01 per https://en.wikipedia.org/wiki/Colin_Hampton (page names Chelsea, Crystal Palace, Motherwell, Brechin City)."
+  },
+  {
+    "kind": "person",
+    "id": "colin-michael-kenneth-hampton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "colin-michael-kenneth-hampton-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-09-01 per https://en.wikipedia.org/wiki/Colin_Hampton (page names Chelsea, Crystal Palace, Motherwell, Brechin City).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Hampton"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "hugh-mcneil-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_McNeil"
+    ],
+    "notes": "R-88: Birth 1878 per https://en.wikipedia.org/wiki/Hugh_McNeil (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "hugh-mcneil-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "hugh-mcneil-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1904-05, 1906-07, 1907-08, 1908-09, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1904-05, 1906-07, 1907-08, 1908-09, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1878 per https://en.wikipedia.org/wiki/Hugh_McNeil (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_McNeil"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-murray-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-03-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1884)"
+    ],
+    "notes": "R-88: Birth 1884-03-14 per https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1884) (page names Sheffield Wednesday, Shettleston, Distillery; Motherwell by category)."
+  },
+  {
+    "kind": "person",
+    "id": "james-murray-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-murray-1865",
+    "field": "notes",
+    "old": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone).",
+    "new": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). R-88: Birth 1884-03-14 per https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1884) (page names Sheffield Wednesday, Shettleston, Distillery; Motherwell by category).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1884)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "george-robertson-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-03-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Robertson_(footballer,_born_1885)"
+    ],
+    "notes": "R-88: Birth 1885-03-07 per https://en.wikipedia.org/wiki/George_Robertson_(footballer,_born_1885) (page names Yoker Athletic, Motherwell, The Wednesday, East Fife)."
+  },
+  {
+    "kind": "person",
+    "id": "george-robertson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "george-robertson-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1906-07, 1907-08, 1908-09, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1906-07, 1907-08, 1908-09, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-03-07 per https://en.wikipedia.org/wiki/George_Robertson_(footballer,_born_1885) (page names Yoker Athletic, Motherwell, The Wednesday, East Fife).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Robertson_(footballer,_born_1885)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-mclean-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McLean_(footballer,_born_1877)"
+    ],
+    "notes": "R-88: Birth 1877 per https://en.wikipedia.org/wiki/John_McLean_(footballer,_born_1877) (year only; Motherwell by category)."
+  },
+  {
+    "kind": "person",
+    "id": "john-mclean-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-mclean-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1877 per https://en.wikipedia.org/wiki/John_McLean_(footballer,_born_1877) (year only; Motherwell by category).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McLean_(footballer,_born_1877)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "frank-mcstay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1890",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francis_McStay"
+    ],
+    "notes": "R-88: Birth 1890 per https://en.wikipedia.org/wiki/Francis_McStay (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "frank-mcstay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "frank-mcstay-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (motherwell; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (motherwell; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1890 per https://en.wikipedia.org/wiki/Francis_McStay (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francis_McStay"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-agnew-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-12-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Agnew_(footballer)"
+    ],
+    "notes": "R-88: Birth 1880-12-30 per https://en.wikipedia.org/wiki/William_Agnew_(footballer) (born Kilmarnock; page names Kilmarnock, Falkirk, Newcastle United, Middlesbrough, Sunderland)."
+  },
+  {
+    "kind": "person",
+    "id": "william-agnew-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-agnew-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880-12-30 per https://en.wikipedia.org/wiki/William_Agnew_(footballer) (born Kilmarnock; page names Kilmarnock, Falkirk, Newcastle United, Middlesbrough, Sunderland).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Agnew_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-anderson-croal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-07-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Croal"
+    ],
+    "notes": "R-88: Birth 1885-07-27 per https://en.wikipedia.org/wiki/Jimmy_Croal (page names Falkirk, Rangers, Chelsea)."
+  },
+  {
+    "kind": "person",
+    "id": "james-anderson-croal-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-anderson-croal-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-07-27 per https://en.wikipedia.org/wiki/Jimmy_Croal (page names Falkirk, Rangers, Chelsea).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Croal"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "michael-gibbons-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1890-02-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mick_Gibbons"
+    ],
+    "notes": "R-88: Birth 1890-02-19 per https://en.wikipedia.org/wiki/Mick_Gibbons."
+  },
+  {
+    "kind": "person",
+    "id": "michael-gibbons-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "michael-gibbons-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1890-02-19 per https://en.wikipedia.org/wiki/Mick_Gibbons.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mick_Gibbons"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-logan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-08-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Logan"
+    ],
+    "notes": "R-88: Birth 1888-08-17 per https://en.wikipedia.org/wiki/Tommy_Logan (page names Falkirk, Chelsea)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-logan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-logan-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1910-11, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-08-17 per https://en.wikipedia.org/wiki/Tommy_Logan (page names Falkirk, Chelsea).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Logan"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "michael-mcculloch-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-04-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_McCulloch"
+    ],
+    "notes": "R-88: Birth 1891-04-26 per https://en.wikipedia.org/wiki/Mike_McCulloch."
+  },
+  {
+    "kind": "person",
+    "id": "michael-mcculloch-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "michael-mcculloch-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (falkirk; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (falkirk; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1891-04-26 per https://en.wikipedia.org/wiki/Mike_McCulloch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_McCulloch"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-kay-mctavish-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-06-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
+    ],
+    "notes": "R-88: Birth 1885-06-07 per https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885) (page names Falkirk, Oldham Athletic, Tottenham Hotspur, Newcastle United, Partick Thistle)."
+  },
+  {
+    "kind": "person",
+    "id": "john-kay-mctavish-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-kay-mctavish-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1905-06, 1906-07, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1905-06, 1906-07, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-06-07 per https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885) (page names Falkirk, Oldham Athletic, Tottenham Hotspur, Newcastle United, Partick Thistle).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-arthur-mcnaught-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McNaught"
+    ],
+    "notes": "R-88: Birth 1892 per https://en.wikipedia.org/wiki/Johnny_McNaught (year only; page names Falkirk, Kilmarnock)."
+  },
+  {
+    "kind": "person",
+    "id": "john-arthur-mcnaught-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-arthur-mcnaught-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1892 per https://en.wikipedia.org/wiki/Johnny_McNaught (year only; page names Falkirk, Kilmarnock).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McNaught"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-abbie-orrock-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-05-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Orrock"
+    ],
+    "notes": "R-88: Birth 1885-05-25 per https://en.wikipedia.org/wiki/Robert_Orrock."
+  },
+  {
+    "kind": "person",
+    "id": "robert-abbie-orrock-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-abbie-orrock-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1910-11, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1910-11, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-05-25 per https://en.wikipedia.org/wiki/Robert_Orrock.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Orrock"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "frank-reilly-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1894-05-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Reilly_(footballer)"
+    ],
+    "notes": "R-88: Birth 1894-05-26 per https://en.wikipedia.org/wiki/Frank_Reilly_(footballer) (page names Blackburn Rovers, Falkirk)."
+  },
+  {
+    "kind": "person",
+    "id": "frank-reilly-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "frank-reilly-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1894-05-26 per https://en.wikipedia.org/wiki/Frank_Reilly_(footballer) (page names Blackburn Rovers, Falkirk).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Reilly_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-robertson-1865-5",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-03-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Robertson_(footballer,_born_1885)"
+    ],
+    "notes": "R-88: Birth 1885-03-15 per https://en.wikipedia.org/wiki/Jimmy_Robertson_(footballer,_born_1885) (page names Blackburn Rovers, Vale of Leven, Falkirk, Dumbarton, Brighton & Hove Albion)."
+  },
+  {
+    "kind": "person",
+    "id": "james-robertson-1865-5",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-robertson-1865-5",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-03-15 per https://en.wikipedia.org/wiki/Jimmy_Robertson_(footballer,_born_1885) (page names Blackburn Rovers, Vale of Leven, Falkirk, Dumbarton, Brighton & Hove Albion).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Robertson_(footballer,_born_1885)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-sharp-1865-5",
+    "field": "born",
+    "old": "1865",
+    "new": "1894",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Sharp_(footballer,_born_1894)"
+    ],
+    "notes": "R-88: Birth 1894 per https://en.wikipedia.org/wiki/James_Sharp_(footballer,_born_1894) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "james-sharp-1865-5",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-sharp-1865-5",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1894 per https://en.wikipedia.org/wiki/James_Sharp_(footballer,_born_1894) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Sharp_(footballer,_born_1894)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-morrison-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-01-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Morrison_(footballer,_born_1889)"
+    ],
+    "notes": "R-88: Birth 1889-01-26 per https://en.wikipedia.org/wiki/John_Morrison_(footballer,_born_1889) (page names Falkirk, Third Lanark, St Mirren, Airdrieonians)."
+  },
+  {
+    "kind": "person",
+    "id": "john-morrison-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-morrison-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1910-11, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1910-11, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1889-01-26 per https://en.wikipedia.org/wiki/John_Morrison_(footballer,_born_1889) (page names Falkirk, Third Lanark, St Mirren, Airdrieonians).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Morrison_(footballer,_born_1889)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-davidson-1865-5",
+    "field": "born",
+    "old": "1865",
+    "new": "1883",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Davidson_(Scottish_footballer)"
+    ],
+    "notes": "R-88: Birth 1883 per https://en.wikipedia.org/wiki/William_Davidson_(Scottish_footballer) (page gives c. 1883; names Queen's Park, Falkirk, Airdrieonians, St Mirren, Middlesbrough, Everton)."
+  },
+  {
+    "kind": "person",
+    "id": "william-davidson-1865-5",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-davidson-1865-5",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1883 per https://en.wikipedia.org/wiki/William_Davidson_(Scottish_footballer) (page gives c. 1883; names Queen's Park, Falkirk, Airdrieonians, St Mirren, Middlesbrough, Everton).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Davidson_(Scottish_footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-raisbeck-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-12-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Raisbeck"
+    ],
+    "notes": "R-88: Birth 1875-12-22 per https://en.wikipedia.org/wiki/Bill_Raisbeck."
+  },
+  {
+    "kind": "person",
+    "id": "william-raisbeck-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-raisbeck-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (falkirk; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (falkirk; 1906-07); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1875-12-22 per https://en.wikipedia.org/wiki/Bill_Raisbeck.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Raisbeck"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-gordon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-01-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dan_Gordon_(Scottish_footballer)"
+    ],
+    "notes": "R-88: Birth 1881-01-07 per https://en.wikipedia.org/wiki/Dan_Gordon_(Scottish_footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-gordon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-gordon-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (falkirk; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1881-01-07 per https://en.wikipedia.org/wiki/Dan_Gordon_(Scottish_footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dan_Gordon_(Scottish_footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "wilf-low-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-12-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilf_Low"
+    ],
+    "notes": "R-88: Birth 1884-12-08 per https://en.wikipedia.org/wiki/Wilf_Low (page names Aberdeen, Newcastle United)."
+  },
+  {
+    "kind": "person",
+    "id": "wilf-low-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "wilf-low-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1904-05, 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1904-05, 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1884-12-08 per https://en.wikipedia.org/wiki/Wilf_Low (page names Aberdeen, Newcastle United).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilf_Low"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "charles-ohagan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-07-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_O'Hagan"
+    ],
+    "notes": "R-88: Birth 1881-07-28 per https://en.wikipedia.org/wiki/Charles_O'Hagan."
+  },
+  {
+    "kind": "person",
+    "id": "charles-ohagan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "charles-ohagan-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1881-07-28 per https://en.wikipedia.org/wiki/Charles_O'Hagan.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_O'Hagan"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "arthur-king-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-08-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_King_(footballer)"
+    ],
+    "notes": "R-88: Birth 1887-08-06 per https://en.wikipedia.org/wiki/Arthur_King_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "arthur-king-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "arthur-king-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-08-06 per https://en.wikipedia.org/wiki/Arthur_King_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_King_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-soye-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-04-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Soye"
+    ],
+    "notes": "R-88: Birth 1885-04-14 per https://en.wikipedia.org/wiki/Jimmy_Soye."
+  },
+  {
+    "kind": "person",
+    "id": "james-soye-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-soye-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-04-14 per https://en.wikipedia.org/wiki/Jimmy_Soye.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Soye"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "stewart-davidson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-06-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stewart_Davidson"
+    ],
+    "notes": "R-88: Birth 1889-06-01 per https://en.wikipedia.org/wiki/Stewart_Davidson (page names Aberdeen, Middlesbrough)."
+  },
+  {
+    "kind": "person",
+    "id": "stewart-davidson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "stewart-davidson-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1889-06-01 per https://en.wikipedia.org/wiki/Stewart_Davidson (page names Aberdeen, Middlesbrough).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stewart_Davidson"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "alex-halkett-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-09-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Halkett"
+    ],
+    "notes": "R-88: Birth 1881-09-25 per https://en.wikipedia.org/wiki/Alex_Halkett (page names Aberdeen, Dundee, St Johnstone)."
+  },
+  {
+    "kind": "person",
+    "id": "alex-halkett-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "alex-halkett-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1904-05, 1905-06, 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1904-05, 1905-06, 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1881-09-25 per https://en.wikipedia.org/wiki/Alex_Halkett (page names Aberdeen, Dundee, St Johnstone).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Halkett"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-hume-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-08-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Hume_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885-08-17 per https://en.wikipedia.org/wiki/Jock_Hume_(footballer) (page names Aberdeen, Darwen)."
+  },
+  {
+    "kind": "person",
+    "id": "john-hume-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-hume-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1909-10, 1910-11, 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1909-10, 1910-11, 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-08-17 per https://en.wikipedia.org/wiki/Jock_Hume_(footballer) (page names Aberdeen, Darwen).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Hume_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-mcconnell-1865-4",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-11-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McConnell_(footballer,_born_1885)"
+    ],
+    "notes": "R-88: Birth 1885-11-24 per https://en.wikipedia.org/wiki/John_McConnell_(footballer,_born_1885) (page names Ashfield, Motherwell, Airdrie, Liverpool; Aberdeen by category)."
+  },
+  {
+    "kind": "person",
+    "id": "john-mcconnell-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-mcconnell-1865-4",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (aberdeen; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (aberdeen; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-11-24 per https://en.wikipedia.org/wiki/John_McConnell_(footballer,_born_1885) (page names Ashfield, Motherwell, Airdrie, Liverpool; Aberdeen by category).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McConnell_(footballer,_born_1885)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-lennie-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-01-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Lennie"
+    ],
+    "notes": "R-88: Birth 1882-01-26 per https://en.wikipedia.org/wiki/Willie_Lennie (page names Queen's Park, Rangers, Dundee, Fulham, Aberdeen)."
+  },
+  {
+    "kind": "person",
+    "id": "william-lennie-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-lennie-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1905-06, 1906-07, 1907-08, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1905-06, 1906-07, 1907-08, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1882-01-26 per https://en.wikipedia.org/wiki/Willie_Lennie (page names Queen's Park, Rangers, Dundee, Fulham, Aberdeen).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Lennie"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-blackburn-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1885",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Blackburn_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885 per https://en.wikipedia.org/wiki/Robert_Blackburn_(footballer) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-blackburn-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-blackburn-1865-2",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (aberdeen; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (aberdeen; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885 per https://en.wikipedia.org/wiki/Robert_Blackburn_(footballer) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Blackburn_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-greig-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-10-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Greig"
+    ],
+    "notes": "R-88: Birth 1893-10-19 per https://en.wikipedia.org/wiki/Andy_Greig."
+  },
+  {
+    "kind": "person",
+    "id": "andrew-greig-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-greig-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1893-10-19 per https://en.wikipedia.org/wiki/Andy_Greig.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Greig"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-mcintosh-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-05-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McIntosh_(footballer,_born_1886)"
+    ],
+    "notes": "R-88: Birth 1886-05-25 per https://en.wikipedia.org/wiki/James_McIntosh_(footballer,_born_1886) (page names Third Lanark, Aberdeen, Celtic, Hull City, Hearts, Dumbarton)."
+  },
+  {
+    "kind": "person",
+    "id": "james-mcintosh-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-mcintosh-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886-05-25 per https://en.wikipedia.org/wiki/James_McIntosh_(footballer,_born_1886) (page names Third Lanark, Aberdeen, Celtic, Hull City, Hearts, Dumbarton).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McIntosh_(footballer,_born_1886)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-mcaulay-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-11-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McAulay"
+    ],
+    "notes": "R-88: Birth 1879-11-01 per https://en.wikipedia.org/wiki/William_McAulay (page names Aberdeen, Alloa Athletic)."
+  },
+  {
+    "kind": "person",
+    "id": "william-mcaulay-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-mcaulay-1865-2",
+    "field": "notes",
+    "old": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone.",
+    "new": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone. R-88: Birth 1879-11-01 per https://en.wikipedia.org/wiki/William_McAulay (page names Aberdeen, Alloa Athletic).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McAulay"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "david-main-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1888",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Main"
+    ],
+    "notes": "R-88: Birth 1888 per https://en.wikipedia.org/wiki/Davie_Main (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "david-main-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "david-main-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888 per https://en.wikipedia.org/wiki/Davie_Main (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Main"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-strang-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-10-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Strang"
+    ],
+    "notes": "R-88: Birth 1881-10-20 per https://en.wikipedia.org/wiki/Tom_Strang (page names Celtic, Bolton Wanderers, Aberdeen)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-strang-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-strang-1865",
+    "field": "notes",
+    "old": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone.",
+    "new": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone. R-88: Birth 1881-10-20 per https://en.wikipedia.org/wiki/Tom_Strang (page names Celtic, Bolton Wanderers, Aberdeen).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Strang"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "george-wilson-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-04-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Wilson_(footballer,_born_1887)"
+    ],
+    "notes": "R-88: Birth 1887-04-07 per https://en.wikipedia.org/wiki/George_Wilson_(footballer,_born_1887)."
+  },
+  {
+    "kind": "person",
+    "id": "george-wilson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "george-wilson-1865-3",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1909-10, 1910-11, 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1909-10, 1910-11, 1911-12, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-04-07 per https://en.wikipedia.org/wiki/George_Wilson_(footballer,_born_1887).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Wilson_(footballer,_born_1887)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-wood-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Wood_(footballer,_born_1880)"
+    ],
+    "notes": "R-88: Birth 1880 per https://en.wikipedia.org/wiki/John_Wood_(footballer,_born_1880) (year only (1880-1916); page names Manchester City, Plymouth Argyle, Huddersfield Town, Aberdeen)."
+  },
+  {
+    "kind": "person",
+    "id": "john-wood-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-wood-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1880 per https://en.wikipedia.org/wiki/John_Wood_(footballer,_born_1880) (year only (1880-1916); page names Manchester City, Plymouth Argyle, Huddersfield Town, Aberdeen).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Wood_(footballer,_born_1880)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-wyllie-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1884",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Wyllie_(footballer)"
+    ],
+    "notes": "R-88: Birth 1884 per https://en.wikipedia.org/wiki/John_Wyllie_(footballer) (year only (1884-1940))."
+  },
+  {
+    "kind": "person",
+    "id": "john-wyllie-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-wyllie-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1884 per https://en.wikipedia.org/wiki/John_Wyllie_(footballer) (year only (1884-1940)).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Wyllie_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-mcnair-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-04-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McNair_(footballer)"
+    ],
+    "notes": "R-88: Birth 1885-04-29 per https://en.wikipedia.org/wiki/William_McNair_(footballer) (page names Celtic, Tottenham Hotspur, Aberdeen)."
+  },
+  {
+    "kind": "person",
+    "id": "william-mcnair-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-mcnair-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (aberdeen; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (aberdeen; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-04-29 per https://en.wikipedia.org/wiki/William_McNair_(footballer) (page names Celtic, Tottenham Hotspur, Aberdeen).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McNair_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-murray-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-04-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Murray_(footballer)"
+    ],
+    "notes": "R-88: Birth 1889-04-07 per https://en.wikipedia.org/wiki/Thomas_Murray_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-murray-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-murray-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1907-08, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1889-04-07 per https://en.wikipedia.org/wiki/Thomas_Murray_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Murray_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "alex-mutch-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-12-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Mutch"
+    ],
+    "notes": "R-88: Birth 1884-12-09 per https://en.wikipedia.org/wiki/Sandy_Mutch."
+  },
+  {
+    "kind": "person",
+    "id": "alex-mutch-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "alex-mutch-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1906-07, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (aberdeen; 1906-07, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1884-12-09 per https://en.wikipedia.org/wiki/Sandy_Mutch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Mutch"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-armour-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1883-07-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Armour"
+    ],
+    "notes": "R-88: Birth 1883-07-24 per https://en.wikipedia.org/wiki/Andy_Armour (page names Kilmarnock, Queen's Park, Huddersfield Town)."
+  },
+  {
+    "kind": "person",
+    "id": "andrew-armour-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-armour-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1883-07-24 per https://en.wikipedia.org/wiki/Andy_Armour (page names Kilmarnock, Queen's Park, Huddersfield Town).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Armour"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "alex-barrie-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-08-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Barrie"
+    ],
+    "notes": "R-88: Birth 1878-08-18 per https://en.wikipedia.org/wiki/Alex_Barrie (page names Kilmarnock, Rangers, St Bernard's, Sunderland)."
+  },
+  {
+    "kind": "person",
+    "id": "alex-barrie-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "alex-barrie-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1878-08-18 per https://en.wikipedia.org/wiki/Alex_Barrie (page names Kilmarnock, Rangers, St Bernard's, Sunderland).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Barrie"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "alex-barrie-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-08-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Barrie"
+    ],
+    "notes": "R-88: Birth 1878-08-18 per https://en.wikipedia.org/wiki/Alex_Barrie (page names Kilmarnock, Rangers, St Bernard's, Sunderland)."
+  },
+  {
+    "kind": "person",
+    "id": "alex-barrie-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "alex-barrie-1865-3",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (rangers; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (rangers; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1878-08-18 per https://en.wikipedia.org/wiki/Alex_Barrie (page names Kilmarnock, Rangers, St Bernard's, Sunderland).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Barrie"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-blair-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-02-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Blair"
+    ],
+    "notes": "R-88: Birth 1892-02-24 per https://en.wikipedia.org/wiki/Tom_Blair."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-blair-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-blair-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1892-02-24 per https://en.wikipedia.org/wiki/Tom_Blair.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Blair"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "bill-culley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-08-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Culley"
+    ],
+    "notes": "R-88: Birth 1892-08-26 per https://en.wikipedia.org/wiki/Bill_Culley."
+  },
+  {
+    "kind": "person",
+    "id": "bill-culley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "bill-culley-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1892-08-26 per https://en.wikipedia.org/wiki/Bill_Culley.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Culley"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "andy-cunningham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-01-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Cunningham_(footballer)"
+    ],
+    "notes": "R-88: Birth 1891-01-31 per https://en.wikipedia.org/wiki/Andy_Cunningham_(footballer) (page names Kilmarnock, Rangers, Newcastle United)."
+  },
+  {
+    "kind": "person",
+    "id": "andy-cunningham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "andy-cunningham-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1891-01-31 per https://en.wikipedia.org/wiki/Andy_Cunningham_(footballer) (page names Kilmarnock, Rangers, Newcastle United).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Cunningham_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-cunningham-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1886",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cunningham_(footballer)"
+    ],
+    "notes": "R-88: Birth 1886 per https://en.wikipedia.org/wiki/James_Cunningham_(footballer) (year only; page names St Mirren, Kilmarnock, Cowdenbeath)."
+  },
+  {
+    "kind": "person",
+    "id": "james-cunningham-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-cunningham-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886 per https://en.wikipedia.org/wiki/James_Cunningham_(footballer) (year only; page names St Mirren, Kilmarnock, Cowdenbeath).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cunningham_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-dickie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1893-05-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Dickie_(footballer)"
+    ],
+    "notes": "R-88: Birth 1893-05-02 per https://en.wikipedia.org/wiki/Bill_Dickie_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "william-dickie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-dickie-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1893-05-02 per https://en.wikipedia.org/wiki/Bill_Dickie_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Dickie_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-alexander-goodwin-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-06-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Goodwin_(footballer)"
+    ],
+    "notes": "R-88: Birth 1887-06-03 per https://en.wikipedia.org/wiki/John_Goodwin_(footballer) (page names Rangers)."
+  },
+  {
+    "kind": "person",
+    "id": "john-alexander-goodwin-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-alexander-goodwin-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-06-03 per https://en.wikipedia.org/wiki/John_Goodwin_(footballer) (page names Rangers).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Goodwin_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-goodwin-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-06-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Goodwin_(footballer)"
+    ],
+    "notes": "R-88: Birth 1887-06-03 per https://en.wikipedia.org/wiki/John_Goodwin_(footballer) (page names Rangers)."
+  },
+  {
+    "kind": "person",
+    "id": "john-goodwin-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-goodwin-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (rangers; 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (rangers; 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-06-03 per https://en.wikipedia.org/wiki/John_Goodwin_(footballer) (page names Rangers).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Goodwin_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "george-halley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-10-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Halley_(footballer)"
+    ],
+    "notes": "R-88: Birth 1887-10-29 per https://en.wikipedia.org/wiki/George_Halley_(footballer) (page names Burnley, Bradford (Park Avenue), Southend United, Kilmarnock)."
+  },
+  {
+    "kind": "person",
+    "id": "george-halley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "george-halley-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1908-09, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-10-29 per https://en.wikipedia.org/wiki/George_Halley_(footballer) (page names Burnley, Bradford (Park Avenue), Southend United, Kilmarnock).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Halley_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "david-howie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-07-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Howie_(footballer)"
+    ],
+    "notes": "R-88: Birth 1886-07-15 per https://en.wikipedia.org/wiki/David_Howie_(footballer) (born Galston)."
+  },
+  {
+    "kind": "person",
+    "id": "david-howie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "david-howie-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1906-07, 1907-08, 1908-09, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1906-07, 1907-08, 1908-09, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886-07-15 per https://en.wikipedia.org/wiki/David_Howie_(footballer) (born Galston).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Howie_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-maxwell-1865-5",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-07-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Maxwell_(footballer,_born_1887)"
+    ],
+    "notes": "R-88: Birth 1887-07-26 per https://en.wikipedia.org/wiki/James_Maxwell_(footballer,_born_1887) (page names Kilmarnock, The Wednesday, Woolwich Arsenal)."
+  },
+  {
+    "kind": "person",
+    "id": "james-maxwell-1865-5",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-maxwell-1865-5",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1887-07-26 per https://en.wikipedia.org/wiki/James_Maxwell_(footballer,_born_1887) (page names Kilmarnock, The Wednesday, Woolwich Arsenal).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Maxwell_(footballer,_born_1887)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-neil-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-11-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Neil_(footballer)"
+    ],
+    "notes": "R-88: Birth 1892-11-18 per https://en.wikipedia.org/wiki/Andy_Neil_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "andrew-neil-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "andrew-neil-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1892-11-18 per https://en.wikipedia.org/wiki/Andy_Neil_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Neil_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "william-shaw-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Shaw_(footballer,_born_1886)"
+    ],
+    "notes": "R-88: Birth 1886 per https://en.wikipedia.org/wiki/Bill_Shaw_(footballer,_born_1886) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "william-shaw-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "william-shaw-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886 per https://en.wikipedia.org/wiki/Bill_Shaw_(footballer,_born_1886) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Shaw_(footballer,_born_1886)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "charles-thomas-vickers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-02-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Vickers_(footballer)"
+    ],
+    "notes": "R-88: Birth 1891-02-12 per https://en.wikipedia.org/wiki/Charles_Vickers_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "charles-thomas-vickers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "charles-thomas-vickers-1865",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1891-02-12 per https://en.wikipedia.org/wiki/Charles_Vickers_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Vickers_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-barbour-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1890-09-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Barbour_(footballer)"
+    ],
+    "notes": "R-88: Birth 1890-09-01 per https://en.wikipedia.org/wiki/John_Barbour_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "john-barbour-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-barbour-1865-2",
+    "field": "notes",
+    "old": "R-88: named in a printed line-up of londonhearts.com match pages (dundee; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-88: named in a printed line-up of londonhearts.com match pages (dundee; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1890-09-01 per https://en.wikipedia.org/wiki/John_Barbour_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Barbour_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-bellamy-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-09-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Bellamy"
+    ],
+    "notes": "R-88: Birth 1881-09-11 per https://en.wikipedia.org/wiki/Jim_Bellamy."
+  },
+  {
+    "kind": "person",
+    "id": "james-bellamy-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-bellamy-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1908-09, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1908-09, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1881-09-11 per https://en.wikipedia.org/wiki/Jim_Bellamy.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Bellamy"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "george-comrie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-03-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Comrie"
+    ],
+    "notes": "R-88: Birth 1885-03-31 per https://en.wikipedia.org/wiki/George_Comrie."
+  },
+  {
+    "kind": "person",
+    "id": "george-comrie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "george-comrie-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1885-03-31 per https://en.wikipedia.org/wiki/George_Comrie.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Comrie"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "robert-crumley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-05-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Crumley"
+    ],
+    "notes": "R-88: Birth 1876-05-20 per https://en.wikipedia.org/wiki/Bob_Crumley."
+  },
+  {
+    "kind": "person",
+    "id": "robert-crumley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "robert-crumley-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1907-08, 1908-09, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1907-08, 1908-09, 1909-10, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1876-05-20 per https://en.wikipedia.org/wiki/Bob_Crumley.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Crumley"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "herbert-dainty-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-02-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Dainty"
+    ],
+    "notes": "R-88: Birth 1879-02-06 per https://en.wikipedia.org/wiki/Bert_Dainty."
+  },
+  {
+    "kind": "person",
+    "id": "herbert-dainty-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "herbert-dainty-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1905-06, 1906-07, 1907-08, 1908-09, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1905-06, 1906-07, 1907-08, 1908-09, 1910-11); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1879-02-06 per https://en.wikipedia.org/wiki/Bert_Dainty.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Dainty"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-fraser-1865-4",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-11-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fraser_(footballer,_born_1876)"
+    ],
+    "notes": "R-88: Birth 1876-11-10 per https://en.wikipedia.org/wiki/John_Fraser_(footballer,_born_1876)."
+  },
+  {
+    "kind": "person",
+    "id": "john-fraser-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-fraser-1865-4",
+    "field": "notes",
+    "old": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 16 Mar 1907 v Ireland (Celtic Park, Glasgow) for Dundee. Clubs named in the cap sources: Dundee. No birth year found, 1865 is a placeholder (Burnley precedent). R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1905-06, 1906-07, 1907-08, 1908-09, 1909-10, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 16 Mar 1907 v Ireland (Celtic Park, Glasgow) for Dundee. Clubs named in the cap sources: Dundee. No birth year found, 1865 is a placeholder (Burnley precedent). R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1905-06, 1906-07, 1907-08, 1908-09, 1909-10, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1876-11-10 per https://en.wikipedia.org/wiki/John_Fraser_(footballer,_born_1876).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fraser_(footballer,_born_1876)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-hunter-1865-4",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-04-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878)"
+    ],
+    "notes": "R-88: Birth 1878-04-06 per https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878) (page names Motherwell; Dundee and Hearts by category)."
+  },
+  {
+    "kind": "person",
+    "id": "john-hunter-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-hunter-1865-4",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1907-08, 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1907-08, 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1878-04-06 per https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878) (page names Motherwell; Dundee and Hearts by category).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-kelso-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1882-05-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Kelso"
+    ],
+    "notes": "R-88: Birth 1882-05-06 per https://en.wikipedia.org/wiki/Tommy_Kelso (page names Third Lanark, Manchester City)."
+  },
+  {
+    "kind": "person",
+    "id": "thomas-kelso-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "thomas-kelso-1865-2",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1882-05-06 per https://en.wikipedia.org/wiki/Tommy_Kelso (page names Third Lanark, Manchester City).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Kelso"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "george-langlands-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Langlands"
+    ],
+    "notes": "R-88: Birth 1886 per https://en.wikipedia.org/wiki/George_Langlands (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "george-langlands-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "george-langlands-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1908-09, 1909-10, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1908-09, 1909-10, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886 per https://en.wikipedia.org/wiki/George_Langlands (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Langlands"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "james-lawson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-03-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Lawson_(Scottish_footballer)"
+    ],
+    "notes": "R-88: Birth 1886-03-26 per https://en.wikipedia.org/wiki/Jimmy_Lawson_(Scottish_footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "james-lawson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "james-lawson-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1908-09, 1909-10, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1908-09, 1909-10, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1886-03-26 per https://en.wikipedia.org/wiki/Jimmy_Lawson_(Scottish_footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Lawson_(Scottish_footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "albert-lee-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-08-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Lee_(footballer)"
+    ],
+    "notes": "R-88: Birth 1879-08-19 per https://en.wikipedia.org/wiki/Bert_Lee_(footballer) (page names Southampton, Dundee)."
+  },
+  {
+    "kind": "person",
+    "id": "albert-lee-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "albert-lee-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1906-07, 1907-08, 1908-09, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1906-07, 1907-08, 1908-09, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1879-08-19 per https://en.wikipedia.org/wiki/Bert_Lee_(footballer) (page names Southampton, Dundee).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Lee_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "alex-macfarlane-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_MacFarlane"
+    ],
+    "notes": "R-88: Birth 1878 per https://en.wikipedia.org/wiki/Sandy_MacFarlane (year only; page names Dundee, Charlton Athletic)."
+  },
+  {
+    "kind": "person",
+    "id": "alex-macfarlane-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "alex-macfarlane-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1904-05, 1906-07, 1907-08, 1908-09, 1909-10, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1904-05, 1906-07, 1907-08, 1908-09, 1909-10, 1910-11, 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1878 per https://en.wikipedia.org/wiki/Sandy_MacFarlane (year only; page names Dundee, Charlton Athletic).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_MacFarlane"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "john-lyall-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-04-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lyall"
+    ],
+    "notes": "R-88: Birth 1881-04-16 per https://en.wikipedia.org/wiki/Jack_Lyall."
+  },
+  {
+    "kind": "person",
+    "id": "john-lyall-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "john-lyall-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1881-04-16 per https://en.wikipedia.org/wiki/Jack_Lyall.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lyall"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "david-thomson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Thomson_(footballer,_born_1892)"
+    ],
+    "notes": "R-88: Birth 1892 per https://en.wikipedia.org/wiki/David_Thomson_(footballer,_born_1892) (year only)."
+  },
+  {
+    "kind": "person",
+    "id": "david-thomson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "david-thomson-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1892 per https://en.wikipedia.org/wiki/David_Thomson_(footballer,_born_1892) (year only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Thomson_(footballer,_born_1892)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "charles-webb-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-03-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Webb_(footballer)"
+    ],
+    "notes": "R-88: Birth 1879-03-04 per https://en.wikipedia.org/wiki/Charles_Webb_(footballer)."
+  },
+  {
+    "kind": "person",
+    "id": "charles-webb-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "charles-webb-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1905-06, 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1905-06, 1906-07, 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1879-03-04 per https://en.wikipedia.org/wiki/Charles_Webb_(footballer).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Webb_(footballer)"
+    ],
+    "notes": "R-88"
+  },
+  {
+    "kind": "person",
+    "id": "george-duncan-chaplin-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-09-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Chaplin"
+    ],
+    "notes": "R-88: Birth 1888-09-26 per https://en.wikipedia.org/wiki/George_Chaplin (staged as George Duncan Chaplin)."
+  },
+  {
+    "kind": "person",
+    "id": "george-duncan-chaplin-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [],
+    "notes": "R-88: sourced birth"
+  },
+  {
+    "kind": "person",
+    "id": "george-duncan-chaplin-1865",
+    "field": "notes",
+    "old": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1907-08, 1908-09, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth.",
+    "new": "R-83: named in a printed line-up of londonhearts.com match pages (dundee; 1907-08, 1908-09, 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1888-09-26 per https://en.wikipedia.org/wiki/George_Chaplin (staged as George Duncan Chaplin).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Chaplin"
+    ],
+    "notes": "R-88"
+  }
+]
