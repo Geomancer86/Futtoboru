@@ -31,3 +31,16 @@
 1. English clubs' European ties 2006-10 (UEFA Cup/Europa League and Champions League) from the 2006-07 to 2009-10 UEFA Cup/Europa League season pages and the "Liverpool F.C. matches in international competitions" list.
 2. Grounds of the period (St Mary's, Reebok, Pride Park, Stadium of Light, KC, Cardiff City Stadium, Madejski) with capacities and openings, then `ground` for squads that lack it.
 3. England 2010-14 (Capello's World Cup 2010 excluded by the brief; Euro 2012 qualifying, Hodgson) or Scotland/Wales 2006-10.
+
+## Fold (R-262, 2026-12-02)
+- `incoming/R-262/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 80 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 169 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/2006-07/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2007-08/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2008-09/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2009-10/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `craig-bellamy-1979` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `richard-hughes-1979` differs from the top-level record (top-level kept, sources/notes merged)

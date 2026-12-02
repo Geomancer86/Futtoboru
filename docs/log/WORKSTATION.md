@@ -623,3 +623,4 @@
 - 2026-12-02 · MERGE · R-258 @ 70a62208, folded · South America tables 2003-06 + 34 clubs; validate 0 errors; branch deleted (D49). CLAIM R-261 2006 World Cup.
 - 2026-12-02 · MERGE · R-260 @ 04455c75 (partial), folded (4 corrections) · rest of the world 2002-06; validate 0 errors; branch deleted (D49). CLAIM R-262 England 2006-10.
 - 2026-12-02 · MERGE · R-259 @ b7637def, folded; Nicholson duplicate merged · Scotland/Wales/Ireland 2002-06; validate 0 errors; branch deleted (D49). CLAIM R-263 continental Europe 2006-10.
+- 2026-12-02 · MERGE · R-262 @ 9fd3e03a, folded; Woodgate duplicate merged · England 2006-10; validate 0 errors; branch deleted (D49). CLAIM R-264 Scotland/Wales/Ireland 2006-10.

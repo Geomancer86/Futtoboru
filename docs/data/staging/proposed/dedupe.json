@@ -8050,5 +8050,15 @@
     ],
     "notes": "PM (R-259 flag): same career — Rangers 1999 final, Dunfermline 2000-01 (placeholder) and Dunfermline 2004 (b. 1978-08-24, Wikidata club list holds Dunfermline).",
     "applied": true
+  },
+  {
+    "keep": "jonathan-woodgate-1980",
+    "drop": "jonathan-woodgate-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonathan_Woodgate"
+    ],
+    "notes": "PM (R-262 flag): one career — Leeds 1998-2002 placeholder (R-242) and the Middlesbrough/Tottenham man b. 1980; distinctive name.",
+    "applied": true
   }
 ]
