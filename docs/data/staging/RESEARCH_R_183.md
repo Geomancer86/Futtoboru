@@ -34,3 +34,9 @@ All 16 tables: W+D+L = games, 2W+D = points, goals for = goals against, wins = l
 1. Scottish clubs 1966-70 squads from club history pages (Celtic 1967, Rangers 1966-67, Kilmarnock 1964-67, Dundee United 1969-70).
 2. 1968-70 Cup Winners' Cup (Rangers 1968-69, Dunfermline) and Fairs Cup 1968-70 ties with dates, from the full pages (offsets beyond 100,000 characters).
 3. Fill the 16 placeholder men by Wikipedia infoboxes; Northern Ireland and Republic of Ireland XIs from a results source that prints them.
+
+## Fold (R-183, 2026-12-02)
+- `incoming/R-183/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 114 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 117 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

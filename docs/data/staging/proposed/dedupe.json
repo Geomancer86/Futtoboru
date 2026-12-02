@@ -3959,5 +3959,14 @@
     ],
     "notes": "PM (R-179 flag): same Atletico Madrid / Spain man, born 26 Sep 1939.",
     "applied": true
+  },
+  {
+    "keep": "willie-wallace-1940",
+    "drop": "willie-wallace-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Wallace_(footballer,_born_1940)"
+    ],
+    "notes": "PM (R-183 flag): the Hearts placeholder from R-171 is probably the 1940-born Hearts and Celtic forward; check the Hearts seasons before merging."
   }
 ]
