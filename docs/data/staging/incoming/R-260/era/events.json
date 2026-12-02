@@ -1,0 +1,2360 @@
+[
+ {
+  "id": "press-20040811-olympics-2004-men-group-a-south-korea-greece",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-11",
+  "effective": "2004-08-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040811-olympics-2004-men-group-a-south-korea-greece",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group A: South Korea 2-2 Greece (11 Aug 2004, Kaftanzoglio Stadium, Thessaloniki). Goals: South Korea: Kim Dong-jin 43', Vyntra 64' (own goal, scored for South Korea); Greece: Taralidis 78', Papadopoulos 82' (penalty). Attendance 25,152. Referee Jorge Larrionda (Uruguay). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040811-olympics-2004-men-group-a-mali-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-11",
+  "effective": "2004-08-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040811-olympics-2004-men-group-a-mali-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group A: Mali 0-0 Mexico (11 Aug 2004, Panthessaliko Stadium, Volos). Goals: none. Attendance 10,104. Referee Subkhiddin Mohd Salleh (Malaysia). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040814-olympics-2004-men-group-a-south-korea-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-14",
+  "effective": "2004-08-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040814-olympics-2004-men-group-a-south-korea-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group A: South Korea 1-0 Mexico (14 Aug 2004, Karaiskakis Stadium, Piraeus). Goals: Kim Jung-woo 16'. Attendance 14,026. Referee Claus Bo Larsen (Denmark). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040814-olympics-2004-men-group-a-greece-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-14",
+  "effective": "2004-08-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040814-olympics-2004-men-group-a-greece-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group A: Greece 0-2 Mali (14 Aug 2004, Kaftanzoglio Stadium, Thessaloniki). Goals: Berthe 2', N'Diaye 45'. Attendance 17,123. Referee Carlos Torres (Paraguay). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040817-olympics-2004-men-group-a-south-korea-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-17",
+  "effective": "2004-08-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040817-olympics-2004-men-group-a-south-korea-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group A: South Korea 3-3 Mali (17 Aug 2004, Kaftanzoglio Stadium, Thessaloniki). Goals: South Korea: Cho Jae-jin 57', 59', Tamboura 64' (own goal, scored for South Korea); Mali: N'Diaye 7', 24', 55'. Attendance 3,320. Referee Eric Poulat (France). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040817-olympics-2004-men-group-a-greece-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-17",
+  "effective": "2004-08-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040817-olympics-2004-men-group-a-greece-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group A: Greece 2-3 Mexico (17 Aug 2004, Panthessaliko Stadium, Volos). Goals: Greece: Taralidis 82' (penalty), Stoltidis 90+3'; Mexico: Marquez 47', Bravo 70', 86'. Attendance 21,597. Referee Divine Evehe (Cameroon). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040812-olympics-2004-men-group-b-paraguay-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-12",
+  "effective": "2004-08-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040812-olympics-2004-men-group-b-paraguay-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group B: Paraguay 4-3 Japan (12 Aug 2004, Kaftanzoglio Stadium, Thessaloniki). Goals: Paraguay: Gimenez 5', Cardozo 26', 37', Torres 62'; Japan: Ono 22' (penalty), 53' (penalty), Okubo 81'. Attendance 5,318. Referee Essam Abd El Fatah (Egypt). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040812-olympics-2004-men-group-b-ghana-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-12",
+  "effective": "2004-08-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040812-olympics-2004-men-group-b-ghana-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group B: Ghana 2-2 Italy (12 Aug 2004, Panthessaliko Stadium, Volos). Goals: Ghana: Pappoe 36', Appiah 45+1'; Italy: Pinzi 49', Gilardino 83'. Attendance 7,012. Referee Horacio Elizondo (Argentina). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040815-olympics-2004-men-group-b-paraguay-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-15",
+  "effective": "2004-08-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040815-olympics-2004-men-group-b-paraguay-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group B: Paraguay 1-2 Ghana (15 Aug 2004, Kaftanzoglio Stadium, Thessaloniki). Goals: Paraguay: Gamarra 76'; Ghana: Tiero 81', Appiah 84'. Attendance 1,119. Referee Benito Archundia (Mexico). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040815-olympics-2004-men-group-b-japan-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-15",
+  "effective": "2004-08-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040815-olympics-2004-men-group-b-japan-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group B: Japan 2-3 Italy (15 Aug 2004, Panthessaliko Stadium, Volos). Goals: Japan: Abe 21', Takamatsu 90+1'; Italy: De Rossi 3', Gilardino 8', 36'. Attendance 9,487. Referee Jorge Larrionda (Uruguay). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040818-olympics-2004-men-group-b-paraguay-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-18",
+  "effective": "2004-08-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040818-olympics-2004-men-group-b-paraguay-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group B: Paraguay 1-0 Italy (18 Aug 2004, Karaiskakis Stadium, Piraeus). Goals: Bareiro 14'. Attendance 24,160. Referee Claus Bo Larsen (Denmark). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040818-olympics-2004-men-group-b-japan-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-18",
+  "effective": "2004-08-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040818-olympics-2004-men-group-b-japan-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group B: Japan 1-0 Ghana (18 Aug 2004, Panthessaliko Stadium, Volos). Goals: Okubo 37'. Attendance 6,813. Referee Kyros Vassaras (Greece). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040811-olympics-2004-men-group-c-tunisia-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-11",
+  "effective": "2004-08-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040811-olympics-2004-men-group-c-tunisia-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group C: Tunisia 1-1 Australia (11 Aug 2004, Pankritio Stadium, Heraklion). Goals: Tunisia: Zitouni 69'; Australia: Aloisi 45'. Attendance 15,757. Referee Kyros Vassaras (Greece). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040811-olympics-2004-men-group-c-argentina-serbia-and-montenegro",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-11",
+  "effective": "2004-08-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040811-olympics-2004-men-group-c-argentina-serbia-and-montenegro",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group C: Argentina 6-0 Serbia and Montenegro (11 Aug 2004, Pampeloponnisiako Stadium, Patras). Goals: Argentina: Delgado 11', K. Gonzalez 17', Tevez 42', 43', Heinze 74', Rosales 77'. Attendance 14,657. Referee Carlos Batres (Guatemala). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040814-olympics-2004-men-group-c-serbia-and-montenegro-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-14",
+  "effective": "2004-08-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040814-olympics-2004-men-group-c-serbia-and-montenegro-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group C: Serbia and Montenegro 1-5 Australia (14 Aug 2004, Pankritio Stadium, Heraklion). Goals: Serbia and Montenegro: Radonjic 72'; Australia: Cahill 11', Aloisi 45+1', 57', Elrich 60', 86'. Attendance 8,857. Referee Subkhiddin Mohd Salleh (Malaysia). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040814-olympics-2004-men-group-c-argentina-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-14",
+  "effective": "2004-08-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040814-olympics-2004-men-group-c-argentina-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group C: Argentina 2-0 Tunisia (14 Aug 2004, Pampeloponnisiako Stadium, Patras). Goals: Tevez 39', Saviola 72'. Attendance 5,112. Referee Eric Poulat (France). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040817-olympics-2004-men-group-c-argentina-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-17",
+  "effective": "2004-08-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040817-olympics-2004-men-group-c-argentina-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group C: Argentina 1-0 Australia (17 Aug 2004, Karaiskakis Stadium, Piraeus). Goals: D'Alessandro 9'. Attendance 26,338. Referee Essam Abd El Fatah (Egypt). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040817-olympics-2004-men-group-c-serbia-and-montenegro-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-17",
+  "effective": "2004-08-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040817-olympics-2004-men-group-c-serbia-and-montenegro-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group C: Serbia and Montenegro 2-3 Tunisia (17 Aug 2004, Pampeloponnisiako Stadium, Patras). Goals: Serbia and Montenegro: Krasic 70', Vukcevic 87'; Tunisia: Clayton 41', Jedidi 83' (penalty), Zitouni 89'. Attendance 7,214. Referee Charles Ariiotima (Tahiti). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040812-olympics-2004-men-group-d-costa-rica-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-12",
+  "effective": "2004-08-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040812-olympics-2004-men-group-d-costa-rica-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group D: Costa Rica 0-0 Morocco (12 Aug 2004, Pankritio Stadium, Heraklion). Goals: none. Attendance 3,212. Referee Massimo De Santis (Italy). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040812-olympics-2004-men-group-d-iraq-portugal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-12",
+  "effective": "2004-08-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040812-olympics-2004-men-group-d-iraq-portugal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group D: Iraq 4-2 Portugal (12 Aug 2004, Pampeloponnisiako Stadium, Patras). Goals: Iraq: Emad 16', Hawar 29', Mahmoud 56', Sadir 90+3'; Portugal: Jabar 13' (own goal, scored for Portugal), Bosingwa 45'. Attendance 5,689. Referee Divine Evehe (Cameroon). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040815-olympics-2004-men-group-d-costa-rica-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-15",
+  "effective": "2004-08-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040815-olympics-2004-men-group-d-costa-rica-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group D: Costa Rica 0-2 Iraq (15 Aug 2004, Karaiskakis Stadium, Piraeus). Goals: Hawar 67', Karim 72'. Attendance 12,150. Referee Charles Ariiotima (Tahiti). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040815-olympics-2004-men-group-d-morocco-portugal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-15",
+  "effective": "2004-08-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040815-olympics-2004-men-group-d-morocco-portugal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group D: Morocco 1-2 Portugal (15 Aug 2004, Pankritio Stadium, Heraklion). Goals: Morocco: Bouden 85'; Portugal: Ronaldo 40', Costa 73'. Attendance 7,581. Referee Carlos Batres (Guatemala). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040818-olympics-2004-men-group-d-morocco-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-18",
+  "effective": "2004-08-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040818-olympics-2004-men-group-d-morocco-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group D: Morocco 2-1 Iraq (18 Aug 2004, Pampeloponnisiako Stadium, Patras). Goals: Morocco: Bouden 69' (penalty), Aqqal 77'; Iraq: Sadir 63'. Attendance 4,019. Referee Horacio Elizondo (Argentina). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040818-olympics-2004-men-group-d-costa-rica-portugal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-18",
+  "effective": "2004-08-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040818-olympics-2004-men-group-d-costa-rica-portugal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Group D: Costa Rica 4-2 Portugal (18 Aug 2004, Pankritio Stadium, Heraklion). Goals: Costa Rica: Villalobos 50', Meira 68' (own goal, scored for Costa Rica), Saborio 71', Brenes 90+1'; Portugal: Almeida 29', Ribeiro 54'. Attendance 11,218. Referee Carlos Torres (Paraguay). Kick-off 20:30. Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040821-olympics-2004-men-quarter-final-mali-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-21",
+  "effective": "2004-08-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040821-olympics-2004-men-quarter-final-mali-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Quarter-final: Mali 0-1 (after extra time) Italy (21 Aug 2004, Karaiskakis Stadium, Piraeus). Goals: Bovo 116'. Attendance 27,543. Referee Carlos Torres (Paraguay). Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040821-olympics-2004-men-quarter-final-iraq-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-21",
+  "effective": "2004-08-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040821-olympics-2004-men-quarter-final-iraq-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Quarter-final: Iraq 1-0 Australia (21 Aug 2004, Pankritio Stadium, Heraklion). Goals: Emad Mohammed 64'. Attendance 10,023. Referee Carlos Batres (Guatemala). Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040821-olympics-2004-men-quarter-final-argentina-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-21",
+  "effective": "2004-08-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040821-olympics-2004-men-quarter-final-argentina-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Quarter-final: Argentina 4-0 Costa Rica (21 Aug 2004, Pampeloponnisiako Stadium, Patras). Goals: Cesar Delgado 24', Carlos Tevez 43', 82', 83'. Attendance 9,292. Referee Kyros Vassaras (Greece). Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040821-olympics-2004-men-quarter-final-paraguay-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-21",
+  "effective": "2004-08-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040821-olympics-2004-men-quarter-final-paraguay-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Quarter-final: Paraguay 3-2 South Korea (21 Aug 2004, Kaftanzoglio Stadium, Thessaloniki). Goals: Paraguay: Freddy Bareiro 19', 71', Jose Cardozo 61'; South Korea: Lee Chun-soo 74', 79' (penalty). Attendance 4,080. Referee Massimo De Santis (Italy). Cards and line-ups not printed on the page. The page text also shows a 27 August Thessaloniki fragment near this match; the quarter-final date 21 August is taken from the quarter-final list read."
+ },
+ {
+  "id": "press-20040824-olympics-2004-men-semi-final-italy-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-24",
+  "effective": "2004-08-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040824-olympics-2004-men-semi-final-italy-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Semi-final: Italy 0-3 Argentina (24 Aug 2004, Karaiskakis Stadium, Piraeus). Goals: Tevez 16', Lucho Gonzalez 69', Mariano Gonzalez 84'. Attendance 30,910. Referee Benito Archundia (Mexico). Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040824-olympics-2004-men-semi-final-iraq-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-24",
+  "effective": "2004-08-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040824-olympics-2004-men-semi-final-iraq-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Semi-final: Iraq 1-3 Paraguay (24 Aug 2004, Kaftanzoglio Stadium, Thessaloniki). Goals: Iraq: Razzaq Farhan 83'; Paraguay: Cardozo 17', 34', Bareiro 68'. Attendance 6,213. Referee Eric Poulat (France). Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040827-olympics-2004-men-bronze-medal-match-italy-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-27",
+  "effective": "2004-08-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040827-olympics-2004-men-bronze-medal-match-italy-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Bronze medal match: Italy 1-0 Iraq (27 Aug 2004, Kaftanzoglio Stadium, Thessaloniki). Goals: Alberto Gilardino 8'. Attendance 5,203. Referee Jorge Larrionda (Uruguay). Cards and line-ups not printed on the page."
+ },
+ {
+  "id": "press-20040828-olympics-2004-men-gold-medal-match-argentina-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-28",
+  "effective": "2004-08-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040828-olympics-2004-men-gold-medal-match-argentina-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football, Gold medal match: Argentina 1-0 Paraguay (28 Aug 2004, Olympic Stadium, Athens). Goals: Carlos Tevez 18'. Attendance 41,116. Referee Kyros Vassaras (Greece). Cards and line-ups not printed on the page. Argentina (coach Marcelo Bielsa, squad page) won the gold medal, Paraguay (coach Carlos Jara Saguier) the silver; Argentina won all six matches without conceding a goal. The final's two starting XIs, substitutions and cards are NOT printed on the tournament page (checked also Olympedia, es.wikipedia; other pages 404): gap. The 18-man squads with births and clubs of both finalists are staged from the squads page. Tevez was top scorer with 8 goals."
+ },
+ {
+  "id": "press-20040828-olympics-2004-men-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-28",
+  "effective": "2004-08-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "paraguay",
+    "italy",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040828-olympics-2004-men-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-260: 2004 Athens Olympic men's football final standings: 1 Argentina (gold), 2 Paraguay (silver), 3 Italy (bronze), 4 Iraq. 32 matches, 101 goals, attendance 401,415; top scorer Carlos Tevez (Argentina) 8 goals. Group tables as printed (P W D L GF-GA pts): A Mali 3 1 2 0 5-3 5, South Korea 3 1 2 0 6-5 5, Mexico 3 1 1 1 3-3 4, Greece 3 0 1 2 4-7 1; B Paraguay 3 2 0 1 6-5 6, Italy 3 1 1 1 5-5 4, Ghana 3 1 1 1 4-4 4, Japan 3 1 0 2 6-7 3; C Argentina 3 3 0 0 9-0 9, Australia 3 1 1 1 6-3 4, Tunisia 3 1 1 1 4-5 4, Serbia and Montenegro 3 0 0 3 3-14 0; D Iraq 3 2 0 1 7-4 6, Costa Rica 3 1 1 1 4-4 4, Morocco 3 1 1 1 3-3 4, Portugal 3 1 0 2 6-9 3 (Portugal's W/L as printed)."
+ },
+ {
+  "id": "press-20040124-afcon-2004-group-a-tunisia-rwanda",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-24",
+  "effective": "2004-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "rwanda"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040124-afcon-2004-group-a-tunisia-rwanda",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group A: Tunisia 2-1 Rwanda (24 Jan 2004, 7 November Stadium, Tunis). Goals: Tunisia: Jaziri 27', Santos 57'; Rwanda: Elias 31'. Attendance 60,000. Referee Raphael Evehe Divine (Cameroon). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040125-afcon-2004-group-a-dr-congo-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-25",
+  "effective": "2004-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040125-afcon-2004-group-a-dr-congo-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group A: DR Congo 1-2 Guinea (25 Jan 2004, El Menzah Stadium, Tunis). Goals: DR Congo: Masudi 35'; Guinea: T. Camara 68', Feindouno 81'. Attendance 2,000. Referee Abubakar Sharaf (Ivory Coast). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040128-afcon-2004-group-a-rwanda-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-28",
+  "effective": "2004-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "rwanda",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040128-afcon-2004-group-a-rwanda-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group A: Rwanda 1-1 Guinea (28 Jan 2004, 15 October Stadium, Bizerte). Goals: Rwanda: K. Kamanzi 90+3'; Guinea: T. Camara 49'. Attendance 4,000. Referee Modou Sowe (Gambia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040128-afcon-2004-group-a-tunisia-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-28",
+  "effective": "2004-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040128-afcon-2004-group-a-tunisia-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group A: Tunisia 3-0 DR Congo (28 Jan 2004, 7 November Stadium, Tunis). Goals: Santos 55', 87', Braham 65'. Attendance 60,000. Referee Jerome Damon (South Africa). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040201-afcon-2004-group-a-tunisia-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-01",
+  "effective": "2004-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040201-afcon-2004-group-a-tunisia-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group A: Tunisia 1-1 Guinea (1 Feb 2004, 7 November Stadium, Tunis). Goals: Tunisia: Ben Achour 58'; Guinea: T. Camara 84'. Attendance 35,000. Referee Hailemalek Tessama (Ethiopia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040201-afcon-2004-group-a-rwanda-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-01",
+  "effective": "2004-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "rwanda",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040201-afcon-2004-group-a-rwanda-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group A: Rwanda 1-0 DR Congo (1 Feb 2004, 15 October Stadium, Bizerte). Goals: Makasi 74'. Attendance 700. Referee Falla N'Doye (Senegal). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040126-afcon-2004-group-b-kenya-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-26",
+  "effective": "2004-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "kenya",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040126-afcon-2004-group-b-kenya-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group B: Kenya 1-3 Mali (26 Jan 2004, 15 October Stadium, Bizerte). Goals: Kenya: Mulama 58'; Mali: Sissoko 28', Kanoute 63', 81'. Attendance 6,000. Referee Hailemalak Tessema (Ethiopia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040126-afcon-2004-group-b-senegal-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-26",
+  "effective": "2004-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040126-afcon-2004-group-b-senegal-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group B: Senegal 0-0 Burkina Faso (26 Jan 2004, El Menzah Stadium, Tunis). Goals: none. Attendance 2,000. Referee Mohamed Guezzaz (Morocco). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040130-afcon-2004-group-b-senegal-kenya",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-30",
+  "effective": "2004-01-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "kenya"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040130-afcon-2004-group-b-senegal-kenya",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group B: Senegal 3-0 Kenya (30 Jan 2004, 15 October Stadium, Bizerte). Goals: Niang 4', 31', Bouba Diop 19'. Attendance 13,500. Referee Essam Abdel-Fatah (Egypt). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040130-afcon-2004-group-b-burkina-faso-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-30",
+  "effective": "2004-01-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040130-afcon-2004-group-b-burkina-faso-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group B: Burkina Faso 1-3 Mali (30 Jan 2004, El Menzah Stadium, Tunis). Goals: Burkina Faso: Minoungou 50'; Mali: Kanoute 34', Diarra 37', S. Coulibaly 78'. Attendance 1,500. Referee Abdel Hakim Shelmani (Libya). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040202-afcon-2004-group-b-senegal-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-02",
+  "effective": "2004-02-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040202-afcon-2004-group-b-senegal-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group B: Senegal 1-1 Mali (2 Feb 2004, El Menzah Stadium, Tunis). Goals: Senegal: Beye 45+2'; Mali: D. Traore 34'. Attendance 7,550. Referee Raphael Evehe Divine (Cameroon). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040202-afcon-2004-group-b-burkina-faso-kenya",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-02",
+  "effective": "2004-02-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "kenya"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040202-afcon-2004-group-b-burkina-faso-kenya",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group B: Burkina Faso 0-3 Kenya (2 Feb 2004, 15 October Stadium, Bizerte). Goals: Ake 51', Oliech 64', Baraza 83' (all Kenya). Attendance 4,550. Referee Modou Sowe (Gambia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040125-afcon-2004-group-c-zimbabwe-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-25",
+  "effective": "2004-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zimbabwe",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040125-afcon-2004-group-c-zimbabwe-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group C: Zimbabwe 1-2 Egypt (25 Jan 2004, Taieb Mhiri Stadium, Sfax). Goals: Zimbabwe: P. Ndlovu 46'; Egypt: Abdel Hamid 58', Barakat 63'. Attendance 22,000. Referee Lassina Pare (Burkina Faso). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040125-afcon-2004-group-c-cameroon-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-25",
+  "effective": "2004-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040125-afcon-2004-group-c-cameroon-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group C: Cameroon 1-1 Algeria (25 Jan 2004, Sousse Olympic Stadium, Sousse). Goals: Cameroon: M'Boma 43'; Algeria: Zafour 52'. Attendance 20,000. Referee Coffi Codjia (Benin). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040129-afcon-2004-group-c-cameroon-zimbabwe",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-29",
+  "effective": "2004-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040129-afcon-2004-group-c-cameroon-zimbabwe",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group C: Cameroon 5-3 Zimbabwe (29 Jan 2004, Taieb Mhiri Stadium, Sfax). Goals: Cameroon: M'Boma 31', 44', 65', M'Bami 40', 67'; Zimbabwe: P. Ndlovu 8', 47' (penalty), Nyandoro 89'. Attendance 15,000. Referee Abubakar Sharaf (Ivory Coast). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040129-afcon-2004-group-c-algeria-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-29",
+  "effective": "2004-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040129-afcon-2004-group-c-algeria-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group C: Algeria 2-1 Egypt (29 Jan 2004, Sousse Olympic Stadium, Sousse). Goals: Algeria: Mamouni 13', Achiou 86'; Egypt: Belal 25'. Attendance 15,000. Referee Alain Hamer (Luxembourg). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040203-afcon-2004-group-c-cameroon-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-03",
+  "effective": "2004-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040203-afcon-2004-group-c-cameroon-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group C: Cameroon 0-0 Egypt (3 Feb 2004, Mustapha Ben Jannet Stadium, Monastir). Goals: none (score 0-0 as read; consistent with the printed group table). Attendance 20,000. Referee Ali Bujsaim (United Arab Emirates). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040127-afcon-2004-group-d-nigeria-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-27",
+  "effective": "2004-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040127-afcon-2004-group-d-nigeria-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group D: Nigeria 0-1 Morocco (27 Jan 2004, Mustapha Ben Jannet Stadium, Monastir). Goals: Hadji 77' (Morocco). Attendance 15,000. Referee Falla N'Doye (Senegal). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040127-afcon-2004-group-d-south-africa-benin",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-27",
+  "effective": "2004-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "benin"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040127-afcon-2004-group-d-south-africa-benin",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group D: South Africa 2-0 Benin (27 Jan 2004, Taieb Mhiri Stadium, Sfax). Goals: Nomvethe 58', 76' (South Africa). Attendance 12,000. Referee Koman Coulibaly (Mali). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040131-afcon-2004-group-d-nigeria-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-31",
+  "effective": "2004-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040131-afcon-2004-group-d-nigeria-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group D: Nigeria 4-0 South Africa (31 Jan 2004, Mustapha Ben Jannet Stadium, Monastir). Goals: Yobo 4', Okocha 64' (penalty), Odemwingie 81', 83' (all Nigeria). Attendance 15,000. Referee Ali Bujsaim (United Arab Emirates). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040131-afcon-2004-group-d-morocco-benin",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-31",
+  "effective": "2004-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "benin"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040131-afcon-2004-group-d-morocco-benin",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group D: Morocco 4-0 Benin (31 Jan 2004, Taieb Mhiri Stadium, Sfax). Goals: Chamakh 17', Adjamossi 73' (own goal, scored for Morocco), Ouaddou 75', El Karkouri 80'. Attendance 20,000. Referee Eddy Maillet (Seychelles). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040204-afcon-2004-group-d-morocco-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-04",
+  "effective": "2004-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040204-afcon-2004-group-d-morocco-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group D: Morocco 1-1 South Africa (4 Feb 2004, Sousse Olympic Stadium, Sousse). Goals: Morocco: Safri 38' (penalty); South Africa: Mayo 29'. Attendance 6,000. Referee Hichem Guirat (Tunisia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040204-afcon-2004-group-d-nigeria-benin",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-04",
+  "effective": "2004-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "benin"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040204-afcon-2004-group-d-nigeria-benin",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Group D: Nigeria 2-1 Benin (4 Feb 2004, Taieb Mhiri Stadium, Sfax). Goals: Nigeria: Lawal 35', Utaka 76'; Benin: Latoundji 90'. Attendance 15,000. Referee Essam Abdel-Fatah (Egypt). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040207-afcon-2004-quarter-final-mali-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-07",
+  "effective": "2004-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040207-afcon-2004-quarter-final-mali-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Quarter-final: Mali 2-1 Guinea (7 Feb 2004, El Menzah Stadium, Tunis). Goals: Mali: Kanoute 45', Diarra 90'; Guinea: Feindouno 15'. Attendance 1,450. Referee Essam Abdel-Fatah (Egypt). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040207-afcon-2004-quarter-final-tunisia-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-07",
+  "effective": "2004-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040207-afcon-2004-quarter-final-tunisia-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Quarter-final: Tunisia 1-0 Senegal (7 Feb 2004, 7 November Stadium, Tunis). Goals: Mnari 65'. Attendance 60,000. Referee Ali Bujsaim (United Arab Emirates). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040208-afcon-2004-quarter-final-cameroon-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-08",
+  "effective": "2004-02-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040208-afcon-2004-quarter-final-cameroon-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Quarter-final: Cameroon 1-2 Nigeria (8 Feb 2004, Mustapha Ben Jannet Stadium, Monastir). Goals: Cameroon: Eto'o 42'; Nigeria: Okocha 45', Utaka 73'. Attendance 14,750. Referee Mohamed Guezzaz (Morocco). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040208-afcon-2004-quarter-final-morocco-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-08",
+  "effective": "2004-02-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040208-afcon-2004-quarter-final-morocco-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Quarter-final: Morocco 3-1 (after extra time) Algeria (8 Feb 2004, Taieb Mhiri Stadium, Sfax). Goals: Morocco: Chamakh 90+4', Hadji 113', Zairi 120+1'; Algeria: Cherrad 84'. Attendance 22,000. Referee Abdel Hakim Shelmani (Libya). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040211-afcon-2004-semi-final-tunisia-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-11",
+  "effective": "2004-02-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040211-afcon-2004-semi-final-tunisia-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Semi-final: Tunisia 1-1 (after extra time; Tunisia won 5-3 on penalties) Nigeria (11 Feb 2004, 7 November Stadium, Tunis). Goals: Tunisia: Badra 82' (penalty); Nigeria: Okocha 67' (penalty). Attendance 60,000. Referee Coffi Codjia (Benin). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040211-afcon-2004-semi-final-morocco-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-11",
+  "effective": "2004-02-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040211-afcon-2004-semi-final-morocco-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Semi-final: Morocco 4-0 Mali (11 Feb 2004, Sousse Olympic Stadium, Sousse). Goals: Mokhtari 14', 58', Hadji 80', Baha 90+1' (all Morocco). Attendance 15,000. Referee Abubakar Sharaf (Ivory Coast). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040213-afcon-2004-third-place-match-nigeria-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-13",
+  "effective": "2004-02-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040213-afcon-2004-third-place-match-nigeria-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Third-place match: Nigeria 2-1 Mali (13 Feb 2004, Mustapha Ben Jannet Stadium, Monastir). Goals: Nigeria: Okocha 16', Odemwingie 52'; Mali: Abouta 70'. Attendance 2,500. Referee Modou Sowe (Gambia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20040214-afcon-2004-final-tunisia-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-14",
+  "effective": "2004-02-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040214-afcon-2004-final-tunisia-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia), Final: Tunisia 2-1 Morocco (14 Feb 2004, 7 November Stadium, Tunis). Goals: Tunisia: Santos 5', Jaziri 52'; Morocco: Mokhtari 38'. Attendance 60,000. Referee Falla N'Doye (Senegal). Cards and line-ups not printed. Tunisia won their first Africa Cup of Nations as hosts. Final line-ups are NOT printed on the tournament page read: gap. Kick-offs on the page: groups 14:00 to 19:30 (local, CET)."
+ },
+ {
+  "id": "press-20040214-afcon-2004-final-standings-and-groups",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-14",
+  "effective": "2004-02-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "morocco",
+    "nigeria",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040214-afcon-2004-final-standings-and-groups",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2004 Africa Cup of Nations (Tunisia, 24 Jan to 14 Feb 2004): champions Tunisia, runners-up Morocco, third Nigeria, fourth Mali. Group tables as printed (P W D L GF-GA pts): A Tunisia 3 2 1 0 6-2 7, Guinea 3 1 2 0 4-3 5, Rwanda 3 1 1 1 3-3 4, DR Congo 3 0 0 3 1-6 0; B Mali 3 2 1 0 7-3 7, Senegal 3 1 2 0 4-1 5, Kenya 3 1 0 2 4-6 3, Burkina Faso 3 0 1 2 1-6 1; C Cameroon 3 1 2 0 6-4 5, Algeria 3 1 1 1 4-4 4, Egypt 3 1 1 1 3-3 4, Zimbabwe 3 1 0 2 6-8 3; D Morocco 3 2 1 0 6-1 7, Nigeria 3 2 0 1 6-2 6, South Africa 3 1 1 1 3-5 4, Benin 3 0 0 3 1-8 0."
+ },
+ {
+  "id": "press-20060120-afcon-2006-group-a-egypt-libya",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-20",
+  "effective": "2006-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "lybia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060120-afcon-2006-group-a-egypt-libya",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group A: Egypt 3-0 Libya (20 Jan 2006, Cairo International Stadium, Cairo). Goals: Mido 18', Aboutrika 22', A. Hassan 78' (all Egypt). Attendance 65,000. Referee Lassina Pare (Burkina Faso). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060121-afcon-2006-group-a-morocco-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-21",
+  "effective": "2006-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060121-afcon-2006-group-a-morocco-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group A: Morocco 0-1 Ivory Coast (21 Jan 2006, Cairo International Stadium, Cairo). Goals: Drogba 39' (penalty). Attendance 8,000. Referee Jerome Damon (South Africa). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060124-afcon-2006-group-a-libya-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-24",
+  "effective": "2006-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "lybia",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060124-afcon-2006-group-a-libya-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group A: Libya 1-2 Ivory Coast (24 Jan 2006, Cairo International Stadium, Cairo). Goals: Libya: Kames 42'; Ivory Coast: Drogba 10', Y. Toure 74'. Attendance 42,000. Referee Shamsul Maidin (Singapore). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060124-afcon-2006-group-a-egypt-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-24",
+  "effective": "2006-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060124-afcon-2006-group-a-egypt-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group A: Egypt 0-0 Morocco (24 Jan 2006, Cairo International Stadium, Cairo). Goals: none. Attendance 67,000. Referee Coffi Codjia (Benin). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060128-afcon-2006-group-a-egypt-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-28",
+  "effective": "2006-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060128-afcon-2006-group-a-egypt-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group A: Egypt 3-1 Ivory Coast (28 Jan 2006, Cairo International Stadium, Cairo). Goals: Egypt: Moteab 8', 69', Aboutrika 61'; Ivory Coast: A. Kone 43'. Attendance 74,000. Referee Eddy Maillet (Seychelles). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060128-afcon-2006-group-a-libya-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-28",
+  "effective": "2006-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "lybia",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060128-afcon-2006-group-a-libya-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group A: Libya 0-0 Morocco (28 Jan 2006, Cairo Military Academy Stadium, Cairo). Goals: none. Attendance 5,000. Referee Mourad Daami (Tunisia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060121-afcon-2006-group-b-cameroon-angola",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-21",
+  "effective": "2006-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "angola"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060121-afcon-2006-group-b-cameroon-angola",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group B: Cameroon 3-1 Angola (21 Jan 2006, Cairo Military Academy Stadium, Cairo). Goals: Cameroon: Eto'o 20', 39', 78'; Angola: Flavio 31' (penalty). Attendance 8,000. Referee Mohamed Guezzaz (Morocco). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060121-afcon-2006-group-b-togo-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-21",
+  "effective": "2006-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "togo",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060121-afcon-2006-group-b-togo-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group B: Togo 0-2 DR Congo (21 Jan 2006, Cairo Military Academy Stadium, Cairo). Goals: Mputu 45', LuaLua 64' (both DR Congo). Attendance 6,000. Referee Mourad Daami (Tunisia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060125-afcon-2006-group-b-angola-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-25",
+  "effective": "2006-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "angola",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060125-afcon-2006-group-b-angola-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group B: Angola 0-0 DR Congo (25 Jan 2006, Cairo Military Academy Stadium, Cairo). Goals: none. Attendance 2,000. Referee Badara Diatta (Senegal). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060125-afcon-2006-group-b-cameroon-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-25",
+  "effective": "2006-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060125-afcon-2006-group-b-cameroon-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group B: Cameroon 2-0 Togo (25 Jan 2006, Cairo Military Academy Stadium, Cairo). Goals: Eto'o 68', Meyong 85' (both Cameroon). Attendance 3,000. Referee Modou Sowe (Gambia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060129-afcon-2006-group-b-angola-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-29",
+  "effective": "2006-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "angola",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060129-afcon-2006-group-b-angola-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group B: Angola 3-2 Togo (29 Jan 2006, Cairo International Stadium, Cairo). Goals: Angola: Flavio 9', 38', Maurito 86'; Togo: Kader 24', Mamam 67'. Attendance 4,000. Referee Abderrahim Al-Arjoune (Morocco). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060129-afcon-2006-group-b-cameroon-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-29",
+  "effective": "2006-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060129-afcon-2006-group-b-cameroon-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group B: Cameroon 2-0 DR Congo (29 Jan 2006, Cairo Military Academy Stadium, Cairo). Goals: Geremi 31', Eto'o 33' (both Cameroon). Attendance 5,000. Referee Koman Coulibaly (Mali). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060122-afcon-2006-group-c-tunisia-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-22",
+  "effective": "2006-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060122-afcon-2006-group-c-tunisia-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group C: Tunisia 4-1 Zambia (22 Jan 2006, Haras El Hodoud Stadium, Alexandria). Goals: Tunisia: Santos 35', 82', 90+3', Bouazizi 53'; Zambia: Chamanga 9'. Attendance 16,000. Referee Eddy Maillet (Seychelles). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060122-afcon-2006-group-c-south-africa-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-22",
+  "effective": "2006-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060122-afcon-2006-group-c-south-africa-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group C: South Africa 0-2 Guinea (22 Jan 2006, Haras El Hodoud Stadium, Alexandria). Goals: S. Bangoura 78', O. Bangoura 88' (both Guinea). Attendance 10,000. Referee Mohamed Benouza (Algeria). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060126-afcon-2006-group-c-zambia-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-26",
+  "effective": "2006-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060126-afcon-2006-group-c-zambia-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group C: Zambia 1-2 Guinea (26 Jan 2006, Haras El Hodoud Stadium, Alexandria). Goals: Zambia: Tana 33'; Guinea: Feindouno 73' (penalty), 90+1'. Attendance 24,000. Referee Emmanuel Imiere (Nigeria). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060126-afcon-2006-group-c-tunisia-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-26",
+  "effective": "2006-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060126-afcon-2006-group-c-tunisia-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group C: Tunisia 2-0 South Africa (26 Jan 2006, Haras El Hodoud Stadium, Alexandria). Goals: Santos 32', Benachour 58' (both Tunisia). Attendance 10,000. Referee Evehe Divine (Cameroon). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060130-afcon-2006-group-c-tunisia-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-30",
+  "effective": "2006-01-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060130-afcon-2006-group-c-tunisia-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group C: Tunisia 0-3 Guinea (30 Jan 2006, Haras El Hodoud Stadium, Alexandria). Goals: O. Bangoura 16', Feindouno 70', Diawara 90+1' (all Guinea). Attendance 18,000. Referee Shamsul Maidin (Singapore). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060130-afcon-2006-group-c-zambia-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-30",
+  "effective": "2006-01-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060130-afcon-2006-group-c-zambia-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group C: Zambia 1-0 South Africa (30 Jan 2006, Alexandria Stadium, Alexandria). Goals: C. Katongo 75' (Zambia). Attendance 4,000. Referee Essam Abd El Fatah (Egypt). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060123-afcon-2006-group-d-nigeria-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-23",
+  "effective": "2006-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060123-afcon-2006-group-d-nigeria-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group D: Nigeria 1-0 Ghana (23 Jan 2006, Port Said Stadium, Port Said). Goals: Taiwo 85' (Nigeria). Attendance 18,000. Referee Essam Abd El Fatah (Egypt). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060123-afcon-2006-group-d-zimbabwe-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-23",
+  "effective": "2006-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zimbabwe",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060123-afcon-2006-group-d-zimbabwe-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group D: Zimbabwe 0-2 Senegal (23 Jan 2006, Port Said Stadium, Port Said). Goals: H. Camara 59', Ba 80' (both Senegal). Attendance 15,000. Referee Khalid Abdel Rahman (Sudan). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060127-afcon-2006-group-d-ghana-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-27",
+  "effective": "2006-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060127-afcon-2006-group-d-ghana-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group D: Ghana 1-0 Senegal (27 Jan 2006, Port Said Stadium, Port Said). Goals: Amoah 13' (Ghana). Attendance 18,000. Referee Abderrahim Al-Arjoune (Morocco). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060127-afcon-2006-group-d-nigeria-zimbabwe",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-27",
+  "effective": "2006-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060127-afcon-2006-group-d-nigeria-zimbabwe",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group D: Nigeria 2-0 Zimbabwe (27 Jan 2006, Port Said Stadium, Port Said). Goals: Obodo 57', Mikel 60' (both Nigeria). Attendance 10,000. Referee Koman Coulibaly (Mali). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060131-afcon-2006-group-d-nigeria-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-31",
+  "effective": "2006-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060131-afcon-2006-group-d-nigeria-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group D: Nigeria 2-1 Senegal (31 Jan 2006, Port Said Stadium, Port Said). Goals: Nigeria: Martins 79', 88'; Senegal: S. Camara 58'. Attendance 17,000. Referee Jerome Damon (South Africa). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060131-afcon-2006-group-d-ghana-zimbabwe",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-01-31",
+  "effective": "2006-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060131-afcon-2006-group-d-ghana-zimbabwe",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Group D: Ghana 1-2 Zimbabwe (31 Jan 2006, Ismailia Stadium, Ismailia). Goals: Ghana: Adamu 90+2'; Zimbabwe: Issah 60' (own goal, scored for Zimbabwe), Benjani 68'. Attendance 18,500. Referee Rene Louzaya (Congo). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060203-afcon-2006-quarter-final-guinea-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-02-03",
+  "effective": "2006-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guinea",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060203-afcon-2006-quarter-final-guinea-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Quarter-final: Guinea 2-3 Senegal (3 Feb 2006, Haras El Hodoud Stadium, Alexandria). Goals: Guinea: Diawara 24', Feindouno 90+5'; Senegal: Bouba Diop 61', Niang 83', H. Camara 90+3'. Attendance 17,000. Referee Coffi Codjia (Benin). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060203-afcon-2006-quarter-final-egypt-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-02-03",
+  "effective": "2006-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060203-afcon-2006-quarter-final-egypt-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Quarter-final: Egypt 4-1 DR Congo (3 Feb 2006, Cairo International Stadium, Cairo). Goals: Egypt: A. Hassan 33' (penalty), 89', H. Hassan 39', Moteab 58'; DR Congo: El-Saqqa 45+2' (own goal, scored for Egypt). Attendance 74,000. Referee Modou Sowe (Gambia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060204-afcon-2006-quarter-final-nigeria-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-02-04",
+  "effective": "2006-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060204-afcon-2006-quarter-final-nigeria-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Quarter-final: Nigeria 1-1 (after extra time; Nigeria won 6-5 on penalties) Tunisia (4 Feb 2006, Port Said Stadium, Port Said). Goals: Nigeria: Obinna 6'; Tunisia: Haggui 49'. Attendance 10,000. Referee Eddy Maillet (Seychelles). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060204-afcon-2006-quarter-final-cameroon-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-02-04",
+  "effective": "2006-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060204-afcon-2006-quarter-final-cameroon-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Quarter-final: Cameroon 1-1 (after extra time; Ivory Coast won 12-11 on penalties) Ivory Coast (4 Feb 2006, Cairo Military Academy Stadium, Cairo). Goals: Cameroon: Meyong 95'; Ivory Coast: B. Kone 92'. Shoot-out takers as printed (not in order): Cameroon scored Eto'o, Geremi, Atouba, Kome, Meyong, Makoun, Song, Saidou, Douala, Bikey, Hamidou and missed Eto'o; Ivory Coast scored Drogba, K. Toure, B. Kone, Fae, A. Kone, Kouassi, Romaric, Boka, Zokora, Zoro, Tizie, Drogba. Attendance 4,000. Referee Mohamed Guezzaz (Morocco). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060207-afcon-2006-semi-final-egypt-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-02-07",
+  "effective": "2006-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060207-afcon-2006-semi-final-egypt-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Semi-final: Egypt 2-1 Senegal (7 Feb 2006, Cairo International Stadium, Cairo). Goals: Egypt: A. Hassan 37' (penalty), Zaki 81'; Senegal: Niang 52'. Attendance 74,100. Referee Evehe Divine (Cameroon). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060207-afcon-2006-semi-final-nigeria-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-02-07",
+  "effective": "2006-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060207-afcon-2006-semi-final-nigeria-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Semi-final: Nigeria 0-1 Ivory Coast (7 Feb 2006, Haras El Hodoud Stadium, Alexandria). Goals: Drogba 47' (Ivory Coast). Attendance 20,000. Referee Jerome Damon (South Africa). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060209-afcon-2006-third-place-match-senegal-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-02-09",
+  "effective": "2006-02-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060209-afcon-2006-third-place-match-senegal-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Third-place match: Senegal 0-1 Nigeria (9 Feb 2006, Cairo Military Academy Stadium, Cairo). Goals: Lawal 79' (Nigeria). Attendance 11,354. Referee Koman Coulibaly (Mali). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060210-afcon-2006-final-egypt-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-02-10",
+  "effective": "2006-02-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060210-afcon-2006-final-egypt-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt), Final: Egypt 0-0 (after extra time; Egypt won 4-2 on penalties) Ivory Coast (10 Feb 2006, Cairo International Stadium, Cairo). Goals: none in 120 minutes. Shoot-out as printed: Egypt A. Hassan scored, Abdelwahab scored, A.H. Ali missed, Zaki scored, Aboutrika scored; Ivory Coast Drogba missed, K. Toure scored, B. Kone missed, Eboue scored. Attendance 74,100. Referee Mourad Daami (Tunisia). Cards and line-ups not printed."
+ },
+ {
+  "id": "press-20060210-afcon-2006-final-standings-and-groups",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-02-10",
+  "effective": "2006-02-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "ivory-coast",
+    "nigeria",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060210-afcon-2006-final-standings-and-groups",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_African_Cup_of_Nations"
+  ],
+  "notes": "R-260: 2006 Africa Cup of Nations (Egypt, 20 Jan to 10 Feb 2006): champions Egypt (hosts; final 0-0, 4-2 on penalties v Ivory Coast), runners-up Ivory Coast, third Nigeria, fourth Senegal. Final line-ups, substitutes and cards are NOT printed on the page read: gap. Group tables as printed (P W D L GF-GA pts): A Egypt 3 2 1 0 6-1 7, Ivory Coast 3 2 0 1 4-4 6, Morocco 3 0 2 1 0-1 2, Libya 3 0 1 2 1-5 1; B Cameroon 3 3 0 0 7-1 9, DR Congo 3 1 1 1 2-2 4, Angola 3 1 1 1 4-5 4, Togo 3 0 0 3 2-7 0; C Guinea 3 3 0 0 7-1 9, Tunisia 3 2 0 1 6-4 6, Zambia 3 1 0 2 3-6 3, South Africa 3 0 0 3 0-5 0; D Nigeria 3 3 0 0 5-1 9, Senegal 3 1 0 2 3-3 3, Ghana 3 1 0 2 2-3 3, Zimbabwe 3 1 0 2 2-5 3 (as printed)."
+ }
+]
