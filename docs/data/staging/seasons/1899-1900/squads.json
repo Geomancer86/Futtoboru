@@ -108,9 +108,11 @@
       "pat-murray-1865",
       "walter-fairgrieve-1865",
       "david-reid-1865-3",
-      "archibald-gray-1865"
+      "archibald-gray-1865",
+      "robert-glen-1865",
+      "patrick-callaghan-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Hibernian in 1899-1900 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189908191.html, https://londonhearts.com/scores/games/189910281.html, https://londonhearts.com/scores/games/189911251.html, https://londonhearts.com/scores/games/190001011.html, https://londonhearts.com/scores/games/190001271.html, https://londonhearts.com/scores/games/190002031.html, https://londonhearts.com/scores/games/190004161.html, https://londonhearts.com/scores/games/190005051.html, https://londonhearts.com/scores/games/190005121.html, https://londonhearts.com/scores/games/190005191.html"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Hibernian in 1899-1900 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189908191.html, https://londonhearts.com/scores/games/189910281.html, https://londonhearts.com/scores/games/189911251.html, https://londonhearts.com/scores/games/190001011.html, https://londonhearts.com/scores/games/190001271.html, https://londonhearts.com/scores/games/190002031.html, https://londonhearts.com/scores/games/190004161.html, https://londonhearts.com/scores/games/190005051.html, https://londonhearts.com/scores/games/190005121.html, https://londonhearts.com/scores/games/190005191.html R-61: men capped in the 1899-1900 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "st-bernards",
@@ -158,9 +160,12 @@
       "john-graham-1865",
       "john-mcpherson-1865",
       "john-traill-mckinlay-1865",
-      "william-dunlop-1865"
+      "william-dunlop-1865",
+      "david-crawford-1865",
+      "robert-neill-1865",
+      "john-robertson-1865"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1899-1900 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189909021.html, https://londonhearts.com/scores/games/189909181.html, https://londonhearts.com/scores/games/189912301.html, https://londonhearts.com/scores/games/190004071.html"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1899-1900 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189909021.html, https://londonhearts.com/scores/games/189909181.html, https://londonhearts.com/scores/games/189912301.html, https://londonhearts.com/scores/games/190004071.html R-61: men capped in the 1899-1900 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "st-mirren",
@@ -285,9 +290,10 @@
       "thomas-kennedy-1865",
       "norman-hay-1865",
       "david-stewart-1865",
-      "thomas-bowie-1865"
+      "thomas-bowie-1865",
+      "bob-mccoll-1876"
     ],
-    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Queen's Park in 1899-1900 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190002171.html, https://londonhearts.com/scores/games/190003101.html, https://londonhearts.com/scores/games/190004281.html"
+    "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Queen's Park in 1899-1900 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190002171.html, https://londonhearts.com/scores/games/190003101.html, https://londonhearts.com/scores/games/190004281.html R-61: men capped in the 1899-1900 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "arbroath",

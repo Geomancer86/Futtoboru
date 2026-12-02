@@ -228,9 +228,10 @@
       "thomas-vail-1865",
       "david-thomas-mcdonald-1865",
       "alexander-lowson-keillor-1865",
-      "george-reid-1865"
+      "george-reid-1865",
+      "william-thomson-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510121.html, https://londonhearts.com/scores/games/189511021.html"
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510121.html, https://londonhearts.com/scores/games/189511021.html R-61: men capped in the 1895-96 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "dumbarton",
@@ -313,7 +314,7 @@
       "alex-latta-1867",
       "alf-schofield-1865"
     ],
-    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189601041.html R-60: 1895-96 squad table (First Division, 3rd on 39 points, manager Dick Molyneux), unioned with the R-40 Hearts-match XIs. Reused ids: john-hillman-1865, james-adams-1865, smart-arridge-1865, charlie-parry-1869, bob-kelso-1863, david-storrier-1865, dickie-boyle-1869, johnny-holt-1865, jack-elliott-1865, hugh-goldie-1865-2, alf-milward-1865, edgar-chadwick-1869, jack-bell-1868, tom-mcinnes-1869, abe-hartley-1865, william-williams-1865, alex-latta-1867, albert-flewitt-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season",
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189601041.html R-60: 1895-96 squad table (First Division, 3rd on 39 points, manager Dick Molyneux), unioned with the R-40 Hearts-match XIs. Reused ids: john-hillman-1865, james-adams-1865, smart-arridge-1865, charlie-parry-1869, bob-kelso-1863, david-storrier-1865, dickie-boyle-1869, johnny-holt-1865, jack-elliott-1865, hugh-goldie-1865-2, alf-milward-1865, edgar-chadwick-1869, jack-bell-1868, tom-mcinnes-1869, abe-hartley-1865, william-williams-1865, alex-latta-1867, albert-flewitt-1865. Sources: https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season R-61: men capped in the 1895-96 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad.",
     "ground": "goodison-park"
   },
   {

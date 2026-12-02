@@ -153,9 +153,10 @@
       "adam-henderson-1865",
       "hugh-goldie-1865-3",
       "patrick-gilhooly-1865",
-      "alexander-mcmahon-1865-2"
+      "alexander-mcmahon-1865-2",
+      "davie-russell-1871"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709111.html, https://londonhearts.com/scores/games/189710231.html"
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709111.html, https://londonhearts.com/scores/games/189710231.html R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "rangers",
@@ -173,9 +174,10 @@
       "alec-smith-1865",
       "david-mitchell-1866",
       "peter-turnbull-1865",
-      "bobby-neil-1865"
+      "bobby-neil-1865",
+      "jimmy-millar-1871"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final"
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "st-mirren",

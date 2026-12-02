@@ -98,9 +98,10 @@
       "david-wykes-1867",
       "joe-butcher-1865",
       "harry-wood-1868",
-      "arthur-griffin-1865"
+      "arthur-griffin-1865",
+      "joe-davies-1864"
     ],
-    "notes": "FA Cup winners 1892-93 (1-0 v Everton, Fallowfield, 25 Mar 1893; Harry Allen 60th minute): the eleven of the final, as printed by Wikipedia (GK Rose; backs Baugh, Swift; halves Malpass, Allen (captain), Kinsey; forwards Topham, Wykes, Butcher, Wood, Griffin). The rest of the squad is not sourced for 1892-93; 11th in the First Division (28 pts). Rose is taken to be staged william-rose-1861 (core william-rose-1865 is the same man twice, see R-11 notes)."
+    "notes": "FA Cup winners 1892-93 (1-0 v Everton, Fallowfield, 25 Mar 1893; Harry Allen 60th minute): the eleven of the final, as printed by Wikipedia (GK Rose; backs Baugh, Swift; halves Malpass, Allen (captain), Kinsey; forwards Topham, Wykes, Butcher, Wood, Griffin). The rest of the squad is not sourced for 1892-93; 11th in the First Division (28 pts). Rose is taken to be staged william-rose-1861 (core william-rose-1865 is the same man twice, see R-11 notes). R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "small-heath",
@@ -463,9 +464,11 @@
       "albert-sanderson-1865",
       "robert-johnstone-1865",
       "john-gillan-1865",
-      "robert-ferrier-1865"
+      "robert-ferrier-1865",
+      "jack-taylor-1872",
+      "william-thomson-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189210081.html, https://londonhearts.com/scores/games/189304011.html, https://londonhearts.com/scores/games/189301031.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189210081.html, https://londonhearts.com/scores/games/189304011.html, https://londonhearts.com/scores/games/189301031.html R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "clyde",
@@ -517,9 +520,13 @@
       "william-lambie-1873",
       "william-sellar-1864",
       "andrew-baird-1866",
-      "allan-stewart-1865"
+      "allan-stewart-1865",
+      "donald-sillars-1868",
+      "david-stewart-1865",
+      "robert-smellie-1867",
+      "thomas-waddell-1870"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189302041.html, https://londonhearts.com/scores/games/189302111.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189302041.html, https://londonhearts.com/scores/games/189302111.html R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "rangers",
@@ -560,9 +567,10 @@
       "frank-w-scott-1865",
       "andrew-johnston-1865",
       "david-mackie-1865-2",
-      "robert-mccartney-1865-2"
+      "robert-mccartney-1865-2",
+      "robert-foyers-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189305271.html, https://londonhearts.com/scores/games/189302251.html, https://londonhearts.com/scores/games/189305081.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189305271.html, https://londonhearts.com/scores/games/189302251.html, https://londonhearts.com/scores/games/189305081.html R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "hibernian",
@@ -729,9 +737,10 @@
       "john-somerville-1865",
       "di-jones-1867",
       "jim-cassidy-1865",
-      "john-sutcliffe-1868"
+      "john-sutcliffe-1868",
+      "jimmy-turner-1865"
     ],
-    "notes": "R-37. Bolton XIs on the Blue Correspondent site (2 Sep 1892 friendly, 29 Oct 1892 at Pikes Lane, 3 Apr 1893 at Goodison): Somerville (list 1890-1901), D. Jones (list 1888-98; Athletic News 'D. Jones (Captain)'), Cassidy (list 1889-98; his page puts a short Celtic spell in 1892, so unverified), JW Sutcliffe goal (Athletic News initials; staged id matched by name). Left out: Paton, Gardiner, Munro, Matthews, Turner, Wilson, Willock, McNee, Dickinson, Weir, Bentley (surname only). Not a full squad. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/october1892.html https://bluecorrespondent.co.uk/1892-93/april1893.html https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players https://en.wikipedia.org/wiki/Jim_Cassidy_(footballer)"
+    "notes": "R-37. Bolton XIs on the Blue Correspondent site (2 Sep 1892 friendly, 29 Oct 1892 at Pikes Lane, 3 Apr 1893 at Goodison): Somerville (list 1890-1901), D. Jones (list 1888-98; Athletic News 'D. Jones (Captain)'), Cassidy (list 1889-98; his page puts a short Celtic spell in 1892, so unverified), JW Sutcliffe goal (Athletic News initials; staged id matched by name). Left out: Paton, Gardiner, Munro, Matthews, Turner, Wilson, Willock, McNee, Dickinson, Weir, Bentley (surname only). Not a full squad. Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/october1892.html https://bluecorrespondent.co.uk/1892-93/april1893.html https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players https://en.wikipedia.org/wiki/Jim_Cassidy_(footballer) R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "nottingham-forest",
@@ -740,9 +749,10 @@
       "tom-mcinnes-1869",
       "john-mcpherson-1863",
       "dan-allsopp-1865",
-      "harry-daft-1866"
+      "harry-daft-1866",
+      "albert-smith-1869"
     ],
-    "notes": "R-37. Forest XIs v Everton (3 Sep 1892, 12 Jan 1893, FA Cup 4 Feb 1893) on the Blue Correspondent site, with the Wikipedia Forest list spans: Pike 1888-1905, McInnes 1892-99, McPherson 1891-1902, Allsopp 1892-1900 (his page: 10 league games in 1892-93, debut 24 Dec 1892). Harry Daft: his page says Notts County dismissed him in Jan 1893 and Forest signed him (4 games, 1 league goal); also in the Notts County squad. Unsure: staged john-mcpherson-1863 (born 1863-03-01 by a dropped-site source) versus a Wikipedia page titled John McPherson (footballer, born 1867). Left out: Brown, Earp, Scott, Hamilton, A. Smith, McCracken, McCallum, Higgins, Shaw (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players https://en.wikipedia.org/wiki/Dan_Allsopp https://en.wikipedia.org/wiki/Harry_Daft"
+    "notes": "R-37. Forest XIs v Everton (3 Sep 1892, 12 Jan 1893, FA Cup 4 Feb 1893) on the Blue Correspondent site, with the Wikipedia Forest list spans: Pike 1888-1905, McInnes 1892-99, McPherson 1891-1902, Allsopp 1892-1900 (his page: 10 league games in 1892-93, debut 24 Dec 1892). Harry Daft: his page says Notts County dismissed him in Jan 1893 and Forest signed him (4 games, 1 league goal); also in the Notts County squad. Unsure: staged john-mcpherson-1863 (born 1863-03-01 by a dropped-site source) versus a Wikipedia page titled John McPherson (footballer, born 1867). Left out: Brown, Earp, Scott, Hamilton, A. Smith, McCracken, McCallum, Higgins, Shaw (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/september1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://bluecorrespondent.co.uk/1892-93/february1893.html https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players https://en.wikipedia.org/wiki/Dan_Allsopp https://en.wikipedia.org/wiki/Harry_Daft R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "sheffield-wednesday",
@@ -824,9 +834,10 @@
   {
     "club": "accrington",
     "players": [
-      "harry-cookson-1865"
+      "harry-cookson-1865",
+      "jimmy-whitehead-1870"
     ],
-    "notes": "R-37. Cookson in the Accrington XI v Everton 22 Oct 1892 (Blue Correspondent site); the staged record cites footballfacts.co.uk (top scorer 1892-93). Other men of that XI (Hay, Ditchfield, McLellan, Shuttleworth, H. and T. Lea, Whitehead, Alexander, Kirkham) have surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/october1892.html https://footballfacts.co.uk/clubs/england/accrington/accrington.php"
+    "notes": "R-37. Cookson in the Accrington XI v Everton 22 Oct 1892 (Blue Correspondent site); the staged record cites footballfacts.co.uk (top scorer 1892-93). Other men of that XI (Hay, Ditchfield, McLellan, Shuttleworth, H. and T. Lea, Whitehead, Alexander, Kirkham) have surnames only. Sources: https://bluecorrespondent.co.uk/1892-93/october1892.html https://footballfacts.co.uk/clubs/england/accrington/accrington.php R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
   },
   {
     "club": "darwen",
