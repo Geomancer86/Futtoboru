@@ -130,5 +130,62 @@
       "francois-mercurio-1930"
     ],
     "notes": "R-160: the XI of the Coupe de France final 1954 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1953-1954 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "hannover-96",
+    "players": [
+      "hans-kramer-1865",
+      "helmut-geruschke-1930",
+      "hannes-kirk-1924",
+      "werner-muller-1865",
+      "heinz-bothe-1927",
+      "rolf-gehrcke-1932",
+      "heinz-wewetzer-1927",
+      "rolf-paetz-1922",
+      "hannes-tkotz-1925",
+      "klemens-zielinski-1922",
+      "helmut-kruhl-1928"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1954-05-23 (Hannover 96 5-1 1. FC Kaiserslautern, winners); line-up as printed in page order; coach Helmut Kronsbein."
+  },
+  {
+    "club": "1-fc-kaiserslautern",
+    "players": [
+      "willi-holz-1929",
+      "werner-bassler-1921",
+      "werner-kohlmeyer-1924",
+      "horst-eckel-1932",
+      "werner-liebrich-1927",
+      "otto-render-1926",
+      "erwin-scheffler-1927",
+      "fritz-walter-1920",
+      "ottmar-walter-1924",
+      "willi-wenzel-1930",
+      "karl-wanger-1930"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1954-05-23 (Hannover 96 5-1 1. FC Kaiserslautern, beaten finalists); line-up as printed in page order; coach Richard Schneider."
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "robert-dienst-1928",
+      "leopold-eineder-1865",
+      "leopold-gernhardt-1920",
+      "karl-giesser-1928",
+      "franz-golobic-1922",
+      "paul-halla-1931",
+      "gerhard-hanappi-1929",
+      "ernst-happel-1925",
+      "robert-kaffka-1865",
+      "alfred-korner-1926",
+      "robert-korner-1924",
+      "max-merkel-1918",
+      "bruno-messarosch-1865",
+      "dieter-pflug-1865",
+      "erich-probst-1927",
+      "johann-riegler-1929",
+      "walter-zeman-1927"
+    ],
+    "notes": "R-159 (de.wikipedia Österreichische Fußballmeisterschaft 1953/54): the Meistermannschaft of the Staatsliga A champions 1953-54 (17 men as printed); coach Josef Uridil."
   }
 ]

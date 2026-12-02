@@ -6680,6 +6680,36 @@
         "https://en.wikipedia.org/wiki/FC_Eindhoven",
         "https://en.wikipedia.org/wiki/1953%E2%80%9354_Netherlands_Football_League_Championship"
       ]
+    },
+    "preussen-muenster": {
+      "hook": "The Münster club that lost the 1951 German championship final to the Kaiserslautern of the Walter brothers.",
+      "history": [
+        "SC Preußen 1906 Münster was founded on 30 April 1906 as FC Preußen; the page traces its roots to a group at the Johann-Conrad-Schlaun Grammar School. It plays in the LVM-Preußenstadion, built in 1926.",
+        "Back in the Oberliga West from 1948-49, it reached the 1951 German championship final and lost 2-1 to 1. FC Kaiserslautern after two goals by Ottmar Walter."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SC_Preu%C3%9Fen_M%C3%BCnster"
+      ]
+    },
+    "rot-weiss-essen": {
+      "hook": "The Ruhr club that won the first post-war German cup in 1953 and the championship in 1955.",
+      "history": [
+        "Rot-Weiss Essen was founded on 1 February 1907 as Sportverein Vogelheim; the page says it formed from a merger of two local clubs, SC Preußen and Deutsche Eiche.",
+        "Between 1950 and 1955 it won the Oberliga West in 1952 and 1955, the 1953 DFB-Pokal (2-1 v Alemannia Aachen) and the 1955 German championship."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rot-Weiss_Essen"
+      ]
+    },
+    "alemannia-aachen": {
+      "hook": "The yellow-and-black club from Aachen that lost the 1953 German cup final.",
+      "history": [
+        "Aachener TSV Alemannia 1900 dates from 16 December 1900; its jerseys are traditionally striped yellow and black and its home is the Tivoli.",
+        "It returned to the Oberliga West in 1947 as a steady mid-table side and reached the 1953 DFB-Pokal final, which it lost 2-1 to Rot-Weiss Essen."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alemannia_Aachen"
+      ]
     }
   },
   "person": {

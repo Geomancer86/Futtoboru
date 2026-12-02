@@ -33,3 +33,17 @@ Every 1954 World Cup match; Austria's qualifiers v Portugal (27 Sep and 29 Nov 1
 1. West Germany internationals 1950-54 v the non-excluded opponents (fussballdaten.de) and the Oberliga Süd/West/Nord/Südwest/Berlin tables 1950-54.
 2. Austria's XIs v Hungary and Yugoslavia as men and squads (Hungary 1950-54 per-match XIs), and the Swiss 1950-54 friendlies from a page that prints XIs.
 3. First names for the Swiss Cup XIs and Nationalliga A champion squads (Lausanne 1951, Grasshoppers 1952, Basel 1953, La Chaux-de-Fonds 1954).
+
+## Fold (R-159, 2026-12-02)
+- `incoming/R-159/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 54 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 143 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1950-51/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1951-52/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952-53/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1953-54/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
