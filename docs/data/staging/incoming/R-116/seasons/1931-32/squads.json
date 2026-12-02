@@ -1,0 +1,72 @@
+[
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "jack-blackwell-1909",
+      "wilf-bott-1907",
+      "frank-bungay-1905",
+      "austen-campbell-1901",
+      "billy-carr-1905",
+      "norman-christie-1909",
+      "george-crownshaw-1908",
+      "harry-davies-1904",
+      "bill-dodgin-1909",
+      "billy-fogg-1903",
+      "roy-goodall-1902",
+      "dennis-jennings-1910",
+      "bob-kelly-1893",
+      "gerry-kelly-1908",
+      "charlie-luke-1909",
+      "dave-mangnall-1905",
+      "george-mclean-1897",
+      "reg-mountford-1908",
+      "joe-robson-1903",
+      "george-roughton-1909",
+      "billy-smith-1865-2",
+      "bon-spence-1899",
+      "george-thorpe-1908",
+      "hugh-turner-1904",
+      "ernie-whittam-1911",
+      "tom-wilson-1865-2",
+      "alf-young-1905"
+    ],
+    "ground": "leeds-road",
+    "notes": "R-116: the 27 men of the Wikipedia season page's appearances table (all competitions); manager Clem Stephenson; 4th in the First Division; Dave Mangnall's 42 goals a club record. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "frank-moss-1909",
+      "tom-parker-1897",
+      "eddie-hapgood-1908",
+      "charlie-jones-1899",
+      "herbie-roberts-1905",
+      "george-male-1910",
+      "joe-hulme-1904",
+      "david-jack-1898",
+      "jack-lambert-1902",
+      "cliff-bastin-1912",
+      "bob-john-1899"
+    ],
+    "ground": "highbury",
+    "notes": "R-116: the XI of the 1932 FA Cup final only (marked: not the whole squad); 2nd in the First Division. Source: https://en.wikipedia.org/wiki/1932_FA_Cup_final"
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "albert-mcinroy-1901",
+      "jimmy-nelson-1901",
+      "david-fairhurst-1906",
+      "roddie-mackenzie-1901",
+      "dave-davidson-1905",
+      "sam-weaver-1909",
+      "jimmy-boyd-1865",
+      "jimmy-richardson-1911",
+      "jack-allen-1903",
+      "harry-mcmenemy-1912",
+      "tommy-lang-1906"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-116: the XI of the 1932 FA Cup final only (marked: not the whole squad); FA Cup winners. Source: https://en.wikipedia.org/wiki/1932_FA_Cup_final"
+  }
+]

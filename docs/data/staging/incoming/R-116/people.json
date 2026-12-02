@@ -1,0 +1,1096 @@
+[
+  {
+    "id": "cliff-bastin-1912",
+    "firstName": "Cliff",
+    "lastName": "Bastin",
+    "born": "1912-03-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://en.wikipedia.org/wiki/1930_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q439227"
+    ],
+    "notes": "R-116: birth 1912-03-14 from Wikidata (https://www.wikidata.org/wiki/Q439227, matched by exact name and club in his club list); born Devon. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "horace-cope-1899",
+    "firstName": "Horace",
+    "lastName": "Cope",
+    "born": "1899-05-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://www.wikidata.org/wiki/Q58815590"
+    ],
+    "notes": "R-116: birth 1899-05-24 from Wikidata (https://www.wikidata.org/wiki/Q58815590, matched by exact name and club in his club list); born Treeton. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "dave-halliday-1901",
+    "firstName": "Dave",
+    "lastName": "Halliday",
+    "born": "1901-12-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://www.wikidata.org/wiki/Q1998363"
+    ],
+    "notes": "R-116: birth 1901-12-11 from Wikidata (https://www.wikidata.org/wiki/Q1998363, matched by exact name and club in his club list); born Dumfries. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "eddie-hapgood-1908",
+    "firstName": "Eddie",
+    "lastName": "Hapgood",
+    "born": "1908-09-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://en.wikipedia.org/wiki/1930_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q1282813"
+    ],
+    "notes": "R-116: birth 1908-09-24 from Wikidata (https://www.wikidata.org/wiki/Q1282813, matched by exact name and club in his club list); born Bristol. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "alf-haynes-1907",
+    "firstName": "Alf",
+    "lastName": "Haynes",
+    "born": "1907-04-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://www.wikidata.org/wiki/Q4721691"
+    ],
+    "notes": "R-116: birth 1907-04-04 from Wikidata (https://www.wikidata.org/wiki/Q4721691, matched by exact name and club in his club list); born Oxford. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "bert-humpish-1902",
+    "firstName": "Bert",
+    "lastName": "Humpish",
+    "born": "1902-03-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://www.wikidata.org/wiki/Q10553513"
+    ],
+    "notes": "R-116: birth 1902-03-03 from Wikidata (https://www.wikidata.org/wiki/Q10553513, matched by exact name and club in his club list); born Heaton. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "bill-johnstone-1865",
+    "firstName": "Bill",
+    "lastName": "Johnstone",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season"
+    ],
+    "notes": "R-116: named on the page(s) cited; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jack-lambert-1902",
+    "firstName": "Jack",
+    "lastName": "Lambert",
+    "born": "1902-05-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://en.wikipedia.org/wiki/1930_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q350282"
+    ],
+    "notes": "R-116: birth 1902-05-22 from Wikidata (https://www.wikidata.org/wiki/Q350282, matched by exact name and club in his club list); born Rotherham. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "harry-peel-1900",
+    "firstName": "Harry",
+    "lastName": "Peel",
+    "born": "1900-03-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://www.wikidata.org/wiki/Q10478053"
+    ],
+    "notes": "R-116: birth 1900-03-26 from Wikidata (https://www.wikidata.org/wiki/Q10478053, matched by exact name and club in his club list); no birthplace on Wikidata. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "charlie-preedy-1900",
+    "firstName": "Charlie",
+    "lastName": "Preedy",
+    "born": "1900-01-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://en.wikipedia.org/wiki/1930_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5085410"
+    ],
+    "notes": "R-116: birth 1900-01-11 from Wikidata (https://www.wikidata.org/wiki/Q5085410, matched by exact name and club in his club list); born Neemuch, India. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "herbie-roberts-1905",
+    "firstName": "Herbie",
+    "lastName": "Roberts",
+    "born": "1905-02-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q373545"
+    ],
+    "notes": "R-116: birth 1905-02-19 from Wikidata (https://www.wikidata.org/wiki/Q373545, matched by exact name and club in his club list); born Oswestry. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "bill-seddon-1901",
+    "firstName": "Bill",
+    "lastName": "Seddon",
+    "born": "1901-07-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://en.wikipedia.org/wiki/1930_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q10420949"
+    ],
+    "notes": "R-116: birth 1901-07-28 from Wikidata (https://www.wikidata.org/wiki/Q10420949, matched by exact name and club in his club list); born Upper Clapton. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "leonard-thompson-1901",
+    "firstName": "Leonard",
+    "lastName": "Thompson",
+    "born": "1901-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://www.wikidata.org/wiki/Q6525790"
+    ],
+    "notes": "R-116: birth 1901-02-18 from Wikidata (https://www.wikidata.org/wiki/Q6525790, matched by exact name and club in his club list); born Sheffield. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-male-1910",
+    "firstName": "George",
+    "lastName": "Male",
+    "born": "1910-05-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q1507858"
+    ],
+    "notes": "R-116: birth 1910-05-08 from Wikidata (https://www.wikidata.org/wiki/Q1507858, matched by exact name and club in his club list); born West Ham. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "frank-moss-1909",
+    "firstName": "Frank",
+    "lastName": "Moss",
+    "born": "1909-11-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q2919341"
+    ],
+    "notes": "R-116: birth 1909-11-05 from Wikidata (https://www.wikidata.org/wiki/Q2919341, matched by exact name and club in his club list); born Leyland. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "don-bird-1908",
+    "firstName": "Don",
+    "lastName": "Bird",
+    "born": "1908-01-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5292229"
+    ],
+    "notes": "R-116: birth 1908-01-05 from Wikidata (https://www.wikidata.org/wiki/Q5292229, matched by exact name and club in his club list); born Newton Abbot. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "ralph-blakemore-1865",
+    "firstName": "Ralph",
+    "lastName": "Blakemore",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-116: named on the page(s) cited; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-emmerson-1906",
+    "firstName": "George",
+    "lastName": "Emmerson",
+    "born": "1906-05-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5538988"
+    ],
+    "notes": "R-116: birth 1906-05-15 from Wikidata (https://www.wikidata.org/wiki/Q5538988, matched by exact name and club in his club list); born Bishop Auckland. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "len-evans-1903",
+    "firstName": "Len",
+    "lastName": "Evans",
+    "born": "1903-05-20",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6521762"
+    ],
+    "notes": "R-116: birth 1903-05-20 from Wikidata (https://www.wikidata.org/wiki/Q6521762, matched by exact name and club in his club list); born Llandaff, Cardiff. Nationality wales from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "jack-galbraith-1898",
+    "firstName": "Jack",
+    "lastName": "Galbraith",
+    "born": "1898-04-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q964854"
+    ],
+    "notes": "R-116: birth 1898-04-04 from Wikidata (https://www.wikidata.org/wiki/Q964854, matched by exact name and club in his club list); born Renton. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "leslie-jones-1911",
+    "firstName": "Leslie",
+    "lastName": "Jones",
+    "born": "1911-07-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6530940"
+    ],
+    "notes": "R-116: birth 1911-07-01 from Wikidata (https://www.wikidata.org/wiki/Q6530940, matched by exact name and club in his club list); born Aberdare. Nationality wales from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "albert-keating-1902",
+    "firstName": "Albert",
+    "lastName": "Keating",
+    "born": "1902-06-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4710622"
+    ],
+    "notes": "R-116: birth 1902-06-28 from Wikidata (https://www.wikidata.org/wiki/Q4710622, matched by exact name and club in his club list); born Swillington. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "alfred-mayo-1865",
+    "firstName": "Alfred",
+    "lastName": "Mayo",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-116: named on the page(s) cited; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-mccambridge-1905",
+    "firstName": "Jimmy",
+    "lastName": "McCambridge",
+    "born": "1905-09-23",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6200743"
+    ],
+    "notes": "R-116: birth 1905-09-23 from Wikidata (https://www.wikidata.org/wiki/Q6200743, matched by exact name and club in his club list); born Larne. Nationality ireland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "jack-mcjennett-1906",
+    "firstName": "Jack",
+    "lastName": "McJennett",
+    "born": "1906-01-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q59655851"
+    ],
+    "notes": "R-116: birth 1906-01-01 from Wikidata (https://www.wikidata.org/wiki/Q59655851, matched by exact name and club in his club list); Wikidata gives 1 January, so the year is the sure part; born Cardiff. Nationality wales from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "bill-merry-1865",
+    "firstName": "Bill",
+    "lastName": "Merry",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-116: named on the page(s) cited; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "idris-miles-1908",
+    "firstName": "Idris",
+    "lastName": "Miles",
+    "born": "1908-08-02",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q58815528"
+    ],
+    "notes": "R-116: birth 1908-08-02 from Wikidata (https://www.wikidata.org/wiki/Q58815528, matched by exact name and club in his club list); born Neath. Nationality wales from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "paddy-moore-1909",
+    "firstName": "Paddy",
+    "lastName": "Moore",
+    "born": "1909-08-04",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q2368199"
+    ],
+    "notes": "R-116: birth 1909-08-04 from Wikidata (https://www.wikidata.org/wiki/Q2368199, matched by exact name and club in his club list); born Ballybough, Dublin. Nationality ireland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "john-smith-1898",
+    "firstName": "John",
+    "lastName": "Smith",
+    "born": "1898-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q16937426"
+    ],
+    "notes": "R-116: birth 1898-01-01 from Wikidata (https://www.wikidata.org/wiki/Q16937426, matched by exact name and club in his club list); Wikidata gives 1 January, so the year is the sure part; no birthplace on Wikidata. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "albert-valentine-1907",
+    "firstName": "Albert",
+    "lastName": "Valentine",
+    "born": "1907-06-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4711369"
+    ],
+    "notes": "R-116: birth 1907-06-03 from Wikidata (https://www.wikidata.org/wiki/Q4711369, matched by exact name and club in his club list); born Higher End. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "tom-ware-1865",
+    "firstName": "Tom",
+    "lastName": "Ware",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-116: named on the page(s) cited; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "bobby-weale-1903",
+    "firstName": "Bobby",
+    "lastName": "Weale",
+    "born": "1903-11-09",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4935708"
+    ],
+    "notes": "R-116: birth 1903-11-09 from Wikidata (https://www.wikidata.org/wiki/Q4935708, matched by exact name and club in his club list); born Troed-y-rhiw. Nationality wales from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "ralph-williams-1905",
+    "firstName": "Ralph",
+    "lastName": "Williams",
+    "born": "1905-10-02",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q19578256"
+    ],
+    "notes": "R-116: birth 1905-10-02 from Wikidata (https://www.wikidata.org/wiki/Q19578256, matched by exact name and club in his club list); born Aberaman. Nationality wales from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "tom-wilson-1902",
+    "firstName": "Tom",
+    "lastName": "Wilson",
+    "born": "1902-12-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q7818082"
+    ],
+    "notes": "R-116: birth 1902-12-09 from Wikidata (https://www.wikidata.org/wiki/Q7818082, matched by exact name and club in his club list); born Lambeth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "wilfred-lievesley-1902",
+    "firstName": "Wilfred",
+    "lastName": "Lievesley",
+    "born": "1902-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q10454640"
+    ],
+    "notes": "R-116: birth 1902-10-06 from Wikidata (https://www.wikidata.org/wiki/Q10454640, matched by exact name and club in his club list); born Netherthorpe. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-crownshaw-1908",
+    "firstName": "George",
+    "lastName": "Crownshaw",
+    "born": "1908-04-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5538244"
+    ],
+    "notes": "R-116: birth 1908-04-17 from Wikidata (https://www.wikidata.org/wiki/Q5538244, matched by exact name and club in his club list); born Sheffield. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "harry-davies-1904",
+    "firstName": "Harry",
+    "lastName": "Davies",
+    "born": "1904-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1930_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q10421872"
+    ],
+    "notes": "R-116: birth 1904-01-29 from Wikidata (https://www.wikidata.org/wiki/Q10421872, matched by exact name and club in his club list); born Gainsborough. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "ernie-dixon-1901",
+    "firstName": "Ernie",
+    "lastName": "Dixon",
+    "born": "1901-07-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5394453"
+    ],
+    "notes": "R-116: birth 1901-07-10 from Wikidata (https://www.wikidata.org/wiki/Q5394453, matched by exact name and club in his club list); born Pudsey. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "gerry-kelly-1908",
+    "firstName": "Gerry",
+    "lastName": "Kelly",
+    "born": "1908-09-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5552829"
+    ],
+    "notes": "R-116: birth 1908-09-18 from Wikidata (https://www.wikidata.org/wiki/Q5552829, matched by exact name and club in his club list); born South Hylton. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "dave-mangnall-1905",
+    "firstName": "Dave",
+    "lastName": "Mangnall",
+    "born": "1905-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q3703250"
+    ],
+    "notes": "R-116: birth 1905-09-21 from Wikidata (https://www.wikidata.org/wiki/Q3703250, matched by exact name and club in his club list); born Wigan. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "reg-mountford-1908",
+    "firstName": "Reg",
+    "lastName": "Mountford",
+    "born": "1908-07-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q7307829"
+    ],
+    "notes": "R-116: birth 1908-07-16 from Wikidata (https://www.wikidata.org/wiki/Q7307829, matched by exact name and club in his club list); born Darlington. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "tom-wade-1909",
+    "firstName": "Tom",
+    "lastName": "Wade",
+    "born": "1909-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10420373"
+    ],
+    "notes": "R-116: birth 1909-01-01 from Wikidata (https://www.wikidata.org/wiki/Q10420373, matched by exact name and club in his club list); Wikidata gives 1 January, so the year is the sure part; born Leeds. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "ernie-whittam-1911",
+    "firstName": "Ernie",
+    "lastName": "Whittam",
+    "born": "1911-01-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10423838"
+    ],
+    "notes": "R-116: birth 1911-01-07 from Wikidata (https://www.wikidata.org/wiki/Q10423838, matched by exact name and club in his club list); born Wealdstone. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "alf-young-1905",
+    "firstName": "Alf",
+    "lastName": "Young",
+    "born": "1905-11-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q4721805"
+    ],
+    "notes": "R-116: birth 1905-11-04 from Wikidata (https://www.wikidata.org/wiki/Q4721805, matched by exact name and club in his club list); born Sunderland. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "wilf-bott-1907",
+    "firstName": "Wilf",
+    "lastName": "Bott",
+    "born": "1907-04-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q8001649"
+    ],
+    "notes": "R-116: birth 1907-04-25 from Wikidata (https://www.wikidata.org/wiki/Q8001649, matched by exact name and club in his club list); born Featherstone. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "bill-dodgin-1909",
+    "firstName": "Bill",
+    "lastName": "Dodgin",
+    "born": "1909-04-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q2298680"
+    ],
+    "notes": "R-116: birth 1909-04-17 from Wikidata (https://www.wikidata.org/wiki/Q2298680, matched by exact name and club in his club list); born Gateshead. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "dennis-jennings-1910",
+    "firstName": "Dennis",
+    "lastName": "Jennings",
+    "born": "1910-07-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5258569"
+    ],
+    "notes": "R-116: birth 1910-07-20 from Wikidata (https://www.wikidata.org/wiki/Q5258569, matched by exact name and club in his club list); born Habberley. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-mclean-1897",
+    "firstName": "George",
+    "lastName": "McLean",
+    "born": "1897-08-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5542343"
+    ],
+    "notes": "R-116: birth 1897-08-24 from Wikidata (https://www.wikidata.org/wiki/Q5542343, matched by exact name and club in his club list); born Forfar. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "joe-robson-1903",
+    "firstName": "Joe",
+    "lastName": "Robson",
+    "born": "1903-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10423053"
+    ],
+    "notes": "R-116: birth 1903-03-21 from Wikidata (https://www.wikidata.org/wiki/Q10423053, matched by exact name and club in his club list); born Gateshead. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jack-blackwell-1909",
+    "firstName": "Jack",
+    "lastName": "Blackwell",
+    "born": "1909-10-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q6111296"
+    ],
+    "notes": "R-116: birth 1909-10-29 from Wikidata (https://www.wikidata.org/wiki/Q6111296, matched by exact name and club in his club list); born Ecclesall. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "frank-bungay-1905",
+    "firstName": "Frank",
+    "lastName": "Bungay",
+    "born": "1905-03-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10421767"
+    ],
+    "notes": "R-116: birth 1905-03-23 from Wikidata (https://www.wikidata.org/wiki/Q10421767, matched by exact name and club in his club list); born Sheffield. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "norman-christie-1909",
+    "firstName": "Norman",
+    "lastName": "Christie",
+    "born": "1909-11-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q7052063"
+    ],
+    "notes": "R-116: birth 1909-11-24 from Wikidata (https://www.wikidata.org/wiki/Q7052063, matched by exact name and club in his club list); born Jarrow. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "charlie-luke-1909",
+    "firstName": "Charlie",
+    "lastName": "Luke",
+    "born": "1909-03-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5085163"
+    ],
+    "notes": "R-116: birth 1909-03-16 from Wikidata (https://www.wikidata.org/wiki/Q5085163, matched by exact name and club in his club list); born Esh Winning. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-thorpe-1908",
+    "firstName": "George",
+    "lastName": "Thorpe",
+    "born": "1908-07-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5545220"
+    ],
+    "notes": "R-116: birth 1908-07-27 from Wikidata (https://www.wikidata.org/wiki/Q5545220, matched by exact name and club in his club list); born Farnworth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "harold-pearson-1908",
+    "firstName": "Harold",
+    "lastName": "Pearson",
+    "born": "1908-05-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5662000"
+    ],
+    "notes": "R-116: birth 1908-05-07 from Wikidata (https://www.wikidata.org/wiki/Q5662000, matched by exact name and club in his club list); born Tamworth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "bert-trentham-1908",
+    "firstName": "Bert",
+    "lastName": "Trentham",
+    "born": "1908-04-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4895344"
+    ],
+    "notes": "R-116: birth 1908-04-22 from Wikidata (https://www.wikidata.org/wiki/Q4895344, matched by exact name and club in his club list); born Chirbury. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "tommy-magee-1899",
+    "firstName": "Tommy",
+    "lastName": "Magee",
+    "born": "1899-05-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q3992910"
+    ],
+    "notes": "R-116: birth 1899-05-06 from Wikidata (https://www.wikidata.org/wiki/Q3992910, matched by exact name and club in his club list); born Widnes. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "bill-richardson-1908",
+    "firstName": "Bill",
+    "lastName": "Richardson",
+    "born": "1908-02-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4910634"
+    ],
+    "notes": "R-116: birth 1908-02-14 from Wikidata (https://www.wikidata.org/wiki/Q4910634, matched by exact name and club in his club list); born Great Bridge. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-edwards-1905",
+    "firstName": "Jimmy",
+    "lastName": "Edwards",
+    "born": "1905-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6200065"
+    ],
+    "notes": "R-116: birth 1905-12-11 from Wikidata (https://www.wikidata.org/wiki/Q6200065, matched by exact name and club in his club list); born Tipton. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "tommy-glidden-1902",
+    "firstName": "Tommy",
+    "lastName": "Glidden",
+    "born": "1902-07-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7819446"
+    ],
+    "notes": "R-116: birth 1902-07-20 from Wikidata (https://www.wikidata.org/wiki/Q7819446, matched by exact name and club in his club list); born Coxlodge. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "joe-carter-1899",
+    "firstName": "Joe",
+    "lastName": "Carter",
+    "born": "1899-07-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6209016"
+    ],
+    "notes": "R-116: birth 1899-07-27 from Wikidata (https://www.wikidata.org/wiki/Q6209016, matched by exact name and club in his club list); born Aston. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "teddy-sandford-1910",
+    "firstName": "Teddy",
+    "lastName": "Sandford",
+    "born": "1910-10-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6555843"
+    ],
+    "notes": "R-116: birth 1910-10-22 from Wikidata (https://www.wikidata.org/wiki/Q6555843, matched by exact name and club in his club list); born Handsworth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "stan-wood-1905",
+    "firstName": "Stan",
+    "lastName": "Wood",
+    "born": "1905-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7597976"
+    ],
+    "notes": "R-116: birth 1905-07-01 from Wikidata (https://www.wikidata.org/wiki/Q7597976, matched by exact name and club in his club list); born Winsford. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "wg-richardson-1909",
+    "firstName": "W. G.",
+    "lastName": "Richardson",
+    "born": "1909-05-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q1178926"
+    ],
+    "notes": "R-116: birth 1909-05-29 from Wikidata (https://www.wikidata.org/wiki/Q1178926, matched by exact name and club in his club list); born Durham. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "harry-hibbs-1906",
+    "firstName": "Harry",
+    "lastName": "Hibbs",
+    "born": "1906-05-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q1179151"
+    ],
+    "notes": "R-116: birth 1906-05-27 from Wikidata (https://www.wikidata.org/wiki/Q1179151, matched by exact name and club in his club list); born Wilnecote. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "george-liddell-1895",
+    "firstName": "George",
+    "lastName": "Liddell",
+    "born": "1895-07-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5541722"
+    ],
+    "notes": "R-116: birth 1895-07-14 from Wikidata (https://www.wikidata.org/wiki/Q5541722, matched by exact name and club in his club list); born Murton. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-cringan-1904",
+    "firstName": "Jimmy",
+    "lastName": "Cringan",
+    "born": "1904-12-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6199911"
+    ],
+    "notes": "R-116: birth 1904-12-16 from Wikidata (https://www.wikidata.org/wiki/Q6199911, matched by exact name and club in his club list); born Douglas Water. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "george-morrall-1905",
+    "firstName": "George",
+    "lastName": "Morrall",
+    "born": "1905-10-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5542629"
+    ],
+    "notes": "R-116: birth 1905-10-04 from Wikidata (https://www.wikidata.org/wiki/Q5542629, matched by exact name and club in his club list); born Smethwick. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "alec-leslie-1902",
+    "firstName": "Alec",
+    "lastName": "Leslie",
+    "born": "1902-04-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4714194"
+    ],
+    "notes": "R-116: birth 1902-04-01 from Wikidata (https://www.wikidata.org/wiki/Q4714194, matched by exact name and club in his club list); born Greenock. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "george-briggs-1903",
+    "firstName": "George",
+    "lastName": "Briggs",
+    "born": "1903-05-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5537242"
+    ],
+    "notes": "R-116: birth 1903-05-03 from Wikidata (https://www.wikidata.org/wiki/Q5537242, matched by exact name and club in his club list); born Wombwell. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "johnny-crosbie-1896",
+    "firstName": "Johnny",
+    "lastName": "Crosbie",
+    "born": "1896-06-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6266527"
+    ],
+    "notes": "R-116: birth 1896-06-03 from Wikidata (https://www.wikidata.org/wiki/Q6266527, matched by exact name and club in his club list); born Glasgow. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "bob-gregg-1904",
+    "firstName": "Bob",
+    "lastName": "Gregg",
+    "born": "1904-02-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q515926"
+    ],
+    "notes": "R-116: birth 1904-02-04 from Wikidata (https://www.wikidata.org/wiki/Q515926, matched by exact name and club in his club list); born Ferryhill. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "albert-mcinroy-1901",
+    "firstName": "Albert",
+    "lastName": "McInroy",
+    "born": "1901-04-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4710824"
+    ],
+    "notes": "R-116: birth 1901-04-23 from Wikidata (https://www.wikidata.org/wiki/Q4710824, matched by exact name and club in his club list); born Walton-le-Dale. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "david-fairhurst-1906",
+    "firstName": "David",
+    "lastName": "Fairhurst",
+    "born": "1906-07-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5233533"
+    ],
+    "notes": "R-116: birth 1906-07-20 from Wikidata (https://www.wikidata.org/wiki/Q5233533, matched by exact name and club in his club list); born Blyth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "roddie-mackenzie-1901",
+    "firstName": "Roddie",
+    "lastName": "MacKenzie",
+    "born": "1901-05-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7356469"
+    ],
+    "notes": "R-116: birth 1901-05-22 from Wikidata (https://www.wikidata.org/wiki/Q7356469, matched by exact name and club in his club list); born Inverness. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "dave-davidson-1905",
+    "firstName": "Dave",
+    "lastName": "Davidson",
+    "born": "1905-06-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5228641"
+    ],
+    "notes": "R-116: birth 1905-06-04 from Wikidata (https://www.wikidata.org/wiki/Q5228641, matched by exact name and club in his club list); born Aberdeen. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "sam-weaver-1909",
+    "firstName": "Sam",
+    "lastName": "Weaver",
+    "born": "1909-02-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7408309"
+    ],
+    "notes": "R-116: birth 1909-02-08 from Wikidata (https://www.wikidata.org/wiki/Q7408309, matched by exact name and club in his club list); born Pilsley. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-boyd-1865",
+    "firstName": "Jimmy",
+    "lastName": "Boyd",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final"
+    ],
+    "notes": "R-116: named on the page(s) cited; no Wikidata birth found by exact name + club. 1865 placeholder birth. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jimmy-richardson-1911",
+    "firstName": "Jimmy",
+    "lastName": "Richardson",
+    "born": "1911-02-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q726064"
+    ],
+    "notes": "R-116: birth 1911-02-08 from Wikidata (https://www.wikidata.org/wiki/Q726064, matched by exact name and club in his club list); born Ashington. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jack-allen-1903",
+    "firstName": "Jack",
+    "lastName": "Allen",
+    "born": "1903-01-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q1676954"
+    ],
+    "notes": "R-116: birth 1903-01-31 from Wikidata (https://www.wikidata.org/wiki/Q1676954, matched by exact name and club in his club list); born Newcastle upon Tyne. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "harry-mcmenemy-1912",
+    "firstName": "Harry",
+    "lastName": "McMenemy",
+    "born": "1912-03-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5671008"
+    ],
+    "notes": "R-116: birth 1912-03-26 from Wikidata (https://www.wikidata.org/wiki/Q5671008, matched by exact name and club in his club list); born Glasgow. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "tommy-lang-1906",
+    "firstName": "Tommy",
+    "lastName": "Lang",
+    "born": "1906-04-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7819607"
+    ],
+    "notes": "R-116: birth 1906-04-03 from Wikidata (https://www.wikidata.org/wiki/Q7819607, matched by exact name and club in his club list); born Larkhall. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  }
+]

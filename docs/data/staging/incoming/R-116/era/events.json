@@ -1,0 +1,582 @@
+[
+  {
+    "id": "press-1930-sheffield-wednesday-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1930-05-01",
+    "effective": "1930-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-sheffield-wednesday-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "R-116: Sheffield Wednesday won the 1929-30 First Division with 60 points (105 goals), their second title in a row after 1928-29, ten points ahead of Derby County (50). Burnley and Everton were relegated. Vic Watson topped the First Division scorers with 41 (the page names no club). Manager Bob Brown (1920-33, per the club page); Hillsborough. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Sheffield Wednesday 26-8-8 105-57 60; 2 Derby County 21-8-13 90-82 50; 3 Manchester City 19-9-14 91-81 47; 4 Aston Villa 21-5-16 92-83 47; 5 Leeds United 20-6-16 79-63 46; 6 Blackburn Rovers 19-7-16 99-93 45; 7 West Ham United 19-5-18 86-79 43; 8 Leicester City 17-9-16 86-90 43; 9 Sunderland 18-7-17 76-80 43; 10 Huddersfield Town 17-9-16 63-69 43; 11 Birmingham 16-9-17 67-62 41; 12 Liverpool 16-9-17 63-79 41; 13 Portsmouth 15-10-17 66-62 40; 14 Arsenal 14-11-17 78-66 39; 15 Bolton Wanderers 15-9-18 74-74 39; 16 Middlesbrough 16-6-20 82-84 38; 17 Manchester United 15-8-19 67-88 38; 18 Grimsby Town 15-7-20 73-89 37; 19 Newcastle United 15-7-20 71-92 37; 20 Sheffield United 15-6-21 91-96 36; 21 Burnley 14-8-20 79-97 36; 22 Everton 12-11-19 80-92 35."
+  },
+  {
+    "id": "press-1930-blackpool-second-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1930-05-01",
+    "effective": "1930-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-blackpool-second-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "R-116: Blackpool won the 1929-30 Second Division with 58 points (98 goals), promoted with Chelsea (55); Jimmy Hampson topped the scorers with 45 (no club named on the page). Hull City and Notts County went down. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Blackpool 27-4-11 98-67 58; 2 Chelsea 22-11-9 74-46 55; 3 Oldham Athletic 21-11-10 90-51 53; 4 Bradford (Park Avenue) 19-12-11 91-70 50; 5 Bury 22-5-15 78-67 49; 6 West Bromwich Albion 21-5-16 105-73 47; 7 Southampton 17-11-14 77-76 45; 8 Cardiff City 18-8-16 61-59 44; 9 Wolverhampton Wanderers 16-9-17 77-79 41; 10 Nottingham Forest 13-15-14 55-69 41; 11 Stoke City 16-8-18 74-72 40; 12 Tottenham Hotspur 15-9-18 59-61 39; 13 Charlton Athletic 14-11-17 59-63 39; 14 Millwall 12-15-15 57-73 39; 15 Swansea Town 14-9-19 57-61 37; 16 Preston North End 13-11-18 65-80 37; 17 Barnsley 14-8-20 56-71 36; 18 Bradford City 12-12-18 60-77 36; 19 Reading 12-11-19 54-67 35; 20 Bristol City 13-9-20 61-83 35; 21 Hull City 14-7-21 51-78 35; 22 Notts County 9-15-18 54-70 33."
+  },
+  {
+    "id": "press-1930-port-vale-third-north-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1930-05-01",
+    "effective": "1930-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-port-vale-third-north-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "R-116: Port Vale won the 1929-30 Third Division North with 67 points (103 goals, only 37 against), their first title, ahead of Stockport County (63, 106 goals); Frank Newton (Stockport County) topped the scorers with 36. Barrow, bottom with 27 points, were re-elected. York City were in their first League season. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Port Vale 30-7-5 103-37 67; 2 Stockport County 28-7-7 106-44 63; 3 Darlington 22-6-14 108-73 50; 4 Chesterfield 22-6-14 76-56 50; 5 Lincoln City 17-14-11 83-61 48; 6 York City 15-16-11 77-64 46; 7 South Shields 18-10-14 77-74 46; 8 Hartlepools United 17-11-14 81-74 45; 9 Southport 15-13-14 81-74 43; 10 Rochdale 18-7-17 89-91 43; 11 Crewe Alexandra 17-8-17 82-71 42; 12 Tranmere Rovers 16-9-17 83-86 41; 13 New Brighton 16-8-18 69-79 40; 14 Doncaster Rovers 15-9-18 62-69 39; 15 Carlisle United 16-7-19 90-101 39; 16 Accrington Stanley 14-9-19 84-81 37; 17 Wrexham 13-8-21 67-88 34; 18 Wigan Borough 13-7-22 60-88 33; 19 Nelson 13-7-22 51-80 33; 20 Rotherham United 11-8-23 67-113 30; 21 Halifax Town 10-8-24 44-79 28; 22 Barrow 11-5-26 41-98 27."
+  },
+  {
+    "id": "press-1930-plymouth-argyle-third-south-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1930-05-01",
+    "effective": "1930-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-plymouth-argyle-third-south-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+    ],
+    "notes": "R-116: Plymouth Argyle won the 1929-30 Third Division South with 68 points, their first title, ahead of Brentford (61); George Goddard (Queens Park Rangers) topped the scorers with 37. Merthyr Town, bottom with 21 points, failed re-election and left the League; Thames came in the same summer. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Plymouth Argyle 30-8-4 98-38 68; 2 Brentford 28-5-9 94-44 61; 3 Queens Park Rangers 21-9-12 80-68 51; 4 Northampton Town 21-8-13 82-58 50; 5 Brighton & Hove Albion 21-8-13 87-63 50; 6 Coventry City 19-9-14 88-73 47; 7 Fulham 18-11-13 87-83 47; 8 Norwich City 18-10-14 88-77 46; 9 Crystal Palace 17-12-13 81-74 46; 10 Bournemouth & Boscombe Athletic 15-13-14 72-61 43; 11 Southend United 15-13-14 69-59 43; 12 Clapton Orient 14-13-15 55-62 41; 13 Luton Town 14-12-16 64-78 40; 14 Swindon Town 13-12-17 73-83 38; 15 Watford 15-8-19 60-73 38; 16 Exeter City 12-11-19 67-73 35; 17 Walsall 13-8-21 71-78 34; 18 Newport County 12-10-20 74-85 34; 19 Torquay United 10-11-21 64-94 31; 20 Bristol Rovers 11-8-23 67-93 30; 21 Gillingham 11-8-23 51-80 30; 22 Merthyr Town 6-9-27 60-135 21."
+  },
+  {
+    "id": "press-1931-arsenal-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1931-04-18",
+    "effective": "1931-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-arsenal-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "R-116: Arsenal won the 1930-31 First Division with 66 points and 127 goals, seven points ahead of Aston Villa (59, who scored 128), their first English title (of fourteen): the Arsenal season page says the 3-1 win over Liverpool on 18 April 1931 ensured it. Manager Herbert Chapman, chairman Samuel Hill-Wood, Highbury. Jack Lambert was the club's top scorer (38 League goals, 39 in all). Biggest win 9-1 v Grimsby Town on 28 January 1931 (Jack four, Lambert three). They had beaten Sheffield Wednesday in the Charity Shield in October 1930, but lost 1-2 to Chelsea in the FA Cup fourth round on 24 January 1931. Tom Waring topped the First Division scorers with 49 (no club named on the page). Leeds United and Manchester United went down. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Arsenal 28-10-4 127-59 66; 2 Aston Villa 25-9-8 128-78 59; 3 Sheffield Wednesday 22-8-12 102-75 52; 4 Portsmouth 18-13-11 84-67 49; 5 Huddersfield Town 18-12-12 81-65 48; 6 Derby County 18-10-14 94-79 46; 7 Middlesbrough 19-8-15 98-90 46; 8 Manchester City 18-10-14 75-70 46; 9 Liverpool 15-12-15 86-85 42; 10 Blackburn Rovers 17-8-17 83-84 42; 11 Sunderland 16-9-17 89-85 41; 12 Chelsea 15-10-17 64-67 40; 13 Grimsby Town 17-5-20 82-87 39; 14 Bolton Wanderers 15-9-18 68-81 39; 15 Sheffield United 14-10-18 78-84 38; 16 Leicester City 16-6-20 80-95 38; 17 Newcastle United 15-6-21 78-87 36; 18 West Ham United 14-8-20 79-94 36; 19 Birmingham 13-10-19 55-70 36; 20 Blackpool 11-10-21 71-125 32; 21 Leeds United 12-7-23 68-81 31; 22 Manchester United 7-8-27 53-115 22."
+  },
+  {
+    "id": "press-1931-everton-second-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1931-05-01",
+    "effective": "1931-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-everton-second-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "R-116: Everton won the 1930-31 Second Division with 61 points and 121 goals, promoted with West Bromwich Albion (54) a year after relegation; Dixie Dean (Everton) topped the scorers with 39. Reading and Cardiff City went down (Cardiff, bottom with 25 points, to the Third Division South). Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Everton 28-5-9 121-66 61; 2 West Bromwich Albion 22-10-10 83-49 54; 3 Tottenham Hotspur 22-7-13 88-55 51; 4 Wolverhampton Wanderers 21-5-16 84-67 47; 5 Port Vale 21-5-16 67-61 47; 6 Bradford (Park Avenue) 18-10-14 97-66 46; 7 Preston North End 17-11-14 83-64 45; 8 Burnley 17-11-14 81-77 45; 9 Southampton 19-6-17 74-62 44; 10 Bradford City 17-10-15 61-63 44; 11 Stoke City 17-10-15 64-71 44; 12 Oldham Athletic 16-10-16 61-72 42; 13 Bury 19-3-20 75-82 41; 14 Millwall 16-7-19 71-80 39; 15 Charlton Athletic 15-9-18 59-86 39; 16 Bristol City 15-8-19 54-82 38; 17 Nottingham Forest 14-9-19 80-85 37; 18 Plymouth Argyle 14-8-20 76-84 36; 19 Barnsley 13-9-20 59-79 35; 20 Swansea Town 12-10-20 51-74 34; 21 Reading 12-6-24 72-96 30; 22 Cardiff City 8-9-25 47-87 25."
+  },
+  {
+    "id": "press-1931-chesterfield-third-north-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1931-05-01",
+    "effective": "1931-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-chesterfield-third-north-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "R-116: Chesterfield won the 1930-31 Third Division North with 58 points (102 goals), their first title, one point ahead of Lincoln City (57); Jimmy McConnell (Carlisle United) topped the scorers with 37. Nelson, bottom with 19 points, failed re-election and left the League (Chester came in). Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Chesterfield 26-6-10 102-57 58; 2 Lincoln City 25-7-10 102-59 57; 3 Wrexham 21-12-9 94-62 54; 4 Tranmere Rovers 24-6-12 111-74 54; 5 Southport 22-9-11 88-56 53; 6 Hull City 20-10-12 99-55 50; 7 Stockport County 20-9-13 77-61 49; 8 Carlisle United 20-5-17 98-81 45; 9 Gateshead 16-13-13 71-73 45; 10 Wigan Borough 19-5-18 76-86 43; 11 Darlington 16-10-16 71-59 42; 12 York City 18-6-18 85-82 42; 13 Accrington Stanley 15-9-18 84-108 39; 14 Rotherham United 13-12-17 81-83 38; 15 Doncaster Rovers 13-11-18 65-65 37; 16 Barrow 15-7-20 68-89 37; 17 Halifax Town 13-9-20 55-89 35; 18 Crewe Alexandra 14-6-22 66-93 34; 19 New Brighton 13-7-22 49-76 33; 20 Hartlepools United 12-6-24 67-86 30; 21 Rochdale 12-6-24 62-107 30; 22 Nelson 6-7-29 43-113 19."
+  },
+  {
+    "id": "press-1931-notts-county-third-south-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1931-05-01",
+    "effective": "1931-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-notts-county-third-south-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "R-116: Notts County won the 1930-31 Third Division South with 59 points (97 goals, 46 against), their first title in the division, promoted a year after relegation from the Second; Peter Simpson (Crystal Palace) topped the scorers with 46. Thames, in their first League season, finished 20th (34 points). Newport County failed re-election and Norwich City, level on 28 points, were re-elected. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Notts County 24-11-7 97-46 59; 2 Crystal Palace 22-7-13 107-71 51; 3 Brentford 22-6-14 90-64 50; 4 Brighton & Hove Albion 17-15-10 68-53 49; 5 Southend United 22-5-15 76-60 49; 6 Northampton Town 18-12-12 77-59 48; 7 Luton Town 19-8-15 76-51 46; 8 Queens Park Rangers 20-3-19 82-75 43; 9 Fulham 18-7-17 77-75 43; 10 Bournemouth & Boscombe Athletic 15-13-14 72-73 43; 11 Torquay United 17-9-16 80-84 43; 12 Swindon Town 18-6-18 89-94 42; 13 Exeter City 17-8-17 84-90 42; 14 Coventry City 16-9-17 75-65 41; 15 Bristol Rovers 16-8-18 75-92 40; 16 Gillingham 14-10-18 61-76 38; 17 Walsall 14-9-19 78-95 37; 18 Watford 14-7-21 72-75 35; 19 Clapton Orient 14-7-21 63-91 35; 20 Thames 13-8-21 54-93 34; 21 Newport County 11-6-25 69-111 28; 22 Norwich City 10-8-24 47-76 28."
+  },
+  {
+    "id": "press-1932-everton-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1932-05-01",
+    "effective": "1932-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-everton-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "R-116: Everton won the 1931-32 First Division with 56 points and 116 goals, their fourth English title, two points ahead of Arsenal (54, 48 goals against); Dixie Dean (Everton) topped the scorers with 44. Grimsby Town and West Ham United went down. The exact title-clinching day is not on the League page. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Everton 26-4-12 116-64 56; 2 Arsenal 22-10-10 90-48 54; 3 Sheffield Wednesday 22-6-14 96-82 50; 4 Huddersfield Town 19-10-13 80-63 48; 5 Aston Villa 19-8-15 104-72 46; 6 West Bromwich Albion 20-6-16 77-55 46; 7 Sheffield United 20-6-16 80-75 46; 8 Portsmouth 19-7-16 62-62 45; 9 Birmingham 18-8-16 78-67 44; 10 Liverpool 19-6-17 81-93 44; 11 Newcastle United 18-6-18 80-87 42; 12 Chelsea 16-8-18 69-73 40; 13 Sunderland 15-10-17 67-73 40; 14 Manchester City 13-12-17 83-73 38; 15 Derby County 14-10-18 71-75 38; 16 Blackburn Rovers 16-6-20 89-95 38; 17 Bolton Wanderers 17-4-21 72-80 38; 18 Middlesbrough 15-8-19 64-89 38; 19 Leicester City 15-7-20 74-94 37; 20 Blackpool 12-9-21 65-102 33; 21 Grimsby Town 13-6-23 67-98 32; 22 West Ham United 12-7-23 62-107 31."
+  },
+  {
+    "id": "press-1932-wolverhampton-wanderers-second-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1932-05-01",
+    "effective": "1932-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-wolverhampton-wanderers-second-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "R-116: Wolverhampton Wanderers won the 1931-32 Second Division with 56 points and 115 goals (the division's most), promoted with Leeds United (54); Cyril Pearce topped the scorers with 35 (no club named on the page). Barnsley and Bristol City (23 points, 39 goals) went down. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Wolverhampton Wanderers 24-8-10 115-49 56; 2 Leeds United 22-10-10 78-54 54; 3 Stoke City 19-14-9 69-48 52; 4 Plymouth Argyle 20-9-13 100-66 49; 5 Bury 21-7-14 70-58 49; 6 Bradford (Park Avenue) 21-7-14 72-63 49; 7 Bradford City 16-13-13 80-61 45; 8 Tottenham Hotspur 16-11-15 87-78 43; 9 Millwall 17-9-16 61-61 43; 10 Charlton Athletic 17-9-16 61-66 43; 11 Nottingham Forest 16-10-16 77-72 42; 12 Manchester United 17-8-17 71-72 42; 13 Preston North End 16-10-16 75-77 42; 14 Southampton 17-7-18 66-77 41; 15 Swansea Town 16-7-19 73-75 39; 16 Notts County 13-12-17 75-75 38; 17 Chesterfield 13-11-18 64-86 37; 18 Oldham Athletic 13-10-19 62-84 36; 19 Burnley 13-9-20 59-87 35; 20 Port Vale 13-7-22 58-89 33; 21 Barnsley 12-9-21 55-91 33; 22 Bristol City 6-11-25 39-78 23."
+  },
+  {
+    "id": "press-1932-lincoln-city-third-north-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1932-05-01",
+    "effective": "1932-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-lincoln-city-third-north-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "R-116: Lincoln City won the 1931-32 Third Division North with 57 points and 106 goals, their first title, ahead of Gateshead on goal average (both 57); Allan Hall (Lincoln City) topped the scorers with 42. Wigan Borough resigned and their record was expunged, so the table has 21 clubs of 40 matches (Chester, in their first League season, came third); no club failed re-election. Rochdale won only 4 games (11 points, 135 goals against). Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 40, 2W+D = points, goals for = goals against and wins = losses over the division; Wigan Borough, who resigned, are not in the table): 1 Lincoln City 26-5-9 106-47 57; 2 Gateshead 25-7-8 94-48 57; 3 Chester 21-8-11 78-60 50; 4 Tranmere Rovers 19-11-10 107-58 49; 5 Barrow 24-1-15 86-59 49; 6 Crewe Alexandra 21-6-13 95-66 48; 7 Southport 18-10-12 58-53 46; 8 Hull City 20-5-15 82-53 45; 9 York City 18-7-15 76-81 43; 10 Wrexham 18-7-15 64-69 43; 11 Darlington 17-4-19 66-69 38; 12 Stockport County 13-11-16 55-53 37; 13 Hartlepools United 16-5-19 78-100 37; 14 Accrington Stanley 15-6-19 75-80 36; 15 Doncaster Rovers 16-4-20 59-80 36; 16 Walsall 16-3-21 57-85 35; 17 Halifax Town 13-8-19 61-87 34; 18 Carlisle United 11-11-18 64-79 33; 19 Rotherham United 14-4-22 63-72 32; 20 New Brighton 8-8-24 38-76 24; 21 Rochdale 4-3-33 48-135 11."
+  },
+  {
+    "id": "press-1932-fulham-third-south-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1932-05-01",
+    "effective": "1932-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-fulham-third-south-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "R-116: Fulham won the 1931-32 Third Division South with 57 points and 111 goals, their first title in the division, promoted alone (Reading, second with 55, were not promoted: only the champions went up); Clarrie Bourton (Coventry City) topped the scorers with 49. Thames, bottom with 23 points, did not seek re-election and folded; Mansfield Town, in their first League season, finished 20th (32 points) and were transferred to the Third Division North; Gillingham (28 points) were re-elected. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Fulham 24-9-9 111-62 57; 2 Reading 23-9-10 97-67 55; 3 Southend United 21-11-10 77-53 53; 4 Crystal Palace 20-11-11 74-63 51; 5 Brentford 19-10-13 68-52 48; 6 Luton Town 20-7-15 95-70 47; 7 Exeter City 20-7-15 77-62 47; 8 Brighton & Hove Albion 17-12-13 73-58 46; 9 Cardiff City 19-8-15 87-73 46; 10 Norwich City 17-12-13 76-67 46; 11 Watford 19-8-15 81-79 46; 12 Coventry City 18-8-16 108-97 44; 13 Queens Park Rangers 15-12-15 79-73 42; 14 Northampton Town 16-7-19 69-69 39; 15 Bournemouth & Boscombe Athletic 13-12-17 70-78 38; 16 Clapton Orient 12-11-19 77-90 35; 17 Swindon Town 14-6-22 70-84 34; 18 Bristol Rovers 13-8-21 65-92 34; 19 Torquay United 12-9-21 72-106 33; 20 Mansfield Town 11-10-21 75-108 32; 21 Gillingham 10-8-24 40-82 28; 22 Thames 7-9-26 53-109 23."
+  },
+  {
+    "id": "fa-1930-cup-final-arsenal-huddersfield",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1930-04-26",
+    "effective": "1930-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1930-cup-final-arsenal-huddersfield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season",
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season"
+    ],
+    "notes": "R-116: Arsenal 2-0 Huddersfield Town at Wembley, 26 April 1930, 15:00, attendance 92,499, referee T. Crew (Leicester). Goals: Alex James 16 (a quick free kick 40 yards out, passed to Cliff Bastin and returned, controversial at the time) and Jack Lambert 88 (from a long clearance by James). Arsenal's first major trophy, after losing the 1927 final. Arsenal (manager Herbert Chapman, captain Tom Parker): Preedy; Parker, Hapgood; Baker, Seddon, John; Hulme, Jack, Lambert, James, Bastin. Huddersfield Town (manager Clem Stephenson, captain Tom Wilson): Turner; Goodall, Spence; Naylor, Wilson, Campbell; Jackson, R. Kelly, H. Davies, Raw, Smith. The page's headings are mismatched (the first list sits under Huddersfield but names Chapman as manager); lists assigned by the manager and captain notes and by Preedy as Arsenal's keeper. Arsenal's route: Chelsea 2-0 (h), Birmingham City 2-2 (h) and 1-0 (replay, a), Middlesbrough 2-0 (a), West Ham United 3-0 (a), Hull City 2-2 (semi-final, Elland Road) and 1-0 (replay, Villa Park). Huddersfield: Bury 1-0 (a), Sheffield United 2-1, Bradford City 2-1, Aston Villa 2-1 (a), Sheffield Wednesday 2-1 (semi-final, Old Trafford). Both sides played Chapman's W-M formation (Arsenal red, Huddersfield blue and white stripes); the teams walked out side by side for the first time, honouring Chapman, who had managed Huddersfield. The airship Graf Zeppelin (about 776 ft long) flew over the stadium and saluted King George V, who was introduced to the players. The first final for which a broadcast rights fee was paid; George Allison, an Arsenal director, commentated. The two teams dined together at the Cafe Royal afterwards (Chapman's idea, not repeated). Arsenal had drawn 6-6 at Leicester City five days earlier; Dave Halliday (four goals there) was left out for Lambert. The page does not name who presented the trophy."
+  },
+  {
+    "id": "fa-1931-cup-final-west-bromwich-albion-birmingham",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1931-04-25",
+    "effective": "1931-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1931-cup-final-west-bromwich-albion-birmingham",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "R-116: West Bromwich Albion 2-1 Birmingham at Wembley, 25 April 1931, 15:00, attendance 92,406, referee Arthur H. Kingscott (Derbyshire). Goals: W. G. Richardson 25 and 58 (the page's text gives his first as 24 minutes); Joe Bradford 57 for Birmingham. West Bromwich Albion (captain Tommy Glidden; secretary-manager Fred Everiss per the page's layout, unconfirmed): Pearson; Shaw, Trentham; Magee, W. H. Richardson, Edwards; Glidden, Carter, W. G. Richardson, Sandford, Wood. Birmingham (manager Leslie Knighton per the page's layout, captain Ned Barkas): Hibbs; Liddell, Barkas; Cringan, Morrall, Leslie; Briggs, Crosbie, Bradford, Gregg, Curtis. The page's headings are reversed; lists assigned by the text (the goal went past Pearson, Richardson beat Hibbs, Glidden is Albion's captain). Albion's route: Charlton Athletic 2-2 (h), 1-1 (replay) and 3-1 (second replay, Villa Park), Tottenham Hotspur 1-0, Portsmouth 1-0 (a), Wolverhampton Wanderers 1-1 and 2-1 (a, replay), Everton 1-0 (semi-final, Old Trafford). Birmingham: Liverpool 2-0 (a), Port Vale 2-0, Watford 3-0, Chelsea 2-2 and 3-0 (a, replay), Sunderland 2-0 (semi-final, Elland Road). Albion's seventh final (wins 1888 and 1892), Birmingham's first. Albion were a Second Division side and confirmed promotion with a 3-2 home win over Charlton the Saturday after: the Cup and promotion in one season, not done before or since (page); the last Cup win by a club outside the top flight until Sunderland in 1973."
+  },
+  {
+    "id": "fa-1932-cup-final-newcastle-arsenal",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1932-04-23",
+    "effective": "1932-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1932-cup-final-newcastle-arsenal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Arsenal_F.C._season"
+    ],
+    "notes": "R-116: Newcastle United 2-1 Arsenal at Wembley, 23 April 1932, 15:00, attendance 92,298, referee W. P. Harper; King George V attended. Goals: Bob John 15 (Arsenal), Jack Allen 38 and 72. The 'over the line' final: Newcastle's equaliser came from a long ball that appeared to have crossed the goal line before Jimmy Richardson crossed it back into play for Allen to score; the referee judged it had not gone out and the goal stood, and photographs later suggested it had crossed the line. Newcastle United (manager Andy Cunningham, captain Jimmy Nelson): McInroy; Nelson, Fairhurst; MacKenzie, Davidson, Weaver; Boyd, Richardson, Allen, McMenemy, Lang. Arsenal (manager Herbert Chapman, captain Tom Parker): Moss; Parker, Hapgood; Jones, Roberts, Male; Hulme, Jack, Lambert, Bastin, John. The page puts Newcastle's list under the Arsenal heading; assigned by managers, captains and scorers. Arsenal's route: Darwen 11-1, Plymouth Argyle 4-2, Portsmouth 2-0, Huddersfield Town 1-0, Manchester City 1-0 (semi-final, Villa Park). Newcastle: Blackpool 1-1 and 1-0 (replay), Southport 1-1, 1-1 and 9-0 (the page labels all three Southport rows 'replay', so the order is unclear), Leicester City 3-1, Watford 5-0, Chelsea 2-1 (semi-final)."
+  },
+  {
+    "id": "league-1930-new-member-thames",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1930-06-01",
+    "effective": "1930-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1930-new-member-thames",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thames_A.F.C.",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+    ],
+    "notes": "R-116: Thames Association (Thames A.F.C.) were elected to the Third Division South in mid-1930, replacing Merthyr Town, who had failed re-election; Aldershot, Llanelli and Argonauts also applied (no vote counts on the page). Formed in 1928 (registered first as Custom House Athletic, renamed before their first match), Southern League Eastern Division 1928-30 (3rd in 1929-30), at the West Ham Stadium, Custom House, London (capacity given as 120,000, the largest ground to host League football regularly). First League season 1930-31: 20th of 22, 34 points. Lowest known Saturday Football League attendance: 469 v Luton Town on 6 December 1930; best crowd about 8,000 (v Exeter City, August 1931). The club is not the Thames Ironworks that became West Ham United."
+  },
+  {
+    "id": "league-1931-new-member-chester",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1931-06-01",
+    "effective": "1931-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1931-new-member-chester",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester_City_F.C.",
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "R-116: Chester were elected to the Third Division North in 1931, replacing Nelson, who failed re-election after finishing bottom (19 points) in 1930-31 (Chester page; no vote counts). Founded in August 1885 (staged as the club chester), at Sealand Road from 1906 until 1991 (the page gives no opening date or capacity). In their first League season, 1931-32, they finished third (50 points) behind Lincoln City and Gateshead. Nicknames the Seals and the Blues; manager Charlie Hewitt was appointed in 1930."
+  },
+  {
+    "id": "league-1931-new-member-mansfield-town",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1931-06-01",
+    "effective": "1931-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1931-new-member-mansfield-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mansfield_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "R-116: Mansfield Town were elected to the Third Division South in 1931 (the Mansfield page names neither the club they replaced nor the votes; Newport County failed re-election the same summer and Nelson was replaced by Chester). Founded in 1897 as Mansfield Wesleyans; at Field Mill since 1919 (the page gives no opening date). First League season 1931-32: 20th of 22 with 32 points (75 goals for, 108 against) and transferred to the Third Division North for 1932-33. Nickname the Stags."
+  },
+  {
+    "id": "league-1931-newport-nelson-fail-reelection",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1931-06-01",
+    "effective": "1931-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1931-newport-nelson-fail-reelection",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League",
+      "https://en.wikipedia.org/wiki/Newport_County_A.F.C."
+    ],
+    "notes": "R-116: Nelson (bottom of the Third Division North, 19 points) and Newport County (21st in the Third Division South, 28 points) failed re-election in 1931; Norwich City, level with Newport on 28 points, were re-elected. Newport rejoined the League for 1932-33 (Newport page). Vote counts are not on the pages read."
+  },
+  {
+    "id": "press-1931-wigan-borough-collapse",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1931-10-26",
+    "effective": "1931-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-wigan-borough-collapse",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wigan_Borough_F.C.",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "R-116: Wigan Borough, unable to pay the players' wages in the Depression, went out of business on 26 October 1931 (Wigan Borough page) and resigned from the Football League during 1931-32; their record was expunged and the Third Division North was completed by 21 clubs of 40 matches each. Formed in 1920 (renamed Wigan Borough in December 1920), at Springfield Park (about 30,000; record 30,443 v Sheffield Wednesday in the 1928-29 FA Cup third round). The exact day of the resignation vote is not on the pages."
+  },
+  {
+    "id": "league-1932-thames-fold-aldershot-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1932-05-01",
+    "effective": "1932-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1932-thames-fold-aldershot-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thames_A.F.C.",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "R-116: Thames finished bottom of the Third Division South in 1931-32 (7 wins, 23 points, 109 goals against; best win 6-3 v Mansfield Town on 2 April 1932, heaviest defeats 8-0 at Luton Town on 11 April 1931 and 8-0 v Fulham on 28 March 1932). The directors chose not to seek re-election and to wind the club up, despite a merger approach from Clapton Orient; Aldershot took the League place. The reserve side played on in the Southern League for a season. Month only: the day is not on the page."
+  },
+  {
+    "id": "press-1932-gillespie-road-renamed-arsenal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-10-31",
+    "effective": "1932-10-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-gillespie-road-renamed-arsenal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_tube_station"
+    ],
+    "notes": "R-116: Gillespie Road station on the Piccadilly line (opened by the Great Northern, Piccadilly and Brompton Railway on 15 December 1906) was renamed Arsenal (Highbury Hill) on 31 October 1932, after a campaign by the club that Herbert Chapman was 'a particularly keen advocate' of; Arsenal had moved from Woolwich to Highbury in 1913. The suffix was dropped around 1960. The page gives no date for the campaign and does not say who approved the rename; one cited source is titled 'Arsenal Underground Station Renamed Earlier Than Believed', so the 1932 date may be contested."
+  }
+]

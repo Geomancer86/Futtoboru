@@ -1,0 +1,25 @@
+{
+  "club": {
+    "thames-afc": {
+      "hook": "The short-lived Custom House club that played League football at a 120,000-capacity stadium from 1930 to 1932.",
+      "history": [
+        "Thames Association Football Club was formed in 1928 (first registered as Custom House Athletic) and played at the West Ham Stadium at Custom House. After two Southern League seasons it was elected to the Third Division South in 1930, replacing Merthyr Town.",
+        "Crowds were tiny: 469 saw the match with Luton Town on 6 December 1930, the lowest known Saturday League attendance. After finishing bottom in 1931-32 the directors chose not to seek re-election and wound the club up, despite a merger approach from Clapton Orient; Aldershot took the League place."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thames_A.F.C."
+      ]
+    },
+    "mansfield-town": {
+      "hook": "The Stags of Field Mill, founded as Mansfield Wesleyans, in the League from 1931.",
+      "history": [
+        "Mansfield began in 1897 as Mansfield Wesleyans, named for the town's Wesleyan church, and have played at Field Mill since 1919.",
+        "Elected to the Third Division South in 1931, they finished 20th in their first League season, 1931-32, and were then moved to the Third Division North."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+      ]
+    }
+  },
+  "person": {}
+}
