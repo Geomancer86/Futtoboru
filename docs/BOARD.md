@@ -13,6 +13,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DIS-02 FA discipline by complaint after the match: commission, suspension by letter with dates (H-DIS; no match-engine change) | BOOK3PRO | `b3/DIS-02` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
+| CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
+| CRAM-ACC: Accessibility settings tab (text size, high-contrast, colour-blind-safe star colours) for the Fri 4 Dec playtest, per SETTINGS_V2 §4 | WORKSTATION | `ws/CRAM-ACC` | 2026-12-02 |
+| CRAM-MATCH-UI: Match settings tab + expose the ECS graphics-quality switches in-game + fix G-1 (GraphicsQuality.adoptRenderer no caller), per MATCH_AUDIO_GRAPHICS MP-01/02 | WORKSTATION | `ws/CRAM-MATCH-UI` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
