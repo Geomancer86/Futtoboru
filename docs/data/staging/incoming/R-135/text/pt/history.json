@@ -1,0 +1,54 @@
+{
+  "club": {
+    "canto-do-rio-niteroi": {
+      "hook": "Um clube de Niterói admitido no Carioca em 1941.",
+      "history": [
+        "O Canto do Rio Foot-Ball Club foi fundado em 14 de novembro de 1913 em Niterói, na praia de Icaraí.",
+        "Entrou no Campeonato Carioca em 1941, com licença especial, e disputou-o até 1964; foi campeão niteroiense em 1945."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Canto_do_Rio_Foot-Ball_Club"
+      ]
+    },
+    "bonsucesso-rio": {
+      "hook": "Um clube da Leopoldina fundado em 1913.",
+      "history": [
+        "O Bonsucesso Futebol Clube foi fundado em 12 de outubro de 1913, na Zona da Leopoldina do Rio de Janeiro, e joga no campo Teixeira de Castro.",
+        "Terminou nas últimas posições do Campeonato Carioca de 1941 a 1945."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Bonsucesso_Futebol_Clube"
+      ]
+    },
+    "portuguesa-santista-santos": {
+      "hook": "A Briosa, clube português de Santos fundado em 1917.",
+      "history": [
+        "A Associação Atlética Portuguesa, a Portuguesa Santista, foi fundada em 20 de novembro de 1917, em Santos.",
+        "Foi um dos fundadores da Federação Paulista de Futebol, em 1941."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Portuguesa_Santista"
+      ]
+    },
+    "juventus-sao-paulo": {
+      "hook": "O Moleque Travesso da Mooca, fundado em 1924.",
+      "history": [
+        "O Clube Atlético Juventus foi fundado em 20 de abril de 1924, na Mooca, em São Paulo, e joga no Estádio da Rua Javari.",
+        "A melhor campanha do período no Paulista foi o quarto lugar em 1943."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Juventus"
+      ]
+    },
+    "jabaquara-atletico-clube-santos": {
+      "hook": "O Leão da Caneleira, nascido Hespanha em 1914.",
+      "history": [
+        "O Jabaquara Atlético Clube foi fundado em 15 de novembro de 1914, em Santos, como Hespanha Foot Ball Club, e joga no Estádio Espanha.",
+        "Teve o melhor ataque do Paulista de 1944 e enfrentou grave crise financeira em 1945."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Jabaquara_Atl%C3%A9tico_Clube"
+      ]
+    }
+  }
+}
