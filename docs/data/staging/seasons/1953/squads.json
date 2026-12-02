@@ -370,5 +370,39 @@
       "julio-quiroga-1928"
     ],
     "notes": "R-156: men the en.wikipedia '1953 South American Championship squads' page prints for this club (national-team squads of the 1953 South American Championship, several countries possible); not a club squad list. Calendar-year season 1953."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "antoni-ramallets-1924",
+      "josep-seguer-1923",
+      "gustau-biosca-1928",
+      "joan-segarra-1927",
+      "isidre-flotats-barcelona-1865",
+      "maria-gonzalvo-1922",
+      "estanislau-basora-1926",
+      "andreu-bosch-1865",
+      "laszlo-kubala-1927",
+      "tomas-moreno-barcelona-1865",
+      "eduardo-manchon-1930"
+    ],
+    "notes": "R-157: the XI of the 1953 Copa del Generalísimo final only (winners 2-1; not the whole squad); coach Ferdinand Daučík; Gonzalvo III captain. The en page puts the two XIs under swapped headings; assigned by the players. Calendar-year season; names as the page prints them (surname-only men are placeholders). Source: https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "carmelo-cedrun-1930",
+      "jose-maria-orue-athletic-1865",
+      "serafin-areta-1930",
+      "jesus-garay-1930",
+      "manolin-athletic-1865",
+      "canito-athletic-1865",
+      "rafael-iriondo-1918",
+      "venancio-perez-1921",
+      "telmo-zarra-1921",
+      "jose-luis-panizo-1922",
+      "agustin-gainza-1922"
+    ],
+    "notes": "R-157: the XI of the 1953 Copa del Generalísimo final only (runners-up; not the whole squad); manager Antonio Barrios; Panizo captain. Calendar-year season; names as the page prints them (surname-only men are placeholders). Source: https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final"
   }
 ]

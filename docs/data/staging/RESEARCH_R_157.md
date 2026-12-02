@@ -30,3 +30,17 @@ en.wikipedia: Serie A 1950-51 to 1953-54, La Liga 1950-51 to 1953-54, Coppa Ital
 1. Spain 1951-54 line-ups from a per-match page and the 1954 World Cup qualifiers; Copa Latina 1951-54 and Copa Eva Duarte.
 2. Serie A coaches and squads 1950-54 (Milan, Juventus, Inter) from club or season pages; Gre-No-Li and Boniperti/Hansen season detail.
 3. Clubs without a staged record that appear in these tables (Atalanta, Como, Padova, Pro Patria, Palermo, Lucchese, Sampdoria, SPAL, Legnano, Udinese, Genoa; Sevilla's staged id exists; Real Santander, Málaga, Murcia, Alcoyano, Lérida, Las Palmas, Real Gijón, Jaén, Atlético Tetuán).
+
+## Fold (R-157, 2026-12-02)
+- `incoming/R-157/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 51 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 55 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1950-51/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1951-52/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1951/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952-53/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1953-54/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1953/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1954/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

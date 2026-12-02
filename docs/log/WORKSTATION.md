@@ -481,3 +481,4 @@
 - 2026-12-02 · MERGE · R-155 @ 00ec58be, folded · Africa and Asia 1888-1950; validate 0 errors. CLAIM R-157 Italy and Spain 1950-54.
 - 2026-12-02 · MERGE · R-154 @ 8d489b68, folded · England 1950-54; summarised-read tables marked unverified; validate 0 errors. CLAIM R-158 Scotland/Wales/Ireland 1950-54.
 - 2026-12-02 · MERGE · R-156 @ 85c7b4c2, folded (3 corrections, 2 merges) · South America 1951-54; validate 0 errors. CLAIM R-159 Central Europe 1950-54.
+- 2026-12-02 · MERGE · R-157 @ b13ae8fb, folded · Italy and Spain 1950-54; validate 0 errors. CLAIM R-160 Western Europe 1950-54. Queued R-161 1954 World Cup.

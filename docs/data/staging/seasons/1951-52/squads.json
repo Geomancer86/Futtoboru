@@ -34,5 +34,29 @@
     ],
     "ground": "highbury",
     "notes": "R-154: the XI of the 1952 FA Cup final only (marked); runners-up; manager Tom Whittaker."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "john-hansen-1924",
+      "giampiero-boniperti-1928",
+      "ermes-muccinelli-1927"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (J. Hansen 30 (top scorer), Boniperti 19, Muccinelli 17 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1951%E2%80%9352_Serie_A, https://en.wikipedia.org/wiki/1951%E2%80%9352_La_Liga"
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Nordahl 27 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1951%E2%80%9352_Serie_A, https://en.wikipedia.org/wiki/1951%E2%80%9352_La_Liga"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "laszlo-kubala-1927",
+      "cesar-rodriguez-alvarez-1920"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Kubala 26, César Rodríguez 23 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1951%E2%80%9352_Serie_A, https://en.wikipedia.org/wiki/1951%E2%80%9352_La_Liga"
   }
 ]

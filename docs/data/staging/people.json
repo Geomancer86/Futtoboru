@@ -168807,5 +168807,711 @@
       "https://en.wikipedia.org/wiki/Humberto_Tozzi"
     ],
     "notes": "R-156: league top scorer of 1951-54 (see the champions events). Birth from Wikidata (SPARQL, exact label, footballer)."
+  },
+  {
+    "id": "giorgio-ghezzi-1930",
+    "firstName": "Giorgio",
+    "lastName": "Ghezzi",
+    "born": "1930-07-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (GK, club printed 'Internazionale'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "guido-vincenzi-1932",
+    "firstName": "Guido",
+    "lastName": "Vincenzi",
+    "born": "1932-07-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (DF, club printed 'Internazionale'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "giovanni-giacomazzi-1928",
+    "firstName": "Giovanni",
+    "lastName": "Giacomazzi",
+    "born": "1928-01-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (DF, club printed 'Internazionale'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "maino-neri-1924",
+    "firstName": "Maino",
+    "lastName": "Neri",
+    "born": "1924-06-30",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (MF, club printed 'Internazionale'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "fulvio-nesti-1925",
+    "firstName": "Fulvio",
+    "lastName": "Nesti",
+    "born": "1925-06-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (MF, club printed 'Internazionale'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "carlo-galli-1931",
+    "firstName": "Carlo",
+    "lastName": "Galli",
+    "born": "1931-03-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (FW, club printed 'Roma'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "giovanni-viola-1926",
+    "firstName": "Giovanni",
+    "lastName": "Viola",
+    "born": "1926-06-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (GK, club printed 'Juventus'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "ardico-magnini-1928",
+    "firstName": "Ardico",
+    "lastName": "Magnini",
+    "born": "1928-10-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (DF, club printed 'Fiorentina'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "sergio-cervato-1929",
+    "firstName": "Sergio",
+    "lastName": "Cervato",
+    "born": "1929-03-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (DF, club printed 'Fiorentina'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "rino-ferrario-1926",
+    "firstName": "Rino",
+    "lastName": "Ferrario",
+    "born": "1926-12-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (MF, club printed 'Juventus'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "armando-segato-1930",
+    "firstName": "Armando",
+    "lastName": "Segato",
+    "born": "1930-05-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (FW, club printed 'Fiorentina'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "gino-pivatelli-1933",
+    "firstName": "Gino",
+    "lastName": "Pivatelli",
+    "born": "1933-03-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (FW, club printed 'Bologna'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "guido-gratton-1932",
+    "firstName": "Guido",
+    "lastName": "Gratton",
+    "born": "1932-09-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (MF, club printed 'Fiorentina'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "amleto-frignani-1932",
+    "firstName": "Amleto",
+    "lastName": "Frignani",
+    "born": "1932-03-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (FW, club printed 'Milan'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "leonardo-costagliola-1921",
+    "firstName": "Leonardo",
+    "lastName": "Costagliola",
+    "born": "1921-10-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy squad for the 1954 World Cup (GK, club printed 'Fiorentina'); birth as printed on the en.wikipedia squads page (birth place not printed)."
+  },
+  {
+    "id": "lajos-czeizler-1893",
+    "firstName": "Lajos",
+    "lastName": "Czeizler",
+    "born": "1893-10-05",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lajos_Czeizler",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-157: Italy manager at the 1954 World Cup (squads page). Born in Heves (Wikidata SPARQL by exact English label; the Wikipedia article is cited)."
+  },
+  {
+    "id": "benito-diaz-1898",
+    "firstName": "Benito",
+    "lastName": "Díaz",
+    "born": "1898-07-17",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benito_D%C3%ADaz",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: Real Sociedad coach in the 1951 Copa del Generalísimo final (es page). Born in San Sebastián (Wikidata SPARQL by exact English label)."
+  },
+  {
+    "id": "antonio-barrios-1910",
+    "firstName": "Antonio",
+    "lastName": "Barrios",
+    "born": "1910-05-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonio_Barrios_(footballer)",
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-157: Athletic Club manager in the 1953 Copa del Generalísimo final (en page). Born in Getxo (Wikidata SPARQL by exact English label; another Antonio Barrios, born 1953 in Alghero, is a different man)."
+  },
+  {
+    "id": "francesc-calvet-1865",
+    "firstName": "Francesc",
+    "lastName": "Calvet",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://en.wikipedia.org/wiki/Francisco_Calvet"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona 1951 (as printed). Wikidata prints two births for Francisco Calvet (Sant Joan Despí, 29 Sep 1921 and 29 Sep 1922), so no birth is staged. Not Francisco Simón Calvet (Celta, 1917)."
+  },
+  {
+    "id": "gustau-biosca-1928",
+    "firstName": "Gustau",
+    "lastName": "Biosca",
+    "born": "1928-02-29",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gustau_Biosca",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952",
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in L'Hospitalet de Llobregat."
+  },
+  {
+    "id": "joan-segarra-1927",
+    "firstName": "Joan",
+    "lastName": "Segarra",
+    "born": "1927-11-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Segarra",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Barcelona."
+  },
+  {
+    "id": "cheche-martin-barcelona-1865",
+    "firstName": "Cheché",
+    "lastName": "Martín",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona 1951 and 1952 (as printed, \"Cheché Martín\"). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "josep-seguer-1923",
+    "firstName": "Josep",
+    "lastName": "Seguer",
+    "born": "1923-05-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Josep_Seguer",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952",
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Sant Joan Despí (Wikidata also prints Parets del Vallès)."
+  },
+  {
+    "id": "laszlo-kubala-1927",
+    "firstName": "László",
+    "lastName": "Kubala",
+    "born": "1927-06-10",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Kubala",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952",
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-157: signed for FC Barcelona on 15 June 1950, kept out of competitive play by a FIFA ban until his La Liga debut in 1951; Copa del Generalísimo winner 1951, 1952, 1953, La Liga 1951-52 and 1952-53, Latin Cup 1952, Copa Eva Duarte 1952 and 1953; 19 caps and 11 goals for Spain (3 caps, 1 goal in 1953); born in Budapest 10 June 1927 (en.wikipedia article; Wikidata agrees)."
+  },
+  {
+    "id": "cesar-rodriguez-alvarez-1920",
+    "firstName": "César",
+    "lastName": "Rodríguez Álvarez",
+    "born": "1920-06-29",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C%C3%A9sar_Rodr%C3%ADguez_(footballer,_born_1920)",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: \"César\" / \"César Rodríguez\", Barcelona captain in the 1951 and 1954 Copa finals (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in León. Not the 1865 placeholder cesar-rodriguez-1865 (Copa 1908).",
+    "knownAs": "César"
+  },
+  {
+    "id": "emilio-aldecoa-1922",
+    "firstName": "Emilio",
+    "lastName": "Aldecoa",
+    "born": "1922-11-30",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emilio_Aldecoa",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Bilbao."
+  },
+  {
+    "id": "mateo-nicolau-1920",
+    "firstName": "Mateo",
+    "lastName": "Nicolau",
+    "born": "1920-08-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mateo_Nicolau",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in General Pico, Argentina (country is that of his club career, nationality not read)."
+  },
+  {
+    "id": "andreu-bosch-1865",
+    "firstName": "Andreu",
+    "lastName": "Bosch",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952",
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona 1952, 1953 and 1954 (as printed). No unique Wikidata match with his club list: no birth. Not andres-bosch-1865 (Barcelona 1928, R-108): the pair is not confirmed either way."
+  },
+  {
+    "id": "jordi-vila-barcelona-1865",
+    "firstName": "Jordi",
+    "lastName": "Vila",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona 1952 (scored the 72nd-minute goal; as printed, \"Jordi Vila\"). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "eduardo-manchon-1930",
+    "firstName": "Eduardo",
+    "lastName": "Manchón",
+    "born": "1930-07-24",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eduardo_Manch%C3%B3n",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952",
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Barcelona."
+  },
+  {
+    "id": "isidre-flotats-barcelona-1865",
+    "firstName": "Isidre",
+    "lastName": "Flotats",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona 1953 and 1954 (as printed, \"Isidre Flotats\" / \"Isidro Flotats\"). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "tomas-moreno-barcelona-1865",
+    "firstName": "Tomás",
+    "lastName": "Moreno",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of FC Barcelona 1953 (\"Moreno\") and 1954 (\"Tomás Moreno\"); the two lines are read as one man, the pages do not say. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "luis-suarez-1935",
+    "firstName": "Luis",
+    "lastName": "Suárez",
+    "born": "1935-05-02",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Su%C3%A1rez_(Spanish_footballer)",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: \"Luis Suárez\" in the Copa del Generalísimo final XI of FC Barcelona 1954 (as printed). Born in A Coruña (Wikidata SPARQL with his FC Barcelona club list; the es page does not say which Luis Suárez it means, so the identification is a probable one). Not luis-suarez-1926."
+  },
+  {
+    "id": "fernando-murillo-real-sociedad-1865",
+    "firstName": "Fernando",
+    "lastName": "Murillo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Real Sociedad 1951 (as printed). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "ricardo-suarez-1923",
+    "firstName": "Ricardo",
+    "lastName": "Suárez",
+    "born": "1923-04-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Real Sociedad (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Elgoibar."
+  },
+  {
+    "id": "jose-maria-marculeta-1920",
+    "firstName": "José María",
+    "lastName": "Marculeta",
+    "born": "1920-02-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Real Sociedad (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in San Sebastián."
+  },
+  {
+    "id": "sebastian-ontoria-1920",
+    "firstName": "Sebastián",
+    "lastName": "Ontoria",
+    "born": "1920-01-20",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Ontoria",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Real Sociedad (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in San Sebastián."
+  },
+  {
+    "id": "patricio-eguidazu-1919",
+    "firstName": "Patricio",
+    "lastName": "Eguidazu",
+    "born": "1919-11-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Real Sociedad (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Arrasate/Mondragón."
+  },
+  {
+    "id": "jose-caeiro-1925",
+    "firstName": "José",
+    "lastName": "Caeiro",
+    "born": "1925-02-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Caeiro",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Real Sociedad (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Hondarribia."
+  },
+  {
+    "id": "alsua-ii-real-sociedad-1865",
+    "firstName": "",
+    "lastName": "Alsúa II",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Real Sociedad 1951 (as printed, \"Alsúa II\"; not staged as antonio-alsua-1919, a Real Madrid man). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-maria-perez-real-sociedad-1865",
+    "firstName": "José María",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1951"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Real Sociedad 1951 (as printed, \"José María Pérez\"). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "quique-martin-1924",
+    "firstName": "Quique",
+    "lastName": "Martín",
+    "born": "1924-06-03",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: goalkeeper in the Copa del Generalísimo final XI of Valencia 1952 and 1954 (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Valladolid (no Wikipedia article returned)."
+  },
+  {
+    "id": "gabriel-suner-valencia-1865",
+    "firstName": "Gabriel",
+    "lastName": "Suñer",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Valencia 1952 (as printed). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "paco-mir-valencia-1865",
+    "firstName": "Paco",
+    "lastName": "Mir",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Valencia 1952 (as printed). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "quiliano-gago-valencia-1865",
+    "firstName": "Quiliano",
+    "lastName": "Gago",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Valencia 1952 (as printed). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "manuel-badenes-1928",
+    "firstName": "Manuel",
+    "lastName": "Badenes",
+    "born": "1928-10-31",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manuel_Badenes",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Valencia CF (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Castellón de la Plana."
+  },
+  {
+    "id": "enrique-buque-1927",
+    "firstName": "Enrique",
+    "lastName": "Buqué",
+    "born": "1927-11-24",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enrique_Buqu%C3%A9",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1952",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Valencia CF (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Barcelona."
+  },
+  {
+    "id": "quincoces-ii-valencia-1865",
+    "firstName": "",
+    "lastName": "Quincoces II",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Valencia 1954 (as printed, \"Quincoces II\"). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "socrates-belenguer-valencia-1865",
+    "firstName": "Sócrates",
+    "lastName": "Belenguer",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Valencia 1954 (as printed). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "daniel-mano-valencia-1865",
+    "firstName": "Daniel",
+    "lastName": "Mañó",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Valencia 1954 (as printed). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-fuertes-1929",
+    "firstName": "Antonio",
+    "lastName": "Fuertes",
+    "born": "1929-12-03",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonio_Fuertes",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1954"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Valencia CF (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Valencia."
+  },
+  {
+    "id": "carmelo-cedrun-1930",
+    "firstName": "Carmelo",
+    "lastName": "Cedrún",
+    "born": "1930-12-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carmelo_Cedr%C3%BAn",
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Athletic Club (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Amorebieta-Etxano."
+  },
+  {
+    "id": "jose-maria-orue-athletic-1865",
+    "firstName": "José María",
+    "lastName": "Orúe",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Athletic Club 1953 (as printed, \"José María Orúe\"). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "serafin-areta-1930",
+    "firstName": "Serafín",
+    "lastName": "Areta",
+    "born": "1930-11-29",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-157: \"Serafín Areta\" in the Copa del Generalísimo final XI of Athletic Club 1953 (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Pamplona. Probably the \"Areta\" staged as areta-athletic-1865 (R-147): not merged here."
+  },
+  {
+    "id": "jesus-garay-1930",
+    "firstName": "Jesús",
+    "lastName": "Garay",
+    "born": "1930-09-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jes%C3%BAs_Garay",
+      "https://en.wikipedia.org/wiki/1953_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-157: in the Copa del Generalísimo final XI of Athletic Club (as printed). Birth from Wikidata (SPARQL, club-label query through the fetch tool, name as in his club list): born in Bilbao."
   }
 ]
