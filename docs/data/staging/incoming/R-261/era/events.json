@@ -1104,6 +1104,1330 @@
   "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-12: Republic of Ireland 0-0 Switzerland at Lansdowne Road, Dublin; attendance 35,000; referee Merk (Germany). No goals. Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
  },
  {
+  "id": "press-2003-1119-world-cup-qualifier-afc-preliminary-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "afghanistan",
+    "bangladesh",
+    "kyrgyzstan",
+    "laos",
+    "maldives",
+    "mongolia",
+    "pakistan",
+    "sri-lanka",
+    "taiwan",
+    "tajikistan",
+    "turkmenistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-world-cup-qualifier-afc-preliminary-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, preliminary round (home-and-away ties, aggregate; first leg; second leg; the page prints no dates, the AFC window opened on 19 November 2003 as it prints): Turkmenistan 13-0 Afghanistan (11-0; 2-0); Chinese Taipei 6-1 Macau (3-0; 3-1); Tajikistan 4-0 Bangladesh (2-0; 2-0); Sri Lanka 3-0 Laos (0-0; 3-0); Kyrgyzstan 6-0 Pakistan (2-0; 4-0); Maldives 13-0 Mongolia (1-0; 12-0). Guam withdrew after Nepal did; Laos was picked as the 'lucky loser' with the best record among the eliminated teams and advanced. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1119-world-cup-qualifier-afc-second-round-group-1-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "iran",
+    "jordan",
+    "laos",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-world-cup-qualifier-afc-second-round-group-1-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, second round, Group 1: Iran, Jordan, Qatar, Laos. Final table (W-D-L GF-GA Pts): Iran 5-0-1 22-4 15 (qualified to the third round); Jordan 4-0-2 10-6 12; Qatar 3-0-3 16-8 9; Laos 0-0-6 3-33 0. Results (home team first; no dates printed): Iran 0-1 Jordan; Jordan 0-2 Iran; Iran 3-1 Qatar; Qatar 2-3 Iran; Iran 7-0 Laos; Laos 0-7 Iran; Jordan 1-0 Qatar; Qatar 2-0 Jordan; Jordan 5-0 Laos; Laos 2-3 Jordan; Qatar 5-0 Laos; Laos 1-6 Qatar. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1119-world-cup-qualifier-afc-second-round-group-2-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "iraq",
+    "palestine",
+    "taiwan",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-world-cup-qualifier-afc-second-round-group-2-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, second round, Group 2: Uzbekistan, Iraq, Palestine, Chinese Taipei. Final table (W-D-L GF-GA Pts): Uzbekistan 5-1-0 16-3 16 (qualified); Iraq 3-2-1 17-7 11; Palestine 2-1-3 11-11 7; Chinese Taipei 0-0-6 3-26 0. Results (home team first; no dates printed): Uzbekistan 1-1 Iraq; Iraq 1-2 Uzbekistan; Uzbekistan 3-0 Palestine; Palestine 0-3 Uzbekistan; Uzbekistan 6-1 Chinese Taipei; Chinese Taipei 0-1 Uzbekistan; Iraq 4-1 Palestine; Palestine 1-1 Iraq; Iraq 6-1 Chinese Taipei; Chinese Taipei 1-4 Iraq; Palestine 8-0 Chinese Taipei; Chinese Taipei 0-1 Palestine. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1119-world-cup-qualifier-afc-second-round-group-3-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "india",
+    "japan",
+    "oman",
+    "singapore"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-world-cup-qualifier-afc-second-round-group-3-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, second round, Group 3: Japan, Oman, India, Singapore. Final table (W-D-L GF-GA Pts): Japan 6-0-0 16-1 18 (qualified); Oman 3-1-2 14-3 10; India 1-1-4 2-18 4; Singapore 1-0-5 3-13 3. Results (home team first; no dates printed): Japan 1-0 Oman; Oman 0-1 Japan; Japan 7-0 India; India 0-4 Japan; Japan 1-0 Singapore; Singapore 1-2 Japan; Oman 0-0 India; India 1-5 Oman; Oman 7-0 Singapore; Singapore 0-2 Oman; India 1-0 Singapore; Singapore 2-0 India. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1119-world-cup-qualifier-afc-second-round-group-4-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "china",
+    "kuwait",
+    "malaysia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-world-cup-qualifier-afc-second-round-group-4-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, second round, Group 4: Kuwait, China, Hong Kong, Malaysia. Final table (W-D-L GF-GA Pts): Kuwait 5-0-1 15-2 15 (qualified); China 5-0-1 14-1 15; Hong Kong 2-0-4 5-15 6; Malaysia 0-0-6 2-18 0. Results (home team first; no dates printed): Kuwait 1-0 China; China 1-0 Kuwait; Kuwait 4-0 Hong Kong; Hong Kong 0-2 Kuwait; Kuwait 6-1 Malaysia; Malaysia 0-2 Kuwait; China 7-0 Hong Kong; Hong Kong 0-1 China; China 4-0 Malaysia; Malaysia 0-1 China; Hong Kong 2-0 Malaysia; Malaysia 1-3 Hong Kong. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1119-world-cup-qualifier-afc-second-round-group-5-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "north-korea",
+    "thailand",
+    "united-arab-emirates",
+    "yemen"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-world-cup-qualifier-afc-second-round-group-5-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, second round, Group 5: North Korea, United Arab Emirates, Thailand, Yemen. Final table (W-D-L GF-GA Pts): North Korea 3-2-1 11-5 11 (qualified); UAE 3-1-2 6-6 10; Thailand 2-1-3 9-10 7; Yemen 1-2-3 6-11 5. Results (home team first; no dates printed): North Korea 0-0 UAE; UAE 1-0 North Korea; North Korea 4-1 Thailand; Thailand 1-4 North Korea; North Korea 2-1 Yemen; Yemen 1-1 North Korea; UAE 1-0 Thailand; Thailand 3-0 UAE; UAE 3-0 Yemen; Yemen 3-1 UAE; Thailand 1-1 Yemen; Yemen 0-3 Thailand. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1119-world-cup-qualifier-afc-second-round-group-6-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "bahrain",
+    "kyrgyzstan",
+    "syria",
+    "tajikistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-world-cup-qualifier-afc-second-round-group-6-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, second round, Group 6: Bahrain, Syria, Tajikistan, Kyrgyzstan. Final table (W-D-L GF-GA Pts): Bahrain 4-2-0 15-4 14 (qualified); Syria 2-2-2 7-7 8; Tajikistan 2-1-3 5-9 7; Kyrgyzstan 1-1-4 5-12 4. Results (home team first; no dates printed): Bahrain 2-1 Syria; Syria 2-2 Bahrain; Bahrain 4-0 Tajikistan; Tajikistan 0-0 Bahrain; Bahrain 5-0 Kyrgyzstan; Kyrgyzstan 1-2 Bahrain; Syria 2-1 Tajikistan; Tajikistan 0-1 Syria; Syria 0-1 Kyrgyzstan; Kyrgyzstan 1-1 Syria; Tajikistan 2-1 Kyrgyzstan; Kyrgyzstan 1-2 Tajikistan. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1119-world-cup-qualifier-afc-second-round-group-7-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "lebanon",
+    "maldives",
+    "south-korea",
+    "vietnam"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-world-cup-qualifier-afc-second-round-group-7-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, second round, Group 7: South Korea, Lebanon, Vietnam, Maldives. Final table (W-D-L GF-GA Pts): South Korea 4-2-0 9-2 14 (qualified); Lebanon 3-2-1 11-5 11; Vietnam 1-1-4 5-9 4; Maldives 1-1-4 5-14 4. Results (home team first; no dates printed): South Korea 2-0 Lebanon; Lebanon 1-1 South Korea; South Korea 2-0 Vietnam; Vietnam 1-2 South Korea; South Korea 2-0 Maldives; Maldives 0-0 South Korea; Lebanon 0-0 Vietnam; Vietnam 0-2 Lebanon; Lebanon 3-0 Maldives; Maldives 2-5 Lebanon; Vietnam 4-0 Maldives; Maldives 3-0 Vietnam. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1119-world-cup-qualifier-afc-second-round-group-8-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "indonesia",
+    "saudi-arabia",
+    "sri-lanka",
+    "turkmenistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-world-cup-qualifier-afc-second-round-group-8-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, second round, Group 8: Saudi Arabia, Turkmenistan, Indonesia, Sri Lanka. Final table (W-D-L GF-GA Pts): Saudi Arabia 6-0-0 14-1 18 (qualified); Turkmenistan 2-1-3 8-10 7; Indonesia 2-1-3 8-12 7; Sri Lanka 0-2-4 4-11 2. Results (home team first; no dates printed): Saudi Arabia 3-0 Turkmenistan; Turkmenistan 0-1 Saudi Arabia; Saudi Arabia 3-0 Indonesia; Indonesia 1-3 Saudi Arabia; Saudi Arabia 3-0 Sri Lanka; Sri Lanka 0-1 Saudi Arabia; Turkmenistan 3-1 Indonesia; Indonesia 3-1 Turkmenistan; Turkmenistan 2-0 Sri Lanka; Sri Lanka 2-2 Turkmenistan; Indonesia 1-0 Sri Lanka; Sri Lanka 2-2 Indonesia. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-0608-world-cup-qualifier-afc-third-round-group-1-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-06-08",
+  "effective": "2005-06-08",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "kuwait",
+    "saudi-arabia",
+    "south-korea",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0608-world-cup-qualifier-afc-third-round-group-1-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, third round, Group 1: Saudi Arabia, South Korea, Uzbekistan, Kuwait. Final table: Saudi Arabia 4-2-0 10-1 14 (qualified); South Korea 3-1-2 9-5 10 (qualified); Uzbekistan 1-2-3 7-11 5; Kuwait 1-1-4 4-13 4. Results (home first; no dates printed): Saudi Arabia 2-0 South Korea; South Korea 0-1 Saudi Arabia; Saudi Arabia 3-0 Uzbekistan; Uzbekistan 1-1 Saudi Arabia; Saudi Arabia 3-0 Kuwait; Kuwait 0-0 Saudi Arabia; South Korea 2-1 Uzbekistan; Uzbekistan 1-1 South Korea; South Korea 2-0 Kuwait; Kuwait 0-4 South Korea; Uzbekistan 3-2 Kuwait; Kuwait 2-1 Uzbekistan. The page prints that Saudi Arabia, Japan, South Korea and Iran qualified on 8 June 2005. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-0608-world-cup-qualifier-afc-third-round-group-2-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-06-08",
+  "effective": "2005-06-08",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "bahrain",
+    "iran",
+    "japan",
+    "north-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0608-world-cup-qualifier-afc-third-round-group-2-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, third round, Group 2: Japan, Iran, Bahrain, North Korea. Final table: Japan 5-0-1 9-4 15 (qualified); Iran 4-1-1 7-3 13 (qualified); Bahrain 1-1-4 4-7 4; North Korea 1-0-5 5-11 3. Results (home first; no dates printed): Japan 2-1 Iran; Iran 2-1 Japan; Japan 1-0 Bahrain; Bahrain 0-1 Japan; Japan 2-1 North Korea; North Korea 0-2 Japan; Iran 1-0 Bahrain; Bahrain 0-0 Iran; Iran 1-0 North Korea; North Korea 0-2 Iran; Bahrain 2-3 North Korea; North Korea 1-2 Bahrain. Japan, Iran, South Korea and Saudi Arabia qualified on 8 June 2005 as the page prints. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-0903-world-cup-qualifier-afc-fourth-round-uzbekistan-v-bahrain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-03",
+  "effective": "2005-09-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bahrain",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0903-world-cup-qualifier-afc-fourth-round-uzbekistan-v-bahrain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), AFC qualifying, fourth round (third-place play-off of the two third-placed teams, two legs): first leg Uzbekistan 1-1 Bahrain, originally played on 3 September 2005 and ordered replayed after a refereeing error as the page prints (it also prints that Uzbekistan had requested a 3-0 win instead); second leg Bahrain 0-0 Uzbekistan (no date printed). 1-1 on aggregate; Bahrain advanced on away goals and met Trinidad and Tobago (the CONCACAF fourth-placed team) in the AFC-CONCACAF play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1010-world-cup-qualifier-caf-first-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-10-10",
+  "effective": "2003-10-10",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "algeria",
+    "angola",
+    "benin",
+    "botswana",
+    "burkina-faso",
+    "burundi",
+    "cape-verde",
+    "chad",
+    "equatorial-guinea",
+    "eritrea",
+    "ethiopia",
+    "gabon",
+    "ghana",
+    "guinea",
+    "guinea-bissau",
+    "kenya",
+    "lesotho",
+    "liberia",
+    "madagascar",
+    "malawi",
+    "mali",
+    "mauritania",
+    "mauritius",
+    "mozambique",
+    "namibia",
+    "niger",
+    "republic-of-the-congo",
+    "rwanda",
+    "seychelles",
+    "sierra-leone",
+    "sudan",
+    "tanzania",
+    "togo",
+    "uganda",
+    "zambia",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1010-world-cup-qualifier-caf-first-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CAF qualifying, first round (42 teams in home-and-away knock-out ties; aggregate, first leg, second leg; no dates printed; the CAF window opened on 10 October 2003 as the page prints; the winner is the second team unless marked): Guinea-Bissau 1-4 Mali (1-2, 0-2); Madagascar 3-4 Benin (1-1, 2-3); Seychelles 1-5 Zambia (0-4, 1-1); Botswana 4-1 Lesotho (4-1, 0-0) [Botswana advanced]; Equatorial Guinea 1-2 Togo (1-0, 0-2); Sao Tome and Principe 0-9 Libya (0-1, 0-8); Tanzania 0-3 Kenya (0-0, 0-3); Niger 0-7 Algeria (0-1, 0-6); Uganda 4-3 Mauritius (3-0, 1-3 after extra time) [Uganda advanced]; Sudan 3-0 Eritrea (3-0, 0-0) [Sudan advanced]; Zimbabwe 4-2 Mauritania (3-0, 1-2) [Zimbabwe advanced]; Swaziland 1-4 Cape Verde (1-1, 0-3); Burundi 1-4 Gabon (0-0, 1-4); Chad 3-3 Angola (3-1, 0-2; Angola advanced on away goals); Congo 2-1 Sierra Leone (1-0, 1-1) [Congo advanced]; Ethiopia 1-3 Malawi (1-3, 0-0); Rwanda 4-1 Namibia (3-0, 1-1) [Rwanda advanced]; Guinea 5-3 Mozambique (1-0, 4-3) [Guinea advanced]; Gambia 2-3 Liberia (2-0, 0-3); Somalia 0-7 Ghana (0-5, 0-2); Burkina Faso walkover v Central African Republic. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-1009-world-cup-qualifier-caf-second-round-group-1-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-09",
+  "effective": "2005-10-09",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "liberia",
+    "mali",
+    "republic-of-the-congo",
+    "senegal",
+    "togo",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1009-world-cup-qualifier-caf-second-round-group-1-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CAF qualifying, second round (five groups of six), Group 1: Togo, Senegal, Zambia, Congo, Mali, Liberia. Final table (P W D L GF-GA Pts): Togo 10 7 2 1 20-8 23 (qualified); Senegal 10 6 3 1 21-8 21; Zambia 10 6 1 3 16-10 19; Congo 10 3 1 6 10-14 10; Mali 10 2 2 6 11-14 8; Liberia 10 1 1 8 3-27 4. Results as the grid prints them, home team first (no dates printed; the page prints 9 October 2005 as the last matchday): Togo v Senegal 3-1, v Zambia 4-1, v Congo 2-0, v Mali 1-0, v Liberia 3-0; Senegal v Togo 2-2, v Zambia 1-0, v Congo 2-0, v Mali 3-0, v Liberia 6-1; Zambia v Togo 1-0, v Senegal 0-1, v Congo 2-0, v Mali 2-1, v Liberia 1-0; Congo v Togo 2-3, v Senegal 0-0, v Zambia 2-3, v Mali 1-0, v Liberia 3-0; Mali v Togo 1-2, v Senegal 2-2, v Zambia 1-1, v Congo 2-0, v Liberia 4-1; Liberia v Togo 0-0, v Senegal 0-3, v Zambia 0-5, v Congo 0-2, v Mali 1-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-1009-world-cup-qualifier-caf-second-round-group-2-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-09",
+  "effective": "2005-10-09",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "cape-verde",
+    "democratic-republic-of-the-congo",
+    "ghana",
+    "south-africa",
+    "uganda"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1009-world-cup-qualifier-caf-second-round-group-2-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CAF qualifying, second round (five groups of six), Group 2: Ghana, DR Congo, South Africa, Burkina Faso, Cape Verde, Uganda. Final table (P W D L GF-GA Pts): Ghana 10 6 3 1 17-4 21 (qualified); DR Congo 10 4 4 2 14-10 16; South Africa 10 5 1 4 12-14 16; Burkina Faso 10 4 1 5 14-13 13; Cape Verde 10 3 1 6 8-15 10; Uganda 10 2 2 6 6-15 8. Results as the grid prints them, home team first (no dates printed; the page prints 9 October 2005 as the last matchday): Ghana v DR Congo 0-0, v South Africa 3-0, v Burkina Faso 2-1, v Cape Verde 2-0, v Uganda 2-0; DR Congo v Ghana 1-1, v South Africa 1-0, v Burkina Faso 3-2, v Cape Verde 2-1, v Uganda 4-0; South Africa v Ghana 0-2, v DR Congo 2-2, v Burkina Faso 2-0, v Cape Verde 2-1, v Uganda 2-1; Burkina Faso v Ghana 1-0, v DR Congo 2-0, v South Africa 3-1, v Cape Verde 1-2, v Uganda 2-0; Cape Verde v Ghana 0-4, v DR Congo 1-1, v South Africa 1-2, v Burkina Faso 1-0, v Uganda 1-0; Uganda v Ghana 1-1, v DR Congo 1-0, v South Africa 0-1, v Burkina Faso 2-2, v Cape Verde 1-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-1009-world-cup-qualifier-caf-second-round-group-3-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-09",
+  "effective": "2005-10-09",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "benin",
+    "cameroon",
+    "egypt",
+    "ivory-coast",
+    "sudan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1009-world-cup-qualifier-caf-second-round-group-3-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CAF qualifying, second round (five groups of six), Group 3: Ivory Coast, Cameroon, Egypt, Libya, Sudan, Benin. Final table (P W D L GF-GA Pts): Ivory Coast 10 7 1 2 20-7 22 (qualified); Cameroon 10 6 3 1 18-10 21; Egypt 10 5 2 3 26-15 17; Libya 10 3 3 4 8-10 12; Sudan 10 1 3 6 6-22 6; Benin 10 1 2 7 9-23 5. Results as the grid prints them, home team first (no dates printed; the page prints 9 October 2005 as the last matchday): Ivory Coast v Cameroon 2-3, v Egypt 2-0, v Libya 2-0, v Sudan 5-0, v Benin 3-0; Cameroon v Ivory Coast 2-0, v Egypt 1-1, v Libya 1-0, v Sudan 2-1, v Benin 2-1; Egypt v Ivory Coast 1-2, v Cameroon 3-2, v Libya 4-1, v Sudan 6-1, v Benin 4-1; Libya v Ivory Coast 0-0, v Cameroon 0-0, v Egypt 2-1, v Sudan 0-0, v Benin 4-1; Sudan v Ivory Coast 1-3, v Cameroon 1-1, v Egypt 0-3, v Libya 0-1, v Benin 1-0; Benin v Ivory Coast 0-1, v Cameroon 1-4, v Egypt 3-3, v Libya 1-0, v Sudan 1-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-1009-world-cup-qualifier-caf-second-round-group-4-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-09",
+  "effective": "2005-10-09",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "algeria",
+    "angola",
+    "gabon",
+    "nigeria",
+    "rwanda",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1009-world-cup-qualifier-caf-second-round-group-4-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CAF qualifying, second round (five groups of six), Group 4: Angola, Nigeria, Zimbabwe, Gabon, Algeria, Rwanda. Final table (P W D L GF-GA Pts): Angola 10 6 3 1 12-6 21 (qualified, ahead of Nigeria on head-to-head); Nigeria 10 6 3 1 21-7 21; Zimbabwe 10 4 3 3 13-14 15; Gabon 10 2 4 4 11-13 10; Algeria 10 1 5 4 8-15 8; Rwanda 10 1 2 7 6-16 5. Results as the grid prints them, home team first (no dates printed; the page prints 9 October 2005 as the last matchday): Angola v Nigeria 1-0, v Zimbabwe 1-0, v Gabon 3-0, v Algeria 2-1, v Rwanda 1-0; Nigeria v Angola 1-1, v Zimbabwe 5-1, v Gabon 2-0, v Algeria 1-0, v Rwanda 2-0; Zimbabwe v Angola 2-0, v Nigeria 0-3, v Gabon 1-0, v Algeria 1-1, v Rwanda 3-1; Gabon v Angola 2-2, v Nigeria 1-1, v Zimbabwe 1-1, v Algeria 0-0, v Rwanda 3-0; Algeria v Angola 0-0, v Nigeria 2-5, v Zimbabwe 2-2, v Gabon 0-3, v Rwanda 1-0; Rwanda v Angola 0-1, v Nigeria 1-1, v Zimbabwe 0-2, v Gabon 3-1, v Algeria 1-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-1009-world-cup-qualifier-caf-second-round-group-5-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-09",
+  "effective": "2005-10-09",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "botswana",
+    "guinea",
+    "kenya",
+    "malawi",
+    "morocco",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1009-world-cup-qualifier-caf-second-round-group-5-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CAF qualifying, second round (five groups of six), Group 5: Tunisia, Morocco, Guinea, Kenya, Botswana, Malawi. Final table (P W D L GF-GA Pts): Tunisia 10 6 3 1 25-9 21 (qualified); Morocco 10 5 5 0 17-7 20; Guinea 10 5 2 3 15-10 17; Kenya 10 3 1 6 8-17 10; Botswana 10 3 0 7 10-18 9; Malawi 10 1 3 6 12-26 6. Results as the grid prints them, home team first (no dates printed; the page prints 9 October 2005 as the last matchday): Tunisia v Morocco 2-2, v Guinea 2-0, v Kenya 1-0, v Botswana 4-1, v Malawi 7-0; Morocco v Tunisia 1-1, v Guinea 1-0, v Kenya 5-1, v Botswana 1-0, v Malawi 4-1; Guinea v Tunisia 2-1, v Morocco 1-1, v Kenya 1-0, v Botswana 4-0, v Malawi 3-1; Kenya v Tunisia 0-2, v Morocco 0-0, v Guinea 2-1, v Botswana 1-0, v Malawi 3-2; Botswana v Tunisia 1-3, v Morocco 0-1, v Guinea 1-2, v Kenya 2-1, v Malawi 2-0; Malawi v Tunisia 2-2, v Morocco 1-1, v Guinea 1-1, v Kenya 3-0, v Botswana 1-3. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-1009-world-cup-qualifier-caf-qualified",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-09",
+  "effective": "2005-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "angola",
+    "ghana",
+    "ivory-coast",
+    "togo",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1009-world-cup-qualifier-caf-qualified",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CAF qualifying result as the page prints it: the five group winners Togo (Group 1), Ghana (Group 2), Ivory Coast (Group 3), Angola (Group 4) and Tunisia (Group 5) qualified on 8 October 2005; Togo, Ghana, Ivory Coast and Angola on their World Cup debut, Tunisia for the fourth time (1978, 1998, 2002 printed). Window 10 October 2003 to 9 October 2005; 51 teams entered (only Comoros and Djibouti did not), 190 matches, 506 goals (2.66 per match), attendance 5,616,922; top scorer Emmanuel Adebayor (Togo), 11 goals. The competition also served as qualifying for the 2006 African Cup of Nations (Libya took Egypt's place as the host's replacement). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-0101-world-cup-qualifier-concacaf-first-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-01",
+  "effective": "2004-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "cuba",
+    "dominica",
+    "dominican-republic",
+    "grenada",
+    "guyana",
+    "haiti",
+    "saint-lucia",
+    "suriname"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0101-world-cup-qualifier-concacaf-first-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONCACAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONCACAF qualifying, first round (34 teams in 10 groups of three and 2 of two; the page prints no dates; the year is not printed either, so the date is an unknown within the qualifying period): Grenada 8-1 Guyana (5-0, 3-1); Bermuda 20-0 Montserrat (13-0, 7-0); Haiti 7-0 Turks and Caicos Islands (5-0, 2-0); British Virgin Islands 0-10 Saint Lucia (0-1, 0-9); Cayman Islands 1-5 Cuba (1-2, 0-3); Aruba 2-10 Suriname (1-2, 1-8); Antigua and Barbuda 2-3 Netherlands Antilles (2-0, 0-3); Dominica 4-2 Bahamas (1-1, 3-1); US Virgin Islands 0-11 Saint Kitts and Nevis (0-4, 0-7); Dominican Republic 6-0 Anguilla (0-0, 6-0). The winners (first named team in bold on the page: Grenada, Bermuda, Haiti, Saint Lucia, Cuba, Suriname, Netherlands Antilles, Dominica, Saint Kitts and Nevis, Dominican Republic) advanced. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-0102-world-cup-qualifier-concacaf-second-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-02",
+  "effective": "2004-01-02",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "belize",
+    "canada",
+    "costa-rica",
+    "cuba",
+    "dominica",
+    "dominican-republic",
+    "el-salvador",
+    "grenada",
+    "guatemala",
+    "haiti",
+    "honduras",
+    "jamaica",
+    "mexico",
+    "panama",
+    "saint-lucia",
+    "suriname",
+    "trinidad-and-tobago",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0102-world-cup-qualifier-concacaf-second-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONCACAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONCACAF qualifying, second round (12 pairings, aggregate; first leg, second leg; no dates printed): United States 6-2 Grenada (3-0, 3-2); El Salvador 4-3 Bermuda (2-1, 2-2); Haiti 1-4 Jamaica (1-1, 0-3); Panama 7-0 Saint Lucia (4-0, 3-0); Cuba 3-3 Costa Rica (2-2, 1-1; Costa Rica advanced on away goals); Suriname 2-4 Guatemala (1-1, 1-3); Netherlands Antilles 1-6 Honduras (1-2, 0-4); Canada 8-0 Belize (4-0, 4-0); Dominica 0-18 Mexico (0-10, 0-8); Barbados 2-5 Saint Kitts and Nevis (0-2, 2-3); Dominican Republic 0-6 Trinidad and Tobago (0-2, 0-4); Nicaragua 3-6 Saint Vincent and the Grenadines (2-2, 1-4). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-0103-world-cup-qualifier-concacaf-third-round-group-1-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-03",
+  "effective": "2004-01-03",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "jamaica",
+    "panama",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0103-world-cup-qualifier-concacaf-third-round-group-1-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONCACAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONCACAF qualifying, third round, Group 1: United States, Panama, Jamaica, El Salvador. Final table (P W D L GF-GA Pts): United States 6 3 3 0 13-3 12; Panama 6 2 2 2 8-11 8; Jamaica 6 1 4 1 7-5 7; El Salvador 6 1 1 4 2-11 4 (the United States and Panama advanced). Results (home first; no dates printed): US 6-0 Panama; US 1-1 Jamaica; US 2-0 El Salvador; Panama 1-1 US; Panama 1-1 Jamaica; Panama 3-0 El Salvador; Jamaica 1-1 US; Jamaica 1-2 Panama; Jamaica 0-0 El Salvador; El Salvador 0-2 US; El Salvador 2-1 Panama; El Salvador 0-3 Jamaica. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-0103-world-cup-qualifier-concacaf-third-round-group-2-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-03",
+  "effective": "2004-01-03",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "canada",
+    "costa-rica",
+    "guatemala",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0103-world-cup-qualifier-concacaf-third-round-group-2-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONCACAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONCACAF qualifying, third round, Group 2: Costa Rica, Guatemala, Honduras, Canada. Final table (P W D L GF-GA Pts): Costa Rica 6 3 1 2 12-8 10; Guatemala 6 3 1 2 7-9 10; Honduras 6 1 4 1 9-7 7; Canada 6 1 2 3 4-8 5 (Costa Rica and Guatemala advanced). Results (home first; no dates printed): Costa Rica 5-0 Guatemala; Costa Rica 2-5 Honduras; Costa Rica 1-0 Canada; Guatemala 2-1 Costa Rica; Guatemala 1-0 Honduras; Guatemala 0-1 Canada; Honduras 0-0 Costa Rica; Honduras 2-2 Guatemala; Honduras 1-1 Canada; Canada 1-3 Costa Rica; Canada 0-2 Guatemala; Canada 1-1 Honduras. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-0103-world-cup-qualifier-concacaf-third-round-group-3-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-03",
+  "effective": "2004-01-03",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "mexico",
+    "saint-kitts-and-nevis",
+    "saint-vincent-and-the-grenadines",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0103-world-cup-qualifier-concacaf-third-round-group-3-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONCACAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONCACAF qualifying, third round, Group 3: Mexico, Trinidad and Tobago, Saint Vincent and the Grenadines, Saint Kitts and Nevis. Final table (P W D L GF-GA Pts): Mexico 6 6 0 0 27-1 18; Trinidad and Tobago 6 4 0 2 12-9 12; Saint Vincent and the Grenadines 6 2 0 4 5-12 6; Saint Kitts and Nevis 6 0 0 6 2-24 0 (Mexico and Trinidad and Tobago advanced). Results (home first; no dates printed): Mexico 3-0 T&T; Mexico 7-0 SVG; Mexico 8-0 SKN; T&T 1-3 Mexico; T&T 2-1 SVG; T&T 5-1 SKN; SVG 0-1 Mexico; SVG 0-2 T&T; SVG 1-0 SKN; SKN 0-5 Mexico; SKN 1-2 T&T; SKN 0-3 SVG. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-0101-world-cup-qualifier-concacaf-final-round-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-01-01",
+  "effective": "2005-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "guatemala",
+    "mexico",
+    "panama",
+    "trinidad-and-tobago",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0101-world-cup-qualifier-concacaf-final-round-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONCACAF)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONCACAF qualifying, fourth round (final group of six; no dates printed): United States 10 7 1 2 16-6 22; Mexico 10 7 1 2 22-9 22 (the two level on head-to-head points, the United States first on head-to-head goal difference +1 v -1 as the page prints); Costa Rica 10 5 1 4 15-14 16 (the three qualified); Trinidad and Tobago 10 4 1 5 10-15 13 (inter-confederation play-off v Bahrain); Guatemala 10 3 2 5 16-18 11; Panama 10 0 2 8 4-21 2. Results, home team first: USA 2-0 Mexico, 3-0 Costa Rica, 1-0 T&T, 2-0 Guatemala, 2-0 Panama; Mexico 2-1 USA, 2-0 Costa Rica, 2-0 T&T, 5-2 Guatemala, 5-0 Panama; Costa Rica 3-0 USA, 1-2 Mexico, 2-0 T&T, 3-2 Guatemala, 2-1 Panama; T&T 1-2 USA, 2-1 Mexico, 0-0 Costa Rica, 3-2 Guatemala, 2-0 Panama; Guatemala 0-0 USA, 0-2 Mexico, 3-1 Costa Rica, 5-1 T&T, 2-1 Panama; Panama 0-3 USA, 1-1 Mexico, 1-3 Costa Rica, 0-1 T&T, 0-0 Guatemala. Scorers appear only in the page's top-scorer list. Trinidad and Tobago then beat Bahrain 2-1 on aggregate (1-1, 1-0) and qualified. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-0906-world-cup-qualifier-conmebol-matchday-1",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-09-06",
+  "effective": "2003-09-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0906-world-cup-qualifier-conmebol-matchday-1",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 1 (6-7 Sep 2003; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Ecuador 2-0 Venezuela; Argentina 2-2 Chile; Peru 4-1 Paraguay; Uruguay 5-0 Bolivia; Colombia 1-2 Brazil. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-0909-world-cup-qualifier-conmebol-matchday-2",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-09-09",
+  "effective": "2003-09-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0909-world-cup-qualifier-conmebol-matchday-2",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 2 (9-10 Sep 2003; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Venezuela 0-3 Argentina; Chile 2-1 Peru; Bolivia 4-0 Colombia; Paraguay 4-1 Uruguay; Brazil 1-0 Ecuador. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1115-world-cup-qualifier-conmebol-matchday-3",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-15",
+  "effective": "2003-11-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1115-world-cup-qualifier-conmebol-matchday-3",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 3 (15-16 Nov 2003; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Uruguay 2-1 Chile; Colombia 0-1 Venezuela; Paraguay 2-1 Ecuador; Argentina 3-0 Bolivia; Peru 1-1 Brazil. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2003-1118-world-cup-qualifier-conmebol-matchday-4",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-18",
+  "effective": "2003-11-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1118-world-cup-qualifier-conmebol-matchday-4",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 4 (18-19 Nov 2003; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Venezuela 2-1 Bolivia; Chile 0-1 Paraguay; Ecuador 0-0 Peru; Colombia 1-1 Argentina; Brazil 3-3 Uruguay. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-0330-world-cup-qualifier-conmebol-matchday-5",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-03-30",
+  "effective": "2004-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0330-world-cup-qualifier-conmebol-matchday-5",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 5 (30-31 Mar 2004; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Bolivia 0-2 Chile; Argentina 1-0 Ecuador; Uruguay 0-3 Venezuela; Peru 0-2 Colombia; Paraguay 0-0 Brazil. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-0601-world-cup-qualifier-conmebol-matchday-6",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-06-01",
+  "effective": "2004-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0601-world-cup-qualifier-conmebol-matchday-6",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 6 (1-2 Jun 2004; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Bolivia 2-1 Paraguay; Venezuela 0-1 Chile; Uruguay 1-3 Peru; Ecuador 2-1 Colombia; Brazil 3-1 Argentina. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-0605-world-cup-qualifier-conmebol-matchday-7",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-06-05",
+  "effective": "2004-06-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0605-world-cup-qualifier-conmebol-matchday-7",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 7 (5-6 Jun 2004; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Ecuador 3-2 Bolivia; Peru 0-0 Venezuela; Argentina 0-0 Paraguay; Colombia 5-0 Uruguay; Chile 1-1 Brazil. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-0904-world-cup-qualifier-conmebol-matchday-8",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-04",
+  "effective": "2004-09-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0904-world-cup-qualifier-conmebol-matchday-8",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 8 (4-5 Sep 2004; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Peru 1-3 Argentina; Uruguay 1-0 Ecuador; Brazil 3-1 Bolivia; Paraguay 1-0 Venezuela; Chile 0-0 Colombia. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-1009-world-cup-qualifier-conmebol-matchday-9",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-09",
+  "effective": "2004-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1009-world-cup-qualifier-conmebol-matchday-9",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 9 (9-10 Oct 2004; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Argentina 4-2 Uruguay; Bolivia 1-0 Peru; Colombia 1-1 Paraguay; Venezuela 2-5 Brazil; Ecuador 2-0 Chile. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-1012-world-cup-qualifier-conmebol-matchday-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-12",
+  "effective": "2004-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1012-world-cup-qualifier-conmebol-matchday-10",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 10 (12-14 Oct 2004; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Bolivia 0-0 Uruguay; Paraguay 1-1 Peru; Chile 0-0 Argentina; Brazil 0-0 Colombia; Venezuela 3-1 Ecuador. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2004-1117-world-cup-qualifier-conmebol-matchday-11",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-11-17",
+  "effective": "2004-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1117-world-cup-qualifier-conmebol-matchday-11",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 11 (17 Nov 2004; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Ecuador 1-0 Brazil; Colombia 1-0 Bolivia; Peru 2-1 Chile; Uruguay 1-0 Paraguay; Argentina 3-2 Venezuela. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-0326-world-cup-qualifier-conmebol-matchday-12",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-03-26",
+  "effective": "2005-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0326-world-cup-qualifier-conmebol-matchday-12",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 12 (26-27 Mar 2005; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Bolivia 1-2 Argentina; Venezuela 0-0 Colombia; Chile 1-1 Uruguay; Brazil 1-0 Peru; Ecuador 5-2 Paraguay. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-0329-world-cup-qualifier-conmebol-matchday-13",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-03-29",
+  "effective": "2005-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0329-world-cup-qualifier-conmebol-matchday-13",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 13 (29-30 Mar 2005; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Bolivia 3-1 Venezuela; Paraguay 2-1 Chile; Argentina 1-0 Colombia; Peru 2-2 Ecuador; Uruguay 1-1 Brazil. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-0604-world-cup-qualifier-conmebol-matchday-14",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-06-04",
+  "effective": "2005-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0604-world-cup-qualifier-conmebol-matchday-14",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 14 (4-5 Jun 2005; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Colombia 5-0 Peru; Ecuador 2-0 Argentina; Venezuela 1-1 Uruguay; Chile 3-1 Bolivia; Brazil 4-1 Paraguay. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-0607-world-cup-qualifier-conmebol-matchday-15",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-06-07",
+  "effective": "2005-06-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0607-world-cup-qualifier-conmebol-matchday-15",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 15 (7-8 Jun 2005; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Peru 0-0 Uruguay; Colombia 3-0 Ecuador; Chile 2-1 Venezuela; Paraguay 4-1 Bolivia; Argentina 3-1 Brazil. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-0903-world-cup-qualifier-conmebol-matchday-16",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-03",
+  "effective": "2005-09-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0903-world-cup-qualifier-conmebol-matchday-16",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 16 (3-4 Sep 2005; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Bolivia 1-2 Ecuador; Paraguay 1-0 Argentina; Venezuela 4-1 Peru; Brazil 5-0 Chile; Uruguay 3-2 Colombia. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-1008-world-cup-qualifier-conmebol-matchday-17",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-08",
+  "effective": "2005-10-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1008-world-cup-qualifier-conmebol-matchday-17",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 17 (8-9 Oct 2005; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Ecuador 0-0 Uruguay; Colombia 1-1 Chile; Venezuela 0-1 Paraguay; Bolivia 1-1 Brazil; Argentina 2-0 Peru. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-1012-world-cup-qualifier-conmebol-matchday-18",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-12",
+  "effective": "2005-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1012-world-cup-qualifier-conmebol-matchday-18",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying, matchday 18 (12 Oct 2005; the page prints the dates of the matchday and, for the matches it does not date separately, no kick-off days; scorers and attendances omitted by the reading except matchday 18): Peru 4-1 Bolivia (Tacna; Vassallo 11', Acasiete 38', Farfán 45', 82'; Gutiérrez 66' for Bolivia); Paraguay 0-1 Colombia (Asunción; Rey 7'); Brazil 3-0 Venezuela (Belém; Adriano 28', Ronaldo 51', Roberto Carlos 61'); Chile 0-0 Ecuador (Santiago); Uruguay 1-0 Argentina (Montevideo; Recoba 46'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
+  "id": "press-2005-1012-world-cup-qualifier-conmebol-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-12",
+  "effective": "2005-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1012-world-cup-qualifier-conmebol-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL qualifying final table as printed (P not printed; W-D-L, GF-GA, Pts): Brazil 9-7-2 35-17 34 (qualified); Argentina 10-4-4 29-17 34 (qualified); Ecuador 8-4-6 23-19 28 (qualified); Paraguay 8-4-6 23-23 28 (qualified); Uruguay 6-7-5 23-28 25 (inter-confederation play-off v Australia); Colombia 6-6-6 24-16 24; Chile 5-7-6 18-22 22; Venezuela 5-3-10 20-28 18; Peru 4-6-8 20-28 18; Bolivia 4-2-12 20-37 14. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, tables and dates are unverified."
+ },
+ {
   "id": "press-2006-0609-world-cup-germany-v-costa-rica",
   "kind": "authority",
   "authority": "press",
@@ -2755,6 +4079,153 @@
    "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup"
   ],
   "notes": "R-261: host of the 2006 FIFA World Cup chosen at Zürich, Switzerland: the first two rounds of voting on 6 July 2000, the final round on 7 July 2000. Votes as printed (round 1 / round 2 / round 3): Germany 10 / 11 / 12; South Africa 6 / 11 / 11; England 5 / 2 / not printed; Morocco 3 / not printed / not printed. Germany won over South Africa. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so the figures are unverified."
+ },
+ {
+  "id": "press-2004-0101-world-cup-qualifier-ofc-structure-and-second-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-01",
+  "effective": "2004-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "australia",
+    "solomon-islands",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0101-world-cup-qualifier-ofc-structure-and-second-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), OFC qualifying as the page prints it: first round of ten teams in two groups of five (Australia and New Zealand entered in the second round; the top two in each group advanced); second round was the 2004 OFC Nations Cup group stage of six teams in one group, Australia 13 points and the Solomon Islands 10 points advancing to the final round (the page has no section called third round and prints no first-round or second-round match list with dates, venues or scorers). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0903-world-cup-qualifier-ofc-final-australia-v-solomon-islands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-03",
+  "effective": "2005-09-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "solomon-islands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0903-world-cup-qualifier-ofc-final-australia-v-solomon-islands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), OFC final round, first leg, 2005-09-03 (19:30): Australia 7-0 Solomon Islands at the Sydney Football Stadium; attendance 16,000; referee Subkhiddin Mohd Salleh (Malaysia). Goals: Culina 20', Viduka 36', 43', Cahill 57', Chipperfield 64', Thompson 68', Emerton 89'. Cards, substitutions, line-ups and managers not printed. Second leg 2005-09-06 (13:00): Solomon Islands 1-2 Australia at the Lawson Tama Stadium, Honiara; attendance 16,000; referee Shamsul Maidin (Singapore); goals: Fa'arodo 49' (penalty) for the Solomon Islands; Thompson 19', Emerton 58' for Australia. Australia won 9-1 on aggregate and went on to the play-off v Uruguay. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1112-world-cup-qualifier-play-off-uruguay-v-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-11-12",
+  "effective": "2005-11-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1112-world-cup-qualifier-play-off-uruguay-v-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL%E2%80%93OFC_play-off)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(inter-confederation_play-offs)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL-OFC play-off, first leg, 2005-11-12 (18:00): Uruguay 1-0 Australia at the Estadio Centenario, Montevideo; attendance 55,000; referee Claus Bo Larsen (Denmark); assistants Bill Hansen, Anders Norrestrand (both Denmark); fourth official Nicolai Vollquartz (Denmark). Goal: Darío Rodríguez 37'. Cards: yellow Darío Silva 24', Darío Rodríguez 90+1' (Uruguay); Vince Grella 90+1' (Australia). Substitutions: Uruguay: 19' Silva for Forlán; 64' Sosa for Diogo; 64' Estoyanoff for Zalayeta; Guillermo Rodríguez on 64' (the page lists four substitutes on against three off, so one entry may be inaccurate). Australia: 52' Bresciano for Thompson; 80' Aloisi for Viduka. Uruguay XI (manager Jorge Fossati): 1 Fabián Carini; 6 Diego López; 4 Paolo Montero (c); 3 Darío Rodríguez; 8 Carlos Diogo; 5 Pablo García; 15 Diego Pérez; 21 Diego Forlán; 9 Álvaro Recoba; 17 Marcelo Zalayeta; 18 Richard Morales. Uruguay substitutes: 12 Sebastián Viera; 2 Guillermo Rodríguez; 7 Marcelo Sosa; 20 Martín Parodi; 10 Darío Silva; 11 Mario Regueiro; 13 Fabián Estoyanoff. Australia XI (manager Guus Hiddink): 1 Mark Schwarzer; 5 Tony Vidmar; 2 Lucas Neill; 6 Tony Popovic; 7 Brett Emerton; 19 Jason Culina; 3 Scott Chipperfield; 13 Vince Grella; 10 Harry Kewell; 14 Archie Thompson; 9 Mark Viduka (c). Australia substitutes: 18 Zeljko Kalac; 12 Ljubo Milicevic; 4 Tim Cahill; 8 Josip Skoko; 20 Luke Wilkshire; 23 Mark Bresciano; 15 John Aloisi. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so line-ups, minutes, cards and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1116-world-cup-qualifier-play-off-australia-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-11-16",
+  "effective": "2005-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1116-world-cup-qualifier-play-off-australia-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(CONMEBOL%E2%80%93OFC_play-off)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(inter-confederation_play-offs)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONMEBOL-OFC play-off, second leg, 2005-11-16 (20:00 UTC+11): Australia 1-0 Uruguay after extra time at Telstra Stadium (Stadium Australia), Sydney; attendance 82,698; referee Luis Medina Cantalejo (Spain); assistants Víctoriano Giráldez Carrasco, Pedro Medina Hernández (both Spain); fourth official Julián Rodríguez Santiago (Spain). Goal: Mark Bresciano 35'. Aggregate 1-1; Australia won 4-2 on penalties and qualified. Penalty shoot-out in the order the page lists it: Kewell scored; Darío Rodríguez missed; Neill scored; Varela scored; Vidmar scored; Estoyanoff scored; Viduka missed; Zalayeta missed; Aloisi scored (the list has nine kicks; the page's 4-2 count is as printed). Cards (nine): yellow Popovic 27', Vidmar 39', Culina 53', Kewell 86' (Australia); Regueiro 44', Diogo 45+1', Darío Rodríguez 67', García 76', Morales 110' (Uruguay). Substitutions: Australia: 31' Kewell for Popovic; 96' Aloisi for Bresciano; 110' Skoko for Emerton. Uruguay: 72' Zalayeta for Recoba; 81' Sosa for Montero; 97' Estoyanoff for Regueiro. Australia XI (manager Guus Hiddink): 1 Mark Schwarzer; 2 Lucas Neill; 6 Tony Popovic; 5 Tony Vidmar; 23 Mark Bresciano; 4 Tim Cahill; 3 Scott Chipperfield; 19 Jason Culina; 7 Brett Emerton; 13 Vince Grella; 9 Mark Viduka (c). Australia substitutes: 18 Zeljko Kalac; 11 Stan Lazaridis; 12 Ljubo Milicevic; 8 Josip Skoko; 10 Harry Kewell; 14 Archie Thompson; 15 John Aloisi. Uruguay XI (manager Jorge Fossati): 1 Fabián Carini; 2 Diego Lugano; 4 Paolo Montero (c); 6 Guillermo Rodríguez; 3 Darío Rodríguez; 11 Mario Regueiro; 5 Pablo García; 7 Gustavo Varela; 8 Carlos Diogo; 9 Álvaro Recoba; 18 Richard Morales. Uruguay substitutes: 12 Sebastián Viera; 21 Alejandro Lago; 14 Marcelo Sosa; 19 Gonzalo de los Santos; 10 Darío Silva; 13 Fabián Estoyanoff; 17 Marcelo Zalayeta. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so line-ups, minutes, cards and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1112-world-cup-qualifier-play-off-trinidad-and-tobago-v-bahrain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-11-12",
+  "effective": "2005-11-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1112-world-cup-qualifier-play-off-trinidad-and-tobago-v-bahrain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC%E2%80%93CONCACAF_play-off)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(inter-confederation_play-offs)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONCACAF-AFC play-off, first leg, 2005-11-12 (18:30 UTC-4): Trinidad and Tobago 1-1 Bahrain at the Hasely Crawford Stadium, Port of Spain; attendance 24,991; referee Mark Shield (Australia). Goals: Chris Birchall 76' (Trinidad and Tobago); Salman Isa 72' (Bahrain). Assistants, cards, substitutions, line-ups and managers are not printed on the pages read. The home-and-away order was decided by a draw at a FIFA congress on 10 September 2005 (as the page prints). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so line-ups, minutes, cards and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1116-world-cup-qualifier-play-off-bahrain-v-trinidad-and-tobago",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-11-16",
+  "effective": "2005-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1116-world-cup-qualifier-play-off-bahrain-v-trinidad-and-tobago",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(AFC%E2%80%93CONCACAF_play-off)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(inter-confederation_play-offs)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), CONCACAF-AFC play-off, second leg, 2005-11-16 (19:00 UTC+3): Bahrain 0-1 Trinidad and Tobago at the Bahrain National Stadium, Riffa; attendance 35,000; referee Óscar Ruiz (Colombia). Goal: Dennis Lawrence 49' (Trinidad and Tobago). Aggregate Trinidad and Tobago 2-1; Trinidad and Tobago qualified. Assistants, cards, substitutions, line-ups and managers are not printed on the pages read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so line-ups, minutes, cards and attendances are unverified."
  },
  {
   "id": "press-2005-1001-world-cup-qualifier-uefa-group-1-results",
