@@ -36,3 +36,46 @@ England's six qualifiers (1988-89 to 1989-10-11) with XIs are in `era/events.jso
 1. Club records (en + es) for the unstaged 1990 squad clubs and a Republic of Ireland squad from another page (Irish club rows).
 2. 1990-91 English First Division and the 1990-91 European club season; the back-pass rule (1992) and the 1990 UEFA readmission follow-up.
 3. 1994 World Cup qualifiers and finals in the same model (Ireland, Scotland-out, England-out).
+
+## Fold (R-220, 2026-12-02)
+- `incoming/R-220/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 167 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 337 new, 0 identical, 33 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1990/squads.json`: 105 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `paolo-maldini-1968` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-donadoni-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-sensini-1966` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `silviu-lung-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `iosif-rotariu-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gheorghe-hagi-1965` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gheorghe-liliac-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ricardo-gomes-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dunga-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `romario-1966` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `carlos-mozer-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `aldair-1965` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jonas-thern-1967` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mats-magnusson-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rene-higuita-1966` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `andres-escobar-1967` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gildardo-gomez-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `leon-villa-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `leonel-alvarez-1965` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `raimond-aumann-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-perdomo-1965` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alfonso-dominguez-1965` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `santiago-ostolaza-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `eduardo-pereira-1954` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-castro-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hans-van-breukelen-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `berry-van-aerle-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-rijkaard-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ronald-koeman-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gerald-vanenburg-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marco-van-basten-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ruud-gullit-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wim-kieft-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1990/squads.json: `ac-milan` differs from the top-level record (top-level kept, sources/notes merged)
