@@ -62,13 +62,17 @@ public final class Preseason {
 
     /** The dated sequence ({@code dayOffset} counts from the game's start date; the reminder has its own day). */
     static final List<Item> ITEMS = List.of(
-            new Item("register", 1, GameScreenId.RETAINED_LIST, c -> c.visited(GameScreenId.RETAINED_LIST)),
+            // RET-02a: the August job is to look over the men on the books, which is the Squad (the retained list
+            // opens only on 16 April); a visit to the closed register counts as well
+            new Item("register", 1, GameScreenId.MAIN_SQUAD,
+                    c -> c.visited(GameScreenId.MAIN_SQUAD) || c.visited(GameScreenId.RETAINED_LIST)),
             new Item("training", 3, GameScreenId.TRAINING,
                     c -> c.club().getTraining() != null && c.club().getTraining().isChosen()),
             new Item("friendlies", 5, GameScreenId.SCHEDULE, c -> friendlies(c.club()) >= FRIENDLIES_ASKED),
             new Item("candidates", 8, GameScreenId.CANDIDATES,
                     c -> c.visited(GameScreenId.CANDIDATES) || c.visited(GameScreenId.SHORTLIST)),
-            new Item("teamsheet", -10, GameScreenId.MAIN_SQUAD, c -> c.visited(GameScreenId.MAIN_SQUAD)),
+            // RET-02a: done only when the team sheet itself was opened, not by a visit to the Squad
+            new Item("teamsheet", -10, GameScreenId.MAIN_SQUAD, c -> c.game().getPreseason().isTeamSheetOpened()),
             new Item("reminder", -REMINDER_DAYS, GameScreenId.SCHEDULE, c -> false));
 
 
@@ -251,6 +255,18 @@ public final class Preseason {
             }
         }
         return null;
+    }
+
+    /** RET-02a: the team-sheet item's button opens the Squad on its Team Sheet tab, not on the players list */
+    public static boolean opensTeamSheet(String messageType) {
+        return (MSG_PREFIX + "TEAMSHEET").equals(messageType);
+    }
+
+    /** RET-02a: the player opened his club's team sheet; the team-sheet item is done */
+    public static void teamSheetOpened(SaveGame game) {
+        if (game != null) {
+            game.getPreseason().setTeamSheetOpened(true);
+        }
     }
 
     // ------------------------------------------------------------------------------------------ what happened

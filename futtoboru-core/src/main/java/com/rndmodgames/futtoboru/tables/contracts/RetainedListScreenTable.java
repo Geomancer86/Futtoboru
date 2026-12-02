@@ -4,6 +4,7 @@ import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.math.BigDecimal;
+import java.time.LocalDate;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -24,6 +25,8 @@ import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.contracts.RetainedListState;
+import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -36,8 +39,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * G-04: the club's retained list (from the Squad screen or the April letter). Each man whose engagement ends this
  * season: retained, with the weekly wage and summer pay offered for next season, or not retained. "Send the terms"
  * sends them; each man answers by letter the next day, and a man who declined can be offered more until 30 April.
- * Undecided men are decided by the committee at the 1 May rollover ({@link ContractManager}). Outside 16-30 April the
- * list is read-only.
+ * Undecided men are decided by the committee at the 1 May rollover ({@link ContractManager}). Outside 16-30 April
+ * (RET-02a, {@link RetainedListState}) the screen is "The men on our books": a banner and a read-only register.
  */
 public class RetainedListScreenTable extends VisTable {
 
@@ -73,7 +76,12 @@ public class RetainedListScreenTable extends VisTable {
             return;
         }
         int season = manager.runningSeason(save);
-        boolean open = manager.isRetainedListOpen();
+        RetainedListState listState = manager.retainedListState();
+        if (!listState.offersActions()) {
+            buildRegister(manager, save, season, listState); // RET-02a: no control that cannot press
+            return;
+        }
+        boolean open = true;
 
         VisLabel title = new VisLabel(LanguageModLoader.format("contracts_retained_list_title",
                 ContractCalendar.seasonName(season + 1)));
@@ -83,16 +91,10 @@ public class RetainedListScreenTable extends VisTable {
         this.addSeparator(); // U-20: a hairline under the title, as the other screens
         this.row();
 
-        String state;
-        if (open) {
-            state = LanguageModLoader.format("contracts_list_open",
-                    ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate()));
-        } else {
-            state = LanguageModLoader.format("contracts_list_opens",
-                    ContractManager.formatDate(ContractCalendar.retainedListOpens(season)));
-        }
+        String state = LanguageModLoader.format("contracts_list_open",
+                ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate()));
         VisLabel stateLabel = new VisLabel(state);
-        stateLabel.setColor(UiTheme.color(open ? "state.positive" : "text.secondary"));
+        stateLabel.setColor(UiTheme.color("state.positive"));
         this.add(stateLabel).left().row();
 
         VisLabel hint = new VisLabel(text("contracts_list_hint"));
@@ -126,6 +128,86 @@ public class RetainedListScreenTable extends VisTable {
         bottom.add(statusLabel).left();
         this.add(bottom).left().row();
         this.align(Align.top);
+    }
+
+    /**
+     * RET-02a: the closed (1 May to 15 April) and settled states, "The men on our books": a banner saying when the
+     * list opens and what happens then, and a read-only register. No Retain, Release, stepper or Send.
+     */
+    private void buildRegister(ContractManager manager, SaveGame save, int season, RetainedListState listState) {
+        LocalDate today = save.getGameDate().toLocalDate();
+        VisLabel title = new VisLabel(LanguageModLoader.format("retained_books_title",
+                ContractCalendar.seasonName(season)));
+        title.setFontScale(UiTheme.fontScale("heading"));
+        this.add(title).left().row();
+        this.addSeparator();
+        this.row();
+
+        String end = ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate());
+        String banner;
+        if (listState == RetainedListState.SETTLED) {
+            banner = LanguageModLoader.format("retained_books_settled", end, ContractCalendar.seasonName(season + 1));
+        } else {
+            banner = LanguageModLoader.format("retained_books_banner", end,
+                    ContractManager.formatDate(ContractCalendar.retainedListOpens(season)),
+                    RetainedListState.daysUntilOpen(season, today), ContractCalendar.seasonName(season + 1));
+        }
+        VisTable card = Cards.card(); // a banner card, not a grey line (RETAINED_LIST.md 3.1)
+        VisLabel bannerLabel = new VisLabel(banner);
+        bannerLabel.setWrap(true);
+        card.add(bannerLabel).left().width(UiTheme.size("text.wrap"));
+        this.add(card).left().row();
+
+        this.add(new VisLabel(LanguageModLoader.format("contracts_wage_bill",
+                Money.format(ContractTerms.wageBill(currentClub, false)),
+                Money.format(ContractTerms.wageBill(currentClub, true))))).left().row();
+
+        rows.clear();
+        String[] headers = { "contracts_col_name", "contracts_col_position", "contracts_col_age", "contracts_col_type",
+                "contracts_col_now", "retained_col_year_cost", "retained_col_until" };
+        for (String h : headers) {
+            rows.add(new VisLabel(text(h))).left();
+        }
+        rows.row();
+        List<PlayerContract> ending = manager.endingContracts(currentClub);
+        if (ending.isEmpty()) {
+            rows.add(new VisLabel(text("retained_books_empty"))).colspan(headers.length).left();
+        }
+        for (PlayerContract c : ending) {
+            Player p = ContractManager.playerOf(currentClub, c);
+            if (p == null) {
+                continue;
+            }
+            rows.add(nameLink(p)).left().width(UiTheme.size("col.label"));
+            rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey())
+                    : text("position_unknown"))).left();
+            rows.add(new VisLabel(String.valueOf(ContractTerms.age(p, today)))).left();
+            rows.add(new VisLabel(text(ContractType.labelKey(c.getContractType())))).left();
+            rows.add(new VisLabel(ContractManager.terms(c))).left();
+            rows.add(new VisLabel(Money.format(RetainedListState.yearCost(c)))).left();
+            rows.add(new VisLabel(c.getEndDate() != null ? ContractManager.formatDate(c.getEndDate().toLocalDate())
+                    : end)).left();
+            rows.row();
+        }
+        VisScrollPane scroll = UiScroll.vertical(rows);
+        scroll.setFadeScrollBars(false);
+        this.add(scroll).grow().row();
+        this.align(Align.top);
+    }
+
+    /** An in-game link (INTERFACE_GUIDE): the man's player screen */
+    private LinkLabel nameLink(Player p) {
+        LinkLabel name = new LinkLabel(p.getPerson().getName() + " " + p.getPerson().getLastname());
+        name.setListener(new LinkLabel.LinkLabelListener() {
+            @Override
+            public void clicked(String url) {
+                if (menuManager != null) {
+                    menuManager.setSelectedPlayer(p);
+                    menuManager.setActiveMainScreen(GameScreenId.PLAYER_DETAIL);
+                }
+            }
+        });
+        return name;
     }
 
     private void buildRows(ContractManager manager, boolean open) {
@@ -177,18 +259,7 @@ public class RetainedListScreenTable extends VisTable {
         boolean retained = c.getRetain() == PlayerContract.Retain.RETAINED;
         boolean editable = open && !accepted && !waiting;
 
-        // an in-game link (INTERFACE_GUIDE): the man's player screen
-        LinkLabel name = new LinkLabel(p.getPerson().getName() + " " + p.getPerson().getLastname());
-        name.setListener(new LinkLabel.LinkLabelListener() {
-            @Override
-            public void clicked(String url) {
-                if (menuManager != null) {
-                    menuManager.setSelectedPlayer(p);
-                    menuManager.setActiveMainScreen(GameScreenId.PLAYER_DETAIL);
-                }
-            }
-        });
-        rows.add(name).left().width(UiTheme.size("col.label"));
+        rows.add(nameLink(p)).left().width(UiTheme.size("col.label"));
         rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
                 .left();
         rows.add(new VisLabel(String.valueOf(ContractTerms.age(p, game.getSession().getGame().getGameDate().toLocalDate()))))
