@@ -175,3 +175,5 @@
 - 2026-12-01 · CLAIM · D36-8b (adds the D37-5 first-month-of-season gate the rule lacks).
 - 2026-12-01 · MERGE · FC-01a @ 7795d584 · AI invitations are offer letters with terms (guarantee / gate share / whichever larger; ×0.8-1.2 of economy figures, placeholder), answer-by + needs-reply; FriendlyArranger.settle the one answer path (player, AI-AI); terms booked at the match (Match.friendlyTerms); SaveGame.fixtureOffers; PlayerBot answers. FixtureOfferTests; no re-pins; GameplayMidTests green on the merged tree. Gap: no save round-trip test for the new fields → in FC-01c.
 - 2026-12-01 · CLAIM · FC-01c.
+- 2026-12-01 · MERGE · D36-8b @ 2b9ec998 · Match Preview warns of the committee's change on the player's sheet (line + marked row); letter after kick-off (no reply); TeamSheets.committeeChangeFor = same stream, stores nothing; D37-5: no change in the first 30 days after the League opening (rule new-season-days, id 1083, placeholder). CommitteeNightLetterTests; no re-pins; GameplayMidTests green on the merged tree.
+- 2026-12-01 · CLAIM · FC-01b.
