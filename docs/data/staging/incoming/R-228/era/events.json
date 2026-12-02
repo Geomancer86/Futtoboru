@@ -4026,5 +4026,759 @@
    "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
   ],
   "notes": "R-228: 1993 CONCACAF Gold Cup final standings as printed: champions Mexico (first Gold Cup title), runners-up United States, third place shared by Costa Rica and Jamaica (1-1 after extra time, no shoot-out). Top scorer Zague (Luis Roberto Alves, Mexico) 11 goals; best player Ramon Ramirez (Mexico). Group tables recomputed in code from the staged scores (2 points a win; pos team P-W-D-L GF:GA Pts; Martinique is staged under the country slug france, its governing country): Group A: United States 3-3-0-0 4:1 6 ; Jamaica 3-1-1-1 4:3 3 ; Honduras 3-1-0-2 6:5 2 ; Panama 3-0-1-2 3:8 1 | Group B: Mexico 3-2-1-0 18:1 5 ; Costa Rica 3-1-2-0 5:3 4 ; Canada 3-0-2-1 3:11 2 ; Martinique 3-0-1-2 3:14 1. They agree with the printed tables in points and goals."
+ },
+ {
+  "id": "press-1991-apsl-1991-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-09-01",
+  "effective": "1991-09-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-apsl-1991-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: American Professional Soccer League 1991 regular season (points: win 6, shoot-out win 4, shoot-out loss 2, plus 1 bonus point per regulation goal, max 3 a game). American Conference as printed (pos team GP W-L GF:GA Pts): 1 Fort Lauderdale Strikers 21GP 15W-6L (WN11 WE0 WS4 LN3 LE1 LS2) 39:21 117 ; 2 Albany Capitals 21GP 10W-11L (WN9 WE1 WS0 LN7 LE1 LS3) 27:29 92 ; 3 Tampa Bay Rowdies 21GP 8W-13L (WN7 WE1 WS0 LN13 LE0 LS0) 26:27 69 ; 4 Penn-Jersey Spirit 21GP 6W-15L (WN4 WE0 WS2 LN13 LE0 LS2) 25:50 61 ; 5 Miami Freedom 21GP 6W-15L (WN5 WE0 WS1 LN14 LE1 LS0) 19:53 52. Western Conference: 1 Maryland Bays 21GP 19W-2L (WN17 WE1 WS1 LN2 LE0 LS0) 54:23 158 ; 2 San Francisco Bay Blackhawks 21GP 17W-4L (WN12 WE1 WS4 LN2 LE1 LS1) 33:16 126 ; 3 Colorado Foxes 21GP 13W-8L (WN11 WE1 WS1 LN7 LE0 LS1) 36:27 111 ; 4 Salt Lake Sting 20GP 3W-17L (WN3 WE0 WS0 LN14 LE1 LS2) 12:22 33. Checked in code: W + L = GP, WN + WE + WS = W and LN + LE + LS = L for every row; total GF 271 but GA 268 over the nine clubs as printed (not equal, quoted as printed). Columns as printed: W = wins, WN normal-time wins, WE extra-time wins, WS shoot-out wins, LN/LE/LS the same for losses. Premiers Maryland Bays (first title), champions San Francisco Bay Blackhawks (first title); top scorer Jean Harbor (Maryland Bays) 17 goals."
+ },
+ {
+  "id": "press-1991-0906-apsl-1991-semi-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-09-06",
+  "effective": "1991-09-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0906-apsl-1991-semi-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: APSL 1991 playoffs, semi-finals as printed. Semi-final 1: 6 September, Bleecker Stadium, Albany: Albany Capitals 2-1 Maryland Bays after extra time (Smyth 2, Tschantret 101; Sloan 77), att. 1,809; 14 September, Cedar Lane Park, Maryland: Maryland Bays 2-1 Albany Capitals (Gyau 20, Sloan 69; Szanto 89), then a shoot-out 0-0, Albany won 5-4 on penalties (printed 4-5), att. 2,741. Semi-final 2: 8 September, Spartan Stadium, San Jose: San Francisco Bay Blackhawks 1-0 Fort Lauderdale Strikers, golden goal Dominic Kinnear 96, att. 6,041; 14 September, Lockhart Stadium, Fort Lauderdale: Fort Lauderdale Strikers 0-1 San Francisco Bay Blackhawks, golden goal Eric Wynalda 95, att. 2,476."
+ },
+ {
+  "id": "press-1991-0922-apsl-1991-championship-first-game-albany-san-francisco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-09-22",
+  "effective": "1991-09-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0922-apsl-1991-championship-first-game-albany-san-francisco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: APSL 1991 championship (best of three), first game, 22 September 1991, Bleecker Stadium, Albany: Albany Capitals 3-1 San Francisco Bay Blackhawks. Goals: Mark Dougherty 4, Ramiro Borja, Mike Masters 63 (Albany; Borja's minute not printed); Derek Van Rheenen 36 (San Francisco). Att. 4,061."
+ },
+ {
+  "id": "press-1991-0928-apsl-1991-championship-decider-san-francisco-albany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-09-28",
+  "effective": "1991-09-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0928-apsl-1991-championship-decider-san-francisco-albany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: APSL 1991 championship (best of three), 28 September 1991, Spartan Stadium, San Jose: San Francisco Bay Blackhawks 2-0 Albany Capitals (Townsend Qin 15, Marcelo Balboa 75), then a shoot-out 0-0, San Francisco won 4-3 on penalties as printed, att. 12,411. The page prints this as a best-of-three series with the 2-0 and the 0-0 shoot-out as two rows of the same date; how the series count is kept is not explained. Champions San Francisco Bay Blackhawks."
+ },
+ {
+  "id": "press-1992-0926-apsl-1992-standings-and-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-09-26",
+  "effective": "1992-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0926-apsl-1992-standings-and-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: APSL 1992 regular season (pos team GP W-L GF:GA Pts; the points rule is the 1991 one on the staged page): 1 Colorado Foxes 16GP 11W-5L (WN10 WE0 WS1 LN5 LE0 LS0) 26:18 89 ; 2 Tampa Bay Rowdies 16GP 10W-6L (WN8 WE1 WS1 LN4 LE1 LS1) 34:25 87 ; 3 San Francisco Bay Blackhawks 16GP 8W-8L (WN6 WE0 WS2 LN6 LE0 LS2) 27:25 73 ; 4 Fort Lauderdale Strikers 16GP 7W-9L (WN4 WE2 WS1 LN8 LE0 LS1) 25:23 61 ; 5 Miami Freedom 16GP 4W-12L (WN4 WE0 WS0 LN9 LE2 LS1) 17:38 43. Checked in code: W + L = GP and the normal/extra/shoot-out splits add up. Playoffs: 11 September, Tampa Stadium: Tampa Bay Rowdies 2-1 San Francisco Bay Blackhawks (Jean Harbor 53, 75 as listed; Dominic Kinnear 32), att. 1,877; 12 September, Englewood High School, Englewood: Colorado Foxes 2-2 Fort Lauderdale Strikers after extra time, Colorado won the shoot-out 2-1 (Shawn Medved 5, Jeff Hooker 52; Eric Eichmann 44, Miguel Muchotrigo 72, name as listed), att. 3,801. Final, 26 September 1992, Englewood High School: Colorado Foxes 1-0 Tampa Bay Rowdies (Chad Ashton 33), att. 4,659. Champions and premiers Colorado Foxes (first title). Professional Cup final, 19 September 1992, Englewood Stadium: Colorado Foxes 4-1 Tampa Bay Rowdies (Jeff Hooker 12, Brian Haynes 15, Taifour Diane 39, Ted Eck 89; Jean Harbor 77), att. 3,507. Top scorer Jean Harbor (Tampa Bay) 13 goals."
+ },
+ {
+  "id": "press-1993-1002-apsl-1993-standings-and-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-10-02",
+  "effective": "1993-10-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-1002-apsl-1993-standings-and-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: APSL 1993 regular season (seven clubs, pos team GP W-L GF:GA Pts): 1 Vancouver 86ers 24GP 15W-9L (WN11 WE2 WS2 LN8 LE0 LS1) 43:35 126 ; 2 Colorado Foxes 24GP 15W-9L (WN12 WE0 WS3 LN6 LE3 LS0) 40:34 121 ; 3 Tampa Bay Rowdies 24GP 12W-12L (WN10 WE2 WS0 LN10 LE1 LS1) 53:47 118 ; 4 Los Angeles Salsa 24GP 12W-12L (WN8 WE1 WS3 LN9 LE0 LS3) 41:37 109 ; 5 Toronto Blizzard 24GP 10W-14L (WN8 WE2 WS0 LN11 LE1 LS2) 35:41 97 ; 6 Fort Lauderdale Strikers 24GP 9W-15L (WN8 WE0 WS1 LN11 LE1 LS3) 39:52 94 ; 7 Montreal Impact 24GP 11W-13L (WN9 WE0 WS2 LN11 LE1 LS1) 28:33 90. Checked in code: W + L = GP and the splits add up. Playoffs: 18 September, Swangard Stadium, Vancouver: Vancouver 86ers 2-2 Los Angeles Salsa (Domenic Mobilio 41 pen., Dale Mitchell 80; Danny Pena 67, Paulinho 90+3), Salsa won 3-1 on penalties, att. 5,027; 19 September, Englewood Stadium: Colorado Foxes 1-0 Tampa Bay Rowdies (Brian Haynes 74), att. 5,005. Final, 2 October 1993, Titan Stadium, Fullerton: Los Angeles Salsa 1-3 Colorado Foxes after extra time (Philip Gyau 67; Ted Eck 87, Taifour Diane 104, Robert Lipp 110), att. 10,743. Champions Colorado Foxes (second title), premiers Vancouver 86ers (first); top scorer Paulinho (Los Angeles Salsa) 15 goals."
+ },
+ {
+  "id": "press-1994-1015-apsl-1994-standings-and-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-10-15",
+  "effective": "1994-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1015-apsl-1994-standings-and-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: APSL 1994 regular season (seven clubs, pos team GP W-L GF:GA Pts): 1 Seattle Sounders 20GP 14W-6L (WN14 WE0 WS0 LN4 LE1 LS1) 38:16 121 ; 2 Los Angeles Salsa 20GP 12W-8L (WN10 WE1 WS1 LN5 LE1 LS2) 36:22 106 ; 3 Montreal Impact 20GP 12W-8L (WN10 WE0 WS2 LN7 LE0 LS1) 27:18 93 ; 4 Colorado Foxes 20GP 12W-8L (WN9 WE1 WS2 LN8 LE0 LS0) 26:26 92 ; 5 Fort Lauderdale Strikers 20GP 8W-12L (WN5 WE1 WS2 LN9 LE0 LS3) 23:33 72 ; 6 Vancouver 86ers 20GP 7W-13L (WN6 WE0 WS1 LN11 LE1 LS1) 25:41 65 ; 7 Toronto Rockets 20GP 5W-15L (WN5 WE0 WS0 LN15 LE0 LS0) 14:33 44. Checked in code: W + L = GP and the splits add up. The Houston Force, an expansion team, had its franchise revoked on 22 July 1994 after two matches. Playoffs (best of three): Colorado Foxes 2-0 Seattle Sounders (29 September, Denver), Seattle 4-1 Colorado (2 October), then a shoot-out 0-0 won by Colorado 2-1; Montreal Impact 2-1 Los Angeles Salsa (30 September, Montreal), Los Angeles 3-0 Montreal (2 October), shoot-out won by Montreal 2-1. Final, 15 October 1994, Claude-Robillard, Montreal: Montreal Impact 1-0 Colorado Foxes (Jean Harbor 21), att. 8,169, ref. Rene Parra, MVP Rudy Doliscat. Champions Montreal Impact (first title), premiers Seattle Sounders (first); top scorer Paul Wright (Los Angeles Salsa) 12 goals."
+ },
+ {
+  "id": "press-1993-1217-major-league-soccer-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-17",
+  "effective": "1993-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-1217-major-league-soccer-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Major_League_Soccer"
+  ],
+  "notes": "R-228: Major League Soccer founded: the English MLS page's infobox gives 17 December 1993 as the founding date; the text says the league was founded in 1993 as part of the United States' successful bid to host the 1994 FIFA World Cup (in 1988 U.S. Soccer had promised FIFA a Division 1 professional league), and that in 1993 U.S. Soccer selected Major League Professional Soccer, MLS's precursor, as that exclusive league. Formally incorporated as a limited liability company in February 1995 (as printed); first player signed Tab Ramos on 3 January 1995; inaugural season 1996 with ten teams, first match 6 April 1996 at Spartan Stadium, San Jose (San Jose Clash against D.C. United, about 31,000, result not printed in the window read). The page names only San Jose Clash, D.C. United and the NY/NJ MetroStars among the founding clubs."
+ },
+ {
+  "id": "press-1991-us-open-cup-1991-final-brooklyn-italians-richardson-rockets",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-09-15",
+  "effective": "1991-09-15",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-us-open-cup-1991-final-brooklyn-italians-richardson-rockets",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-228: U.S. Open Cup 1991 final (exact date and scorers not printed; the date is a placeholder), Brooklyn College, Brooklyn, New York: Brooklyn Italians 1-0 Richardson Rockets, att. 1,500."
+ },
+ {
+  "id": "press-1992-us-open-cup-1992-final-san-jose-oaks-bridgeport-vasco-da-gama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-09-15",
+  "effective": "1992-09-15",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-us-open-cup-1992-final-san-jose-oaks-bridgeport-vasco-da-gama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-228: U.S. Open Cup 1992 final (exact date and scorers not printed; the date is a placeholder), Kuntz Stadium, Indianapolis, Indiana: San Jose Oaks 2-1 Bridgeport Vasco da Gama, att. 2,500."
+ },
+ {
+  "id": "press-1993-us-open-cup-1993-final-c-d-mexico-philadelphia-united-german-hungarians",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-09-15",
+  "effective": "1993-09-15",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-us-open-cup-1993-final-c-d-mexico-philadelphia-united-german-hungarians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-228: U.S. Open Cup 1993 final (exact date and scorers not printed; the date is a placeholder), Kuntz Stadium, Indianapolis, Indiana: C.D. Mexico 5-0 Philadelphia United German-Hungarians, att. 3,500."
+ },
+ {
+  "id": "press-1994-us-open-cup-1994-final-greek-american-a-c-bavarian-leinenkugel",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-09-15",
+  "effective": "1994-09-15",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-us-open-cup-1994-final-greek-american-a-c-bavarian-leinenkugel",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-228: U.S. Open Cup 1994 final (exact date and scorers not printed; the date is a placeholder), UGH Field, Oakford, Pennsylvania: Greek-American A.C. 3-0 Bavarian Leinenkugel, att. 7,234."
+ },
+ {
+  "id": "press-1991-turkey-1-lig-1990-91-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-05-30",
+  "effective": "1991-05-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-turkey-1-lig-1990-91-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_1.Lig"
+  ],
+  "notes": "R-228: Turkish 1.Lig 1990-91 (pos team P-W-D-L GF:GA Pts; the page does not state the points per result, the table agrees with 3 for a win and 1 for a draw; ranking rules points, goal difference, goals scored): 1 Besiktas 30-20-9-1 63:24 69 ; 2 Galatasaray 30-19-7-4 63:31 64 ; 3 Trabzonspor 30-14-9-7 55:37 51 ; 4 Sariyer 30-11-12-7 39:34 45 ; 5 Fenerbahce 30-12-8-10 53:53 44 ; 6 Bakirkoyspor 30-12-7-11 53:41 43 ; 7 MKE Ankaragucu 30-11-8-11 46:43 41 ; 8 Bursaspor 30-11-5-14 31:36 38 ; 9 Boluspor 30-8-13-9 35:37 37 ; 10 Genclerbirligi 30-9-9-12 36:47 36 ; 11 Aydinspor 30-7-13-10 44:51 34 ; 12 Konyaspor 30-10-4-16 33:45 34 ; 13 Gaziantepspor 30-9-6-15 29:45 33 ; 14 Zeytinburnuspor 30-6-11-13 26:40 29 ; 15 Karsiyaka 30-6-8-16 32:50 26 ; 16 Adanaspor 30-5-11-14 34:58 26. Checked in code: every row W+D+L = P and 3W+D = Pts; total GF 672, total GA 672 (equal). Champions Besiktas (9th title as printed); Zeytinburnuspor, Karsiyaka and Adanaspor relegated; top scorer Tanju Colak 31 goals; 240 matches and 672 goals as printed. Besiktas to the European Cup, Galatasaray to the Cup Winners' Cup, Trabzonspor to the UEFA Cup, Sariyer invited to the Balkans Cup. Exact date not printed."
+ },
+ {
+  "id": "press-1992-turkey-1-lig-1991-92-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-05-30",
+  "effective": "1992-05-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-turkey-1-lig-1991-92-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_1.Lig"
+  ],
+  "notes": "R-228: Turkish 1.Lig 1991-92 (pos team P-W-D-L GF:GA Pts; the page does not state the points per result, the table agrees with 3 for a win and 1 for a draw; ranking rules points, goal difference, goals scored): 1 Besiktas 30-23-7-0 58:20 76 ; 2 Fenerbahce 30-23-2-5 81:35 71 ; 3 Galatasaray 30-19-3-8 54:35 60 ; 4 Trabzonspor 30-16-7-7 56:31 55 ; 5 Aydinspor 30-13-5-12 38:39 44 ; 6 Bursaspor 30-10-10-10 44:43 40 ; 7 Sariyer 30-11-5-14 34:44 38 ; 8 MKE Ankaragucu 30-9-10-11 42:44 37 ; 9 Altay 30-10-6-14 34:46 36 ; 10 Genclerbirligi 30-7-13-10 40:46 34 ; 11 Bakirkoyspor 30-8-9-13 42:46 33 ; 12 Konyaspor 30-8-8-14 28:34 32 ; 13 Gaziantepspor 30-7-11-12 34:53 32 ; 14 Boluspor 30-8-7-15 29:38 31 ; 15 Adana Demirspor 30-5-9-16 27:61 24 ; 16 Samsunspor 30-4-6-20 36:62 18. Checked in code: every row W+D+L = P and 3W+D = Pts; total GF 677, total GA 677 (equal). Champions Besiktas (10th title as printed), the only season in which a Turkish league champion went unbeaten as the page notes; Boluspor, Adana Demirspor and Samsunspor relegated; top scorer Aykut Kocaman (Fenerbahce) 25 goals. Exact date not printed."
+ },
+ {
+  "id": "press-1993-turkey-1-lig-1992-93-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-05-30",
+  "effective": "1993-05-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-turkey-1-lig-1992-93-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992%E2%80%9393_1.Lig"
+  ],
+  "notes": "R-228: Turkish 1.Lig 1992-93 (pos team P-W-D-L GF:GA Pts; the page does not state the points per result, the table agrees with 3 for a win and 1 for a draw; ranking rules points, goal difference, goals scored): 1 Galatasaray 30-20-6-4 74:21 66 ; 2 Besiktas 30-19-9-2 68:23 66 ; 3 Trabzonspor 30-17-9-4 57:27 60 ; 4 Kocaelispor 30-17-8-5 56:30 59 ; 5 Fenerbahce 30-18-4-8 75:41 58 ; 6 Bursaspor 30-12-6-12 42:42 42 ; 7 Altay 30-11-4-15 34:40 37 ; 8 MKE Ankaragucu 30-11-4-15 40:59 37 ; 9 Sariyer 30-10-5-15 39:45 35 ; 10 Genclerbirligi 30-9-8-13 41:56 35 ; 11 Gaziantepspor 30-10-5-15 40:56 35 ; 12 Kayserispor 30-7-11-12 26:39 32 ; 13 Karsiyaka 30-7-9-14 36:54 30 ; 14 Bakirkoyspor 30-8-5-17 36:48 29 ; 15 Aydinspor 30-6-9-15 23:50 27 ; 16 Konyaspor 30-2-10-18 29:85 16. Checked in code: every row W+D+L = P and 3W+D = Pts; total GF 716, total GA 716 (equal). Champions Galatasaray (9th title as printed) on goal difference over Besiktas (both 66 points; the table's goals 74:21 against 68:23); Bakirkoyspor, Aydinspor and Konyaspor relegated; top scorer Tanju Colak (Fenerbahce) 27 goals. Exact date not printed."
+ },
+ {
+  "id": "press-1994-turkey-1-lig-1993-94-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-05-30",
+  "effective": "1994-05-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-turkey-1-lig-1993-94-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_1.Lig"
+  ],
+  "notes": "R-228: Turkish 1.Lig 1993-94 (pos team P-W-D-L GF:GA Pts; the page does not state the points per result, the table agrees with 3 for a win and 1 for a draw; ranking rules points, goal difference, goals scored): 1 Galatasaray 30-22-4-4 67:28 70 ; 2 Fenerbahce 30-21-6-3 69:26 69 ; 3 Trabzonspor 30-17-8-5 67:28 59 ; 4 Besiktas 30-16-6-8 58:30 54 ; 5 Samsunspor 30-15-5-10 53:47 50 ; 6 Kocaelispor 30-14-6-10 44:45 48 ; 7 Genclerbirligi 30-13-5-12 51:51 44 ; 8 Gaziantepspor 30-10-5-15 49:54 35 ; 9 Bursaspor 30-9-8-13 26:39 35 ; 10 Altay 30-8-8-14 33:45 32 ; 11 MKE Ankaragucu 30-8-7-15 37:52 31 ; 12 Kayserispor 30-8-7-15 31:49 31 ; 13 Zeytinburnuspor 30-8-6-16 33:51 30 ; 14 Kardemir Karabukspor 30-7-7-16 35:62 28 ; 15 Karsiyaka 30-7-6-17 19:43 27 ; 16 Sariyer 30-6-8-16 28:50 26. Checked in code: every row W+D+L = P and 3W+D = Pts; total GF 700, total GA 700 (equal). Champions Galatasaray (10th title as printed); Kardemir Karabukspor, Karsiyaka and Sariyer relegated; top scorer Bulent Uygun (Fenerbahce) 22 goals. Exact date not printed."
+ },
+ {
+  "id": "press-1991-israel-liga-leumit-1990-91-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-05-30",
+  "effective": "1991-05-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-israel-liga-leumit-1990-91-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_Liga_Leumit"
+  ],
+  "notes": "R-228: Israeli Liga Leumit 1990-91 (pos team P-W-D-L GF:GA Pts; the page does not state the points per result, the table agrees with 3 for a win and 1 for a draw): 1 Maccabi Haifa 32-22-5-5 56:28 71 ; 2 Hapoel Petah Tikva 32-20-10-2 63:27 70 ; 3 Beitar Tel Aviv 32-14-8-10 47:40 50 ; 4 Maccabi Netanya 32-10-10-12 41:39 40 ; 5 Maccabi Tel Aviv 32-9-11-12 43:53 38 ; 6 Hapoel Be'er Sheva 32-6-15-11 34:39 33 ; 7 Hapoel Tel Aviv 32-13-8-11 32:31 47 ; 8 Bnei Yehuda 32-10-11-11 41:40 41 ; 9 Hapoel Tzafririm Holon 32-9-11-12 35:42 38 ; 10 Hapoel Jerusalem 32-9-11-12 31:38 38 ; 11 Beitar Jerusalem 32-8-4-20 25:46 28 ; 12 Hapoel Kfar Saba 32-6-8-18 30:55 26. Checked in code: every row W+D+L = P and 3W+D = Pts; total GF 478, total GA 478 (equal). Final standings as printed: positions 1-6 from the championship play-off and 7-12 from the relegation play-off, points carried over from the regular season (the page says Maccabi Haifa had 50 points after 22 games). Champions Maccabi Haifa (4th title as printed); Beitar Jerusalem and Hapoel Kfar Saba relegated to Liga Artzit; top scorer Nir Levine (Hapoel Petah Tikva) 20 goals. The page flags a single source and 'citation needed' tags. Exact date not printed."
+ },
+ {
+  "id": "press-1992-israel-liga-leumit-1991-92-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-05-30",
+  "effective": "1992-05-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-israel-liga-leumit-1991-92-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_Liga_Leumit"
+  ],
+  "notes": "R-228: Israeli Liga Leumit 1991-92 (pos team P-W-D-L GF:GA Pts; the page does not state the points per result, the table agrees with 3 for a win and 1 for a draw): 1 Maccabi Tel Aviv 32-23-6-3 82:29 75 ; 2 Bnei Yehuda 32-19-5-8 68:44 62 ; 3 Maccabi Haifa 32-14-6-12 51:43 48 ; 4 Hapoel Petah Tikva 32-11-10-11 34:35 43 ; 5 Beitar Tel Aviv 32-11-6-15 43:47 39 ; 6 Maccabi Netanya 32-8-11-13 32:46 35 ; 7 Maccabi Petah Tikva 32-15-6-11 46:41 51 ; 8 Hapoel Tzafririm Holon 32-11-8-13 38:35 41 ; 9 Hapoel Tel Aviv 32-11-8-13 35:38 41 ; 10 Hapoel Be'er Sheva 32-10-10-12 40:43 40 ; 11 Maccabi Yavne 32-8-9-15 36:50 33 ; 12 Hapoel Jerusalem 32-6-5-21 27:81 23. Checked in code: every row W+D+L = P and 3W+D = Pts; total GF 532, total GA 532 (equal). Final standings as printed: positions 1-6 from the top play-off, 7-12 from the bottom play-off. Champions Maccabi Tel Aviv (15th title as printed); Maccabi Yavne and Hapoel Jerusalem relegated; top scorer Alon Mizrahi 20 goals. Exact date not printed."
+ },
+ {
+  "id": "press-1993-israel-liga-leumit-1992-93-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-05-30",
+  "effective": "1993-05-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-israel-liga-leumit-1992-93-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992%E2%80%9393_Liga_Leumit"
+  ],
+  "notes": "R-228: Israeli Liga Leumit 1992-93 (pos team P-W-D-L GF:GA Pts; the page does not state the points per result, the table agrees with 3 for a win and 1 for a draw): 1 Beitar Jerusalem 33-22-5-6 64:38 71 ; 2 Maccabi Tel Aviv 33-18-8-7 74:36 62 ; 3 Bnei Yehuda 33-17-5-11 66:57 56 ; 4 Hapoel Be'er Sheva 33-15-9-9 52:36 54 ; 5 Maccabi Haifa 33-12-11-10 55:46 47 ; 6 Hapoel Tzafririm Holon 33-13-5-15 49:49 44 ; 7 Hapoel Haifa 33-11-7-15 42:51 40 ; 8 Maccabi Netanya 33-11-6-16 35:57 39 ; 9 Hapoel Tel Aviv 33-10-8-15 52:64 38 ; 10 Maccabi Petah Tikva 33-9-11-13 43:55 38 ; 11 Hapoel Petah Tikva 33-10-6-17 41:44 36 ; 12 Beitar Tel Aviv 33-6-7-20 28:68 25. Checked in code: every row W+D+L = P and 3W+D = Pts; total GF 601, total GA 601 (equal). Champions Beitar Jerusalem (2nd title as printed); Beitar Tel Aviv relegated to Liga Artzit; Hapoel Petah Tikva (11th) beat Maccabi Jaffa 5-1 on aggregate in the promotion-relegation play-off and stayed up; top scorer Alon Mizrahi 26 goals. Exact date not printed."
+ },
+ {
+  "id": "press-1994-israel-liga-leumit-1993-94-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-05-30",
+  "effective": "1994-05-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-israel-liga-leumit-1993-94-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_Liga_Leumit"
+  ],
+  "notes": "R-228: Israeli Liga Leumit 1993-94 (pos team P-W-D-L GF:GA Pts; the page does not state the points per result, the table agrees with 3 for a win and 1 for a draw): 1 Maccabi Haifa 39-28-11-0 97:27 95 ; 2 Maccabi Tel Aviv 39-27-7-5 80:36 88 ; 3 Hapoel Be'er Sheva 39-18-11-10 54:38 65 ; 4 Beitar Jerusalem 39-19-7-13 75:66 64 ; 5 Hapoel Tel Aviv 39-16-6-17 61:59 54 ; 6 Maccabi Netanya 39-13-10-16 64:71 49 ; 7 Hapoel Petah Tikva 39-12-12-15 53:56 48 ; 8 Maccabi Petah Tikva 39-11-14-14 37:46 47 ; 9 Bnei Yehuda 39-13-8-18 55:67 47 ; 10 Tzafririm Holon 39-11-12-16 43:68 45 ; 11 Maccabi Herzliya 39-10-11-18 41:53 41 ; 12 Maccabi Ironi Ashdod 39-9-11-19 53:57 38 ; 13 Hapoel Haifa 39-7-13-19 39:80 34 ; 14 Hapoel Kfar Saba 39-7-11-21 36:64 32. Checked in code: every row W+D+L = P and 3W+D = Pts; total GF 788, total GA 788 (equal). Champions Maccabi Haifa, unbeaten (the page's text says their fifth title, its infobox the 4th); Hapoel Kfar Saba relegated to Liga Artzit; Hapoel Haifa stayed up after beating Shimshon Tel Aviv 3-1 on aggregate in a play-off; top scorer Alon Mizrahi (Maccabi Haifa) 28 goals. Exact date not printed."
+ },
+ {
+  "id": "press-1991-0726-asian-club-championship-1990-91-semi-final-liaoning-april-25",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-26",
+  "effective": "1991-07-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "north-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0726-asian-club-championship-1990-91-semi-final-liaoning-april-25",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1990-91, semi-final, 26 July 1991, Dhaka: Liaoning FC 3-0 April 25 (North Korea). Goals: Hong Do and Sun Wei (pen.) are listed as Liaoning scorers (minutes not printed; two names for three goals as read). Referee and attendance not printed."
+ },
+ {
+  "id": "press-1991-0727-asian-club-championship-1990-91-semi-final-esteghlal-pelita-jaya",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-27",
+  "effective": "1991-07-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "indonesia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0727-asian-club-championship-1990-91-semi-final-esteghlal-pelita-jaya",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1990-91, semi-final, 27 July 1991, Dhaka: Esteghlal (Iran) 2-0 Pelita Jaya (Indonesia). Goals: Abbas Sarkhab 21, Shahrokh Bayani 25 (Esteghlal). Ref. N. Subramaniam (Malaysia). Attendance not printed."
+ },
+ {
+  "id": "press-1991-0729-asian-club-championship-1990-91-third-place-pelita-jaya-april-25",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-29",
+  "effective": "1991-07-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "indonesia",
+    "north-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0729-asian-club-championship-1990-91-third-place-pelita-jaya-april-25",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1990-91, third-place match, 29 July 1991, Dhaka: Pelita Jaya 2-2 April 25 after extra time, Pelita Jaya won 7-6 on penalties. Goals: Bambang Nurdiansyah 59, 68 (Pelita Jaya); An Jae Hyok 25, 35 (April 25). The page's bracket gives the match on 28 July; the match table is used. Format as printed: seven groups, Group 3 cancelled after the Gulf club cup was cancelled because of a regional crisis, two round-robin quarter-final groups in Dhaka (Liaoning topped Group A, Esteghlal Group B)."
+ },
+ {
+  "id": "press-1991-0729-asian-club-championship-1990-91-final-esteghlal-liaoning",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-07-29",
+  "effective": "1991-07-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-0729-asian-club-championship-1990-91-final-esteghlal-liaoning",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1990-91 final, 29 July 1991, Dhaka Stadium, Bangladesh: Esteghlal (Iran) 2-1 Liaoning FC (China). Goals: Reza Hassanzadeh 22, Samad Marfavi 75 (Esteghlal); Xu Hui 50 (Liaoning). Ref. A.R. Khaleed (UAE). Attendance not printed. Esteghlal took the title."
+ },
+ {
+  "id": "press-1991-1220-asian-club-championship-1991-92-semi-final-al-hilal-al-shabab",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-20",
+  "effective": "1991-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-1220-asian-club-championship-1991-92-semi-final-al-hilal-al-shabab",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1991-92, semi-final, 20 December 1991, Doha: Al-Hilal (Saudi Arabia) 1-0 Al Shabab (UAE). Goal: Jazea 55. Attendance not printed."
+ },
+ {
+  "id": "press-1991-1220-asian-club-championship-1991-92-semi-final-al-rayyan-esteghlal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-20",
+  "effective": "1991-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "qatar",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-1220-asian-club-championship-1991-92-semi-final-al-rayyan-esteghlal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1991-92, semi-final, 20 December 1991, Doha: Al Rayyan (Qatar) 1-2 Esteghlal (Iran). Goals: Faisal Al Addam 28 (Al Rayyan); Abdolali Changiz 86, Abbas Sarkhab 90 (Esteghlal). Attendance not printed."
+ },
+ {
+  "id": "press-1991-1222-asian-club-championship-1991-92-final-esteghlal-al-hilal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-22",
+  "effective": "1991-12-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-1222-asian-club-championship-1991-92-final-esteghlal-al-hilal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1991-92 final, 22 December 1991, Grand Hamad Stadium, Doha: Esteghlal (Iran) 1-1 Al-Hilal (Saudi Arabia) after extra time; Al-Hilal won the penalty shoot-out 3-2 (printed as 2-3 from Esteghlal's side). Goals: Hashemi-Moghaddam 58 and Al-Habashi 73 (the page does not say which side each played for). Attendance not printed. Al-Hilal took the title."
+ },
+ {
+  "id": "press-1993-0119-asian-club-championship-1992-93-semi-final-yomiuri-pas-tehran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-01-19",
+  "effective": "1993-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0119-asian-club-championship-1992-93-semi-final-yomiuri-pas-tehran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992%E2%80%9393_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1992-93, semi-final, 19 January 1993 (the bracket lists 20 January), Bahrain (the bracket gives Riffa): Yomiuri FC (Japan) 1-2 PAS Tehran (Iran) after extra time. Scorers Ali Asghar Modir Roosta and Alireza Hakimzadeh are listed without minutes or team. Attendance not printed."
+ },
+ {
+  "id": "press-1993-0119-asian-club-championship-1992-93-semi-final-al-wasl-al-shabab",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-01-19",
+  "effective": "1993-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-arab-emirates",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0119-asian-club-championship-1992-93-semi-final-al-wasl-al-shabab",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992%E2%80%9393_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1992-93, semi-final, 19 January 1993, Bahrain (the bracket gives Riffa): Al-Wasl (UAE) 2-2 Al-Shabab (Saudi Arabia) after extra time; Al-Shabab won the penalty shoot-out 4-3. Ref. Ghazi Al-Kendi (Kuwait). Scorers not printed."
+ },
+ {
+  "id": "press-1993-0122-asian-club-championship-1992-93-final-pas-tehran-al-shabab",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-01-22",
+  "effective": "1993-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0122-asian-club-championship-1992-93-final-pas-tehran-al-shabab",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992%E2%80%9393_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1992-93 final, 22 January 1993, Bahrain National Stadium, Riffa: PAS Tehran (Iran) 1-0 Al-Shabab (Saudi Arabia). Goal: Mohsen Garousi 39. Ref. Pirom Un-Prasert (Thailand). Attendance not printed. PAS Tehran won their first Asian title."
+ },
+ {
+  "id": "press-1994-0205-asian-club-championship-1993-94-semi-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-02-05",
+  "effective": "1994-02-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "thailand",
+    "china",
+    "oman"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0205-asian-club-championship-1993-94-semi-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1993-94, both semi-finals, 5 February 1994, Supachalasai National Stadium, Bangkok: Verdy Kawasaki (Japan) 1-1 Thai Farmers Bank (Thailand) after extra time, Thai Farmers Bank won 3-1 on penalties; Liaoning FC (China) 1-4 Oman Club (Oman). Scorers and attendances not printed."
+ },
+ {
+  "id": "press-1994-0207-asian-club-championship-1993-94-final-thai-farmers-bank-oman-club",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-02-07",
+  "effective": "1994-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "thailand",
+    "oman"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0207-asian-club-championship-1993-94-final-thai-farmers-bank-oman-club",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_Asian_Club_Championship"
+  ],
+  "notes": "R-228: Asian Club Championship 1993-94 final, 7 February 1994, Supachalasai National Stadium, Bangkok: Thai Farmers Bank FC 2-1 Oman Club. Scorers listed as Phamobal, Sing Totavee and Salim without minutes or teams. Attendance not printed. Thai Farmers Bank won their first Asian title."
  }
 ]
