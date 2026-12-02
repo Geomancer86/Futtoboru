@@ -316,6 +316,161 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/Sport_Club_Internacional"
       ]
+    },
+    "sport-lisboa-e-benfica": {
+      "hook": "Um clube vermelho e branco de 1904 que ganhou sete campeonatos até 1950.",
+      "history": [
+        "O Benfica nasceu como Sport Lisboa, fundado em 28 de fevereiro de 1904 numa reunião na Farmácia Franco, em Lisboa, e a 13 de setembro de 1908 incorporou o Grupo Sport Benfica para se tornar Sport Lisboa e Benfica. Joga de vermelho e branco e passou de campos alugados ao seu Estádio das Amoreiras em 1925, e em 1940 ao Campo Grande arrendado.",
+        "Ganhou o Campeonato de Portugal em 1930, 1931 e 1935, a Primeira Liga sete vezes entre 1935-36 e 1949-50 e a Taça de Portugal em 1940, 1943, 1944 e 1949."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.L._Benfica",
+        "https://pt.wikipedia.org/wiki/Est%C3%A1dio_das_Amoreiras",
+        "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+      ]
+    },
+    "sporting-clube-de-portugal": {
+      "hook": "Um clube verde e branco de 1906 e os Cinco Violinos dos anos quarenta.",
+      "history": [
+        "O Sporting Clube de Portugal data a fundação de 1 de julho de 1906, depois de José Alvalade e outros deixarem um clube por causa de uma disputa e formarem o Campo Grande Sporting Clube. Joga de camisola às riscas verdes e brancas, usou o Campo Grande até 1937 e depois o Estádio do Lumiar até à abertura do Estádio José Alvalade em 1956.",
+        "Ganhou o Campeonato de Portugal em 1923, 1934, 1936 e 1938, o primeiro campeonato em 1940-41 com József Szabó e mais quatro até 1949; a sua linha avançada de Peyroteo, Travassos, Albano, Jesus Correia e Vasques ficou conhecida como os Cinco Violinos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sporting_CP",
+        "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Lumiar"
+      ]
+    },
+    "futebol-clube-do-porto": {
+      "hook": "Um clube azul e branco de 1893, do Porto, primeiro campeão da Primeira Liga.",
+      "history": [
+        "O Futebol Clube do Porto foi fundado a 28 de setembro de 1893 como Foot-Ball Club do Porto, por António Nicolau de Almeida, comerciante de vinho do Porto. Joga às riscas azuis e brancas e deixou o Campo da Rainha pelo Campo da Constituição em 1913, onde ficou até à inauguração do Estádio das Antas a 28 de maio de 1952.",
+        "Ganhou o Campeonato de Portugal em 1922, 1925, 1932 e 1937 e foi o primeiro campeão da Primeira Liga em 1934-35, juntando os títulos de 1938-39 e 1939-40."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Porto",
+        "https://pt.wikipedia.org/wiki/Campo_da_Constitui%C3%A7%C3%A3o"
+      ]
+    },
+    "clube-de-futebol-os-belenenses": {
+      "hook": "Um clube azul de Belém, o primeiro fora dos três grandes a ganhar o campeonato.",
+      "history": [
+        "O Clube de Futebol Os Belenenses foi fundado a 23 de setembro de 1919 no bairro lisboeta de Belém e joga de azul. A partir de 1928 jogou no Campo das Salésias, que trocou pelo Estádio do Restelo em 1956.",
+        "Ganhou o Campeonato de Portugal em 1927, 1929 e 1933, a Taça de Portugal em 1942 e, em 1945-46, o campeonato por um ponto, o primeiro clube fora de Benfica, Porto e Sporting a consegui-lo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.F._Os_Belenenses",
+        "https://pt.wikipedia.org/wiki/Campo_das_Sal%C3%A9sias"
+      ]
+    },
+    "associacao-academica-de-coimbra": {
+      "hook": "Os estudantes de Coimbra, vencedores da primeira Taça de Portugal.",
+      "history": [
+        "A Académica de Coimbra foi fundada a 3 de novembro de 1887 como organização de estudantes em Coimbra e tem a alcunha de Briosa. Chegou à final do Campeonato de Portugal de 1923 na sua estreia na competição, derrotada por 3-0 pelo Sporting em Faro.",
+        "Em 1939 venceu a primeira Taça de Portugal, por 4-3 ao Benfica, no Campo das Salésias."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Acad%C3%A9mica_de_Coimbra_%E2%80%93_O.A.F."
+      ]
+    },
+    "vitoria-futebol-clube-setubal": {
+      "hook": "Um clube de Setúbal que jogou a primeira Liga de 1934-35.",
+      "history": [
+        "O Vitória Futebol Clube, de Setúbal, foi fundado a 20 de novembro de 1910 como Sport Victoria, a partir do antigo Bonfim Foot-Ball Club. Participou no primeiro Campeonato da Liga em 1934-35.",
+        "Perdeu a final do Campeonato de Portugal de 1927 para o Belenenses e a final da Taça de Portugal de 1943 para o Benfica."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vit%C3%B3ria_F.C."
+      ]
+    },
+    "atletico-clube-de-portugal": {
+      "hook": "Um clube lisboeta de 1942 nascido de duas equipas de Alcântara.",
+      "history": [
+        "O Atlético Clube de Portugal foi fundado a 18 de setembro de 1942 em Alcântara, Lisboa, pela fusão do Carcavelinhos Football Club com a União Foot-Ball Lisboa. Joga no Estádio da Tapadinha.",
+        "Terminou em terceiro na primeira divisão em 1943-44 e perdeu as finais da Taça de Portugal de 1946 e 1949, para o Sporting e o Benfica."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Clube_de_Portugal"
+      ]
+    },
+    "gd-estoril-praia": {
+      "hook": "Um clube amarelo e azul de 1939, do Estoril.",
+      "history": [
+        "O Grupo Desportivo Estoril Praia foi fundado a 17 de maio de 1939 no Estoril como Grupo Desportivo Estoril Plage e joga de amarelo e azul, pelo sol e pelo Atlântico.",
+        "Perdeu a final da Taça de Portugal de 1944 por 8-0 com o Benfica e terminou em quarto na Primeira Divisão em 1947-48, com 36 pontos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
+      ]
+    },
+    "sporting-clube-olhanense": {
+      "hook": "O clube algarvio que ganhou o Campeonato de Portugal de 1924.",
+      "history": [
+        "O Sporting Clube Olhanense foi fundado a 27 de abril de 1912 em Olhão, no Algarve.",
+        "Ganhou o Campeonato de Portugal em 1924, ao vencer o Porto por 4-2 em Lisboa, e perdeu a final da Taça de Portugal de 1945 por 1-0 com o Sporting."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.C._Olhanense"
+      ]
+    },
+    "club-sport-maritimo": {
+      "hook": "O clube do Funchal que ganhou o Campeonato de Portugal de 1926.",
+      "history": [
+        "O Club Sport Marítimo foi fundado a 20 de setembro de 1910 no Funchal, Madeira, por Cândido Fernandes de Gouveia, e joga de vermelho e verde, as cores da nova bandeira republicana.",
+        "Ganhou o Campeonato de Portugal em 1926, ao vencer o Belenenses por 2-0 no Porto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.S._Mar%C3%ADtimo"
+      ]
+    },
+    "futebol-clube-barreirense": {
+      "hook": "Um clube do Barreiro que perdeu duas finais nacionais.",
+      "history": [
+        "O Futebol Clube Barreirense foi fundado a 11 de abril de 1911 e joga no Campo da Verderena.",
+        "Perdeu a final do Campeonato de Portugal em 1930 para o Benfica e em 1934 para o Sporting, ambas no prolongamento."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Barreirense"
+      ]
+    },
+    "carcavelinhos-football-club": {
+      "hook": "O clube de Alcântara que ganhou o Campeonato de Portugal de 1928.",
+      "history": [
+        "O Carcavelinhos Football Club foi fundado a 14 de fevereiro de 1912 em Alcântara, Lisboa, e inaugurou o Campo da Tapadinha a 27 de junho de 1926.",
+        "Ganhou o Campeonato de Portugal em 1928, ao vencer o Sporting por 3-1 na final, e a 18 de setembro de 1942 fundiu-se com a União Foot-Ball Lisboa para formar o Atlético Clube de Portugal."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carcavelinhos_F.C."
+      ]
+    },
+    "vitoria-sport-clube-guimaraes": {
+      "hook": "O clube de Guimarães que chegou à final da Taça no primeiro ano na primeira divisão.",
+      "history": [
+        "O Vitória Sport Clube, de Guimarães, conta a fundação desde 22 de setembro de 1922, embora alguns recuem a origem a equipas de estudantes de 1913, e tem a alcunha de Os Branquinhos.",
+        "Promovido à primeira divisão em 1941, chegou à final da Taça de Portugal na primeira época e perdeu por 2-0 com o Belenenses."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vit%C3%B3ria_S.C."
+      ]
+    },
+    "boavista-futebol-clube": {
+      "hook": "O clube axadrezado do Porto, fundado por dois irmãos ingleses em 1903.",
+      "history": [
+        "O Boavista Futebol Clube foi fundado a 1 de agosto de 1903 no oeste do Porto pelos irmãos ingleses Harry e Dick Lowe. Vestiu primeiro de preto e adotou os quadrados pretos e brancos em 1933, daí Os Axadrezados.",
+        "Ganhou o primeiro campeonato da Associação de Futebol do Porto em 1913-14 e alternou entre a primeira e a segunda divisão nos anos trinta e quarenta."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boavista_F.C."
+      ]
+    },
+    "casa-pia-atletico-clube": {
+      "hook": "Um clube lisboeta da Casa Pia, com quatro homens no primeiro jogo internacional de Portugal.",
+      "history": [
+        "O Casa Pia Atlético Clube foi oficialmente fundado a 3 de julho de 1920 em Lisboa, por iniciativa de Cândido de Oliveira e outros, embora uma equipa da escola da Casa Pia jogasse desde 1893.",
+        "Quatro dos seus jogadores, entre eles Cândido de Oliveira, participaram no primeiro jogo internacional de Portugal, a 18 de dezembro de 1921, uma derrota por 3-1 com a Espanha. Jogou uma só época na primeira divisão, a de 1938-39."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casa_Pia_A.C."
+      ]
     }
   },
   "person": {

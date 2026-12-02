@@ -83,5 +83,41 @@
       "emilio-sagi-barba-1865"
     ],
     "notes": "R-108: starting XI of the 1925 Copa del Rey final named for this club (es.wikipedia Copa_del_Rey_de_F%C3%BAtbol_1925); calendar-year season. No other line-up of the club read. Surname-only or nickname entries are as printed."
+  },
+  {
+    "club": "futebol-clube-do-porto",
+    "players": [
+      "mihaly-siska-porto-1865",
+      "pedro-temudo-1907",
+      "julio-cardoso-porto-1865",
+      "augusto-freire-porto-1865",
+      "velez-carneiro-porto-1865",
+      "floreano-pereira-porto-1865",
+      "coelho-da-costa-porto-1865",
+      "humberto-braganca-porto-1865",
+      "flavio-laranjeira-porto-1865",
+      "norman-hall-1897",
+      "joao-nunes-porto-1865"
+    ],
+    "ground": "campo-da-constituicao-porto",
+    "notes": "R-151: XI of the Campeonato de Portugal final 28 June 1925 (Porto 2-1 Sporting, Viana do Castelo): the list with Norman Hall (captain, scored 20') and Coelho da Costa (53' pen.). The page does not label the two lists; assigned by the scorers. The page text gives 28 June 1925, its infobox 24 June 1923. Coaches Akos Teszler and Julius Lelovtic (sides not stated). Calendar-year season 1925. The XI of the final only, not the whole squad. Source: https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+  },
+  {
+    "club": "sporting-clube-de-portugal",
+    "players": [
+      "cipriano-nunes-sporting-1865",
+      "martinho-oliveira-1898",
+      "jorge-gomes-vieira-1898",
+      "jose-leandro-sporting-1865",
+      "joaquim-rodrigues-ferreira-1898",
+      "joaquim-filipe-dos-santos-1896",
+      "henrique-portela-1899",
+      "joao-francisco-maia-1899",
+      "torres-pereira-sporting-1865",
+      "emilio-ramos-sporting-1865",
+      "jaime-goncalves-1899"
+    ],
+    "ground": "estadio-do-lumiar",
+    "notes": "R-151: XI of the Campeonato de Portugal final 28 June 1925 (lost 1-2 to Porto): the second list on the page, assigned to Sporting because Jaime Gonçalves (50') is in it. Jorge Vieira captain. Page layout does not label the lists. The page prints \"Cipriano\" alone: Cipriano Nunes of the 1923 list is assumed. Calendar-year season 1925. The XI of the final only, not the whole squad. Source: https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
   }
 ]

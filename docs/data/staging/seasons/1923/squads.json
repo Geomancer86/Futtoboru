@@ -99,5 +99,40 @@
       "antonio-alcazar-1902"
     ],
     "notes": "R-108: starting XI of the 1923 Copa del Rey final named for this club (es.wikipedia Copa_del_Rey_de_F%C3%BAtbol_1923); calendar-year season. No other line-up of the club read. Surname-only or nickname entries are as printed."
+  },
+  {
+    "club": "sporting-clube-de-portugal",
+    "players": [
+      "cipriano-nunes-sporting-1865",
+      "joaquim-rodrigues-ferreira-1898",
+      "jorge-gomes-vieira-1898",
+      "jose-leandro-sporting-1865",
+      "joaquim-filipe-dos-santos-1896",
+      "henrique-portela-1899",
+      "torres-pereira-sporting-1865",
+      "jaime-goncalves-1899",
+      "francisco-stromp-1892",
+      "joao-francisco-maia-1899",
+      "carlos-fernandes-sporting-1865"
+    ],
+    "ground": "estadio-do-lumiar",
+    "notes": "R-151: XI of the Campeonato de Portugal final 24 June 1923 (Sporting 3-0 Académica, Faro). The page prints two unlabelled 11-man lists (GK, then defenders, midfielders, forwards as the page groups them); this list was assigned to Sporting because Stromp (12') and Ferreira (18', 53' pens) scored for the winners and appear in it. Coach Augusto Sabbo (the page does not say for which side). Calendar-year season 1923. The XI of the final only, not the whole squad. Source: https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+  },
+  {
+    "club": "associacao-academica-de-coimbra",
+    "players": [
+      "joao-ferreira-academica-1865",
+      "julio-ribeiro-costa-academica-1865",
+      "francisco-prudencio-academica-1865",
+      "joaquim-miguel-academica-1865",
+      "teofilo-esquivel-academica-1865",
+      "antonio-galante-academica-1865",
+      "guedes-pinto-academica-1865",
+      "armando-batalha-academica-1865",
+      "augusto-paes-academica-1865",
+      "gil-vicente-academica-1865",
+      "jose-neto-academica-1865"
+    ],
+    "notes": "R-151: XI of the Campeonato de Portugal final 24 June 1923 (lost 0-3 to Sporting, Faro): the second 11-man list on the page, taken as Académica by elimination (Júlio Ribeiro Costa captain). The page layout does not label the lists. Calendar-year season 1923. The XI of the final only, not the whole squad. Source: https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
   }
 ]

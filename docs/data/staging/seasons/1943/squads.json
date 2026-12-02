@@ -32,5 +32,39 @@
       "pascual-botella-1916"
     ],
     "notes": "R-147: the XI of the 1943 Copa del Generalísimo final only (runners-up; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1943 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "antonio-martins-1913",
+      "alvaro-gaspar-pinto-1912",
+      "francisco-ferreira-1919",
+      "cesar-ferreira-1916",
+      "joaquim-alcobia-1916",
+      "rogerio-pipi-1922",
+      "manuel-jordao-1921",
+      "manuel-da-costa-1916",
+      "joaquim-teixeira-1917",
+      "francisco-pires-1921",
+      "julio-correia-da-silva-1919"
+    ],
+    "notes": "R-151: XI of the 1943 Taça de Portugal final (20 June 1943, Campo das Salésias, Benfica 5-1 Vitória de Setúbal; Pipi 12', Manuel da Costa 23', Julinho 32' and 88', Armindo own goal 75'): the list that holds the scorers (Francisco Ferreira captain, manager János Biri). Calendar-year season 1943. The XI of the final only, not the whole squad. Source: https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+  },
+  {
+    "club": "vitoria-futebol-clube-setubal",
+    "players": [
+      "indalecio-setubal-1865",
+      "montes-setubal-1865",
+      "armindo-setubal-1865",
+      "joaquim-pacheco-setubal-1865",
+      "francisco-julio-setubal-1865",
+      "passos-setubal-1865",
+      "rogerio-cruz-setubal-1865",
+      "antonio-figueiredo-setubal-1865",
+      "anibal-rendas-setubal-1865",
+      "joao-nunes-setubal-1865",
+      "amador-setubal-1865"
+    ],
+    "notes": "R-151: The 11 outfield names the page prints for Vitória de Setúbal in the 1943 Taça final (António Figueiredo captain, manager Armando Martins; Amador scored 58'). The page shows a goalkeeper shirt number 1 with no name and lists 11 other names, so one of these men may have played in goal: the page does not say. Calendar-year season 1943. The XI of the final only, not the whole squad. Source: https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
   }
 ]

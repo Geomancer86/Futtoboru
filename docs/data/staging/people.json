@@ -162902,5 +162902,2704 @@
       "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
     "notes": "R-150: Soviet Union 1952 Olympic football squad (stand-by), club printed 'Dynamo Moscow'; birth as printed on the squads page. USSR is not in core: country russia is the club country; nationality not read."
+  },
+  {
+    "id": "abreu-atletico-1865",
+    "firstName": "",
+    "lastName": "Abreu",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Abreu"
+  },
+  {
+    "id": "adolfo-mourao-1912",
+    "firstName": "Adolfo",
+    "lastName": "Mourão",
+    "born": "1912-06-29",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4684255",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4684255 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "albano-1922",
+    "firstName": "",
+    "lastName": "Albano",
+    "born": "1922",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1647901",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1945; Sporting CP 1946; Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q1647901 (SPARQL, club-label query, exact printed name matched to his club list). Wikidata gives only the year (or a 1 January placeholder, or two different days): year only staged.",
+    "knownAs": "Albano"
+  },
+  {
+    "id": "alberto-gomes-1915",
+    "firstName": "Alberto",
+    "lastName": "Gomes",
+    "born": "1915-12-29",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q617749",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939; Os Belenenses 1940 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q617749 (SPARQL, club-label query, exact printed name matched to his club list). Printed for Académica 1939 and Belenenses 1940: Wikidata lists him with Académica."
+  },
+  {
+    "id": "alberto-jesus-1919",
+    "firstName": "Alberto",
+    "lastName": "Jesus",
+    "born": "1919-09-26",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4712081",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4712081 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "alexandre-brito-benfica-1865",
+    "firstName": "Alexandre",
+    "lastName": "Brito",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939; Benfica 1940 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alexandre-guimaraes-1865",
+    "firstName": "",
+    "lastName": "Alexandre",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Alexandre"
+  },
+  {
+    "id": "alexandre-portugal-academica-1865",
+    "firstName": "Alexandre",
+    "lastName": "Portugal",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alfredo-melao-1921",
+    "firstName": "Alfredo",
+    "lastName": "Melão",
+    "born": "1921-06-21",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25915458",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q25915458 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "alfredo-valadas-1912",
+    "firstName": "Alfredo",
+    "lastName": "Valadas",
+    "born": "1912-02-15",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4723880",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939; Benfica 1940 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4723880 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "alvaro-cardoso-1914",
+    "firstName": "Álvaro",
+    "lastName": "Cardoso",
+    "born": "1914-01-14",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8076675",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941; Sporting CP 1945; Sporting CP 1946; Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q8076675 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "alvaro-gaspar-pinto-1912",
+    "firstName": "Álvaro",
+    "lastName": "Gaspar Pinto",
+    "born": "1912-02-27",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10508349",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939; Benfica 1940; Benfica 1943 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q10508349 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "amador-setubal-1865",
+    "firstName": "",
+    "lastName": "Amador",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Amador"
+  },
+  {
+    "id": "americo-olhanense-1865",
+    "firstName": "",
+    "lastName": "Américo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Américo"
+  },
+  {
+    "id": "angelo-ortega-fernandes-maritimo-1865",
+    "firstName": "Ângelo",
+    "lastName": "Ortega Fernandes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "anibal-paciencia-1915",
+    "firstName": "Aníbal",
+    "lastName": "Paciência",
+    "born": "1915-05-11",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4778508",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4778508 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "anibal-rendas-setubal-1865",
+    "firstName": "Aníbal",
+    "lastName": "Rendas",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-alves-maritimo-1865",
+    "firstName": "António",
+    "lastName": "Alves",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-camarao-maritimo-1865",
+    "firstName": "António",
+    "lastName": "Camarão",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-carvalho-benfica-1865",
+    "firstName": "António",
+    "lastName": "Carvalho",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-castela-1928",
+    "firstName": "António",
+    "lastName": "Castela",
+    "born": "1928-10-26",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4777540",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4777540 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "antonio-conceicao-academica-1865",
+    "firstName": "António",
+    "lastName": "Conceição",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-eloi-belenenses-1865",
+    "firstName": "António",
+    "lastName": "Eloi",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-eloi-estoril-1865",
+    "firstName": "António",
+    "lastName": "Eloi",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-feliciano-1922",
+    "firstName": "António",
+    "lastName": "Feliciano",
+    "born": "1922-01-19",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4777555",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1941; Os Belenenses 1942; Os Belenenses 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4777555 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "antonio-figueiredo-belenenses-1865",
+    "firstName": "António",
+    "lastName": "Figueiredo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1948 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-figueiredo-setubal-1865",
+    "firstName": "António",
+    "lastName": "Figueiredo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-galante-academica-1865",
+    "firstName": "António",
+    "lastName": "Galante",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-jesus-correia-1924",
+    "firstName": "António",
+    "lastName": "Jesus Correia",
+    "born": "1924-04-03",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4777570",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1945; Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4777570 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Jesus Correia"
+  },
+  {
+    "id": "antonio-lourenco-sporting-1865",
+    "firstName": "António",
+    "lastName": "Lourenço",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-marques-sporting-1865",
+    "firstName": "António",
+    "lastName": "Marques",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1946 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-martins-1913",
+    "firstName": "António",
+    "lastName": "Martins",
+    "born": "1913-07-27",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4777583",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939; Benfica 1940; Benfica 1943; Benfica 1944 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4777583 (SPARQL, club-label query, exact printed name matched to his club list). Wikidata lists him with Sporting and Benfica; same birth day as José Maria Antunes (1913-07-27, Académica) which looks like a Wikidata coincidence."
+  },
+  {
+    "id": "antonio-nunes-belenenses-1865",
+    "firstName": "António",
+    "lastName": "Nunes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1948 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-nunes-estoril-1865",
+    "firstName": "António",
+    "lastName": "Nunes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-rodrigues-olhanense-1865",
+    "firstName": "António",
+    "lastName": "Rodrigues",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-sousa-maritimo-1865",
+    "firstName": "António",
+    "lastName": "Sousa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "arlindo-guimaraes-1865",
+    "firstName": "",
+    "lastName": "Arlindo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Arlindo"
+  },
+  {
+    "id": "armando-batalha-academica-1865",
+    "firstName": "Armando",
+    "lastName": "Batalha",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "armando-ferreira-1919",
+    "firstName": "Armando",
+    "lastName": "Ferreira",
+    "born": "1919-12-23",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4792761",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941; Sporting CP 1945; Sporting CP 1946 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4792761 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "armindo-setubal-1865",
+    "firstName": "",
+    "lastName": "Armindo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Armindo"
+  },
+  {
+    "id": "armindo-silva-atletico-1865",
+    "firstName": "Armindo",
+    "lastName": "Silva",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "arnaldo-carneiro-academica-1865",
+    "firstName": "Arnaldo",
+    "lastName": "Carneiro",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "arsenio-trindade-duarte-1925",
+    "firstName": "Arsénio",
+    "lastName": "Trindade Duarte",
+    "born": "1925-10-16",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2864495",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1944; Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q2864495 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Arsénio"
+  },
+  {
+    "id": "artur-quaresma-1917",
+    "firstName": "Artur",
+    "lastName": "Quaresma",
+    "born": "1917-12-27",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4801652",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1940; Os Belenenses 1942; Os Belenenses 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4801652 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "augusto-freire-porto-1865",
+    "firstName": "Augusto",
+    "lastName": "Freire",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "augusto-paes-academica-1865",
+    "firstName": "Augusto",
+    "lastName": "Paes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "baptista-atletico-1865",
+    "firstName": "",
+    "lastName": "Baptista",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946; Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Baptista"
+  },
+  {
+    "id": "belo-olhanense-1865",
+    "firstName": "",
+    "lastName": "Belo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Belo"
+  },
+  {
+    "id": "bernardo-pimenta-academica-1865",
+    "firstName": "Bernardo",
+    "lastName": "Pimenta",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "bernardo-soares-belenenses-1865",
+    "firstName": "Bernardo",
+    "lastName": "Soares",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1941 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "canal-estoril-1865",
+    "firstName": "",
+    "lastName": "Canal",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Canal"
+  },
+  {
+    "id": "caninhas-atletico-1865",
+    "firstName": "",
+    "lastName": "Caninhas",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Caninhas"
+  },
+  {
+    "id": "carlos-canario-1918",
+    "firstName": "Carlos",
+    "lastName": "Canário",
+    "born": "1918-02-10",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5041888",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q5041888 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "carlos-fernandes-sporting-1865",
+    "firstName": "Carlos",
+    "lastName": "Fernandes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "carlos-martinho-gomes-1926",
+    "firstName": "Carlos",
+    "lastName": "Martinho Gomes",
+    "born": "1926-10-18",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5042339",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q5042339 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Carlos Martinho"
+  },
+  {
+    "id": "carlos-martins-olhanense-1865",
+    "firstName": "Carlos",
+    "lastName": "Martins",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "cassiano-olhanense-1865",
+    "firstName": "",
+    "lastName": "Cassiano",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Cassiano"
+  },
+  {
+    "id": "castelo-guimaraes-1865",
+    "firstName": "",
+    "lastName": "Castelo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Castelo"
+  },
+  {
+    "id": "cesar-ferreira-1916",
+    "firstName": "César",
+    "lastName": "Ferreira",
+    "born": "1916-04-10",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23890976",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1940; Benfica 1943; Benfica 1944 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q23890976 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "cesar-machado-academica-1865",
+    "firstName": "César",
+    "lastName": "Machado",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "cipriano-nunes-sporting-1865",
+    "firstName": "Cipriano",
+    "lastName": "Nunes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923; Sporting CP 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "coelho-da-costa-porto-1865",
+    "firstName": "Coelho",
+    "lastName": "da Costa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "domingos-vasconcelos-maritimo-1865",
+    "firstName": "Domingos",
+    "lastName": "Vasconcelos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "eduardo-jose-corona-1925",
+    "firstName": "Eduardo",
+    "lastName": "José Corona",
+    "born": "1925-09-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16262894",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q16262894 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Corona"
+  },
+  {
+    "id": "emilio-ramos-sporting-1865",
+    "firstName": "Emílio",
+    "lastName": "Ramos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "falcate-olhanense-1865",
+    "firstName": "",
+    "lastName": "Falcate",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Falcate"
+  },
+  {
+    "id": "faustino-duarte-academica-1865",
+    "firstName": "Faustino",
+    "lastName": "Duarte",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "fausto-peres-olhanense-1865",
+    "firstName": "Fausto",
+    "lastName": "Peres",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "feliciano-barbosa-benfica-1865",
+    "firstName": "Feliciano",
+    "lastName": "Barbosa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "felix-assuncao-antunes-1922",
+    "firstName": "Félix",
+    "lastName": "Assunção Antunes",
+    "born": "1922-12-14",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5511568",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q5511568 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Félix Antunes"
+  },
+  {
+    "id": "fernando-cabrita-1923",
+    "firstName": "Fernando",
+    "lastName": "Cabrita",
+    "born": "1923-05-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1373089",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q1373089 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "fernando-matos-belenenses-1865",
+    "firstName": "Fernando",
+    "lastName": "Matos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1948 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "fernando-peyroteo-1918",
+    "firstName": "Fernando",
+    "lastName": "Peyroteo",
+    "born": "1918-03-10",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q945064",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941; Sporting CP 1946; Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q945064 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "ferraz-guimaraes-1865",
+    "firstName": "",
+    "lastName": "Ferraz",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Ferraz"
+  },
+  {
+    "id": "flavio-laranjeira-porto-1865",
+    "firstName": "Flávio",
+    "lastName": "Laranjeira",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "floreano-pereira-porto-1865",
+    "firstName": "Floreano",
+    "lastName": "Pereira",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-alves-albino-1912",
+    "firstName": "Francisco",
+    "lastName": "Alves Albino",
+    "born": "1912-11-02",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3750964",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939; Benfica 1940; Benfica 1944 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q3750964 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Francisco Albino"
+  },
+  {
+    "id": "francisco-correia-atletico-1865",
+    "firstName": "Francisco",
+    "lastName": "Correia",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946; Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-eloi-benfica-1865",
+    "firstName": "Francisco",
+    "lastName": "Elói",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1940 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-ferreira-1919",
+    "firstName": "Francisco",
+    "lastName": "Ferreira",
+    "born": "1919-08-23",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5483370",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939; Benfica 1940; Benfica 1943; Benfica 1944; Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q5483370 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "francisco-gatinho-belenenses-1865",
+    "firstName": "Francisco",
+    "lastName": "Gatinho",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1940 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-gomes-belenenses-1865",
+    "firstName": "Francisco",
+    "lastName": "Gomes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1940; Os Belenenses 1941; Os Belenenses 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-julio-setubal-1865",
+    "firstName": "Francisco",
+    "lastName": "Júlio",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-lopes-atletico-1865",
+    "firstName": "Francisco",
+    "lastName": "Lopes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-lopes-maritimo-1865",
+    "firstName": "Francisco",
+    "lastName": "Lopes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-montenegro-olhanense-1865",
+    "firstName": "Francisco",
+    "lastName": "Montenegro",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-moreira-1915",
+    "firstName": "Francisco",
+    "lastName": "Moreira",
+    "born": "1915-04-29",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5483723",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q5483723 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "francisco-palmeiro-olhanense-1865",
+    "firstName": "Francisco",
+    "lastName": "Palmeiro",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-pires-1921",
+    "firstName": "Francisco",
+    "lastName": "Pires",
+    "born": "1921-12-24",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25918010",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1943 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q25918010 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "francisco-prudencio-academica-1865",
+    "firstName": "Francisco",
+    "lastName": "Prudêncio",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-rodrigues-1914",
+    "firstName": "Francisco",
+    "lastName": "Rodrigues",
+    "born": "1914-07-26",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3081930",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1940 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q3081930 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "francisco-stromp-1892",
+    "firstName": "Francisco",
+    "lastName": "Stromp",
+    "born": "1892-05-21",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4444229",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q4444229 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "franjo-petrak-estoril-1865",
+    "firstName": "Franjo",
+    "lastName": "Petrak",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "franklim-oliveira-belenenses-1865",
+    "firstName": "Franklim",
+    "lastName": "Oliveira",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "gil-vicente-academica-1865",
+    "firstName": "Gil",
+    "lastName": "Vicente",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "gilberto-belenenses-1865",
+    "firstName": "",
+    "lastName": "Gilberto",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1941; Os Belenenses 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Gilberto"
+  },
+  {
+    "id": "gomes-bravo-estoril-1865",
+    "firstName": "Gomes",
+    "lastName": "Bravo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "grazina-olhanense-1865",
+    "firstName": "",
+    "lastName": "Grazina",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Grazina"
+  },
+  {
+    "id": "gregorio-dos-santos-atletico-1865",
+    "firstName": "Gregório",
+    "lastName": "dos Santos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "gregorio-dos-santos-sporting-1865",
+    "firstName": "Gregório",
+    "lastName": "dos Santos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "gregorio-santos-atletico-1865",
+    "firstName": "Gregório",
+    "lastName": "Santos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "guedes-pinto-academica-1865",
+    "firstName": "Guedes",
+    "lastName": "Pinto",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "guilherme-espirito-santo-1919",
+    "firstName": "Guilherme",
+    "lastName": "Espírito Santo",
+    "born": "1919-10-30",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5615969",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939; Benfica 1940; Benfica 1944; Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q5615969 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "gustavo-teixeira-1908",
+    "firstName": "Gustavo",
+    "lastName": "Teixeira",
+    "born": "1908-12-26",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5621512",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q5621512 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "henrique-david-atletico-1865",
+    "firstName": "Henrique",
+    "lastName": "David",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "henrique-portela-1899",
+    "firstName": "Henrique",
+    "lastName": "Portela",
+    "born": "1899",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5716749",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923; Sporting CP 1925 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q5716749 (SPARQL, club-label query, exact printed name matched to his club list). Wikidata gives only the year (or a 1 January placeholder, or two different days): year only staged."
+  },
+  {
+    "id": "horacio-tellechea-belenenses-1865",
+    "firstName": "Horácio",
+    "lastName": "Tellechea",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1940; Os Belenenses 1941 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "humberto-braganca-porto-1865",
+    "firstName": "Humberto",
+    "lastName": "Bragança",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "indalecio-setubal-1865",
+    "firstName": "",
+    "lastName": "Indalécio",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Indalécio"
+  },
+  {
+    "id": "jacinto-marques-1921",
+    "firstName": "Jacinto",
+    "lastName": "Marques",
+    "born": "1921-11-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16262755",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q16262755 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "jaime-goncalves-1899",
+    "firstName": "Jaime",
+    "lastName": "Gonçalves",
+    "born": "1899-02-06",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6123774",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923; Sporting CP 1925 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q6123774 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "joao-azevedo-1915",
+    "firstName": "João",
+    "lastName": "Azevedo",
+    "born": "1915-07-10",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6298024",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941; Sporting CP 1945; Sporting CP 1946; Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q6298024 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "joao-correia-1911",
+    "firstName": "João",
+    "lastName": "Correia",
+    "born": "1911",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25936167",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q25936167 (SPARQL, club-label query, exact printed name matched to his club list). Wikidata gives only the year (or a 1 January placeholder, or two different days): year only staged."
+  },
+  {
+    "id": "joao-cruz-1915",
+    "firstName": "João",
+    "lastName": "Cruz",
+    "born": "1915-10-31",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6298104",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941; Sporting CP 1945 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q6298104 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "joao-ferreira-academica-1865",
+    "firstName": "João",
+    "lastName": "Ferreira",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joao-francisco-maia-1899",
+    "firstName": "João",
+    "lastName": "Francisco Maia",
+    "born": "1899-10-24",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6298147",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923; Sporting CP 1925 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q6298147 (SPARQL, club-label query, exact printed name matched to his club list). Printed \"João Francisco\" (1923) and \"João Francisco Maia\" (1925): taken as one man.",
+    "knownAs": "João Francisco"
+  },
+  {
+    "id": "joao-guimaraes-1865",
+    "firstName": "",
+    "lastName": "João",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "João"
+  },
+  {
+    "id": "joao-nogueira-sporting-1865",
+    "firstName": "João",
+    "lastName": "Nogueira",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joao-nunes-porto-1865",
+    "firstName": "João",
+    "lastName": "Nunes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joao-nunes-setubal-1865",
+    "firstName": "João",
+    "lastName": "Nunes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joao-silva-benfica-1865",
+    "firstName": "João",
+    "lastName": "Silva",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joaquim-alcobia-1916",
+    "firstName": "Joaquim",
+    "lastName": "Alcobia",
+    "born": "1916-11-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23890968",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1943 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q23890968 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "joaquim-fernandes-1926",
+    "firstName": "Joaquim",
+    "lastName": "Fernandes",
+    "born": "1926-05-28",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16262948",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q16262948 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "joaquim-filipe-dos-santos-1896",
+    "firstName": "Joaquim",
+    "lastName": "Filipe dos Santos",
+    "born": "1896",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6206307",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923; Sporting CP 1925 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q6206307 (SPARQL, club-label query, exact printed name matched to his club list). Wikidata gives only the year (or a 1 January placeholder, or two different days): year only staged.",
+    "knownAs": "Filipe dos Santos"
+  },
+  {
+    "id": "joaquim-gralho-olhanense-1865",
+    "firstName": "Joaquim",
+    "lastName": "Gralho",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joaquim-micael-atletico-1865",
+    "firstName": "Joaquim",
+    "lastName": "Micael",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joaquim-miguel-academica-1865",
+    "firstName": "Joaquim",
+    "lastName": "Miguel",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joaquim-pacheco-setubal-1865",
+    "firstName": "Joaquim",
+    "lastName": "Pacheco",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joaquim-paulo-olhanense-1865",
+    "firstName": "Joaquim",
+    "lastName": "Paulo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joaquim-rodrigues-ferreira-1898",
+    "firstName": "Joaquim",
+    "lastName": "Rodrigues Ferreira",
+    "born": "1898",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6206343",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923; Sporting CP 1925 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q6206343 (SPARQL, club-label query, exact printed name matched to his club list). Wikidata gives only the year (or a 1 January placeholder, or two different days): year only staged.",
+    "knownAs": "Joaquim Ferreira"
+  },
+  {
+    "id": "joaquim-teixeira-1917",
+    "firstName": "Joaquim",
+    "lastName": "Teixeira",
+    "born": "1917-03-18",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10513584",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1940; Benfica 1943; Benfica 1944 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q10513584 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "jorge-gomes-vieira-1898",
+    "firstName": "Jorge",
+    "lastName": "Gomes Vieira",
+    "born": "1898-02-23",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3183905",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923; Sporting CP 1925 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q3183905 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Jorge Vieira"
+  },
+  {
+    "id": "jose-abraao-olhanense-1865",
+    "firstName": "José",
+    "lastName": "Abraão",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-carlos-delfim-1907",
+    "firstName": "José",
+    "lastName": "Carlos Delfim",
+    "born": "1907-08-11",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10514613",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q10514613 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Delfim"
+  },
+  {
+    "id": "jose-correia-maritimo-1865",
+    "firstName": "José",
+    "lastName": "Correia",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-de-sousa-maritimo-1865",
+    "firstName": "José",
+    "lastName": "de Sousa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-fernandes-maritimo-1865",
+    "firstName": "José",
+    "lastName": "Fernandes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-leandro-sporting-1865",
+    "firstName": "José",
+    "lastName": "Leandro",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923; Sporting CP 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-lopes-atletico-1865",
+    "firstName": "José",
+    "lastName": "Lopes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946; Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-maria-antunes-1913",
+    "firstName": "José",
+    "lastName": "Maria Antunes",
+    "born": "1913-07-27",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1709416",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q1709416 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "jose-maria-guimaraes-1865",
+    "firstName": "José",
+    "lastName": "Maria",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-neto-academica-1865",
+    "firstName": "José",
+    "lastName": "Neto",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-pedro-belenenses-1865",
+    "firstName": "José",
+    "lastName": "Pedro",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-ramos-maritimo-1865",
+    "firstName": "José",
+    "lastName": "Ramos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-rosario-atletico-1865",
+    "firstName": "José",
+    "lastName": "Rosário",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-serio-1922",
+    "firstName": "José",
+    "lastName": "Sério",
+    "born": "1922-03-05",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10506979",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q10506979 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "jose-simoes-1913",
+    "firstName": "José",
+    "lastName": "Simões",
+    "born": "1913-06-15",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6294031",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1941; Os Belenenses 1942 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q6294031 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "jose-travassos-1926",
+    "firstName": "José",
+    "lastName": "Travassos",
+    "born": "1926-02-22",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q360241",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q360241 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "julio-cardoso-porto-1865",
+    "firstName": "Júlio",
+    "lastName": "Cardoso",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "julio-correia-da-silva-1919",
+    "firstName": "Júlio",
+    "lastName": "Correia da Silva",
+    "born": "1919-12-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3191195",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1943; Benfica 1944 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q3191195 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Julinho"
+  },
+  {
+    "id": "julio-costa-estoril-1865",
+    "firstName": "Júlio",
+    "lastName": "Costa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "julio-costa-olhanense-1865",
+    "firstName": "Júlio",
+    "lastName": "Costa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "julio-ribeiro-costa-academica-1865",
+    "firstName": "Júlio",
+    "lastName": "Ribeiro Costa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "juvenal-lopes-da-silva-1922",
+    "firstName": "Juvenal",
+    "lastName": "Lopes da Silva",
+    "born": "1922-12-24",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16040527",
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1946; Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q16040527 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Juvenal Silva"
+  },
+  {
+    "id": "laureta-guimaraes-1865",
+    "firstName": "",
+    "lastName": "Laureta",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Laureta"
+  },
+  {
+    "id": "lino-guimaraes-1865",
+    "firstName": "",
+    "lastName": "Lino",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Lino"
+  },
+  {
+    "id": "lopes-carneiro-atletico-1865",
+    "firstName": "Lopes",
+    "lastName": "Carneiro",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "loule-olhanense-1865",
+    "firstName": "",
+    "lastName": "Loulé",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Loulé"
+  },
+  {
+    "id": "machado-guimaraes-1865",
+    "firstName": "",
+    "lastName": "Machado",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Machado"
+  },
+  {
+    "id": "manuel-costa-atletico-1865",
+    "firstName": "Manuel",
+    "lastName": "Costa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "manuel-da-costa-1916",
+    "firstName": "Manuel",
+    "lastName": "da Costa",
+    "born": "1916-08-10",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25917963",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939; Benfica 1943 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q25917963 (SPARQL, club-label query, exact printed name matched to his club list). Same printed name for Académica 1939 and Benfica 1943: the pages do not say it is one man; Wikidata lists him with Benfica."
+  },
+  {
+    "id": "manuel-jordao-1921",
+    "firstName": "Manuel",
+    "lastName": "Jordão",
+    "born": "1921-11-05",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q25915472",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1943 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q25915472 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "manuel-marques-sporting-1865",
+    "firstName": "Manuel",
+    "lastName": "Marques",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941; Sporting CP 1945; Sporting CP 1946; Sporting CP 1948 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "manuel-ramos-maritimo-1865",
+    "firstName": "Manuel",
+    "lastName": "Ramos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1925%E2%80%9326"
+    ],
+    "notes": "R-151: in the XI printed for Marítimo 1926 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "manuel-soeiro-1909",
+    "firstName": "Manuel",
+    "lastName": "Soeiro",
+    "born": "1909-03-17",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2068580",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q2068580 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "manuel-vasques-1926",
+    "firstName": "Manuel",
+    "lastName": "Vasques",
+    "born": "1926-07-29",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2402476",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q2402476 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "mariano-amaro-1915",
+    "firstName": "Mariano",
+    "lastName": "Amaro",
+    "born": "1915-08-07",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6762302",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1940; Os Belenenses 1941; Os Belenenses 1942 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q6762302 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "marques-atletico-1865",
+    "firstName": "",
+    "lastName": "Marques",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Marques"
+  },
+  {
+    "id": "martinho-oliveira-1898",
+    "firstName": "Martinho",
+    "lastName": "Oliveira",
+    "born": "1898",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6777136",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1925 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q6777136 (SPARQL, club-label query, exact printed name matched to his club list). Wikidata gives only the year (or a 1 January placeholder, or two different days): year only staged.",
+    "knownAs": "Martinho de Oliveira"
+  },
+  {
+    "id": "miguel-guimaraes-1865",
+    "firstName": "",
+    "lastName": "Miguel",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Miguel"
+  },
+  {
+    "id": "mihaly-siska-porto-1865",
+    "firstName": "Mihaly",
+    "lastName": "Siska",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "montes-setubal-1865",
+    "firstName": "",
+    "lastName": "Montês",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Montês"
+  },
+  {
+    "id": "morais-atletico-1865",
+    "firstName": "",
+    "lastName": "Morais",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946; Atlético CP 1949 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Morais"
+  },
+  {
+    "id": "moreira-olhanense-1865",
+    "firstName": "",
+    "lastName": "Moreira",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Moreira"
+  },
+  {
+    "id": "norman-hall-1897",
+    "firstName": "Norman",
+    "lastName": "Hall",
+    "born": "1897-10-12",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16935232",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q16935232 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "nunes-olhanense-1865",
+    "firstName": "",
+    "lastName": "Nunes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Nunes"
+  },
+  {
+    "id": "octaviano-1914",
+    "firstName": "",
+    "lastName": "Octaviano",
+    "born": "1914-10-17",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3348880",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q3348880 (SPARQL, club-label query, exact printed name matched to his club list). Printed \"Octaviano de Oliveira\"; Wikidata label \"Octaviano\" (Académica and Porto in his club list).",
+    "knownAs": "Octaviano de Oliveira"
+  },
+  {
+    "id": "octavio-barrosa-1920",
+    "firstName": "Octávio",
+    "lastName": "Barrosa",
+    "born": "1920-12-21",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7077126",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1941; Sporting CP 1945; Sporting CP 1946 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q7077126 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "oscar-tellechea-1913",
+    "firstName": "Oscar",
+    "lastName": "Tellechea",
+    "born": "1913-11-29",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16258609",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1941 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q16258609 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "passos-setubal-1865",
+    "firstName": "",
+    "lastName": "Passos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Passos"
+  },
+  {
+    "id": "pedro-temudo-1907",
+    "firstName": "Pedro",
+    "lastName": "Temudo",
+    "born": "1907",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7159965",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q7159965 (SPARQL, club-label query, exact printed name matched to his club list). Wikidata gives only the year (or a 1 January placeholder, or two different days): year only staged."
+  },
+  {
+    "id": "pereira-estoril-1865",
+    "firstName": "",
+    "lastName": "Pereira",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Pereira"
+  },
+  {
+    "id": "perfeito-rodrigues-belenenses-1865",
+    "firstName": "Perfeito",
+    "lastName": "Rodrigues",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1940 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "pinto-de-almeida-belenenses-1865",
+    "firstName": "Pinto",
+    "lastName": "de Almeida",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1948 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "rafael-correia-1915",
+    "firstName": "Rafael",
+    "lastName": "Correia",
+    "born": "1915-04-05",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7282099",
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1940; Os Belenenses 1941 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q7282099 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "raoul-sbarra-1911",
+    "firstName": "Raoul",
+    "lastName": "Sbarra",
+    "born": "1911-03-08",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3419274",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q3419274 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Raul Sbarra"
+  },
+  {
+    "id": "raul-silva-estoril-1865",
+    "firstName": "Raúl",
+    "lastName": "Silva",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "rogerio-contreiras-simoes-1922",
+    "firstName": "Rogério",
+    "lastName": "Contreiras Simões",
+    "born": "1922-12-25",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24652378",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q24652378 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Rogério Contreiras"
+  },
+  {
+    "id": "rogerio-cruz-setubal-1865",
+    "firstName": "Rogério",
+    "lastName": "Cruz",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Setúbal 1943 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "rogerio-de-sousa-1910",
+    "firstName": "Rogério",
+    "lastName": "de Sousa",
+    "born": "1910-04-18",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16244053",
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1939 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q16244053 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "rogerio-pipi-1922",
+    "firstName": "Rogério",
+    "lastName": "Pipi",
+    "born": "1922-12-07",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7359589",
+      "https://en.wikipedia.org/wiki/1943_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1949_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Benfica 1943; Benfica 1944; Benfica 1949 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q7359589 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Pipi"
+  },
+  {
+    "id": "rogerio-simoes-atletico-1865",
+    "firstName": "Rogério",
+    "lastName": "Simões",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Atlético CP 1946 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "salvador-jorge-belenenses-1865",
+    "firstName": "Salvador",
+    "lastName": "Jorge",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1940; Os Belenenses 1941; Os Belenenses 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "salvador-olhanense-1865",
+    "firstName": "",
+    "lastName": "Salvador",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Salvador"
+  },
+  {
+    "id": "santos-olhanense-1865",
+    "firstName": "",
+    "lastName": "Santos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1945 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Santos"
+  },
+  {
+    "id": "serafim-neves-1920",
+    "firstName": "Serafim",
+    "lastName": "Neves",
+    "born": "1920-08-29",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7452616",
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1942; Os Belenenses 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q7452616 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "sidonio-sporting-1865",
+    "firstName": "",
+    "lastName": "Sidónio",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1946 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Sidónio"
+  },
+  {
+    "id": "tamanqueiro-1903",
+    "firstName": "",
+    "lastName": "Tamanqueiro",
+    "born": "1903-01-22",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7680702",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1923%E2%80%9324"
+    ],
+    "notes": "R-151: in the XI printed for Olhanense 1924 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q7680702 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Tamanqueiro"
+  },
+  {
+    "id": "teixeira-da-silva-belenenses-1865",
+    "firstName": "Teixeira",
+    "lastName": "da Silva",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1948 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "teofilo-esquivel-academica-1865",
+    "firstName": "Teófilo",
+    "lastName": "Esquível",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1923 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "tiberio-antunes-academica-1865",
+    "firstName": "Tibério",
+    "lastName": "Antunes",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Académica de Coimbra 1939 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "torres-pereira-sporting-1865",
+    "firstName": "Torres",
+    "lastName": "Pereira",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1922%E2%80%9323",
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1923; Sporting CP 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "valongo-estoril-1865",
+    "firstName": "",
+    "lastName": "Valongo",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Estoril Praia 1944 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Valongo"
+  },
+  {
+    "id": "varela-marques-belenenses-1865",
+    "firstName": "Varela",
+    "lastName": "Marques",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1941 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "vasco-oliveira-1922",
+    "firstName": "Vasco",
+    "lastName": "Oliveira",
+    "born": "1922-03-18",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7916420",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Os Belenenses 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q7916420 (SPARQL, club-label query, exact printed name matched to his club list)."
+  },
+  {
+    "id": "velez-carneiro-porto-1865",
+    "firstName": "Velez",
+    "lastName": "Carneiro",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Final_do_Campeonato_de_Portugal_de_1924%E2%80%9325"
+    ],
+    "notes": "R-151: in the XI printed for FC Porto 1925 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "verissimo-martins-alves-1920",
+    "firstName": "Veríssimo",
+    "lastName": "Martins Alves",
+    "born": "1920-05-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16041251",
+      "https://en.wikipedia.org/wiki/1945_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1946_Ta%C3%A7a_de_Portugal_final",
+      "https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Sporting CP 1945; Sporting CP 1946; Sporting CP 1948 (as printed: Wikidata label may differ from the printed name). Birth from Wikidata Q16041251 (SPARQL, club-label query, exact printed name matched to his club list).",
+    "knownAs": "Veríssimo Alves"
+  },
+  {
+    "id": "zeferino-guimaraes-1865",
+    "firstName": "",
+    "lastName": "Zeferino",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-151: in the XI printed for Vitória de Guimarães 1942 (as printed; country is the country of his club career, nationality not read on the pages). No birth read: 1865 placeholder (Burnley precedent).",
+    "knownAs": "Zeferino"
   }
 ]

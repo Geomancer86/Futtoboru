@@ -27,3 +27,28 @@ All sixteen tables balance. One correction: the en 1947-48 page prints Atlético
 1. Segunda Divisão and the regional championships; Campeonato de Portugal rounds before the finals; the 1926-27 to 1937-38 finals' line-ups (no page found); Taça rounds before the final.
 2. Clubs not staged though in the tables: Académico, Leixões, União de Lisboa, Unidos do Barreiro (CUF), Elvas, Sporting da Covilhã, Lusitano de VRSA, Braga, Salgueiros, Famalicão, Sanjoanense, Oliveirense, Leça; grounds Campo da Rainha, Antas (1952), Bessa, Tapadinha, Restelo (1956).
 3. Portugal internationals 1921-50 with line-ups (federation or per-match pages), the other Violinos' births via Wikipedia, births for the 137 placeholders (zerozero or Wikipedia pt articles), and the rest of the 1940-50 Portugal results pages (read to the end).
+
+## Fold (R-151, 2026-12-02)
+- `incoming/R-151/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 74 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 208 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1940/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1941/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1943/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1944/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1945/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

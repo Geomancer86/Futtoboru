@@ -227,5 +227,41 @@
       "aleksandar-petrovic-1914"
     ],
     "notes": "R-150: men the 1948 Olympic football squad pages place at this club (Yugoslavia); NOT a full club squad. Source: https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads . Calendar-year season."
+  },
+  {
+    "club": "clube-de-futebol-os-belenenses",
+    "players": [
+      "jose-serio-1922",
+      "vasco-oliveira-1922",
+      "serafim-neves-1920",
+      "antonio-figueiredo-belenenses-1865",
+      "antonio-feliciano-1922",
+      "antonio-nunes-belenenses-1865",
+      "fernando-matos-belenenses-1865",
+      "teixeira-da-silva-belenenses-1865",
+      "antonio-castela-1928",
+      "pinto-de-almeida-belenenses-1865",
+      "artur-quaresma-1917"
+    ],
+    "ground": "campo-das-saleisas",
+    "notes": "R-151: XI of the 1948 Taça de Portugal final (4 July 1948, Estádio Nacional, Belenenses 1-3 Sporting; Teixeira da Silva 52'): Artur Quaresma captain, manager Alejandro Scopelli. The page layout does not label the lists; assigned by the scorers. Calendar-year season 1948. The XI of the final only, not the whole squad. Source: https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
+  },
+  {
+    "club": "sporting-clube-de-portugal",
+    "players": [
+      "joao-azevedo-1915",
+      "juvenal-lopes-da-silva-1922",
+      "alvaro-cardoso-1914",
+      "manuel-marques-sporting-1865",
+      "verissimo-martins-alves-1920",
+      "carlos-canario-1918",
+      "fernando-peyroteo-1918",
+      "jose-travassos-1926",
+      "antonio-jesus-correia-1924",
+      "manuel-vasques-1926",
+      "albano-1922"
+    ],
+    "ground": "estadio-do-lumiar",
+    "notes": "R-151: XI of the 1948 Taça de Portugal final (Sporting 3-1 Belenenses; Peyroteo 30' and 65', Albano 34' pen.): Manuel Marques captain, manager Cândido de Oliveira; four of the Cinco Violinos (Peyroteo, Travassos, Jesus Correia, Vasques) and Albano, the fifth, all in the XI. Calendar-year season 1948. The XI of the final only, not the whole squad. Source: https://en.wikipedia.org/wiki/1948_Ta%C3%A7a_de_Portugal_final"
   }
 ]

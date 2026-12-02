@@ -4972,5 +4972,78 @@
       "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics"
     ],
     "notes": "R-150: opened 1952; 4,780 all-seater now; 11,400 is the 1952 venue-table figure; the Soviet Union v Bulgaria match of 1952 (10,637) set the stadium's record attendance. Coordinates 60 27 27 N, 26 56 23 E. Hosted USSR 2-1 Bulgaria (a.e.t.), Egypt 5-4 Chile, Brazil 2-1 Luxembourg and Hungary 7-1 Turkey."
+  },
+  {
+    "id": "estadio-nacional-jamor-1944",
+    "name": "Estádio Nacional (Jamor)",
+    "opened": 1944,
+    "description": "The national stadium at the Jamor valley, Oeiras, opened on 10 June 1944 (Dia de Portugal). Host of the Taça de Portugal finals from 1946 and of Portugal 0-10 England on 27 May 1947; the 1949-50 Taça was not played because the Latin Cup used the stadium.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Nacional_do_Jamor",
+      "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-151: the pt page gives the opening as 10 June 1944 and the architect of the Estádio de Honra project as Miguel Jacobetty Rosa; it states only the present capacity (37,593), so no capacity is staged. Coordinates the page prints: 38° 42′ 32″ N, 9° 15′ 39″ W = 38.70889, -9.26083. The en Estádio Nacional (Portugal) pages were 404."
+  },
+  {
+    "id": "estadio-do-lumiar",
+    "name": "Estádio do Lumiar",
+    "opened": 1914,
+    "capacity": 20000,
+    "ownedByClub": true,
+    "description": "Sporting's ground in Lisbon, inaugurated on 28 June 1914 and used by Sporting 1937-1956 (the pt page's list of venues); concrete stands from 1946 for 20,000, with a cycling track. Host of Campeonato de Portugal and Taça de Portugal finals; replaced by the Estádio José Alvalade in 1956.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Lumiar"
+    ],
+    "notes": "R-151: the page gives 1914 as the opening but 1937 as the start of Sporting use and does not explain the gap; capacity 20,000 is the maximum after the 1946 works. Coordinates the page prints: 38° 45′ 54″ N, 9° 09′ 32″ W = 38.765, -9.15889."
+  },
+  {
+    "id": "campo-das-saleisas",
+    "name": "Campo das Salésias",
+    "opened": 1928,
+    "capacity": 21000,
+    "ownedByClub": true,
+    "description": "Belenenses' ground in Lisbon (later Estádio José Manuel Soares), opened on 29 January 1928 and closed in 1956; capacity 21,000 historically. Host of Portugal internationals in 1938, 1939, 1941 and 1942 and of several Taça finals.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campo_das_Sal%C3%A9sias",
+      "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-151: reopened on 26 May 2016 for youth football and rugby (500 today). The pt page lists five Portugal matches there: 9 Jan 1938 (4-0 Hungary), 30 Jan 1938 (1-0 Spain), 12 Feb 1939 (2-4 Switzerland), 12 Jan 1941 (2-2 Spain), 1 Jan 1942 (3-0 Switzerland). Coordinates the page prints: 38° 42′ 04″ N, 9° 11′ 44″ W = 38.70111, -9.19556."
+  },
+  {
+    "id": "estadio-do-campo-grande-lisboa",
+    "name": "Estádio do Campo Grande",
+    "opened": 1912,
+    "capacity": 25000,
+    "description": "A Lisbon stadium inaugurated in 1912, first of Lisboa FC, then Sporting until 1937 and Benfica from 1940 (rented) until it closed in 1954 when the first Estádio da Luz opened; demolished in 1955. Host of the 1924 and 1930 Campeonato de Portugal finals.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Campo_Grande"
+    ],
+    "notes": "R-151: the page says it was owned by Lisboa FC at the opening while its infobox lists Sporting as owner (so ownedByClub is not staged); Lisboa FC left in 1917, Sporting used it until 1937, Benfica from about 1941 (the navbox says 1940-1954). Capacity 25,000. Coordinates the page prints: 38° 45′ 33″ N, 9° 09′ 34″ W = 38.75917, -9.15944."
+  },
+  {
+    "id": "estadio-das-amoreiras",
+    "name": "Estádio das Amoreiras",
+    "opened": 1925,
+    "capacity": 20000,
+    "ownedByClub": true,
+    "description": "Benfica's first owned stadium in Lisbon, opened in 1925 (against Casa Pia) and demolished in 1940; capacity 20,000.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_das_Amoreiras",
+      "https://en.wikipedia.org/wiki/S.L._Benfica"
+    ],
+    "notes": "R-151: used 1925-1940 per the club stadium list. Coordinates the page prints: 38° 43′ 27″ N, 9° 09′ 48″ W = 38.72417, -9.16333."
+  },
+  {
+    "id": "campo-da-constituicao-porto",
+    "name": "Campo da Constituição",
+    "opened": 1913,
+    "capacity": 20000,
+    "ownedByClub": true,
+    "description": "FC Porto's ground in Porto from 1913 until the Estádio das Antas opened in 1952; capacity 20,000. Host of the first leg of the 1922 Campeonato de Portugal final.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campo_da_Constitui%C3%A7%C3%A3o",
+      "https://en.wikipedia.org/wiki/FC_Porto"
+    ],
+    "notes": "R-151: the infobox gives the opening as 26 January 1913, the text 1 January 1913 with the opening tournament on 26-28 January; still used for the club youth categories. Coordinates the page prints: 41° 09′ 48″ N, 8° 36′ 27″ W = 41.16333, -8.6075."
   }
 ]

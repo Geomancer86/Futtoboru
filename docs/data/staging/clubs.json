@@ -10979,5 +10979,190 @@
       "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
     "notes": "R-150: founded 27 January 1912 in Csepel, the XXI district of Budapest, as Csepeli Torna Klub; Csepel FC from 1932. Hungarian champions 1941-42 (as Weisz Manfréd FC Csepel), 1942-43 and 1947-48 (as Csepeli MTK); Csepeli Vasas 1950-55. Zoltán Czibor of Hungary's 1952 Olympic squad played for it."
+  },
+  {
+    "id": "sport-lisboa-e-benfica",
+    "name": "Benfica",
+    "fullName": "Sport Lisboa e Benfica",
+    "founded": 1904,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.L._Benfica",
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_das_Amoreiras",
+      "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-151: founded 28 February 1904 as Sport Lisboa at a meeting at the Farmácia Franco, Rua Direita de Belém, Lisbon (24 present, Cosme Damião among them; first officers José Rosa Rodrigues, Daniel dos Santos Brito, Manuel Gourlade); on 13 September 1908 it took in Grupo Sport Benfica and became Sport Lisboa e Benfica. Red and white. Grounds: Campo da Feiteira (rented), Campo de Sete Rios (1913, first grass pitch), Campo de Benfica (about 1917), Estádio das Amoreiras (1925, first owned stadium, used until 1940), Estádio do Campo Grande (from 1940, rented). Primeira Liga 1935-36, 1936-37, 1937-38, 1941-42, 1942-43, 1944-45, 1949-50; Campeonato de Portugal 1929-30, 1930-31, 1934-35; Taça de Portugal 1940, 1943, 1944, 1949; Latin Cup 1950. Nicknames As Águias, Os Encarnados, O Glorioso."
+  },
+  {
+    "id": "sporting-clube-de-portugal",
+    "name": "Sporting",
+    "fullName": "Sporting Clube de Portugal",
+    "founded": 1906,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sporting_CP",
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Lumiar"
+    ],
+    "notes": "R-151: founded 1 July 1906 (the date official since 1920; the name was suggested by António Félix da Costa Júnior); the roots are Sport Club de Belas (1902) and the Campo Grande Football Club (about 1904), and after a picnic dispute in April 1906 José Alvalade and others founded a club on 8 May 1906 named Campo Grande Sporting Clube on 26 May 1906. Founders named: José Alvalade (José Holtreman Roquette), Alfredo Holtreman (Viscount of Alvalade, first president), the Gavazzo brothers, the Stromp brothers, José Ferreira Roquette, José Maria do Couto Valente da Ponte. Green and white hoops. First ground \"Sítio das Mouras\" (inaugurated 4 July 1907); Campo Grande until 1937, then the Estádio do Lumiar (pt page: used 1937-1956) until the Estádio José Alvalade opened on 10 June 1956. First league title 1940-41 under József Szabó; Primeira Divisão 1940-41, 1943-44, 1946-47, 1947-48, 1948-49 (tables); Campeonato de Portugal 1922-23, 1933-34, 1935-36, 1937-38; Taça 1941, 1945, 1946, 1948. The Cinco Violinos: Fernando Peyroteo, José Travassos, Albano Pereira, Jesus Correia, Manuel Vasques (the en page gives no years)."
+  },
+  {
+    "id": "futebol-clube-do-porto",
+    "name": "FC Porto",
+    "fullName": "Futebol Clube do Porto",
+    "founded": 1893,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Porto",
+      "https://pt.wikipedia.org/wiki/Campo_da_Constitui%C3%A7%C3%A3o"
+    ],
+    "notes": "R-151: founded 28 September 1893 as Foot-Ball Club do Porto by the port wine merchant António Nicolau de Almeida. Blue and white stripes with blue shorts. Grounds: Campo da Rainha (1906, opened with an exhibition v Boavista), Campo da Constituição (opened January 1913, 20,000, used until 1952), Estádio das Antas (inaugurated 28 May 1952, building began January 1950). Campeonato de Portugal 1922, 1925, 1932, 1937; Primeira Liga 1934-35 (first edition), 1938-39, 1939-40; the en page lists no Taça de Portugal win before 1955-56."
+  },
+  {
+    "id": "clube-de-futebol-os-belenenses",
+    "name": "Belenenses",
+    "fullName": "Clube de Futebol Os Belenenses",
+    "founded": 1919,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.F._Os_Belenenses",
+      "https://pt.wikipedia.org/wiki/Campo_das_Sal%C3%A9sias"
+    ],
+    "notes": "R-151: founded 23 September 1919 in Belém, Lisbon; blue; nicknames Os Azuis do Restelo, O Belém, Pastéis. Played at the Campo das Salésias (Estádio José Manuel Soares, opened 29 January 1928, closed 1956) until the Estádio do Restelo in 1956. Campeonato de Portugal 1926-27, 1928-29, 1932-33; Taça de Portugal 1941-42; Primeira Liga 1945-46 (the first club outside Benfica, Porto and Sporting to win it, by one point). Played Real Madrid at the opening of the Nuevo Chamartín on 14 December 1947 (1-3)."
+  },
+  {
+    "id": "associacao-academica-de-coimbra",
+    "name": "Académica",
+    "fullName": "Associação Académica de Coimbra - Organismo Autónomo de Futebol",
+    "founded": 1887,
+    "country": "portugal",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Acad%C3%A9mica_de_Coimbra_%E2%80%93_O.A.F."
+    ],
+    "notes": "R-151: founded 3 November 1887 as a student organisation in Coimbra; nickname Briosa. Lost the 1923 Campeonato de Portugal final 0-3 to Sporting (its debut in the competition) and won the first Taça de Portugal in 1939, 4-3 against Benfica. Segunda Divisão 1948-49 (after relegation in 1947-48)."
+  },
+  {
+    "id": "vitoria-futebol-clube-setubal",
+    "name": "Vitória de Setúbal",
+    "fullName": "Vitória Futebol Clube",
+    "founded": 1910,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vit%C3%B3ria_F.C."
+    ],
+    "notes": "R-151: founded 20 November 1910 as Sport Victoria, arising from the former Bonfim Foot-Ball Club; Setúbal. Played in the first Campeonato da Liga in 1934-35. Runner-up in the Campeonato de Portugal 1926-27 (0-3 v Belenenses) and the Taça de Portugal 1943 (1-5 v Benfica). The en page gives the Estádio do Bonfim as inaugurated in 1962 and says nothing of an earlier ground; colours are only in images."
+  },
+  {
+    "id": "atletico-clube-de-portugal",
+    "name": "Atlético",
+    "fullName": "Atlético Clube de Portugal",
+    "founded": 1942,
+    "country": "portugal",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Clube_de_Portugal"
+    ],
+    "notes": "R-151: founded 18 September 1942 in Alcântara, Lisbon, by the merger of Carcavelinhos Football Club and União Foot-Ball Lisboa; ground Estádio da Tapadinha. Third in the top flight in 1943-44, runner-up in the Taça de Portugal finals of 1946 (2-4 v Sporting) and 1949 (1-2 v Benfica); Segunda Divisão champions 1944-45 per the en page. Colours not stated in the page text."
+  },
+  {
+    "id": "gd-estoril-praia",
+    "name": "Estoril",
+    "fullName": "Grupo Desportivo Estoril Praia",
+    "founded": 1939,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
+    ],
+    "notes": "R-151: founded 17 May 1939 in Estoril, Cascais, as Grupo Desportivo Estoril Plage; yellow and blue. Ground Estádio António Coimbra da Mota (the en page gives no opening date; capacity 5,094 in the infobox and 8,000 in the stadium section). Lost the 1944 Taça de Portugal final 0-8 to Benfica; fourth in the 1947-48 Primeira Divisão with 36 points."
+  },
+  {
+    "id": "sporting-clube-olhanense",
+    "name": "Olhanense",
+    "fullName": "Sporting Clube Olhanense",
+    "founded": 1912,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.C._Olhanense"
+    ],
+    "notes": "R-151: founded 27 April 1912 in Olhão, Algarve; ground Estádio José Arcanjo (5,661 today; kits only in images). Campeonato de Portugal winners 1923-24 (4-2 v Porto), its most prestigious honour; lost the 1945 Taça final 0-1 to Sporting."
+  },
+  {
+    "id": "club-sport-maritimo",
+    "name": "Marítimo",
+    "fullName": "Club Sport Marítimo",
+    "founded": 1910,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.S._Mar%C3%ADtimo"
+    ],
+    "notes": "R-151: founded 20 September 1910 by Cândido Fernandes de Gouveia as Club Português de Sport Marítimo, Funchal, Madeira; red and green (from the Republican flag). Ground Estádio do Marítimo (10,600 today). Campeonato de Portugal winners 1925-26 (2-0 v Belenenses)."
+  },
+  {
+    "id": "futebol-clube-barreirense",
+    "name": "Barreirense",
+    "fullName": "Futebol Clube Barreirense",
+    "founded": 1911,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Barreirense"
+    ],
+    "notes": "R-151: founded 11 April 1911 (place not stated on the page); ground Campo da Verderena (2,480 today). Runner-up in the Campeonato de Portugal 1929-30 (1-3 a.e.t. v Benfica) and 1933-34 (3-4 a.e.t. v Sporting)."
+  },
+  {
+    "id": "carcavelinhos-football-club",
+    "name": "Carcavelinhos",
+    "fullName": "Carcavelinhos Football Club",
+    "founded": 1912,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carcavelinhos_F.C."
+    ],
+    "notes": "R-151: founded 14 February 1912, based in Alcântara, Lisbon; Campo da Tapadinha inaugurated 27 June 1926. Campeonato de Portugal winners 1927-28: beat Benfica 3-0 in the semi-final and Sporting 3-1 in the final (Campo de Palhavã, 30 June 1928). Merged with União Foot-Ball Lisboa on 18 September 1942 to form Atlético Clube de Portugal."
+  },
+  {
+    "id": "vitoria-sport-clube-guimaraes",
+    "name": "Vitória de Guimarães",
+    "fullName": "Vitória Sport Clube",
+    "founded": 1922,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vit%C3%B3ria_S.C."
+    ],
+    "notes": "R-151: official foundation 22 September 1922 (some researchers trace origins to 1913, when students formed Sport Club Vimaranense and Foot-ball Grupo Vimaranense; the name Vitória dates from 1918); first board after a meeting at the Chapelaria Macedo; nickname Os Branquinhos. Promoted to the top flight in 1941; lost the 1942 Taça de Portugal final 0-2 to Belenenses in its debut season."
+  },
+  {
+    "id": "boavista-futebol-clube",
+    "name": "Boavista",
+    "fullName": "Boavista Futebol Clube",
+    "founded": 1903,
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boavista_F.C."
+    ],
+    "notes": "R-151: founded 1 August 1903 in western Porto by the English brothers Harry and Dick Lowe; name Boavista from 1910; first all-black shirts, black-and-white chequered from 1933 (Os Axadrezados). Estádio do Bessa inaugurated 11 April 1910 v Leixões. Won the first Porto FA championship 1913-14; Segunda Divisão 1936-37 and 1949-50."
+  },
+  {
+    "id": "casa-pia-atletico-clube",
+    "name": "Casa Pia",
+    "fullName": "Casa Pia Atlético Clube",
+    "founded": 1920,
+    "country": "portugal",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casa_Pia_A.C."
+    ],
+    "notes": "R-151: officially founded 3 July 1920 in Lisbon on the initiative of Cândido de Oliveira, Ricardo Ornelas, Tomás Marquez and David Ferreira, among others; the football roots go back to a Real Casa Pia de Lisboa team of 1893. Won the Lisbon championship and cup in 1920-21; four Casa Pia men (Cândido de Oliveira among them) played in Portugal's first international on 18 December 1921. Played Benfica at the opening of the Estádio das Amoreiras in 1925. Its Campo do Restelo was expropriated in 1939-40 and it had no ground until the Estádio Pina Manique opened on 29 August 1954. Its only top-flight season was 1938-39 (last of 8)."
   }
 ]
