@@ -30,3 +30,9 @@ All 16 tables: W+D+L = games, 2W+D = points, goals for = goals against, wins = l
 1. Scottish clubs 1962-66: squads from club history pages (Rangers 1963-64 treble, Kilmarnock 1964-65, Celtic 1965-66 under Stein, Dundee 1963-64).
 2. Northern Ireland / Republic of Ireland XIs 1962-66 from a results source that prints them; Wales scorers.
 3. Fill the 17 placeholder men by Wikipedia infoboxes.
+
+## Fold (R-178, 2026-12-02)
+- `incoming/R-178/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 87 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 102 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
