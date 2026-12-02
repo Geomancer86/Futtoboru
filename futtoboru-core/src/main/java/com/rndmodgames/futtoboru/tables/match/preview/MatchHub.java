@@ -1,0 +1,143 @@
+package com.rndmodgames.futtoboru.tables.match.preview;
+
+import java.util.List;
+
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+
+/**
+ * MD-01a (PT1-07): the match preview as the day's hub. Four steps, each with its state in a word and one line: the
+ * other side, the team sheet, orders to the captain, a word to the men. A step whose card is not built yet is
+ * {@link State#COMING} (its button is disabled with a tooltip, never dead). None is compulsory: with nothing touched
+ * the match is still one press away. No UI code, so it is tested headless.
+ */
+public final class MatchHub {
+
+    private MatchHub() {
+    }
+
+    /** The four steps, in the order the strip shows them. */
+    public enum Step {
+        OTHER_SIDE("hub_step_other_side", "hub_coming_other_side"),
+        TEAM_SHEET("hub_step_team_sheet", null),
+        CAPTAIN_ORDERS("hub_step_orders", "hub_coming_orders"),
+        WORD_TO_MEN("hub_step_word", "hub_coming_word");
+
+        private final String titleKey;
+        private final String comingKey;
+
+        Step(String titleKey, String comingKey) {
+            this.titleKey = titleKey;
+            this.comingKey = comingKey;
+        }
+
+        public String titleKey() {
+            return titleKey;
+        }
+
+        /** @return true while this step's card is not built (MD-01b, MD-01c, MD-01d) */
+        public boolean coming() {
+            return comingKey != null;
+        }
+    }
+
+    /** A step's state, shown as a word in its colour. */
+    public enum State {
+        DONE("hub_state_done"), TO_DO("hub_state_to_do"), WARNING("hub_state_warning"), COMING("hub_state_coming");
+
+        private final String labelKey;
+
+        State(String labelKey) {
+            this.labelKey = labelKey;
+        }
+
+        public String labelKey() {
+            return labelKey;
+        }
+    }
+
+    /**
+     * One step on the strip.
+     *
+     * @param step    which step
+     * @param state   its state
+     * @param lineKey the bundle key of its one line
+     * @param args    the line's {0}, {1}... values
+     */
+    public record StepView(Step step, State state, String lineKey, List<Object> args) {
+
+        /** @return true when the step's button opens something (false: disabled with a tooltip) */
+        public boolean opens() {
+            return state != State.COMING;
+        }
+    }
+
+    /** The tooltip of a step that is still coming. */
+    public static final String COMING_TIP = "hub_coming_tip";
+
+    /**
+     * The four steps for the player's side.
+     *
+     * @param check           the player's sheet checked against his squad ({@link TeamSheets#check}); null: no sheet
+     * @param committeeChange true when the committee will change a place at kick-off (D36-8b)
+     * @param captainName     the captain's name, or null
+     */
+    public static List<StepView> steps(TeamSheets.Check check, boolean committeeChange, String captainName) {
+        return List.of(coming(Step.OTHER_SIDE), teamSheet(check, committeeChange, captainName),
+                coming(Step.CAPTAIN_ORDERS), coming(Step.WORD_TO_MEN));
+    }
+
+    private static StepView coming(Step step) {
+        return new StepView(step, State.COMING, step.comingKey, List.of());
+    }
+
+    /**
+     * Step 2: to do when nobody is named (the committee will pick); a warning for the first thing to look at (a man
+     * who cannot play, too few fit men, empty places, no captain, men out of position, the committee's change);
+     * otherwise done.
+     */
+    public static StepView teamSheet(TeamSheets.Check check, boolean committeeChange, String captainName) {
+        Step step = Step.TEAM_SHEET;
+        if (check == null || check.filled() == 0) {
+            return new StepView(step, State.TO_DO, "hub_sheet_none", List.of());
+        }
+        if (!check.unavailable().isEmpty()) {
+            return new StepView(step, State.WARNING, "hub_sheet_unavailable",
+                    List.of(TeamSheets.nameOf(check.unavailable().get(0).player())));
+        }
+        if (check.playsShort()) {
+            return new StepView(step, State.WARNING, "hub_sheet_short", List.of(check.fitMen()));
+        }
+        if (check.hasEmptyPlaces()) {
+            return new StepView(step, State.WARNING, "hub_sheet_empty", List.of(check.filled()));
+        }
+        if (check.noCaptain()) {
+            return new StepView(step, State.WARNING, "hub_sheet_no_captain", List.of());
+        }
+        if (!check.outOfPosition().isEmpty()) {
+            return new StepView(step, State.WARNING, "hub_sheet_out_of_position",
+                    List.of(check.outOfPosition().size()));
+        }
+        if (committeeChange) {
+            return new StepView(step, State.WARNING, "hub_sheet_committee", List.of());
+        }
+        return new StepView(step, State.DONE, "hub_sheet_ready", List.of(captainName == null ? "" : captainName));
+    }
+
+    /**
+     * The "Back to the match" bar: shown on a screen whose Back leads to the match preview (one opened from the hub,
+     * or on match day any screen the preview stays one Back away from, PT1-05). Never on the result: the match is
+     * played then.
+     *
+     * @param history the Back history, oldest first ({@code NavigationHistory#screens})
+     */
+    public static boolean showsBackBar(List<GameScreenId> history) {
+        int n = history == null ? 0 : history.size();
+        if (n < 2) {
+            return false;
+        }
+        GameScreenId current = history.get(n - 1);
+        return current != GameScreenId.MATCH_PREVIEW && current != GameScreenId.MATCH_RESULT
+                && history.get(n - 2) == GameScreenId.MATCH_PREVIEW;
+    }
+}
