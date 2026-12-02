@@ -1,0 +1,219 @@
+[
+  {
+    "id": "press-1896-aston-villa-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1896-04-01",
+    "effective": "1896-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-aston-villa-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_in_English_football"
+    ],
+    "notes": "Aston Villa won the 1895-96 First Division (their second title) with 45 points from 30 games (20-5-5, 78-45), four ahead of Derby County (41, goal average 1.943, the best on the table) and Everton (39), then Bolton and Sunderland (37 each). Sixteen clubs, 2 points a win, goal average to separate ties. Bottom: West Bromwich Albion 19 (16th, the play-off winner), Small Heath 20 (15th, relegated), Wolves 21. Top scorers John Campbell (Villa) and Steve Bloomer (Derby), 22 each. 240 matches, 807 goals (3.36 a match), average attendance 7,682; Derby 8-0 Small Heath (30 Nov 1895) and Sheffield United 8-0 Bury (6 Apr 1896); Villa 7-3 Small Heath (7 Sep 1895); highest crowd 30,000, Everton 2-0 Villa (21 Dec 1895); lowest 560, West Bromwich Albion 3-2 Blackburn (29 Apr 1896). Average home crowds: Everton 16,080, Villa 12,360, Bolton 9,535, Wednesday 8,975, Derby 8,360, West Bromwich Albion 5,660 (lowest). Month is a placeholder: the day Villa clinched is not on the page."
+  },
+  {
+    "id": "press-1896-liverpool-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1896-04-01",
+    "effective": "1896-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-liverpool-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season"
+    ],
+    "notes": "Liverpool won the 1895-96 Second Division (22-2-6, 106-32, 46 points, goal average 3.313), a record 106 league goals; Manchester City also had 46 (1.658) and took the test-match place with them. Then Grimsby Town 42, Burton Wanderers 42, Newcastle United 34, Newton Heath 33, Woolwich Arsenal 32, Leicester Fosse 32, Darwen 30, Notts County 26, Burton Swifts 24, Loughborough 23 (12th, new to the League), Lincoln City 22, Burslem Port Vale 18, Rotherham Town 17, Crewe Alexandra 13. Top scorer George Allan (26 league goals on the League page, 25 on Liverpool's season page, 29 in all competitions); biggest win Liverpool 10-1 Rotherham Town (18 Feb 1896); Darwen 10-2 Rotherham (13 Jan 1896); Burton Swifts 0-7 Liverpool (29 Feb 1896), Crewe 0-7 Liverpool (28 Mar 1896). 240 matches, 943 goals (3.93 a match). Manager John McKenna. Month is a placeholder."
+  },
+  {
+    "id": "press-1896-test-match-liverpool-small-heath",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1896-04-18",
+    "effective": "1896-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-test-match-liverpool-small-heath",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season"
+    ],
+    "notes": "Test matches, first round, home and away: Liverpool 4-0 Small Heath (Anfield, Saturday 18 April 1896, 20,000; Allan 2, McCartney, Bradshaw), then Small Heath 0-0 Liverpool (20 April, Coventry Road/Muntz Street, 5,000). Liverpool won 4-0 on aggregate. The 1895-96 test matches were a mini-league of four: the bottom two of the First Division (Small Heath 15th, West Bromwich Albion 16th) against the top two of the Second (Liverpool, Manchester City), each pair playing two ties home and away; the top two of the four on points were elected to the First Division. Date is the first leg."
+  },
+  {
+    "id": "press-1896-test-match-manchester-city-west-bromwich",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1896-04-18",
+    "effective": "1896-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-test-match-manchester-city-west-bromwich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season"
+    ],
+    "notes": "Test matches, first round: Manchester City 1-1 West Bromwich Albion (Hyde Road, 18 April 1896, 6,000; Rowan scored), then West Bromwich Albion 6-1 Manchester City (20 April 1896, 8,000, McBride for City). The City page gives the second-leg venue as 'The Hawthorns', which opened in 1900; the Liverpool page puts Albion's home at Stoney Lane, so the venue is unresolved. Albion won 7-2 on aggregate. Date is the first leg."
+  },
+  {
+    "id": "press-1896-test-match-liverpool-west-bromwich",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1896-04-25",
+    "effective": "1896-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-test-match-liverpool-west-bromwich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season"
+    ],
+    "notes": "Test matches, second round: Liverpool 2-0 West Bromwich Albion (Anfield, 25 April 1896, 20,000; Bradshaw 30', Allan 61') and West Bromwich Albion 2-0 Liverpool (Stoney Lane, 27 April 1896, 15,000; Williams 60' penalty, Richards 65'). The two-leg tie ended 2-2 on aggregate and the final test table (Liverpool 5 points, goals 6-2; Albion 5 points, goals 9-4) elected both to the First Division. Liverpool were promoted; Albion kept their place. Date is the first leg."
+  },
+  {
+    "id": "press-1896-test-match-manchester-city-small-heath",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1896-04-25",
+    "effective": "1896-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-test-match-manchester-city-small-heath",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season"
+    ],
+    "notes": "Test matches, second round: Manchester City 3-0 Small Heath (Hyde Road, 25 April 1896, 9,500; Meredith, Davies, Rowan) and Small Heath 8-0 Manchester City (Muntz Street, 27 April 1896, 2,000). Small Heath won 8-3 on aggregate but, with the first-round results, finished third of the four (3 points, goals 8-7) and were invited to the Second Division with Manchester City (3 points, 5-15). Both stayed in the Second Division (Small Heath went down). Date is the first leg."
+  },
+  {
+    "id": "fa-1896-cup-semi-finals",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1896-03-21",
+    "effective": "1896-03-21",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1896-cup-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_FA_Cup",
+      "https://en.wikipedia.org/wiki/1896_FA_Cup_final"
+    ],
+    "notes": "FA Cup semi-finals, Saturday 21 March 1896: The Wednesday 1-1 Bolton Wanderers (Goodison Park, Liverpool) and Wolverhampton Wanderers 2-1 Derby County (Villa Park/Wellington Road, Perry Barr, Birmingham: the page says 'Wellington Road'). The Wednesday won the replay 3-1 at the Town Ground, Nottingham (28 March). Third round proper (the quarter-finals), 29 February 1896: Wednesday 4-0 Everton, Bolton 2-0 Bury, Wolves 3-0 Stoke, Derby 1-0 West Bromwich Albion. No attendances on the page; the page gives no entrant total (first round proper: sixteen ties between 32 teams). Wednesday's route: Southampton St Mary's 3-2 away, Sunderland 2-1; Wolves': Notts County 2-2 and 4-3 away, Liverpool 2-0."
+  },
+  {
+    "id": "fa-1896-cup-final-wednesday-wolves",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1896-04-18",
+    "effective": "1896-04-18",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1896-cup-final-wednesday-wolves",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_FA_Cup",
+      "https://en.wikipedia.org/wiki/FA_Cup_trophy"
+    ],
+    "notes": "The Wednesday 2-1 Wolverhampton Wanderers, Crystal Palace, Sydenham, 18 April 1896, attendance 48,836, referee William Simpson. Fred Spiksley scored in the 1st and 18th minutes, David Black equalised in the 8th. The Wednesday (First Division, 7th; manager Arthur Dickinson, captain Jack Earp): Jimmy Massey; Jack Earp, Ambrose Langley; Harry Brandon, Tommy Crawshaw, Bob Petrie; Archie Brash, Alec Brady, Laurie Bell, Harry Davis, Fred Spiksley. Wolves (First Division, 14th; manager Jack Addenbrooke, captain Harry Wood): Billy Tennant; Dickie Baugh, Tommy Dunn; Billy Owen, Billy Malpass, Hill Griffiths; Jack Tonks, Charlie Henderson, Billy Beats, Harry Wood, David Black (the page's two unlabeled lists were assigned to clubs by its narrative; the forward lines of both are given as left/right wings: Wednesday's Davis and Spiksley, Wolves' Wood and Black). Wednesday's first FA Cup win. The first final with the trophy made after the 1895 theft of the original: the second FA Cup trophy, used 1896-1910 (FA Cup trophy page; the 1894-95 page says a copy was used until 1911: the sources differ)."
+  },
+  {
+    "id": "league-1896-blackpool-gainsborough-walsall-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1896-06-01",
+    "effective": "1896-06-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1896-blackpool-gainsborough-walsall-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League",
+      "https://en.wikipedia.org/wiki/Blackpool_F.C.",
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+      "https://en.wikipedia.org/wiki/Walsall_F.C.",
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.",
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
+      "https://en.wikipedia.org/wiki/History_of_Port_Vale_F.C.",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League"
+    ],
+    "notes": "Annual meeting of 1896 (the day is not on any page read; 1 June is a placeholder after Blackpool's application of 13 May 1896, certainty year; no votes found). Elected to the Second Division for 1896-97: Blackpool (applied as a limited company on 13 May 1896; first League match a 3-1 defeat at Lincoln City, 5 September 1896), Gainsborough Trinity (Midland League runners-up 1895-96; third in the vote ahead of Burslem Port Vale and Crewe Alexandra; first home League match 1-1 v Manchester City, 2,000), and Walsall (back after failing re-election in 1895). Out: Burslem Port Vale (failed re-election after 14th of 16; two seasons in the Midland League), Rotherham Town (15th; did not apply for re-election and dissolved; the 1895-96 League page says it resigned) and Crewe Alexandra (bottom, 13 points; lost League status after four seasons; the 1895-96 page says resigned, the Crewe page does not say how). The 1896-97 Second Division: Notts County, Newton Heath, Grimsby, Small Heath, Newcastle United, Manchester City, Gainsborough Trinity, Blackpool, Leicester Fosse, Woolwich Arsenal, Darwen, Walsall, Loughborough, Burton Swifts, Burton Wanderers, Lincoln City. The 1896-97 page's table labels Burton Wanderers 'failed re-election' (they were voted out a year later) and calls Burnley relegated (1896-97). No source found for the votes or delegates."
+  }
+]
