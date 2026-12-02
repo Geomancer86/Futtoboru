@@ -486,3 +486,4 @@
 - 2026-12-02 · MERGE · R-160 @ 54324796, folded · Western Europe 1950-54; validate 0 errors. CLAIM R-163 Scotland/Wales/Ireland 1954-58.
 - 2026-12-02 · MERGE · R-159 @ d7cb964a, folded (1 correction) · Central Europe 1950-54; validate 0 errors. CLAIM R-161 1954 World Cup + qualifiers.
 - 2026-12-02 · MERGE · R-162 @ ca230c97, folded · England 1954-58; validate 0 errors. CLAIM R-164 South America 1955-58.
+- 2026-12-02 · MERGE · R-163 @ 0f56c7d5, folded · Scotland/Wales/Ireland 1954-58; validate 0 errors. CLAIM R-165 Italy and Spain 1954-58.

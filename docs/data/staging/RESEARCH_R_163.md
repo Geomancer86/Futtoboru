@@ -34,3 +34,17 @@ Every match v England (Scotland 2 Apr 1955, 14 Apr 1956, 6 Apr 1957, 19 Apr 1958
 1. Northern Ireland 1950-58: an NI results source with XIs for the home-nations matches, the NI friendlies.
 2. Scottish Division clubs 1954-58: squads from club history pages (Hearts 1957-58 record side, Aberdeen 1954-55 champions, Rangers 1955-57).
 3. Fill the 21 placeholder men of this batch by Wikipedia infoboxes.
+
+## Fold (R-163, 2026-12-02)
+- `incoming/R-163/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 70 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 94 new, 0 identical, 4 differing, 0 squads unioned
+- `seasons/1954-55/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1955-56/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1956-57/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1957-58/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `jackie-blanchflower-1933` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-mcparland-1934` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-gregg-1932` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-casey-1930` differs from the top-level record (top-level kept, sources/notes merged)

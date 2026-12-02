@@ -34,5 +34,39 @@
     ],
     "ground": "st-andrews-birmingham",
     "notes": "R-162: the XI of the 1956 FA Cup final only (the page's XI; Arthur Turner; Len Boyd captain). Winners Manchester City 3-1 Birmingham City. The headings of the page's XIs are swapped or missing where noted in the event `fa-1956-cup-final-manchester-city-birmingham-city`; assigned by scorers and managers."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "willie-duff-1935",
+      "bobby-kirk-1927",
+      "tam-mckenzie-1922",
+      "dave-mackay-1934",
+      "freddie-glidden-1927",
+      "john-cumming-1930",
+      "alex-young-1937",
+      "alfie-conn-1865",
+      "willie-bauld-1928",
+      "jimmy-wardhaugh-1929",
+      "ian-crawford-1934"
+    ],
+    "notes": "R-163: the XI of the 1956 Scottish Cup final only; winners 3-1; manager Tommy Walker; Freddie Glidden captain. A final-only list, not a squad."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "dick-beattie-1936",
+      "frank-meechan-1929",
+      "sean-fallon-1922",
+      "eric-smith-1934",
+      "bobby-evans-1927",
+      "bertie-peacock-1928",
+      "willie-craig-1865",
+      "mike-haughney-1926",
+      "neil-mochan-1927",
+      "willie-fernie-1928",
+      "charlie-tully-1924"
+    ],
+    "notes": "R-163: the XI of the 1956 Scottish Cup final only; runners-up; manager Jimmy McGrory; Sean Fallon captain. A final-only list, not a squad."
   }
 ]
