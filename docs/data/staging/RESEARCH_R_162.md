@@ -34,3 +34,13 @@ All 16 tables: W+D+L = 42 (46 for the Thirds) for every row, 2W+D = points, goal
 1. England 1958-59 to 1960-61: Wolves 1959 and Burnley 1960, Tottenham 1961 double, FA Cup finals 1959-61 with XIs, the England XIs of those seasons.
 2. The Busby Babes squads: Manchester United 1955-58 league and cup squads by season, Munich survivors and the 1958 rebuild.
 3. Wolves' floodlit friendlies 1953-56 (v South Africa 30 Sep 1953, Spartak, Honvéd, Dynamo Moscow, Real Madrid) from Wolves history pages.
+
+## Fold (R-162, 2026-12-02)
+- `incoming/R-162/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 63 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 90 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1954-55/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1955-56/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1956-57/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1957-58/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
