@@ -1333,6 +1333,72 @@
         "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf",
         "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
       ]
+    },
+    "budapesti-tc": {
+      "hook": "Hungary's first football club and winner of the first championship in 1901.",
+      "history": [
+        "The Budapesti Torna Club, a gymnastics society, opened its football section on 21 January 1897 and is called the first official football club in Hungary. Its first foreign match was in Vienna on 31 October 1897, a 2-0 defeat by the Vienna Cricket and Football Club.",
+        "In 1901 BTC won the first Hungarian championship with eight wins in eight games and kept the title in 1902."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Budapesti_TC",
+        "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+      ]
+    },
+    "muegyetemi-afc": {
+      "hook": "The students' club that beat BTC in Hungary's first club match.",
+      "history": [
+        "Műegyetemi FC was founded on 1 November 1897 by Technical University students, among them Alfréd Hajós and Ferenc Gillemot. On 6 February 1898 it beat BTC 5-0 in the first match between two Hungarian clubs.",
+        "It played in the first championship of 1901 but withdrew after four matches."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/M%C5%B1egyetemi_AFC",
+        "https://en.wikipedia.org/wiki/Football_in_Hungary"
+      ]
+    },
+    "valparaiso-fc": {
+      "hook": "Chile's oldest football club, playing in Valparaíso from 1889.",
+      "history": [
+        "Valparaíso Football Club is called the oldest club in Chile. A match it played on 10 July 1889 is cited as one of the first organised games in the country; the journalist David Scott is named as its founder, though one account gives an official foundation date of 1892.",
+        "It was one of the six clubs that founded the Football Association of Chile in Valparaíso in 1895."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_in_Chile",
+        "https://www.memoriachilena.gob.cl/602/w3-article-127780.html",
+        "https://www.memoriachilena.gob.cl/602/w3-article-94074.html"
+      ]
+    },
+    "santiago-wanderers": {
+      "hook": "The Valparaíso club founded in 1892 that is still Chile's best-known old name.",
+      "history": [
+        "Santiago Wanderers was founded on 15 August 1892 in the port district of Valparaíso. It stayed amateur until 1936 and won seven titles in the Valparaíso league before professional football began."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Santiago_Wanderers"
+      ]
+    },
+    "clark-ont": {
+      "hook": "The thread company side that won the first three American Cups.",
+      "history": [
+        "Clark O.N.T. ('Our New Thread') was formed on 15 November 1883 by workers of the Clark Thread Company, who played at Clark Field in East Newark. It won the first three American Cups, in 1885, 1886 and 1887, and sent five players to the first match against Canada in 1885."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clark_O.N.T.",
+        "https://rsssf.org/tablesu/usa1885.html",
+        "https://rsssf.org/tablesu/usa1886.html",
+        "https://rsssf.org/tablesu/usa1887.html"
+      ]
+    },
+    "fall-river-rovers": {
+      "hook": "The Massachusetts mill-town side that took the American Cup away from New Jersey.",
+      "history": [
+        "The Fall River Rovers were founded in 1884 in the Massachusetts textile city and won the American Cup in 1888 and 1889, the first winners from outside New Jersey. They helped found the New England League in 1891 and did not field a team from 1896 to 1903."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fall_River_Rovers",
+        "https://rsssf.org/tablesu/usa1888.html",
+        "https://rsssf.org/tablesu/usa1889.html"
+      ]
     }
   },
   "person": {

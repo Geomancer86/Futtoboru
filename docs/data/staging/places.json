@@ -2396,9 +2396,16 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/HFC_Haarlem"
+      "https://en.wikipedia.org/wiki/HFC_Haarlem",
+      "https://en.wikipedia.org/wiki/Haarlem"
     ],
-    "notes": "HFC Haarlem; 17 Nov 1889 meeting at cafe Neuf. Coordinates and population not read."
+    "notes": "HFC Haarlem; 17 Nov 1889 meeting at cafe Neuf. Coordinates and population not read.",
+    "lat": 52.38139,
+    "lon": 4.63556,
+    "population": {
+      "count": 51558,
+      "year": 1890
+    }
   },
   {
     "id": "rotterdam",
@@ -2407,9 +2414,16 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Sparta_Rotterdam"
+      "https://en.wikipedia.org/wiki/Sparta_Rotterdam",
+      "https://en.wikipedia.org/wiki/Rotterdam"
     ],
-    "notes": "Sparta (Noordereiland, Delfshavensedijk, Binnenweg, Schuttersveld). Coordinates and population not read."
+    "notes": "Sparta (Noordereiland, Delfshavensedijk, Binnenweg, Schuttersveld). Coordinates and population not read.",
+    "lat": 51.92,
+    "lon": 4.48,
+    "population": {
+      "count": 318500,
+      "year": 1899
+    }
   },
   {
     "id": "amsterdam",
@@ -2418,9 +2432,16 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/RAP_Amsterdam"
+      "https://en.wikipedia.org/wiki/RAP_Amsterdam",
+      "https://en.wikipedia.org/wiki/Amsterdam"
     ],
-    "notes": "RAP, founded 14 Nov 1887. Coordinates and population not read."
+    "notes": "RAP, founded 14 Nov 1887. Coordinates and population not read.",
+    "lat": 52.37278,
+    "lon": 4.89361,
+    "population": {
+      "count": 417539,
+      "year": 1890
+    }
   },
   {
     "id": "the-hague",
@@ -2429,9 +2450,16 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "https://en.wikipedia.org/wiki/The_Hague"
     ],
-    "notes": "HVV; 8 Dec 1889 meeting founding the bond. Coordinates and population not read."
+    "notes": "HVV; 8 Dec 1889 meeting founding the bond. Coordinates and population not read.",
+    "lat": 52.08,
+    "lon": 4.31,
+    "population": {
+      "count": 180000,
+      "year": 1895
+    }
   },
   {
     "id": "copenhagen",
@@ -2440,9 +2468,12 @@
     "country": "denmark",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Kj%C3%B8benhavns_Boldklub"
+      "https://en.wikipedia.org/wiki/Kj%C3%B8benhavns_Boldklub",
+      "https://en.wikipedia.org/wiki/Copenhagen"
     ],
-    "notes": "KB, Akademisk Boldklub; Faelledparken area, Frederiksberg. Coordinates and population not read."
+    "notes": "KB, Akademisk Boldklub; Faelledparken area, Frederiksberg. Coordinates and population not read.",
+    "lat": 55.67611,
+    "lon": 12.56833
   },
   {
     "id": "antwerp",
@@ -2451,9 +2482,16 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Royal_Antwerp_F.C."
+      "https://en.wikipedia.org/wiki/Royal_Antwerp_F.C.",
+      "https://en.wikipedia.org/wiki/Antwerp"
     ],
-    "notes": "Antwerp FC. Coordinates and population not read."
+    "notes": "Antwerp FC. Coordinates and population not read.",
+    "lat": 51.21778,
+    "lon": 4.40028,
+    "population": {
+      "count": 179000,
+      "year": 1880
+    }
   },
   {
     "id": "liege",
@@ -2462,9 +2500,12 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Liège"
     ],
-    "notes": "FC Liegeois, first Belgian champion. Coordinates and population not read."
+    "notes": "FC Liegeois, first Belgian champion. Coordinates and population not read.",
+    "lat": 50.63972,
+    "lon": 5.57056
   },
   {
     "id": "brussels",
@@ -2473,9 +2514,12 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Brussels"
     ],
-    "notes": "Sporting, Leopold, Racing; Union Ixelles. Coordinates and population not read."
+    "notes": "Sporting, Leopold, Racing; Union Ixelles. Coordinates and population not read.",
+    "lat": 50.84667,
+    "lon": 4.3525
   },
   {
     "id": "zurich",
@@ -2484,9 +2528,16 @@
     "country": "switzerland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich"
+      "https://en.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich",
+      "https://en.wikipedia.org/wiki/Zürich"
     ],
-    "notes": "Grasshoppers. Coordinates and population not read."
+    "notes": "Grasshoppers. Coordinates and population not read.",
+    "lat": 47.37444,
+    "lon": 8.54111,
+    "population": {
+      "count": 103862,
+      "year": 1888
+    }
   },
   {
     "id": "st-gallen",
@@ -2495,9 +2546,16 @@
     "country": "switzerland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/FC_St._Gallen"
+      "https://en.wikipedia.org/wiki/FC_St._Gallen",
+      "https://en.wikipedia.org/wiki/St._Gallen"
     ],
-    "notes": "FC St. Gallen, Restaurant Hornli on Neugasse. Coordinates and population not read."
+    "notes": "FC St. Gallen, Restaurant Hornli on Neugasse. Coordinates and population not read.",
+    "lat": 47.42417,
+    "lon": 9.37083,
+    "population": {
+      "count": 43296,
+      "year": 1888
+    }
   },
   {
     "id": "berlin",
@@ -2506,9 +2564,16 @@
     "country": "germany",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/BFC_Germania_1888"
+      "https://en.wikipedia.org/wiki/BFC_Germania_1888",
+      "https://en.wikipedia.org/wiki/Berlin"
     ],
-    "notes": "Germania; Tempelhofer Feld; Bund Deutscher Fussballspieler 1890-92. Coordinates and population not read."
+    "notes": "Germania; Tempelhofer Feld; Bund Deutscher Fussballspieler 1890-92. Coordinates and population not read.",
+    "lat": 52.52,
+    "lon": 13.405,
+    "population": {
+      "count": 1578794,
+      "year": 1890
+    }
   },
   {
     "id": "paris",
@@ -2517,9 +2582,12 @@
     "country": "france",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Standard_Athletic_Club"
+      "https://en.wikipedia.org/wiki/Standard_Athletic_Club",
+      "https://en.wikipedia.org/wiki/Paris"
     ],
-    "notes": "Standard AC (Horse Shoe bar, rue Copernic; Bois de Boulogne); USFSA. Coordinates and population not read."
+    "notes": "Standard AC (Horse Shoe bar, rue Copernic; Bois de Boulogne); USFSA. Coordinates and population not read.",
+    "lat": 48.8567,
+    "lon": 2.3522
   },
   {
     "id": "genoa",
@@ -2528,9 +2596,16 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C.",
+      "https://en.wikipedia.org/wiki/Genoa"
     ],
-    "notes": "Genoa CFC: Piazza d'Armi (Campasso), Ponte Carrega. Coordinates and population not read."
+    "notes": "Genoa CFC: Piazza d'Armi (Campasso), Ponte Carrega. Coordinates and population not read.",
+    "lat": 44.40722,
+    "lon": 8.93389,
+    "population": {
+      "count": 289234,
+      "year": 1881
+    }
   },
   {
     "id": "vienna",
@@ -2539,9 +2614,16 @@
     "country": "austria",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/First_Vienna_FC"
+      "https://en.wikipedia.org/wiki/First_Vienna_FC",
+      "https://en.wikipedia.org/wiki/Vienna"
     ],
-    "notes": "First Vienna (Dobling), Vienna Cricket and Football Club. Coordinates and population not read."
+    "notes": "First Vienna (Dobling), Vienna Cricket and Football Club. Coordinates and population not read.",
+    "lat": 48.2083,
+    "lon": 16.3725,
+    "population": {
+      "count": 1430213,
+      "year": 1890
+    }
   },
   {
     "id": "calcutta",
@@ -2550,9 +2632,16 @@
     "country": "india",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Calcutta_Football_Club"
+      "https://en.wikipedia.org/wiki/Calcutta_Football_Club",
+      "https://en.wikipedia.org/wiki/Kolkata"
     ],
-    "notes": "Calcutta FC, Mohun Bagan, IFA 1893. Coordinates and population not read."
+    "notes": "Calcutta FC, Mohun Bagan, IFA 1893. Coordinates and population not read.",
+    "lat": 22.5675,
+    "lon": 88.37,
+    "population": {
+      "count": 741144,
+      "year": 1891
+    }
   },
   {
     "id": "shimla",
@@ -2561,9 +2650,12 @@
     "country": "india",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Durand_Cup"
+      "https://en.wikipedia.org/wiki/Durand_Cup",
+      "https://en.wikipedia.org/wiki/Shimla"
     ],
-    "notes": "Durand Cup 1888 at Annadale; Dagshai nearby. Coordinates and population not read."
+    "notes": "Durand Cup 1888 at Annadale; Dagshai nearby. Coordinates and population not read.",
+    "lat": 31.10333,
+    "lon": 77.17222
   },
   {
     "id": "east-newark",
@@ -2572,9 +2664,16 @@
     "country": "united-states",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/American_Football_Association_(1884%E2%80%931924)"
+      "https://en.wikipedia.org/wiki/American_Football_Association_(1884%E2%80%931924)",
+      "https://en.wikipedia.org/wiki/East_Newark,_New_Jersey"
     ],
-    "notes": "AFA founding meeting 1884 at the Clark Thread Company. Coordinates and population not read."
+    "notes": "AFA founding meeting 1884 at the Clark Thread Company. Coordinates and population not read.",
+    "lat": 40.752011,
+    "lon": -74.162189,
+    "population": {
+      "count": 2500,
+      "year": 1900
+    }
   },
   {
     "id": "kitchener-berlin-ontario",
@@ -2583,9 +2682,16 @@
     "country": "canada",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Soccer_in_Canada"
+      "https://en.wikipedia.org/wiki/Soccer_in_Canada",
+      "https://en.wikipedia.org/wiki/Kitchener,_Ontario"
     ],
-    "notes": "Western Football Association formed here in 1880 (then Berlin, Ontario). Coordinates and population not read."
+    "notes": "Western Football Association formed here in 1880 (then Berlin, Ontario). Coordinates and population not read.",
+    "lat": 43.41861,
+    "lon": -80.47278,
+    "population": {
+      "count": 7245,
+      "year": 1891
+    }
   },
   {
     "id": "fallowfield",
@@ -2601,5 +2707,180 @@
     "notes": "Southern district of Manchester; the Fallowfield Stadium hosted the 1893 FA Cup final. No census figure or coordinates looked up.",
     "lat": 53.4425,
     "lon": -2.2186
+  },
+  {
+    "id": "budapest",
+    "name": "Budapest",
+    "kind": "city",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Budapest"
+    ],
+    "notes": "Home of BTC, Műegyetem, FTC, MTK; hosted the first championship 1901.",
+    "population": {
+      "count": 560079,
+      "year": 1890
+    },
+    "lat": 47.4925,
+    "lon": 19.05139
+  },
+  {
+    "id": "valparaiso",
+    "name": "Valparaíso",
+    "kind": "city",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valparaíso"
+    ],
+    "notes": "Chile's port where football arrived; home of Valparaíso FC, Mackay and Sutherland, Wanderers, and the 1895 association.",
+    "population": {
+      "count": 127271,
+      "year": 1895
+    },
+    "lat": -33.04611,
+    "lon": -71.61972
+  },
+  {
+    "id": "santiago-chile",
+    "name": "Santiago",
+    "kind": "city",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago"
+    ],
+    "notes": "Capital; the Santiago clubs (e.g. Magallanes 1904) appear after the period; no 1880-1900 population on the page.",
+    "lat": -33.4375,
+    "lon": -70.65
+  },
+  {
+    "id": "kearny",
+    "name": "Kearny",
+    "kind": "town",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kearny,_New_Jersey"
+    ],
+    "notes": "Home of Kearny Rangers; across the Passaic from the Clark mill.",
+    "population": {
+      "count": 7064,
+      "year": 1890
+    },
+    "lat": 40.752332,
+    "lon": -74.123093
+  },
+  {
+    "id": "newark-nj",
+    "name": "Newark",
+    "kind": "city",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newark,_New_Jersey"
+    ],
+    "notes": "Home of Alma, Newark Caledonians, Tiffany Rovers; Clark thread mill.",
+    "population": {
+      "count": 181830,
+      "year": 1890
+    },
+    "lat": 40.7356,
+    "lon": -74.1722
+  },
+  {
+    "id": "paterson",
+    "name": "Paterson",
+    "kind": "city",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paterson,_New_Jersey"
+    ],
+    "notes": "Home of Paterson True Blues and Paterson FBC.",
+    "population": {
+      "count": 78347,
+      "year": 1890
+    },
+    "lat": 40.91667,
+    "lon": -74.17222
+  },
+  {
+    "id": "fall-river",
+    "name": "Fall River",
+    "kind": "city",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fall_River,_Massachusetts"
+    ],
+    "notes": "Textile city, home of the Rovers, Olympics and East Ends.",
+    "population": {
+      "count": 74398,
+      "year": 1890
+    },
+    "lat": 41.70139,
+    "lon": -71.15556
+  },
+  {
+    "id": "pawtucket",
+    "name": "Pawtucket",
+    "kind": "city",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pawtucket,_Rhode_Island"
+    ],
+    "notes": "Home of the Free Wanderers.",
+    "population": {
+      "count": 27633,
+      "year": 1890
+    },
+    "lat": 41.87583,
+    "lon": -71.37694
+  },
+  {
+    "id": "pietermaritzburg",
+    "name": "Pietermaritzburg",
+    "kind": "city",
+    "country": "south-africa",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pietermaritzburg"
+    ],
+    "notes": "Capital of Natal; Pietermaritzburg County FC 1879. No 1880-1900 population on the page.",
+    "lat": -29.617,
+    "lon": 30.383
+  },
+  {
+    "id": "cape-town",
+    "name": "Cape Town",
+    "kind": "city",
+    "country": "south-africa",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_Town"
+    ],
+    "notes": "One of the two places of the 1862 first recorded football matches. Population is the page's 'about 67,000' for 1891.",
+    "population": {
+      "count": 67000,
+      "year": 1891
+    },
+    "lat": -33.92528,
+    "lon": 18.42389
+  },
+  {
+    "id": "port-elizabeth",
+    "name": "Port Elizabeth",
+    "kind": "city",
+    "country": "south-africa",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Elizabeth"
+    ],
+    "notes": "Site of the 24 May 1862 match, called the oldest recorded in South Africa; page gives only a 1891 ethnic table, no total.",
+    "lat": -33.95806,
+    "lon": 25.6
   }
 ]

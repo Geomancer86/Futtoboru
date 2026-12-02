@@ -12889,12 +12889,13 @@
     "id": "frederik-markmann-1865",
     "firstName": "Frederik",
     "lastName": "Markmann",
-    "born": "1865",
+    "born": "1848-10-13",
     "country": "denmark",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Kj%C3%B8benhavns_Boldklub",
-      "https://en.wikipedia.org/wiki/Danish_Football_Union"
+      "https://en.wikipedia.org/wiki/Danish_Football_Union",
+      "https://en.wikipedia.org/wiki/Frederik_Markmann"
     ],
     "notes": "Co-founder of Kjobenhavns Boldklub and first DBU chairman 1889-90. Birth year not read: placeholder 1865. Wikipedia page existence not checked."
   },
@@ -12902,11 +12903,12 @@
     "id": "james-spensley-1865",
     "firstName": "James Richardson",
     "lastName": "Spensley",
-    "born": "1865",
+    "born": "1867-05-17",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C.",
+      "https://en.wikipedia.org/wiki/James_Richardson_Spensley"
     ],
     "notes": "Driving force of Genoa's football section from 10 Apr 1897; birth date and nationality not read from a page (placeholder 1865, England assumed)."
   },
@@ -12914,11 +12916,12 @@
     "id": "henry-mortimer-durand-1865",
     "firstName": "Henry Mortimer",
     "lastName": "Durand",
-    "born": "1865",
+    "born": "1850-02-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Durand_Cup"
+      "https://en.wikipedia.org/wiki/Durand_Cup",
+      "https://en.wikipedia.org/wiki/Henry_Mortimer_Durand"
     ],
     "notes": "Foreign secretary of British India 1884-94; founded the Durand Cup in 1888 while recovering at Shimla. Birth not read: placeholder."
   },
@@ -12926,11 +12929,12 @@
     "id": "pierre-de-coubertin-1865",
     "firstName": "Pierre",
     "lastName": "de Coubertin",
-    "born": "1865",
+    "born": "1863-01-01",
     "country": "france",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Union_des_soci%C3%A9t%C3%A9s_fran%C3%A7aises_de_sports_athl%C3%A9tiques"
+      "https://en.wikipedia.org/wiki/Union_des_soci%C3%A9t%C3%A9s_fran%C3%A7aises_de_sports_athl%C3%A9tiques",
+      "https://en.wikipedia.org/wiki/Pierre_de_Coubertin"
     ],
     "notes": "Founded the Comite pour la Propagation des Exercices Physiques (1 June 1888); later USFSA president and secretary general. Birth not read: placeholder."
   },
@@ -12938,11 +12942,12 @@
     "id": "ferdinand-hueppe-1865",
     "firstName": "Ferdinand",
     "lastName": "Hueppe",
-    "born": "1865",
+    "born": "1852-08-24",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Deutscher_Fu%C3%9Fball-Bund"
+      "https://en.wikipedia.org/wiki/Deutscher_Fu%C3%9Fball-Bund",
+      "https://en.wikipedia.org/wiki/Ferdinand_Hueppe"
     ],
     "notes": "First president of the DFB (founded 28 Jan 1900, Leipzig; 86 clubs, vote 62:22), representing DFC Prague. Birth not read: placeholder."
   },
@@ -16577,5 +16582,33 @@
       "https://leicestershirefootballarchive.com/wp-content/uploads/2025/04/1891-92-FA-Cup.pdf"
     ],
     "notes": "Played for Mill Hill House in 1889-90, 'later star for the Fosse'; scored for Fosse v Small Heath in the FA Cup, 3 October 1891 (named 'Nuttall'). No birth year found; 1865 placeholder."
+  },
+  {
+    "id": "alfred-hajos-1878",
+    "firstName": "Alfréd",
+    "lastName": "Hajós",
+    "born": "1878-02-01",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfr%C3%A9d_Haj%C3%B3s",
+      "https://en.wikipedia.org/wiki/M%C5%B1egyetemi_AFC"
+    ],
+    "notes": "Born Arnold Guttmann in Budapest; died 12 Nov 1955 Budapest. Co-founder (with Ferenc Gillemot) of Műegyetemi FC, 1 Nov 1897; Olympic swimmer, later footballer, referee, coach and architect.",
+    "knownAs": "Alfréd Hajós"
+  },
+  {
+    "id": "david-forsyth-1852",
+    "firstName": "David",
+    "lastName": "Forsyth",
+    "born": "1852-12-15",
+    "country": "canada",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Forsyth_(soccer)",
+      "https://en.wikipedia.org/wiki/Western_Football_Association"
+    ],
+    "notes": "Born Perthshire, Scotland; died 14 Sep 1936. Berlin High School teacher, secretary-treasurer of the Western FA 1880-1905 (president 1915-19), organiser of the 1888 tour, called 'Father of Canadian Soccer'.",
+    "knownAs": "David Forsyth"
   }
 ]

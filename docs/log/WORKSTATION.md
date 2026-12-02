@@ -263,3 +263,4 @@
 - 2026-12-01 · MERGE · R-30 @ a0e2d343, folded (9 corrections) · Argentina births, quilmes-cricket-club; PM applied the Quilmes split and 2 Flores dedupes (apply_dedupe); validate_staging 0 errors. Lane 3 joins the queue: CLAIM R-25 `ws/R-R-25`.
 - 2026-12-01 · MERGE · R-01b @ 50b4783a (7 merges, 61 corrections) and R-23 @ 6f4d7344 (8 grounds, 26 fixes), folded. Tool fix: fold keyed correction rows by (kind,id,field) and dropped a second value for the same field (R-23 lost 5, R-11/R-27/R-30 1 each); now keyed with the value too, the lost rows re-folded from the lane branches and applied. validate_staging 0 errors. CLAIM R-26, R-28.
 - 2026-12-01 · MERGE · R-25 @ 8d9461e0, folded (35 corrections) · non-League squads + 1891 census; validate_staging 0 errors. CLAIM R-29 `ws/R-R-29`.
+- 2026-12-01 · MERGE · R-28 @ c720b3ea, folded (62 corrections) · Hungary, Chile, South Africa, Canada, USA; validate_staging 0 errors. CLAIM R-31 `ws/R-R-31` 1892-93 squads.

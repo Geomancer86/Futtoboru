@@ -24,3 +24,13 @@ Sources: English Wikipedia (Budapesti TC, Műegyetemi AFC, Ferencvárosi TC, MTK
 1. Chile and Argentina-style depth: Memoria Chilena PDFs (MC0006531, MC0003155) for the 1895 six clubs and the first championship; Santiago clubs 1900-05.
 2. USA: American Cup 1891-1899 dates and line-ups (Wikipedia season pages 1884-85 to 1887-88 exist), Fall River/Pawtucket grounds, New England League 1891.
 3. Hungary 1901-1903 line-ups, Magyar Úszó Egylet and Budapesti SC origins, Géza Jász; Canada: WFA Challenge Cup winners and the 1891 tour (rsssf ontario-brit1891).
+
+## Fold (R-28, 2026-12-01)
+- `incoming/R-28/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 30 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 62 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

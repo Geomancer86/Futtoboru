@@ -3640,9 +3640,9 @@
     "id": "press-1885-canada-usa-first-match",
     "kind": "authority",
     "authority": "press",
-    "announced": "1885-01-01",
-    "effective": "1885-01-01",
-    "dateCertainty": "year",
+    "announced": "1885-11-28",
+    "effective": "1885-11-28",
+    "dateCertainty": "day",
     "scope": {
       "countries": [
         "canada",
@@ -3656,7 +3656,8 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Soccer_in_Canada"
+      "https://en.wikipedia.org/wiki/Soccer_in_Canada",
+      "https://rsssf.org/tablesw/wfa-afa.html"
     ],
     "notes": "Western FA teams played in New Jersey against American Football Association teams; Canada won the first unofficial international 1-0; the US won the return 3-2 in 1886."
   },
@@ -5264,5 +5265,709 @@
       "https://en.wikipedia.org/wiki/History_of_Liverpool_F.C._(1892%E2%80%931959)"
     ],
     "notes": "Liverpool, Lancashire League champions in their first season, were admitted to the Second Division for 1893-94 after Accrington and Bootle resigned; their first League match was a 2-0 win over Middlesbrough Ironopolis on 2 September 1893 (Malcolm McVean scored the first League goal). The meeting day is not given (month only)."
+  },
+  {
+    "id": "press-1885-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1885-02-24",
+    "effective": "1885-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1885-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesu/usa1885.html",
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Clark ONT beat New York FBC 2-1 on 24 Feb 1885; after New York protested that not all Clark players were members, the AFA ordered a replay, won 1-0 on 26 Apr. Six teams played the first American Cup."
+  },
+  {
+    "id": "press-1886-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1886-04-04",
+    "effective": "1886-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1886-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesu/usa1886.html",
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Clark ONT beat Kearny Rangers 3-1 on 4 Apr 1886 (seven teams)."
+  },
+  {
+    "id": "press-1887-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1887-04-09",
+    "effective": "1887-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1887-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesu/usa1887.html",
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Clark ONT beat Kearny Rangers 3-2 on 9 Apr 1887 (nine teams), a third straight cup (the year of the date is inferred from the season)."
+  },
+  {
+    "id": "press-1888-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1888-04-14",
+    "effective": "1888-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesu/usa1888.html",
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Fall River Rovers beat Alma of Newark 5-1 on 14 Apr 1888 (15 teams, the first winners from Massachusetts)."
+  },
+  {
+    "id": "press-1889-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-04-13",
+    "effective": "1889-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesu/usa1889.html",
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Fall River Rovers beat Newark Caledonians 4-0 on 13 Apr 1889 (15 teams)."
+  },
+  {
+    "id": "press-1890-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-04-05",
+    "effective": "1890-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesu/usa1890.html",
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Fall River Olympics beat Kearny Rovers 4-3 on 5 Apr 1890 (13 teams)."
+  },
+  {
+    "id": "press-1891-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Fall River East Ends won the American Cup final against Brooklyn Longfellows, 3-1 (Wikipedia table; the date of the final is not given, the season's year is used). The cup was suspended 1899-1906."
+  },
+  {
+    "id": "press-1892-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Fall River East Ends won the American Cup final against New York Thistle, 5-2 (Wikipedia table; the date of the final is not given, the season's year is used). The cup was suspended 1899-1906."
+  },
+  {
+    "id": "press-1893-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Pawtucket Free Wanderers won the American Cup final against New York Thistle, 3-1 (Wikipedia table; the date of the final is not given, the season's year is used). The cup was suspended 1899-1906."
+  },
+  {
+    "id": "press-1894-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Fall River Olympics won the American Cup final against Paterson True Blues, 4-1 (Wikipedia table; the date of the final is not given, the season's year is used). The cup was suspended 1899-1906."
+  },
+  {
+    "id": "press-1895-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Newark Caledonians won the American Cup final against Pawtucket Free Wanderers, 4-0 (Wikipedia table; the date of the final is not given, the season's year is used). The cup was suspended 1899-1906."
+  },
+  {
+    "id": "press-1896-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Paterson True Blues won the American Cup final against Fall River Olympics, 7-2 (Wikipedia table; the date of the final is not given, the season's year is used). The cup was suspended 1899-1906."
+  },
+  {
+    "id": "press-1897-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Philadelphia Manz won the American Cup final against Paterson True Blues, 5-2 and 2-2 (Wikipedia table; the date of the final is not given, the season's year is used). The cup was suspended 1899-1906."
+  },
+  {
+    "id": "press-1898-american-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-american-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Cup"
+    ],
+    "notes": "Arlington AA won the American Cup final against Kearny AC, 4-2 (Wikipedia table; the date of the final is not given, the season's year is used). The cup was suspended 1899-1906."
+  },
+  {
+    "id": "press-1883-clark-ont-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1883-11-15",
+    "effective": "1883-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1883-clark-ont-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clark_O.N.T."
+    ],
+    "notes": "About 150 employees of the Clark Thread Company met and formed Clark O.N.T. ('Our New Thread'), who would win the first three American Cups."
+  },
+  {
+    "id": "press-1885-western-fa-in-new-jersey",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1885-11-26",
+    "effective": "1885-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1885-western-fa-in-new-jersey",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesw/wfa-afa.html"
+    ],
+    "notes": "The Western FA of Ontario toured New Jersey from 26 Nov 1885: it beat Our New Thread 5-1, then the American FA 1-0 on 28 Nov at East Newark (the first Canada-USA match), beat Alma 3-1 and met Our New Thread in the Newark roller rink (indoor)."
+  },
+  {
+    "id": "press-1886-american-fa-beats-western-fa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1886-11-25",
+    "effective": "1886-11-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1886-american-fa-beats-western-fa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesw/wfa-afa.html"
+    ],
+    "notes": "The American FA beat the Western FA 3-2 at East Newark on 25 Nov 1886; New Jersey beat them 2-1 two days later."
+  },
+  {
+    "id": "press-1888-canadian-tour-of-britain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1888-09-01",
+    "effective": "1888-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "scotland",
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1888-canadian-tour-of-britain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888_Great_Britain_Tour"
+    ],
+    "notes": "A Western FA team under Dr Walter Thomson toured the British Isles from 1 Sep to 31 Oct 1888: 23 matches, 9 wins, 5 draws, 9 losses. Organised by David Forsyth, WFA secretary-treasurer 1880-1905."
+  },
+  {
+    "id": "press-1880-western-fa-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1880-06-30",
+    "effective": "1880-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1880-western-fa-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_Football_Association"
+    ],
+    "notes": "The Western Football Association of Ontario was founded on 30 June 1880 (another source says January); headquarters Berlin (Kitchener); first president J. W. Connor, secretary-treasurer David Forsyth. Its challenge cup began 1880."
+  },
+  {
+    "id": "press-1897-btc-football-section",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-21",
+    "effective": "1897-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-btc-football-section",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Budapesti_TC"
+    ],
+    "notes": "Budapesti TC opened its football section on 21 Jan 1897, the first official football club in Hungary."
+  },
+  {
+    "id": "press-1897-muegyetemi-football-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-11-01",
+    "effective": "1897-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-muegyetemi-football-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/M%C5%B1egyetemi_AFC"
+    ],
+    "notes": "Technical University students Alfréd Hajós and Ferenc Gillemot founded Műegyetemi Football Csapat, now the oldest active Hungarian club."
+  },
+  {
+    "id": "press-1898-first-hungarian-club-match",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-02-06",
+    "effective": "1898-02-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-first-hungarian-club-match",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/M%C5%B1egyetemi_AFC"
+    ],
+    "notes": "Műegyetemi FC beat Budapesti TC 5-0 in the first match between Hungarian clubs."
+  },
+  {
+    "id": "press-1901-hungarian-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-19",
+    "effective": "1901-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-hungarian-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation",
+      "https://en.wikipedia.org/wiki/Football_in_Hungary"
+    ],
+    "notes": "The Hungarian Football Federation (MLSZ) was founded on 19 Jan 1901 (13 clubs per the Football in Hungary page); first president Géza Jász of Magyar FC."
+  },
+  {
+    "id": "press-1901-first-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-first-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "The first Hungarian championship was a Budapest-only league of five clubs, eight matches each: BTC 16 points (8 wins, 37-5), MUE 10, FTC 7, Műegyetem 5 (withdrew after four matches), Budapesti SC 2. FTC's first official match was 21 Apr 1901."
+  },
+  {
+    "id": "press-1889-valparaiso-first-matches",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-07-10",
+    "effective": "1889-07-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-valparaiso-first-matches",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.memoriachilena.gob.cl/602/w3-article-127780.html"
+    ],
+    "notes": "A match of Valparaíso FC at the Valparaíso Sporting Club ground on 10 Jul 1889 is considered one of the first organised football games in Chile."
+  },
+  {
+    "id": "press-1892-santiago-wanderers-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-08-15",
+    "effective": "1892-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-santiago-wanderers-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago_Wanderers"
+    ],
+    "notes": "Santiago Wanderers was founded on 15 Aug 1892 in Valparaíso."
+  },
+  {
+    "id": "press-1895-football-association-of-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-06-19",
+    "effective": "1895-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-football-association-of-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://inside.fifa.com/es/news/la-federacion-de-chile-celebra-sus-125-anos-de-vida",
+      "https://www.memoriachilena.gob.cl/602/w3-article-94074.html"
+    ],
+    "notes": "The Football Association of Chile was founded on 19 Jun 1895 at the Café Pacífico, Valparaíso, with six clubs (Valparaíso, Mackay and Sutherland, Chilean, Victoria Rangers, National, Valparaíso Wanderers)."
+  },
+  {
+    "id": "press-1882-natal-fa-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1882-01-01",
+    "effective": "1882-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1882-natal-fa-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://sahistory.org.za/article/football-south-africa-timeline-1862-2012"
+    ],
+    "notes": "The whites-only Natal Football Association was founded, the first body of its kind in South Africa."
+  },
+  {
+    "id": "press-1892-south-african-fa-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-south-african-fa-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://sahistory.org.za/article/football-south-africa-timeline-1862-2012",
+      "https://en.wikipedia.org/wiki/Football_in_South_Africa"
+    ],
+    "notes": "The whites-only South African Football Association (later FASA) was formed; it affiliated to the English FA in 1895. (The Currie Cup is a rugby competition, not football.)"
+  },
+  {
+    "id": "press-1897-corinthians-tour-south-africa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-corinthians-tour-south-africa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://sahistory.org.za/article/football-south-africa-timeline-1862-2012"
+    ],
+    "notes": "The English amateur side Corinthians toured South Africa (again in 1903 and 1906)."
   }
 ]
