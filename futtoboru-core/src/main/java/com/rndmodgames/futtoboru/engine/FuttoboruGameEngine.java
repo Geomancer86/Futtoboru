@@ -720,7 +720,7 @@ public class FuttoboruGameEngine {
         //
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "ADVANCING THE SIMULATION");
         // MATCH-02: a match left at the interval is recorded on its standing order before the day moves on
-        settleInterval();
+        step("matches.settleInterval", this::settleInterval);
         
         // Get Current Day
         LocalDateTime current = gameInstance.getCurrentGame().getGameDate();
@@ -815,7 +815,7 @@ public class FuttoboruGameEngine {
 
         // G-04: a new month's money starts from nothing (the Finances screen's "this month"; it never reset)
         if (newDate.getDayOfMonth() == 1) {
-            resetMonthTotals();
+            step("money.monthReset", this::resetMonthTotals);
         }
 
         // G-04: engagements (retained list from 16 April, answers the next day, the 1 May rollover for every club)
@@ -852,8 +852,8 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
 
         // MOR-02: Mondays, a man long low in spirits asks for his release or says he will go home; men come back
-        com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(), newDate,
-                Futtoboru.randomOf(gameInstance), messageManager);
+        step("unrest", () -> com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(),
+                newDate, Futtoboru.randomOf(gameInstance), messageManager));
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
@@ -942,7 +942,10 @@ public class FuttoboruGameEngine {
         Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "continueGame() completed. New date: " + gameInstance.getCurrentGame().getGameDate());
     }
 
-    /** PT1-13: told the cost of each step of a day (tests and tools); null in the game, so nothing is measured. */
+    /**
+     * PT1-13: told the cost of each step of a day (tests and tools); null in the game, so nothing is measured.
+     * ORD-01: the step names, in order, are the contract in {@code src/test/resources/day_order.txt} (DayOrderTest).
+     */
     private java.util.function.ObjLongConsumer<String> stepClock;
 
     /** PT1-13: {@code clock} gets each step's name and its cost in nanoseconds; null to stop measuring. */

@@ -31,15 +31,19 @@ screens the current `SaveGame` (`getGame()`), `database()` (`DatabaseLoader`), `
 
 ## The day loop: `engine/FuttoboruGameEngine.continueGame()`
 `nextAction()` decides the Continue button (draw message, match preview, continue). One `continueGame()` is one day:
-1. `MessageManager.deliverScheduledMessages(today)`; stop if a mandatory draw letter is unread.
-2. `simulateMatchesForDate(today)`: every match of the day through `MatchResultRecorder.play`.
-3. Date + 1 day, then in order: `EraEventScheduler.announce`, `InjuryManager.recoverDaily`, `ScriptsManager.checkGameScripts`,
-   `AuthorityManager.checkCompetitionsSchedule`, `CommitteeManager.daily`, `JobManager.updateJobOpenings`,
-   month reset (1st), `ContractManager.afterDay`, `Recruitment.afterDay`, `CandidateSources.daily` (R-05), `Signings.daily` (R-07),
-   `deliverScheduledMessages(newDate)`.
-4. Daily attributes, weekly snapshots, weekly expenses; `FriendlyArranger.arrangeAiFriendlies`; per club
-   `CompetitionScheduler` proposed/scheduled matches; `Autosave.afterDay`; `MainMenuManager.updateDynamicComponents()` (null in tests).
-Add a daily system as a static `X.daily/afterDay(game, date, random)` call at the right place here, not inside a screen.
+`startDay()`, `matches.compute` (ECS only, may run on a worker), `finishDay()`. Each part is a named `step("...")`;
+the order is pinned in [day_order.txt](../futtoboru-core/src/test/resources/day_order.txt) (`DayOrderTest`, ORD-01).
+1. `startDay` (today): `settleInterval` (a match left at the half), `deliverScheduledMessages(today)`; stop if a
+   mandatory draw letter is unread; `matches.simulate` collects the day's matches (the instant engine plays them here).
+2. `finishDay`: `matches.apply` (`MatchResultRecorder`), then date + 1 and, on the new date: era announce, injuries,
+   scripts, authority schedule, committee, preseason, job openings, month reset (1st), contracts, recruitment,
+   candidate sources, signings, training, trainer hiring, spirits, words (+ `words.ai`), `motions.ai`, discipline,
+   unrest, `deliverScheduledMessages(newDate)`, weekly paper, reply marks.
+3. Daily attributes, weekly snapshots, weekly expenses; `friendlies.ai`, `gate.ai`; per club `CompetitionScheduler`
+   proposed/scheduled matches; `Autosave.afterDay`; `MainMenuManager.updateDynamicComponents()` (null in tests).
+Every step runs every club, the AI clubs and the player's alike; weekly/monthly systems run daily and check the date.
+Add a daily system as a static `X.daily/afterDay(game, date, random)` call wrapped in `step("name", ...)` at the right
+place here (and its line in `day_order.txt`), not inside a screen.
 
 ## Match path today
 `MatchSimulator` (`engine/simulation`): `TeamSheets.kickOff` freezes both sheets (G-01), the `MatchEngine` from
