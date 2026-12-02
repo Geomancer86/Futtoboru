@@ -1,0 +1,132 @@
+[
+  {
+    "id": "cagliari-calcio",
+    "name": "Cagliari",
+    "fullName": "Cagliari Calcio",
+    "founded": 1920,
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cagliari_Calcio",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded 30 May 1920 as Cagliari Football Club (US Cagliari from 1935); nicknames Gli Isolani, Casteddu, Rossoblu; first Serie C title 1951-52; promoted to Serie A in 1964 (seventh with 34 points in the first season); won its only Scudetto in 1969-70 with 11 goals conceded, the fewest in any major European league to that point, Gigi Riva top scorer with 21. Played at the Stadio Amsicora until 1970, then the Sant'Elia (no opening date on the page). The page names no founders. Supplied six men to the Italy squad (Albertosi, Cera, Niccolai, Riva, Domenghini, Gori) to the 1970 World Cup squads."
+  },
+  {
+    "id": "cruz-azul",
+    "name": "Cruz Azul",
+    "fullName": "Club de Futbol Cruz Azul",
+    "founded": 1927,
+    "country": "mexico",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cruz_Azul",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded 22 May 1927 in Jasso, Hidalgo, by workers of the Compania Manufacturera de Cemento Portland La Cruz Azul (later the Cooperativa La Cruz Azul), as Club Deportivo, Social y Cultural Cruz Azul; won the Segunda Division and promotion on 19 January 1964 (7-1 v Zamora), first top-flight match 6 June 1964 (4-1 loss at Monterrey); league titles 1968-69 and 1970. Home at the Estadio 10 de Diciembre in Jasso 1964-71, then the Estadio Azteca from 1971. Supplied five men to the Mexico squad to the 1970 World Cup squads."
+  },
+  {
+    "id": "dinamo-bucuresti",
+    "name": "Dinamo București",
+    "fullName": "SC Dinamo 1948 SA",
+    "founded": 1948,
+    "country": "romania",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dinamo_Bucure%C8%99ti",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded 14 May 1948 in Bucharest as the sports club of the Ministry of Internal Affairs (merger of Unirea Tricolor MAI and Ciocanul Bucuresti; the page names Minister Teohari Georgescu and the brothers Alexandru and Turi Vogl as founders); first championship 1955 under coach Angelo Niculescu, European Cup debut 1956 (first Romanian club); champions 1961-62 to 1964-65 per the honours list. Stadionul Dinamo from its inauguration in 1951. Supplied six men to the Romania squad to the 1970 World Cup squads."
+  },
+  {
+    "id": "spartak-trnava",
+    "name": "Spartak Trnava",
+    "fullName": "FC Spartak Trnava",
+    "founded": 1923,
+    "country": "slovakia",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Spartak_Trnava",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded 30 May 1923 in Trnava as TSS Trnava by the merger of Sk Cechie and CsSk; named Spartak in 1952 (the page's name list gives 1953 for DSO Spartak Trnava); Mitropa Cup winners 1966-67 (beat Ujpest); Czechoslovak champions 1967-68 and 1968-69; European Cup 1968-69 semi-final lost to Ajax 3-2 on aggregate; golden era from 1966-67 under coach Anton Malatinsky. Home ground the Anton Malatinsky Stadium (formerly Spartak Stadium, renamed 1998). Supplied four men to the Czechoslovakia squad to the 1970 World Cup squads."
+  },
+  {
+    "id": "sporting-cristal",
+    "name": "Sporting Cristal",
+    "fullName": "Club Sporting Cristal",
+    "founded": 1955,
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sporting_Cristal",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded 13 December 1955 in the Rimac district of Lima by the engineer Richard Bentin Mujica and his wife Esther Grande de Bentin, stockholders of the Backus and Johnston brewery, and named after its Cristal beer; Peruvian champions 1956, 1961, 1968 and 1970 (the 1968 title decided by a play-off against Juan Aurich, 2-1); Didi coached the club from 1962. Home ground the Estadio Alberto Gallardo (opened 9 June 1961 as the Estadio Fray Martin de Porres). Supplied seven men to the Peru squad to the 1970 World Cup squads."
+  },
+  {
+    "id": "club-brugge",
+    "name": "Club Brugge",
+    "fullName": "Club Brugge Koninklijke Voetbalvereniging",
+    "founded": 1891,
+    "country": "belgium",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Brugge_KV",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded 13 November 1891 as Brugsche FC (origins in 1890) by students of the Catholic school Broeders Xaverianen and the Koninklijk Atheneum; founding member of the UBSSA in 1895; Football Club Brugeois from 1897; first Belgian title 1919-20 (Royal FC Brugeois from 1920); relegated 1927-28, back in the first division 1958-59; first Belgian Cup 1967-68 (beat Beerschot on penalties after 1-1); took the name Club Brugge in 1972. Played at De Klokke (Albert Dyserynckstadion) from 1911. Supplied three men to the Belgium squad and two to the Sweden squad to the 1970 World Cup squads."
+  },
+  {
+    "id": "borussia-monchengladbach",
+    "name": "Borussia Mönchengladbach",
+    "fullName": "Borussia Verein für Leibesübungen 1900 e.V. Mönchengladbach",
+    "founded": 1900,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded 1 August 1900 as Fussball Club Borussia 1900 in the pub Zum Jagerhof by thirteen young men who had left TC Germania Gladbach (informal start 17 November 1899); promoted to the Bundesliga in 1965 after winning the 1964-65 Regionalliga West; champions of the 1969-70 Bundesliga (confirmed 30 April 1970 after a home win over Hamburger SV); coach Hennes Weisweiler 1964-75; Bokelbergstadion from 1919. Supplied three men to the West Germany squad to the 1970 World Cup squads."
+  },
+  {
+    "id": "fas-santa-ana",
+    "name": "FAS",
+    "fullName": "Club Deportivo Futbolistas Asociados Santanecos",
+    "founded": 1947,
+    "country": "el-salvador",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._FAS",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded 16 February 1947 in Santa Ana, El Salvador; league titles 1951-52, 1953-54, 1957-58 (the page's text says 1958-59), 1961-62 and 1962; lost the finals of 1965, 1968 and 1969; home at the Estadio Oscar Quiteno (opened January 1963, 17,500) from 1963. Supplied six men to the El Salvador squad to the 1970 World Cup squads."
+  },
+  {
+    "id": "atletico-marte",
+    "name": "Atlético Marte",
+    "fullName": "Club Deportivo Atlético Marte",
+    "founded": 1950,
+    "country": "el-salvador",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Marte",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded in San Salvador in 1950 (infobox 22 April, history section 2 June) after the dissolution of Espana FC, first playing as Alacranes F.C.; Primera Division titles 1955, 1956, 1957, 1969 and 1970; home at the Flor Blanca from 1950 until the end of 2001. Supplied six men to the El Salvador squad to the 1970 World Cup squads."
+  },
+  {
+    "id": "far-rabat",
+    "name": "AS FAR",
+    "fullName": "Association Sportive des Forces Armées Royales",
+    "founded": 1958,
+    "country": "morocco",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AS_FAR",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: founded 1 September 1958 in Rabat (Royal Armed Forces Sports Association); second division 1958-59, Throne Cup 1959, top flight from 1959-60; Botola titles 1961, 1962, 1963, 1964, 1967, 1968 and 1970; African Cup of Champions Clubs semi-finals 1968; home ground the Prince Moulay Abdellah Stadium (69,500). Supplied six men to the Morocco squad to the 1970 World Cup squads."
+  }
+]

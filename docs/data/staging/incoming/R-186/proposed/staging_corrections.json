@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "person",
+    "id": "carlos-alberto-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1944-07-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: the 1970 World Cup squads page prints Carlos Alberto (Brazil captain, Santos) born 17 July 1944; the 1865 placeholder was staged from the 1965 Taca Brasil final XI of Santos (R-177), same name and club, so the squad uses this id (unsure pair, flagged in RESEARCH_R_186.md)."
+  },
+  {
+    "kind": "person",
+    "id": "enrique-borja-1945",
+    "field": "notes",
+    "old": "R-179: 1966 World Cup squad of Mexico (shirt 20), club as printed 'Pumas UNAM'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "new": "R-179: 1966 World Cup squad of Mexico (shirt 20), club as printed 'Pumas UNAM'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. R-186: the 1970 World Cup squads page prints his birth as 30 December 1945 (1966 page: 20 December 1945); staged birth kept; also in the 1970 squad (shirt 9) and the XIs v Soviet Union-El Salvador group matches.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: appends the birth-date discrepancy of the 1970 squads page."
+  },
+  {
+    "kind": "person",
+    "id": "isidoro-diaz-1940",
+    "field": "notes",
+    "old": "R-173: 1962 World Cup squad of Mexico (shirt 11), club as printed Guadalajara; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "new": "R-173: 1962 World Cup squad of Mexico (shirt 11), club as printed Guadalajara; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. R-186: the 1970 World Cup squads page prints Isidoro Díaz (Mexico, León, shirt 16) born 14 March 1938 (1962 page: 14 March 1940); staged birth kept; same man (same national side).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: appends the birth-date discrepancy of the 1970 squads page."
+  },
+  {
+    "kind": "person",
+    "id": "pedro-pablo-leon-1943",
+    "field": "notes",
+    "old": "R-177: 1963 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "new": "R-177: 1963 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. R-186: the 1970 World Cup squads page prints Pedro Pablo León (Peru, Alianza Lima, shirt 9) born 26 March 1943 (1963 page: 29 June 1943); staged birth kept; same man (same national side).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: appends the birth-date discrepancy of the 1970 squads page."
+  }
+]
