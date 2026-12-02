@@ -308263,23 +308263,6 @@
     "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1978-02-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
   },
   {
-    "id": "ever-banega-1865",
-    "firstName": "Éver",
-    "lastName": "Banega",
-    "born": "1988-06-29",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
-      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Éver_Banega",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Éver_Banega"
-    ],
-    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1988-06-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
-  },
-  {
     "id": "pablo-migliore-1865",
     "firstName": "Pablo",
     "lastName": "Migliore",
@@ -311449,5 +311432,633 @@
       "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica"
     ],
     "notes": "R-265: in the XI or bench printed for 20070715-copa-america-2007-final-brazil-v-argentina (club Brazil as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "ezequiel-garay-1986",
+    "firstName": "Ezequiel",
+    "lastName": "Garay",
+    "born": "1986-10-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 2, DF; club Real Madrid as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "fabian-monzon-1987",
+    "firstName": "Fabian",
+    "lastName": "Monzon",
+    "born": "1987-04-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 3, DF; club Boca Juniors as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "fernando-gago-1986",
+    "firstName": "Fernando",
+    "lastName": "Gago",
+    "born": "1986-04-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 5, MF; club Real Madrid as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "federico-fazio-1987",
+    "firstName": "Federico",
+    "lastName": "Fazio",
+    "born": "1987-03-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 6, DF; club Sevilla as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "jose-sosa-1985",
+    "firstName": "Jose",
+    "lastName": "Sosa",
+    "born": "1985-06-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 7, MF; club Bayern Munich as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "ever-banega-1988",
+    "firstName": "Ever",
+    "lastName": "Banega",
+    "born": "1988-06-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Éver_Banega"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 8, MF; club Valencia as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page). Merged duplicate ever-banega-1865. R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1988-06-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "ezequiel-lavezzi-1985",
+    "firstName": "Ezequiel",
+    "lastName": "Lavezzi",
+    "born": "1985-05-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 9, FW; club Napoli as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "angel-di-maria-1988",
+    "firstName": "Angel",
+    "lastName": "Di Maria",
+    "born": "1988-02-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 11, MF; club Benfica as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "nicolas-pareja-1984",
+    "firstName": "Nicolas",
+    "lastName": "Pareja",
+    "born": "1984-01-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 12, DF; club Anderlecht as printed; over-aged); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "lautaro-acosta-1988",
+    "firstName": "Lautaro",
+    "lastName": "Acosta",
+    "born": "1988-03-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 13, FW; club Sevilla as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "diego-buonanotte-1988",
+    "firstName": "Diego",
+    "lastName": "Buonanotte",
+    "born": "1988-04-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 17, FW; club River Plate as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "sergio-romero-1987",
+    "firstName": "Sergio",
+    "lastName": "Romero",
+    "born": "1987-02-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 18, GK; club AZ as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "nicolas-navarro-1985",
+    "firstName": "Nicolas",
+    "lastName": "Navarro",
+    "born": "1985-03-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Argentina (shirt 22, GK; club Napoli as printed; replaced the injured Ustari); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "ambruse-vanzekin-1986",
+    "firstName": "Ambruse",
+    "lastName": "Vanzekin",
+    "born": "1986-07-14",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 1, GK; club Akwa United as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "chibuzor-okonkwo-1988",
+    "firstName": "Chibuzor",
+    "lastName": "Okonkwo",
+    "born": "1988-12-16",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 2, DF; club Bayelsa United as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "onyekachi-apam-1986",
+    "firstName": "Onyekachi",
+    "lastName": "Apam",
+    "born": "1986-12-30",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 4, DF; club Nice as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "dele-adeleye-1988",
+    "firstName": "Dele",
+    "lastName": "Adeleye",
+    "born": "1988-12-25",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 5, DF; club Sparta Rotterdam as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "monday-james-1986",
+    "firstName": "Monday",
+    "lastName": "James",
+    "born": "1986-10-19",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 6, DF; club Bayelsa United as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "chinedu-obasi-1986",
+    "firstName": "Chinedu",
+    "lastName": "Obasi",
+    "born": "1986-06-01",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 7, FW; club TSG 1899 Hoffenheim as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "sani-kaita-1986",
+    "firstName": "Sani",
+    "lastName": "Kaita",
+    "born": "1986-05-02",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 8, MF; club Sparta Rotterdam as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "victor-obinna-1987",
+    "firstName": "Victor",
+    "lastName": "Obinna",
+    "born": "1987-03-25",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 9, FW; club Chievo as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "promise-isaac-1987",
+    "firstName": "Promise",
+    "lastName": "Isaac",
+    "born": "1987-12-02",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 10, FW; club Trabzonspor as printed; captain); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "solomon-okoronkwo-1987",
+    "firstName": "Solomon",
+    "lastName": "Okoronkwo",
+    "born": "1987-03-02",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 11, FW; club Hertha BSC as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "oluwafemi-ajilore-1985",
+    "firstName": "Oluwafemi",
+    "lastName": "Ajilore",
+    "born": "1985-01-18",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 12, MF; club Groningen as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "olubayo-adefemi-1985",
+    "firstName": "Olubayo",
+    "lastName": "Adefemi",
+    "born": "1985-08-13",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 13, DF; club Hapoel Bnei Lod as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "peter-odemwingie-1981",
+    "firstName": "Peter",
+    "lastName": "Odemwingie",
+    "born": "1981-07-15",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 14, FW; club Lokomotiv Moscow as printed; over-aged); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "efe-ambrose-1988",
+    "firstName": "Efe",
+    "lastName": "Ambrose",
+    "born": "1988-10-18",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 15, DF; club Kaduna United as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "victor-anichebe-1988",
+    "firstName": "Victor",
+    "lastName": "Anichebe",
+    "born": "1988-04-23",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 16, FW; club Everton as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "emmanuel-ekpo-1987",
+    "firstName": "Emmanuel",
+    "lastName": "Ekpo",
+    "born": "1987-12-20",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 17, MF; club Columbus Crew as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "ikechukwu-ezenwa-1988",
+    "firstName": "Ikechukwu",
+    "lastName": "Ezenwa",
+    "born": "1988-10-16",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 18, GK; club Ocean Boys as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "oladapo-olufemi-1988",
+    "firstName": "Oladapo",
+    "lastName": "Olufemi",
+    "born": "1988-05-11",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 19, MF; club Boavista as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "nick-rimando-1979",
+    "firstName": "Nick",
+    "lastName": "Rimando",
+    "born": "1979-06-17",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nick_Rimando",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-06-17, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "jamison-olave-1981",
+    "firstName": "Jámison",
+    "lastName": "Olave",
+    "born": "1981-04-21",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/J%C3%A1mison_Olave",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-04-21, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "nat-borchers-1981",
+    "firstName": "Nat",
+    "lastName": "Borchers",
+    "born": "1981-04-13",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nat_Borchers",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-04-13, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "kyle-beckerman-1982",
+    "firstName": "Kyle",
+    "lastName": "Beckerman",
+    "born": "1982-04-23",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Kyle_Beckerman",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-04-23, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "robbie-findley-1985",
+    "firstName": "Robbie",
+    "lastName": "Findley",
+    "born": "1985-08-04",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Robbie_Findley",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-08-04, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "javier-morales-1980",
+    "firstName": "Javier",
+    "lastName": "Morales",
+    "born": "1980-01-10",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Javier_Morales",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-01-10, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "edson-buddle-1981",
+    "firstName": "Edson",
+    "lastName": "Buddle",
+    "born": "1981-05-21",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Edson_Buddle",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-05-21, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "chris-wingert-1982",
+    "firstName": "Chris",
+    "lastName": "Wingert",
+    "born": "1982-06-16",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Chris_Wingert",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-06-16, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "robbie-russell-1979",
+    "firstName": "Robbie",
+    "lastName": "Russell",
+    "born": "1979-07-16",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Robbie_Russell",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-07-16, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "will-johnson-1987",
+    "firstName": "Will",
+    "lastName": "Johnson",
+    "born": "1987-01-21",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Will_Johnson",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-01-21, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "yura-movsisyan-1987",
+    "firstName": "Yura",
+    "lastName": "Movsisyan",
+    "born": "1987-08-02",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Yura_Movsisyan",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-08-02, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "ned-grabavoy-1983",
+    "firstName": "Ned",
+    "lastName": "Grabavoy",
+    "born": "1983-07-01",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ned_Grabavoy",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-07-01, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "fabian-espindola-1985",
+    "firstName": "Fabián",
+    "lastName": "Espíndola",
+    "born": "1985-05-04",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fabi%C3%A1n_Esp%C3%ADndola",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-05-04, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "todd-dunivant-1980",
+    "firstName": "Todd",
+    "lastName": "Dunivant",
+    "born": "1980-12-26",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Todd_Dunivant",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-12-26, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "omar-gonzalez-1988",
+    "firstName": "Omar",
+    "lastName": "Gonzalez",
+    "born": "1988-10-11",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Omar_Gonzalez",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-10-11, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "sean-franklin-1985",
+    "firstName": "Sean",
+    "lastName": "Franklin",
+    "born": "1985-03-21",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sean_Franklin",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-03-21, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "mike-magee-1984",
+    "firstName": "Mike",
+    "lastName": "Magee",
+    "born": "1984-09-02",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mike_Magee",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-09-02, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+  },
+  {
+    "id": "chris-klein-1976",
+    "firstName": "Chris",
+    "lastName": "Klein",
+    "born": "1976-01-04",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Chris_Klein",
+      "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+    ],
+    "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1976-01-04, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
   }
 ]

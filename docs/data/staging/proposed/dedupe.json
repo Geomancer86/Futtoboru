@@ -8126,5 +8126,16 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1981-06-22 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "ever-banega-1988",
+    "drop": "ever-banega-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1988-06-29 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]
