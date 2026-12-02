@@ -26,3 +26,14 @@ Sources (English Wikipedia only, normal fetch): Copa del Rey, List of Copa del R
 1. Spanish-language sources for the Copa XIs (athletic-club.eus, rsssf Spain Cup 1903-1914 pages, Madrid FC history sites), if reachable without a bot check.
 2. Spain 1914-1929 (Copa 1915-1928, Olympic 1920, the 1920 Antwerp squad, the 1929 first La Liga).
 3. Catalan championship tables and Madrid/Basque regional championships; Sevilla, Recreativo and the Andalusian clubs.
+
+## Fold (R-78, 2026-12-01)
+- `incoming/R-78/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 46 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 27 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

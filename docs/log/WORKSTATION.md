@@ -320,3 +320,4 @@
 - 2026-12-01 · MERGE · R-77 @ 593ca478, folded (23 corrections) · Scotland 1900-14; validate 0 errors. CLAIM R-80 grounds 1895-1914. Queued R-83.
 - 2026-12-01 · NOTE · sitting 1 round 2 (90dcd712): 9 findings PT1-04..12 in docs/playtest/PLAYTEST_2026-12-01_sitting1.md. Fix lanes for PT1-04/05/06/07/08/11; design (Fable) for PT1-09/10 (RET-02) and PT1-07/12 (MD-01). Engine push asked by the producer: needs a decision (amends D41-3/D40-2).
 - 2026-12-01 · CLAIM · ws/PT1-nav, ws/PT1-flow, ws/PT1-help, ws/PT1-design.
+- 2026-12-01 · MERGE · R-78 @ 87dc320d, folded · Spain 1889-1914 (new country); validate 0 errors. CLAIM R-81 births 4. Queued R-84.

@@ -57627,5 +57627,338 @@
       "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
+  },
+  {
+    "id": "hans-gamper-1877",
+    "firstName": "Hans",
+    "lastName": "Gamper",
+    "knownAs": "Joan Gamper",
+    "born": "1877-11-22",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joan_Gamper"
+    ],
+    "notes": "Born Winterthur as Hans Max Gamper-Haessig; died Barcelona 30 July 1930. Co-founded FC Zürich (1896), moved to Barcelona in 1899, advertised on 22 October 1899 and founded FC Barcelona on 29 November 1899; first captain 1899-1903; president five times: 1908-09, 1910-13, 1917-19, 1921-23, 1924-25 (en page)."
+  },
+  {
+    "id": "rafael-moreno-aranzadi-1892",
+    "firstName": "Rafael",
+    "lastName": "Moreno Aranzadi",
+    "knownAs": "Pichichi",
+    "born": "1892-05-23",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pichichi_(footballer)"
+    ],
+    "notes": "Born Bilbao; died there 1 March 1922 (2 March in the page text: conflict). Athletic 1911-22 (83 goals in 89 games), scored the first goal at San Mamés on 21 August 1913, Copa 1914, 1915, 1916, 1921, Antwerp 1920 silver; nephew of Unamuno. The Pichichi Trophy is named for him."
+  },
+  {
+    "id": "walter-wild-1872",
+    "firstName": "Walter",
+    "lastName": "Wild",
+    "born": "1872-10-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Wild"
+    ],
+    "notes": "Died 16 December 1953. One of the founders of FC Barcelona and its first president (about 513 days, December 1899 to December 1900), found the first ground (Hotel Casanovas); later honorary president, moved to London. Birthplace and nationality not on the page; `spain` is residence."
+  },
+  {
+    "id": "juan-padros-1869",
+    "firstName": "Juan",
+    "lastName": "Padrós",
+    "born": "1869-12-01",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Padr%C3%B3s"
+    ],
+    "notes": "Born Barcelona; died Arenas de San Pedro 11 May 1932. Second official president of Madrid FC from 6 March 1902 to January 1904; ran a shop on Calle Alcalá with his brother Carlos."
+  },
+  {
+    "id": "carlos-padros-rubio-1870",
+    "firstName": "Carlos",
+    "lastName": "Padrós Rubió",
+    "born": "1870-11-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Padr%C3%B3s"
+    ],
+    "notes": "Born Barcelona; died Madrid 30 December 1950. Third president of Madrid FC, January 1904 to 1908, succeeding his brother Juan."
+  },
+  {
+    "id": "william-alexander-mackay-1865",
+    "firstName": "William Alexander",
+    "lastName": "Mackay",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreativo_de_Huelva"
+    ],
+    "notes": "Dr Mackay, main driving force of Huelva Recreation Club, president 1896-1924 apart from a break in 1903; built the Velódromo (1892). Nationality and birth not on the page: 1865 placeholder."
+  },
+  {
+    "id": "charles-wilson-adam-1865",
+    "firstName": "Charles Wilson",
+    "lastName": "Adam",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreativo_de_Huelva"
+    ],
+    "notes": "First president of Huelva Recreation Club (1889); helped build the Velódromo. 1865 placeholder."
+  },
+  {
+    "id": "gavin-speirs-1865",
+    "firstName": "Gavin",
+    "lastName": "Speirs",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreativo_de_Huelva"
+    ],
+    "notes": "Vice-president at the founding of Huelva Recreation Club, 1889. 1865 placeholder."
+  },
+  {
+    "id": "edward-palin-1865",
+    "firstName": "Edward",
+    "lastName": "Palin",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Recreativo_de_Huelva"
+    ],
+    "notes": "Secretary at the founding of Huelva Recreation Club, 1889. 1865 placeholder."
+  },
+  {
+    "id": "edward-farquharson-johnston-1865",
+    "firstName": "Edward Farquharson",
+    "lastName": "Johnston",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sevilla_FC"
+    ],
+    "notes": "Scot, first president of Sevilla Foot-ball Club in 1890. 1865 placeholder."
+  },
+  {
+    "id": "hugh-maccoll-1865",
+    "firstName": "Hugh",
+    "lastName": "MacColl",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sevilla_FC"
+    ],
+    "notes": "First captain of Sevilla, 1890. Nationality not on the page. 1865 placeholder."
+  },
+  {
+    "id": "isaias-white-1865",
+    "firstName": "Isaias",
+    "lastName": "White",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sevilla_FC"
+    ],
+    "notes": "Isaias White Jr., first secretary of Sevilla; his house at Calle Bailén 41 was the first home. 1865 placeholder."
+  },
+  {
+    "id": "jose-luis-gallegos-arnosa-1865",
+    "firstName": "José Luis",
+    "lastName": "Gallegos Arnosa",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sevilla_FC"
+    ],
+    "notes": "President of Sevilla when the statutes were registered on 14 October 1905. 1865 placeholder."
+  },
+  {
+    "id": "juan-astorquia-1865",
+    "firstName": "Juan",
+    "lastName": "Astorquia",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+    ],
+    "notes": "Founder of Athletic (18 July 1898 at Lamiako), captain, president 1902-03. 1865 placeholder."
+  },
+  {
+    "id": "luis-marquez-1865",
+    "firstName": "Luis",
+    "lastName": "Márquez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+    ],
+    "notes": "First president of Athletic Club (1901). 1865 placeholder."
+  },
+  {
+    "id": "alfred-mills-1865",
+    "firstName": "Alfred",
+    "lastName": "Mills",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+    ],
+    "notes": "Only foreign-born founder of Athletic, vice-captain in 1901; nationality not stated on the page (`england` assumed from the name: unsure). 1865 placeholder."
+  },
+  {
+    "id": "alejandro-de-la-sota-1865",
+    "firstName": "Alejandro",
+    "lastName": "de la Sota",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+      "https://en.wikipedia.org/wiki/1903_Copa_del_Rey"
+    ],
+    "notes": "Scored Athletic's third goal in the 1903 final (80'); former captain and from 1911 seventh president of the club. 1865 placeholder."
+  },
+  {
+    "id": "julian-palacios-1865",
+    "firstName": "Julián",
+    "lastName": "Palacios",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+    ],
+    "notes": "Recognised as the first president of Madrid FC (1902). 1865 placeholder."
+  },
+  {
+    "id": "adolfo-melendez-1865",
+    "firstName": "Adolfo",
+    "lastName": "Meléndez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+    ],
+    "notes": "Madrid FC president from 1908; signed the federation founding agreement on 4 January 1909. 1865 placeholder."
+  },
+  {
+    "id": "angel-rodriguez-ruiz-1865",
+    "firstName": "Ángel",
+    "lastName": "Rodríguez Ruiz",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RCD_Espanyol"
+    ],
+    "notes": "University of Barcelona engineering student who founded the Sociedad Española de Football on 28 October 1900. 1865 placeholder."
+  },
+  {
+    "id": "ricardo-ruiz-ferry-1865",
+    "firstName": "Ricardo",
+    "lastName": "Ruiz Ferry",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Spanish_Football_Federation"
+    ],
+    "notes": "President of the FECF from late May 1913, who saw it merged into the RFEF. 1865 placeholder."
+  },
+  {
+    "id": "francisco-garcia-1865",
+    "firstName": "Francisco",
+    "lastName": "García",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Spanish_Football_Federation"
+    ],
+    "notes": "RFEF president 1913-16 (presidents table); also reported as Francisco García Molinas in January 1914 (unsure). 1865 placeholder."
+  },
+  {
+    "id": "carles-comamala-1865",
+    "firstName": "Carles",
+    "lastName": "Comamala",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Barcelona",
+      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey"
+    ],
+    "notes": "Barcelona forward of the first great side; top scorer (4) of the 1910 FECF Copa; won the 1910 crest contest. 1865 placeholder."
+  },
+  {
+    "id": "roma-forns-1865",
+    "firstName": "Romà",
+    "lastName": "Forns",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1913_Copa_del_Rey"
+    ],
+    "notes": "Barcelona player: scored in the 1910 FECF and 1913 UECF Copa games; refereed Español v Deportivo in 1910. 1865 placeholder."
+  },
+  {
+    "id": "manuel-prast-1865",
+    "firstName": "Manuel",
+    "lastName": "Prast",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1907_Copa_del_Rey"
+    ],
+    "notes": "Madrid FC forward: scored the winners of the 1905 (70') and 1907 (80') finals and in 1906; refereed the 1913 replay. 1865 placeholder."
+  },
+  {
+    "id": "antonio-neyra-1865",
+    "firstName": "Antonio",
+    "lastName": "Neyra",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1908_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1911_Copa_del_Rey"
+    ],
+    "notes": "Scored for Madrid FC in 1903 (40') and 1908 (41') and for Español in 1911 (70'). 1865 placeholder."
+  },
+  {
+    "id": "george-mcguinness-1865",
+    "firstName": "George",
+    "lastName": "McGuinness",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909_Copa_del_Rey",
+      "https://en.wikipedia.org/wiki/1910_Copa_del_Rey"
+    ],
+    "notes": "Scored the 1909 penalty (30') for Club Ciclista and both Vasconia goals v Madrid FC in 1910. Nationality not on the page. 1865 placeholder."
   }
 ]
