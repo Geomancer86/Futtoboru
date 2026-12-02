@@ -18,6 +18,8 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.graphics.Color;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 
@@ -141,6 +143,46 @@ class KitColoursTest {
         IndexActorSprites plain = new IndexActorSprites(INDEX, SEASON, "preston-north-end", "accrington");
         assertEquals(0xA82C28, Color.rgb888(Scoreboard.chipColour(plain.shirtColour(1))));
         assertEquals(UiTheme.color(Scoreboard.NO_KIT), Scoreboard.chipColour(-1));
+    }
+
+    @Test
+    void screenChipsAreTheShirtsNeverTheOutlineInk() {
+        java.time.LocalDate day = java.time.LocalDate.of(1888, 10, 1);
+        java.util.Set<Integer> seen = new java.util.HashSet<>();
+        int clubs = 0;
+        for (SpriteIndex.Sheet s : INDEX.sheets()) {
+            if (!"kit".equals(s.kind()) || s.scale() != 1 || !SEASON.equals(s.season())) {
+                continue;
+            }
+            Club club = new Club();
+            club.setDataId(s.club());
+            int rgb = Color.rgb888(MatchPreviewScreenTable.kitColour(club, day));
+            assertNotEquals(KitColours.OUTLINE, rgb, s.club());
+            assertEquals(s.colours().get(0), rgb, s.club() + ": the kit's main shirt colour");
+            seen.add(rgb);
+            clubs++;
+        }
+        assertTrue(clubs >= 12 && seen.size() > 5, clubs + " clubs, " + seen.size() + " chip colours");
+        // two sides meeting: the preview / result chips follow the clash rule, as the watch screen draws them
+        Club preston = new Club();
+        preston.setDataId("preston-north-end");
+        Club burnley = new Club();
+        burnley.setDataId("burnley");
+        Color[] chips = MatchPreviewScreenTable.kitColours(preston, burnley, day);
+        IndexActorSprites pitch = new IndexActorSprites(INDEX, SEASON, "preston-north-end", "burnley");
+        assertEquals(pitch.shirtColour(0), Color.rgb888(chips[0]));
+        assertEquals(pitch.shirtColour(1), Color.rgb888(chips[1]));
+        assertEquals(KitColours.NEUTRAL_DARK, Color.rgb888(chips[1]), "Burnley change against Preston's white");
+        // a later season with no kits yet is drawn in the default season's kits, chips too
+        assertEquals(0xA82C28, Color.rgb888(MatchPreviewScreenTable.kitColour(club("accrington"),
+                java.time.LocalDate.of(1895, 10, 1))));
+        assertEquals(UiTheme.color(Scoreboard.NO_KIT), MatchPreviewScreenTable.kitColour(new Club(), day));
+    }
+
+    private static Club club(String id) {
+        Club c = new Club();
+        c.setDataId(id);
+        return c;
     }
 
     @Test

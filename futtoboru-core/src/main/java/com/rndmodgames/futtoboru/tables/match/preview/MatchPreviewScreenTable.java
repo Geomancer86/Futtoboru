@@ -2,14 +2,10 @@ package com.rndmodgames.futtoboru.tables.match.preview;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
 
 import com.badlogic.gdx.Game;
-import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.graphics.Color;
-import com.badlogic.gdx.graphics.Pixmap;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -28,6 +24,8 @@ import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
+import com.rndmodgames.futtoboru.match.ecs.view.KitColours;
+import com.rndmodgames.futtoboru.match.ecs.view.SpriteIndex;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.GameOptions;
@@ -36,6 +34,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.ui.GroundArt;
+import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -91,9 +90,6 @@ import com.rndmodgames.localization.LanguageModLoader;
  * @author Geomancer86
  */
 public class MatchPreviewScreenTable extends VisTable {
-
-    /** kit sheet path -> shirt colour, read once */
-    private static final Map<String, Color> KIT_COLOURS = new HashMap<>();
 
     Futtoboru game;
 
@@ -185,12 +181,13 @@ public class MatchPreviewScreenTable extends VisTable {
         // U-20 lane C: a header card: both clubs (kit swatch, name) in the title role, then the ground and the details
         LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         VisTable fixture = new VisTable();
-        fixture.add(swatch(kitColour(homeClub, day))).size(UiTheme.size("preview.chip")).padRight(UiTheme.space("xs"));
+        Color[] chips = kitColours(homeClub, awayClub, day); // MD-02b: the clash rule, as on the pitch
+        fixture.add(swatch(chips[0])).size(UiTheme.size("preview.chip")).padRight(UiTheme.space("xs"));
         fixture.add(CompetitionUi.title(homeClub.getName()));
         VisLabel vs = CompetitionUi.dim(LanguageModLoader.getValue("match_vs"));
         fixture.add(vs).padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm"));
         fixture.add(CompetitionUi.title(awayClub.getName()));
-        fixture.add(swatch(kitColour(awayClub, day))).size(UiTheme.size("preview.chip")).padLeft(UiTheme.space("xs"));
+        fixture.add(swatch(chips[1])).size(UiTheme.size("preview.chip")).padLeft(UiTheme.space("xs"));
 
         // P2-14: the match's neutral ground (a cup semi-final or final), else the home club's season ground
         Stadium venue = NeutralVenues.stadiumOf(match, save);
@@ -451,40 +448,48 @@ public class MatchPreviewScreenTable extends VisTable {
         return new Image(VisUI.getSkin().newDrawable("white", colour));
     }
 
-    /** Colour of the club's shirt: the most frequent colour of its kit sheet; the neutral theme grey when none. */
+    /**
+     * Colour of the club's own shirt (MD-02b): the main shirt colour the sprite index records for its kit
+     * ({@link KitColours#shirtColour}); the neutral theme grey when it has no kit sheet. One club on its own: no
+     * clash rule (for two sides meeting use {@link #kitColours}).
+     */
     public static Color kitColour(Club club, LocalDate date) {
-        String path = MatchPreviewData.kitPath(club, date);
-        if (path != null && Gdx.files != null) {
-            Color cached = KIT_COLOURS.get(path);
-            if (cached != null) {
-                return cached;
-            }
+        SpriteIndex index = kitIndex();
+        if (index == null || club == null || club.getDataId() == null) {
+            return Scoreboard.chipColour(-1);
+        }
+        String season = KitColours.drawnSeason(index, MatchPreviewData.seasonOf(date));
+        return Scoreboard.chipColour(KitColours.shirtColour(index, season, club.getDataId()));
+    }
+
+    /**
+     * MD-02b: both sides' chip colours for a match, {home, away}, after the same kit-clash rule as the pitch
+     * ({@link KitColours#matchColours}), so the preview and result chips match what the watch screen draws.
+     */
+    public static Color[] kitColours(Club home, Club away, LocalDate date) {
+        SpriteIndex index = kitIndex();
+        if (index == null || home == null || away == null) {
+            return new Color[] { kitColour(home, date), kitColour(away, date) };
+        }
+        String season = KitColours.drawnSeason(index, MatchPreviewData.seasonOf(date));
+        int[] rgb = KitColours.matchColours(index, season, home.getDataId(), away.getDataId());
+        return new Color[] { Scoreboard.chipColour(rgb[0]), Scoreboard.chipColour(rgb[1]) };
+    }
+
+    private static SpriteIndex kitIndex;
+    private static boolean kitIndexFailed;
+
+    /** The sprite index, read once; null (grey chips) when it cannot be read. */
+    private static synchronized SpriteIndex kitIndex() {
+        if (kitIndex == null && !kitIndexFailed) {
             try {
-                if (Gdx.files.internal(path).exists()) {
-                    Pixmap pm = new Pixmap(Gdx.files.internal(path));
-                    try {
-                        int[] px = new int[pm.getWidth() * pm.getHeight()];
-                        for (int y = 0; y < pm.getHeight(); y++) {
-                            for (int x = 0; x < pm.getWidth(); x++) {
-                                px[y * pm.getWidth() + x] = pm.getPixel(x, y);
-                            }
-                        }
-                        int c = MatchPreviewData.dominantColour(px);
-                        if (c != 0) {
-                            Color colour = UiTheme.color("text.muted"); // a copy, overwritten with the kit's pixel
-                            Color.rgba8888ToColor(colour, c);
-                            KIT_COLOURS.put(path, colour);
-                            return colour;
-                        }
-                    } finally {
-                        pm.dispose();
-                    }
-                }
+                kitIndex = SpriteIndex.load();
             } catch (RuntimeException e) {
-                Log.warn(Log.UI_MENU, "MatchPreview", "Kit colour unavailable for " + path + ": " + e);
+                kitIndexFailed = true;
+                Log.warn(Log.UI_MENU, "MatchPreview", "Kit colours unavailable: " + e);
             }
         }
-        return UiTheme.color("text.muted");
+        return kitIndex;
     }
 
     private static String name(Player p) {

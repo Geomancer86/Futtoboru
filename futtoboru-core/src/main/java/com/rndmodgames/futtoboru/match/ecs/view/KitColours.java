@@ -128,6 +128,32 @@ public final class KitColours {
         return new Resolution(home, away, Change.NEUTRAL, homeMain, neutral, neutral);
     }
 
+    /**
+     * The season whose kits a match of {@code season} is drawn in: itself when the index has kits for it, else the
+     * viewer's default season (the pitch draws those too). Null season = the default.
+     */
+    public static String drawnSeason(SpriteIndex index, String season) {
+        if (season != null) {
+            for (SpriteIndex.Sheet s : index.sheets()) {
+                if ("kit".equals(s.kind()) && season.equals(s.season())) {
+                    return season;
+                }
+            }
+        }
+        return IndexActorSprites.DEFAULT_SEASON;
+    }
+
+    /** A club's own main shirt colour (0xRRGGBB) in a season (no clash rule), -1 when the club has no kit sheet. */
+    public static int shirtColour(SpriteIndex index, String season, String club) {
+        return main(shirt(index.kit(season, club, 1)));
+    }
+
+    /** Both sides' shirt colours for a match, after the clash rule: {home, away}, as the pitch draws them. */
+    public static int[] matchColours(SpriteIndex index, String season, String homeClub, String awayClub) {
+        Resolution r = resolve(index, season, homeClub, awayClub);
+        return new int[] { r.homeShirt(), r.awayShirt() };
+    }
+
     /** The shirt colours of a kit sheet (empty when the sheet or its colours are missing). */
     static List<Integer> shirt(SpriteIndex.Sheet sheet) {
         return sheet == null ? List.of() : sheet.colours();
