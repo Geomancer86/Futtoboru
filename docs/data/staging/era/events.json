@@ -205049,5 +205049,1662 @@
       "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
     ],
     "notes": "R-192: Unofficial friendly, 4 January 1972 (venue not stated): Republic of Ireland 3-0 West German Olympic XI (Martin, Herrick, Fairclough; no minutes given). Source: the Wikipedia results page."
+  },
+  {
+    "id": "press-1971-arsenal-first-champions-1970-71",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1971-05-03",
+    "effective": "1971-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-arsenal-first-champions-1970-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Football_League",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Arsenal_F.C._season"
+    ],
+    "notes": "R-191: Arsenal won the 1970-71 First Division: 29-7-6, 71-29, 65 points; Leeds United 64, Tottenham Hotspur 52. Arsenal won the First Division (their first title in eighteen years as the page says) and, five days after clinching it, the FA Cup: the Double. The page prints that Arsenal clinched the title on 3 May 1971 with a 1-0 win at Tottenham Hotspur on the last day, Ray Kennedy scoring (a draw would also have done); manager Bertie Mee. Relegated: Burnley and Blackpool. Top scorer: Tony Brown (West Bromwich Albion) 28 goals. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Arsenal 29-7-6 71-29 65; 2 Leeds United 27-10-5 72-30 64; 3 Tottenham Hotspur 19-14-9 54-33 52; 4 Wolverhampton Wanderers 22-8-12 64-54 52; 5 Liverpool 17-17-8 42-24 51; 6 Chelsea 18-15-9 52-42 51; 7 Southampton 17-12-13 56-44 46; 8 Manchester United 16-11-15 65-66 43; 9 Derby County 16-10-16 56-54 42; 10 Coventry City 16-10-16 37-38 42; 11 Manchester City 12-17-13 47-42 41; 12 Newcastle United 14-13-15 44-46 41; 13 Stoke City 12-13-17 44-48 37; 14 Everton 12-13-17 54-60 37; 15 Huddersfield Town 11-14-17 40-49 36; 16 Nottingham Forest 14-8-20 42-61 36; 17 West Bromwich Albion 10-15-17 58-75 35; 18 Crystal Palace 12-11-19 39-57 35; 19 Ipswich Town 12-10-20 42-48 34; 20 West Ham United 10-14-18 47-60 34; 21 Burnley 7-13-22 29-63 27; 22 Blackpool 4-15-23 34-66 23. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1971-leicester-city-second-champions-1970-71",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1971-04-30",
+    "effective": "1971-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-leicester-city-second-champions-1970-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Football_League"
+    ],
+    "notes": "R-191: Leicester City won the 1970-71 Second Division: 23-13-6, 57-30, 59 points; Sheffield United 56, Cardiff City 53. Leicester City won the Second Division; promoted Leicester City and Sheffield United; relegated Blackburn Rovers and Bolton Wanderers. Top scorer John Hickton (Middlesbrough) 25 goals. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Leicester City 23-13-6 57-30 59; 2 Sheffield United 21-14-7 73-39 56; 3 Cardiff City 20-13-9 64-41 53; 4 Carlisle United 20-13-9 65-43 53; 5 Hull City 19-13-10 54-41 51; 6 Luton Town 18-13-11 62-43 49; 7 Middlesbrough 17-14-11 60-43 48; 8 Millwall 19-9-14 59-42 47; 9 Birmingham City 17-12-13 58-48 46; 10 Norwich City 15-14-13 54-52 44; 11 Queens Park Rangers 16-11-15 58-53 43; 12 Swindon Town 15-12-15 61-51 42; 13 Sunderland 15-12-15 52-54 42; 14 Oxford United 14-14-14 41-48 42; 15 Sheffield Wednesday 12-12-18 51-69 36; 16 Portsmouth 10-14-18 46-61 34; 17 Orient 9-16-17 29-51 34; 18 Watford 10-13-19 38-60 33; 19 Bristol City 10-11-21 46-64 31; 20 Charlton Athletic 8-14-20 41-65 30; 21 Blackburn Rovers 6-15-21 37-69 27; 22 Bolton Wanderers 7-10-25 35-74 24. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1971-preston-north-end-third-champions-1970-71",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1971-04-30",
+    "effective": "1971-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-preston-north-end-third-champions-1970-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Football_League"
+    ],
+    "notes": "R-191: Preston North End won the 1970-71 Third Division: 22-17-7, 63-39, 61 points; Fulham 60, Halifax Town 56. Preston North End won the Third Division; promoted Preston North End and Fulham; relegated Reading, Bury, Doncaster Rovers and Gillingham. Top scorer Dave Gwyther (Swansea City) 27 goals in all competitions. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Preston North End 22-17-7 63-39 61; 2 Fulham 24-12-10 68-41 60; 3 Halifax Town 22-12-12 74-55 56; 4 Aston Villa 19-15-12 54-46 53; 5 Chesterfield 17-17-12 66-38 51; 6 Bristol Rovers 19-13-14 69-50 51; 7 Mansfield Town 18-15-13 64-62 51; 8 Rotherham United 17-16-13 64-60 50; 9 Wrexham 18-13-15 72-65 49; 10 Torquay United 19-11-16 54-57 49; 11 Swansea City 15-16-15 59-56 46; 12 Barnsley 17-11-18 49-52 45; 13 Shrewsbury Town 16-13-17 58-62 45; 14 Brighton & Hove Albion 14-16-16 50-47 44; 15 Plymouth Argyle 12-19-15 63-63 43; 16 Rochdale 14-15-17 61-68 43; 17 Port Vale 15-12-19 52-59 42; 18 Tranmere Rovers 10-22-14 45-55 42; 19 Bradford City 13-14-19 49-62 40; 20 Walsall 14-11-21 51-57 39; 21 Reading 14-11-21 48-85 39; 22 Bury 12-13-21 52-60 37; 23 Doncaster Rovers 13-9-24 45-66 35; 24 Gillingham 10-13-23 42-67 33. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1971-notts-county-fourth-champions-1970-71",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1971-04-30",
+    "effective": "1971-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-notts-county-fourth-champions-1970-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Football_League"
+    ],
+    "notes": "R-191: Notts County won the 1970-71 Fourth Division: 30-9-7, 89-36, 69 points; Bournemouth & Boscombe Athletic 60, Oldham Athletic 59. Notts County won the Fourth Division; promoted Notts County, Bournemouth & Boscombe Athletic, Oldham Athletic and York City; Newport County, Hartlepool and Barrow re-elected. Top scorer Ted MacDougall (Bournemouth) 49 goals in all competitions. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Notts County 30-9-7 89-36 69; 2 Bournemouth & Boscombe Athletic 24-12-10 81-46 60; 3 Oldham Athletic 24-11-11 88-63 59; 4 York City 23-10-13 78-54 56; 5 Chester 24-7-15 69-55 55; 6 Colchester United 21-12-13 70-54 54; 7 Northampton Town 19-13-14 63-59 51; 8 Southport 21-6-19 63-57 48; 9 Exeter City 17-14-15 67-68 48; 10 Workington 18-12-16 48-49 48; 11 Stockport County 16-14-16 49-65 46; 12 Darlington 17-11-18 58-57 45; 13 Aldershot 14-17-15 66-71 45; 14 Brentford 18-8-20 66-62 44; 15 Crewe Alexandra 18-8-20 75-76 44; 16 Peterborough United 18-7-21 70-71 43; 17 Scunthorpe United 15-13-18 56-61 43; 18 Southend United 14-15-17 53-66 43; 19 Grimsby Town 18-7-21 57-71 43; 20 Cambridge United 15-13-18 51-66 43; 21 Lincoln City 13-13-20 70-71 39; 22 Newport County 10-8-28 55-85 28; 23 Hartlepool 8-12-26 34-74 28; 24 Barrow 7-8-31 51-90 22. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1972-derby-county-first-champions-1971-72",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1972-05-01",
+    "effective": "1972-05-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-derby-county-first-champions-1971-72",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Football_League",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Derby_County_F.C._season"
+    ],
+    "notes": "R-191: Derby County won the 1971-72 First Division: 24-10-8, 69-33, 58 points; Leeds United 57, Liverpool 57. Derby County won their first league title under Brian Clough (the season page's infobox): their last match, a 1-0 home win over Liverpool on 1 May 1972 (John McGovern), left them on 58 points, with Leeds United 57 and Liverpool 57 (the season page prints 56 in its text); Wolves then beat Leeds United 2-1 and Liverpool drew 0-0 at Arsenal, which settled the title (those dates are not printed). Manchester City also finished on 57. Relegated: Nottingham Forest and Huddersfield Town. Top scorer Francis Lee (Manchester City) 33 goals. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Derby County 24-10-8 69-33 58; 2 Leeds United 24-9-9 73-31 57; 3 Liverpool 24-9-9 64-30 57; 4 Manchester City 23-11-8 77-45 57; 5 Arsenal 22-8-12 58-40 52; 6 Tottenham Hotspur 19-13-10 63-42 51; 7 Chelsea 18-12-12 58-49 48; 8 Manchester United 19-10-13 69-61 48; 9 Wolverhampton Wanderers 18-11-13 65-57 47; 10 Sheffield United 17-12-13 61-60 46; 11 Newcastle United 15-11-16 49-52 41; 12 Leicester City 13-13-16 41-46 39; 13 Ipswich Town 11-16-15 39-53 38; 14 West Ham United 12-12-18 47-51 36; 15 Everton 9-18-15 37-48 36; 16 West Bromwich Albion 12-11-19 42-54 35; 17 Stoke City 10-15-17 39-56 35; 18 Coventry City 9-15-18 44-67 33; 19 Southampton 12-7-23 52-80 31; 20 Crystal Palace 8-13-21 39-65 29; 21 Nottingham Forest 8-9-25 47-81 25; 22 Huddersfield Town 6-13-23 27-59 25. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1972-norwich-city-second-champions-1971-72",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1972-04-30",
+    "effective": "1972-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-norwich-city-second-champions-1971-72",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Football_League"
+    ],
+    "notes": "R-191: Norwich City won the 1971-72 Second Division: 21-15-6, 60-36, 57 points; Birmingham City 56, Millwall 55. Norwich City won the Second Division; promoted Norwich City and Birmingham City; relegated Charlton Athletic and Watford. Top scorer Bob Latchford (Birmingham City) 23 goals. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Norwich City 21-15-6 60-36 57; 2 Birmingham City 19-18-5 60-31 56; 3 Millwall 19-17-6 64-46 55; 4 Queens Park Rangers 20-14-8 57-28 54; 5 Sunderland 17-16-9 67-57 50; 6 Blackpool 20-7-15 70-50 47; 7 Burnley 20-6-16 70-55 46; 8 Bristol City 18-10-14 61-49 46; 9 Middlesbrough 19-8-15 50-48 46; 10 Carlisle United 17-9-16 61-57 43; 11 Swindon Town 15-12-15 47-47 42; 12 Hull City 14-10-18 49-53 38; 13 Luton Town 10-18-14 43-48 38; 14 Sheffield Wednesday 13-12-17 51-58 38; 15 Oxford United 12-14-16 43-55 38; 16 Portsmouth 12-13-17 59-68 37; 17 Orient 14-9-19 50-61 37; 18 Preston North End 12-12-18 52-58 36; 19 Cardiff City 10-14-18 56-69 34; 20 Fulham 12-10-20 45-68 34; 21 Charlton Athletic 12-9-21 55-77 33; 22 Watford 5-9-28 24-75 19. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1972-aston-villa-third-champions-1971-72",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1972-04-30",
+    "effective": "1972-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-aston-villa-third-champions-1971-72",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Football_League"
+    ],
+    "notes": "R-191: Aston Villa won the 1971-72 Third Division: 32-6-8, 85-32, 70 points; Brighton & Hove Albion 65, Bournemouth 62. Aston Villa won the Third Division; promoted Aston Villa and Brighton & Hove Albion; relegated Mansfield Town, Barnsley, Torquay United and Bradford City. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Aston Villa 32-6-8 85-32 70; 2 Brighton & Hove Albion 27-11-8 82-47 65; 3 Bournemouth 23-16-7 73-37 62; 4 Notts County 25-12-9 74-44 62; 5 Rotherham United 20-15-11 69-52 55; 6 Bristol Rovers 21-12-13 75-56 54; 7 Bolton Wanderers 17-16-13 51-41 50; 8 Plymouth Argyle 20-10-16 74-64 50; 9 Walsall 15-18-13 62-57 48; 10 Blackburn Rovers 19-9-18 54-57 47; 11 Oldham Athletic 17-11-18 59-63 45; 12 Shrewsbury Town 17-10-19 73-65 44; 13 Chesterfield 18-8-20 57-57 44; 14 Swansea City 17-10-19 46-59 44; 15 Port Vale 13-15-18 43-59 41; 16 Wrexham 16-8-22 59-63 40; 17 Halifax Town 13-12-21 48-61 38; 18 Rochdale 12-13-21 57-83 37; 19 York City 12-12-22 57-66 36; 20 Tranmere Rovers 10-16-20 50-71 36; 21 Mansfield Town 8-20-18 41-63 36; 22 Barnsley 9-18-19 32-64 36; 23 Torquay United 10-12-24 41-69 32; 24 Bradford City 11-10-25 45-77 32. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1972-grimsby-town-fourth-champions-1971-72",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1972-04-30",
+    "effective": "1972-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-grimsby-town-fourth-champions-1971-72",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Football_League"
+    ],
+    "notes": "R-191: Grimsby Town won the 1971-72 Fourth Division: 28-7-11, 88-56, 63 points; Southend United 60, Brentford 59. Grimsby Town won the Fourth Division; promoted Grimsby Town, Southend United, Brentford and Scunthorpe United; Barrow failed re-election and left the League; Stockport County and Crewe Alexandra re-elected. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Grimsby Town 28-7-11 88-56 63; 2 Southend United 24-12-10 81-55 60; 3 Brentford 24-11-11 76-44 59; 4 Scunthorpe United 22-13-11 56-37 57; 5 Lincoln City 21-14-11 77-59 56; 6 Workington 16-19-11 50-34 51; 7 Southport 18-14-14 66-46 50; 8 Peterborough United 17-16-13 82-64 50; 9 Bury 19-12-15 73-59 50; 10 Cambridge United 17-14-15 62-60 48; 11 Colchester United 19-10-17 70-69 48; 12 Doncaster Rovers 16-14-16 56-63 46; 13 Gillingham 16-13-17 61-67 45; 14 Newport County 18-8-20 60-72 44; 15 Exeter City 16-11-19 61-68 43; 16 Reading 17-8-21 56-76 42; 17 Aldershot 9-22-15 48-54 40; 18 Hartlepool 17-6-23 58-69 40; 19 Darlington 14-11-21 64-82 39; 20 Chester 10-18-18 47-56 38; 21 Northampton Town 12-13-21 66-79 37; 22 Barrow 13-11-22 40-71 37; 23 Stockport County 9-14-23 55-87 32; 24 Crewe Alexandra 10-9-27 43-69 29. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1973-liverpool-first-champions-1972-73",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1973-04-30",
+    "effective": "1973-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-liverpool-first-champions-1972-73",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Football_League"
+    ],
+    "notes": "R-191: Liverpool won the 1972-73 First Division: 25-10-7, 72-42, 60 points; Arsenal 57, Leeds United 53. Liverpool won the First Division (manager Bill Shankly) and the UEFA Cup (event press-1973-0523-uefa-cup-final-liverpool-borussia-monchengladbach). Relegated: Crystal Palace and West Bromwich Albion. Top scorer Pop Robson 28 goals (as printed). Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Liverpool 25-10-7 72-42 60; 2 Arsenal 23-11-8 57-43 57; 3 Leeds United 21-11-10 71-45 53; 4 Ipswich Town 17-14-11 55-45 48; 5 Wolverhampton Wanderers 18-11-13 66-54 47; 6 West Ham United 17-12-13 67-53 46; 7 Derby County 19-8-15 56-54 46; 8 Tottenham Hotspur 16-13-13 58-48 45; 9 Newcastle United 16-13-13 60-51 45; 10 Birmingham City 15-12-15 53-54 42; 11 Manchester City 15-11-16 57-60 41; 12 Chelsea 13-14-15 49-51 40; 13 Southampton 11-18-13 47-52 40; 14 Sheffield United 15-10-17 51-59 40; 15 Stoke City 14-10-18 61-56 38; 16 Leicester City 10-17-15 40-46 37; 17 Everton 13-11-18 41-49 37; 18 Manchester United 12-13-17 44-60 37; 19 Coventry City 13-9-20 40-55 35; 20 Norwich City 11-10-21 36-63 32; 21 Crystal Palace 9-12-21 41-58 30; 22 West Bromwich Albion 9-10-23 38-62 28. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1973-burnley-second-champions-1972-73",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1973-04-30",
+    "effective": "1973-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-burnley-second-champions-1972-73",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Football_League"
+    ],
+    "notes": "R-191: Burnley won the 1972-73 Second Division: 24-14-4, 72-35, 62 points; Queens Park Rangers 61, Aston Villa 50. Burnley won the Second Division; promoted Burnley and Queens Park Rangers; relegated Huddersfield Town and Brighton & Hove Albion. Top scorer Don Givens (Queens Park Rangers) 23 goals (as printed). Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Burnley 24-14-4 72-35 62; 2 Queens Park Rangers 24-13-5 81-37 61; 3 Aston Villa 18-14-10 51-47 50; 4 Middlesbrough 17-13-12 46-43 47; 5 Bristol City 17-12-13 63-51 46; 6 Sunderland 17-12-13 59-49 46; 7 Blackpool 18-10-14 56-51 46; 8 Oxford United 19-7-16 52-43 45; 9 Fulham 16-12-14 58-49 44; 10 Sheffield Wednesday 17-10-15 59-55 44; 11 Millwall 16-10-16 55-47 42; 12 Luton Town 15-11-16 44-53 41; 13 Hull City 14-12-16 64-59 40; 14 Nottingham Forest 14-12-16 47-52 40; 15 Orient 12-12-18 49-53 36; 16 Swindon Town 10-16-16 46-60 36; 17 Portsmouth 12-11-19 42-59 35; 18 Carlisle United 11-12-19 50-52 34; 19 Preston North End 11-12-19 37-64 34; 20 Cardiff City 11-11-20 43-58 33; 21 Huddersfield Town 8-17-17 36-56 33; 22 Brighton & Hove Albion 8-13-21 46-83 29. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1973-bolton-wanderers-third-champions-1972-73",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1973-04-30",
+    "effective": "1973-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-bolton-wanderers-third-champions-1972-73",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Football_League"
+    ],
+    "notes": "R-191: Bolton Wanderers won the 1972-73 Third Division: 25-11-10, 73-39, 61 points; Notts County 57, Blackburn Rovers 55. Bolton Wanderers won the Third Division; promoted Bolton Wanderers and Notts County; relegated Rotherham United, Brentford, Swansea City and Scunthorpe United. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Bolton Wanderers 25-11-10 73-39 61; 2 Notts County 23-11-12 67-47 57; 3 Blackburn Rovers 20-15-11 57-47 55; 4 Oldham Athletic 19-16-11 72-54 54; 5 Bristol Rovers 20-13-13 77-56 53; 6 Port Vale 21-11-14 56-69 53; 7 Bournemouth 17-16-13 66-44 50; 8 Plymouth Argyle 20-10-16 74-66 50; 9 Grimsby Town 20-8-18 67-61 48; 10 Tranmere Rovers 15-16-15 56-52 46; 11 Charlton Athletic 17-11-18 69-67 45; 12 Wrexham 14-17-15 55-54 45; 13 Rochdale 14-17-15 48-54 45; 14 Southend United 17-10-19 61-54 44; 15 Shrewsbury Town 15-14-17 46-54 44; 16 Chesterfield 17-9-20 57-61 43; 17 Walsall 18-7-21 56-66 43; 18 York City 13-15-18 42-46 41; 19 Watford 12-17-17 43-48 41; 20 Halifax Town 13-15-18 43-53 41; 21 Rotherham United 17-7-22 51-65 41; 22 Brentford 15-7-24 51-69 37; 23 Swansea City 14-9-23 51-73 37; 24 Scunthorpe United 10-10-26 33-72 30. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1973-southport-fourth-champions-1972-73",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1973-04-30",
+    "effective": "1973-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-southport-fourth-champions-1972-73",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Football_League"
+    ],
+    "notes": "R-191: Southport won the 1972-73 Fourth Division: 26-10-10, 71-48, 62 points; Hereford United 58, Cambridge United 57. Southport won the Fourth Division; promoted Southport, Hereford United, Cambridge United and Aldershot; Colchester United, Northampton Town and Darlington re-elected. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Southport 26-10-10 71-48 62; 2 Hereford United 23-12-11 56-38 58; 3 Cambridge United 20-17-9 67-57 57; 4 Aldershot 22-12-12 60-38 56; 5 Newport County 22-12-12 64-44 56; 6 Mansfield Town 20-14-12 78-51 54; 7 Reading 17-18-11 51-38 52; 8 Exeter City 18-14-14 57-51 50; 9 Gillingham 19-11-16 63-58 49; 10 Lincoln City 16-16-14 64-57 48; 11 Stockport County 18-12-16 53-53 48; 12 Bury 14-18-14 58-51 46; 13 Workington 17-12-17 59-61 46; 14 Barnsley 14-16-16 58-60 44; 15 Chester 14-15-17 61-52 43; 16 Bradford City 16-11-19 61-65 43; 17 Doncaster Rovers 15-12-19 49-58 42; 18 Torquay United 12-17-17 44-47 41; 19 Peterborough United 14-13-19 71-76 41; 20 Hartlepool 12-17-17 34-49 41; 21 Crewe Alexandra 9-18-19 38-61 36; 22 Colchester United 10-11-25 48-76 31; 23 Northampton Town 10-11-25 40-73 31; 24 Darlington 7-15-24 42-85 29. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1974-leeds-united-first-champions-1973-74",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1974-04-30",
+    "effective": "1974-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-leeds-united-first-champions-1973-74",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Football_League"
+    ],
+    "notes": "R-191: Leeds United won the 1973-74 First Division: 24-14-4, 66-31, 62 points; Liverpool 57, Derby County 48. Leeds United won the First Division (their second title; manager Don Revie), 24-14-4, 66-31, 62 points. Relegated: Southampton, Manchester United and Norwich City. Top scorer Mick Channon (Southampton) 21 goals. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Leeds United 24-14-4 66-31 62; 2 Liverpool 22-13-7 52-31 57; 3 Derby County 17-14-11 52-42 48; 4 Ipswich Town 18-11-13 67-58 47; 5 Stoke City 15-16-11 54-42 46; 6 Burnley 16-14-12 56-53 46; 7 Everton 16-12-14 50-48 44; 8 Queens Park Rangers 13-17-12 56-52 43; 9 Leicester City 13-16-13 51-41 42; 10 Arsenal 14-14-14 49-51 42; 11 Tottenham Hotspur 14-14-14 45-50 42; 12 Wolverhampton Wanderers 13-15-14 49-49 41; 13 Sheffield United 14-12-16 44-49 40; 14 Manchester City 14-12-16 39-46 40; 15 Newcastle United 13-12-17 49-48 38; 16 Coventry City 14-10-18 43-54 38; 17 Chelsea 12-13-17 56-60 37; 18 West Ham United 11-15-16 55-60 37; 19 Birmingham City 12-13-17 52-64 37; 20 Southampton 11-14-17 47-68 36; 21 Manchester United 10-12-20 38-48 32; 22 Norwich City 7-15-20 37-62 29. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1974-middlesbrough-second-champions-1973-74",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1974-04-30",
+    "effective": "1974-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-middlesbrough-second-champions-1973-74",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Football_League"
+    ],
+    "notes": "R-191: Middlesbrough won the 1973-74 Second Division: 27-11-4, 77-30, 65 points; Luton Town 50, Carlisle United 49. Middlesbrough won the Second Division; promoted Middlesbrough, Luton Town and Carlisle United; relegated Crystal Palace, Preston North End and Swindon Town. Top scorer Duncan McKenzie (Nottingham Forest) 26 goals. Preston North End's row prints 31 points where 2W+D is 32 (the cause is not printed; the printed 31 is kept). Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Middlesbrough 27-11-4 77-30 65; 2 Luton Town 19-12-11 64-51 50; 3 Carlisle United 20-9-13 61-48 49; 4 Orient 15-18-9 55-42 48; 5 Blackpool 17-13-12 57-40 47; 6 Sunderland 19-9-14 58-44 47; 7 Nottingham Forest 15-15-12 57-43 45; 8 West Bromwich Albion 14-16-12 48-45 44; 9 Hull City 13-17-12 46-47 43; 10 Notts County 15-13-14 55-60 43; 11 Bolton Wanderers 15-12-15 44-40 42; 12 Millwall 14-14-14 51-51 42; 13 Fulham 16-10-16 39-43 42; 14 Aston Villa 13-15-14 48-45 41; 15 Portsmouth 14-12-16 45-62 40; 16 Bristol City 14-10-18 47-54 38; 17 Cardiff City 10-16-16 49-62 36; 18 Oxford United 10-16-16 35-46 36; 19 Sheffield Wednesday 12-11-19 51-63 35; 20 Crystal Palace 11-12-19 43-56 34; 21 Preston North End 9-14-19 40-62 31; 22 Swindon Town 7-11-24 36-72 25. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1974-oldham-athletic-third-champions-1973-74",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1974-04-30",
+    "effective": "1974-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-oldham-athletic-third-champions-1973-74",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Football_League"
+    ],
+    "notes": "R-191: Oldham Athletic won the 1973-74 Third Division: 25-12-9, 83-47, 62 points; Bristol Rovers 61, York City 61. Oldham Athletic won the Third Division; promoted Oldham Athletic, Bristol Rovers and York City; relegated Cambridge United, Shrewsbury Town, Southport and Rochdale. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Oldham Athletic 25-12-9 83-47 62; 2 Bristol Rovers 22-17-7 65-33 61; 3 York City 21-19-6 67-38 61; 4 Wrexham 22-12-12 63-43 56; 5 Chesterfield 21-14-11 55-42 56; 6 Grimsby Town 18-15-13 67-50 51; 7 Watford 19-12-15 64-56 50; 8 Aldershot 19-11-16 65-52 49; 9 Halifax Town 14-21-11 48-51 49; 10 Huddersfield Town 17-13-16 56-55 47; 11 Bournemouth 16-15-15 54-58 47; 12 Southend United 16-14-16 62-62 46; 13 Blackburn Rovers 18-10-18 62-64 46; 14 Charlton Athletic 19-8-19 66-73 46; 15 Walsall 16-13-17 57-48 45; 16 Tranmere Rovers 15-15-16 50-44 45; 17 Plymouth Argyle 17-10-19 59-54 44; 18 Hereford United 14-15-17 53-57 43; 19 Brighton & Hove Albion 16-11-19 52-58 43; 20 Port Vale 14-14-18 52-58 42; 21 Cambridge United 13-9-24 48-81 35; 22 Shrewsbury Town 10-11-25 41-62 31; 23 Southport 6-16-24 35-82 28; 24 Rochdale 2-17-27 38-94 21. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1974-peterborough-united-fourth-champions-1973-74",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1974-04-30",
+    "effective": "1974-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-peterborough-united-fourth-champions-1973-74",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Football_League"
+    ],
+    "notes": "R-191: Peterborough United won the 1973-74 Fourth Division: 27-11-8, 75-38, 65 points; Gillingham 62, Colchester United 60. Peterborough United won the Fourth Division; promoted Peterborough United, Gillingham, Colchester United and Bury; Doncaster Rovers re-elected. Newport County's 45 points follow a one-point deduction (an ineligible player); Scunthorpe United v Exeter City was never played and Scunthorpe were awarded two points (both clubs show 45 games). Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club (45 for Exeter City and Scunthorpe United in 1973-74), 2W+D = points except the printed deductions and awards noted above, goals for = goals against over the division, wins = losses, points descending): 1 Peterborough United 27-11-8 75-38 65; 2 Gillingham 25-12-9 90-49 62; 3 Colchester United 24-12-10 73-36 60; 4 Bury 24-11-11 81-49 59; 5 Northampton Town 20-13-13 63-48 53; 6 Reading 16-19-11 58-37 51; 7 Chester 17-15-14 54-55 49; 8 Bradford City 17-14-15 58-52 48; 9 Newport County 16-14-16 56-65 45; 10 Exeter City 18-8-19 58-55 44; 11 Hartlepool 16-12-18 48-47 44; 12 Lincoln City 16-12-18 63-67 44; 13 Barnsley 17-10-19 58-64 44; 14 Swansea City 16-11-19 45-46 43; 15 Rotherham United 15-13-18 56-58 43; 16 Torquay United 13-17-16 52-57 43; 17 Mansfield Town 13-17-16 62-69 43; 18 Scunthorpe United 14-12-19 47-64 42; 19 Brentford 12-16-18 48-50 40; 20 Darlington 13-13-20 40-62 39; 21 Crewe Alexandra 14-10-22 43-71 38; 22 Doncaster Rovers 12-11-23 47-80 35; 23 Workington 11-13-22 43-74 35; 24 Stockport County 7-20-19 44-69 34. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "fa-1971-cup-final-arsenal-liverpool",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1971-05-08",
+    "effective": "1971-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1971-cup-final-arsenal-liverpool",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Arsenal_F.C._season"
+    ],
+    "notes": "R-191: Arsenal won the 1971 FA Cup final 2-1 after extra time over Liverpool (Wembley Stadium, London, 1971-05-08, attendance 100,000, referee Norman Burtenshaw, Great Yarmouth), completing the Double. Scorers: Arsenal: George Graham 101', Charlie George 111'; Liverpool: Steve Heighway 92'. The final page says the 101' goal is often credited to substitute Eddie Kelly but TV footage shows Graham got the final touch; the Arsenal season page credits Kelly (conflict flagged). Managers Bertie Mee and Bill Shankly; captains Frank McLintock and Tommy Smith. Earlier rounds and semi-finals are not printed on the page read. Arsenal XI: Bob Wilson; Pat Rice; Frank McLintock; Peter Simpson; Bob McNab; Peter Storey; Charlie George; George Graham; George Armstrong; John Radford; Ray Kennedy; substitutes named: Eddie Kelly. Liverpool XI: Ray Clemence; Chris Lawler; Tommy Smith; Larry Lloyd; Alec Lindsay; Ian Callaghan; Brian Hall; Emlyn Hughes; Steve Heighway; Alun Evans; John Toshack; substitutes named: Peter Thompson."
+  },
+  {
+    "id": "fa-1972-cup-final-leeds-united-arsenal",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1972-05-06",
+    "effective": "1972-05-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1972-cup-final-leeds-united-arsenal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_FA_Cup_final"
+    ],
+    "notes": "R-191: Leeds United won the 1972 FA Cup final (the centenary final) 1-0 over Arsenal (Wembley Stadium, London, 1972-05-06, attendance 100,000, referee David Smith, Stonehouse). Scorer: Allan Clarke 53'. Managers Don Revie and Bertie Mee; captains Billy Bremner and Frank McLintock. The page prints the XIs under misplaced headings; assigned by managers and goalkeepers. Route as printed (home team first): Leeds: Leeds 4-1 Bristol Rovers; Liverpool 0-0 Leeds, replay Leeds 2-0 Liverpool; Cardiff City 0-2 Leeds; Leeds 2-1 Tottenham Hotspur; semi-final Leeds 3-0 Birmingham City (Hillsborough, Sheffield). Arsenal: Swindon Town 0-2 Arsenal; Reading 1-2 Arsenal; Derby County 2-2 Arsenal, replay 0-0, second replay Arsenal 1-0 Derby (Filbert Street); Leyton Orient 0-1 Arsenal; semi-final Stoke City 1-1 Arsenal (Villa Park), replay Arsenal 2-1 Stoke City (Goodison Park). Leeds United XI: David Harvey; Paul Reaney; Paul Madeley; Billy Bremner; Jack Charlton; Norman Hunter; Peter Lorimer; Allan Clarke; Mick Jones; Johnny Giles; Eddie Gray; substitutes named: Mick Bates. Arsenal XI: Geoff Barnett; Pat Rice; Bob McNab; Peter Storey; Frank McLintock; Peter Simpson; George Armstrong; Alan Ball; Charlie George; John Radford; George Graham; substitutes named: Ray Kennedy."
+  },
+  {
+    "id": "fa-1973-cup-final-sunderland-leeds-united",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1973-05-05",
+    "effective": "1973-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1973-cup-final-sunderland-leeds-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_FA_Cup_final"
+    ],
+    "notes": "R-191: Sunderland, a Second Division club, won the 1973 FA Cup final 1-0 over Leeds United (Wembley Stadium, London, 1973-05-05, attendance 100,000, referee Ken Burns, Stourbridge). Scorer: Ian Porterfield (Sunderland) 32'. Managers Bob Stokoe (Sunderland) and Don Revie (Leeds); captains Bobby Kerr and Billy Bremner. The page prints the XIs under swapped headings; assigned by managers. Jimmy Montgomery's double save from Trevor Cherry and Peter Lorimer in the second half is described on the page. Route as printed (home team first): Sunderland: Notts County 1-1 Sunderland, replay 2-0; Sunderland 1-1 Reading, replay Reading 1-3 Sunderland; Manchester City 2-2 Sunderland, replay 3-1; Sunderland 2-0 Luton Town; semi-final Sunderland 2-1 Arsenal (Hillsborough). Leeds: Norwich City 1-1 Leeds, replay 1-1, second replay Leeds 5-0 Norwich (Villa Park); Leeds 2-1 Plymouth Argyle; Leeds 2-0 West Bromwich Albion; Derby County 0-1 Leeds; semi-final Leeds 1-0 Wolverhampton Wanderers (Maine Road). Sunderland XI: Jimmy Montgomery; Dick Malone; Ron Guthrie; Micky Horswill; David Watson; Richie Pitt; Bobby Kerr; Billy Hughes; Vic Halom; Ian Porterfield; Dennis Tueart; substitutes named: David Young. Leeds United XI: David Harvey; Paul Reaney; Trevor Cherry; Billy Bremner; Paul Madeley; Norman Hunter; Peter Lorimer; Allan Clarke; Mick Jones; Johnny Giles; Eddie Gray; substitutes named: Terry Yorath."
+  },
+  {
+    "id": "fa-1974-cup-final-liverpool-newcastle-united",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1974-05-04",
+    "effective": "1974-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1974-cup-final-liverpool-newcastle-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_FA_Cup_final"
+    ],
+    "notes": "R-191: Liverpool won the 1974 FA Cup final 3-0 over Newcastle United (Wembley Stadium, London, 1974-05-04, attendance 100,000, referee Gordon Kew, Bucks). Scorers: Liverpool: Kevin Keegan 57', 88', Steve Heighway 74'. Managers Bill Shankly and Joe Harvey; captains Emlyn Hughes and Bobby Moncur. The page prints the XIs under mismatched headings; assigned by player names. Route as printed: Liverpool: Doncaster Rovers 2-2 (h), 2-0 (a); Carlisle United 0-0 (h), 2-0 (a); Ipswich Town 2-0 (h); Bristol City 1-0 (a); semi-final Leicester City 0-0 and 3-1 (replay, neutral). Newcastle: Hendon 1-1 (h), 4-0 (a); Scunthorpe United 1-1 (h), 3-0 (a); West Bromwich Albion 3-0 (a); Nottingham Forest 4-3 (h; declared void), replay 0-0 a.e.t. and second replay 1-0 (neutral); semi-final Burnley 2-0 at Hillsborough (Malcolm Macdonald twice). Liverpool XI: Ray Clemence; Tommy Smith; Alec Lindsay; Phil Thompson; Peter Cormack; Emlyn Hughes; Kevin Keegan; Brian Hall; Steve Heighway; John Toshack; Ian Callaghan; substitutes named: Chris Lawler. Newcastle United XI: Willie McFaul; Frank Clark; Alan Kennedy; Terry McDermott; Pat Howard; Bobby Moncur; Jimmy Smith; Tommy Cassidy; Malcolm Macdonald; John Tudor; Terry Hibbitt; substitutes named: Tommy Gibb."
+  },
+  {
+    "id": "press-1971-0227-football-league-cup-final-tottenham-hotspur-aston-villa",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1971-02-27",
+    "effective": "1971-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0227-football-league-cup-final-tottenham-hotspur-aston-villa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Football_League_Cup_final"
+    ],
+    "notes": "R-191: Tottenham Hotspur 2-0 Aston Villa in the 1971 League Cup final (Wembley Stadium, London, 1971-02-27, attendance 100,000, referee Jim Finney, Hereford). Scorer: Martin Chivers 78', 82'. Managers Bill Nicholson (Spurs) and Vic Crowe (Villa, a Third Division club); captains Alan Mullery and Brian Godfrey. The page prints the XIs under swapped headings; assigned by managers. Route as printed: Spurs: bye in round 1; Swansea City 3-0; Sheffield United 2-1; West Bromwich Albion 5-0; Coventry City 4-1; semi-final Bristol City 1-1 away and 2-0 at home after extra time (3-1 on aggregate). Villa: Notts County 4-0; Burnley 2-0; Northampton Town 1-1 and 3-0 in the replay; Carlisle United 1-0; Bristol Rovers 1-1 and 1-0 in the replay; semi-final Manchester United 1-1 away and 2-1 at home (3-2 on aggregate). Tottenham Hotspur XI: Pat Jennings; Joe Kinnear; Cyril Knowles; Alan Mullery; Peter Collins; Phil Beal; Alan Gilzean; Steve Perryman; Martin Chivers; Martin Peters; Jimmy Neighbour; substitutes named: Jimmy Pearce. Aston Villa XI: John Dunn; Keith Bradley; Charlie Aitken; Brian Godfrey; Fred Turnbull; Brian Tiler; Pat McMahon; Bruce Rioch; Andy Lochhead; Ian Hamilton; Willie Anderson; substitutes named: Dave Gibson."
+  },
+  {
+    "id": "press-1972-0304-football-league-cup-final-stoke-city-chelsea",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1972-03-04",
+    "effective": "1972-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0304-football-league-cup-final-stoke-city-chelsea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Football_League_Cup_final"
+    ],
+    "notes": "R-191: Stoke City 2-1 Chelsea in the 1972 League Cup final (Wembley Stadium, London, 1972-03-04, attendance 97,852, referee Norman Burtenshaw, Great Yarmouth): Stoke's first major trophy. Scorers: Stoke: Terry Conroy 5', George Eastham 73'; Chelsea: Peter Osgood 45'. Managers Tony Waddington and Dave Sexton; captains Peter Dobing and Ron Harris. The page prints the XIs under swapped headings; assigned by goalkeeper and manager. Route as printed: Stoke: Southport 1-2 Stoke; Oxford United 1-1, replay 2-0; Manchester United 1-1, 0-0, second replay Stoke 2-1; Bristol Rovers 2-4 Stoke; semi-final West Ham United (four games, 1-2, 0-1, 0-0 and a second replay won 3-2). Chelsea: Plymouth Argyle 0-2; Nottingham Forest 1-1, replay 2-1; Bolton Wanderers 1-1, replay Bolton 0-6 Chelsea; Norwich City 0-1; semi-final Tottenham Hotspur 3-2 and 2-2 (5-4 on aggregate). Stoke City XI: Gordon Banks; Jackie Marsh; Mike Pejic; Mike Bernard; Denis Smith; Alan Bloor; Terry Conroy; Jimmy Greenhoff; John Ritchie; Peter Dobing; George Eastham; substitutes named: John Mahoney. Chelsea XI: Peter Bonetti; Paddy Mulligan; Ron Harris; John Hollins; John Dempsey; David Webb; Charlie Cooke; Chris Garland; Peter Osgood; Alan Hudson; Peter Houseman; substitutes named: Tommy Baldwin."
+  },
+  {
+    "id": "press-1973-0303-football-league-cup-final-tottenham-hotspur-norwich-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1973-03-03",
+    "effective": "1973-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0303-football-league-cup-final-tottenham-hotspur-norwich-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Football_League_Cup_final"
+    ],
+    "notes": "R-191: Tottenham Hotspur 1-0 Norwich City in the 1973 League Cup final (Wembley Stadium, London, 1973-03-03, attendance 100,000, referee David Smith, Stonehouse). Scorer: Ralph Coates 72' (a substitute, on at 25'). Managers Bill Nicholson and Ron Saunders; captains Martin Peters and Duncan Forbes. Route as printed: Norwich: Leicester City 2-1; Hull City 2-1 away; Stockport County 5-1 away; Arsenal 3-0; semi-final Chelsea 2-0 away and 1-0 at home. Spurs: Huddersfield Town 2-1; Middlesbrough 1-1, 0-0 a.e.t. and a second replay won 2-1 a.e.t.; Millwall 2-0; Liverpool 1-1 and a replay won 3-1; semi-final Wolverhampton Wanderers 2-1 away and 2-2 a.e.t. at home (4-3 on aggregate). Tottenham Hotspur XI: Pat Jennings; Joe Kinnear; Cyril Knowles; John Pratt; Mike England; Phil Beal; Alan Gilzean; Steve Perryman; Martin Chivers; Martin Peters; Jimmy Pearce; substitutes named: Ralph Coates. Norwich City XI: Kevin Keelan; Clive Payne; Geoff Butler; Dave Stringer; Duncan Forbes; Max Briggs; Doug Livermore; Jim Blair; David Cross; Graham Paddon; Terry Anderson; substitutes named: Trevor Howard."
+  },
+  {
+    "id": "press-1974-0302-football-league-cup-final-wolverhampton-wanderers-manchester-city",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1974-03-02",
+    "effective": "1974-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0302-football-league-cup-final-wolverhampton-wanderers-manchester-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Football_League_Cup_final"
+    ],
+    "notes": "R-191: Wolverhampton Wanderers 2-1 Manchester City in the 1974 League Cup final (Wembley Stadium, London, 1974-03-02, attendance 97,886, referee Dave Wallace, Crewe). Scorers: Wolves: Kenny Hibbitt 44', John Richards 85'; Manchester City: Colin Bell 59'. Managers Bill McGarry (Wolves) and Ron Saunders (City); captains Mike Bailey and Mike Summerbee. The page prints City's XI under the Wolves heading and Wolves' unheaded; assigned by scorers. Route as printed: City: Walsall 0-0, 0-0 a.e.t., second replay won 4-0; Carlisle United 1-0; York City 0-0, replay 4-1; Coventry City 2-2, replay 4-2; semi-final Plymouth Argyle 1-1 and 2-0 (3-1 on aggregate). Wolves: Halifax Town 3-0 away; Tranmere Rovers 1-1, replay 2-1; Exeter City 5-1; Liverpool 1-0; semi-final Norwich City 1-1 and 1-0 (2-1 on aggregate). Wolverhampton Wanderers XI: Gary Pierce; Geoff Palmer; Derek Parkin; Mike Bailey; Frank Munro; John McAlle; Kenny Hibbitt; Alan Sunderland; John Richards; Derek Dougan; Dave Wagstaffe; substitutes named: Barry Powell. Manchester City XI: Keith MacRae; Glyn Pardoe; Willie Donachie; Mike Doyle; Tommy Booth; Tony Towers; Mike Summerbee; Colin Bell; Francis Lee; Denis Law; Rodney Marsh; substitutes named: Frank Carrodus."
+  },
+  {
+    "id": "press-1971-0521-cup-winners-cup-final-chelsea-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-19",
+    "effective": "1971-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0521-cup-winners-cup-final-chelsea-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-191: European Cup Winners' Cup final 1970-71, Chelsea beat Real Madrid in a replay. First match: Chelsea 1-1 Real Madrid after extra time, Karaiskakis Stadium, Piraeus, 1971-05-19, attendance 42,000, referee Rudolf Scheurer (Switzerland); Osgood 56', Zoco 90'. Replay: Chelsea 2-1 Real Madrid, Piraeus, 1971-05-21, attendance 19,917, referee Anton Bucheli (Switzerland); Dempsey 33', Osgood 39' for Chelsea, Fleitas 75' for Real Madrid. Managers Dave Sexton and Miguel Muñoz; captains Ron Harris and Paco Gento (first match), Ignacio Zoco (Real Madrid, replay). The page prints both teams' XIs under swapped headings; assigned by players. Substitutions as printed: first match: Chelsea Hollins off 91' for Mulligan, Osgood off 86' for Baldwin; Real Madrid Miguel Pérez off 65' for Fleitas, Gento off 70' for Grande. Replay: Chelsea Osgood off 73' for Smethurst (Mulligan unused); Real Madrid Bueno off 60' for Grande, Velázquez off 75' for Gento. Replay XIs (as printed): Chelsea: Bonetti, Boyle, Harris, Cooke, Dempsey, Webb, Weller, Baldwin, Osgood, Hudson, Houseman; Real Madrid: Borja, José Luis, Zunzunegui, Pirri, Benito, Zoco, Fleitas, Amancio, Grosso, Velázquez, Bueno. The page's route table prints eight ties (Aris 6-2, Hibernians 5-0, CSKA Sofia 2-0, Wacker Innsbruck 2-1, Club Brugge 4-2, Cardiff City 2-1, Manchester City 2-0, PSV 2-1) in two interleaved columns, so they are not assigned to either club here. Chelsea XI: Peter Bonetti; John Boyle; Ron Harris; John Hollins; John Dempsey; David Webb; Keith Weller; Alan Hudson; Peter Osgood; Charlie Cooke; Peter Houseman; substitutes named: Paddy Mulligan, Tommy Baldwin, Derek Smethurst. Real Madrid XI: José Luis Borja; José Luis; Goyo Benito; Ignacio Zoco; Pirri; Fernando Zunzunegui; Ramón Grosso; Manuel Velázquez; Miguel Pérez; Amancio Amaro; Paco Gento; substitutes named: Sebastián Fleitas, Toni Grande, Manuel Bueno."
+  },
+  {
+    "id": "press-1971-0603-fairs-cup-final-leeds-united-juventus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-28",
+    "effective": "1971-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0603-fairs-cup-final-leeds-united-juventus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final"
+    ],
+    "notes": "R-191: Inter-Cities Fairs Cup 1970-71 final, Leeds United 3-3 Juventus on aggregate, Leeds winners on away goals. The game first scheduled as the first leg on 1971-05-26 was abandoned after 51 minutes at 0-0 (heavy rain, waterlogged pitch). First leg: Juventus 2-2 Leeds United, Stadio Comunale, Turin, 1971-05-28, attendance 58,555, referee Laurens van Ravens (Netherlands): Bettega 27', Capello 55' for Juventus; Madeley 48', Mick Bates 77' for Leeds. Second leg: Leeds United 1-1 Juventus, Elland Road, 1971-06-03, attendance 42,483, referee Rudi Glöckner (East Germany): Clarke 12' for Leeds; Anastasi 20' for Juventus. Managers Don Revie and Čestmír Vycpálek; captains Billy Bremner and Sandro Salvadore. The second-leg headings on the page are swapped; assigned by goalkeepers and managers. The Leeds route is printed in an interleaved table (Rumelange, Sarpsborg, Barcelona, Dynamo Dresden, Pécsi, Sparta Prague, Twente, Setúbal, Köln, Liverpool in the semi-final) and is not assigned here. Leeds United XI: Gary Sprake; Paul Reaney; Terry Cooper; Billy Bremner; Jack Charlton; Norman Hunter; Peter Lorimer; Allan Clarke; Mick Jones; Johnny Giles; Paul Madeley; substitutes named: Mick Bates. Juventus XI: Massimo Piloni; Luciano Spinosi; Gianpietro Marchetti; Giuseppe Furino; Francesco Morini; Sandro Salvadore; Franco Causio; Fabio Capello; Pietro Anastasi; Helmut Haller; Roberto Bettega; substitutes named: Roberto Tancredi, Adriano Novellini."
+  },
+  {
+    "id": "press-1972-0517-uefa-cup-final-tottenham-hotspur-wolverhampton-wanderers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-03",
+    "effective": "1972-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0517-uefa-cup-final-tottenham-hotspur-wolverhampton-wanderers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_UEFA_Cup_final"
+    ],
+    "notes": "R-191: UEFA Cup 1971-72 final, the first UEFA Cup final and an all-English tie: Tottenham Hotspur beat Wolverhampton Wanderers 3-2 on aggregate. First leg: Wolves 1-2 Tottenham, Molineux, Wolverhampton, 1972-05-03, attendance 38,362, referee Tofiq Bahramov (Soviet Union): McCalliog 72' for Wolves; Chivers 57', 87' for Tottenham. Second leg: Tottenham 1-1 Wolves, White Hart Lane, London, 1972-05-17, attendance 54,303, referee Laurens van Ravens (Netherlands): Mullery 29' for Tottenham; Wagstaffe 40' for Wolves. Managers Bill Nicholson and Bill McGarry; captains Alan Mullery and Jim McCalliog. The page prints the XIs under swapped headings; assigned by managers and scorers. Routes as printed (finalist's score first): Wolves: Académica 7-1 (3-0 H, 4-1 A); ADO Den Haag 7-1 (3-1 A, 4-0 H); Carl Zeiss Jena 4-0 (1-0 A, 3-0 H); Juventus 3-2 (1-1 A, 2-1 H); semi-final Ferencváros 4-3 (2-2 A, 2-1 H). Tottenham: Keflavík 15-1 (6-1 A, 9-0 H); Nantes 1-0 (0-0 A, 1-0 H); Rapid București 5-0 (3-0 H, 2-0 A); UTA Arad 3-1 (2-0 A, 1-1 H); semi-final AC Milan 3-2 (2-1 H, 1-1 A). Tottenham Hotspur XI: Pat Jennings; Joe Kinnear; Cyril Knowles; Alan Mullery; Mike England; Phil Beal; Alan Gilzean; Steve Perryman; Martin Chivers; Martin Peters; Ralph Coates; substitutes named: John Pratt. Wolverhampton Wanderers XI: Phil Parkes; Bernard Shaw; Gerry Taylor; Danny Hegan; Frank Munro; John McAlle; Jim McCalliog; Kenny Hibbitt; John Richards; Derek Dougan; Dave Wagstaffe; substitutes named: Mike Bailey, Hugh Curran."
+  },
+  {
+    "id": "press-1973-0523-uefa-cup-final-liverpool-borussia-monchengladbach",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-10",
+    "effective": "1973-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0523-uefa-cup-final-liverpool-borussia-monchengladbach",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_UEFA_Cup_final"
+    ],
+    "notes": "R-191: UEFA Cup 1972-73 final, Liverpool beat Borussia Mönchengladbach 3-2 on aggregate. First leg: Liverpool 3-0 Borussia Mönchengladbach, Anfield, 1973-05-10, attendance 41,169, referee Erich Linemayr (Austria): Keegan 21', 32', Lloyd 61'. Second leg: Borussia Mönchengladbach 2-0 Liverpool, Bökelbergstadion, 1973-05-23, attendance 34,905, referee Pavel Kazakov (Soviet Union): Heynckes 29', 40'. Managers Bill Shankly and Hennes Weisweiler; captains Tommy Smith and Günter Netzer. The second-leg headings on the page are swapped; assigned by managers. Liverpool second-leg XI as printed: Clemence, Lawler, Lloyd, Smith, Lindsay, Hughes, Cormack, Callaghan, Keegan, Heighway (off 77'), Toshack. Liverpool route as printed: Eintracht Frankfurt 2-0 (h), 0-0 (a); AEK Athens 3-0 (h), 3-1 (a); Dynamo Berlin 0-0 (a), 3-1 (h); Dynamo Dresden 2-0 (a), 1-0 (h); semi-final Tottenham Hotspur 1-0 (h), 1-2 (a), through on away goals. Liverpool XI: Ray Clemence; Chris Lawler; Larry Lloyd; Tommy Smith; Alec Lindsay; Emlyn Hughes; Peter Cormack; Ian Callaghan; Kevin Keegan; John Toshack; Steve Heighway; substitutes named: Brian Hall, Phil Boersma. Borussia Mönchengladbach XI: Wolfgang Kleff; Heinz Michallik; Rainer Bonhof; Günter Netzer; Berti Vogts; Herbert Wimmer; Dietmar Danner; Christian Kulik; Henning Jensen; Bernd Rupp; Jupp Heynckes; substitutes named: Allan Simonsen, Ulrich Surau."
+  },
+  {
+    "id": "press-1974-0529-uefa-cup-final-feyenoord-tottenham-hotspur",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-21",
+    "effective": "1974-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0529-uefa-cup-final-feyenoord-tottenham-hotspur",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_UEFA_Cup_final"
+    ],
+    "notes": "R-191: UEFA Cup 1973-74 final, Feyenoord beat Tottenham Hotspur 4-2 on aggregate (Spurs' third European final). First leg: Tottenham 2-2 Feyenoord, White Hart Lane, London, 1974-05-21, attendance 46,281, referee Rudolf Scheurer (Switzerland): England 39' and Joop van Daele 64' (own goal) for Tottenham; van Hanegem 43', de Jong 85' for Feyenoord. Second leg: Feyenoord 2-0 Tottenham, De Kuip, Rotterdam, 1974-05-29, attendance 59,317, referee Concetto Lo Bello (Italy): Rijsbergen 43', Ressel 84'. Managers Bill Nicholson and Wiel Coerver; captains Martin Peters and Rinus Israël. The page prints the XIs under swapped headings in both legs; assigned by managers and captains. The route table is interleaved and not assigned (the page says Tottenham outscored five earlier opponents 29-8). Tottenham Hotspur XI: Pat Jennings; Ray Evans; Terry Naylor; John Pratt; Mike England; Phil Beal; Chris McGrath; Steve Perryman; Martin Chivers; Martin Peters; Ralph Coates; substitutes named: Mike Dillon, Phil Holder. Feyenoord XI: Eddy Treijtel; Wim Rijsbergen; Joop van Daele; Rinus Israël; Harry Vos; Lex Schoenmaker; Wim Jansen; Peter Ressel; Theo de Jong; Willem van Hanegem; Jørgen Kristensen; substitutes named: Mladen Ramljak, Johan Boskamp, Henk Wery."
+  },
+  {
+    "id": "press-1970-1125-england-v-east-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-11-25",
+    "effective": "1970-11-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1125-england-v-east-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 3-1 East Germany, 1970-11-25, Wembley Stadium, London, attendance 93,000 (half-time 2-1). Friendly. Scorers: England: Lee 12', Peters 21', Clarke 63'; East Germany: Vogel 27'. Referee: Scheurer (Switzerland). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Emlyn Hughes (Liverpool); Terry Cooper (Leeds United); Alan Mullery (Tottenham Hotspur); David Sadler (Manchester United); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Alan Ball (Everton); Geoff Hurst (West Ham United); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1971-0203-malta-v-england-european-championship-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-02-03",
+    "effective": "1971-02-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0203-malta-v-england-european-championship-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Malta 0-1 England, 1971-02-03, Empire Stadium, Gzira (Valletta), attendance 29,751 (half-time 0-1). European Championship qualifier. Scorers: England: Peters 34'. Referee: Marschall (Austria). England XI (as RSSSF prints it, with the club at the match; (c) = captain Alan Mullery): Gordon Banks (Stoke City); Paul Reaney (Leeds United); Emlyn Hughes (Liverpool); Alan Mullery (c) (Tottenham Hotspur); Roy McFarland (Derby County); Norman Hunter (Leeds United); Alan Ball (Everton); Martin Chivers (Tottenham Hotspur); Joe Royle (Everton); Colin Harvey (Everton); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1971-0421-england-v-greece-european-championship-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-04-21",
+    "effective": "1971-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0421-england-v-greece-european-championship-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 3-0 Greece, 1971-04-21, Wembley Stadium, London, attendance 55,123 (half-time 1-0). European Championship qualifier. Scorers: England: Chivers 22', Hurst 68', Lee 87'. Referee: Hirviniemi (Finland). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Peter Storey (Arsenal); Emlyn Hughes (Liverpool); Alan Mullery (Tottenham Hotspur); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Alan Ball (Everton); Martin Chivers (Tottenham Hotspur); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Ralph Coates (Burnley) (marked on at 78'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1971-0512-england-v-malta-european-championship-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-12",
+    "effective": "1971-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0512-england-v-malta-european-championship-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 5-0 Malta, 1971-05-12, Wembley Stadium, London, attendance 41,534 (half-time 2-0). European Championship qualifier. Scorers: England: Chivers 29', 59', Lee 43', Clarke 47' (penalty), Lawler 75'. Referee: Roed (Norway). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Chris Lawler (Liverpool); Terry Cooper (Leeds United); Bobby Moore (c) (West Ham United); Roy McFarland (Derby County); Emlyn Hughes (Liverpool); Francis Lee (Manchester City); Ralph Coates (Tottenham Hotspur); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Alan Ball (Everton) (marked on at 62'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1971-0515-northern-ireland-v-england-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-15",
+    "effective": "1971-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0515-northern-ireland-v-england-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Northern Ireland 0-1 England, 1971-05-15, Windsor Park, Belfast, attendance 33,000 (half-time 0-0). Home International Championship. Scorers: England: Clarke 80'. Referee: not printed. England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Paul Madeley (Leeds United); Terry Cooper (Leeds United); Peter Storey (Arsenal); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Alan Ball (Everton); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1971-0519-england-v-wales-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-19",
+    "effective": "1971-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0519-england-v-wales-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 0-0 Wales, 1971-05-19, Wembley Stadium, London, attendance 70,000 (half-time 0-0). Home International Championship. Scorers: no goals. Referee: Wright (Northern Ireland). England XI (as RSSSF prints it, with the club at the match; (c) = captain Martin Peters): Peter Shilton (Leicester City); Chris Lawler (Liverpool); Terry Cooper (Leeds United); Tommy Smith (Liverpool); Larry Lloyd (Liverpool); Emlyn Hughes (Liverpool); Francis Lee (Manchester City); Ralph Coates (Tottenham Hotspur); Geoff Hurst (West Ham United); Tony Brown (West Bromwich Albion); Martin Peters (c) (Tottenham Hotspur). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Allan Clarke (Leeds United) (marked on at 72'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1971-0522-england-v-scotland-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-22",
+    "effective": "1971-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0522-england-v-scotland-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 3-1 Scotland, 1971-05-22, Wembley Stadium, London, attendance 91,469 (half-time 3-1). Home International Championship. Scorers: England: Peters 9', Chivers 30', 40'; Scotland: Curran 11'. Referee: Dorpmans (Netherlands). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Chris Lawler (Liverpool); Terry Cooper (Leeds United); Peter Storey (Arsenal); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Alan Ball (Everton); Martin Chivers (Tottenham Hotspur); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Allan Clarke (Leeds United) (marked on at 73'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1971-1013-switzerland-v-england-european-championship-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-10-13",
+    "effective": "1971-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1013-switzerland-v-england-european-championship-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Switzerland 2-3 England, 1971-10-13, St. Jakob Stadium, Basel, attendance 47,877 (half-time 2-2). European Championship qualifier. Scorers: England: Hurst 1', Chivers 13', Weibel 78' (own goal); Switzerland: Jeandupeux 11', Kuenzli 42'. Referee: Loraux (Belgium). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Chris Lawler (Liverpool); Terry Cooper (Leeds United); Alan Mullery (Tottenham Hotspur); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Paul Madeley (Leeds United); Martin Chivers (Tottenham Hotspur); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: John Radford (Arsenal) (marked on at 84'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1971-1110-england-v-switzerland-european-championship-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-10",
+    "effective": "1971-11-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1110-england-v-switzerland-european-championship-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 1-1 Switzerland, 1971-11-10, Wembley Stadium, London, attendance 90,423 (half-time 1-1). European Championship qualifier. Scorers: England: Summerbee 9'; Switzerland: Odermatt 26'. Referee: Barbulescu (Romania). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Paul Madeley (Leeds United); Terry Cooper (Leeds United); Peter Storey (Arsenal); Larry Lloyd (Liverpool); Bobby Moore (c) (West Ham United); Mike Summerbee (Manchester City); Alan Ball (Everton); Geoff Hurst (West Ham United); Francis Lee (Manchester City); Emlyn Hughes (Liverpool). The printed list holds 13 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Martin Chivers (Tottenham Hotspur) (marked on at 83'); Rodney Marsh (Queens Park Rangers) (marked on at 83'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1971-1201-greece-v-england-european-championship-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-01",
+    "effective": "1971-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1201-greece-v-england-european-championship-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Greece 0-2 England, 1971-12-01, Karaiskakis Stadium, Piraeus, attendance 34,014 (half-time 0-0). European Championship qualifier. Scorers: England: Hurst 57', Chivers 90'. Referee: Ortiz de Mendibil (Spain). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Colin Bell (Manchester City); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Alan Ball (Everton); Martin Chivers (Tottenham Hotspur); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1972-0429-england-v-west-germany-european-championship-quarter-final-first-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-04-29",
+    "effective": "1972-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0429-england-v-west-germany-european-championship-quarter-final-first-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 1-3 West Germany, 1972-04-29, Wembley Stadium, London, attendance 100,000 (half-time 0-1). European Championship quarter-final, first leg. Scorers: England: Lee 77'; West Germany: Hoeness 26', Netzer 85' (penalty), Mueller 88'. Referee: Heliet (France). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Colin Bell (Manchester City); Bobby Moore (c) (West Ham United); Norman Hunter (Leeds United); Francis Lee (Manchester City); Alan Ball (Arsenal); Martin Chivers (Tottenham Hotspur); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Rodney Marsh (Manchester City) (marked on at 60'). First leg of the 1972 European Championship quarter-final; West Germany won 3-1 on aggregate after the 0-0 second leg in West Berlin on 1972-05-13. Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1972-0513-west-germany-v-england-european-championship-quarter-final-second-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-13",
+    "effective": "1972-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0513-west-germany-v-england-european-championship-quarter-final-second-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): West Germany 0-0 England, 1972-05-13, Olympiastadion, West Berlin, attendance 76,200 (half-time 0-0). European Championship quarter-final, second leg. Scorers: no goals (West Germany won 3-1 on aggregate). Referee: Gugulovic (Yugoslavia). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Peter Storey (Arsenal); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Alan Ball (Arsenal); Colin Bell (Manchester City); Martin Chivers (Tottenham Hotspur); Rodney Marsh (Manchester City); Norman Hunter (Leeds United). The printed list holds 13 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Mike Summerbee (Manchester City) (marked on at 72'); Martin Peters (Tottenham Hotspur) (marked on at 72'). Second leg of the 1972 European Championship quarter-final; West Germany won 3-1 on aggregate. Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1972-0520-wales-v-england-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-20",
+    "effective": "1972-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0520-wales-v-england-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Wales 0-3 England, 1972-05-20, Ninian Park, Cardiff, attendance 34,000 (half-time 0-1). Home International Championship. Scorers: England: Hughes 25', Marsh 60', Bell 61'. Referee: not printed. England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Peter Storey (Arsenal); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Mike Summerbee (Manchester City); Colin Bell (Manchester City); Malcolm Macdonald (Newcastle United); Rodney Marsh (Manchester City); Norman Hunter (Leeds United). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1972-0523-england-v-northern-ireland-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-23",
+    "effective": "1972-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0523-england-v-northern-ireland-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 0-1 Northern Ireland, 1972-05-23, Wembley Stadium, London, attendance 64,000 (half-time 0-1). Home International Championship. Scorers: Northern Ireland: Neill 33'. Referee: Gow (Wales). England XI (as RSSSF prints it, with the club at the match; (c) = captain Colin Bell): Peter Shilton (Leicester City); Colin Todd (Derby County); Emlyn Hughes (Liverpool); Peter Storey (Arsenal); Larry Lloyd (Liverpool); Norman Hunter (Leeds United); Mike Summerbee (Manchester City); Colin Bell (c) (Manchester City); Malcolm Macdonald (Newcastle United); Rodney Marsh (Manchester City); Tony Currie (Sheffield United). The printed list holds 13 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Martin Chivers (Tottenham Hotspur) (marked on at 69'); Martin Peters (Tottenham Hotspur) (marked on at 58'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1972-0527-scotland-v-england-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-27",
+    "effective": "1972-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0527-scotland-v-england-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Scotland 0-1 England, 1972-05-27, Hampden Park, Glasgow, attendance 119,325 (half-time 0-1). Home International Championship. Scorers: England: Ball 28'. Referee: Gonella (Italy). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Gordon Banks (Stoke City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Peter Storey (Arsenal); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Alan Ball (Arsenal); Colin Bell (Manchester City); Martin Chivers (Tottenham Hotspur); Rodney Marsh (Manchester City); Norman Hunter (Leeds United). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Malcolm Macdonald (Newcastle United) (marked on at 84'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1972-1011-england-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-10-11",
+    "effective": "1972-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-1011-england-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 1-1 Yugoslavia, 1972-10-11, Wembley Stadium, London, attendance 50,000 (half-time 1-0). Friendly. Scorers: England: Royle 40'; Yugoslavia: Vladic 50'. Referee: Angonese (Italy). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Mick Mills (Ipswich Town); Frank Lampard (West Ham United); Peter Storey (Arsenal); Jeff Blockley (Arsenal); Bobby Moore (c) (West Ham United); Alan Ball (Arsenal); Mick Channon (Southampton); Joe Royle (Everton); Colin Bell (Manchester City); Rodney Marsh (Manchester City). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1972-1115-wales-v-england-world-cup-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-11-15",
+    "effective": "1972-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-1115-wales-v-england-world-cup-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Wales 0-1 England, 1972-11-15, Ninian Park, Cardiff, attendance 36,384 (half-time 0-1). World Cup qualifier. Scorers: England: Bell 35'. Referee: Mullan (Scotland). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Ray Clemence (Liverpool); Peter Storey (Arsenal); Emlyn Hughes (Liverpool); Norman Hunter (Leeds United); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Kevin Keegan (Liverpool); Martin Chivers (Tottenham Hotspur); Rodney Marsh (Manchester City); Colin Bell (Manchester City); Alan Ball (Arsenal). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0124-england-v-wales-world-cup-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-01-24",
+    "effective": "1973-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0124-england-v-wales-world-cup-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 1-1 Wales, 1973-01-24, Wembley Stadium, London, attendance 62,273 (half-time 1-1). World Cup qualifier. Scorers: England: Hunter 42'; Wales: Toshack 23'. Referee: Wright (Northern Ireland). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Ray Clemence (Liverpool); Peter Storey (Arsenal); Emlyn Hughes (Liverpool); Norman Hunter (Leeds United); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Kevin Keegan (Liverpool); Colin Bell (Manchester City); Martin Chivers (Tottenham Hotspur); Rodney Marsh (Manchester City); Alan Ball (Arsenal). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0214-scotland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-02-14",
+    "effective": "1973-02-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0214-scotland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Scotland 0-5 England, 1973-02-14, Hampden Park, Glasgow, attendance 48,470 (half-time 0-3). Friendly (Scottish FA centenary). Scorers: England: Lorimer 6' (own goal), Clarke 12', 85', Channon 15', Chivers 76'. Referee: Wurtz (France). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Peter Storey (Arsenal); Emlyn Hughes (Liverpool); Colin Bell (Manchester City); Paul Madeley (Leeds United); Bobby Moore (c) (West Ham United); Alan Ball (Arsenal); Mick Channon (Southampton); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0512-northern-ireland-v-england-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-12",
+    "effective": "1973-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0512-northern-ireland-v-england-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Northern Ireland 1-2 England, 1973-05-12, Goodison Park, Liverpool, attendance 29,865 (half-time 1-1). Home International Championship. Scorers: England: Chivers 9', 82'; Northern Ireland: Clements 22' (penalty). Referee: not printed. England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Peter Storey (Arsenal); David Nish (Derby County); Colin Bell (Manchester City); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Alan Ball (Arsenal); Mick Channon (Southampton); Martin Chivers (Tottenham Hotspur); John Richards (Wolverhampton Wanderers); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0515-england-v-wales-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-15",
+    "effective": "1973-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0515-england-v-wales-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 3-0 Wales, 1973-05-15, Wembley Stadium, London, attendance 38,000 (half-time 2-0). Home International Championship. Scorers: England: Chivers 23', Channon 30', Peters 67'. Referee: Paterson (Scotland). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Peter Storey (Arsenal); Emlyn Hughes (Liverpool); Colin Bell (Manchester City); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Alan Ball (Arsenal); Mick Channon (Southampton); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0519-england-v-scotland-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-19",
+    "effective": "1973-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0519-england-v-scotland-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 1-0 Scotland, 1973-05-19, Wembley Stadium, London, attendance 95,950 (half-time 0-0). Home International Championship. Scorers: England: Peters 54'. Referee: Tschenscher (West Germany). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Peter Storey (Arsenal); Emlyn Hughes (Liverpool); Colin Bell (Manchester City); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Alan Ball (Arsenal); Mick Channon (Southampton); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0527-czechoslovakia-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-27",
+    "effective": "1973-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0527-czechoslovakia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Czechoslovakia 1-1 England, 1973-05-27, Letna Stadium, Prague, attendance 25,000 (half-time 0-0). Friendly. Scorers: England: Clarke 89'; Czechoslovakia: Novak 55'. Referee: Gloeckner (East Germany). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Paul Madeley (Leeds United); Peter Storey (Arsenal); Colin Bell (Manchester City); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Alan Ball (Arsenal); Mick Channon (Southampton); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0606-poland-v-england-world-cup-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-06",
+    "effective": "1973-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0606-poland-v-england-world-cup-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Poland 2-0 England, 1973-06-06, Slaski Stadium, Chorzow, attendance 73,714 (half-time 1-0). World Cup qualifier. Scorers: Poland: Gadocha 7', Lubanski 47'. Referee: Schiller (Austria). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Peter Storey (Arsenal); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Alan Ball (Arsenal); Colin Bell (Manchester City); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). First of the two 1974 World Cup qualifiers against Poland (the return was drawn 1-1 at Wembley on 1973-10-17). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0610-ussr-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-10",
+    "effective": "1973-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0610-ussr-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): USSR 1-2 England, 1973-06-10, Lenin Stadium, Moscow, attendance 85,000 (half-time 0-1). Friendly. Scorers: England: Chivers 10', Khurtsilava 55' (own goal); USSR: Muntyan 66' (penalty). Referee: Riedel (East Germany). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Peter Storey (Arsenal); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Tony Currie (Sheffield United); Mick Channon (Southampton); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). The printed list holds 14 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Mike Summerbee (Manchester City) (marked on at 70'); Malcolm Macdonald (Newcastle United) (marked on at 58'); Norman Hunter (Leeds United) (marked on at 58'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0614-italy-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-14",
+    "effective": "1973-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0614-italy-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Italy 2-0 England, 1973-06-14, Stadio Comunale, Turin, attendance 44,941 (half-time 1-0). Friendly (Italian FA 75th anniversary). Scorers: Italy: Anastasi 38', Capello 52'. Referee: Stanev (Bulgaria). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Peter Storey (Arsenal); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Tony Currie (Sheffield United); Mick Channon (Southampton); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-0926-england-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-09-26",
+    "effective": "1973-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0926-england-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 7-0 Austria, 1973-09-26, Wembley Stadium, London, attendance 48,000 (half-time 3-0). Friendly. Scorers: England: Channon 9', 47', Clarke 28', 43', Chivers 61', Currie 64', Bell 87'. Referee: Corver (Netherlands). England XI (as RSSSF prints it, with the club at the match; (c) = captain Martin Peters): Peter Shilton (Leicester City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Colin Bell (Manchester City); Roy McFarland (Derby County); Norman Hunter (Leeds United); Tony Currie (Sheffield United); Mick Channon (Southampton); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (c) (Tottenham Hotspur). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-1017-england-v-poland-world-cup-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-10-17",
+    "effective": "1973-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-1017-england-v-poland-world-cup-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 1-1 Poland, 1973-10-17, Wembley Stadium, London, attendance 100,000 (half-time 0-0). World Cup qualifier. Scorers: England: Clarke 63' (penalty); Poland: Domarski 55'. Referee: Loraux (Belgium). England XI (as RSSSF prints it, with the club at the match; (c) = captain Martin Peters): Peter Shilton (Leicester City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Colin Bell (Manchester City); Roy McFarland (Derby County); Norman Hunter (Leeds United); Tony Currie (Sheffield United); Mick Channon (Southampton); Martin Chivers (Tottenham Hotspur); Allan Clarke (Leeds United); Martin Peters (c) (Tottenham Hotspur). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Kevin Hector (Derby County) (marked on at 88'). England needed a win to qualify for the 1974 World Cup; the draw eliminated them (Poland went through), the result that ended Alf Ramsey's World Cup hopes. Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1973-1114-england-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-11-14",
+    "effective": "1973-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-1114-england-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 0-1 Italy, 1973-11-14, Wembley Stadium, London, attendance 88,000 (half-time 0-0). Friendly. Scorers: Italy: Capello 86'. Referee: Marques Lobo (Portugal). England XI (as RSSSF prints it, with the club at the match; (c) = captain Bobby Moore): Peter Shilton (Leicester City); Paul Madeley (Leeds United); Emlyn Hughes (Liverpool); Colin Bell (Manchester City); Roy McFarland (Derby County); Bobby Moore (c) (West Ham United); Tony Currie (Sheffield United); Mick Channon (Southampton); Peter Osgood (Chelsea); Allan Clarke (Leeds United); Martin Peters (Tottenham Hotspur). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Kevin Hector (Derby County) (marked on at 74'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1974-0403-portugal-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-04-03",
+    "effective": "1974-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0403-portugal-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Portugal 0-0 England, 1974-04-03, Estadio da Luz, Lisbon, attendance 10,000 (half-time 0-0). Friendly. Scorers: no goals. Referee: Guruceta (Spain). England XI (as RSSSF prints it, with the club at the match; (c) = captain Martin Peters): Phil Parkes (Queens Park Rangers); David Nish (Derby County); Mike Pejic (Stoke City); Martin Dobson (Burnley); Dave Watson (Sunderland); Colin Todd (Derby County); Stan Bowles (Queens Park Rangers); Mick Channon (Southampton); Malcolm Macdonald (Newcastle United); Trevor Brooking (West Ham United); Martin Peters (c) (Tottenham Hotspur). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Alan Ball (Arsenal) (marked on at 75'). The last England match under Alf Ramsey in this list (he was dismissed on 1 May 1974, event press-1974-0501-alf-ramsey-dismissed-england-manager). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1974-0511-wales-v-england-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-11",
+    "effective": "1974-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0511-wales-v-england-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Wales 0-2 England, 1974-05-11, Ninian Park, Cardiff, attendance 25,734 (half-time 0-1). Home International Championship. Scorers: England: Bowles 35', Keegan 47'. Referee: not printed. England XI (as RSSSF prints it, with the club at the match; (c) = captain Emlyn Hughes): Peter Shilton (Leicester City); David Nish (Derby County); Mike Pejic (Stoke City); Emlyn Hughes (c) (Liverpool); Roy McFarland (Derby County); Colin Todd (Derby County); Kevin Keegan (Liverpool); Colin Bell (Manchester City); Mick Channon (Southampton); Keith Weller (Leicester City); Stan Bowles (Queens Park Rangers). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1974-0515-england-v-northern-ireland-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-15",
+    "effective": "1974-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0515-england-v-northern-ireland-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 1-0 Northern Ireland, 1974-05-15, Wembley Stadium, London, attendance 45,500 (half-time 0-0). Home International Championship. Scorers: England: Weller 73'. Referee: Davidson (Scotland). England XI (as RSSSF prints it, with the club at the match; (c) = captain Emlyn Hughes): Peter Shilton (Leicester City); David Nish (Derby County); Mike Pejic (Stoke City); Emlyn Hughes (c) (Liverpool); Roy McFarland (Derby County); Colin Todd (Derby County); Kevin Keegan (Liverpool); Keith Weller (Leicester City); Mick Channon (Southampton); Colin Bell (Manchester City); Stan Bowles (Queens Park Rangers). The printed list holds 13 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Norman Hunter (Leeds United) (marked on at 36'); Frank Worthington (Leicester City) (marked on at 55'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1974-0518-scotland-v-england-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-18",
+    "effective": "1974-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0518-scotland-v-england-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Scotland 2-0 England, 1974-05-18, Hampden Park, Glasgow, attendance 94,487 (half-time 2-0). Home International Championship. Scorers: Scotland: Jordan 4', Todd 31' (own goal). Referee: van der Kroft (Netherlands). England XI (as RSSSF prints it, with the club at the match; (c) = captain Emlyn Hughes): Peter Shilton (Leicester City); David Nish (Derby County); Mike Pejic (Stoke City); Emlyn Hughes (c) (Liverpool); Norman Hunter (Leeds United); Colin Todd (Derby County); Mick Channon (Southampton); Colin Bell (Manchester City); Frank Worthington (Leicester City); Keith Weller (Leicester City); Martin Peters (Tottenham Hotspur). The printed list holds 13 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Dave Watson (Sunderland) (marked on at 46'); Malcolm Macdonald (Newcastle United) (marked on at 70'). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1974-0522-england-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-22",
+    "effective": "1974-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0522-england-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): England 2-2 Argentina, 1974-05-22, Wembley Stadium, London, attendance 68,000 (half-time 1-0). Friendly. Scorers: England: Channon 45', Worthington 54'; Argentina: Kempes 58', 89' (penalty). Referee: Ithurralde (Argentina). England XI (as RSSSF prints it, with the club at the match; (c) = captain Emlyn Hughes): Peter Shilton (Leicester City); Emlyn Hughes (c) (Liverpool); Alec Lindsay (Liverpool); Colin Todd (Derby County); Dave Watson (Sunderland); Colin Bell (Manchester City); Kevin Keegan (Liverpool); Mick Channon (Southampton); Frank Worthington (Leicester City); Keith Weller (Leicester City); Trevor Brooking (West Ham United). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1974-0529-east-germany-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-29",
+    "effective": "1974-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0529-east-germany-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): East Germany 1-1 England, 1974-05-29, Zentralstadion, Leipzig, attendance 95,000 (half-time 0-0). Friendly. Scorers: England: Channon 68'; East Germany: Streich 67'. Referee: Muncz (Hungary). England XI (as RSSSF prints it, with the club at the match; (c) = captain Emlyn Hughes): Ray Clemence (Liverpool); Emlyn Hughes (c) (Liverpool); Alec Lindsay (Liverpool); Colin Todd (Derby County); Dave Watson (Sunderland); Martin Dobson (Burnley); Kevin Keegan (Liverpool); Mick Channon (Southampton); Frank Worthington (Leicester City); Colin Bell (Manchester City); Trevor Brooking (West Ham United). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1974-0601-bulgaria-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-01",
+    "effective": "1974-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0601-bulgaria-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Bulgaria 0-1 England, 1974-06-01, Vasil Levski Stadium, Sofia, attendance 60,000 (half-time 0-1). Friendly. Scorers: England: Worthington 44'. Referee: Nyhus (Norway). England XI (as RSSSF prints it, with the club at the match; (c) = captain Emlyn Hughes): Ray Clemence (Liverpool); Emlyn Hughes (c) (Liverpool); Alec Lindsay (Liverpool); Colin Todd (Derby County); Dave Watson (Sunderland); Martin Dobson (Burnley); Kevin Keegan (Liverpool); Mick Channon (Southampton); Frank Worthington (Leicester City); Colin Bell (Manchester City); Trevor Brooking (West Ham United). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1974-0605-yugoslavia-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-05",
+    "effective": "1974-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0605-yugoslavia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-191: OFFICIAL England international (RSSSF): Yugoslavia 2-2 England, 1974-06-05, Red Star Stadium, Belgrade, attendance 90,000 (half-time 1-1). Friendly. Scorers: England: Channon 6', Keegan 75'; Yugoslavia: Petkovic 23', Oblak 46'. Referee: Gonella (Italy). England XI (as RSSSF prints it, with the club at the match; (c) = captain Emlyn Hughes): Ray Clemence (Liverpool); Emlyn Hughes (c) (Liverpool); Alec Lindsay (Liverpool); Colin Todd (Derby County); Dave Watson (Sunderland); Martin Dobson (Burnley); Kevin Keegan (Liverpool); Mick Channon (Southampton); Frank Worthington (Leicester City); Colin Bell (Manchester City); Trevor Brooking (West Ham United). The printed list holds 12 names with substitution markers (>NN'); the starting eleven is taken as the names without a marker, so the XI is uncertain (flagged); the marked men are listed as substitutes: Malcolm Macdonald (Newcastle United) (marked, no minute printed). Printed names that differ from the staged man: Alec Lindsay is printed Alex Lindsay, Tony Brown is printed Anthony Brown, Malcolm Macdonald is printed MacDonald (RSSSF)."
+  },
+  {
+    "id": "press-1974-0501-alf-ramsey-dismissed-england-manager",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1974-05-01",
+    "effective": "1974-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0501-alf-ramsey-dismissed-england-manager",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Ramsey"
+    ],
+    "notes": "R-191: The Football Association dismissed Alf Ramsey as England manager on 1 May 1974, after England failed to qualify for the 1974 World Cup (the 1-1 draw with Poland at Wembley on 1973-10-17, event press-1973-1017-england-v-poland-world-cup-qualifier, eliminated them). The Alf Ramsey page prints his England record from May 1963 to May 1974 as 113 played, 69 won, 27 drawn, 17 lost (61.1%). He called the meeting that dismissed him 'the most devastating half-hour of my life', 'just like I was on trial'; the page names no decision-maker (it blames FA chief Harold Thompson's malevolence, a journalist's view) and does not name his successor in the part read (Joe Mercer as caretaker and Don Revie are not printed there). Ramsey never forgave the FA."
   }
 ]

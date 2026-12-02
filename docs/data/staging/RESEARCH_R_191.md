@@ -27,3 +27,19 @@ All 16 tables: W+D+L = 42 (46 for the Thirds and Fourths), 2W+D = points, goals 
 1. England 1974-75 to 1977-78 (Derby 1975, Liverpool 1976-77, Nottingham Forest 1978 under Clough, Revie's England and the 1976-78 qualifiers).
 2. Scotland 1970-74 (Celtic's nine-in-a-row, Scottish Cup finals, the 1974 World Cup squad) - the Scotland 1966-70 batch from R-182's list is the model.
 3. Clubs and grounds: Carrow Road, Santiago Bernabeu, Stadio Comunale (Turin), Bokelbergstadion, De Kuip, and clubs Real Madrid (staged as madrid-fc), Borussia Moenchengladbach squads of the 1970s.
+
+## Fold (R-191, 2026-12-02)
+- `incoming/R-191/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 67 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 139 new, 0 identical, 6 differing, 0 squads unioned
+- `seasons/1970-71/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1971-72/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1972-73/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1973-74/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `pat-rice-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `terry-yorath-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-cassidy-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-mahoney-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `willie-donachie-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hugh-curran-1943` differs from the top-level record (top-level kept, sources/notes merged)

@@ -17,5 +17,160 @@
       "joop-van-daele-1947"
     ],
     "notes": "R-184: men printed in the XI of Intercontinental Cup 1970, first leg (not a full club squad). R-184: men printed in the XI of Intercontinental Cup 1970, second leg (not a full club squad)."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "bob-wilson-1941",
+      "pat-rice-1949",
+      "frank-mclintock-1939",
+      "peter-simpson-1945",
+      "bob-mcnab-1943",
+      "peter-storey-1945",
+      "charlie-george-1950",
+      "george-graham-1944",
+      "george-armstrong-1944",
+      "john-radford-1947",
+      "ray-kennedy-1951",
+      "eddie-kelly-1951"
+    ],
+    "ground": "highbury",
+    "notes": "R-191: the XI of the 1971 FA Cup final (Bertie Mee; Frank McLintock captain) plus substitute Eddie Kelly (on for Peter Storey, 64'). Winners 2-1 a.e.t. v Liverpool, Wembley, 8 May 1971 (Graham 101', George 111'); the page notes the 101' goal is sometimes credited to Kelly. Staged club id royal-arsenal = Arsenal. Event fa-1971-cup-final-arsenal-liverpool."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "chris-lawler-1943",
+      "tommy-smith-1945",
+      "larry-lloyd-1948",
+      "alec-lindsay-1948",
+      "ian-callaghan-1942",
+      "brian-hall-1946",
+      "emlyn-hughes-1947",
+      "steve-heighway-1947",
+      "alun-evans-1949",
+      "john-toshack-1949",
+      "peter-thompson-1942"
+    ],
+    "ground": "anfield",
+    "notes": "R-191: the XI of the 1971 FA Cup final (Bill Shankly; Tommy Smith captain) plus substitute Peter Thompson (on for Alun Evans, 68'). Lost 1-2 a.e.t. v Arsenal (Heighway 92'). Event fa-1971-cup-final-arsenal-liverpool."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "pat-jennings-1945",
+      "joe-kinnear-1946",
+      "cyril-knowles-1944",
+      "alan-mullery-1941",
+      "peter-collins-1948",
+      "phil-beal-1945",
+      "alan-gilzean-1938",
+      "steve-perryman-1951",
+      "martin-chivers-1945",
+      "martin-peters-1943",
+      "jimmy-neighbour-1950",
+      "jimmy-pearce-1947"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-191: the XI of the 1971 League Cup final (Bill Nicholson; Alan Mullery captain; the page prints the XIs under swapped headings, assigned by manager and captain) plus the named substitute Jimmy Pearce (no minute printed). Winners 2-0 v Aston Villa, Wembley, 27 February 1971 (Chivers 78', 82'). Event press-1971-0227-football-league-cup-final-tottenham-hotspur-aston-villa."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "john-dunn-1944",
+      "keith-bradley-1946",
+      "charlie-aitken-1942",
+      "brian-godfrey-1940",
+      "fred-turnbull-1946",
+      "brian-tiler-1943",
+      "pat-mcmahon-1945",
+      "bruce-rioch-1947",
+      "andy-lochhead-1941",
+      "ian-hamilton-1950",
+      "willie-anderson-1947",
+      "dave-gibson-1938"
+    ],
+    "ground": "villa-park",
+    "notes": "R-191: the XI of the 1971 League Cup final (Vic Crowe; Brian Godfrey captain), a Third Division club, plus the named substitute Dave Gibson (no minute printed). Lost 0-2 v Tottenham Hotspur. Staged/core club id aston-villa. Event press-1971-0227-football-league-cup-final-tottenham-hotspur-aston-villa."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "peter-bonetti-1941",
+      "john-boyle-1946",
+      "ron-harris-1944",
+      "john-hollins-1946",
+      "john-dempsey-1946",
+      "david-webb-1946",
+      "keith-weller-1946",
+      "alan-hudson-1951",
+      "peter-osgood-1947",
+      "charlie-cooke-1942",
+      "peter-houseman-1945",
+      "paddy-mulligan-1945",
+      "tommy-baldwin-1945",
+      "derek-smethurst-1947"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-191: the first-match XI of the 1971 Cup Winners' Cup final, Karaiskakis Stadium, Piraeus, 19 May 1971 (Dave Sexton; Ron Harris captain; 1-1 a.e.t. v Real Madrid, Osgood 56'), with the substitutes of both games (Mulligan on 91', Baldwin on 86'; Derek Smethurst on 73' in the replay). The replay XI differed only by Tommy Baldwin for John Hollins, and Chelsea won 2-1 on 21 May 1971 (Dempsey 33', Osgood 39'). Event press-1971-0521-cup-winners-cup-final-chelsea-real-madrid."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-luis-borja-1865",
+      "jose-luis-1865",
+      "goyo-benito-1946",
+      "ignacio-zoco-1939",
+      "pirri-madrid-fc-1865",
+      "fernando-zunzunegui-1943",
+      "ramon-grosso-1943",
+      "manuel-velazquez-1943",
+      "miguel-perez-1865",
+      "amancio-amaro-1939",
+      "paco-gento-1933",
+      "sebastian-fleitas-1947",
+      "toni-grande-1865",
+      "manuel-bueno-1865-2"
+    ],
+    "notes": "R-191: the first-match XI of the 1971 Cup Winners' Cup final (Miguel Muñoz; Paco Gento captain; 1-1 a.e.t. v Chelsea, Zoco 90') plus the men named in either game (Fleitas, Grande, Manuel Bueno; the replay lost 1-2, Fleitas 75'). The page prints both teams' XIs under swapped headings. Staged club id madrid-fc = Real Madrid (renamed 'Real' only after 1920). Event press-1971-0521-cup-winners-cup-final-chelsea-real-madrid."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "gary-sprake-1945",
+      "paul-reaney-1944",
+      "terry-cooper-1944",
+      "billy-bremner-1942",
+      "jack-charlton-1935",
+      "norman-hunter-1943",
+      "peter-lorimer-1946",
+      "allan-clarke-1946",
+      "mick-jones-1945",
+      "johnny-giles-1940",
+      "paul-madeley-1944",
+      "mick-bates-1947"
+    ],
+    "ground": "elland-road",
+    "notes": "R-191: the XI of both legs of the 1971 Fairs Cup final (Don Revie; Billy Bremner captain), with substitute Mick Bates (on 72' for Mick Jones in Turin, scoring 77'; on 57' for Paul Madeley at Elland Road). Drew 2-2 in Turin (Madeley 48', Bates 77') and 1-1 at Elland Road (Clarke 12'): winners on away goals. The abandoned first game of 26 May (0-0 after 51 minutes, rain) is not counted. Event press-1971-0603-fairs-cup-final-leeds-united-juventus."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "massimo-piloni-1948",
+      "luciano-spinosi-1950",
+      "gianpietro-marchetti-1948",
+      "giuseppe-furino-1946",
+      "francesco-morini-1944",
+      "sandro-salvadore-1939",
+      "franco-causio-1949",
+      "fabio-capello-1946",
+      "pietro-anastasi-1948",
+      "helmut-haller-1939",
+      "roberto-bettega-1950",
+      "roberto-tancredi-1944",
+      "adriano-novellini-1948"
+    ],
+    "notes": "R-191: the first-leg XI of the 1971 Fairs Cup final in Turin (Čestmír Vycpalek; Sandro Salvadore captain) with substitute Adriano Novellini (72'); at Elland Road Roberto Tancredi played in goal in place of Piloni (the page's second-leg headings are swapped). Lost on away goals. Event press-1971-0603-fairs-cup-final-leeds-united-juventus."
   }
 ]
