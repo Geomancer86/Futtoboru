@@ -1,0 +1,122 @@
+[
+ {
+  "club": "chelsea",
+  "players": [
+   "petr-cech-1982",
+   "juliano-belletti-1976",
+   "john-terry-1980",
+   "ricardo-carvalho-1978",
+   "wayne-bridge-1980",
+   "mikel-john-obi-1987",
+   "frank-lampard-1978",
+   "michael-essien-1982",
+   "shaun-wright-phillips-1981",
+   "nicolas-anelka-1979",
+   "didier-drogba-1978",
+   "salomon-kalou-1985",
+   "michael-ballack-1976",
+   "joe-cole-1981",
+   "carlo-cudicini-1973",
+   "alex-chelsea-1865",
+   "ashley-cole-1980",
+   "claude-makelele-1973",
+   "florent-malouda-1980",
+   "andriy-shevchenko-1976"
+  ],
+  "ground": "stamford-bridge",
+  "notes": "R-262: the XI, substitutes used and named unused substitutes of the match(es) 2008-0224-league-cup-final-chelsea-tottenham-hotspur, 2008-0521-champions-league-final-manchester-united-chelsea as printed on https://en.wikipedia.org/wiki/2008_Football_League_Cup_final, https://en.wikipedia.org/wiki/2008_UEFA_Champions_League_final, https://en.wikipedia.org/wiki/Luzhniki_Stadium. Players listed once even if in several matches; one entry per club per season."
+ },
+ {
+  "club": "tottenham-hotspur",
+  "players": [
+   "paul-robinson-1979",
+   "alan-hutton-1984",
+   "jonathan-woodgate-1980",
+   "ledley-king-1980",
+   "pascal-chimbonda-1979",
+   "aaron-lennon-1987",
+   "jermaine-jenas-1983",
+   "didier-zokora-1980",
+   "steed-malbranque-1980",
+   "robbie-keane-1980",
+   "dimitar-berbatov-1981",
+   "tom-huddlestone-1986",
+   "teemu-tainio-1979",
+   "younes-kaboul-tottenham-hotspur-1865",
+   "radek-cerny-1974",
+   "darren-bent-1984"
+  ],
+  "ground": "white-hart-lane",
+  "notes": "R-262: the XI, substitutes used and named unused substitutes of the match(es) 2008-0224-league-cup-final-chelsea-tottenham-hotspur as printed on https://en.wikipedia.org/wiki/2008_Football_League_Cup_final. Players listed once even if in several matches; one entry per club per season."
+ },
+ {
+  "club": "cardiff-city",
+  "players": [
+   "peter-enckelman-1977",
+   "kevin-mcnaughton-1982",
+   "roger-johnson-1983",
+   "glenn-loovens-1983",
+   "tony-capaldi-1981",
+   "peter-whittingham-1984",
+   "stephen-mcphail-1979",
+   "gavin-rae-1977",
+   "joe-ledley-1987",
+   "paul-parry-1980",
+   "jimmy-floyd-hasselbaink-1972",
+   "aaron-ramsey-1990",
+   "steven-thompson-1978",
+   "trevor-sinclair-1973",
+   "michael-oakes-1973",
+   "darren-purse-1977"
+  ],
+  "notes": "R-262: the XI, substitutes used and named unused substitutes of the match(es) 2008-0517-fa-cup-final-cardiff-city-portsmouth as printed on https://en.wikipedia.org/wiki/2008_FA_Cup_final. Players listed once even if in several matches; one entry per club per season."
+ },
+ {
+  "club": "portsmouth",
+  "players": [
+   "david-james-1970",
+   "glen-johnson-1984",
+   "sol-campbell-1974",
+   "sylvain-distin-1977",
+   "hermann-hreidarsson-1974",
+   "lassana-diarra-1985",
+   "john-utaka-1982",
+   "pedro-mendes-1979",
+   "niko-kranjcar-1984",
+   "sulley-muntari-1984",
+   "nwankwo-kanu-1976",
+   "david-nugent-1985",
+   "papa-bouba-diop-1978",
+   "milan-baros-1981",
+   "jamie-ashdown-1980",
+   "noe-pamarot-1979"
+  ],
+  "ground": "fratton-park",
+  "notes": "R-262: the XI, substitutes used and named unused substitutes of the match(es) 2008-0517-fa-cup-final-cardiff-city-portsmouth as printed on https://en.wikipedia.org/wiki/2008_FA_Cup_final. Players listed once even if in several matches; one entry per club per season."
+ },
+ {
+  "club": "newton-heath",
+  "players": [
+   "edwin-van-der-sar-1970",
+   "wes-brown-1979",
+   "rio-ferdinand-1978",
+   "nemanja-vidic-1981",
+   "patrice-evra-1981",
+   "owen-hargreaves-1981",
+   "paul-scholes-1974",
+   "michael-carrick-1981",
+   "cristiano-ronaldo-1865",
+   "wayne-rooney-1985",
+   "carlos-tevez-1865",
+   "ryan-giggs-1973",
+   "nani-1986",
+   "anderson-1988",
+   "tomasz-kuszczak-1982",
+   "john-o-shea-1981",
+   "mikael-silvestre-1977",
+   "darren-fletcher-1984"
+  ],
+  "ground": "old-trafford",
+  "notes": "R-262: the XI, substitutes used and named unused substitutes of the match(es) 2008-0521-champions-league-final-manchester-united-chelsea as printed on https://en.wikipedia.org/wiki/2008_UEFA_Champions_League_final, https://en.wikipedia.org/wiki/Luzhniki_Stadium. Players listed once even if in several matches; one entry per club per season."
+ }
+]
