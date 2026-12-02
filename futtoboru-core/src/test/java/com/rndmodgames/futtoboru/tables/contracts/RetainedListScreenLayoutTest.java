@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.tables.contracts;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -47,7 +48,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * the game's content panel (the stage less the menu column and the gaps) at 1280x720 and 2560x1440 (UI scale 1 and
  * 2). Every row fits inside the panel, nothing reaches past an edge, every button has a listener; the open list shows
  * the advice part and the two bulk presses (which draft the undecided men and say so), the closed register the
- * trainer's word only.
+ * trainer's word only. RET-02d: from each state of the table every control is named, enabled and listening, and every
+ * press changes what the screen shows (a press with no visible effect fails).
  */
 class RetainedListScreenLayoutTest extends BaseTest {
 
@@ -230,6 +232,182 @@ class RetainedListScreenLayoutTest extends BaseTest {
                 stage.dispose();
             }
         }
+    }
+
+    // ------------------------------------------------------------------------------------ RET-02d: every press
+
+    /** The names of every control the open list may draw; a new unnamed or unknown control fails the sweep */
+    private static final java.util.Set<String> CONTROLS = java.util.Set.of("offer-asking", "offer-other",
+            "change-terms", "withdraw", "meet-terms", "let-go", "keep-after-all", "wage-less", "wage-more", "summer",
+            "send", "follow-trainer", "follow-committee");
+
+    /** The states the sweep starts from: the list as it opens, and one man in each other state of the table */
+    private static final String[] SCENES = { "fresh", "drafted", "declined", "let-go", "sent" };
+
+    private void scene(String name) {
+        world.game.setGameDate(LocalDateTime.of(1889, 4, 20, 12, 0));
+        com.rndmodgames.futtoboru.engine.contracts.ContractManager m = world.engine.getContractManager();
+        List<PlayerContract> ending = m.endingContracts(mine);
+        PlayerContract first = ending.get(0);
+        switch (name) {
+            case "drafted":
+                m.offerAsking(mine, first);
+                break;
+            case "declined":
+                m.retain(first);
+                m.changeOfferedWage(mine, first, -10);
+                m.sendTerms(mine);
+                first.setAnswer(PlayerContract.Answer.DECLINED);
+                first.setRefusalReason(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.REFUSED_WAGE);
+                break;
+            case "let-go":
+                m.release(first);
+                break;
+            case "sent":
+                m.offerAsking(mine, first);
+                m.sendTerms(mine);
+                m.offerAsking(mine, ending.get(1));
+                break;
+            default:
+                break;
+        }
+    }
+
+    /**
+     * The headless proof of PT1-10: from each state of the table, every control the open list draws is named, enabled
+     * and listening, and pressing it (on a fresh world each time) changes what the screen shows: a label, a value, a
+     * count, the status strip or the question it asks. A press with no visible effect fails here.
+     */
+    @Test
+    void everyPressOnTheOpenListVisiblyDoesSomething() {
+        java.util.Set<String> pressed = new java.util.TreeSet<>();
+        for (String sceneName : SCENES) {
+            world();
+            scene(sceneName);
+            List<String> names = new ArrayList<>();
+            Stage stage = stage();
+            try {
+                RetainedListScreenTable screen = screen(stage, SIZES[0]);
+                assertEveryButtonListens(screen, sceneName);
+                for (Button b : collect(screen, Button.class)) {
+                    String where = sceneName + ": " + describe(b);
+                    assertTrue(b.getName() != null && CONTROLS.contains(b.getName()), where + " is not a known control");
+                    assertFalse(b.isDisabled(), where + " is drawn disabled on the open list");
+                    if (!names.contains(b.getName())) {
+                        names.add(b.getName());
+                    }
+                }
+            } finally {
+                stage.dispose();
+            }
+            for (String control : names) {
+                world();
+                scene(sceneName);
+                Stage s = stage();
+                try {
+                    RetainedListScreenTable screen = screen(s, SIZES[0]);
+                    String before = shown(s);
+                    Button b = screen.findActor(control);
+                    b.toggle(); // what a click does: fires the change
+                    settle(s);
+                    assertNotEquals(before, shown(s), sceneName + ": pressing '" + control + "' changed nothing shown");
+                    pressed.add(control);
+                } finally {
+                    com.rndmodgames.futtoboru.ui.UiDialogs.closeOpen();
+                    s.dispose();
+                }
+            }
+        }
+        assertEquals(new java.util.TreeSet<>(CONTROLS), pressed, "every control of the state table was pressed");
+    }
+
+    /** Each kind of press moves the row sentence, the header counts and the status strip, as the card asks */
+    @Test
+    void anOfferMovesTheRowTheCountsTheBillAndTheStatus() {
+        scene("fresh");
+        Stage stage = stage();
+        try {
+            RetainedListScreenTable screen = screen(stage, SIZES[0]);
+            String counts = labelText(screen, "header-counts");
+            String bill = labelText(screen, "bill-line");
+            String row = labelText(screen, "row-state");
+            String send = ((VisTextButton) screen.findActor("send")).getText().toString();
+            ((Button) screen.findActor("offer-asking")).toggle();
+            settle(stage);
+            assertNotEquals(counts, labelText(screen, "header-counts"));
+            assertNotEquals(bill, labelText(screen, "bill-line"));
+            assertNotEquals(row, labelText(screen, "row-state"));
+            assertEquals(LanguageModLoader.format("retained_send_count", 1),
+                    ((VisTextButton) screen.findActor("send")).getText().toString(), "Send carries its count");
+            assertNotEquals(send, ((VisTextButton) screen.findActor("send")).getText().toString());
+            PlayerContract first = world.engine.getContractManager().endingContracts(mine).get(0);
+            String man = com.rndmodgames.futtoboru.engine.contracts.ContractManager.playerOf(mine, first).getPerson()
+                    .getLastname();
+            assertTrue(screen.statusText().startsWith(man + ":"), "the status strip names the change: "
+                    + screen.statusText());
+            // the terms panel now shows him with the band bar, the year's cost and his likely answer
+            assertNotNull(screen.findActor("band-bar"));
+            assertNotNull(screen.findActor("terms-cost"));
+            assertTrue(labelText(screen, "terms-likely")
+                    .contains(LanguageModLoader.getValue("retained_likely_certain")), "what he asks: he will sign");
+            String likely = labelText(screen, "terms-likely");
+            for (int i = 0; i < 15; i++) {
+                ((Button) screen.findActor("wage-less")).toggle();
+            }
+            settle(stage);
+            assertNotEquals(likely, labelText(screen, "terms-likely"), "a cut changes his likely answer");
+            assertFits(stage, screen, "after the presses");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    @Test
+    void letHimGoAsksFirstThenTheRowSaysHeLeaves() {
+        scene("fresh");
+        Stage stage = stage();
+        try {
+            RetainedListScreenTable screen = screen(stage, SIZES[0]);
+            String row = labelText(screen, "row-state");
+            ((Button) screen.findActor("let-go")).toggle();
+            assertEquals(row, labelText(screen, "row-state"), "nothing changes before the answer");
+            Button yes = null;
+            for (com.badlogic.gdx.scenes.scene2d.ui.TextButton b : collect(stage.getRoot(),
+                    com.badlogic.gdx.scenes.scene2d.ui.TextButton.class)) {
+                if (LanguageModLoader.getValue("confirm_release_yes").contentEquals(b.getText())) {
+                    yes = b;
+                }
+            }
+            assertNotNull(yes, "the question is asked");
+            yes.toggle();
+            settle(stage);
+            assertNotEquals(row, labelText(screen, "row-state"));
+            assertNotNull(screen.findActor("keep-after-all"));
+        } finally {
+            com.rndmodgames.futtoboru.ui.UiDialogs.closeOpen();
+            stage.dispose();
+        }
+    }
+
+    /** All the text the stage shows (labels, button labels), the ticks of the checkboxes and the band bars' marks */
+    private static String shown(Stage stage) {
+        StringBuilder sb = new StringBuilder();
+        for (Actor a : collect(stage.getRoot(), Actor.class)) {
+            if (a instanceof Label) {
+                sb.append(((Label) a).getText()).append('\n');
+            } else if (a instanceof com.badlogic.gdx.scenes.scene2d.ui.CheckBox) {
+                sb.append(((com.badlogic.gdx.scenes.scene2d.ui.CheckBox) a).isChecked()).append('\n');
+            } else if (a instanceof BandBar) {
+                sb.append(((BandBar) a).marks()).append('\n');
+            }
+        }
+        return sb.toString();
+    }
+
+    private static String labelText(Group root, String name) {
+        Actor a = root.findActor(name);
+        assertNotNull(a, name);
+        return ((Label) a).getText().toString();
     }
 
     // --------------------------------------------------------------------------------------------- checks
