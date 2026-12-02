@@ -1,0 +1,3926 @@
+[
+  {
+    "id": "mike-lapper-1970",
+    "firstName": "Mike",
+    "lastName": "Lapper",
+    "born": "1970-08-28",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mike-burns-1970",
+    "firstName": "Mike",
+    "lastName": "Burns",
+    "born": "1970-09-14",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "cle-kooiman-1963",
+    "firstName": "Cle",
+    "lastName": "Kooiman",
+    "born": "1963-07-03",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club Cruz Azul as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "thomas-dooley-1961",
+    "firstName": "Thomas",
+    "lastName": "Dooley",
+    "born": "1961-05-12",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "hugo-perez-1963",
+    "firstName": "Hugo",
+    "lastName": "Pérez",
+    "born": "1963-11-08",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club Los Angeles Salsa as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "earnie-stewart-1969",
+    "firstName": "Earnie",
+    "lastName": "Stewart",
+    "born": "1969-03-28",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club Willem II as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "juergen-sommer-1969",
+    "firstName": "Juergen",
+    "lastName": "Sommer",
+    "born": "1969-02-27",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club Luton Town as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "cobi-jones-1970",
+    "firstName": "Cobi",
+    "lastName": "Jones",
+    "born": "1970-06-16",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "frank-klopas-1966",
+    "firstName": "Frank",
+    "lastName": "Klopas",
+    "born": "1966-09-01",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "joe-max-moore-1971",
+    "firstName": "Joe-Max",
+    "lastName": "Moore",
+    "born": "1971-02-23",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mike-sorber-1971",
+    "firstName": "Mike",
+    "lastName": "Sorber",
+    "born": "1971-05-14",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "brad-friedel-1971",
+    "firstName": "Brad",
+    "lastName": "Friedel",
+    "born": "1971-05-18",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "claudio-reyna-1973",
+    "firstName": "Claudio",
+    "lastName": "Reyna",
+    "born": "1973-07-20",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "fernando-clavijo-1956",
+    "firstName": "Fernando",
+    "lastName": "Clavijo",
+    "born": "1956-01-23",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alexi-lalas-1970",
+    "firstName": "Alexi",
+    "lastName": "Lalas",
+    "born": "1970-06-01",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of United States (club United States Soccer Federation as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marco-pascolo-1966",
+    "firstName": "Marco",
+    "lastName": "Pascolo",
+    "born": "1966-05-09",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Servette as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marc-hottiger-1967",
+    "firstName": "Marc",
+    "lastName": "Hottiger",
+    "born": "1967-11-07",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Sion as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "yvan-quentin-1970",
+    "firstName": "Yvan",
+    "lastName": "Quentin",
+    "born": "1970-05-02",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Sion as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dominique-herr-1965",
+    "firstName": "Dominique",
+    "lastName": "Herr",
+    "born": "1965-10-25",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Sion as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alain-geiger-1960",
+    "firstName": "Alain",
+    "lastName": "Geiger",
+    "born": "1960-11-05",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Sion as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "georges-bregy-1958",
+    "firstName": "Georges",
+    "lastName": "Bregy",
+    "born": "1958-01-17",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Young Boys as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alain-sutter-1968",
+    "firstName": "Alain",
+    "lastName": "Sutter",
+    "born": "1968-01-22",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club 1. FC Nürnberg as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "christophe-ohrel-1968",
+    "firstName": "Christophe",
+    "lastName": "Ohrel",
+    "born": "1968-04-07",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Servette as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "adrian-knup-1968",
+    "firstName": "Adrian",
+    "lastName": "Knup",
+    "born": "1968-07-02",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club VfB Stuttgart as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ciriaco-sforza-1970",
+    "firstName": "Ciriaco",
+    "lastName": "Sforza",
+    "born": "1970-03-02",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club 1. FC Kaiserslautern as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stephane-chapuisat-1969",
+    "firstName": "Stéphane",
+    "lastName": "Chapuisat",
+    "born": "1969-06-28",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Borussia Dortmund as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stephan-lehmann-1963",
+    "firstName": "Stephan",
+    "lastName": "Lehmann",
+    "born": "1963-08-15",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Sion as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "andre-egli-1958",
+    "firstName": "André",
+    "lastName": "Egli",
+    "born": "1958-05-08",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Servette as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "nestor-subiat-1966",
+    "firstName": "Nestor",
+    "lastName": "Subiat",
+    "born": "1966-04-23",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Lugano as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marco-grassi-1968",
+    "firstName": "Marco",
+    "lastName": "Grassi",
+    "born": "1968-08-08",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Servette as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "thomas-bickel-1963",
+    "firstName": "Thomas",
+    "lastName": "Bickel",
+    "born": "1963-10-06",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Grasshopper as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "sebastien-fournier-1971",
+    "firstName": "Sébastien",
+    "lastName": "Fournier",
+    "born": "1971-06-27",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Sion as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "martin-rueda-1963",
+    "firstName": "Martin",
+    "lastName": "Rueda",
+    "born": "1963-01-09",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Luzern as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jurg-studer-1966",
+    "firstName": "Jürg",
+    "lastName": "Studer",
+    "born": "1966-09-08",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Zürich as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "patrick-sylvestre-1968",
+    "firstName": "Patrick",
+    "lastName": "Sylvestre",
+    "born": "1968-09-01",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Lausanne as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "thomas-wyss-1966",
+    "firstName": "Thomas",
+    "lastName": "Wyss",
+    "born": "1966-08-29",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Aarau as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "martin-brunner-1963",
+    "firstName": "Martin",
+    "lastName": "Brunner",
+    "born": "1963-04-23",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Grasshopper as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "oscar-cordoba-1970",
+    "firstName": "Óscar",
+    "lastName": "Córdoba",
+    "born": "1970-02-03",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club América de Cali as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "herman-gaviria-1969",
+    "firstName": "Hermán",
+    "lastName": "Gaviria",
+    "born": "1969-11-27",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Atlético Nacional as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "antony-de-avila-1962",
+    "firstName": "Antony",
+    "lastName": "de Ávila",
+    "born": "1962-12-21",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club América de Cali as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "harold-lozano-1972",
+    "firstName": "Harold",
+    "lastName": "Lozano",
+    "born": "1972-03-30",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club América de Cali as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ivan-valenciano-1972",
+    "firstName": "Iván",
+    "lastName": "Valenciano",
+    "born": "1972-03-18",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Atlético Junior as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "adolfo-valencia-1968",
+    "firstName": "Adolfo",
+    "lastName": "Valencia",
+    "born": "1968-02-06",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Bayern Munich as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "faryd-mondragon-1971",
+    "firstName": "Faryd",
+    "lastName": "Mondragón",
+    "born": "1971-06-21",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Argentinos Juniors as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "nestor-ortiz-1968",
+    "firstName": "Néstor",
+    "lastName": "Ortiz",
+    "born": "1968-09-20",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Once Caldas as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "victor-aristizabal-1971",
+    "firstName": "Víctor",
+    "lastName": "Aristizábal",
+    "born": "1971-12-09",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Valencia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mauricio-serna-1968",
+    "firstName": "Mauricio",
+    "lastName": "Serna",
+    "born": "1968-01-22",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Atlético Nacional as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "oscar-cortes-1968",
+    "firstName": "Óscar",
+    "lastName": "Cortés",
+    "born": "1968-10-19",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Millonarios as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "wilson-perez-1967",
+    "firstName": "Wilson",
+    "lastName": "Pérez",
+    "born": "1967-08-06",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club América de Cali as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "faustino-asprilla-1969",
+    "firstName": "Faustino",
+    "lastName": "Asprilla",
+    "born": "1969-11-10",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Parma as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jose-maria-pazo-1964",
+    "firstName": "José",
+    "lastName": "María Pazo",
+    "born": "1964-04-04",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Atlético Junior as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "florin-prunea-1968",
+    "firstName": "Florin",
+    "lastName": "Prunea",
+    "born": "1968-08-08",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Dinamo București as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dan-petrescu-1967",
+    "firstName": "Dan",
+    "lastName": "Petrescu",
+    "born": "1967-12-22",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Genoa as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "daniel-prodan-1972",
+    "firstName": "Daniel",
+    "lastName": "Prodan",
+    "born": "1972-03-23",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Steaua București as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dorinel-munteanu-1968",
+    "firstName": "Dorinel",
+    "lastName": "Munteanu",
+    "born": "1968-06-25",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Cercle Brugge as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "iulian-chirita-1967",
+    "firstName": "Iulian",
+    "lastName": "Chiriță",
+    "born": "1967-02-02",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Rapid București as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "tibor-selymes-1970",
+    "firstName": "Tibor",
+    "lastName": "Selymes",
+    "born": "1970-05-14",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Cercle Brugge as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "gheorghe-mihali-1965",
+    "firstName": "Gheorghe",
+    "lastName": "Mihali",
+    "born": "1965-12-09",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Dinamo București as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "basarab-panduru-1970",
+    "firstName": "Basarab",
+    "lastName": "Panduru",
+    "born": "1970-07-11",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Steaua București as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ion-vladoiu-1968",
+    "firstName": "Ion",
+    "lastName": "Vlădoiu",
+    "born": "1968-11-05",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Rapid București as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "viorel-moldovan-1972",
+    "firstName": "Viorel",
+    "lastName": "Moldovan",
+    "born": "1972-07-08",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Dinamo București as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "constantin-galca-1972",
+    "firstName": "Constantin",
+    "lastName": "Gâlcă",
+    "born": "1972-03-08",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Steaua București as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "corneliu-papura-1973",
+    "firstName": "Corneliu",
+    "lastName": "Papură",
+    "born": "1973-09-05",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Universitatea Craiova as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ovidiu-stinga-1972",
+    "firstName": "Ovidiu",
+    "lastName": "Stîngă",
+    "born": "1972-12-05",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Universitatea Craiova as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marian-ivan-1969",
+    "firstName": "Marian",
+    "lastName": "Ivan",
+    "born": "1969-06-01",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Brașov as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stefan-preda-1970",
+    "firstName": "Ștefan",
+    "lastName": "Preda",
+    "born": "1970-06-18",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Romania (club Petrolul Ploiești as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ronaldao-1965",
+    "firstName": "",
+    "lastName": "Ronaldão",
+    "born": "1965-06-19",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Shimizu S-Pulse as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mauro-silva-1968",
+    "firstName": "Mauro",
+    "lastName": "Silva",
+    "born": "1968-01-12",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Deportivo La Coruña as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "zinho-1967",
+    "firstName": "",
+    "lastName": "Zinho",
+    "born": "1967-06-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Palmeiras as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "rai-1965",
+    "firstName": "",
+    "lastName": "Raí",
+    "born": "1965-05-15",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Paris Saint-Germain as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "zetti-1965",
+    "firstName": "",
+    "lastName": "Zetti",
+    "born": "1965-01-10",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club São Paulo as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "cafu-1970",
+    "firstName": "",
+    "lastName": "Cafu",
+    "born": "1970-06-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club São Paulo as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marcio-santos-1969",
+    "firstName": "Márcio",
+    "lastName": "Santos",
+    "born": "1969-09-15",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Bordeaux as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "leonardo-1969",
+    "firstName": "",
+    "lastName": "Leonardo",
+    "born": "1969-09-05",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club São Paulo as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "paulo-sergio-1969",
+    "firstName": "Paulo",
+    "lastName": "Sérgio",
+    "born": "1969-06-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Bayer Leverkusen as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ronaldo-1976",
+    "firstName": "",
+    "lastName": "Ronaldo",
+    "born": "1976-09-18",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Cruzeiro as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "viola-1969",
+    "firstName": "",
+    "lastName": "Viola",
+    "born": "1969-01-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Corinthians as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "rigobert-song-1976",
+    "firstName": "Rigobert",
+    "lastName": "Song",
+    "born": "1976-07-01",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Tonnerre Yaoundé as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "samuel-ekeme-1966",
+    "firstName": "Samuel",
+    "lastName": "Ekemé",
+    "born": "1966-07-12",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Canon Yaoundé as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "victor-ndip-1967",
+    "firstName": "Victor",
+    "lastName": "N'Dip",
+    "born": "1967-08-18",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Olympic Mvolyé as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "paul-loga-1969",
+    "firstName": "Paul",
+    "lastName": "Loga",
+    "born": "1969-08-14",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Prévoyance Yaoundé as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "raymond-kalla-1975",
+    "firstName": "Raymond",
+    "lastName": "Kalla",
+    "born": "1975-04-22",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Canon Yaoundé as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "hans-agbo-1967",
+    "firstName": "Hans",
+    "lastName": "Agbo",
+    "born": "1967-09-26",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Olympic Mvolyé as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alphonse-tchami-1971",
+    "firstName": "Alphonse",
+    "lastName": "Tchami",
+    "born": "1971-09-14",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Odense as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marc-vivien-foe-1975",
+    "firstName": "Marc-Vivien",
+    "lastName": "Foé",
+    "born": "1975-05-01",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Canon Yaoundé as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jean-pierre-fiala-1969",
+    "firstName": "Jean-Pierre",
+    "lastName": "Fiala",
+    "born": "1969-04-22",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Canon Yaoundé as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "david-embe-1973",
+    "firstName": "David",
+    "lastName": "Embé",
+    "born": "1973-11-13",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Belenenses as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "georges-mouyeme-1971",
+    "firstName": "Georges",
+    "lastName": "Mouyémé",
+    "born": "1971-04-15",
+    "country": "cameroon",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Cameroon (club Troyes as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stanislav-cherchesov-1963",
+    "firstName": "Stanislav",
+    "lastName": "Cherchesov",
+    "born": "1963-09-02",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Russia (club Dynamo Dresden as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dmitri-kuznetsov-1965",
+    "firstName": "Dmitri",
+    "lastName": "Kuznetsov",
+    "born": "1965-08-28",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Russia (club Espanyol as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dmitri-galiamin-1963",
+    "firstName": "Dmitri",
+    "lastName": "Galiamin",
+    "born": "1963-01-08",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Russia (club Espanyol as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "thomas-strunz-1968",
+    "firstName": "Thomas",
+    "lastName": "Strunz",
+    "born": "1968-04-25",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Germany (club VfB Stuttgart as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stefan-kuntz-1962",
+    "firstName": "Stefan",
+    "lastName": "Kuntz",
+    "born": "1962-10-30",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Germany (club 1. FC Kaiserslautern as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "maurizio-gaudino-1966",
+    "firstName": "Maurizio",
+    "lastName": "Gaudino",
+    "born": "1966-12-12",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Germany (club Eintracht Frankfurt as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "martin-wagner-1968",
+    "firstName": "Martin",
+    "lastName": "Wagner",
+    "born": "1968-02-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Germany (club 1. FC Kaiserslautern as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ulf-kirsten-1965",
+    "firstName": "Ulf",
+    "lastName": "Kirsten",
+    "born": "1965-12-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Germany (club Bayer Leverkusen as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mario-basler-1968",
+    "firstName": "Mario",
+    "lastName": "Basler",
+    "born": "1968-12-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Germany (club Werder Bremen as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "oliver-kahn-1969",
+    "firstName": "Oliver",
+    "lastName": "Kahn",
+    "born": "1969-06-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Germany (club Karlsruher SC as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jorge-otero-1969",
+    "firstName": "Jorge",
+    "lastName": "Otero",
+    "born": "1969-01-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Celta Vigo as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "paco-camarasa-1967",
+    "firstName": "Paco",
+    "lastName": "Camarasa",
+    "born": "1967-09-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Valencia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "abelardo-fernandez-1970",
+    "firstName": "Abelardo",
+    "lastName": "Fernández",
+    "born": "1970-04-19",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Sporting Gijón as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "julen-guerrero-1974",
+    "firstName": "Julen",
+    "lastName": "Guerrero",
+    "born": "1974-01-07",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Athletic Bilbao as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "sergi-barjuan-1971",
+    "firstName": "Sergi",
+    "lastName": "Barjuán",
+    "born": "1971-12-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Barcelona as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "santiago-canizares-1969",
+    "firstName": "Santiago",
+    "lastName": "Cañizares",
+    "born": "1969-12-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Celta Vigo as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "juanele-1971",
+    "firstName": "",
+    "lastName": "Juanele",
+    "born": "1971-04-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Sporting Gijón as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jose-luis-caminero-1967",
+    "firstName": "José",
+    "lastName": "Luis Caminero",
+    "born": "1967-11-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Atlético Madrid as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "felipe-minambres-1965",
+    "firstName": "Felipe",
+    "lastName": "Miñambres",
+    "born": "1965-04-29",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Tenerife as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "voro-1963",
+    "firstName": "",
+    "lastName": "Voro",
+    "born": "1963-10-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Deportivo La Coruña as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "luis-enrique-1970",
+    "firstName": "Luis",
+    "lastName": "Enrique",
+    "born": "1970-05-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Real Madrid as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "julen-lopetegui-1966",
+    "firstName": "Julen",
+    "lastName": "Lopetegui",
+    "born": "1966-08-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Spain (club Logroñés as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "chung-jong-son-1966",
+    "firstName": "Chung",
+    "lastName": "Jong-son",
+    "born": "1966-03-20",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Hyundai Horangi as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "lee-jong-hwa-1963",
+    "firstName": "Lee",
+    "lastName": "Jong-hwa",
+    "born": "1963-07-20",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Ilhwa Chunma as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "kim-pan-keun-1966",
+    "firstName": "Kim",
+    "lastName": "Pan-keun",
+    "born": "1966-03-05",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club LG Cheetahs as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "park-jung-bae-1967",
+    "firstName": "Park",
+    "lastName": "Jung-bae",
+    "born": "1967-02-19",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Daewoo Royals as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "shin-hong-gi-1968",
+    "firstName": "Shin",
+    "lastName": "Hong-gi",
+    "born": "1968-05-04",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Hyundai Horangi as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "noh-jung-yoon-1971",
+    "firstName": "Noh",
+    "lastName": "Jung-yoon",
+    "born": "1971-03-28",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Sanfrecce Hiroshima as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ko-jeong-woon-1966",
+    "firstName": "Ko",
+    "lastName": "Jeong-woon",
+    "born": "1966-06-27",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Ilhwa Chunma as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "seo-jung-won-1970",
+    "firstName": "Seo",
+    "lastName": "Jung-won",
+    "born": "1970-12-17",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Sangmu FC as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "choi-young-il-1966",
+    "firstName": "Choi",
+    "lastName": "Young-il",
+    "born": "1966-04-25",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Hyundai Horangi as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "an-ik-soo-1965",
+    "firstName": "An",
+    "lastName": "Ik-soo",
+    "born": "1965-05-06",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Ilhwa Chunma as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "choi-dae-shik-1965",
+    "firstName": "Choi",
+    "lastName": "Dae-shik",
+    "born": "1965-01-10",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club LG Cheetahs as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "cho-jin-ho-1971",
+    "firstName": "Cho",
+    "lastName": "Jin-ho",
+    "born": "1971-08-02",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club POSCO Atoms as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ha-seok-ju-1968",
+    "firstName": "Ha",
+    "lastName": "Seok-ju",
+    "born": "1968-02-20",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Daewoo Royals as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "choi-moon-sik-1971",
+    "firstName": "Choi",
+    "lastName": "Moon-sik",
+    "born": "1971-01-06",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club POSCO Atoms as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "park-chul-woo-1965",
+    "firstName": "Park",
+    "lastName": "Chul-woo",
+    "born": "1965-09-29",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club LG Cheetahs as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "lee-woon-jae-1973",
+    "firstName": "Lee",
+    "lastName": "Woon-jae",
+    "born": "1973-04-26",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of South Korea (club Kyung Hee University as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "carlos-trucco-1957",
+    "firstName": "Carlos",
+    "lastName": "Trucco",
+    "born": "1957-08-11",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Bolívar as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "juan-manuel-pena-1973",
+    "firstName": "Juan",
+    "lastName": "Manuel Peña",
+    "born": "1973-01-17",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Santa Fe as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marco-sandy-1971",
+    "firstName": "Marco",
+    "lastName": "Sandy",
+    "born": "1971-08-29",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Bolívar as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "miguel-rimba-1967",
+    "firstName": "Miguel",
+    "lastName": "Rimba",
+    "born": "1967-11-01",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Bolívar as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "gustavo-quinteros-1965",
+    "firstName": "Gustavo",
+    "lastName": "Quinteros",
+    "born": "1965-02-15",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club The Strongest as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "carlos-borja-1956",
+    "firstName": "Carlos",
+    "lastName": "Borja",
+    "born": "1956-12-25",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Bolívar as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mario-pinedo-1964",
+    "firstName": "Mario",
+    "lastName": "Pinedo",
+    "born": "1964-04-09",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Oriente Petrolero as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jose-milton-melgar-1959",
+    "firstName": "José",
+    "lastName": "Milton Melgar",
+    "born": "1959-09-20",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Cobreloa as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alvaro-pena-1965",
+    "firstName": "Álvaro",
+    "lastName": "Peña",
+    "born": "1965-02-11",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Deportes Temuco as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marco-etcheverry-1970",
+    "firstName": "Marco",
+    "lastName": "Etcheverry",
+    "born": "1970-09-26",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Colo-Colo as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jaime-moreno-1974",
+    "firstName": "Jaime",
+    "lastName": "Moreno",
+    "born": "1974-01-19",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Blooming as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dario-rojas-1960",
+    "firstName": "Darío",
+    "lastName": "Rojas",
+    "born": "1960-01-20",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Oriente Petrolero as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "modesto-soruco-1966",
+    "firstName": "Modesto",
+    "lastName": "Soruco",
+    "born": "1966-02-12",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Blooming as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mauricio-ramos-1969",
+    "firstName": "Mauricio",
+    "lastName": "Ramos",
+    "born": "1969-09-23",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Guabirá as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "vladimir-soria-1964",
+    "firstName": "Vladimir",
+    "lastName": "Soria",
+    "born": "1964-07-15",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Bolívar as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "luis-cristaldo-1969",
+    "firstName": "Luis",
+    "lastName": "Cristaldo",
+    "born": "1969-08-31",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Bolívar as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "oscar-sanchez-1971",
+    "firstName": "Óscar",
+    "lastName": "Sánchez",
+    "born": "1971-07-16",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club The Strongest as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "william-ramallo-1963",
+    "firstName": "William",
+    "lastName": "Ramallo",
+    "born": "1963-07-04",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Oriente Petrolero as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marcelo-torrico-1972",
+    "firstName": "Marcelo",
+    "lastName": "Torrico",
+    "born": "1972-01-11",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club The Strongest as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ramiro-castillo-1966",
+    "firstName": "Ramiro",
+    "lastName": "Castillo",
+    "born": "1966-03-27",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Platense as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "erwin-sanchez-1969",
+    "firstName": "Erwin",
+    "lastName": "Sánchez",
+    "born": "1969-10-19",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Boavista as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "julio-cesar-baldivieso-1971",
+    "firstName": "Julio",
+    "lastName": "César Baldivieso",
+    "born": "1971-12-02",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bolivia (club Bolívar as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "sergio-vazquez-1965",
+    "firstName": "Sergio",
+    "lastName": "Vázquez",
+    "born": "1965-11-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Universidad Católica as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jose-chamot-1969",
+    "firstName": "José",
+    "lastName": "Chamot",
+    "born": "1969-05-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Foggia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "fernando-redondo-1969",
+    "firstName": "Fernando",
+    "lastName": "Redondo",
+    "born": "1969-06-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Tenerife as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ramon-medina-bello-1966",
+    "firstName": "Ramón",
+    "lastName": "Medina Bello",
+    "born": "1966-04-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Yokohama Marinos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "fernando-caceres-1969",
+    "firstName": "Fernando",
+    "lastName": "Cáceres",
+    "born": "1969-02-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Zaragoza as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "diego-simeone-1970",
+    "firstName": "Diego",
+    "lastName": "Simeone",
+    "born": "1970-04-28",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Sevilla as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jorge-borelli-1964",
+    "firstName": "Jorge",
+    "lastName": "Borelli",
+    "born": "1964-11-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Racing as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "hernan-diaz-1965",
+    "firstName": "Hernán",
+    "lastName": "Díaz",
+    "born": "1965-02-26",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club River Plate as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ariel-ortega-1974",
+    "firstName": "Ariel",
+    "lastName": "Ortega",
+    "born": "1974-03-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club River Plate as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "hugo-perez-1968",
+    "firstName": "Hugo",
+    "lastName": "Pérez",
+    "born": "1968-10-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Independiente as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "leonardo-rodriguez-1966",
+    "firstName": "Leonardo",
+    "lastName": "Rodríguez",
+    "born": "1966-08-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Borussia Dortmund as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alejandro-mancuso-1968",
+    "firstName": "Alejandro",
+    "lastName": "Mancuso",
+    "born": "1968-09-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Boca Juniors as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "emil-kremenliev-1969",
+    "firstName": "Emil",
+    "lastName": "Kremenliev",
+    "born": "1969-08-13",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Levski Sofia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "trifon-ivanov-1965",
+    "firstName": "Trifon",
+    "lastName": "Ivanov",
+    "born": "1965-07-27",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Neuchâtel Xamax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "tsanko-tsvetanov-1970",
+    "firstName": "Tsanko",
+    "lastName": "Tsvetanov",
+    "born": "1970-01-06",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Levski Sofia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "petar-hubchev-1964",
+    "firstName": "Petar",
+    "lastName": "Hubchev",
+    "born": "1964-02-26",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Hamburger SV as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "zlatko-yankov-1966",
+    "firstName": "Zlatko",
+    "lastName": "Yankov",
+    "born": "1966-08-07",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Levski Sofia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "emil-kostadinov-1967",
+    "firstName": "Emil",
+    "lastName": "Kostadinov",
+    "born": "1967-08-12",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Porto as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "yordan-letchkov-1967",
+    "firstName": "Yordan",
+    "lastName": "Letchkov",
+    "born": "1967-07-09",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Hamburger SV as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "daniel-borimirov-1970",
+    "firstName": "Daniel",
+    "lastName": "Borimirov",
+    "born": "1970-01-16",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Levski Sofia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "plamen-nikolov-1961",
+    "firstName": "Plamen",
+    "lastName": "Nikolov",
+    "born": "1961-08-20",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Levski Sofia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ivaylo-yordanov-1968",
+    "firstName": "Ivaylo",
+    "lastName": "Yordanov",
+    "born": "1968-04-22",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Sporting CP as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "nikolay-iliev-1964",
+    "firstName": "Nikolay",
+    "lastName": "Iliev",
+    "born": "1964-03-31",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Rennes as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "iliyan-kiryakov-1967",
+    "firstName": "Iliyan",
+    "lastName": "Kiryakov",
+    "born": "1967-08-04",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Mérida as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "petar-mihtarski-1966",
+    "firstName": "Petar",
+    "lastName": "Mihtarski",
+    "born": "1966-07-15",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Pirin Blagoevgrad as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "petar-aleksandrov-1962",
+    "firstName": "Petar",
+    "lastName": "Aleksandrov",
+    "born": "1962-12-07",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Levski Sofia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "georgi-georgiev-1963",
+    "firstName": "Georgi",
+    "lastName": "Georgiev",
+    "born": "1963-01-10",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Mulhouse as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "krasimir-balakov-1966",
+    "firstName": "Krasimir",
+    "lastName": "Balakov",
+    "born": "1966-03-29",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Sporting CP as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "velko-yotov-1970",
+    "firstName": "Velko",
+    "lastName": "Yotov",
+    "born": "1970-08-26",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club Espanyol as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ivaylo-andonov-1967",
+    "firstName": "Ivaylo",
+    "lastName": "Andonov",
+    "born": "1967-08-14",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Bulgaria (club CSKA Sofia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "antonis-minou-1958",
+    "firstName": "Antonis",
+    "lastName": "Minou",
+    "born": "1958-05-04",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Apollon Athens as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stratos-apostolakis-1964",
+    "firstName": "Stratos",
+    "lastName": "Apostolakis",
+    "born": "1964-05-11",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Panathinaikos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "thanasis-kolitsidakis-1966",
+    "firstName": "Thanasis",
+    "lastName": "Kolitsidakis",
+    "born": "1966-11-20",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Panathinaikos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stelios-manolas-1961",
+    "firstName": "Stelios",
+    "lastName": "Manolas",
+    "born": "1961-07-13",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club AEK Athens as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "giannis-kalitzakis-1966",
+    "firstName": "Giannis",
+    "lastName": "Kalitzakis",
+    "born": "1966-02-10",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Panathinaikos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "panagiotis-tsalouchidis-1963",
+    "firstName": "Panagiotis",
+    "lastName": "Tsalouchidis",
+    "born": "1963-03-30",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Olympiacos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dimitris-saravakos-1961",
+    "firstName": "Dimitris",
+    "lastName": "Saravakos",
+    "born": "1961-07-26",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Panathinaikos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "nikos-nioplias-1965",
+    "firstName": "Nikos",
+    "lastName": "Nioplias",
+    "born": "1965-01-17",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Panathinaikos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "nikos-machlas-1973",
+    "firstName": "Nikos",
+    "lastName": "Machlas",
+    "born": "1973-06-16",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club OFI as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "tasos-mitropoulos-1957",
+    "firstName": "Tasos",
+    "lastName": "Mitropoulos",
+    "born": "1957-08-23",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club AEK Athens as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "nikos-tsiantakis-1963",
+    "firstName": "Nikos",
+    "lastName": "Tsiantakis",
+    "born": "1963-10-20",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Olympiacos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "spyros-marangos-1967",
+    "firstName": "Spyros",
+    "lastName": "Marangos",
+    "born": "1967-02-20",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Panathinaikos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "vaios-karagiannis-1968",
+    "firstName": "Vaios",
+    "lastName": "Karagiannis",
+    "born": "1968-06-25",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club AEK Athens as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "vasilis-dimitriadis-1966",
+    "firstName": "Vasilis",
+    "lastName": "Dimitriadis",
+    "born": "1966-02-01",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club AEK Athens as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "christos-karkamanis-1969",
+    "firstName": "Christos",
+    "lastName": "Karkamanis",
+    "born": "1969-09-22",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Aris as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alexis-alexoudis-1972",
+    "firstName": "Alexis",
+    "lastName": "Alexoudis",
+    "born": "1972-06-20",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club OFI as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "minas-hantzidis-1966",
+    "firstName": "Minas",
+    "lastName": "Hantzidis",
+    "born": "1966-07-04",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Olympiacos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "kyriakos-karataidis-1965",
+    "firstName": "Kyriakos",
+    "lastName": "Karataidis",
+    "born": "1965-07-04",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Olympiacos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "savvas-kofidis-1961",
+    "firstName": "Savvas",
+    "lastName": "Kofidis",
+    "born": "1961-03-21",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Aris as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ilias-atmatsidis-1969",
+    "firstName": "Ilias",
+    "lastName": "Atmatsidis",
+    "born": "1969-04-24",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club AEK Athens as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alexis-alexandris-1968",
+    "firstName": "Alexis",
+    "lastName": "Alexandris",
+    "born": "1968-10-21",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club Olympiacos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alexandros-alexiou-1963",
+    "firstName": "Alexandros",
+    "lastName": "Alexiou",
+    "born": "1963-09-08",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Greece (club PAOK as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "peter-rufai-1963",
+    "firstName": "Peter",
+    "lastName": "Rufai",
+    "born": "1963-08-24",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Go Ahead Eagles as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "augustine-eguavoen-1965",
+    "firstName": "Augustine",
+    "lastName": "Eguavoen",
+    "born": "1965-08-19",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Kortrijk as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "benedict-iroha-1969",
+    "firstName": "Benedict",
+    "lastName": "Iroha",
+    "born": "1969-11-29",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Vitesse as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stephen-keshi-1962",
+    "firstName": "Stephen",
+    "lastName": "Keshi",
+    "born": "1962-01-23",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Unattached as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "uche-okechukwu-1967",
+    "firstName": "Uche",
+    "lastName": "Okechukwu",
+    "born": "1967-09-27",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Fenerbahçe as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "chidi-nwanu-1967",
+    "firstName": "Chidi",
+    "lastName": "Nwanu",
+    "born": "1967-01-01",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Anderlecht as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "finidi-george-1971",
+    "firstName": "Finidi",
+    "lastName": "George",
+    "born": "1971-04-15",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "thompson-oliha-1968",
+    "firstName": "Thompson",
+    "lastName": "Oliha",
+    "born": "1968-10-04",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Africa Sports as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "rashidi-yekini-1963",
+    "firstName": "Rashidi",
+    "lastName": "Yekini",
+    "born": "1963-10-23",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Vitória de Setúbal as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jay-jay-okocha-1973",
+    "firstName": "Jay-Jay",
+    "lastName": "Okocha",
+    "born": "1973-08-14",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Eintracht Frankfurt as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "emmanuel-amunike-1970",
+    "firstName": "Emmanuel",
+    "lastName": "Amunike",
+    "born": "1970-12-25",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Zamalek as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "samson-siasia-1967",
+    "firstName": "Samson",
+    "lastName": "Siasia",
+    "born": "1967-08-14",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Nantes as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "emeka-ezeugo-1965",
+    "firstName": "Emeka",
+    "lastName": "Ezeugo",
+    "born": "1965-12-16",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Budapest Honvéd as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "daniel-amokachi-1972",
+    "firstName": "Daniel",
+    "lastName": "Amokachi",
+    "born": "1972-12-30",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Club Brugge as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "sunday-oliseh-1974",
+    "firstName": "Sunday",
+    "lastName": "Oliseh",
+    "born": "1974-09-14",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club FC Liège as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alloysius-agu-1967",
+    "firstName": "Alloysius",
+    "lastName": "Agu",
+    "born": "1967-07-12",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club FC Liège as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "victor-ikpeba-1973",
+    "firstName": "Victor",
+    "lastName": "Ikpeba",
+    "born": "1973-06-12",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Monaco as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "efan-ekoku-1967",
+    "firstName": "Efan",
+    "lastName": "Ekoku",
+    "born": "1967-06-08",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Norwich City as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "michael-emenalo-1965",
+    "firstName": "Michael",
+    "lastName": "Emenalo",
+    "born": "1965-07-14",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Eintracht Trier as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "uche-okafor-1967",
+    "firstName": "Uche",
+    "lastName": "Okafor",
+    "born": "1967-08-08",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Unattached as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mutiu-adepoju-1970",
+    "firstName": "Mutiu",
+    "lastName": "Adepoju",
+    "born": "1970-12-22",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Racing Santander as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "wilfred-agbonavbare-1966",
+    "firstName": "Wilfred",
+    "lastName": "Agbonavbare",
+    "born": "1966-10-05",
+    "country": "nigeria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Rayo Vallecano as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "luigi-apolloni-1967",
+    "firstName": "Luigi",
+    "lastName": "Apolloni",
+    "born": "1967-05-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Parma as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "antonio-benarrivo-1968",
+    "firstName": "Antonio",
+    "lastName": "Benarrivo",
+    "born": "1968-08-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Parma as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "lorenzo-minotti-1967",
+    "firstName": "Lorenzo",
+    "lastName": "Minotti",
+    "born": "1967-02-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Parma as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "luca-marchegiani-1966",
+    "firstName": "Luca",
+    "lastName": "Marchegiani",
+    "born": "1966-02-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Lazio as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dino-baggio-1971",
+    "firstName": "Dino",
+    "lastName": "Baggio",
+    "born": "1971-07-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Juventus as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "antonio-conte-1969",
+    "firstName": "Antonio",
+    "lastName": "Conte",
+    "born": "1969-07-31",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Juventus as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alberico-evani-1963-01",
+    "firstName": "Alberico",
+    "lastName": "Evani",
+    "born": "1963-01-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Sampdoria as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "pierluigi-casiraghi-1969",
+    "firstName": "Pierluigi",
+    "lastName": "Casiraghi",
+    "born": "1969-03-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Lazio as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "giuseppe-signori-1968",
+    "firstName": "Giuseppe",
+    "lastName": "Signori",
+    "born": "1968-02-17",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Lazio as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "gianfranco-zola-1966",
+    "firstName": "Gianfranco",
+    "lastName": "Zola",
+    "born": "1966-07-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Parma as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "luca-bucci-1969",
+    "firstName": "Luca",
+    "lastName": "Bucci",
+    "born": "1969-03-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Italy (club Parma as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jorge-campos-1966",
+    "firstName": "Jorge",
+    "lastName": "Campos",
+    "born": "1966-10-15",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Pumas UNAM as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "claudio-suarez-1968",
+    "firstName": "Claudio",
+    "lastName": "Suárez",
+    "born": "1968-12-17",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Pumas UNAM as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "juan-ramirez-perales-1969",
+    "firstName": "Juan",
+    "lastName": "Ramírez Perales",
+    "born": "1969-03-08",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Pumas UNAM as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ignacio-ambriz-1965",
+    "firstName": "Ignacio",
+    "lastName": "Ambríz",
+    "born": "1965-02-07",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Necaxa as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ramon-ramirez-1969",
+    "firstName": "Ramón",
+    "lastName": "Ramírez",
+    "born": "1969-12-05",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Santos Laguna as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marcelino-bernal-1962",
+    "firstName": "Marcelino",
+    "lastName": "Bernal",
+    "born": "1962-05-27",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Toluca as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alberto-garcia-aspe-1967",
+    "firstName": "Alberto",
+    "lastName": "García Aspe",
+    "born": "1967-05-11",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Necaxa as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "luis-garcia-1969",
+    "firstName": "Luis",
+    "lastName": "García",
+    "born": "1969-06-01",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Atlético Madrid as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "zague-1967",
+    "firstName": "",
+    "lastName": "Zague",
+    "born": "1967-05-23",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club América as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "felix-fernandez-1967",
+    "firstName": "Félix",
+    "lastName": "Fernández",
+    "born": "1967-01-11",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Atlante as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "juan-carlos-chavez-1967",
+    "firstName": "Juan",
+    "lastName": "Carlos Chávez",
+    "born": "1967-01-18",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Atlas as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "joaquin-del-olmo-1969",
+    "firstName": "Joaquín",
+    "lastName": "del Olmo",
+    "born": "1969-04-20",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Veracruz as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "missael-espinoza-1965",
+    "firstName": "Missael",
+    "lastName": "Espinoza",
+    "born": "1965-04-12",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Guadalajara as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "luis-antonio-valdez-1965",
+    "firstName": "Luis",
+    "lastName": "Antonio Valdéz",
+    "born": "1965-07-01",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club León as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "benjamin-galindo-1960",
+    "firstName": "Benjamín",
+    "lastName": "Galindo",
+    "born": "1960-12-11",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Guadalajara as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "luis-miguel-salvador-1968",
+    "firstName": "Luis",
+    "lastName": "Miguel Salvador",
+    "born": "1968-02-26",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Atlante as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jorge-rodriguez-1968",
+    "firstName": "Jorge",
+    "lastName": "Rodríguez",
+    "born": "1968-04-18",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Toluca as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "raul-gutierrez-1966",
+    "firstName": "Raúl",
+    "lastName": "Gutiérrez",
+    "born": "1966-10-16",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club Atlante as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "adrian-chavez-1962",
+    "firstName": "Adrián",
+    "lastName": "Chávez",
+    "born": "1962-06-27",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Mexico (club América as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "gunnar-halle-1965",
+    "firstName": "Gunnar",
+    "lastName": "Halle",
+    "born": "1965-08-11",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Oldham Athletic as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "rune-bratseth-1961",
+    "firstName": "Rune",
+    "lastName": "Bratseth",
+    "born": "1961-03-19",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Werder Bremen as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stig-inge-bj-rnebye-1969",
+    "firstName": "Stig",
+    "lastName": "Inge Bjørnebye",
+    "born": "1969-12-11",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Liverpool as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jostein-flo-1964",
+    "firstName": "Jostein",
+    "lastName": "Flo",
+    "born": "1964-10-03",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Sheffield United as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "erik-mykland-1971",
+    "firstName": "Erik",
+    "lastName": "Mykland",
+    "born": "1971-07-21",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Start as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "yvind-leonhardsen-1970",
+    "firstName": "Øyvind",
+    "lastName": "Leonhardsen",
+    "born": "1970-08-17",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Rosenborg as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jan-age-fj-rtoft-1967",
+    "firstName": "Jan",
+    "lastName": "Åge Fjørtoft",
+    "born": "1967-01-10",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Swindon Town as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "kjetil-rekdal-1968",
+    "firstName": "Kjetil",
+    "lastName": "Rekdal",
+    "born": "1968-11-06",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Lierse as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mini-jakobsen-1965",
+    "firstName": "Mini",
+    "lastName": "Jakobsen",
+    "born": "1965-11-08",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Lierse as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "frode-grodas-1964",
+    "firstName": "Frode",
+    "lastName": "Grodås",
+    "born": "1964-10-24",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Lillestrøm as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ola-by-rise-1960",
+    "firstName": "Ola",
+    "lastName": "By Rise",
+    "born": "1960-11-14",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Rosenborg as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "roger-nilsen-1969",
+    "firstName": "Roger",
+    "lastName": "Nilsen",
+    "born": "1969-08-08",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Sheffield United as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "karl-petter-l-ken-1966",
+    "firstName": "Karl",
+    "lastName": "Petter Løken",
+    "born": "1966-08-14",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Rosenborg as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "g-ran-s-rloth-1962",
+    "firstName": "Gøran",
+    "lastName": "Sørloth",
+    "born": "1962-07-16",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Bursaspor as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dan-eggen-1970",
+    "firstName": "Dan",
+    "lastName": "Eggen",
+    "born": "1970-01-13",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Brøndby as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alf-inge-haaland-1972",
+    "firstName": "Alf-Inge",
+    "lastName": "Haaland",
+    "born": "1972-11-23",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Nottingham Forest as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "roar-strand-1970",
+    "firstName": "Roar",
+    "lastName": "Strand",
+    "born": "1970-02-02",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Rosenborg as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "henning-berg-1969",
+    "firstName": "Henning",
+    "lastName": "Berg",
+    "born": "1969-09-01",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Blackburn Rovers as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "sigurd-rushfeldt-1972",
+    "firstName": "Sigurd",
+    "lastName": "Rushfeldt",
+    "born": "1972-12-11",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Tromsø as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "lars-bohinen-1969",
+    "firstName": "Lars",
+    "lastName": "Bohinen",
+    "born": "1969-09-08",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Norway (club Nottingham Forest as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "gary-kelly-1974",
+    "firstName": "Gary",
+    "lastName": "Kelly",
+    "born": "1974-07-09",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Republic of Ireland (club Leeds United as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alan-kernaghan-1967",
+    "firstName": "Alan",
+    "lastName": "Kernaghan",
+    "born": "1967-04-25",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Republic of Ireland (club Manchester City as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "phil-babb-1970",
+    "firstName": "Phil",
+    "lastName": "Babb",
+    "born": "1970-10-30",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Republic of Ireland (club Coventry City as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "david-kelly-1965",
+    "firstName": "David",
+    "lastName": "Kelly",
+    "born": "1965-11-25",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Republic of Ireland (club Wolverhampton Wanderers as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "jason-mcateer-1971",
+    "firstName": "Jason",
+    "lastName": "McAteer",
+    "born": "1971-06-18",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Republic of Ireland (club Bolton Wanderers as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "alan-kelly-1968",
+    "firstName": "Alan",
+    "lastName": "Kelly",
+    "born": "1968-08-11",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Republic of Ireland (club Sheffield United as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dirk-medved-1968",
+    "firstName": "Dirk",
+    "lastName": "Medved",
+    "born": "1968-09-15",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Club Brugge as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "vital-borkelmans-1963",
+    "firstName": "Vital",
+    "lastName": "Borkelmans",
+    "born": "1963-06-01",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Club Brugge as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "rudi-smidts-1963",
+    "firstName": "Rudi",
+    "lastName": "Smidts",
+    "born": "1963-08-12",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Antwerp as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "luc-nilis-1967",
+    "firstName": "Luc",
+    "lastName": "Nilis",
+    "born": "1967-05-25",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Anderlecht as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "danny-boffin-1965",
+    "firstName": "Danny",
+    "lastName": "Boffin",
+    "born": "1965-07-10",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Anderlecht as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "josip-weber-1964",
+    "firstName": "Josip",
+    "lastName": "Weber",
+    "born": "1964-11-16",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Cercle Brugge as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "eric-van-meir-1968",
+    "firstName": "Eric",
+    "lastName": "Van Meir",
+    "born": "1968-02-28",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Charleroi as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dany-verlinden-1963",
+    "firstName": "Dany",
+    "lastName": "Verlinden",
+    "born": "1963-08-15",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Club Brugge as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "stephan-van-der-heyden-1969",
+    "firstName": "Stephan",
+    "lastName": "Van der Heyden",
+    "born": "1969-07-03",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Club Brugge as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "pascal-renier-1971",
+    "firstName": "Pascal",
+    "lastName": "Renier",
+    "born": "1971-08-03",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Belgium (club Club Brugge as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "khalil-azmi-1964",
+    "firstName": "Khalil",
+    "lastName": "Azmi",
+    "born": "1964-08-23",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Raja CA as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "nacer-abdellah-1966",
+    "firstName": "Nacer",
+    "lastName": "Abdellah",
+    "born": "1966-03-03",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Waregem as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "abdelkrim-el-hadrioui-1972",
+    "firstName": "Abdelkrim",
+    "lastName": "El Hadrioui",
+    "born": "1972-03-06",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club club not visible in the read as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "tahar-el-khalej-1968",
+    "firstName": "Tahar",
+    "lastName": "El Khalej",
+    "born": "1968-06-16",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club KAC Marrakech as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "smahi-triki-1967",
+    "firstName": "Smahi",
+    "lastName": "Triki",
+    "born": "1967-08-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Châteauroux as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "noureddine-naybet-1970",
+    "firstName": "Noureddine",
+    "lastName": "Naybet",
+    "born": "1970-02-10",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Nantes as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mustapha-hadji-1971",
+    "firstName": "Mustapha",
+    "lastName": "Hadji",
+    "born": "1971-11-16",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Nancy as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "rachid-azzouzi-1971",
+    "firstName": "Rachid",
+    "lastName": "Azzouzi",
+    "born": "1971-01-10",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Duisburg as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mohammed-chaouch-1966",
+    "firstName": "Mohammed",
+    "lastName": "Chaouch",
+    "born": "1966-12-12",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Nice as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "rachid-daoudi-1966",
+    "firstName": "Rachid",
+    "lastName": "Daoudi",
+    "born": "1966-02-21",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Wydad AC as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "said-dghay-1964",
+    "firstName": "Said",
+    "lastName": "Dghay",
+    "born": "1964-01-14",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club CO Casablanca as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ahmed-bahja-1970",
+    "firstName": "Ahmed",
+    "lastName": "Bahja",
+    "born": "1970-12-06",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club KAC Marrakech as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ahmed-masbahi-1966",
+    "firstName": "Ahmed",
+    "lastName": "Masbahi",
+    "born": "1966-01-17",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club KAC Marrakech as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "el-arbi-hababi-1967",
+    "firstName": "El",
+    "lastName": "Arbi Hababi",
+    "born": "1967-08-12",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club OC Khouribga as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "hassan-nader-1965",
+    "firstName": "Hassan",
+    "lastName": "Nader",
+    "born": "1965-07-08",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Farense as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "abdeslam-laghrissi-1962",
+    "firstName": "Abdeslam",
+    "lastName": "Laghrissi",
+    "born": "1962-01-05",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Raja CA as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "rachid-neqrouz-1972",
+    "firstName": "Rachid",
+    "lastName": "Neqrouz",
+    "born": "1972-04-10",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club MC Oujda as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "abdelmajid-bouyboud-1966",
+    "firstName": "Abdelmajid",
+    "lastName": "Bouyboud",
+    "born": "1966-10-24",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Wydad AC as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "hassan-kachloul-1973",
+    "firstName": "Hassan",
+    "lastName": "Kachloul",
+    "born": "1973-02-19",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club Nîmes as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mohamed-samadi-1970",
+    "firstName": "Mohamed",
+    "lastName": "Samadi",
+    "born": "1970-03-21",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club AS FAR as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "zakaria-alaoui-1966",
+    "firstName": "Zakaria",
+    "lastName": "Alaoui",
+    "born": "1966-06-17",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Morocco (club KAC Marrakech as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ed-de-goey-1966",
+    "firstName": "Ed",
+    "lastName": "de Goey",
+    "born": "1966-12-20",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Feyenoord as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "frank-de-boer-1970",
+    "firstName": "Frank",
+    "lastName": "de Boer",
+    "born": "1970-05-15",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "rob-witschge-1966",
+    "firstName": "Rob",
+    "lastName": "Witschge",
+    "born": "1966-08-22",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Feyenoord as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "marc-overmars-1973",
+    "firstName": "Marc",
+    "lastName": "Overmars",
+    "born": "1973-03-29",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "wim-jonk-1966",
+    "firstName": "Wim",
+    "lastName": "Jonk",
+    "born": "1966-10-12",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Inter Milan as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ronald-de-boer-1970",
+    "firstName": "Ronald",
+    "lastName": "de Boer",
+    "born": "1970-05-15",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "dennis-bergkamp-1969",
+    "firstName": "Dennis",
+    "lastName": "Bergkamp",
+    "born": "1969-05-10",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Inter Milan as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "john-bosman-1965",
+    "firstName": "John",
+    "lastName": "Bosman",
+    "born": "1965-02-01",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Anderlecht as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "edwin-van-der-sar-1970",
+    "firstName": "Edwin",
+    "lastName": "van der Sar",
+    "born": "1970-10-29",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "ulrich-van-gobbel-1971",
+    "firstName": "Ulrich",
+    "lastName": "van Gobbel",
+    "born": "1971-01-16",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Feyenoord as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "arthur-numan-1969",
+    "firstName": "Arthur",
+    "lastName": "Numan",
+    "born": "1969-12-14",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club PSV Eindhoven as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "gaston-taument-1970",
+    "firstName": "Gaston",
+    "lastName": "Taument",
+    "born": "1970-10-01",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Feyenoord as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "peter-van-vossen-1968",
+    "firstName": "Peter",
+    "lastName": "van Vossen",
+    "born": "1968-04-21",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "john-de-wolf-1962",
+    "firstName": "John",
+    "lastName": "de Wolf",
+    "born": "1962-12-10",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Feyenoord as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mohamed-al-deayea-1972",
+    "firstName": "Mohamed",
+    "lastName": "Al-Deayea",
+    "born": "1972-08-02",
+    "country": "saudi-arabia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Saudi Arabia (club Al-Ta'ee as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "abdullah-al-dosari-1969",
+    "firstName": "Abdullah",
+    "lastName": "Al-Dosari",
+    "born": "1969-11-01",
+    "country": "saudi-arabia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Saudi Arabia (club Al-Ettifaq as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mohammed-al-khilaiwi-1971",
+    "firstName": "Mohammed",
+    "lastName": "Al-Khilaiwi",
+    "born": "1971-08-21",
+    "country": "saudi-arabia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Saudi Arabia (club Al-Ittihad as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "abdullah-sulaiman-1973",
+    "firstName": "Abdullah",
+    "lastName": "Sulaiman",
+    "born": "1973-11-15",
+    "country": "saudi-arabia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-230: 1994 FIFA World Cup squad of Saudi Arabia (club Al-Ahli as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+  }
+]

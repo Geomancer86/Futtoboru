@@ -1,0 +1,119 @@
+[
+  {
+    "id": "rose-bowl-pasadena",
+    "name": "Rose Bowl (Pasadena)",
+    "ownedByClub": false,
+    "opened": 1922,
+    "capacity": 81258,
+    "description": "Pasadena, California stadium opened on 28 October 1922 (first Rose Bowl game 1 January 1923); architect Myron Hunt; capacity 81,258 on the infobox (no year printed); coordinates 34.161 N, 118.168 W; tenants include UCLA Bruins football (1982-present) and Los Angeles Galaxy (1996-2002). Venue of 8 matches of the 1994 FIFA World Cup, among them the final Brazil 0-0 Italy on 17 July 1994 (94,194, Brazil won 3-2 on penalties), the semi-final Brazil 1-0 Sweden (13 July, 91,856) and the third-place match Sweden 4-0 Bulgaria (16 July, 91,500).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rose_Bowl_(stadium)",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+    ],
+    "notes": "R-230: coordinates, opening and capacity as printed on the stadium page, read through the fetch tool (a small model summarised the page); the capacity is the figure stated in the description (1994 figure where the page prints one, otherwise the infobox figure). The tournament page's venue table prints match attendances beside the stadiums, not 1990-style capacities."
+  },
+  {
+    "id": "giants-stadium-east-rutherford",
+    "name": "Giants Stadium (East Rutherford)",
+    "ownedByClub": false,
+    "opened": 1976,
+    "capacity": 80242,
+    "description": "East Rutherford, New Jersey stadium opened on 10 October 1976; architects Kivett and Myers, Ewing Cole Erdman & Eubank, Clauss & Nolan; capacity 80,242 on the infobox; coordinates 40.81222 N, 74.07694 W; tenants New York Giants (1976-2009), New York Jets (1984-2009), MetroStars (1996-2009); demolished 4 February - 10 August 2010. Venue of 7 matches of the 1994 FIFA World Cup, among them Ireland 1-0 Italy (18 June 1994, 75,338) and the semi-final Italy 2-1 Bulgaria (13 July, 74,110).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giants_Stadium",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+    ],
+    "notes": "R-230: coordinates, opening and capacity as printed on the stadium page, read through the fetch tool (a small model summarised the page); the capacity is the figure stated in the description (1994 figure where the page prints one, otherwise the infobox figure). The tournament page's venue table prints match attendances beside the stadiums, not 1990-style capacities."
+  },
+  {
+    "id": "pontiac-silverdome",
+    "name": "Pontiac Silverdome",
+    "ownedByClub": false,
+    "opened": 1975,
+    "capacity": 80311,
+    "description": "Pontiac, Michigan stadium opened on 23 August 1975 (reopened 17 April 2010); architects O'Dell, Hewlett and Luckenbach and C. Don Davidson; capacity 80,311 for American football and soccer (infobox 82,000+); coordinates 42.64583 N, 83.25500 W; tenant Detroit Lions (1975-2001); demolished December 2017 - March 2018. Venue of 4 matches of the 1994 FIFA World Cup: USA 1-1 Switzerland (18 June, 73,425), Switzerland 4-1 Romania (22 June, 61,428), Sweden 3-1 Russia (24 June, 71,528), Brazil 1-1 Sweden (28 June, 77,217).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pontiac_Silverdome",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+    ],
+    "notes": "R-230: coordinates, opening and capacity as printed on the stadium page, read through the fetch tool (a small model summarised the page); the capacity is the figure stated in the description (1994 figure where the page prints one, otherwise the infobox figure). The tournament page's venue table prints match attendances beside the stadiums, not 1990-style capacities."
+  },
+  {
+    "id": "soldier-field-chicago",
+    "name": "Soldier Field (Chicago)",
+    "ownedByClub": false,
+    "opened": 1924,
+    "capacity": 66944,
+    "description": "Chicago stadium opened on 9 October 1924 as Grant Park Stadium; architect Holabird & Roche; capacity 66,944 for 1994-2003 per the infobox (62,500 since 2003); coordinates 41.8623 N, 87.6167 W; tenant Chicago Bears (1971-2001, 2003-). Venue of 5 matches of the 1994 FIFA World Cup, among them the opening match Germany 1-0 Bolivia (17 June 1994, 63,117) and Germany 3-2 Belgium (2 July, 60,246).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Soldier_Field",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+    ],
+    "notes": "R-230: coordinates, opening and capacity as printed on the stadium page, read through the fetch tool (a small model summarised the page); the capacity is the figure stated in the description (1994 figure where the page prints one, otherwise the infobox figure). The tournament page's venue table prints match attendances beside the stadiums, not 1990-style capacities."
+  },
+  {
+    "id": "cotton-bowl-dallas",
+    "name": "Cotton Bowl (Dallas)",
+    "ownedByClub": false,
+    "opened": 1930,
+    "capacity": 71615,
+    "description": "Dallas stadium opened on 26 October 1930 as Fair Park Stadium; architects Mark Lemmon (1930), George Dahl (1936), Hellmuth Obata & Kassabaum (1993); capacity 71,615 for 1994 in the page text (92,100 on the infobox); coordinates 32.77944 N, 96.75972 W. Venue of 6 matches of the 1994 FIFA World Cup, among them Netherlands 2-3 Brazil (9 July 1994, 63,500).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cotton_Bowl_(stadium)",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+    ],
+    "notes": "R-230: coordinates, opening and capacity as printed on the stadium page, read through the fetch tool (a small model summarised the page); the capacity is the figure stated in the description (1994 figure where the page prints one, otherwise the infobox figure). The tournament page's venue table prints match attendances beside the stadiums, not 1990-style capacities."
+  },
+  {
+    "id": "foxboro-stadium",
+    "name": "Foxboro Stadium",
+    "ownedByClub": false,
+    "opened": 1971,
+    "capacity": 60794,
+    "description": "Foxborough, Massachusetts stadium opened on 15 August 1971; architects David M. Berg Associates and Finch/Heery; capacity 60,794 in 1994 (seating table; 60,292 on the infobox); coordinates 42.09278 N, 71.26750 W; tenants New England Patriots (1971-2001), New England Revolution (1996-2001); demolished 2002. Venue of 6 matches of the 1994 FIFA World Cup, among them Italy 2-1 Spain (9 July 1994, 53,400).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foxboro_Stadium",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+    ],
+    "notes": "R-230: coordinates, opening and capacity as printed on the stadium page, read through the fetch tool (a small model summarised the page); the capacity is the figure stated in the description (1994 figure where the page prints one, otherwise the infobox figure). The tournament page's venue table prints match attendances beside the stadiums, not 1990-style capacities."
+  },
+  {
+    "id": "rfk-stadium-washington",
+    "name": "Robert F. Kennedy Memorial Stadium (Washington, D.C.)",
+    "ownedByClub": false,
+    "opened": 1961,
+    "capacity": 56692,
+    "description": "Washington, D.C. stadium opened on 1 October 1961; architect George Dahl; capacity 56,692 for football or soccer in 1961 (no 1994 figure printed; 45,596 in 2005-2019); coordinates 38.89 N, 76.9719 W; tenants Washington Redskins (1961-1996), D.C. United (1996-2017); closed 2019, demolition begun January 2025. Venue of several matches of the 1994 FIFA World Cup (Norway 1-0 Mexico on 19 June, Netherlands 2-1 Saudi Arabia on 20 June, Italy 1-1 Mexico on 28 June, Belgium 0-1 Saudi Arabia on 29 June, Spain 3-0 Switzerland on 2 July), as printed on the tournament pages.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_F._Kennedy_Memorial_Stadium",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+    ],
+    "notes": "R-230: coordinates, opening and capacity as printed on the stadium page, read through the fetch tool (a small model summarised the page); the capacity is the figure stated in the description (1994 figure where the page prints one, otherwise the infobox figure). The tournament page's venue table prints match attendances beside the stadiums, not 1990-style capacities."
+  },
+  {
+    "id": "citrus-bowl-orlando",
+    "name": "Citrus Bowl (Orlando)",
+    "ownedByClub": false,
+    "opened": 1936,
+    "capacity": 60219,
+    "description": "Orlando, Florida stadium opened in late 1936 as Orlando Stadium (later Tangerine Bowl, Citrus Bowl, Florida Citrus Bowl, Camping World Stadium); capacity 60,219 (2014-present; no 1994 figure printed; 8,900 in 1936); coordinates 28.53889 N, 81.40278 W. Venue of 5 matches of the 1994 FIFA World Cup: Belgium 1-0 Morocco (19 June, 61,219), Mexico 2-1 Ireland (24 June, 60,790), Belgium 1-0 Netherlands (25 June, 62,387), Morocco 1-2 Netherlands (29 June, 60,578), Netherlands 2-0 Ireland (4 July, 61,355).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Camping_World_Stadium",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+    ],
+    "notes": "R-230: coordinates, opening and capacity as printed on the stadium page, read through the fetch tool (a small model summarised the page); the capacity is the figure stated in the description (1994 figure where the page prints one, otherwise the infobox figure). The tournament page's venue table prints match attendances beside the stadiums, not 1990-style capacities."
+  },
+  {
+    "id": "stanford-stadium-stanford",
+    "name": "Stanford Stadium (1921 structure)",
+    "ownedByClub": false,
+    "opened": 1921,
+    "capacity": 85500,
+    "description": "Stanford, California stadium opened in 1921 (the page gives 1 October and 19 November 1921); the 1994 stadium was the structure demolished in 2005 and rebuilt for 2006; capacity 85,500 for 1992-2005 (the page's former-capacity list); coordinates 37.43444 N, 122.16111 W; tenant Stanford Cardinal football (1921-). Venue of 6 matches of the 1994 FIFA World Cup, among them Brazil 1-0 USA (4 July 1994, 84,147) and Romania 2-2 Sweden (10 July, 83,500; Sweden won 5-4 on penalties).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stanford_Stadium",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+    ],
+    "notes": "R-230: coordinates, opening and capacity as printed on the stadium page, read through the fetch tool (a small model summarised the page); the capacity is the figure stated in the description (1994 figure where the page prints one, otherwise the infobox figure). The tournament page's venue table prints match attendances beside the stadiums, not 1990-style capacities."
+  }
+]
