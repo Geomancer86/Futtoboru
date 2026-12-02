@@ -21,7 +21,6 @@ import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
-import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -120,7 +119,9 @@ public final class Poaching {
             if (men.isEmpty()) {
                 return;
             }
-            men.sort(Comparator.comparingDouble((Player p) -> -ContractTerms.ability(p)).thenComparing(Player::getId));
+            // SCT-03: the rival's best as its own judges saw them (its matches against the club, its trips)
+            ClubJudges judges = ClubJudges.of(game, club, root);
+            men.sort(Comparator.comparingDouble((Player p) -> -judges.ability(p)).thenComparing(Player::getId));
             Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
             int wage = ContractBand.shillings(mine.getContractForPlayer(p.getId()).getWeeklyWage());
             int offered = (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble()));

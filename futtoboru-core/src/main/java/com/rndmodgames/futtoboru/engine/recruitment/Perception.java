@@ -541,6 +541,40 @@ public final class Perception {
         }
     }
 
+    /**
+     * @return the exposure keys of the club's judges at one of its matches: the secretary and the trainer always, the
+     *         committee at home, the captain of its sheet (today's men: the best record there is)
+     */
+    static List<String> present(SaveGame game, Club club, boolean home, TeamSheet own) {
+        List<String> there = new ArrayList<>();
+        Person secretary = StaffRoles.secretaryOf(game, club);
+        if (secretary != null && secretary.getId() != null) {
+            there.add(Observers.personKey(secretary));
+        }
+        Person trainer = StaffRoles.trainerOf(game, club);
+        if (trainer != null && trainer.getId() != null) {
+            there.add(Observers.personKey(trainer));
+        }
+        if (home) {
+            for (Observers.Observer o : Observers.committee(club)) {
+                there.add(o.key());
+            }
+        }
+        Long captainId = own != null ? own.getCaptainId() : null;
+        if (captainId != null) {
+            for (Player p : club.getPlayers()) {
+                if (p != null && captainId.equals(p.getId()) && p.getPerson() != null
+                        && p.getPerson().getId() != null) {
+                    String key = Observers.personKey(p.getPerson());
+                    if (!there.contains(key)) {
+                        there.add(key);
+                    }
+                }
+            }
+        }
+        return there;
+    }
+
     private static void count(SaveGame game, Club mine, Match match) {
         boolean home = mine.getId().equals(match.getHomeClubId());
         boolean away = mine.getId().equals(match.getAwayClubId());
@@ -552,32 +586,7 @@ public final class Perception {
         if (other == null) {
             return;
         }
-        List<String> there = new ArrayList<>();
-        Person secretary = StaffRoles.secretaryOf(game, mine);
-        if (secretary != null && secretary.getId() != null) {
-            there.add(Observers.personKey(secretary));
-        }
-        Person trainer = StaffRoles.trainerOf(game, mine);
-        if (trainer != null && trainer.getId() != null) {
-            there.add(Observers.personKey(trainer));
-        }
-        if (home) {
-            for (Observers.Observer o : Observers.committee(mine)) {
-                there.add(o.key());
-            }
-        }
-        Long captainId = own != null ? own.getCaptainId() : null;
-        if (captainId != null) {
-            for (Player p : mine.getPlayers()) {
-                if (p != null && captainId.equals(p.getId()) && p.getPerson() != null
-                        && p.getPerson().getId() != null) {
-                    String key = Observers.personKey(p.getPerson());
-                    if (!there.contains(key)) {
-                        there.add(key);
-                    }
-                }
-            }
-        }
+        List<String> there = present(game, mine, home, own);
         for (Long id : other.selectedIds()) {
             if (id == null) {
                 continue;
