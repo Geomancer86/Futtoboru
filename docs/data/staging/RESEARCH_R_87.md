@@ -34,3 +34,17 @@ Spain: 1-0 Denmark (28 Aug, Arabolaza), 1-3 Belgium (29 Aug, Arrate pen.), then 
 1. Copa del Rey 1921-1928 finals + semi-final XIs (es Wikipedia pages work) and the 1924 and 1928 Olympic squads.
 2. Catalan and Centro championship line-ups 1915-20 (ca "Campionat de Catalunya 1915-16" pages, es "Anexo" lists), and Barcelona/Español season squads for surname-only men.
 3. Basque births via a source other than red es pages (eu.wikipedia, athletic-club.eus, RSSSF) for Cabieces, Mestraitua, Eguiluz, Pacho Belauste, Sena, Ibaibarriaga, Zubiaga.
+
+## Fold (R-87, 2026-12-02)
+- `incoming/R-87/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 43 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 78 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1915/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1916/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1917/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1918/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

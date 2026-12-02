@@ -344,3 +344,4 @@
 - 2026-12-02 · MERGE · R-86 @ 442c50a2, folded · seasons 1905-07; validate 0 errors. CLAIM R-89 seasons 1907-09. Queued R-90.
 - 2026-12-02 · MERGE · RET-02b @ 327978f2 · `RetainedAdvice` (trainer + committee keep / keep if cheap / let go with reason codes), `CommitteeView` split out of `committeeDecides` (outcomes identical: pinned hash), `ContractManager.endingOf`, `gamedata/core/contracts/advice.json` (39 placeholder rules, ids 1112-1150). validate 0 errors, pytest 133 passed. Next: RET-02c shows it.
 - 2026-12-02 · CLAIM · ws/RET-02c.
+- 2026-12-02 · MERGE · R-87 @ 2e3a5cc2, folded (48 corrections, 1 merge) · Spain 1915-20; validate 0 errors. CLAIM R-90 births+depth 1903-07. Queued R-91 Italy.

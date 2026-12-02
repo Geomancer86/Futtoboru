@@ -1711,5 +1711,21 @@
       "https://en.wikipedia.org/wiki/Finlay_Speedie"
     ],
     "notes": "R-83: Rangers XI of 1904-05 and the Dumbarton XI of 1913-14 (page 191401171) share the full name; Wikipedia page (b. 18 Aug 1880) names Rangers and Newcastle United only, so not certain."
+  },
+  {
+    "keep": "enrique-peris-1865",
+    "drop": "enric-peris-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Enrique_Peris"
+    ],
+    "squads": [
+      {
+        "season": "1910",
+        "club": "fc-barcelona"
+      }
+    ],
+    "notes": "R-87: es.wikipedia page 'Enrique Peris' = Enric Peris de Vargas (b. 27 Feb 1887 Barcelona), Barcelona midfielder in the 1910 and 1912-13 Copa XIs under both spellings.",
+    "applied": true
   }
 ]
