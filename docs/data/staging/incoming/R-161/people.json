@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "julinho-1929",
+    "firstName": "",
+    "lastName": "Julinho",
+    "born": "1929-07-29",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Portuguesa'); birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Julinho"
+  },
+  {
+    "id": "paulinho-1932",
+    "firstName": "",
+    "lastName": "Paulinho",
+    "born": "1932-04-15",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Vasco da Gama'); birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Paulinho"
+  },
+  {
+    "id": "alfredo-1924",
+    "firstName": "",
+    "lastName": "Alfredo",
+    "born": "1924-10-27",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'São Paulo FC'); birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Alfredo"
+  },
+  {
+    "id": "dequinha-1928",
+    "firstName": "",
+    "lastName": "Dequinha",
+    "born": "1928-03-19",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Flamengo'); birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Dequinha"
+  },
+  {
+    "id": "maurinho-1933",
+    "firstName": "",
+    "lastName": "Maurinho",
+    "born": "1933-06-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'São Paulo FC'); birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Maurinho"
+  },
+  {
+    "id": "humberto-1934",
+    "firstName": "",
+    "lastName": "Humberto",
+    "born": "1934-02-04",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Palmeiras'); birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Humberto"
+  },
+  {
+    "id": "indio-1931",
+    "firstName": "",
+    "lastName": "Índio",
+    "born": "1931-03-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Flamengo'); birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Índio"
+  },
+  {
+    "id": "veludo-1930",
+    "firstName": "",
+    "lastName": "Veludo",
+    "born": "1930-08-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Fluminense'); birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Veludo"
+  },
+  {
+    "id": "francois-remetter-1928",
+    "firstName": "François",
+    "lastName": "Remetter",
+    "born": "1928-08-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'Metz'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "claude-abbes-1927",
+    "firstName": "Claude",
+    "lastName": "Abbes",
+    "born": "1927-05-24",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'Saint-Étienne'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "lazare-gianessi-1925",
+    "firstName": "Lazare",
+    "lastName": "Gianessi",
+    "born": "1925-11-09",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'Monaco'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jacques-grimonpon-1925",
+    "firstName": "Jacques",
+    "lastName": "Grimonpon",
+    "born": "1925-07-30",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'Girondins de Bordeaux'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "raymond-kaelbel-1932",
+    "firstName": "Raymond",
+    "lastName": "Kaelbel",
+    "born": "1932-01-31",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'RC Strasbourg'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "xerces-louis-1926",
+    "firstName": "Xercès",
+    "lastName": "Louis",
+    "born": "1926-10-31",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'RC Lens'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jean-jacques-marcel-1931",
+    "firstName": "Jean-Jacques",
+    "lastName": "Marcel",
+    "born": "1931-06-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'FC Sochaux'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "abderrahmane-mahjoub-1929",
+    "firstName": "Abderrahmane",
+    "lastName": "Mahjoub",
+    "born": "1929-04-25",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'Nice'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rene-dereuddre-1930",
+    "firstName": "René",
+    "lastName": "Dereuddre",
+    "born": "1930-06-26",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'Toulouse FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "leon-glovacki-1928",
+    "firstName": "Léon",
+    "lastName": "Glovacki",
+    "born": "1928-02-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'Stade de Reims'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "michel-leblond-1932",
+    "firstName": "Michel",
+    "lastName": "Leblond",
+    "born": "1932-05-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'Stade de Reims'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ernest-schultz-1931",
+    "firstName": "Ernest",
+    "lastName": "Schultz",
+    "born": "1931-01-29",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of France (club printed 'Lyon'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "narciso-lopez-1928",
+    "firstName": "Narciso",
+    "lastName": "López",
+    "born": "1928-08-18",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Oro'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jorge-romo-1923",
+    "firstName": "Jorge",
+    "lastName": "Romo",
+    "born": "1923-04-20",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Marte'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "raul-cardenas-1928",
+    "firstName": "Raúl",
+    "lastName": "Cárdenas",
+    "born": "1928-10-30",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Puebla'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rafael-avalos-1925",
+    "firstName": "Rafael",
+    "lastName": "Ávalos",
+    "born": "1925-11-22",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Atlante'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alfredo-torres-1931",
+    "firstName": "Alfredo",
+    "lastName": "Torres",
+    "born": "1931-05-31",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Atlas'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "raul-arellano-1935",
+    "firstName": "Raúl",
+    "lastName": "Arellano",
+    "born": "1935-02-28",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Guadalajara'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "salvador-mota-1922",
+    "firstName": "Salvador",
+    "lastName": "Mota",
+    "born": "1922-11-30",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Atlante'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-gomez-1924",
+    "firstName": "Juan",
+    "lastName": "Gómez",
+    "born": "1924-06-26",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Atlas'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "pedro-najera-1929",
+    "firstName": "Pedro",
+    "lastName": "Nájera",
+    "born": "1929-02-03",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Club América'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-carus-1930",
+    "firstName": "Carlos",
+    "lastName": "Carus",
+    "born": "1930-10-06",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Toluca'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "moises-jinich-1927",
+    "firstName": "Moisés",
+    "lastName": "Jinich",
+    "born": "1927-12-15",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Atlante'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ranulfo-cortes-1934",
+    "firstName": "Ranulfo",
+    "lastName": "Cortés",
+    "born": "1934-07-09",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Mexico (club printed 'Oro'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "miljan-zekovic-1925",
+    "firstName": "Miljan",
+    "lastName": "Zeković",
+    "born": "1925-11-15",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Red Star Belgrade'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "lav-mantula-1928",
+    "firstName": "Lav",
+    "lastName": "Mantula",
+    "born": "1928-12-08",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Dinamo Zagreb'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ljubisa-spajic-1926",
+    "firstName": "Ljubiša",
+    "lastName": "Spajić",
+    "born": "1926-03-07",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Red Star Belgrade'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "sima-milovanov-1923",
+    "firstName": "Sima",
+    "lastName": "Milovanov",
+    "born": "1923-04-10",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Vojvodina Novi Sad'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "bruno-belin-1929",
+    "firstName": "Bruno",
+    "lastName": "Belin",
+    "born": "1929-01-16",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Partizan Belgrade'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "milos-milutinovic-1933",
+    "firstName": "Miloš",
+    "lastName": "Milutinović",
+    "born": "1933-02-05",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Partizan Belgrade'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "zlatko-papec-1934",
+    "firstName": "Zlatko",
+    "lastName": "Papec",
+    "born": "1934-01-17",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Lokomotiva Zagreb'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "dionizije-dvornic-1926",
+    "firstName": "Dionizije",
+    "lastName": "Dvornić",
+    "born": "1926-04-27",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Dinamo Zagreb'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "todor-veselinovic-1930",
+    "firstName": "Todor",
+    "lastName": "Veselinović",
+    "born": "1930-10-22",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Vojvodina Novi Sad'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "aleksandar-petakovic-1930",
+    "firstName": "Aleksandar",
+    "lastName": "Petaković",
+    "born": "1930-02-06",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Serbia (club printed 'Radnički Belgrade'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "pal-varhidi-1931",
+    "firstName": "Pál",
+    "lastName": "Várhidi",
+    "born": "1931-11-06",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Hungary (club printed 'Újpest FC (Budapesti Dózsa)'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ferenc-machos-1932",
+    "firstName": "Ferenc",
+    "lastName": "Machos",
+    "born": "1932-06-30",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Hungary (club printed 'Budapesti Honvéd SE'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mihaly-toth-1926",
+    "firstName": "Mihály",
+    "lastName": "Tóth",
+    "born": "1926-09-24",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Hungary (club printed 'Újpest FC (Budapesti Dózsa)'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "geza-gulyas-1931",
+    "firstName": "Géza",
+    "lastName": "Gulyás",
+    "born": "1931-06-05",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Hungary (club printed 'Ferencvárosi TC (Budapesti Kinizsi)'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "hans-bauer-1927",
+    "firstName": "Hans",
+    "lastName": "Bauer",
+    "born": "1927-07-28",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Germany (club printed 'Bayern Munich'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "herbert-erhardt-1930",
+    "firstName": "Herbert",
+    "lastName": "Erhardt",
+    "born": "1930-07-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Germany (club printed 'SpVgg Fürth'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "karl-heinz-metzner-1923",
+    "firstName": "Karl-Heinz",
+    "lastName": "Metzner",
+    "born": "1923-01-09",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Germany (club printed 'KSV Hessen Kassel'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ulrich-biesinger-1933",
+    "firstName": "Ulrich",
+    "lastName": "Biesinger",
+    "born": "1933-08-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Germany (club printed 'BC Augsburg'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alfred-pfaff-1926",
+    "firstName": "Alfred",
+    "lastName": "Pfaff",
+    "born": "1926-07-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Germany (club printed 'Eintracht Frankfurt'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "heinz-kwiatkowski-1926",
+    "firstName": "Heinz",
+    "lastName": "Kwiatkowski",
+    "born": "1926-07-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Germany (club printed 'Borussia Dortmund'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "turgay-seren-1932",
+    "firstName": "Turgay",
+    "lastName": "Şeren",
+    "born": "1932-05-15",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Galatasaray'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rdvan-bolatl-1928",
+    "firstName": "Rıdvan",
+    "lastName": "Bolatlı",
+    "born": "1928-12-02",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Karagücü'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "basri-dirimlili-1929",
+    "firstName": "Basri",
+    "lastName": "Dirimlili",
+    "born": "1929-06-07",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Fenerbahçe'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mustafa-ertan-1926",
+    "firstName": "Mustafa",
+    "lastName": "Ertan",
+    "born": "1926-04-21",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Karagücü'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "cetin-zeybek-1932",
+    "firstName": "Çetin",
+    "lastName": "Zeybek",
+    "born": "1932-09-12",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Kasımpaşa'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rober-eryol-1930",
+    "firstName": "Rober",
+    "lastName": "Eryol",
+    "born": "1930-12-21",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Galatasaray'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "erol-keskin-1927",
+    "firstName": "Erol",
+    "lastName": "Keskin",
+    "born": "1927-03-02",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Adalet SK Istanbul'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "suat-mamat-1930",
+    "firstName": "Suat",
+    "lastName": "Mamat",
+    "born": "1930-11-08",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Galatasaray'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "feridun-bugeker-1933",
+    "firstName": "Feridun",
+    "lastName": "Buğeker",
+    "born": "1933-04-05",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Fenerbahçe'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "burhan-sargun-1929",
+    "firstName": "Burhan",
+    "lastName": "Sargun",
+    "born": "1929-02-11",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Fenerbahçe'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "lefter-kucukandonyadis-1925",
+    "firstName": "Lefter",
+    "lastName": "Küçükandonyadis",
+    "born": "1925-12-22",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Fenerbahçe'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "sukru-ersoy-1934",
+    "firstName": "Şükrü",
+    "lastName": "Ersoy",
+    "born": "1934-01-14",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Karagücü'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "bulent-eken-1923",
+    "firstName": "Bülent",
+    "lastName": "Eken",
+    "born": "1923-10-26",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Galatasaray'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ali-beratlgil-1931",
+    "firstName": "Ali",
+    "lastName": "Beratlıgil",
+    "born": "1931-10-21",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Galatasaray'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mehmet-dincer-1933",
+    "firstName": "Mehmet",
+    "lastName": "Dinçer",
+    "born": "1933-02-20",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Adalet SK Istanbul'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "nedim-gunar-1932",
+    "firstName": "Nedim",
+    "lastName": "Günar",
+    "born": "1932-01-02",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Fenerbahçe'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "naci-erdem-1931",
+    "firstName": "Naci",
+    "lastName": "Erdem",
+    "born": "1931-01-28",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Fenerbahçe'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "akgun-kacmaz-1935",
+    "firstName": "Akgün",
+    "lastName": "Kaçmaz",
+    "born": "1935-02-19",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Fenerbahçe'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ahmet-berman-1932",
+    "firstName": "Ahmet",
+    "lastName": "Berman",
+    "born": "1932-10-06",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Karagümrük'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "necmi-onarc-1925",
+    "firstName": "Necmi",
+    "lastName": "Onarıcı",
+    "born": "1925-11-02",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Adalet SK Istanbul'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "kadri-aytac-1931",
+    "firstName": "Kadri",
+    "lastName": "Aytaç",
+    "born": "1931-08-06",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Galatasaray'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "coskun-tas-1934",
+    "firstName": "Coşkun",
+    "lastName": "Taş",
+    "born": "1934-04-23",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Turkey (club printed 'Beşiktaş'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "hong-deok-young-1921",
+    "firstName": "Deok-young",
+    "lastName": "Hong",
+    "born": "1921-05-05",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'Chosun Textile Company FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "park-kyu-chung-1915",
+    "firstName": "Kyu-chung",
+    "lastName": "Park",
+    "born": "1915-04-21",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Army Quartermaster Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "park-jae-seung-1923",
+    "firstName": "Jae-seung",
+    "lastName": "Park",
+    "born": "1923-04-01",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Army Counterintelligence Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "kang-chang-gi-1927",
+    "firstName": "Chang-gi",
+    "lastName": "Kang",
+    "born": "1927-08-28",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'Chosun Textile Company FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "lee-sang-yi-1922",
+    "firstName": "Sang-yi",
+    "lastName": "Lee",
+    "born": "1922-01-01",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'Chosun Textile Company FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "min-byung-dae-1918",
+    "firstName": "Byung-dae",
+    "lastName": "Min",
+    "born": "1918-02-20",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Army Counterintelligence Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "lee-soo-nam-1927",
+    "firstName": "Soo-nam",
+    "lastName": "Lee",
+    "born": "1927-02-02",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Army Counterintelligence Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "choi-chung-min-1930",
+    "firstName": "Chung-min",
+    "lastName": "Choi",
+    "born": "1930-08-30",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Army Counterintelligence Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "woo-sang-kwon-1926",
+    "firstName": "Sang-kwon",
+    "lastName": "Woo",
+    "born": "1926-02-02",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Armed Forces Military Police Command FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "sung-nak-woon-1926",
+    "firstName": "Nak-woon",
+    "lastName": "Sung",
+    "born": "1926-02-02",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Army Quartermaster Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "chung-nam-sik-1917",
+    "firstName": "Nam-sik",
+    "lastName": "Chung",
+    "born": "1917-02-16",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Counterintelligence Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ham-heung-chul-1930",
+    "firstName": "Heung-chul",
+    "lastName": "Ham",
+    "born": "1930-11-17",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Armed Forces Military Police Command FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "li-jong-kap-1920",
+    "firstName": "Jong-kap",
+    "lastName": "Li",
+    "born": "1920-03-18",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Counterintelligence Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "han-chang-wha-1922",
+    "firstName": "Chang-wha",
+    "lastName": "Han",
+    "born": "1922-11-03",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Counterintelligence Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "kim-ji-sung-1924",
+    "firstName": "Ji-sung",
+    "lastName": "Kim",
+    "born": "1924-11-07",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Counterintelligence Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "chu-yung-kwang-1931",
+    "firstName": "Yung-kwang",
+    "lastName": "Chu",
+    "born": "1931-07-15",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Navy FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "park-il-kap-1926",
+    "firstName": "Il-kap",
+    "lastName": "Park",
+    "born": "1926-03-21",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Counterintelligence Corps FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "choi-yung-keun-1923",
+    "firstName": "Yung-keun",
+    "lastName": "Choi",
+    "born": "1923-02-08",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Navy FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "li-ki-joo-1926",
+    "firstName": "Ki-joo",
+    "lastName": "Li",
+    "born": "1926-11-12",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'Chosun Textile Company FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "chung-kook-chin-1917",
+    "firstName": "Kook-chin",
+    "lastName": "Chung",
+    "born": "1917-01-02",
+    "country": "south-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of South Korea (club printed 'ROK Navy FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roberto-leopardi-1933",
+    "firstName": "Roberto",
+    "lastName": "Leopardi",
+    "born": "1933-07-19",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-hohberg-1926",
+    "firstName": "Juan",
+    "lastName": "Hohberg",
+    "born": "1926-10-08",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Peñarol'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-borges-1932",
+    "firstName": "Carlos",
+    "lastName": "Borges",
+    "born": "1932-01-14",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Peñarol'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "julio-maceiras-1926",
+    "firstName": "Julio",
+    "lastName": "Maceiras",
+    "born": "1926-04-22",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Danubio'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mirto-davoine-1933",
+    "firstName": "Mirto",
+    "lastName": "Davoine",
+    "born": "1933-02-13",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Peñarol'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-cruz-1925",
+    "firstName": "Luis",
+    "lastName": "Cruz",
+    "born": "1925-04-28",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "omar-mendez-1934",
+    "firstName": "Omar",
+    "lastName": "Méndez",
+    "born": "1934-08-07",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "karl-giesser-1928-2",
+    "firstName": "Karl",
+    "lastName": "Giesser",
+    "born": "1928-10-29",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Austria (club printed 'Rapid Wien'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "franz-pelikan-1925",
+    "firstName": "Franz",
+    "lastName": "Pelikan",
+    "born": "1925-11-06",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Austria (club printed 'Wacker Wien'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "theodor-reimann-1921",
+    "firstName": "Theodor",
+    "lastName": "Reimann",
+    "born": "1921-02-10",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Slovan Bratislava'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "frantisek-safranek-1931",
+    "firstName": "František",
+    "lastName": "Šafránek",
+    "born": "1931-01-02",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'ÚDA Prague'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "svatopluk-pluskal-1930",
+    "firstName": "Svatopluk",
+    "lastName": "Pluskal",
+    "born": "1930-10-28",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'ÚDA Prague'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ladislav-novak-1931",
+    "firstName": "Ladislav",
+    "lastName": "Novák",
+    "born": "1931-12-05",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'ÚDA Prague'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jiri-trnka-1926",
+    "firstName": "Jiří",
+    "lastName": "Trnka",
+    "born": "1926-12-02",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'ÚDA Prague'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "michal-benedikovic-1923",
+    "firstName": "Michal",
+    "lastName": "Benedikovič",
+    "born": "1923-05-31",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Slovan Bratislava'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ladislav-hlavacek-1925",
+    "firstName": "Ladislav",
+    "lastName": "Hlaváček",
+    "born": "1925-06-26",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'ÚDA Prague'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "otto-hemele-1926",
+    "firstName": "Otto",
+    "lastName": "Hemele",
+    "born": "1926-01-22",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'ÚDA Prague'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "anton-malatinsky-1920",
+    "firstName": "Anton",
+    "lastName": "Malatinský",
+    "born": "1920-01-15",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Baník Handlová'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "emil-pazicky-1927",
+    "firstName": "Emil",
+    "lastName": "Pažický",
+    "born": "1927-10-14",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Slovan Bratislava'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jiri-pesek-1927",
+    "firstName": "Jiří",
+    "lastName": "Pešek",
+    "born": "1927-06-04",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Spartak Praha Sokolovo'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "anton-krasnohorsky-1925",
+    "firstName": "Anton",
+    "lastName": "Krásnohorský",
+    "born": "1925-10-22",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Iskra Žilina'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jiri-hledik-1929",
+    "firstName": "Jiří",
+    "lastName": "Hledík",
+    "born": "1929-04-19",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Křídla vlasti Olomouc'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jan-hertl-1929",
+    "firstName": "Jan",
+    "lastName": "Hertl",
+    "born": "1929-01-23",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'ÚDA Prague'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ladislav-kacani-1931",
+    "firstName": "Ladislav",
+    "lastName": "Kačáni",
+    "born": "1931-04-01",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'CH Bratislava'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "zdenek-prochazka-1928",
+    "firstName": "Zdeněk",
+    "lastName": "Procházka",
+    "born": "1928-01-12",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Spartak Praha Sokolovo'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "tadeas-kraus-1932",
+    "firstName": "Tadeáš",
+    "lastName": "Kraus",
+    "born": "1932-10-22",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Křídla vlasti Olomouc'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "josef-majer-1925",
+    "firstName": "Josef",
+    "lastName": "Majer",
+    "born": "1925-06-08",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Baník Kladno'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jaroslav-kosnar-1930",
+    "firstName": "Jaroslav",
+    "lastName": "Košnar",
+    "born": "1930-08-17",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'CH Bratislava'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "kazimir-gajdos-1934",
+    "firstName": "Kazimír",
+    "lastName": "Gajdoš",
+    "born": "1934-03-28",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Tatran Prešov'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "imrich-stacho-1931",
+    "firstName": "Imrich",
+    "lastName": "Stacho",
+    "born": "1931-11-04",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Tankista Praha'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "viliam-schrojf-1931",
+    "firstName": "Viliam",
+    "lastName": "Schrojf",
+    "born": "1931-08-02",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Czech Republic (club printed 'Křídla vlasti Olomouc'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "john-mackenzie-1925",
+    "firstName": "John",
+    "lastName": "Mackenzie",
+    "born": "1925-09-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Scotland (club printed 'Partick Thistle'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "john-anderson-1929",
+    "firstName": "John",
+    "lastName": "Anderson",
+    "born": "1929-12-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Scotland (club printed 'Leicester City'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jackie-henderson-1932",
+    "firstName": "Jackie",
+    "lastName": "Henderson",
+    "born": "1932-01-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Scotland (club printed 'Portsmouth'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "david-mathers-1931",
+    "firstName": "David",
+    "lastName": "Mathers",
+    "born": "1931-10-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Scotland (club printed 'Partick Thistle'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jimmy-binning-1927",
+    "firstName": "Jimmy",
+    "lastName": "Binning",
+    "born": "1927-07-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Scotland (club printed 'Queen of the South'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ernie-copland-1927",
+    "firstName": "Ernie",
+    "lastName": "Copland",
+    "born": "1927-04-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Scotland (club printed 'Raith Rovers'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ted-burgin-1927",
+    "firstName": "Ted",
+    "lastName": "Burgin",
+    "born": "1927-04-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of England (club printed 'Sheffield United'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ken-green-1924",
+    "firstName": "Ken",
+    "lastName": "Green",
+    "born": "1924-04-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of England (club printed 'Birmingham City'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ken-armstrong-1924",
+    "firstName": "Ken",
+    "lastName": "Armstrong",
+    "born": "1924-06-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of England (club printed 'Chelsea'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "harry-hooper-1933",
+    "firstName": "Harry",
+    "lastName": "Hooper",
+    "born": "1933-06-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of England (club printed 'West Ham United'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "walter-eich-1925",
+    "firstName": "Walter",
+    "lastName": "Eich",
+    "born": "1925-05-27",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Switzerland (club printed 'Young Boys'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "eugene-parlier-1929",
+    "firstName": "Eugène",
+    "lastName": "Parlier",
+    "born": "1929-02-13",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Switzerland (club printed 'Servette'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "marcel-fluckiger-1929",
+    "firstName": "Marcel",
+    "lastName": "Flückiger",
+    "born": "1929-06-20",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Switzerland (club printed 'Young Boys'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roger-mathis-1921",
+    "firstName": "Roger",
+    "lastName": "Mathis",
+    "born": "1921-04-04",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Switzerland (club printed 'Lausanne Sports'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "heinz-bigler-1925",
+    "firstName": "Heinz",
+    "lastName": "Bigler",
+    "born": "1925-12-21",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Switzerland (club printed 'Young Boys'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "norbert-eschmann-1933",
+    "firstName": "Norbert",
+    "lastName": "Eschmann",
+    "born": "1933-09-19",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Switzerland (club printed 'Lausanne Sports'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ivo-frosio-1930",
+    "firstName": "Ivo",
+    "lastName": "Frosio",
+    "born": "1930-04-27",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Switzerland (club printed 'Grasshopper Club Zürich'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "marcel-mauron-1929",
+    "firstName": "Marcel",
+    "lastName": "Mauron",
+    "born": "1929-03-25",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Switzerland (club printed 'La Chaux-de-Fonds'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ferdinando-riva-1930",
+    "firstName": "Ferdinando",
+    "lastName": "Riva",
+    "born": "1930-07-03",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Switzerland (club printed 'Chiasso'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "leopold-gernaey-1927",
+    "firstName": "Léopold",
+    "lastName": "Gernaey",
+    "born": "1927-02-25",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'A.S.V. Oostende K.M.'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "marcel-dries-1929",
+    "firstName": "Marcel",
+    "lastName": "Dries",
+    "born": "1929-09-19",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Berchem Sport'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alfons-van-brandt-1927",
+    "firstName": "Alfons",
+    "lastName": "Van Brandt",
+    "born": "1927-06-24",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Lierse'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "constant-huysmans-1928",
+    "firstName": "Constant",
+    "lastName": "Huysmans",
+    "born": "1928-10-11",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Royal Beerschot AC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "louis-carre-1925",
+    "firstName": "Louis",
+    "lastName": "Carré",
+    "born": "1925-01-07",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Royal FC Liégeois'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "victor-mees-1927",
+    "firstName": "Victor",
+    "lastName": "Mees",
+    "born": "1927-01-26",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Royal Antwerp FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jozef-vliers-1932",
+    "firstName": "Jozef",
+    "lastName": "Vliers",
+    "born": "1932-12-18",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Cercle Sportif Tongrois'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "denis-houf-1932",
+    "firstName": "Denis",
+    "lastName": "Houf",
+    "born": "1932-02-16",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Standard Liège'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "henri-coppens-1930",
+    "firstName": "Henri",
+    "lastName": "Coppens",
+    "born": "1930-04-29",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Royal Beerschot AC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "leopold-anoul-1922",
+    "firstName": "Léopold",
+    "lastName": "Anoul",
+    "born": "1922-08-19",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Royal FC Liégeois'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "joseph-mermans-1922",
+    "firstName": "Joseph",
+    "lastName": "Mermans",
+    "born": "1922-02-16",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'RSC Anderlechtois'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "charles-geerts-1930",
+    "firstName": "Charles",
+    "lastName": "Geerts",
+    "born": "1930-10-29",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Royal Beerschot AC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "henri-dirickx-1927",
+    "firstName": "Henri",
+    "lastName": "Dirickx",
+    "born": "1927-07-07",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Union St. Gilloise'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "robert-van-kerkhoven-1924",
+    "firstName": "Robert",
+    "lastName": "Van Kerkhoven",
+    "born": "1924-10-01",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Daring Club'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "hippolyte-van-den-bosch-1926",
+    "firstName": "Hippolyte",
+    "lastName": "Van Den Bosch",
+    "born": "1926-04-30",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'RSC Anderlechtois'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "pieter-van-den-bosch-1927",
+    "firstName": "Pieter",
+    "lastName": "Van Den Bosch",
+    "born": "1927-10-31",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'RSC Anderlechtois'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "raymond-ausloos-1928",
+    "firstName": "Raymond",
+    "lastName": "Ausloos",
+    "born": "1928-05-15",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'White Star'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jef-van-der-linden-1927",
+    "firstName": "Jef",
+    "lastName": "Van Der Linden",
+    "born": "1927-11-02",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Royal Antwerp FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jo-backaert-1921",
+    "firstName": "Jo",
+    "lastName": "Backaert",
+    "born": "1921-08-05",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Charleroi SC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "robert-maertens-1930",
+    "firstName": "Robert",
+    "lastName": "Maertens",
+    "born": "1930-01-24",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Royal Antwerp FC'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jean-van-steen-1929",
+    "firstName": "Jean",
+    "lastName": "Van Steen",
+    "born": "1929-06-02",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'RSC Anderlechtois'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luc-van-hoyweghen-1929",
+    "firstName": "Luc",
+    "lastName": "Van Hoyweghen",
+    "born": "1929-01-07",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Daring Club'); birth as printed on the squads page (en.wikipedia)."
+  }
+]
