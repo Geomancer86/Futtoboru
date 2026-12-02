@@ -64,6 +64,13 @@ public final class SpendConfirm {
                 LanguageModLoader.getValue("terms_yes"), action);
     }
 
+    /** SQD-03: "List X as open to offers?" (or take him off the list) then {@code action} on Yes. */
+    public static void openToOffers(Stage stage, String man, boolean list, Runnable action) {
+        ask(stage, LanguageModLoader.getValue("opento_title"),
+                LanguageModLoader.format(list ? "opento_text_on" : "opento_text_off", man),
+                LanguageModLoader.getValue(list ? "opento_yes_on" : "opento_yes_off"), action);
+    }
+
     /** "Withdraw the offer to X?" then {@code action} on Yes (R-07w). */
     public static void withdraw(Stage stage, String man, Runnable action) {
         ask(stage, LanguageModLoader.getValue("offer_withdraw_title"),

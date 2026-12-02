@@ -7,7 +7,9 @@ import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
@@ -21,10 +23,12 @@ import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -45,6 +49,10 @@ public final class Poaching {
     public static final String MSG_OUTCOME = "RECRUIT_APPROACH_OUTCOME";
 
     static final double POACH_A_WEEK = 0.02;
+    /** SQD-03: an AI club looking for men approaches one a week with this chance (placeholder, D30) */
+    static final double AI_APPROACH_A_WEEK = 0.03;
+    /** a settled approach between AI clubs is kept this long (a consented move reads its terms) */
+    static final int PRUNE_DAYS = 40;
     static final int ANSWER_DAYS = 7;
     /** the rival offers his wage times 1.15 to 1.5 */
     static final double RAISE_MIN = 1.15;
@@ -68,9 +76,129 @@ public final class Poaching {
     static void daily(SaveGame game, LocalDateTime now, RandomSource root) {
         resolve(game, now, root);
         LocalDate day = now.toLocalDate();
-        if (day.getDayOfWeek() == DayOfWeek.MONDAY && season(day)) {
-            approach(game, now, root);
+        if (day.getDayOfWeek() == DayOfWeek.MONDAY) {
+            if (season(day)) {
+                approach(game, now, root);
+            }
+            approachesBetweenClubs(game, now, root);
         }
+        prune(game, day);
+    }
+
+    /**
+     * SQD-03 (D31): on Mondays an AI club looking for men approaches a man of another club, by the same approach the
+     * player's men get: any man in the poaching season, and in any month a man his club lists as open to offers
+     * ({@link OpenToOffers}, read with the rival's own judges, {@link ClubJudges}). One approach open at a time for a
+     * rival, a man or the player's club; stream {@code recruit:poach:ai:<club>:<day>}. An AI club answers by
+     * {@link BetterTerms#answerCall} (or lets a listed man go), the man decides on the day as always.
+     */
+    static void approachesBetweenClubs(SaveGame game, LocalDateTime now, RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        List<Club> clubs = ContractManager.uniqueClubs(game);
+        int poolSeason = CandidatePools.poolSeason(game, day);
+        for (Club rival : clubs) {
+            if (rival.getId() == null || Shortlists.isHuman(game, rival) || rivalBusy(game, rival)) {
+                continue;
+            }
+            RandomSource rng = root.fork("recruit:poach:ai:" + CandidateSources.clubKey(rival) + ":" + day);
+            if (rng.nextDouble() >= AI_APPROACH_A_WEEK) {
+                continue;
+            }
+            if (rival.getPlayers().size() >= ContractManager.bandOf(game, rival, poolSeason).getSquadSize()) {
+                continue; // no room for another man
+            }
+            List<Player> men = new ArrayList<>();
+            Map<Long, Club> homes = new HashMap<>();
+            List<Club> others = new ArrayList<>();
+            for (Club own : clubs) {
+                if (own.getId() != null && !own.getId().equals(rival.getId())) {
+                    others.add(own);
+                }
+            }
+            if (others.isEmpty()) {
+                continue;
+            }
+            Club browsed = season(day) ? others.get(rng.nextInt(others.size())) : null;
+            for (Club own : others) {
+                for (Player p : own.getPlayers()) {
+                    if ((own == browsed || OpenToOffers.isOpen(own, p)) && approachable(game, own, p)) {
+                        men.add(p);
+                        homes.put(p.getId(), own);
+                    }
+                }
+            }
+            if (men.isEmpty()) {
+                continue;
+            }
+            ClubJudges judges = ClubJudges.of(game, rival, root);
+            men.sort(Comparator.comparingDouble((Player p) -> -judges.ability(p)).thenComparing(Player::getId));
+            Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
+            Club own = homes.get(p.getId());
+            int wage = ContractBand.shillings(own.getContractForPlayer(p.getId()).getWeeklyWage());
+            int offered = (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble()));
+            if (!canPay(game, rival, offered, day)) {
+                continue;
+            }
+            boolean human = Shortlists.isHuman(game, own);
+            if (human && !open(game, own).isEmpty()) {
+                continue; // one approach at a time to the player's club
+            }
+            Approach a = make(game, rival, own, p, offered * 12, now);
+            if (!human) {
+                answerAsClub(game, a, own, p, now);
+            }
+        }
+    }
+
+    /** @return true when the rival has an approach open (one at a time) */
+    private static boolean rivalBusy(SaveGame game, Club rival) {
+        for (Approach a : game.getApproaches()) {
+            if (a.isOpen() && rival.getId().equals(a.getClub())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** @return true when a rival may approach him: a professional, not pending a registration, not already approached */
+    private static boolean approachable(SaveGame game, Club own, Player p) {
+        PlayerContract c = p != null && p.getId() != null ? own.getContractForPlayer(p.getId()) : null;
+        if (c == null || c.isAmateur() || p.getRegistrationDue() != null
+                || Registrations.pendingOf(game, p.getId()) != null) {
+            return false;
+        }
+        for (Approach a : game.getApproaches()) {
+            if (a.isOpen() && p.getId().equals(a.getPlayer())) {
+                return false;
+            }
+        }
+        return Shortlists.isHuman(game, own) || canLose(own, p);
+    }
+
+    /** @return true when his club can spare him: eleven men stay and a 2-3-5 can still be fielded */
+    private static boolean canLose(Club own, Player p) {
+        if (own.getPlayers().size() <= MidSeasonRelease.MIN_MEN) {
+            return false;
+        }
+        List<Player> rest = new ArrayList<>(own.getPlayers());
+        ContractManager.removeSame(rest, p);
+        return PositionAssigner.canFieldTwoThreeFive(rest);
+    }
+
+    /** An AI club's answer to the call: a listed man is let go, any other is offered better terms to stay. */
+    static void answerAsClub(SaveGame game, Approach a, Club own, Player p, LocalDateTime now) {
+        if (OpenToOffers.isOpen(own, p)) {
+            letGo(a);
+        } else {
+            BetterTerms.answerCall(game, own, p, a.getOfferedPence(), now);
+        }
+    }
+
+    /** Settled approaches between two AI clubs are forgotten after a while (the player's own stay for the screen). */
+    private static void prune(SaveGame game, LocalDate day) {
+        game.getApproaches().removeIf(a -> !a.isOpen() && a.getMade() != null
+                && a.getMade().toLocalDate().plusDays(PRUNE_DAYS).isBefore(day)
+                && !Shortlists.isHuman(game, game.getClubById(a.getOwnClub())));
     }
 
     /** @return the open approach of a letter, or null */
@@ -121,7 +249,8 @@ public final class Poaching {
             }
             // SCT-03: the rival's best as its own judges saw them (its matches against the club, its trips)
             ClubJudges judges = ClubJudges.of(game, club, root);
-            men.sort(Comparator.comparingDouble((Player p) -> -judges.ability(p)).thenComparing(Player::getId));
+            men.sort(Comparator.comparing((Player p) -> !OpenToOffers.isOpen(mine, p)) // SQD-03: the circular first
+                    .thenComparingDouble((Player p) -> -judges.ability(p)).thenComparing(Player::getId));
             Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
             int wage = ContractBand.shillings(mine.getContractForPlayer(p.getId()).getWeeklyWage());
             int offered = (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble()));
@@ -150,6 +279,9 @@ public final class Poaching {
                 now.toLocalDate().plusDays(ANSWER_DAYS).atStartOfDay());
         a.setId(game.getIdAllocator().nextId());
         game.getApproaches().add(a);
+        if (!Shortlists.isHuman(game, mine)) {
+            return a; // SQD-03: an AI club's man; no letter, its club answers by answerAsClub
+        }
         PlayerContract c = mine.getContractForPlayer(p.getId());
         String name = CandidateSources.name(p.getPerson());
         Message m = Signings.post(game, mine, now, MSG_APPROACH,
@@ -237,6 +369,9 @@ public final class Poaching {
             }
             int current = Signings.pence(c.getWeeklyWage());
             boolean go = root.fork("recruit:poach:answer:" + a.getId()).nextDouble() < goes(a, current);
+            if (go && !Shortlists.isHuman(game, own) && !canLose(own, p)) {
+                go = false; // an AI club never falls under eleven men or a side it can field
+            }
             String name = CandidateSources.name(p.getPerson());
             String body;
             if (!go) {

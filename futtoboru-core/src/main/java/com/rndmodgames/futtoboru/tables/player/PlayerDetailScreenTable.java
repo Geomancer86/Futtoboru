@@ -474,6 +474,7 @@ public class PlayerDetailScreenTable extends VisTable {
             // 1888 source gives any (a signing-on present comes in the 1890s)
             addReleaseButton(contractTable, contract);
             addBetterTermsButton(contractTable, contract);
+            addOpenToOffersButton(contractTable);
         } else {
             contractTable.row();
             contractTable.add(new VisLabel(LanguageModLoader.getValue("player_no_contract_found"))).colspan(2).left();
@@ -570,6 +571,40 @@ public class PlayerDetailScreenTable extends VisTable {
             whyLabel.setWrap(true);
             whyLabel.setColor(UiTheme.color("state.negative"));
             contractTable.add(whyLabel).left().colspan(2).width(UiTheme.size("col.wide"));
+            contractTable.row();
+        }
+    }
+
+    /**
+     * SQD-03: "Open to offers" on one of the player's own men: the circular the other clubs read. The question says
+     * what changes; nothing changes until the answer is yes. The button toggles (list him / take him off the list).
+     */
+    private void addOpenToOffersButton(VisTable contractTable) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club mine = save != null ? save.getCurrentClub() : null;
+        if (mine == null || !com.rndmodgames.futtoboru.engine.recruitment.Shortlists.isHuman(save, squadOf(currentPlayer))) {
+            return;
+        }
+        final Player man = currentPlayer;
+        final boolean listed = com.rndmodgames.futtoboru.engine.recruitment.OpenToOffers.isOpen(mine, man);
+        VisTextButton open = new VisTextButton(listed ? LanguageModLoader.getValue("opento_button_off")
+                : LanguageModLoader.getValue("opento_button_on"));
+        open.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.openToOffers(open.getStage(),
+                        man.getPerson().getName() + " " + man.getPerson().getLastname(), !listed, () -> {
+                            com.rndmodgames.futtoboru.engine.recruitment.OpenToOffers.set(mine, man, !listed);
+                            updateDynamicComponents(man);
+                        });
+            }
+        });
+        contractTable.add(open).left().colspan(2);
+        contractTable.row();
+        if (listed) {
+            VisLabel state = new VisLabel(LanguageModLoader.getValue("opento_state"));
+            state.setWrap(true);
+            contractTable.add(state).left().colspan(2).width(UiTheme.size("col.wide"));
             contractTable.row();
         }
     }

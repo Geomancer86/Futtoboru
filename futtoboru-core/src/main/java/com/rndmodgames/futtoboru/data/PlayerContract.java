@@ -40,6 +40,8 @@ public class PlayerContract implements Serializable {
     private BigDecimal weeklyWage = BigDecimal.ZERO;
     /** SQD-02: when his wage was last raised (better terms), or null. Optional in saves. */
     private LocalDateTime termsRaised;
+    /** SQD-03: the club lists him as open to offers (the circular); null or false = not listed. Optional in saves. */
+    private Boolean openToOffers;
     private BigDecimal signingBonus = BigDecimal.ZERO;
     private BigDecimal loyaltyBonus = BigDecimal.ZERO;
     private BigDecimal agentFee = BigDecimal.ZERO;
@@ -737,6 +739,14 @@ public class PlayerContract implements Serializable {
         answer = null;
         offers = 0;
         refusalReason = null;
+    }
+
+    public boolean isOpenToOffers() {
+        return Boolean.TRUE.equals(openToOffers);
+    }
+
+    public void setOpenToOffers(boolean openToOffers) {
+        this.openToOffers = openToOffers ? Boolean.TRUE : null;
     }
 
     public LocalDateTime getTermsRaised() {

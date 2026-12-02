@@ -408,7 +408,7 @@ public final class Signings {
             withdrawStale(game, now);
             WatchTrips.daily(game, now, root);
             aiOffers(game, now, root);
-            BetterTerms.aiDaily(game, now, root); // SQD-02 (D31)
+            OpenToOffers.aiDaily(game, now); // SQD-03 (D31): AI clubs list a surplus man; rivals approach through Poaching
         }
     }
 

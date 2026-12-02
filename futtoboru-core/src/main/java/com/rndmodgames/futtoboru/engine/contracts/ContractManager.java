@@ -943,7 +943,7 @@ public class ContractManager {
     }
 
     /** A player's id (a Player shares its Person's id; an older test object may only have the person's) */
-    static Long idOf(Player p) {
+    public static Long idOf(Player p) {
         if (p == null) {
             return null;
         }
@@ -959,7 +959,7 @@ public class ContractManager {
         return null;
     }
 
-    static <T> void removeSame(List<T> list, T item) {
+    public static <T> void removeSame(List<T> list, T item) {
         for (int i = 0; i < list.size(); i++) {
             if (list.get(i) == item) {
                 list.remove(i);
@@ -968,7 +968,7 @@ public class ContractManager {
         }
     }
 
-    static <T> boolean containsSame(List<T> list, T item) {
+    public static <T> boolean containsSame(List<T> list, T item) {
         for (T t : list) {
             if (t == item) {
                 return true;
