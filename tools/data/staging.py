@@ -129,6 +129,10 @@ def fold_list(top: list, inc: list, where: str, conflicts: list, stats: dict, sq
         else:
             old = out[index[k]]
             merged, differs = merge_record(old, rec, squad)
+            # A later lane may prove a probable dedupe pair: take the upgrade (and let `dedupe` run it again).
+            if k[0] == "dedupe" and rec.get("confidence") == "certain" and old.get("confidence") != "certain":
+                merged["confidence"] = "certain"
+                merged.pop("applied", None)
             if squad and len(merged.get("players", [])) > len(old.get("players", [])):
                 stats["merged"] += 1
             if differs or (not squad and merged != old):

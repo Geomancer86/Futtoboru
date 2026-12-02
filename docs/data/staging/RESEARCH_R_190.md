@@ -25,3 +25,39 @@ Upgraded to `certain` in `proposed/dedupe.json` (page career covers both records
 ## Next
 - Verify the squad entries flagged as doubtful above after folding.
 - Mendoza and Philip: reset the copied births to placeholders if the PM agrees.
+
+## Fold (R-190, 2026-12-02)
+- `incoming/R-190/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 1 new, 0 identical, 29 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/dedupe.json: `('dedupe', 'finlay-speedie-1865', 'finlay-speedie-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'lot-jones-1882', 'lot-jones-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'andrew-mccreadie-1863', 'andy-mccreadie-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'john-madden-1865', 'jake-madden-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'duncan-mclean-1868', 'duncan-mclean-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'james-cleland-1865-2', 'james-cleland-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'john-patrick-1865', 'john-patrick-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'george-anderson-1865', 'geordie-anderson-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'john-campbell-1872', 'john-campbell-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'adrian-capes-1865-2', 'adrian-capes-1865-3', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'johnny-walker-1865', 'john-walker-1865-4', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'tom-robertson-1865', 'thomas-robertson-1865-3', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'george-dougal-1865', 'george-dougal-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'charles-leckie-1865', 'charles-thompson-leckie-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'george-livingstone-1865', 'george-livingstone-1865-3', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'alf-wood-1865-2', 'alf-wood-1865-3', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'frank-lloyd-1865-2', 'frank-lloyd-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'robert-hamilton-1865-2', 'robert-hamilton-1865-5', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'charles-webb-1865', 'charles-webb-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'albert-lee-1865', 'bert-lee-1879', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'jimmy-murray-1865-2', 'jimmy-murray-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'jack-hall-1865-2', 'jack-hall-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'george-robertson-1865-2', 'george-robertson-1865-3', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'james-morton-1865-2', 'james-morton-1865-4', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'archie-devine-1865', 'andrew-devine-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'willie-mcandrew-1865', 'willie-mcandrew-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'james-bowie-1865-2', 'james-bowie-1865-3', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'friedrich-franzl-1865', 'friederich-franzl-1905', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'achito-vivas-1934', 'adelmo-vivas-1934', None)` differs from the top-level record (top-level kept, sources/notes merged)

@@ -511,3 +511,4 @@
 - 2026-12-02 · MERGE · R-184 @ 24489fc8, folded · South America 1967-70; a scan found 234 same-surname same-birthdate people groups (parallel-lane duplicates) — list in proposed/dup_candidates_2026-12-02.txt; validate 0 errors. CLAIM R-187 duplicate review.
 - 2026-12-02 · MERGE · R-185 @ a7b77e64 (partial), folded; Gento duplicate merged · continental Europe 1966-70; validate 0 errors. CLAIM R-188 continental gaps 1966-70.
 - 2026-12-02 · MERGE · R-187 @ afc1e290 (208 duplicate merges applied, 15,764 people) and R-186 @ b7916dba (1970 World Cup), folded; validate 0 errors. CLAIM R-189 rest of the world 1966-70, R-190 checks.
+- 2026-12-02 · MERGE · R-190 @ 6547b0fe, folded (7 corrections, 30 merges) · Hampton split, probables resolved. FIX tools/data/staging.py fold: a certain dedupe row from a later lane now upgrades an existing probable row (it was silently kept as probable); test added, tools/data 134 passed. CLAIM R-191 England 1970-74.
