@@ -1,0 +1,56 @@
+# R-60 research: season 1895-96 structure (lane, 2026-12-01)
+
+Validated with `python tools/data/validate_staging.py --incoming R-60`: 0 errors. Normal fetch tool only (WebFetch on en.wikipedia.org); no bot checks met; national-football-teams.com not used. No squad copied from another season.
+
+## Counts
+people 96 new (all 1865 placeholders except Tennant b. 12 Jul 1865, Griffiths b. 1871, Tonks b. 26 Oct 1872, unverified), grounds 2 (raikes-hall-blackpool, fellows-park-walsall), events 9 (all news-only), `seasons/1895-96/squads.json` 10 entries (Manchester City as `ardwick` 29, Liverpool 22, Newcastle United 17, Burslem Port Vale 27, Everton 23, Stoke 23, Small Heath 32, Newton Heath 13 scorers, Wednesday and Wolves cup-final XIs 11 each), `proposed/staging_corrections.json` 1 row (Northolme notes). No new clubs: loughborough-town, blackpool, gainsborough-trinity, rotherham-town, walsall, crewe-alexandra were already staged or core.
+
+## League format 1895-96 (same as RESEARCH_R_55.md)
+Sixteen clubs per division, 30 games, 2 points a win, ties by goal average. New: Loughborough (replaced Walsall Town Swifts). Test matches changed this year: a four-club mini-league (bottom two of the First v top two of the Second, home and away, top two elected), not the three single ties of 1895.
+- First Division: Aston Villa 45 (20-5-5, 78-45), Derby 41 (GAv 1.943), Everton 39, Bolton 37 (1.324), Sunderland 37 (1.268), Stoke 30, Wednesday 29 (0.830), Blackburn 29 (0.800), Preston 28, Burnley 27 (1.091), Bury 27 (0.926), Sheffield United 26, Forest 25, Wolves 21, Small Heath 20 (R), West Bromwich Albion 19 (play-off winner). 807 goals, average 7,682; top scorers Campbell and Bloomer 22.
+- Second Division: Liverpool 46 (22-2-6, 106-32, GAv 3.313), Manchester City 46 (1.658), Grimsby 42 (2.158), Burton Wanderers 42 (1.725), Newcastle 34, Newton Heath 33, Woolwich Arsenal 32 (1.381), Leicester Fosse 32 (1.295), Darwen 30, Notts County 26, Burton Swifts 24, Loughborough 23, Lincoln 22, Burslem Port Vale 18, Rotherham Town 17, Crewe Alexandra 13. 943 goals; top scorer George Allan 26. Liverpool and City level on points, Liverpool ahead on goal average.
+- Test matches (final table): Liverpool 5 pts (6-2), West Bromwich Albion 5 (9-4) elected to the First; Small Heath 3 (8-7), Manchester City 3 (5-15) invited to the Second. Ties 18/20 Apr: Liverpool 4-0 and 0-0 Small Heath; City 1-1 and 1-6 Albion. Ties 25/27 Apr: Liverpool 2-0 and 0-2 Albion; City 3-0 and 0-8 Small Heath. Venues from the Liverpool and City season pages (the City page calls Albion's ground 'The Hawthorns', which opened in 1900: Stoney Lane is the likely venue). Four events staged, dated by first leg. The League page does not say why all four did not play each other.
+- Champions: Aston Villa (First), Liverpool (Second), two events.
+
+## 1896 meeting
+Staged as `league-1896-blackpool-gainsborough-walsall-elected` (date and votes not found, certainty year). Elected: Blackpool (applied 13 May 1896), Gainsborough Trinity (third in the vote ahead of Port Vale and Crewe), Walsall (back after failing re-election in 1895). Out: Burslem Port Vale (failed re-election), Rotherham Town (did not apply; dissolved), Crewe Alexandra (League page: resigned; Crewe page: lost status, no mechanism). Verified against the 1896-97 Second Division membership list, which contains exactly these three new clubs and not those three. Burton Wanderers stayed (voted out a year later); the 1896-97 table's 'failed re-election' note on them is a 1897 fact. Loughborough, in the League from 1895, are not on the 1896 list.
+
+## FA Cup 1895-96
+- Final: The Wednesday 2-1 Wolverhampton Wanderers, Crystal Palace, 18 Apr 1896, 48,836, referee William Simpson; Spiksley 1', 18'; Black 8'. XIs in the event and in two squads; the final page's two lists were not labeled by club in the fetched text and were assigned by the narrative (Spiksley, Davis for Wednesday; Black, Wood, Beats for Wolves) and by the staged ids already attached to each club. First final with the second FA Cup trophy (used 1896-1910 per the FA Cup trophy page; R-55's theft event says the copy was used until 1911: sources differ). Semi-finals: Goodison Park (Wednesday-Bolton 1-1), the 'Wellington Road, Birmingham' ground (Wolves-Derby 2-1), the Town Ground, Nottingham (replay 3-1). One event for the third round and the semis.
+- Wolves men with Wikipedia pages: Tennant (William, b. 12 Jul 1865, Wolves 1895-97), Griffiths (Hillary, b. 1871, Wolves 1890-1900), Tonks (Joseph, b. 26 Oct 1872, Wolves 1894-1900), Beats (William Edwin, b. 13 Nov 1871 per his page; staged billy-beats-1865 has 1871-11-13, a few days apart, no correction proposed; Port Vale 1891-95, Wolves 1895-1903). No page found for Dunn, Owen, Henderson (404 on the guessed titles).
+
+## Squads and sources
+Wikipedia season pages found (names, nationality by flag, apps): Manchester City, Liverpool, Newcastle United, Port Vale, Everton, Stoke, Small Heath (no flags), Newton Heath (scorers only), Aston Villa (no squad table, names in text only; not staged), Woolwich Arsenal (no names). 404: Bolton, Burnley, Blackburn, Preston, Sheffield United, Forest, West Bromwich Albion, Wolves, Sunderland, Sheffield Wednesday, Notts County, Grimsby, Bury, Lincoln, Darwen, Leicester Fosse, Manchester United; Derby's season-list page has only top scorers. No 1895-96 squad found for: Bolton, Burnley, Blackburn, Preston, Sheffield United, Forest, Derby, Villa, West Bromwich Albion, Notts County, Grimsby, Burton Wanderers, Burton Swifts, Lincoln, Darwen, Leicester Fosse, Loughborough, Woolwich Arsenal, Rotherham Town, Crewe (Sunderland, Wednesday and Wolves have only R-40 / cup-final entries). R-43 rule: a man is staged only where the page places him in that season; ids reused only where the same club already had a man of that name; the rest are 1865 placeholders with names as printed. Everton: the staged 11 (R-40) are unioned with the page's 23.
+Other pages read: 1895-96 Football League, FA Cup, 1896 FA Cup final, 1896-97 Football League, 1895-96 in English football, FA Cup trophy, Blackpool, Raikes Hall, Gainsborough Trinity, The Northolme, Walsall, Fellows Park, Crewe, Rotherham Town (1878), Port Vale, History of Port Vale, Loughborough, Burton Wanderers, Billy Beats, Hill Griffiths, Jack Tonks, Billy Tennant.
+
+## Conflicts and gaps
+- Walsall's Fellows Park: 'start of the 1895 season' and '1896' on the Walsall page; 1896 on the Fellows Park page. Capacity and rent not given.
+- Blackpool: Raikes Hall staged; the Athletic Grounds (Stanley Park, 1897-99) and Bloomfield Road not staged (no details; the Blackpool page was read only to 100,000 of 272,000 characters).
+- Loughborough's 1895-96 League ground (Athletic Ground per the infobox; no page): not staged.
+- Liverpool: born years on their pages (Ross 1866, McCartney 1870, Hannah 1867, Bradshaw 1873) are not copied; staged men carry what R-43 had.
+- Aston Villa 1895-96 names in text only (Campbell, Devey, Athersmith, Hodgetts, Chatt, Spencer, Burton, Dorrell, Crabtree, Cowan, Reynolds, Welford): no appearance list, not staged.
+- Stoke's page lists Duncan McDonald and Edgar Sanderson with no appearances: skipped.
+- Clubs' and the page's 'Rotherham resigned' versus 'failed to apply': both recorded in the event.
+
+## Unsure id pairs (new placeholder v staged, same name, no source for identity)
+hughie-clifford-1865 v hughie-clifford-1873/hugh-clifford-1865; charlie-ditchfield-1865-2 v charlie-ditchfield-1865; jock-espie-1865 v jock-espie-1868/john-espie-1865; alec-gillies-1865 v alex-gillies-1865; bob-hill-1865-2 v bob-hill-1865/robert-hill-1865; willie-maley-1865 v willie-maley-1868; arthur-mccabe-1865-2 v arthur-mccabe-1865; tom-porteous-1865-2 v tom-porteous-1865; jimmie-robertson-1865 v jimmy-robertson-1865/james-robertson-1865 (+ -2, -3); john-curran-1865-2 v john-curran-1865; johnny-holmes-1865 v john-holmes-1865; john-henderson-1865-2 v john-henderson-1865; john-warburton-1865-2 v john-warburton-1865; william-miller-1865 v william-miller-1867; james-logan-1865-4 v james-logan-1865 (+ -2, -3); john-mcdonald-1865 v jock-mcdonald-1865; william-stewart-1865-3 v willie-stewart-1870/william-stewart-1865 (+ -2); john-robertson-1865-3 v john-robertson-1865 (+ -2); john-cameron-1865-5 v john-cameron-1865 (+ -2 to -4); albert-boardman-1865-2 v albert-boardman-1865; tom-robertson-1865-2 v thomas-robertson-1863/-1865/tom-robertson-1865; alf-wood-1865-2 v alf-wood-1865; allan-maxwell-1865-3 v allan-maxwell-1865 (+ -2); william-maxwell-1865-2 v willie-maxwell-1865/william-maxwell-1865; bill-sawers-1865 v william-sawers-1865 (+ -2); john-oliver-1865-2 v john-oliver-1865; adam-fraser-1865-2 v adam-fraser-1865; william-robertson-1865-3 v william-robertson-1865 (+ -2); daniel-bruce-1865-2 v daniel-bruce-1865; bill-lewis-1865 v william-lewis-1865/billy-lewis-1864; william-kennedy-1865-2 v william-kennedy-1865; billy-owen-1865-2 v billy-owen-1865 (Welsh, Chirk); charlie-henderson-1865 v charles-henderson-1865 (Leith, Scottish).
+- Alec Brady: the Wednesday XI uses alec-brady-1865-2 (England placeholder, Wednesday 1893-96) while alec-brady-1865 (Scottish, b. 9 Feb 1870; Everton, Celtic, Burnley) is very probably the same man.
+- david-black-1865-2: the man of Port Vale 1895-96 and Wolves 1896 (Vale page: left during the season); staged david-black-1870 rests on national-football-teams.com, david-black-1865 is a Hearts placeholder; none merged.
+- Jack Hillman: john-hillman-1865, jack-hillman-1871 and john-hillman-1865-2 are all staged; the Everton squad uses john-hillman-1865.
+- Men of one club who may be known elsewhere under another club's id (cross-club moves not matched): Tommy Hyslop reused tommy-hyslop-1865 (Rangers, b. 1871-08-20) on the name and Scottish nationality; Jimmy Ross reused jimmy-ross-1866 (Preston).
+
+## Next batches (ideas)
+1. 1895-96 depth: remaining English squads from Wikipedia player lists and club heritage sites (Villa, Derby, Bolton, Burnley, Blackburn, Preston, Sheffield United, Forest, Albion, Wolves, Notts County, Grimsby, Burton, Lincoln, Darwen, Leicester Fosse, Arsenal) and births for the 96 new men (R-44 method).
+2. 1896 grounds: Athletic Grounds (Blackpool), Loughborough's Athletic Ground, Walsall's West Bromwich Road, Crewe's Alexandra Recreation Ground; Bloomfield Road 1899.
+3. Season 1896-97 structure (Blackpool, Gainsborough, Walsall in; Notts County champions; Villa League and Cup double; Burnley relegated; the 1897 AGM).
+
+## Fold (R-60, 2026-12-01)
+- `incoming/R-60/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 96 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895-96/squads.json`: 8 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1895-96/squads.json: `everton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)

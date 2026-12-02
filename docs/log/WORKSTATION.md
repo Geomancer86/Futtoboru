@@ -293,3 +293,4 @@
 - 2026-12-01 · MERGE · R-58 @ 834ce5c6, folded · era rules 1892-1900 + designer timeline (docs/data/staging/proposed/rules_timeline_R-58.md). CLAIM R-60 `ws/R-R-60` season 1895-96.
 - 2026-12-01 · NOTE · for BOOK3PRO · R-58 research: core era/baseline.json has `rules.directFreeKicks=false` at 1888, but the 1896 IFAB law banning goals scored direct from a free kick implies they counted before 1896 (sources in docs/data/staging/RESEARCH_R_58.md). Engine is frozen this season; please judge for the January rules work.
 - 2026-12-01 · MERGE · R-57 @ becccc44, folded (8 corrections) · Brazil 1907-14; validate_staging 0 errors. CLAIM R-61 Home Championship 1893-1900. Queued R-62..R-64.
+- 2026-12-01 · MERGE · R-60 @ 67c7caee, folded · season 1895-96; validate_staging 0 errors. CLAIM R-62 `ws/R-R-62` season 1896-97.
