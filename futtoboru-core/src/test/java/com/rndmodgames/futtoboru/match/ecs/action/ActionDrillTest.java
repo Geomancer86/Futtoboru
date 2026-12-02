@@ -189,7 +189,7 @@ class ActionDrillTest {
      * Two minutes of the drill in rain. Same rule as BallPhysicsTest.GOLDEN: identical on every machine; update only
      * in a PR that changes action, ball or body physics on purpose (and bump EcsMatchEngine.ENGINE_VERSION).
      */
-    static final long GOLDEN_DRILL = 0xcd1a5328d58194abL; // E-DET (ecs-0.7): own Gaussian, drill script fixed
+    static final long GOLDEN_DRILL = 0xdd3e2e793b61e6eeL; // FIX-CORNERS (ecs-0.13): drill balls turn off bodies in their path
 
     @Test
     void drillIsDeterministicAndPinnedByAGoldenHash() {

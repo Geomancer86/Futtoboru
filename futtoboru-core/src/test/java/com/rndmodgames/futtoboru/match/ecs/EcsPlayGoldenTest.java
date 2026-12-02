@@ -20,14 +20,16 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * (ecs-0.7): RandomSource has its own Gaussian, so these hashes are the same on every JDK (17.0.2, 25, ...).
  * Re-pinned by E-20 (ecs-0.8) calibration: home advantage (the away side's noise x 1.3 on the home ground) and the
  * contact injury rate cut to a fifth (E-20c, ecs-0.9: shot range 28 to 27 m, re-pinned); the dry match went from 7-6 to 4-2, the wet one is 6-2.
- * Re-pinned by CAL-01b (ecs-0.12): shot range 27 to 26 m, CALM talk keeps its range, away noise gain 0.3 to 0.45.
+ * Re-pinned by FIX-CORNERS (ecs-0.13): a ball nobody plays turns off an opponent's body in its path, parries leave
+ * the hands where they met the ball, shot range 26 to 26.5 m; the dry match went from 5-2 with no corner to 4-2 with 5-2 corners.
+ * Before: CAL-01b (ecs-0.12): shot range 27 to 26 m, CALM talk keeps its range, away noise gain 0.3 to 0.45.
  * Before: E-23 (ecs-0.11): seeded toss. Before: E-18 (ecs-0.10): the crowd sections (CrowdComponent hashed) and their small confidence effect on noise.
  */
 @Tag("slow")
 class EcsPlayGoldenTest {
 
-    static final long GOLDEN_PLAY_DRY = 0x7229d2e86e580df7L;
-    static final long GOLDEN_PLAY_RAIN = 0xe09881334fbf812eL;
+    static final long GOLDEN_PLAY_DRY = 0x694745e264bbf498L;
+    static final long GOLDEN_PLAY_RAIN = 0x880db2cba3f2306bL;
 
     @Test
     void playIsDeterministicAndPinnedByAGoldenHash() {
