@@ -1,0 +1,25 @@
+[
+  {
+    "club": "club-atletico-san-isidro",
+    "players": [
+      "carlos-tomas-wilson-1889",
+      "elias-fernandez-1891",
+      "manuel-malbran-1865"
+    ],
+    "notes": "albicelestes club column, 15 Aug 1911 (Wilson, Fernandez, Manuel Malbran, all San Isidro)."
+  },
+  {
+    "club": "estudiantes-buenos-aires",
+    "players": [
+      "maximiliano-antonio-susan-1888"
+    ],
+    "notes": "albicelestes, 15 Aug 1911 (Susan, Estudiantes); later that autumn the same page prints him for Alumni."
+  },
+  {
+    "club": "porteno-athletic-club",
+    "players": [
+      "antonio-piaggio-1865"
+    ],
+    "notes": "albicelestes, 22 and 29 Oct 1911 (Piaggio, Porteno). Club record is the staged Porteno Athletic (id porteno-athletic-club)."
+  }
+]
