@@ -34,3 +34,17 @@ en.wikipedia pages only (plus es.wikipedia `Primera_División_de_México_1986-87
 1. Mexico 1986-90 liguilla legs (RSSSF or a Spanish page with labelled legs), Copa Mexico finals.
 2. Emperor's Cup / JSL Cup finals 1986-90, Turkish Cup, Israeli State Cup, Asian Cup Winners' Cup.
 3. Births for the 1988 Asian Cup and AFCON squads (squads pages) once XIs exist.
+
+## Fold (R-223, 2026-12-02)
+- `incoming/R-223/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 185 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 19 new, 0 identical, 5 differing, 0 squads unioned
+- `text/en/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `sergei-gorlukovich-1961` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `igor-dobrovolski-1967` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `claudio-taffarel-1966` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jorginho-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bebeto-1964` differs from the top-level record (top-level kept, sources/notes merged)

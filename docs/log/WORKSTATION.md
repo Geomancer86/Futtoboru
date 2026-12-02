@@ -545,3 +545,4 @@
 - 2026-12-02 · MERGE · R-221 @ 6c3541c2, folded; 50 duplicate merges applied (19,243 people); Mendoza pair rejected; validate 0 errors. CLAIM R-223 rest of the world 1986-90.
 - 2026-12-02 · MERGE · R-222 @ ebe34c5a, folded · rest of the world 1982-86; validate 0 errors. CLAIM R-224 England 1990-94.
 - 2026-12-02 · MERGE · R-220 @ 4a2244f8, folded (4 corrections) · 1990 World Cup; every World Cup 1930-90 now staged; validate 0 errors. CLAIM R-225 Scotland/Wales/Ireland 1990-94.
+- 2026-12-02 · MERGE · R-223 @ 2c754374, folded; duplicate club-puebla merged into puebla-fc · rest of the world 1986-90; validate 0 errors. CLAIM R-226 South America 1991-94.

@@ -8071,6 +8071,152 @@
         "https://en.wikipedia.org/wiki/Africa_Sports_d%27Abidjan",
         "https://en.wikipedia.org/wiki/1986_African_Cup_of_Champions_Clubs"
       ]
+    },
+    "maryland-bays": {
+      "hook": "American professional club, first champions of the American Professional Soccer League in 1990.",
+      "history": [
+        "The Maryland Bays played in the American Soccer League of 1988-89 and, after the merger, in the American Professional Soccer League.",
+        "In 1990 they won the East playoffs and the APSL final against the San Francisco Bay Blackhawks at Nickerson Field, Boston: 1-1, then 4-3 on penalties, in front of 4,881 people."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1990_American_Professional_Soccer_League_season"
+      ]
+    },
+    "san-diego-nomads": {
+      "hook": "Californian club of the Western Soccer Alliance and its successor league.",
+      "history": [
+        "The San Diego Nomads were a founding side of the western alliance of the mid-1980s and won the Western Soccer League title in 1989, beating San Francisco Bay 1-0.",
+        "In September 1989 they met the American Soccer League champions, Fort Lauderdale Strikers, in the National Pro Soccer Championship and lost 3-1 at Spartan Stadium, San Jose."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Western_Soccer_League"
+      ]
+    },
+    "san-francisco-bay-blackhawks": {
+      "hook": "California club that survived the 1990 merger of the American Soccer League and the Western Soccer League.",
+      "history": [
+        "The Blackhawks reached the 1989 Western Soccer League final and were the only club of that league to continue into the American Professional Soccer League.",
+        "In 1990 they won the West Conference and lost the APSL final to the Maryland Bays on penalties after a 1-1 draw, with Eric Wynalda scoring their goal."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Western_Soccer_League",
+        "https://en.wikipedia.org/wiki/1990_American_Professional_Soccer_League_season"
+      ]
+    },
+    "raja-ca": {
+      "hook": "Casablanca club, African champions in 1989.",
+      "history": [
+        "Raja won the 1989 African Cup of Champions Clubs, its first continental title, beating MC Oran 1-0 in Casablanca and losing 0-1 in Oran before winning the shoot-out 4-2.",
+        "In the semi-final it had beaten Tonnerre Yaoundé 4-2 on aggregate."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1989_African_Cup_of_Champions_Clubs"
+      ]
+    },
+    "mc-oran": {
+      "hook": "Oran club, finalist of the 1989 African Cup of Champions Clubs.",
+      "history": [
+        "MC Oran reached the final of the 1989 African Cup of Champions Clubs by beating Nkana Red Devils 5-3 on aggregate, with two goals each from Foussi and Meziane at home.",
+        "In the final they lost 0-1 in Casablanca and won 1-0 at home, and went out on penalties (2-4) against Raja."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1989_African_Cup_of_Champions_Clubs"
+      ]
+    },
+    "entente-de-setif": {
+      "hook": "Algerian club, African champions in 1988.",
+      "history": [
+        "Entente de Sétif won the 1988 African Cup of Champions Clubs, its first title, after losing 0-1 at Iwuanyanwu Nationale in Ibadan and winning 4-0 in Constantine in front of 55,000 people.",
+        "Zorgane, Rahmani and Bendjaballah scored for Sétif in the second leg, with an own goal by Uwe."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1988_African_Cup_of_Champions_Clubs"
+      ]
+    },
+    "al-sadd-sc": {
+      "hook": "Doha club, Asian club champions in 1988-89.",
+      "history": [
+        "Al-Sadd won the 1988-89 Asian Club Championship, the club's first Asian title, beating Al-Rasheed of Iraq on away goals after 2-3 in Baghdad and 1-0 in Doha.",
+        "Salman scored the winning goal in the second leg, in the 82nd minute."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1988%E2%80%9389_Asian_Club_Championship"
+      ]
+    },
+    "liaoning-fc": {
+      "hook": "Chinese club, Asian club champions in 1989-90.",
+      "history": [
+        "Liaoning won the 1989-90 Asian Club Championship, its first title, beating Nissan Yokohama 3-2 on aggregate with a 2-1 win in Yokohama and a 1-1 draw at home.",
+        "It had finished third in the final round of the 1986 championship."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1989%E2%80%9390_Asian_Club_Championship",
+        "https://en.wikipedia.org/wiki/1986_Asian_Club_Championship"
+      ]
+    },
+    "nissan-fc": {
+      "hook": "Yokohama works club, Japan Soccer League champions in 1988-89 and 1989-90.",
+      "history": [
+        "Nissan won the Japan Soccer League First Division in 1988-89 and 1989-90, the second time with 47 points, one ahead of Yomiuri.",
+        "In April 1990 it lost the Asian Club Championship final to Liaoning of China (1-2 at home, 1-1 away)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1988%E2%80%9389_Japan_Soccer_League",
+        "https://en.wikipedia.org/wiki/1989%E2%80%9390_Japan_Soccer_League",
+        "https://en.wikipedia.org/wiki/1989%E2%80%9390_Asian_Club_Championship"
+      ]
+    },
+    "beitar-jerusalem": {
+      "hook": "Jerusalem club, Israeli champions in 1986-87.",
+      "history": [
+        "Beitar Jerusalem won the 1986-87 Israeli league, its first title, with 19 wins and 9 draws from 30 matches and 66 points, 15 more than Bnei Yehuda.",
+        "The following season it dropped into the bottom play-off group."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1986%E2%80%9387_Liga_Leumit"
+      ]
+    },
+    "maccabi-haifa": {
+      "hook": "Haifa club, Israeli champions in 1988-89.",
+      "history": [
+        "Maccabi Haifa won the 1988-89 Israeli championship, its third title, finishing three points ahead of Hapoel Petah Tikva despite a two-point deduction for breaking budget rules.",
+        "It lost only two of its 31 title play-off matches."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1988%E2%80%9389_Liga_Leumit"
+      ]
+    },
+    "bnei-yehuda": {
+      "hook": "Tel Aviv club, Israeli champions in 1989-90.",
+      "history": [
+        "Bnei Yehuda won the 1989-90 Israeli championship, its first title, with 62 points and four defeats in 32 play-off matches.",
+        "In 1986-87 it had finished second with only one defeat but 18 draws."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1989%E2%80%9390_Liga_Leumit",
+        "https://en.wikipedia.org/wiki/1986%E2%80%9387_Liga_Leumit"
+      ]
+    },
+    "nkana-red-devils": {
+      "hook": "Kitwe club, finalist of the 1990 African Cup of Champions Clubs.",
+      "history": [
+        "Nkana Red Devils reached the final of the 1990 African Cup of Champions Clubs, beating Iwuanyanwu Nationale 1-0 and 1-0 in the semi-final.",
+        "They lost the final to JS Kabylie of Algeria on penalties (3-5) after a 0-1 defeat in Algiers and a 1-0 win in Lusaka."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1990_African_Cup_of_Champions_Clubs",
+        "https://en.wikipedia.org/wiki/1989_African_Cup_of_Champions_Clubs"
+      ]
+    },
+    "bcc-lions": {
+      "hook": "Nigerian club, African Cup Winners' Cup winners in 1990.",
+      "history": [
+        "BCC Lions won the 1990 African Cup Winners' Cup, their first title, beating Club Africain of Tunisia 3-0 in Lagos and drawing 1-1 in Tunis.",
+        "In the semi-final they had beaten Desportivo Maputo 7-3 on aggregate, including 6-1 away."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1990_African_Cup_Winners%27_Cup"
+      ]
     }
   },
   "person": {
