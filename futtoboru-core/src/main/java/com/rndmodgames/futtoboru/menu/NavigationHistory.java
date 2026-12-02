@@ -22,6 +22,28 @@ public final class NavigationHistory {
         screens.add(root);
     }
 
+    /**
+     * PT1-05: starts a new history at {@code root}, but keeps {@code keep} before it when the history held it (the
+     * match-day preview stays one Back away from any menu entry until the match is played).
+     */
+    public void resetKeeping(GameScreenId root, GameScreenId keep) {
+        boolean kept = keep != root && screens.contains(keep);
+        reset(kept ? keep : root);
+        if (kept) {
+            screens.add(root);
+        }
+    }
+
+    /**
+     * PT1-05: a step forward that keeps what is before it, even when {@code screen} was visited earlier (Squad, the
+     * top bar's preview, its Team sheet: Back still returns to the preview, then to the Squad).
+     */
+    public void push(GameScreenId screen) {
+        if (current() != screen) {
+            screens.add(screen);
+        }
+    }
+
     /** Records that {@code screen} is now shown. */
     public void visit(GameScreenId screen) {
         int index = screens.lastIndexOf(screen);

@@ -84,6 +84,27 @@ final class CandidateSourcesText {
         return LanguageModLoader.format("opinion_line", capital(level), sure, words.toString());
     }
 
+    /** PT1-04: the trainer's level alone, capitalised: "A good player", "Not seen yet" (the key word, shown strong) */
+    static String trainerLevel(CandidateOpinions.Opinion o) {
+        return capital(LanguageModLoader.getValue(LEVEL_KEYS[o.level()]));
+    }
+
+    /** PT1-04: the rest of his line: "A fair idea: a rare turn of speed"; empty when he has not seen him */
+    static String trainerDetail(CandidateOpinions.Opinion o, java.util.Map<Perception.Attr, Perception.Range> ranges,
+            com.rndmodgames.futtoboru.data.Player p) {
+        if (!o.seen()) {
+            return "";
+        }
+        boolean keeper = p.getPosition() == com.rndmodgames.futtoboru.data.Position.GOALKEEPER;
+        StringBuilder words = new StringBuilder();
+        for (String key : Perception.phraseKeys(ranges, keeper)) {
+            words.append(words.length() == 0 ? "" : LanguageModLoader.getValue("perceive_join"))
+                    .append(LanguageModLoader.getValue(key));
+        }
+        String sure = o.confidenceKey() != null ? LanguageModLoader.getValue(o.confidenceKey()) : "?";
+        return LanguageModLoader.format("opinion_detail", capital(sure), words.toString());
+    }
+
     /** PT-C04: "His wage is within our band; a local man; well known" */
     static String committeeLine(CandidateOpinions.Favour f) {
         StringBuilder sb = new StringBuilder(capital(LanguageModLoader.getValue(WAGE_KEYS[f.wage().ordinal()])));

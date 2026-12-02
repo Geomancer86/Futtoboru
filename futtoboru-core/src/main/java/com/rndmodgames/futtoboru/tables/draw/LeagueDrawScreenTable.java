@@ -1,7 +1,6 @@
 package com.rndmodgames.futtoboru.tables.draw;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
-import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -35,7 +34,7 @@ import com.rndmodgames.futtoboru.system.Log;
  * - Shows teams being drawn one by one (step-by-step reveal)
  * - "Next" button to reveal next fixture
  * - "Draw All" button to reveal all fixtures at once
- * - "Continue" button appears only after all fixtures are revealed
+ * - PT1-08: once all fixtures are revealed the draw is made and the top bar's one main button is Continue again
  * 
  * @author Geomancer86
  */
@@ -59,7 +58,6 @@ public class LeagueDrawScreenTable extends VisTable {
     private final VisTable actionBar = new VisTable();
     private VisTextButton nextButton;
     private VisTextButton drawAllButton;
-    private VisTextButton continueButton;
     
     private DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language
     
@@ -173,6 +171,21 @@ public class LeagueDrawScreenTable extends VisTable {
         });
     }
     
+    /**
+     * PT1-08: the bar's one main button ("Make the draw") pressed on this screen: every fixture at once.
+     *
+     * @return true when the screen showed the whole draw; false when there is nothing to reveal here
+     */
+    public boolean drawAll() {
+        if (selectedLeague == null || allRevealed || allFixtures == null) {
+            return false;
+        }
+        allRevealed = true;
+        currentRevealedIndex = allFixtures.size();
+        updateDynamicComponents();
+        return true;
+    }
+
     public void updateDynamicComponents() {
         actionBar.clear();
         contentTable.clear();
@@ -238,33 +251,10 @@ public class LeagueDrawScreenTable extends VisTable {
             buttonTable.add(drawAllButton).padRight(UiTheme.space("xs"));
         }
 
-        // Continue button (only show when all fixtures are revealed)
+        // PT1-08: the whole draw shown = the draw is made: the bar's one main button turns back into Continue (no
+        // second Continue here beside a Draw button)
         if (allRevealed) {
-            continueButton = new VisTextButton(LanguageModLoader.getValue("continue_game"), CompetitionUi.PRIMARY);
-            continueButton.addListener(new InputListener() {
-                @Override
-                public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                    return true;
-                }
-
-                @Override
-                public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                        // Mark draw message as read and non-mandatory
-                    markDrawMessageAsComplete();
-
-                    // Return to inbox or home screen
-                    if (menuManager != null) {
-                        menuManager.setActiveMainScreen(GameScreenId.INBOX);
-                    }
-
-                    // Update button state via game engine
-                    if (game != null && game.getGameEngine() != null) {
-                        // Trigger button update by calling getNextGameAction
-                        game.getGameEngine().getNextGameAction();
-                    }
-                }
-            });
-            buttonTable.add(continueButton);
+            markDrawMessageAsComplete();
         }
         actionBar.add(buttonTable).left();
 

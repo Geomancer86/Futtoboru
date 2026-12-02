@@ -15,7 +15,9 @@ import com.rndmodgames.futtoboru.engine.recruitment.Perception.Attr;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Group;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Range;
 import com.rndmodgames.futtoboru.game.GameSession;
+import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -130,9 +132,73 @@ public final class PerceptionCard {
             if (v.minutes() <= 0) {
                 line.setColor(UiTheme.color("text.muted"));
             }
-            card.add(line).left().width(UiTheme.size("text.wrap.narrow")).row();
+            VisTable said = new VisTable();
+            said.add(line).left().width(UiTheme.size("text.wrap.narrow")).row();
+            if (v.minutes() > 0) {
+                // PT1-04: his word and stars per area, as precise as he is
+                said.add(areas(v.ranges(), keeper, true)).left().padTop(UiTheme.space("xxs")).row();
+            }
+            card.add(said).left().row();
         }
         return card;
+    }
+
+    /**
+     * PT1-04: the view per area (physical, technical, mental, in goal for a keeper): the area, its quality word in
+     * strong type and the stars beside it, as precise as the ranges; "no opinion" for an area nobody has seen.
+     *
+     * @param inline true = the areas side by side (an observer's line), false = one area per row (a list column)
+     */
+    public static VisTable areas(Map<Attr, Range> ranges, boolean keeper, boolean inline) {
+        VisTable t = new VisTable();
+        for (Group g : Group.values()) {
+            if (g == Group.KEEPER && !keeper) {
+                continue;
+            }
+            Range r = Perception.groupView(ranges, g);
+            t.add(Cards.dim(text(AREA_KEY + g.name().toLowerCase(java.util.Locale.ROOT)))).left()
+                    .padRight(UiTheme.space("xs"));
+            t.add(areaWord(r)).left().padRight(UiTheme.space("xs"));
+            t.add(stars(r)).left().padRight(UiTheme.space(inline ? "md" : "none"));
+            if (!inline) {
+                t.row();
+            }
+        }
+        return t;
+    }
+
+    /** PT1-04: an area's quality word ("good") in strong type, or "no opinion" muted */
+    static VisLabel areaWord(Range r) {
+        if (r == null || !r.seen()) {
+            VisLabel none = new VisLabel(text("perceive_no_opinion"));
+            none.setColor(UiTheme.color("text.muted"));
+            return none;
+        }
+        return strong(text(Perception.bandKey(r)));
+    }
+
+    /** PT1-04: the stars of a range, with their words on hover ("2 to 4 stars: not sure yet") */
+    public static StarRating stars(Range r) {
+        PerceptionStars.Rating rating = PerceptionStars.of(r);
+        StarRating stars = new StarRating(rating);
+        String tip;
+        if (rating.exact()) {
+            tip = LanguageModLoader.format("perceive_stars_exact", PerceptionStars.starsText(rating.lo()));
+        } else if (rating.seen()) {
+            tip = LanguageModLoader.format("perceive_stars_range", PerceptionStars.starsText(rating.lo()),
+                    PerceptionStars.starsText(rating.hi()));
+        } else {
+            tip = text("perceive_stars_none");
+        }
+        return UiTooltips.tipText(stars, tip);
+    }
+
+    /** PT1-04: a key word in strong type: the primary text colour, a size up (there is no bold face) */
+    public static VisLabel strong(String text) {
+        VisLabel label = new VisLabel(text);
+        label.setColor(UiTheme.color("text.primary"));
+        label.setFontScale(UiTheme.fontScale("subheading"));
+        return label;
     }
 
     private static VisTable group(Map<Attr, Range> ranges, Group g, String headingKey, boolean numbers) {
@@ -140,6 +206,12 @@ public final class PerceptionCard {
         VisLabel h = new VisLabel(text(headingKey));
         h.setColor(UiTheme.color("text.heading"));
         t.add(h).left().colspan(2).row();
+        // PT1-04: the area's word in strong type and its stars, as precise as the club's view
+        Range area = Perception.groupView(ranges, g);
+        VisTable verdict = new VisTable();
+        verdict.add(areaWord(area)).left().padRight(UiTheme.space("xs"));
+        verdict.add(stars(area)).left();
+        t.add(verdict).left().colspan(2).padBottom(UiTheme.space("xxs")).row();
         for (Map.Entry<Attr, Range> e : ranges.entrySet()) {
             if (e.getKey().group() != g) {
                 continue;
@@ -163,6 +235,8 @@ public final class PerceptionCard {
 
     static final String ATTR_KEY = "attr_";
     static final String ROLE_KEY = "perceive_role_";
+    /** PT1-04: the area names ({@code perceive_area_physical} ... {@code perceive_area_keeper}) */
+    static final String AREA_KEY = "perceive_area_";
 
     /** @return the bundle key of an observer's role */
     static String roleKey(String role) {

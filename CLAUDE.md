@@ -11,8 +11,10 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
 2. **Gameplay and QoL lanes** from `docs/design/SEASON_DEC_2026.md` and the short horizon of `docs/design/PARITY_GAPS_PLAN.md`,
    in the planned order: each serves a VISION pillar and gives the secretary a visible choice or a "why" line. New UI on the
    screens those features touch.
-3. **The match engine stays frozen** (D40-2): no `match/ecs/**`, calibration (CAL-*), E-* items or viewer work except a
-   crash fix; no `InstantMatchEngine` changes before January (R-FUT-D24). New gameplay numbers are `placeholder` (D30).
+3. **Full engine push (D45, producer 2026-12-01):** the freeze of D40-2/D41-3 is lifted. ECS engine (`match/ecs/**`), viewer and
+   watch screen, calibration (CAL-01 to the E-20 bands) and instant-result changes are allowed, aiming at E-06 (ECS as default,
+   flipped by the producer). The instant result stays the default until then. Sitting bugs still come first (D31); new gameplay
+   numbers are `placeholder` (D30).
 4. **Historical content (D42):** research for the 1.0 seasons (1888-89 to 1891-92) goes to the staging pack `docs/data/staging/`,
    checked with `python tools/data/validate_staging.py`; never edit `gamedata/core` for it before 15 Dec.
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
