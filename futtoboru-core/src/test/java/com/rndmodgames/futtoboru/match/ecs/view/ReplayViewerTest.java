@@ -37,6 +37,34 @@ class ReplayViewerTest {
         assertEquals(ring.at(5, 0, 0), copy.at(5, 0, 0));
     }
 
+    /** MD-02d: a lead-in copies only the last frames; run-ahead ticks are recorded; a paused viewer holds a replay. */
+    @Test
+    void leadInCopiesTheLastFramesAndHoldsWhilePaused() {
+        MatchWorld w = MatchViewerTest.kickedOff();
+        MatchViewer viewer = new MatchViewer(w, MatchViewerTest.frame(), MatchViewerTest.clock(w));
+        int[] calls = { 0 };
+        assertEquals(40, viewer.runAhead(40, () -> ++calls[0] >= 1000));
+        assertEquals(25, viewer.runAhead(100, () -> ++calls[0] >= 65), "stops after the tick that answers true");
+        assertEquals(65, w.tickCount());
+        assertEquals(65, viewer.recorder().size(), "run-ahead ticks are recorded");
+        ReplayBuffer clip = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
+        clip.copyLast(viewer.recorder(), 20);
+        assertEquals(20, clip.size());
+        assertEquals(46, clip.tickAt(0));
+        assertEquals(65, clip.tickAt(19));
+        viewer.startReplay(clip, true);
+        assertEquals(46, viewer.shownTick());
+        viewer.setPaused(true);
+        viewer.frame(0.5);
+        assertTrue(viewer.replaying());
+        assertEquals(46, viewer.shownTick(), "held while paused");
+        viewer.setPaused(false);
+        viewer.setSpeed(4);
+        viewer.frame(0.07); // 0.07 s at 4x = 8.4 ticks of the clip
+        assertEquals(54, viewer.shownTick());
+        assertEquals(65, w.tickCount());
+    }
+
     @Test
     void replayLeavesTheStateHashAndResumesOnTheSameTick() {
         MatchWorld w = MatchViewerTest.kickedOff();

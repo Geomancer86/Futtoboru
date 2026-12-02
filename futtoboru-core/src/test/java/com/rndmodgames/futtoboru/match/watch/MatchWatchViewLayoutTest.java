@@ -94,6 +94,37 @@ class MatchWatchViewLayoutTest {
         assertFalse(MatchWatchView.showsSkipLine(false, true));
     }
 
+    /** MD-02d: the "minute N" card is up between clips only when play was skipped, never over a lead-in or a skip. */
+    @Test
+    void minuteCardShowsBetweenClipsOnly() {
+        assertTrue(MatchWatchView.showsMinuteCard(ClipPlayback.Phase.JUMP, false, false, true));
+        assertTrue(MatchWatchView.showsMinuteCard(ClipPlayback.Phase.LEAD_IN, false, false, true)); // held
+        assertFalse(MatchWatchView.showsMinuteCard(ClipPlayback.Phase.LEAD_IN, true, false, true)); // lead-in plays
+        assertFalse(MatchWatchView.showsMinuteCard(ClipPlayback.Phase.LIVE, false, false, true));
+        assertFalse(MatchWatchView.showsMinuteCard(ClipPlayback.Phase.JUMP, false, true, true)); // skipping
+        assertFalse(MatchWatchView.showsMinuteCard(ClipPlayback.Phase.JUMP, false, false, false)); // nothing skipped
+        // the lead-in waits for the card's least time, only when the card is up
+        assertTrue(MatchWatchView.leadInReady(false, 0));
+        assertFalse(MatchWatchView.leadInReady(true, MatchWatchView.MINUTE_CARD_SECONDS / 2));
+        assertTrue(MatchWatchView.leadInReady(true, MatchWatchView.MINUTE_CARD_SECONDS));
+        assertTrue(MatchWatchView.minuteCardText(63).contains("63"));
+    }
+
+    /** MD-02d: the card sits centred over the pitch at the smallest and a large window, never off its left edge. */
+    @Test
+    void minuteCardIsCentredOverThePitch() {
+        float card = UiTheme.size("ticker.w") * 0.5f;
+        int[][] windows = { { 1280, 720 }, { 2560, 1440 } };
+        for (int[] w : windows) {
+            float worldW = w[0] / UiScale.autoScale(1f, 1f, w[0], w[1]);
+            float pitch = MatchWatchView.pitchWidth(worldW);
+            float x = MatchWatchView.minuteCardX(worldW, card);
+            assertTrue(x >= 0 && x + card <= pitch, "card off the pitch at " + w[0] + "x" + w[1]);
+            assertEquals(pitch - (x + card), x, 1f, "centred over the pitch");
+        }
+        assertEquals(0f, MatchWatchView.minuteCardX(200f, 900f), 0f);
+    }
+
     @Test
     void skippingRedrawsThePitchFrozenNotBlack() {
         assertEquals(0.0, MatchWatchView.viewerFrameSeconds(true, 0.016f), 0.0); // drawn, no time passes
