@@ -184,6 +184,144 @@
   "notes": "R-258: Apertura 2006: champion Estudiantes (LP), runner-up Boca Juniors; top scorer Mauro Zárate and Rodrigo Palacio 12 each. Estudiantes (LP) and Boca Juniors both finished on 44 points; play-off Boca Juniors 1-2 Estudiantes (LP), estadio José Amalfitani, 13 December 2006, 17:10 (as printed); Estudiantes' 4th title in the professional era, 5th overall as printed; no footnotes on the Apertura table. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Estudiantes (LP) 19 14-2-3 35:12 44; 2. Boca Juniors 19 14-2-3 41:17 44; 3. River Plate 19 11-5-3 33:17 38; 4. Independiente 19 10-2-7 33:24 32; 5. Arsenal 19 9-5-5 26:22 32; 6. Lanús 19 9-4-6 26:24 31; 7. Vélez Sarsfield 19 8-6-5 25:18 30; 8. Rosario Central 19 8-4-7 28:22 28; 9. San Lorenzo 19 8-4-7 30:33 28; 10. Racing Club 19 7-5-7 22:19 26; 11. Gimnasia y Esgrima (J) 19 8-2-9 19:19 26; 12. Belgrano 19 6-5-8 18:24 23; 13. Gimnasia y Esgrima (LP) 19 7-2-10 21:40 23; 14. Nueva Chicago 19 6-4-9 20:32 22; 15. Banfield 19 4-8-7 21:26 20; 16. Argentinos Juniors 19 5-5-9 22:28 20; 17. Colón 19 5-3-11 20:34 18; 18. Godoy Cruz 19 3-8-8 19:26 17; 19. Newell's Old Boys 19 3-7-9 21:28 16; 20. Quilmes 19 2-3-14 23:38 9 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
  },
  {
+  "id": "press-20031231-bolivia-torneo-apertura-2003-the-strongest-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-12-31",
+  "effective": "2003-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031231-bolivia-torneo-apertura-2003-the-strongest-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2003"
+  ],
+  "notes": "R-258: Torneo Apertura 2003: champion The Strongest, runner-up Bolívar; top scorer Thiago Leitão (Jorge Wilstermann) 19. decided by points after 22 rounds with no final; Bolívar second, Jorge Wilstermann third; the table is marked 'updated to matches played on 15 July 2003' (source FBF); the infobox lists Independiente Petrolero and Guabirá as relegated, the indirect relegation series lists Guabirá relegated after losing to Real Santa Cruz (the page prints '1' and '2 (6)' against '1' and '2 (7)' without explaining the figures in brackets); promotion conflict on the page: infobox La Paz F.C. and Real Santa Cruz, the 'Ascensos y descensos' table Aurora promoted and Mariscal Braun relegated; the date of the last match is not printed. Torneo Apertura (columns: team, played, W-D-L, GF:GA, points): 1. The Strongest 22 13-7-2 43:29 46; 2. Bolívar 22 13-6-3 54:21 45; 3. Wilstermann 22 11-7-4 43:19 40; 4. Oriente Petrolero 22 10-3-9 51:37 33; 5. Real Potosí 22 8-7-7 44:40 31; 6. Iberoamericana 22 9-3-10 35:40 30; 7. San José 22 7-4-11 29:34 25; 8. Aurora 22 6-7-9 35:43 25; 9. Unión Central 22 5-10-7 26:39 25; 10. Blooming 22 6-6-10 31:38 24; 11. Guabirá 22 4-6-12 21:44 18; 12. Independiente Petrolero 22 4-6-12 21:49 18 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20031231-bolivia-torneo-clausura-2003-the-strongest-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-12-31",
+  "effective": "2003-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031231-bolivia-torneo-clausura-2003-the-strongest-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2003"
+  ],
+  "notes": "R-258: Torneo Clausura 2003: champion The Strongest, runner-up Jorge Wilstermann; top scorer Miguel Mercado (Bolívar) 18. The Strongest champion of the Clausura (marked (C) in the Final de Campeonato table); Jorge Wilstermann second in that table, Bolívar third in the Clausura; final round (Hernando Siles, La Paz and Félix Capriles, Cochabamba) as printed: 3 Dec Bolívar 2-1 Wilstermann (Hernando Siles, 20:00); 4 Dec Aurora 1-2 The Strongest (Félix Capriles); 7 Dec Bolívar 1-0 The Strongest (Hernando Siles, 15:30); Wilstermann 3-0 Aurora (Félix Capriles, 18:00, date not shown); 10 Dec The Strongest 4-0 Wilstermann (Hernando Siles, 20:00); 11 Dec Aurora 2-4 Bolívar (Félix Capriles); 14 Dec The Strongest 1-0 Bolívar (Hernando Siles, 15:30); Aurora 0-3 Wilstermann (Félix Capriles, 18:00, date not shown); 17 Dec Wilstermann 1-1 The Strongest (Félix Capriles, 20:00); 18 Dec Bolívar 2-3 Aurora (Hernando Siles); 21 Dec The Strongest 2-1 Aurora (Hernando Siles, 15:30); Wilstermann 2-1 Bolívar (Félix Capriles, date not shown); Clausura group B round 12: Guabirá 2-0 (walkover) Independiente Petrolero, awarded after Independiente Petrolero left the pitch at minute 55 following its relegation; the page prints an average-points relegation table (2002-03) not staged here; the exact date of the title is not fixed because two final-round matches are undated. Fase de grupos, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Blooming 12 6-2-4 20:19 20; 2. Real Potosí 12 6-1-5 16:17 19; 3. Bolívar 12 5-3-4 27:15 18; 4. Aurora 12 3-7-2 17:17 16; 5. San José 12 3-4-5 16:25 13; 6. Unión Central 12 2-3-7 12:18 9 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 108 differs from sum GA 111] Fase de grupos, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. The Strongest 12 8-1-3 23:10 25; 2. Oriente Petrolero 12 5-5-2 26:12 20; 3. Iberoamericana 12 5-2-5 13:17 17; 4. Wilstermann 12 4-4-4 18:21 16; 5. Independiente Petrolero 12 4-2-6 11:23 14; 6. Guabirá 12 3-2-7 10:15 11 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 101 differs from sum GA 98] Cuadrangular, Grupo 1 (columns: team, played, W-D-L, GF:GA, points): 1. Wilstermann 6 4-0-2 13:11 12; 2. Bolívar 6 3-1-2 22:9 10; 3. Oriente Petrolero 6 2-1-3 10:13 7; 4. Blooming 6 2-0-4 6:18 6 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular, Grupo 2 (columns: team, played, W-D-L, GF:GA, points): 1. The Strongest 6 3-1-2 6:4 10; 2. Aurora 6 3-1-2 4:6 10; 3. Real Potosí 6 3-0-3 9:9 9; 4. Iberoamericana 6 1-2-3 5:5 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Final de Campeonato (columns: team, played, W-D-L, GF:GA, points): 1. The Strongest 6 4-1-1 10:4 13; 2. Wilstermann 6 3-1-2 10:8 10; 3. Bolívar 6 3-0-3 10:9 9; 4. Aurora 6 1-0-5 7:16 3 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20041231-bolivia-torneo-apertura-2004-bolivar-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-31",
+  "effective": "2004-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041231-bolivia-torneo-apertura-2004-bolivar-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2004"
+  ],
+  "notes": "R-258: Torneo Apertura 2004: champion Bolívar, runner-up Aurora; top scorer Martín Menacho (Real Potosí) 15. Bolívar's 13th league title (19th first-division title) as printed, with 53 of 66 possible points; third place Jorge Wilstermann; relegation: the infobox and the descent table note list Real Santa Cruz relegated to the Segunda División after an indirect series against the runner-up of the Copa Simón Bolívar (the series table on the page lists 1.º de Mayo and Iberoamericana, and Iberoamericana stayed up; the page does not relate Real Santa Cruz's series to that table), and the page says Independiente Petrolero and Guabirá were relegated after 2003 not 2004; the descent table (2003-04 averages) is not staged; the date of the last match is not printed. Torneo Apertura (columns: team, played, W-D-L, GF:GA, points): 1. Bolívar 22 17-2-3 51:21 53; 2. Aurora 22 11-5-6 42:32 38; 3. Wilstermann 22 11-3-8 40:28 36; 4. Real Potosí 22 10-3-9 43:38 33; 5. San José 22 9-5-8 35:36 32; 6. Oriente Petrolero 22 8-7-7 43:38 31; 7. La Paz FC 22 9-4-9 33:38 31; 8. Unión Central 22 8-6-8 27:29 30; 9. Real Santa Cruz 22 7-5-10 28:40 26; 10. The Strongest 22 7-3-12 31:31 24; 11. Blooming 22 5-4-13 28:52 19; 12. Iberoamericana 22 5-3-14 23:41 18 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20041225-bolivia-torneo-clausura-2004-the-strongest-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-25",
+  "effective": "2004-12-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041225-bolivia-torneo-clausura-2004-the-strongest-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2004"
+  ],
+  "notes": "R-258: Torneo Clausura 2004: champion The Strongest, runner-up Oriente Petrolero; top scorer Pablo Daniel Escobar (San José) 17. championship play-off between The Strongest and Oriente Petrolero after a dispute: 21 December 2004 Estadio Ramón Tahuichi Aguilera, Santa Cruz, Oriente Petrolero 3-1 The Strongest; 23 December 2004 Estadio Hernando Siles, La Paz, The Strongest 2-1 Oriente Petrolero; 25 December 2004 Estadio Félix Capriles, Cochabamba, The Strongest 1-1 Oriente Petrolero (1-1 aggregate as the page prints, 4-3 on penalties for The Strongest); on 4 March 2005 the LFPB proclaimed Oriente Petrolero champion after a challenge to a The Strongest player, and the page says the Supreme Court of Justice later ruled in The Strongest's favour, effective 14 July 2009 (the champion here is the infobox and final-section champion The Strongest); Octogonal Final footnote (1): the page says The Strongest lost 8 points, Oriente Petrolero and Unión Central were awarded 3 points each after an appeal to the Tribunal Superior de Disciplina Deportiva, the LFPB's Comisión Disciplinaria then rejected that ruling and restored The Strongest's points, tying it with Oriente Petrolero and forcing the play-off (the printed rows show The Strongest 19 = 27 - 8 and Oriente Petrolero 30 and Unión Central 8 as printed, the page does not explain the arithmetic); third place Real Potosí; the group tables are headed Pts, PJ, PG, PE, PP, GF, GC. Fase de grupos, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Bolívar 10 4-6-0 11:6 18; 2. San José 10 5-2-3 19:10 17; 3. The Strongest 10 4-2-4 10:14 14; 4. Real Potosí 10 3-3-4 19:17 12; 5. Iberoamericana 10 3-3-4 11:16 12; 6. La Paz FC 10 1-4-5 12:19 7 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Fase de grupos, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Blooming 10 5-3-2 19:14 18; 2. Unión Central 10 5-1-4 15:14 16; 3. Wilstermann 10 4-3-3 13:10 15; 4. Oriente Petrolero 10 3-4-4 13:11 13; 5. Aurora 10 3-3-4 10:16 12; 6. Real Santa Cruz 10 2-2-6 14:19 8 [checked in code (3 points a win, draws 1); flags (kept as printed): Oriente Petrolero: W+D+L=11 differs from P=10] Octogonal Final (columns: team, played, W-D-L, GF:GA, points): 1. Oriente Petrolero 14 9-0-5 31:18 30; 2. Real Potosí 14 7-3-4 32:27 24; 3. San José 14 7-3-4 28:27 24; 4. Wilstermann 14 5-5-4 15:14 20; 5. The Strongest 14 9-0-5 27:14 19; 6. Bolívar 14 5-3-6 22:32 18; 7. Blooming 14 4-1-9 22:28 13; 8. Unión Central 14 1-3-10 18:35 8 [checked in code (3 points a win, draws 1); flags (kept as printed): Oriente Petrolero: printed 30 points, 3W+D=27; The Strongest: printed 19 points, 3W+D=27; Unión Central: printed 8 points, 3W+D=6]"
+ },
+ {
+  "id": "press-20051231-bolivia-torneo-adecuacion-2005-bolivar-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-31",
+  "effective": "2005-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051231-bolivia-torneo-adecuacion-2005-bolivar-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+  ],
+  "notes": "R-258: Torneo Adecuación 2005: champion Bolívar, runner-up not printed; top scorer not printed. the page covers only the Torneo Adecuación, the 47th season of the Liga de Fútbol Profesional Boliviano, played March to July 2005 to move the league to the European calendar; the page names Bolívar champion and prints The Strongest second in the table (not labelled runner-up); no final is described; no relegation took place; no top scorer listed; the table is the one printed standings table (the es page titles for Bolivia 2005 and 2006 returned 404). Standings (columns: team, played, W-D-L, GF:GA, points): 1. Bolívar 22 13-5-4 55:20 44; 2. The Strongest 22 13-4-5 45:19 43; 3. Oriente Petrolero 22 12-5-5 39:27 41; 4. Aurora 22 10-5-7 37:32 35; 5. Blooming 22 11-2-9 27:37 35; 6. Jorge Wilstermann 22 10-4-8 34:24 34; 7. La Paz 22 10-3-9 35:33 33; 8. San José 22 8-6-8 48:36 30; 9. Real Potosí 22 7-6-9 31:42 27; 10. Destroyers 22 6-3-13 29:54 21; 11. Unión Central 22 5-4-13 20:42 19; 12. Universidad Iberoamericana 22 1-5-16 11:45 8 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061231-bolivia-segundo-torneo-2006-not-named-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061231-bolivia-segundo-torneo-2006-not-named-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Liga_de_F%C3%BAtbol_Profesional_Boliviano"
+  ],
+  "notes": "R-258: Segundo Torneo 2006: champion not named, runner-up not printed; top scorer Cristino Jara (Real Potosí) 19. the page ('2006 Liga de Fútbol Profesional Boliviano', also '2006 Segundo Torneo') was played at the end of the 2005-06 season, dates not printed; its '2006 LFPB champion, 4th title' box does not name the champion (Jorge Wilstermann topped the final group with 21 points and Bolívar, last, was one of two clubs awarded a bonus point for winning a group, as the footnote prints); the runner-up is not stated; the only dated matches are the promotion/relegation play-off Destroyers 1-1 Atlético Ciclón (25 October 2006) and Atlético Ciclón 1-2 Destroyers (28 October 2006), Destroyers won 3-2 on aggregate and stayed in the top level; relegated not named; rules: points, goal difference, goals scored; 'citation needed' on the tables. Group stage, Group 1 (columns: team, played, W-D-L, GF:GA, points): 1. Jorge Wilstermann 12 8-3-1 24:9 27; 2. Real Potosí 12 5-3-4 20:20 18; 3. Blooming 12 4-3-5 15:18 15; 4. Destroyers 12 4-1-7 13:19 13; 5. The Strongest 12 3-4-5 10:17 13; 6. La Paz 12 3-3-6 11:15 12 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 93 differs from sum GA 98] Group stage, Group 2 (columns: team, played, W-D-L, GF:GA, points): 1. Bolívar 12 7-2-3 21:12 23; 2. Oriente Petrolero 12 6-4-2 23:9 22; 3. Universitario de Sucre 12 6-2-4 19:15 20; 4. San José 12 3-5-4 12:14 14; 5. Aurora 12 3-3-6 11:19 12; 6. Unión Central 12 2-3-7 6:18 9 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 92 differs from sum GA 87] Final group (columns: team, played, W-D-L, GF:GA, points): 1. Jorge Wilstermann 10 6-2-2 16:8 21; 2. Real Potosí 10 5-2-3 20:15 17; 3. Oriente Petrolero 10 3-4-3 13:21 13; 4. Universitario de Sucre 10 3-3-4 12:13 12; 5. Blooming 10 2-5-3 14:15 11; 6. Bolívar 10 1-4-5 15:18 8 [checked in code (3 points a win, draws 1); flags (kept as printed): Jorge Wilstermann: printed 21 points, 3W+D=20; Bolívar: printed 8 points, 3W+D=7]"
+ },
+ {
   "id": "press-20031130-brazil-brasileiro-2003-serie-a-cruzeiro-champions",
   "kind": "authority",
   "authority": "press",
@@ -552,6 +690,397 @@
   "notes": "R-258: Torneo Clausura 2006: champion Colo-Colo, runner-up not printed; top scorer Leonardo Monje (Universidad de Concepción) 17. Colo-Colo's 25th title as printed; the runner-up is not printed; the bracket values of the Clausura are garbled so the final's scores are not reliable and not staged; highest attendance 65,000 (Colo-Colo 3-2 Audax Italiano, 23 December); repechaje Santiago Wanderers 0-1 Universidad de Chile; Santiago Morning 19th above the printed label 'Relegation to Primera B'; Palestino (18th by the page) stayed up over Fernández Vial (1-3, 0-1); Lota Schwager promoted over Rangers (2-1, 1-2, 3-4 on penalties); Humberto Suazo (Colo-Colo) 15 next on the scorer list; the page's 36-match relegation table is printed and not staged; group tables not staged. Clausura, aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Cobreloa 18 11-4-3 40:24 37; 2. O'Higgins 18 10-5-3 31:20 35; 3. Deportes Puerto Montt 18 10-3-5 26:21 33; 4. Universidad Católica 18 9-4-5 24:18 31; 5. Audax Italiano 18 9-2-7 32:24 29; 6. Colo-Colo 18 8-5-5 37:31 29; 7. Coquimbo Unido 18 8-5-5 23:22 29; 8. Santiago Wanderers 18 8-4-6 22:21 28; 9. Universidad de Concepción 18 7-4-7 34:30 25; 10. Rangers 18 6-6-6 22:24 24; 11. Universidad de Chile 18 7-2-9 24:25 23; 12. Deportes Antofagasta 18 5-6-7 25:25 21; 13. Everton 18 5-6-7 23:27 21; 14. Huachipato 18 6-2-10 29:32 20; 15. Palestino 18 5-5-8 16:25 20; 16. Deportes La Serena 18 4-6-8 32:39 18; 17. Cobresal 18 5-3-10 20:28 18; 18. Santiago Morning 18 4-5-9 22:32 17; 19. Unión Española 18 3-5-10 20:34 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
  },
  {
+  "id": "press-20030608-colombia-torneo-apertura-2003-once-caldas-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-06-08",
+  "effective": "2003-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20030608-colombia-torneo-apertura-2003-once-caldas-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-258: Torneo Apertura 2003: champion Once Caldas, runner-up Junior; top scorer Arnulfo Valentierra (Once Caldas) 13. Once Caldas' 2nd title as printed (Copa Mustang I); final first leg 5 June 2003 Barranquilla, Junior 0-0 Once Caldas, second leg 8 June 2003 Manizales, Once Caldas 1-0 Junior, 1-0 on aggregate; the page lists Centauros Villavicencio as relegated for the season (not for the tournament); no deductions printed; tables from the en page (es title 404). First stage (columns: team, played, W-D-L, GF:GA, points): 1. Once Caldas 18 10-5-3 26:15 35; 2. Millonarios 18 8-7-3 23:14 31; 3. América de Cali 18 8-7-3 31:23 31; 4. Centauros Villavicencio 18 7-8-3 24:21 29; 5. Deportivo Cali 18 8-4-6 27:22 28; 6. Junior 18 8-4-6 19:17 28; 7. Unión Magdalena 18 7-5-6 22:22 26; 8. Deportivo Pereira 18 7-5-6 22:25 26; 9. Atlético Huila 18 6-8-4 22:22 26; 10. Independiente Medellín 18 7-4-7 29:23 25; 11. Atlético Bucaramanga 18 6-7-5 21:20 25; 12. Deportes Tolima 18 6-4-8 24:24 22; 13. Envigado 18 6-4-8 20:23 22; 14. Atlético Nacional 18 6-2-10 17:20 20; 15. Deportivo Pasto 18 4-7-7 15:18 19; 16. Santa Fe 18 5-3-10 15:23 18; 17. Cortuluá 18 2-9-7 15:24 15; 18. Deportes Quindío 18 3-4-11 13:28 13 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 385 differs from sum GA 384] Semi-finals, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Once Caldas 6 4-2-0 14:3 14; 2. Deportivo Cali 6 3-2-1 10:5 11; 3. América de Cali 6 2-0-4 6:12 6; 4. Unión Magdalena 6 0-2-4 3:13 2 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Junior 6 4-0-2 9:5 12; 2. Deportivo Pereira 6 3-0-3 9:7 9; 3. Millonarios 6 2-1-3 7:9 7; 4. Centauros Villavicencio 6 2-1-3 5:9 7 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20031221-colombia-torneo-finalizacion-2003-deportes-tolima-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-12-21",
+  "effective": "2003-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031221-colombia-torneo-finalizacion-2003-deportes-tolima-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-258: Torneo Finalización 2003: champion Deportes Tolima, runner-up Deportivo Cali; top scorer Léider Preciado (Deportivo Cali) 17. Deportes Tolima's 1st title as printed (Copa Mustang II); final first leg 17 December 2003 Ibagué, Deportes Tolima 2-0 Deportivo Cali, second leg 21 December 2003 Cali, Deportivo Cali 3-1 Deportes Tolima, 3-3 on aggregate, Deportes Tolima won 4-2 on penalties; Semi-final Group B: Deportes Tolima and Junior level on 10 points, footnote 'away goals for: Deportes Tolima 4, Junior 1'; the page prints an aggregate table of the season (Deportivo Cali 88 points, Once Caldas and Deportes Tolima marked champions, rules: average, wins, goal difference, goals scored, away goals) and a relegation table with Played, Points and Average only (Centauros Villavicencio last, 1.25, relegated to the Categoría Primera B); no deductions printed. First stage (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Cali 18 10-4-4 34:18 34; 2. Atlético Nacional 18 9-5-4 23:14 32; 3. Unión Magdalena 18 9-1-8 20:18 28; 4. Independiente Medellín 18 8-4-6 20:15 28; 5. Deportivo Pasto 18 8-4-6 20:19 28; 6. Deportes Tolima 18 7-6-5 22:17 27; 7. Millonarios 18 8-2-8 21:21 26; 8. Junior 18 7-4-7 24:28 25; 9. Deportivo Pereira 18 6-7-5 20:18 25; 10. Deportes Quindío 18 6-7-5 21:20 25; 11. América de Cali 18 6-7-5 23:23 25; 12. Atlético Huila 18 6-6-6 23:25 24; 13. Santa Fe 18 5-9-4 15:13 24; 14. Once Caldas 18 4-6-8 20:26 18; 15. Envigado 18 3-9-6 18:21 18; 16. Atlético Bucaramanga 18 4-5-9 24:30 17; 17. Cortuluá 18 4-5-9 16:26 17; 18. Centauros Villavicencio 18 4-5-9 15:27 17 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Cali 6 3-3-0 10:6 12; 2. Millonarios 6 3-1-2 9:7 10; 3. Unión Magdalena 6 2-3-1 7:6 9; 4. Deportivo Pasto 6 0-1-5 4:11 1 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Deportes Tolima 6 3-1-2 8:7 10; 2. Junior 6 3-1-2 8:7 10; 3. Atlético Nacional 6 3-0-3 8:8 9; 4. Independiente Medellín 6 2-0-4 8:10 6 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Aggregate table of the season (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Cali 50 25-13-12 84:54 88; 2. Junior 50 22-10-18 60:58 76; 3. Millonarios 48 21-11-16 60:51 74; 4. Once Caldas 44 19-14-11 61:44 71; 5. Unión Magdalena 48 18-11-19 52:59 65; 6. Deportes Tolima 44 17-11-16 57:51 62; 7. América de Cali 42 16-14-12 60:58 62; 8. Atlético Nacional 42 18-7-17 48:42 61; 9. Deportivo Pereira 42 15-15-12 51:50 60; 10. Independiente Medellín 42 17-8-17 57:48 59; 11. Centauros Villavicencio 42 13-14-15 44:57 53; 12. Atlético Huila 36 12-14-10 45:47 50; 13. Deportivo Pasto 42 12-12-18 39:48 48; 14. Atlético Bucaramanga 36 10-12-14 45:50 42; 15. Santa Fe 36 10-12-14 30:36 42; 16. Envigado 36 9-13-14 38:44 40; 17. Deportes Quindío 36 9-11-16 34:48 38; 18. Cortuluá 36 6-14-16 31:50 32 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 896 differs from sum GA 895]"
+ },
+ {
+  "id": "press-20040627-colombia-torneo-apertura-2004-independiente-medellin-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-06-27",
+  "effective": "2004-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040627-colombia-torneo-apertura-2004-independiente-medellin-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-258: Torneo Apertura 2004: champion Independiente Medellín, runner-up Atlético Nacional; top scorer not printed. final first leg 24 June 2004 Medellín, Independiente Medellín 2-1 Atlético Nacional, second leg 27 June 2004 Medellín, Atlético Nacional 0-0 Independiente Medellín (the page says 2-1 on aggregate); top scorer not printed; relegation printed once for the whole season (Cortuluá relegated, Real Cartagena promoted); no deductions or reclassification table printed. First stage (columns: team, played, W-D-L, GF:GA, points): 1. América de Cali 18 12-1-5 30:17 37; 2. Deportivo Cali 18 10-4-4 23:15 34; 3. Atlético Nacional 18 10-3-5 30:23 33; 4. Once Caldas 18 9-4-5 23:14 31; 5. Atlético Junior 18 8-6-4 26:16 30; 6. Independiente Medellín 18 8-5-5 20:19 29; 7. Deportivo Pasto 18 8-3-7 18:19 27; 8. Chicó FC 18 7-6-5 25:24 27; 9. Deportes Pereira 18 7-5-6 21:18 26; 10. Millonarios 18 7-5-6 23:22 26; 11. Deportes Tolima 18 6-8-4 20:17 26; 12. Atlético Bucaramanga 18 5-6-7 22:25 21; 13. Independiente Santa Fe 18 4-8-6 18:22 20; 14. Cortuluá 18 5-4-9 27:32 19; 15. Atlético Huila 18 4-4-10 19:29 16; 16. Deportes Quindío 18 3-6-9 11:23 15; 17. Envigado FC 18 2-8-8 19:26 14; 18. Unión Magdalena 18 2-4-12 15:29 10 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 6 3-1-2 12:8 10; 2. Deportivo Pasto 6 3-1-2 9:6 10; 3. América de Cali 6 2-1-3 7:10 7; 4. Atlético Junior 6 1-3-2 4:8 6 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Independiente Medellín 6 3-1-2 15:8 10; 2. Once Caldas 6 3-0-3 7:11 9; 3. Deportivo Cali 6 2-2-2 9:11 8; 4. Chicó FC 6 2-1-3 9:10 7 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20041219-colombia-torneo-finalizacion-2004-atletico-junior-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-19",
+  "effective": "2004-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041219-colombia-torneo-finalizacion-2004-atletico-junior-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-258: Torneo Finalización 2004: champion Atlético Junior, runner-up Atlético Nacional; top scorer not printed. final first leg 15 December 2004 Barranquilla, Atlético Junior 3-0 Atlético Nacional, second leg 19 December 2004 Medellín, Atlético Nacional 5-2 Atlético Junior; the page states Atlético Junior won '4-5 on penalty kicks' and prints no aggregate (3-5 on the legs is 5-5 on aggregate as computed, not printed); the Semi-finals Group A column is labelled 'R' on the page; top scorer not printed; Cortuluá relegated for the season. First phase (columns: team, played, W-D-L, GF:GA, points): 1. América de Cali 18 13-3-2 32:14 42; 2. Atlético Bucaramanga 18 10-4-4 23:16 34; 3. Deportes Tolima 18 10-3-5 27:20 33; 4. Deportivo Cali 18 9-3-6 24:17 30; 5. Atlético Nacional 18 9-3-6 24:18 30; 6. Independiente Medellín 18 8-5-5 24:13 29; 7. Once Caldas 18 8-4-6 30:19 28; 8. Atlético Junior 18 7-7-4 26:21 28; 9. Envigado FC 18 7-5-6 26:20 26; 10. Santa Fe 18 7-4-7 25:24 25; 11. Deportes Quindío 18 7-4-7 21:29 25; 12. Tulua 18 6-4-8 14:19 22; 13. Atlético Huila 18 5-3-10 21:25 18; 14. Chicó FC 18 4-6-8 15:24 18; 15. Unión Magdalena 18 5-2-11 11:27 17; 16. Deportivo Pasto 18 3-8-7 10:16 17; 17. Millonarios 18 3-4-11 14:29 13; 18. Deportes Pereira 18 3-4-11 9:25 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 6 3-2-1 6:3 11; 2. América de Cali 6 2-2-2 10:8 8; 3. Deportes Tolima 6 2-1-3 9:9 7; 4. Once Caldas 6 2-1-3 5:10 7 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Junior 6 4-1-1 11:5 13; 2. Deportivo Cali 6 2-2-2 6:6 8; 3. Independiente Medellín 6 2-2-2 9:10 8; 4. Atlético Bucaramanga 6 1-1-4 5:10 4 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20050626-colombia-torneo-apertura-2005-atletico-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-06-26",
+  "effective": "2005-06-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20050626-colombia-torneo-apertura-2005-atletico-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-258: Torneo Apertura 2005: champion Atlético Nacional, runner-up Independiente Santa Fe; top scorer not printed. final first leg 22 June 2005 Bogotá, Independiente Santa Fe 0-0 Atlético Nacional, second leg 26 June 2005 Medellín, Atlético Nacional 2-0 Independiente Santa Fe, 2-0 on aggregate; the page does not label Santa Fe runner-up (the other finalist); top scorer not printed; the season-level table lists Unión Magdalena as relegated; printed inconsistencies on the page: semi-final Group A fixture 4 dated 26 November 2005, team name variants Millionarios/Milonarios and Chico FC/Chico. First stage (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 18 10-6-2 36:20 36; 2. Independiente Santa Fe 18 7-7-4 20:16 28; 3. Independiente Medellín 18 8-3-7 22:23 27; 4. Envigado FC 18 7-6-5 33:24 27; 5. Deportivo Cali 18 7-6-5 24:18 27; 6. Atlético Huila 18 7-6-5 16:12 27; 7. Deportes Tolima 18 6-9-3 21:14 27; 8. Once Caldas 18 6-8-4 21:17 26; 9. Deportivo Pasto 18 6-8-4 22:21 26; 10. Atlético Junior 18 7-4-7 26:23 25; 11. Real Cartagena 18 7-3-8 18:20 24; 12. América de Cali 18 6-6-6 24:26 24; 13. Boyacá Chicó 18 6-4-8 18:19 22; 14. Millonarios 18 4-9-5 25:33 21; 15. Atlético Bucaramanga 18 5-5-8 14:18 20; 16. Unión Magdalena 18 4-4-10 11:22 16; 17. Deportes Quindío 18 4-4-10 14:32 16; 18. Deportes Pereira 18 2-8-8 15:22 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 6 4-2-0 11:5 14; 2. Deportes Tolima 6 4-1-1 13:9 13; 3. Independiente Medellín 6 2-0-4 11:15 6; 4. Deportivo Cali 6 0-1-5 6:12 1 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Independiente Santa Fe 6 4-0-2 8:5 12; 2. Envigado 6 3-2-1 9:6 11; 3. Atlético Huila 6 1-3-2 10:12 6; 4. Once Caldas 6 0-3-3 6:10 3 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20051218-colombia-torneo-finalizacion-2005-deportivo-cali-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-18",
+  "effective": "2005-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051218-colombia-torneo-finalizacion-2005-deportivo-cali-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-258: Torneo Finalización 2005: champion Deportivo Cali, runner-up Real Cartagena; top scorer not printed. final first leg 14 December 2005 Cartagena, Real Cartagena 0-2 Deportivo Cali, second leg 18 December 2005 Cali, Deportivo Cali 1-0 Real Cartagena, 3-0 on aggregate; top scorer not printed; the season-level table lists Unión Magdalena as relegated; printed inconsistencies on the page: the semi-final introduction refers to 'the 2006 tournament', a fixture 3 dated 19 February 2005 and an unnumbered fixture dated 10 September 2005. First stage (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Cali 18 8-6-4 30:23 30; 2. Independiente Medellín 18 9-2-7 28:23 29; 3. América de Cali 18 9-2-7 24:20 29; 4. Deportivo Pereira 18 9-2-7 27:26 29; 5. Atlético Junior 18 9-2-7 22:27 29; 6. Real Cartagena 18 8-5-5 26:19 29; 7. Once Caldas 18 8-5-5 25:21 29; 8. Santa Fe 18 8-5-5 20:17 29; 9. Deportes Tolima 18 8-3-7 24:18 27; 10. Atlético Bucaramanga 18 7-6-5 24:16 27; 11. Atlético Nacional 18 6-8-4 22:16 26; 12. Deportivo Pasto 18 7-4-7 20:18 25; 13. Deportes Quindío 18 7-4-7 18:19 25; 14. Millonarios 18 7-3-8 22:21 24; 15. Envigado FC 18 5-6-7 20:22 21; 16. Atlético Huila 18 4-4-10 18:32 16; 17. Boyacá Chicó 18 3-6-9 12:24 15; 18. Unión Magdalena 18 0-7-11 15:35 7 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Cali 6 3-2-1 10:6 11; 2. Atlético Junior 6 3-1-2 7:8 10; 3. Once Caldas 6 2-0-4 7:9 6; 4. América de Cali 6 1-3-2 8:9 6 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Real Cartagena 6 3-1-2 9:6 10; 2. Independiente Medellín 6 3-1-2 9:7 10; 3. Santa Fe 6 2-2-2 6:8 8; 4. Deportivo Pereira 6 2-0-4 8:11 6 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20060625-colombia-torneo-apertura-2006-deportivo-pasto-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-06-25",
+  "effective": "2006-06-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060625-colombia-torneo-apertura-2006-deportivo-pasto-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-258: Torneo Apertura 2006: champion Deportivo Pasto, runner-up Deportivo Cali; top scorer not printed. Copa Mustang I 2006; final first leg 21 June 2006 Cali, Deportivo Cali 0-1 Deportivo Pasto, second leg 25 June 2006 Pasto, Deportivo Pasto 1-1 Deportivo Cali (2-1 on aggregate as the page says); top scorer not printed; tie-break rules not printed (Once Caldas and Cúcuta level on 37 points in the standings, the page does not say how they were ordered); the page's fixture list has two entries labelled 'Fixture 7'; no deductions printed. Standings (columns: team, played, W-D-L, GF:GA, points): 1. Once Caldas 18 10-7-1 31:15 37; 2. Cúcuta Deportivo 18 11-4-3 29:14 37; 3. Deportes Tolima 18 9-5-4 36:19 32; 4. Atlético Nacional 18 9-3-6 27:19 30; 5. Deportivo Pereira 18 7-8-3 20:15 29; 6. Millonarios 18 7-7-4 27:23 28; 7. Deportivo Cali 18 8-4-6 20:17 28; 8. Deportivo Pasto 18 7-6-5 28:21 27; 9. Deportes Quindío 18 8-3-7 18:17 27; 10. América de Cali 18 8-3-7 20:25 27; 11. Envigado FC 18 5-7-6 20:22 22; 12. Atlético Bucaramanga 18 6-3-9 17:23 21; 13. Boyacá Chicó 18 4-8-6 19:22 20; 14. Independiente Santa Fe 18 5-5-8 24:32 20; 15. CD Atlético Huila 18 6-2-10 17:33 20; 16. Atlético Junior 18 4-5-9 22:29 17; 17. Independiente Medellín 18 3-5-10 15:28 14; 18. Real Cartagena 18 2-1-15 14:30 7 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-finals, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Cali 6 3-3-0 11:6 12; 2. Deportes Tolima 6 2-3-1 9:8 9; 3. Once Caldas 6 2-1-3 7:10 7; 4. Deportivo Pereira 6 1-2-3 10:13 4 [checked in code (3 points a win, draws 1); flags (kept as printed): Deportivo Pereira: printed 4 points, 3W+D=5] Semi-finals, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Pasto 6 4-1-1 9:5 13; 2. Cúcuta Deportivo 6 3-1-2 8:8 10; 3. Atlético Nacional 6 2-0-4 9:10 6; 4. Millonarios 6 1-2-3 5:8 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061220-colombia-torneo-finalizacion-2006-cucuta-deportivo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-20",
+  "effective": "2006-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061220-colombia-torneo-finalizacion-2006-cucuta-deportivo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-258: Torneo Finalización 2006: champion Cúcuta Deportivo, runner-up Deportes Tolima; top scorer not printed. 2006-II Copa Mustang; final first leg 17 December 2006 Cúcuta, Cúcuta Deportivo 1-0 Deportes Tolima, second leg 20 December 2006 Ibagué, Deportes Tolima 1-1 Cúcuta Deportivo (2-1 on aggregate); Envigado FC relegated directly to the Primera B, La Equidad promoted; promotion play-off Atlético Huila beat Valledupar FC 3-0 on aggregate; the standings are printed 'until 16 November 2006'; the page's legend has 'Disqualified' without naming a team; tie-break rules not printed (Independiente Medellín and Millonarios level on 9 points in Quadrangular Group B); no deductions printed; top scorer not printed. Standings until 16 November 2006 (columns: team, played, W-D-L, GF:GA, points): 1. Deportes Tolima 18 10-4-4 31:19 34; 2. Independiente Medellín 18 10-2-6 29:22 32; 3. Boyacá Chicó 18 10-2-6 22:15 32; 4. Atlético Huila 18 9-4-5 25:17 31; 5. Atlético Nacional 18 9-4-5 20:15 31; 6. Cúcuta Deportivo 18 9-4-5 22:18 31; 7. Deportivo Pasto 18 9-3-6 23:15 30; 8. Millonarios 18 8-3-7 23:19 27; 9. Deportes Quindío 18 8-3-7 24:25 27; 10. Deportivo Cali 18 6-7-5 23:21 25; 11. Real Cartagena 18 7-4-7 17:17 25; 12. Santa Fe 18 6-6-6 34:30 24; 13. Deportivo Pereira 18 6-4-8 23:24 22; 14. Atlético Junior 18 5-5-8 19:29 20; 15. Once Caldas 18 5-4-9 23:31 19; 16. Atlético Bucaramanga 18 4-4-10 22:32 16; 17. América de Cali 18 3-4-11 20:33 13; 18. Envigado Fútbol Club 18 3-3-12 14:32 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Quadrangular, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Deportes Tolima 6 4-0-2 10:5 12; 2. Atlético Nacional 6 2-2-2 6:5 8; 3. Deportivo Pasto 6 2-2-2 8:11 8; 4. Boyacá Chicó 6 1-2-3 7:10 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Quadrangular, Group B (columns: team, played, W-D-L, GF:GA, points): 1. Cúcuta Deportivo 6 3-1-2 6:4 10; 2. Independiente Medellín 6 3-0-3 12:7 9; 3. Millonarios 6 3-0-3 6:10 9; 4. Atlético Huila 6 2-1-3 7:10 7 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20031231-ecuador-serie-a-2003-ldu-quito-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-12-31",
+  "effective": "2003-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031231-ecuador-serie-a-2003-ldu-quito-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2003"
+  ],
+  "notes": "R-258: Serie A 2003: champion LDU Quito, runner-up Barcelona SC; top scorer Ariel Graziani (Barcelona) 23. LDU Quito's 7th title as printed, with one matchday left; infobox runner-up Barcelona SC ('SC' in the Liguilla final table); the Liguilla final table has no dates, venues or scores for its fixtures; bonus points (PB) of 3, 2 and 1 kept for the top three of each stage and printed as PB in the page, the Liguilla bonuses 5, 5 and 2 for the top three (the printed Pts of the stage tables are as printed here, the bonus is not added by this check); relegation conflicts on the page: the infobox lists Técnico Universitario and Manta F.C., the 'Relevo anual de clubes' section lists Olmedo (9th) and Macará (10th), and the accumulated table marks Técnico Universitario (9th) and Manta F.C. (10th) with down arrows; no deductions printed; next scorers Carlos Quiñónez (Deportivo Cuenca) 21, Rubén Ferrer (Técnico Universitario) 19, Ebelio Ordóñez (El Nacional) 18, Rodrigo Teixeira (Barcelona) 18. Primera etapa (columns: team, played, W-D-L, GF:GA, points): 1. Barcelona 18 12-2-4 41:19 38; 2. LDU(Q) 18 10-6-2 37:24 36; 3. El Nacional 18 9-4-5 31:22 31; 4. Dep.Quito 18 8-4-6 29:23 28; 5. Emelec 18 6-8-4 26:31 26; 6. Dep.Cuenca 18 5-7-6 27:26 22; 7. Aucas 18 6-4-8 24:26 22; 8. Técnico Universitario 18 4-5-9 24:36 17; 9. Espoli 18 4-3-11 25:37 15; 10. Manta F.C. 18 3-3-12 17:37 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Segunda etapa (columns: team, played, W-D-L, GF:GA, points): 1. LDU(Q) 18 10-4-4 31:15 34; 2. Barcelona 18 9-7-2 28:12 34; 3. El Nacional 18 9-5-4 38:18 32; 4. Dep.Quito 18 10-2-6 27:23 32; 5. Dep.Cuenca 18 8-3-7 22:17 27; 6. Emelec 18 8-3-7 29:26 27; 7. Espoli 18 5-6-7 24:35 21; 8. Aucas 18 5-3-10 21:29 18; 9. Manta F.C. 18 3-5-10 16:38 14; 10. Técnico Universitario 18 2-4-12 13:36 10 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Tabla acumulada (columns: team, played, W-D-L, GF:GA, points): 1. Barcelona 36 21-9-6 69:31 72; 2. LDU(Q) 36 20-10-6 68:39 70; 3. El Nacional 36 18-9-9 69:40 63; 4. Dep.Quito 36 18-6-12 56:46 60; 5. Emelec 36 14-11-11 55:57 53; 6. Dep.Cuenca 36 13-10-13 49:43 49; 7. Aucas 36 11-8-17 45:55 40; 8. Espoli 36 9-8-19 49:72 36; 9. Técnico Universitario 36 6-9-21 37:72 27; 10. Manta F.C. 36 6-8-22 33:75 26 [checked in code (3 points a win, draws 1); flags (kept as printed): Aucas: printed 40 points, 3W+D=41; Espoli: printed 36 points, 3W+D=35] Liguilla final (columns: team, played, W-D-L, GF:GA, points): 1. LDU(Q) 10 7-0-3 19:13 26; 2. Barcelona 10 6-0-4 19:9 23; 3. El Nacional 10 6-0-4 21:13 20; 4. Emelec 10 3-2-5 12:21 11; 5. Dep.Quito 10 3-1-6 11:19 10; 6. Dep.Cuenca 10 3-1-6 17:26 10 [checked in code (3 points a win, draws 1); flags (kept as printed): LDU(Q): printed 26 points, 3W+D=21; Barcelona: printed 23 points, 3W+D=18; El Nacional: printed 20 points, 3W+D=18; sum GF 99 differs from sum GA 101]"
+ },
+ {
+  "id": "press-20041231-ecuador-serie-a-2004-deportivo-cuenca-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-31",
+  "effective": "2004-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041231-ecuador-serie-a-2004-deportivo-cuenca-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2004"
+  ],
+  "notes": "R-258: Serie A 2004: champion Deportivo Cuenca, runner-up Olmedo; top scorer Ebelio Ordóñez (El Nacional) 28. Deportivo Cuenca's first title as printed, announced with two rounds left; runner-up Olmedo ('SC'); Liguilla final: dates, venues and scores not printed (dashes), Cuenca 19.5 points and Olmedo 18 with stage bonus points of 0.5 and 1 as printed; relegation conflicts on the page: infobox and accumulated table say Macará and Espoli, the 'Relevo anual de clubes' section lists Técnico Universitario (9th) and Manta F.C. (10th) on the 2003 table and says Macará was promoted; two printed rows are shifted in the page (El Nacional in the Primera etapa, '26 25 26' read as GF 26, GA 25, points 26 because the goal difference printed +1; Espoli in the Segunda etapa, '9 18 2 3 13 15 33' read as points 9, played 18, W2 D3 L13, GF 15, GA 33), the order here follows the goal difference and points the page prints, not an inferred figure; the page prints 'Descendieron a la Serie B' on rows 9 and 10 of the accumulated table; the other scorers: Fernando Rodríguez (Olmedo) 23, Cristian Carnero (Deportivo Quito) 21, Gustavo Figueroa (Aucas) 19, Hamilton Ricard (Emelec) 17, Gabriel Fernández (Olmedo) 16; no deductions printed. Primera etapa (columns: team, played, W-D-L, GF:GA, points): 1. Aucas 18 10-6-2 31:15 36; 2. LDU(Q) 18 9-3-6 33:26 30; 3. Dep.Cuenca 18 8-5-5 21:15 29; 4. Emelec 18 9-1-8 26:21 28; 5. El Nacional 18 7-5-6 26:25 26; 6. Dep.Quito 18 7-4-7 28:32 25; 7. Olmedo 18 6-6-6 23:23 24; 8. Barcelona 18 4-6-8 20:25 18; 9. Espoli 18 3-8-7 14:23 17; 10. Macará 18 2-6-10 16:33 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Segunda etapa (columns: team, played, W-D-L, GF:GA, points): 1. Barcelona 18 10-4-4 36:22 34; 2. Olmedo 18 8-7-3 34:25 31; 3. El Nacional 18 9-4-5 21:17 31; 4. Dep.Quito 18 8-6-4 37:26 30; 5. Dep.Cuenca 18 8-4-6 24:21 28; 6. Aucas 18 7-5-6 22:20 26; 7. Emelec 18 5-7-6 27:33 22; 8. LDU(Q) 18 6-2-10 23:27 20; 9. Macará 18 3-6-9 17:32 15; 10. Espoli 18 2-3-13 15:33 9 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Tabla acumulada (columns: team, played, W-D-L, GF:GA, points): 1. Aucas 36 17-11-8 53:35 62; 2. Dep.Cuenca 36 16-9-11 45:36 57; 3. El Nacional 36 16-9-11 47:42 57; 4. Olmedo 36 14-13-9 57:48 55; 5. Dep.Quito 36 15-10-11 65:58 55; 6. Barcelona 36 14-10-12 56:47 52; 7. LDU(Q) 36 15-5-16 56:53 50; 8. Emelec 36 14-8-14 53:54 50; 9. Macará 36 5-12-19 33:65 27; 10. Espoli 36 5-11-20 29:56 26 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Liguilla final (columns: team, played, W-D-L, GF:GA, points): 1. Dep.Cuenca 10 6-1-3 16:13 19.5; 2. Olmedo 10 6-0-4 16:14 18; 3. LDU(Q) 10 5-2-3 13:9 18; 4. El Nacional 10 4-3-3 17:16 15.5; 5. Barcelona 10 3-2-5 14:16 13; 6. Aucas 10 1-2-7 11:19 7 [checked in code (3 points a win, draws 1); flags (kept as printed): Dep.Cuenca: printed 19.5 points, 3W+D=19; LDU(Q): printed 18 points, 3W+D=17; El Nacional: printed 15.5 points, 3W+D=15; Barcelona: printed 13 points, 3W+D=11; Aucas: printed 7 points, 3W+D=5]"
+ },
+ {
+  "id": "press-20050724-ecuador-serie-a-2005-apertura-ldu-quito-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-07-24",
+  "effective": "2005-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20050724-ecuador-serie-a-2005-apertura-ldu-quito-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2005"
+  ],
+  "notes": "R-258: Serie A 2005 Apertura: champion LDU Quito, runner-up Barcelona SC; top scorer Wilson Segura (LDU Loja) 21. LDU Quito's 8th title as printed; final first leg 20 July 2005 Estadio Monumental, Guayaquil, Barcelona 1-0 LDU(Q), second leg 24 July 2005 Estadio Casa Blanca, Quito, LDU(Q) 3-0 Barcelona, 3-1 on aggregate for LDU(Q); runner-up Barcelona; relegation: the Apertura infobox names Deportivo Quevedo (10th in the table) and the Clausura table places LDU Loja 10th, the 'Relevo anual de clubes' section names Deportivo Quevedo (the page does not resolve this); the goalscorers of the final are not attributed by side on the page; play-off quarter-final and semi-final grids not reconstructable; no deductions printed. Tabla de posiciones Apertura (columns: team, played, W-D-L, GF:GA, points): 1. LDU(Q) 18 13-2-3 48:22 41; 2. El Nacional 18 9-6-3 41:27 33; 3. Barcelona 18 7-5-6 19:31 26; 4. Dep.Cuenca 18 7-4-7 26:28 25; 5. LDU(L) 18 7-4-7 35:38 25; 6. Dep.Quito 18 7-3-8 36:23 24; 7. Aucas 18 7-3-8 22:27 24; 8. Olmedo 18 6-5-7 22:25 24; 9. Emelec 18 5-5-8 24:31 20; 10. Dep.Quevedo 18 2-3-13 22:43 9 [checked in code (3 points a win, draws 1); flags (kept as printed): Olmedo: printed 24 points, 3W+D=23]"
+ },
+ {
+  "id": "press-20051231-ecuador-serie-a-2005-clausura-el-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-31",
+  "effective": "2005-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051231-ecuador-serie-a-2005-clausura-el-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2005"
+  ],
+  "notes": "R-258: Serie A 2005 Clausura: champion El Nacional, runner-up Deportivo Cuenca; top scorer Omar Guerra (Aucas) 17. El Nacional's 12th title as printed; runner-up Deportivo Cuenca according to the infobox (the Liguilla final section is empty, so the page body does not confirm it); the Clausura table has a bonus-points column (PB 3, 2, 1 for El Nacional, Aucas, Olmedo) that the page does not explain, and El Nacional's 31 points is not 27 plus 3 bonus on the page's own figures; date of the title not printed; relegation conflicts as in the Apertura event; no deductions printed. Tabla de posiciones Clausura (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 18 9-4-5 42:27 31; 2. Aucas 18 9-2-7 28:21 29; 3. Olmedo 18 7-6-5 25:23 27; 4. Dep.Cuenca 18 6-9-3 19:19 27; 5. LDU(Q) 18 7-5-6 25:20 26; 6. Barcelona 18 7-5-6 26:25 26; 7. Espoli 18 7-2-9 29:31 23; 8. Dep.Quito 18 5-8-5 21:27 23; 9. Emelec 18 5-6-7 20:25 21; 10. LDU(L) 18 2-5-11 22:39 11 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061231-ecuador-serie-a-2006-el-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061231-ecuador-serie-a-2006-el-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2006"
+  ],
+  "notes": "R-258: Serie A 2006: champion El Nacional, runner-up Emelec; top scorer Luis Miguel Escalada (Emelec) 29. El Nacional's 13th title as printed (back-to-back); runner-up Emelec ('SC'); Liguilla final dates, venues and scores are dashes on the page; relegated to Serie B Espoli (10th, first stage) and Aucas (10th, second stage); promoted Deportivo Azogues and Imbabura (infobox), the annual-transfer section names Macará as the promoted Serie B champion; the page notes that several printed points do not reconcile with wins, draws and bonus points (Olmedo's second-stage 31, bonus none printed) and gives no reason; the accumulated table shows Deportivo Azogues and Espoli with 18 played against 36 for the others, and Barcelona's printed draws total (4) is not the sum of its stage draws (0 + 2) as printed; the page was read to its first 100,000 characters; date of the title not printed. Primera etapa (columns: team, played, W-D-L, GF:GA, points): 1. LDU(Q) 18 11-3-4 37:24 36; 2. El Nacional 18 9-4-5 35:26 31; 3. Olmedo 18 9-2-7 19:21 29; 4. Emelec 18 8-4-6 30:21 28; 5. Dep.Quito 18 7-4-7 22:23 25; 6. Barcelona 18 8-0-10 26:24 24; 7. Aucas 18 6-4-8 25:35 22; 8. Dep.Cuenca 18 7-0-11 18:26 21; 9. Macará 18 6-3-9 17:28 21; 10. Espoli 18 4-6-8 31:32 18 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Segunda etapa (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 18 8-7-3 31:16 31; 2. Emelec 18 8-7-3 29:19 31; 3. Barcelona 18 9-2-7 19:21 31; 4. Olmedo 18 8-4-6 30:21 31; 5. Dep.Quito 18 6-4-8 21:25 22; 6. LDU(Q) 18 6-3-9 21:32 21; 7. Dep.Cuenca 18 4-8-6 16:14 20; 8. Macará 18 5-5-8 28:29 20; 9. Dep.Azogues 18 5-4-9 16:28 19; 10. Aucas 18 5-3-10 23:35 18 [checked in code (3 points a win, draws 1); flags (kept as printed): Barcelona: printed 31 points, 3W+D=29; Olmedo: printed 31 points, 3W+D=28; sum GF 234 differs from sum GA 240] Tabla acumulada (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 36 17-11-8 66:42 62; 2. Olmedo 36 17-9-10 43:39 60; 3. Emelec 36 16-11-9 59:40 59; 4. LDU(Q) 36 17-6-13 58:56 57; 5. Barcelona 36 17-4-15 53:44 55; 6. Dep.Quito 36 13-8-15 43:48 47; 7. Dep.Cuenca 36 11-8-17 34:40 41; 8. Macará 36 11-8-17 45:57 41; 9. Aucas 36 5-12-19 33:65 27; 10. Dep.Azogues 18 5-4-9 16:28 19; 11. Espoli 18 4-6-8 31:32 18 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 481 differs from sum GA 491] Liguilla final (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 10 7-1-2 23:9 25; 2. Emelec 10 6-2-2 12:10 20; 3. LDU(Q) 10 5-2-3 20:13 17; 4. Olmedo 10 3-1-6 17:24 12; 5. Barcelona 10 2-2-6 7:15 9; 6. Dep.Quito 10 2-2-6 6:14 8 [checked in code (3 points a win, draws 1); flags (kept as printed): El Nacional: printed 25 points, 3W+D=22; Olmedo: printed 12 points, 3W+D=10; Barcelona: printed 9 points, 3W+D=8]"
+ },
+ {
+  "id": "press-20031030-paraguay-primera-division-2003-libertad-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-10-30",
+  "effective": "2003-10-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031030-paraguay-primera-division-2003-libertad-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2003"
+  ],
+  "notes": "R-258: Primera División 2003: champion Libertad, runner-up Guaraní; top scorer not printed. Libertad's 10th title as printed, winning the Apertura and the Clausura; Apertura final first leg 18 May 2003 Estadio Defensores del Chaco, Guaraní 0-0 Libertad (attendance 5,242), second leg 25 May 2003 Libertad 1-0 Guaraní (Gustavo Morínigo 67'); the Clausura was decided by a play-off with Olimpia on 30 October 2003 at the Defensores del Chaco, 0-0, Libertad won 6-5 on penalties (the page's footnote reads '5:6'); the page's Palmarés lists Guaraní second and Olimpia third; relegated San Lorenzo directly, Club Nacional promoted; promotion play-off Tacuary won 4-2 on aggregate over 3 de Febrero (2-1 on 1 November and 2-1 on 9 November 2003); Copa Libertadores 2004 places Libertad, Guaraní (Pre-Libertadores play-off over Olimpia 4-3 on aggregate) and Olimpia (Liguilla Pre-Libertadores winner); the Apertura semi-final groups (3 and 3 clubs) and the Liguilla Pre-Libertadores 2004 (Olimpia entering with one bonus point) are printed on the page and only the semi-final groups below are staged; the page prints no table of averages; top scorer not printed; no deductions printed. Torneo Apertura, primera fase (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 9 6-3-0 13:3 21; 2. Cerro Porteño 9 5-3-1 20:8 18; 3. Olimpia 9 4-4-1 16:11 16; 4. Sol de América 9 3-4-2 12:7 13; 5. Tacuary 9 4-1-4 15:16 13; 6. Guaraní 9 3-3-3 18:20 12; 7. Sportivo Luqueño 9 3-2-4 14:12 11; 8. Sport Colombia 9 2-2-5 14:20 8; 9. 12 de Octubre 9 1-4-4 8:18 7; 10. San Lorenzo 9 1-0-8 10:25 3 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Apertura, semifinales Grupo 1 (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 2 1-1-0 2:0 6; 2. Tacuary 2 1-1-0 2:0 4; 3. Olimpia 2 0-0-2 0:4 0 [checked in code (3 points a win, draws 1); flags (kept as printed): Libertad: printed 6 points, 3W+D=4] Apertura, semifinales Grupo 2 (columns: team, played, W-D-L, GF:GA, points): 1. Guaraní 2 2-0-0 3:1 6; 2. Sol de América 2 1-0-1 4:3 3; 3. Cerro Porteño 2 0-0-2 3:6 2 [checked in code (3 points a win, draws 1); flags (kept as printed): Cerro Porteño: printed 2 points, 3W+D=0] Torneo Clausura, clasificación (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 18 9-6-3 32:20 33; 2. Olimpia 18 9-6-3 30:18 33; 3. Cerro Porteño 18 9-5-4 24:15 32; 4. Guaraní 18 7-6-5 24:17 27; 5. Sportivo Luqueño 18 7-6-5 21:20 27; 6. Sol de América 18 4-7-7 17:16 19; 7. 12 de Octubre 18 4-7-7 7:14 19; 8. San Lorenzo 18 4-6-8 18:32 18; 9. Tacuary 18 4-5-9 20:29 17; 10. Sport Colombia 18 4-4-10 22:34 16 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Puntaje acumulado (Apertura + Clausura) (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 27 15-9-3 45:23 54; 2. Cerro Porteño 27 14-8-5 44:23 50; 3. Olimpia 27 13-10-4 46:29 49; 4. Guaraní 27 10-9-8 42:37 39; 5. Sportivo Luqueño 27 10-8-9 35:32 38; 6. Sol de América 27 7-11-9 29:23 32; 7. Tacuary 27 8-6-13 35:35 30; 8. 12 de Octubre 27 5-11-11 15:32 26; 9. Sport Colombia 27 6-6-15 36:54 24; 10. San Lorenzo 27 5-6-16 28:57 21 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 355 differs from sum GA 345]"
+ },
+ {
+  "id": "press-20041205-paraguay-primera-division-2004-cerro-porteno-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-05",
+  "effective": "2004-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041205-paraguay-primera-division-2004-cerro-porteno-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2004"
+  ],
+  "notes": "R-258: Primera División 2004: champion Cerro Porteño, runner-up Libertad; top scorer not printed. Cerro Porteño's 26th title as printed, winning the Apertura and the Clausura and leading the aggregate; ten clubs, 7 February to 5 December 2004; third place Tacuary; Pre-Sudamericana play-off: Guaraní beat Tacuary 7-5 on aggregate and Cerro Porteño beat Olimpia 6-1, final Cerro Porteño 3-2 Guaraní on aggregate (1-3 away, 0-1 at home as printed); Clausura from 7 August; relegated Sol de América and Sport Colombia on the averages table; promoted 3 de Febrero (champion) and General Caballero from the División Intermedia; top scorer not printed; no deductions printed; the aggregate table lists the 'Clasificado a Copa Libertadores 2005' label without naming a club, and its Cerro Porteño row uses the longer names 'Club ...' on the page; the printed Apertura rows for Nacional (4-6-8) and Sol de América (5-4-9) with 18 and 19 points are as printed; the printed Tacuary Clausura row is 4-12-2. Apertura (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 18 12-5-1 31:13 41; 2. Libertad 18 11-5-2 44:13 38; 3. Tacuary 18 8-4-6 25:13 28; 4. Guaraní 18 8-4-6 20:25 28; 5. Olimpia 18 6-5-7 21:28 23; 6. Nacional 18 4-6-8 19:25 18; 7. Sol de América 18 5-4-9 14:24 19; 8. 12 de Octubre 18 5-3-10 18:28 18; 9. Sportivo Luqueño 18 3-8-7 19:30 17; 10. Sport Colombia 18 4-3-11 21:34 15 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 232 differs from sum GA 233] Clausura (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 18 12-2-4 30:13 38; 2. Libertad 18 9-4-5 27:22 31; 3. Nacional 18 7-6-5 29:24 27; 4. Tacuary 18 4-12-2 15:14 24; 5. Guaraní 18 5-8-5 21:29 23; 6. Sport Colombia 18 5-6-7 22:24 21; 7. Sol de América 18 5-5-8 25:27 20; 8. Sportivo Luqueño 18 4-8-6 23:29 20; 9. 12 de Octubre 18 3-9-6 19:22 18; 10. Olimpia 18 4-4-10 22:29 16 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Aggregate (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 36 24-7-5 61:26 79; 2. Libertad 36 20-9-7 71:35 69; 3. Tacuary 36 12-16-8 40:27 52; 4. Guaraní 36 13-12-11 41:54 51; 5. Nacional 36 12-11-13 48:48 47; 6. Olimpia 36 10-9-17 39:51 39; 7. Sportivo Luqueño 36 7-16-13 38:52 37; 8. 12 de Octubre 36 8-12-10 37:50 36; 9. Sol de América 36 9-9-18 43:56 36; 10. Sport Colombia 36 9-9-18 43:57 36 [checked in code (3 points a win, draws 1); flags (kept as printed): 12 de Octubre: W+D+L=30 differs from P=36; sum GF 461 differs from sum GA 456]"
+ },
+ {
+  "id": "press-20051210-paraguay-primera-division-2005-cerro-porteno-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-10",
+  "effective": "2005-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051210-paraguay-primera-division-2005-cerro-porteno-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2005"
+  ],
+  "notes": "R-258: Primera División 2005: champion Cerro Porteño, runner-up Libertad; top scorer not printed. Cerro Porteño won the Apertura and the Clausura and led the aggregate (72 points); ten clubs, 11 February to 10 December 2005; the Apertura table is empty on the page; the runner-up is not named (Libertad second in the Clausura and fourth in the aggregate, Nacional second in the aggregate); Pre-Sudamericana play-off: Nacional 3-1 over 3 de Febrero and Guaraní 2-1 over 12 de Octubre in the semi-finals, final 3 July 2005 Estadio Defensores del Chaco Guaraní 2-1 Nacional; Pre-Libertadores play-off: Libertad beat Guaraní 5-3 on aggregate (Guaraní 2-1 on 14 December, Libertad 4-1 on 18 December 2005); General Caballero relegated to the División Intermedia, 2 de Mayo and Fernando de la Mora promoted; top scorer not printed; the page text carried a trailing block of instructions about printing full tables, which is page text and was not followed; no deductions printed. Clausura, clasificación (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 18 11-3-4 34:20 36; 2. Libertad 18 9-5-4 30:23 32; 3. Olimpia 18 9-4-5 29:20 31; 4. 3 de Febrero 18 8-4-6 31:25 28; 5. Nacional 18 7-6-5 24:20 27; 6. Sportivo Luqueño 18 6-7-5 27:26 25; 7. Tacuary 18 6-6-6 26:31 24; 8. Guaraní 18 6-2-10 18:25 20; 9. 12 de Octubre 18 2-8-8 18:33 14; 10. General Caballero 18 3-1-14 15:29 10 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Puntaje acumulado (Apertura + Clausura) (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 36 21-9-6 64:35 72; 2. Nacional 36 16-9-11 49:42 57; 3. 3 de Febrero 36 15-11-10 55:42 56; 4. Libertad 36 13-12-11 51:46 51; 5. Guaraní 36 15-6-15 39:43 51; 6. Tacuary 36 10-17-9 50:50 47; 7. Olimpia 36 11-11-14 39:47 44; 8. Sportivo Luqueño 36 9-15-12 47:48 42; 9. 12 de Octubre 36 8-16-12 40:55 40; 10. General Caballero 36 5-8-23 31:57 23 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061210-paraguay-primera-division-2006-libertad-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-10",
+  "effective": "2006-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061210-paraguay-primera-division-2006-libertad-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2006"
+  ],
+  "notes": "R-258: Primera División 2006: champion Libertad, runner-up Cerro Porteño; top scorer Hernán Rodrigo López (Libertad) 26+1 (the '+1' not explained). Libertad's 11th Primera División title as printed (the lead also calls it champion number 96 in the league's history, which appears to count editions); Libertad won the Apertura, Cerro Porteño the Clausura (unbeaten), Libertad the absolute final: first leg 6 December 2006 Estadio Defensores del Chaco, Cerro Porteño 0-0 Libertad (about 7,000 spectators; referee Carlos Torres), second leg 10 December 2006 Libertad 2-1 Cerro Porteño (2-0 at half-time; 34,300 spectators; referee Carlos Amarilla); the three scorers listed are Hernán Rodrigo López 24', Sergio Aquino 28' and Alejandro Da Silva 60' without sides on the page; Apertura scorers Rodrigo López 19, Óscar Cardozo (Nacional) 15; the text says 22 rounds for the Apertura while the table shows 20 matches a club; relegated: the 'Relevo anual' table lists General Caballero, the averages table ends with Fernando de la Mora (0.600) and the text says Fernando de la Mora returned to the Segunda División (the page contradicts itself); promoted: the table lists 2 de Mayo and Fernando de la Mora, the infobox and text Sol de América and Sportivo Trinidense; Liguilla Pre-Sudamericana: 13 December 2006 2 de Mayo 1-1 Tacuary (Tacuary through on table position) and Cerro Porteño 2-0 Sportivo Luqueño, final 17 December 2006 Tacuary 3-2 Cerro Porteño (Hugo Luzardi 6', Gilberto Palacios 73', Lorenzo Silva 87' and Rubén Benítez 62', Roberto Ovelar 92' as the layout implies); the averages table (2004-06, 11 clubs) is not staged; no deductions printed. Torneo Apertura (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 20 13-3-4 42:20 42; 2. Cerro Porteño 20 12-4-4 36:22 40; 3. Tacuary 20 10-4-6 34:33 34; 4. Sportivo Luqueño 20 9-6-5 39:29 33; 5. 12 de Octubre 20 8-4-8 25:31 28; 6. Olimpia 20 8-3-9 34:30 27; 7. 2 de Mayo 20 6-7-7 29:33 25; 8. Nacional 20 6-6-8 42:36 24; 9. Guaraní 20 5-6-9 34:43 21; 10. 3 de Febrero 20 5-4-11 29:41 19; 11. Fernando de la Mora 20 3-3-14 21:47 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Torneo Clausura (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 20 16-4-0 35:10 52; 2. Libertad 20 12-5-3 35:20 41; 3. 2 de Mayo 20 9-6-5 27:21 33; 4. Tacuary 20 8-8-4 25:19 32; 5. Nacional 20 8-5-7 29:21 29; 6. Olimpia 20 5-8-7 22:22 23; 7. Sportivo Luqueño 20 5-8-7 20:30 23; 8. Guaraní 20 4-9-7 21:26 21; 9. 3 de Febrero 20 4-5-11 17:26 17; 10. 12 de Octubre 20 3-5-12 21:35 14; 11. Fernando de la Mora 20 3-3-14 14:36 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Acumulado (Apertura + Clausura) (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 40 28-8-4 71:32 92; 2. Libertad 40 25-8-7 77:40 83; 3. Tacuary 40 18-12-10 59:52 66; 4. 2 de Mayo 40 15-13-12 56:54 58; 5. Sportivo Luqueño 40 14-14-12 59:59 56; 6. Nacional 40 14-11-15 71:57 53; 7. Olimpia 40 13-11-16 56:52 50; 8. Guaraní 40 9-15-16 55:69 42; 9. 12 de Octubre 40 11-9-20 46:66 42; 10. 3 de Febrero 40 9-9-22 46:67 36; 11. Fernando de la Mora 40 6-6-28 35:83 24 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
   "id": "press-20030322-brazil-campeonato-paulista-2003-corinthians-champions",
   "kind": "authority",
   "authority": "press",
@@ -644,6 +1173,98 @@
   "notes": "R-258: Campeonato Paulista 2006: champion Santos, runner-up São Paulo; top scorer Nilmar (Corinthians) 18. Santos' 16th title as printed (ending a 21-year drought in this competition); single round-robin of 20 clubs, 11 January to 9 April 2006; no knockout stage; last round 9 April 2006 Santos 2-0 Portuguesa at Vila Belmiro (Cléber Santana 23', Leonardo own goal 28'; attendance 19,658; referee Wilson Luiz Seneme); Noroeste won the Campeão do Interior; relegated Guarani, Portuguesa, Portuguesa Santista, Mogi Mirim; best attack São Paulo 46, best defence Santos 19 conceded; no deductions printed. Tabela de classificação, Série A1 (columns: team, played, W-D-L, GF:GA, points): 1. Santos 19 14-1-4 33:19 43; 2. São Paulo 19 13-3-3 46:21 42; 3. Palmeiras 19 11-3-5 37:28 36; 4. Noroeste 19 10-4-5 34:26 34; 5. São Caetano 19 9-5-5 26:23 32; 6. Corinthians 19 9-4-6 43:24 31; 7. Rio Branco 19 9-3-7 34:28 30; 8. Juventus 19 8-3-8 31:28 27; 9. Ituano 19 7-6-6 27:23 27; 10. América 19 8-1-10 25:30 25; 11. São Bento 19 7-4-8 23:27 25; 12. Paulista 19 7-4-8 28:33 25; 13. Ponte Preta 19 6-7-6 24:24 25; 14. Bragantino 19 6-6-7 24:26 24; 15. Santo André 19 6-3-10 26:38 21; 16. Marília 19 5-5-9 25:34 20; 17. Guarani 19 4-7-8 24:31 19; 18. Portuguesa 19 5-3-11 21:30 18; 19. Portuguesa Santista 19 5-2-12 22:38 17; 20. Mogi Mirim 19 2-4-13 18:40 10 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
  },
  {
+  "id": "press-20040131-peru-campeonato-descentralizado-2003-alianza-lima-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-01-31",
+  "effective": "2004-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040131-peru-campeonato-descentralizado-2003-alianza-lima-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2003"
+  ],
+  "notes": "R-258: Campeonato Descentralizado 2003: champion Alianza Lima, runner-up Sporting Cristal; top scorer Luis Alberto Bonnet (Sporting Cristal) 20. Alianza Lima's 20th title as printed, after the Final Nacional: 31 January 2004, 19:30, Estadio Nacional, Lima, Alianza Lima 2-1 Sporting Cristal after extra time (1-1 at half-time; Silva 33' and Farfán 93' for Alianza Lima, Soto 27' for Sporting Cristal; attendance 25,188; referee Víctor Hugo Rivera); third place Coronel Bolognesi (infobox); Clausura rounds 16-17 were mostly played by under-20 sides during a players' strike and annulled with the Clausura relegation, Alianza Lima was declared Clausura winner by resolution as leader of the Clausura and the aggregate at the suspension; Apertura footnote: the Alianza Lima v Deportivo Wanka match of 2 March 2003 was not played, the FPF disqualified Wanka for not submitting its 2003 budget and gave Alianza Lima the 3 points by walkover, and Alianza Lima fielded four foreign players where three were allowed (Universitario complained, a warning only); Copa Sudamericana 2003 qualifiers: Cienciano 1-1 Sporting Cristal (6 July, Cusco) and 1-2 (9 July, Lima), Alianza Lima 0-0 Coronel Bolognesi (6 July, Lima) and 2-1 (9 July, Tacna); Libertadores 2004 preliminary: Unión Huaral 2-2 Cienciano (22 January, Huaral) and Cienciano 2-0 (25 January, Cusco); the page prints a grupo clasificatorio of three clubs and Sport Boys 'retirado' (not staged); no 2003 relegation listed; the printed Clausura row for Cienciano and Atlético Universidad has 14 played; Estudiantes de Medicina's aggregate row prints GF 10 (the Clausura GA mirrored), as printed. Torneo Apertura (columns: team, played, W-D-L, GF:GA, points): 1. Sporting Cristal 22 15-4-3 50:20 49; 2. Alianza Lima 22 14-4-4 40:20 46; 3. Coronel Bolognesi 22 9-8-5 30:22 35; 4. Cienciano 22 10-4-8 31:22 34; 5. Sport Boys 22 8-7-7 34:28 31; 6. Alianza Atlético 22 7-8-7 29:28 29; 7. Unión Huaral 22 8-5-9 28:40 29; 8. Universitario 22 7-7-8 32:35 28; 9. Melgar 22 5-7-10 20:30 22; 10. Estudiantes de Medicina 22 6-3-13 23:35 21; 11. Deportivo Wanka 22 4-7-11 22:31 19; 12. Atlético Universidad 22 4-6-12 25:43 18 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 364 differs from sum GA 354] Torneo Clausura (columns: team, played, W-D-L, GF:GA, points): 1. Alianza Lima 15 10-4-1 29:9 34; 2. Alianza Atlético 15 8-5-2 25:13 29; 3. Sporting Cristal 15 7-6-2 29:18 27; 4. Sport Boys 15 8-3-4 27:17 27; 5. Coronel Bolognesi 15 8-1-6 24:18 25; 6. Melgar 15 7-1-7 26:22 22; 7. Unión Huaral 15 6-3-6 12:17 21; 8. Cienciano 14 4-3-7 17:20 15; 9. Atlético Universidad 14 4-3-7 10:18 15; 10. Universitario 15 3-4-8 12:21 13; 11. Deportivo Wanka 15 3-4-8 11:24 13; 12. Estudiantes de Medicina 15 1-3-11 10:35 6 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Tabla acumulada (columns: team, played, W-D-L, GF:GA, points): 1. Alianza Lima 37 24-8-5 69:29 80; 2. Sporting Cristal 37 22-10-5 79:38 76; 3. Coronel Bolognesi 37 17-9-11 54:50 60; 4. Sport Boys 37 16-10-11 61:45 58; 5. Alianza Atlético 37 15-13-9 54:41 58; 6. Unión Huaral 37 14-8-15 40:57 50; 7. Cienciano 36 14-7-15 48:42 49; 8. Melgar 37 12-8-17 46:52 44; 9. Universitario 37 10-11-16 44:56 41; 10. Atlético Universidad 36 8-9-19 35:61 33; 11. Deportivo Wanka 37 7-11-19 33:55 32; 12. Estudiantes de Medicina 37 7-6-24 10:35 27 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 573 differs from sum GA 561]"
+ },
+ {
+  "id": "press-20041229-peru-campeonato-descentralizado-2004-alianza-lima-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-29",
+  "effective": "2004-12-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041229-peru-campeonato-descentralizado-2004-alianza-lima-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2004"
+  ],
+  "notes": "R-258: Campeonato Descentralizado 2004: champion Alianza Lima, runner-up Sporting Cristal; top scorer Gabriel García (Melgar) 35. Alianza Lima's 21st title as printed ('bicampeón nacional'); 14 clubs, 28 February to 29 December 2004, 365 matches, 997 goals; Final Nacional 29 December 2004, 20:00, Estadio Nacional, Lima, Alianza Lima 0-0 Sporting Cristal after extra time, Alianza Lima won 5-4 on penalties (attendance 39,328; referee Manuel Garay); third place Cienciano (infobox), first in the aggregate table with 101 points; relegated Deportivo Wanka and Grau-Estudiantes by the averages table (2003 and 2004, the first time averages decided permanence in national tournaments; Grau-Estudiantes later became Estudiantes de Medicina, lost its last four Apertura matches by walkover and was suspended by the FPF for 2005-2007); the Clausura footnotes: Deportivo Wanka had 3 points deducted for unpaid debts to players, Grau-Estudiantes withdrew and lost its last 4 matches by walkover (the page does not say whether Wanka's aggregate figure already contains the deduction); the averages table is not staged; no scorers of the final printed. Torneo Apertura (columns: team, played, W-D-L, GF:GA, points): 1. Alianza Lima 26 19-4-3 48:16 61; 2. Cienciano 26 18-3-5 53:28 57; 3. Alianza Atlético 26 15-5-6 46:29 50; 4. Sporting Cristal 26 13-6-7 50:24 45; 5. Universitario 26 11-8-7 31:25 41; 6. Unión Huaral 26 10-7-9 32:29 37; 7. Universidad César Vallejo 26 9-8-9 24:33 35; 8. Coronel Bolognesi 26 9-3-14 40:44 30; 9. Melgar 26 8-6-12 31:41 30; 10. Grau-Estudiantes 26 7-9-10 21:37 30; 11. Deportivo Wanka 26 7-7-12 28:43 28; 12. Sport Boys 26 6-7-13 28:40 25; 13. Atlético Universidad 26 5-9-12 28:42 24; 14. Universidad San Martín 26 2-4-20 21:50 10 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Torneo Clausura (columns: team, played, W-D-L, GF:GA, points): 1. Sporting Cristal 26 16-2-8 55:37 50; 2. Universidad San Martín 26 14-5-7 40:26 47; 3. Cienciano 26 11-11-4 41:26 44; 4. Universitario 26 11-10-5 34:28 43; 5. Alianza Atlético 26 12-6-8 41:34 42; 6. Alianza Lima 26 10-8-8 31:23 38; 7. Unión Huaral 26 10-8-8 35:30 38; 8. Sport Boys 26 10-7-9 38:40 37; 9. Atlético Universidad 26 8-9-9 37:38 33; 10. Melgar 26 9-5-12 47:41 32; 11. Coronel Bolognesi 26 8-6-12 45:42 30; 12. Universidad César Vallejo 26 7-7-12 24:39 28; 13. Deportivo Wanka 26 7-4-15 27:62 22; 14. Grau-Estudiantes 26 3-4-19 19:48 13 [checked in code (3 points a win, draws 1); flags (kept as printed): Deportivo Wanka: printed 22 points, 3W+D=25] Tabla acumulada (columns: team, played, W-D-L, GF:GA, points): 1. Cienciano 52 29-14-9 94:54 101; 2. Alianza Lima 52 29-12-11 79:39 99; 3. Sporting Cristal 52 29-8-15 105:61 95; 4. Alianza Atlético 52 27-11-14 87:63 92; 5. Universitario 52 22-18-12 65:53 84; 6. Unión Huaral 52 20-15-17 67:59 75; 7. Universidad César Vallejo 52 16-15-21 48:72 63; 8. Melgar 52 17-11-24 78:82 62; 9. Sport Boys 52 16-14-22 67:80 62; 10. Coronel Bolognesi 52 17-9-26 85:85 60; 11. Atlético Universidad 52 13-18-21 67:80 57; 12. Universidad San Martín 52 16-9-27 61:76 57; 13. Deportivo Wanka 52 14-11-27 55:105 50; 14. Grau-Estudiantes 52 10-13-29 40:85 43 [checked in code (3 points a win, draws 1); flags (kept as printed): Deportivo Wanka: printed 50 points, 3W+D=53; sum GF 998 differs from sum GA 994]"
+ },
+ {
+  "id": "press-20051221-peru-campeonato-descentralizado-2005-sporting-cristal-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-21",
+  "effective": "2005-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051221-peru-campeonato-descentralizado-2005-sporting-cristal-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2005"
+  ],
+  "notes": "R-258: Campeonato Descentralizado 2005: champion Sporting Cristal, runner-up Cienciano; top scorer Miguel Mostto (Cienciano) 18. Sporting Cristal's 15th title as printed, coach José del Solar; Cienciano won the Apertura (confirmed 26 July 2005 with a 1-0 win over Unión Huaral, one round before the end), Sporting Cristal the Clausura (confirmed 11 December 2005 with a 2-1 win over Coronel Bolognesi in Tacna, two rounds before the end); final 21 December 2005, 20:30, Estadio Monumental de la UNSA, Arequipa, Sporting Cristal 1-0 Cienciano (Carlos Zegarra 45'; attendance 35,000; referee Manuel Garay); 13 clubs; relegated Universidad César Vallejo and Atlético Universidad by the averages table (not staged); promoted: the text says Sport Áncash from Copa Perú 2004, the infobox lists José Gálvez (the page does not reconcile them); Deportivo Wanka listed as dropping to Copa Perú 2005; the Apertura and Clausura tables are headed Pts, PJ, G, E, P, GF, GC; no 2005 deductions printed; the aggregate table puts Universitario first and Sporting Cristal (C) second on 88 points each. Torneo Apertura (columns: team, played, W-D-L, GF:GA, points): 1. Cienciano 24 16-3-5 37:21 51; 2. Universitario 24 13-9-2 40:20 48; 3. Alianza Lima 24 9-11-4 43:25 38; 4. Sporting Cristal 24 9-9-6 34:28 36; 5. Coronel Bolognesi 24 8-11-5 25:20 35; 6. Sport Áncash 24 10-4-10 28:33 34; 7. Universidad San Martín 24 8-7-9 28:26 31; 8. Sport Boys 24 8-7-9 31:34 31; 9. Melgar 24 7-6-11 32:42 27; 10. Atlético Universidad 24 5-8-11 26:40 23; 11. Universidad César Vallejo 24 4-10-10 27:36 22; 12. Unión Huaral 24 4-9-11 24:32 21; 13. Alianza Atlético 24 3-10-11 29:47 19 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Torneo Clausura (columns: team, played, W-D-L, GF:GA, points): 1. Sporting Cristal 24 15-7-2 37:13 52; 2. Universidad San Martín 24 14-6-4 40:20 48; 3. Coronel Bolognesi 24 14-2-8 38:32 44; 4. Universitario 24 11-7-6 31:20 40; 5. Cienciano 24 9-6-9 33:30 33; 6. Sport Áncash 24 9-5-10 27:32 32; 7. Melgar 24 9-5-10 26:37 32; 8. Atlético Universidad 24 9-4-11 35:39 31; 9. Alianza Atlético 24 9-3-12 29:39 30; 10. Sport Boys 24 7-7-10 23:30 28; 11. Alianza Lima 24 7-5-12 26:23 26; 12. Universidad César Vallejo 24 5-7-12 31:39 22; 13. Unión Huaral 24 4-4-16 16:38 16 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Tabla acumulada (columns: team, played, W-D-L, GF:GA, points): 1. Universitario 48 24-16-8 71:40 88; 2. Sporting Cristal 48 24-16-8 71:41 88; 3. Cienciano 48 25-9-14 70:51 84; 4. Universidad San Martín 48 22-13-13 68:46 79; 5. Coronel Bolognesi 48 22-13-13 63:52 79; 6. Sport Áncash 48 19-9-20 55:65 66; 7. Alianza Lima 48 16-16-16 69:48 64; 8. Sport Boys 48 15-14-19 54:64 59; 9. Melgar 48 16-11-21 58:79 59; 10. Atlético Universidad 48 14-12-22 61:79 54; 11. Alianza Atlético 48 12-13-23 58:86 49; 12. Universidad César Vallejo 48 9-17-22 58:75 44; 13. Unión Huaral 48 8-13-27 40:70 37 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061227-peru-campeonato-descentralizado-2006-alianza-lima-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-27",
+  "effective": "2006-12-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061227-peru-campeonato-descentralizado-2006-alianza-lima-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2006"
+  ],
+  "notes": "R-258: Campeonato Descentralizado 2006: champion Alianza Lima, runner-up Cienciano; top scorer Miguel Mostto (Cienciano) 22. Alianza Lima's 22nd title as printed, winning the Apertura; Cienciano won the Clausura play-off 2-1 over Universitario on 20 December 2006 at the Estadio Mansiche, Trujillo (Universitario scored by a penalty of Piero Alva 77'); Final Nacional first leg 23 December 2006 Cuzco, Cienciano 1-0 Alianza Lima (Miguel Mostto 37'), second leg 27 December 2006 Lima, Alianza Lima 3-1 Cienciano (Ernesto Arakaki 22', Carlos Lugo own goal 36', Flavio Maestri 51'; Juan Carlos Mariño 49' for Cienciano), 3-2 on aggregate as the sum of the printed scores; the text names Cienciano second although the aggregate table places it third; relegated José Gálvez and Unión Huaral (José Gálvez 0-0 Sport Boys after extra time in the tie-break of 20 December 2006 at the Estadio Alejandro Villanueva, Sport Boys won 5-4 on penalties); Copa Libertadores 2007 places Alianza Lima, Sporting Cristal and Cienciano, Copa Sudamericana 2007 Coronel Bolognesi and Universitario; Clausura round 7: Unión Huaral did not turn up v Universidad San Martín (suspended by the FPF over a debt to the referees' association), San Martín awarded the 2-0 walkover; the page lists the top scorer only as Miguel Mostto 22; the page prints the tables as Pts, PJ, G, E, P, GF, GC. Torneo Apertura (columns: team, played, W-D-L, GF:GA, points): 1. Alianza Lima 22 13-7-2 33:13 46; 2. Sporting Cristal 22 13-6-3 37:17 45; 3. Coronel Bolognesi 22 9-7-6 32:24 34; 4. Cienciano 22 9-6-7 26:17 33; 5. Universidad San Martín 22 9-6-7 30:30 33; 6. Universitario 22 8-7-7 30:22 31; 7. Alianza Atlético 22 8-5-9 26:35 29; 8. Sport Áncash 22 6-7-9 24:31 25; 9. Unión Huaral 22 6-6-10 20:30 24; 10. José Gálvez 22 6-4-12 20:30 22; 11. Melgar 22 5-7-10 20:32 22; 12. Sport Boys 22 3-6-13 17:34 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Torneo Clausura (columns: team, played, W-D-L, GF:GA, points): 1. Universitario 22 12-5-5 34:24 41; 2. Cienciano 22 13-2-7 40:31 41; 3. Coronel Bolognesi 22 12-3-7 32:20 39; 4. Alianza Lima 22 11-5-6 27:17 38; 5. Universidad San Martín 22 10-4-8 24:21 34; 6. Sporting Cristal 22 9-4-9 24:15 31; 7. Melgar 22 8-7-7 23:22 31; 8. Sport Boys 22 9-4-9 26:28 31; 9. José Gálvez 22 6-6-10 24:29 24; 10. Sport Áncash 22 6-5-11 26:39 23; 11. Alianza Atlético 22 5-6-11 29:40 21; 12. Unión Huaral 22 4-3-15 15:38 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Tabla acumulada (columns: team, played, W-D-L, GF:GA, points): 1. Alianza Lima 44 24-12-8 60:30 84; 2. Sporting Cristal 44 22-10-12 61:32 76; 3. Cienciano 44 22-8-14 66:48 74; 4. Coronel Bolognesi 44 21-10-13 64:44 73; 5. Universitario 44 20-12-12 64:46 72; 6. Universidad San Martín 44 19-10-15 54:51 67; 7. Melgar 44 13-14-17 43:54 53; 8. Alianza Atlético 44 13-11-20 55:75 50; 9. Sport Áncash 44 12-12-20 50:70 48; 10. Sport Boys 44 12-10-22 43:62 46; 11. José Gálvez 44 12-10-22 44:59 46; 12. Unión Huaral 44 10-9-25 35:68 39 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
   "id": "press-20031231-uruguay-uruguayan-primera-division-2003-penarol-champions",
   "kind": "authority",
   "authority": "press",
@@ -734,5 +1355,97 @@
    "https://en.wikipedia.org/wiki/2005%E2%80%9306_Uruguayan_Primera_Divisi%C3%B3n"
   ],
   "notes": "R-258: Uruguayan Primera División 2005-06: champion Nacional, runner-up Rocha; top scorer José Pedro Cardozo (Rocha) 17. Nacional's 41st title as printed (after defending the previous title), over Rocha in the play-offs (Rocha won the Apertura, Nacional the Clausura); semi-final first leg 22 June 2006 Estadio Doctor Sobrero, Rocha: Rocha 1-4 Nacional (Caro 54'; Vázquez 22' and 45', Suárez 51', Garcés 88'; referee Prudente), second leg 25 June 2006 Estadio Parque Central, Montevideo: Nacional 2-0 Rocha (Suárez 62', Vázquez 77'; referee Silvera); the page gives no scores or dates for the two finals and does not explain the bracket numbers '1 0' (Rocha) and '4 2' (Nacional); relegated Deportivo Colonia and Cerro, promoted Progreso (lead text); Nacional footnote '3 points deducted?' printed with a question mark and unresolved; Clausura footnotes: Cerro had 6 points deducted after the murder incident with Peñarol, Peñarol had 12 deducted after various incidents including the murder of a Cerro fan on 11 March (as printed); the relegation table (2005 and 2005-06) rows 13-17 printed with inconsistent P values and not staged; the printed Apertura row for Nacional is flagged. Apertura 2005 (columns: team, played, W-D-L, GF:GA, points): 1. Rocha 17 10-3-4 37:25 33; 2. Nacional 17 9-7-1 32:16 31; 3. Danubio 17 8-3-6 36:25 27; 4. Rampla Juniors 17 8-2-7 35:25 26; 5. Deportivo Colonia 17 6-8-3 23:19 26; 6. Cerrito 17 6-7-4 20:18 25; 7. Peñarol 17 6-7-4 22:26 25; 8. River Plate 17 6-6-5 24:22 24; 9. Rentistas 17 7-3-7 21:22 24; 10. Liverpool 17 5-7-5 19:18 22; 11. Defensor Sporting 17 5-7-5 21:21 22; 12. Cerro 17 5-7-5 23:25 22; 13. Plaza Colonia 17 5-6-6 15:23 21; 14. Montevideo Wanderers 17 4-8-5 27:32 20; 15. Miramar Misiones 17 3-9-5 18:18 18; 16. Tacuarembó 17 4-5-8 13:21 17; 17. Fénix 17 3-4-10 22:31 13; 18. Paysandú 17 1-5-11 18:39 8 [checked in code (3 points a win, draws 1); flags (kept as printed): Nacional: printed 31 points, 3W+D=34] Relegation table (2005 and Apertura) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 34 21-12-1 71:32 72; 2. Defensor Sporting 34 17-12-5 54:34 63; 3. Peñarol 34 16-12-6 50:45 60; 4. Rocha 34 16-10-8 64:46 58; 5. Danubio 34 16-7-11 59:41 55; 6. Rentistas 34 13-9-12 51:47 48; 7. Liverpool 34 12-11-11 45:43 47; 8. River Plate 34 12-10-12 58:54 46; 9. Cerrito 34 11-13-10 41:37 46; 10. Montevideo Wanderers 34 10-13-11 57:65 43; 11. Miramar Misiones 34 10-11-13 51:47 41; 12. Rampla Juniors 34 11-7-16 54:56 40; 13. Deportivo Colonia 34 9-12-13 38:50 39; 14. Tacuarembó 34 9-11-14 30:39 38; 15. Cerro 34 8-11-15 43:55 35; 16. Plaza Colonia 34 8-11-15 23:50 35; 17. Fénix 34 8-8-18 41:57 32; 18. Paysandú 34 4-10-20 41:73 22 [checked in code (3 points a win, draws 1); flags (kept as printed): Nacional: printed 72 points, 3W+D=75] Clausura 2006 (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 16 12-2-2 31:12 38; 2. Defensor Sporting 16 10-5-1 34:15 35; 3. Danubio 16 9-3-4 31:24 30; 4. Central Español 16 8-3-5 19:16 27; 5. Liverpool 16 7-4-5 27:27 25; 6. Rentistas 16 7-3-6 28:22 24; 7. Cerrito 16 5-8-3 17:16 23; 8. Rampla Juniors 16 6-5-5 24:29 23; 9. River Plate 16 6-2-8 19:20 20; 10. Bella Vista 16 5-4-7 18:19 19; 11. Tacuarembó 16 4-6-6 12:19 18; 12. Montevideo Wanderers 16 4-4-8 18:19 16; 13. Cerro 16 6-3-7 23:16 15; 14. Miramar Misiones 16 3-5-8 17:30 14; 15. Rocha 16 3-3-10 18:29 12; 16. Deportivo Colonia 16 3-2-11 12:30 11; 17. Peñarol 16 5-4-7 20:25 7 [checked in code (3 points a win, draws 1); flags (kept as printed): Cerro: printed 15 points, 3W+D=21; Peñarol: printed 7 points, 3W+D=19]"
+ },
+ {
+  "id": "press-20030601-venezuela-primera-division-2002-03-caracas-fc-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-06-01",
+  "effective": "2003-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20030601-venezuela-primera-division-2002-03-caracas-fc-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2002-03"
+  ],
+  "notes": "R-258: Primera División 2002-03: champion Caracas FC, runner-up UA Maracaibo; top scorer Juan García (Monagas and Mineros de Guayana) 19. Caracas FC's 6th title as printed; final first leg 28 May 2003 UA Maracaibo 1-1 Caracas FC (M. Milozzi for UA Maracaibo, S. Rivas for Caracas FC), second leg 1 June 2003 Caracas FC 3-0 UA Maracaibo (D. Guerra 2, S. Rivas); venues and aggregate not printed; Nacional Táchira relegated (it withdrew in mid-season for financial reasons; its Clausura row is all zeros and its aggregate row, 18 played and 21 points, equals its Apertura row, which the page does not explain); Mineros de Guayana marked 'Promoción' in the aggregate table, outcome not printed; the Clausura table lists Estudiantes FC with 18 played and 22 points, the same as its Apertura row, while the other clubs have 16 (as printed); the legend prints JG for both won and lost; other scorers: Cristian Cásseres 18 (Deportivo Italchacao), Matías Milozzi 12, Daniel Noriega 12, Guillermo Beraza 11; no deductions printed. Apertura 2002 (columns: team, played, W-D-L, GF:GA, points): 1. Caracas FC 18 10-5-3 33:18 35; 2. Deportivo Italchacao 18 8-7-3 29:18 31; 3. Carabobo FC 18 8-6-4 22:18 30; 4. Monagas SC 18 8-2-8 26:24 26; 5. Deportivo Táchira FC 18 6-6-6 24:25 24; 6. UA Maracaibo 18 5-8-5 21:24 23; 7. Estudiantes FC 18 5-7-6 19:24 22; 8. Nacional Táchira 18 6-3-9 16:23 21; 9. Mineros de Guayana 18 4-6-8 19:23 18; 10. Deportivo Trujillanos 18 4-2-12 23:35 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Clausura 2003 (columns: team, played, W-D-L, GF:GA, points): 1. UA Maracaibo 16 8-7-1 21:9 31; 2. Deportivo Italchacao 16 8-6-2 32:20 30; 3. Deportivo Trujillanos 16 6-7-3 17:15 25; 4. Caracas FC 16 5-7-4 18:13 22; 5. Estudiantes FC 18 5-7-6 19:24 22; 6. Deportivo Táchira FC 16 4-7-5 13:16 19; 7. Monagas SC 16 5-4-7 17:22 19; 8. Mineros de Guayana 16 3-4-9 16:24 13; 9. Carabobo FC 16 1-6-9 9:25 9; 10. Nacional Táchira 0 0-0-0 0:0 0 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 162 differs from sum GA 168] Acumulada (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Italchacao 34 16-13-5 61:38 61; 2. Caracas FC 34 15-12-7 51:31 57; 3. UA Maracaibo 34 13-15-6 42:33 54; 4. Monagas SC 34 13-6-15 43:46 45; 5. Estudiantes FC 34 11-11-12 42:46 44; 6. Deportivo Táchira FC 34 10-13-11 37:41 43; 7. Deportivo Trujillanos 34 10-9-15 40:50 39; 8. Carabobo FC 34 9-12-13 31:43 39; 9. Mineros de Guayana 34 7-10-17 35:47 31; 10. Nacional Táchira 18 6-3-9 16:23 21 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20041231-venezuela-primera-division-2003-04-caracas-fc-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-31",
+  "effective": "2004-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041231-venezuela-primera-division-2003-04-caracas-fc-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2003-04"
+  ],
+  "notes": "R-258: Primera División 2003-04: champion Caracas FC, runner-up Deportivo Táchira; top scorer Juan García (Mineros de Guayana) 18. Caracas FC won the Apertura and the Clausura and was named absolute champion, its 7th title as printed; Deportivo Táchira second in both tournaments (infobox 'Segundo'); no final printed; season started 3 August 2003 with 10 clubs, end date not printed; relegated Atlético El Vigía; Estudiantes de Mérida stayed up by winning a relegation play-off over Deportivo Anzoátegui (scores not printed); the page's table 'Clasificación a Torneos Continentales: Tabla Anual 2003' (Apertura plus Clausura 2003, awarding a third Libertadores place, labelled 2004 in places and 2005 elsewhere) is not staged here; the top-scorers' rank column is partly garbled (Rafael Castellín 14, Daniel Delfino 14, Alexander Rondón 13 team not printed, Jesús Márquez 12); the page prints the legend with JG twice; no deductions printed. Torneo Apertura 2003 (columns: team, played, W-D-L, GF:GA, points): 1. Caracas FC 18 10-6-2 34:15 36; 2. Deportivo Táchira FC 18 10-6-2 25:15 36; 3. Mineros de Guayana 18 11-3-4 23:14 36; 4. UA Maracaibo 18 6-5-7 16:12 23; 5. Deportivo Italchacao 18 6-5-7 22:23 23; 6. Trujillanos FC 18 5-5-8 14:18 20; 7. Atlético El Vigía FC 18 4-7-7 18:28 19; 8. Carabobo FC 18 4-6-8 21:26 18; 9. Monagas SC 18 4-6-8 17:27 18; 10. Estudiantes de Mérida 18 4-3-11 14:26 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Torneo Clausura 2004 (columns: team, played, W-D-L, GF:GA, points): 1. Caracas FC 18 13-3-2 36:10 42; 2. Deportivo Táchira FC 18 10-4-4 35:24 34; 3. Carabobo FC 18 10-2-6 25:19 32; 4. Mineros de Guayana 18 6-6-6 23:21 24; 5. Monagas SC 18 5-8-5 16:14 23; 6. Estudiantes de Mérida 18 6-5-7 28:32 23; 7. Deportivo Italchacao 18 5-5-8 19:27 20; 8. Trujillanos FC 18 2-12-4 11:15 18; 9. UA Maracaibo 18 3-8-7 17:24 17; 10. Atlético El Vigía FC 18 1-5-12 13:37 8 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Acumulada (columns: team, played, W-D-L, GF:GA, points): 1. Caracas FC 36 23-9-4 70:25 78; 2. Deportivo Táchira FC 36 20-10-6 61:40 70; 3. Mineros de Guayana 36 17-9-10 46:35 60; 4. Carabobo FC 36 14-8-14 46:45 50; 5. Deportivo Italchacao 36 11-10-15 41:50 43; 6. Monagas SC 36 9-14-13 33:41 41; 7. UA Maracaibo 36 9-13-14 33:36 40; 8. Trujillanos FC 36 7-17-12 25:33 38; 9. Estudiantes de Mérida 36 10-8-18 42:58 38; 10. Atlético El Vigía FC 36 5-12-19 31:65 27 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20051231-venezuela-primera-division-2004-05-ua-maracaibo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-31",
+  "effective": "2005-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051231-venezuela-primera-division-2004-05-ua-maracaibo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2004-05"
+  ],
+  "notes": "R-258: Primera División 2004-05: champion UA Maracaibo, runner-up Caracas FC; top scorer Daniel Delfino (Carabobo FC) 19. UA Maracaibo won the Apertura 2004 and the Clausura 2005 and was crowned absolute champion, its first title; no final was played; the infobox lists Caracas FC 'Segundo' (the page prints no runner-up for each tournament); relegated Deportivo Italchacao; Deportivo Italmaracaibo stayed up after a tied repechaje against Deportivo Maracaibo (scores and tie-break method not printed; the aggregate table marks it 'Promoción'); other scorers Juan García 16, Rafael Castellín 14, Guillermo Beraza 13, Habynson Escobar 13; the last column of the aggregate table has no header; no deductions printed; the season end date is not printed. Torneo Apertura 2004 (columns: team, played, W-D-L, GF:GA, points): 1. UA Maracaibo 18 9-7-2 27:12 34; 2. Caracas FC 18 9-5-4 23:19 32; 3. Mineros de Guayana 18 8-6-4 28:18 30; 4. Deportivo Táchira FC 18 9-3-6 23:19 30; 5. Trujillanos FC 18 8-5-5 21:16 29; 6. Carabobo FC 18 4-9-5 23:25 21; 7. Monagas SC 18 5-4-9 21:27 19; 8. Estudiantes FC 18 4-5-9 24:31 17; 9. Deportivo Italmaracaibo 18 4-5-9 18:30 17; 10. Deportivo Italchacao 18 3-5-10 22:33 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Torneo Clausura 2005 (columns: team, played, W-D-L, GF:GA, points): 1. UA Maracaibo 18 12-3-3 30:12 39; 2. Caracas FC 18 9-6-3 28:14 33; 3. Deportivo Táchira FC 18 9-5-4 25:20 32; 4. Estudiantes FC 18 6-7-5 18:19 25; 5. Monagas SC 18 6-5-7 26:36 23; 6. Mineros de Guayana 18 5-6-7 22:23 21; 7. Carabobo FC 18 4-9-5 21:22 21; 8. Deportivo Italmaracaibo 18 4-5-9 19:26 17; 9. Trujillanos FC 18 4-5-9 21:29 17; 10. Deportivo Italchacao 18 2-7-9 20:29 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Acumulada (columns: team, played, W-D-L, GF:GA, points): 1. UA Maracaibo 36 21-10-5 57:24 73; 2. Caracas FC 36 18-11-7 51:33 65; 3. Deportivo Táchira FC 36 18-8-10 48:39 62; 4. Mineros de Guayana 36 13-12-11 50:41 51; 5. Trujillanos FC 36 12-10-14 42:45 46; 6. Carabobo FC 36 8-18-10 44:47 42; 7. Estudiantes FC 36 10-12-14 42:50 42; 8. Monagas SC 36 11-9-16 47:63 42; 9. Deportivo Italmaracaibo 36 8-10-18 37:56 34; 10. Deportivo Italchacao 36 5-12-19 42:62 27 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20060521-venezuela-primera-division-2005-06-caracas-fc-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-05-21",
+  "effective": "2006-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060521-venezuela-primera-division-2005-06-caracas-fc-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2005-06"
+  ],
+  "notes": "R-258: Primera División 2005-06: champion Caracas FC, runner-up UA Maracaibo; top scorer Juan García (Deportivo Táchira) 21. Caracas FC's 8th title as printed; final first leg 17 May 2006 Estadio Pachencho Romero, Maracaibo, UA Maracaibo 1-1 Caracas FC (Cásseres 35', Rey 41'; 1-1 at half-time), second leg 21 May 2006 Estadio Brígido Iriarte, Caracas, Caracas FC 3-0 UA Maracaibo (Carpintero 73' and 77', Guerra 87'; 0-0 at half-time); the page does not name the scoring teams (the aggregate is not printed); runner-up UA Maracaibo (infobox 'Segundo'); relegated Deportivo Italmaracaibo and Estudiantes de Mérida (Italmaracaibo withdrew from professional football after its board decided not to play in the second division); several printed rows do not follow the points rule (for example the Clausura rows of Mineros de Guayana, Monagas SC, UA Maracaibo and Deportivo Italmaracaibo) and the legend prints JG twice, kept as printed; no deductions printed. Torneo Apertura 2005 (columns: team, played, W-D-L, GF:GA, points): 1. UA Maracaibo 18 12-5-1 28:11 41; 2. Deportivo Táchira FC 18 9-4-5 32:23 31; 3. Mineros de Guayana 18 7-6-5 24:19 27; 4. Carabobo FC 18 7-6-5 28:24 25; 5. Aragua FC 18 7-4-7 16:27 25; 6. Caracas FC 18 7-3-8 28:25 24; 7. Deportivo Italmaracaibo 18 6-6-6 23:22 24; 8. Trujillanos FC 18 4-6-8 14:24 18; 9. Estudiantes de Mérida 18 3-6-9 21:30 15; 10. Monagas SC 18 3-6-9 19:28 15 [checked in code (3 points a win, draws 1); flags (kept as printed): Carabobo FC: printed 25 points, 3W+D=27] Torneo Clausura 2006 (columns: team, played, W-D-L, GF:GA, points): 1. Caracas FC 18 10-6-2 19:14 36; 2. Deportivo Táchira FC 18 8-7-3 25:21 31; 3. Carabobo FC 18 7-6-5 26:22 25; 4. Mineros de Guayana 18 7-6-5 21:22 27; 5. Monagas SC 18 5-10-3 21:15 27; 6. Aragua FC 18 7-4-7 21:21 25; 7. UA Maracaibo 18 3-11-4 21:20 20; 8. Deportivo Italmaracaibo 18 1-7-10 18:32 19; 9. Estudiantes de Mérida 18 5-3-10 27:33 18; 10. Trujillanos FC 18 3-8-7 18:27 17 [checked in code (3 points a win, draws 1); flags (kept as printed): Carabobo FC: printed 25 points, 3W+D=27; Monagas SC: printed 27 points, 3W+D=25; Deportivo Italmaracaibo: printed 19 points, 3W+D=10; sum GF 217 differs from sum GA 227] Acumulada (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Táchira FC 36 17-11-8 57:44 62; 2. UA Maracaibo 36 15-16-5 49:31 61; 3. Caracas FC 36 17-9-10 57:39 60; 4. Carabobo FC 36 14-12-10 54:46 54; 5. Mineros de Guayana 36 14-12-10 45:41 54; 6. Aragua FC 36 13-8-15 37:48 47; 7. Monagas SC 36 8-16-12 40:43 40; 8. Trujillanos FC 36 7-14-15 32:51 35; 9. Deportivo Italmaracaibo 36 7-13-16 41:54 34; 10. Estudiantes de Mérida 36 8-9-19 48:63 33 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
  }
 ]
