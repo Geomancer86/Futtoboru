@@ -24,3 +24,13 @@ Albany Capitals, Al Khaleej Club (UAE; two UAE clubs of that name on the pages r
 ## Next
 1. The remaining ~80 clubs (Portuguese pt for Beira-Mar, Farense; Scandinavian and Costa Rican clubs; Saudi and Moroccan clubs).
 2. Re-read the squads pages for the men R-220/R-230 left without a printed club.
+
+## Fold (R-233, 2026-12-02)
+- `incoming/R-233/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 49 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 45 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1990/squads.json`: 44 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1994/squads.json`: 43 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 49 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 49 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

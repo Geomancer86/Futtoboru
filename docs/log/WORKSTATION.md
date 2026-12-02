@@ -555,3 +555,4 @@
 - 2026-12-02 · MERGE · R-230 @ 833eb34f, folded · 1994 World Cup; every World Cup 1930-94 staged; validate 0 errors. CLAIM R-233 club gap fill (1990/1994 squad clubs).
 - 2026-12-02 · MERGE · R-231 @ b232635a, folded (2 corrections); Petrescu duplicate merged · England 1994-98; validate 0 errors. CLAIM R-234 Scotland/Wales/Ireland 1994-98.
 - 2026-12-02 · MERGE · R-232 @ b06005f3 (partial), folded; sporting-cristal-lima merged into sporting-cristal · South America 1995-98; validate 0 errors. CLAIM R-235 follow-up.
+- 2026-12-02 · MERGE · R-233 @ 6f1e1b4d (partial), folded · 49 World Cup squad clubs + 174 squad links; validate 0 errors. CLAIM R-236 continental Europe 1994-98.
