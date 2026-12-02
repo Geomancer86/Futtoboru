@@ -3345,5 +3345,656 @@
       "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
     ],
     "notes": "R-210: Taca de Portugal final, 29 May 1982: Sporting CP 4-0 Braga (venue not listed). Dates, scores and venues from the list of finals on the Taca de Portugal page (no line-ups, attendances or scorers read). Read through the fetch tool page summary, so scores and details are unverified."
+  },
+  {
+    "id": "press-1974-1002-cup-winners-cup-1974-75-r1-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-10-02",
+    "effective": "1974-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-1002-cup-winners-cup-1974-75-r1-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1974-75, first round: 11 ties. Format \"club v club: first leg; second leg; aggregate; note\". Eintracht Frankfurt v Monaco: 3-0; 2-2; 5-2; Dynamo Kyiv v CSKA Sofia: 1-0 (18 Sep 1974); 1-0 (2 Oct 1974); 2-0; Gwardia Warszawa v Bologna: 2-1 (18 Sep); 1-2 (2 Oct); 3-3; Gwardia won 5-3 on penalties; Slavia Praha v Carl Zeiss Jena: 1-0; 0-1; 1-1; Jena won 3-2 on penalties; Benfica v Vanlose: 4-0 (18 Sep); 4-1 (2 Oct); 8-1; Malmo FF v Sion: 1-0; 0-1; 1-1; Malmo won 5-4 on penalties; Sliema Wanderers v Reipas Lahti: 2-0; 1-4; 3-4; Fram v Real Madrid: 0-2; 0-6; 0-8; Waregem v Austria Wien: 2-1; 1-4; 3-5; Avenir Beggen v Enosis Neon Paralimni: walkover, Enosis withdrew because of the political situation in Cyprus; PAOK v Red Star Belgrade: 1-0 (18 Sep); 0-2 after extra time (2 Oct); 1-2. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1974-1106-cup-winners-cup-1974-75-r2-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-11-06",
+    "effective": "1974-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-1106-cup-winners-cup-1974-75-r2-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1974-75, second round: 6 ties. Format \"club v club: first leg; second leg; aggregate; note\". Eintracht Frankfurt v Dynamo Kyiv: 2-3 (23 Oct 1974); 1-2 (5 Nov 1974); 3-5; Gwardia Warszawa v PSV Eindhoven: 1-5; 0-3; 1-8; Carl Zeiss Jena v Benfica: 1-1 (23 Oct); 0-0 (6 Nov); 1-1; Benfica won on away goals; Malmo FF v Reipas Lahti: 3-1; 0-0; 3-1; Real Madrid v Austria Wien: 3-0; 2-2; 5-2; Avenir Beggen v Red Star Belgrade: 1-6 (22 Oct); 1-5 (6 Nov); 2-11. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1975-0319-cup-winners-cup-1974-75-qf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-03-19",
+    "effective": "1975-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0319-cup-winners-cup-1974-75-qf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1974-75, quarter-finals: 4 ties. Format \"club v club: first leg; second leg; aggregate; note\". Bursaspor v Dynamo Kyiv: 0-1 (5 Mar 1975); 0-2 (19 Mar 1975); 0-3; PSV Eindhoven v Benfica: 0-0 (4 Mar); 2-1 (19 Mar); 2-1; Malmo FF v Ferencvaros: 1-3; 1-1; 2-4; Real Madrid v Red Star Belgrade: 2-0 (5 Mar); 0-2 after extra time (19 Mar); 2-2; Red Star won 6-5 on penalties. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1975-0423-cup-winners-cup-1974-75-sf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-04-23",
+    "effective": "1975-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0423-cup-winners-cup-1974-75-sf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1974-75, semi-finals: 2 ties. Format \"club v club: first leg; second leg; aggregate; note\". Dynamo Kyiv v PSV Eindhoven: 3-0 (9 Apr 1975); 1-2 (23 Apr 1975); 4-2; Ferencvaros v Red Star Belgrade: 2-1 (9 Apr); 2-2 (23 Apr); 4-3. The final (Dynamo Kyiv v Ferencvaros) is staged by an earlier lane. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1975-1001-cup-winners-cup-1975-76-r1-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-10-01",
+    "effective": "1975-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1001-cup-winners-cup-1975-76-r1-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975%E2%80%9376_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1975-76, first round: 11 ties. Format \"club v club: first leg; second leg; aggregate; note\". Spartak Trnava v Boavista: 0-0 (17 Sep 1975); 0-3 (1 Oct 1975); 0-3; Besiktas v Fiorentina: 0-3; 0-3; 0-6; Panathinaikos v Sachsenring Zwickau: 0-0; 0-2; 0-2; Rapid Bucuresti v Anderlecht: 1-0 (17 Sep); 0-2 (1 Oct); 1-2; Borac Banja Luka v Rumelange: 9-0 (17 Sep); 5-1 (2 Oct); 14-1; Skeid v Stal Rzeszow: 1-4; 0-4; 1-8; Sturm Graz v Slavia Sofia: 3-1; 0-1; 3-2; Haladas v Valletta: 7-0; 1-1; 8-1; Basel v Atletico Madrid: 1-2 (17 Sep); 1-1 (1 Oct); 2-3; Vejle v Den Haag: 0-2; 0-2; 0-4; Ararat Yerevan v Anorthosis Famagusta: 9-0 (17 Sep); 1-1 (1 Oct); 10-1. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1975-1105-cup-winners-cup-1975-76-r2-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-11-05",
+    "effective": "1975-11-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1105-cup-winners-cup-1975-76-r2-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975%E2%80%9376_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1975-76, second round: 5 ties. Format \"club v club: first leg; second leg; aggregate; note\". Fiorentina v Sachsenring Zwickau: 1-0 (22 Oct 1975); 0-1 (5 Nov 1975); 1-1; Zwickau won 5-4 on penalties; Anderlecht v Borac Banja Luka: 3-0 (22 Oct); 0-1 (5 Nov); 3-1; Sturm Graz v Haladas: 2-0 (22 Oct); 1-1 (5 Nov); 3-1; Atletico Madrid v Eintracht Frankfurt: 1-2 (22 Oct); 0-1 (5 Nov); 1-3; Den Haag v Lens: 3-2 (22 Oct); 3-1 (5 Nov); 6-3. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1976-0302-cup-winners-cup-1975-76-qf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-02",
+    "effective": "1976-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0302-cup-winners-cup-1975-76-qf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975%E2%80%9376_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1975-76, quarter-finals (only the tie without a British club; dated by its first leg): 1 ties. Format \"club v club: first leg; second leg; aggregate; note\". Sturm Graz v Eintracht Frankfurt: 0-2 (2 Mar 1976); 0-1; 0-3. The semi-finals were not in the text read. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1976-0929-cup-winners-cup-1976-77-r1-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-09-29",
+    "effective": "1976-09-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0929-cup-winners-cup-1976-77-r1-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1976-77, first round: 11 ties. Format \"club v club: first leg; second leg; aggregate; note\". CSU Galati v Boavista: 2-3 (15 Sep 1976); 2-0 (29 Sep 1976); 2-5 (as printed); Levski Spartak v Reipas Lahti: 12-2; 7-1; 19-3; Rapid Wien v Atletico Madrid: 1-2; 1-1; 2-3; Lierse v Hajduk Split: 1-0; 0-3; 1-3; MTK/VM Budapest v Sparta Praha: 3-1; 1-1; 4-2; Hamburger SV v Keflavik: 3-0; 1-1; 4-1; Floriana v Slask Wroclaw: 1-4; 0-2; 1-6; Iraklis v APOEL: 0-0 (15 Sep); 0-2 (29 Sep); 0-2; Bodo/Glimt v Napoli: 0-2 (15 Sep); 0-1 (29 Sep); 0-3; Anderlecht v Roda JC: 2-1; 3-2; 5-3; AIK v Galatasaray: 1-2; 1-1; 2-3. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1976-1104-cup-winners-cup-1976-77-r2-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-11-04",
+    "effective": "1976-11-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1104-cup-winners-cup-1976-77-r2-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1976-77, second round: 5 ties. Format \"club v club: first leg; second leg; aggregate; note\". Boavista v Levski Spartak: 3-1 (20 Oct 1976); 0-2 (second-leg date printed as 3 November 1975, an error on the page); 3-3; Levski won on away goals; Atletico Madrid v Hajduk Split: 1-0 (20 Oct); 2-1 (4 Nov); 3-1; Dinamo Tbilisi v MTK/VM Budapest: 1-4 (20 Oct); 0-1 (3 Nov); 1-5; APOEL v Napoli: 1-1 (20 Oct); 0-2 (4 Nov); 1-3; Anderlecht v Galatasaray: 5-1; 5-1; 10-2. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1977-0316-cup-winners-cup-1976-77-qf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-03-16",
+    "effective": "1977-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0316-cup-winners-cup-1976-77-qf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1976-77, quarter-finals: 3 ties. Format \"club v club: first leg; second leg; aggregate; note\". Levski Spartak v Atletico Madrid: 2-1; 0-2; 2-3; MTK/VM Budapest v Hamburger SV: 1-1; 1-4; 2-5; Slask Wroclaw v Napoli: 0-0 (2 Mar 1977); 0-2 (16 Mar 1977); 0-2. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1977-0420-cup-winners-cup-1976-77-sf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-04-20",
+    "effective": "1977-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0420-cup-winners-cup-1976-77-sf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1976-77, semi-finals: 2 ties. Format \"club v club: first leg; second leg; aggregate; note\". Atletico Madrid v Hamburger SV: 3-1; 0-3; 3-4; Napoli v Anderlecht: 1-0 (6 Apr 1977); 0-2 (20 Apr 1977); 1-2. The final (Anderlecht 0-2 Hamburg, 11 May 1977) is staged by an earlier lane. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1977-0928-cup-winners-cup-1977-78-r1-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-09-28",
+    "effective": "1977-09-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0928-cup-winners-cup-1977-78-r1-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1977-78, first round: 11 ties. Format \"club v club: first leg; second leg; aggregate; note\". Progres Niedercorn v VB (club abbreviation as printed): 0-1 (14 Sep 1977); 0-9 (28 Sep 1977); 0-10; PAOK v Zaglebie Sosnowiec: 2-0 (14 Sep); 2-0; 4-0; Brann v IA Akranes: 1-0 (14 Sep); 4-0 (28 Sep); 5-0; Koln v Porto: 2-2 (14 Sep); 0-1 (28 Sep); 2-3; Hamburg v Lahden Reipas: 8-1 (14 Sep); 5-2; 13-3; Lokomotiv Sofia v Anderlecht: 1-6 (13 Sep); 0-2; 1-8; Real Betis v Milan: 2-0 (14 Sep); 1-2 (28 Sep); 3-2; Valletta v Dynamo Moscow: 0-2; 0-5; 0-7; Olympiakos Nicosia v Universitatea Craiova: 1-6 (15 Sep); 0-2 (28 Sep); 1-8; Lokomotiva Kosice v Oster: 0-0; 2-2; 2-2; Kosice advanced on away goals; Besiktas v Diosgyori VTK: 2-0 (14 Sep); 0-5; 2-5. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1977-1102-cup-winners-cup-1977-78-r2-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-11-02",
+    "effective": "1977-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1102-cup-winners-cup-1977-78-r2-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1977-78, second round: 7 ties. Format \"club v club: first leg; second leg; aggregate; note\". VB v PAOK: 3-0; 1-2; 4-2; Twente v Brann: 2-0 (19 Oct 1977); 2-1 (2 Nov 1977); 4-1; Hamburg v Anderlecht: 1-2; 1-1; 2-3; Lokomotive Leipzig v Real Betis: 1-1; 1-2; 2-3; Dynamo Moscow v Universitatea Craiova: 2-0 (19 Oct); 0-2 after extra time (2 Nov); 2-2; Dynamo won 3-0 on penalties; Austria Wien v Lokomotiva Kosice: 0-0; 1-1; 1-1; Austria advanced on away goals; Diosgyori VTK v Hajduk Split: 2-1; 1-2 after extra time; 3-3; Hajduk won 4-3 on penalties. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1978-0315-cup-winners-cup-1977-78-qf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-15",
+    "effective": "1978-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0315-cup-winners-cup-1977-78-qf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1977-78, quarter-finals: 4 ties. Format \"club v club: first leg; second leg; aggregate; note\". VB v Twente: 0-3; 0-4; 0-7; Porto v Anderlecht: 1-0 (1 Mar 1978); 0-3 (15 Mar 1978); 1-3; Real Betis v Dynamo Moscow: 0-0; 0-3; 0-3; second leg played in Tbilisi for climate reasons; Austria Wien v Hajduk Split: 1-1; 1-1 after extra time; 2-2; Austria won 3-0 on penalties. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1978-0401-cup-winners-cup-1977-78-sf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-04-01",
+    "effective": "1978-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0401-cup-winners-cup-1977-78-sf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1977-78, semi-finals (dates not printed): 2 ties. Format \"club v club: first leg; second leg; aggregate; note\". Twente v Anderlecht: 0-1; 0-2; 0-3; Dynamo Moscow v Austria Wien: 2-1; 1-2 after extra time; Austria won on penalties (the page aggregate reads 4-5, as printed). The final (Anderlecht 4-0 Austria Wien, 3 May 1978, Parc des Princes) is staged by an earlier lane. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1978-0927-cup-winners-cup-1978-79-r1-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-09-27",
+    "effective": "1978-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0927-cup-winners-cup-1978-79-r1-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1978-79, first round (only the part of the page that was read): 10 ties. Format \"club v club: first leg; second leg; aggregate; note\". Zaglebie Sosnowiec v Wacker Innsbruck: 2-3 (13 Sep 1978); 1-1 (27 Sep 1978); 3-4; Barcelona v Shakhtar Donetsk: 3-0 (13 Sep); 1-1 (27 Sep); 4-1; Floriana v Internazionale: 1-3 (13 Sep); 0-5 (27 Sep); 1-8; Bodo/Glimt v Union Luxembourg: 4-1 (27 Aug); 0-1 (12 Sep); 4-2; Universitatea Craiova v Fortuna Dusseldorf: 3-4 (13 Sep); 1-1 (27 Sep); 4-5; PAOK v Servette: 2-0 (13 Sep); 0-4 (27 Sep); 2-4; BK Frem v Nancy: 2-0 (13 Sep); 0-4 (27 Sep); 2-4; Valur v Magdeburg: 1-1 (13 Sep); 0-4 (27 Sep); 1-5; Ferencvaros v Kalmar FF: 2-0 (13 Sep); 2-2 (27 Sep); 4-2; Sporting CP v Banik Ostrava: 0-1 (13 Sep); 0-1 (27 Sep); 0-2. Anderlecht had a bye. The page was cut off after the second round, so quarter-finals and semi-finals were not read. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1978-1101-cup-winners-cup-1978-79-r2-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-11-01",
+    "effective": "1978-11-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1101-cup-winners-cup-1978-79-r2-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1978-79, second round (dates not printed; scores in the order printed): 5 ties. Format \"club v club: first leg; second leg; aggregate; note\". Barcelona v Anderlecht: a 3-3 aggregate decided by Barcelona 4-1 on penalties after extra time (the summary of the leg scores was unclear); Internazionale v Bodo/Glimt: 5-0; 2-1; 7-1; Rijeka v Beveren: 0-0; 0-2; 0-2; Servette v Nancy: 2-1; 2-2; 4-3; Magdeburg v Ferencvaros: 1-0; 1-2; 2-2; Magdeburg advanced on away goals. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1979-0908-cup-winners-cup-1979-80-prelim-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-09-08",
+    "effective": "1979-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0908-cup-winners-cup-1979-80-prelim-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1979-80, preliminary round: 1 ties. Format \"club v club: first leg; second leg; aggregate; note\". B 1903 v APOEL: 6-0 (15 Aug 1979); 1-0 (8 Sep 1979); 7-0. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1979-1003-cup-winners-cup-1979-80-r1-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-10-03",
+    "effective": "1979-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1003-cup-winners-cup-1979-80-r1-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1979-80, first round: 11 ties. Format \"club v club: first leg; second leg; aggregate; note\". Dynamo Moscow v Vllaznia Shkoder: walkover, no scores printed; Sliema Wanderers v Boavista: 2-1 (12 Sep 1979); 0-8 (5 Oct 1979); 2-9; Young Boys v Steaua Bucuresti: 2-2 (19 Sep); 0-6 (3 Oct); 2-8; Reipas Lahti v Aris Bonnevoie: 0-1 (19 Sep); 0-1 (3 Oct); 0-2; IA v Barcelona: 0-1; 0-5; 0-6; B 1903 v Valencia: 2-2; 0-4; 2-6; Panionios v Twente: 4-0; 1-3; 5-3; Wacker Innsbruck v Lokomotiva Kosice: 1-2; 0-1; 1-3; Beerschot v Rijeka: 0-0; 1-2; 1-2; Arka Gdynia v Beroe Stara Zagora: 3-2; 0-2; 3-4; Juventus v Gyori ETO: 2-0 (19 Sep); 1-2 (3 Oct); 3-2. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1979-1107-cup-winners-cup-1979-80-r2-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-11-07",
+    "effective": "1979-11-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1107-cup-winners-cup-1979-80-r2-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1979-80, second round: 6 ties. Format \"club v club: first leg; second leg; aggregate; note\". Dynamo Moscow v Boavista: 0-0 (24 Oct 1979); 1-1 (7 Nov 1979); 1-1; Dynamo advanced on away goals; Nantes v Steaua Bucuresti: 3-2; 2-1; 5-3; Aris Bonnevoie v Barcelona: 1-4 (24 Oct); 1-7 (7 Nov); 2-11; Panionios v IFK Goteborg: 1-0; 0-2; 1-2; Lokomotiva Kosice v Rijeka: 2-0; 0-3; 2-3; Beroe Stara Zagora v Juventus: 1-0 (24 Oct); 0-3 after extra time (7 Nov); 1-3. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1980-0319-cup-winners-cup-1979-80-qf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-03-19",
+    "effective": "1980-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0319-cup-winners-cup-1979-80-qf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1979-80, quarter-finals: 3 ties. Format \"club v club: first leg; second leg; aggregate; note\". Dynamo Moscow v Nantes: 0-2; 3-2; 3-4; Barcelona v Valencia: 0-1; 3-4; 3-5; Rijeka v Juventus: 0-0 (5 Mar 1980); 0-2 (19 Mar 1980); 0-2. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1980-0401-cup-winners-cup-1979-80-sf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-04-01",
+    "effective": "1980-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0401-cup-winners-cup-1979-80-sf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1979-80, semi-finals (the page prints only one non-British semi-final; dates not printed): 1 ties. Format \"club v club: first leg; second leg; aggregate; note\". Nantes v Valencia: 2-1; 0-4; 2-5. The final (Arsenal v Valencia) involves an English club and is skipped. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1980-0903-cup-winners-cup-1980-81-prelim-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-09-03",
+    "effective": "1980-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0903-cup-winners-cup-1980-81-prelim-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1980-81, preliminary round: 1 ties. Format \"club v club: first leg; second leg; aggregate; note\". Altay v Benfica: 0-0 (20 Aug 1980); 0-4 (3 Sep 1980); 0-4. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1980-1001-cup-winners-cup-1980-81-r1-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-10-01",
+    "effective": "1980-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1001-cup-winners-cup-1980-81-r1-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1980-81, first round: 12 ties. Format \"club v club: first leg; second leg; aggregate; note\". Kastoria v Dinamo Tbilisi: 0-0 (17 Sep 1980); 0-2 (1 Oct 1980); 0-2; Spora Luxembourg v Sparta Praha: 0-6; 0-6; 0-12; Slavia Sofia v Legia Warszawa: 3-1; 0-1; 3-2; Hvidovre v Fram: 1-0 (17 Sep); 2-0 (28 Sep); 3-0; Ilves v Feyenoord: 1-3; 2-4; 3-7; Roma v Carl Zeiss Jena: 3-0 (17 Sep); 0-4 (1 Oct); 3-4; Sion v Haugar: 1-1 (17 Sep); 0-2 (28 Sep); 1-3; Valencia v Monaco: 2-0; 3-3; 5-3; Omonia v Waterschei Thor: 1-3; 0-4 (1 Oct); 1-7; Fortuna Dusseldorf v Austria Salzburg: 5-0; 3-0; 8-0; Malmo v Partizani Tirana: 1-0; 0-0; 1-0; Dinamo Zagreb v Benfica: 0-0 (17 Sep); 0-2 (1 Oct); 0-2. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1980-1105-cup-winners-cup-1980-81-r2-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-11-05",
+    "effective": "1980-11-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1105-cup-winners-cup-1980-81-r2-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1980-81, second round: 5 ties. Format \"club v club: first leg; second leg; aggregate; note\". Sparta Praha v Slavia Sofia: 2-0 (22 Oct 1980); 0-3 (5 Nov 1980); 2-3; Hvidovre v Feyenoord: 1-2 (22 Oct); 0-1 (5 Nov); 1-3; Carl Zeiss Jena v Valencia: 3-1 (22 Oct); 0-1 (5 Nov); 3-2; Waterschei Thor v Fortuna Dusseldorf: 0-0 (22 Oct); 0-1 (5 Nov); 0-1; Malmo v Benfica: 1-0 (22 Oct); 0-2 (5 Nov); 1-2. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1981-0304-cup-winners-cup-1980-81-qf-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-03-04",
+    "effective": "1981-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0304-cup-winners-cup-1980-81-qf-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1980-81, quarter-finals (dated by the first legs; the page text was cut off during the quarter-finals): 2 ties. Format \"club v club: first leg; second leg; aggregate; note\". Slavia Sofia v Feyenoord: 3-2 (4 Mar 1981); 0-4; 3-6; Fortuna Dusseldorf v Benfica: 2-2 (4 Mar 1981); 0-1; 2-3. The final (Dinamo Tbilisi v Carl Zeiss Jena, Dusseldorf, 13 May 1981) is staged by an earlier lane. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1981-0826-cup-winners-cup-1981-82-prelim-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-08-26",
+    "effective": "1981-08-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0826-cup-winners-cup-1981-82-prelim-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1981-82, preliminary round: 1 ties. Format \"club v club: first leg; second leg; aggregate; note\". Politehnica Timisoara v Lokomotive Leipzig: 2-0 (19 Aug 1981); 0-5 (26 Aug 1981); 2-5. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1981-0930-cup-winners-cup-1981-82-r1-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-09-30",
+    "effective": "1981-09-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0930-cup-winners-cup-1981-82-r1-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1981-82, first round: 11 ties. Format \"club v club: first leg; second leg; aggregate; note\". SKA Rostov v Ankaragucu: 3-0 (16 Sep 1981); 2-0 (30 Sep 1981); 5-0; Eintracht Frankfurt v PAOK: 2-0 (16 Sep); 0-2 after extra time (30 Sep); 2-2; Frankfurt won 5-4 on penalties; Jeunesse Esch v Velez Mostar: 1-1 (15 Sep); 1-6 (30 Sep); 2-7; Barcelona v Botev Plovdiv: 4-1 (16 Sep); 0-1 (30 Sep); 4-2; Valerenga v Legia Warszawa: 2-2 (16 Sep); 1-4 (30 Sep); 3-6; Lausanne v Kalmar: 2-1 (16 Sep); 2-3 (30 Sep); 4-4; Lausanne advanced on away goals; KTP v Bastia: 0-0 (16 Sep); 0-5 (30 Sep); 0-5; Dinamo Tbilisi v GAK: 2-0 (16 Sep); 2-2 (30 Sep); 4-2; Enosis Neon Paralimni v Vasas: 1-0 (16 Sep); 0-8 (30 Sep); 1-8; Floriana v Standard Liege: 1-3 (23 Sep); 0-9 (1 Oct); 1-12; Vejle v Porto: 2-1 (16 Sep); 0-3 (30 Sep); 2-4. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1981-1021-cup-winners-cup-1981-82-r2-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-10-21",
+    "effective": "1981-10-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1021-cup-winners-cup-1981-82-r2-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_European_Cup_Winners'_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): Cup Winners' Cup 1981-82, second round (dated by the first legs; second-leg dates not printed): 7 ties. Format \"club v club: first leg; second leg; aggregate; note\". SKA Rostov v Eintracht Frankfurt: 1-0 (21 Oct 1981); 0-2; 1-2; Lokomotive Leipzig v Velez Mostar: 1-1 (21 Oct); 1-1 after extra time; 2-2; Leipzig won 3-0 on penalties; Dukla Praha v Barcelona: 1-0; 0-4; 1-4; Legia Warszawa v Lausanne: 2-1; 1-1; 3-2; Bastia v Dinamo Tbilisi: 1-1; 1-3; 2-4; Vasas v Standard Liege: 0-2; 1-2; 1-4; Porto v Roma: 2-0; 0-0; 2-0. The page text was cut off after the second round; quarter-finals and semi-finals were not read. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1974-1002-uefa-cup-1974-75-r1-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-10-02",
+    "effective": "1974-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-1002-uefa-cup-1974-75-r1-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_UEFA_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): UEFA Cup 1974-75, first round: 24 ties. Format \"club v club: first leg; second leg; aggregate; note\". Lyon v Red Boys Differdange: 7-0 (17 Sep 1974); 4-1; 11-1; Start v Djurgarden: 1-2 (18 Sep); 0-5 (2 Oct); 1-7; Boluspor v Dinamo Bucuresti: 0-1; 0-3; 0-4; Spartak Moscow v Velez Mostar: 3-1; 0-2; 3-3; Velez advanced on away goals; Besiktas v Steagul Rosu Brasov: 2-0; 0-3; 2-3; Wacker Innsbruck v Borussia Monchengladbach: 2-1; 0-3; 2-4; Sturm Graz v Royal Antwerp: 2-1; 0-1; 2-2; Antwerp advanced on away goals; Randers v Dynamo Dresden: 1-1; 0-0; 1-1; Dresden advanced on away goals; Rapid Wien v Aris: 3-1; 0-1; 3-2; Real Sociedad v Banik Ostrava: 0-1; 0-4; 0-5; Lokomotiv Plovdiv v Raba ETO Gyor: 3-1; 1-3 after extra time; 4-4; Gyor won 5-4 on penalties; Oster v Dynamo Moscow: 3-2; 1-2; 4-4; Dynamo advanced on away goals; Nantes v Legia Warszawa: 2-2; 1-0; 3-2; Napoli v Videoton: 2-0; 1-1; 3-1; Vorwarts Frankfurt v Juventus: 2-1; 0-3; 2-4; Grasshoppers v Panathinaikos: 2-0; 1-2; 3-2; Torino v Fortuna Dusseldorf: 1-1; 1-3; 2-4; Koln v KPV: 5-1; 4-1; 9-2; Amsterdam v Hibernians: 5-0; 7-0; 12-0; KB v Atletico Madrid: 3-2; 0-4; 3-6; Vitoria de Setubal v Zaragoza: 1-1; 0-4; 1-5; Gornik Zabrze v Partizan: 2-2 (18 Sep); 0-3 (1 Oct); 2-5; Etar v Inter Milan: 0-0 (18 Sep); 0-3 (2 Oct); 0-3; Dukla Praha v Pezoporikos Larnaca: walkover, Pezoporikos withdrew after the Cyprus withdrawals. The two reads of the page disagree on a few legs (second-leg scores such as Etar v Inter Milan are printed once only); the cleaner first read is staged. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
+  },
+  {
+    "id": "press-1974-1106-uefa-cup-1974-75-r2-ties",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-11-06",
+    "effective": "1974-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": []
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-1106-uefa-cup-1974-75-r2-ties",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_UEFA_Cup"
+    ],
+    "notes": "R-210 (en.wikipedia): UEFA Cup 1974-75, second round (partly read: only the part of the page that was in view): 13 ties. Format \"club v club: first leg; second leg; aggregate; note\". Nantes v Banik Ostrava: 1-0 (23 Oct 1974); 0-2 after extra time (6 Nov 1974); 1-2; Dinamo Bucuresti v Koln: 1-1 (23 Oct); 2-3 (5 Nov); 3-4; Raba ETO Gyor v Fortuna Dusseldorf: 2-0 (23 Oct); 0-3 (5 Nov); 2-3; Rapid Wien v Velez Mostar: 1-1 (23 Oct); 0-1 (6 Nov); 1-2; Dynamo Dresden v Dynamo Moscow: 1-0 (23 Oct); 0-1 after extra time (6 Nov); 1-1; Dresden won 4-3 on penalties; Grasshoppers v Zaragoza: 2-1 (23 Oct); 0-5 (6 Nov); 2-6; Borussia Monchengladbach v Lyon: 1-0 (22 Oct); 5-2 (5 Nov); 6-2; Hamburg v Steagul Rosu Brasov: 8-0 (23 Oct); 2-1 (6 Nov); 10-1; Djurgarden v Dukla Praha: 0-2 (23 Oct); 1-3; 1-5; Inter Milan v Amsterdam: 1-2 (23 Oct); 0-0; 1-2; Napoli v Porto: 1-0 (23 Oct); 1-0; 2-0; Twente v RWD Molenbeek: 2-1 (23 Oct); 1-0; 3-1; Ajax v Royal Antwerp: 1-0 (23 Oct); 1-2; 2-2 (away goals marked on the page). Third round, quarter-finals and semi-finals were not read. Ties with an English, Scottish, Welsh or Irish club are left out on purpose. Read through the page summary of the fetch tool, so scores are unverified; a missing date means the page printed none."
   }
 ]
