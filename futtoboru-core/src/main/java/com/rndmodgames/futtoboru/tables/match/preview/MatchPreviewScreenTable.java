@@ -830,16 +830,23 @@ public class MatchPreviewScreenTable extends VisTable {
 
     /**
      * PT-C01-3: a card with the committee's view ("The committee thinks Preston the stronger side") and, per side,
-     * its strength in words (the figure too with "Show figures" on) and its place in the league.
+     * its strength in words and stars and its place in the league. STARS-02 (D46): from our club's view of each
+     * eleven ({@link MatchPreviewData#sideView}: ours known, theirs through our judges), never the true strength; the
+     * figure of our own side only with "Show figures" on.
      */
     private void buildStrength(Club home, TeamSheet homeSheet, Club away, TeamSheet awaySheet) {
-        TeamStrength hs = TeamStrength.of(homeSheet, TeamSheets.squadById(home));
-        TeamStrength as = TeamStrength.of(awaySheet, TeamSheets.squadById(away));
-        MatchPreviewData.Favourite fav = MatchPreviewData.favourite(hs, as);
+        SaveGame save = game.getSession().getGame();
+        Club mine = save.getCurrentClub();
+        ClubJudges judges = mine != null && (home != mine || away != mine)
+                ? ClubJudges.of(save, mine, Futtoboru.randomOf(game)) : null;
+        Perception.Range hv = sideView(home, homeSheet, mine, judges);
+        Perception.Range av = sideView(away, awaySheet, mine, judges);
+        MatchPreviewData.Favourite fav = MatchPreviewData.favourite(hv, av);
         String view = switch (fav) {
             case HOME -> LanguageModLoader.format("preview_committee_thinks_stronger", home.getName());
             case AWAY -> LanguageModLoader.format("preview_committee_thinks_stronger", away.getName());
             case EVEN -> LanguageModLoader.getValue("preview_committee_thinks_even");
+            case UNKNOWN -> LanguageModLoader.getValue("preview_committee_thinks_unknown");
         };
         VisTable card = new VisTable(true);
         card.setBackground(CompetitionUi.card());
@@ -847,20 +854,27 @@ public class MatchPreviewScreenTable extends VisTable {
         VisLabel heading = new VisLabel(view);
         heading.setColor(UiTheme.color("text.heading"));
         card.add(heading).colspan(3).center().row();
-        strengthRow(card, home, hs);
-        strengthRow(card, away, as);
+        strengthRow(card, home, hv, home == mine ? TeamStrength.of(homeSheet, TeamSheets.squadById(home)) : null);
+        strengthRow(card, away, av, away == mine ? TeamStrength.of(awaySheet, TeamSheets.squadById(away)) : null);
         this.row();
         this.add(card).center().padTop(UiTheme.space("sm"));
     }
 
-    private void strengthRow(VisTable card, Club club, TeamStrength strength) {
-        String word = LanguageModLoader.getValue(MatchPreviewData.strengthKey(strength.overall()));
-        if (GameOptions.showFigures()) {
-            word = LanguageModLoader.format("preview_strength_figure", word, GameFormat.decimal(strength.overall(), 1));
-        }
+    /** STARS-02: our club's view of a side: ours known (exact), another through our judges (null: none of ours) */
+    private Perception.Range sideView(Club club, TeamSheet sheet, Club mine, ClubJudges judges) {
+        boolean own = club == mine;
+        return MatchPreviewData.sideView(MatchPreviewData.eleven(sheet, club), own,
+                p -> judges != null ? judges.quality(p) : Perception.UNSEEN);
+    }
+
+    /** @param own our own side's true strength for the figure with "Show figures" on; null for another club's */
+    private void strengthRow(VisTable card, Club club, Perception.Range view, TeamStrength own) {
+        String word = LanguageModLoader.getValue(MatchPreviewData.sideKey(view));
+        String figure = own != null ? GameFormat.decimal(own.overall(), 1) : null;
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game.getSession().getGame(), club);
         card.add(new VisLabel(club.getName())).left().padRight(UiTheme.space("md"));
-        card.add(new VisLabel(word)).left().padRight(UiTheme.space("md"));
+        card.add(PerceptionCard.verdict(word, MatchPreviewData.sideStars(view), figure, false)).left()
+                .padRight(UiTheme.space("md"));
         VisLabel where = CompetitionUi.dim(place == null ? LanguageModLoader.getValue("preview_place_none")
                 : LanguageModLoader.format("preview_place", GameFormat.integer(place.position()),
                         GameFormat.integer(place.clubs()), place.league()));

@@ -14,7 +14,24 @@ public final class JobBoardData {
     /** The wage words, low to high (bundle keys). */
     public static final String[] WAGE_KEYS = { "jobs_wage_modest", "jobs_wage_fair", "jobs_wage_handsome" };
 
+    /**
+     * STARS-02 (D46): the cuts of an application's fit to the post (its match 0-100, the committee's reading of his
+     * standing against what it wants; an offer is possible from 70): five words, the stars on the same cuts
+     * (placeholder, D30).
+     */
+    public static final double[] FIT_CUTS = { 40, 55, 70, 90 };
+
     private JobBoardData() {
+    }
+
+    /** @return the bundle key of an application's fit ({@code jobs_fit_1} far short .. {@code _5} just the man) */
+    public static String fitKey(int matchPercent) {
+        return "jobs_fit_" + com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.band(matchPercent, FIT_CUTS);
+    }
+
+    /** @return an application's fit as exact stars: the committee tells him plainly where he stands */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating fitStars(int matchPercent) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(matchPercent, FIT_CUTS);
     }
 
     /** The columns that sort. */

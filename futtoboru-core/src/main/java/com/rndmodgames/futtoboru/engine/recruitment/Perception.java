@@ -201,6 +201,16 @@ public final class Perception {
 
     public static final Range UNSEEN = new Range(MIN, MAX, (MIN + MAX) / 2f, false);
 
+    /**
+     * STARS-02 (D46): a seen range made by a view of several men or a judgement by hearsay ({@code lo <= hi}; the
+     * estimate clamped into it).
+     */
+    public static Range seen(float lo, float hi, float centre) {
+        float l = Math.min(lo, hi);
+        float h = Math.max(lo, hi);
+        return new Range(l, h, Math.max(l, Math.min(h, centre)), true);
+    }
+
     /** @return the truth as a range of no width (an own player) */
     public static Range exact(float truth) {
         return new Range(truth, truth, truth, true);

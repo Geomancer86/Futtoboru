@@ -26,6 +26,8 @@ import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm;
 import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -92,12 +94,18 @@ public class TrainingScreenTable extends VisTable {
 
         // the trainer and the men
         Person trainer = StaffRoles.trainerOf(current, club);
-        String trainerText = trainer != null
-                ? LanguageModLoader.format("training_trainer_line", (trainer.getName() + " " + trainer.getLastname())
-                        .trim(), text(Training.trainerKey(Training.trainerSkill(current, club, TrainingRules.PHYSICAL))))
-                : text("training_trainer_none");
-        row(body, text("training_trainer"), trainerText);
-        row(body, text("training_squad_condition"), text(Training.conditionKey(Training.meanCondition(club))));
+        int skill = Training.trainerSkill(current, club, TrainingRules.PHYSICAL);
+        if (trainer != null) {
+            // STARS-02 (D46): his words and the committee's stars
+            row(body, text("training_trainer"), LanguageModLoader.format("training_trainer_line",
+                    (trainer.getName() + " " + trainer.getLastname()).trim(), text(Training.trainerKey(skill))),
+                    trainerStars(skill));
+        } else {
+            row(body, text("training_trainer"), text("training_trainer_none"));
+        }
+        double condition = Training.meanCondition(club);
+        row(body, text("training_squad_condition"), text(Training.conditionKey(condition)),
+                PerceptionStars.onScale(condition, Training.CONDITION_STAR_CUTS));
         trainerPost(body, current, club);
 
         plan(body, club, training, rules, year);
@@ -294,6 +302,8 @@ public class TrainingScreenTable extends VisTable {
             VisLabel label = new VisLabel(words);
             label.setWrap(true);
             line.add(label).left().width(UiTheme.size("text.wrap"));
+            // STARS-02 (D46): his skill as stars, as unsure as a letter is
+            line.add(PerceptionCard.stars(applicantStars(TrainerHiring.skillOf(man)))).left();
             VisTextButton engage = new VisTextButton(text("training_trainer_engage"));
             engage.setDisabled(search.getEngaged() != null || search.getVoted().contains(id));
             engage.addListener(new ChangeListener() {
@@ -453,6 +463,28 @@ public class TrainingScreenTable extends VisTable {
         body.add(Cards.dim(label)).left().minWidth(UiTheme.size("col.wide"));
         body.add(new VisLabel(value)).colspan(3).left().expandX();
         body.row();
+    }
+
+    /** STARS-02 (D46): a row whose value is a judgement: its words, then its stars */
+    private static void row(VisTable body, String label, String value, PerceptionStars.Rating stars) {
+        body.add(Cards.dim(label)).left().minWidth(UiTheme.size("col.wide"));
+        body.add(PerceptionCard.verdict(value, stars, null, false)).colspan(3).left().expandX();
+        body.row();
+    }
+
+    /** STARS-02: the trainer's skill as the committee knows it (they see him at work every week): exact stars */
+    public static PerceptionStars.Rating trainerStars(int skill) {
+        return skill < 0 ? PerceptionStars.NONE
+                : PerceptionStars.onScale(skill, Training.TRAINER_STAR_CUTS);
+    }
+
+    /**
+     * STARS-02: an applicant's skill as the secretary reads it from his letter and his name in the game: a range
+     * {@link Training#HEARSAY_POINTS} either side of the truth, so the stars show the doubt (no new draw).
+     */
+    public static PerceptionStars.Rating applicantStars(int skill) {
+        return PerceptionStars.onScale(com.rndmodgames.futtoboru.engine.recruitment.Perception.seen(
+                skill - Training.HEARSAY_POINTS, skill + Training.HEARSAY_POINTS, skill), Training.TRAINER_STAR_CUTS);
     }
 
     private static void wrap(VisTable body, String value) {

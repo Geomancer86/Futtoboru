@@ -773,6 +773,16 @@ public final class Training {
 
     // -------------------------------------------------------------------------------------------------- words
 
+    /** STARS-02 (D46): the cuts of the squad condition's stars, its five words' thresholds ({@link #conditionKey}) */
+    public static final double[] CONDITION_STAR_CUTS = { 40, 58, 72, 85 };
+    /**
+     * STARS-02 (D46): the cuts of a trainer's stars: a raw hand one or two (two from 6), ordinary three, capable four,
+     * first-rate five ({@link #trainerKey}'s thresholds; the 6 is a placeholder, D30)
+     */
+    public static final double[] TRAINER_STAR_CUTS = { 6, 9, 14, 18 };
+    /** STARS-02: how many points either side an applicant's letter leaves his skill in doubt (placeholder, D30) */
+    public static final int HEARSAY_POINTS = 3;
+
     /** @return the bundle key of a condition in period words */
     public static String conditionKey(double c) {
         return c >= 85 ? "training_condition_5" : c >= 72 ? "training_condition_4" : c >= 58 ? "training_condition_3"

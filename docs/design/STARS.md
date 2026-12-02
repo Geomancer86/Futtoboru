@@ -16,13 +16,13 @@ scales: four cuts between five words; the middle of a word's band is its whole s
 | Match result | player ratings | "Name (6.8)" | everyone (exact) | **done**: name, word, stars |
 | Personal details | reputation; committee confidence | "57 / 100"; "Satisfied (57)" | the football world; the committee (exact) | **done**: new words `pd_reputation_1..5` |
 | Opposition card, candidates, retained list, trainer's note | men | word + stars | observer's range | done before (PT1-04, MD-01b, RET-02c) |
-| Match preview | side strength | word, no stars (true overall, other side too) | committee | later: stars from the eleven's views |
-| Squad list / team sheet | condition, spirits | word, no stars | trainer | later |
-| Squad list, player detail | fan love | tier number 0-5 | the crowd | later: tier word + stars |
-| Player detail | last ratings sparkline | bar heights | everyone | later (a graph, not a figure) |
-| Shortlist | club view summary | words, no stars | club consensus | later: `PerceptionCard.areas` |
-| Training | trainer, trainer applicants | word, no stars | committee / secretary | later |
-| Committee screen | confidence chip | word, no stars | the committee | later |
-| My applications | match to the post | "73%" | the club's committee | later: word + stars |
-| Job board, club browser | clubs (standing, strength) | none shown | the secretary, by hearsay | later |
+| Match preview | side strength | word from the true overall (a leak), no stars | ours exact; theirs our judges (`ClubJudges.quality` per man, unseen men widen it) | **done** (STARS-02): `MatchPreviewData.sideView`, five words + stars; the committee's "stronger side" compares the views too ("too little seen" when unseen) |
+| Squad list / team sheet, player detail | condition, spirits | word, no stars | trainer (own men, exact) | **done** (STARS-02): word + stars (`ConditionWords.STAR_CUTS`, `SpiritsWords.STAR_CUTS`) |
+| Squad list, player detail | fan love | tier number 0-5 | the crowd (exact) | **done** (STARS-02): one star a tier, tier word on hover (list) or beside (detail); unknown = no stars |
+| Player detail | last ratings sparkline | bar heights | everyone | **done** (STARS-02): each bar's word + stars on hover, a caption "Good on average (Holding steady)" |
+| Shortlist | club view summary | words, no stars | club consensus | **done** (STARS-02): `PerceptionCard.areas`, the summary on hover; ranges with the toggle |
+| Training | trainer, trainer applicants, squad condition | word, no stars | committee (trainer, exact) / secretary (applicant by letter, +-3 points, placeholder) | **done** (STARS-02) |
+| Committee screen | confidence chip | word, no stars | the committee (exact) | **done** (STARS-02): chip + stars |
+| My applications | match to the post | "73%" | the club's committee (exact) | **done** (STARS-02): fit words `jobs_fit_1..5` + stars; the % only with "Show figures" |
+| Job board, club browser | clubs (standing, strength) | none shown | the secretary, by hearsay | later: needs a club standing model (no club reputation field yet), more than a small change |
 | Grounds, referees and umpires, the press | ground, officials, press view | not in the UI yet | to set per feature | later (new features use the form from the start) |
