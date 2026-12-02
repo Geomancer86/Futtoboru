@@ -4243,5 +4243,78 @@
       "https://en.wikipedia.org/wiki/Pogo%C5%84_Lw%C3%B3w"
     ],
     "notes": "R-124: Capacity 'about 10,000' as printed without a year; opening year not read."
+  },
+  {
+    "id": "estadio-monumental-river-plate",
+    "name": "Estadio Monumental (River Plate)",
+    "opened": 1938,
+    "description": "River Plate's stadium at Av. Figueroa Alcorta 7597, Belgrano, Buenos Aires (coordinates -34.5453, -58.4497 from the es page), inaugurated in May 1938 and planned for 120,000.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+    ],
+    "notes": "R-129: Inauguration 25 May 1938 (lead) or 26 May (infobox and match record: River Plate 3-1 Peñarol); about 65,000 attended on 25 May and 68,000 on 26 May. Architects José Aslan and Héctor Ezcurra (1934 competition), cost ARS 4,000,000 (citation needed on the page); it opened horseshoe-shaped because the loan did not cover all the stands. Original capacity not printed (today 85,018; 30,000 after the 1958 stand)."
+  },
+  {
+    "id": "estadio-pacaembu",
+    "name": "Estadio do Pacaembu",
+    "opened": 1940,
+    "capacity": 70000,
+    "description": "Municipal stadium of São Paulo in the Pacaembu neighbourhood (coordinates 23°32'55\"S 46°39'54\"W, decimal -23.54861, -46.665), opened 27 April 1940 with Palestra Itália 6-2 Coritiba.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Estádio_do_Pacaembu"
+    ],
+    "notes": "R-129: Capacity 70,000 at opening per the lead of the pt page (today 25,500 for matches). Architects Escritório Técnico Ramos de Azevedo - Severo e Villares. Palestra Itália won its first official title there on 8 December 1940."
+  },
+  {
+    "id": "estadio-la-bombonera",
+    "name": "La Bombonera (Boca Juniors)",
+    "opened": 1940,
+    "description": "Boca Juniors' stadium at Brandsen 805, La Boca, Buenos Aires (coordinates -34.63565, -58.36465 from the es page), opened 25 May 1940.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+    ],
+    "notes": "R-129: Opened with a friendly won 2-0 against San Lorenzo on 25 May 1940; first official match 2 June 1940, 2-0 against Newell's Old Boys; architect Viktor Sulčič. Original capacity not printed (57,000 after 1996). Boca had used a wooden-plank ground at Brandsen y Del Crucero from 1924 to 1938."
+  },
+  {
+    "id": "estadio-brandsen-y-del-crucero",
+    "name": "Estadio de Brandsen y Del Crucero (Boca Juniors)",
+    "opened": 1924,
+    "capacity": 25000,
+    "description": "Boca Juniors' wooden-plank ground at Brandsen y Del Crucero, La Boca, Buenos Aires, used from 1924 to 1938; staged Brazil 6-4 Chile on 3 January 1937 (Copa América).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1937"
+    ],
+    "notes": "R-129: Capacity 25,000 from the 1937 tournament page; the opening year 1924 and the use until 1938 from the Boca stadium page (which gives no capacity)."
+  },
+  {
+    "id": "estadio-italiano-santiago",
+    "name": "Estadio Italiano (Audax Italiano)",
+    "opened": 1928,
+    "capacity": 10000,
+    "description": "Audax Italiano's stadium in Santiago, inaugurated 29 June 1928 for 10,000 spectators.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Audax_Italiano"
+    ],
+    "notes": "R-129: Opening date and capacity from the Audax Italiano page; from its professional debut in 1933 the club also played at Santa Laura and the Campos de Sports de Ñuñoa, and from 1938 at the Estadio Nacional. Street address and coordinates not read."
+  },
+  {
+    "id": "estadio-telmo-carbajo",
+    "name": "Estadio Telmo Carbajo (Atlético Chalaco)",
+    "opened": 1927,
+    "description": "Callao ground long used by Atlético Chalaco, inaugurated 12 December 1927 (infobox of the club page).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Chalaco"
+    ],
+    "notes": "R-129: Opening date from the infobox as relayed in the lane's read of the Chalaco page; capacity and coordinates not read."
+  },
+  {
+    "id": "estadio-adriano-irala",
+    "name": "Estadio Dr. Adriano Irala (Cerro Porteño)",
+    "description": "Cerro Porteño's headquarters in Asunción, named Estadio Dr. Adriano Irala after the death of the club president on 18 August 1933.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Cerro_Porteño"
+    ],
+    "notes": "R-129: Name from the Cerro Porteño page; the page does not say when the ground opened; capacity and coordinates not read."
   }
 ]

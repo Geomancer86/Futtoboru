@@ -34,3 +34,17 @@ Tables for Paraguay 1936-39 (only final order 1936, champion only 1937-39), Peru
 1. Brazil 1937-40 deepening: the 1937 Campeonato Brasileiro (FBF), Leônidas and Domingos da Guia at Flamengo, line-ups from Wikipedia Paulista final pages, births of the placeholder Brazilians via pt Wikipedia.
 2. Uruguay/Paraguay/Peru 1936-40 clubs: Sud América, Liverpool, Racing, Nacional (Asunción), Sol de América, Guaraní, Alianza Lima/Universitario/Sport Boys histories, with RSSSF tables.
 3. South America 1941-45: Copa América 1941 (Chile), 1942 (Uruguay), 1945-46, River's "La Máquina" and the 1940s champions.
+
+## Fold (R-129, 2026-12-02)
+- `incoming/R-129/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 72 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 153 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1937/squads.json`: 36 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939/squads.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

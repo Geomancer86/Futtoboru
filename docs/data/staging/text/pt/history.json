@@ -214,6 +214,26 @@
         "https://pt.wikipedia.org/wiki/São_Paulo_Futebol_Clube",
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1933_(APEA)"
       ]
+    },
+    "portuguesa-sao-paulo": {
+      "hook": "O clube das cinco sociedades portuguesas, campeão da APEA em 1936.",
+      "history": [
+        "A Associação Portuguesa de Esportes foi fundada em 14 de agosto de 1920 no salão da Câmara Portuguesa de Commercio, na rua de São Bento, em São Paulo, pela fusão de cinco sociedades da colônia portuguesa: Luzíadas Futebol Club, Associação 5 de Outubro, Esporte Club Lusitano, Associação Atlética Marquês de Pombal e Portugal Marinhense. Tornou-se Associação Portuguesa de Desportos em 1940.",
+        "Foi campeã paulista da APEA em 1935 e em 1936, quando bateu o Ypiranga por 6 a 1 na final, o que lhe deu vaga no Campeonato Brasileiro de 1937 da FBF; em 10 de janeiro de 1937 goleou o Fluminense por 4 a 1 em casa, a primeira goleada da competição."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associação_Portuguesa_de_Desportos"
+      ]
+    },
+    "madureira-esporte-clube": {
+      "hook": "O Tricolor Suburbano, vice-campeão carioca da FMD em 1936.",
+      "history": [
+        "O Madureira Atlético Clube foi fundado em 16 de fevereiro de 1933 por comerciantes do bairro de Madureira, pela fusão do Fidalgo Football Club (cuja data, 8 de agosto de 1914, o clube adota como oficial) com o Magno Football Club, de 15 de agosto de 1913. Virou Madureira Esporte Clube na fusão de 12 de outubro de 1971.",
+        "Em 1936 venceu o primeiro turno do Campeonato Carioca da FMD e perdeu a série final para o Vasco da Gama; em 1937 foi segundo no primeiro turno, e em 5 de janeiro de 1938 bateu o Botafogo por 5 a 2 no campo da rua Domingos Lopes. As listras grená, azul e amarelo dão o apelido de Tricolor Suburbano."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Madureira_Esporte_Clube"
+      ]
     }
   },
   "person": {
