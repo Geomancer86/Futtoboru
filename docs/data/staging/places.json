@@ -4452,5 +4452,303 @@
     "notes": "R-96: Netherlands v Belgium at the ZAC stadium, 20 Apr 1913. Coordinates from Wikidata (P625); no census figure read.",
     "lat": 52.516667,
     "lon": 6.1
+  },
+  {
+    "id": "le-havre",
+    "name": "Le Havre",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q42810"
+    ],
+    "notes": "R-100: Le Havre AC; first provincial USFSA champion 1899-1900; Stade de Sanvic (1901 final replay). No census figure on Wikidata for 1901/1911.",
+    "lat": 49.494167,
+    "lon": 0.108056
+  },
+  {
+    "id": "roubaix",
+    "name": "Roubaix",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q34001"
+    ],
+    "notes": "R-100: RC Roubaix (five USFSA titles 1902-08). No census figure for 1901/1911 on Wikidata.",
+    "lat": 50.69,
+    "lon": 3.181667
+  },
+  {
+    "id": "tourcoing",
+    "name": "Tourcoing",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q182481"
+    ],
+    "notes": "R-100: US Tourcoing (USFSA champion 1910); 1906 and 1908 national finals played there. No census figure for 1901/1911 on Wikidata.",
+    "lat": 50.7225,
+    "lon": 3.160278
+  },
+  {
+    "id": "lille",
+    "name": "Lille",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q648"
+    ],
+    "notes": "R-100: Olympique lillois (USFSA champion 1914); 1903 and 1904 finals played in Lille. No census figure for 1901/1911 on Wikidata.",
+    "lat": 50.631944,
+    "lon": 3.0575
+  },
+  {
+    "id": "marseille",
+    "name": "Marseille",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23482"
+    ],
+    "notes": "R-100: Olympique de Marseille, Stade helvétique; 1911 USFSA final at the Huveaune. Wikidata: 491,161 in 1901 and 550,619 in 1911 (the 1911 figure is the one used).",
+    "lat": 43.296667,
+    "lon": 5.376389,
+    "population": {
+      "count": 550619,
+      "year": 1911
+    }
+  },
+  {
+    "id": "rennes",
+    "name": "Rennes",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q647"
+    ],
+    "notes": "R-100: Stade Rennais (1901); Route de Lorient ground 1912. No census figure for 1901/1911 on Wikidata.",
+    "lat": 48.114167,
+    "lon": -1.680833
+  },
+  {
+    "id": "sete",
+    "name": "Sète",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q191141"
+    ],
+    "notes": "R-100: Olympique de Cette (finalist 1914); the town was spelt Cette until 1927. No census figure for 1901/1911 on Wikidata.",
+    "lat": 43.404444,
+    "lon": 3.696667
+  },
+  {
+    "id": "rouen",
+    "name": "Rouen",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30974"
+    ],
+    "notes": "R-100: FC rouennais (1913 finalist), Stade des Bruyeres. Wikidata gives only 106,825 for 1896 (the figure used; no 1901/1911 value).",
+    "lat": 49.443056,
+    "lon": 1.1025,
+    "population": {
+      "count": 106825,
+      "year": 1896
+    }
+  },
+  {
+    "id": "bordeaux",
+    "name": "Bordeaux",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1479"
+    ],
+    "notes": "R-100: First Trophée de France final 9 May 1907 (Étoile des Deux Lacs 8-3 FC Simiotin); VGA Médoc and AS Bons Gars Bordeaux. No census figure for 1901/1911 on Wikidata.",
+    "lat": 44.837778,
+    "lon": -0.579444
+  },
+  {
+    "id": "courbevoie",
+    "name": "Courbevoie",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q189715"
+    ],
+    "notes": "R-100: Bécon-les-Bruyeres (Courbevoie) hosted the USFSA finals of 1894, 1900, 1901 (first match), 1902. No census figure on Wikidata.",
+    "lat": 48.897222,
+    "lon": 2.252222
+  },
+  {
+    "id": "saint-ouen-sur-seine",
+    "name": "Saint-Ouen-sur-Seine",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q208889"
+    ],
+    "notes": "R-100: Red Star's Stade de Paris/Stade Bauer (24 Oct 1909); six France internationals 1911-14. Wikidata: 35,436 in 1901 and 41,904 in 1911 (the 1911 figure is the one used).",
+    "lat": 48.906944,
+    "lon": 2.333056,
+    "population": {
+      "count": 41904,
+      "year": 1911
+    }
+  },
+  {
+    "id": "colombes",
+    "name": "Colombes",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q174002"
+    ],
+    "notes": "R-100: Stade du Matin (1907); USFSA finals 1909 and 1912; France v Belgium 12 Apr 1908. No census figure on Wikidata.",
+    "lat": 48.923611,
+    "lon": 2.252222
+  },
+  {
+    "id": "maisons-alfort",
+    "name": "Maisons-Alfort",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q208314"
+    ],
+    "notes": "R-100: Charentonneau ground (CA Paris from 1905; Dewar finals 1906-1916; France v Hungary 1 Jan 1911). No census figure on Wikidata.",
+    "lat": 48.805833,
+    "lon": 2.437778
+  },
+  {
+    "id": "levallois-perret",
+    "name": "Levallois-Perret",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q166640"
+    ],
+    "notes": "R-100: Place Collange (1901 Dewar final); JA Levallois, FEC Levallois. No census figure on Wikidata.",
+    "lat": 48.893333,
+    "lon": 2.287778
+  },
+  {
+    "id": "suresnes",
+    "name": "Suresnes",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q193929"
+    ],
+    "notes": "R-100: Haras de Suresnes, Club français ground 1898-1910 (1900 Dewar final). No census figure on Wikidata.",
+    "lat": 48.871111,
+    "lon": 2.226944
+  },
+  {
+    "id": "vincennes",
+    "name": "Vincennes",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q193819"
+    ],
+    "notes": "R-100: Belle-Gabrielle pitch in the Bois de Vincennes (CA Paris from 1897); Hippodrome (1908 Dewar final). No census figure on Wikidata.",
+    "lat": 48.847778,
+    "lon": 2.439167
+  },
+  {
+    "id": "saint-raphael",
+    "name": "Saint-Raphaël",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q234281"
+    ],
+    "notes": "R-100: Stade raphaëlois, USFSA champion 1912. No census figure on Wikidata.",
+    "lat": 43.424722,
+    "lon": 6.767778
+  },
+  {
+    "id": "charenton-le-pont",
+    "name": "Charenton-le-Pont",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q212793"
+    ],
+    "notes": "R-100: Trophée de France finals 1910, 1911 and 1914. No census figure on Wikidata.",
+    "lat": 48.821389,
+    "lon": 2.411944
+  },
+  {
+    "id": "gentilly",
+    "name": "Gentilly",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q640102"
+    ],
+    "notes": "R-100: Stade de la FGSPF: France v Belgium 3 Apr 1910 and v England amateurs 22 May 1909; FGSPF final 1909. No census figure on Wikidata.",
+    "lat": 48.813333,
+    "lon": 2.344444
+  },
+  {
+    "id": "arcueil",
+    "name": "Arcueil",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q467132"
+    ],
+    "notes": "R-100: FGSPF final 1913 and Trophée de France final 1912. No census figure on Wikidata.",
+    "lat": 48.806667,
+    "lon": 2.335278
+  },
+  {
+    "id": "meudon",
+    "name": "Meudon",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q234735"
+    ],
+    "notes": "R-100: Red Star's second base after the Champ de Mars. No census figure on Wikidata.",
+    "lat": 48.8075,
+    "lon": 2.240278
+  },
+  {
+    "id": "joinville-le-pont",
+    "name": "Joinville-le-Pont",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q609134"
+    ],
+    "notes": "R-100: FC Paris ground, 1904 Dewar final (Standard AC 2-1 RC France). No census figure on Wikidata.",
+    "lat": 48.821389,
+    "lon": 2.472778
   }
 ]

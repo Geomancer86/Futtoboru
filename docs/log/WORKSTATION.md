@@ -383,3 +383,4 @@
 - 2026-12-02 · MERGE · MD-01e @ a07ae3d0 · kick-off follow mode on the hub (Result only / Minute by minute / Watch beta, last choice first, Watch disabled with tooltip on the instant engine), `GameOptions` `game.follow_mode` + Settings row; one press (Match Result, Play match and continue, Space) uses it. `MatchFollowFlowTest`. Clean merge.
 - 2026-12-02 · MERGE · R-99 @ dc58c47c, folded · South America 1915-20 + Copa América 1916-20; validate 0 errors. CLAIM R-102 Ireland 1900-20. Queued R-103.
 - 2026-12-02 · CLAIM · ws/MD-02d.
+- 2026-12-02 · MERGE · R-100 @ 7f0d27b8, folded · France 1894-1914; validate 0 errors. CLAIM R-103 South America 1921-25. Queued R-104.

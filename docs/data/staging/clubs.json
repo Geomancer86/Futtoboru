@@ -6573,5 +6573,402 @@
       "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1915"
     ],
     "notes": "R-99: founded 9 Nov 1909 in the Andaraí district (zona norte) of Rio de Janeiro; green and white, mascot the parakeet; field on the old Rua Prefeito Serzedello Correa (today Rua Barão de São Francisco). Won the second division in 1915 and beat Rio Cricket in the promotion play-off; Carioca first division 1916 (6th by the club page, 5th-6th tie in the table), 1917 6th, 1918 and 1919 8th, 1920 5th. Left the Carioca championship in 1937 when the two Rio leagues merged; America bought its field in 1961 for the Volney Braune stadium; the club faded out in 1973."
+  },
+  {
+    "id": "le-havre-ac",
+    "name": "Le Havre AC",
+    "fullName": "Le Havre Athletic Club",
+    "founded": 1884,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le_Havre_AC"
+    ],
+    "notes": "R-100: Founded 1884 by British residents as Le Havre Athlétique (a rugby-football hybrid called 'combination'); association football from 1894; sky blue and navy after Oxford and Cambridge. The club long claimed 1872, which the page rejects. First provincial USFSA champion in 1899 (walkover) and again in 1900 (1-0 v Club français). Early grounds not on the page (Sanvic hosted the 1901 final replay).",
+    "country": "france"
+  },
+  {
+    "id": "racing-club-de-roubaix",
+    "name": "RC Roubaix",
+    "fullName": "Racing Club de Roubaix",
+    "founded": 1895,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Racing_Club_de_Roubaix",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Founded 1895. USFSA champion 1902, 1903, 1904, 1906 and 1908 (finals v RC France, RC France, United SC, CA Paris, RC France); runner-up 1905 and 1907. Parc Jean Dubrule, no years on the page. Raymond Dubly and André François are among its internationals.",
+    "country": "france"
+  },
+  {
+    "id": "red-star-fc",
+    "name": "Red Star",
+    "fullName": "Red Star Amical Club",
+    "founded": 1897,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Red_Star_FC"
+    ],
+    "notes": "R-100: Founded 21 Feb 1897 in a Paris café by Jules Rimet and Ernest Weber as Red Star Club Français (inaugurated 12 Mar 1897; first president Jean de Piessac, then Rimet). First base Champ de Mars, then Meudon; merged with Amical FC in 1907 (name table says 1904 for Red Star Amical Club) and moved to Grenelle; Stade de Paris at Saint-Ouen from 24 Oct 1909. Coupe Manier 1908; LFA champion 1912; Trophée de France runner-up 1912. Rimet left the presidency to lead the LFA in 1910.",
+    "country": "france"
+  },
+  {
+    "id": "club-francais",
+    "name": "Club français",
+    "fullName": "Club français",
+    "founded": 1892,
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Club_fran%C3%A7ais",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Paris club recognised by prefectoral decree on 13 Sep 1892; first pitch 'La Ligue' in the Bois de Boulogne (Mar 1892 to Mar 1893). Grounds: Bécon, Levallois, Neuilly, then the Haras de Suresnes 1898-1910 and Stade Brancion at Vanves from 1910. Champion of France 1896 (8 wins in 8); runner-up 1898, 1899 (forfeit) and 1900; Coupe Dewar 1900. First football match at the Parc des Princes, 26 Dec 1897 (3-1 v the English Ramblers). Canelle, Garnier and Gigot played for France.",
+    "country": "france"
+  },
+  {
+    "id": "racing-club-de-france",
+    "name": "RC France",
+    "fullName": "Racing Club de France",
+    "founded": 1882,
+    "origin": "school",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Racing_Club_de_France_(football)",
+      "https://en.wikipedia.org/wiki/Racing_Club_de_France"
+    ],
+    "notes": "R-100: Omnisport club founded 20 Apr 1882 by pupils of the lycée Condorcet (named Racing Club de France on 21 Nov 1885), ground at the Croix-Catelan in the Bois de Boulogne from 1886; football section officially 1896. USFSA champion 1907; runner-up 1902, 1903, 1908 and 1911; Paris champion 1902, 1903, 1908, 1911; Coupe Dewar 1901 (finalist), 1905-07 and 1912. Pierre Allemane captain. Also called RC Paris in the French team tables.",
+    "country": "france"
+  },
+  {
+    "id": "olympique-de-marseille",
+    "name": "OM",
+    "fullName": "Olympique de Marseille",
+    "founded": 1899,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympique_de_Marseille"
+    ],
+    "notes": "R-100: Omnisport club founded 1892 by René Dufaure de Montmirail as Football Club de Marseille, named Olympique de Marseille in 1899 (infobox 31 Aug 1899); rugby first, USFSA affiliation 1898, football from 1902. Stade de l'Huveaune (owned) from 1904. First Championnat du Littoral in 1904. No national title before 1914. Founder's name printed 'Montmirail' on the page (not 'Lajarte').",
+    "country": "france"
+  },
+  {
+    "id": "stade-rennais",
+    "name": "Stade Rennais",
+    "fullName": "Stade Rennais Université Club",
+    "founded": 1901,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+    ],
+    "notes": "R-100: Founded 10 Mar 1901 by former students living in Brittany; lost its first match, to FC Rennais, 6-0; USFSA 1902 and founder of the Ligue de Bretagne; merged with FC Rennais on 4 May 1904 (Stade Rennais Université Club, red and black). Breton champions 1908 and 1909 under the Welsh coach Arthur Griffith. Stade de Route de Lorient (today Roazhon Park) opened 15 Sep 1912.",
+    "country": "france"
+  },
+  {
+    "id": "cercle-athletique-de-paris",
+    "name": "CA Paris",
+    "fullName": "Cercle athlétique de Paris",
+    "founded": 1892,
+    "origin": "merger",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Cercle_athl%C3%A9tique_de_Paris",
+      "https://en.wikipedia.org/wiki/Cercle_Athl%C3%A9tique_de_Paris"
+    ],
+    "notes": "R-100: Began in 1892 as the Nationale de Saint-Mandé gymnastics society; football section 1896 (first USFSA championship 1897, Belle-Gabrielle in the Bois de Vincennes); Football Club de Paris 1903-05; CA Paris from 1905 (1906 on the en page) after merging with US du XIIe and Paris Athletic Club (president Michel Fontaine). Charentonneau ground from 1905. National finalist 1906 and 1909; Coupe Dewar 1908 and 1910; left the USFSA on 27 Aug 1910 and co-founded the LFA; LFA champion 1911 and 1913; Trophée de France 1911 (1-0 Étoile des Deux Lacs) and 1913 (2-1 VGA Médoc at the Stade du Jard, Mérignac). Mesnier, Verlet and Cyprès are among its internationals (the 1905 and 1904 tables print FC Paris for some).",
+    "country": "france"
+  },
+  {
+    "id": "us-tourcoing",
+    "name": "US Tourcoing",
+    "fullName": "Union sportive tourquennoise",
+    "founded": 1898,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/US_Tourcoing"
+    ],
+    "notes": "R-100: The page says founded 12 May 1898; the infobox says 1902 (football). Black and white. USFSA champion 1910 (7-2 v Stade helvétique, 1 May 1910, Parc des Princes). Stade Albert Fromentin (named for the lycée Gambetta supervisor who led the club from 1902; renamed for Charles Van Veegaete in 1958); opening year not given. Filez was the only provincial man in the first France XI; Hanot, Victor Denis and Jules Dubly also played.",
+    "country": "france"
+  },
+  {
+    "id": "olympique-lillois",
+    "name": "Olympique lillois",
+    "fullName": "Olympique lillois",
+    "founded": 1902,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympique_lillois",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Founded 1902 in Lille. USFSA champion 1914 (3-0 v Olympique de Cette), Trophée de France 1914 (4-1 VGA Médoc, 26 Apr 1914, Charenton), Northern champion 1911, 1913 and 1914; 1907 Coupe Dewar finalist (the only provincial club in that tournament). The page names no early ground or players.",
+    "country": "france"
+  },
+  {
+    "id": "stade-helvetique-marseille",
+    "name": "Stade helvétique",
+    "fullName": "Stade helvétique de Marseille",
+    "founded": 1907,
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Stade_helv%C3%A9tique_de_Marseille"
+    ],
+    "notes": "R-100: Founded in 1907 by 'Les Jeunes' of the Cercle helvétique of Marseille's Swiss community; registered 6 Nov 1907 (the Société suisse played football from 1905). USFSA champion 1909 (3-2 CA Paris), 1911 (3-2 RC France, Marseille) and 1913 (1-0 a.e.t. FC rouennais, Louis Mouren); 1910 finalist; six Littoral titles 1909-1914. Dissolved in 1916 after the Littoral committee capped foreign players; the Scheibenstock brothers joined OM.",
+    "country": "france"
+  },
+  {
+    "id": "gallia-club-paris",
+    "name": "Gallia Club",
+    "fullName": "Gallia Club de Paris",
+    "founded": 1896,
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Gallia_Club_(Paris)"
+    ],
+    "notes": "R-100: Georges Bayrou founded it in 1896 as AS Charenton in the Bois de Vincennes; Gallia Club de Paris from 1900; 12th arrondissement, home matches at Vincennes, Le Perreux and Bry. USFSA champion 1905 (1-0 a.e.t. RC Roubaix, 16 Apr 1905, Parc des Princes, Raymond Jouve); Coupe Dewar 1909, finalist 1906, 1910, 1916. Ceased in 1940.",
+    "country": "france"
+  },
+  {
+    "id": "etoile-des-deux-lacs",
+    "name": "Étoile des Deux Lacs",
+    "fullName": "Étoile des Deux Lacs",
+    "founded": 1898,
+    "origin": "church",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89toile_des_deux_lacs"
+    ],
+    "notes": "R-100: Patronage of the church of Saint-Honoré-d'Eylau (16th arrondissement of Paris), football since 1895, club set up 1898; Abbé Biron, with Charles Simon and Henri Delaunay. FGSPF champion 1905, 1906, 1907, 1911, 1912, 1913; Trophée de France 1907 (8-3 FC Simiotin) and 1912 (3-1 Red Star). Pitches in the Bois de Boulogne (Muette).",
+    "country": "france"
+  },
+  {
+    "id": "olympique-de-cette",
+    "name": "Olympique de Cette",
+    "fullName": "Olympique de Cette",
+    "founded": 1900,
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Olympique_de_Cette"
+    ],
+    "notes": "R-100: Founded 1900 by Jean Dugrip and Jean-Louis Julien (today FC Sete); Georges Bayrou joined c. 1908-09; Scottish player-coach Victor Gibson from 1912. Lost the 1914 USFSA final 3-0 to Olympique lillois in Paris. Ground: 'terrain des casernes'.",
+    "country": "france"
+  },
+  {
+    "id": "united-sports-club",
+    "name": "United SC",
+    "fullName": "United Sports Club",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Paris club: Coupe Dewar 1903 (4-3 a.e.t. v Club français) and finalist 1899, 1900 and 1902 (the 1900 winner is disputed: one source gives United SC); lost the 1904 USFSA final 4-2 to RC Roubaix in Lille. Eugène Nicolaï played for France in 1905. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "us-parisienne",
+    "name": "US parisienne",
+    "fullName": "Union sportive parisienne",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905",
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Paris club of the first France XI (Guichard, Royet, Davy) and of Crozier and Zeiger; 1905 Dewar finalist, defeated by forfeit after fielding a man who had played for FC Paris in the quarter-final. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "as-francaise",
+    "name": "AS française",
+    "fullName": "Association sportive française",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA",
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Paris club; lost the 1912 USFSA final 2-1 a.e.t. to Stade raphaëlois at Colombes; Coupe Dewar finalist 1908, 1909 and 1915. Camard (1907) and Bonnet (1914) played for France. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "stade-raphaelois",
+    "name": "Stade raphaëlois",
+    "fullName": "Stade raphaëlois",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Saint-Raphaël (Côte d'Azur) club; USFSA champion 1912 (2-1 a.e.t. v AS française, Stade du Matin, Colombes). Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "fc-rouennais",
+    "name": "FC rouennais",
+    "fullName": "Football Club rouennais",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Rouen club; lost the 1913 USFSA final 1-0 a.e.t. to Stade helvétique at the Stade des Bruyeres, Rouen; replaced Stade helvétique in the 1913 Trophée de France and lost the semi-final 2-1 to VGA Médoc on 12 May 1913. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "iris-club-lillois",
+    "name": "Iris Club lillois",
+    "fullName": "Iris Club lillois",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+    ],
+    "notes": "R-100: Northern champion, invited to the 1899 USFSA championship; forfeited the first round to Le Havre AC (illness) after the match was moved to Amiens. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "ca-xive",
+    "name": "CA XIVe",
+    "fullName": "Club athlétique du XIVe arrondissement",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_Dewar"
+    ],
+    "notes": "R-100: Paris club; Coupe Dewar 1911 (1-0 US Clichy), 1913 (4-2 Club français), 1914 (5-1 US Clichy) and 1916; Albert Schaff in the 1914 France list. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "patronage-olier",
+    "name": "Patronage Olier",
+    "fullName": "Patronage Olier",
+    "origin": "church",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+    ],
+    "notes": "R-100: Paris patronage; FGSPF champion 1908, 1910 and 1914; Trophée de France 1908 (3-0 SM Puteaux) and 1910 (2-0 CA Vitry). Tossier and Guerre in the 1909 France list. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "vie-au-grand-air-du-medoc",
+    "name": "VGA Médoc",
+    "fullName": "Vie au Grand Air du Médoc",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Troph%C3%A9e_de_France",
+      "https://fr.wikipedia.org/wiki/Comit%C3%A9_fran%C3%A7ais_interf%C3%A9d%C3%A9ral"
+    ],
+    "notes": "R-100: Bordeaux-area FCAF club; Trophée de France finalist 1913 (1-2 CA Paris, Mérignac) and 1914 (1-4 Olympique lillois); beat FC rouennais 2-1 in the 1913 semi-final. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "fec-levallois",
+    "name": "FEC Levallois",
+    "fullName": "Football entente club Levallois",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: LFA club of Levallois-Perret; lost the 1914 Trophée de France semi-final 4-1 to Olympique lillois (19 Apr 1914). Barreau, Triboulet and Gastiger in the 1914 France list. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "ca-vitry",
+    "name": "CA Vitry",
+    "fullName": "Club athlétique de Vitry",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+    ],
+    "notes": "R-100: Club of Vitry-sur-Seine in the France lists of 1909 to 1911 (Sollier, Vascout, Jourde, Viallemonteil, Vial); 1910 Trophée de France finalist (0-2 Patronage Olier). Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "af-garenne-colombes",
+    "name": "AF Garenne-Colombes",
+    "fullName": "Association française de La Garenne-Colombes",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+    ],
+    "notes": "R-100: Club of Rigal (1909-12) and Géronimi (1914) in the France lists. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "as-bon-conseil",
+    "name": "AS Bon Conseil",
+    "fullName": "Association sportive du Bon Conseil",
+    "origin": "church",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: Paris patronage side of Tessier, Barat and Félix Julien in the 1909 and 1910 France lists. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "ja-levallois",
+    "name": "JA Levallois",
+    "fullName": "Jeunesse athlétique de Levallois",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: Club of Gouin, Compeyrat and Hitzel in the 1909 France list. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "ca-pierrefitte",
+    "name": "CA Pierrefitte",
+    "fullName": "Club athlétique de Pierrefitte",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: Club of Jean Pacot in the 1909 France list. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "as-alfortvillaise",
+    "name": "AS Alfortvillaise",
+    "fullName": "Association sportive alfortvillaise",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+    ],
+    "notes": "R-100: Club of Delvecchio and Petel in the 1910 France list. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "olympique-de-pantin",
+    "name": "Olympique de Pantin",
+    "fullName": "Olympique de Pantin",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: Club of Fiévet and Faroux (1912) and Picy (1914) in the France lists. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "ca-societe-generale",
+    "name": "CA Société générale",
+    "fullName": "Club athlétique de la Société générale",
+    "origin": "works",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Works club of Brouzes and Mathieu in the 1914 France list. Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "ja-saint-ouen",
+    "name": "JA Saint-Ouen",
+    "fullName": "Jeunesse athlétique de Saint-Ouen",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: Club of Émile Lesmann in the 1912 France list; Trophée de France 1909 (no final, AS Bons Gars Bordeaux forfeited). Minimal record.",
+    "country": "france"
+  },
+  {
+    "id": "us-boulonnaise",
+    "name": "US boulonnaise",
+    "fullName": "Union sportive boulonnaise",
+    "origin": "other",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+    ],
+    "notes": "R-100: Club of Georges Bon in the XI that beat Belgium on 21 Apr 1907. Minimal record.",
+    "country": "france"
   }
 ]

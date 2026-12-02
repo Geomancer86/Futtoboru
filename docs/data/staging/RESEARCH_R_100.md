@@ -47,3 +47,20 @@ Conventions as R-96: authority `press`, scope by country id (core id `france`), 
 1. France 1914-1925 (Coupe Nationale, Coupe de France 1917-18, the FFF of 7 April 1919, 1920 Olympics, the 1919 USFSA final Le Havre AC 4-1 OM) plus the LFA 1910/1914 and FGSPF 1901-04 winners.
 2. France's national-team XIs 1908-14 (match-by-match line-ups from the Equipe de France per-match pages, if a source gives them) and Rimet/Simon/Delaunay/Guerin as officials (first LFA, CFI and FIFA presidencies).
 3. Regional championships (Nord, Normandie, Littoral, Bretagne) and early provincial clubs (Iris Club lillois, FC rouennais, Saint-Servan, Stade bordelais).
+
+## Fold (R-100, 2026-12-02)
+- `incoming/R-100/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 97 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 78 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1904-05/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906-07/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908-09/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909-10/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911-12/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913-14/squads.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

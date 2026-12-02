@@ -94243,5 +94243,1052 @@
       "https://albicelestes.com/1920/argentina-uruguay-3"
     ],
     "notes": "R-99: Uruguay XI 12 Sep 1920. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "charles-wilkes-1879",
+    "firstName": "Charles",
+    "lastName": "Wilkes",
+    "born": "1879-06-02",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2960444",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905"
+    ],
+    "notes": "R-100: Le Havre AC; played v Switzerland 12 Feb 1905 and Belgium 7 May 1905. Birth from Wikidata (SPARQL, label match + footballer), born Le Havre; no Wikipedia article cited."
+  },
+  {
+    "id": "pierre-allemane-1882",
+    "firstName": "Pierre",
+    "lastName": "Allemane",
+    "born": "1882-01-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q740689",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+    ],
+    "notes": "R-100: RC France (RC Paris); played 12 Feb 1905; captain v Belgium 21 Apr 1907. Birth from Wikidata (SPARQL, label match + footballer), born Montpellier; no Wikipedia article cited."
+  },
+  {
+    "id": "eugene-nicolai-1885",
+    "firstName": "Eugène",
+    "lastName": "Nicolaï",
+    "born": "1885-06-26",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3060069",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905"
+    ],
+    "notes": "R-100: United SC; played v Switzerland 12 Feb 1905 and Belgium 7 May 1905. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "georges-crozier-1882",
+    "firstName": "Georges",
+    "lastName": "Crozier",
+    "born": "1882",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3102533",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905"
+    ],
+    "notes": "R-100: US parisienne; goalkeeper sent off v Belgium 7 May 1905 (65'). Wikidata gives 1 Jan 1882 (year only kept). Birth from Wikidata (SPARQL, label match + footballer); no Wikipedia article cited."
+  },
+  {
+    "id": "henri-moigneu-1887",
+    "firstName": "Henri",
+    "lastName": "Moigneu",
+    "born": "1887-03-09",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3131655",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+    ],
+    "notes": "R-100: US tourquennoise; played 7 May 1905 and 21 Apr 1907. Birth from Wikidata (SPARQL, label match + footballer), born Chevilly; no Wikipedia article cited."
+  },
+  {
+    "id": "raymond-gigot-1885",
+    "firstName": "Raymond",
+    "lastName": "Gigot",
+    "born": "1885-05-11",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3420884",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1905"
+    ],
+    "notes": "R-100: Club français; played v Belgium 7 May 1905. Birth from Wikidata (SPARQL, label match + footballer), born Perpignan; no Wikipedia article cited."
+  },
+  {
+    "id": "zacharie-baton-1886",
+    "firstName": "Zacharie",
+    "lastName": "Baton",
+    "born": "1886-09-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3574514",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+    ],
+    "notes": "R-100: Olympique lillois; goalkeeper v Belgium 21 Apr 1907. Birth from Wikidata (SPARQL, label match + footballer), born Arras; no Wikipedia article cited."
+  },
+  {
+    "id": "andre-francois-1886",
+    "firstName": "André",
+    "lastName": "François",
+    "born": "1886-01-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2847780",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1908"
+    ],
+    "notes": "R-100: RC Roubaix; scored v Belgium 21 Apr 1907, Switzerland 8 Mar 1908 and the Netherlands 10 May 1908. Birth from Wikidata (SPARQL, label match + footballer), born Roubaix; no Wikipedia article cited."
+  },
+  {
+    "id": "victor-sergent-1886",
+    "firstName": "Victor",
+    "lastName": "Sergent",
+    "born": "1886-08-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3557571",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+    ],
+    "notes": "R-100: RC Paris (RC France); played v Belgium 21 Apr 1907. Born in England per Wikidata. Birth from Wikidata (SPARQL, label match + footballer), born England; no Wikipedia article cited."
+  },
+  {
+    "id": "paul-zeiger-1881",
+    "firstName": "Paul",
+    "lastName": "Zeiger",
+    "born": "1881-09-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3372437",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+    ],
+    "notes": "R-100: US parisienne; played v Belgium 21 Apr 1907. Birth from Wikidata (SPARQL, label match + footballer), born Lyon; no Wikipedia article cited."
+  },
+  {
+    "id": "rene-camard-1887",
+    "firstName": "René",
+    "lastName": "Camard",
+    "born": "1887-02-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3425953",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+    ],
+    "notes": "R-100: AS française; played v Belgium 21 Apr 1907. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "georges-bon-1886",
+    "firstName": "Georges",
+    "lastName": "Bon",
+    "born": "1886-07-14",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3102314",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+    ],
+    "notes": "R-100: US boulonnaise; played v Belgium 21 Apr 1907. Birth from Wikidata (SPARQL, label match + footballer); no Wikipedia article cited."
+  },
+  {
+    "id": "andre-puget-1882",
+    "firstName": "André",
+    "lastName": "Puget",
+    "born": "1882-01-12",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2848480",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907"
+    ],
+    "notes": "R-100: RC Paris (RC France); played v Belgium 21 Apr 1907; killed in the First World War per the fr RC France page. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "henri-mouton-1881",
+    "firstName": "Henri",
+    "lastName": "Mouton",
+    "born": "1881",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3131684",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+    ],
+    "notes": "R-100: Étoile des Deux Lacs; scored v Belgium 9 May 1909. Wikidata has 12 and 20 April 1881 (year only kept). Birth from Wikidata (SPARQL, label match + footballer), born Morsain; no Wikipedia article cited."
+  },
+  {
+    "id": "jean-rigal-1890",
+    "firstName": "Jean",
+    "lastName": "Rigal",
+    "born": "1890-12-12",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1435840",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: AF Garenne-Colombes; scored v Belgium 9 May 1909. Birth from Wikidata (SPARQL, label match + footballer), born Boulogne-Billancourt; no Wikipedia article cited."
+  },
+  {
+    "id": "henri-bellocq-1884",
+    "firstName": "Henri",
+    "lastName": "Bellocq",
+    "born": "1884-12-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3130653",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: Étoile des Deux Lacs; scored v Italy 15 May 1910. Birth from Wikidata (SPARQL, label match + footballer), born Bordeaux; no Wikipedia article cited."
+  },
+  {
+    "id": "jean-ducret-1887",
+    "firstName": "Jean",
+    "lastName": "Ducret",
+    "born": "1887-11-27",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1685491",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Étoile des Deux Lacs; scored v Italy 15 May 1910; captain in 1912; Olympique lillois in 1914; scored v Luxembourg 20 Apr 1913 and 8 Feb 1914. Birth from Wikidata (SPARQL, label match + footballer), born Suresnes; no Wikipedia article cited."
+  },
+  {
+    "id": "auguste-tousset-1889",
+    "firstName": "Auguste",
+    "lastName": "Tousset",
+    "born": "1889-12-23",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2871420",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+    ],
+    "notes": "R-100: Étoile des Deux Lacs; scored v England amateurs 16 Apr 1910. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "eugene-maes-1890",
+    "firstName": "Eugène",
+    "lastName": "Maës",
+    "born": "1890-09-15",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q469807",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913"
+    ],
+    "notes": "R-100: Red Star; scored in the 1911, 1912 and 1913 internationals (three at Turin 17 Mar 1912, five v Luxembourg 20 Apr 1913). Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "henri-viallemonteil-1892",
+    "firstName": "Henri",
+    "lastName": "Viallemonteil",
+    "born": "1892-04-02",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3132148",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: CA Vitry; scored v Luxembourg 29 Oct 1911 and Switzerland 18 Feb 1912. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "ernest-gravier-1892",
+    "firstName": "Ernest",
+    "lastName": "Gravier",
+    "born": "1892-08-26",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3056983",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: CA Paris; scored v Luxembourg 29 Oct 1911. Birth from Wikidata (SPARQL, label match + footballer), born Montbeugny; no Wikipedia article cited."
+  },
+  {
+    "id": "marcel-triboulet-1890",
+    "firstName": "Marcel",
+    "lastName": "Triboulet",
+    "born": "1890-01-26",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3289436",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: FEC Levallois; scored v Switzerland 18 Feb 1912 and Luxembourg 8 Feb 1914. Birth from Wikidata (SPARQL, label match + footballer), born Thieffrans; no Wikipedia article cited."
+  },
+  {
+    "id": "andre-poullain-1893",
+    "firstName": "André",
+    "lastName": "Poullain",
+    "born": "1893-11-25",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2405932",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913"
+    ],
+    "notes": "R-100: Scored v England amateurs 27 Feb 1913 (75') and v Luxembourg 20 Apr 1913 (30'). Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "charles-montagne-1889",
+    "firstName": "Charles",
+    "lastName": "Montagne",
+    "born": "1889-03-17",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2959839",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913"
+    ],
+    "notes": "R-100: Scored v Switzerland 9 Mar 1913 (13'). Birth from Wikidata (SPARQL, label match + footballer), born Roubaix; no Wikipedia article cited."
+  },
+  {
+    "id": "albert-eloy-1892",
+    "firstName": "Albert",
+    "lastName": "Eloy",
+    "born": "1892-04-17",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2831147",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Olympique lillois; scored twice v Switzerland 9 Mar 1913. Two Wikidata items carry the label (this one b. 1892; Q2831150 b. 1927 is another man). Birth from Wikidata (SPARQL, label match + footballer), born Carnin; no Wikipedia article cited."
+  },
+  {
+    "id": "raymond-dubly-1893",
+    "firstName": "Raymond",
+    "lastName": "Dubly",
+    "born": "1893-11-05",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q324009",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: RC Roubaix; scored v Switzerland 9 Mar 1913; in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Roubaix; no Wikipedia article cited."
+  },
+  {
+    "id": "gabriel-hanot-1889",
+    "firstName": "Gabriel",
+    "lastName": "Hanot",
+    "born": "1889-11-06",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q947157",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: US Tourcoing; scored a penalty v Belgium 25 Jan 1914; gave the present French XI of 1 May 1904 in 1956. Birth from Wikidata (SPARQL, label match + footballer), born Arras; no Wikipedia article cited."
+  },
+  {
+    "id": "henri-bard-1892",
+    "firstName": "Henri",
+    "lastName": "Bard",
+    "born": "1892-04-29",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q326990",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: RC France; scored v Belgium 25 Jan 1914 and Luxembourg 8 Feb 1914. Birth from Wikidata (SPARQL, label match + footballer), born Lyon; no Wikipedia article cited."
+  },
+  {
+    "id": "etienne-jourde-1890",
+    "firstName": "Étienne",
+    "lastName": "Jourde",
+    "born": "1890",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3592224",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Scored v Belgium 25 Jan 1914; CA Vitry in the 1910 and 1911 lists, 'Cercle des sports athlétiques' on the 1914 page. Wikidata gives 1 Jan 1890 (year only kept). Birth from Wikidata (SPARQL, label match + footballer); no Wikipedia article cited."
+  },
+  {
+    "id": "emilien-devic-1888",
+    "firstName": "Émilien",
+    "lastName": "Devic",
+    "born": "1888-11-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3588885",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Red Star in 1914 (CA Paris in the 1911 list); scored v Switzerland 8 Mar 1914. Birth from Wikidata (SPARQL, label match + footballer), born Romainville; no Wikipedia article cited."
+  },
+  {
+    "id": "maurice-gastiger-1896",
+    "firstName": "Maurice",
+    "lastName": "Gastiger",
+    "born": "1896-10-03",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3300823",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: FEC Levallois; scored v Switzerland 8 Mar 1914. Birth from Wikidata (SPARQL, label match + footballer), born Cernay; no Wikipedia article cited."
+  },
+  {
+    "id": "charles-geronimi-1895",
+    "firstName": "Charles",
+    "lastName": "Géronimi",
+    "born": "1895-02-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2959291",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: AF Garenne-Colombes; scored v Luxembourg 8 Feb 1914. Birth from Wikidata (SPARQL, label match + footballer), born Villepreux; no Wikipedia article cited."
+  },
+  {
+    "id": "juste-brouzes-1894",
+    "firstName": "Juste",
+    "lastName": "Brouzes",
+    "born": "1894-01-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3190312",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: CA Société générale; scored v Hungary 31 May 1914 (1'). Birth from Wikidata (SPARQL, label match + footballer), born Issy-les-Moulineaux; no Wikipedia article cited."
+  },
+  {
+    "id": "pierre-chayrigues-1892",
+    "firstName": "Pierre",
+    "lastName": "Chayriguès",
+    "born": "1892-05-01",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q324204",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Red Star goalkeeper in the 1911, 1912 and 1914 lists. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "lucien-gamblin-1890",
+    "firstName": "Lucien",
+    "lastName": "Gamblin",
+    "born": "1890-07-22",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q381627",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Red Star defender in the 1911 and 1914 lists. Birth from Wikidata (SPARQL, label match + footballer), born Ivry-sur-Seine; no Wikipedia article cited."
+  },
+  {
+    "id": "maurice-olivier-1887",
+    "firstName": "Maurice",
+    "lastName": "Olivier",
+    "born": "1887-01-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3301233",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Étoile des Deux Lacs; in the 1910, 1911, 1912 and 1914 lists. Birth from Wikidata (SPARQL, label match + footballer), born Duclair; no Wikipedia article cited."
+  },
+  {
+    "id": "gaston-barreau-1883",
+    "firstName": "Gaston",
+    "lastName": "Barreau",
+    "born": "1883-12-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1382192",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: FEC Levallois; in the 1911, 1912 and 1914 lists. Birth from Wikidata (SPARQL, label match + footballer), born Levallois-Perret; no Wikipedia article cited."
+  },
+  {
+    "id": "alfred-gindrat-1883",
+    "firstName": "Alfred",
+    "lastName": "Gindrat",
+    "born": "1883-10-29",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2835151",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: Red Star; in the 1911 and 1912 lists. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "paul-romano-1891",
+    "firstName": "Paul",
+    "lastName": "Romano",
+    "born": "1891-10-06",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q387518",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: Étoile des Deux Lacs; in the 1911 and 1912 lists. Wikidata has 6 Oct 1891 and 1 Jan 1892 on one item. Birth from Wikidata (SPARQL, label match + footballer); no Wikipedia article cited."
+  },
+  {
+    "id": "emile-fievet-1886",
+    "firstName": "Émile",
+    "lastName": "Fiévet",
+    "born": "1886-05-25",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3588499",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: Olympique de Pantin; in the 1912 list. Birth from Wikidata (SPARQL, label match + footballer), born Pantin; no Wikipedia article cited."
+  },
+  {
+    "id": "henri-beau-1881",
+    "firstName": "Henri",
+    "lastName": "Beau",
+    "born": "1881-11-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3130642",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: CA Paris goalkeeper in the 1911 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "maurice-bigue-1886",
+    "firstName": "Maurice",
+    "lastName": "Bigué",
+    "born": "1886-07-03",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3300419",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: CA Paris; in the 1911, 1912 and 1914 lists. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "jean-degouve-1889",
+    "firstName": "Jean",
+    "lastName": "Degouve",
+    "born": "1889-08-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3171614",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Olympique lillois; in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Brunehaut; no Wikipedia article cited."
+  },
+  {
+    "id": "albert-parsys-1890",
+    "firstName": "Albert",
+    "lastName": "Parsys",
+    "born": "1890-06-02",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2831448",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: US Tourcoing goalkeeper in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Tourcoing; no Wikipedia article cited."
+  },
+  {
+    "id": "jean-loubiere-1892",
+    "firstName": "Jean",
+    "lastName": "Loubière",
+    "born": "1892-01-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3173255",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Gallia Club goalkeeper in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Ladinhac; no Wikipedia article cited."
+  },
+  {
+    "id": "henri-lesur-1892",
+    "firstName": "Henri",
+    "lastName": "Lesur",
+    "born": "1892-10-02",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3131480",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: US Tourcoing; in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Tourcoing; no Wikipedia article cited."
+  },
+  {
+    "id": "paul-chandelier-1892",
+    "firstName": "Paul",
+    "lastName": "Chandelier",
+    "born": "1892-01-23",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3370842",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Olympique lillois; in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Hergnies; no Wikipedia article cited."
+  },
+  {
+    "id": "jules-dubly-1889",
+    "firstName": "Jules",
+    "lastName": "Dubly",
+    "born": "1889-12-30",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3188545",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: US Tourcoing; in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Tourcoing; no Wikipedia article cited."
+  },
+  {
+    "id": "emile-dusart-1896",
+    "firstName": "Émile",
+    "lastName": "Dusart",
+    "born": "1896-08-02",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q275064",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: RC Roubaix; in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Chooz; no Wikipedia article cited."
+  },
+  {
+    "id": "albert-schaff-1885",
+    "firstName": "Albert",
+    "lastName": "Schaff",
+    "born": "1885-04-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2831541",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: CA XIVe; in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "jean-picy-1893",
+    "firstName": "Jean",
+    "lastName": "Picy",
+    "born": "1893-10-11",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3173977",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Olympique de Pantin; in the 1914 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "henri-sellier-1889",
+    "firstName": "Henri",
+    "lastName": "Sellier",
+    "born": "1889",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3132003",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+    ],
+    "notes": "R-100: Étoile des Deux Lacs; in the 1910 list. Wikidata gives 1 Jan 1889 (year only kept). Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "henri-vascout-1886",
+    "firstName": "Henri",
+    "lastName": "Vascout",
+    "born": "1886-02-17",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3132134",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: CA Vitry; in the 1910 and 1911 lists. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "joseph-delvecchio-1885",
+    "firstName": "Joseph",
+    "lastName": "Delvecchio",
+    "born": "1885-06-23",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3184832",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+    ],
+    "notes": "R-100: AS Alfortvillaise; in the 1910 list. Birth from Wikidata (SPARQL, label match + footballer), born Alfortville; no Wikipedia article cited."
+  },
+  {
+    "id": "eugene-petel-1888",
+    "firstName": "Eugène",
+    "lastName": "Petel",
+    "born": "1888-11-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3060089",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+    ],
+    "notes": "R-100: AS Alfortvillaise; in the 1910 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "ernest-tossier-1888",
+    "firstName": "Ernest",
+    "lastName": "Tossier",
+    "born": "1888-06-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3057190",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: Patronage Olier; in the 1909 list. Birth from Wikidata (SPARQL, label match + footballer), born Vitry-sur-Seine; no Wikipedia article cited."
+  },
+  {
+    "id": "henri-guerre-1885",
+    "firstName": "Henri",
+    "lastName": "Guerre",
+    "born": "1885-02-23",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3131236",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: Patronage Olier; in the 1909 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "gilbert-brebion-1887",
+    "firstName": "Gilbert",
+    "lastName": "Brébion",
+    "born": "1887-03-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3105633",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: Étoile des Deux Lacs; in the 1909 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "raymond-gouin-1888",
+    "firstName": "Raymond",
+    "lastName": "Gouin",
+    "born": "1888-10-23",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3420892",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: JA Levallois; in the 1909 list. Birth from Wikidata (SPARQL, label match + footballer), born Choisy-le-Roi; no Wikipedia article cited."
+  },
+  {
+    "id": "jean-marie-barat-1892",
+    "firstName": "Jean-Marie",
+    "lastName": "Barat",
+    "born": "1892-08-01",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3156759",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: AS Bon Conseil; in the 1909 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "felix-julien-1884",
+    "firstName": "Félix",
+    "lastName": "Julien",
+    "born": "1884-12-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3092478",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: AS Bon Conseil; in the 1909 list. Birth from Wikidata (SPARQL, label match + footballer), born Corbeil-Essonnes; no Wikipedia article cited."
+  },
+  {
+    "id": "maurice-meunier-1890",
+    "firstName": "Maurice",
+    "lastName": "Meunier",
+    "born": "1890-01-27",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3301158",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: Étoile des Deux Lacs; in the 1909 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "alfred-compeyrat-1890",
+    "firstName": "Alfred",
+    "lastName": "Compeyrat",
+    "born": "1890-01-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2835029",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: JA Levallois (CA Rosaire in the 1911 list); in the 1909 and 1911 lists. Birth from Wikidata (SPARQL, label match + footballer), born Pantin; no Wikipedia article cited."
+  },
+  {
+    "id": "jean-pacot-1890",
+    "firstName": "Jean",
+    "lastName": "Pacot",
+    "born": "1890-01-21",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3173819",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: CA Pierrefitte; in the 1909 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "victor-hitzel-1883",
+    "firstName": "Victor",
+    "lastName": "Hitzel",
+    "born": "1883-11-12",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3557362",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+    ],
+    "notes": "R-100: JA Levallois; in the 1909 list. Birth from Wikidata (SPARQL, label match + footballer), born Levallois-Perret; no Wikipedia article cited."
+  },
+  {
+    "id": "francis-vial-1894",
+    "firstName": "Francis",
+    "lastName": "Vial",
+    "born": "1894-08-14",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3081731",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: CA Vitry; in the 1911 list. Wikidata also carries a 1 Jan 1850 value (a placeholder). Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "pol-morel-1890",
+    "firstName": "Pol",
+    "lastName": "Morel",
+    "born": "1890-03-05",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3394001",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: Red Star; in the 1911 list. Birth from Wikidata (SPARQL, label match + footballer), born Charleville-Mézières; no Wikipedia article cited."
+  },
+  {
+    "id": "fernand-faroux-1887",
+    "firstName": "Fernand",
+    "lastName": "Faroux",
+    "born": "1887-07-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3069147",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: Olympique de Pantin; in the 1912 list. Birth from Wikidata (SPARQL, label match + footballer), born Les Lilas; no Wikipedia article cited."
+  },
+  {
+    "id": "emile-lesmann-1891",
+    "firstName": "Émile",
+    "lastName": "Lesmann",
+    "born": "1891-05-03",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3588618",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+    ],
+    "notes": "R-100: JA Saint-Ouen; in the 1912 list. Birth from Wikidata (SPARQL, label match + footballer), born Paris; no Wikipedia article cited."
+  },
+  {
+    "id": "emile-sartorius-1865",
+    "firstName": "Émile",
+    "lastName": "Sartorius",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1906",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1908"
+    ],
+    "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). Scored v Switzerland 8 Mar 1908 (60') and v Denmark 22 Oct 1908 (16'); named in the 1906 photo caption. Wikidata (Q3588747) gives two births, 2 Apr 1885 and 11 Sep 1883, so neither is kept."
+  },
+  {
+    "id": "julien-du-rheart-1865",
+    "firstName": "Julien",
+    "lastName": "Du Rhéart",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1907",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). Red Star; reserve v Belgium 21 Apr 1907; in the 1911 list. No Wikidata match under this label."
+  },
+  {
+    "id": "julien-verbrugge-1865",
+    "firstName": "Julien",
+    "lastName": "Verbrugge",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). Red Star; in the 1911 list (the 1906 caption prints 'Verbrugghe'). No Wikidata match under this label."
+  },
+  {
+    "id": "felix-romano-1865",
+    "firstName": "Félix",
+    "lastName": "Romano",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1913"
+    ],
+    "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). Étoile des Deux Lacs; scored v Luxembourg 20 Apr 1913 (78'). No Wikidata match under this label."
+  },
+  {
+    "id": "andre-sollier-1865",
+    "firstName": "André",
+    "lastName": "Sollier",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+    ],
+    "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). CA Vitry; in the 1909, 1910 and 1911 lists. No Wikidata match under this label."
+  },
+  {
+    "id": "rene-bonnet-1865",
+    "firstName": "René",
+    "lastName": "Bonnet",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). AS française; in the 1914 list. No birth looked up."
+  },
+  {
+    "id": "maurice-mathieu-1865",
+    "firstName": "Maurice",
+    "lastName": "Mathieu",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). CA de la Société générale; in the 1914 list. No birth looked up."
+  },
+  {
+    "id": "albert-jourda-1865",
+    "firstName": "Albert",
+    "lastName": "Jourda",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). CA Vitry; in the 1914 list. No birth looked up."
+  },
+  {
+    "id": "andre-allegre-1865",
+    "firstName": "André",
+    "lastName": "Allègre",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+    ],
+    "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). Union athlétique intergadzarique; in the 1914 list. No birth looked up."
   }
 ]
