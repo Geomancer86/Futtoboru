@@ -808,6 +808,96 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
       ]
+    },
+    "paulista-futebol-clube": {
+      "hook": "O Galo da Japi de Jundiaí, campeão da Copa do Brasil de 2005.",
+      "history": [
+        "O Paulista Futebol Clube, de Jundiaí, data de 17 de maio de 1909, quando funcionários da ferrovia, torcedores e jogadores do antigo Jundiahy Foot Ball Club (1903) o fundaram de novo. Jogou como Lousano Paulista (1990-98) e Etti Jundiaí (1998-2002) antes de retomar o nome e joga de vermelho, preto e branco no Estádio Dr. Jayme Cintra.",
+        "Foi campeão da Série C em 2001, vice-campeão paulista em 2004 e campeão da Copa do Brasil em 2005."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Paulista_Futebol_Clube"
+      ]
+    },
+    "associacao-desportiva-cabofriense": {
+      "hook": "O Tricolor Praiano de Cabo Frio, fundado em 1997.",
+      "history": [
+        "A Associação Desportiva Cabofriense foi fundada em 1.º de janeiro de 1997 em Cabo Frio, no estado do Rio de Janeiro, e se chamou Cabo Frio Futebol Clube de 1999 a 2001. Joga no campo Alair Corrêa, o Correão.",
+        "Foi campeã da Série A2 carioca em 1986, 1998, 2002, 2010 e 2013 e chegou quatro vezes às semifinais das Taças Guanabara e Rio entre 2005 e 2007."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Cabofriense"
+      ]
+    },
+    "marilia-atletico-clube": {
+      "hook": "O Tigrão de Marília, fundado como Comercial em 1942.",
+      "history": [
+        "O Marília Atlético Clube foi fundado em 12 de abril de 1942 por Benedito Alves Delfino como Esporte Clube Comercial e tem o nome atual desde 11 de julho de 1947. Joga de azul e branco no Estádio Bento de Abreu Sampaio Vidal, o Abreuzão.",
+        "Foi campeão paulista da Série A2 em 1971 e 2002 e da Copa São Paulo de Futebol Júnior em 1979, e terminou em quarto na Série B de 2003."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Mar%C3%ADlia_Atl%C3%A9tico_Clube"
+      ]
+    },
+    "esporte-clube-santo-andre": {
+      "hook": "O Ramalhão de Santo André, campeão da Copa do Brasil de 2004.",
+      "history": [
+        "O Esporte Clube Santo André foi fundado em 18 de setembro de 1967 como Santo André Futebol Clube e tem o nome atual desde 22 de março de 1975. Joga no Estádio Bruno José Daniel e é conhecido como Ramalhão.",
+        "Foi campeão da Copa Paulista em 2003, vice da Série C naquele ano e subiu, e venceu o Flamengo por 2 a 0 na final da Copa do Brasil de 2004, no Maracanã."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Santo_Andr%C3%A9"
+      ]
+    },
+    "figueirense-futebol-clube": {
+      "hook": "O Alvinegro de Florianópolis, fundado em 1921.",
+      "history": [
+        "O Figueirense foi fundado em 12 de junho de 1921 em Florianópolis, na casa de Ulisses Carlos Tolentino, por 27 fundadores. Joga de preto e branco no Estádio Orlando Scarpelli, inaugurado em 1960.",
+        "Conquistou 18 vezes o Campeonato Catarinense, entre elas 2002, 2003, 2004 e 2006, e em 2006 terminou em sétimo no Brasileiro."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Figueirense_Futebol_Clube"
+      ]
+    },
+    "nova-iguacu-futebol-clube": {
+      "hook": "A Laranja Mecânica da Baixada Fluminense.",
+      "history": [
+        "O Nova Iguaçu Futebol Clube foi fundado em 1.º de abril de 1990 numa pequena sala do centro de Nova Iguaçu por 25 profissionais liberais liderados por Jânio Moraes. Joga de laranja.",
+        "Foi campeão da segunda divisão carioca em 2005 e subiu, e terminou em décimo na primeira divisão de 2006."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Nova_Igua%C3%A7u_Futebol_Clube"
+      ]
+    },
+    "brasiliense-futebol-clube": {
+      "hook": "O Jacaré de Taguatinga, fundado em 2000.",
+      "history": [
+        "O Brasiliense Futebol Clube foi fundado em 1.º de agosto de 2000 em Taguatinga, no Distrito Federal, pelo ex-senador Luiz Estevão, que comprara os direitos esportivos do Atlântida. Joga de verde, amarelo e branco na Boca do Jacaré.",
+        "Foi campeão da Série C em 2002 e da Série B em 2004 e, em 2005, terminou em último na Série A e foi rebaixado."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Brasiliense_Futebol_Clube"
+      ]
+    },
+    "clube-atletico-sorocaba": {
+      "hook": "O Galo de Sorocaba, fundado em 1991.",
+      "history": [
+        "O Clube Atlético Sorocaba foi fundado em 21 de fevereiro de 1991 e joga de vermelho e amarelo no campo Walter Ribeiro, em Sorocaba. Também manteve equipes de basquete feminino.",
+        "Foi vice-campeão da Série A2 paulista em 2003, disputou a primeira divisão do Paulista em 2004 e 2005 e ganhou a Copa Paulista em 2008."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Sorocaba"
+      ]
+    },
+    "oeste-futebol-clube": {
+      "hook": "Fundado em Itápolis em 1921, depois o clube de Osasco.",
+      "history": [
+        "O Oeste Futebol Clube foi fundado em 25 de janeiro de 1921 em Itápolis por dois irmãos do Rio de Janeiro, e a página diz que adotou as cores do Flamengo. Hoje joga no Estádio Municipal Prefeito José Liberatti, em Osasco.",
+        "Foi campeão da Série A2 paulista em 2003, mas em 2004 perdeu doze pontos por escalação irregular e foi rebaixado."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Oeste_Futebol_Clube"
+      ]
     }
   },
   "person": {

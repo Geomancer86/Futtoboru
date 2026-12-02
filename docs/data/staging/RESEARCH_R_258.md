@@ -29,3 +29,14 @@ Argentina 4: Gimnasia y Esgrima (Jujuy), Huracán (Tres Arroyos), Belgrano (Cór
 1. The 28 above: Uruguay first (Cerrito, Deportivo Colonia, Villa Española, Juventud, Paysandú), then the Brazilian state clubs by pt page under their full names and the Chilean Universidad de Concepción and Deportes Melipilla.
 2. Argentine second division 2003-06 clubs named in the tables (Tiro Federal, Belgrano, Quilmes) from club pages.
 3. Bolivia 2005-2006 from the es pages with another title form; the Chile group tables and Colombia reclassification tables not staged here.
+
+## Fold (R-258, 2026-12-02)
+- `incoming/R-258/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 63 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 33 new, 0 identical, 1 differing, 0 squads unioned
+- `text/en/history.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - grounds.json: `estadio-jocay-manta` differs from the top-level record (top-level kept, sources/notes merged)
