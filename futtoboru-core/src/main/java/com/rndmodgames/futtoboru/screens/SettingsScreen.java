@@ -37,6 +37,7 @@ import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.ui.shell.Motion;
 import com.rndmodgames.futtoboru.ui.shell.PendingSettings;
 import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
@@ -51,7 +52,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * Settings Screen v2 (U-20d)
  *
  * One window in the front-end theme with tabs: Display (window mode, resolution, interface size), Look &amp; sound
- * (theme, shown at once; reduce motion), Gameplay (match engine), Language and, only in dev mode
+ * (theme, shown at once), Gameplay (match engine), Accessibility (text size, high contrast, colour-blind-safe
+ * ratings, reduce motion), Language and, only in dev mode
  * ({@link Futtoboru#isDevMode()}), Developer (debug logging, table outlines, the match engine debug screen). Each row:
  * the changed-from-default dot, the label, the control and a help line.
  *
@@ -72,6 +74,7 @@ public class SettingsScreen implements Screen {
     static final String TAB_DISPLAY = "display";
     static final String TAB_LOOK = "look";
     static final String TAB_GAMEPLAY = "gameplay";
+    static final String TAB_ACCESS = "accessibility";
     static final String TAB_LANGUAGE = "language";
     static final String TAB_DEVELOPER = "developer";
 
@@ -80,6 +83,10 @@ public class SettingsScreen implements Screen {
     static final String UI_SCALE = "ui_scale";
     static final String THEME = "theme";
     static final String REDUCE_MOTION = "reduce_motion";
+    /** CRAM-ACC: the Accessibility tab rows (reduce motion lives there too) */
+    static final String TEXT_SIZE = "text_size";
+    static final String HIGH_CONTRAST = "high_contrast";
+    static final String COLOUR_BLIND = "colour_blind_safe";
     static final String MATCH_ENGINE = "match_engine";
     /** DESK-01d: "Show figures" and the stop rules ("stop_fixtures" ...) */
     static final String SHOW_FIGURES = "show_figures";
@@ -154,6 +161,7 @@ public class SettingsScreen implements Screen {
         tabs.add(TAB_DISPLAY);
         tabs.add(TAB_LOOK);
         tabs.add(TAB_GAMEPLAY);
+        tabs.add(TAB_ACCESS);
         tabs.add(TAB_LANGUAGE);
         if (Futtoboru.isDevMode()) {
             tabs.add(TAB_DEVELOPER);
@@ -203,7 +211,10 @@ public class SettingsScreen implements Screen {
         model.add(TAB_DISPLAY, RESOLUTION, PreferencesManager.DEFAULT_RESOLUTION, Futtoboru.RESOLUTION);
         model.add(TAB_DISPLAY, UI_SCALE, scaleValue(UiScale.AUTO), scaleValue(UiScale.getSetting()));
         model.add(TAB_LOOK, THEME, ShellTheme.DEFAULT_ID, prefs != null ? prefs.getUiTheme() : ShellOptions.themeId());
-        model.add(TAB_LOOK, REDUCE_MOTION, Boolean.toString(false), Boolean.toString(ShellOptions.reducedMotion()));
+        model.add(TAB_ACCESS, TEXT_SIZE, AccessOptions.NORMAL, AccessOptions.textSize());
+        model.add(TAB_ACCESS, HIGH_CONTRAST, Boolean.toString(false), Boolean.toString(AccessOptions.highContrast()));
+        model.add(TAB_ACCESS, COLOUR_BLIND, Boolean.toString(false), Boolean.toString(AccessOptions.colourBlindSafe()));
+        model.add(TAB_ACCESS, REDUCE_MOTION, Boolean.toString(false), Boolean.toString(ShellOptions.reducedMotion()));
         model.add(TAB_GAMEPLAY, MATCH_ENGINE, MatchEngine.INSTANT, MatchEngines.selectedId());
         model.add(TAB_GAMEPLAY, FOLLOW_MODE, GameOptions.DEFAULT_FOLLOW_MODE.name(), GameOptions.followMode().name());
         model.add(TAB_GAMEPLAY, SHOW_FIGURES, Boolean.toString(false), Boolean.toString(GameOptions.showFigures()));
@@ -311,6 +322,9 @@ public class SettingsScreen implements Screen {
         case TAB_GAMEPLAY:
             buildGameplay(pane);
             break;
+        case TAB_ACCESS:
+            buildAccessibility(pane);
+            break;
         case TAB_LANGUAGE:
             buildLanguage(pane);
             break;
@@ -358,7 +372,18 @@ public class SettingsScreen implements Screen {
         ShellChoice theme = skin.segmented(themes, Math.max(0, ShellTheme.IDS.indexOf(model.get(THEME))),
                 i -> change(THEME, ShellTheme.IDS.get(i)));
         row(pane, THEME, text("ui_theme"), theme, text("ui_theme_help"));
+    }
 
+    /** CRAM-ACC: text size, high contrast, colour-blind-safe ratings, reduce motion (moved here from Look & sound) */
+    private void buildAccessibility(Table pane) {
+
+        String[] sizes = { text("text_size_small"), text("text_size_normal"), text("text_size_large") };
+        ShellChoice size = skin.segmented(sizes,
+                Math.max(0, AccessOptions.TEXT_SIZES.indexOf(AccessOptions.normalize(model.get(TEXT_SIZE)))),
+                i -> change(TEXT_SIZE, AccessOptions.TEXT_SIZES.get(i)));
+        row(pane, TEXT_SIZE, text("text_size"), size, text("text_size_help"));
+        row(pane, HIGH_CONTRAST, text("high_contrast"), toggle(HIGH_CONTRAST), text("high_contrast_help"));
+        row(pane, COLOUR_BLIND, text("colour_blind_safe"), toggle(COLOUR_BLIND), text("colour_blind_safe_help"));
         row(pane, REDUCE_MOTION, text("reduce_motion"), toggle(REDUCE_MOTION), text("reduce_motion_help"));
     }
 
@@ -609,6 +634,15 @@ public class SettingsScreen implements Screen {
             break;
         case THEME:
             game.preferences.updateUiTheme(value);
+            break;
+        case TEXT_SIZE:
+            game.preferences.updateTextSize(value);
+            break;
+        case HIGH_CONTRAST:
+            game.preferences.updateHighContrast(Boolean.parseBoolean(value));
+            break;
+        case COLOUR_BLIND:
+            game.preferences.updateColourBlindSafe(Boolean.parseBoolean(value));
             break;
         case REDUCE_MOTION:
             game.preferences.updateReducedMotion(Boolean.parseBoolean(value));

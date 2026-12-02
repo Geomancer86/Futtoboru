@@ -79,6 +79,8 @@ public final class ShellSkin implements Disposable {
 
     public final ShellTheme theme;
     public final int scale;
+    /** CRAM-ACC: the text size and contrast this skin was made for ({@link AccessOptions#skinKey()}) */
+    final String accessKey = AccessOptions.skinKey();
     private final boolean stock;
     private final UiFonts fonts;
 
@@ -245,14 +247,16 @@ public final class ShellSkin implements Disposable {
     /** whether {@code skin} is still the one of the current theme and UI scale (else the screen rebuilds) */
     public static synchronized boolean isCurrent(ShellSkin skin) {
         ShellTheme theme = ShellTheme.current();
-        return skin != null && skin.theme == theme && skin.scale == scaleFor(theme);
+        return skin != null && skin.theme == theme && skin.scale == scaleFor(theme)
+                && skin.accessKey.equals(AccessOptions.skinKey());
     }
 
     /** the skin of the current theme and scale, made on the first call (GL thread) and again when either changes */
     static synchronized ShellSkin shared() {
         ShellTheme theme = ShellTheme.current();
         int scale = scaleFor(theme);
-        if (shared == null || shared.theme != theme || shared.scale != scale) {
+        if (shared == null || shared.theme != theme || shared.scale != scale
+                || !shared.accessKey.equals(AccessOptions.skinKey())) {
             if (shared != null && shared.owners == 0) {
                 shared.dispose();
             }
@@ -270,8 +274,8 @@ public final class ShellSkin implements Disposable {
         this.scale = scale;
         this.stock = theme.isStock();
 
-        text = new Color(theme.text);
-        textDim = new Color(theme.textDim);
+        text = AccessOptions.shellText(new Color(theme.text));
+        textDim = AccessOptions.shellText(new Color(theme.textDim));
         accent = new Color(theme.accent);
 
         fonts = new UiFonts(theme, scale);

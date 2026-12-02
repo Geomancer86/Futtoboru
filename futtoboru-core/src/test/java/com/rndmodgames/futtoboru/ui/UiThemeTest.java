@@ -222,7 +222,9 @@ class UiThemeTest {
             "com/rndmodgames/futtoboru/ui/shell/ShellTheme.java", "the shell theme token accessor",
             "com/rndmodgames/futtoboru/ui/shell/ShellSkin.java", "the shell rasteriser: tokens into drawables",
             // U-20h: the semantic colours per shell theme (base hues, contrast maths)
-            "com/rndmodgames/futtoboru/ui/shell/ThemeTokens.java", "the semantic colours per shell theme");
+            "com/rndmodgames/futtoboru/ui/shell/ThemeTokens.java", "the semantic colours per shell theme",
+            // CRAM-ACC: the blue/orange and high-contrast colour sets over the semantic tokens
+            "com/rndmodgames/futtoboru/ui/shell/AccessOptions.java", "the accessibility colour sets");
 
     /** Literal patterns the UI must take from {@code UiTheme} instead (docs/design/UI_AUDIT.md 2.6). */
     static final java.util.Map<String, Pattern> STYLE_LITERALS = java.util.Map.of(

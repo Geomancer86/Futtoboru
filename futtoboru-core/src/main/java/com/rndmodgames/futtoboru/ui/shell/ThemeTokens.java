@@ -54,7 +54,8 @@ public final class ThemeTokens {
     /** the colour of {@code token} in the current front-end theme, or null to keep the one of ui/theme.json */
     public static Color current(String token) {
         Color color = of(ShellTheme.current()).get(token);
-        return color == null ? null : new Color(color);
+        // CRAM-ACC: high contrast and colour-blind-safe ratings on top of the theme's shade
+        return AccessOptions.adjust(token, color == null ? null : new Color(color));
     }
 
     /** the panel colour the content is drawn on (the panel over the backdrop centre), opaque */
