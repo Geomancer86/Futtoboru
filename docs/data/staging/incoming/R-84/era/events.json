@@ -1,0 +1,441 @@
+[
+  {
+    "id": "press-1903-campeonato-regional-centro-the-modern-f-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-12-31",
+    "effective": "1903-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-campeonato-regional-centro-the-modern-f-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1902-03: champion The Modern F.C.; runner-up Madrid F.C.; league system. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1904-campeonato-regional-centro-club-espanol-de-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-12-31",
+    "effective": "1904-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-campeonato-regional-centro-club-espanol-de-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1903-04: champion Club Español de Madrid; runner-up Moncloa F.C.; knockout; final 1-0; the tournament began 15 Nov 1903. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1905-campeonato-regional-centro-madrid-f-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-12-31",
+    "effective": "1905-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-campeonato-regional-centro-madrid-f-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1904-05: champion Madrid F.C.; runner-up Moncloa F.C.; final 2-0. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1906-campeonato-regional-centro-madrid-f-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-12-31",
+    "effective": "1906-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-campeonato-regional-centro-madrid-f-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1905-06: champion Madrid F.C.; runner-up Internacional F.C.; final 7-0. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1907-campeonato-regional-centro-madrid-f-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-12-31",
+    "effective": "1907-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-campeonato-regional-centro-madrid-f-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1906-07: champion Madrid F.C.; league system; annulled by the federation (listed in the roll of honour). Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1908-campeonato-regional-centro-madrid-f-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-12-31",
+    "effective": "1908-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-campeonato-regional-centro-madrid-f-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1907-08: champion Madrid F.C.; runner-up R.S. Gimnástica Española; league system. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1909-campeonato-regional-centro-espanol-f-c-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-12-31",
+    "effective": "1909-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-campeonato-regional-centro-espanol-f-c-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1908-09: champion Español F.C. (Madrid); runner-up Athletic de Madrid; league system. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1910-campeonato-regional-centro-r-s-gimnastica-espanola",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-12-31",
+    "effective": "1910-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-campeonato-regional-centro-r-s-gimnastica-espanola",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1909-10: champion R.S. Gimnástica Española; runner-up Español F.C.; league reduced to three teams. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1911-campeonato-regional-centro-r-s-gimnastica-espanola",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-12-31",
+    "effective": "1911-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-campeonato-regional-centro-r-s-gimnastica-espanola",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1910-11: champion R.S. Gimnástica Española; runner-up Madrid F.C.; two-leg final 0-3, 2-0, play-off 2-1. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1912-campeonato-regional-centro-r-s-gimnastica-espanola",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-12-31",
+    "effective": "1912-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-campeonato-regional-centro-r-s-gimnastica-espanola",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1911-12: champion R.S. Gimnástica Española; league system; runner-up not on the page. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1913-campeonato-regional-centro-madrid-f-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-12-31",
+    "effective": "1913-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-campeonato-regional-centro-madrid-f-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1912-13: champion Madrid F.C.; runner-up Athletic de Madrid; final 3-2. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1914-campeonato-regional-centro-r-s-gimnastica-espanola",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-12-31",
+    "effective": "1914-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-campeonato-regional-centro-r-s-gimnastica-espanola",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro (Madrid) 1913-14: champion R.S. Gimnástica Española; runner-up Athletic de Madrid; final 0-0, 2-1. Exact dates not on the page (placeholder 31 Dec of the end year; the es page covers 1902-03 onwards only, 1900-01 and 1901-02 absent; the 1903-04 Copa matches are separate)."
+  },
+  {
+    "id": "press-1914-campeonato-regional-norte-athletic-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-12-31",
+    "effective": "1914-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-campeonato-regional-norte-athletic-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Norte",
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Vizcaya",
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional del Norte 1913-14: champion Athletic Club, runner-up Real Sociedad; six-team league; the first Campeonato Regional Norte (started 1913 per the es page, covering Vizcaya, Guipúzcoa, Álava and Santander clubs); 1914-15: Athletic again, runner-up Arenas Club. The es regional pages of Vizcaya and Guipúzcoa begin only in 1918/1922, so no earlier separate Vizcaya or Guipúzcoa champions are staged. Exact end date not read (placeholder 31 Dec)."
+  },
+  {
+    "id": "press-1910-campeonato-andalucia-extremadura-r-c-recreativo-de-huelva",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-12-31",
+    "effective": "1910-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-campeonato-andalucia-extremadura-r-c-recreativo-de-huelva",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Andalusian tournament 1909-10 (Campeonato de Andalucía-Extremadura, later Copa Centenario): champion R. C. Recreativo de Huelva, runner-up Sevilla F. C.; liguilla. The es page marks every edition here as not official (the official championship starts 1915-16); the Sevilla Español F.C. is taken as a Seville club (unsure). Placeholder 31 Dec of the end year."
+  },
+  {
+    "id": "press-1911-campeonato-andalucia-extremadura-r-c-recreativo-de-huelva",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-12-31",
+    "effective": "1911-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-campeonato-andalucia-extremadura-r-c-recreativo-de-huelva",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Andalusian tournament 1910-11 (Campeonato de Andalucía-Extremadura, later Copa Centenario): champion R. C. Recreativo de Huelva, runner-up Sevilla F. C.; single match. The es page marks every edition here as not official (the official championship starts 1915-16); the Sevilla Español F.C. is taken as a Seville club (unsure). Placeholder 31 Dec of the end year."
+  },
+  {
+    "id": "press-1912-campeonato-andalucia-extremadura-r-c-recreativo-de-huelva",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-12-31",
+    "effective": "1912-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-campeonato-andalucia-extremadura-r-c-recreativo-de-huelva",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Andalusian tournament 1911-12 (Campeonato de Andalucía-Extremadura, later Copa Centenario): champion R. C. Recreativo de Huelva, runner-up Español F. C. (Sevilla); liguilla. The es page marks every edition here as not official (the official championship starts 1915-16); the Sevilla Español F.C. is taken as a Seville club (unsure). Placeholder 31 Dec of the end year."
+  },
+  {
+    "id": "press-1913-campeonato-andalucia-extremadura-r-c-recreativo-de-huelva",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-12-31",
+    "effective": "1913-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-campeonato-andalucia-extremadura-r-c-recreativo-de-huelva",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Andalusian tournament 1912-13 (Campeonato de Andalucía-Extremadura, later Copa Centenario): champion R. C. Recreativo de Huelva, runner-up Español F. C. (Sevilla); single match, Copa Centenario. The es page marks every edition here as not official (the official championship starts 1915-16); the Sevilla Español F.C. is taken as a Seville club (unsure). Placeholder 31 Dec of the end year."
+  },
+  {
+    "id": "press-1914-campeonato-andalucia-extremadura-espanol-f-c-sevilla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-12-31",
+    "effective": "1914-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-campeonato-andalucia-extremadura-espanol-f-c-sevilla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Andalusian tournament 1913-14 (Campeonato de Andalucía-Extremadura, later Copa Centenario): champion Español F. C. (Sevilla), runner-up R. C. Recreativo de Huelva; knockout, Copa Centenario. The es page marks every edition here as not official (the official championship starts 1915-16); the Sevilla Español F.C. is taken as a Seville club (unsure). Placeholder 31 Dec of the end year."
+  },
+  {
+    "id": "press-1914-campionat-de-catalunya-fc-espanya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-12-31",
+    "effective": "1914-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-campionat-de-catalunya-fc-espanya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://ca.wikipedia.org/wiki/Campionat_de_Catalunya_de_futbol_1913-1914"
+    ],
+    "notes": "Campionat de Catalunya 1913-14 (the 15th): champion FC Espanya (the infobox also says FC Gràcia), runner-up FC Internacional (13 points against 16); final table of the ca page: FC Espanya 16, Internacional 13, RCD Espanyol 10 (third by federation decision after Barcelona refused a play-off), FC Barcelona 10, Universitary SC 9, FC Badalona 6, Català FC 6, Avenç 2, Numància 0, Reial Polo withdrew, TBH expelled. The ca table is internally inconsistent (Espanyol 7 wins listed for 10 points), so the points are as printed. Qualified for the Spanish championship (the 1914 Copa final lost to Athletic at Irún). Placeholder 31 Dec."
+  }
+]

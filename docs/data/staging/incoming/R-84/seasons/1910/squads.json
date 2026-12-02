@@ -1,0 +1,70 @@
+[
+  {
+    "club": "athletic-club",
+    "players": [
+      "luis-astorquia-1865",
+      "juan-arzuaga-1865",
+      "jose-maria-amann-1865",
+      "cameron-athletic-1865",
+      "jose-maria-belauste-1889",
+      "grapham-athletic-1865",
+      "luis-hurtado-1865",
+      "remigio-iza-1865",
+      "burns-athletic-1865",
+      "a-veitch-1865",
+      "luis-iceta-1890"
+    ],
+    "notes": "R-84: XI of the UECF decider, 20 Mar 1910 (Athletic 1-0 Vasconia) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "vasconia-sc",
+    "players": [
+      "pedro-bea-1865",
+      "domingo-arrillaga-1865",
+      "perez-vasconia-1865",
+      "bonifacio-echeverria-1865",
+      "goitisolo-vasconia-1865",
+      "irureta-vasconia-1865",
+      "manuel-prast-1865",
+      "c-f-simmons-1865",
+      "george-mcguinness-1865",
+      "mariano-lacort-1865",
+      "luis-saura-1865"
+    ],
+    "notes": "R-84: XI of the UECF decider, 20 Mar 1910 (Athletic 1-0 Vasconia) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "joan-sola-1865",
+      "paco-bru-1865",
+      "manuel-amechazurra-1865",
+      "arsenio-comamala-1865",
+      "enric-peris-1865",
+      "joan-grau-1865",
+      "percy-wallace-1865",
+      "charles-wallace-1865",
+      "carles-comamala-1865",
+      "jose-rodriguez-1865",
+      "roma-forns-1865"
+    ],
+    "notes": "R-84: XI of the FECF decider, 26 May 1910 (Barcelona 3-2 Español) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "club-espanol-de-madrid",
+    "players": [
+      "garcia-espanol-madrid-1865",
+      "f-alvarez-1865",
+      "s-navarro-1865",
+      "patache-giralt-espanol-madrid-1865",
+      "heredia-espanol-madrid-1865",
+      "manuel-yarza-1865",
+      "gregorio-espanol-madrid-1865",
+      "alvarez-buylla-espanol-madrid-1865",
+      "antonio-neyra-1865",
+      "morales-espanol-madrid-1865",
+      "armando-giralt-1885"
+    ],
+    "notes": "R-84: XI of the FECF decider, 26 May 1910 (Barcelona 3-2 Español) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910); men printed by surname only have club-specific placeholder ids"
+  }
+]
