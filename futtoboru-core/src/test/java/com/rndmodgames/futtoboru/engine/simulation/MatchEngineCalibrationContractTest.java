@@ -32,10 +32,22 @@ class MatchEngineCalibrationContractTest extends BaseTest {
         assertInsideBands(MatchEngineCalibration.run(new InstantMatchEngine(), 1888, 12));
     }
 
-    /** The ECS engine takes about a second a match; a full season once, on Jenkins. */
+    /**
+     * The ECS engine takes about a second a match; a full season once, on Jenkins. E-19d: the adapter plays a result
+     * nobody watches, so this is the data's low-rate {@code unwatched} clock with its own tuning.
+     */
     @Test
     @Tag("slow")
     void ecsAdapterLandsInsideTheBands() throws Exception {
         assertInsideBands(MatchEngineCalibration.run(new EcsMatchEngineAdapter(), 1888, 1));
+    }
+
+    /** E-19d: the watched clock (30 Hz, the reference) lands inside the bands too. */
+    @Test
+    @Tag("slow")
+    void ecsWatchedClockLandsInsideTheBands() throws Exception {
+        assertInsideBands(MatchEngineCalibration.run(
+                new EcsMatchEngineAdapter(new com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine(),
+                        TickProfiles.full()), 1888, 1));
     }
 }

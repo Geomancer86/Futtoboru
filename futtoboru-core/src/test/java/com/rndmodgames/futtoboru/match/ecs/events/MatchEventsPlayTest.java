@@ -35,7 +35,10 @@ class MatchEventsPlayTest {
 
     private static EcsMatchResult dry;
     private static EcsMatchResult rain;
-    /** A third dry match for the offside appeals: since E-20 (ecs-0.8) the two golden matches have none. */
+    /**
+     * A third dry match for the offside appeals: since E-20 (ecs-0.8) the two golden matches have none. E-19d (wShot
+     * 1.45) left m3 without one; m9 has three.
+     */
     private static EcsMatchResult third;
 
     @BeforeAll
@@ -46,8 +49,8 @@ class MatchEventsPlayTest {
                 game.fork("match:m1"));
         rain = engine.play(new EcsMatchInput("m2", new UniformPitch(Surface.WET, PitchConditions.RAIN)),
                 game.fork("match:m2"));
-        third = engine.play(new EcsMatchInput("m3", new UniformPitch(Surface.DRY, PitchConditions.DRY)),
-                game.fork("match:m3"));
+        third = engine.play(new EcsMatchInput("m9", new UniformPitch(Surface.DRY, PitchConditions.DRY)),
+                game.fork("match:m9"));
     }
 
     private static Map<MatchEventType, Integer> counts(MatchEventLog log) {

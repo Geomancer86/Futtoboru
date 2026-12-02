@@ -127,6 +127,12 @@ public class Match implements Serializable {
      */
     private String engineVersion;
 
+    /**
+     * E-19d: the ECS clock the match was played at, {@code TickProfile.encode} form ("15:4:2"); null: the instant
+     * engine, or a match played before E-19d (30 Hz). "Watch again" replays it at this rate.
+     */
+    private String tickProfile;
+
     /** F-07: the manager's orders given while the match was watched, {@code MatchCommand.encode} form; null when none. */
     private String orders;
 
@@ -566,6 +572,15 @@ public class Match implements Serializable {
 
     public void setEngineVersion(String engineVersion) {
         this.engineVersion = engineVersion;
+    }
+
+    /** E-19d: the ECS tick profile the match was played at, null when unknown (30 Hz). */
+    public String getTickProfile() {
+        return tickProfile;
+    }
+
+    public void setTickProfile(String tickProfile) {
+        this.tickProfile = tickProfile;
     }
 
     /** F-07: the encoded manager's orders of the match, null when none. */

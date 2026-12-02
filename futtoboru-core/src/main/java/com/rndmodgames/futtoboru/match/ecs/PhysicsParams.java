@@ -18,12 +18,35 @@ public final class PhysicsParams {
 
     // ---- clock (D22: 30 Hz bodies, 60 Hz ball, 10 Hz AI) ----------------------------------------------------------
 
+    /**
+     * The tick rate every count of ticks in these parameters is tuned at (armTicks, reactionTicks, stumbleTicks...):
+     * at another rate ({@link TickProfile}, E-19d) each is read through {@link #ticks(int)} so it keeps its time.
+     */
+    public static final int REFERENCE_HZ = 30;
+    /** The think rate per-think chances are tuned at (10 Hz: every 3rd tick at 30 Hz). */
+    public static final double REFERENCE_THINK_HZ = 10.0;
+
+    /**
+     * True when a player whose staggered phase is {@code r} (0 .. every-1: {@code (tick + player) % every}) thinks
+     * this tick: {@code thinks} times in every {@code every} ticks, evenly. With one think a cycle: {@code r == 0}.
+     */
+    public static boolean thinksAt(int r, int every, int thinks) {
+        return thinks == 1 ? r == 0 : (r * thinks) % every < thinks;
+    }
+
     /** Simulation ticks per second (D22). */
     public int tickHz = 30;
     /** Ball integration substeps per tick: 2 = 60 Hz (D22). */
     public int ballSubsteps = 2;
+    /** Instants per tick the ball is offered to reach; 0 = automatic ({@link #reachSamples()}). */
+    public int reachSamplesPerTick = 0;
     /** AI thinks every N ticks: 3 = 10 Hz (D22). */
     public int thinkEveryTicks = 3;
+    /**
+     * E-19d: thinks per player in every {@link #thinkEveryTicks} ticks, spread evenly (1 at 30 Hz; 2 every 3 ticks
+     * keeps 10 Hz at 15 Hz).
+     */
+    public int thinksPerCycle = 1;
 
     // ---- environment -----------------------------------------------------------------------------------------------
 
@@ -188,9 +211,98 @@ public final class PhysicsParams {
         return 1.0 / tickHz;
     }
 
+    /** A copy on another clock (E-19d); nested parameter objects are shared. */
+    public PhysicsParams withTicks(TickProfile profile) {
+        PhysicsParams p = copy();
+        p.tickHz = profile.tickHz();
+        p.ballSubsteps = profile.ballSubsteps();
+        p.thinkEveryTicks = profile.thinkEveryTicks();
+        p.thinksPerCycle = profile.thinksPerCycle();
+        return p.validate();
+    }
+
+    /**
+     * A copy with calibration values set by path (E-19d: a tick profile calibrated on its own, D14), e.g.
+     * {@code "ai.shotRangeM" -> 25.0}; nested parameter objects are copied first. Unknown paths throw.
+     */
+    public PhysicsParams withTuning(java.util.Map<String, Double> tuning) {
+        if (tuning == null || tuning.isEmpty()) {
+            return this;
+        }
+        PhysicsParams p = copy();
+        p.body = shallow(body, new BodyParams());
+        p.action = shallow(action, new ActionParams());
+        p.ai = shallow(ai, new AiParams());
+        p.laws = shallow(laws, new LawsParams());
+        for (java.util.Map.Entry<String, Double> e : tuning.entrySet()) {
+            set(p, e.getKey(), e.getValue());
+        }
+        return p.validate();
+    }
+
+    private static void set(PhysicsParams p, String path, double value) {
+        try {
+            Object target = p;
+            String[] parts = path.split("\\.");
+            for (int i = 0; i < parts.length - 1; i++) {
+                target = target.getClass().getField(parts[i]).get(target);
+            }
+            java.lang.reflect.Field f = target.getClass().getField(parts[parts.length - 1]);
+            if (f.getType() == double.class) {
+                f.setDouble(target, value);
+            } else if (f.getType() == int.class && value == Math.rint(value)) {
+                f.setInt(target, (int) value);
+            } else {
+                throw new IllegalArgumentException("tuning " + path + ": not a number field");
+            }
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            throw new IllegalArgumentException("tuning " + path + " = " + value + ": " + e.getMessage(), e);
+        }
+    }
+
+    /**
+     * A count of ticks tuned at {@link #REFERENCE_HZ}, at this tick rate: the same time, rounded, at least one tick
+     * when it was any. Exactly {@code ticksAt30} at 30 Hz, so the watched profile keeps every bit.
+     */
+    public int ticks(int ticksAt30) {
+        if (tickHz == REFERENCE_HZ || ticksAt30 <= 0) {
+            return ticksAt30;
+        }
+        return (int) Math.max(1, Math.round(ticksAt30 * (double) tickHz / REFERENCE_HZ));
+    }
+
+    /** A rate per tick tuned at {@link #REFERENCE_HZ} (e.g. extra down ticks per m/s), at this tick rate. */
+    public double ticks(double ticksAt30) {
+        return tickHz == REFERENCE_HZ ? ticksAt30 : ticksAt30 * tickHz / REFERENCE_HZ;
+    }
+
+    /**
+     * A chance per think tuned at {@link #REFERENCE_THINK_HZ}, at this think rate: the same chance per second
+     * ({@code 1 - (1 - p)^(10 / thinkHz)}). Unchanged at 10 Hz.
+     */
+    public double perThink(double chanceAt10Hz) {
+        double thinkHz = tickHz * thinksPerCycle / (double) thinkEveryTicks;
+        if (thinkHz == REFERENCE_THINK_HZ || chanceAt10Hz <= 0 || chanceAt10Hz >= 1) {
+            return chanceAt10Hz;
+        }
+        return 1 - StrictMath.pow(1 - chanceAt10Hz, REFERENCE_THINK_HZ / thinkHz);
+    }
+
+    /**
+     * Instants per tick at which a ball in flight is offered to the players' reach (E-19d): one at 30 Hz or faster;
+     * at a coarser tick, the 30 Hz instants inside it, so a fast ball cannot skip through a man's reach between ticks.
+     */
+    public int reachSamples() {
+        if (reachSamplesPerTick > 0) {
+            return reachSamplesPerTick;
+        }
+        return tickHz >= REFERENCE_HZ ? 1 : (int) Math.round(REFERENCE_HZ / (double) tickHz);
+    }
+
     /** Throws on values the engine cannot run with. Returns this. */
     public PhysicsParams validate() {
         require(tickHz > 0 && ballSubsteps > 0 && thinkEveryTicks > 0, "tick rates must be positive");
+        require(thinksPerCycle > 0 && thinksPerCycle <= thinkEveryTicks, "thinks per cycle");
         require(gravity > 0 && airDensity >= 0, "gravity/air");
         require(ballRadiusM > 0 && ballDryMassKg > 0, "ball size/mass");
         require(ballDragCoefficient >= 0 && ballMagnusLiftSlope >= 0, "ball aero");

@@ -19,6 +19,9 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * Advisory only: it prints against the budget of docs/design/MATCH_ENGINE_ECS.md §6 and never asserts a timing (that
  * would flake on a loaded Jenkins agent); the goldens pin the results. Systems are driven by hand in priority order (as
  * the engine does) so each can be timed. {@code -Dbench.matches=N} sets the timed matches (default 3).
+ * E-19d: each test runs once per tick profile of {@code engine/ticks.json} (the watched one and the default unwatched
+ * one; {@code -Dbench.profile=watched|unwatched} for one only), each block headed by its profile. Ticks per match
+ * differ by profile, so compare the CPU per match, not the microseconds per tick.
  */
 @Tag("slow")
 class EcsPerfBenchTest {
@@ -29,11 +32,48 @@ class EcsPerfBenchTest {
     private static final int DAY_GAMES = 6;
     private static final int DAY_THREADS = 4;
 
+    /** The profiles to bench: the data's watched and default unwatched clocks. */
+    private static List<TickProfile> profiles() {
+        com.rndmodgames.futtoboru.engine.simulation.TickProfiles t =
+                com.rndmodgames.futtoboru.engine.simulation.TickProfiles.loadDefault();
+        String only = System.getProperty("bench.profile", "");
+        List<TickProfile> out = new ArrayList<>();
+        for (String c : System.getProperty("bench.clocks", "").split(",")) {
+            if (!c.isBlank()) {
+                out.add(TickProfile.decode(c)); // e.g. -Dbench.clocks=15:4:2,15:4:3 (hz:substeps:every[:thinks])
+            }
+        }
+        if (!out.isEmpty()) {
+            return out;
+        }
+        if (!"unwatched".equals(only)) {
+            out.add(t.watched());
+        }
+        if (!"watched".equals(only)) {
+            out.add(t.unwatched(null));
+        }
+        return out;
+    }
+
     @Test
     void printsMicrosecondsPerTickPerSystem() {
+        for (TickProfile p : profiles()) {
+            microsecondsPerTick(p);
+        }
+    }
+
+    @Test
+    void printsMatchDayWallTimeOnFourThreads() throws Exception {
+        for (TickProfile p : profiles()) {
+            matchDay(p);
+        }
+    }
+
+    private static void microsecondsPerTick(TickProfile profile) {
         int matches = Integer.getInteger("bench.matches", 3);
         int warm = 1;
-        EcsMatchEngine engine = new EcsMatchEngine();
+        EcsMatchEngine engine = new EcsMatchEngine(new PhysicsParams().withTicks(profile));
+        System.out.println("BENCH profile " + profile);
         RandomSource game = RandomSource.seeded(1888L);
         double[] total = null;
         String[] names = null;
@@ -121,9 +161,9 @@ class EcsPerfBenchTest {
                 cpu <= BUDGET_MATCH_S ? "inside" : String.format("over by %.0f %%", (cpu / BUDGET_MATCH_S - 1) * 100));
     }
 
-    @Test
-    void printsMatchDayWallTimeOnFourThreads() throws Exception {
-        EcsMatchEngine engine = new EcsMatchEngine();
+    private static void matchDay(TickProfile profile) throws Exception {
+        EcsMatchEngine engine = new EcsMatchEngine(new PhysicsParams().withTicks(profile));
+        System.out.println("BENCH profile " + profile);
         RandomSource game = RandomSource.seeded(1889L);
         ExecutorService pool = Executors.newFixedThreadPool(DAY_THREADS, r -> {
             Thread t = new Thread(r, "bench-day");

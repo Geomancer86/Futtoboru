@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchInput;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchResult;
+import com.rndmodgames.futtoboru.match.ecs.TickProfile;
 import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteInputs;
@@ -46,6 +47,9 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *   strength) slide toward the bottom of the scale by that share. The engine's own contact injuries come on top.
  * - Events (E-17): the engine's event log goes on the outcome in its compact saved form, and each goal's minute comes
  *   from its GOAL event, so the match keeps the engine's own timing (no G-03 draw).
+ * - Clock (E-19d, D14): a match nobody watches ({@link #play}) runs its competition's {@code unwatched} tick profile
+ *   from {@link TickProfiles}; a watched one ({@link #watch}) the {@code watched} profile; a replay the profile it was
+ *   played at. The profile goes on the outcome and is saved with the match.
  */
 public final class EcsMatchEngineAdapter implements MatchEngine {
 
@@ -62,13 +66,30 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     static final double RATED_SCALE_OFFSET = 3.3;
 
     private final EcsMatchEngine engine;
+    private final TickProfiles ticks;
 
     public EcsMatchEngineAdapter() {
         this(new EcsMatchEngine());
     }
 
     public EcsMatchEngineAdapter(EcsMatchEngine engine) {
+        this(engine, TickProfiles.loadDefault());
+    }
+
+    /** An adapter with its own tick profiles (tests, calibration). */
+    public EcsMatchEngineAdapter(EcsMatchEngine engine, TickProfiles ticks) {
         this.engine = engine;
+        this.ticks = ticks;
+    }
+
+    /** The clock of a match of this fixture's competition that nobody watches. */
+    public TickProfile unwatchedProfile(MatchFixture fixture) {
+        return ticks.unwatched(fixture.competition());
+    }
+
+    /** The clock of a watched match. */
+    public TickProfile watchedProfile() {
+        return ticks.watched();
     }
 
     private static com.rndmodgames.futtoboru.system.data.EraProfile era;
@@ -91,8 +112,15 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      * 1888-89 baseline.
      */
     EcsMatchEngine engineFor(MatchFixture fixture) {
+        return engineFor(fixture, TickProfile.of(engine.params()));
+    }
+
+    /** As {@link #engineFor(MatchFixture)} on the clock {@code profile} (E-19d). */
+    EcsMatchEngine engineFor(MatchFixture fixture, TickProfile profile) {
         if (fixture.kickOff() == null) {
-            return engine;
+            com.rndmodgames.futtoboru.match.ecs.PhysicsParams clocked = ticks.apply(engine.params(), profile);
+            return clocked == engine.params() ? engine
+                    : new EcsMatchEngine(clocked, engine.pitchParams(), engine.kit());
         }
         java.time.LocalDate date = fixture.kickOff().toLocalDate();
         if (date.isBefore(java.time.LocalDate.of(1888, 7, 1))) {
@@ -103,7 +131,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams
                 .forSeason(year, com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_LENGTH_YD,
                         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.DEFAULT_WIDTH_YD);
-        return new EcsMatchEngine(engine.params().withEra(resolved, year), pitch,
+        com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year);
+        return new EcsMatchEngine(ticks.apply(params, profile), pitch,
                 com.rndmodgames.futtoboru.match.ecs.body.KitParams.fromEra(resolved));
     }
 
@@ -118,12 +147,13 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven home = sides[0];
         Eleven away = sides[1];
         // F-16 (D31): AI clubs give a half-time talk; the orders are kept so "watch again" replays the same match
-        EcsMatchEngine.Live live = engineFor(fixture).start(input(fixture, home, away), rng);
+        TickProfile profile = unwatchedProfile(fixture);
+        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away), rng);
         live.autoTalks(Team.HOME, Team.AWAY);
         while (!live.finished()) {
             live.tick();
         }
-        return outcome(home, away, live.result(), live.commands(), fixture);
+        return outcome(home, away, live.result(), live.commands(), fixture, profile);
     }
 
     @Override
@@ -131,28 +161,33 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         Eleven[] sides = Eleven.pair(fixture);
         Eleven home = sides[0];
         Eleven away = sides[1];
-        EcsMatchEngine.Live live = engineFor(fixture).start(input(fixture, home, away), rng);
+        TickProfile profile = watchedProfile();
+        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away), rng);
         // F-16: as headless, both sides get the AI's talk at the break (the manager's assistant); a pick made in the
         // view is ordered after it and overrides it
         live.autoTalks(Team.HOME, Team.AWAY);
-        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands(), fixture));
+        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands(), fixture, profile));
     }
 
-    /** F-07: the match readied from tick 0 with its recorded orders queued (they apply at their own ticks). */
-    WatchedMatch replay(MatchFixture fixture, RandomSource rng,
+    /**
+     * F-07: the match readied from tick 0 with its recorded orders queued (they apply at their own ticks), on the clock
+     * it was played at (E-19d).
+     */
+    WatchedMatch replay(MatchFixture fixture, RandomSource rng, TickProfile profile,
             List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands) {
         Eleven[] sides = Eleven.pair(fixture);
         Eleven home = sides[0];
         Eleven away = sides[1];
-        EcsMatchEngine.Live live = engineFor(fixture).start(input(fixture, home, away), rng);
+        EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away), rng);
         for (com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand c : commands) {
             live.command(c);
         }
-        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands(), fixture));
+        return new WatchedMatch(live, () -> outcome(home, away, live.result(), live.commands(), fixture, profile));
     }
 
     private static MatchOutcome outcome(Eleven home, Eleven away, EcsMatchResult r,
-            List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands, MatchFixture fixture) {
+            List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands, MatchFixture fixture,
+            TickProfile profile) {
         List<Integer> homeMinutes = new ArrayList<>();
         List<Integer> awayMinutes = new ArrayList<>();
         for (MatchEvent e : r.events().of(MatchEventType.GOAL)) {
@@ -177,7 +212,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
                 r.events().encode(),
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
-                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats());
+                EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style), r.stats(), null,
+                profile.encode());
     }
 
     /** The engine's input for the fixture with these two sides (also the calibration harness's, E-20). */

@@ -15,14 +15,20 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 
 /**
  * E-21f: a match watched (some ticks one by one, as the viewer plays it, the rest skipped) is recorded exactly as the
- * unwatched path records it for the same seed: score, scorers, minutes, events, gate and the clubs' table lines.
+ * unwatched path records it for the same seed and the same clock: score, scorers, minutes, events, gate and the clubs'
+ * table lines. E-19d: a match nobody watches runs the data's low-rate clock, a watched one 30 Hz; each saves its clock.
  */
 @Tag("slow")
 public class WatchedMatchTests extends BaseTest {
 
     private String played(boolean watched) {
+        return played(watched, new EcsMatchEngineAdapter(new com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine(),
+                TickProfiles.full()));
+    }
+
+    private String played(boolean watched, EcsMatchEngineAdapter adapter) {
         EngineTestWorld world = new EngineTestWorld(application, 4);
-        MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(7), new EcsMatchEngineAdapter());
+        MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(7), adapter);
         MatchResultRecorder recorder = new MatchResultRecorder(application, world.engine.getMessageManager());
         Match match = world.leagueMatch(world.club(0), world.club(1));
         if (watched) {
@@ -44,12 +50,20 @@ public class WatchedMatchTests extends BaseTest {
         return match.getHomeGoals() + "-" + match.getAwayGoals() + " " + match.getHomeScorerIds()
                 + match.getAwayScorerIds() + " " + match.getHomeGoalMinutes() + match.getAwayGoalMinutes() + " att="
                 + match.getAttendance() + " " + match.getEventLog() + " " + world.club(0).getPoints() + " "
-                + world.club(1).getPoints() + " " + world.club(0).getGoalsScored();
+                + world.club(1).getPoints() + " " + world.club(0).getGoalsScored() + " clock=" + match.getTickProfile();
     }
 
     @Test
     void watchedAndSkippedMatchIsRecordedAsTheUnwatchedOne() {
         assertEquals(played(false), played(true));
+    }
+
+    @Test
+    void eachPathSavesTheClockItRanAt() {
+        EcsMatchEngineAdapter data = new EcsMatchEngineAdapter();
+        assertTrue(played(true, data).endsWith(" clock=" + TickProfiles.loadDefault().watched().encode()));
+        assertTrue(played(false, data).endsWith(" clock=" + TickProfiles.loadDefault().unwatched(null).encode()),
+                "the test world's league has no data id: the default unwatched clock");
     }
 
     @Test

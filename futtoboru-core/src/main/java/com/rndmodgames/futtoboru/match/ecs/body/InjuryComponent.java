@@ -27,12 +27,17 @@ public final class InjuryComponent implements Component, HashedComponent {
 
     /** Applies a new injury of {@code severity} (KNOCK..OFF). */
     public void injure(int severity, double impulseNs, BodyParams p) {
+        injure(severity, impulseNs, p.knockTicks);
+    }
+
+    /** As {@link #injure(int, double, BodyParams)} with the knock's length in ticks at the match's rate (E-19d). */
+    public void injure(int severity, double impulseNs, int knockTicks) {
         count++;
         lastImpulseNs = impulseNs;
         if (severity == KNOCK) {
             if (state <= KNOCK) {
                 state = KNOCK;
-                knockTicksLeft = p.knockTicks;
+                knockTicksLeft = knockTicks;
             }
         } else if (severity > state) {
             state = severity;

@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.14";
+    public static final String ENGINE_VERSION = "ecs-0.15";
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -67,6 +67,15 @@ public final class EcsMatchEngine {
 
     public PitchParams pitchParams() {
         return pitchParams;
+    }
+
+    public KitParams kit() {
+        return kit;
+    }
+
+    /** The clock this engine plays at (E-19d). */
+    public TickProfile tickProfile() {
+        return TickProfile.of(params);
     }
 
     /**
