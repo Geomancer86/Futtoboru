@@ -1,0 +1,110 @@
+{
+  "club": {
+    "club-puebla": {
+      "hook": "Club de la ciudad de Puebla y campeón de la Primera División en 1989-90, el segundo título de su historia.",
+      "history": [
+        "El Puebla ganó la Primera División 1989-90 al vencer a la Universidad de Guadalajara 2-1 de visitante y 4-3 en el Estadio Cuauhtémoc en la final (6-4 global), con goles de Jorge Aravena en los dos partidos.",
+        "El club ganó además la Copa México de 1987-88 por goles de visitante ante el Cruz Azul y la de 1989-90 ante los Tigres de la UANL."
+      ]
+    },
+    "maryland-bays": {
+      "hook": "Club profesional estadounidense, primer campeón de la American Professional Soccer League en 1990.",
+      "history": [
+        "Los Maryland Bays jugaron en la American Soccer League de 1988-89 y, tras la fusión, en la American Professional Soccer League.",
+        "En 1990 ganaron los playoffs del Este y la final de la APSL contra los San Francisco Bay Blackhawks en el Nickerson Field de Boston: 1-1 y 4-3 en los penaltis, ante 4,881 espectadores."
+      ]
+    },
+    "san-diego-nomads": {
+      "hook": "Club californiano de la Western Soccer Alliance y de la liga que la sucedió.",
+      "history": [
+        "Los San Diego Nomads fueron uno de los equipos de la alianza del oeste de mediados de los años ochenta y ganaron la Western Soccer League de 1989 al vencer 1-0 al San Francisco Bay.",
+        "En septiembre de 1989 se enfrentaron al campeón de la American Soccer League, el Fort Lauderdale Strikers, en el National Pro Soccer Championship y perdieron 3-1 en el Spartan Stadium de San José."
+      ]
+    },
+    "san-francisco-bay-blackhawks": {
+      "hook": "Club californiano que sobrevivió a la fusión de 1990 entre la American Soccer League y la Western Soccer League.",
+      "history": [
+        "Los Blackhawks llegaron a la final de la Western Soccer League de 1989 y fueron el único club de esa liga que continuó en la American Professional Soccer League.",
+        "En 1990 ganaron la Conferencia Oeste y perdieron la final de la APSL ante los Maryland Bays en los penaltis tras empatar 1-1, con gol de Eric Wynalda."
+      ]
+    },
+    "raja-ca": {
+      "hook": "Club de Casablanca, campeón de África en 1989.",
+      "history": [
+        "El Raja ganó la Copa de Clubes Campeones de África de 1989, su primer título continental, al vencer 1-0 al MC Orán en Casablanca y caer 0-1 en Orán, y después se impuso 4-2 en la tanda de penaltis.",
+        "En semifinales había eliminado al Tonnerre de Yaundé por 4-2 en el global."
+      ]
+    },
+    "mc-oran": {
+      "hook": "Club de Orán, finalista de la Copa de Clubes Campeones de África de 1989.",
+      "history": [
+        "El MC Orán llegó a la final de la Copa de Clubes Campeones de África de 1989 tras eliminar al Nkana Red Devils por 5-3 en el global, con dos goles de Foussi y dos de Meziane en casa.",
+        "En la final cayó 0-1 en Casablanca y ganó 1-0 en casa, y quedó eliminado en los penaltis (2-4) ante el Raja."
+      ]
+    },
+    "entente-de-setif": {
+      "hook": "Club argelino, campeón de África en 1988.",
+      "history": [
+        "El Entente de Sétif ganó la Copa de Clubes Campeones de África de 1988, su primer título, tras perder 0-1 ante el Iwuanyanwu Nationale en Ibadán y ganar 4-0 en Constantina ante 55.000 espectadores.",
+        "En la vuelta marcaron Zorgane, Rahmani y Bendjaballah, además de un gol en propia puerta de Uwe."
+      ]
+    },
+    "al-sadd-sc": {
+      "hook": "Club de Doha, campeón asiático de clubes en 1988-89.",
+      "history": [
+        "El Al-Sadd ganó el Campeonato Asiático de Clubes 1988-89, el primer título asiático de su historia, al superar al Al-Rasheed iraquí por goles de visitante tras el 2-3 de Bagdad y el 1-0 de Doha.",
+        "Salman marcó el gol decisivo de la vuelta, en el minuto 82."
+      ]
+    },
+    "liaoning-fc": {
+      "hook": "Club chino, campeón asiático de clubes en 1989-90.",
+      "history": [
+        "El Liaoning ganó el Campeonato Asiático de Clubes 1989-90, su primer título, al vencer al Nissan Yokohama por 3-2 en el global, con un 2-1 en Yokohama y un 1-1 en casa.",
+        "En 1986 había terminado tercero en la fase final del campeonato."
+      ]
+    },
+    "nissan-fc": {
+      "hook": "Equipo de empresa de Yokohama, campeón de la Japan Soccer League en 1988-89 y 1989-90.",
+      "history": [
+        "El Nissan ganó la Primera División de la Japan Soccer League en 1988-89 y 1989-90, esta última vez con 47 puntos, uno más que el Yomiuri.",
+        "En abril de 1990 perdió la final del Campeonato Asiático de Clubes ante el Liaoning chino (1-2 en casa y 1-1 fuera)."
+      ]
+    },
+    "beitar-jerusalem": {
+      "hook": "Club de Jerusalén, campeón de Israel en 1986-87.",
+      "history": [
+        "El Beitar Jerusalén ganó la liga israelí de 1986-87, su primer título, con 19 victorias y 9 empates en 30 partidos y 66 puntos, 15 más que el Bnei Yehuda.",
+        "La temporada siguiente cayó al grupo inferior de la liguilla."
+      ]
+    },
+    "maccabi-haifa": {
+      "hook": "Club de Haifa, campeón de Israel en 1988-89.",
+      "history": [
+        "El Maccabi Haifa ganó el campeonato israelí de 1988-89, su tercer título, con tres puntos de ventaja sobre el Hapoel Petah Tikva pese a una deducción de dos puntos por incumplir las normas presupuestarias.",
+        "De sus 31 partidos de la liguilla del título solo perdió dos."
+      ]
+    },
+    "bnei-yehuda": {
+      "hook": "Club de Tel Aviv, campeón de Israel en 1989-90.",
+      "history": [
+        "El Bnei Yehuda ganó el campeonato israelí de 1989-90, su primer título, con 62 puntos y cuatro derrotas en 32 partidos de la liguilla.",
+        "En 1986-87 había terminado segundo con una sola derrota pero 18 empates."
+      ]
+    },
+    "nkana-red-devils": {
+      "hook": "Club de Kitwe, finalista de la Copa de Clubes Campeones de África de 1990.",
+      "history": [
+        "El Nkana Red Devils llegó a la final de la Copa de Clubes Campeones de África de 1990 tras ganar 1-0 y 1-0 al Iwuanyanwu Nationale en semifinales.",
+        "Perdió la final ante el JS Kabylie de Argelia en los penaltis (3-5) después de caer 0-1 en Argel y ganar 1-0 en Lusaka."
+      ]
+    },
+    "bcc-lions": {
+      "hook": "Club nigeriano, campeón de la Recopa Africana en 1990.",
+      "history": [
+        "El BCC Lions ganó la Recopa Africana de 1990, su primer título, al vencer 3-0 al Club Africain tunecino en Lagos y empatar 1-1 en Túnez.",
+        "En semifinales había eliminado al Desportivo Maputo por 7-3 en el global, con un 6-1 en la vuelta."
+      ]
+    }
+  },
+  "person": {}
+}
