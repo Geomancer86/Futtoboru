@@ -20,13 +20,12 @@ import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
-import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * SQD-02: better terms. A raise within the committee's band is agreed alone, above it the committee votes; a raise
  * lifts his spirits, is kept for the next approach, is not repeated for {@link BetterTerms#COOLDOWN_DAYS} days, and
- * AI clubs answer a rival's call by the same function (own stream, same seed same answer).
+ * AI clubs answer a rival's call by the same function (SQD-03 makes the call, {@link Poaching}).
  */
 class BetterTermsTests extends BaseTest {
 
@@ -138,37 +137,12 @@ class BetterTermsTests extends BaseTest {
     }
 
     @Test
-    void anAiClubRaisesAManWhenARivalCallsAndTheSameSeedGivesTheSameAnswer() {
-        int[] first = aiWagesAfterMondays(5L);
-        int[] again = aiWagesAfterMondays(5L);
-        assertEquals(java.util.Arrays.toString(first), java.util.Arrays.toString(again));
-        int raised = 0;
-        for (int i = 0; i < first.length; i++) {
-            assertTrue(first[i] >= 20 + i);
-            raised += first[i] > 20 + i ? 1 : 0;
-        }
-        assertTrue(raised > 0, "somebody was raised in a hundred weeks");
+    void anAiClubAnswersARivalsCallByTheSameRaiseNeverPastTheRivalsOffer() {
+        Player p = man(ai, 30);
+        assertTrue(BetterTerms.answerCall(game, ai, p, 33 * 12, MON));
+        assertEquals(33, shillings(ai, p), "never past the rival's offer");
+        assertEquals(false, BetterTerms.answerCall(game, ai, p, 40 * 12, MON.plusDays(3)), "cooldown");
+        assertEquals(33, shillings(ai, p));
     }
 
-    @Test
-    void theHumanClubIsNeverRaisedByTheAiPass() {
-        Player p = man(mine, 30);
-        for (int w = 0; w < 100; w++) {
-            BetterTerms.aiDaily(game, MON.plusWeeks(w), RandomSource.seeded(5L));
-        }
-        assertEquals(30, shillings(mine, p));
-    }
-
-    private int[] aiWagesAfterMondays(long seed) {
-        setUp();
-        RandomSource root = RandomSource.seeded(seed);
-        for (int w = 0; w < 100; w++) {
-            BetterTerms.aiDaily(game, MON.plusWeeks(w), root);
-        }
-        int[] out = new int[ai.getPlayers().size()];
-        for (int i = 0; i < out.length; i++) {
-            out[i] = shillings(ai, ai.getPlayers().get(i));
-        }
-        return out;
-    }
 }

@@ -1,24 +1,17 @@
 package com.rndmodgames.futtoboru.engine.recruitment;
 
 import java.math.BigDecimal;
-import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
-import java.util.ArrayList;
-import java.util.Comparator;
-import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
-import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
-import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
-import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -30,8 +23,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * player's club gets the vote by letter), the engagement keeps its end date, his spirits lift
  * ({@link #SPIRITS_LIFT}) and he is not raised again for {@link #COOLDOWN_DAYS} days.
  *
- * <p>An AI club hears a rival's call on a Monday ({@link #aiDaily}, stream {@code terms:ai:call:<club>:<day>}); the
- * rival's offer is a placeholder (D30), as is every number here.
+ * <p>An AI club answers a rival's approach ({@link Poaching}, SQD-03) with {@link #answerCall}; every number here is a
+ * placeholder (D30).
  */
 public final class BetterTerms {
 
@@ -47,11 +40,6 @@ public final class BetterTerms {
     public static final int COOLDOWN_DAYS = 60;
     /** a raise lifts his spirits by this (placeholder; MOR-01a scale 0..100) */
     static final double SPIRITS_LIFT = 4.0;
-    /** an AI club's man is called by a rival with this chance a week, in any month (placeholder) */
-    static final double AI_CALL_A_WEEK = 0.04;
-    static final int LOOKS_AT = 5;
-    static final double CALL_MIN = 1.15;
-    static final double CALL_SPAN = 0.35;
 
     private BetterTerms() {
     }
@@ -132,46 +120,6 @@ public final class BetterTerms {
             return LanguageModLoader.format("terms_result_voted_down", Signings.money(weeklyPence));
         }
         return LanguageModLoader.getValue(result);
-    }
-
-    /**
-     * D31, Mondays: every AI club may hear a rival call one of its best men (any month), and answers it by the same
-     * {@link #raise}, when its means carry a season of the new wage ({@link Signings#affords}).
-     *
-     * @return how many men were raised
-     */
-    public static int aiDaily(SaveGame game, LocalDateTime now, RandomSource root) {
-        if (game == null || now == null || root == null || now.getDayOfWeek() != DayOfWeek.MONDAY) {
-            return 0;
-        }
-        int raised = 0;
-        LocalDate day = now.toLocalDate();
-        for (Club club : ContractManager.uniqueClubs(game)) {
-            if (club.getId() == null || Shortlists.isHuman(game, club)) {
-                continue;
-            }
-            RandomSource rng = root.fork("terms:ai:call:" + CandidateSources.clubKey(club) + ":" + day);
-            if (rng.nextDouble() >= AI_CALL_A_WEEK) {
-                continue;
-            }
-            List<Player> men = new ArrayList<>();
-            for (Player p : club.getPlayers()) {
-                if (p != null && p.getId() != null && whyNot(club, p, day) == null) {
-                    men.add(p);
-                }
-            }
-            if (men.isEmpty()) {
-                continue;
-            }
-            men.sort(Comparator.comparingDouble((Player p) -> -ContractTerms.ability(p)).thenComparing(Player::getId));
-            Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
-            int wage = Signings.pence(club.getContractForPlayer(p.getId()).getWeeklyWage());
-            int offered = (int) Math.ceil(Math.max(12, wage) * (CALL_MIN + CALL_SPAN * rng.nextDouble()));
-            if (answerCall(game, club, p, offered, now)) {
-                raised++;
-            }
-        }
-        return raised;
     }
 
     /**
