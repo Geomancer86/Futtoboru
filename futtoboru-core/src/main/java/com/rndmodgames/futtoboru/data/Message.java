@@ -41,6 +41,7 @@ public class Message implements Serializable {
     private Boolean isMandatory;  // If true, blocks time advancement until viewed/actioned (e.g., draw screen)
     private Boolean needsReply;  // BUG-01: asks for an answer (its own mark; the priority is not touched)
     private LocalDateTime replyBy;  // BUG-01: the answer is due by this day
+    private Boolean isFiled;  // QOL-14: filed away out of the tray (null on old saves: in the tray)
 
     public Long getId() {
         return id;
@@ -203,5 +204,14 @@ public class Message implements Serializable {
 
     public void setReplyBy(LocalDateTime replyBy) {
         this.replyBy = replyBy;
+    }
+
+    /** QOL-14: true when the secretary filed the letter away (out of the tray, in the Filed view); null: in the tray. */
+    public Boolean getIsFiled() {
+        return isFiled;
+    }
+
+    public void setIsFiled(Boolean isFiled) {
+        this.isFiled = isFiled;
     }
 }

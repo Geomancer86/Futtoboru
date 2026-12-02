@@ -48,6 +48,12 @@ public class InboxScreenTable extends VisTable {
     
     // Current filter
     private InboxData.Tab tab = InboxData.Tab.ALL; // F-19: the open tab
+    /** QOL-14: true while the Filed view is open (the filed letters instead of the tab's) */
+    private boolean filedView = false;
+    /** QOL-14: what is typed in the tray's search field */
+    private String query = "";
+    private final com.kotcrab.vis.ui.widget.VisTextField searchField = new com.kotcrab.vis.ui.widget.VisTextField();
+    private final VisLabel listCount = new VisLabel("", UiTheme.style("label.small"));
     
     // Layout components
     private VisTable filtersTable = null;
@@ -86,6 +92,16 @@ public class InboxScreenTable extends VisTable {
         messageDetailScrollPane = UiScroll.vertical(letterPage);
         messageDetailScrollPane.setFadeScrollBars(false);
         
+        // QOL-14: the tray's search field filters the shown list as the secretary types (only the list is rebuilt,
+        // so the field keeps the keyboard)
+        searchField.setName("inbox-search");
+        searchField.setMessageText(LanguageModLoader.getValue("inbox_search_hint"));
+        searchField.setTextFieldListener((field, c) -> {
+            query = field.getText();
+            refreshList();
+        });
+        listCount.setColor(UiTheme.color("text.secondary"));
+
         // Load screen
         updateDynamicComponents();
     }
@@ -128,6 +144,30 @@ public class InboxScreenTable extends VisTable {
             }
         }
         return out;
+    }
+
+    /** QOL-14: types {@code text} into the tray's search field (what a key press in it does) */
+    public void setSearch(String text) {
+        searchField.setText(text == null ? "" : text);
+        query = searchField.getText();
+        refreshList();
+    }
+
+    /** QOL-14: opens (true) or closes (false) the Filed view */
+    public void showFiled(boolean filed) {
+        filedView = filed;
+        reading = false;
+        updateDynamicComponents();
+    }
+
+    /** QOL-14: true while the Filed view is open */
+    public boolean isFiledView() {
+        return filedView;
+    }
+
+    /** QOL-14: the letters the list shows now (the tab or the Filed view, narrowed by the search) */
+    public List<Message> shownLetters() {
+        return getFilteredMessages();
     }
 
     /** QOL-11: opens one letter full width (call after the Inbox is the active screen) */
@@ -242,8 +282,9 @@ public class InboxScreenTable extends VisTable {
         unread.put(InboxData.Tab.TO_ANSWER, toAnswer().size()); // DESK-01b: read or not, until answered
         for (InboxData.Tab t : InboxData.Tab.values()) {
             int n = unread.get(t);
-            Button tabButton = rowButton(tab == t);
-            tabButton.add(label(LanguageModLoader.getValue(t.key), tab == t ? "selection" : "text.primary", false))
+            boolean on = !filedView && tab == t;
+            Button tabButton = rowButton(on);
+            tabButton.add(label(LanguageModLoader.getValue(t.key), on ? "selection" : "text.primary", false))
                     .left().growX();
             if (n > 0) {
                 tabButton.add(label(String.valueOf(n), "text.secondary", true)).right().padLeft(UiTheme.space("xs"));
@@ -252,12 +293,31 @@ public class InboxScreenTable extends VisTable {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                     tab = t;
+                    filedView = false; // QOL-14: a tab is the tray again
                     Log.info(Log.UI_INBOX, "InboxScreenTable: Tab changed to " + t.name());
                     updateDynamicComponents();
                 }
             });
             filtersTable.add(tabButton).padBottom(UiTheme.space("xxs")).row();
         }
+        // QOL-14: the Filed view, a toggle under the tabs (its count is of the filed letters)
+        int filedCount = InboxData.filed(relevantMessages()).size();
+        Button filedButton = rowButton(filedView);
+        filedButton.setName("inbox-filed");
+        filedButton.add(label(LanguageModLoader.getValue("inbox_filed"), filedView ? "selection" : "text.primary", false))
+                .left().growX();
+        if (filedCount > 0) {
+            filedButton.add(label(String.valueOf(filedCount), "text.secondary", true)).right().padLeft(UiTheme.space("xs"));
+        }
+        filedButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                showFiled(!filedView);
+            }
+        });
+        filtersTable.add().height(UiTheme.space("xs")).row();
+        filtersTable.add(filedButton).padBottom(UiTheme.space("xxs")).row();
+
         filtersTable.add().height(UiTheme.space("sm")).row();
         VisTextButton markAll = new VisTextButton(LanguageModLoader.getValue("inbox_mark_all_read"));
         markAll.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
@@ -268,21 +328,14 @@ public class InboxScreenTable extends VisTable {
                 updateDynamicComponents();
             }
         });
-        filtersTable.add(markAll).fill(false, false).left().row();
+        if (!filedView) { // QOL-14: filed letters are read already
+            filtersTable.add(markAll).fill(false, false).left().row();
+        }
 
         // ========================================
         // MIDDLE PANEL: Message List
         // ========================================
-        messagesListTable.top().left();
-        messagesListTable.defaults().growX().left();
-        if (messagesToDisplay.isEmpty()) {
-            messagesListTable.add(label(LanguageModLoader.getValue("inbox_no_messages"), "text.muted", false))
-                    .pad(UiTheme.space("sm")).row();
-        } else {
-            for (Message message : messagesToDisplay) { // already in InboxData order
-                addMessageToList(message);
-            }
-        }
+        fillList(messagesToDisplay);
 
         // U-21: a selected letter opens full width in the content area, with Back to list (the side-by-side pane was
         // too narrow to read); the list and its filters come back with Back to list or the menu's Inbox
@@ -302,8 +355,11 @@ public class InboxScreenTable extends VisTable {
         // ========================================
         // U-20 polish: the list's title over its scroll pane (it stays when the list scrolls)
         VisTable listColumn = new VisTable();
-        listColumn.add(label(LanguageModLoader.format("inbox_messages_count", messagesToDisplay.size()),
-                "text.secondary", true)).left().padBottom(UiTheme.space("xs")).padLeft(UiTheme.space("xs"));
+        // QOL-14: the search field over the list, then the list's title
+        listColumn.add(searchField).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs"))
+                .padLeft(UiTheme.space("xs"));
+        listColumn.row();
+        listColumn.add(listCount).left().padBottom(UiTheme.space("xs")).padLeft(UiTheme.space("xs"));
         listColumn.row();
         listColumn.add(messagesScrollPane).grow();
 
@@ -318,6 +374,71 @@ public class InboxScreenTable extends VisTable {
         messagesScrollPane.updateVisualScroll();
     }
     
+    /** QOL-14: the list's rows and its title for {@code shown}; an empty list says why it is empty */
+    private void fillList(List<Message> shown) {
+        messagesListTable.clear();
+        messagesListTable.top().left();
+        messagesListTable.defaults().growX().left();
+        String title = filedView ? LanguageModLoader.format("inbox_filed_title", shown.size())
+                : LanguageModLoader.format("inbox_messages_count", shown.size());
+        listCount.setText(title);
+        if (shown.isEmpty()) {
+            boolean searching = !com.rndmodgames.futtoboru.tables.main.FindData.fold(query).isEmpty();
+            String empty = searching ? LanguageModLoader.format("inbox_search_none", query.trim())
+                    : LanguageModLoader.getValue(filedView ? "inbox_filed_empty" : "inbox_no_messages");
+            VisLabel none = label(empty, "text.muted", false);
+            none.setName("inbox-empty");
+            none.setWrap(true);
+            messagesListTable.add(none).pad(UiTheme.space("sm")).minWidth(UiTheme.space("none")).row();
+        } else {
+            for (Message message : shown) { // already in InboxData order
+                addMessageToList(message);
+            }
+        }
+    }
+
+    /** QOL-14: the list again after a key in the search field (the field, the filters and the scroll stay) */
+    private void refreshList() {
+        if (isReading()) {
+            return;
+        }
+        fillList(getFilteredMessages());
+        messagesScrollPane.setScrollY(0f);
+    }
+
+    /** QOL-14: File away (disabled with the reason while the letter wants an answer), or Put back for a filed one */
+    private VisTextButton fileButton(Message message) {
+        boolean filed = InboxData.isFiled(message);
+        String text = filed ? LanguageModLoader.getValue("inbox_unfile") : LanguageModLoader.getValue("inbox_file_away");
+        VisTextButton button = new VisTextButton(text);
+        button.setName(filed ? "inbox-unfile" : "inbox-file-away");
+        if (!filed && !InboxData.canFile(currentGame, message, today())) {
+            button.setDisabled(true);
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "inbox_file_needs_reply");
+        }
+        button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                if (button.isDisabled()) {
+                    return;
+                }
+                boolean done = filed ? InboxData.unfile(message) : InboxData.file(currentGame, message, today());
+                Log.info(Log.UI_INBOX, "InboxScreenTable: '" + message.getTitle() + "' " + (filed ? "put back" : "filed")
+                        + (done ? "" : " refused"));
+                showList();
+                updateDynamicComponents();
+                if (menuManager != null) {
+                    menuManager.refreshInboxBadge();
+                }
+            }
+        });
+        return button;
+    }
+
+    private java.time.LocalDate today() {
+        return currentGame != null && currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
+    }
+
     /** U-21: Back to list, the letter's place in the list, Previous / Next */
     private VisTable readingBar(List<Message> shown) {
         VisTable bar = new VisTable(true);
@@ -767,17 +888,25 @@ public class InboxScreenTable extends VisTable {
                 updateDynamicComponents();
             }
         });
-        messageDetailTable.add(readButton).pad(UiTheme.space("xs")).row();
+        VisTable letterButtons = new VisTable();
+        letterButtons.add(readButton).padRight(UiTheme.space("xs"));
+        letterButtons.add(fileButton(message)); // QOL-14
+        messageDetailTable.add(letterButtons).left().pad(UiTheme.space("xs")).row();
     }
     
     /**
      * Get filtered messages based on current filter
      */
     private List<Message> getFilteredMessages() {
-        if (tab == InboxData.Tab.TO_ANSWER) {
-            return toAnswer(); // DESK-01b
+        List<Message> base;
+        if (filedView) {
+            base = InboxData.filed(relevantMessages()); // QOL-14
+        } else if (tab == InboxData.Tab.TO_ANSWER) {
+            base = toAnswer(); // DESK-01b
+        } else {
+            base = InboxData.filter(relevantMessages(), tab);
         }
-        return InboxData.filter(relevantMessages(), tab);
+        return InboxData.search(base, query); // QOL-14
     }
 
     /** DESK-01b: the letters awaiting an answer, the one due first on top. */

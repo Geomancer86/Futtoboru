@@ -82,7 +82,8 @@ public final class HomeDashboard {
         int unread = 0;
         int needingAction = 0;
         for (Message message : game.getAllMessages()) {
-            if (message != null && !Boolean.TRUE.equals(message.getIsRead())) {
+            if (message != null && !Boolean.TRUE.equals(message.getIsRead())
+                    && !Boolean.TRUE.equals(message.getIsFiled())) { // QOL-14: filed letters are not counted
                 unread++;
                 if (Boolean.TRUE.equals(message.getIsMandatory())) {
                     needingAction++;
