@@ -70940,5 +70940,533 @@
       "https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup"
     ],
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1902-scotland-v-england-ibrox-void",
+    "field": "notes",
+    "old": "Scotland 1-1 England, British Home Championship 1901-02, Ibrox Park, Govan, Glasgow, 5 April 1902, kick-off 3.30 pm. Void: about six minutes into play (the record says the match was suspended at 51 minutes with the score 1-1) a section of the new wooden West Tribune collapsed after heavy rain; 25 people died (some reports 26, the last on 15 May 1902) and over 500 were injured (the Scotsman listed 517, other reports up to 588); the crowd was estimated above 68,000. Play resumed briefly; the Scottish FA and the FA later agreed the match would not count (the FA lists it as unfinished) and no caps from it were awarded. Goals: Scotland Sandy Brown, England Jimmy Settle (minutes not listed). Referee not named; attendance has no official count. No line-up of either side is printed in a reachable source (the Wikipedia page on the disaster names only Bobby Templeton, on his debut, Alex Raisbeck and Ned Doig). Replayed on 3 May 1902 at Villa Park, Birmingham (all receipts to the disaster fund, which the FA opened with 500 pounds): England 2-2 Scotland, see press-1902-england-v-scotland. The replay decided the title, Scotland winning it; the 1-1 is not in the tables.",
+    "new": "Scotland 1-1 England, British Home Championship 1901-02, Ibrox Park, Govan, Glasgow, 5 April 1902, kick-off 3.30 pm. Void: about six minutes into play (the record says the match was suspended at 51 minutes with the score 1-1) a section of the new wooden West Tribune collapsed after heavy rain; 25 people died (some reports 26, the last on 15 May 1902) and over 500 were injured (the Scotsman listed 517, other reports up to 588); the crowd was estimated above 68,000. Play resumed briefly; the Scottish FA and the FA later agreed the match would not count (the FA lists it as unfinished) and no caps from it were awarded. Goals: Scotland Sandy Brown, England Jimmy Settle (minutes not listed). Referee not named; attendance has no official count. No line-up of either side is printed in a reachable source (the Wikipedia page on the disaster names only Bobby Templeton, on his debut, Alex Raisbeck and Ned Doig). Replayed on 3 May 1902 at Villa Park, Birmingham (all receipts to the disaster fund, which the FA opened with 500 pounds): England 2-2 Scotland, see press-1902-england-v-scotland. The replay decided the title, Scotland winning it; the 1-1 is not in the tables. | R-128: England XI (RSSSF eng-intres1900.html, read through the fetch tool's page summary; names and clubs as printed there; SCOTLAND 1-1 ENGLAND (listed UNOFFICIAL), listed UNOFFICIAL): William George (Aston Villa); Robert Crompton (Blackburn Rovers); George Molyneaux (Southampton); Albert Wilkes (Aston Villa); Frank Forman (Nottingham Forest); Albert Houlker (Blackburn Rovers); William Hogg (Sunderland); Stephen Bloomer (Derby County); William Beats (Wolverhampton Wanderers); James Settle (Everton); John Cox (Liverpool).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1900.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-0606-austria-england",
+    "field": "notes",
+    "old": "Austria 1-6 England (Cricketer-Platz, Vienna, friendly). Schmieger 55' for Austria; Windridge 21', 38', Woodward 40', Hilsdon 57', 70', Bridgett 85'. England's first continental tour match.",
+    "new": "Austria 1-6 England (Cricketer-Platz, Vienna, friendly). Schmieger 55' for Austria; Windridge 21', 38', Woodward 40', Hilsdon 57', 70', Bridgett 85'. England's first continental tour match. | R-128: England XI (RSSSF eng-intres1900.html, read through the fetch tool's page summary; names and clubs as printed there; AUSTRIA 1-6 ENGLAND; referee Groothoff (Netherlands)): Horace Bailey (Leicester Fosse); Robert Crompton (Blackburn Rovers); Walter Corbett (Birmingham City); Benjamin Warren (Derby County); William Wedlock (Bristol City); Robert Hawkes (Luton Town); John Rutherford (Newcastle United); Vivian Woodward (Tottenham Hotspur, captain); George Hilsdon (Chelsea); James Windridge (Chelsea); Arthur Bridgett (Sunderland).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1900.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-0608-austria-england",
+    "field": "notes",
+    "old": "Austria 1-11 England (Hohe Warte, Vienna, friendly). Hirschl 78' for Austria; Woodward 4', 41', 55', 84', Windridge 6', Rutherford 15' (pen), Bradshaw 19', 72', 85', Warren 66', Bridgett 73' for England. Austria's record defeat.",
+    "new": "Austria 1-11 England (Hohe Warte, Vienna, friendly). Hirschl 78' for Austria; Woodward 4', 41', 55', 84', Windridge 6', Rutherford 15' (pen), Bradshaw 19', 72', 85', Warren 66', Bridgett 73' for England. Austria's record defeat. | R-128: England XI (RSSSF eng-intres1900.html, read through the fetch tool's page summary; names and clubs as printed there; AUSTRIA 1-11 ENGLAND; referee Herczog (Hungary)): Horace Bailey (Leicester Fosse); Robert Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Benjamin Warren (Derby County); William Wedlock (Bristol City); Robert Hawkes (Luton Town); John Rutherford (Newcastle United); Vivian Woodward (Tottenham Hotspur, captain); Francis Bradshaw (Sheffield Wednesday); James Windridge (Chelsea); Arthur Bridgett (Sunderland).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1900.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-0610-hungary-england",
+    "field": "notes",
+    "old": "Hungary 0-7 England (Millenáris Sporttelep, Budapest, friendly). Woodward 13', Hilsdon 28', 48', 71', 88', Windridge 30', Rutherford 38' for England.",
+    "new": "Hungary 0-7 England (Millenáris Sporttelep, Budapest, friendly). Woodward 13', Hilsdon 28', 48', 71', 88', Windridge 30', Rutherford 38' for England. | R-128: England XI (RSSSF eng-intres1900.html, read through the fetch tool's page summary; names and clubs as printed there; HUNGARY 0-7 ENGLAND; referee Meisl (Austria)): Horace Bailey (Leicester Fosse); Robert Crompton (Blackburn Rovers); Walter Corbett (Birmingham City); Benjamin Warren (Derby County); William Wedlock (Bristol City); Robert Hawkes (Luton Town); John Rutherford (Newcastle United); Vivian Woodward (Tottenham Hotspur, captain); George Hilsdon (Chelsea); James Windridge (Chelsea); Arthur Bridgett (Sunderland).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1900.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-0613-bohemia-england",
+    "field": "notes",
+    "old": "Bohemia 0-4 England (Prague (England amateur tour)). The last match on the Bohemia national-team page (the team is dated 1906-1908 on Wikidata); no scorers or venue name given there.",
+    "new": "Bohemia 0-4 England (Prague (England amateur tour)). The last match on the Bohemia national-team page (the team is dated 1906-1908 on Wikidata); no scorers or venue name given there. | R-128: England XI (RSSSF eng-intres1900.html, read through the fetch tool's page summary; names and clubs as printed there; BOHEMIA 0-4 ENGLAND; referee Lewis (England)): Horace Bailey (Leicester Fosse); Robert Crompton (Blackburn Rovers); Walter Corbett (Birmingham City); Benjamin Warren (Derby County); William Wedlock (Bristol City); Robert Hawkes (Luton Town); John Rutherford (Newcastle United); Vivian Woodward (Tottenham Hotspur, captain); George Hilsdon (Chelsea); James Windridge (Chelsea); Arthur Bridgett (Sunderland).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1900.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-0529-hungary-england",
+    "field": "notes",
+    "old": "Hungary 2-4 England (Millenáris Sporttelep, Budapest, friendly). Késmárky 44', Grósz 72' for Hungary; Bridgett 5', Woodward 39', Fleming 42', Weinber (own goal) 79' for England.",
+    "new": "Hungary 2-4 England (Millenáris Sporttelep, Budapest, friendly). Késmárky 44', Grósz 72' for Hungary; Bridgett 5', Woodward 39', Fleming 42', Weinber (own goal) 79' for England. | R-128: England XI (RSSSF eng-intres1900.html, read through the fetch tool's page summary; names and clubs as printed there; HUNGARY 2-4 ENGLAND; referee Groothoff (Netherlands)): Samuel Hardy (Liverpool); Robert Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Benjamin Warren (Chelsea); William Wedlock (Bristol City); Evelyn Lintott (Bradford City); Frederick Pentland (Middlesbrough); Vivian Woodward (Tottenham Hotspur, captain); Harold Fleming (Swindon Town); George Holley (Sunderland); Arthur Bridgett (Sunderland).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1900.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-0531-hungary-england",
+    "field": "notes",
+    "old": "Hungary 2-8 England (Millenáris Sporttelep, Budapest, friendly). Schlosser 47', Mészáros 78' for Hungary; Fleming 3', 44', Woodward 12', 36', 55', 58', Holley 17', 89' for England.",
+    "new": "Hungary 2-8 England (Millenáris Sporttelep, Budapest, friendly). Schlosser 47', Mészáros 78' for Hungary; Fleming 3', 44', Woodward 12', 36', 55', 58', Holley 17', 89' for England. | R-128: England XI (RSSSF eng-intres1900.html, read through the fetch tool's page summary; names and clubs as printed there; HUNGARY 2-8 ENGLAND; referee Meisl (Austria)): Samuel Hardy (Liverpool); Robert Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Benjamin Warren (Chelsea); William Wedlock (Bristol City); Evelyn Lintott (Bradford City); Frederick Pentland (Middlesbrough); Vivian Woodward (Tottenham Hotspur, captain); Harold Fleming (Swindon Town); George Holley (Sunderland); Arthur Bridgett (Sunderland).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1900.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-0601-austria-england",
+    "field": "notes",
+    "old": "Austria 1-8 England (Hohe Warte, Vienna, friendly). Neubauer for Austria; the page lists only four England scorers (Woodward, Halse, Holley, Warren) for eight goals.",
+    "new": "Austria 1-8 England (Hohe Warte, Vienna, friendly). Neubauer for Austria; the page lists only four England scorers (Woodward, Halse, Holley, Warren) for eight goals. | R-128: England XI (RSSSF eng-intres1900.html, read through the fetch tool's page summary; names and clubs as printed there; AUSTRIA 1-8 ENGLAND; referee Schubert (Hungary)): Samuel Hardy (Liverpool); Robert Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Benjamin Warren (Chelsea); William Wedlock (Bristol City); George Richards (Derby County); Frederick Pentland (Middlesbrough); Vivian Woodward (Tottenham Hotspur, captain); Harold Halse (Manchester United); George Holley (Sunderland); Arthur Bridgett (Sunderland).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1900.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1920-england-v-wales",
+    "field": "notes",
+    "old": "R-110: England 1-2 Wales (England home), British Home Championship 1919-20, Highbury, London, referee Alex Jackson (Scotland). Wales won the championship. Half-time 1-2. Scorers: England: Buchan 7'. Wales: Stan Davies 14' (pen.), Dick Richards 35'. Sources differ: attendance 21,800 (Wikipedia) against 21,180 (Welsh archive). Wales XI: Ted Peers (Wolverhampton Wanderers); Harold Millership (Rotherham County); Moses Russell (Plymouth Argyle); Tommy Matthias (Wrexham); Joseph T Jones (Stoke); Fred Keenor (Cardiff City); Billy Meredith (Manchester United); William \"Lot\" Jones (Southend United); Stan Davies (Preston North End); Dick Richards (Wolverhampton Wanderers); Ted Vizard (Bolton Wanderers). The opposing XI is not printed on the Wikipedia championship page and was not read from another source.",
+    "new": "R-110: England 1-2 Wales (England home), British Home Championship 1919-20, Highbury, London, referee Alex Jackson (Scotland). Wales won the championship. Half-time 1-2. Scorers: England: Buchan 7'. Wales: Stan Davies 14' (pen.), Dick Richards 35'. Sources differ: attendance 21,800 (Wikipedia) against 21,180 (Welsh archive). Wales XI: Ted Peers (Wolverhampton Wanderers); Harold Millership (Rotherham County); Moses Russell (Plymouth Argyle); Tommy Matthias (Wrexham); Joseph T Jones (Stoke); Fred Keenor (Cardiff City); Billy Meredith (Manchester United); William \"Lot\" Jones (Southend United); Stan Davies (Preston North End); Dick Richards (Wolverhampton Wanderers); Ted Vizard (Bolton Wanderers). The opposing XI is not printed on the Wikipedia championship page and was not read from another source. | R-128: England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 1-2 WALES; referee Jackson (Scotland)): Samuel Hardy (Aston Villa); Thomas Clay (Tottenham Hotspur); Jesse Pennington (West Bromwich Albion, captain); Andrew Ducat (Aston Villa); Frank Barson (Aston Villa); Arthur Grimsdell (Tottenham Hotspur); Samuel Chedgzoy (Everton); Charles Buchan (Sunderland); George Elliott (Middlesbrough); Joe Smith (Bolton Wanderers); Alfred Quantrill (Derby County).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres20.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1921-wales-v-england",
+    "field": "notes",
+    "old": "R-110: Wales 0-0 England (Wales home), British Home Championship 1920-21, Ninian Park, Cardiff, attendance 12,000, referee Alex Jackson (Scotland). The Welsh archive page lists the Welsh players under \"Scorers\" although the match was goalless (page error, ignored). Wales XI: Ted Peers (Wolverhampton Wanderers); Harold Millership (Rotherham County); Moses Russell (Plymouth Argyle); Fred Keenor (Cardiff City); Joseph T Jones (Stoke); Tommy Matthias (Wrexham); Rees Williams (Merthyr Town); Ivor Jones (Swansea Town); Frank Hoddinott (Watford); Stan Davies (Everton); Ted Vizard (Bolton Wanderers). The opposing XI is not printed on the Wikipedia championship page and was not read from another source.",
+    "new": "R-110: Wales 0-0 England (Wales home), British Home Championship 1920-21, Ninian Park, Cardiff, attendance 12,000, referee Alex Jackson (Scotland). The Welsh archive page lists the Welsh players under \"Scorers\" although the match was goalless (page error, ignored). Wales XI: Ted Peers (Wolverhampton Wanderers); Harold Millership (Rotherham County); Moses Russell (Plymouth Argyle); Fred Keenor (Cardiff City); Joseph T Jones (Stoke); Tommy Matthias (Wrexham); Rees Williams (Merthyr Town); Ivor Jones (Swansea Town); Frank Hoddinott (Watford); Stan Davies (Everton); Ted Vizard (Bolton Wanderers). The opposing XI is not printed on the Wikipedia championship page and was not read from another source. | R-128: England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; WALES 0-0 ENGLAND; referee Jackson (Scotland)): Bert Coleman (Dulwich Hamlet); Warneford Cresswell (South Shields); Jack Silcock (Manchester United); John Bamber (Liverpool); George Wilson (Sheffield Wednesday); Thomas Bromilow (Liverpool); Samuel Chedgzoy (Everton); Robert Kelly (Burnley); Charles Buchan (Sunderland, captain); Henry Chambers (Liverpool); Alfred Quantrill (Derby County).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres20.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-0521-france-v-england",
+    "field": "notes",
+    "old": "R-123: France 2-3 England (half-time 0-1), Colombes (friendly). France: Jean Boyer 62', Jules Devaquez 75'; England: Gibbins, Dorrell and an own goal by Philippe Bonnardel. France line-up not printable per match on the year page (squad table with minutes only), so none staged.",
+    "new": "R-123: France 2-3 England (half-time 0-1), Colombes (friendly). France: Jean Boyer 62', Jules Devaquez 75'; England: Gibbins, Dorrell and an own goal by Philippe Bonnardel. France line-up not printable per match on the year page (squad table with minutes only), so none staged. | R-128: England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; FRANCE 2-3 ENGLAND; referee van Zwieteren (Netherlands)): Frederick Fox (Millwall); Thomas Parker (Southampton); William Felton (Sheffield Wednesday); Thomas Magee (West Bromwich Albion); William Bryant (Clapton); George Green (Sheffield United); George Thornewell (Derby County); Frank Roberts (Manchester City); Vivian Gibbins (Clapton); William Walker (Aston Villa, captain); Arthur Dorrell (Aston Villa).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres20.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1926-england-v-scotland",
+    "field": "notes",
+    "old": "R-114: British Home Championship 1925-26: England 0-1 Scotland, Old Trafford, Manchester, 49,000, referee Thomas R. Dougray (Scotland). Scorer: Alex Jackson 36'. Scotland won the Championship with three wins (8-0 on goals, 6 points; Ireland 3, Wales 2, England 1). No line-ups on the page; its winning-squad table (apps, goals) lists Gallacher 3 (3), Jackson 3 (1), Hutton 3, Willie McStay 3, Cunningham 2 (1), Adam McLean 2 (1), Harper 2, McMullan 2 and thirteen others once.",
+    "new": "R-114: British Home Championship 1925-26: England 0-1 Scotland, Old Trafford, Manchester, 49,000, referee Thomas R. Dougray (Scotland). Scorer: Alex Jackson 36'. Scotland won the Championship with three wins (8-0 on goals, 6 points; Ireland 3, Wales 2, England 1). No line-ups on the page; its winning-squad table (apps, goals) lists Gallacher 3 (3), Jackson 3 (1), Hutton 3, Willie McStay 3, Cunningham 2 (1), Adam McLean 2 (1), Harper 2, McMullan 2 and thirteen others once. | R-128: England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 0-1 SCOTLAND; referee Dougray (Scotland)): Edward Taylor (Huddersfield Town); Roy Goodall (Huddersfield Town); Thomas Mort (Aston Villa); Willis Edwards (Leeds United); John Hill (Burnley); George Green (Sheffield United); Richard York (Aston Villa); Sydney Puddefoot (Blackburn Rovers); Edward Harper (Blackburn Rovers); William Walker (Aston Villa, captain); James Ruffell (West Ham United).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres20.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1927-scotland-v-england",
+    "field": "notes",
+    "old": "R-114: British Home Championship 1926-27: Scotland 1-2 England, Hampden Park, Glasgow, 111,214, referee Arthur Ward (England). Scorers: Alan Morton 48' for Scotland; Dixie Dean 65', 88' for England (Scotland and England finished level on 4 points, co-champions). No line-ups on the page.",
+    "new": "R-114: British Home Championship 1926-27: Scotland 1-2 England, Hampden Park, Glasgow, 111,214, referee Arthur Ward (England). Scorers: Alan Morton 48' for Scotland; Dixie Dean 65', 88' for England (Scotland and England finished level on 4 points, co-champions). No line-ups on the page. | R-128: England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; SCOTLAND 1-2 ENGLAND; referee Ward (England)): John Brown (Sheffield Wednesday); Roy Goodall (Huddersfield Town); Herbert Jones (Blackburn Rovers); Willis Edwards (Leeds United); John Hill (Burnley, captain); Sidney Bishop (Leicester City); Joseph Hulme (Arsenal); George Brown (Huddersfield Town); Dixie Dean (Everton); Arthur Rigby (Blackburn Rovers); Louis Page (Burnley).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres20.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1929-scotland-v-england",
+    "field": "notes",
+    "old": "R-114: British Home Championship 1928-29: Scotland 1-0 England, Hampden Park, Glasgow, 110,512, referee Arthur Joseph (England). Scorer: Cheyne 89'. Scotland won the 1928-29 Championship with three wins (12-5 on goals, 6 points). No line-ups on the page.",
+    "new": "R-114: British Home Championship 1928-29: Scotland 1-0 England, Hampden Park, Glasgow, 110,512, referee Arthur Joseph (England). Scorer: Cheyne 89'. Scotland won the 1928-29 Championship with three wins (12-5 on goals, 6 points). No line-ups on the page. | R-128: England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; SCOTLAND 1-0 ENGLAND; referee Joseph (England)): John Hacking (Oldham Athletic); Thomas Cooper (Derby County); Ernest Blenkinsop (Sheffield Wednesday); Willis Edwards (Leeds United, captain); James Seddon (Sheffield United); Henry Nuttall (Bolton Wanderers); John Bruton (Burnley); George Brown (Huddersfield Town); Dixie Dean (Everton); Russell Wainscoat (Leeds United); James Ruffell (West Ham United).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres20.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1929-0515-spain-england",
+    "field": "notes",
+    "old": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Metropolitano (Madrid), 45,000, referee John Langenus (Belgium): Spain 4-3 England (Rubio 40', 80'; Lazcano 42'; Goiburu 82'; Carter 15', 73' pen.; Bradford 20'). Spain's first win over England. No line-up on the page read.",
+    "new": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Metropolitano (Madrid), 45,000, referee John Langenus (Belgium): Spain 4-3 England (Rubio 40', 80'; Lazcano 42'; Goiburu 82'; Carter 15', 73' pen.; Bradford 20'). Spain's first win over England. No line-up on the page read. | R-128: England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; SPAIN 4-3 ENGLAND; referee Langenus (Belgium)): Ted Hufton (West Ham United); Ernest Blenkinsop (Sheffield Wednesday); Thomas Cooper (Derby County); Frederick Kean (Bolton Wanderers); John Hill (Newcastle United, captain); John Peacock (Middlesbrough); Hugh Adcock (Leicester City); Edgar Kail (Dulwich Hamlet); Joseph Bradford (Birmingham City); Joseph Carter (West Bromwich Albion); Leonard Barry (Leicester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres20.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1930-england-v-scotland",
+    "field": "notes",
+    "old": "R-114: British Home Championship 1929-30: England 5-2 Scotland, Wembley Stadium, London, 87,375, referee William McLean (Ireland). Scorers: England: Watson 11', 28'; Rimmer 30', 55'; Jack 33'. Scotland: Fleming 49', 62'. England won the Championship (three wins, 14-2, 6 points), Scotland second on 4. No line-ups on the page.",
+    "new": "R-114: British Home Championship 1929-30: England 5-2 Scotland, Wembley Stadium, London, 87,375, referee William McLean (Ireland). Scorers: England: Watson 11', 28'; Rimmer 30', 55'; Jack 33'. Scotland: Fleming 49', 62'. England won the Championship (three wins, 14-2, 6 points), Scotland second on 4. No line-ups on the page. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 5-2 SCOTLAND): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday); Maurice Webster (Middlesbrough); William Marsden (Sheffield Wednesday); Samuel Crooks (Derby County); David Jack (Arsenal, captain); Victor Watson (West Ham United); Joe Bradford (Birmingham City); Ellis Rimmer (Sheffield Wednesday).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1930-05-10-germany-england",
+    "field": "notes",
+    "old": "Germany v England, Berlin (Deutsches Stadion), Germany 3-3 England (half-time 1-2). Scorers: R. Hofmann 21, 49 and 60 - Bradford 8 and 31, Jack 83. Germany's XI as printed on the source page (match squad, positions not recorded; coach Otto Nerz): Willibald Kreß, Franz Schütz, Hans Stubb, Konrad Heidkamp, Ludwig Leinberger, Hugo Mantel, Josef Bergmaier, Ludwig Hofmann, Richard Hofmann, Ernst Kuzorra, Josef Pöttinger. Men: willibald-kress-1906, franz-schutz-1900, hans-stubb-1906, konrad-heidkamp-1905, ludwig-leinberger-1903, hugo-mantel-1907, josef-bergmaier-1909, ludwig-hofmann-1900, richard-hofmann-1906, ernst-kuzorra-1905, josef-pottinger-1903.",
+    "new": "Germany v England, Berlin (Deutsches Stadion), Germany 3-3 England (half-time 1-2). Scorers: R. Hofmann 21, 49 and 60 - Bradford 8 and 31, Jack 83. Germany's XI as printed on the source page (match squad, positions not recorded; coach Otto Nerz): Willibald Kreß, Franz Schütz, Hans Stubb, Konrad Heidkamp, Ludwig Leinberger, Hugo Mantel, Josef Bergmaier, Ludwig Hofmann, Richard Hofmann, Ernst Kuzorra, Josef Pöttinger. Men: willibald-kress-1906, franz-schutz-1900, hans-stubb-1906, konrad-heidkamp-1905, ludwig-leinberger-1903, hugo-mantel-1907, josef-bergmaier-1909, ludwig-hofmann-1900, richard-hofmann-1906, ernst-kuzorra-1905, josef-pottinger-1903. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GERMANY 3-3 ENGLAND): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday); Maurice Webster (Middlesbrough); William Marsden (Sheffield Wednesday); Samuel Crooks (Derby County); David Jack (Arsenal); Victor Watson (West Ham United); Joe Bradford (Birmingham City); Ellis Rimmer (Sheffield Wednesday).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1930-1020-england-v-northern-ireland",
+    "field": "notes",
+    "old": "R-125: 1930-31 British Home Championship: England 5-1 Northern Ireland, Bramall Lane, Sheffield, 25,000, referee John Thomson (Scotland). Scorers: England: Burgess 15', 35'; Hampson 25'; Crooks 30'; Houghton 40'. Ireland: Dunne 80'. Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read.",
+    "new": "R-125: 1930-31 British Home Championship: England 5-1 Northern Ireland, Bramall Lane, Sheffield, 25,000, referee John Thomson (Scotland). Scorers: England: Burgess 15', 35'; Hampson 25'; Crooks 30'; Houghton 40'. Ireland: Dunne 80'. Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 5-1 NORTHERN IRELAND): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday); Tony Leach (Sheffield Wednesday); Austin Campbell (Huddersfield Town); Samuel Crooks (Derby County); Gordon Hodgson (Liverpool); James Hampson (Blackpool); Harry Burgess (Sheffield Wednesday); Eric Houghton (Aston Villa).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1931-scotland-v-england",
+    "field": "notes",
+    "old": "R-117: British Home Championship 1930-31: Scotland 2-0 England, Hampden Park, Glasgow, 131,273, referee Alfred James Atwood (Wales). Scorers: Stevenson 61', McGrory 64'. Final table: England 4 (9-3) and Scotland 4 (3-1) shared the title (2 points a win; no goal tie-break), Wales 3, Ireland 1. No line-ups on the page.",
+    "new": "R-117: British Home Championship 1930-31: Scotland 2-0 England, Hampden Park, Glasgow, 131,273, referee Alfred James Atwood (Wales). Scorers: Stevenson 61', McGrory 64'. Final table: England 4 (9-3) and Scotland 4 (3-1) shared the title (2 points a win; no goal tie-break), Wales 3, Ireland 1. No line-ups on the page. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; SCOTLAND 2-0 ENGLAND): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday); Herbert Roberts (Arsenal); Austin Campbell (Huddersfield Town); Samuel Crooks (Derby County); Gordon Hodgson (Liverpool); Dixie Dean (Everton); Harry Burgess (Sheffield Wednesday); John Crawford (Chelsea).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1931-1017-northern-ireland-v-england",
+    "field": "notes",
+    "old": "R-125: 1931-32 British Home Championship: Northern Ireland 2-6 England, Windsor Park, Belfast, 40,000, referee Hugh Watson (Scotland). Scorers: Ireland: Dunne 40', Kelly 89'. England: Smith 10'; Waring 12', 50'; Hine 30'; Houghton 60', 85'. Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read.",
+    "new": "R-125: 1931-32 British Home Championship: Northern Ireland 2-6 England, Windsor Park, Belfast, 40,000, referee Hugh Watson (Scotland). Scorers: Ireland: Dunne 40', Kelly 89'. England: Smith 10'; Waring 12', 50'; Hine 30'; Houghton 60', 85'. Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; NORTHERN IRELAND 2-6 ENGLAND): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday); Thomas Graham (Nottingham Forest); Austin Campbell (Huddersfield Town); Samuel Crooks (Derby County); John Smith (Portsmouth); Thomas Waring (Aston Villa); Ernest Hine (Leicester City); Eric Houghton (Aston Villa).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-england-v-scotland",
+    "field": "notes",
+    "old": "R-117: British Home Championship 1931-32: England 3-0 Scotland, Wembley Stadium, London, 92,180, referee Samuel Thompson (Ireland). Scorers: Waring 36', Barclay 80', Crooks 88'. England won the Championship (3 wins, 12-3, 6 points); Scotland 2nd on 4. No line-ups on the page.",
+    "new": "R-117: British Home Championship 1931-32: England 3-0 Scotland, Wembley Stadium, London, 92,180, referee Samuel Thompson (Ireland). Scorers: Waring 36', Barclay 80', Crooks 88'. England won the Championship (3 wins, 12-3, 6 points); Scotland 2nd on 4. No line-ups on the page. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 3-0 SCOTLAND): Harold Pearson (West Bromwich Albion); George Shaw (West Bromwich Albion); Ernest Blenkinsop (Sheffield Wednesday, captain); Alfred Strange (Sheffield Wednesday); James O'Dowd (Chelsea); Samuel Weaver (Newcastle United); Samuel Crooks (Derby County); Robert Barclay (Sheffield Wednesday); Thomas Waring (Aston Villa); Thomas Johnson (Everton); Eric Houghton (Aston Villa).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-0409-england-v-scotland",
+    "field": "notes",
+    "old": "R-121: England v Scotland, 1932-04-09, Wembley Stadium, London: England 3-0 (England first), attendance 92,180. England scorers and opponent: Waring 36', Barclay 80', Crooks 88'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Scotland, 1932-04-09, Wembley Stadium, London: England 3-0 (England first), attendance 92,180. England scorers and opponent: Waring 36', Barclay 80', Crooks 88'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 3-0 SCOTLAND): Harold Pearson (West Bromwich Albion); George Shaw (West Bromwich Albion); Ernest Blenkinsop (Sheffield Wednesday, captain); Alfred Strange (Sheffield Wednesday); James O'Dowd (Chelsea); Samuel Weaver (Newcastle United); Samuel Crooks (Derby County); Robert Barclay (Sheffield Wednesday); Thomas Waring (Aston Villa); Thomas Johnson (Everton); Eric Houghton (Aston Villa).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-1017-england-v-northern-ireland",
+    "field": "notes",
+    "old": "R-121: England v Northern Ireland, 1932-10-17, Bloomfield Road, Blackpool: England 1-0 (England first), attendance 23,000. England scorers and opponent: Barclay 30'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Northern Ireland, 1932-10-17, Bloomfield Road, Blackpool: England 1-0 (England first), attendance 23,000. England scorers and opponent: Barclay 30'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 1-0 NORTHERN IRELAND; referee Watson (Scotland)): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town); Ernest Blenkinsop (Sheffield Wednesday, captain); Alfred Strange (Sheffield Wednesday); James O'Dowd (Chelsea); Samuel Weaver (Newcastle United); Samuel Crooks (Derby County); Robert Barclay (Sheffield Wednesday); Dixie Dean (Everton); Thomas Johnson (Everton); Arthur Cunliffe (Blackburn Rovers).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1933-scotland-v-england",
+    "field": "notes",
+    "old": "R-117: British Home Championship 1932-33: Scotland 2-1 England, Hampden Park, Glasgow, 136,259, referee Samuel Thompson (Ireland). Scorers: Scotland: McGrory 5' and 80'. England: Hunt 30'. Scotland finished second on 4 points (8-6). No line-ups on the page.",
+    "new": "R-117: British Home Championship 1932-33: Scotland 2-1 England, Hampden Park, Glasgow, 136,259, referee Samuel Thompson (Ireland). Scorers: Scotland: McGrory 5' and 80'. England: Hunt 30'. Scotland finished second on 4 points (8-6). No line-ups on the page. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; SCOTLAND 2-1 ENGLAND; referee Thompson (Northern Ireland)): Henry Hibbs (Birmingham City); Thomas Cooper (Derby County); Ernest Blenkinsop (Sheffield Wednesday, captain); Alfred Strange (Sheffield Wednesday); Ernest Hart (Leeds United); Samuel Weaver (Newcastle United); Joseph Hulme (Arsenal); Ronald Starling (Sheffield Wednesday); George Hunt (Tottenham Hotspur); John Pickering (Sheffield United); John Arnold (Fulham).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1933-1014-northern-ireland-v-england",
+    "field": "notes",
+    "old": "R-125: 1933-34 British Home Championship: Northern Ireland 0-3 England, Windsor Park, Belfast, 35,000, referee Hugh Watson (Scotland). Scorers: England: Brook 30'; Grosvenor 51'; Bowers 60'. Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read.",
+    "new": "R-125: 1933-34 British Home Championship: Northern Ireland 0-3 England, Windsor Park, Belfast, 35,000, referee Hugh Watson (Scotland). Scorers: England: Brook 30'; Grosvenor 51'; Bowers 60'. Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; NORTHERN IRELAND 0-3 ENGLAND; referee Watson (Scotland)): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); Edris Hapgood (Arsenal); Alfred Strange (Sheffield Wednesday); James Allen (Portsmouth); Wilfred Copping (Leeds United); Samuel Crooks (Derby County); Tom Grosvenor (Birmingham City); John Bowers (Derby County); Cliff Bastin (Arsenal); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1933-1115-england-v-wales",
+    "field": "notes",
+    "old": "R-121: England v Wales, 1933-11-15, St James Park, Newcastle: England 1-2 (England first), attendance 15,000. England scorers and opponent: Brook 59' (Wales: Mills, Astley). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Wales, 1933-11-15, St James Park, Newcastle: England 1-2 (England first), attendance 15,000. England scorers and opponent: Brook 59' (Wales: Mills, Astley). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 1-2 WALES; referee Thompson (Northern Ireland)): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); Edris Hapgood (Arsenal); Alfred Strange (Sheffield Wednesday); James Allen (Portsmouth); Wilfred Copping (Leeds United); Samuel Crooks (Derby County); Tom Grosvenor (Birmingham City); John Bowers (Derby County); Cliff Bastin (Arsenal); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1933-1206-england-v-france",
+    "field": "notes",
+    "old": "R-121: England v France, 1933-12-06, White Hart Lane, London: England 4-1 (England first), attendance 17,097. England scorers and opponent: Camsell 14' and 41', Brook 21', Grosvenor 53' (France: Veinante 78'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v France, 1933-12-06, White Hart Lane, London: England 4-1 (England first), attendance 17,097. England scorers and opponent: Camsell 14' and 41', Brook 21', Grosvenor 53' (France: Veinante 78'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 4-1 FRANCE; referee Langenus (Belgium)): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); David Fairhurst (Newcastle United); Alfred Strange (Sheffield Wednesday); Arthur Rowe (Tottenham Hotspur); Wilfred Copping (Leeds United); Samuel Crooks (Derby County); Tom Grosvenor (Birmingham City); George Camsell (Middlesbrough); Willie Hall (Tottenham Hotspur); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1934-england-v-scotland",
+    "field": "notes",
+    "old": "R-117: British Home Championship 1933-34: England 3-0 Scotland, Wembley Stadium, London, 92,363, referee Samuel Thompson (Ireland). Scorers: Bastin 43', Brook 80', Bowers 88'. Scotland lost all three and finished last (0 points, 3-8); Wales won the Championship. No line-ups on the page.",
+    "new": "R-117: British Home Championship 1933-34: England 3-0 Scotland, Wembley Stadium, London, 92,363, referee Samuel Thompson (Ireland). Scorers: Bastin 43', Brook 80', Bowers 88'. Scotland lost all three and finished last (0 points, 3-8); Wales won the Championship. No line-ups on the page. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 3-0 SCOTLAND; referee Thompson (Northern Ireland)): Frank Moss (Arsenal); Thomas Cooper (Derby County, captain); Edris Hapgood (Arsenal); Lewis Stoker (Birmingham City); Ernest Hart (Leeds United); Wilfred Copping (Leeds United); Samuel Crooks (Derby County); Horatio Carter (Sunderland); John Bowers (Derby County); Cliff Bastin (Arsenal); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1934-0414-england-v-scotland",
+    "field": "notes",
+    "old": "R-121: England v Scotland, 1934-04-14, Wembley Stadium, London: England 3-0 (England first), attendance 92,363. England scorers and opponent: Bastin 43', Brook 80', Bowers 88'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Scotland, 1934-04-14, Wembley Stadium, London: England 3-0 (England first), attendance 92,363. England scorers and opponent: Bastin 43', Brook 80', Bowers 88'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 3-0 SCOTLAND; referee Thompson (Northern Ireland)): Frank Moss (Arsenal); Thomas Cooper (Derby County, captain); Edris Hapgood (Arsenal); Lewis Stoker (Birmingham City); Ernest Hart (Leeds United); Wilfred Copping (Leeds United); Samuel Crooks (Derby County); Horatio Carter (Sunderland); John Bowers (Derby County); Cliff Bastin (Arsenal); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "fa-1934-england-italy-battle-of-highbury",
+    "field": "notes",
+    "old": "R-121: The Battle of Highbury: England 3-2 Italy at Highbury, 14 November 1934, attendance 56,044, referee Otto Olsson (Sweden; the page also spells Ohlsson). Goals: Eric Brook 3' and 10', Ted Drake 12'; Giuseppe Meazza 58' and 62'. England (captain Eddie Hapgood; every man under ten caps; seven Arsenal players started, a record per the page): Frank Moss (Arsenal); George Male (Arsenal), Eddie Hapgood (Arsenal); Cliff Britton (Everton), Jack Barker (Derby County), Wilf Copping (Arsenal); Stanley Matthews (Stoke City), Ray Bowden (Arsenal), Ted Drake (Arsenal), Cliff Bastin (Arsenal), Eric Brook (Manchester City). Italy (manager Vittorio Pozzo, captain Attilio Ferraris): Carlo Ceresoli; Eraldo Monzeglio, Luigi Allemandi; Attilio Ferraris, Luis Monti, Luigi Bertolini; Enrique Guaita, Pietro Serantoni, Giuseppe Meazza, Giovanni Ferrari, Raimundo Orsi (no Italian clubs on the page). Incidents per the page: Monti broke a foot in a challenge with Drake after two minutes and stayed on about 15 minutes (no substitutes); Brook missed a first-minute penalty (Ceresoli saved); England led 3-0 at half-time; Hapgood's nose was broken (off 15 minutes), Bowden hurt an ankle, Brook fractured an arm; Copping was named man of the match. Italy are remembered as the Lions of Highbury; the FA considered withdrawing from internationals and Matthews later called it the most violent match of his career. England's manager is not named on the page.",
+    "new": "R-121: The Battle of Highbury: England 3-2 Italy at Highbury, 14 November 1934, attendance 56,044, referee Otto Olsson (Sweden; the page also spells Ohlsson). Goals: Eric Brook 3' and 10', Ted Drake 12'; Giuseppe Meazza 58' and 62'. England (captain Eddie Hapgood; every man under ten caps; seven Arsenal players started, a record per the page): Frank Moss (Arsenal); George Male (Arsenal), Eddie Hapgood (Arsenal); Cliff Britton (Everton), Jack Barker (Derby County), Wilf Copping (Arsenal); Stanley Matthews (Stoke City), Ray Bowden (Arsenal), Ted Drake (Arsenal), Cliff Bastin (Arsenal), Eric Brook (Manchester City). Italy (manager Vittorio Pozzo, captain Attilio Ferraris): Carlo Ceresoli; Eraldo Monzeglio, Luigi Allemandi; Attilio Ferraris, Luis Monti, Luigi Bertolini; Enrique Guaita, Pietro Serantoni, Giuseppe Meazza, Giovanni Ferrari, Raimundo Orsi (no Italian clubs on the page). Incidents per the page: Monti broke a foot in a challenge with Drake after two minutes and stayed on about 15 minutes (no substitutes); Brook missed a first-minute penalty (Ceresoli saved); England led 3-0 at half-time; Hapgood's nose was broken (off 15 minutes), Bowden hurt an ankle, Brook fractured an arm; Copping was named man of the match. Italy are remembered as the Lions of Highbury; the FA considered withdrawing from internationals and Matthews later called it the most violent match of his career. England's manager is not named on the page. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 3-2 ITALY; referee Olsson (Sweden)): Frank Moss (Arsenal); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Cliff Britton (Everton); John Barker (Derby County); Wilfred Copping (Arsenal); Stanley Matthews (Stoke City); Ray Bowden (Arsenal); Ted Drake (Arsenal); Cliff Bastin (Arsenal); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-0206-england-v-northern-ireland",
+    "field": "notes",
+    "old": "R-121: England v Northern Ireland, 1935-02-06, Goodison Park, Liverpool: England 2-1 (England first), attendance 32,000. England scorers and opponent: Bastin 18' and 70' (Northern Ireland: Stevenson). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Northern Ireland, 1935-02-06, Goodison Park, Liverpool: England 2-1 (England first), attendance 32,000. England scorers and opponent: Bastin 18' and 70' (Northern Ireland: Stevenson). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 2-1 NORTHERN IRELAND; referee Webb (Scotland)): Henry Hibbs (Birmingham City); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Cliff Britton (Everton); John Barker (Derby County); Wilfred Copping (Arsenal); Samuel Crooks (Derby County); John Bestall (Grimsby Town); Ted Drake (Arsenal); Cliff Bastin (Arsenal); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-scotland-v-england",
+    "field": "notes",
+    "old": "R-117: British Home Championship 1934-35: Scotland 2-0 England, Hampden Park, Glasgow, 129,693, referee Thomas Thompson (Ireland). Scorers: Duncan 44' and 51'. England and Scotland shared the title on 4 points (goal difference not used). No line-ups on the page.",
+    "new": "R-117: British Home Championship 1934-35: Scotland 2-0 England, Hampden Park, Glasgow, 129,693, referee Thomas Thompson (Ireland). Scorers: Duncan 44' and 51'. England and Scotland shared the title on 4 points (goal difference not used). No line-ups on the page. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; SCOTLAND 2-0 ENGLAND; referee Thompson (Northern Ireland)): Henry Hibbs (Birmingham City); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Cliff Britton (Everton); John Barker (Derby County); Walter Alsford (Tottenham Hotspur); Albert Geldard (Everton); Cliff Bastin (Arsenal); Robert Gurney (Sunderland); Ray Westwood (Bolton Wanderers); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-1019-northern-ireland-v-england",
+    "field": "notes",
+    "old": "R-125: 1935-36 British Home Championship: Northern Ireland 1-3 England, Windsor Park, Belfast, 35,000, referee William E. Webb (Scotland). Scorers: Ireland: Brown 18'. England: Tilson 65', 68'; Brook 85'. The Championship page prints Tilson 66', 69' and no attendance; the results page Tilson 65', 68'. Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read.",
+    "new": "R-125: 1935-36 British Home Championship: Northern Ireland 1-3 England, Windsor Park, Belfast, 35,000, referee William E. Webb (Scotland). Scorers: Ireland: Brown 18'. England: Tilson 65', 68'; Brook 85'. The Championship page prints Tilson 66', 69' and no attendance; the results page Tilson 65', 68'. Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; NORTHERN IRELAND 1-3 ENGLAND; referee Webb (Scotland)): Edward Sagar (Everton); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Septimus Smith (Leicester City); John Barker (Derby County); John Bray (Manchester City); Ralph Birkett (Middlesbrough); Ray Bowden (Arsenal); Fred Tilson (Manchester City); Ray Westwood (Bolton Wanderers); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-1204-england-v-germany",
+    "field": "notes",
+    "old": "R-121: England v Germany, 1935-12-04, White Hart Lane, London: England 3-0 (England first), attendance 54,164. England scorers and opponent: Camsell 35' and 50', Bastin 68'; friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Germany, 1935-12-04, White Hart Lane, London: England 3-0 (England first), attendance 54,164. England scorers and opponent: Camsell 35' and 50', Bastin 68'; friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 3-0 GERMANY; referee Olsson (Sweden)): Henry Hibbs (Birmingham City); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Jack Crayston (Arsenal); John Barker (Derby County); John Bray (Manchester City); Stanley Matthews (Stoke City); Horatio Carter (Sunderland); George Camsell (Middlesbrough); Ray Westwood (Bolton Wanderers); Cliff Bastin (Arsenal).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1936-0205-england-v-wales",
+    "field": "notes",
+    "old": "R-121: England v Wales, 1936-02-05, Molineux Stadium, Wolverhampton: England 1-2 (England first), attendance 22,613. England scorers and opponent: Bowden 38' (Wales: Astley, Jones). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Wales, 1936-02-05, Molineux Stadium, Wolverhampton: England 1-2 (England first), attendance 22,613. England scorers and opponent: Bowden 38' (Wales: Astley, Jones). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 1-2 WALES; referee Webb (Scotland)): Henry Hibbs (Birmingham City); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Jack Crayston (Arsenal); John Barker (Derby County); John Bray (Manchester City); Samuel Crooks (Derby County); Ray Bowden (Arsenal); Ted Drake (Arsenal); Cliff Bastin (Arsenal); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1936-0404-england-v-scotland",
+    "field": "notes",
+    "old": "R-121: England v Scotland, 1936-04-04, Wembley Stadium, London: England 1-1 (England first), attendance 93,267. England scorers and opponent: Camsell 30' (Scotland: Walker 77' pen). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Scotland, 1936-04-04, Wembley Stadium, London: England 1-1 (England first), attendance 93,267. England scorers and opponent: Camsell 30' (Scotland: Walker 77' pen). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 1-1 SCOTLAND; referee Hamilton (Northern Ireland)): Edward Sagar (Everton); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Jack Crayston (Arsenal); John Barker (Derby County); John Bray (Manchester City); Samuel Crooks (Derby County); Robert Barclay (Sheffield Wednesday); George Camsell (Middlesbrough); Cliff Bastin (Arsenal); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1936-1118-england-v-northern-ireland",
+    "field": "notes",
+    "old": "R-121: England v Northern Ireland, 1936-11-18, Victoria Ground, Stoke: England 3-1 (England first), attendance 47,882. England scorers and opponent: Carter 30', Bastin 67', Worrall 75' (Northern Ireland: Davis). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Northern Ireland, 1936-11-18, Victoria Ground, Stoke: England 3-1 (England first), attendance 47,882. England scorers and opponent: Carter 30', Bastin 67', Worrall 75' (Northern Ireland: Davis). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 3-1 NORTHERN IRELAND; referee Webb (Scotland)): Harry Holdcroft (Preston North End); George Male (Arsenal, captain); Ted Catlin (Sheffield Wednesday); Cliff Britton (Everton); Charles Gee (Everton); Errington Keen (Derby County); Fred Worrall (Portsmouth); Horatio Carter (Sunderland); Frederick Steele (Stoke City); Cliff Bastin (Arsenal); Joseph Johnson (Stoke City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1936-1202-england-v-hungary",
+    "field": "notes",
+    "old": "R-121: England v Hungary, 1936-12-02, Highbury, London: England 6-2 (England first), attendance 36,000. England scorers and opponent: Brook 25', Drake 32', 43' and 80', Britton 52', Carter 87' (Hungary: Vincze 29', Cseh 48'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Hungary, 1936-12-02, Highbury, London: England 6-2 (England first), attendance 36,000. England scorers and opponent: Brook 25', Drake 32', 43' and 80', Britton 52', Carter 87' (Hungary: Vincze 29', Cseh 48'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 6-2 HUNGARY; referee LeClercq (France)): George Tweedy (Grimsby Town); George Male (Arsenal, captain); Ted Catlin (Sheffield Wednesday); Cliff Britton (Everton); Alfred Young (Huddersfield Town); Errington Keen (Derby County); Samuel Crooks (Derby County); Ray Bowden (Arsenal); Ted Drake (Arsenal); Horatio Carter (Sunderland); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1937-0417-scotland-v-england-hampden-record",
+    "field": "notes",
+    "old": "R-125: British Home Championship 1936-37, Hampden Park, Glasgow, 17 April 1937: Scotland 3-1 England; O'Donnell 47', McPhail 80' and 89' (Scotland), Steele 40' (England); referee William McLean (Ireland). The crowd was a record for an international match in Europe: official attendance 149,415 on the Hampden Park page (its lead and history section; the page adds that at least 20,000 more got in without tickets) and 149,547 on the Championship page and the Hampden infobox, so the figure is in dispute between pages; the staged number is 149,415. Hampden's other mark of the same spring: the Scottish Cup final of 24 April 1937 drew 147,365 (event press-1937-scottish-cup-final-celtic-aberdeen). No line-ups on the Championship page.",
+    "new": "R-125: British Home Championship 1936-37, Hampden Park, Glasgow, 17 April 1937: Scotland 3-1 England; O'Donnell 47', McPhail 80' and 89' (Scotland), Steele 40' (England); referee William McLean (Ireland). The crowd was a record for an international match in Europe: official attendance 149,415 on the Hampden Park page (its lead and history section; the page adds that at least 20,000 more got in without tickets) and 149,547 on the Championship page and the Hampden infobox, so the figure is in dispute between pages; the staged number is 149,415. Hampden's other mark of the same spring: the Scottish Cup final of 24 April 1937 drew 147,365 (event press-1937-scottish-cup-final-celtic-aberdeen). No line-ups on the Championship page. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; SCOTLAND 3-1 ENGLAND; referee McLean (Northern Ireland)): Victor Woodley (Chelsea); George Male (Arsenal, captain); Samuel Barkas (Manchester City); Cliff Britton (Everton); Alfred Young (Huddersfield Town); John Bray (Manchester City); Stanley Matthews (Stoke City); Horatio Carter (Sunderland); Frederick Steele (Stoke City); Ronald Starling (Aston Villa); Joseph Johnson (Stoke City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1937-1023-northern-ireland-v-england",
+    "field": "notes",
+    "old": "R-125: 1937-38 British Home Championship: Northern Ireland 1-5 England, Windsor Park, Belfast, 36,000, referee William E. Webb (Scotland). Scorers: Ireland: Stevenson 89'. England: Mills 10', 20', 55'; Hall 58'; Brook 75'. The Championship page gives no minutes (England: Mills 3, Hall, Brook). Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read.",
+    "new": "R-125: 1937-38 British Home Championship: Northern Ireland 1-5 England, Windsor Park, Belfast, 36,000, referee William E. Webb (Scotland). Scorers: Ireland: Stevenson 89'. England: Mills 10', 20', 55'; Hall 58'; Brook 75'. The Championship page gives no minutes (England: Mills 3, Hall, Brook). Northern Ireland here is the IFA side (the pages call it 'Ireland'); staged with country `ireland`. No line-ups on the pages read. | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; NORTHERN IRELAND 1-5 ENGLAND; referee Webb (Scotland)): Victor Woodley (Chelsea); Bert Sproston (Leeds United); Samuel Barkas (Manchester City, captain); Jack Crayston (Arsenal); Stan Cullis (Wolverhampton Wanderers); Wilfred Copping (Arsenal); Albert Geldard (Everton); Willie Hall (Tottenham Hotspur); George Mills (Chelsea); Leonard Goulden (West Ham United); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1937-1117-england-v-wales",
+    "field": "notes",
+    "old": "R-121: England v Wales, 1937-11-17, Ayresome Park, Middlesbrough: England 2-1 (England first), attendance 30,608. England scorers and opponent: Matthews 28', Hall 59' (Wales: Perry). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Wales, 1937-11-17, Ayresome Park, Middlesbrough: England 2-1 (England first), attendance 30,608. England scorers and opponent: Matthews 28', Hall 59' (Wales: Perry). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 2-1 WALES; referee Webb (Scotland)): Victor Woodley (Chelsea); Bert Sproston (Leeds United); Samuel Barkas (Manchester City, captain); Jack Crayston (Arsenal); Stan Cullis (Wolverhampton Wanderers); Wilfred Copping (Arsenal); Stanley Matthews (Stoke City); Willie Hall (Tottenham Hotspur); George Mills (Chelsea); Leonard Goulden (West Ham United); Eric Brook (Manchester City).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1937-1201-england-v-czechoslovakia",
+    "field": "notes",
+    "old": "R-121: England v Czechoslovakia, 1937-12-01, White Hart Lane, London: England 5-4 (England first), attendance 45,879. England scorers and opponent: Matthews 10', 28' and 55', Morton 19', Crayston 83' (Czechoslovakia: Puc 12', Zeman 45', Nejedly 60' and 75'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used).",
+    "new": "R-121: England v Czechoslovakia, 1937-12-01, White Hart Lane, London: England 5-4 (England first), attendance 45,879. England scorers and opponent: Matthews 10', 28' and 55', Morton 19', Crayston 83' (Czechoslovakia: Puc 12', Zeman 45', Nejedly 60' and 75'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 5-4 CZECHOSLOVAKIA; referee Langenus (Belgium)): Victor Woodley (Chelsea); Bert Sproston (Leeds United); Samuel Barkas (Manchester City, captain); Jack Crayston (Arsenal); Stan Cullis (Wolverhampton Wanderers); Wilfred Copping (Arsenal); Stanley Matthews (Stoke City); Willie Hall (Tottenham Hotspur); George Mills (Chelsea); Leonard Goulden (West Ham United); John Morton (West Ham United).",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-128: England XI appended from RSSSF (the event carried no England line-up).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-england-v-scotland",
+    "field": "announced",
+    "old": "1891-04-04",
+    "new": "1891-04-06",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1872.html"
+    ],
+    "notes": "R-128: RSSSF lists England 2-1 Scotland at Ewood Park, Blackburn on 06/04/1891; the staged event is dated 1891-04-04 (announced and effective moved together).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-england-v-scotland",
+    "field": "effective",
+    "old": "1891-04-04",
+    "new": "1891-04-06",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres1872.html"
+    ],
+    "notes": "R-128: RSSSF lists England 2-1 Scotland at Ewood Park, Blackburn on 06/04/1891; the staged event is dated 1891-04-04 (announced and effective moved together).",
+    "applied": true
   }
 ]

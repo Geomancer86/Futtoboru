@@ -32,3 +32,10 @@
 1. Opponent XIs and attendances for the England matches of 1888-1914 from englandfootballonline-free sources (Wales: welshsoccerarchive; Scotland: londonhearts), then the first caps of each new man (squads of their clubs).
 2. England internationals 1939-1949 (RSSSF `eng-intres40.html`: wartime matches, 1946-49) with XIs and capped men.
 3. Wikidata births for the 100 or so RSSSF names that matched staged men by surname but have only placeholder 1865 records (R-01b method), starting with the 1888-92 caps.
+
+## Fold (R-128, 2026-12-02)
+- `incoming/R-128/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 64 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 101 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 44 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
