@@ -39,7 +39,7 @@ Checked against the code on `b3/DOC-03-council-docs` (cut from develop 33db717f)
 - **Goal:** the shipped match path plays like 1888: 4.45 goals a game; 59/17/24 home/draw/away; one contract for both engines.
 - **Exists:** `InstantMatchEngine` (Poisson goals; 4.40 goals, 58.4/17.4/24.2 over 1,584 matches per the log),
   `MatchEngineCalibration` harness and `MatchEngineCalibrationContractTest` (instant in the fast tier, ECS `@slow`).
-  Note: the instant engine does not use `ClubStrength` (D19-1); only `EcsMatchEngineAdapter` does.
+  Note: `ClubStrength` (D19-1) was removed by CAL-01b: the RAT-01 per-man ratings replace it (D39).
 - **Open:** (a) injuries per match is not in the contract yet (the bot season had 436 injuries in 578 matches before
   CAL-00; the physics engine has about one a match): add a band (S); (b) the seeded expectations pinned by the old
   scoreline distribution (gates, committee, economy) need one re-pin pass on purpose (D31); (c) at E-06 decide whether
@@ -100,6 +100,8 @@ Checked against the code on `b3/DOC-03-council-docs` (cut from develop 33db717f)
   PlaythroughIT's new game path unchanged. **Size:** M. Open question 6.
 
 ## D19-1 Strength-factor fade (D36-11)
+- **Status (CAL-01b):** closed by removal. RAT-01/02 gave the League men sourced ratings (the exit item), and the
+  shift on top of them doubled club strength in the ECS engine; `ClubStrength` is deleted.
 - **Goal:** the real 1888-89 table seeds each club's strength for 1888-89 only, as a **named crutch with an exit**:
   it fades to zero at the first rollover and sourced attributes replace it.
 - **Exists:** `history/ClubStrength` (`2*(ppg-0.5)`, `STRENGTH`=3, `-Dfuttoboru.strength`), used only by
