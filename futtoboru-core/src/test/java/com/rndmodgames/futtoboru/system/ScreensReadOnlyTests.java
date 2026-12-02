@@ -122,4 +122,17 @@ class ScreensReadOnlyTests extends BaseTest {
         assertEquals(1, SeasonPage.years(game, club).size());
         assertEquals(before, GameFingerprint.of(game).toString());
     }
+
+    /** FC-01c: the gate book on Schedule and the arrange panel's forecast read and store nothing. */
+    @Test
+    void gateBook() {
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        Club club = game.getCurrentClub();
+        String before = GameFingerprint.of(game).toString();
+        assertNotNull(com.rndmodgames.futtoboru.engine.finances.GateBook.of(game, club));
+        com.rndmodgames.futtoboru.engine.finances.GateBook.forecastFriendly(game, club,
+                game.getGameDate().toLocalDate().plusDays(14));
+        assertEquals(before, GameFingerprint.of(game).toString());
+    }
 }

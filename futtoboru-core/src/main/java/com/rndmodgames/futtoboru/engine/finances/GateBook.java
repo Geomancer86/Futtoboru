@@ -1,0 +1,177 @@
+package com.rndmodgames.futtoboru.engine.finances;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.temporal.ChronoUnit;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubEconomy;
+import com.rndmodgames.futtoboru.data.ExpectedGate;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * FC-01c: the gate book. A forecast of what a fixture should bring at the gate, fixed when the fixture is agreed
+ * ({@link #fix}, kept on {@link Match#getExpectedGate()} and never changed after), and the read-out of the book:
+ * for each friendly the expected gate, what was taken, what the visitors were paid and the net (G-13).
+ * The forecast reads the existing gate model of {@code MatchScheduler.checkClubSheduledMatches}: the home club sells
+ * tickets on the days up to the match ({@link #SELLING_DAYS}), between a minimum and a maximum a day, at the
+ * standing's admission, never more than the crowd a friendly draws. AI clubs keep the same book (D31): the page is
+ * made for any club. Reads only.
+ */
+public final class GateBook {
+
+    /** The home club sells tickets from seven days before the match: eight selling days with the day itself. */
+    public static final int SELLING_DAYS = 8;
+    /** The most rows the page lists, newest first. */
+    public static final int MAX_ROWS = 12;
+
+    private GateBook() {
+    }
+
+    /** One line of the book. {@code taken}, {@code visitors} and {@code net} are null until the match is played. */
+    public record Row(Long matchId, LocalDateTime date, String opponent, boolean home, ExpectedGate expected,
+            BigDecimal taken, BigDecimal visitors, BigDecimal net) {
+
+        public boolean played() {
+            return net != null;
+        }
+    }
+
+    /** The book of one club. */
+    public record Page(List<Row> rows) {
+    }
+
+    /**
+     * The gate the home club can expect from {@code match}, from the day {@code today}: the tickets it can sell on
+     * the days left, between the model's minimum and maximum a day, times the admission. Null for a match without
+     * clubs, date or ground.
+     */
+    public static ExpectedGate forecast(SaveGame game, Match match, LocalDate today) {
+        if (game == null || match == null || match.getMatchDateTime() == null || match.getHomeClubId() == null) {
+            return null;
+        }
+        Club home = game.getClubById(match.getHomeClubId());
+        Stadium ground = home != null ? home.getStadium() : null;
+        if (ground == null || ground.getCapacity() == null) {
+            return null;
+        }
+        LocalDate day = match.getMatchDateTime().toLocalDate();
+        ClubEconomy economy = ClubEconomies.of(game, home, day);
+        boolean friendly = FriendlyArranger.isFriendly(match);
+        int capacity = ground.getCapacity();
+        int maxPerDay = capacity / 7;
+        int minPerDay = 20;
+        int ceiling = capacity;
+        if (friendly) {
+            double crowd = economy.getFriendlyCrowd();
+            maxPerDay = (int) (maxPerDay * crowd);
+            minPerDay = 5;
+            if (economy.getFriendlyCrowdMax() > 0) {
+                ceiling = Math.min(ceiling, economy.getFriendlyCrowdMax());
+            }
+            minPerDay = Math.max((int) (minPerDay * crowd), 1);
+        }
+        maxPerDay = Math.max(1, Math.min(maxPerDay, ceiling));
+        minPerDay = Math.min(Math.max(minPerDay, 1), maxPerDay);
+        long until = Math.max(0, ChronoUnit.DAYS.between(today != null ? today : day, day));
+        int days = (int) Math.min(SELLING_DAYS, until + 1);
+        BigDecimal admission = economy.admission(match.getMatchType());
+        int least = Math.min(ceiling, days * minPerDay);
+        int most = Math.min(ceiling, days * maxPerDay);
+        return new ExpectedGate(pounds(admission, least), pounds(admission, most));
+    }
+
+    private static BigDecimal pounds(BigDecimal admission, int tickets) {
+        return admission.multiply(BigDecimal.valueOf(tickets)).setScale(2, java.math.RoundingMode.HALF_UP);
+    }
+
+    /**
+     * Fixes the forecast on {@code match} once, at agreement; a match that has one keeps it.
+     *
+     * @return the forecast kept on the match, or null when none can be made
+     */
+    public static ExpectedGate fix(SaveGame game, Match match) {
+        if (match == null) {
+            return null;
+        }
+        if (match.getExpectedGate() == null) {
+            LocalDate today = game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
+            match.setExpectedGate(forecast(game, match, today));
+        }
+        return match.getExpectedGate();
+    }
+
+    /** "Expected gate £30.00 to £45.00", from the language bundle; empty without a forecast. */
+    public static String describe(ExpectedGate gate) {
+        if (gate == null) {
+            return "";
+        }
+        return LanguageModLoader.format("gate_book_expected", Money.format(gate.getLow()), Money.format(gate.getHigh()));
+    }
+
+    /** The sentence the offer letter adds to its body (a space first), or empty without a forecast. */
+    public static String expectedLine(Match match) {
+        String text = match != null ? describe(match.getExpectedGate()) : "";
+        return text.isEmpty() ? "" : " " + text + ".";
+    }
+
+    /** What a friendly of the home club on {@code day} should bring, for the arrange panel (nothing is stored). */
+    public static ExpectedGate forecastFriendly(SaveGame game, Club home, LocalDate day) {
+        if (game == null || home == null || day == null) {
+            return null;
+        }
+        Match probe = new Match();
+        probe.setMatchType(Match.FRIENDLY_MATCH);
+        probe.setHomeClubId(home.getId());
+        probe.setMatchDateTime(day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0));
+        return forecast(game, probe, game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
+    }
+
+    /** The club's gate book: its friendlies, played or agreed, newest first. */
+    public static Page of(SaveGame game, Club club) {
+        List<Row> rows = new ArrayList<>();
+        if (game == null || club == null || club.getId() == null) {
+            return new Page(rows);
+        }
+        Set<Long> seen = new HashSet<>();
+        List<Match> all = new ArrayList<>();
+        all.addAll(club.getScheduledMatches());
+        all.addAll(club.getPlayedMatches());
+        for (Match m : all) {
+            if (m == null || m.getId() == null || !seen.add(m.getId()) || !FriendlyArranger.isFriendly(m)
+                    || m.getMatchDateTime() == null || !FriendlyArranger.isClubFixture(club, m)) {
+                continue;
+            }
+            boolean played = Boolean.TRUE.equals(m.getIsPlayed());
+            if (!played && m.getExpectedGate() == null) {
+                continue;
+            }
+            boolean home = club.getId().equals(m.getHomeClubId());
+            Club other = game.getClubById(home ? m.getAwayClubId() : m.getHomeClubId());
+            BigDecimal visitors = null;
+            BigDecimal taken = null;
+            BigDecimal net = null;
+            if (played) {
+                BigDecimal gate = m.getMatchRevenue() != null ? m.getMatchRevenue() : BigDecimal.ZERO;
+                BigDecimal paid = m.getGuarantee() != null ? m.getGuarantee() : BigDecimal.ZERO;
+                visitors = paid;
+                taken = home ? gate : BigDecimal.ZERO;
+                net = home ? gate.subtract(paid) : paid;
+            }
+            rows.add(new Row(m.getId(), m.getMatchDateTime(), other != null ? other.getName() : "", home,
+                    m.getExpectedGate(), taken, visitors, net));
+        }
+        rows.sort(Comparator.comparing(Row::date).reversed());
+        return new Page(rows.size() > MAX_ROWS ? new ArrayList<>(rows.subList(0, MAX_ROWS)) : rows);
+    }
+}

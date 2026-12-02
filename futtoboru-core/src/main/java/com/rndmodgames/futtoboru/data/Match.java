@@ -141,6 +141,9 @@ public class Match implements Serializable {
     /** FC-01a: the terms of the offer letter (guarantee, share of the gate); null for older saves and own proposals. */
     private FriendlyTerms friendlyTerms;
 
+    /** FC-01c: the gate book's forecast, fixed when the fixture was agreed; null for older saves and other matches. */
+    private ExpectedGate expectedGate;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -456,6 +459,14 @@ public class Match implements Serializable {
 
     public void setFriendlyTerms(FriendlyTerms friendlyTerms) {
         this.friendlyTerms = friendlyTerms;
+    }
+
+    public ExpectedGate getExpectedGate() {
+        return expectedGate;
+    }
+
+    public void setExpectedGate(ExpectedGate expectedGate) {
+        this.expectedGate = expectedGate;
     }
 
     /** G-13: the visitors' guarantee of a played friendly in pounds; null until booked. */

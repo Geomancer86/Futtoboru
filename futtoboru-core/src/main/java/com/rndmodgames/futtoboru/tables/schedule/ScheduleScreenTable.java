@@ -85,6 +85,7 @@ public class ScheduleScreenTable extends VisTable {
             }
         })).growX().row();
         right.add(arrangeFriendlyTable).growX().padTop(UiTheme.space("md")).row();
+        right.add(GateBookCard.build(save, currentClub, skin)).growX().padTop(UiTheme.space("md")).row(); // FC-01c
 
         VisTable page = new VisTable();
         page.top();

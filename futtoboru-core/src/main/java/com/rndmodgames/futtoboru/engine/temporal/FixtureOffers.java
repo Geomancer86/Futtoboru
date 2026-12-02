@@ -8,6 +8,7 @@ import com.rndmodgames.futtoboru.data.FixtureOffer;
 import com.rndmodgames.futtoboru.data.FriendlyTerms;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.finances.ClubEconomies;
+import com.rndmodgames.futtoboru.engine.finances.GateBook;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -64,6 +65,7 @@ public final class FixtureOffers {
         match.setIsProposed(true);
         match.setIsAccepted(false);
         match.setFriendlyTerms(terms);
+        GateBook.fix(game, match); // FC-01c: the forecast, fixed at the offer
         from.getProposedMatches().add(match);
         FixtureOffer offer = new FixtureOffer();
         offer.setMatchId(match.getId());

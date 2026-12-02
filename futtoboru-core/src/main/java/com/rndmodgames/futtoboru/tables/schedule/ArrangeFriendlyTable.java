@@ -13,6 +13,7 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.finances.GateBook;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.Log;
@@ -39,6 +40,8 @@ public class ArrangeFriendlyTable extends VisTable {
     private final VisSelectBox<String> groundSelectBox = new VisSelectBox<>();
     private final VisSelectBox<String> opponentSelectBox = new VisSelectBox<>();
     private final VisLabel statusLabel = new VisLabel();
+    /** FC-01c: what the fixture should bring at the gate, once the day and the ground are known */
+    private final VisLabel expectedLabel = new VisLabel("", UiTheme.style("label.small"));
     private final VisTextButton sendButton = new VisTextButton(text("friendly_send"),
             UiTheme.style("button.primary"));
 
@@ -74,6 +77,12 @@ public class ArrangeFriendlyTable extends VisTable {
             }
         };
         opponentSelectBox.addListener(validate);
+        groundSelectBox.addListener(validate);
+
+        expectedLabel.setWrap(true);
+        expectedLabel.setColor(UiTheme.color("text.secondary"));
+        this.row();
+        this.add(expectedLabel).colspan(2).left().growX();
 
         VisLabel hint = new VisLabel(text("friendly_hint"), UiTheme.style("label.small"));
         hint.setWrap(true);
@@ -126,6 +135,16 @@ public class ArrangeFriendlyTable extends VisTable {
 
     private void updateSendButton() {
         sendButton.setDisabled(currentClub == null || selectedDate == null || selectedOpponent() == null);
+        updateExpected();
+    }
+
+    /** FC-01c: the gate book's forecast for the picked day and ground (read only; nothing is stored here). */
+    private void updateExpected() {
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        Club home = groundSelectBox.getSelectedIndex() == 0 ? currentClub : selectedOpponent();
+        com.rndmodgames.futtoboru.data.ExpectedGate gate = selectedDate != null
+                ? GateBook.forecastFriendly(save, home, selectedDate.toLocalDate()) : null;
+        expectedLabel.setText(GateBook.describe(gate));
     }
 
     private void send() {
