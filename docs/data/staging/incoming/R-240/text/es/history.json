@@ -1,0 +1,690 @@
+{
+  "club": {
+    "urawa-red-diamonds": {
+      "hook": "El club de empresa de Mitsubishi de 1950 que llegó a ser los Reds de Saitama.",
+      "history": [
+        "El Urawa Red Diamonds nació en 1950 como Mitsubishi Motors FC, un club de Mitsubishi Heavy Industries creado primero en Kobe. Ascendió de la División 2 de la JSL en 1990, pasó a llamarse Mitsubishi Urawa Football Club en abril de 1992 y fue uno de los diez clubes originales de la J.League en 1993.",
+        "Los Reds terminaron últimos en cada una de las dos primeras temporadas de la J.League, con menos de 15.000 espectadores de media, y descendieron en 1999. La página da como campo el Saitama Stadium 2002 (capacidad de 63.700) y la fecha del cambio de nombre de 1996 de forma incoherente (enero y febrero)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Urawa_Red_Diamonds"
+      ]
+    },
+    "cerezo-osaka": {
+      "hook": "El equipo de empresa de Yanmar de 1957, rebautizado Cerezo (flor del cerezo) en 1994.",
+      "history": [
+        "El Cerezo Osaka nació en 1957 como Yanmar Diesel SC, el equipo de la empresa Yanmar, y fue miembro original de la Japan Soccer League en 1965. Descendió de la División 1 de la JSL por primera vez en 1990, entró en la Japan Football League en 1992 y no se unió a la J.League en su arranque de 1993.",
+        "Tras un concurso público el club tomó el nombre de Cerezo Osaka en 1994. Ganó la JFL ese año, ascendió a la J1 para 1995 y llegó a la final de la Copa del Emperador de 1995, que perdió ante el Bellmare Hiratsuka. La página da el estadio Yodoko Sakura (capacidad de 24.481, abierto en 1987)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cerezo_Osaka"
+      ]
+    },
+    "kashiwa-reysol": {
+      "hook": "El equipo de empresa de Hitachi, de Kodaira, que acabó siendo los Reyes Sol de Kashiwa.",
+      "history": [
+        "El Kashiwa Reysol se formó en 1940 como equipo de la empresa Hitachi, Ltd. en Kodaira (Tokio) y se trasladó a Kashiwa, en la prefectura de Chiba, en 1986. Adoptó el nombre Reysol en 1993, pero no entró en la J.League en su inicio: jugó en la División 1 de la Japan Football League desde 1992.",
+        "Segundo en la JFL en 1994, ascendió y debutó en la J1 en 1995; en 1998 fichó a Akira Nishino como entrenador y a Hristo Stoichkov como jugador. La página da la capacidad de su campo como 15.900 en el cuadro de datos y unos 15.000 en el texto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kashiwa_Reysol"
+      ]
+    },
+    "vissel-kobe": {
+      "hook": "El club de Kawasaki Steel, de Kurashiki, que se convirtió en el club de Kobe tras el terremoto de 1995.",
+      "history": [
+        "El Vissel Kobe nació en 1966 como Kawasaki Steel SS, el club semiprofesional Kawasaki Steel Soccer Club de Kurashiki, en la prefectura de Okayama. Llegó a la División 2 de la JSL en 1986 y, tras la desaparición de la JSL en 1992, jugó en la División 2 de la Japan Football League.",
+        "Según un acuerdo de 1995 entre la ciudad de Kobe y Kawasaki Steel empezó a jugar como Vissel Kobe en la JFL en 1994; el inversor principal previsto, Daiei, se retiró tras la crisis económica que siguió al gran terremoto de Hanshin y la ciudad asumió la gestión del club. Fue segundo en 1996 y jugó en la máxima categoría de la J.League desde 1997."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vissel_Kobe"
+      ]
+    },
+    "kyoto-sanga": {
+      "hook": "El viejo Kyoto Shiko Club de 1922, profesional como Purple Sanga desde 1993.",
+      "history": [
+        "El Kyoto Sanga se remonta al Kyoto Shiko Club de 1922. En 1993, tras la creación de la J.League, se hizo profesional con el patrocinio de Kyocera y Nintendo y jugó en la Japan Football League como Kyoto Purple Sanga; algunos jugadores se marcharon para formar sus propios clubes.",
+        "Entró en la J.League en 1996 y se llama Kyoto Sanga desde 2007. La página da el Sanga Stadium by Kyocera, en Kameoka, con capacidad de 21.600, al que el club se trasladó el 11 de enero de 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kyoto_Sanga_FC"
+      ]
+    },
+    "avispa-fukuoka": {
+      "hook": "El equipo de una empresa de seguridad de Fujieda que se mudó a Fukuoka en 1994.",
+      "history": [
+        "El Avispa Fukuoka se fundó en 1982 como Chuo Bohan SC por trabajadores de una empresa de seguridad de Fujieda (Shizuoka) y pasó a llamarse Fujieda Blux y luego Fukuoka Blux al trasladarse a Fukuoka en 1994. Ganó la Japan Football League en 1995 y ascendió a la J.League para 1996.",
+        "Fue decimoquinto en 1996 y último en 1997 y 1998, pero se salvó porque no descendía ningún club mientras la J.League creaba una segunda división. La página da el Best Denki Stadium (capacidad de 22.563) en Hakata-ku."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avispa_Fukuoka"
+      ]
+    },
+    "hokkaido-consadole-sapporo": {
+      "hook": "El equipo de Toshiba en Sapporo, convertido en club comunitario en 1996.",
+      "history": [
+        "El Consadole Sapporo nació en 1935 como Toshiba Horikawa-cho Soccer Club y pasó a ser Toshiba SC en 1980. Fue cuarto en la División 1 de la JSL en 1990 y 1991, su mejor puesto, y en 1992 bajó a la Japan Football League por no estar preparado para la J.League.",
+        "Jugó su última temporada como Toshiba en 1995 y debutó como Consadole Sapporo en 1996, cuando la propiedad pasó a Hokkaido Football Club plc. Ganó la JFL en 1997, fue decimocuarto de 18 en su primera temporada en la J.League, en 1998, y se convirtió en el primer club descendido de la J.League. La página da el Sapporo Dome, con capacidad de 38.794."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hokkaido_Consadole_Sapporo"
+      ]
+    },
+    "jef-united-chiba": {
+      "hook": "El viejo equipo de Furukawa Electric, fusionado con JR East en 1991.",
+      "history": [
+        "El JEF United nació en 1946 como Furukawa Electric SC, el equipo de la empresa Furukawa Electric, que ganó la Japan Soccer League dos veces y el Campeonato de Clubes de Asia de 1986-87. En 1991 se fusionó con el equipo de empresa de JR East y formó el East Japan JR Furukawa Football Club.",
+        "Pasó a ser JEF United Ichihara cuando empezó la J.League en 1993, construido al principio en torno a Pierre Littbarski, y JEF United Chiba el 1 de febrero de 2005. La página dice que le costó mantenerse en la J.League en 1998-2000 y da el Fukuda Denshi Arena (capacidad de 19.781) como campo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/JEF_United_Chiba"
+      ]
+    },
+    "shonan-bellmare": {
+      "hook": "El equipo de Fujita que ganó la Copa del Emperador de 1994 como Bellmare Hiratsuka.",
+      "history": [
+        "El Shonan Bellmare nació en 1968 como Towa Real Estate SC, pasó a ser Fujita Kogyo SC en 1975 y Bellmare Hiratsuka en 1993. Ganó la División 1 de la Japan Soccer League en 1977, 1979 y 1981, descendió en 1990 y ganó la División 2 en 1991-92, pero no cumplía los criterios de la J.League y ascendió el Kashima Antlers en su lugar.",
+        "Tras ganar la División 1 de la JFL en 1993 fue admitido en la J.League, ganó la Copa del Emperador de 1994 y la Recopa de Asia de 1995 (con la llegada de Hidetoshi Nakata ese año) y descendió en 1999 cuando Fujita retiró su patrocinio. La página nombra el campo como Lemon Gas Stadium Hiratsuka (capacidad de 15.380) y como Estadio Atlético de Hiratsuka."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shonan_Bellmare"
+      ]
+    },
+    "tokyo-verdy": {
+      "hook": "El club de Yomiuri de 1969, campeón de las dos primeras ligas de la J.League como Verdy Kawasaki.",
+      "history": [
+        "El Tokyo Verdy se fundó el 1 de octubre de 1969 como Yomiuri Football Club, respaldado por el Grupo Yomiuri y NTV. Como Yomiuri ganó los dos últimos títulos de la Japan Soccer League, en 1990-91 y 1991-92, y como Verdy Kawasaki ganó los dos primeros títulos de la J.League, en 1993 y 1994.",
+        "Ganó la Copa del Emperador de 1996, fue decimoquinto de 17 en 1997, cuando Nippon Television adquirió el club, y pasó a ser Tokyo Verdy 1969 en 2001 al trasladarse a Chofu. La página da el estadio Ajinomoto, con capacidad de 49.970."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tokyo_Verdy"
+      ]
+    },
+    "toros-neza": {
+      "hook": "Los Toros de Neza, finalistas de la liga mexicana en 1997.",
+      "history": [
+        "Los Toros Neza se fundaron el 20 de mayo de 1991 como Toros UTN en Nezahualcóyotl, Estado de México. Ganaron la Segunda División en 1992-93 y en 1993-94 ocuparon el lugar del Pachuca en la Primera División, jugando sus últimos 14 partidos como locales como Toros Hidalgo en Pachuca, antes de volver a Neza en 1994-95 con el nombre de Toros Neza.",
+        "En 1996-97 perdieron la final de la Copa México y en el Verano 1997 llegaron a la final de liga, que perdieron ante el Guadalajara. La página da 2002 en la introducción y 2000 en la historia como fin del club, y dice que volvió como Neza FC en 2011."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Toros_Neza"
+      ]
+    },
+    "cf-pachuca": {
+      "hook": "Los Tuzos de Hidalgo, la herencia minera inglesa en México desde 1892.",
+      "history": [
+        "El Pachuca se fundó el 1 de noviembre de 1892 como Pachuca Football Club por obreros de la compañía minera Real del Monte y Pachuca; Francis Rule y Alfred C. Crowle figuran como promotores. Pasó a ser Pachuca Athletic Club en 1895 y Club de Fútbol Pachuca al refundarse en 1960.",
+        "Ganó la Segunda División en 1991-92, se mudó al Estadio Hidalgo (inaugurado el 14 de febrero de 1993, capacidad de 25.922) y subió y bajó: campeón de la Primera A en 1995-96, descendió tras 1996-97 y volvió a la máxima categoría en 1998 tras ganar el Invierno 1997 y el ascenso de 1997-98. Su primer título de liga llegó en el Invierno 1999."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.F._Pachuca"
+      ]
+    },
+    "celaya-fc": {
+      "hook": "Los Toros de Celaya, cuartos de la liga mexicana en 1995-96.",
+      "history": [
+        "El Celaya Fútbol Club se fundó el 7 de febrero de 1954 por Miguel Iriarte Montes, su primer presidente, en Celaya (Guanajuato). Ganó la Tercera División en 1990-91, jugó como Real Celaya de 1991 a 1994 y fue cuarto en la Primera División en 1995-96, con Emilio Butragueño como máximo goleador con 14 goles.",
+        "Jugaba en el Estadio Miguel Alemán Valdés (capacidad de 23.182, abierto en 1954). La página dice que la franquicia se vendió y trasladó en abril de 2026 y que el club se disolvió el 23 de julio de 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Celaya"
+      ]
+    },
+    "atletico-morelia": {
+      "hook": "Los Canarios de Michoacán, herederos del Oro Morelia de 1924.",
+      "history": [
+        "El Morelia se fundó el 21 de noviembre de 1924 como Oro Morelia y jugaba en el Estadio Morelos, inaugurado el 9 de abril de 1989. Pasó a ser Club Deportivo Morelia en 1950, Club Atlético Morelia en julio de 1974 y Monarcas Morelia en 1999; TV Azteca compró el equipo en 1996.",
+        "Su título de la Liga MX llegó en el Invierno 2000. En junio de 2020 la franquicia de los Monarcas se trasladó a Mazatlán y el Zacatepec se mudó a Morelia, que en junio de 2024 adquirió la marca, el escudo y la historia de los Monarcas. La página da la capacidad del estadio como 35.000 en el cuadro de datos y 45.000 en el texto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monarcas_Morelia"
+      ]
+    },
+    "cd-veracruz": {
+      "hook": "Los Tiburones Rojos de Veracruz, campeones de México en 1945-46 y 1949-50.",
+      "history": [
+        "El Club Deportivo Veracruz se fundó el 9 de abril de 1943 por la fusión de la Iberia de Córdoba y el Veracruz Sporting Club, y ganó la primera división en 1945-46 y 1949-50 y la Copa México en 1947-48. Tras 1983-84 la franquicia se vendió y se trasladó a Mérida, Yucatán; el club veracruzano se reactivó y volvió a la Primera División en los años noventa.",
+        "No llegó a la liguilla en 1990-91, perdió la final de la Copa México de 1994-95 por 0-2 ante el Necaxa, fue último con nueve puntos en 1996-97 y descendió en 1997-98 con 14 puntos. La página da como campo el Estadio Luis \"Pirata\" Fuente (capacidad de 28.703) y dice que el club fue desafiliado en 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tiburones_Rojos_de_Veracruz"
+      ]
+    },
+    "suwon-samsung-bluewings": {
+      "hook": "El club de Samsung de diciembre de 1995, campeón de la K League en 1998.",
+      "history": [
+        "El Suwon Samsung Bluewings se fundó el 15 de diciembre de 1995 por Samsung Electronics y entró en la K League en 1996 como su noveno miembro. Con Kim Ho fue subcampeón de la fase final de 1996 y ganó la K League en 1998; llegó a la final de la Recopa de Asia de 1997-98, que perdió ante el Al-Nassr.",
+        "Jugó en el Suwon Sports Complex, de 11.808 asientos, hasta 2001; la construcción del estadio del Mundial (capacidad de 44.031, terminado en mayo de 2001) empezó en 1996 pero se detuvo en 1998 durante la crisis financiera asiática."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suwon_Samsung_Bluewings"
+      ]
+    },
+    "persepolis-fc": {
+      "hook": "El Ejército Rojo de Teherán, fundado por Ali Abdo y campeón de Irán en 1996 y 1997.",
+      "history": [
+        "El Persepolis fue fundado en Teherán por Ali Abdo, en noviembre de 1963 como equipo aficionado de bolos y el 21 de marzo de 1967 como equipo de fútbol. Pasó a llamarse Azadi en 1986 y Pirouzi el 16 de febrero de 1987, y adoptó oficialmente el nombre de Persepolis el 10 de abril de 2012.",
+        "La página dice que los años noventa trajeron cuatro títulos de liga y dos Copas Hazfi, y nombra los de 1995-96 y 1996-97; ganó la Recopa de Asia en 1990-91. En 1997-98 se retiró de la Liga Nacional y perdió la semifinal de la Copa de Campeones de Asia ante el Dalian Wanda. Juega en el estadio Azadi (capacidad de 78.116) desde 1973."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Persepolis_F.C."
+      ]
+    },
+    "al-nassr-fc": {
+      "hook": "El club amarillo de Riad, campeón saudí en 1994 y 1995 y de Asia en 1998.",
+      "history": [
+        "El Al-Nassr se fundó en Riad el 24 de octubre de 1955 por los hermanos Al-Ja'ba. En los años noventa ganó la Copa del Rey de 1990, la Liga Profesional Saudí en 1993-94 y 1994-95, el Campeonato de Clubes del CCG en 1996 y 1997 y la Copa de la Federación de 1997-98.",
+        "Ganó la Recopa de Asia de 1997-98, al vencer al Suwon Samsung Bluewings, y la Supercopa de Asia de 1998; Majed Abdullah se retiró el 12 de abril de 1998. La página da el Al-Awwal Park (capacidad de 25.000) como campo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Nassr_FC"
+      ]
+    },
+    "dalian-shide": {
+      "hook": "El equipo de los astilleros de Dalian que ganó cuatro ligas chinas en cinco años como Wanda.",
+      "history": [
+        "El Dalian Shide nació en 1955 como los astilleros aficionados de Dalian, jugó como Dalian Football Club en 1983-92 y se hizo plenamente profesional el 3 de julio de 1992. Patrocinado en 1993 por China Hualu Group fue el Dalian Hualu, y el 8 de marzo de 1994 el Dalian Wanda Group lo asumió y lo rebautizó Dalian Wanda.",
+        "Con Zhang Honggen ganó el primer título de liga plenamente profesional en 1994, luego los de 1996 (invicto, cuando el Wanda de Wang Jianlin asumió toda la propiedad), 1997 y 1998, y fue subcampeón del Campeonato de Clubes de Asia de 1997-98. Se mudó al estadio Jinzhou en 1997 y se disolvió el 30 de noviembre de 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dalian_Shide"
+      ]
+    },
+    "albany-capitals": {
+      "hook": "Un equipo de Albany en la American Soccer League y la APSL, 1988-91.",
+      "history": [
+        "El Albany Capitals entró en la tercera encarnación de la American Soccer League en 1988 y jugó en ella en 1988-89. Cuando la ASL se fusionó con la Western Soccer League en 1990, el club pasó a la American Professional Soccer League, donde jugó en 1990 y 1991. Su campo era el Bleecker Stadium de Albany (Nueva York); la página no da fecha de fundación, capacidad ni títulos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albany_Capitals"
+      ]
+    },
+    "ue-figueres": {
+      "hook": "El club catalán de Figueres, de Segunda en 1990.",
+      "history": [
+        "La Unió Esportiva Figueres se fundó el 13 de abril de 1919 en Figueres (Cataluña). Jugó en Segunda División, con un 12.º puesto en 1989-90 y un 7.º en 1990-91, en el Estadi Municipal de Vilatenim (9.472 asientos). El 27 de junio de 2007 su accionista principal lo traspasó a Castelldefels y fue refundado por accionistas minoritarios en agosto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/UE_Figueres"
+      ]
+    },
+    "washington-stars": {
+      "hook": "El F.C. Washington de 1987, fusionado con los Maryland Bays en 1990.",
+      "history": [
+        "Los Washington Stars se fundaron en 1987 como F.C. Washington y cambiaron de nombre en 1988. Con sede en Fairfax (Virginia), jugaron en la American Soccer League en 1988-89 y entraron en la American Professional Soccer League en 1990, usando los estadios de las escuelas Fairfax High School y W.T. Woodson High School. Tras la temporada de 1990 el equipo se fusionó con los Maryland Bays."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Washington_Stars"
+      ]
+    },
+    "sporting-toulon-var": {
+      "hook": "El club de Toulon de 1944, en la máxima categoría francesa hasta 1993.",
+      "history": [
+        "El Sporting Club Toulon se fundó en 1944 en Toulon y juega en el Stade Bon Rencontre (capacidad de 8.200). Ganó la segunda división en 1983, fue quinto de la liga en 1988 y descendió en 1993; no terminó la temporada 1998-99 por su liquidación y fue reformado administrativamente en 1999-2000 como Sporting Toulon Var."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sporting_Toulon_Var"
+      ]
+    },
+    "cs-cartagines": {
+      "hook": "Los blanquiazules de Cartago, campeones de la CONCACAF en 1994.",
+      "history": [
+        "El Club Sport Cartaginés se fundó el 1 de julio de 1906 en Cartago y se llamó Americano de 1914 a 1921. Ganó la Primera División de Costa Rica en 1923, 1936 y 1940, descendió en 1982, ganó la Segunda en 1983 y siguió en la máxima categoría, y ganó la Copa de Campeones de la CONCACAF de 1994. Su campo es el Estadio José Rafael Fello Meza Ivankovich (capacidad de 13.500)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.S._Cartagin%C3%A9s"
+      ]
+    },
+    "petrolul-ploiesti": {
+      "hook": "El club de la ciudad del petróleo, nacido como Juventus de Bucarest en 1924.",
+      "history": [
+        "El Petrolul Ploiești se fundó el 31 de diciembre de 1924 como FC Juventus București y pasó por muchos nombres (Distribuția, Competrol, Partizanul, Flacăra, Energia) antes de adoptar el de Petrolul en 1957. Ganó la liga rumana en 1929-30, 1957-58, 1958-59 y 1965-66 y la Copa en 1962-63, 1994-95 y 2012-13. Ascendido en 1989, fue cuarto en 1989-90 y se clasificó para la Copa de la UEFA. El estadio Ilie Oană (capacidad de 15.073) se abrió en septiembre de 2011."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Petrolul_Ploie%C8%99ti"
+      ]
+    },
+    "mfk-vitkovice": {
+      "hook": "Campeón de Checoslovaquia en 1985-86, el club de las acerías de Ostrava.",
+      "history": [
+        "El MFK Vítkovice se fundó en 1919 como SK Slavoj Vítkovice en el barrio siderúrgico de Ostrava y fue TJ Vítkovice desde 1979. Ganó la liga checoslovaca en 1985-86, llegó a los cuartos de final de la Copa de la UEFA en 1987-88 y fue noveno en 1989-90, tras lo cual su patrocinador, las acerías, cayó en crisis. Se fusionó con el Kovona Karviná en 1994 y se separó de nuevo en 1995. Juega en el Městský stadion (capacidad de 15.163 para fútbol)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_V%C3%ADtkovice"
+      ]
+    },
+    "fk-dac-1904": {
+      "hook": "El club húngaro-eslovaco de Dunajská Streda, fundado como DAC en 1904.",
+      "history": [
+        "El FK DAC 1904 se fundó en 1904 como Dunaszerdahelyi Atlétikai Club y cambió muchas veces de nombre (Sokol en 1948, Slavoj en 1953, Jednota en 1965, de nuevo DAC en 1974). Ganó la 1. SNL eslovaca en 1984-85 y la Copa de Checoslovaquia en 1987, debutó en la liga checoslovaca en 1985-86 y fue decimocuarto en 1989-90 con Anton Dragúň y cuarto en 1990-91. Su campo es el MOL Aréna (capacidad de 12.700)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_DAC_1904_Dunajsk%C3%A1_Streda"
+      ]
+    },
+    "fk-inter-bratislava": {
+      "hook": "El club de la refinería de Bratislava, campeón de Checoslovaquia en 1959.",
+      "history": [
+        "El Inter Bratislava se fundó el 1 de julio de 1940 como ŠK Apollo, el club de la refinería Apollo (luego Slovnaft), y fue TJ Internacionál Slovnaft ZŤS Bratislava desde 1986 tras fusionarse con el ZŤS Petržalka. Ganó la liga checoslovaca en 1958-59 y la Copa Mitropa en 1968-69, fue tercero y ganó la Copa de Eslovaquia en 1989-90 y ganó la liga eslovaca en 1999-2000 y 2000-01. Juega en el Štadión Pasienky."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inter_Bratislava"
+      ]
+    },
+    "fc-banik-ostrava": {
+      "hook": "El club de los mineros de Ostrava, subcampeón de Checoslovaquia en 1990.",
+      "history": [
+        "El FC Baník Ostrava se fundó el 8 de septiembre de 1922 como SK Slezská Ostrava y adoptó el nombre de FC Baník Ostrava en 1990. Ganó la liga checoslovaca en 1975-76, 1979-80 y 1980-81, la Copa de Checoslovaquia en 1972-73, 1977-78 y 1990-91, la Copa Mitropa en 1988 y la Supercopa Mitropa en 1989, y fue subcampeón en 1989-90. Su campo fue el Bazaly de 1959 a 2015."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Ban%C3%ADk_Ostrava"
+      ]
+    },
+    "gyori-eto-fc": {
+      "hook": "El club de los talleres de vagones de Győr, campeón de Hungría en 1963, 1982 y 1983.",
+      "history": [
+        "El Győri ETO se fundó en 1904 como Győri Vagongyár ETO, el club de la fábrica de vagones de Győr, y fue Rába ETO Győr desde 1965. Ganó la liga húngara en 1963, 1981-82 y 1982-83, la Magyar Kupa en 1965, 1966, 1967 y 1978-79 y llegó a las semifinales de la Copa de Europa en 1964-65. La página describe un periodo menos exitoso en los años noventa y da el ETO Park (abierto en 2008) como campo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gy%C5%91ri_ETO_FC"
+      ]
+    },
+    "fc-volendam": {
+      "hook": "El club del pueblo pesquero de Volendam, sexto en la Eredivisie en 1990.",
+      "history": [
+        "El FC Volendam empezó como Victoria el 1 de junio de 1920, pasó a ser RKSV Volendam en 1923 y FC Volendam en 1977, cuando empezó el fútbol profesional. Ha ganado la Eerste Divisie siete veces (de 1958-59 a 2024-25), fue subcampeón de la Copa KNVB en 1957-58 y 1994-95 y terminó sexto en la Eredivisie en 1989-90 con 39 puntos. Juega en el Kras Stadion (capacidad de 6.984)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Volendam"
+      ]
+    },
+    "sv-meppen": {
+      "hook": "El club del Emsland que jugó en la 2. Bundesliga de 1987 a 1998.",
+      "history": [
+        "El SV Meppen se fundó el 29 de noviembre de 1912 como Amisia Meppen, pasó a ser TuS Meppen 1912 en 1920 y SV Meppen 1912 en 1921. Ganó la Oberliga Nord en 1987 y jugó en la 2. Bundesliga de 1987 a 1998. Su campo, terminado en 1924, se llamó Emslandstadion en 1992 y Hänsch-Arena tras un patrocinio de 2014; capacidad de 13.241."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SV_Meppen"
+      ]
+    },
+    "us-creteil": {
+      "hook": "El club del suburbio parisino de Créteil, campeón de tercera en 1988.",
+      "history": [
+        "El US Créteil se fundó en 1936 en Créteil, al sureste de París. Se fusionó con el club polideportivo de Créteil en 1985, ganó la tercera división en 1988 y se fusionó con el Lusitanos de Saint-Maur-des-Fossés en 2002, pasando a ser Créteil-Lusitanos hasta marzo de 2025. Su campo, al que se trasladó en 1983, es el Stade Dominique Duvauchelle (capacidad de 12.150)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/US_Cr%C3%A9teil-Lusitanos"
+      ]
+    },
+    "stade-lavallois": {
+      "hook": "El club de Laval, durante 13 años en primera hasta 1989.",
+      "history": [
+        "El Stade Lavallois se fundó el 17 de julio de 1902 en Laval (oeste de Francia). Pasó 13 años en la máxima categoría hasta su descenso en 1989 y estaba en segunda división hacia 1990. Ganó la Copa de la Liga en 1982 y 1984, la Copa Gambardella en 1983-84 y el Championnat National en 2021-22, y juega en el Stade Francis Le Basser (capacidad de 11.107)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stade_Lavallois"
+      ]
+    },
+    "cs-chenois": {
+      "hook": "El club de Thônex que pasó a llamarse Chênois en 1924.",
+      "history": [
+        "El Club Sportif Chênois se fundó en 1907 como FC Thônex y adoptó su nombre actual en 1924. Juega en el Stade des Trois-Chêne de Thônex, con capacidad de 8.000. La página no da títulos ni la categoría del club en 1990."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CS_Ch%C3%AAnois"
+      ]
+    },
+    "la-roche-vendee-football": {
+      "hook": "El club de La Roche-sur-Yon, en la Vandea, fundado en 1947.",
+      "history": [
+        "El club de La Roche-sur-Yon, en la Vandea, hoy Vendée Foot Club La Roche-sur-Yon, se fundó en 1947 y cambió de nombre en 2025, desde La Roche Vendée Football. Juega en el Stade Henri Desgranges (capacidad de 10.000). La página no da títulos ni la categoría del club en 1990."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/La_Roche_VF"
+      ]
+    },
+    "royal-charleroi-sc": {
+      "hook": "Los Zèbres de Charleroi, subcampeones de Bélgica en 1969.",
+      "history": [
+        "El Royal Charleroi Sporting Club se fundó el 1 de enero de 1904 y recibió el título real en 1929. Fue subcampeón de la Primera División belga en 1968-69, volvió a la máxima categoría en 1985 y fue finalista de Copa en 1977-78 y 1992-93. Su campo, bautizado en 1939, pasó de llamarse Stade du Mambourg a Stade du Pays de Charleroi el 24 de mayo de 1999 (capacidad de 15.000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/R._Charleroi_S.C."
+      ]
+    },
+    "dinamo-minsk": {
+      "hook": "El Dinamo de Bielorrusia, campeón soviético en 1982.",
+      "history": [
+        "El FC Dinamo Minsk se fundó el 18 de junio de 1927 y fue rebautizado Spartak Minsk en 1954 y Belarus Minsk en 1959 antes de volver a Dinamo en 1962. Fue el único club de la RSS de Bielorrusia en la Liga Superior soviética, que ganó en 1982 (tercero en 1954, 1963 y 1983), y ganó la Liga Premier de Bielorrusia desde 1992. Juega en el Estadio Dinamo, de 22.000 plazas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Dynamo_Minsk"
+      ]
+    },
+    "ad-ramonense": {
+      "hook": "El club de San Ramón de 1953, ascendido a primera en 1992.",
+      "history": [
+        "La Asociación Deportiva Ramonense se fundó el 5 de abril de 1953 en San Ramón (Alajuela). Ascendió a la Primera División en 1967, 1992 y 2003 y descendió de la máxima categoría en 1988. Juega en el Estadio Guillermo Vargas Roldán (capacidad de 5.000 en el cuadro de datos y 3.500 en la sección del estadio)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/A.D._Ramonense"
+      ]
+    },
+    "ad-limonense": {
+      "hook": "El club de Limón de 1961, subcampeón de Costa Rica en 1981.",
+      "history": [
+        "La Asociación Deportiva Limonense (ASODELI) se fundó el 10 de julio de 1961 en Limón. Debutó en la Primera División en 1964, jugó más de 20 años en la máxima categoría y fue subcampeón en 1981, y ganó la Segunda en 1971 y 1998. En 2009 se alquiló a un empresario y se rebautizó Limón F.C. Juega en el Estadio Juan Gobán."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/A.D._Limonense"
+      ]
+    },
+    "osters-if": {
+      "hook": "El club de Växjö, cuatro veces campeón sueco entre 1968 y 1981.",
+      "history": [
+        "El Östers IF se fundó el 20 de abril de 1930 como Östers Fotbollförening en Växjö y pasó a ser Östers IF en 1932. Ganó la Allsvenskan en 1968, 1978, 1980 y 1981 y la Copa de Suecia en 1976-77, ganó la División 1 Södra en 1989 y fue finalista de Copa en 1990-91, con Hans Backe como entrenador entre 1989 y 1994. El Spiris Arena (capacidad de 12.000) se inauguró en agosto de 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%96sters_IF"
+      ]
+    },
+    "al-shaab-csc": {
+      "hook": "El club de Sharjah de 1974, fusionado con el Sharjah FC en 2017.",
+      "history": [
+        "El Al-Shaab Cultural & Sports Club se fundó en 1974 en Sharjah. Ganó la Primera División de los Emiratos en 1992-93 y 1997-98 y la Copa del Presidente y la Supercopa en 1993, jugaba en el Khalid bin Mohammed Stadium (capacidad de 5.000) y se fusionó con el Sharjah FC en 2017."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Shaab_CSC"
+      ]
+    },
+    "al-shabab-al-arabi-dubai": {
+      "hook": "El club de Dubái que ganó la liga de los Emiratos en 1989-90.",
+      "history": [
+        "El Al Shabab Al Arabi Club se fundó en 1958 en Dubái. Ganó la Liga Profesional de los Emiratos en 1989-90 y 1994-95, la Copa del Presidente en 1989-90 y la Liga de Campeones del CCG en 1992, y jugaba en el Maktoum bin Rashid Al Maktoum Stadium (capacidad de 12.000). En 2017 se fusionó con el Dubai CSC en el Al Ahli, que pasó a ser Shabab Al Ahli."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Shabab_Al_Arabi_Club_Dubai"
+      ]
+    },
+    "fk-buducnost-podgorica": {
+      "hook": "El club de Titogrado de 1925, 26 temporadas en la Primera de Yugoslavia.",
+      "history": [
+        "El FK Budućnost se fundó el 12 de junio de 1925 en Podgorica como RSK Zora y pasó a ser RSK Budućnost en 1928; bajo el régimen comunista, dice la página, se conocía como Budućnost Titograd. Jugó 26 temporadas en la Primera Liga yugoslava entre 1946 y 1992, fue finalista de la Copa de Yugoslavia en 1964-65 y 1976-77 y llegó a la final de la Copa de los Balcanes de 1991. Juega en el Stadion pod Goricom (capacidad de 11.080)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Budu%C4%87nost_Podgorica"
+      ]
+    },
+    "jeju-united": {
+      "hook": "Los Elefantes de Yukong de 1982, campeones de la K League en 1989.",
+      "history": [
+        "El Jeju United se fundó el 17 de diciembre de 1982 como Yukong FC, los Yukong Elephants, miembro fundador de la Super Liga de Corea. Ganó la K League en 1989 y fue cuarto de seis en 1990, jugó en la zona de Incheon y Gyeonggi en 1987-90, pasó a ser Bucheon Yukong y Bucheon SK (1996), se trasladó a Jeju como Jeju United en 2006 y se rebautizó Jeju SK en 2025. Su campo es el Jeju World Cup Stadium (capacidad de 29.791)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jeju_United_FC"
+      ]
+    },
+    "sc-beira-mar": {
+      "hook": "El club de Aveiro, ganador de la Copa de Portugal en 1999 y sexto en 1991.",
+      "history": [
+        "El Sport Clube Beira-Mar de Aveiro se fundó el 31 de diciembre de 1922 (la sección de historia dice 1 de enero de 1922). Volvió a la Primeira Divisão en 1988, llegó a la final de la Taça de Portugal en 1990-91 y fue sexto en la liga esa temporada, y ganó la Taça en 1998-99. Juega en el Estádio Municipal de Aveiro (capacidad de 32.830)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.C._Beira-Mar"
+      ]
+    },
+    "ghazl-el-mahalla": {
+      "hook": "El club textil de El Mahalla, campeón de Egipto en 1973.",
+      "history": [
+        "El Ghazl El Mahalla Sporting Club se fundó el 1 de octubre de 1936 en El Mahalla El Kubra. Ganó la Liga Premier de Egipto en 1972-73, fue subcampeón de la Copa de Campeones de África en 1974 y pasó 46 temporadas en la Liga Premier, con un declive que empezó en 1994-95, cuando terminó duodécimo. Su estadio tiene capacidad para 14.564 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ghazl_El_Mahalla_SC"
+      ]
+    },
+    "milwaukee-wave": {
+      "hook": "El club de fútbol sala de Milwaukee de 1984, siete veces campeón.",
+      "history": [
+        "Los Milwaukee Wave se fundaron el 3 de agosto de 1984 y jugaron en la American Indoor Soccer Association hasta 1989-90, luego en la National Professional Soccer League II desde 1990-91 y en ligas posteriores de fútbol indoor. Han ganado siete campeonatos de liga, el último en la Major Arena Soccer League en 2018-19, y juegan en el UW–Milwaukee Panther Arena (capacidad de 9.500)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Milwaukee_Wave"
+      ]
+    },
+    "baltimore-blast": {
+      "hook": "El Blast indoor de Baltimore de 1980-92, en la MISL original.",
+      "history": [
+        "El Baltimore Blast original jugó en la Major Indoor Soccer League de 1980 a 1992 y desapareció con esa liga. El club actual se fundó en 1992 como Baltimore Spirit y pasó a ser el Baltimore Blast el 10 de julio de 1998. La página no nombra ningún pabellón para 1990 y cuenta un campeonato para el equipo original."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baltimore_Blast"
+      ]
+    },
+    "real-santa-barbara": {
+      "hook": "Un equipo de Santa Bárbara de la Western Soccer League, 1989-90.",
+      "history": [
+        "El Real Santa Barbara, de Santa Bárbara (California), jugó en la Western Soccer League en 1989, con un tercer puesto en el Sur, y en 1990 en la WSL Sur de la American Professional Soccer League, con un cuarto puesto y una eliminación en la primera ronda de los play-offs. La página no da fecha de fundación, campo ni títulos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Real_Santa_Barbara"
+      ]
+    },
+    "portland-timbers-wsl": {
+      "hook": "El F.C. Portland de 1985-90, un equipo de la Western Soccer League.",
+      "history": [
+        "Los Portland Timbers de 1985-90, fundados en 1985 como F.C. Portland, jugaron en la Western Alliance Challenge Series en 1985, la Western Soccer Alliance en 1986-88, la Western Soccer League en 1989 y la American Professional Soccer League en 1990, en el Civic Stadium, y se disolvieron en 1990. Brent Goulet (1987) y Kasey Keller (1989) fueron sus MVP de liga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portland_Timbers_(1985%E2%80%931990)"
+      ]
+    },
+    "los-angeles-heat": {
+      "hook": "El Los Angeles Heat de Torrance, desaparecido en 1991.",
+      "history": [
+        "El Los Angeles Heat entró en la Western Soccer Alliance en 1986 y jugaba en el West High School de Torrance (California). Fue segundo del grupo Sur de la WSL en 1989 y en 1990, cuando perdió la final de la WSL, y desapareció a principios de 1991 por la poca asistencia y la falta de un estadio adecuado tras un traslado previsto al condado de Orange."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Heat"
+      ]
+    },
+    "fc-brasov-1936": {
+      "hook": "El club de Brașov de 1936, disuelto en 2017.",
+      "history": [
+        "El FC Brașov figura en su página como fundado en 1936 y disuelto en 2017; el club formado en 2021 puede usar su escudo, su marca y sus registros. La página no da campo, títulos ni la categoría del club en 1990-94."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Bra%C8%99ov"
+      ]
+    },
+    "ud-logrones": {
+      "hook": "El club de Logroño de 1940, en Primera en 1993-94 y 1994-95.",
+      "history": [
+        "El Club Deportivo Logroñés se fundó el 30 de mayo de 1940 en Logroño (La Rioja). Jugó en Primera División a mediados de los noventa, con un 16.º puesto en 1993-94 y un 20.º en 1994-95, en el Estadio Las Gaunas (capacidad de 16.000), y se disolvió el 7 de agosto de 2009."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CD_Logro%C3%B1%C3%A9s"
+      ]
+    },
+    "gimcheon-sangmu": {
+      "hook": "El equipo militar de Corea, fundado como Sangmu FC en 1984.",
+      "history": [
+        "El Sangmu FC se fundó en 1984 como la división deportiva de las Fuerzas Armadas de la República de Corea; sus jugadores son jóvenes profesionales que hacen el servicio militar obligatorio, y no puede fichar extranjeros ni jugar competiciones asiáticas. Ganó la liga semiprofesional en 1984 y en la temporada de primavera de 1994, y luego se trasladó a Gwangju (2002), Sangju (2011) y Gimcheon (2021), donde juega en el Gimcheon Stadium (capacidad de 25.000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gimcheon_Sangmu_FC"
+      ]
+    },
+    "deportes-temuco": {
+      "hook": "El club de Temuco de 1960, en primera entre 1992 y 1998.",
+      "history": [
+        "El Club de Deportes Temuco se fundó el 22 de febrero de 1960 en Temuco (Araucanía) y se reorganizó el 20 de marzo de 1965 tras una fusión con el Green Cross (Green Cross-Temuco hasta 1984). Ganó la Primera B en 1991, 2001 y 2015-16 y estuvo en primera división entre 1992 y 1998. Juega en el Estadio Municipal Germán Becker (capacidad de 18.100 en el cuadro de datos y 18.500 en el texto)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportes_Temuco"
+      ]
+    },
+    "yokohama-f-marinos": {
+      "hook": "El club de Nissan de 1972, campeón de la J.League en 1995.",
+      "history": [
+        "El Yokohama F. Marinos nació en 1972 como el Nissan Motors Football Club. Como Nissan ganó la Japan Soccer League en 1988 y 1989, la Copa de la JSL en 1988-90 y la Copa del Emperador en 1991, y pasó a ser Yokohama Marinos cuando Nissan inscribió el club en la J.League en 1992. Ganó la Copa del Emperador y la Recopa de Asia en 1992 y 1992-93 y su primer título de la J.League en 1995.",
+        "En 1999 se fusionó técnica y económicamente con el Yokohama Flügels, en quiebra, y pasó a ser Yokohama F. Marinos; muchos aficionados del Flügels fundaron el Yokohama FC. Juega en el Nissan Stadium (capacidad de 72.327)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yokohama_F._Marinos"
+      ]
+    },
+    "op-pirin-blagoevgrad": {
+      "hook": "El club de Blagoevgrad de 1922, finalista de la Copa búlgara en 1994.",
+      "history": [
+        "El Pirin Blagoevgrad figura como fundado en 1922; el club actual procede de una fusión de 2008 con el FC Pirin como antecesor, que había jugado más de 20 temporadas en primera. Fue subcampeón de la Copa de Bulgaria en 1981, 1992, 1994 y 2009 y ganó la Segunda Liga cinco veces. Su campo es el Stadion Hristo Botev (capacidad de 8.000 en el cuadro de datos y 7.500 en la introducción)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/OFC_Pirin_Blagoevgrad"
+      ]
+    },
+    "fc-mulhouse": {
+      "hook": "El club alsaciano de 1893, de segunda como Mulhouse Sud-Alsace en 1994.",
+      "history": [
+        "El FC Mulhouse se fundó en 1893 como FC Mülhausen y adoptó su nombre francés tras la Primera Guerra Mundial. A principios de los noventa se llamó FC Mulhouse Sud-Alsace y jugó en la segunda división hasta su descenso en 1998. Quebró en 1999 y se reorganizó como equipo aficionado la temporada siguiente. Su campo es el Stade de l'Ill (capacidad de 7.871)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Mulhouse"
+      ]
+    },
+    "apollon-smyrnis": {
+      "hook": "El club fundado en Esmirna en 1891 y reconstituido en Atenas en 1923.",
+      "history": [
+        "El Apollon Smyrnis se fundó en 1891 en Esmirna y se reconstituyó en Atenas en 1923; también se le llama Apollon Athens. Estaba en primera en 1993-94, con un 13.º puesto, y llegó a la final de la Copa de Grecia en 1995-96. Juega en el Estadio Georgios Kamaras (14.200 asientos), inaugurado el 17 de octubre de 1948."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Apollon_Smyrnis_F.C."
+      ]
+    },
+    "kv-kortrijk": {
+      "hook": "El club de Flandes Occidental que volvió a primera en 1991-92.",
+      "history": [
+        "El KV Kortrijk se remonta al SC Courtraisien de 1901 y pasó a ser Koninklijke Kortrijk Sport en 1951 y KV Kortrijk tras la fusión de 1971 con el Stade Kortrijk. Volvió a la máxima categoría en 1991-92 y fue finalista de la Copa de Bélgica en 2011-12. Juega en el Guldensporenstadion (capacidad de 9.399)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/K.V._Kortrijk"
+      ]
+    },
+    "ik-start": {
+      "hook": "El club de Kristiansand de 1905, campeón noruego en 1978 y 1980.",
+      "history": [
+        "El IK Start se fundó el 19 de septiembre de 1905 en Kristiansand. Ganó la primera división noruega en 1978 y 1980 y fue tercero en 1991 y 1992; la página califica de turbulentos los años posteriores a 1995. Juega en el Sør Arena (capacidad de 14.563), abierto en 2007."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IK_Start"
+      ]
+    },
+    "tromso-il": {
+      "hook": "El club ártico de 1920, ganador de la Copa de Noruega en 1986 y 1996.",
+      "history": [
+        "El Tromsø IL se fundó el 15 de septiembre de 1920 como Tromsø Turnforenings Fotballag y es el Tromsø Idrettslag desde 1932. Se mantuvo en la primera división de 1986 a 2001, con un tercer puesto en 1989 y un subcampeonato en 1990, y ganó la Copa de Noruega en 1986 y 1996. Juega en el Romssa Arena (capacidad de 6.691 en el cuadro de datos)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Troms%C3%B8_IL"
+      ]
+    },
+    "lb-chateauroux": {
+      "hook": "La Berrichonne de 1916, finalista de la Copa de Francia en 2004.",
+      "history": [
+        "La Berrichonne de Châteauroux se fundó en 1916. Ganó la Division 2 en 1996-97 y el Championnat National en 2016-17 y fue finalista de la Copa de Francia en 2003-04. Juega en el Stade Gaston Petit (capacidad de 17.173)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/LB_Ch%C3%A2teauroux"
+      ]
+    },
+    "msv-duisburg": {
+      "hook": "Las Cebras de Duisburgo, subcampeonas de la Bundesliga en 1964.",
+      "history": [
+        "El MSV Duisburg se fundó el 2 de junio de 1902 como Meidericher Spielverein, fue Meidericher SV hasta 1966-67 y es el MSV Duisburg desde 1967. Fue subcampeón de la Bundesliga en 1963-64 y llegó a la final de la Copa de Alemania en 1965-66, 1974-75, 1997-98 y 2010-11. Fue noveno en la Bundesliga de 1993-94 y descendió la temporada siguiente. Su estadio, el MSV-Arena, figura con 31.364 plazas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MSV_Duisburg"
+      ]
+    },
+    "cp-merida": {
+      "hook": "El club extremeño de 1912, ascendido a Primera en 1995 y disuelto en 2000.",
+      "history": [
+        "El Club Polideportivo Mérida se fundó el 28 de diciembre de 1912 como Sportiva Emeritense en Mérida (Extremadura) y fue el CP Mérida de 1985 a 2000. Terminó noveno en Segunda División en 1993-94 y primero en 1994-95, con ascenso a Primera, y se disolvió el 11 de septiembre de 2000 por graves deudas. Jugaba en el Estadio Romano (capacidad de 14.600)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CP_M%C3%A9rida"
+      ]
+    },
+    "olympique-club-de-khouribga": {
+      "hook": "El OCK de la ciudad del fosfato, finalista de la Copa de Marruecos en 1994.",
+      "history": [
+        "El Olympique Club de Khouribga (OCK) se fundó el 13 de junio de 1923 en Khouribga y entró en la primera división en 1982-83. Fue subcampeón de la Copa de Marruecos en 1994 y 1995, ganó la Copa en 2006 y 2015 y la liga en 2007, y ganó la Recopa Árabe en 1996. Juega en el Estadio del Fosfato (capacidad de 10.000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olympic_Club_de_Khouribga"
+      ]
+    },
+    "mouloudia-oujda": {
+      "hook": "El club de Uchda de 1946, campeón de Marruecos en 1975.",
+      "history": [
+        "El Mouloudia Club de Oujda (MC Oujda) se fundó el 16 de marzo de 1946. Ganó la liga marroquí en 1975, la Copa de Marruecos en 1957, 1958, 1960 y 1962 y la segunda división en 1950, 1993, 2003 y 2018, y juega en el Estadio de Honor (capacidad de 35.000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mouloudia_Oujda"
+      ]
+    },
+    "sc-farense": {
+      "hook": "El club de Faro de 1910, quinto en la liga portuguesa en 1995.",
+      "history": [
+        "El Sporting Clube Farense se fundó el 1 de abril de 1910 en Faro, en el Algarve. Jugó en la Primeira Divisão a mediados de los noventa, con un octavo puesto en 1993-94 y un quinto en 1994-95, en el Estádio de São Luís (capacidad de 7.000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.C._Farense"
+      ]
+    },
+    "al-taee-fc": {
+      "hook": "El club de Hail de 1961, ganador de la Primera División en 1995.",
+      "history": [
+        "El Al-Tai Football Club se fundó el 23 de julio de 1961 en Hail (Arabia Saudí). Ganó la Primera División saudí en 1984-85, 1994-95 y 2000-01 y la Copa Príncipe Faisal bin Fahd en 1993-94, y juega en el Estadio de la Ciudad Deportiva Príncipe Abdulaziz bin Musaed (capacidad de 12.250)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Ta%27ee_FC"
+      ]
+    },
+    "al-ettifaq-club": {
+      "hook": "El club de Dammam de 1945, campeón saudí en 1983 y 1987.",
+      "history": [
+        "El Al-Ettifaq Club se fundó en 1945 en Dammam (Arabia Saudí). Ganó la Liga Profesional Saudí en 1982-83 y 1986-87, la Copa del Rey en 1968 y 1985, la Copa de la Federación en 1990-91, la Liga de Campeones del CCG en 1983 y 1988 y la Copa Árabe de Clubes Campeones en 1984 y 1988. Su estadio tiene capacidad para 12.924 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Ettifaq_FC"
+      ]
+    },
+    "al-ittihad-jeddah": {
+      "hook": "El club de Yeda de 1927, séptimo en la liga saudí en 1994.",
+      "history": [
+        "El Al-Ittihad se fundó el 26 de diciembre de 1927 en Yeda. Fue séptimo en la Liga Profesional Saudí en 1993-94 y 1994-95 y jugó la Recopa de Asia de 1994-95. Sus títulos incluyen 14 ligas saudíes (la primera en 1958-59), la Recopa de Asia de 1999 y la Liga de Campeones de Asia de 2004 y 2005. Juega en el King Abdullah Sports City Stadium (66.345)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Jeddah)"
+      ]
+    },
+    "club-blooming": {
+      "hook": "El club de Santa Cruz de 1946, campeón de Bolivia en 1984, 1998 y 1999.",
+      "history": [
+        "El Club Blooming se fundó el 1 de mayo de 1946 en Santa Cruz de la Sierra. Ganó la Primera División de Bolivia en 1984, 1998 y 1999. Hacia 1994 estaba en primera con graves problemas económicos y huelgas de jugadores, y descendió por primera vez en 1995. Juega en el Estadio Ramón Tahuichi Aguilera (38.000 asientos)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Blooming"
+      ]
+    },
+    "eintracht-trier": {
+      "hook": "El club de Tréveris que ganó la Oberliga Südwest en 1993 y 1994.",
+      "history": [
+        "El SV Eintracht Trier 05 se formó el 11 de marzo de 1948 por la fusión del SV Westmark 05 y el SV Eintracht 06 Trier; la página también hace remontar el club al 11 de marzo de 1905 como Trier FC. Ganó la Oberliga Südwest (tercera categoría) en 1987, 1993 y 1994 y ascendió a la Regionalliga para 1994-95. Su campo es el Moselstadion, construido en 1934 (capacidad de 10.256)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SV_Eintracht_Trier_05"
+      ]
+    }
+  }
+}
