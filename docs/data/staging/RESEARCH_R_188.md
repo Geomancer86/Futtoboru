@@ -32,3 +32,8 @@ All 47 pass. Page defects kept as printed: Sweden 1969 prints goals for 354 v ag
 1. Persons for the KNVB and Belgian Cup final XIs (Ajax, ADO, NAC, Feyenoord, PSV, Standard, Brugge, Lierse, Daring, Beerschot...) with Wikidata births and club-season squads.
 2. Per-tie events with scorers/dates for the Cup Winners' Cup and Fairs Cup non-British ties (tie pages), and the 1966-67 Standard Liege first-round tie.
 3. USSR 1969 table; Taca de Portugal 1970 final detail; Yugoslav/Czech/Polish cup finals 1967-70.
+
+## Fold (R-188, 2026-12-02)
+- `incoming/R-188/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 92 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
