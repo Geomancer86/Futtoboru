@@ -1,0 +1,3338 @@
+[
+  {
+    "id": "mauricio-caranta-1865",
+    "firstName": "Mauricio",
+    "lastName": "Caranta",
+    "born": "1978-07-31",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mauricio_Caranta"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors; 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors; 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1978-07-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "cata-diaz-1865",
+    "firstName": "Cata",
+    "lastName": "Díaz",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "claudio-morel-1865",
+    "firstName": "Claudio",
+    "lastName": "Morel",
+    "born": "1978-02-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Claudio_Morel",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Claudio_Morel"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1978-02-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "ever-banega-1865",
+    "firstName": "Éver",
+    "lastName": "Banega",
+    "born": "1988-06-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Éver_Banega",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Éver_Banega"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1988-06-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "pablo-migliore-1865",
+    "firstName": "Pablo",
+    "lastName": "Migliore",
+    "born": "1982-01-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pablo_Migliore",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pablo_Migliore"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1982-01-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "matias-silvestre-1865",
+    "firstName": "Matías",
+    "lastName": "Silvestre",
+    "born": "1984-09-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Matías_Silvestre",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Matías_Silvestre"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1984-09-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "bruno-marioni-1865",
+    "firstName": "Bruno",
+    "lastName": "Marioni",
+    "born": "1975-06-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Bruno_Marioni",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Bruno_Marioni"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1975-06-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "guillermo-marino-1865",
+    "firstName": "Guillermo",
+    "lastName": "Marino",
+    "born": "1981-02-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Guillermo_Marino",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Guillermo_Marino"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1981-02-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "mauro-boselli-1865",
+    "firstName": "Mauro",
+    "lastName": "Boselli",
+    "born": "1985-05-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mauro_Boselli",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mauro_Boselli"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1985-05-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "jesus-datolo-1865",
+    "firstName": "Jesús",
+    "lastName": "Dátolo",
+    "born": "1984-05-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jesús_Dátolo"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors; 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors; 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1984-05-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "sebastian-saja-1865",
+    "firstName": "Sebastián",
+    "lastName": "Saja",
+    "born": "1979-06-05",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sebastián_Saja",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sebastián_Saja"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth date 1979-06-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Grêmio FBPA in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "patricio-1865",
+    "firstName": "",
+    "lastName": "Patrício",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "teco-1865",
+    "firstName": "",
+    "lastName": "Teco",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "sandro-goiano-1865",
+    "firstName": "Sandro",
+    "lastName": "Goiano",
+    "born": "1973-08-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sandro_Goiano",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sandro_Goiano"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio (club Grêmio as printed). Country = club country, not nationality. Birth date 1973-08-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Grêmio FBPA in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "tcheco-1865",
+    "firstName": "",
+    "lastName": "Tcheco",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "carlos-eduardo-1865",
+    "firstName": "Carlos",
+    "lastName": "Eduardo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "tuta-1865",
+    "firstName": "",
+    "lastName": "Tuta",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "diego-souza-1865",
+    "firstName": "Diego",
+    "lastName": "Souza",
+    "born": "1985-06-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Souza",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Souza"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth date 1985-06-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Grêmio FBPA in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "galatto-1865",
+    "firstName": "",
+    "lastName": "Galatto",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "bruno-teles-1865",
+    "firstName": "Bruno",
+    "lastName": "Teles",
+    "born": "1986-05-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Bruno_Teles",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Bruno_Teles"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth date 1986-05-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Grêmio FBPA in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "lucas-leiva-1865",
+    "firstName": "Lucas",
+    "lastName": "Leiva",
+    "born": "1987-01-09",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Lucas_Leiva",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Lucas_Leiva"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio; 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth date 1987-01-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Grêmio FBPA in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "everton-1865",
+    "firstName": "",
+    "lastName": "Everton",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors (club Grêmio as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "renan-calle-1865",
+    "firstName": "Renán",
+    "lastName": "Calle",
+    "born": "1976-09-08",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Renán_Calle"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit; 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united; 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito (club LDU Quito as printed). Country = club country, not nationality. Birth date 1976-09-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "norberto-araujo-1865",
+    "firstName": "Norberto",
+    "lastName": "Araujo",
+    "born": "1978-10-13",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Norberto_Araujo"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit; 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united; 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito and 3 more (club LDU Quito as printed). Country = club country, not nationality. Birth date 1978-10-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "jairo-campos-1865",
+    "firstName": "Jairo",
+    "lastName": "Campos",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit; 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional (club LDU Quito as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "enrique-vera-1865",
+    "firstName": "Enrique",
+    "lastName": "Vera",
+    "born": "1979-03-10",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Enrique_Vera"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit; 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional (club LDU Quito as printed). Country = club country, not nationality. Birth date 1979-03-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "luis-bolanos-1865",
+    "firstName": "Luis",
+    "lastName": "Bolaños",
+    "born": "1985-03-27",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luis_Bolaños"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit; 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united (club LDU Quito as printed). Country = club country, not nationality. Birth date 1985-03-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "damian-manso-1865",
+    "firstName": "Damián",
+    "lastName": "Manso",
+    "born": "1979-06-06",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Damián_Manso"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit; 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united (club LDU Quito as printed). Country = club country, not nationality. Birth date 1979-06-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "joffre-guerron-1865",
+    "firstName": "Joffre",
+    "lastName": "Guerrón",
+    "born": "1985-04-28",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Joffre_Guerrón"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club LDU Quito as printed). Country = club country, not nationality. Birth date 1985-04-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "claudio-bieler-1865",
+    "firstName": "Claudio",
+    "lastName": "Bieler",
+    "born": "1984-03-01",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Claudio_Bieler"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit; 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united; 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito and 1 more (club LDU Quito as printed). Country = club country, not nationality. Birth date 1984-03-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "diego-calderon-1865",
+    "firstName": "Diego",
+    "lastName": "Calderón",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup_final",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit; 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united; 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes and 1 more (club LDU Quito as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "franklin-salas-1865",
+    "firstName": "Franklin",
+    "lastName": "Salas",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club LDU Quito as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "william-araujo-1865",
+    "firstName": "William",
+    "lastName": "Araujo",
+    "born": "1979-06-05",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/William_Araujo"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit; 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united; 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes and 1 more (club LDU Quito as printed). Country = club country, not nationality. Birth date 1979-06-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "edder-vaca-1865",
+    "firstName": "Edder",
+    "lastName": "Vaca",
+    "born": "1985-12-25",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Edder_Vaca"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense (club LDU Quito as printed). Country = club country, not nationality. Birth date 1985-12-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "fernando-henrique-1865",
+    "firstName": "Fernando",
+    "lastName": "Henrique",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "gabriel-1865",
+    "firstName": "",
+    "lastName": "Gabriel",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "thiago-silva-1865",
+    "firstName": "Thiago",
+    "lastName": "Silva",
+    "born": "1984-09-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Thiago_Silva"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth date 1984-09-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Fluminense F.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "luiz-alberto-1865",
+    "firstName": "Luiz",
+    "lastName": "Alberto",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "junior-cesar-1865",
+    "firstName": "Júnior",
+    "lastName": "César",
+    "born": "1982-04-09",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Júnior_César"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth date 1982-04-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Fluminense F.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "ygor-1865",
+    "firstName": "",
+    "lastName": "Ygor",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "arouca-1865",
+    "firstName": "",
+    "lastName": "Arouca",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "cicero-1865",
+    "firstName": "",
+    "lastName": "Cícero",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "thiago-neves-1865",
+    "firstName": "Thiago",
+    "lastName": "Neves",
+    "born": "1985-02-27",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Thiago_Neves"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth date 1985-02-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Fluminense F.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "dario-conca-1865",
+    "firstName": "Darío",
+    "lastName": "Conca",
+    "born": "1983-05-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Darío_Conca"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth date 1983-05-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Fluminense F.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "washington-1865",
+    "firstName": "",
+    "lastName": "Washington",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "diego-1865",
+    "firstName": "",
+    "lastName": "Diego",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "roger-machado-1865",
+    "firstName": "Roger",
+    "lastName": "Machado",
+    "born": "1975-04-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roger_Machado"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth date 1975-04-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Fluminense F.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "dodo-1865",
+    "firstName": "",
+    "lastName": "Dodô",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "fabinho-fluminense-1865",
+    "firstName": "",
+    "lastName": "Fabinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "mauricio-1865",
+    "firstName": "",
+    "lastName": "Maurício",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "alan-1865",
+    "firstName": "",
+    "lastName": "Alan",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "tarta-1865",
+    "firstName": "",
+    "lastName": "Tartá",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense; 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "ricardo-berna-1865",
+    "firstName": "Ricardo",
+    "lastName": "Berna",
+    "born": "1979-06-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ricardo_Berna"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club Fluminense as printed). Country = club country, not nationality. Birth date 1979-06-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Fluminense F.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "byron-camacho-1865",
+    "firstName": "Byron",
+    "lastName": "Camacho",
+    "born": "1988-05-24",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Byron_Camacho"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quit (club LDU Quito as printed). Country = club country, not nationality. Birth date 1988-05-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "mariano-andujar-1865",
+    "firstName": "Mariano",
+    "lastName": "Andújar",
+    "born": "1983-07-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mariano_Andújar",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mariano_Andújar"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1983-07-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "christian-cellay-1865",
+    "firstName": "Christian",
+    "lastName": "Cellay",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "leandro-desabato-1865",
+    "firstName": "Leandro",
+    "lastName": "Desábato",
+    "born": "1979-01-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leandro_Desábato"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1979-01-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "german-re-1865",
+    "firstName": "Germán",
+    "lastName": "Ré",
+    "born": "1981-11-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Germán_Ré"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona; 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes and 1 more (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1981-11-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "rodrigo-brana-1865",
+    "firstName": "Rodrigo",
+    "lastName": "Braña",
+    "born": "1979-03-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Rodrigo_Braña"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona; 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes and 1 more (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1979-03-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "enzo-perez-1865",
+    "firstName": "Enzo",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona; 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes and 1 more (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "leandro-benitez-1865",
+    "firstName": "Leandro",
+    "lastName": "Benítez",
+    "born": "1981-04-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leandro_Benítez"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona; 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes and 1 more (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1981-04-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "mauro-boselli-estudiantes-lp-1865",
+    "firstName": "Mauro",
+    "lastName": "Boselli",
+    "born": "1985-05-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mauro_Boselli"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1985-05-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "gaston-fernandez-1865",
+    "firstName": "Gastón",
+    "lastName": "Fernández",
+    "born": "1983-10-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gastón_Fernández"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1983-10-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "damian-albil-1865",
+    "firstName": "Damián",
+    "lastName": "Albil",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "juan-diaz-1865",
+    "firstName": "Juan",
+    "lastName": "Díaz",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "federico-fernandez-1865",
+    "firstName": "Federico",
+    "lastName": "Fernández",
+    "born": "1989-02-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Federico_Fernández"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes; 20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1989-02-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "cristian-sanchez-prette-1865",
+    "firstName": "Cristian Sánchez",
+    "lastName": "Prette",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "maximiliano-nunez-1865",
+    "firstName": "Maximiliano",
+    "lastName": "Núñez",
+    "born": "1986-09-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Maximiliano_Núñez"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante; 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1986-09-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "jose-calderon-1865",
+    "firstName": "José",
+    "lastName": "Calderón",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "juan-salgueiro-1865",
+    "firstName": "Juan",
+    "lastName": "Salgueiro",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "fabio-1865",
+    "firstName": "",
+    "lastName": "Fábio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "jonathan-1865",
+    "firstName": "",
+    "lastName": "Jonathan",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "leonardo-silva-1865",
+    "firstName": "Leonardo",
+    "lastName": "Silva",
+    "born": "1979-06-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leonardo_Silva",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leonardo_Silva"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth date 1979-06-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Cruzeiro E.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "gerson-magrao-1865",
+    "firstName": "Gérson",
+    "lastName": "Magrão",
+    "born": "1985-06-13",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gérson_Magrão",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gérson_Magrão"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth date 1985-06-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Cruzeiro E.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "marquinhos-parana-1865",
+    "firstName": "Marquinhos",
+    "lastName": "Paraná",
+    "born": "1977-07-20",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marquinhos_Paraná",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marquinhos_Paraná"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth date 1977-07-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Cruzeiro E.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "henrique-1865",
+    "firstName": "",
+    "lastName": "Henrique",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "ramires-1865",
+    "firstName": "",
+    "lastName": "Ramires",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "wellington-paulista-1865",
+    "firstName": "Wellington",
+    "lastName": "Paulista",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "andrey-1865",
+    "firstName": "",
+    "lastName": "Andrey",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "fabinho-cruzeiro-1865",
+    "firstName": "",
+    "lastName": "Fabinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "elicarlos-1865",
+    "firstName": "",
+    "lastName": "Elicarlos",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "bernardo-1865",
+    "firstName": "",
+    "lastName": "Bernardo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro; 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "ze-carlos-cruzeiro-1865",
+    "firstName": "Zé",
+    "lastName": "Carlos",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "thiago-heleno-1865",
+    "firstName": "Thiago",
+    "lastName": "Heleno",
+    "born": "1988-09-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Thiago_Heleno",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Thiago_Heleno"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth date 1988-09-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Cruzeiro E.C. in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "athirson-1865",
+    "firstName": "",
+    "lastName": "Athirson",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiante (club Cruzeiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "luis-ernesto-michel-1865",
+    "firstName": "Luis Ernesto",
+    "lastName": "Michel",
+    "born": "1979-07-21",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luis_Ernesto_Michel"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1979-07-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "jonny-magallon-1865",
+    "firstName": "Jonny",
+    "lastName": "Magallón",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "hector-reynoso-1865",
+    "firstName": "Héctor",
+    "lastName": "Reynoso",
+    "born": "1980-10-03",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Héctor_Reynoso"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1980-10-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "mario-de-luna-1865",
+    "firstName": "Mario",
+    "lastName": "de Luna",
+    "born": "1988-01-05",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mario_de_Luna"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1988-01-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "miguel-angel-ponce-1865",
+    "firstName": "Miguel Ángel",
+    "lastName": "Ponce",
+    "born": "1989-04-12",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Miguel_Ángel_Ponce"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1989-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "edgar-mejia-1865",
+    "firstName": "Edgar",
+    "lastName": "Mejía",
+    "born": "1988-07-17",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Edgar_Mejía"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac (club Guadalajara as printed). Country = club country, not nationality. Birth date 1988-07-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "xavier-baez-1865",
+    "firstName": "Xavier",
+    "lastName": "Báez",
+    "born": "1987-07-22",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Xavier_Báez"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1987-07-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "omar-arellano-1865",
+    "firstName": "Omar",
+    "lastName": "Arellano",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "adolfo-bautista-1865",
+    "firstName": "Adolfo",
+    "lastName": "Bautista",
+    "born": "1979-05-15",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Adolfo_Bautista"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1979-05-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "marco-fabian-1865",
+    "firstName": "Marco",
+    "lastName": "Fabián",
+    "born": "1989-07-21",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marco_Fabián"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1989-07-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "sergio-arias-guadalajara-1865",
+    "firstName": "Sergio",
+    "lastName": "Arias",
+    "born": "1988-02-27",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sergio_Arias"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1988-02-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "dionicio-escalante-1865",
+    "firstName": "Dionicio",
+    "lastName": "Escalante",
+    "born": "1990-05-12",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Dionicio_Escalante"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1990-05-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "christian-perez-1865",
+    "firstName": "Christian",
+    "lastName": "Pérez",
+    "born": "1990-03-27",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Christian_Pérez"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1990-03-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "juan-antonio-ocampo-1865",
+    "firstName": "Juan Antonio",
+    "lastName": "Ocampo",
+    "born": "1989-06-11",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Juan_Antonio_Ocampo"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1989-06-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "patricio-araujo-1865",
+    "firstName": "Patricio",
+    "lastName": "Araujo",
+    "born": "1988-01-30",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Patricio_Araujo"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1988-01-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "ulises-davila-1865",
+    "firstName": "Ulises",
+    "lastName": "Dávila",
+    "born": "1991-04-13",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ulises_Dávila"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1991-04-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "michel-vazquez-1865",
+    "firstName": "Michel",
+    "lastName": "Vázquez",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "renan-1865",
+    "firstName": "",
+    "lastName": "Renan",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "nei-1865",
+    "firstName": "",
+    "lastName": "Nei",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "sandro-1865",
+    "firstName": "",
+    "lastName": "Sandro",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "pablo-guinazu-1865",
+    "firstName": "Pablo",
+    "lastName": "Guiñazú",
+    "born": "1978-08-26",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pablo_Guiñazú"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional; 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth date 1978-08-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with S.C. Internacional in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "giuliano-1865",
+    "firstName": "",
+    "lastName": "Giuliano",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "taison-1865",
+    "firstName": "",
+    "lastName": "Taison",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional; 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "alecsandro-1865",
+    "firstName": "",
+    "lastName": "Alecsandro",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "andrezinho-1865",
+    "firstName": "",
+    "lastName": "Andrézinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "glaydson-1865",
+    "firstName": "",
+    "lastName": "Glaydson",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional; 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "wilson-tiago-1865",
+    "firstName": "Wilson",
+    "lastName": "Tiago",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "everton-internacional-1865",
+    "firstName": "",
+    "lastName": "Everton",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "leandro-damiao-1865",
+    "firstName": "Leandro",
+    "lastName": "Damião",
+    "born": "1989-07-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leandro_Damião"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Internacional as printed). Country = club country, not nationality. Birth date 1989-07-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with S.C. Internacional in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "alberto-medina-1865",
+    "firstName": "Alberto",
+    "lastName": "Medina",
+    "born": "1983-05-29",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alberto_Medina"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1983-05-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "caranta-1865",
+    "firstName": "",
+    "lastName": "Caranta",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "ibarra-1865",
+    "firstName": "",
+    "lastName": "Ibarra",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "maidana-1865",
+    "firstName": "",
+    "lastName": "Maidana",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "paletta-1865",
+    "firstName": "",
+    "lastName": "Paletta",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "morel-1865",
+    "firstName": "",
+    "lastName": "Morel",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "battaglia-1865",
+    "firstName": "",
+    "lastName": "Battaglia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "alvaro-gonzalez-1865",
+    "firstName": "Álvaro",
+    "lastName": "González",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "banega-1865",
+    "firstName": "",
+    "lastName": "Banega",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "cardozo-1865",
+    "firstName": "",
+    "lastName": "Cardozo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "palacio-1865",
+    "firstName": "",
+    "lastName": "Palacio",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "palermo-1865",
+    "firstName": "",
+    "lastName": "Palermo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "ledesma-1865",
+    "firstName": "",
+    "lastName": "Ledesma",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "gracian-1865",
+    "firstName": "",
+    "lastName": "Gracián",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "bonera-1865",
+    "firstName": "",
+    "lastName": "Bonera",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "nesta-1865",
+    "firstName": "",
+    "lastName": "Nesta",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "kaladze-1865",
+    "firstName": "",
+    "lastName": "Kaladze",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "maldini-1865",
+    "firstName": "",
+    "lastName": "Maldini",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "pirlo-1865",
+    "firstName": "",
+    "lastName": "Pirlo",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "gattuso-1865",
+    "firstName": "",
+    "lastName": "Gattuso",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "ambrosini-1865",
+    "firstName": "",
+    "lastName": "Ambrosini",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "seedorf-1865",
+    "firstName": "",
+    "lastName": "Seedorf",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "kaka-1865",
+    "firstName": "",
+    "lastName": "Kaká",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "inzaghi-1865",
+    "firstName": "",
+    "lastName": "Inzaghi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "cafu-1865",
+    "firstName": "",
+    "lastName": "Cafu",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "brocchi-1865",
+    "firstName": "",
+    "lastName": "Brocchi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan (club Milan as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "jose-cevallos-1865",
+    "firstName": "José",
+    "lastName": "Cevallos",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united (club LDU Quito as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "jayro-campos-1865",
+    "firstName": "Jayro",
+    "lastName": "Campos",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united (club LDU Quito as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "pedro-larrea-1865",
+    "firstName": "Pedro",
+    "lastName": "Larrea",
+    "born": "1986-05-21",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pedro_Larrea",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pedro_Larrea"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united (club LDU Quito as printed). Country = club country, not nationality. Birth date 1986-05-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "reinaldo-navia-1865",
+    "firstName": "Reinaldo",
+    "lastName": "Navia",
+    "born": "1978-05-10",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Reinaldo_Navia",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Reinaldo_Navia"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united (club LDU Quito as printed). Country = club country, not nationality. Birth date 1978-05-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "rafael-1865",
+    "firstName": "",
+    "lastName": "Rafael",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united (club Manchester United as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "park-ji-sung-manchester-united-1865",
+    "firstName": "Park",
+    "lastName": "Ji-sung",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united (club Manchester United as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "juan-manuel-diaz-1865",
+    "firstName": "Juan Manuel",
+    "lastName": "Díaz",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "matias-sanchez-1865",
+    "firstName": "Matías",
+    "lastName": "Sánchez",
+    "born": "1987-08-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Matías_Sánchez",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Matías_Sánchez"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1987-08-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "marcos-rojo-1865",
+    "firstName": "Marcos",
+    "lastName": "Rojo",
+    "born": "1990-03-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marcos_Rojo"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona; 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes; 20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1990-03-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "jeffren-1865",
+    "firstName": "",
+    "lastName": "Jeffrén",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona (club Barcelona as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "robert-kidiaba-1865",
+    "firstName": "Robert",
+    "lastName": "Kidiaba",
+    "born": "1865",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "eric-nkulukuta-1865",
+    "firstName": "Eric",
+    "lastName": "Nkulukuta",
+    "born": "1865",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "mbenza-bedi-1865",
+    "firstName": "Mbenza",
+    "lastName": "Bedi",
+    "born": "1984-09-11",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mbenza_Bedi",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mbenza_Bedi"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth date 1984-09-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with TP Mazembe in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "mihayo-kazembe-1865",
+    "firstName": "Mihayo",
+    "lastName": "Kazembe",
+    "born": "1976-09-17",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mihayo_Kazembe",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mihayo_Kazembe"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth date 1976-09-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with TP Mazembe in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "jean-kasusula-1865",
+    "firstName": "Jean",
+    "lastName": "Kasusula",
+    "born": "1865",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "joel-kimwaki-1865",
+    "firstName": "Joël",
+    "lastName": "Kimwaki",
+    "born": "1865",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "narcisse-ekanga-1865",
+    "firstName": "Narcisse",
+    "lastName": "Ekanga",
+    "born": "1987-07-30",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Narcisse_Ekanga",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Narcisse_Ekanga"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth date 1987-07-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with TP Mazembe in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "patou-kabangu-1865",
+    "firstName": "Patou",
+    "lastName": "Kabangu",
+    "born": "1865",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "given-singuluma-1865",
+    "firstName": "Given",
+    "lastName": "Singuluma",
+    "born": "1986-07-19",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Given_Singuluma",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Given_Singuluma"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth date 1986-07-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with TP Mazembe in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "ngandu-kasongo-1865",
+    "firstName": "Ngandu",
+    "lastName": "Kasongo",
+    "born": "1979-12-06",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ngandu_Kasongo",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ngandu_Kasongo"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth date 1979-12-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with TP Mazembe in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "dioko-kaluyituka-1865",
+    "firstName": "Dioko",
+    "lastName": "Kaluyituka",
+    "born": "1987-01-02",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Dioko_Kaluyituka",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Dioko_Kaluyituka"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth date 1987-01-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with TP Mazembe in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "deo-kanda-1865",
+    "firstName": "Déo",
+    "lastName": "Kanda",
+    "born": "1989-08-11",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Déo_Kanda",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Déo_Kanda"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth date 1989-08-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with TP Mazembe in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "herve-ndonga-1865",
+    "firstName": "Hervé",
+    "lastName": "Ndonga",
+    "born": "1865",
+    "country": "democratic-republic-of-the-congo",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club TP Mazembe as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "julio-cesar-1865",
+    "firstName": "Júlio",
+    "lastName": "César",
+    "born": "1979-09-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Júlio_César",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Júlio_César"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club Internazionale as printed). Country = club country, not nationality. Birth date 1979-09-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Inter Milan in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "cristian-chivu-1865",
+    "firstName": "Cristian",
+    "lastName": "Chivu",
+    "born": "1980-10-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cristian_Chivu",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cristian_Chivu"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club Internazionale as printed). Country = club country, not nationality. Birth date 1980-10-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Inter Milan in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "maicon-1865",
+    "firstName": "",
+    "lastName": "Maicon",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club Internazionale as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "goran-pandev-1865",
+    "firstName": "Goran",
+    "lastName": "Pandev",
+    "born": "1983-07-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Goran_Pandev",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Goran_Pandev"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club Internazionale as printed). Country = club country, not nationality. Birth date 1983-07-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Inter Milan in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "diego-milito-1865",
+    "firstName": "Diego",
+    "lastName": "Milito",
+    "born": "1979-06-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Milito",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Milito"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club Internazionale as printed). Country = club country, not nationality. Birth date 1979-06-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Inter Milan in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "jonathan-biabiany-1865",
+    "firstName": "Jonathan",
+    "lastName": "Biabiany",
+    "born": "1988-04-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jonathan_Biabiany",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jonathan_Biabiany"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club Internazionale as printed). Country = club country, not nationality. Birth date 1988-04-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Inter Milan in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "mcdonald-mariga-1865",
+    "firstName": "McDonald",
+    "lastName": "Mariga",
+    "born": "1987-04-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/McDonald_Mariga",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/McDonald_Mariga"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale (club Internazionale as printed). Country = club country, not nationality. Birth date 1987-04-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Inter Milan in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "calero-1865",
+    "firstName": "",
+    "lastName": "Calero",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional; 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Pachuca as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "leobardo-lopez-1865",
+    "firstName": "Leobardo",
+    "lastName": "López",
+    "born": "1983-09-04",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leobardo_López",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leobardo_López"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional; 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Pachuca as printed). Country = club country, not nationality. Birth date 1983-09-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with CF Pachuca in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "aquivaldo-mosquera-1865",
+    "firstName": "Aquivaldo",
+    "lastName": "Mosquera",
+    "born": "1981-06-22",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Aquivaldo_Mosquera",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Aquivaldo_Mosquera"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional; 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Pachuca as printed). Country = club country, not nationality. Birth date 1981-06-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with CF Pachuca in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "fernando-salazar-1865",
+    "firstName": "Fernando",
+    "lastName": "Salazar",
+    "born": "1979-07-13",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fernando_Salazar",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fernando_Salazar"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional; 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Pachuca as printed). Country = club country, not nationality. Birth date 1979-07-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with CF Pachuca in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "fausto-pinto-1865",
+    "firstName": "Fausto",
+    "lastName": "Pinto",
+    "born": "1983-08-08",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fausto_Pinto",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fausto_Pinto"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional; 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Pachuca as printed). Country = club country, not nationality. Birth date 1983-08-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with CF Pachuca in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "paul-aguilar-1865",
+    "firstName": "Paul",
+    "lastName": "Aguilar",
+    "born": "1986-03-06",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Paul_Aguilar",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Paul_Aguilar"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional (club Pachuca as printed). Country = club country, not nationality. Birth date 1986-03-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with CF Pachuca in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "jaime-correa-1865",
+    "firstName": "Jaime",
+    "lastName": "Correa",
+    "born": "1979-08-06",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jaime_Correa",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jaime_Correa"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional; 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Pachuca as printed). Country = club country, not nationality. Birth date 1979-08-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with CF Pachuca in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "luis-landin-1865",
+    "firstName": "Luis",
+    "lastName": "Landín",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional (club Pachuca as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "damian-alvarez-1865",
+    "firstName": "Damián",
+    "lastName": "Álvarez",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional (club Pachuca as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "sidnei-1865",
+    "firstName": "",
+    "lastName": "Sidnei",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional; 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "maycon-1865",
+    "firstName": "",
+    "lastName": "Maycon",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "marvin-cabrera-1865",
+    "firstName": "Marvin",
+    "lastName": "Cabrera",
+    "born": "1980-05-01",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marvin_Cabrera",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marvin_Cabrera"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Pachuca as printed). Country = club country, not nationality. Birth date 1980-05-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with CF Pachuca in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "andres-chitiva-1865",
+    "firstName": "Andrés",
+    "lastName": "Chitiva",
+    "born": "1979-08-13",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Andrés_Chitiva",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Andrés_Chitiva"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Pachuca as printed). Country = club country, not nationality. Birth date 1979-08-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with CF Pachuca in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "juan-carlos-cacho-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Cacho",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca (club Pachuca as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "mario-cuenca-1865",
+    "firstName": "Mario",
+    "lastName": "Cuenca",
+    "born": "1975-03-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mario_Cuenca",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mario_Cuenca"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1975-03-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "javier-gandolfi-1865",
+    "firstName": "Javier",
+    "lastName": "Gandolfi",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "josimar-mosquera-1865",
+    "firstName": "Josimar",
+    "lastName": "Mosquera",
+    "born": "1982-10-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Josimar_Mosquera",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Josimar_Mosquera"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1982-10-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "damian-perez-1865",
+    "firstName": "Damián",
+    "lastName": "Pérez",
+    "born": "1988-12-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Damián_Pérez",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Damián_Pérez"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1988-12-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "sebastian-carrera-1865",
+    "firstName": "Sebastián",
+    "lastName": "Carrera",
+    "born": "1978-05-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sebastián_Carrera",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sebastián_Carrera"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors; 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1978-05-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "carlos-casteglione-1865",
+    "firstName": "Carlos",
+    "lastName": "Casteglione",
+    "born": "1980-05-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Casteglione",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Casteglione"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors; 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1980-05-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "cristian-pellerano-1865",
+    "firstName": "Cristian",
+    "lastName": "Pellerano",
+    "born": "1982-02-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cristian_Pellerano",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cristian_Pellerano"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1982-02-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "javier-yacuzzi-1865",
+    "firstName": "Javier",
+    "lastName": "Yacuzzi",
+    "born": "1979-08-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Javier_Yacuzzi",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Javier_Yacuzzi"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors; 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1979-08-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "alejandro-gomez-1865",
+    "firstName": "Alejandro",
+    "lastName": "Gómez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors; 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "facundo-sava-1865",
+    "firstName": "Facundo",
+    "lastName": "Sava",
+    "born": "1974-03-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Facundo_Sava",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Facundo_Sava"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1974-03-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "gabriel-paletta-1865",
+    "firstName": "Gabriel",
+    "lastName": "Paletta",
+    "born": "1986-02-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gabriel_Paletta",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gabriel_Paletta"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors; 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1986-02-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "claudio-morel-rodriguez-1865",
+    "firstName": "Claudio Morel",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors; 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "leandro-gracian-1865",
+    "firstName": "Leandro",
+    "lastName": "Gracián",
+    "born": "1982-08-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leandro_Gracián",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leandro_Gracián"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1982-08-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "lucas-viatri-1865",
+    "firstName": "Lucas",
+    "lastName": "Viatri",
+    "born": "1987-03-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Lucas_Viatri",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Lucas_Viatri"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Boca Juniors as printed). Country = club country, not nationality. Birth date 1987-03-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Boca Juniors in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "cristian-campestrini-1865",
+    "firstName": "Cristian",
+    "lastName": "Campestrini",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "dario-espinola-1865",
+    "firstName": "Darío",
+    "lastName": "Espínola",
+    "born": "1973-09-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Darío_Espínola",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Darío_Espínola"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1973-09-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "carlos-baez-1865",
+    "firstName": "Carlos",
+    "lastName": "Báez",
+    "born": "1982-06-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Báez",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Báez"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1982-06-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "cristian-diaz-1865",
+    "firstName": "Cristian",
+    "lastName": "Díaz",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "mauro-matos-1865",
+    "firstName": "Mauro",
+    "lastName": "Matos",
+    "born": "1982-08-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mauro_Matos",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mauro_Matos"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1982-08-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "luciano-leguizamon-1865",
+    "firstName": "Luciano",
+    "lastName": "Leguizamón",
+    "born": "1982-07-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luciano_Leguizamón",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luciano_Leguizamón"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal (club Arsenal de Sarandí as printed). Country = club country, not nationality. Birth date 1982-07-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Arsenal Fútbol Club in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "lauro-1865",
+    "firstName": "",
+    "lastName": "Lauro",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "danny-morais-1865",
+    "firstName": "Danny",
+    "lastName": "Morais",
+    "born": "1985-06-29",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Danny_Morais",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Danny_Morais"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional (club Internacional as printed). Country = club country, not nationality. Birth date 1985-06-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with S.C. Internacional in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "marcelo-cordeiro-1865",
+    "firstName": "Marcelo",
+    "lastName": "Cordeiro",
+    "born": "1981-04-12",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marcelo_Cordeiro",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marcelo_Cordeiro"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito (club Internacional as printed). Country = club country, not nationality. Birth date 1981-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with S.C. Internacional in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "alexander-dominguez-1865",
+    "firstName": "Alexander",
+    "lastName": "Domínguez",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009",
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito; 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional; 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes (club LDU Quito as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "carlos-espinola-1865",
+    "firstName": "Carlos",
+    "lastName": "Espínola",
+    "born": "1975-12-25",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Espínola",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Espínola"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional (club LDU Quito as printed). Country = club country, not nationality. Birth date 1975-12-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "danilo-silva-1865",
+    "firstName": "Danilo",
+    "lastName": "Silva",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "magrao-1865",
+    "firstName": "",
+    "lastName": "Magrão",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "nilmar-1865",
+    "firstName": "",
+    "lastName": "Nilmar",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional (club Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "juan-manuel-salgueiro-1865",
+    "firstName": "Juan Manuel",
+    "lastName": "Salgueiro",
+    "born": "1983-04-03",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Juan_Manuel_Salgueiro",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Juan_Manuel_Salgueiro"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes (club LDU Quito as printed). Country = club country, not nationality. Birth date 1983-04-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "hernan-barcos-1865",
+    "firstName": "Hernán",
+    "lastName": "Barcos",
+    "born": "1984-04-11",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Hernán_Barcos",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Hernán_Barcos"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes; 20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito (club LDU Quito as printed). Country = club country, not nationality. Birth date 1984-04-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Liga Deportiva Universitaria de Quito in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "cesar-taborda-1865",
+    "firstName": "César",
+    "lastName": "Taborda",
+    "born": "1984-01-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/César_Taborda",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/César_Taborda"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes; 20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1984-01-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "facundo-roncaglia-1865",
+    "firstName": "Facundo",
+    "lastName": "Roncaglia",
+    "born": "1987-02-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Facundo_Roncaglia",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Facundo_Roncaglia"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1987-02-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "gabriel-mercado-1865",
+    "firstName": "Gabriel",
+    "lastName": "Mercado",
+    "born": "1987-03-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gabriel_Mercado",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gabriel_Mercado"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes; 20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1987-03-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "leandro-gonzalez-1865",
+    "firstName": "Leandro",
+    "lastName": "González",
+    "born": "1985-10-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leandro_González",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leandro_González"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes; 20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito (club Estudiantes (LP) as printed). Country = club country, not nationality. Birth date 1985-10-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with Estudiantes de La Plata in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
+  },
+  {
+    "id": "carlos-luna-1865",
+    "firstName": "Carlos",
+    "lastName": "Luna",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito (club LDU Quito as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "doni-1865",
+    "firstName": "",
+    "lastName": "Doni",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica_final",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_Am%C3%A9rica_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070715-copa-america-2007-final-brazil-v-argentina (club Brazil as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "maicon-brazil-1865",
+    "firstName": "",
+    "lastName": "Maicon",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica_final",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_Am%C3%A9rica_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070715-copa-america-2007-final-brazil-v-argentina (club Brazil as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "elano-1865",
+    "firstName": "",
+    "lastName": "Elano",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica_final",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_Am%C3%A9rica_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070715-copa-america-2007-final-brazil-v-argentina (club Brazil as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "diego-brazil-1865",
+    "firstName": "",
+    "lastName": "Diego",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica_final",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_Am%C3%A9rica_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-265: in the XI or bench printed for 20070715-copa-america-2007-final-brazil-v-argentina (club Brazil as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  }
+]
