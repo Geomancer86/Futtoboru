@@ -370,6 +370,86 @@ class RecruitmentScreensLayoutTest extends ScreenHarness {
         }
     }
 
+    /** NEG-UX: the form shows his ask against the offer (word + stars), a suggested wage, help, and fits */
+    @Test
+    void theTermsFormShowsHisAskAgainstTheOfferAndTheHisAskButtonMovesTheWage() {
+        Player man = firstMan();
+        Shortlists.add(save, mine, man, today);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                ShortlistScreenTable screen = shortlist();
+                place(stage, size, screen);
+                press(buttonLabelled(screen, LanguageModLoader.getValue("signing_offer")));
+                settle(stage);
+                String where = where("negotiation form", size);
+                if (buttonLabelled(screen, LanguageModLoader.getValue("signing_kind_professional")) == null
+                        || !text(screen).contains(LanguageModLoader.getValue("signing_kind_professional"))) {
+                    continue;
+                }
+                press(buttonLabelled(screen, LanguageModLoader.getValue("signing_kind_professional")));
+                settle(stage);
+                assertNotNull(screen.findActor("negotiation-versus"), where + ": his ask against your offer");
+                assertNotNull(firstHisAsk(screen), where + ": offer his ask");
+                String before = text(screen);
+                press(buttonLabelled(screen, firstHisAsk(screen)));
+                settle(stage);
+                assertTrue(text(screen).contains(LanguageModLoader.getValue("negotiation_word_fair"))
+                        || text(screen).contains(LanguageModLoader.getValue("negotiation_word_close"))
+                        || text(screen).contains(LanguageModLoader.getValue("negotiation_word_generous"))
+                        || !before.equals(text(screen)), where + ": the verdict moves with the wage");
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    private String firstHisAsk(ShortlistScreenTable screen) {
+        String prefix = LanguageModLoader.format("negotiation_his_ask", "\u0000").split("\u0000")[0];
+        for (TextButton b : collect(screen, TextButton.class)) {
+            if (b.getText().toString().startsWith(prefix)) {
+                return b.getText().toString();
+            }
+        }
+        return null;
+    }
+
+    /** NEG-UX: a rival's approach shows the context line (wage with us, rival's offer, vote or alone) and fits */
+    @Test
+    void anApproachShowsWhatTheCounterOfferWillDo() {
+        Player own = null;
+        for (Player p : mine.getPlayers()) {
+            if (p != null && p.getId() != null && mine.getContractForPlayer(p.getId()) != null) {
+                own = p;
+                break;
+            }
+        }
+        assertNotNull(own, "the club has a man under contract");
+        Club rival = save.getAllClubs().stream().filter(c -> !c.getId().equals(mine.getId())).findFirst().get();
+        com.rndmodgames.futtoboru.data.recruitment.Approach a = new com.rndmodgames.futtoboru.data.recruitment.Approach(
+                rival.getId(), mine.getId(), own.getId(), 40 * 12, today, today.plusDays(6));
+        a.setId(save.getIdAllocator().nextId());
+        save.getApproaches().add(a);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                ShortlistScreenTable screen = shortlist();
+                place(stage, size, screen);
+                String where = where("approach", size);
+                assertNotNull(screen.findActor("negotiation-counter-note"), where + ": the context line");
+                String shown = text(screen);
+                assertTrue(shown.contains(LanguageModLoader.getValue("poach_let_go")), where + ": Let him go");
+                assertFalse(shown.contains("negotiation_"), where + ": no raw key");
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     @Test
     void removeTakesTheManOffTheListAndTheEmptyLineReturns() {
         Shortlists.add(save, mine, firstMan(), today);

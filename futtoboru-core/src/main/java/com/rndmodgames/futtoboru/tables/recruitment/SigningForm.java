@@ -64,6 +64,7 @@ public final class SigningForm {
         VisLabel band = new VisLabel(LanguageModLoader.format("signing_form_band",
                 Money.format(Committee.bandWeekly(club))));
         band.setColor(UiTheme.color("text.muted"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(band, "negotiation_help_band");
         t.add(band).left().colspan(4).row();
 
         t.add(new VisLabel(text("signing_form_kind"))).left();
@@ -75,10 +76,22 @@ public final class SigningForm {
         t.add(kind).left().row();
 
         if (draft.isProfessional()) {
-            t.add(new VisLabel(LanguageModLoader.format("signing_form_wage", money(draft.getWeeklyPence())))).left();
-            t.add(button(text("signing_less"), () -> Signings.stepWage(draft, -STEP), refresh)).left();
-            t.add(button(text("signing_more"), () -> Signings.stepWage(draft, STEP), refresh)).left();
-            t.add(button(text("signing_much_more"), () -> Signings.stepWage(draft, BIG_STEP), refresh)).left().row();
+            VisLabel wageLabel = new VisLabel(LanguageModLoader.format("signing_form_wage", money(draft.getWeeklyPence())));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(wageLabel, "negotiation_help_wage");
+            t.add(wageLabel).left();
+            t.add(button(LanguageModLoader.format("negotiation_step_less", money(STEP * 12)),
+                    () -> Signings.stepWage(draft, -STEP), refresh)).left();
+            t.add(button(LanguageModLoader.format("negotiation_step_more", money(STEP * 12)),
+                    () -> Signings.stepWage(draft, STEP), refresh)).left();
+            t.add(button(LanguageModLoader.format("negotiation_step_more", money(BIG_STEP * 12)),
+                    () -> Signings.stepWage(draft, BIG_STEP), refresh)).left().row();
+            int ask = SigningForecast.about(SigningForecast.estimatedAsk(save, club, man, today.toLocalDate()));
+            int suggested = NegotiationView.suggestedPence(ask, club);
+            VisTextButton his = button(LanguageModLoader.format("negotiation_his_ask", money(suggested)),
+                    () -> Signings.stepWage(draft, suggested / 12 - draft.getWeeklyPence() / 12), refresh);
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(his, "negotiation_help_his_ask");
+            t.add(his).left().colspan(4).row();
+            t.add(askVersusOffer(save, club, draft, ask)).left().colspan(4).row();
             // R-07f: the vote risk and his likely answer before the terms go
             VisLabel forecast = new VisLabel(forecastText(save, club, man, draft, today));
             forecast.setWrap(true);
@@ -114,6 +127,14 @@ public final class SigningForm {
             VisLabel r = new VisLabel(text(Signings.resultKey(result)));
             r.setColor(UiTheme.color("state.injured"));
             t.add(r).left().colspan(4).row();
+            String whyKey = NegotiationView.resultWhyKey(result, save, club, draft.getWeeklyPence());
+            if (whyKey != null) {
+                VisLabel why = new VisLabel(LanguageModLoader.format(whyKey, Money.format(Committee.bandWeekly(club))));
+                why.setWrap(true);
+                why.setName("negotiation-why");
+                why.setColor(UiTheme.color("text.secondary"));
+                t.add(why).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+            }
         }
         VisTable buttons = new VisTable(true);
         VisTextButton send = new VisTextButton(text("signing_send"));
@@ -188,6 +209,16 @@ public final class SigningForm {
             t.add(done).left();
             return t;
         }
+        t.row(); // NEG-UX: the buttons and the context under the line, so a long letter line cannot squash them
+        String note = counterNote(save, own, p, a);
+        if (note != null) {
+            VisLabel n = new VisLabel(note);
+            n.setWrap(true);
+            n.setName("negotiation-counter-note");
+            n.setColor(UiTheme.color("text.secondary"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(n, "negotiation_help_counter");
+            t.add(n).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        }
         String answer = ANSWERS.get(a.getId());
         if (answer != null) {
             VisLabel r = new VisLabel(answer);
@@ -217,6 +248,55 @@ public final class SigningForm {
                 }, refresh)).left();
         t.add(button(text("poach_let_go"), () -> Poaching.letGo(a), refresh)).left();
         return t;
+    }
+
+    /**
+     * NEG-UX: what the counter-offer button will do: his wage with us against the rival's, and whether the counter
+     * stays inside the band you may agree alone or goes to the committee. Null when the man is not found.
+     */
+    static String counterNote(SaveGame save, Club own, Player p, Approach a) {
+        if (own == null || p == null || p.getId() == null || own.getContractForPlayer(p.getId()) == null) {
+            return null;
+        }
+        int now = com.rndmodgames.futtoboru.data.ContractBand.shillings(
+                own.getContractForPlayer(p.getId()).getWeeklyWage()) * 12;
+        int counter = a.getOfferedPence() + COUNTER_OVER * 12;
+        String key = Committee.previewWage(save, own, Shortlists.pounds(counter), true).voted()
+                ? "negotiation_counter_vote" : "negotiation_counter_alone";
+        return LanguageModLoader.format(key, money(now), money(a.getOfferedPence()), money(counter),
+                Money.format(Committee.bandWeekly(own)));
+    }
+
+    /**
+     * NEG-UX: "He asks about 35s a week; you offer 30s: short of it" with its stars, then the club's means against its
+     * wage bill with this wage (words; the figures when the player asked for figures).
+     */
+    static VisTable askVersusOffer(SaveGame save, Club club, Offer draft, int askShillings) {
+        VisTable v = new VisTable(true);
+        v.setName("negotiation-versus");
+        NegotiationView.Standing st = NegotiationView.standing(draft.getWeeklyPence(), askShillings);
+        if (st != null) {
+            VisLabel l = new VisLabel(LanguageModLoader.format("negotiation_versus", money(askShillings * 12),
+                    money(draft.getWeeklyPence()), text(st.wordKey())));
+            l.setColor(UiTheme.color(st.halves() >= 6 ? "state.positive" : "state.warning"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "negotiation_help_versus");
+            v.add(l).left();
+            v.add(new StarRating(st.rating())).left().row();
+        }
+        NegotiationView.Means m = NegotiationView.means(save, club, draft.getWeeklyPence());
+        if (m != null) {
+            String line = text(m.key());
+            if (GameOptions.showFigures()) {
+                line = LanguageModLoader.format("negotiation_means_figures", line, Money.format(m.means()),
+                        Money.format(m.room()));
+            }
+            VisLabel l = new VisLabel(line);
+            l.setWrap(true);
+            l.setColor(UiTheme.color("negotiation_means_beyond".equals(m.key()) ? "state.warning" : "text.secondary"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "negotiation_help_means");
+            v.add(l).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).row();
+        }
+        return v;
     }
 
     /** R-07f: "He asks about 35s a week. Above the band: a vote, likely refused. He would likely ask for more." */
