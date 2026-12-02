@@ -362,6 +362,11 @@ public class MainMenuManager {
      * @return false if there was nothing to go back to
      */
     public boolean goBack() {
+        // MD-01b: on the hub's opposition card, Back closes the card and shows the hub
+        if (navigation.current() == GameScreenId.MATCH_PREVIEW && matchPreviewScreenTable != null
+                && matchPreviewScreenTable.closeOpposition()) {
+            return true;
+        }
         GameScreenId previous = history.back();
         if (previous == GameScreenId.NONE) {
             return false;

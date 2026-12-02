@@ -29,19 +29,30 @@ class MatchHubTests {
     }
 
     @Test
-    void fourStepsInOrderAndOnlyTheTeamSheetOpensForNow() {
-        List<StepView> steps = MatchHub.steps(full(), false, "Ross");
+    void fourStepsInOrderAndTheFirstTwoOpen() {
+        List<StepView> steps = MatchHub.steps(MatchHub.otherSide(null, false), full(), false, "Ross");
         assertEquals(List.of(Step.OTHER_SIDE, Step.TEAM_SHEET, Step.CAPTAIN_ORDERS, Step.WORD_TO_MEN),
                 steps.stream().map(StepView::step).toList());
         for (StepView v : steps) {
-            if (v.step() == Step.TEAM_SHEET) {
+            if (v.step() == Step.TEAM_SHEET || v.step() == Step.OTHER_SIDE) {
                 assertTrue(v.opens());
                 continue;
             }
-            assertEquals(State.COMING, v.state(), v.step() + " is still coming (MD-01b/c/d)");
+            assertEquals(State.COMING, v.state(), v.step() + " is still coming (MD-01c/d)");
             assertFalse(v.opens(), "a coming step never opens: disabled with a tooltip");
             assertTrue(v.lineKey().startsWith("hub_coming_"), v.lineKey());
         }
+    }
+
+    @Test
+    void theOtherSideIsToDoUntilItsCardIsRead() {
+        OppositionData.Text line = OppositionData.Text.of("hub_other_side_line", "Preston", "2-3-5", "x", "y");
+        StepView before = MatchHub.otherSide(line, false);
+        assertEquals(State.TO_DO, before.state());
+        assertEquals("hub_other_side_line", before.lineKey());
+        assertEquals(line.args(), before.args());
+        assertEquals(State.DONE, MatchHub.otherSide(line, true).state());
+        assertEquals("hub_other_side_none", MatchHub.otherSide(null, true).lineKey());
     }
 
     @Test
