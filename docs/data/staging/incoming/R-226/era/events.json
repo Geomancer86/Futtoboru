@@ -409,7 +409,7 @@
   "authority": "press",
   "announced": "1991-12-31",
   "effective": "1991-12-31",
-  "dateCertainty": "day",
+  "dateCertainty": "year",
   "scope": {
    "countries": [
     "brazil",
@@ -576,7 +576,7 @@
   "authority": "press",
   "announced": "1991-12-31",
   "effective": "1991-12-31",
-  "dateCertainty": "day",
+  "dateCertainty": "year",
   "scope": {
    "countries": [
     "paraguay"
@@ -1982,5 +1982,902 @@
    "https://en.wikipedia.org/wiki/1993–94_Argentine_Primera_División"
   ],
   "notes": "R-226: Argentine Primera División 1993-94: River Plate won the Apertura (25th title), Independiente the Clausura (15th title); no final listed. Relegated Estudiantes (LP) and Gimnasia y Tiro; promoted Banfield and Gimnasia y Tiro (the page names Gimnasia y Tiro in both lists, ambiguous). Top scorers: Apertura Sergio Martínez (Boca Juniors) 12; Clausura Hernán Crespo (River Plate) and Marcelo Espina (Platense) 13 each, though the scorer table's figures look misaligned. Libertadores 1995: River Plate and Independiente.  Apertura final table (1. River Plate 19 9-6-4 29:17 24 2. Vélez Sarsfield 19 8-7-4 19:14 23 3. Racing 19 8-7-4 23:20 23 4. Boca Juniors 19 8-6-5 25:12 22 5. Independiente 19 7-8-4 27:20 22 6. Lanús 19 6-10-3 23:18 22 7. Gimnasia y Esgrima (LP) 19 6-9-4 21:15 21 8. San Lorenzo 19 8-5-6 23:20 21 9. Banfield 19 6-8-5 20:17 20 10. Ferro Carril Oeste 19 4-11-4 17:20 19 11. Argentinos Juniors 19 4-10-5 23:20 18 12. Huracán 19 5-8-6 22:23 18 13. Deportivo Mandiyú 19 5-7-7 25:24 17 14. Platense 19 4-9-6 22:24 17 15. Newell's Old Boys 19 4-9-6 16:22 17 16. Gimnasia y Tiro 19 5-6-8 16:25 16 17. Belgrano 19 4-8-7 18:30 16 18. Rosario Central 19 2-11-6 15:24 15 19. Deportivo Español 19 3-9-7 8:20 15 20. Estudiantes (LP) 19 3-8-8 16:23 14; checks: W+D+L=19 all, GF 408 v GA 408 (equal)). Clausura final table (1. Independiente 19 8-10-1 32:13 26 2. Huracán 19 10-5-4 25:22 25 3. Rosario Central 19 8-7-4 26:14 23 4. San Lorenzo 19 8-7-4 22:15 23 5. River Plate 19 7-7-5 24:14 21 6. Platense 19 7-7-5 28:23 21 7. Boca Juniors 19 6-8-5 25:19 20 8. Banfield 19 8-4-7 23:20 20 9. Belgrano 19 6-7-6 16:17 19 10. Newell's Old Boys 19 7-5-7 16:18 19 11. Lanús 19 6-7-6 23:26 19 12. Racing 19 6-7-6 14:17 19 13. Argentinos Juniors 19 3-12-4 23:24 18 14. Deportivo Español 19 3-11-5 13:20 17 15. Ferro Carril Oeste 19 5-6-8 13:17 16 16. Estudiantes (LP) 19 5-6-8 23:29 16 17. Gimnasia y Esgrima (LP) 19 5-6-8 20:29 16 18. Vélez Sarsfield 19 4-7-8 23:31 15 19. Gimnasia y Tiro 19 4-6-9 15:26 14 20. Deportivo Mandiyú 19 3-7-9 17:27 13; checks: W+D+L=19 all, GF 421 v GA 421 (equal)). Columns: place, team, played, W-D-L, GF:GA, points. The page prints no combined season table."
+ },
+ {
+  "id": "press-19910609-brasileiro-1991-champions-sao-paulo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-06-09",
+  "effective": "1991-06-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19910609-brasileiro-1991-champions-sao-paulo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_Campeonato_Brasileiro_Série_A"
+  ],
+  "notes": "R-226: Campeonato Brasileiro Série A 1991: São Paulo champions (3rd title), qualifying for the 1992 Copa Libertadores (Criciúma also qualified via the 1991 Copa do Brasil). Final, two legs, São Paulo 1-0 on aggregate: 5 June 1991 São Paulo 1-0 Bragantino at the Morumbi (Mário Tilico 49', attendance 67,759, referee Márcio Rezende de Freitas); 9 June 1991 Bragantino 0-0 São Paulo at the Estádio Marcelo Stéfani, Bragança Paulista (12,492, referee José Roberto Wright). Top scorer Paulinho McLaren (Santos), 15 goals. Relegated Grêmio (the page marks 19th) while Vitória finished 20th level on 12 points. 1991 first stage (1. São Paulo 19 11-4-4 26:14 26 2. Bragantino 19 9-8-2 27:14 26 3. Fluminense 19 10-4-5 28:19 24 4. Atlético Mineiro 19 8-8-3 28:19 24 5. Corinthians 19 8-8-3 23:17 24 6. Palmeiras 19 7-8-4 20:19 22 7. Internacional 19 5-10-4 19:16 20 8. Santos 19 7-5-7 23:20 19 9. Flamengo 19 7-5-7 20:24 19 10. Portuguesa 19 5-9-5 14:15 19 11. Vasco da Gama 19 4-11-4 22:26 19 12. Botafogo 19 6-6-7 19:21 18 13. Bahia 19 5-8-6 16:18 18 14. Náutico 19 7-3-9 19:25 17 15. Goiás 19 6-5-8 27:24 17 16. Cruzeiro 19 5-6-8 23:28 16 17. Atlético Paranaense 19 5-5-9 27:28 15 18. Sport 19 4-5-10 15:30 13 19. Grêmio 19 3-6-10 15:24 12 20. Vitória 19 3-6-10 17:27 12; checks: W+D+L=P and points=2W+D hold for every row; GF 428 v GA 428 equal). Columns: place, team, played, W-D-L, GF:GA, points. The page's separate 'final standings' table gives São Paulo and Bragantino 23 matches and Atlético Mineiro and Fluminense 21 (accumulations with the later rounds); it is not staged as a table because the figures mix stages and the page does not explain them."
+ },
+ {
+  "id": "press-19920719-brasileiro-1992-champions-flamengo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-19",
+  "effective": "1992-07-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19920719-brasileiro-1992-champions-flamengo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_Campeonato_Brasileiro_Série_A"
+  ],
+  "notes": "R-226: Campeonato Brasileiro Série A 1992: Flamengo champions (4th title) over Botafogo, 5-2 on aggregate: 12 July 1992 Flamengo 3-0 Botafogo (Júnior 15', Nélio 34', Gaúcho 38'; Maracanã, 102,547, referee José Roberto Wright); 19 July 1992 Botafogo 2-2 Flamengo (Pichetti 83', Valdeir 88' pen.; Júnior 42', Júlio César 55'; Maracanã, 122,001). Before the first leg an upper stand at the Maracanã collapsed, killing three spectators and injuring 82. Top scorer Bebeto (Vasco da Gama), 18 goals. Náutico and Paysandu were to be relegated. 1992 first stage (1. Vasco da Gama 19 10-6-3 31:14 26 2. Botafogo 19 11-2-6 37:23 24 3. Bragantino 19 9-6-4 16:13 24 4. Flamengo 19 8-6-5 32:24 22 5. Corinthians 19 8-6-5 24:22 22 6. São Paulo 19 8-5-6 22:16 21 7. Cruzeiro 19 7-7-5 10:14 21 8. Santos 19 7-7-5 23:18 21 9. Guarani 19 8-4-7 15:19 20 10. Internacional 19 7-6-6 19:20 20 11. Palmeiras 19 8-3-8 23:17 19 12. Sport 19 4-11-4 15:15 19 13. Atlético Mineiro 19 6-6-7 15:18 18 14. Fluminense 19 5-8-6 21:19 18 15. Atlético Paranaense 19 5-6-8 19:32 16 16. Portuguesa 19 4-7-8 21:26 15 17. Goiás 19 4-7-8 23:34 15 18. Bahia 19 4-6-9 20:24 14 19. Náutico 19 3-7-9 17:29 13 20. Paysandu 19 5-2-12 19:35 12; checks: W+D+L=P and points=2W+D hold for every row; GF 422 v GA 432 NOT equal, as printed). Columns: place, team, played, W-D-L, GF:GA, points. The page's 'final standings' table prints points that do not match the W-D-L records for the knock-out clubs (Flamengo 12 W 8 D 7 L printed 32 points); not staged as a table."
+ },
+ {
+  "id": "press-19931219-brasileiro-1993-champions-palmeiras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-19",
+  "effective": "1993-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19931219-brasileiro-1993-champions-palmeiras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_Campeonato_Brasileiro_Série_A"
+  ],
+  "notes": "R-226: Campeonato Brasileiro Série A 1993: Palmeiras champions (7th title) over Vitória, 3-0 on aggregate: 12 December 1993 Vitória 0-1 Palmeiras (Edílson 77'; Fonte Nova, Salvador, 77,772, referee Renato Marsiglia); 19 December 1993 Palmeiras 2-0 Vitória (Evair 4', Edmundo 23'; Morumbi, 88,644, referee Márcio Rezende de Freitas). First phase in four groups of eight. Top scorer Guga (Santos), 14 goals (Clóvis 13, Ronaldo 12; Edmundo and Rivaldo 11). The bottom four of groups C and D (Ceará, Santa Cruz, Goiás, Fortaleza; América Mineiro, Coritiba, Atlético Paranaense, Desportiva Capixaba) were relegated. 1993 group A (1. Corinthians 14 10-4-0 27:8 24 2. São Paulo 14 5-7-2 19:12 17 3. Flamengo 14 6-4-4 17:16 16 4. Cruzeiro 14 6-2-6 22:15 14 5. Internacional 14 5-4-5 17:20 14 6. Bragantino 14 2-9-3 18:16 13 7. Bahia 14 2-4-8 10:29 8 8. Botafogo 14 2-2-10 7:21 6; checks: W+D+L=P and points=2W+D hold for every row; GF 137 v GA 137 equal). 1993 group B (1. Palmeiras 14 10-2-2 27:14 22 2. Santos 14 8-4-2 24:14 20 3. Guarani 14 7-5-2 21:13 19 4. Grêmio 14 6-3-5 20:17 15 5. Vasco da Gama 14 5-3-6 19:20 13 6. Sport 14 4-3-7 10:21 11 7. Fluminense 14 3-2-9 18:26 8 8. Atlético Mineiro 14 1-2-11 7:21 4; checks: W+D+L=P and points=2W+D hold for every row; GF 146 v GA 146 equal). 1993 group C (1. Vitória 14 9-2-3 27:14 20 2. Remo 14 8-1-5 28:17 17 3. Paysandu 14 6-5-3 15:13 17 4. Náutico 14 5-4-5 14:18 14 5. Ceará 14 6-1-7 16:19 13 6. Santa Cruz 14 5-2-7 20:17 12 7. Goiás 14 2-6-6 12:22 10 8. Fortaleza 14 2-5-7 11:23 9; checks: W+D+L=P and points=2W+D hold for every row; GF 143 v GA 143 equal). 1993 group D (1. Portuguesa 14 7-3-4 23:16 17 2. Paraná 14 6-5-3 17:11 17 3. União São João 14 6-4-4 21:11 16 4. Criciúma 14 6-3-5 18:20 15 5. América Mineiro 14 4-6-4 18:18 14 6. Coritiba 14 3-7-4 10:15 13 7. Atlético Paranaense 14 3-6-5 14:16 12 8. Desportiva Capixaba 14 1-6-7 9:23 8; checks: W+D+L=P and points=2W+D hold for every row; GF 130 v GA 130 equal). Columns: place, team, played, W-D-L, GF:GA, points. The page's 32-club 'final standings' mixes group-stage figures with knock-out figures (Palmeiras 22 matches, Corinthians 20) and is not staged."
+ },
+ {
+  "id": "press-19941218-brasileiro-1994-champions-palmeiras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-18",
+  "effective": "1994-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19941218-brasileiro-1994-champions-palmeiras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_Campeonato_Brasileiro_Série_A"
+  ],
+  "notes": "R-226: Campeonato Brasileiro Série A 1994: Palmeiras champions (8th title) over Corinthians, 4-2 on aggregate: 15 December 1994 Corinthians 1-3 Palmeiras (Marques 67'; Rivaldo 45', 63', Edmundo 65'; Pacaembu, 36,409, referee Antônio Pereira da Silva); 18 December 1994 Palmeiras 1-1 Corinthians (Marques 3'; Rivaldo 81'; Pacaembu, 35,217, referee Márcio Rezende de Freitas). First stage in four groups of six; each group winner earned a bonus point. Top scorers Amoroso (Guarani) and Túlio (Botafogo), 19 goals each. Relegated Remo and Náutico (to Série B 1995); the page also marks 'Relegation League' clubs. 1994 group A (1. Corinthians 10 5-3-2 18:14 13 2. Flamengo 10 4-4-2 16:11 12 3. Grêmio 10 4-4-2 12:9 12 4. Sport 10 3-4-3 11:16 10 5. Criciúma 10 2-5-3 14:11 9 6. Bragantino 10 1-2-7 8:18 4; checks: W+D+L=P and points=2W+D hold for every row; GF 79 v GA 79 equal). 1994 group B (1. Botafogo 10 5-2-3 16:12 12 2. Paysandu 10 5-2-3 14:13 12 3. São Paulo 10 3-5-2 11:10 11 4. Portuguesa 10 2-6-2 4:4 10 5. Atlético Mineiro 10 2-4-4 8:10 8 6. Vitória 10 1-5-4 9:13 7; checks: W+D+L=P and points=2W+D hold for every row; GF 62 v GA 62 equal). 1994 group C (1. Guarani 10 7-1-2 17:7 15 2. Santos 10 6-2-2 16:8 14 3. Vasco da Gama 10 4-3-3 12:9 11 4. Bahia 10 4-3-3 11:13 11 5. Remo 10 2-1-7 5:15 5 6. Cruzeiro 10 1-2-7 7:16 4; checks: W+D+L=P and points=2W+D hold for every row; GF 68 v GA 68 equal). 1994 group D (1. Palmeiras 10 9-1-0 26:7 19 2. Fluminense 10 4-2-4 14:15 10 3. Paraná 10 3-3-4 15:18 9 4. Internacional 10 3-2-5 14:13 8 5. União São João 10 3-2-5 10:14 8 6. Náutico 10 1-4-5 7:19 6; checks: W+D+L=P and points=2W+D hold for every row; GF 86 v GA 86 equal). Columns: place, team, played, W-D-L, GF:GA, points. The page's 24-club final table mixes stage figures (Palmeiras 31 matches, Corinthians 31, Guarani 29) and is not staged; its rows print points that exceed 2W+D for clubs with bonus points."
+ },
+ {
+  "id": "press-19911215-paulista-1991-sao-paulo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-15",
+  "effective": "1991-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19911215-paulista-1991-sao-paulo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1991"
+  ],
+  "notes": "R-226: Campeonato Paulista 1991: São Paulo champions (17th title) over Corinthians in a two-leg final: 8 December 1991 Corinthians 0-3 São Paulo and 15 December 1991 São Paulo 0-0 Corinthians, both at the Morumbi. First phase in two groups of fourteen. 1991 Grupo Verde (as printed: place, club, points, played, W-D-L, GF:GA: 1. Corinthians 32 26 9-14-3 27:14 2. Palmeiras 31 26 12-7-7 21:15 3. Botafogo 31 26 9-13-4 21:14 4. Portuguesa 30 26 11-8-7 25:21 5. Guarani 30 26 10-10-6 25:15 6. Bragantino 29 26 10-9-7 29:22 7. Santos 27 26 7-13-6 21:15 8. Ituano 26 26 9-8-9 22:29 9. América-SP 24 26 5-14-7 15:21 10. XV de Piracicaba 22 26 7-8-11 26:34 11. Novorizontino 22 26 6-10-10 22:29 12. XV de Jaú 21 26 6-9-11 22:27 13. Ferroviária 20 26 3-14-9 13:19 14. Mogi Mirim 19 26 5-9-12 21:35; checks W+D+L=J and points=2W+D hold for every row; GF 310 v GA 310 equal). 1991 Grupo Amarelo (as printed: place, club, points, played, W-D-L, GF:GA: 1. São Paulo 42 26 17-8-1 50:20 2. Internacional 34 26 16-2-8 37:22 3. Santo André 32 26 10-12-4 39:29 4. Noroeste 28 26 9-10-7 28:25 5. Sãocarlense 28 26 9-10-7 31:29 6. Juventus 28 26 9-10-7 23:24 7. Ponte Preta 27 26 8-11-7 26:18 8. Rio Branco 25 26 10-5-11 24:22 9. União São João 24 26 7-10-9 26:26 10. Marília 21 26 7-7-12 25:30 11. São José 21 26 7-7-12 21:35 12. Catanduvense 20 26 4-12-10 15:33 13. Olímpia 19 26 5-9-12 16:30 14. São Bento 15 26 4-7-15 18:36; checks W+D+L=J and points=2W+D hold for every row; GF 379 v GA 379 equal). The first 100,000 characters of the page were read."
+ },
+ {
+  "id": "press-19921220-paulista-1992-sao-paulo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-20",
+  "effective": "1992-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19921220-paulista-1992-sao-paulo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1992"
+  ],
+  "notes": "R-226: Campeonato Paulista 1992: São Paulo champions (18th title) over Palmeiras in a two-leg final: 5 December 1992 Palmeiras 2-4 São Paulo and 20 December 1992 São Paulo 2-1 Palmeiras, both at the Morumbi. First phase in two groups of fourteen. 1992 Grupo A (as printed: place, club, points, played, W-D-L, GF:GA: 1. São Paulo 36 26 14-8-4 43:22 2. Palmeiras 33 26 12-9-5 30:16 3. Corinthians 32 26 12-8-6 32:20 4. Santos 32 26 10-12-4 39:23 5. Portuguesa 31 26 10-11-5 34:20 6. Guarani 30 26 8-14-4 30:25 7. Ituano 28 26 8-12-6 31:29 8. Bragantino 26 26 10-6-10 24:25 9. Noroeste 25 26 9-7-10 22:32 10. Juventus 25 26 8-9-9 25:27 11. Botafogo-SP 21 26 7-7-12 24:37 12. Santo André 19 26 3-13-10 20:32 13. Sãocarlense 16 26 4-8-14 23:40 14. Internacional 10 26 2-6-18 14:43; checks W+D+L=J and points=2W+D hold for every row; GF 391 v GA 391 equal). 1992 Grupo B (as printed: place, club, points, played, W-D-L, GF:GA: 1. Mogi Mirim 37 26 16-5-5 43:21 2. Ponte Preta 36 26 13-10-3 43:25 3. Rio Branco-SP 34 26 13-8-5 35:20 4. União São João 33 26 12-9-5 38:26 5. Marília 30 26 11-8-7 36:29 6. XV de Piracicaba 30 26 9-12-5 35:28 7. Olímpia 27 26 9-9-8 25:24 8. Novorizontino 26 26 9-8-9 30:26 9. Ferroviária 24 26 9-6-11 25:22 10. América-SP 23 26 8-7-11 39:39 11. Araçatuba 19 26 5-9-12 17:29 12. São José 19 26 4-11-11 22:33 13. XV de Jaú 17 26 7-3-16 23:50 14. Catanduvense 9 26 1-7-18 9:48; checks W+D+L=J and points=2W+D hold for every row; GF 420 v GA 420 equal). The first 100,000 characters of the page were read."
+ },
+ {
+  "id": "press-19930612-paulista-1993-palmeiras-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-06-12",
+  "effective": "1993-06-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19930612-paulista-1993-palmeiras-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1993"
+  ],
+  "notes": "R-226: Campeonato Paulista 1993: Palmeiras champions over Corinthians in a two-leg final: 6 June 1993 Corinthians 1-0 Palmeiras and 12 June 1993 Palmeiras 4-0 Corinthians after extra time, both at the Morumbi. First phase in a group of sixteen (Verde) and a group of fourteen (Amarelo). 1993 Grupo Verde (as printed: place, club, points, played, W-D-L, GF:GA: 1. Palmeiras 44 30 19-6-5 53:27 2. São Paulo 39 30 16-7-7 53:24 3. Corinthians 39 30 16-7-7 59:34 4. Santos 39 30 16-7-7 55:41 5. Guarani 36 30 15-6-9 41:41 6. Rio Branco 36 30 13-10-7 43:32 7. Mogi Mirim 36 30 11-14-5 43:32 8. União São João 35 30 12-11-7 45:35 9. Bragantino 30 30 11-8-11 33:34 10. Portuguesa 26 30 8-10-12 48:52 11. Ponte Preta 25 30 7-11-12 32:41 12. Ituano 24 30 9-6-15 31:42 13. XV de Piracicaba 21 30 4-13-13 29:47 14. Juventus 17 30 5-7-18 30:60 15. Marília 17 30 4-9-17 30:49 16. Noroeste 16 30 5-6-19 26:60; checks W+D+L=J and points=2W+D hold for every row; GF 651 v GA 651 equal). 1993 Grupo Amarelo (as printed: place, club, points, played, W-D-L, GF:GA: 1. Novorizontino 36 26 14-8-4 55:25 2. Ferroviária 36 26 13-10-2 47:25 3. América 35 26 15-5-6 41:24 4. Santo André 32 26 11-10-5 33:23 5. São José 29 26 9-11-6 27:23 6. Sãocarlense 26 26 9-8-9 38:36 7. Taquaritinga 26 26 9-8-9 29:30 8. Araçatuba 26 26 8-10-8 26:31 9. Botafogo 25 26 8-9-9 24:23 10. São Caetano 23 26 10-3-13 32:38 11. XV de Jaú 23 26 8-7-11 34:35 12. Inter de Limeira 18 26 6-6-14 21:36 13. Olímpia 16 26 5-6-15 21:44 14. Catanduvense 13 26 3-7-16 20:54; checks FLAGS Ferroviária W+D+L=25 v J=26; GF 448 v GA 447 NOT equal, as printed). The first 100,000 characters of the page were read."
+ },
+ {
+  "id": "press-19940512-paulista-1994-palmeiras-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-05-12",
+  "effective": "1994-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19940512-paulista-1994-palmeiras-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1994"
+  ],
+  "notes": "R-226: Campeonato Paulista 1994: Palmeiras champions (20th title) in a round robin with no final; the title was decided in the penultimate round on 12 May 1994: Santo André 0-1 Palmeiras (Evair 18') at the Estádio Bruno José Daniel, Santo André. Runner-up São Paulo. Mogi Mirim, Santo André and Ituano relegated to Série A2. 1994 classification (as printed: place, club, points, played, W-D-L, GF:GA: 1. Palmeiras 47 30 20-7-3 63:22 2. São Paulo 41 30 16-9-5 66:38 3. Corinthians 41 30 16-9-5 59:34 4. Santos 34 30 11-12-7 37:34 5. América-SP 30 30 12-6-12 32:32 6. Novorizontino 29 30 8-13-9 35:37 7. Rio Branco-SP 28 30 10-8-12 35:37 8. Portuguesa 28 30 9-10-11 40:49 9. União São João 28 30 8-12-10 40:40 10. Guarani 27 30 8-11-11 47:46 11. Bragantino 27 30 8-11-11 26:39 12. Ferroviária 26 30 10-6-14 34:50 13. Ponte Preta 26 30 8-10-12 37:44 14. Mogi Mirim 26 30 8-10-12 37:46 15. Santo André 23 30 8-7-15 27:42 16. Ituano 19 30 5-9-16 21:46; checks W+D+L=J and points=2W+D hold for every row; GF 636 v GA 636 equal). The first 100,000 characters of the page were read."
+ },
+ {
+  "id": "press-19911231-uruguay-campeonato-uruguayo-1991-defensor-sporting-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-31",
+  "effective": "1991-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19911231-uruguay-campeonato-uruguayo-1991-defensor-sporting-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uruguayan_Primera_División"
+  ],
+  "notes": "R-226: Campeonato Uruguayo 1991: champion Defensor Sporting, runner-up Nacional. Third places: 1991 Montevideo Wanderers, 1992 Danubio, 1993 Danubio, 1994 Nacional. The list page prints no tables, playoffs or scores for these seasons. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19921231-uruguay-campeonato-uruguayo-1992-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-31",
+  "effective": "1992-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19921231-uruguay-campeonato-uruguayo-1992-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uruguayan_Primera_División"
+  ],
+  "notes": "R-226: Campeonato Uruguayo 1992: champion Nacional, runner-up River Plate. Third places: 1991 Montevideo Wanderers, 1992 Danubio, 1993 Danubio, 1994 Nacional. The list page prints no tables, playoffs or scores for these seasons. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19931231-uruguay-campeonato-uruguayo-1993-penarol-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-31",
+  "effective": "1993-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19931231-uruguay-campeonato-uruguayo-1993-penarol-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uruguayan_Primera_División"
+  ],
+  "notes": "R-226: Campeonato Uruguayo 1993: champion Peñarol, runner-up Defensor Sporting. Third places: 1991 Montevideo Wanderers, 1992 Danubio, 1993 Danubio, 1994 Nacional. The list page prints no tables, playoffs or scores for these seasons. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19941231-uruguay-campeonato-uruguayo-1994-penarol-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19941231-uruguay-campeonato-uruguayo-1994-penarol-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uruguayan_Primera_División"
+  ],
+  "notes": "R-226: Campeonato Uruguayo 1994: champion Peñarol, runner-up Defensor Sporting. Third places: 1991 Montevideo Wanderers, 1992 Danubio, 1993 Danubio, 1994 Nacional. The list page prints no tables, playoffs or scores for these seasons. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19911231-colombia-colombian-categoria-primera-a-1991-atletico-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-31",
+  "effective": "1991-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19911231-colombia-colombian-categoria-primera-a-1991-atletico-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Categoría_Primera_A"
+  ],
+  "notes": "R-226: Colombian Categoría Primera A 1991: champion Atlético Nacional, runner-up América de Cali. The list page prints no final scores, dates or tables. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19921231-colombia-colombian-categoria-primera-a-1992-america-de-cali-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-31",
+  "effective": "1992-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19921231-colombia-colombian-categoria-primera-a-1992-america-de-cali-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Categoría_Primera_A"
+  ],
+  "notes": "R-226: Colombian Categoría Primera A 1992: champion América de Cali, runner-up Atlético Nacional. The list page prints no final scores, dates or tables. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19931231-colombia-colombian-categoria-primera-a-1993-junior-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-31",
+  "effective": "1993-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19931231-colombia-colombian-categoria-primera-a-1993-junior-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Categoría_Primera_A"
+  ],
+  "notes": "R-226: Colombian Categoría Primera A 1993: champion Junior, runner-up Independiente Medellín. The list page prints no final scores, dates or tables. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19941231-colombia-colombian-categoria-primera-a-1994-atletico-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19941231-colombia-colombian-categoria-primera-a-1994-atletico-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Categoría_Primera_A"
+  ],
+  "notes": "R-226: Colombian Categoría Primera A 1994: champion Atlético Nacional, runner-up Millonarios. The list page prints no final scores, dates or tables. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19911231-chile-chilean-primera-division-1991-colo-colo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-31",
+  "effective": "1991-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19911231-chile-chilean-primera-division-1991-colo-colo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chilean_Primera_División"
+  ],
+  "notes": "R-226: Chilean Primera División 1991: champion Colo-Colo, runner-up Coquimbo Unido. The list page prints no final or playoff scores, dates or tables. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19921231-chile-chilean-primera-division-1992-cobreloa-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-31",
+  "effective": "1992-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19921231-chile-chilean-primera-division-1992-cobreloa-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chilean_Primera_División"
+  ],
+  "notes": "R-226: Chilean Primera División 1992: champion Cobreloa, runner-up Colo-Colo. The list page prints no final or playoff scores, dates or tables. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19931231-chile-chilean-primera-division-1993-colo-colo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-31",
+  "effective": "1993-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19931231-chile-chilean-primera-division-1993-colo-colo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chilean_Primera_División"
+  ],
+  "notes": "R-226: Chilean Primera División 1993: champion Colo-Colo, runner-up Cobreloa. The list page prints no final or playoff scores, dates or tables. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19941231-chile-chilean-primera-division-1994-universidad-de-chile-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19941231-chile-chilean-primera-division-1994-universidad-de-chile-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chilean_Primera_División"
+  ],
+  "notes": "R-226: Chilean Primera División 1994: champion Universidad de Chile, runner-up Universidad Católica. The list page prints no final or playoff scores, dates or tables. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19911231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1991-barcelona-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-31",
+  "effective": "1991-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19911231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1991-barcelona-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ecuadorian_Serie_A"
+  ],
+  "notes": "R-226: Campeonato Ecuatoriano de Fútbol Serie A 1991: champion Barcelona, runner-up Valdez. Third places: 1991 El Nacional, 1992 Emelec, 1993 El Nacional, 1994 Barcelona. The list page prints no final scores or tables; the first 100,000 characters were read. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19921231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1992-el-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-31",
+  "effective": "1992-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19921231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1992-el-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ecuadorian_Serie_A"
+  ],
+  "notes": "R-226: Campeonato Ecuatoriano de Fútbol Serie A 1992: champion El Nacional, runner-up Barcelona. Third places: 1991 El Nacional, 1992 Emelec, 1993 El Nacional, 1994 Barcelona. The list page prints no final scores or tables; the first 100,000 characters were read. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19931231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1993-emelec-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-31",
+  "effective": "1993-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19931231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1993-emelec-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ecuadorian_Serie_A"
+  ],
+  "notes": "R-226: Campeonato Ecuatoriano de Fútbol Serie A 1993: champion Emelec, runner-up Barcelona. Third places: 1991 El Nacional, 1992 Emelec, 1993 El Nacional, 1994 Barcelona. The list page prints no final scores or tables; the first 100,000 characters were read. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19941231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1994-emelec-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19941231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1994-emelec-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ecuadorian_Serie_A"
+  ],
+  "notes": "R-226: Campeonato Ecuatoriano de Fútbol Serie A 1994: champion Emelec, runner-up El Nacional. Third places: 1991 El Nacional, 1992 Emelec, 1993 El Nacional, 1994 Barcelona. The list page prints no final scores or tables; the first 100,000 characters were read. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19911231-paraguay-paraguayan-primera-division-1991-sol-de-america-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-31",
+  "effective": "1991-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19911231-paraguay-paraguayan-primera-division-1991-sol-de-america-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_División"
+  ],
+  "notes": "R-226: Paraguayan Primera División 1991: champion Sol de América, runner-up Cerro Porteño. The list page prints no tables or scores. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19921231-paraguay-paraguayan-primera-division-1992-cerro-porteno-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-31",
+  "effective": "1992-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19921231-paraguay-paraguayan-primera-division-1992-cerro-porteno-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_División"
+  ],
+  "notes": "R-226: Paraguayan Primera División 1992: champion Cerro Porteño, runner-up Libertad. The list page prints no tables or scores. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19931231-paraguay-paraguayan-primera-division-1993-olimpia-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-31",
+  "effective": "1993-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19931231-paraguay-paraguayan-primera-division-1993-olimpia-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_División"
+  ],
+  "notes": "R-226: Paraguayan Primera División 1993: champion Olimpia, runner-up Cerro Porteño. The list page prints no tables or scores. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19941231-paraguay-paraguayan-primera-division-1994-cerro-porteno-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19941231-paraguay-paraguayan-primera-division-1994-cerro-porteno-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraguayan_Primera_División"
+  ],
+  "notes": "R-226: Paraguayan Primera División 1994: champion Cerro Porteño, runner-up Olimpia. The list page prints no tables or scores. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19911231-bolivia-bolivian-primera-division-1991-bolivar-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-31",
+  "effective": "1991-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19911231-bolivia-bolivian-primera-division-1991-bolivar-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bolivian_Primera_División"
+  ],
+  "notes": "R-226: Bolivian Primera División 1991: champion Bolívar, runner-up San José. The list page prints no tables or scores. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19921231-bolivia-bolivian-primera-division-1992-bolivar-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-31",
+  "effective": "1992-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19921231-bolivia-bolivian-primera-division-1992-bolivar-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bolivian_Primera_División"
+  ],
+  "notes": "R-226: Bolivian Primera División 1992: champion Bolívar, runner-up San José. The list page prints no tables or scores. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19931231-bolivia-bolivian-primera-division-1993-the-strongest-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-31",
+  "effective": "1993-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19931231-bolivia-bolivian-primera-division-1993-the-strongest-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bolivian_Primera_División"
+  ],
+  "notes": "R-226: Bolivian Primera División 1993: champion The Strongest, runner-up Bolívar. The list page prints no tables or scores. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19941231-bolivia-bolivian-primera-division-1994-bolivar-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19941231-bolivia-bolivian-primera-division-1994-bolivar-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bolivian_Primera_División"
+  ],
+  "notes": "R-226: Bolivian Primera División 1994: champion Bolívar, runner-up Jorge Wilstermann. The list page prints no tables or scores. Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19911231-brazil-campeonato-carioca-1991-flamengo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-31",
+  "effective": "1991-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19911231-brazil-campeonato-carioca-1991-flamengo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Campeonato_Carioca"
+  ],
+  "notes": "R-226: Campeonato Carioca 1991: champion Flamengo, runner-up Fluminense. The list page prints no final scores, dates or tables (the numbers beside the champions are unlabelled). Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19921231-brazil-campeonato-carioca-1992-vasco-da-gama-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-31",
+  "effective": "1992-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19921231-brazil-campeonato-carioca-1992-vasco-da-gama-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Campeonato_Carioca"
+  ],
+  "notes": "R-226: Campeonato Carioca 1992: champion Vasco da Gama, runner-up Flamengo. The list page prints no final scores, dates or tables (the numbers beside the champions are unlabelled). Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19931231-brazil-campeonato-carioca-1993-vasco-da-gama-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-31",
+  "effective": "1993-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19931231-brazil-campeonato-carioca-1993-vasco-da-gama-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Campeonato_Carioca"
+  ],
+  "notes": "R-226: Campeonato Carioca 1993: champion Vasco da Gama, runner-up Fluminense. The list page prints no final scores, dates or tables (the numbers beside the champions are unlabelled). Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19941231-brazil-campeonato-carioca-1994-vasco-da-gama-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19941231-brazil-campeonato-carioca-1994-vasco-da-gama-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Campeonato_Carioca"
+  ],
+  "notes": "R-226: Campeonato Carioca 1994: champion Vasco da Gama, runner-up Flamengo. The list page prints no final scores, dates or tables (the numbers beside the champions are unlabelled). Only the champion list was read for this entry; no table is staged (gap)."
+ },
+ {
+  "id": "press-19911231-peru-primera-division-1991-sporting-cristal-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-31",
+  "effective": "1991-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19911231-peru-primera-division-1991-sporting-cristal-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_Copa_Libertadores"
+  ],
+  "notes": "R-226: Peruvian Primera División 1991: Sporting Cristal champions and Sport Boys runners-up, as printed in the 1992 Copa Libertadores qualification table (the list page was cut off before 1991). Table not read (gap)."
+ },
+ {
+  "id": "press-19921231-peru-primera-division-1992-universitario-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-31",
+  "effective": "1992-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19921231-peru-primera-division-1992-universitario-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peruvian_Primera_División"
+  ],
+  "notes": "R-226: Peruvian Primera División 1992: Universitario de Deportes champions (runner-up not shown on the part of the page read, the first 100,000 characters). Table not read (gap). 1994 champion not read."
+ },
+ {
+  "id": "press-19931231-peru-primera-division-1993-universitario-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-31",
+  "effective": "1993-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19931231-peru-primera-division-1993-universitario-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peruvian_Primera_División"
+  ],
+  "notes": "R-226: Peruvian Primera División 1993: Universitario de Deportes champions (runner-up not shown on the part of the page read, the first 100,000 characters). Table not read (gap). 1994 champion not read."
  }
 ]
