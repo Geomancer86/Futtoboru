@@ -1,0 +1,2304 @@
+[
+ {
+  "id": "josef-koceny-1865",
+  "firstName": "Josef",
+  "lastName": "Koceny",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-leuthe-1865",
+  "firstName": "Franz",
+  "lastName": "Leuthe",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-herschl-1897",
+  "firstName": "Josef",
+  "lastName": "Herschl",
+  "born": "1897-06-16",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q124540778",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q124540778 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "franz-balzer-1865",
+  "firstName": "Franz",
+  "lastName": "Balzer",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "willibald-stejskal-1865",
+  "firstName": "Willibald",
+  "lastName": "Stejskal",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "fritz-brandstetter-1892",
+  "firstName": "Fritz",
+  "lastName": "Brandstetter",
+  "born": "1892-11-29",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1465792",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1465792 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "josef-lukaschovsky-1865",
+  "firstName": "Josef",
+  "lastName": "Lukaschovsky",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "oskar-krampf-1865",
+  "firstName": "Oskar",
+  "lastName": "Krampf",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-harmer-1865",
+  "firstName": "Karl",
+  "lastName": "Harmer",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "otto-eisenschimmel-1865",
+  "firstName": "Otto",
+  "lastName": "Eisenschimmel",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-brandstetter-1891",
+  "firstName": "Josef",
+  "lastName": "Brandstetter",
+  "born": "1891-11-07",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q876771",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q876771 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "josef-klima-1865",
+  "firstName": "Josef",
+  "lastName": "Klíma",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "gustav-putzendopler-1865",
+  "firstName": "Gustav",
+  "lastName": "Putzendopler",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-jech-1865",
+  "firstName": "Karl",
+  "lastName": "Jech",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-frassl-1865",
+  "firstName": "Johann",
+  "lastName": "Frassl",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "rudolf-rupec-1865",
+  "firstName": "Rudolf",
+  "lastName": "Rupec",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-kuba-1865",
+  "firstName": "Franz",
+  "lastName": "Kuba",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-hagler-1893",
+  "firstName": "Josef",
+  "lastName": "Hagler",
+  "born": "1893-02-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q29556166",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q29556166 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "heinrich-korner-1865",
+  "firstName": "Heinrich",
+  "lastName": "Körner",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "ferdinand-swatosch-1894",
+  "firstName": "Ferdinand",
+  "lastName": "Swatosch",
+  "born": "1894-05-11",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q684459",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q684459 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "eduard-bauer-1894",
+  "firstName": "Eduard",
+  "lastName": "Bauer",
+  "born": "1894-02-13",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q686732",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q686732 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "gustav-wieser-1898",
+  "firstName": "Gustav",
+  "lastName": "Wieser",
+  "born": "1898-06-24",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q875080",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q875080 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "theodor-mantler-1893",
+  "firstName": "Theodor",
+  "lastName": "Mantler",
+  "born": "1893-01-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q29839218",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q29839218 (query.wikidata.org, exact en label + a club of the man in the item club list); Wikidata gives only the year or a 1 January placeholder, so the day is a placeholder (year kept)."
+ },
+ {
+  "id": "vinzenz-dittrich-1893",
+  "firstName": "Vinzenz",
+  "lastName": "Dittrich",
+  "born": "1893-02-23",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q877821",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q877821 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "anton-blazevic-1865",
+  "firstName": "Anton",
+  "lastName": "Blazevic",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "engelbert-klein-1865",
+  "firstName": "Engelbert",
+  "lastName": "Klein",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "max-cerny-1865",
+  "firstName": "Max",
+  "lastName": "Cerny",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "gustav-blaha-1888",
+  "firstName": "Gustav",
+  "lastName": "Blaha",
+  "born": "1888-01-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16562495",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q16562495 (query.wikidata.org, exact en label + a club of the man in the item club list); Wikidata gives only the year or a 1 January placeholder, so the day is a placeholder (year kept)."
+ },
+ {
+  "id": "gustav-kraupar-1865",
+  "firstName": "Gustav",
+  "lastName": "Kraupar",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-lux-1865",
+  "firstName": "Karl",
+  "lastName": "Lux",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-deutsch-1865",
+  "firstName": "Josef",
+  "lastName": "Deutsch",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "gustav-deutsch-1865",
+  "firstName": "Gustav",
+  "lastName": "Deutsch",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-jiszda-1899",
+  "firstName": "Karl",
+  "lastName": "Jiszda",
+  "born": "1899-01-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1731798",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1731798 (query.wikidata.org, exact en label + a club of the man in the item club list); Wikidata gives only the year or a 1 January placeholder, so the day is a placeholder (year kept)."
+ },
+ {
+  "id": "lorenz-hagen-1865",
+  "firstName": "Lorenz",
+  "lastName": "Hagen",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-kraus-1865",
+  "firstName": "Johann",
+  "lastName": "Kraus",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-biegler-1865",
+  "firstName": "Franz",
+  "lastName": "Biegler",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "ferdinand-humenberger-1897",
+  "firstName": "Ferdinand",
+  "lastName": "Humenberger",
+  "born": "1897-02-13",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5443844",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q5443844 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "franz-amon-1865",
+  "firstName": "Franz",
+  "lastName": "Amon",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karoly-nemes-1894",
+  "firstName": "Károly",
+  "lastName": "Nemes",
+  "born": "1894-01-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6453310",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q6453310 (query.wikidata.org, exact en label + a club of the man in the item club list); Wikidata gives only the year or a 1 January placeholder, so the day is a placeholder (year kept)."
+ },
+ {
+  "id": "august-kraupar-1865",
+  "firstName": "August",
+  "lastName": "Kraupar",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "heinrich-krczal-1865",
+  "firstName": "Heinrich",
+  "lastName": "Krczal",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-oswald-1865",
+  "firstName": "Karl",
+  "lastName": "Oswald",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-schediwy-1865",
+  "firstName": "Franz",
+  "lastName": "Schediwy",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "friedrich-stach-1865",
+  "firstName": "Friedrich",
+  "lastName": "Stach",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-uridil-1895",
+  "firstName": "Josef",
+  "lastName": "Uridil",
+  "born": "1895-12-24",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q45149",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q45149 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "hans-baron-1865",
+  "firstName": "Hans",
+  "lastName": "Baron",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-putzendopler-1865",
+  "firstName": "Karl",
+  "lastName": "Putzendopler",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-rolle-1865",
+  "firstName": "Franz",
+  "lastName": "Rölle",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "julius-tomsche-1865",
+  "firstName": "Julius",
+  "lastName": "Tomsche",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "hans-beran-1865",
+  "firstName": "Hans",
+  "lastName": "Beran",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-dworak-1865",
+  "firstName": "Josef",
+  "lastName": "Dworak",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-klar-1865",
+  "firstName": "Karl",
+  "lastName": "Klär",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-niessner-1865",
+  "firstName": "Johann",
+  "lastName": "Nießner",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-schlosser-1898",
+  "firstName": "Franz",
+  "lastName": "Schlosser",
+  "born": "1898-10-02",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q123785421",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q123785421 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "stefan-sudrich-1888",
+  "firstName": "Stefan",
+  "lastName": "Sudrich",
+  "born": "1888-12-16",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q29556169",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q29556169 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "hans-werner-1865",
+  "firstName": "Hans",
+  "lastName": "Werner",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "leopold-witka-1865",
+  "firstName": "Leopold",
+  "lastName": "Witka",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "eduard-kanhauser-1901",
+  "firstName": "Eduard",
+  "lastName": "Kanhäuser",
+  "born": "1901-09-18",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16551345",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q16551345 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "richard-beer-1865",
+  "firstName": "Richard",
+  "lastName": "Beer",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-teufel-1865",
+  "firstName": "Josef",
+  "lastName": "Teufel",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "august-braunsteiner-1865",
+  "firstName": "August",
+  "lastName": "Braunsteiner",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-plank-1865",
+  "firstName": "Franz",
+  "lastName": "Plank",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-lowak-1865",
+  "firstName": "Franz",
+  "lastName": "Lowak",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-zankl-1900",
+  "firstName": "Karl",
+  "lastName": "Zankl",
+  "born": "1900-01-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1733516",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1733516 (query.wikidata.org, exact en label + a club of the man in the item club list); Wikidata gives only the year or a 1 January placeholder, so the day is a placeholder (year kept)."
+ },
+ {
+  "id": "josef-patzak-1865",
+  "firstName": "Josef",
+  "lastName": "Patzak",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-wunsch-1865",
+  "firstName": "Franz",
+  "lastName": "Wunsch",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "hans-kanhauser-1865",
+  "firstName": "Hans",
+  "lastName": "Kanhäuser",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-kanhauser-1900",
+  "firstName": "Karl",
+  "lastName": "Kanhäuser",
+  "born": "1900-07-18",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1731883",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1731883 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "anton-powolny-1899",
+  "firstName": "Anton",
+  "lastName": "Powolny",
+  "born": "1899-08-19",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q686672",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q686672 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "wilhelm-pammer-1865",
+  "firstName": "Wilhelm",
+  "lastName": "Pammer",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "leopold-giebisch-1865",
+  "firstName": "Leopold",
+  "lastName": "Giebisch",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-schrattenbach-1865",
+  "firstName": "Johann",
+  "lastName": "Schrattenbach",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-bauer-1865",
+  "firstName": "Karl",
+  "lastName": "Bauer",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-baar-1865",
+  "firstName": "Johann",
+  "lastName": "Baar",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "ernst-pauler-1903",
+  "firstName": "Ernst",
+  "lastName": "Pauler",
+  "born": "1903-01-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1359726",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1359726 (query.wikidata.org, exact en label + a club of the man in the item club list); Wikidata gives only the year or a 1 January placeholder, so the day is a placeholder (year kept)."
+ },
+ {
+  "id": "leopold-moche-1865",
+  "firstName": "Leopold",
+  "lastName": "Moche",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "heinrich-budin-1865",
+  "firstName": "Heinrich",
+  "lastName": "Budin",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "emil-regnard-1865",
+  "firstName": "Emil",
+  "lastName": "Regnard",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "alexander-popovich-1865",
+  "firstName": "Alexander",
+  "lastName": "Popovich",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-machek-1865",
+  "firstName": "Franz",
+  "lastName": "Machek",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-tandler-1901",
+  "firstName": "Johann",
+  "lastName": "Tandler",
+  "born": "1901-09-10",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1696356",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1696356 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "alois-hiltl-1865",
+  "firstName": "Alois",
+  "lastName": "Hiltl",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "friedrich-briza-1865",
+  "firstName": "Friedrich",
+  "lastName": "Briza",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-hansl-1897",
+  "firstName": "Franz",
+  "lastName": "Hansl",
+  "born": "1897-01-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1289382",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1289382 (query.wikidata.org, exact en label + a club of the man in the item club list); Wikidata gives only the year or a 1 January placeholder, so the day is a placeholder (year kept)."
+ },
+ {
+  "id": "wilhelm-morocutti-1865",
+  "firstName": "Wilhelm",
+  "lastName": "Morocutti",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-duldig-1865",
+  "firstName": "Karl",
+  "lastName": "Duldig",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "max-scheuer-1865",
+  "firstName": "Max",
+  "lastName": "Scheuer",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-grunfeld-1865",
+  "firstName": "Josef",
+  "lastName": "Grünfeld",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "maximilian-gold-1865",
+  "firstName": "Maximilian",
+  "lastName": "Gold",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "jacob-wegner-1865",
+  "firstName": "Jacob",
+  "lastName": "Wegner",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "egon-pollak-1898",
+  "firstName": "Egon",
+  "lastName": "Pollak",
+  "born": "1898-11-12",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q214258",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q214258 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "richard-fried-1865",
+  "firstName": "Richard",
+  "lastName": "Fried",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "sandor-nemes-1865",
+  "firstName": "Sándor",
+  "lastName": "Nemes",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "erno-schwarz-1865",
+  "firstName": "Ernö",
+  "lastName": "Schwarz",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "moses-hausler-1901",
+  "firstName": "Moses",
+  "lastName": "Häusler",
+  "born": "1901-07-20",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1949157",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1949157 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "jozsef-eisenhoffer-1900",
+  "firstName": "József",
+  "lastName": "Eisenhoffer",
+  "born": "1900-11-08",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q630788",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q630788 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "norbert-katz-1865",
+  "firstName": "Norbert",
+  "lastName": "Katz",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "max-grunwald-1903",
+  "firstName": "Max",
+  "lastName": "Grünwald",
+  "born": "1903-09-20",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6794818",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q6794818 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "lajos-hess-1865",
+  "firstName": "Lajos",
+  "lastName": "Hess",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "heinrich-fuss-1865",
+  "firstName": "Heinrich",
+  "lastName": "Fuß",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "heinrich-lebensaft-1905",
+  "firstName": "Heinrich",
+  "lastName": "Lebensaft",
+  "born": "1905-03-22",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q15814820",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q15814820 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "viktor-blizenec-1865",
+  "firstName": "Viktor",
+  "lastName": "Blizenec",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "max-reiterer-1865",
+  "firstName": "Max",
+  "lastName": "Reiterer",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "willi-sefzik-1865",
+  "firstName": "Willi",
+  "lastName": "Sefzik",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-prohaska-1865",
+  "firstName": "Karl",
+  "lastName": "Prohaska",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "leo-schrodter-1865",
+  "firstName": "Leo",
+  "lastName": "Schrödter",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-milnarik-1865",
+  "firstName": "Josef",
+  "lastName": "Milnarik",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "anton-vanicek-1865",
+  "firstName": "Anton",
+  "lastName": "Vanicek",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-rohlicek-1865",
+  "firstName": "Josef",
+  "lastName": "Rohlíček",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "friedrich-franzl-1865",
+  "firstName": "Friedrich",
+  "lastName": "Franzl",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "georg-vozi-1865",
+  "firstName": "Georg",
+  "lastName": "Vozi",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "anton-artes-1907",
+  "firstName": "Anton",
+  "lastName": "Artes",
+  "born": "1907-12-07",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2856986",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q2856986 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "rudolf-wostrak-1865",
+  "firstName": "Rudolf",
+  "lastName": "Wostrak",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "anton-koch-1865",
+  "firstName": "Anton",
+  "lastName": "Koch",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-schott-1865",
+  "firstName": "Karl",
+  "lastName": "Schott",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "ignaz-sigl-1902",
+  "firstName": "Ignaz",
+  "lastName": "Sigl",
+  "born": "1902-02-11",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1657533",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1657533 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "franz-runge-1865",
+  "firstName": "Franz",
+  "lastName": "Runge",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-klima-1900",
+  "firstName": "Johann",
+  "lastName": "Klima",
+  "born": "1900-02-11",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q874447",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q874447 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "karl-stoiber-1907",
+  "firstName": "Karl",
+  "lastName": "Stoiber",
+  "born": "1907-10-13",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1733100",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1733100 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "franz-fiala-1865",
+  "firstName": "Franz",
+  "lastName": "Fiala",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-klima-1908",
+  "firstName": "Karl",
+  "lastName": "Klima",
+  "born": "1908-02-05",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1731938",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1731938 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "friedrich-wieser-1865",
+  "firstName": "Friedrich",
+  "lastName": "Wieser",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "edmund-stern-1865",
+  "firstName": "Edmund",
+  "lastName": "Stern",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-tringler-1865",
+  "firstName": "Karl",
+  "lastName": "Tringler",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-griftner-1865",
+  "firstName": "Franz",
+  "lastName": "Griftner",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "toni-witschel-1865",
+  "firstName": "Toni",
+  "lastName": "Witschel",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-fruhwirth-1907",
+  "firstName": "Josef",
+  "lastName": "Frühwirth",
+  "born": "1907-05-29",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1704620",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1704620 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "mika-babic-1865",
+  "firstName": "Mika",
+  "lastName": "Babic",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "hans-kaburek-1865",
+  "firstName": "Hans",
+  "lastName": "Kaburek",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-smistik-1865",
+  "firstName": "Franz",
+  "lastName": "Smistik",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "wilhelm-cernic-1865",
+  "firstName": "Wilhelm",
+  "lastName": "Cernic",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-reithofer-1865",
+  "firstName": "Johann",
+  "lastName": "Reithofer",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "willi-dyonis-1865",
+  "firstName": "Willi",
+  "lastName": "Dyonis",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-horeschofsky-1905",
+  "firstName": "Karl",
+  "lastName": "Horeschofsky",
+  "born": "1905-11-14",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q81315700",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q81315700 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "otto-kaller-1907",
+  "firstName": "Otto",
+  "lastName": "Kaller",
+  "born": "1907-06-28",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2039444",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q2039444 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "friedrich-gschweidl-1865",
+  "firstName": "Friedrich",
+  "lastName": "Gschweidl",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "leopold-marat-1865",
+  "firstName": "Leopold",
+  "lastName": "Marat",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "gustav-togel-1907",
+  "firstName": "Gustav",
+  "lastName": "Tögel",
+  "born": "1907-10-24",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1556487",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1556487 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "karl-gerhold-1865",
+  "firstName": "Karl",
+  "lastName": "Gerhold",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-penzinger-1865",
+  "firstName": "Johann",
+  "lastName": "Penzinger",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "rudolf-zohrer-1911",
+  "firstName": "Rudolf",
+  "lastName": "Zöhrer",
+  "born": "1911-03-28",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1671164",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1671164 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "robert-pavlicek-1912",
+  "firstName": "Robert",
+  "lastName": "Pavlicek",
+  "born": "1912-05-31",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2158459",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q2158459 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "karl-szoldatics-1865",
+  "firstName": "Karl",
+  "lastName": "Szoldatics",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-mirschitzka-1914",
+  "firstName": "Josef",
+  "lastName": "Mirschitzka",
+  "born": "1914-01-13",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3810144",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q3810144 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "karl-humenberger-1906",
+  "firstName": "Karl",
+  "lastName": "Humenberger",
+  "born": "1906-10-25",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q686619",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q686619 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "ernst-galli-1865",
+  "firstName": "Ernst",
+  "lastName": "Galli",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-porscht-1865",
+  "firstName": "Johann",
+  "lastName": "Pörscht",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "matthias-andre-1865",
+  "firstName": "Matthias",
+  "lastName": "André",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "leopold-facco-1907",
+  "firstName": "Leopold",
+  "lastName": "Facco",
+  "born": "1907-11-10",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1500162",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1500162 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "johann-dostal-1865",
+  "firstName": "Johann",
+  "lastName": "Dostal",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "rudolf-schlauf-1910",
+  "firstName": "Rudolf",
+  "lastName": "Schlauf",
+  "born": "1910-03-17",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7377312",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q7377312 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "franz-jawurek-1865",
+  "firstName": "Franz",
+  "lastName": "Jawurek",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "siegfried-wortmann-1908",
+  "firstName": "Siegfried",
+  "lastName": "Wortmann",
+  "born": "1908-01-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q915696",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q915696 (query.wikidata.org, exact en label + a club of the man in the item club list); Wikidata gives only the year or a 1 January placeholder, so the day is a placeholder (year kept)."
+ },
+ {
+  "id": "franz-schonwetter-1865",
+  "firstName": "Franz",
+  "lastName": "Schönwetter",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-sobotka-1865",
+  "firstName": "Franz",
+  "lastName": "Sobotka",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "leopold-vogl-1865",
+  "firstName": "Leopold",
+  "lastName": "Vogl",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "karl-durspekt-1913",
+  "firstName": "Karl",
+  "lastName": "Durspekt",
+  "born": "1913-11-23",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q672881",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q672881 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "karl-jestrab-1907",
+  "firstName": "Karl",
+  "lastName": "Jestrab",
+  "born": "1907-01-12",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1731793",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1731793 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "ludwig-tauschek-1865",
+  "firstName": "Ludwig",
+  "lastName": "Tauschek",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "rudolf-fiala-1865",
+  "firstName": "Rudolf",
+  "lastName": "Fiala",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-ostermann-1911",
+  "firstName": "Johann",
+  "lastName": "Ostermann",
+  "born": "1911-04-29",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1695732",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1695732 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "karl-hochreiter-1865",
+  "firstName": "Karl",
+  "lastName": "Hochreiter",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-pesser-1865",
+  "firstName": "Johann",
+  "lastName": "Pesser",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "franz-binder-1911",
+  "firstName": "Franz",
+  "lastName": "Binder",
+  "born": "1911-12-01",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q696457",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q696457 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "ernst-letsch-1865",
+  "firstName": "Ernst",
+  "lastName": "Letsch",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "leopold-zeman-1865",
+  "firstName": "Leopold",
+  "lastName": "Zeman",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "emil-buchberger-1865",
+  "firstName": "Emil",
+  "lastName": "Buchberger",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "otto-marischka-1912",
+  "firstName": "Otto",
+  "lastName": "Marischka",
+  "born": "1912-05-31",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2039875",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q2039875 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "franz-hartl-1865",
+  "firstName": "Franz",
+  "lastName": "Hartl",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "siegfried-joksch-1917",
+  "firstName": "Siegfried",
+  "lastName": "Joksch",
+  "born": "1917-07-04",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2283470",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q2283470 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "josef-drapella-1865",
+  "firstName": "Josef",
+  "lastName": "Drapella",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "ludwig-opl-1865",
+  "firstName": "Ludwig",
+  "lastName": "Opl",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-weiss-1865",
+  "firstName": "Johann",
+  "lastName": "Weiß",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "friedrich-klacl-1865",
+  "firstName": "Friedrich",
+  "lastName": "Klacl",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "fritz-herdin-1865",
+  "firstName": "Fritz",
+  "lastName": "Herdin",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "josef-musil-1920",
+  "firstName": "Josef",
+  "lastName": "Musil",
+  "born": "1920-08-07",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20683535",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q20683535 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "anton-mayer-1865",
+  "firstName": "Anton",
+  "lastName": "Mayer",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "stefan-wagner-1913",
+  "firstName": "Stefan",
+  "lastName": "Wagner",
+  "born": "1913-10-17",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7606321",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q7606321 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "heribert-sperner-1915",
+  "firstName": "Heribert",
+  "lastName": "Sperner",
+  "born": "1915-09-06",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5738431",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q5738431 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "august-fellner-1865",
+  "firstName": "August",
+  "lastName": "Fellner",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "johann-hofstatter-1913",
+  "firstName": "Johann",
+  "lastName": "Hofstätter",
+  "born": "1913-01-12",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1694633",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1694633 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "johann-meister-1865",
+  "firstName": "Johann",
+  "lastName": "Meister",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "wilhelm-holec-1914",
+  "firstName": "Wilhelm",
+  "lastName": "Holec",
+  "born": "1914-07-07",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q967277",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q967277 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "josef-wanzenbock-1865",
+  "firstName": "Josef",
+  "lastName": "Wanzenböck",
+  "born": "1865-01-01",
+  "country": "austria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+ },
+ {
+  "id": "lukas-aurednik-1918",
+  "firstName": "Lukas",
+  "lastName": "Aurednik",
+  "born": "1918-02-20",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1876871",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1876871 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "georg-schors-1913",
+  "firstName": "Georg",
+  "lastName": "Schors",
+  "born": "1913-10-18",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5535810",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q5535810 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ },
+ {
+  "id": "franz-hofer-1918",
+  "firstName": "Franz",
+  "lastName": "Hofer",
+  "born": "1918-09-04",
+  "country": "austria",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1447278",
+   "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+  ],
+  "notes": "R-132: Austrian champions squad man (de.wikipedia season page). Birth from Wikidata Q1447278 (query.wikidata.org, exact en label + a club of the man in the item club list)."
+ }
+]
