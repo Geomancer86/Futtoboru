@@ -33,3 +33,13 @@ Dead (404): pt Campeonato Carioca de Futebol de 1999 (two title forms); es Prime
 1. The remaining champions' and finalists' clubs above, from club pages (Olmedo, Nacional Táchira and 12 de Octubre with another page title or the en page).
 2. Chile 2002 and Venezuela 2002-03 (ends 2003), Carioca 1999 from a pt page, Libertadores qualifiers' play-offs.
 3. Brasileiro 2000 Copa João Havelange final phase and the Argentine promedios 1999-2002 (R-241's open item).
+
+## Fold (R-243, 2026-12-02)
+- `incoming/R-243/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
