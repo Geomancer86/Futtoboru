@@ -1,0 +1,175 @@
+[
+  {
+    "id": "racing-ogorman-roca-lot",
+    "name": "Lote de O'Gorman y Roca (Racing)",
+    "ownedByClub": false,
+    "description": "Vacant lot of the Ferrocarril del Sud at O'Gorman and Roca streets in Barracas al Sud (Avellaneda), one of the lots where Racing Club played before its Alsina y Colón stadium.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Racing_Club_de_Avellaneda"
+    ],
+    "notes": "Place: Avellaneda, Buenos Aires province (town coordinates -34.6625, -58.3678, es Wikipedia Avellaneda). The es club page says Racing \"había jugado en baldíos pertenecientes al Ferrocarril del Sud\", one at the Alsina y Colón site and one at O'Gorman y Roca; the staged club note names O'Gorman (now 25 de Mayo) street. Opening year, capacity and rent not found."
+  },
+  {
+    "id": "racing-alsina-y-colon",
+    "name": "Alsina y Colón (Racing)",
+    "opened": 1906,
+    "ownedByClub": false,
+    "description": "Racing Club's ground at the corner of Alsina and Colón streets in Avellaneda, begun in 1906 and used until 1946 (stadium box); the land belonged to the British Ferrocarril del Sud. It hosted the 28 Dec 1913 title final (Racing 2-0 San Isidro).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_de_Racing_Club",
+      "https://es.wikipedia.org/wiki/Racing_Club_de_Avellaneda",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1913_(Argentina)"
+    ],
+    "notes": "Place: Avellaneda (-34.6625, -58.3678, town). es club page: \"En 1906, se inició la construcción del primer estadio en la intersección de las calles Alsina y Colón\"; the stadium page lists 1906-1946 and says the land belonged to the Ferrocarril del Sud. Capacity: about 50,000 after later enlargements (no date; not entered for 1913). Rent and an exact opening date not found. The coordinates on the stadium page belong to its 1950 successor (Estadio Presidente Perón, -34.6675, -58.3686), not to this site."
+  },
+  {
+    "id": "boca-darsena-sur-ground",
+    "name": "Dársena Sur (Boca Juniors)",
+    "opened": 1905,
+    "description": "Boca Juniors' first field, on the riverbank at the Dársena Sur of the port of Buenos Aires next to the Wilson coal yards, La Boca; the club's first match (a friendly, 4-0 v Club Mariano Moreno) was played there on 21 Apr 1905.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+      "https://es.wikipedia.org/wiki/Historia_del_Club_Atl%C3%A9tico_Boca_Juniors",
+      "https://en.wikipedia.org/wiki/La_Bombonera"
+    ],
+    "notes": "Place: La Boca, Buenos Aires (-34.6356, -58.3647, es Wikipedia La Boca). Dates: first match 21 Apr 1905 (es history); the es stadium page says that after registering in AFA tournaments the club moved to this plot beside the \"Carboneras Wilson e Hijos\"; the staged club note says 1905-07, left because it did not meet league requirements. The es page also says the first playing field was lent by Club Independencia Sur (location not given). Capacity, owner and rent not found."
+  },
+  {
+    "id": "boca-observatorio-ground",
+    "name": "Avenida España 2000 (Boca Juniors)",
+    "opened": 1912,
+    "description": "Boca Juniors' ground of 1912 on the site of today's Observatorio Naval (avenida España 2000), near the Isla Demarchi area; the club left it after an eviction.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+      "https://en.wikipedia.org/wiki/La_Bombonera"
+    ],
+    "notes": "Place: La Boca / Barracas waterfront, Buenos Aires (La Boca -34.6356, -58.3647). The es stadium page: \"en 1912 ... el predio donde hoy se encuentra el Observatorio Naval, en avenida España 2000\"; en La Bombonera names Isla Demarchi as an early ground. The staged club note speaks of three Isla Demarchi-area grounds 1908-12: how they relate to this one is not stated. Capacity, owner, rent not found."
+  },
+  {
+    "id": "boca-wilde-ground",
+    "name": "Cancha de Wilde (Boca Juniors)",
+    "description": "Boca Juniors' ground in Wilde (Avellaneda) after the club was evicted from La Boca; the distance cut the membership from 1,500 to 300 (es Wikipedia).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+      "https://es.wikipedia.org/wiki/Historia_del_Club_Atl%C3%A9tico_Boca_Juniors"
+    ],
+    "notes": "Place: Wilde, Avellaneda (-34.7000, -58.3167, es Wikipedia Wilde). The es stadium page gives no years and puts the stay between 1912 and the return to La Boca in 1916; the staged club note has Wilde in 1914-15 and a return in 1915. Capacity, owner and rent not found."
+  },
+  {
+    "id": "boca-ministro-brin-senguel",
+    "name": "Ministro Brin y Sengüel (Boca Juniors)",
+    "opened": 1916,
+    "ownedByClub": true,
+    "description": "Boca Juniors' first own stadium, built on the block bounded by Ministro Brin, Sengüel, Caboto and Tunuyán streets in La Boca after the return from Wilde; used until 1924.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+      "https://en.wikipedia.org/wiki/La_Bombonera"
+    ],
+    "notes": "Place: La Boca, Buenos Aires (-34.6356, -58.3647). es stadium page: \"El primer estadio propio de la institución\" after the 1916 return to La Boca, used until 1924 (en sidebar: 1916-24); the staged club note says the return was in 1915 (conflict, 1916 used here). Capacity, cost and rent not found. After the 1893-1914 range of this batch but it closes the chain of Boca grounds before the Brandsen y Del Crucero stadium (1924-38)."
+  },
+  {
+    "id": "independiente-crucecita-rented-field",
+    "name": "Campo de Crucecita (Independiente, alquilado)",
+    "opened": 1906,
+    "ownedByClub": false,
+    "description": "Rented field of Independiente in Crucecita (Avellaneda) on calle Manuel Ocantos, its first ground there, used from 1906 to 1911.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente",
+      "https://es.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+    ],
+    "notes": "Place: Crucecita, Avellaneda (no Wikipedia article; Avellaneda town coordinates -34.6625, -58.3678). es stadium page: in 1906 the club rented a ground \"en la localidad de Crucecita, sobre la calle Manuel Ocantos\" and stayed until 1911; the es club page adds that the club had earlier rented a costly field in Recoleta from the Colegio Nacional de Buenos Aires for five months. Rent amount and capacity not found."
+  },
+  {
+    "id": "independiente-estadio-crucecita",
+    "name": "Estadio de Crucecita (Independiente)",
+    "opened": 1911,
+    "capacity": 4000,
+    "description": "Independiente's all-wooden stadium at Mitre and Lacarra, in the centre of Crucecita (Avellaneda), built for 4,000 people and later enlarged to 10,000; inaugurated with a win over Estudiantil Porteño in the 1911 Intermedia season and used until 1928.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente",
+      "https://es.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+    ],
+    "notes": "Place: Crucecita, Avellaneda (Avellaneda town coordinates -34.6625, -58.3678). es club page: moved in 1911 to \"avenida Mitre, en el centro de Crucecita\", wooden, \"4000 personas\" later 10,000 (no date for the enlargement); the es stadium page places it at the intersection of Mitre and Lacarra and says the club lived there until 1928. Exact opening date, owner and rent not found; the club bought nothing before 1914 as far as the pages say (a 1925 offer to buy the Crucecita property was rejected)."
+  },
+  {
+    "id": "estudiantes-la-clementina-field",
+    "name": "Cancha de La Clementina (Estudiantes de La Plata)",
+    "opened": 1905,
+    "description": "Estudiantes de La Plata's first, provisional pitch on the grounds of the La Clementina railway workshops, at avenues 19 and 51 (today Plaza Islas Malvinas), La Plata; first used in November 1905.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata",
+      "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata"
+    ],
+    "notes": "Place: La Plata (-34.9333, -57.9500, es Wikipedia La Plata). es club page: first used 5 Nov 1905 against Wanderers Nacional of Buenos Aires; the staged club note (en) says 7 Nov 1905 v Nacional Juniors at 19th and 53rd streets: dates and street conflict, both kept. Owner of the railway land, capacity and rent not found."
+  },
+  {
+    "id": "estudiantes-estadio-1-y-57",
+    "name": "Estadio de 1 y 57 (Estudiantes de La Plata)",
+    "opened": 1907,
+    "description": "Estudiantes de La Plata's stadium at 1st Avenue and 57th street (later Estadio Jorge Luis Hirschi), opened on 25 Dec 1907 on provincial government land that had been awarded to the club in February 1906, on the site of the La Plata velodrome.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata",
+      "https://es.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+    ],
+    "notes": "Place: La Plata; the stadium article gives -34.912, -57.9389. es club page: \"El 25 de diciembre de 1907 se inauguró el Estadio Jorge Luis Hirschi\" on land \"pertenecientes al Gobierno provincial que le habían sido adjudicados en febrero de 1906\", where the velodrome of La Plata had stood. Ownership by the club not stated (land adjudicated to it), rent and the capacity before 1914 not found (32,530 is today's figure)."
+  },
+  {
+    "id": "kimberley-libertador-field",
+    "name": "Primer campo de Kimberley (avenida del Libertador)",
+    "description": "Kimberley Athletic Club's first field, on avenida del Libertador near where the Estadio Monumental stands today, Buenos Aires.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Kimberley_Atl%C3%A9tico_Club"
+    ],
+    "notes": "Place: Núñez/Belgrano area of Buenos Aires (the es page names no neighbourhood and no coordinates exist for Núñez in the es API; Belgrano -34.5625, -58.4583 is the nearest article, not the field). es page, section Fundación: \"tuvo su primer campo en Avenida del Libertador, cerca de donde hoy está el Estadio Monumental\". Opening year, later grounds, owner, rent and capacity not found."
+  },
+  {
+    "id": "alumni-sociedad-sportiva-ground",
+    "name": "Campo de la Sociedad Sportiva Argentina (Alumni)",
+    "ownedByClub": false,
+    "description": "Ground ceded to Alumni by the Sociedad Sportiva Argentina in Palermo, Buenos Aires, for its home matches until 18 Aug 1907; today the Campo Argentino de Polo.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alumni_Athletic_Club",
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Place: Palermo, Buenos Aires (-34.5889, -58.4306, es Wikipedia Palermo). es Alumni page: ceded until 18 Aug 1907, \"donde actualmente se encuentra el Campo Argentino de Polo\"; after that date Alumni mostly used Ferro Carril Oeste's field. Rent, capacity and the opening year not found; the club's remark that it had no field of its own and renting one was its main expense is also in the page."
+  },
+  {
+    "id": "alumni-banco-nacion-field",
+    "name": "Campo del Club Atlético Banco de la Nación (Alumni)",
+    "ownedByClub": false,
+    "description": "Field of Club Atlético Banco de la Nación used by Alumni for the whole 1909-10 season and half of 1910-11.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Place not given on the page (Buenos Aires). es Alumni page: \"durante toda la temporada 1909/1910 y mitad de la temporada 1910/1911\". No address, rent or capacity found."
+  },
+  {
+    "id": "san-isidro-aguirre-field",
+    "name": "Campo de Aguirre (San Isidro)",
+    "ownedByClub": false,
+    "description": "Land ceded by Manuel Aguirre (from his farm \"Bosque Alegre\") and later by Aguirre and his daughter Victoria Aguirre, where the Club de Foot-ball San Isidro, the San Isidro Athletic Club and then the Club Atlético San Isidro played football and cricket in San Isidro, Buenos Aires province.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Isidro"
+    ],
+    "notes": "Place: San Isidro (-34.4667, -58.5167, es Wikipedia San Isidro). es page: both predecessors used \"terrenos cedidos por Manuel Aguirre en su chacra Bosque Alegre\"; the merged club \"se ubicó en terrenos que fueron cedidos por don Manuel Aguirre y su hija, Victoria Aguirre\". No dates, address, rent or capacity (the Roque Sáenz Peña 499 address is today's Estadio CASI)."
+  },
+  {
+    "id": "porteno-chacarita-ground",
+    "name": "Cancha de Chacarita (Porteño)",
+    "opened": 1895,
+    "description": "Porteño's first field, near the Chacarita cemetery, Buenos Aires, from 1895.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Porte%C3%B1o"
+    ],
+    "notes": "Place: Chacarita, Buenos Aires (no coordinates on es Wikipedia). es page: \"Su primera cancha la tuvo cerca del Cementerio de la Chacarita desde 1895\". No address, rent or capacity."
+  },
+  {
+    "id": "porteno-boedo-ground",
+    "name": "Cancha de Boedo (Porteño)",
+    "description": "Porteño's second field, in today's Boedo district between avenida La Plata and Convención (now José Bonifacio), Buenos Aires; a petrol station stands on the site.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Porte%C3%B1o"
+    ],
+    "notes": "Place: Boedo, Buenos Aires (no coordinates on es Wikipedia). es page: a field \"entre avenida La Plata y Convención, hoy José Bonifacio\", at the end of the century (no year). Rent and capacity not found."
+  }
+]
