@@ -1,0 +1,38 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "alex-wilson-1908",
+      "george-male-1910",
+      "eddie-hapgood-1908",
+      "jack-crayston-1910",
+      "herbie-roberts-1905",
+      "wilf-copping-1909",
+      "joe-hulme-1904",
+      "ray-bowden-1909",
+      "ted-drake-1912",
+      "alex-james-1901",
+      "cliff-bastin-1912"
+    ],
+    "ground": "highbury",
+    "notes": "R-121: the XI of the 1936 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1936_FA_Cup_final ; Cup winners; manager George Allison; Alex James captain; 6th in the First Division."
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "jack-smith-1865-4",
+      "harry-hooper-1910",
+      "charlie-wilkinson-1907",
+      "ernest-jackson-1914",
+      "tom-johnson-1911",
+      "archie-mcpherson-1909",
+      "harold-barton-1911",
+      "bobby-barclay-1906",
+      "jock-dodds-1915",
+      "jack-pickering-1908",
+      "bertie-williams-1907"
+    ],
+    "ground": "bramall-lane",
+    "notes": "R-121: the XI of the 1936 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1936_FA_Cup_final ; beaten finalists; manager Teddy Davison; Harry Hooper captain; Second Division 3rd."
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "club": "preston-north-end",
+    "players": [
+      "george-holdcroft-1909",
+      "frank-gallimore-1865",
+      "andy-beattie-1913",
+      "bill-shankly-1913",
+      "tom-smith-1865-2",
+      "bob-batey-1912",
+      "dickie-watmough-1912",
+      "george-mutch-1912",
+      "bud-maxwell-1913",
+      "bobby-beattie-1916",
+      "hugh-odonnell-1913"
+    ],
+    "ground": "deepdale",
+    "notes": "R-121: the XI of the 1938 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1938_FA_Cup_final ; Cup winners; acting manager James Taylor; Tom Smith captain; 3rd in the First Division."
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "bob-hesford-1916",
+      "benny-craig-1915",
+      "reg-mountford-1908",
+      "ken-willingham-1912",
+      "alf-young-1905",
+      "eddie-boot-1915",
+      "joe-hulme-1904",
+      "jimmy-isaac-1916",
+      "willie-macfadyen-1865",
+      "bobby-barclay-1906",
+      "pat-beasley-1913"
+    ],
+    "ground": "leeds-road",
+    "notes": "R-121: the XI of the 1938 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1938_FA_Cup_final ; beaten finalists; manager Clem Stephenson; Alf Young captain; 15th in the First Division."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "frank-swift-1913",
+      "bill-dale-1905",
+      "sam-barkas-1909",
+      "jack-percival-1913",
+      "bobby-marshall-1903",
+      "jackie-bray-1909",
+      "ernie-toseland-1905",
+      "alec-herd-1911",
+      "fred-tilson-1903",
+      "peter-doherty-1913",
+      "eric-brook-1907"
+    ],
+    "ground": "maine-road",
+    "notes": "R-121: the XI of the 1937 Charity Shield only (3 Nov 1937; marked: not the whole squad; Manchester City stored as ardwick). Source: https://en.wikipedia.org/wiki/1937_FA_Charity_Shield ; League champions 1937; manager Wilf Wild; Sam Barkas captain; relegated at the end of this season."
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "johnny-mapson-1917",
+      "jimmy-gorman-1910",
+      "alex-hall-1865-2",
+      "charlie-thomson-1865-2",
+      "bert-johnston-1909",
+      "alexander-hastings-1865",
+      "johnny-spuhler-1865",
+      "raich-carter-1913",
+      "bobby-gurney-1907",
+      "patsy-gallacher-1865",
+      "fred-rowell-1865"
+    ],
+    "ground": "roker-park",
+    "notes": "R-121: the XI of the 1937 Charity Shield only (3 Nov 1937; marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1937_FA_Charity_Shield ; Cup winners 1937; manager Johnny Cochrane; Raich Carter captain; 8th in the First Division 1937-38."
+  }
+]

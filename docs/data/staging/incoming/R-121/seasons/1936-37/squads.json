@@ -1,0 +1,56 @@
+[
+  {
+    "club": "sunderland",
+    "players": [
+      "johnny-mapson-1917",
+      "jimmy-gorman-1910",
+      "alex-hall-1865-2",
+      "charlie-thomson-1865-2",
+      "bert-johnston-1909",
+      "sandy-mcnab-1865",
+      "len-duns-1916",
+      "raich-carter-1913",
+      "bobby-gurney-1907",
+      "patsy-gallacher-1865",
+      "eddie-burbanks-1913"
+    ],
+    "ground": "roker-park",
+    "notes": "R-121: the XI of the 1937 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1937_FA_Cup_final ; Cup winners; manager Johnny Cochrane; Raich Carter captain; 8th in the First Division; League champions the year before."
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "mick-burns-1908",
+      "frank-gallimore-1865",
+      "andy-beattie-1913",
+      "bill-shankly-1913",
+      "billy-tremelling-1905",
+      "jimmy-milne-1911",
+      "jimmy-dougal-1865",
+      "joseph-beresford-1865",
+      "frank-odonnell-1911",
+      "willie-fagan-1917",
+      "hugh-odonnell-1913"
+    ],
+    "ground": "deepdale",
+    "notes": "R-121: the XI of the 1937 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1937_FA_Cup_final ; beaten finalists; manager Tommy Muirhead; Billy Tremelling captain; 14th in the First Division."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "george-swindin-1914",
+      "leslie-compton-1912",
+      "eddie-hapgood-1908",
+      "jack-crayston-1910",
+      "bernard-joy-1911",
+      "wilf-copping-1909",
+      "jackie-milne-1865",
+      "ray-bowden-1909",
+      "alf-kirchen-1913",
+      "bobby-davidson-1913",
+      "denis-compton-1918"
+    ],
+    "ground": "highbury",
+    "notes": "R-121: the XI of the 1936 Charity Shield only (28 Oct 1936; marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1936_FA_Charity_Shield ; manager George Allison; Eddie Hapgood captain; 3rd in the First Division 1936-37."
+  }
+]
