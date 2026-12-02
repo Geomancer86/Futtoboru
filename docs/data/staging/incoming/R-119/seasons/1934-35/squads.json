@@ -1,0 +1,38 @@
+[
+ {
+  "club": "sheffield-wednesday",
+  "players": [
+   "jack-brown-1899",
+   "joe-nibloe-1903",
+   "ted-catlin-1910",
+   "wilf-sharp-1907",
+   "walter-millership-1910",
+   "horace-burrows-1910",
+   "mark-hooper-1901",
+   "jack-surtees-1911",
+   "jack-palethorpe-1909",
+   "ronnie-starling-1909",
+   "ellis-rimmer-1907"
+  ],
+  "ground": "owlerton-hillsborough",
+  "notes": "R-119: the XI of the 1935 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1935_FA_Cup_final ; Cup winners; manager Billy Walker; Starling captain; 3rd in the First Division."
+ },
+ {
+  "club": "west-bromwich-albion",
+  "players": [
+   "harold-pearson-1908",
+   "george-shaw-1899",
+   "bert-trentham-1908",
+   "jimmy-murphy-1910",
+   "bill-richardson-1908",
+   "jimmy-edwards-1905",
+   "tommy-glidden-1902",
+   "joe-carter-1899",
+   "wg-richardson-1909",
+   "teddy-sandford-1910",
+   "wally-boyes-1913"
+  ],
+  "ground": "the-hawthorns",
+  "notes": "R-119: the XI of the 1935 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1935_FA_Cup_final ; secretary-manager Fred Everiss; Glidden captain; 9th in the First Division."
+ }
+]
