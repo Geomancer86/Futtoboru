@@ -30,3 +30,39 @@ Left as placeholders: Enzo Maresca (Wikidata Q317282 holds two conflicting birth
 ## Next batch ideas
 1. Copa Libertadores / Taca Brasil 1960s placeholders with Wikidata single-name lookups through pt.wikipedia article links.
 2. Remaining 1865 placeholders named on pages that link a Wikipedia article (read the link target, then Wikidata with the club check).
+
+## Fold (R-257, 2026-12-02)
+- `incoming/R-257/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 28 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1896-97/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1903-04/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1904-05/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1956/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1963/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1965/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1975/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1994-95/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2000/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2002/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/2003-04/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2004-05/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1889-90/squads.json: `motherwell` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `clyde` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `bradford-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1904-05/squads.json: `bradford-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1956/squads.json: `sport-club-corinthians-paulista` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1963/squads.json: `esporte-clube-bahia` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `club-atletico-independiente` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `vasco-da-gama` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1975/squads.json: `union-espanola` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1994-95/squads.json: `airdrieonians` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2000/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2002/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2002/squads.json: `olimpia-asuncion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2003-04/squads.json: `futebol-clube-do-porto` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2004-05/squads.json: `futebol-clube-do-porto` differs from the top-level record (top-level kept, sources/notes merged)

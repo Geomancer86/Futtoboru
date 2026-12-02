@@ -90016,5 +90016,389 @@
     ],
     "notes": "R-255: birth now from Wikidata.",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-murray-1865",
+    "field": "born",
+    "old": "1884-03-14",
+    "new": "1865",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1884)"
+    ],
+    "notes": "R-257: the 1884 birth (R-88) belongs to another man: the id's only squad (Motherwell 1889-90) made him 5. The London Hearts page prints James Murray for Motherwell in 1889-90; born restored to the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-murray-1865",
+    "field": "confidence",
+    "old": "unverified",
+    "new": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1884)"
+    ],
+    "notes": "R-257: back to placeholder",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-adams-1865",
+    "field": "born",
+    "old": "1850",
+    "new": "1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23071388"
+    ],
+    "notes": "R-257: Wikidata Q23071388 gives 1850-01-01 (a bare year start) which would make him 46 in 1896-97; the Newcastle United 1896-97 page gives no birth. Restored to the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-adams-1865",
+    "field": "confidence",
+    "old": "unverified",
+    "new": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23071388"
+    ],
+    "notes": "R-257: back to placeholder",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cesar-sanchez-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1971-09-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q315043",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/C%C3%A9sar_S%C3%A1nchez"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Cesar Sanchez Q315043 b. 1971-09-02, club list holds Real Madrid (XI of the 2002 Champions League final). Not the 1935 Bolivian (cesar-sanchez-1935).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cesar-sanchez-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q315043",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/C%C3%A9sar_S%C3%A1nchez"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alexander-hleb-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1981-05-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aliaksandr_Hleb",
+      "https://www.wikidata.org/wiki/Q188542",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Wikidata label 'Aliaksandr Hleb' (the page prints Alexander Hleb), club list holds Arsenal and Barcelona (2006 Champions League final, Arsenal).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alexander-hleb-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aliaksandr_Hleb",
+      "https://www.wikidata.org/wiki/Q188542",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dani-alves-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1983-05-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dani_Alves",
+      "https://www.wikidata.org/wiki/Q172720",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Wikidata label 'Daniel Alves' (the 2006 UEFA Cup final page prints Dani Alves and links Dani Alves), club list holds Sevilla and Barcelona.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dani-alves-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dani_Alves",
+      "https://www.wikidata.org/wiki/Q172720",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cristiano-ronaldo-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1985-02-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+      "https://www.wikidata.org/wiki/Q11571",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Exact label; the truthy club list holds only Al-Nassr, the full statement list (p:P54/ps:P54) holds Manchester United (League Cup 2006 final).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "cristiano-ronaldo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+      "https://www.wikidata.org/wiki/Q11571",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "park-ji-sung-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1981-02-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Park_Ji-sung",
+      "https://www.wikidata.org/wiki/Q50603",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Wikidata label 'Park Ji-Sung' (capital S), club list holds Manchester United.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "park-ji-sung-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Park_Ji-sung",
+      "https://www.wikidata.org/wiki/Q50603",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matt-lawrence-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1974-06-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Lawrence",
+      "https://www.wikidata.org/wiki/Q6790850",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Wikidata label 'Matthew Lawrence' (the page prints Matt Lawrence), club list holds Millwall (2004 FA Cup final).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matt-lawrence-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Lawrence",
+      "https://www.wikidata.org/wiki/Q6790850",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matthew-oakley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1977-08-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Oakley",
+      "https://www.wikidata.org/wiki/Q1380749",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Wikidata label 'Matt Oakley' (the page prints Matthew Oakley, link Matt Oakley), club list holds Southampton (2003 FA Cup final).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matthew-oakley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Oakley",
+      "https://www.wikidata.org/wiki/Q1380749",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "oleguer-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1980-02-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oleguer_Presas",
+      "https://www.wikidata.org/wiki/Q313682",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Wikidata label 'Oleguer Presas' (Oleguer, Barcelona 2006 Champions League final), club list holds FC Barcelona.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "oleguer-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oleguer_Presas",
+      "https://www.wikidata.org/wiki/Q313682",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kepa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1984-01-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kepa_Blanco",
+      "https://www.wikidata.org/wiki/Q562731",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Printed 'Kepa' in the Sevilla bench of the 2006 UEFA Cup final; the page links Kepa Blanco; Wikidata label 'Kepa Blanco', club list holds Sevilla FC.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "kepa-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kepa_Blanco",
+      "https://www.wikidata.org/wiki/Q562731",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "renato-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1979-05-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renato_(footballer,_born_1979)",
+      "https://www.wikidata.org/wiki/Q29097",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Printed 'Renato' (Sevilla, 2006 UEFA Cup final); the page links Renato (footballer, born 1979); Wikidata label 'Renato Dirnei Florencio', club list holds Sevilla FC.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "renato-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renato_(footballer,_born_1979)",
+      "https://www.wikidata.org/wiki/Q29097",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "adriano-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1984-10-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adriano_(footballer,_born_1984)",
+      "https://www.wikidata.org/wiki/Q94850",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Printed 'Adriano' (Sevilla, 2006 UEFA Cup final); the page links Adriano (footballer, born 1984); Wikidata label 'Adriano Correia Claro', club list holds Sevilla FC.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "adriano-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adriano_(footballer,_born_1984)",
+      "https://www.wikidata.org/wiki/Q94850",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tiago-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1981-05-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago_Mendes",
+      "https://www.wikidata.org/wiki/Q210944",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Wikidata SPARQL (exact English label or, where noted, the label of the article the page links to; club in the man's club list). Printed 'Tiago' (Chelsea bench, 2005 League Cup final); the page links Tiago Mendes; Wikidata label 'Tiago Mendes', club list holds Chelsea F.C.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tiago-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago_Mendes",
+      "https://www.wikidata.org/wiki/Q210944",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: sourced birth",
+    "applied": true
   }
 ]

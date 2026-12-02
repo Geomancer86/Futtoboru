@@ -21342,9 +21342,9 @@
     "id": "james-murray-1865",
     "firstName": "James",
     "lastName": "Murray",
-    "born": "1884-03-14",
+    "born": "1865",
     "country": "scotland",
-    "confidence": "unverified",
+    "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189003221.html",
       "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1884)"
@@ -39303,9 +39303,9 @@
     "id": "george-adams-1865",
     "firstName": "George",
     "lastName": "Adams",
-    "born": "1850",
+    "born": "1865",
     "country": "scotland",
-    "confidence": "unverified",
+    "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_Newcastle_United_F.C._season",
       "https://www.wikidata.org/wiki/Q23071388"
@@ -281956,11 +281956,14 @@
     "id": "cesar-sanchez-1865",
     "firstName": "Cesar",
     "lastName": "Sanchez",
-    "born": "1865-01-01",
+    "born": "1971-09-02",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2002_UEFA_Champions_League_final"
+      "https://en.wikipedia.org/wiki/2002_UEFA_Champions_League_final",
+      "https://www.wikidata.org/wiki/Q315043",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/C%C3%A9sar_S%C3%A1nchez"
     ],
     "notes": "R-244: birth not sourced (no unambiguous Wikidata row with a matching club): placeholder; nationality not printed (country of his club). Played in the final staged as champions-league-final-bayer-leverkusen-real-madrid."
   },
@@ -290102,12 +290105,14 @@
     "id": "cristiano-ronaldo-1865",
     "firstName": "Cristiano",
     "lastName": "Ronaldo",
-    "born": "1865-01-01",
+    "born": "1985-02-05",
     "country": "portugal",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final",
-      "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+      "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+      "https://www.wikidata.org/wiki/Q11571",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-254: birth not sourced (no unambiguous Wikidata row with a club of the man's club list that a page places him at): placeholder. Country = the national side he played for in the final. Named in: UEFA Euro 2004 final: Portugal 0-1 Greece.. R-253: no birth staged: Wikidata has one row for the exact label (1985-02-05) but its club list returned no club a page places him at, so not staged. 1865 placeholder as in core. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united; 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0226-league-cup-final-manchester-un."
   },
@@ -291412,11 +291417,14 @@
     "id": "adriano-1865",
     "firstName": "",
     "lastName": "Adriano",
-    "born": "1865",
+    "born": "1984-10-26",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Adriano"
+      "https://en.wikipedia.org/wiki/Adriano",
+      "https://en.wikipedia.org/wiki/Adriano_(footballer,_born_1984)",
+      "https://www.wikidata.org/wiki/Q94850",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: printed with one name only; the Wikidata rows for the exact label hold no club a page places him at. 1865 placeholder as in core. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
   },
@@ -291476,11 +291484,14 @@
     "id": "alexander-hleb-1865",
     "firstName": "Alexander",
     "lastName": "Hleb",
-    "born": "1865",
+    "born": "1981-05-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Alexander_Hleb"
+      "https://en.wikipedia.org/wiki/Alexander_Hleb",
+      "https://en.wikipedia.org/wiki/Aliaksandr_Hleb",
+      "https://www.wikidata.org/wiki/Q188542",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: no usable Wikidata row with a club a page places him at 1865 placeholder as in core. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
   },
@@ -291764,11 +291775,13 @@
     "id": "dani-alves-1865",
     "firstName": "Dani",
     "lastName": "Alves",
-    "born": "1865",
+    "born": "1983-05-06",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Dani_Alves"
+      "https://en.wikipedia.org/wiki/Dani_Alves",
+      "https://www.wikidata.org/wiki/Q172720",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: no usable Wikidata row with a club a page places him at 1865 placeholder as in core. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
   },
@@ -292400,11 +292413,14 @@
     "id": "kepa-1865",
     "firstName": "",
     "lastName": "Kepa",
-    "born": "1865",
+    "born": "1984-01-13",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Kepa"
+      "https://en.wikipedia.org/wiki/Kepa",
+      "https://en.wikipedia.org/wiki/Kepa_Blanco",
+      "https://www.wikidata.org/wiki/Q562731",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: printed with one name only (not inferred). 1865 placeholder as in core. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
   },
@@ -292685,11 +292701,13 @@
     "id": "matt-lawrence-1865",
     "firstName": "Matt",
     "lastName": "Lawrence",
-    "born": "1865",
+    "born": "1974-06-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Matt_Lawrence"
+      "https://en.wikipedia.org/wiki/Matt_Lawrence",
+      "https://www.wikidata.org/wiki/Q6790850",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: no usable Wikidata row with a club a page places him at 1865 placeholder as in core. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
   },
@@ -292723,11 +292741,14 @@
     "id": "matthew-oakley-1865",
     "firstName": "Matthew",
     "lastName": "Oakley",
-    "born": "1865",
+    "born": "1977-08-17",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Matthew_Oakley"
+      "https://en.wikipedia.org/wiki/Matthew_Oakley",
+      "https://en.wikipedia.org/wiki/Matt_Oakley",
+      "https://www.wikidata.org/wiki/Q1380749",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: the page prints \"Matthew Oakley\"; Wikidata has the label \"Matt Oakley\" (b. 1977-08-17, Southampton F.C.), not the printed label, so not staged under the exact-label rule. 1865 placeholder as in core. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
   },
@@ -292826,11 +292847,14 @@
     "id": "oleguer-1865",
     "firstName": "",
     "lastName": "Oleguer",
-    "born": "1865",
+    "born": "1980-02-02",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Oleguer"
+      "https://en.wikipedia.org/wiki/Oleguer",
+      "https://en.wikipedia.org/wiki/Oleguer_Presas",
+      "https://www.wikidata.org/wiki/Q313682",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: printed with one name only (not inferred). 1865 placeholder as in core. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
   },
@@ -292838,11 +292862,13 @@
     "id": "park-ji-sung-1865",
     "firstName": "Park",
     "lastName": "Ji-sung",
-    "born": "1865",
+    "born": "1981-02-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Park_Ji-sung"
+      "https://en.wikipedia.org/wiki/Park_Ji-sung",
+      "https://www.wikidata.org/wiki/Q50603",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: no usable Wikidata row with a club a page places him at 1865 placeholder as in core. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
   },
@@ -293010,11 +293036,14 @@
     "id": "renato-1865",
     "firstName": "",
     "lastName": "Renato",
-    "born": "1865",
+    "born": "1979-05-15",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Renato"
+      "https://en.wikipedia.org/wiki/Renato",
+      "https://en.wikipedia.org/wiki/Renato_(footballer,_born_1979)",
+      "https://www.wikidata.org/wiki/Q29097",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: printed with one name only; the Wikidata rows for the exact label hold no club a page places him at. 1865 placeholder as in core. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
   },
@@ -293256,11 +293285,14 @@
     "id": "tiago-1865",
     "firstName": "",
     "lastName": "Tiago",
-    "born": "1865",
+    "born": "1981-05-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Tiago"
+      "https://en.wikipedia.org/wiki/Tiago",
+      "https://en.wikipedia.org/wiki/Tiago_Mendes",
+      "https://www.wikidata.org/wiki/Q210944",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: no birth staged: printed with one name only; the Wikidata rows for the exact label hold no club a page places him at. 1865 placeholder as in core. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che."
   },
@@ -295485,5 +295517,141 @@
       "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
     ],
     "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "robert-templeton-1865-2",
+    "firstName": "Robert",
+    "lastName": "Templeton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189210151.html"
+    ],
+    "notes": "R-257: Clyde line-up printed 'Robert Templeton' (Clyde 2-3 Hearts, 15 Oct 1892). Not Bobby Templeton b. 1880 (bobby-templeton-1865-2, age 12 then). No birth found: 1865 placeholder."
+  },
+  {
+    "id": "willie-wilson-1865-2",
+    "firstName": "Willie",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/William_Wilson_(defender)"
+    ],
+    "notes": "R-257: 'Willie Wilson' of the Bradford City 1903-04 season page (33 apps); Wikipedia 'William Wilson (defender)' (South Shields 1900-03, Newcastle United, Bradford City 1903-05) states no birth. Not the 1894 Hearts man (willie-wilson-1865). 1865 placeholder."
+  },
+  {
+    "id": "luizinho-1930",
+    "firstName": "",
+    "lastName": "Luizinho",
+    "born": "1930-03-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://www.wikidata.org/wiki/Q2736176",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-257: Brazil squad at the 1956 South American Championship, club Corinthians as printed, birth 7 March 1930 as printed; Wikidata Q2736176 (exact label Luizinho, Corinthians in club list) agrees. Not the Atletico Mineiro man of 1982 (luizinho-1865).",
+    "knownAs": "Luizinho"
+  },
+  {
+    "id": "russo-bahia-1865",
+    "firstName": "",
+    "lastName": "Russo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-257: Russo in the Bahia XI of the Taca Brasil 1963 final. Not Russo b. 1915 of Fluminense (russo-1915). Wikidata gave no Russo with Bahia in the club list: 1865 placeholder.",
+    "knownAs": "Russo"
+  },
+  {
+    "id": "vicente-de-la-mata-1944",
+    "firstName": "Vicente",
+    "lastName": "de la Mata",
+    "born": "1944-07-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7925218",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-257: Independiente 1965 Copa Libertadores final (named in the XI and as scorer). Wikidata Q7925218: Vicente de la Mata b. 1944-07-02, club list holds Independiente (exact label; the 1918 man Q2706722 is a different man, vicente-de-la-mata-1918)."
+  },
+  {
+    "id": "luisinho-vasco-1865",
+    "firstName": "",
+    "lastName": "Luisinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-257: Luisinho, substitute of Vasco da Gama in the Taca Brasil 1965 final. Not Luisinho b. 1911 (luisinho-1911, 1934 World Cup) nor the 1998 Vasco man (luisinho-1865). Wikidata gave no Luisinho with Vasco in the club list: 1865 placeholder.",
+    "knownAs": "Luisinho"
+  },
+  {
+    "id": "francisco-las-heras-1949",
+    "firstName": "Francisco",
+    "lastName": "Las Heras",
+    "born": "1949-08-21",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_Las_Heras",
+      "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-257: Francisco Jose Las Heras Risso, midfielder, b. 21 Aug 1949 Santiago; Union Espanola 1972-75 and 1977-79; scored in the second leg of the 1975 Copa Libertadores final (Wikipedia). Not the 1914 man (francisco-las-heras-1914). No Wikidata row found by exact label."
+  },
+  {
+    "id": "willie-mcculloch-1973",
+    "firstName": "Willie",
+    "lastName": "McCulloch",
+    "born": "1973-04-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8021674",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1995_Scottish_Cup_Final"
+    ],
+    "notes": "R-257: substitute of Airdrieonians in the 1995 Scottish Cup final. Wikidata Q8021674: Willie McCulloch b. 1973-04-02, club list holds Airdrieonians (exact label). The 1948 man (willie-mcculloch-1948) is the 1975 final man."
+  },
+  {
+    "id": "pedro-benitez-1981",
+    "firstName": "Pedro",
+    "lastName": "Benítez",
+    "born": "1981-03-23",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q527737",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+    ],
+    "notes": "R-257: Olimpia XI of the 2002 Intercontinental Cup (3 Dec 2002). Wikidata Q527737: Pedro Benitez b. 1981-03-23, club list holds Club Olimpia (exact label). Not the 1901 man of the 1930 World Cup (pedro-benitez-1901)."
+  },
+  {
+    "id": "carlos-alberto-1984",
+    "firstName": "Carlos",
+    "lastName": "Alberto",
+    "born": "1984-12-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q723936",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2004_UEFA_Champions_League_final",
+      "https://en.wikipedia.org/wiki/2004_UEFA_Super_Cup"
+    ],
+    "notes": "R-257: Porto scorer of the 2004 Champions League final and in the XI of the 2004 UEFA Super Cup. Wikidata Q723936: Carlos Alberto b. 1984-12-11, club list holds FC Porto (exact label). Not Carlos Alberto Torres of Santos (carlos-alberto-1865)."
   }
 ]
