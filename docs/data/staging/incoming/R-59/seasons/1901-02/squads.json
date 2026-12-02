@@ -3,7 +3,7 @@
     "club": "heart-of-midlothian",
     "ground": "tynecastle-park",
     "players": [
-      "george-mcwattie-1865-2",
+      "george-mcwattie-1865",
       "henry-allan-1865",
       "davie-baird-1869",
       "andrew-mclean-1865",
@@ -14,7 +14,7 @@
       "tom-lorn-1865",
       "robert-houston-1865-2",
       "charlie-thomson-1865",
-      "andrew-easton-1865-2",
+      "andrew-easton-1865",
       "bill-porteous-1865",
       "mark-bell-1865",
       "george-key-1865",
@@ -67,7 +67,7 @@
       "robert-davidson-1865",
       "harry-marshall-1865-2",
       "john-hodge-1865",
-      "george-livingstone-1865-2",
+      "george-livingstone-1865",
       "james-quinn-1865",
       "william-orr-1865",
       "thomas-mcdermott-1865-2",
@@ -113,10 +113,10 @@
       "james-jeffrey-1865-2",
       "john-barron-1865",
       "david-mckay-1865",
-      "david-storrier-1865-2",
+      "david-storrier-1865",
       "frank-lloyd-1865",
-      "alex-macfarlane-1865",
-      "thomas-henry-atherton-1865-3",
+      "sandy-macfarlane-1865",
+      "thomas-henry-atherton-1865",
       "george-hunter-henderson-1865-2"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1901-02 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190108151.html, https://londonhearts.com/scores/games/190110121.html, https://londonhearts.com/scores/games/190112071.html, https://londonhearts.com/scores/games/190201041.html, https://londonhearts.com/scores/games/190203221.html"
@@ -160,7 +160,7 @@
       "hamilton-handling-1865",
       "archibald-gray-1865",
       "andrew-mcgeachan-1865",
-      "john-divers-1865-2",
+      "john-divers-1865",
       "patrick-mccall-1865",
       "james-buchan-1865",
       "john-stewart-1865-2"
@@ -300,7 +300,7 @@
       "robert-thomson-1865",
       "alex-smith-1865-2",
       "george-mccue-1865",
-      "hugh-wilson-1865",
+      "hughie-wilson-1869",
       "robert-johnstone-1865-2",
       "alexander-macconnachie-1865",
       "william-cross-1865",
@@ -311,7 +311,7 @@
       "james-robertson-1865-2",
       "william-mcintosh-1865-2",
       "john-cross-1865",
-      "robert-graham-1865-2"
+      "robert-graham-1865"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1901-02 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190109071.html, https://londonhearts.com/scores/games/190111091.html, https://londonhearts.com/scores/games/190201251.html, https://londonhearts.com/scores/games/190204121.html, https://londonhearts.com/scores/games/190204261.html"
   }
