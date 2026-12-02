@@ -57,6 +57,8 @@ import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
+import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
+import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -100,6 +102,8 @@ public final class MatchWatchView {
     private final Stage stage;
     private final SpriteBatch batch;
     private final ViewFrame frame;
+    /** CRAM-MATCH-UI: the camera shake switch is on and Reduce motion is off */
+    private final boolean shakeAllowed;
     private final MatchViewer viewer;
 
     private final VisLabel scoreLabel = new VisLabel();
@@ -223,7 +227,13 @@ public final class MatchWatchView {
 
         // the viewer: the engine's own world, the engine's own tick
         PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
-        frame = new ViewFrame(GraphicsQuality.load());
+        GraphicsQuality gfx = GraphicsQuality.load();
+        frame = new ViewFrame(gfx);
+        // CRAM-MATCH-UI: the Match settings (quality level, effect switches); Auto asks the renderer (G-1)
+        java.util.function.UnaryOperator<String> saved = key -> preferences == null || preferences.prefs == null ? null
+                : preferences.prefs.getString(key, null);
+        Log.info(Log.UI_MATCH, "MatchWatchView", "picture quality " + MatchGraphics.apply(gfx, saved, glRenderer()));
+        shakeAllowed = MatchGraphics.shakeAllowed(saved, ShellOptions.reducedMotion());
         frame.setPitch(pitch, PitchArt.Style.of1888(), fixture.matchKey().hashCode());
         IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
                 awayClub.getDataId());
@@ -232,6 +242,11 @@ public final class MatchWatchView {
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
+        frame.viewCamera().setWide(MatchGraphics.WIDE.equals(MatchGraphics.camera(saved.apply(MatchGraphics.prefKey(MatchGraphics.CAMERA)))));
+        int magnification = MatchGraphics.magnification(saved.apply(MatchGraphics.prefKey(MatchGraphics.PIXEL_SIZE)));
+        if (magnification > 0) {
+            frame.viewCamera().setMagnification(magnification);
+        }
 
         // the ticker column and the controls
         stage = new Stage(UiScale.newViewport());
@@ -289,6 +304,15 @@ public final class MatchWatchView {
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         refreshScore();
         Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
+    }
+
+    /** The GL renderer name for the software-renderer fallback (G-1); null without GL. */
+    private static String glRenderer() {
+        try {
+            return Gdx.gl == null ? null : Gdx.gl.glGetString(com.badlogic.gdx.graphics.GL20.GL_RENDERER);
+        } catch (RuntimeException noGl) {
+            return null;
+        }
     }
 
     /** F-21: the pre-match scene from the engine's own decisions (kick-off side, ends, gate, ground). */
@@ -1096,7 +1120,7 @@ public final class MatchWatchView {
             MatchEvent e = log.get(eventsRead);
             feedOrders(e.tick());
             added = print(voices.upTo(e.tick())) || added;
-            if (frame.moment().onEvent(e, frame.viewSeconds(), frame.shake())) {
+            if (frame.moment().onEvent(e, frame.viewSeconds(), shakeAllowed ? frame.shake() : null)) {
                 String who = e.ownGoal() ? null : surnameOf.apply(e.actor());
                 bannerSub.setText(who == null ? e.minute() + "'" : who + "  " + e.minute() + "'");
             }

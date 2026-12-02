@@ -264,6 +264,18 @@ public class PreferencesManager {
 		updateUserPreference(UI_REDUCE_MOTION_PREF, reduced ? ENABLED : DISABLED);
 	}
 
+	/** CRAM-MATCH-UI: a saved Match setting ({@link com.rndmodgames.futtoboru.ui.gfx.MatchGraphics}), null when none */
+	public String getMatchSetting(String id) {
+
+		return prefs.getString(com.rndmodgames.futtoboru.ui.gfx.MatchGraphics.prefKey(id), null);
+	}
+
+	/** CRAM-MATCH-UI: saves a Match setting; the watched match reads it when it opens */
+	public void updateMatchSetting(String id, String value) {
+
+		updateUserPreference(com.rndmodgames.futtoboru.ui.gfx.MatchGraphics.prefKey(id), value);
+	}
+
 	/** DESK-01d: the "Show figures" setting; off by default */
 	public boolean getShowFigures() {
 
