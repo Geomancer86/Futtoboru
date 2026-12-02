@@ -32,3 +32,16 @@ All 16 tables: W+D+L = 42 (46 for the Thirds and Fourths), 2W+D = points, goals 
 3. Wage and transfer markers 1960-66 (Law to Torino 1961 and back, Greaves to Milan, the Football League's 1963 retain-and-transfer changes), plus the Third and Fourth Division clubs as staged clubs.
 
 Note: the lane wrote scratch files into the shared temp folder (`look.py`, `show.py`, `chk*.py`, `names.txt`) overwriting same-named scratch of other lanes before switching to its own `r175` folder; no repo files were affected.
+
+## Fold (R-175, 2026-12-02)
+- `incoming/R-175/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 63 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 96 new, 0 identical, 2 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1962-63/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1963-64/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1964-65/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alan-peacock-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-eastham-1936` differs from the top-level record (top-level kept, sources/notes merged)

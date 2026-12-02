@@ -80759,5 +80759,17 @@
       "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup"
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jim-gabriel-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-10-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q676161"
+    ],
+    "notes": "R-175: the Everton wing-half Jimmy Gabriel (named in the 1966 FA Cup final XI): Wikidata Q676161 gives 1940-10-10, Dundee; clubs Everton, Southampton, Scotland. The R-171 placeholder (printed club Everton) is the same man.",
+    "applied": true
   }
 ]
