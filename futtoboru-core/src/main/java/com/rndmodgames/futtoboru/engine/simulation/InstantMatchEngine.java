@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.HurtMen;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
 import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
+import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
@@ -27,7 +28,8 @@ import com.rndmodgames.futtoboru.engine.training.Training;
  *   out of position and playing short cost, small shape / style / captain modifiers)
  * - home side x 1.18 (not at a neutral ground, P2-14)
  * - each side x a random 0.8..1.2, x its hurt factor (G-02: men hurt in the half), x its condition factor (G-09:
- *   {@link Training#sideFactor}, a few per cent either way)
+ *   {@link Training#sideFactor}, a few per cent either way), x its spirits factor (MOR-03: {@link Spirits#sideFactor},
+ *   neutral at level, a few per cent either way)
  * - goals Poisson-distributed (CAL-00), the mean from each side's attack against the other's defence, cap 9
  * - each goal's scorer is one of the eleven, weighted by place and finishing ({@link TeamStrength#pickScorer})
  * - MATCH-01 (R-FUT-D24): played in two halves ({@link #playHalves}); the second half is computed from the state at
@@ -145,6 +147,7 @@ public final class InstantMatchEngine implements MatchEngine {
         final TeamStrength strength;
         final int men;
         final double condition;
+        final double spirits;
         double form = 1.0;
 
         Side(TeamSheet sheet, Club club, List<MatchInjury> injuries) {
@@ -156,6 +159,8 @@ public final class InstantMatchEngine implements MatchEngine {
             this.men = onField.size();
             // G-09: the eleven's condition (training, matches) moves the side a little; no draw
             this.condition = Training.sideFactor(onField);
+            // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
+            this.spirits = Spirits.sideFactor(onField);
         }
 
         private Side(Side first, TeamSheet sheet, List<MatchInjury> injuries) {
@@ -165,6 +170,7 @@ public final class InstantMatchEngine implements MatchEngine {
             this.strength = sheet == first.sheet ? first.strength : TeamStrength.of(sheet, TeamSheets.squadById(club));
             this.men = first.men;
             this.condition = first.condition;
+            this.spirits = first.spirits;
             this.form = first.form;
         }
 
@@ -233,9 +239,9 @@ public final class InstantMatchEngine implements MatchEngine {
     private static Half half(MatchFixture fixture, Side home, Side away, int from, int to, double share,
             int homeBefore, int awayBefore, double homeWord, double awayWord, RandomSource random) {
         double homeFactor = home.form * hurtFactor(home.men, home.injuries, fixture.injuryRules(), from, to)
-                * home.condition;
+                * home.condition * home.spirits;
         double awayFactor = away.form * hurtFactor(away.men, away.injuries, fixture.injuryRules(), from, to)
-                * away.condition;
+                * away.condition * away.spirits;
         double homeAttack = home.strength.attack() * homeFactor;
         double homeDefence = home.strength.defence() * homeFactor;
         double awayAttack = away.strength.attack() * awayFactor;
