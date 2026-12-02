@@ -162,8 +162,16 @@ public class MatchResultRecorder {
         // G-13: the visitors of a friendly get their guarantee or share of the gate (booked once, on the match)
         com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee.book(game, match, homeClub, awayClub);
 
-        // G-13: a friendly between two AI clubs sends no result letter (dozens a week would bury the inbox)
         Club manager = game.getCurrentClub();
+        // D36-8b: a place the committee changed at kick-off is named in a letter (before the result's own letters)
+        if (messageManager != null && manager != null) {
+            Message night = com.rndmodgames.futtoboru.engine.team.TeamSheets.committeeNightLetter(game, match, manager);
+            if (night != null) {
+                messageManager.deliverMessage(night);
+            }
+        }
+
+        // G-13: a friendly between two AI clubs sends no result letter (dozens a week would bury the inbox)
         boolean aiFriendly = match.getMatchType() != null && match.getMatchType() == Match.FRIENDLY_MATCH
                 && (manager == null || manager.getId() == null
                         || (!manager.getId().equals(homeClub.getId()) && !manager.getId().equals(awayClub.getId())));

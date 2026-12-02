@@ -73,7 +73,8 @@ public final class GameOptions {
         }
         if (Poaching.MSG_APPROACH.equals(type) || Poaching.MSG_OUTCOME.equals(type) || Signings.MSG_OFFER.equals(type)
                 || Signings.MSG_VOTE.equals(type) || Registrations.MSG_REGISTERED.equals(type)
-                || Registrations.MSG_COUNCIL.equals(type) || TeamSheets.MSG_SWAP.equals(type)) {
+                || Registrations.MSG_COUNCIL.equals(type) || TeamSheets.MSG_SWAP.equals(type)
+                || TeamSheets.MSG_COMMITTEE_NIGHT.equals(type)) {
             return StopRule.PLAYERS;
         }
         if (ContractManager.MESSAGE_RETAINED_LIST.equals(type) || ContractManager.MESSAGE_REPLIES.equals(type)
