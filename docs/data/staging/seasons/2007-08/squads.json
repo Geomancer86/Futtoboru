@@ -118,5 +118,53 @@
     ],
     "ground": "old-trafford",
     "notes": "R-262: the XI, substitutes used and named unused substitutes of the match(es) 2008-0521-champions-league-final-manchester-united-chelsea as printed on https://en.wikipedia.org/wiki/2008_UEFA_Champions_League_final, https://en.wikipedia.org/wiki/Luzhniki_Stadium. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "dida-1865",
+      "massimo-oddo-1976",
+      "kakha-kaladze-1978",
+      "alessandro-nesta-1976",
+      "marek-jankulovski-1977",
+      "massimo-ambrosini-1977",
+      "andrea-pirlo-1979",
+      "gennaro-gattuso-1978",
+      "kaka-1982",
+      "clarence-seedorf-1865",
+      "filippo-inzaghi-1973",
+      "emerson-1976",
+      "alberto-gilardino-1982",
+      "cristian-brocchi-1976",
+      "zeljko-kalac-1972",
+      "cafu-1970",
+      "giuseppe-favalli-1972",
+      "daniele-bonera-1981"
+    ],
+    "notes": "R-263: the XI, substitutes used and named unused substitutes of the final(s) staged by R-263 for 2007-08 (UEFA Cup final, Champions League final, Super Cup) as printed on the match pages; players listed once even if in several matches."
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "andres-palop-1973",
+      "dani-alves-1865",
+      "julien-escude-1979",
+      "jose-luis-marti-1975",
+      "ivica-dragutinovic-1975",
+      "christian-poulsen-1980",
+      "jesus-navas-1985",
+      "duda-1980",
+      "renato-1865",
+      "seydou-keita-1980",
+      "frederic-kanoute-1977",
+      "aleksandr-kerzhakov-1982",
+      "enzo-maresca-1865",
+      "luis-fabiano-1980",
+      "morgan-de-sanctis-1977",
+      "aquivaldo-mosquera-1981",
+      "diego-capel-1988",
+      "tom-de-mul-1986"
+    ],
+    "notes": "R-263: the XI, substitutes used and named unused substitutes of the final(s) staged by R-263 for 2007-08 (UEFA Cup final, Champions League final, Super Cup) as printed on the match pages; players listed once even if in several matches."
   }
 ]

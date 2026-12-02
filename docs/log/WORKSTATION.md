@@ -625,3 +625,4 @@
 - 2026-12-02 · MERGE · R-259 @ b7637def, folded; Nicholson duplicate merged · Scotland/Wales/Ireland 2002-06; validate 0 errors; branch deleted (D49). CLAIM R-263 continental Europe 2006-10.
 - 2026-12-02 · MERGE · R-262 @ 9fd3e03a, folded; Woodgate duplicate merged · England 2006-10; validate 0 errors; branch deleted (D49). CLAIM R-264 Scotland/Wales/Ireland 2006-10.
 - 2026-12-02 · MERGE · R-261 @ 8f654a97, folded (7 corrections) · 2006 World Cup; every World Cup 1930-2006 staged; validate 0 errors, age check 0; branch deleted (D49). CLAIM R-265 South America 2007-10.
+- 2026-12-02 · MERGE · R-263 @ 95cac552 (partial), folded · continental Europe 2006-10; validate 0 errors; branch deleted (D49). CLAIM R-266 Europe's other leagues + cup finals 2006-10.

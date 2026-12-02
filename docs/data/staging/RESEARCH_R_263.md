@@ -28,3 +28,46 @@
 1. Belgium, Ukraine, Scandinavia, Switzerland, Austria, Eastern Europe leagues 2006-07 to 2009-10, and the national cup finals with XIs where printed.
 2. UEFA Cup / Europa League rounds 2006-10 (non-British) and the 2008 Super Cup context; Euro 2008 squads and group-match XIs.
 3. 2010-11 onward continental season (Champions League 2010-11, Euro qualifying).
+
+## Fold (R-263, 2026-12-02)
+- `incoming/R-263/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 114 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 72 new, 0 identical, 33 differing, 0 squads unioned
+- `seasons/2006-07/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2007-08/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2008-09/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2009-10/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alberto-gilardino-1982` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `andriy-pyatov-1984` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arjen-robben-1984` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arne-friedrich-1979` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bastian-schweinsteiger-1984` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `darijo-srna-1982` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dmytro-chyhrynskyi-1986` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `eric-abidal-1979` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fernando-torres-1984` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gerard-pique-1987` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `igor-duljaj-1979` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ivica-dragutinovic-1975` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-manuel-pinto-1975` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `julio-cesar-1979` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `lionel-messi-1987` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `lukas-podolski-1985` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marc-muniesa-1992` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marcell-jansen-1985` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marek-jankulovski-1977` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mariusz-lewandowski-1979` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `markus-rosenberg-1982` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `massimo-oddo-1976` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pedro-1987` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `per-mertesacker-1984` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `philipp-lahm-1983` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sergio-busquets-1988` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sergio-ramos-1986` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `seydou-keita-1980` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sulley-muntari-1984` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `thomas-hitzlsperger-1982` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wesley-sneijder-1984` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `yaya-toure-1983` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `zeljko-kalac-1972` differs from the top-level record (top-level kept, sources/notes merged)
