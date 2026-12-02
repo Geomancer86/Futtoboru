@@ -10,7 +10,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | FIX-LEDGER EconomySeasonTests red: balance change ≠ income − expenses by 0.75/1.25 (DIS-01 fine and/or other one-offs not in the test ledger); D31 | BOOK3PRO | `b3/FIX-LEDGER` | 2026-12-02 |
-| SCT-02 a trial in a practice match on the instant result (R-FUT-D27 = A) | BOOK3PRO | `b3/SCT-02` | 2026-12-02 |
+| H-DIS research: sendings-off and FA suspensions 1888-89 (how often, offences, lengths, procedure) for DIS-02 (R-FUT-D29 = A); docs/data only | BOOK3PRO | `b3/H-DIS` | 2026-12-02 |
 | WS lane: MD-01b hub step 1 the other side (expected eleven in words + stars, shape, form, men to fear, men out) | WORKSTATION | `ws/MD-01b` | 2026-12-02 |
 | WS lane: MD-01c hub step 3 orders to the captain (shape, style, captain; his answer line) | WORKSTATION | `ws/MD-01c` | 2026-12-02 |
 | WS lane: MD-01d hub step 4 a word to the men (four choices moving Spirits; AI clubs same function) | WORKSTATION | `ws/MD-01d` | 2026-12-02 |
