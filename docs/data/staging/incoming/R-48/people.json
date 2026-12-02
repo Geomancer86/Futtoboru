@@ -1,0 +1,107 @@
+[
+  {
+    "id": "alfredo-foglino-1893",
+    "firstName": "Alfredo",
+    "lastName": "Foglino",
+    "born": "1893-02-01",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alfredo_Foglino",
+      "https://en.wikipedia.org/wiki/Alfredo_Foglino",
+      "https://pl.wikipedia.org/wiki/Alfredo_Foglino"
+    ],
+    "notes": "Born Montevideo 1 Feb 1893 (es, en; pl says 31 Jan 1893), died Montevideo 8 Jul 1968. Right back, Nacional (409 matches, captain for ten years) and Uruguay (11 of the staged 1911-14 XIs). Years at Nacional not given."
+  },
+  {
+    "id": "angel-romano-1893",
+    "firstName": "Angel",
+    "lastName": "Romano",
+    "born": "1893-08-02",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/%C3%81ngel_Romano",
+      "https://en.wikipedia.org/wiki/%C3%81ngel_Romano",
+      "https://pl.wikipedia.org/wiki/%C3%81ngel_Romano"
+    ],
+    "notes": "Alfredo Angel Romano, 'el Loco', born Montevideo 2 Aug 1893, died Montevideo 22 Aug 1972. Uruguay 1911-14 (staged XIs). Moved to Boca Juniors in 1916 with Benincasa and Delgado (pl Benincasa page). Club in 1911-14 not given by the sources read."
+  },
+  {
+    "id": "pascual-somma-1891",
+    "firstName": "Pascual",
+    "lastName": "Somma",
+    "born": "1891",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Pascual_Somma",
+      "https://es.wikipedia.org/wiki/Pascual_Somma",
+      "https://en.wikipedia.org/wiki/Pascual_Somma"
+    ],
+    "notes": "Birth CONFLICT: pl 10 Feb 1891 Montevideo (died 6 Nov 1930), en 2 Feb 1891, es 7 Feb 1896; 1891 kept (pl: debut for Nacional in 1911 v Dublin, 2-0, and for Uruguay the same year, which a 1896 birth would not allow). Forward, Nacional from 1911, Uruguay champion 1916 and 1917."
+  },
+  {
+    "id": "francisco-castellino-1893",
+    "firstName": "Francisco",
+    "lastName": "Castellino",
+    "born": "1893-02-20",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Francisco_Castellino",
+      "https://es.wikipedia.org/wiki/Francisco_Castellino"
+    ],
+    "notes": "Born Montevideo 20 Feb 1893 (pl; the es page gives no date). Right back, Nacional, played the first match of the 1916 Copa America. In one staged 1911-14 XI."
+  },
+  {
+    "id": "juan-delgado-1891",
+    "firstName": "Juan",
+    "lastName": "Delgado",
+    "born": "1891-02-26",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Delgado_(futbolista_uruguayo)",
+      "https://pl.wikipedia.org/wiki/Juan_Delgado"
+    ],
+    "notes": "Born Florida, Uruguay, 26 Feb 1891 (es), died Montevideo 1961. Midfielder, Penarol (pl: came through the youth ranks of Central Montevideo), first South American champion 1916; the first Black sports star of Uruguay. Assumed to be the 'Juan Delgado' of one albicelestes 1911-14 XI (not checked)."
+  },
+  {
+    "id": "abdon-porte-1892",
+    "firstName": "Abdon",
+    "lastName": "Porte",
+    "born": "1892-11-17",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Abd%C3%B3n_Porte"
+    ],
+    "notes": "Abdon Porte Falco, born Durazno 17 Nov 1892, died Montevideo 5 Mar 1918 (shot himself in the centre circle of the Gran Parque Central). Clubs: Colon (1910), Libertad (1911), Nacional (1911-1918); Uruguay (1917 Copa America, three matches)."
+  },
+  {
+    "id": "lucio-gorla-1865",
+    "firstName": "Lucio",
+    "lastName": "Gorla",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913",
+      "https://albicelestes.com/1913/argentina-uruguay"
+    ],
+    "notes": "Nacional forward, top scorer of the 1913 league (9 goals) and in staged Uruguay XIs of 1911-14 (5). No Wikipedia page found (es, en, pl); birth year unknown (1865 placeholder)."
+  },
+  {
+    "id": "antonio-ascunzi-1865",
+    "firstName": "Antonio",
+    "lastName": "Ascunzi",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911"
+    ],
+    "notes": "Nacional man of 1911, described on the es 1911 season page as the first Afro-descendant to play for Nacional; started both matches v Bristol. No birth found (1865 placeholder)."
+  }
+]

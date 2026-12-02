@@ -1,0 +1,246 @@
+[
+  {
+    "id": "press-1906-wanderers-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-12-31",
+    "effective": "1906-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-wanderers-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1906",
+      "https://rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "Montevideo Wanderers champion 1906, unbeaten: 9 wins, 1 draw, 17-3, 19 points; six clubs, double round-robin, 30 matches and 75 goals, two points a win and one a draw. CURCC and Nacional 14, Teutonia 9, Intrepido 4, Nacional B (Nacional substitutes, 2-10) 0. Top scorer Rafael de Miquelerena (Wanderers) 6. Wanderers' first title. River Plate FC was promoted from the Segunda for 1907. No match dates on the es page; 'effective' is a placeholder 31 Dec."
+  },
+  {
+    "id": "press-1907-curcc-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-12-31",
+    "effective": "1907-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-curcc-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1907",
+      "https://rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "CURCC champion 1907, unbeaten: 7 wins, 3 draws, 29-8, 17 points (es page: its fourth title); Wanderers 13, River Plate FC 12 (debut in Primera after three Segunda titles), Nacional 10 (9 games), Montevideo (the old Deutscher/Teutonia) 4 (9 games), Intrepido 2. Montevideo-Nacional was not played. Top scorers Jose Pedro Zuazu (Nacional) and Eduardo de Castro (Wanderers) 6 each. Bristol, Dublin, French and Albion promoted for 1908 (RSSSF). Wanderers played at Belvedere from this year per the es table. No match dates; 'effective' placeholder 31 Dec."
+  },
+  {
+    "id": "press-1908-river-plate-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-19",
+    "effective": "1908-11-15",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-river-plate-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908",
+      "https://rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol"
+    ],
+    "notes": "River Plate FC champion 1908, its first title: ten clubs, double round-robin, 89 matches played, 259 goals; River 15-1-2, 42-13, 31 points; Wanderers 24, Nacional 24 (17 games), Dublin 24, Bristol 17, Albion 17, CURCC 16 (17 games), Montevideo 16, French 9, Intrepido 0 (disqualified after repeated no-shows). First fixture 19 April; last listed date 15 November. CURCC withdrew after its 10th match (the club protested the fixture list; the Peñarol page adds that fans burned a wagon carrying rival players) and Nacional after its 14th; CURCC-Nacional was not played. Top scorer Alberto Cantury (Nacional) 11. The es page warns that some circulating tables are wrong; RSSSF differs on goals (Nacional 34-16, Albion 18-36, Bristol 33, Intrepido 5-42). Colon and Oriental promoted."
+  },
+  {
+    "id": "press-1909-wanderers-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-12-31",
+    "effective": "1909-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-wanderers-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909",
+      "https://rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "Montevideo Wanderers champion 1909, its second title: eleven clubs, double round-robin, 110 matches, 343 goals; Wanderers 17-1-2, 46-10, 35 points; CURCC 34 (15-4-1), River Plate FC 32, Nacional 29, Dublin 23, Central 16 (debut in Primera), Bristol 15, Colon 13, Montevideo 11, French 8, Oriental 4. Top scorer Alberto Cantury (Nacional) 12. Libertad promoted; Colon and Oriental relegated. The es page places Juan Pena and Jorge Clulow at Oriental. No match dates; 'effective' placeholder 31 Dec."
+  },
+  {
+    "id": "press-1910-river-plate-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-12-31",
+    "effective": "1910-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-river-plate-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910",
+      "https://rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/River_Plate_Football_Club"
+    ],
+    "notes": "River Plate FC champion 1910, its second title: nine clubs, double round-robin, 72 matches, 206 goals; River 11-4-1, 33-10, 26 points; CURCC 24, Nacional 22, Wanderers 20, Central 16, Dublin 12, Libertad 12 (promoted), Bristol 7, French 5 (relegated). Top scorer Alberto Cantury (Nacional) 9. The es page does not state the points rule; the table implies 2 for a win, 1 for a draw. The es River Plate page links its 2-1 win over Alumni in celeste shirts to the national team's shirt. No match dates; 'effective' placeholder 31 Dec."
+  },
+  {
+    "id": "press-1911-curcc-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-12-31",
+    "effective": "1911-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-curcc-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911",
+      "https://rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Bristol_Football_Club"
+    ],
+    "notes": "CURCC champion 1911 (es page: its fifth title): eight clubs, double round-robin, 56 matches, 173 goals; CURCC 12-1-1, 29-9, 25 points; Wanderers 16, River Plate FC 15, Dublin 15, Nacional 15, Bristol 10, Central 9, Libertad 7 (relegated; Universal promoted). Top scorer Felipe Canavessi (CURCC) 10. Antonio Ascunzi, the first Afro-descendant to play for Nacional per the es page, started both matches against Bristol. Bristol won the Copa Jose Pedro Varela in 1911 with former Nacional players. No match dates; 'effective' placeholder 31 Dec."
+  },
+  {
+    "id": "press-1912-nacional-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-12-31",
+    "effective": "1912-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-nacional-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1912",
+      "https://rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "Nacional champion 1912, its third title: eight clubs, double round-robin, 14 games each; Nacional 12-1-1, 28-5, 25 points; CURCC 19, Wanderers 18, River Plate FC 17, Bristol 13, Central 12, Universal 7, Dublin 1. Dublin withdrew after the 10th round (relegated; Reformers promoted). Top scorer Pablo Dacal (Nacional) 10. RSSSF gives CURCC 21 goals for, the es page 22. River Plate won the Copa de Honor Cusenier in 1912 (2-1 v Racing). No match dates; 'effective' placeholder 31 Dec."
+  },
+  {
+    "id": "press-1913-river-plate-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-12-31",
+    "effective": "1913-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-river-plate-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913",
+      "https://rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/River_Plate_Football_Club"
+    ],
+    "notes": "River Plate FC champion 1913 (third title): eight clubs, double round-robin, 14 games each; River 9-4-1, 20-9, 22 points; Nacional 20 (7-6-1, 25-9), Central 14, CURCC 13, Wanderers 13, Reformers 10 (promoted), Universal 10, Bristol 9 (relegated; Independencia promoted). Top scorer Lucio Gorla (Nacional) 9. Conflict: RSSSF shows CURCC (as Penarol) 5-4-5, 20-16, 14 points and third place; the es page 5-3-6, 17-15, 13 and fourth. River's ground Parque Lugano was inaugurated on 26 June 1913. The es 1913 infobox lists Dublin as relegated although Dublin is not in the table (Dublin left in 1912). No match dates; 'effective' placeholder 31 Dec."
+  },
+  {
+    "id": "press-1914-river-plate-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1915-02-01",
+    "effective": "1915-02-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-river-plate-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914",
+      "https://rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "River Plate FC champion 1914 (fourth title, second in a row) after a playoff: River Plate and Penarol (the renamed CURCC) both 14 games, 9-4-1, 22 points (River 21-8, Penarol 22-8); playoff 10 Jan 1915 1-1 and 17 Jan 1915 1-1 at Parque Lugano, 1 Feb 1915 River 1-0 at the Gran Parque Central (the es page calls it the final of the Copa Uruguaya 1914). Nacional 21, Universal 14, Wanderers 12, Reformers 10, Central 9, Independencia 2. No relegation; the league grew to ten clubs for 1915 (Bristol and Defensor promoted). Top scorer Jose Piendibene (Penarol) 11. Penarol played its 1914 home games at Wanderers' Belvedere ground (es page note: rented 1914-16). No start date given."
+  },
+  {
+    "id": "press-1913-curcc-football-section-separates",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-12-13",
+    "effective": "1914-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-curcc-football-section-separates",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914"
+    ],
+    "notes": "CURCC to Penarol. June 1913: the CURCC board rejected a 1912 reform commission's plan to admit non-railway members and rename the club 'CURCC Penarol' (the company wanted to distance itself from the violence at Villa Penarol). 15 Nov 1913: members petitioned for the football section. 13 Dec 1913: the football section separated from the company and kept the name CURCC Penarol (the es page also treats this as the date of the rename). 12 Mar 1914: adopted the name Club Atletico Penarol; the Liga Uruguaya took note on 14 Mar (Penarol page; the 1914 season page and R-17 notes say 17 Mar); legal status granted 13 May 1914. The CURCC proper was dissolved on 22 Jan 1915 and gave part of its assets to the British Hospital. The club says it is the same institution founded 28 Sep 1891 (or 28 Dec); Nacional argued in 1991 (a report for Penarol's centenary) that it is a new club founded 13 Dec 1913 that skipped the promotion divisions. The es 1914 season page counts CURCC and Penarol as one institution."
+  }
+]

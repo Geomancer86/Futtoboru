@@ -1,0 +1,26 @@
+[
+  {
+    "club": "curcc",
+    "ground": "villa-penarol-curcc",
+    "players": [
+      "felipe-canavessi-1865"
+    ],
+    "notes": "Felipe Canavessi, top scorer of the 1911 league (10 goals) for CURCC, champion (es 1911 page); no line-up."
+  },
+  {
+    "club": "nacional-uruguay",
+    "ground": "parque-central-montevideo",
+    "players": [
+      "pascual-somma-1891",
+      "antonio-ascunzi-1865"
+    ],
+    "notes": "Somma began at Nacional in 1911 (debut v Dublin, 2-0 at the Gran Parque Central; pl Wikipedia); Ascunzi started both 1911 matches v Bristol (es 1911 page). No line-up."
+  },
+  {
+    "club": "libertad-montevideo",
+    "players": [
+      "abdon-porte-1892"
+    ],
+    "notes": "Porte played for Libertad in 1911 before Nacional (es Porte page: Libertad 1911, Nacional 1911-1918; the order inside 1911 is not given)."
+  }
+]

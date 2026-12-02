@@ -1,0 +1,37 @@
+[
+  {
+    "id": "belvedere-wanderers",
+    "name": "Belvedere (Wanderers)",
+    "description": "Montevideo Wanderers' ground in the Belvedere district, its home in the Primera tables from 1907 (the 1906 table still has Camino Millan). Penarol rented it from Wanderers for 1914, 1915 and 1916 (es 1914 season page).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1907",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914"
+    ],
+    "notes": "Capacity and opening date not sourced; the 1906 table names Camino Millan, 1907 Belvedere. Whether Belvedere replaced Camino Millan on the same site is not stated."
+  },
+  {
+    "id": "parque-lugano-river-plate",
+    "name": "Parque Lugano",
+    "opened": 1913,
+    "description": "River Plate FC's ground in Montevideo, inaugurated on 26 June 1913; the 1914 playoff matches of 10 and 17 January 1915 were played there. The es page says it has since disappeared.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/River_Plate_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914"
+    ],
+    "notes": "Capacity not sourced. Before 1913 the season tables give River Plate 'Punta Carretas' (1908-1912)."
+  },
+  {
+    "id": "field-de-maronas-bristol",
+    "name": "Field de Maronas",
+    "description": "Bristol F.C.'s home field at Maronas, Montevideo, named in the 1908-1913 season tables.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913"
+    ],
+    "notes": "Capacity and opening not sourced. Central also played at Maronas at some date (Central Espanol page)."
+  }
+]
