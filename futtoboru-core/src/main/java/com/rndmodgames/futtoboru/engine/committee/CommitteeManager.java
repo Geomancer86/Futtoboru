@@ -195,6 +195,22 @@ public final class CommitteeManager {
 
     // ------------------------------------------------------------------------------------------ the committee
 
+    /**
+     * FIX-RED2: every club's committee, made at the new game's setup and on loading a save without one, so no vote
+     * ever falls on a club with no committee. The same seeded forks as {@link #ensure}: the members are those the
+     * club's first day would make.
+     */
+    public static void ensureAll(SaveGame game, RandomSource root) {
+        if (game == null || game.getGameDate() == null || game.getAllClubs() == null || root == null) {
+            return;
+        }
+        for (Club club : game.getAllClubs()) {
+            if (club != null) {
+                ensure(game, club, root);
+            }
+        }
+    }
+
     /** @return the club's committee, made on its first day (seeded members) */
     public static ClubCommittee ensure(SaveGame game, Club club, RandomSource root) {
         if (club.getCommittee() != null) {

@@ -526,6 +526,9 @@ public final class NewCareerBuilder {
             Log.error(Log.UI_MENU, TAG, "ERROR creating initial attribute snapshots:", e);
         }
 
+        // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
+        com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
+
         // Step 13: the welcome letter (not fatal); no club: the unattached letter
         try {
             if (app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {
