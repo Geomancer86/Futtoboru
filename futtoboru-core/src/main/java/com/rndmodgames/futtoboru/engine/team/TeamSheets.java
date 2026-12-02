@@ -272,6 +272,9 @@ public final class TeamSheets {
         if (p.getSuspendedUntil() != null) {
             return Availability.Reason.SUSPENDED; // DIS-01
         }
+        if (p.getFaBanUntil() != null) {
+            return Availability.Reason.FA_SUSPENDED; // DIS-02
+        }
         if (p.getAwayUntil() != null) {
             return Availability.Reason.AWAY; // MOR-02
         }

@@ -91,6 +91,20 @@ public final class RegistrationsData {
             out.add(new Row(Section.REGISTRATIONS, r.getPlayer(), CandidateSourcesText.name(p.getPerson()), "", 0,
                     r.getApproval().toLocalDate(), key, Target.PLAYER, null, p));
         }
+        // DIS-02: the club's men before the FA commission or under its suspension
+        for (com.rndmodgames.futtoboru.data.FaCase c : game.getFaCases()) {
+            Player p = c.isHeard() || c.getHearingDate() == null ? null : inSquad(club, c.getPlayerId());
+            if (p != null && p.getPerson() != null) {
+                out.add(new Row(Section.REGISTRATIONS, p.getId(), CandidateSourcesText.name(p.getPerson()), "", 0,
+                        c.getHearingDate().toLocalDate(), "regs_state_fa_hearing", Target.PLAYER, null, p));
+            }
+        }
+        for (Player p : club.getPlayers()) {
+            if (p != null && p.getFaBanUntil() != null && p.getPerson() != null) {
+                out.add(new Row(Section.REGISTRATIONS, p.getId(), CandidateSourcesText.name(p.getPerson()), "", 0,
+                        p.getFaBanUntil().toLocalDate().plusDays(1), "regs_state_fa_ban", Target.PLAYER, null, p));
+            }
+        }
     }
 
     private static void approaches(SaveGame game, Club club, LocalDateTime today, List<Row> out) {
