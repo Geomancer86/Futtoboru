@@ -209,6 +209,16 @@ public final class Supporters {
         return line(s.getMood(), names);
     }
 
+    /** @return only the cause half of the line, for a card whose verdict row already shows the mood word */
+    public static String causeLine(SupportersMood s, int max) {
+        List<String> causes = new ArrayList<>();
+        for (CommitteeMover c : told(s, max)) {
+            causes.add(LanguageModLoader.getValue(causeKey(c.getCause())));
+        }
+        return causes.isEmpty() ? LanguageModLoader.getValue("supporters_cause_nothing")
+                : LanguageModLoader.format("supporters_cause", String.join(", ", causes));
+    }
+
     /** As {@link #line(SupportersMood, int)}, from a stored mood and cause names (the annual meeting's record). */
     public static String line(int mood, List<String> causeNames) {
         String word = LanguageModLoader.getValue(bandKey(mood));
