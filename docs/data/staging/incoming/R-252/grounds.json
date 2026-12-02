@@ -1,0 +1,891 @@
+[
+ {
+  "id": "dnipro-arena-dnipro",
+  "name": "Dnipro-Arena",
+  "description": "Ground of Dnipro, capacity 33,993 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Dnipro"
+  ],
+  "notes": "R-252: opened 15 September 2008; infobox capacity 33,993, text 31,003; coordinates not read.",
+  "capacity": 33993,
+  "opened": 2008
+ },
+ {
+  "id": "csk-zsu-stadium-kyiv",
+  "name": "CSK ZSU Stadium",
+  "description": "Ground of Arsenal Kyiv, capacity 12,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Arsenal_Kyiv"
+  ],
+  "notes": "R-252: capacity as printed in the infobox; opening not printed; coordinates not read.",
+  "capacity": 12000
+ },
+ {
+  "id": "aker-stadion-molde",
+  "name": "Aker Stadion",
+  "description": "Ground of Molde, capacity 11,249 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molde_FK"
+  ],
+  "notes": "R-252: capacity 11,249, inaugurated 1998 as printed; coordinates not read.",
+  "capacity": 11249,
+  "opened": 1998
+ },
+ {
+  "id": "viking-stadion-stavanger",
+  "name": "Viking Stadion",
+  "description": "Ground of Viking, capacity 15,900 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viking_FK"
+  ],
+  "notes": "R-252: capacity 15,900 as printed; the club moved in for the 2004 season, opening year not printed; coordinates not read.",
+  "capacity": 15900
+ },
+ {
+  "id": "brann-stadion-bergen",
+  "name": "Brann Stadion",
+  "description": "Ground of Brann, capacity 17,950 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Brann"
+  ],
+  "notes": "R-252: capacity 17,950, opened 25 May 1919 as printed; coordinates not read.",
+  "capacity": 17950,
+  "opened": 1919
+ },
+ {
+  "id": "aspmyra-stadion-bodo",
+  "name": "Aspmyra Stadion",
+  "description": "Ground of Bodø/Glimt, capacity 8,270 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Bod%C3%B8/Glimt"
+  ],
+  "notes": "R-252: capacity 8,270 as printed; opening not printed; coordinates not read.",
+  "capacity": 8270
+ },
+ {
+  "id": "intility-arena-oslo",
+  "name": "Intility Arena",
+  "description": "Ground of Vålerenga, capacity 16,555 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%A5lerenga_Fotball"
+  ],
+  "notes": "R-252: opened 2017 (first match 9 September 2017); capacity 16,555 infobox, 17,333 domestic and 15,389 international in the text; the club played elsewhere in 1994-2002; coordinates not read.",
+  "capacity": 16555,
+  "opened": 2017
+ },
+ {
+  "id": "nagyerdei-stadion-debrecen",
+  "name": "Nagyerdei Stadion",
+  "description": "Ground of Debrecen, capacity 20,340 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Debreceni_VSC"
+  ],
+  "notes": "R-252: opened 1 May 2014, capacity 20,340 as printed; coordinates not read.",
+  "capacity": 20340,
+  "opened": 2014
+ },
+ {
+  "id": "olah-gabor-utca-debrecen",
+  "name": "Oláh Gábor utcai Stadion",
+  "description": "Ground of Debrecen, capacity 12,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Debreceni_VSC"
+  ],
+  "notes": "R-252: home 1989-2014, capacity 12,500 as printed; opening year not printed; coordinates not read.",
+  "capacity": 12500
+ },
+ {
+  "id": "stadion-hristo-botev-plovdiv",
+  "name": "Stadion Hristo Botev",
+  "description": "Ground of Botev Plovdiv, capacity 18,777 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+  ],
+  "notes": "R-252: reconstructed stadium inaugurated 14 May 1961, building began 1959, capacity 18,777 as printed; coordinates not read.",
+  "capacity": 18777,
+  "opened": 1961
+ },
+ {
+  "id": "lazur-stadium-burgas",
+  "name": "Lazur Stadium",
+  "description": "Ground of Neftochimic Burgas, capacity 18,037 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neftochimic_Burgas"
+  ],
+  "notes": "R-252: built 1965-67 (completed 1967, exact date not printed), capacity 18,037 as printed; now efbet Arena Burgas; coordinates not read.",
+  "capacity": 18037,
+  "opened": 1967
+ },
+ {
+  "id": "malsovicka-arena-hradec-kralove",
+  "name": "Malšovická aréna",
+  "description": "Ground of Hradec Králové, capacity 9,300 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+  ],
+  "notes": "R-252: capacity 9,300 as printed; opening not printed; coordinates not read.",
+  "capacity": 9300
+ },
+ {
+  "id": "stadion-strelnice-jablonec",
+  "name": "Stadion Střelnice",
+  "description": "Ground of Jablonec, capacity 5,690 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Baumit_Jablonec"
+  ],
+  "notes": "R-252: capacity 5,690 as printed; opening not printed; coordinates not read.",
+  "capacity": 5690
+ },
+ {
+  "id": "sportovni-areal-drnovice",
+  "name": "Sportovní areál Drnovice",
+  "description": "Ground of Drnovice, capacity 6,616 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1._FK_Drnovice"
+  ],
+  "notes": "R-252: capacity 6,616 as printed; opening not printed; coordinates not read.",
+  "capacity": 6616
+ },
+ {
+  "id": "stadion-hnk-cibalia-vinkovci",
+  "name": "Stadion HNK Cibalia",
+  "description": "Ground of Cibalia, capacity 8,200 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HNK_Cibalia"
+  ],
+  "notes": "R-252: capacity 8,200 infobox, 10,000 in the lead text; opening not printed; coordinates not read.",
+  "capacity": 8200
+ },
+ {
+  "id": "amica-stadium-wronki",
+  "name": "Amica Wronki Stadium",
+  "description": "Ground of Amica Wronki, capacity 5,296 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amica_Wronki"
+  ],
+  "notes": "R-252: capacity 5,296 as printed; opening not printed; coordinates not read.",
+  "capacity": 5296
+ },
+ {
+  "id": "anzhi-arena-makhachkala",
+  "name": "Anzhi Arena",
+  "description": "Ground of Anzhi Makhachkala, capacity 26,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Anzhi_Makhachkala"
+  ],
+  "notes": "R-252: opened 2003; capacity 26,500 infobox, 28,000 in the stadium section; coordinates not read.",
+  "capacity": 26500,
+  "opened": 2003
+ },
+ {
+  "id": "ukraina-stadium-lviv",
+  "name": "Ukraina Stadium",
+  "description": "Ground of Karpaty Lviv, capacity 28,051 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Karpaty_Lviv"
+  ],
+  "notes": "R-252: opened 1963 as Druzhba Stadium, renamed Ukraina in 1992; capacity 28,051 infobox, 29,004 in the stadium section; coordinates not read.",
+  "capacity": 28051,
+  "opened": 1963
+ },
+ {
+  "id": "karadjordje-stadium-novi-sad",
+  "name": "Karađorđe Stadium",
+  "description": "Ground of Vojvodina, capacity 14,458 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Vojvodina"
+  ],
+  "notes": "R-252: capacity 14,458 infobox, about 20,000 in the history text; formerly City or Vojvodina Stadium, renamed 2007; opening not printed; coordinates not read.",
+  "capacity": 14458
+ },
+ {
+  "id": "mladost-stadium-krusevac",
+  "name": "Mladost Stadium",
+  "description": "Ground of Napredak Kruševac, capacity 10,331 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Napredak_Kru%C5%A1evac"
+  ],
+  "notes": "R-252: built 1976 with an initial capacity of 25,000, now 10,331 as printed; coordinates not read.",
+  "capacity": 10331,
+  "opened": 1976
+ },
+ {
+  "id": "smederevo-stadium-smederevo",
+  "name": "Smederevo Stadium",
+  "description": "Ground of Smederevo, capacity 17,200 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Smederevo"
+  ],
+  "notes": "R-252: opened 1930, capacity 17,200 as printed; coordinates not read.",
+  "capacity": 17200,
+  "opened": 1930
+ },
+ {
+  "id": "central-city-stadium-vinnytsia",
+  "name": "Central City Stadium",
+  "description": "Ground of Nyva Vinnytsia, capacity 24,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Nyva_Vinnytsia"
+  ],
+  "notes": "R-252: capacity 24,000 as printed; opening not printed (expanded before the 1980 Olympics); coordinates not read.",
+  "capacity": 24000
+ },
+ {
+  "id": "stadionul-jean-padureanu-bistrita",
+  "name": "Stadionul Jean Pădureanu",
+  "description": "Ground of Gloria Bistrița, capacity 7,800 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Gloria_Bistri%C8%9Ba"
+  ],
+  "notes": "R-252: opened 1930 and modernised 2008, capacity 7,800 as printed; formerly Stadionul Municipal Gloria; coordinates not read.",
+  "capacity": 7800,
+  "opened": 1930
+ },
+ {
+  "id": "arena-katowice",
+  "name": "Arena Katowice",
+  "description": "Ground of GKS Katowice, capacity 15,048 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/GKS_Katowice"
+  ],
+  "notes": "R-252: capacity 15,048 as printed; opening not printed; the page says the home ground until 2025 was the GKS Katowice Stadium; coordinates not read.",
+  "capacity": 15048
+ },
+ {
+  "id": "szonyi-uti-stadion-budapest",
+  "name": "Szőnyi úti Stadion",
+  "description": "Ground of BVSC, capacity 12,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Budapesti_VSC"
+  ],
+  "notes": "R-252: capacity 12,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 12000
+ },
+ {
+  "id": "ligeti-stadion-vac",
+  "name": "Ligeti Stadion",
+  "description": "Ground of Vác, capacity 9,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%A1c_FC"
+  ],
+  "notes": "R-252: capacity 9,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 9000
+ },
+ {
+  "id": "stadion-gyula-grosics-tatabanya",
+  "name": "Stadion Gyula Grosics",
+  "description": "Ground of Tatabánya, capacity 5,021 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tatab%C3%A1nyai_SC"
+  ],
+  "notes": "R-252: capacity 5,021 as printed; opening not printed; coordinates not read.",
+  "capacity": 5021
+ },
+ {
+  "id": "andruv-stadion-olomouc",
+  "name": "Andrův stadion",
+  "description": "Ground of Sigma Olomouc, capacity 12,566 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+  ],
+  "notes": "R-252: capacity 12,566 as printed; opening not printed; coordinates not read.",
+  "capacity": 12566
+ },
+ {
+  "id": "bryne-stadion",
+  "name": "Bryne Stadion",
+  "description": "Ground of Bryne, capacity 5,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryne_FK"
+  ],
+  "notes": "R-252: completed 1945, inaugurated September 1946; capacity 5,000 infobox, 4,000 in the stadium section, 2,507 seated; coordinates not read.",
+  "capacity": 5000,
+  "opened": 1946
+ },
+ {
+  "id": "gieksa-arena-belchatow",
+  "name": "GIEKSA Arena",
+  "description": "Ground of GKS Bełchatów, capacity 5,264 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/GKS_Be%C5%82chat%C3%B3w"
+  ],
+  "notes": "R-252: capacity 5,264 as printed; opening not printed; coordinates not read.",
+  "capacity": 5264
+ },
+ {
+  "id": "viborg-stadion",
+  "name": "Viborg Stadion",
+  "description": "Ground of Viborg, capacity 10,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viborg_FF"
+  ],
+  "notes": "R-252: built 1931 and rebuilt in 2001 as printed, capacity 10,000; named Energi Viborg Arena from 2011; coordinates not read.",
+  "capacity": 10000,
+  "opened": 1931
+ },
+ {
+  "id": "aarhus-stadion",
+  "name": "Aarhus Stadion",
+  "description": "Ground of AGF, capacity 19,433 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening"
+  ],
+  "notes": "R-252: inaugurated 5 June 1920, current capacity 19,433 as printed; Ceres Park from 2015; coordinates not read.",
+  "capacity": 19433,
+  "opened": 1920
+ },
+ {
+  "id": "kaftanzoglio-stadium-thessaloniki",
+  "name": "Kaftanzoglio Stadium",
+  "description": "Ground of Iraklis, capacity 27,560 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+  ],
+  "notes": "R-252: capacity 27,560 as printed; opening not printed; coordinates not read.",
+  "capacity": 27560
+ },
+ {
+  "id": "xanthi-ground",
+  "name": "Xanthi Ground",
+  "description": "Ground of Xanthi, capacity 9,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xanthi_F.C."
+  ],
+  "notes": "R-252: capacity 9,500 as printed; opening not printed; coordinates not read.",
+  "capacity": 9500
+ },
+ {
+  "id": "xanthi-fc-arena",
+  "name": "Xanthi FC Arena",
+  "description": "Ground of Xanthi, capacity 7,244 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xanthi_F.C."
+  ],
+  "notes": "R-252: first game 18 September 2004, inaugurated 12 May 2005, capacity 7,244 as printed; coordinates not read.",
+  "capacity": 7244,
+  "opened": 2004
+ },
+ {
+  "id": "behrn-arena-orebro",
+  "name": "Behrn Arena",
+  "description": "Ground of Örebro, capacity 14,400 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%96rebro_SK"
+  ],
+  "notes": "R-252: capacity 14,400 as printed; formerly Eyravallen, Behrn Arena from 2005; opening not printed; coordinates not read.",
+  "capacity": 14400
+ },
+ {
+  "id": "vangavallen-trelleborg",
+  "name": "Vångavallen",
+  "description": "Ground of Trelleborg, capacity 7,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trelleborgs_FF"
+  ],
+  "notes": "R-252: capacity 7,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 7000
+ },
+ {
+  "id": "solidarnost-samara-arena",
+  "name": "Solidarnost Samara Arena",
+  "description": "Ground of Krylia Sovetov Samara, capacity 44,918 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Krylia_Sovetov_Samara"
+  ],
+  "notes": "R-252: capacity 44,918 as printed; opening not printed; coordinates not read.",
+  "capacity": 44918
+ },
+ {
+  "id": "rsc-lokomotyv-simferopol",
+  "name": "RSC Lokomotyv",
+  "description": "Ground of Tavriya Simferopol, capacity 19,978 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Tavriya_Simferopol"
+  ],
+  "notes": "R-252: capacity 19,978 in the infobox; the text says a new stadium was built for the club in 1967, opening year not printed; coordinates not read.",
+  "capacity": 19978
+ },
+ {
+  "id": "slavutych-arena-zaporizhzhia",
+  "name": "Slavutych Arena",
+  "description": "Ground of Metalurh Zaporizhzhia, capacity 12,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhya"
+  ],
+  "notes": "R-252: opened 29 July 2006, capacity 12,000 as printed; coordinates not read.",
+  "capacity": 12000,
+  "opened": 2006
+ },
+ {
+  "id": "ceahlaul-stadium-piatra-neamt",
+  "name": "Stadionul Ceahlăul",
+  "description": "Ground of Ceahlăul Piatra Neamț, capacity 18,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+  ],
+  "notes": "R-252: known as Borzoghean; capacity 18,000 as printed after renovations in the early 2010s; the authorities decided in 1935 to build it, opening not printed; coordinates not read.",
+  "capacity": 18000
+ },
+ {
+  "id": "nicolae-dobrin-stadium-pitesti",
+  "name": "Stadionul Nicolae Dobrin",
+  "description": "Ground of Argeș Pitești, capacity 15,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+  ],
+  "notes": "R-252: capacity 15,000 as printed, closed for renovation; opening not printed; coordinates not read.",
+  "capacity": 15000
+ },
+ {
+  "id": "king-peter-i-stadium-belgrade",
+  "name": "King Peter I Stadium",
+  "description": "Ground of Rad, capacity 6,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Rad"
+  ],
+  "notes": "R-252: used by Rad since 1977, capacity 6,000 (3,919 seats) as printed; opening not printed; coordinates not read.",
+  "capacity": 6000
+ },
+ {
+  "id": "lyngby-stadion",
+  "name": "Lyngby Stadion",
+  "description": "Ground of Lyngby, capacity 10,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyngby_Boldklub"
+  ],
+  "notes": "R-252: capacity 10,000 (3,111 seated) as printed; opening not printed; coordinates not read.",
+  "capacity": 10000
+ },
+ {
+  "id": "chornomorets-stadium-odesa",
+  "name": "Chornomorets Stadium",
+  "description": "Ground of Chornomorets Odesa, capacity 34,164 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+  ],
+  "notes": "R-252: capacity 34,164, opened 2011 as printed; Central Stadium of the Black Sea Shipping Company until 2012; coordinates not read.",
+  "capacity": 34164,
+  "opened": 2011
+ },
+ {
+  "id": "rostov-arena",
+  "name": "Rostov Arena",
+  "description": "Ground of Rostov, capacity 45,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Rostov"
+  ],
+  "notes": "R-252: capacity 45,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 45000
+ },
+ {
+  "id": "central-stadium-novorossiysk",
+  "name": "Central Stadium Novorossiysk",
+  "description": "Ground of Chernomorets Novorossiysk, capacity 12,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+  ],
+  "notes": "R-252: capacity 12,500 as printed; opening not printed; coordinates not read.",
+  "capacity": 12500
+ },
+ {
+  "id": "ternopil-city-stadium",
+  "name": "Ternopil City Stadium",
+  "description": "Ground of Nyva Ternopil, capacity 15,150 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+  ],
+  "notes": "R-252: named for Roman Shukhevych, capacity 15,150 as printed; opening not printed; coordinates not read.",
+  "capacity": 15150
+ },
+ {
+  "id": "osir-stadium-olsztyn",
+  "name": "OSiR Stadium",
+  "description": "Ground of Stomil Olsztyn, capacity 16,800 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+  ],
+  "notes": "R-252: capacity 16,800 as printed; opening not printed; coordinates not read.",
+  "capacity": 16800
+ },
+ {
+  "id": "farul-stadium-constanta",
+  "name": "Stadionul Farul",
+  "description": "Ground of Farul Constanța, capacity 15,520 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+  ],
+  "notes": "R-252: opened 1955 with 15,520 seats as printed; coordinates not read.",
+  "capacity": 15520,
+  "opened": 1955
+ },
+ {
+  "id": "zaglebie-lubin-stadium",
+  "name": "Zagłębie Lubin Stadium",
+  "description": "Ground of Zagłębie Lubin, capacity 16,100 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+  ],
+  "notes": "R-252: capacity 16,100 as printed; opening not printed; coordinates not read.",
+  "capacity": 16100
+ },
+ {
+  "id": "zemun-stadium",
+  "name": "Zemun Stadium",
+  "description": "Ground of Zemun, capacity 9,600 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Zemun"
+  ],
+  "notes": "R-252: opened 1962, up to 9,600 as printed in the text; the infobox names Stadium Dragan Dzajic (4,000); coordinates not read.",
+  "capacity": 9600,
+  "opened": 1962
+ },
+ {
+  "id": "lokomotiv-stadium-nizhny-novgorod",
+  "name": "Lokomotiv Stadium Nizhny Novgorod",
+  "description": "Ground of Lokomotiv Nizhny Novgorod, capacity 17,856 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+  ],
+  "notes": "R-252: capacity 17,856 as printed; opening not printed; coordinates not read.",
+  "capacity": 17856
+ },
+ {
+  "id": "metalurh-stadium-donetsk",
+  "name": "Metalurh Stadium Donetsk",
+  "description": "Ground of Metalurh Donetsk, capacity 5,094 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Metalurh_Donetsk"
+  ],
+  "notes": "R-252: capacity 5,094 in the infobox, used until 2014; opening not printed; coordinates not read.",
+  "capacity": 5094
+ },
+ {
+  "id": "butovsky-vorskla-stadium-poltava",
+  "name": "Butovsky Vorskla Stadium",
+  "description": "Ground of Vorskla Poltava, capacity 24,795 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+  ],
+  "notes": "R-252: capacity 24,795 as printed; club there since 1955, reconstructed 1968-75 and 1995-2000; opening not printed; coordinates not read.",
+  "capacity": 24795
+ },
+ {
+  "id": "poznan-stadium",
+  "name": "Poznań Stadium",
+  "description": "Ground of Lech Poznań, capacity 42,837 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+  ],
+  "notes": "R-252: capacity 42,837 as printed; opening not printed; coordinates not read.",
+  "capacity": 42837
+ },
+ {
+  "id": "stadion-krygiera-szczecin",
+  "name": "Stadion Floriana Krygiera",
+  "description": "Ground of Pogoń Szczecin, capacity 21,163 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+  ],
+  "notes": "R-252: capacity 21,163 as printed; opening not printed; coordinates not read.",
+  "capacity": 21163
+ },
+ {
+  "id": "stadion-milan-sredanovic-kula",
+  "name": "Stadion Milan Sredanović",
+  "description": "Ground of Hajduk Kula, capacity 5,973 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hajduk_Kula"
+  ],
+  "notes": "R-252: capacity 5,973 as printed; opening not printed; coordinates not read.",
+  "capacity": 5973
+ },
+ {
+  "id": "cukaricki-stadium-belgrade",
+  "name": "Čukarički Stadium",
+  "description": "Ground of Čukarički, capacity 4,070 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki"
+  ],
+  "notes": "R-252: Stadion na Banovom brdu, opened 1969, capacity 4,070 all-seated as printed; coordinates not read.",
+  "capacity": 4070,
+  "opened": 1969
+ },
+ {
+  "id": "stadion-rujevica-rijeka",
+  "name": "Stadion Rujevica",
+  "description": "Ground of Rijeka, capacity 8,191 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HNK_Rijeka"
+  ],
+  "notes": "R-252: capacity 8,191 as printed, club there since August 2015; opening not printed; coordinates not read.",
+  "capacity": 8191
+ },
+ {
+  "id": "stadion-strelecky-ostrov-ceske-budejovice",
+  "name": "Stadion Střelecký ostrov",
+  "description": "Ground of Dynamo České Budějovice, capacity 6,681 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Dynamo_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice"
+  ],
+  "notes": "R-252: capacity 6,681 as printed; opening not printed; coordinates not read.",
+  "capacity": 6681
+ },
+ {
+  "id": "doosan-arena-plzen",
+  "name": "Doosan Arena",
+  "description": "Ground of Viktoria Plzeň, capacity 11,700 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+  ],
+  "notes": "R-252: capacity 11,700 as printed; opening not printed; coordinates not read.",
+  "capacity": 11700
+ },
+ {
+  "id": "na-stinadlech-teplice",
+  "name": "Na Stínadlech",
+  "description": "Ground of Teplice, capacity 17,078 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Teplice"
+  ],
+  "notes": "R-252: capacity 17,078 as printed; opening not printed; coordinates not read.",
+  "capacity": 17078
+ },
+ {
+  "id": "zte-arena-zalaegerszeg",
+  "name": "ZTE Arena",
+  "description": "Ground of Zalaegerszeg, capacity 11,200 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zalaegerszegi_TE"
+  ],
+  "notes": "R-252: capacity 11,200 as printed; opening not printed; coordinates not read.",
+  "capacity": 11200
+ },
+ {
+  "id": "haladas-sportkomplexum-szombathely",
+  "name": "Haladás Sportkomplexum",
+  "description": "Ground of Haladás, capacity 8,903 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Szombathelyi_Haladas"
+  ],
+  "notes": "R-252: opened 8 November 2017, capacity 8,903 as printed; coordinates not read.",
+  "capacity": 8903,
+  "opened": 2017
+ },
+ {
+  "id": "vejle-stadion",
+  "name": "Vejle Stadion",
+  "description": "Ground of Vejle, capacity 11,060 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vejle_Boldklub"
+  ],
+  "notes": "R-252: opened 2008, capacity 11,060 (7,567 seated) as printed; the club has been in Norreskoven since 1922; coordinates not read.",
+  "capacity": 11060,
+  "opened": 2008
+ },
+ {
+  "id": "gjemselund-stadion-kongsvinger",
+  "name": "Gjemselund Stadion",
+  "description": "Ground of Kongsvinger.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kongsvinger_IL"
+  ],
+  "notes": "R-252: named as the football ground; capacity and opening not printed; coordinates not read."
+ },
+ {
+  "id": "mellos-stadion-moss",
+  "name": "Melløs Stadion",
+  "description": "Ground of Moss, capacity 3,200 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moss_FK"
+  ],
+  "notes": "R-252: built 1939, capacity 3,200 certified per the infobox, the text says around 10,000; coordinates not read.",
+  "capacity": 3200,
+  "opened": 1939
+ },
+ {
+  "id": "ruddalens-ip-gothenburg",
+  "name": "Ruddalens IP",
+  "description": "Ground of Västra Frölunda, capacity 3,700 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%A4stra_Fr%C3%B6lunda_IF"
+  ],
+  "notes": "R-252: capacity 3,700 as printed; opening not printed; coordinates not read.",
+  "capacity": 3700
+ },
+ {
+  "id": "cluj-arena",
+  "name": "Cluj Arena",
+  "description": "Ground of Universitatea Cluj, capacity 30,201 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+  ],
+  "notes": "R-252: opened 2011, first official match 16 October 2011, capacity 30,201 as printed; coordinates not read.",
+  "capacity": 30201,
+  "opened": 2011
+ },
+ {
+  "id": "hristo-bonev-stadium-plovdiv",
+  "name": "Stadion Hristo Bonev",
+  "description": "Ground of Lokomotiv Plovdiv, capacity 10,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+  ],
+  "notes": "R-252: Lauta, opened 6 September 1982, capacity 10,000 per the infobox, initially 24,000 per the stadium section; coordinates not read.",
+  "capacity": 10000,
+  "opened": 1982
+ },
+ {
+  "id": "stadion-minyor-pernik",
+  "name": "Stadion Minyor",
+  "description": "Ground of Minyor Pernik, capacity 8,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+  ],
+  "notes": "R-252: home since 1954, capacity 8,000 as printed; opening not stated; coordinates not read.",
+  "capacity": 8000
+ },
+ {
+  "id": "stadion-druzhba-dobrich",
+  "name": "Stadion Druzhba",
+  "description": "Ground of Dobrudzha Dobrich, capacity 12,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Dobrudzha_Dobrich"
+  ],
+  "notes": "R-252: capacity 12,000 infobox, 12,500 seats in the introduction; opening not printed; coordinates not read.",
+  "capacity": 12000
+ },
+ {
+  "id": "stadion-spartak-varna",
+  "name": "Stadion Spartak",
+  "description": "Ground of Spartak Varna, capacity 7,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spartak_Varna"
+  ],
+  "notes": "R-252: capacity 7,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 7000
+ },
+ {
+  "id": "stadion-mosir-wodzislaw",
+  "name": "Stadion MOSiR Wodzisław",
+  "description": "Ground of Odra Wodzisław, capacity 7,400 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+  ],
+  "notes": "R-252: capacity 7,400 as printed; opening not stated; coordinates not read.",
+  "capacity": 7400
+ },
+ {
+  "id": "stadion-subicevac-sibenik",
+  "name": "Stadion Šubićevac",
+  "description": "Ground of Šibenik, capacity 3,970 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HNK_%C5%A0ibenik"
+  ],
+  "notes": "R-252: capacity 3,970 as printed; opening not given; coordinates not read.",
+  "capacity": 3970
+ },
+ {
+  "id": "stadion-karadjordjev-park-zrenjanin",
+  "name": "Stadion Karađorđev park",
+  "description": "Ground of Proleter Zrenjanin, capacity 8,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Proleter_Zrenjanin"
+  ],
+  "notes": "R-252: capacity 8,500 as printed; opening not stated; coordinates not read.",
+  "capacity": 8500
+ },
+ {
+  "id": "afas-stadion-alkmaar",
+  "name": "AFAS Stadion",
+  "description": "Ground of AZ, capacity 19,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+  ],
+  "notes": "R-252: capacity 19,500 as printed; opening not stated (the page also mentions a 17,000-capacity AZ Stadion from summer 2006); coordinates not read.",
+  "capacity": 19500
+ },
+ {
+  "id": "de-vijverberg-doetinchem",
+  "name": "De Vijverberg",
+  "description": "Ground of De Graafschap, capacity 12,600 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/De_Graafschap"
+  ],
+  "notes": "R-252: capacity 12,600 as printed; played there since 1954, opening year not printed; coordinates not read.",
+  "capacity": 12600
+ },
+ {
+  "id": "mandemakers-stadion-waalwijk",
+  "name": "Mandemakers Stadion",
+  "description": "Ground of RKC Waalwijk, capacity 7,508 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RKC_Waalwijk"
+  ],
+  "notes": "R-252: opened with a match against Roda JC at the start of 1996-97, capacity 7,508 infobox; coordinates not read.",
+  "capacity": 7508,
+  "opened": 1996
+ },
+ {
+  "id": "planet-group-arena-ghent",
+  "name": "Planet Group Arena",
+  "description": "Ground of Gent, capacity 20,175 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K.A.A._Gent"
+  ],
+  "notes": "R-252: inaugurated 17 July 2013, capacity 20,175 as printed; also called Ghelamco Arena; coordinates not read.",
+  "capacity": 20175,
+  "opened": 2013
+ },
+ {
+  "id": "eryaman-stadium-ankara",
+  "name": "Eryaman Stadium",
+  "description": "Ground of Ankaragücü, capacity 20,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+  ],
+  "notes": "R-252: opened 2019, capacity 20,000 as printed, shared with Genclerbirligi; coordinates not read.",
+  "capacity": 20000,
+  "opened": 2019
+ },
+ {
+  "id": "nordic-wellness-arena-gothenburg",
+  "name": "Nordic Wellness Arena",
+  "description": "Ground of Häcken, capacity 6,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BK_H%C3%A4cken"
+  ],
+  "notes": "R-252: capacity 6,500 as printed; opening not printed; the sidebar names Bravida Arena (2015-present); coordinates not read.",
+  "capacity": 6500
+ },
+ {
+  "id": "3arena-stockholm",
+  "name": "3Arena Stockholm",
+  "description": "Ground of Djurgården, capacity 30,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Djurg%C3%A5rdens_IF_Fotboll"
+  ],
+  "notes": "R-252: first match 31 July 2013, capacity 30,000 as printed; Tele2 Arena until 2025, Johanneshov; coordinates not read.",
+  "capacity": 30000,
+  "opened": 2013
+ },
+ {
+  "id": "fosshaugane-campus-sogndal",
+  "name": "Fosshaugane Campus",
+  "description": "Ground of Sogndal, capacity 5,622 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sogndal_Fotball"
+  ],
+  "notes": "R-252: capacity 5,622 as printed; renovated and reopened 2006, original opening not printed; coordinates not read.",
+  "capacity": 5622
+ },
+ {
+  "id": "complexo-desportivo-alverca",
+  "name": "Complexo Desportivo do FC Alverca",
+  "description": "Ground of Alverca, capacity 6,932 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F.C._Alverca"
+  ],
+  "notes": "R-252: capacity 6,932 as printed; opening not stated; coordinates not read.",
+  "capacity": 6932
+ }
+]
