@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.ReElection;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -125,6 +126,8 @@ public class ReElectionManager {
             boolean member = vote.getRetiringIds().contains(own.getId());
             messages.deliverMessage(noticeMessage(league, season, vote, own, member));
             Message canvass = canvassMessage(league, season, vote, own, now);
+            LocalDateTime replyBy = vote.getMeeting().minusDays(1);
+            ReplyMarks.mark(canvass, replyBy.isBefore(now) ? now.toLocalDate() : replyBy.toLocalDate()); // RE-01
             LocalDateTime canvassDay = now.plusDays(Math.max(1, rule.getMeetingAfterDays() / 2));
             if (canvassDay.isBefore(vote.getMeeting())) {
                 canvass.setScheduledDate(canvassDay);
@@ -223,6 +226,12 @@ public class ReElectionManager {
             clubs.put(candidates.get(i), c);
             standing[i] = c == null ? 0.0
                     : standing(c, league, season, now, vote.getRetiringIds().contains(c.getId()));
+        }
+        // RE-01: the canvass (the player's by letter, the AI's drawn now) nudges each candidate's standing
+        Club ownClub = ownClub();
+        ReElectionCanvass.canvassAi(game, vote, season.getId(), ownClub != null ? ownClub.getId() : null, now);
+        for (int i = 0; i < candidates.size(); i++) {
+            standing[i] += ReElectionCanvass.bonus(vote.canvassOf(candidates.get(i)));
         }
         List<Club> voters = new ArrayList<>();
         for (Club c : league.getLeagueClubs()) {
@@ -514,7 +523,7 @@ public class ReElectionManager {
         }
         String outlook = ahead < vote.getPlaces() - 1 ? "msg_reelection_canvass_good"
                 : ahead < vote.getPlaces() + 1 ? "msg_reelection_canvass_close" : "msg_reelection_canvass_poor";
-        String text = LanguageModLoader.format("msg_reelection_canvass_text", candidates.size(), vote.getPlaces())
+        String text = LanguageModLoader.format("msg_reelection_canvass_intro", candidates.size(), vote.getPlaces())
                 + "\n\n" + LanguageModLoader.getValue(outlook);
         return message(MessageCategory.AUTHORITY, MSG_CANVASS, MessagePriority.NORMAL,
                 LanguageModLoader.format("msg_reelection_canvass_title", own.getName(), seasonName(league, season)),

@@ -76,6 +76,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.contracts.ContractManager.MESSAGE_SIGNING_PROPOSAL.equals(type)) {
             return game.getProposedSignings() == null; // BUG-12: answered once the men are signed or struck
         }
+        if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen
+        }
         if (type.startsWith(Preseason.MSG_PREFIX)) {
             return game.getPreseason().getCleared().contains(type.substring(Preseason.MSG_PREFIX.length())
                     .toLowerCase(java.util.Locale.ROOT));

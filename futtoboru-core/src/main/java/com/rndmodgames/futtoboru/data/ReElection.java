@@ -30,6 +30,39 @@ public class ReElection implements Serializable {
     /** The clubs elected to the places, most votes first. */
     private List<Long> electedIds = new ArrayList<>();
 
+    /** RE-01: the clubs that canvassed (the player's and the AI candidates'), parallel to {@link #canvassChoices}. */
+    private List<Long> canvassClubs = new ArrayList<>();
+    /** RE-01: what each of them chose (see ReElectionCanvass); null-safe for older saves. */
+    private List<String> canvassChoices = new ArrayList<>();
+
+    public List<Long> getCanvassClubs() {
+        if (canvassClubs == null) {
+            canvassClubs = new ArrayList<>();
+        }
+        return canvassClubs;
+    }
+
+    public List<String> getCanvassChoices() {
+        if (canvassChoices == null) {
+            canvassChoices = new ArrayList<>();
+        }
+        return canvassChoices;
+    }
+
+    /** @return what {@code clubId} chose to do, or null when it has not canvassed */
+    public String canvassOf(Long clubId) {
+        int i = getCanvassClubs().indexOf(clubId);
+        return i >= 0 && i < getCanvassChoices().size() ? getCanvassChoices().get(i) : null;
+    }
+
+    /** Records the club's choice (once: a second call is ignored). */
+    public void setCanvass(Long clubId, String choice) {
+        if (clubId != null && choice != null && canvassOf(clubId) == null) {
+            getCanvassClubs().add(clubId);
+            getCanvassChoices().add(choice);
+        }
+    }
+
     public Integer getPlaces() {
         return places;
     }

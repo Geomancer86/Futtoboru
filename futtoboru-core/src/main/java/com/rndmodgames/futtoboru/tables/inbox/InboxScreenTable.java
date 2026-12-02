@@ -636,6 +636,14 @@ public class InboxScreenTable extends VisTable {
             }
         }
 
+        // RE-01: the canvass before the re-election vote
+        if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(message.getMessageType())) {
+            VisTable canvass = CanvassActions.of(currentGame, () -> displayMessageDetail(message));
+            if (canvass != null) {
+                messageDetailTable.add(canvass).left().pad(UiTheme.space("xs")).row();
+            }
+        }
+
         // G-13: an AI club's invitation to a friendly (Accept / Decline)
         if (FriendlyArranger.MESSAGE_INVITATION.equals(message.getMessageType())
                 && message.getActionData() instanceof Number) {
