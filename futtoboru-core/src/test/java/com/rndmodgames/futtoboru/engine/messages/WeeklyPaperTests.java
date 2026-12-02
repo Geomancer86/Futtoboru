@@ -25,6 +25,8 @@ import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubCommittee;
+import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.ClubStyle;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
@@ -35,6 +37,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
@@ -272,5 +275,60 @@ class WeeklyPaperTests {
         Message es = WeeklyPaper.build(game, MONDAY, text("BaseBundle_sp_sp"));
         assertEquals("La Gaceta del Fútbol del Norte — lunes 8 de octubre de 1888", es.getTitle());
         assertTrue(es.getPlainTextMessage().contains("Los Resultados de la Semana"), es.getPlainTextMessage());
+    }
+
+    @Test
+    void theWeekPrintsGatesCommitteeMoodAndOneLineAboutAnotherClub() {
+        Match m = play(LocalDate.of(1888, 10, 6), week());
+        m.setAttendance(4200);
+        m.setMatchRevenue(new java.math.BigDecimal("105.00"));
+        ClubCommittee c = new ClubCommittee();
+        c.setConfidence(70);
+        c.addMovers(List.of(new CommitteeMover(LocalDateTime.of(1888, 10, 7, 0, 0), CommitteeMover.WIN, true, 5,
+                m.getId())));
+        burnley.setCommittee(c);
+        // a man signed by Preston on Thursday 4 October
+        Registration r = new Registration(preston.getPlayers().get(3).getId(), preston.getId(), 1888,
+                LocalDateTime.of(1888, 10, 4, 11, 0));
+        game.getRegistrations().add(r);
+
+        String body = WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage();
+
+        assertTrue(body.contains(WeeklyPaper.HEADING + "The Gates"), body);
+        assertTrue(body.contains("Preston North End v Burnley: 4,200 through the turnstiles, \u00a3105.00."), body);
+        assertTrue(body.contains("In all, 1 League matches drew 4,200 people and \u00a3105.00."), body);
+        assertTrue(body.contains("The committee of Burnley is pleased with its secretary."), body);
+        assertTrue(body.contains("Talk in the room was of the win"), body);
+        assertTrue(body.contains(WeeklyPaper.HEADING + "Elsewhere"), body);
+        assertTrue(body.contains("Preston North End are said to have signed Robertson this week."), body);
+        assertFalse(body.contains("{") || body.contains("paper_"), body);
+        // deterministic: the same week prints the same paper
+        assertEquals(body, WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage());
+    }
+
+    @Test
+    void anotherClubsResultFillsTheLineWhenNothingElseHappened() {
+        play(LocalDate.of(1888, 10, 6), week());
+        Club bolton = club("Bolton Wanderers", "Roberts");
+        Club derby = club("Derby County", "Spilsbury");
+        League league = game.getMainAuthority().getLeagues().get(0);
+        league.getLeagueClubs().addAll(List.of(bolton, derby));
+        Match m = new Match();
+        m.setId(game.getIdAllocator().nextId());
+        m.setMatchType(Match.LEAGUE_MATCH);
+        m.setHomeClubId(bolton.getId());
+        m.setAwayClubId(derby.getId());
+        m.setMatchDateTime(LocalDate.of(1888, 10, 6).atTime(15, 30));
+        m.setIsPlayed(true);
+        m.setHomeGoals(3);
+        m.setAwayGoals(0);
+        bolton.getPlayedMatches().add(m);
+        derby.getPlayedMatches().add(m);
+
+        String body = WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage();
+
+        assertTrue(body.contains("In another ground of the League: Bolton Wanderers 3, Derby County 0."), body);
+        // no committee, no gates: those sections are left out
+        assertFalse(body.contains("The Committee Room") || body.contains("The Gates"), body);
     }
 }
