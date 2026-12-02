@@ -1,0 +1,312 @@
+{
+ "club": {
+  "toyo-industries-sc": {
+   "hook": "The Hiroshima works team that won the first two Japan Soccer League titles.",
+   "history": [
+    "Toyo Industries began in 1938 as the football club of the Toyo Kogyo company of Hiroshima, which later became Mazda. Football stopped for the Pacific War from 1943 to 1946, and the club kept the works name for decades before it became Sanfrecce Hiroshima in 1992.",
+    "It was one of the eight company clubs that started the Japan Soccer League in 1965, and it won the first two championships, in 1965 with 12 wins and 2 draws from 14 games and in 1966 with 12 wins. The club page also says the side won the Emperor's Cup and so made the first league and cup double in Japanese football, without giving the year, and in 1969 it was the first Japanese club to enter the Asian Club Championship."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sanfrecce_Hiroshima",
+    "https://en.wikipedia.org/wiki/1965_Japan_Soccer_League",
+    "https://en.wikipedia.org/wiki/1966_Japan_Soccer_League"
+   ]
+  },
+  "hapoel-ramat-gan": {
+   "hook": "The Ramat Gan workers' club that went from the second division to the Israeli title in one season.",
+   "history": [
+    "Hapoel Ramat Gan was founded in 1927 in Ramat Gan by Jewish settlers in the Mandate era. It fell into the second division after finishing bottom in 1959-60 and came back up in 1962-63.",
+    "In 1963-64 it won the league in its first season after promotion, the first side to do so, one point ahead of Maccabi Jaffa; the deciding match against Hapoel Petah Tikva on 28 March 1964 drew a record 9,000. City rival Hakoah took the title the following year, and Hapoel went down again in 1968-69."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hapoel_Ramat_Gan_Givatayim_F.C.",
+    "https://en.wikipedia.org/wiki/1963%E2%80%9364_Liga_Leumit"
+   ]
+  },
+  "philadelphia-ukrainian-nationals": {
+   "hook": "The Ukrainian-American side of Philadelphia that dominated the American Soccer League and the US Open Cup.",
+   "history": [
+    "Philadelphia Ukrainian Nationals, founded in 1950, won the American Soccer League in 1960-61, 1961-62, 1962-63 and 1963-64, and again in 1967-68 and 1970. In the national cup they beat Los Angeles Armenians 1-0 after extra time in the 1963 final, lost the 1964 final to Los Angeles Kickers (2-2, then 0-2 in the replay), and in 1966 won their fourth cup by 1-0 and 3-0 over Orange County SC.",
+    "The club page and the cup list disagree on some of the cup seasons, and the sources here are the cup list for the finals."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Philadelphia_Ukrainian_Nationals",
+    "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals",
+    "https://en.wikipedia.org/wiki/American_Soccer_League_(1933%E2%80%931983)"
+   ]
+  },
+  "olympic-club-alexandria": {
+   "hook": "The Alexandria club that won its only Egyptian league in 1965-66.",
+   "history": [
+    "Olympic Club was founded in Alexandria on 17 April 1905 as Red Star Club and took the name Olympic in 1924. Its one Egyptian Premier League title came in 1965-66, when it won 13 of 21 games and finished four points clear of Zamalek.",
+    "In 1967 it beat Al Hilal of Sudan 4-1 over two legs in the first round of the African Cup of Champions Clubs, but withdrew from the second round against Saint George of Ethiopia after the first leg because of the Six-Day War."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olympic_Club_(Egypt)",
+    "https://en.wikipedia.org/wiki/1965%E2%80%9366_Egyptian_Premier_League"
+   ]
+  }
+ },
+ "person": {
+  "dezso-novak-1939": {
+   "bio": "Dezső Novák, born 1939-02-03, played in Hungary's side that beat Czechoslovakia 2-1 in the final of the 1964 Tokyo Olympic football tournament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "gusztav-szepesi-1939": {
+   "bio": "Gusztáv Szepesi, born 1939-07-17, played in Hungary's side that beat Czechoslovakia 2-1 in the final of the 1964 Tokyo Olympic football tournament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "arpad-orban-1938": {
+   "bio": "Árpád Orbán, born 1938-03-14, played in Hungary's side that beat Czechoslovakia 2-1 in the final of the 1964 Tokyo Olympic football tournament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "ferenc-nogradi-1940": {
+   "bio": "Ferenc Nógrádi, born 1940-11-15, played in Hungary's side that beat Czechoslovakia 2-1 in the final of the 1964 Tokyo Olympic football tournament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "tibor-csernai-1938": {
+   "bio": "Tibor Csernai, born 1938-12-03, played in Hungary's side that beat Czechoslovakia 2-1 in the final of the 1964 Tokyo Olympic football tournament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "imre-komora-1940": {
+   "bio": "Imre Komora, born 1940-06-05, played in Hungary's side that beat Czechoslovakia 2-1 in the final of the 1964 Tokyo Olympic football tournament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "ferenc-bene-1944": {
+   "bio": "Ferenc Bene, born 1944-12-17, played in Hungary's side that beat Czechoslovakia 2-1 in the final of the 1964 Tokyo Olympic football tournament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "sandor-katona-1943": {
+   "bio": "Sándor Katona, born 1943-02-21, played in Hungary's side that beat Czechoslovakia 2-1 in the final of the 1964 Tokyo Olympic football tournament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "anton-urban-1934": {
+   "bio": "Anton Urban, born 1934-01-16, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "zdenek-picman-1933": {
+   "bio": "Zdeněk Pičman, born 1933-01-23, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "josef-vojta-1935": {
+   "bio": "Josef Vojta, born 1935-04-19, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "vladimir-weiss-1939": {
+   "bio": "Vladimír Weiss, born 1939-09-21, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "jan-geleta-1943": {
+   "bio": "Ján Geleta, born 1943-09-13, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "ivan-mraz-1941": {
+   "bio": "Ivan Mráz, born 1941-05-24, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "karel-lichtnegl-1936": {
+   "bio": "Karel Lichtnégl, born 1936-08-30, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "jan-brumovsky-1937": {
+   "bio": "Jan Brumovský, born 1937-06-26, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "vojtech-masny-1938": {
+   "bio": "Vojtech Masný, born 1938-07-08, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "frantisek-valosek-1937": {
+   "bio": "František Valošek, born 1937-07-12, played for Czechoslovakia in the final of the 1964 Tokyo Olympic football tournament, lost 1-2 to Hungary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+    "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fu%C3%9Fball"
+   ]
+  },
+  "john-bortey-naawu-1865": {
+   "bio": "John Bortey Naawu played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "willie-evans-1865": {
+   "bio": "Willie Evans played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "charles-addo-odametey-1865": {
+   "bio": "Charles Addo Odametey played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "sam-acquah-1865": {
+   "bio": "Sam Acquah played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "ben-kusi-1865": {
+   "bio": "Ben Kusi played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "oman-mensah-1865": {
+   "bio": "Oman Mensah played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "kofi-pare-1865": {
+   "bio": "Kofi Pare played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "kwame-nti-1865": {
+   "bio": "Kwame Nti played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "frank-odoi-1865": {
+   "bio": "Frank Odoi played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "cecil-jones-attuquayefio-1865": {
+   "bio": "Cecil Jones Attuquayefio played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "sadok-sassi-1865": {
+   "bio": "Sadok Sassi played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "mahfoudh-benzarti-1865": {
+   "bio": "Mahfoudh Benzarti played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "hedi-douiri-1865": {
+   "bio": "Hédi Douiri played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "mohsen-habacha-1865": {
+   "bio": "Mohsen Habacha played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "ahmed-lamine-1865": {
+   "bio": "Ahmed Lamine played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "abdelmajid-chetali-1865": {
+   "bio": "Abdelmajid Chetali played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "tahar-chaibi-1865": {
+   "bio": "Tahar Chaïbi played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "moncef-ajel-1865": {
+   "bio": "Moncef Ajel played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "aleya-sassi-1865": {
+   "bio": "Aleya Sassi played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "rachid-gribaa-1865": {
+   "bio": "Rachid Gribaâ played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "salah-jedidi-1865": {
+   "bio": "Salah Jedidi played for Tunisia in the final of the 1965 African Cup of Nations, lost 2-3 after extra time to Ghana in Tunis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  },
+  "osei-kofi-1940": {
+   "bio": "Osei Kofi played for Ghana in the final of the 1965 African Cup of Nations, won 3-2 after extra time against Tunisia. He was named best player of the tournament.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Osei_Kofi",
+    "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations_squads",
+    "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+   ]
+  }
+ }
+}
