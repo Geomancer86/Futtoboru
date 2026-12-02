@@ -342,7 +342,8 @@ public class MatchSimulator {
             match.setHomeGoalMinutes(new java.util.ArrayList<>(outcome.homeGoalMinutes()));
             match.setAwayGoalMinutes(new java.util.ArrayList<>(outcome.awayGoalMinutes()));
         } else {
-            GoalMinutes.assign(match, root.fork("minutes:" + matchKey));
+            // MATCH-01: a result played in two halves puts each goal in its half
+            GoalMinutes.assign(match, outcome.halfTime(), root.fork("minutes:" + matchKey));
         }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());

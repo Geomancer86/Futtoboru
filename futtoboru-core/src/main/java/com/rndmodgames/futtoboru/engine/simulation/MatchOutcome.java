@@ -9,10 +9,26 @@ import java.util.List;
  * E-17: an engine that times its own goals gives each side's goal minutes (ascending, one per goal; empty lists
  * when it does not, and {@link MatchSimulator} draws them, G-03) and may give its whole event log in the compact
  * saved form ({@code MatchEventLog.encode()}, null when it has none). Both are stored on the match.
+ *
+ * MATCH-01: an engine that plays in two halves without timing its goals (the instant result) gives the score at the
+ * change of ends ({@code halfTime}; null when it does not), so the drawn goal minutes fall in the half each goal was
+ * scored in; its scorers are in goal order across the halves (first half first).
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
-        String engineSnapshot, String stats) {
+        String engineSnapshot, String stats, HalfScore halfTime) {
+
+    /** MATCH-01: the score at the change of ends. */
+    public record HalfScore(int homeGoals, int awayGoals) {
+    }
+
+    /** Without a half-time score (an engine that times its own goals, or none). */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, null);
+    }
 
     /** F-12b: without the stored team stats. */
     public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
@@ -50,6 +66,10 @@ public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerId
         if ((!homeGoalMinutes.isEmpty() && homeGoalMinutes.size() != homeGoals)
                 || (!awayGoalMinutes.isEmpty() && awayGoalMinutes.size() != awayGoals)) {
             throw new IllegalArgumentException("goal minutes must be one per goal or none");
+        }
+        if (halfTime != null && (halfTime.homeGoals() < 0 || halfTime.awayGoals() < 0
+                || halfTime.homeGoals() > homeGoals || halfTime.awayGoals() > awayGoals)) {
+            throw new IllegalArgumentException("half time " + halfTime + " after " + homeGoals + "-" + awayGoals);
         }
     }
 

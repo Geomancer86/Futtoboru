@@ -17,15 +17,16 @@ import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 import com.rndmodgames.futtoboru.engine.training.Training;
 
 /**
- * The instant result (v1.0 with G-01 team sheets; moved out of {@link MatchSimulator} by E-17a with the same draws in
- * the same order, so seeded results are unchanged):
+ * The instant result (v1.0 with G-01 team sheets; moved out of {@link MatchSimulator} by E-17a):
  * - strength comes from the eleven on each side's frozen sheet ({@link TeamStrength}: attack and defence by place,
  *   out of position and playing short cost, small shape / style / captain modifiers)
- * - home side x 1.15 (not at a neutral ground, P2-14)
- * - each side x a random 0.7..1.3, x its hurt factor (G-02: men hurt in the match), x its condition factor (G-09:
+ * - home side x 1.18 (not at a neutral ground, P2-14)
+ * - each side x a random 0.8..1.2, x its hurt factor (G-02: men hurt in the half), x its condition factor (G-09:
  *   {@link Training#sideFactor}, a few per cent either way)
  * - goals Poisson-distributed (CAL-00), the mean from each side's attack against the other's defence, cap 9
  * - each goal's scorer is one of the eleven, weighted by place and finishing ({@link TeamStrength#pickScorer})
+ * - MATCH-01 (R-FUT-D24): played in two halves ({@link #playHalves}); the second half is computed from the state at
+ *   the change of ends ({@link HalfTime}) after the {@link IntervalHook} gives its {@link IntervalDecisions}
  *
  * @author Geomancer86
  */
@@ -42,6 +43,22 @@ public final class InstantMatchEngine implements MatchEngine {
     private static final double STRENGTH_EXPONENT = 3.0;
     private static final int MAX_GOALS = 9;
 
+    /** MATCH-01: the change of ends, the minute the first half ends. */
+    static final int HALF = GoalMinutes.HALF;
+    static final int FULL_TIME = GoalMinutes.FULL_TIME;
+
+    private final IntervalHook interval;
+
+    /** The instant result with nothing decided at the interval. */
+    public InstantMatchEngine() {
+        this(IntervalHook.NONE);
+    }
+
+    /** MATCH-01: the instant result whose second half follows the decisions {@code interval} gives at half time. */
+    public InstantMatchEngine(IntervalHook interval) {
+        this.interval = interval != null ? interval : IntervalHook.NONE;
+    }
+
     @Override
     public String id() {
         return INSTANT;
@@ -49,44 +66,121 @@ public final class InstantMatchEngine implements MatchEngine {
 
     @Override
     public MatchOutcome play(MatchFixture fixture, RandomSource random) {
-        Club homeClub = fixture.home();
-        Club awayClub = fixture.away();
-        TeamStrength homeStrength = TeamStrength.of(fixture.homeSheet(), TeamSheets.squadById(homeClub));
-        TeamStrength awayStrength = TeamStrength.of(fixture.awaySheet(), TeamSheets.squadById(awayClub));
+        return playHalves(fixture, random).outcome();
+    }
 
-        // G-02 (D19-3): a passenger is worth less from his minute on, a man carried off nothing while off
-        double homeHurt = hurtFactor(onField(fixture.homeSheet(), homeClub).size(), fixture.homeInjuries(),
-                fixture.injuryRules());
-        double awayHurt = hurtFactor(onField(fixture.awaySheet(), awayClub).size(), fixture.awayInjuries(),
-                fixture.injuryRules());
+    /** MATCH-01: a match played in two halves: the state at the change of ends and the full result. */
+    public record Halves(HalfTime halfTime, MatchOutcome outcome) {
+    }
 
-        // G-09: the eleven's condition (training, matches) moves the side a little; no draw, so the dice stay the same
-        homeHurt *= Training.sideFactor(onField(fixture.homeSheet(), homeClub));
-        awayHurt *= Training.sideFactor(onField(fixture.awaySheet(), awayClub));
-
+    /**
+     * MATCH-01: the match in two halves. The match's own draws (each side's form on the day, 0.8..1.2) come first from
+     * {@code random}; each half then draws from its own fork ({@code "half:1"}, {@code "half:2"}): goals home, goals
+     * away, then one scorer per goal. A half's mean is the full match's mean times its share of the goals
+     * ({@link GoalMinutes#FIRST_HALF_SHARE}) and its hurt factor counts the men hurt inside it, so with nobody hurt
+     * the two Poisson draws add up to the same distribution as one over the match (CAL-00 bands unchanged). The
+     * {@link IntervalHook} is called once in between with the {@link HalfTime} state.
+     */
+    public Halves playHalves(MatchFixture fixture, RandomSource random) {
+        Side home = new Side(fixture.homeSheet(), fixture.home(), fixture.homeInjuries());
+        Side away = new Side(fixture.awaySheet(), fixture.away(), fixture.awayInjuries());
         double homeAdvantage = fixture.neutral() ? 1.0 : HOME_ADVANTAGE_MULTIPLIER;
 
         double homeRandom = RANDOMNESS_MIN + (random.nextDouble() * (RANDOMNESS_MAX - RANDOMNESS_MIN));
         double awayRandom = RANDOMNESS_MIN + (random.nextDouble() * (RANDOMNESS_MAX - RANDOMNESS_MIN));
+        home.form = homeAdvantage * homeRandom;
+        away.form = awayRandom;
 
-        double homeAttack = homeStrength.attack() * homeAdvantage * homeRandom * homeHurt;
-        double homeDefence = homeStrength.defence() * homeAdvantage * homeRandom * homeHurt;
-        double awayAttack = awayStrength.attack() * awayRandom * awayHurt;
-        double awayDefence = awayStrength.defence() * awayRandom * awayHurt;
+        double firstShare = GoalMinutes.FIRST_HALF_SHARE;
+        Half first = half(fixture, home, away, 0, HALF, firstShare, 0, 0, random.fork("half:1"));
+        HalfTime state = new HalfTime(fixture, first.homeGoals, first.awayGoals, first.homeScorers, first.awayScorers,
+                hurtBy(fixture.homeInjuries(), HALF), hurtBy(fixture.awayInjuries(), HALF), home.condition,
+                away.condition);
+        IntervalDecisions decisions = interval.atInterval(state);
+        if (decisions == null) {
+            decisions = IntervalDecisions.NONE;
+        }
+        // MATCH-02 / MATCH-03 make the decisions act on the second half; MATCH-01 has none to apply
+        Half second = half(fixture, home, away, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
+                random.fork("half:2"));
 
-        int homeScore = generateScore(homeAttack, awayDefence, random);
-        int awayScore = generateScore(awayAttack, homeDefence, random);
+        List<Long> homeScorers = new ArrayList<>(first.homeScorers);
+        homeScorers.addAll(second.homeScorers);
+        List<Long> awayScorers = new ArrayList<>(first.awayScorers);
+        awayScorers.addAll(second.awayScorers);
+        MatchOutcome outcome = new MatchOutcome(first.homeGoals + second.homeGoals, first.awayGoals + second.awayGoals,
+                homeScorers, awayScorers, List.of(), List.of(), null, null, null, null,
+                new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals));
+        return new Halves(state, outcome);
+    }
 
-        List<Long> homeScorers = scorers(fixture.homeSheet(), homeClub, fixture.homeInjuries(), homeScore, random);
-        List<Long> awayScorers = scorers(fixture.awaySheet(), awayClub, fixture.awayInjuries(), awayScore, random);
-        return new MatchOutcome(homeScore, awayScore, homeScorers, awayScorers);
+    /** One side's inputs, the same for both halves. */
+    private static final class Side {
+        final TeamSheet sheet;
+        final Club club;
+        final List<MatchInjury> injuries;
+        final TeamStrength strength;
+        final int men;
+        final double condition;
+        double form = 1.0;
+
+        Side(TeamSheet sheet, Club club, List<MatchInjury> injuries) {
+            this.sheet = sheet;
+            this.club = club;
+            this.injuries = injuries;
+            this.strength = TeamStrength.of(sheet, TeamSheets.squadById(club));
+            List<Player> onField = onField(sheet, club);
+            this.men = onField.size();
+            // G-09: the eleven's condition (training, matches) moves the side a little; no draw
+            this.condition = Training.sideFactor(onField);
+        }
+    }
+
+    /** One half's goals and scorers. */
+    private record Half(int homeGoals, int awayGoals, List<Long> homeScorers, List<Long> awayScorers) {
     }
 
     /**
-     * One draw per goal: a man of the sheet ({@link TeamStrength#pickScorer}); G-02: a man carried off for good
-     * scores no more (kept simple: not at all in this match).
+     * One half, minutes {@code (from, to]}. G-02 (D19-3): a passenger is worth less from his minute on, a man carried
+     * off nothing while off, counted inside the half only. A side's goals over the match stay capped at
+     * {@link #MAX_GOALS}.
      */
-    private static List<Long> scorers(TeamSheet sheet, Club club, List<MatchInjury> injuries, int goals,
+    private static Half half(MatchFixture fixture, Side home, Side away, int from, int to, double share,
+            int homeBefore, int awayBefore, RandomSource random) {
+        double homeFactor = home.form * hurtFactor(home.men, home.injuries, fixture.injuryRules(), from, to)
+                * home.condition;
+        double awayFactor = away.form * hurtFactor(away.men, away.injuries, fixture.injuryRules(), from, to)
+                * away.condition;
+        double homeAttack = home.strength.attack() * homeFactor;
+        double homeDefence = home.strength.defence() * homeFactor;
+        double awayAttack = away.strength.attack() * awayFactor;
+        double awayDefence = away.strength.defence() * awayFactor;
+
+        int homeGoals = generateScore(homeAttack, awayDefence, share, MAX_GOALS - homeBefore, random);
+        int awayGoals = generateScore(awayAttack, homeDefence, share, MAX_GOALS - awayBefore, random);
+        List<Long> homeScorers = scorers(home.sheet, home.club, home.injuries, to, homeGoals, random);
+        List<Long> awayScorers = scorers(away.sheet, away.club, away.injuries, to, awayGoals, random);
+        return new Half(homeGoals, awayGoals, homeScorers, awayScorers);
+    }
+
+    /** The men hurt by the minute {@code minute} (the state at the change of ends). */
+    private static List<MatchInjury> hurtBy(List<MatchInjury> injuries, int minute) {
+        List<MatchInjury> out = new ArrayList<>();
+        if (injuries != null) {
+            for (MatchInjury i : injuries) {
+                if (i.getMinute() <= minute) {
+                    out.add(i);
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
+     * One draw per goal: a man of the sheet ({@link TeamStrength#pickScorer}); G-02: a man carried off for good by the
+     * end of the half scores no more in it (kept simple: not at all in that half).
+     */
+    private static List<Long> scorers(TeamSheet sheet, Club club, List<MatchInjury> injuries, int halfEnd, int goals,
             RandomSource random) {
         List<Long> ids = new ArrayList<>();
         if (goals > 0 && club.getPlayers() != null && !club.getPlayers().isEmpty()) {
@@ -94,7 +188,8 @@ public final class InstantMatchEngine implements MatchEngine {
                 Map<Long, Player> squad = TeamSheets.squadById(club);
                 if (injuries != null && !injuries.isEmpty()) {
                     squad.values().removeIf(p -> p.getPerson() != null && injuries.stream().anyMatch(
-                            in -> MatchInjuries.leftForGood(in) && p.getPerson().getId().equals(in.getPersonId())));
+                            in -> MatchInjuries.leftForGood(in) && in.getMinute() <= halfEnd
+                                    && p.getPerson().getId().equals(in.getPersonId())));
                 }
                 Player scorer = TeamStrength.pickScorer(sheet, squad, random);
                 if (scorer != null && scorer.getPerson() != null) {
@@ -122,29 +217,31 @@ public final class InstantMatchEngine implements MatchEngine {
     }
 
     /**
-     * G-02: what the side is worth over the match next to the same men unhurt (1 when nobody is hurt; playing short
-     * from kick-off is already in {@link TeamStrength}).
+     * G-02: what the side is worth over the minutes {@code (from, to]} next to the same men unhurt (1 when nobody is
+     * hurt; playing short from kick-off is already in {@link TeamStrength}).
      */
-    static double hurtFactor(int menOnField, List<MatchInjury> injuries, InjuryRules rules) {
+    static double hurtFactor(int menOnField, List<MatchInjury> injuries, InjuryRules rules, int from, int to) {
         if (menOnField == 0 || injuries == null || injuries.isEmpty()) {
             return 1.0;
         }
-        return MatchInjuries.effectiveMen(menOnField, injuries, rules) / menOnField;
+        return MatchInjuries.effectiveMen(menOnField, injuries, rules, from, to) / menOnField;
     }
 
     /**
-     * Goals for one side (CAL-00): a Poisson draw (one dice roll, inversion) whose mean is the calibrated base mean
-     * times the side's attack share of the two strengths (1 when level) to the strength exponent.
+     * Goals for one side in one half (CAL-00, MATCH-01): a Poisson draw (one dice roll, inversion) whose mean is the
+     * calibrated base mean times the side's attack share of the two strengths (1 when level) to the strength
+     * exponent, times the half's share of the match's goals; at most {@code cap}.
      */
-    static int generateScore(double teamStrength, double opponentStrength, RandomSource random) {
+    static int generateScore(double teamStrength, double opponentStrength, double halfShare, int cap,
+            RandomSource random) {
         double totalStrength = teamStrength + opponentStrength;
         double share = totalStrength > 0 ? teamStrength / totalStrength : 0.5;
-        double mean = BASE_MEAN_GOALS * Math.pow(2 * share, STRENGTH_EXPONENT);
+        double mean = BASE_MEAN_GOALS * Math.pow(2 * share, STRENGTH_EXPONENT) * halfShare;
         double r = random.nextDouble();
         double p = Math.exp(-mean);
         double cumulative = p;
         int goals = 0;
-        while (r > cumulative && goals < MAX_GOALS) {
+        while (r > cumulative && goals < cap) {
             goals++;
             p *= mean / goals;
             cumulative += p;

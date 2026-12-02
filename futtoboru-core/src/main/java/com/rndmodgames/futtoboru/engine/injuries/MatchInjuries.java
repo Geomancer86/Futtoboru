@@ -63,23 +63,38 @@ public final class MatchInjuries {
      * {@code strengthWhileHurt} from his minute on; a carried-off man nothing while off, then as a passenger).
      */
     public static double effectiveMen(int menOnField, List<MatchInjury> injuries, InjuryRules rules) {
+        return effectiveMen(menOnField, injuries, rules, 0, MINUTES);
+    }
+
+    /**
+     * MATCH-01: men the side is worth on average over the minutes {@code (from, to]} (a half: 0-45 or 45-90), by the
+     * same rule as over the match: the loss of each hurt man counts only for the part of his spell inside the window.
+     */
+    public static double effectiveMen(int menOnField, List<MatchInjury> injuries, InjuryRules rules, int from,
+            int to) {
         double men = menOnField;
+        double span = to - from;
         for (MatchInjury i : injuries) {
             InjuryKind k = i.getKindEnum();
             if (k == null || k == InjuryKind.KNOCK) {
                 continue;
             }
             double s = rules.get(k).strengthWhileHurt;
-            int from = i.getMinute();
+            int hurt = i.getMinute();
             if (k == InjuryKind.PASSENGER) {
-                men -= (1 - s) * (MINUTES - from) / (double) MINUTES;
+                men -= (1 - s) * overlap(hurt, MINUTES, from, to) / span;
             } else {
                 int back = i.getReturnedMinute() != null ? i.getReturnedMinute() : MINUTES;
-                men -= (back - from) / (double) MINUTES;
-                men -= (1 - s) * (MINUTES - back) / (double) MINUTES;
+                men -= overlap(hurt, back, from, to) / span;
+                men -= (1 - s) * overlap(back, MINUTES, from, to) / span;
             }
         }
         return Math.max(0, men);
+    }
+
+    /** Minutes of {@code (a, b]} inside {@code (from, to]}. */
+    private static double overlap(int a, int b, int from, int to) {
+        return Math.max(0, Math.min(b, to) - Math.max(a, from));
     }
 
     /** True when the man was carried off and did not come back (he cannot score after it: kept simple, not at all). */
