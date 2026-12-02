@@ -3949,5 +3949,15 @@
     ],
     "notes": "PM (R-173 flag): same man, born 2 Oct 1935, River Plate to Juventus 1957.",
     "applied": true
+  },
+  {
+    "keep": "adelardo-rodriguez-1939",
+    "drop": "adelardo-1939",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q354150"
+    ],
+    "notes": "PM (R-179 flag): same Atletico Madrid / Spain man, born 26 Sep 1939.",
+    "applied": true
   }
 ]

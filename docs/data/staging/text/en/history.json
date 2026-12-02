@@ -7068,6 +7068,66 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Jorge_Wilstermann"
       ]
+    },
+    "lausanne-sports": {
+      "hook": "The Swiss club of the Lords of the Night, champions in 1965.",
+      "history": [
+        "Lausanne-Sport began in 1896 as Montriond Lausanne and took its name in 1920, when its football section merged with the Club Hygiénique de Lausanne. It won seven Swiss titles, the last in 1964-65 under floodlights, which earned that side the nickname Lords of the Night, and the Swiss Cup in 1962 and 1964. Seven of its men went to England with Switzerland in 1966."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Lausanne-Sport",
+        "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      ]
+    },
+    "fc-zuerich": {
+      "hook": "The Zürich club of the 1960s champions, founded in 1896.",
+      "history": [
+        "FC Zürich was founded on 1 August 1896 by former members of FC Turicum and FC Excelsior, with Joan Gamper, later of Barcelona, among them. It won the Swiss title in 1962-63, 1965-66 and 1967-68, and the Swiss Cup in 1965-66, and played at the Letzigrund. Six of its men travelled to England with Switzerland in 1966, among them Köbi Kuhn and Fritz Künzli."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+        "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      ]
+    },
+    "fc-nantes": {
+      "hook": "A club born of a wartime merger that won two titles in a row in 1965 and 1966.",
+      "history": [
+        "FC Nantes was founded on 21 April 1943 by the merger of five smaller clubs of the city and turned professional in 1945. It won the French league in 1964-65 and 1965-66 and played at the Stade Marcel Saupin. Four of its men, among them Gondet and Budzynski, went to England with France in 1966."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Nantes",
+        "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      ]
+    },
+    "pumas-unam": {
+      "hook": "The university club of Mexico City, founded in 1954.",
+      "history": [
+        "Club Universidad was founded on 2 August 1954 and entered the Segunda División that month, with dean Nabor Carrillo and the benefactor Guillermo Aguilar Álvarez behind it. It won the Segunda División in 1961-62 and reached the top flight in the 1960s, playing at the Estadio Olímpico Universitario. Four of its men, among them Aarón Padilla and Enrique Borja, went to England with Mexico in 1966."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Universidad_Nacional",
+        "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      ]
+    },
+    "werder-bremen": {
+      "hook": "The Bremen club of the students, German champions in 1965.",
+      "history": [
+        "Werder Bremen was founded on 4 February 1899 by 16-year-old students who had won a football in a tug-of-war. It won the German Cup in 1961, joined the first Bundesliga in 1963 and won the championship in 1964-65, playing at the Weserstadion site it has used since 1909. Three of its men went to England with West Germany in 1966."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SV_Werder_Bremen",
+        "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      ]
+    },
+    "lokomotiv-sofia": {
+      "hook": "The railwaymen of Sofia, Bulgarian champions in 1964.",
+      "history": [
+        "Lokomotiv Sofia began on 2 September 1929 as the Railway Sports Club, founded by railway workers, and carried its present name by 1945. It won the Bulgarian title in 1939-40, 1945 and 1963-64 and the Bulgarian Cup in 1948 and 1953. Three of its men went to England with Bulgaria in 1966."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PFC_Lokomotiv_Sofia",
+        "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      ]
     }
   },
   "person": {

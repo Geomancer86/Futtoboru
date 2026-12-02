@@ -189555,13 +189555,14 @@
     "id": "lima-1865",
     "firstName": "",
     "lastName": "Lima",
-    "born": "1865",
+    "born": "1942-01-18",
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
       "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
       "https://es.wikipedia.org/wiki/Copa_Intercontinental_1962",
-      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1961"
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1961",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
     ],
     "notes": "R-170: in the XI printed for the 1962 Copa Libertadores final (substitutes included) (lib62-san); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned.",
     "knownAs": "Lima"
@@ -193005,9 +193006,10 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q354150"
+      "https://www.wikidata.org/wiki/Q354150",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1939-09-26 from Wikidata Q354150 (exact English label 'Adelardo Rodríguez', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Adelardo Rodríguez. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1939-09-26 from Wikidata Q354150 (exact English label 'Adelardo Rodríguez', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Adelardo Rodríguez. Country as the team's country (nationality not read). Merged duplicate adelardo-1939. R-173: 1962 World Cup squad of Spain (shirt 18), club as printed Atlético Madrid; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "miguel-jones-1938",
@@ -195224,19 +195226,6 @@
     ],
     "notes": "R-173: 1962 World Cup squad of Spain (shirt 17), club as printed Barcelona; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
     "knownAs": "Rodri"
-  },
-  {
-    "id": "adelardo-1939",
-    "firstName": "",
-    "lastName": "Adelardo",
-    "born": "1939-09-26",
-    "country": "spain",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
-    ],
-    "notes": "R-173: 1962 World Cup squad of Spain (shirt 18), club as printed Atlético Madrid; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
-    "knownAs": "Adelardo"
   },
   {
     "id": "kalman-meszoly-1941",
@@ -198053,11 +198042,12 @@
     "id": "pirri-madrid-fc-1865",
     "firstName": "",
     "lastName": "Pirri",
-    "born": "1865",
+    "born": "1945-03-11",
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1966_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
     ],
     "notes": "R-176: Pirri in an XI printed on a source page (madrid-fc); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
   },
@@ -198211,11 +198201,12 @@
     "id": "sandro-mazzola-internazionale-milano-1865",
     "firstName": "Sandro",
     "lastName": "Mazzola",
-    "born": "1865",
+    "born": "1942-11-08",
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1964_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1964_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
     ],
     "notes": "R-176: Sandro Mazzola in an XI printed on a source page (internazionale-milano); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
   },
@@ -198663,9 +198654,10 @@
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
       "https://es.wikipedia.org/wiki/Ladislao_Mazurkiewicz",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; birth from Wikidata (his club list holds Peñarol)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; birth from Wikidata (his club list holds Peñarol). R-179: 1966 World Cup squad of Uruguay (shirt 1), club as printed 'Peñarol'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "carlos-perez-1865",
@@ -198707,9 +198699,10 @@
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
       "https://es.wikipedia.org/wiki/Pablo_Forlán",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; birth from Wikidata (his club list holds Peñarol)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; birth from Wikidata (his club list holds Peñarol). R-179: 1966 World Cup squad of Uruguay (shirt 4), club as printed 'Peñarol'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "miguel-reznik-1865",
@@ -198807,9 +198800,10 @@
       "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
       "https://es.wikipedia.org/wiki/Juan_Carlos_Sarnari",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; birth from Wikidata (his club list holds River Plate)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; birth from Wikidata (his club list holds River Plate). R-179: 1966 World Cup squad of Argentina (shirt 17), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "daniel-bayo-1865",
@@ -201931,5 +201925,2472 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=272"
     ],
     "notes": "R-178: birth 1942-03-20 from Wikidata Q8040064 (exact English label, footballer, club in his Wikidata club list matching: Bolton Wanderers). Named in: press-1964-1003-wales-v-scotland; press-1965-0331-northern-ireland-v-wales; press-1965-1124-scotland-v-wales; press-1966-0330-wales-v-northern-ireland; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "peter-bonetti-1941",
+    "firstName": "Peter",
+    "lastName": "Bonetti",
+    "born": "1941-09-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of England (shirt 13), club as printed 'Chelsea'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marcel-aubour-1940",
+    "firstName": "Marcel",
+    "lastName": "Aubour",
+    "born": "1940-06-17",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 1), club as printed 'Lyon'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marcel-artelesa-1938",
+    "firstName": "Marcel",
+    "lastName": "Artelesa",
+    "born": "1938-07-02",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 2), club as printed 'Monaco'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "edmond-baraffe-1942",
+    "firstName": "Edmond",
+    "lastName": "Baraffe",
+    "born": "1942-10-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 3), club as printed 'Toulouse'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "joseph-bonnel-1939",
+    "firstName": "Joseph",
+    "lastName": "Bonnel",
+    "born": "1939-01-04",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 4), club as printed 'Valenciennes'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "bernard-bosquier-1942",
+    "firstName": "Bernard",
+    "lastName": "Bosquier",
+    "born": "1942-06-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 5), club as printed 'Sochaux'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "robert-budzynski-1940",
+    "firstName": "Robert",
+    "lastName": "Budzynski",
+    "born": "1940-05-21",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 6), club as printed 'Nantes'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "andre-chorda-1938",
+    "firstName": "André",
+    "lastName": "Chorda",
+    "born": "1938-02-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 7), club as printed 'Bordeaux'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nestor-combin-1940",
+    "firstName": "Nestor",
+    "lastName": "Combin",
+    "born": "1940-12-29",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 8), club as printed 'Varese'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "didier-couecou-1944",
+    "firstName": "Didier",
+    "lastName": "Couécou",
+    "born": "1944-07-25",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 9), club as printed 'Bordeaux'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gabriel-de-michele-1941",
+    "firstName": "Gabriel",
+    "lastName": "De Michele",
+    "born": "1941-03-06",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 11), club as printed 'Nantes'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jean-djorkaeff-1939",
+    "firstName": "Jean",
+    "lastName": "Djorkaeff",
+    "born": "1939-10-27",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 12), club as printed 'Lyon'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "philippe-gondet-1942",
+    "firstName": "Philippe",
+    "lastName": "Gondet",
+    "born": "1942-05-17",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 13), club as printed 'Nantes'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gerard-hausser-1939",
+    "firstName": "Gérard",
+    "lastName": "Hausser",
+    "born": "1939-03-18",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 14), club as printed 'Strasbourg'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "yves-herbet-1945",
+    "firstName": "Yves",
+    "lastName": "Herbet",
+    "born": "1945-08-17",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 15), club as printed 'Sedan'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "robert-herbin-1939",
+    "firstName": "Robert",
+    "lastName": "Herbin",
+    "born": "1939-03-30",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 16), club as printed 'Saint-Étienne'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jean-claude-piumi-1940",
+    "firstName": "Jean-Claude",
+    "lastName": "Piumi",
+    "born": "1940-05-27",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 18), club as printed 'Valenciennes'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "laurent-robuschi-1935",
+    "firstName": "Laurent",
+    "lastName": "Robuschi",
+    "born": "1935-10-05",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 19), club as printed 'Bordeaux'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jacques-simon-1941",
+    "firstName": "Jacques",
+    "lastName": "Simon",
+    "born": "1941-03-25",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 20), club as printed 'Nantes'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georges-carnus-1942",
+    "firstName": "Georges",
+    "lastName": "Carnus",
+    "born": "1942-08-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 21), club as printed 'Stade Français'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "johnny-schuth-1941",
+    "firstName": "Johnny",
+    "lastName": "Schuth",
+    "born": "1941-12-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of France (shirt 22), club as printed 'Strasbourg'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gustavo-pena-1941",
+    "firstName": "Gustavo",
+    "lastName": "Peña",
+    "born": "1941-11-22",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 3), club as printed 'Oro'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "aaron-padilla-1942",
+    "firstName": "Aarón",
+    "lastName": "Padilla",
+    "born": "1942-07-10",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 8), club as printed 'Pumas UNAM'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ernesto-cisneros-1940",
+    "firstName": "Ernesto",
+    "lastName": "Cisneros",
+    "born": "1940-10-26",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 9), club as printed 'Atlas'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "javier-fragoso-1942",
+    "firstName": "Javier",
+    "lastName": "Fragoso",
+    "born": "1942-04-19",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 10), club as printed 'América'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "francisco-jara-1941",
+    "firstName": "Francisco",
+    "lastName": "Jara",
+    "born": "1941-02-03",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 11), club as printed 'Guadalajara'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ignacio-calderon-1943",
+    "firstName": "Ignacio",
+    "lastName": "Calderón",
+    "born": "1943-12-13",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 12), club as printed 'Guadalajara'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-luis-gonzalez-1942",
+    "firstName": "José Luis",
+    "lastName": "González",
+    "born": "1942-09-14",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 13), club as printed 'Necaxa'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gabriel-nunez-1942",
+    "firstName": "Gabriel",
+    "lastName": "Núñez",
+    "born": "1942-02-06",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 14), club as printed 'Zacatepec'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "guillermo-hernandez-1942",
+    "firstName": "Guillermo",
+    "lastName": "Hernández",
+    "born": "1942-06-25",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 15), club as printed 'Atlas'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "luis-regueiro-1943",
+    "firstName": "Luis",
+    "lastName": "Regueiro",
+    "born": "1943-12-22",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 16), club as printed 'Pumas UNAM'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "magdaleno-mercado-1944",
+    "firstName": "Magdaleno",
+    "lastName": "Mercado",
+    "born": "1944-04-04",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 17), club as printed 'Atlas'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "elias-munoz-1941",
+    "firstName": "Elías",
+    "lastName": "Muñoz",
+    "born": "1941-11-03",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 18), club as printed 'Pumas UNAM'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "enrique-borja-1945",
+    "firstName": "Enrique",
+    "lastName": "Borja",
+    "born": "1945-12-20",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 20), club as printed 'Pumas UNAM'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ramiro-navarro-1943",
+    "firstName": "Ramiro",
+    "lastName": "Navarro",
+    "born": "1943-05-25",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 21), club as printed 'Oro'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "javier-vargas-1941",
+    "firstName": "Javier",
+    "lastName": "Vargas",
+    "born": "1941-11-22",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 22), club as printed 'Atlas'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jorge-manicera-1938",
+    "firstName": "Jorge",
+    "lastName": "Manicera",
+    "born": "1938-11-04",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 3), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-urruzmendi-1944",
+    "firstName": "José",
+    "lastName": "Urruzmendi",
+    "born": "1944-08-25",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 8), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nelson-diaz-1942",
+    "firstName": "Nelson",
+    "lastName": "Díaz",
+    "born": "1942-01-12",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 13), club as printed 'Peñarol'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "luis-ubina-1940",
+    "firstName": "Luis",
+    "lastName": "Ubiña",
+    "born": "1940-06-07",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 15), club as printed 'Rampla Juniors'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-salva-1939",
+    "firstName": "Héctor",
+    "lastName": "Salvá",
+    "born": "1939-11-27",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 17), club as printed 'Danubio'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "milton-viera-1946",
+    "firstName": "Milton",
+    "lastName": "Viera",
+    "born": "1946-05-11",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 18), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "luis-ramos-1939",
+    "firstName": "Luis",
+    "lastName": "Ramos",
+    "born": "1939-10-09",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 20), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "victor-esparrago-1944",
+    "firstName": "Víctor",
+    "lastName": "Espárrago",
+    "born": "1944-10-06",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 21), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rolando-irusta-1938",
+    "firstName": "Rolando",
+    "lastName": "Irusta",
+    "born": "1938-03-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 2), club as printed 'Lanús'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hugo-gatti-1944",
+    "firstName": "Hugo",
+    "lastName": "Gatti",
+    "born": "1944-08-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 3), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-perfumo-1942",
+    "firstName": "Roberto",
+    "lastName": "Perfumo",
+    "born": "1942-10-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 4), club as printed 'Racing Club'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oscar-calics-1939",
+    "firstName": "Oscar",
+    "lastName": "Calics",
+    "born": "1939-11-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 6), club as printed 'San Lorenzo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-omar-pastoriza-1942",
+    "firstName": "José Omar",
+    "lastName": "Pastoriza",
+    "born": "1942-05-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 11), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nelson-lopez-1941",
+    "firstName": "Nelson",
+    "lastName": "López",
+    "born": "1941-06-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 13), club as printed 'Banfield'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mario-chaldu-1942",
+    "firstName": "Mario",
+    "lastName": "Chaldú",
+    "born": "1942-06-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 14), club as printed 'San Lorenzo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jorge-solari-1941",
+    "firstName": "Jorge",
+    "lastName": "Solari",
+    "born": "1941-11-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 15), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "luis-artime-1938",
+    "firstName": "Luis",
+    "lastName": "Artime",
+    "born": "1938-12-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 19), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ermindo-onega-1940",
+    "firstName": "Ermindo",
+    "lastName": "Onega",
+    "born": "1940-04-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 20), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oscar-mas-1946",
+    "firstName": "Oscar",
+    "lastName": "Más",
+    "born": "1946-10-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 21), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "anibal-tarabini-1941",
+    "firstName": "Aníbal",
+    "lastName": "Tarabini",
+    "born": "1941-08-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 22), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "manuel-sanchis-1938",
+    "firstName": "Manuel",
+    "lastName": "Sanchís",
+    "born": "1938-03-26",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Spain (shirt 2), club as printed 'Real Madrid'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eladio-silvestre-1940",
+    "firstName": "Eladio",
+    "lastName": "Silvestre",
+    "born": "1940-11-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Spain (shirt 3), club as printed 'Barcelona'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-ufarte-1941",
+    "firstName": "José",
+    "lastName": "Ufarte",
+    "born": "1941-05-17",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Spain (shirt 7), club as printed 'Atlético Madrid'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antonio-betancort-1938",
+    "firstName": "Antonio",
+    "lastName": "Betancort",
+    "born": "1938-03-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Spain (shirt 12), club as printed 'Real Madrid'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "miguel-reina-1946",
+    "firstName": "Miguel",
+    "lastName": "Reina",
+    "born": "1946-01-24",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Spain (shirt 13), club as printed 'Córdoba'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gallego-1944",
+    "firstName": "",
+    "lastName": "Gallego",
+    "born": "1944-03-04",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Spain (shirt 17), club as printed 'Barcelona'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Gallego"
+  },
+  {
+    "id": "josep-maria-fuste-1941",
+    "firstName": "Josep Maria",
+    "lastName": "Fusté",
+    "born": "1941-04-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Spain (shirt 19), club as printed 'Barcelona'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "willy-allemann-1942",
+    "firstName": "Willy",
+    "lastName": "Allemann",
+    "born": "1942-06-10",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 2), club as printed 'Grenchen'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kurt-armbruster-1934",
+    "firstName": "Kurt",
+    "lastName": "Armbruster",
+    "born": "1934-09-16",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 3), club as printed 'Lausanne-Sport'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "heinz-bani-1936",
+    "firstName": "Heinz",
+    "lastName": "Bäni",
+    "born": "1936-11-18",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 4), club as printed 'Zürich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rene-brodmann-1933",
+    "firstName": "René",
+    "lastName": "Brodmann",
+    "born": "1933-10-25",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 5), club as printed 'Zürich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hansruedi-fuhrer-1937",
+    "firstName": "Hansruedi",
+    "lastName": "Führer",
+    "born": "1937-12-24",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 7), club as printed 'Young Boys'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vittore-gottardi-1941",
+    "firstName": "Vittore",
+    "lastName": "Gottardi",
+    "born": "1941-09-24",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 8), club as printed 'Lugano'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "robert-hosp-1939",
+    "firstName": "Robert",
+    "lastName": "Hosp",
+    "born": "1939-12-13",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 10), club as printed 'Lausanne-Sport'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kobi-kuhn-1943",
+    "firstName": "Köbi",
+    "lastName": "Kuhn",
+    "born": "1943-10-12",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 11), club as printed 'Zürich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "leo-eichmann-1936",
+    "firstName": "Léo",
+    "lastName": "Eichmann",
+    "born": "1936-12-24",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 12), club as printed 'La Chaux-de-Fonds'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "fritz-kunzli-1946",
+    "firstName": "Fritz",
+    "lastName": "Künzli",
+    "born": "1946-01-08",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 13), club as printed 'Zürich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "werner-leimgruber-1934",
+    "firstName": "Werner",
+    "lastName": "Leimgruber",
+    "born": "1934-09-02",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 14), club as printed 'Zürich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "karl-odermatt-1942",
+    "firstName": "Karl",
+    "lastName": "Odermatt",
+    "born": "1942-12-17",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 15), club as printed 'Basel'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rene-pierre-quentin-1943",
+    "firstName": "René-Pierre",
+    "lastName": "Quentin",
+    "born": "1943-08-05",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 16), club as printed 'Sion'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jean-claude-schindelholz-1940",
+    "firstName": "Jean-Claude",
+    "lastName": "Schindelholz",
+    "born": "1940-10-11",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 17), club as printed 'Servette'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "xavier-stierli-1940",
+    "firstName": "Xavier",
+    "lastName": "Stierli",
+    "born": "1940-10-29",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 19), club as printed 'Zürich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georges-vuilleumier-1944",
+    "firstName": "Georges",
+    "lastName": "Vuilleumier",
+    "born": "1944-09-21",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 21), club as printed 'Lausanne-Sport'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mario-prosperi-1945",
+    "firstName": "Mario",
+    "lastName": "Prosperi",
+    "born": "1945-08-04",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 22), club as printed 'Lugano'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "horst-dieter-hottges-1943",
+    "firstName": "Horst-Dieter",
+    "lastName": "Höttges",
+    "born": "1943-09-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 2), club as printed 'Werder Bremen'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "franz-beckenbauer-1945",
+    "firstName": "Franz",
+    "lastName": "Beckenbauer",
+    "born": "1945-09-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 4), club as printed 'Bayern Munich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "wolfgang-weber-1944",
+    "firstName": "Wolfgang",
+    "lastName": "Weber",
+    "born": "1944-06-26",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 6), club as printed '1. FC Köln'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "sigfried-held-1942",
+    "firstName": "Sigfried",
+    "lastName": "Held",
+    "born": "1942-08-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 10), club as printed 'Borussia Dortmund'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "lothar-emmerich-1941",
+    "firstName": "Lothar",
+    "lastName": "Emmerich",
+    "born": "1941-11-29",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 11), club as printed 'Borussia Dortmund'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "wolfgang-overath-1943",
+    "firstName": "Wolfgang",
+    "lastName": "Overath",
+    "born": "1943-09-29",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 12), club as printed '1. FC Köln'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "heinz-hornig-1937",
+    "firstName": "Heinz",
+    "lastName": "Hornig",
+    "born": "1937-09-28",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 13), club as printed '1. FC Köln'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "bernd-patzke-1943",
+    "firstName": "Bernd",
+    "lastName": "Patzke",
+    "born": "1943-03-14",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 15), club as printed '1860 Munich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "max-lorenz-1939",
+    "firstName": "Max",
+    "lastName": "Lorenz",
+    "born": "1939-08-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 16), club as printed 'Werder Bremen'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "wolfgang-paul-1940",
+    "firstName": "Wolfgang",
+    "lastName": "Paul",
+    "born": "1940-01-25",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 17), club as printed 'Borussia Dortmund'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "klaus-dieter-sieloff-1942",
+    "firstName": "Klaus-Dieter",
+    "lastName": "Sieloff",
+    "born": "1942-02-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 18), club as printed 'VfB Stuttgart'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "werner-kramer-1940",
+    "firstName": "Werner",
+    "lastName": "Krämer",
+    "born": "1940-01-23",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 19), club as printed 'Meidericher SV'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jurgen-grabowski-1944",
+    "firstName": "Jürgen",
+    "lastName": "Grabowski",
+    "born": "1944-07-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 20), club as printed 'Eintracht Frankfurt'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gunter-bernard-1939",
+    "firstName": "Günter",
+    "lastName": "Bernard",
+    "born": "1939-11-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 21), club as printed 'Werder Bremen'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "sepp-maier-1944",
+    "firstName": "Sepp",
+    "lastName": "Maier",
+    "born": "1944-02-28",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of West Germany (shirt 22), club as printed 'Bayern Munich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "fidelis-1944",
+    "firstName": "",
+    "lastName": "Fidélis",
+    "born": "1944-03-13",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 3), club as printed 'Bangu'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Fidélis"
+  },
+  {
+    "id": "brito-1939",
+    "firstName": "",
+    "lastName": "Brito",
+    "born": "1939-08-09",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 5), club as printed 'Vasco da Gama'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Brito"
+  },
+  {
+    "id": "paulo-henrique-1943",
+    "firstName": "",
+    "lastName": "Paulo Henrique",
+    "born": "1943-01-05",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 8), club as printed 'Flamengo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Paulo Henrique"
+  },
+  {
+    "id": "rildo-1942",
+    "firstName": "",
+    "lastName": "Rildo",
+    "born": "1942-01-23",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 9), club as printed 'Botafogo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Rildo"
+  },
+  {
+    "id": "gerson-1941",
+    "firstName": "",
+    "lastName": "Gérson",
+    "born": "1941-01-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 11), club as printed 'Botafogo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Gérson"
+  },
+  {
+    "id": "manga-1937",
+    "firstName": "",
+    "lastName": "Manga",
+    "born": "1937-04-26",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 12), club as printed 'Botafogo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Manga"
+  },
+  {
+    "id": "denilson-1943",
+    "firstName": "",
+    "lastName": "Denílson",
+    "born": "1943-03-28",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 13), club as printed 'Fluminense'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Denílson"
+  },
+  {
+    "id": "jairzinho-1944",
+    "firstName": "",
+    "lastName": "Jairzinho",
+    "born": "1944-12-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 17), club as printed 'Botafogo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Jairzinho"
+  },
+  {
+    "id": "alcindo-1945",
+    "firstName": "",
+    "lastName": "Alcindo",
+    "born": "1945-12-16",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 18), club as printed 'Grêmio'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Alcindo"
+  },
+  {
+    "id": "silva-batuta-1940",
+    "firstName": "",
+    "lastName": "Silva Batuta",
+    "born": "1940-01-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 19), club as printed 'Flamengo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Silva Batuta"
+  },
+  {
+    "id": "tostao-1947",
+    "firstName": "",
+    "lastName": "Tostão",
+    "born": "1947-01-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 20), club as printed 'Cruzeiro'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Tostão"
+  },
+  {
+    "id": "parana-1942",
+    "firstName": "",
+    "lastName": "Paraná",
+    "born": "1942-03-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 21), club as printed 'São Paulo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Paraná"
+  },
+  {
+    "id": "edu-1949",
+    "firstName": "",
+    "lastName": "Edu",
+    "born": "1949-08-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 22), club as printed 'Santos'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Edu"
+  },
+  {
+    "id": "aleksandar-shalamanov-1941",
+    "firstName": "Aleksandar",
+    "lastName": "Shalamanov",
+    "born": "1941-09-04",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 2), club as printed 'Slavia Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ivan-vutsov-1939",
+    "firstName": "Ivan",
+    "lastName": "Vutsov",
+    "born": "1939-12-14",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 3), club as printed 'Levski Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "boris-gaganelov-1941",
+    "firstName": "Boris",
+    "lastName": "Gaganelov",
+    "born": "1941-10-07",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 4), club as printed 'CSKA Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dimitar-penev-1945",
+    "firstName": "Dimitar",
+    "lastName": "Penev",
+    "born": "1945-07-12",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 5), club as printed 'CSKA Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "petar-zhekov-1944",
+    "firstName": "Petar",
+    "lastName": "Zhekov",
+    "born": "1944-10-10",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 10), club as printed 'Beroe Stara Zagora'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vasil-metodiev-1935",
+    "firstName": "Vasil",
+    "lastName": "Metodiev",
+    "born": "1935-01-06",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 12), club as printed 'Lokomotiv Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nikola-kotkov-1938",
+    "firstName": "Nikola",
+    "lastName": "Kotkov",
+    "born": "1938-12-09",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 14), club as printed 'Lokomotiv Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dimitar-largov-1936",
+    "firstName": "Dimitar",
+    "lastName": "Largov",
+    "born": "1936-09-10",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 15), club as printed 'Slavia Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "stefan-abadzhiev-1934",
+    "firstName": "Stefan",
+    "lastName": "Abadzhiev",
+    "born": "1934-07-03",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 17), club as printed 'Levski Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "evgeni-yanchovski-1939",
+    "firstName": "Evgeni",
+    "lastName": "Yanchovski",
+    "born": "1939-09-05",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 18), club as printed 'Beroe Stara Zagora'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vidin-apostolov-1941",
+    "firstName": "Vidin",
+    "lastName": "Apostolov",
+    "born": "1941-10-17",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 19), club as printed 'Botev Plovdiv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ivan-davidov-1943",
+    "firstName": "Ivan",
+    "lastName": "Davidov",
+    "born": "1943-10-05",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 20), club as printed 'Slavia Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "simeon-simeonov-1946",
+    "firstName": "Simeon",
+    "lastName": "Simeonov",
+    "born": "1946-04-26",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 21), club as printed 'Slavia Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ivan-deyanov-1937",
+    "firstName": "Ivan",
+    "lastName": "Deyanov",
+    "born": "1937-12-16",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Bulgaria (shirt 22), club as printed 'Lokomotiv Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "beno-kaposzta-1942",
+    "firstName": "Benő",
+    "lastName": "Káposzta",
+    "born": "1942-06-07",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 2), club as printed 'Újpest'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ferenc-bene-1944",
+    "firstName": "Ferenc",
+    "lastName": "Bene",
+    "born": "1944-12-17",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 7), club as printed 'Újpest'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "zoltan-varga-1945",
+    "firstName": "Zoltán",
+    "lastName": "Varga",
+    "born": "1945-01-01",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 8), club as printed 'Ferencváros'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "imre-mathesz-1937",
+    "firstName": "Imre",
+    "lastName": "Mathesz",
+    "born": "1937-03-25",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 13), club as printed 'Vasas'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dezso-molnar-1939",
+    "firstName": "Dezső",
+    "lastName": "Molnár",
+    "born": "1939-12-02",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 15), club as printed 'Vasas'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gusztav-szepesi-1939",
+    "firstName": "Gusztáv",
+    "lastName": "Szepesi",
+    "born": "1939-07-17",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 17), club as printed 'Tatabánya'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "lajos-puskas-1944",
+    "firstName": "Lajos",
+    "lastName": "Puskás",
+    "born": "1944-08-03",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 19), club as printed 'Vasas'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antal-nagy-1944",
+    "firstName": "Antal",
+    "lastName": "Nagy",
+    "born": "1944-05-16",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 20), club as printed 'Budapest Honvéd'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jozsef-gelei-1938",
+    "firstName": "József",
+    "lastName": "Gelei",
+    "born": "1938-06-29",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 21), club as printed 'Tatabánya'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "istvan-geczi-1944",
+    "firstName": "István",
+    "lastName": "Géczi",
+    "born": "1944-06-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Hungary (shirt 22), club as printed 'Ferencváros'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "americo-1933",
+    "firstName": "",
+    "lastName": "Américo",
+    "born": "1933-03-06",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 1), club as printed 'Porto'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Américo"
+  },
+  {
+    "id": "jose-pereira-1931",
+    "firstName": "José",
+    "lastName": "Pereira",
+    "born": "1931-09-15",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 3), club as printed 'Belenenses'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vicente-1935",
+    "firstName": "",
+    "lastName": "Vicente",
+    "born": "1935-09-24",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 4), club as printed 'Belenenses'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Vicente"
+  },
+  {
+    "id": "germano-1933",
+    "firstName": "",
+    "lastName": "Germano",
+    "born": "1933-01-18",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 5), club as printed 'Benfica'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Germano"
+  },
+  {
+    "id": "fernando-peres-1942",
+    "firstName": "Fernando",
+    "lastName": "Peres",
+    "born": "1942-01-08",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 6), club as printed 'Sporting CP'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "joao-lourenco-1942",
+    "firstName": "João",
+    "lastName": "Lourenço",
+    "born": "1942-04-08",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 8), club as printed 'Sporting CP'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hilario-1939",
+    "firstName": "",
+    "lastName": "Hilário",
+    "born": "1939-03-19",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 9), club as printed 'Sporting CP'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Hilário"
+  },
+  {
+    "id": "manuel-duarte-1943",
+    "firstName": "Manuel",
+    "lastName": "Duarte",
+    "born": "1943-05-20",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 15), club as printed 'Leixões'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jaime-graca-1942",
+    "firstName": "Jaime",
+    "lastName": "Graça",
+    "born": "1942-01-10",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 16), club as printed 'Vitória de Setúbal'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-torres-1938",
+    "firstName": "José",
+    "lastName": "Torres",
+    "born": "1938-09-08",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 18), club as printed 'Benfica'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "custodio-pinto-1942",
+    "firstName": "Custódio",
+    "lastName": "Pinto",
+    "born": "1942-02-09",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 19), club as printed 'Porto'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-carlos-1941",
+    "firstName": "",
+    "lastName": "José Carlos",
+    "born": "1941-09-22",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 21), club as printed 'Sporting CP'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "José Carlos"
+  },
+  {
+    "id": "alberto-festa-1939",
+    "firstName": "Alberto",
+    "lastName": "Festa",
+    "born": "1939-07-21",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Portugal (shirt 22), club as printed 'Porto'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pedro-araya-1942",
+    "firstName": "Pedro",
+    "lastName": "Araya",
+    "born": "1942-01-23",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 1), club as printed 'Universidad de Chile'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hugo-berly-1941",
+    "firstName": "Hugo",
+    "lastName": "Berly",
+    "born": "1941-12-31",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 2), club as printed 'Audax Italiano'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "humberto-donoso-1938",
+    "firstName": "Humberto",
+    "lastName": "Donoso",
+    "born": "1938-10-09",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 5), club as printed 'Universidad de Chile'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "elias-figueroa-1946",
+    "firstName": "Elías",
+    "lastName": "Figueroa",
+    "born": "1946-10-25",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 7), club as printed 'Santiago Wanderers'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-hodge-1944",
+    "firstName": "Roberto",
+    "lastName": "Hodge",
+    "born": "1944-07-30",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 10), club as printed 'Universidad de Chile'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ruben-marcos-1942",
+    "firstName": "Rubén",
+    "lastName": "Marcos",
+    "born": "1942-12-06",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 12), club as printed 'Universidad de Chile'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "juan-olivares-1941",
+    "firstName": "Juan",
+    "lastName": "Olivares",
+    "born": "1941-02-20",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 13), club as printed 'Santiago Wanderers'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ignacio-prieto-1943",
+    "firstName": "Ignacio",
+    "lastName": "Prieto",
+    "born": "1943-09-23",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 14), club as printed 'Universidad Católica'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "orlando-ramirez-1943",
+    "firstName": "Orlando",
+    "lastName": "Ramírez",
+    "born": "1943-05-07",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 16), club as printed 'Universidad de Chile'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "francisco-valdes-1943",
+    "firstName": "Francisco",
+    "lastName": "Valdés",
+    "born": "1943-03-19",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 19), club as printed 'Colo-Colo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alberto-valentini-1938",
+    "firstName": "Alberto",
+    "lastName": "Valentini",
+    "born": "1938-11-25",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 20), club as printed 'Colo-Colo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hugo-villanueva-1939",
+    "firstName": "Hugo",
+    "lastName": "Villanueva",
+    "born": "1939-04-09",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 21), club as printed 'Universidad de Chile'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "guillermo-yavar-1943",
+    "firstName": "Guillermo",
+    "lastName": "Yávar",
+    "born": "1943-03-26",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Chile (shirt 22), club as printed 'Universidad de Chile'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-anzolin-1938",
+    "firstName": "Roberto",
+    "lastName": "Anzolin",
+    "born": "1938-04-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 2), club as printed 'Juventus'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "paolo-barison-1936",
+    "firstName": "Paolo",
+    "lastName": "Barison",
+    "born": "1936-06-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 3), club as printed 'Roma'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "romano-fogli-1938",
+    "firstName": "Romano",
+    "lastName": "Fogli",
+    "born": "1938-01-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 7), club as printed 'Bologna'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antonio-juliano-1942",
+    "firstName": "Antonio",
+    "lastName": "Juliano",
+    "born": "1942-12-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 10), club as printed 'Napoli'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "spartaco-landini-1944",
+    "firstName": "Spartaco",
+    "lastName": "Landini",
+    "born": "1944-01-31",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 11), club as printed 'Internazionale'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gianfranco-leoncini-1939",
+    "firstName": "Gianfranco",
+    "lastName": "Leoncini",
+    "born": "1939-09-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 12), club as printed 'Juventus'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "luigi-meroni-1943",
+    "firstName": "Luigi",
+    "lastName": "Meroni",
+    "born": "1943-02-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 15), club as printed 'Torino'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marino-perani-1939",
+    "firstName": "Marino",
+    "lastName": "Perani",
+    "born": "1939-10-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 17), club as printed 'Bologna'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pierluigi-pizzaballa-1939",
+    "firstName": "Pierluigi",
+    "lastName": "Pizzaballa",
+    "born": "1939-09-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 18), club as printed 'Atalanta'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "francesco-rizzo-1943",
+    "firstName": "Francesco",
+    "lastName": "Rizzo",
+    "born": "1943-05-30",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 20), club as printed 'Cagliari'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-rosato-1943",
+    "firstName": "Roberto",
+    "lastName": "Rosato",
+    "born": "1943-08-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Italy (shirt 21), club as printed 'Torino'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "li-chan-myung-1947",
+    "firstName": "Chan-myung",
+    "lastName": "Li",
+    "born": "1947-01-02",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 1), club as printed 'Kigwancha'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pak-li-sup-1944",
+    "firstName": "Li-sup",
+    "lastName": "Pak",
+    "born": "1944-01-06",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 2), club as printed 'Amrokgang'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "shin-yung-kyoo-1942",
+    "firstName": "Yung-kyoo",
+    "lastName": "Shin",
+    "born": "1942-03-30",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 3), club as printed 'Moranbong'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kang-bong-chil-1943",
+    "firstName": "Bong-chil",
+    "lastName": "Kang",
+    "born": "1943-11-07",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 4), club as printed '8 February'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "lim-zoong-sun-1943",
+    "firstName": "Zoong-sun",
+    "lastName": "Lim",
+    "born": "1943-07-16",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 5), club as printed 'Moranbong'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "im-seung-hwi-1946",
+    "firstName": "Seung-hwi",
+    "lastName": "Im",
+    "born": "1946-02-03",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 6), club as printed '8 February'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pak-doo-ik-1942",
+    "firstName": "Doo-ik",
+    "lastName": "Pak",
+    "born": "1942-03-17",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 7), club as printed 'Moranbong'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pak-seung-zin-1941",
+    "firstName": "Seung-zin",
+    "lastName": "Pak",
+    "born": "1941-01-11",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 8), club as printed 'Moranbong'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "lee-keun-hak-1940",
+    "firstName": "Keun-hak",
+    "lastName": "Lee",
+    "born": "1940-07-07",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 9), club as printed 'Moranbong'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kang-ryong-woon-1942",
+    "firstName": "Ryong-woon",
+    "lastName": "Kang",
+    "born": "1942-04-25",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 10), club as printed 'Rodongja'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "han-bong-zin-1945",
+    "firstName": "Bong-zin",
+    "lastName": "Han",
+    "born": "1945-09-02",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 11), club as printed '8 February'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kim-seung-il-1945",
+    "firstName": "Seung-il",
+    "lastName": "Kim",
+    "born": "1945-09-02",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 12), club as printed 'Moranbong'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oh-yoon-kyung-1941",
+    "firstName": "Yoon-kyung",
+    "lastName": "Oh",
+    "born": "1941-08-06",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 13), club as printed '8 August'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ha-jung-won-1942",
+    "firstName": "Jung-won",
+    "lastName": "Ha",
+    "born": "1942-04-20",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 14), club as printed '8 August'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "yang-seung-kook-1944",
+    "firstName": "Seung-kook",
+    "lastName": "Yang",
+    "born": "1944-08-19",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 15), club as printed 'Kigwancha'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "li-dong-woon-1945",
+    "firstName": "Dong-woon",
+    "lastName": "Li",
+    "born": "1945-07-04",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 16), club as printed 'Rodongja'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kim-bong-hwan-1939",
+    "firstName": "Bong-hwan",
+    "lastName": "Kim",
+    "born": "1939-07-04",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 17), club as printed 'Kigwancha'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ke-seung-woon-1943",
+    "firstName": "Seung-woon",
+    "lastName": "Ke",
+    "born": "1943-12-26",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 18), club as printed 'Rodongja'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kim-yung-kil-1944",
+    "firstName": "Yung-kil",
+    "lastName": "Kim",
+    "born": "1944-01-29",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 19), club as printed 'Rodongja'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ryoo-chang-kil-1940",
+    "firstName": "Chang-kil",
+    "lastName": "Ryoo",
+    "born": "1940-11-05",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 20), club as printed 'Kigwancha'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "an-se-bok-1946",
+    "firstName": "Se-bok",
+    "lastName": "An",
+    "born": "1946-10-29",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 21), club as printed 'Amrokgang'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "li-chi-an-1945",
+    "firstName": "Chi-an",
+    "lastName": "Li",
+    "born": "1945-07-07",
+    "country": "north-korea",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of North Korea (shirt 22), club as printed '8 February'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vladimir-ponomaryov-1940",
+    "firstName": "Vladimir",
+    "lastName": "Ponomaryov",
+    "born": "1940-02-18",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 4), club as printed 'CSKA Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "valentin-afonin-1939",
+    "firstName": "Valentin",
+    "lastName": "Afonin",
+    "born": "1939-12-22",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 5), club as printed 'SKA Rostov'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "murtaz-khurtsilava-1943",
+    "firstName": "Murtaz",
+    "lastName": "Khurtsilava",
+    "born": "1943-01-05",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 7), club as printed 'Dinamo Tbilisi'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "viktor-getmanov-1940",
+    "firstName": "Viktor",
+    "lastName": "Getmanov",
+    "born": "1940-05-04",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 9), club as printed 'SKA Rostov'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vasiliy-danilov-1941",
+    "firstName": "Vasiliy",
+    "lastName": "Danilov",
+    "born": "1941-05-13",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 10), club as printed 'Zenit Leningrad'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alexey-korneyev-1939",
+    "firstName": "Alexey",
+    "lastName": "Korneyev",
+    "born": "1939-02-06",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 13), club as printed 'Spartak Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georgi-sichinava-1944",
+    "firstName": "Georgi",
+    "lastName": "Sichinava",
+    "born": "1944-09-15",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 14), club as printed 'Dinamo Tbilisi'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "valeriy-porkujan-1944",
+    "firstName": "Valeriy",
+    "lastName": "Porkujan",
+    "born": "1944-10-04",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 17), club as printed 'Dynamo Kyiv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "anatoliy-banishevskiy-1946",
+    "firstName": "Anatoliy",
+    "lastName": "Banishevskiy",
+    "born": "1946-02-23",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 18), club as printed 'Neftyanik Baku'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eduard-malofeyev-1942",
+    "firstName": "Eduard",
+    "lastName": "Malofeyev",
+    "born": "1942-06-02",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 19), club as printed 'Dinamo Minsk'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eduard-markarov-1942",
+    "firstName": "Eduard",
+    "lastName": "Markarov",
+    "born": "1942-06-20",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 20), club as printed 'Neftyanik Baku'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "anzor-kavazashvili-1940",
+    "firstName": "Anzor",
+    "lastName": "Kavazashvili",
+    "born": "1940-07-19",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 21), club as printed 'Torpedo Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "viktor-bannikov-1938",
+    "firstName": "Viktor",
+    "lastName": "Bannikov",
+    "born": "1938-04-28",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Soviet Union (shirt 22), club as printed 'Dynamo Kyiv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   }
 ]

@@ -503,3 +503,4 @@
 - 2026-12-02 · MERGE · R-176 @ 17faf763 (partial), folded · continental Europe 1962-66; validate 0 errors. CLAIM R-179 1966 World Cup. Queued R-180 continental gaps.
 - 2026-12-02 · MERGE · R-177 @ 6df67498 (partial), folded · South America 1963-66; validate 0 errors. CLAIM R-180 continental gaps 1962-66.
 - 2026-12-02 · MERGE · R-178 @ c553940e, folded · Scotland/Wales/Ireland 1962-66; validate 0 errors. CLAIM R-181 rest of the world 1962-66.
+- 2026-12-02 · MERGE · R-179 @ 1aa03bc4, folded (10 corrections); Adelardo duplicate merged · 1966 World Cup; validate 0 errors. CLAIM R-182 England 1966-70.

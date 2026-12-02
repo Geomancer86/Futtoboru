@@ -44,3 +44,20 @@ note rows were needed. Ground notes of Wembley, Goodison, Old Trafford, Hillsbor
 1. Club records for the unstaged 1966 squad clubs (Lyon, Spartak Sofia, Botev Plovdiv, Grêmio, Cruzeiro, the North Korean clubs).
 2. 1966-67 English First Division (Manchester United champions) and the 1966-67 European club finals.
 3. 1970 World Cup (Mexico) in the R-173/R-179 model.
+
+## Fold (R-179, 2026-12-02)
+- `incoming/R-179/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 160 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 204 new, 0 identical, 3 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1966/squads.json`: 101 new, 0 identical, 2 differing, 2 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `ladislao-mazurkiewicz-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pablo-forlan-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `juan-carlos-sarnari-1942` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1966/squads.json: `curcc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1966/squads.json: `river-plate-buenos-aires` differs from the top-level record (top-level kept, sources/notes merged)

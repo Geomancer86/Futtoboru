@@ -883,9 +883,10 @@
     "description": "Everton's ground from 1892, on the Mere Green Field in Walton, Liverpool (land owned by Christopher Leyland, rented at first; groundwork 552 pounds). Two uncovered stands of 4,000 and a covered stand of 3,000 were built by the Kelly Brothers of Walton (stands 1,640 pounds, total about 3,000 pounds; Dr James Baxter lent 1,000 pounds interest free). Opened 24 August 1892 by Lord Kinnaird and Frederick Wall of the FA with athletics, music and fireworks before about 12,000; first football match 2 September 1892 (Everton 4-2 Bolton, exhibition), first League match 3 September 1892 (2-2 v Nottingham Forest).",
     "sources": [
       "https://en.wikipedia.org/wiki/Goodison_Park",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "Capacity not stated by the page (planned stands 11,000, opening crowd about 12,000): left empty. Everton announced on 22 March 1895 that they could buy it (a price 650 pounds below Anfield's). The move followed the 25 January 1892 meeting (George Mahon) and the rent dispute with John Houlding, see press-1892-everton-anfield-dispute. | R-80: Everton bought the ground after the 22 March 1895 announcement (Dr James Baxter later lent 5,000 pounds at 3.5 percent to redeem the mortgage early). Bullens Road stand built summer 1895 and the original Goodison Road stand roofed; double-decker Goodison Avenue (Park End) stand 1906 (page; some sources say 1907), upper tier 2,657 seats; Leitch replaced the Goodison Road main stand in 1909. Hosted the 1894 FA Cup final (Notts County 4-1 Bolton, 37,000) and the 1910 final replay (Newcastle United 2-0 Barnsley). No pre-1914 record or total capacity on the page."
+    "notes": "Capacity not stated by the page (planned stands 11,000, opening crowd about 12,000): left empty. Everton announced on 22 March 1895 that they could buy it (a price 650 pounds below Anfield's). The move followed the 25 January 1892 meeting (George Mahon) and the rent dispute with John Houlding, see press-1892-everton-anfield-dispute. | R-80: Everton bought the ground after the 22 March 1895 announcement (Dr James Baxter later lent 5,000 pounds at 3.5 percent to redeem the mortgage early). Bullens Road stand built summer 1895 and the original Goodison Road stand roofed; double-decker Goodison Avenue (Park End) stand 1906 (page; some sources say 1907), upper tier 2,657 seats; Leitch replaced the Goodison Road main stand in 1909. Hosted the 1894 FA Cup final (Notts County 4-1 Bolton, 37,000) and the 1910 final replay (Newcastle United 2-0 Barnsley). No pre-1914 record or total capacity on the page. R-179: venue of 5 matches of the 1966 World Cup: Brazil 2-0 Bulgaria (12 July, 47,308); Hungary 3-1 Brazil (15 July, 51,387); Portugal 3-1 Brazil (19 July, 58,479); Portugal 5-3 North Korea (23 July, 40,248); West Germany 2-1 Soviet Union (25 July, 38,273). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
   },
   {
     "id": "athletic-ground-cobridge",
@@ -2355,9 +2356,10 @@
     "annualRent": 300,
     "description": "Aston Villa's ground from 1897, on the Aston Lower Grounds (a Victorian pleasure ground) leased from Flower & Sons. Negotiated by the committee under Frederick Rinder from 1894; built 1895-97, months behind schedule.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Villa_Park"
+      "https://en.wikipedia.org/wiki/Villa_Park",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: opened 17 April 1897 with a friendly v Blackburn Rovers (3-0). Lease 300 pounds a year for 21 years with an option to buy; freehold bought 1911 for 8,250 pounds (so ownedByClub false until 1911, rent 300 for 1897-1911). Capacity 40,000, mostly banking, at opening. 1899 after the League title: Trinity Road terracing extended (887 pounds) and track-side terracing relaid (1,300 pounds). 1911: office buildings (1,500 pounds) and the carriage drive and bowling green (2,000 pounds) bought. June 1914: cycle track removed, Holte End banked, Leitch plan for big end stands (hampered by the war). The page's 104,000 (1911) and 120,000 (1914 plan) are not staged as capacities. No pre-1914 single-match record on the page (average 21,000 in 1899-1900). Wellington Road (core) was the home to 1897. Coordinates 52.5092, -1.8847."
+    "notes": "R-80: opened 17 April 1897 with a friendly v Blackburn Rovers (3-0). Lease 300 pounds a year for 21 years with an option to buy; freehold bought 1911 for 8,250 pounds (so ownedByClub false until 1911, rent 300 for 1897-1911). Capacity 40,000, mostly banking, at opening. 1899 after the League title: Trinity Road terracing extended (887 pounds) and track-side terracing relaid (1,300 pounds). 1911: office buildings (1,500 pounds) and the carriage drive and bowling green (2,000 pounds) bought. June 1914: cycle track removed, Holte End banked, Leitch plan for big end stands (hampered by the war). The page's 104,000 (1911) and 120,000 (1914 plan) are not staged as capacities. No pre-1914 single-match record on the page (average 21,000 in 1899-1900). Wellington Road (core) was the home to 1897. Coordinates 52.5092, -1.8847. R-179: venue of 3 matches of the 1966 World Cup: Argentina 2-1 Spain (13 July, 42,738); Argentina 0-0 West Germany (16 July, 46,587); West Germany 2-1 Spain (20 July, 42,187). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
   },
   {
     "id": "roker-park",
@@ -2368,9 +2370,10 @@
     "description": "Sunderland's ground from 1898, on farmland bought from a Mr Tennant on condition that the club built a house on it; replaced Newcastle Road.",
     "sources": [
       "https://en.wikipedia.org/wiki/Roker_Park",
-      "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755."
+    "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755. R-179: venue of 4 matches of the 1966 World Cup: Italy 2-0 Chile (13 July, 27,199); Soviet Union 1-0 Italy (16 July, 27,793); Soviet Union 2-1 Chile (20 July, 16,027); Soviet Union 2-1 Hungary (23 July, 26,844). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
   },
   {
     "id": "owlerton-hillsborough",
@@ -2380,9 +2383,10 @@
     "description": "The Wednesday's ground from 1899, bought from James Willis Dixon of Hillsborough House; known as Owlerton Stadium until renamed Hillsborough in 1914.",
     "sources": [
       "https://en.wikipedia.org/wiki/Hillsborough_Stadium",
-      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C.",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: opened 2 September 1899, Wednesday 5-1 Chesterfield (Lord Mayor William Clegg kicked off; Herbert Munday scored first). Bought for 5,000 pounds plus costs (no rent). A 2,000 stand moved from Olive Grove plus a new 3,000 stand for 1900; West covered terrace about 3,000; new South Stand 1913-15 (5,600 seats, in use 1 October 1913); Spion Kop 1914. 1899-1900 average gate 6,800. Pre-1914 record 43,000 at an FA Cup second-round replay on 4 February 1914 (a retaining wall collapsed, 70 injured; opponent not named on the page). No total capacity given. Coordinates 53.4114, -1.5006 (current)."
+    "notes": "R-80: opened 2 September 1899, Wednesday 5-1 Chesterfield (Lord Mayor William Clegg kicked off; Herbert Munday scored first). Bought for 5,000 pounds plus costs (no rent). A 2,000 stand moved from Olive Grove plus a new 3,000 stand for 1900; West covered terrace about 3,000; new South Stand 1913-15 (5,600 seats, in use 1 October 1913); Spion Kop 1914. 1899-1900 average gate 6,800. Pre-1914 record 43,000 at an FA Cup second-round replay on 4 February 1914 (a retaining wall collapsed, 70 injured; opponent not named on the page). No total capacity given. Coordinates 53.4114, -1.5006 (current). R-179: venue of 4 matches of the 1966 World Cup: West Germany 5-0 Switzerland (12 July, 36,127); Spain 2-1 Switzerland (15 July, 32,028); Argentina 2-0 Switzerland (19 July, 32,127); West Germany 4-0 Uruguay (23 July, 40,007). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
   },
   {
     "id": "the-hawthorns",
@@ -2431,9 +2435,10 @@
     "description": "Manchester United's ground from 1910, designed by Archibald Leitch and financed by chairman John Henry Davies; replaced Bank Street, Clayton.",
     "sources": [
       "https://en.wikipedia.org/wiki/Old_Trafford",
-      "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: opened 19 February 1910, United 3-4 Liverpool (Sandy Turnbull scored the first goal; crowd not given on the page). Built by Brameld and Smith of Manchester; original budget 60,000 pounds including land, infobox cost 90,000 pounds. Planned for 100,000, reduced to about 80,000 because of rising costs (80,000 staged). Hosted the 1911 FA Cup final replay, Bradford City 1-0 Newcastle United (Jimmy Speirs), 58,000: the largest pre-1914 figure the page mentions. Coordinates 53.4631, -2.2914."
+    "notes": "R-80: opened 19 February 1910, United 3-4 Liverpool (Sandy Turnbull scored the first goal; crowd not given on the page). Built by Brameld and Smith of Manchester; original budget 60,000 pounds including land, infobox cost 90,000 pounds. Planned for 100,000, reduced to about 80,000 because of rising costs (80,000 staged). Hosted the 1911 FA Cup final replay, Bradford City 1-0 Newcastle United (Jimmy Speirs), 58,000: the largest pre-1914 figure the page mentions. Coordinates 53.4631, -2.2914. R-179: venue of 3 matches of the 1966 World Cup: Portugal 3-1 Hungary (13 July, 29,886); Portugal 3-0 Bulgaria (16 July, 25,438); Hungary 3-1 Bulgaria (20 July, 24,129). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
   },
   {
     "id": "highbury",
@@ -2455,9 +2460,10 @@
     "description": "Middlesbrough's ground from 1903, built on Paradise Field beside the old Paradise Ground of Middlesbrough Ironopolis; replaced the Linthorpe Road cricket ground.",
     "sources": [
       "https://en.wikipedia.org/wiki/Ayresome_Park",
-      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: built in time for the 1903-04 season (no day or first match given). Owned by the club (infobox). Capacity, cost, rent and early stands not on the page (the 26,667 given there is undated). Record 53,802 (1949) is later. Coordinates 54.5642, -1.2469."
+    "notes": "R-80: built in time for the 1903-04 season (no day or first match given). Owned by the club (infobox). Capacity, cost, rent and early stands not on the page (the 26,667 given there is undated). Record 53,802 (1949) is later. Coordinates 54.5642, -1.2469. R-179: venue of 3 matches of the 1966 World Cup: Soviet Union 3-0 North Korea (12 July, 23,006); Chile 1-1 North Korea (15 July, 13,792); North Korea 1-0 Italy (19 July, 17,829). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
   },
   {
     "id": "elland-road",
@@ -3475,9 +3481,10 @@
     "description": "The Empire Stadium, built for the British Empire Exhibition of 1924-25 on the old Watkin's Tower site at Wembley Park; opened on 28 April 1923 with the FA Cup final.",
     "sources": [
       "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)",
-      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-104: architects Sir John William Simpson and Maxwell Ayrton, head engineer Sir Owen Williams, builder Sir Robert McAlpine; ground broken in 1922, built in about 300 days, cost 750,000 pounds; the twin towers became its trademark. Original standing capacity 125,000 (later 100,000); the official crowd of the 1923 final was 126,047 (estimates 240,000-300,000+). Owner the Wembley Company; Arthur Elvin later bought it (127,000 pounds) and greyhound racing from 1927 saved it. Closed Oct 2000, demolished 2002-03. Coordinates 51.5556 N, 0.2797 W (51 33 20 N, 0 16 47 W)."
+    "notes": "R-104: architects Sir John William Simpson and Maxwell Ayrton, head engineer Sir Owen Williams, builder Sir Robert McAlpine; ground broken in 1922, built in about 300 days, cost 750,000 pounds; the twin towers became its trademark. Original standing capacity 125,000 (later 100,000); the official crowd of the 1923 final was 126,047 (estimates 240,000-300,000+). Owner the Wembley Company; Arthur Elvin later bought it (127,000 pounds) and greyhound racing from 1927 saved it. Closed Oct 2000, demolished 2002-03. Coordinates 51.5556 N, 0.2797 W (51 33 20 N, 0 16 47 W). R-179: venue of 9 matches of the 1966 World Cup: England 0-0 Uruguay (11 July, 87,148); France 1-1 Mexico (13 July, 69,237); England 2-0 Mexico (16 July, 92,570); Mexico 0-0 Uruguay (19 July, 61,112); England 2-0 France (20 July, 98,270); England 1-0 Argentina (23 July, 90,584); England 2-1 Portugal (26 July, 94,493); Portugal 2-1 Soviet Union (28 July, 87,696); England 4-2 West Germany (30 July, 96,924). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
   },
   {
     "id": "athletic-ground-aberdare",
@@ -5492,5 +5499,18 @@
     "notes": "R-173: built 1945 to 1947 (groundbreaking 1 June 1945), opened 1947 as Estadio Braden Copper Co. (1947-1971), then Estadio Parque El Teniente (1971-2014), now Estadio El Teniente-Codelco; coordinates printed 34.17778 S, 70.73750 W. Owned from construction by the Braden Copper Company (US mining interests), whose owners allowed its use as an emergency venue after the 1960 Valdivia earthquake damaged several planned host cities; the Chilean state took 51% of the company in 1967 and Codelco owned it from the early 1970s; O'Higgins have been tenants since 1955. 1962 capacity 18,000 from the tournament page (the stadium page gives none for 1962; today 14,087). Group 4 attendances 5,700 to 9,794; the quarter-final drew 11,690.",
     "capacity": 18000,
     "opened": 1947
+  },
+  {
+    "id": "white-city-stadium-london",
+    "name": "White City Stadium",
+    "description": "Stadium in White City, west London, built for the 1908 Summer Olympics; greyhound racing venue from 1927; host of one match of the 1966 World Cup (Uruguay 2-1 France, 15 July 1966).",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_City_Stadium",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "R-179: built for the 1908 Summer Olympics and opened on 27 April 1908 by King Edward VII; capacity 93,000 on the stadium page (68,000 seated at opening); coordinates printed 51.5136 N, 0.2274 W. The Greyhound Racing Association took it over in 1926; first greyhound meeting 20 June 1927; final Greyhound Derby 23 June 1984; closed 1984 and demolished 1985. Queens Park Rangers played there 1931-33 and 1962-63. 1966 World Cup: Uruguay 2-1 France (15 July, 45,662). The tournament page lists a different 1966 capacity for it (76,567 in the order printed; the pairing of figures to stadiums on that page is unclear), so the stadium page's 93,000 is staged. No owner is named on the page for 1966.",
+    "capacity": 93000,
+    "opened": 1908
   }
 ]
