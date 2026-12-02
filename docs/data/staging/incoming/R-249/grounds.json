@@ -1,0 +1,158 @@
+[
+ {
+  "id": "daegu-stadium",
+  "name": "Daegu Stadium (Daegu)",
+  "opened": 2001,
+  "capacity": 66422,
+  "ownedByClub": false,
+  "description": "Daegu stadium, official name Daegu Stadium (the 'Blue Arc'; formerly Daegu World Cup Stadium, renamed 5 March 2008), 504 Daeheung-dong, Suseong-gu; opened 28 June 2001 (infobox); owner Daegu Metropolitan City, operator Daegu Sports Facilities Management Center; tenant Daegu FC (2003-2018); architect Kang Cheol-Hee, Idea Image Institute of Architects; cost US$265 million; capacity 66,422 (the tournament page prints 68,014 for 2002). Coordinates not printed on the page read. Venue of the 2002 World Cup: 2002-06-06 Denmark 1-1 Senegal (Group A, 43,500); 2002-06-08 South Africa 1-0 Slovenia (Group B, 47,226); 2002-06-10 South Korea 1-1 United States (Group D, 60,778); 2002-06-29 South Korea 2-3 Turkey (Third place play-off, 63,483).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daegu_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. The stadium page prints the third-place match (29 June 2002, 63,483) without the opposing team's name; the staged event has Turkey beat South Korea 3-2. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "busan-asiad-main-stadium",
+  "name": "Busan Asiad Main Stadium (Busan)",
+  "opened": 2001,
+  "capacity": 53769,
+  "ownedByClub": false,
+  "description": "Busan stadium, Asiad Main Stadium; opened September 2001; owner Busan Metropolitan City Hall, operator Busan Metropolitan City Sports Facility Management Office; tenant Busan IPark; cost 226.9 billion won; capacity 53,769 (the tournament page prints 55,982 for 2002). Coordinates 35 11'24.0\" N 129 03'29.6\" E as printed. Architect not printed. Venue of the 2002 World Cup: 2002-06-02 Paraguay 2-2 South Africa (Group B, 25,186); 2002-06-04 South Korea 2-0 Poland (Group D, 48,760); 2002-06-06 France 0-0 Uruguay (Group A, 38,289).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Busan_Asiad_Main_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "incheon-munhak-stadium",
+  "name": "Incheon Munhak Stadium (Incheon)",
+  "opened": 2002,
+  "capacity": 49084,
+  "ownedByClub": false,
+  "description": "Incheon stadium, also Incheon World Cup Stadium and Munhak Stadium, 482 Munhak-dong, Nam-gu; opened 25 February 2002; owner Incheon Metropolitan City Hall, operator SK Wyverns; tenants Incheon United (2004-2011) and Incheon Korail (2012-2013); architect Adome Architects & Engineers Inc.; cost 125.2 billion won; capacity 49,084 (the tournament page prints 52,179 for 2002). Coordinates 37 26'06.5\" N 126 41'26.9\" E as printed. Venue of the 2002 World Cup: 2002-06-09 Costa Rica 1-1 Turkey (Group C, 42,299); 2002-06-11 Denmark 2-0 France (Group A, 48,100); 2002-06-14 Portugal 0-1 South Korea (Group D, 50,239).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Incheon_Munhak_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "gwangju-world-cup-stadium",
+  "name": "Gwangju World Cup Stadium (Gwangju)",
+  "opened": 2001,
+  "capacity": 40245,
+  "ownedByClub": false,
+  "description": "Gwangju stadium (Seo-gu, Jeonnam-Gwangju), also called Guus Hiddink Stadium unofficially; built 1998-2001 (groundbreaking November 1998), opened November 2001; owner Jeonnam-Gwangju Integrated Special City Hall; tenants Gwangju Sangmu (2003-2010) and Gwangju FC (2011-2020, 2025-); capacity 40,245 (the tournament page prints 42,880 for 2002). Coordinates 35 08'01.2\" N 126 52'29.5\" E (35.133667 N 126.874861 E) as printed. Operator, architect and cost not printed. Venue of the 2002 World Cup: 2002-06-02 Spain 3-1 Slovenia (Group B, 28,598); 2002-06-04 China 0-2 Costa Rica (Group C, 27,217); 2002-06-22 Spain 0-0 South Korea (Quarter-final, 42,114).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gwangju_World_Cup_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Conflict: the stadium page prints the Spain v South Korea quarter-final on 21 June 2002, the knockout-stage page on 22 June; staged as 22 June (knockout page). Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "jeonju-world-cup-stadium",
+  "name": "Jeonju World Cup Stadium (Jeonju)",
+  "opened": 2001,
+  "capacity": 34207,
+  "ownedByClub": false,
+  "description": "Jeonju stadium, also Jeonjuseong ('Fort Jeonju'); opened 8 November 2001; owner Jeonju City Hall, operator Jeonju City Facilities Management Corporation; tenant Jeonbuk Hyundai Motors (2002-); cost 145 billion won; capacity 34,207 (the tournament page prints 42,391 for 2002). Coordinates 35 52'05\" N 127 03'52\" E (35.868111 N 127.064444 E) as printed. Architect not printed. Venue of the 2002 World Cup: 2002-06-07 Spain 3-1 Paraguay (Group B, 24,000); 2002-06-10 Portugal 4-0 Poland (Group D, 31,000); 2002-06-17 Mexico 0-2 United States (Round of 16, 36,380).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeonju_World_Cup_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "daejeon-world-cup-stadium",
+  "name": "Daejeon World Cup Stadium (Daejeon)",
+  "opened": 2001,
+  "capacity": 40535,
+  "ownedByClub": false,
+  "description": "Daejeon stadium ('Purple Arena'), Noeun-dong, Yuseong-gu; groundbreaking December 1998, opened 13 September 2001; operator Daejeon City; tenant Daejeon Hana Citizen (2002-); cost 143.9 billion won; natural grass; capacity 40,535 (the tournament page prints 40,407 for 2002). Coordinates 36 21'55\" N 127 19'31\" E as printed. Owner and architect not printed. Venue of the 2002 World Cup: 2002-06-12 South Africa 2-3 Spain (Group B, 31,024); 2002-06-14 Poland 3-1 United States (Group D, 26,482); 2002-06-18 South Korea 2-1 Italy (Round of 16, 38,588).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daejeon_World_Cup_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "shizuoka-stadium-ecopa",
+  "name": "Shizuoka Stadium ECOPA (Fukuroi)",
+  "opened": 2001,
+  "capacity": 50889,
+  "ownedByClub": false,
+  "description": "Fukuroi (Shizuoka) stadium, Shizuoka Stadium ECOPA; opened March 2001; owner Shizuoka Prefecture, operator Shizuoka Prefectural Football Association; tenants Jubilo Iwata and Shimizu S-Pulse (selected matches); capacity 50,889 (the tournament page prints 50,600 for 2002); record attendance 52,959 (Shizuoka derby, 12 May 2001, Shimizu S-Pulse 1-0 Jubilo Iwata after extra time). Coordinates 34 44'36\" N 137 58'14\" E as printed. Architect and cost not printed. Venue of the 2002 World Cup: 2002-06-11 Cameroon 0-2 Germany (Group E, 47,085); 2002-06-14 Belgium 3-2 Russia (Group H, 46,640); 2002-06-21 England 1-2 Brazil (Quarter-final, 47,436).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shizuoka_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "nagai-stadium",
+  "name": "Nagai Stadium (Osaka)",
+  "opened": 1964,
+  "capacity": 47853,
+  "ownedByClub": false,
+  "description": "Osaka (Higashisumiyoshi-ku) stadium, Nagai Stadium (also Yanmar Stadium Nagai for sponsorship; Osaka Nagai Stadium 1964-2014); opened 1964; owner Osaka City, operator Waku Waku Park Project Team; tenants Cerezo Osaka (1996-) and NTT DoCoMo Red Hurricanes Osaka; capacity 47,853 (the tournament page prints 50,000 for 2002). Coordinates 34 36'50.83\" N 135 31'6.42\" E as printed. Architect, cost and record attendance not printed. Venue of the 2002 World Cup: 2002-06-12 Nigeria 0-0 England (Group F, 44,864); 2002-06-14 Tunisia 0-2 Japan (Group H, 45,213); 2002-06-22 Senegal 0-1 Turkey (Quarter-final, 44,233).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nagai_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "miyagi-stadium",
+  "name": "Miyagi Stadium (Rifu)",
+  "opened": 2000,
+  "capacity": 49133,
+  "ownedByClub": false,
+  "description": "Rifu (Miyagi Prefecture) stadium, Miyagi Stadium (later Hitomebore Stadium Miyagi 2014-2020, now Q&A Stadium Miyagi); groundbreaking 1996, opened March 2000; owner Miyagi Prefecture; tenants Vegalta Sendai, Mynavi Sendai Ladies, Sony Sendai FC and the Japan national team; capacity 49,133 (the tournament page prints 49,000 for 2002). Coordinates 38 20'07\" N 140 57'01\" E as printed. Operator, architect and cost not printed. Venue of the 2002 World Cup: 2002-06-09 Mexico 2-1 Ecuador (Group G, 45,610); 2002-06-12 Sweden 1-1 Argentina (Group F, 45,777); 2002-06-18 Japan 0-1 Turkey (Round of 16, 45,666).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miyagi_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "oita-stadium",
+  "name": "Oita Stadium (Big Eye) (Oita)",
+  "opened": 2001,
+  "capacity": 40000,
+  "ownedByClub": false,
+  "description": "Oita stadium, now Crasus Dome Oita (names: Oita Stadium 2001-2006, Kyushu Oil Dome 2006-2010, Oita Bank Dome 2010-2019, Showa Denko Dome Oita 2020-2022, Resonac Dome Oita 2023-2024); opened March 2001 per the infobox (the history section says May 2001); owner Oita Prefecture, operator Resonac Holdings; tenant Oita Trinita (2001-); architects Kisho Kurokawa Architect & Associates with Takenaka Corporation, SATO BENEC and Takayama Sogo Kogyo; cost 25 billion yen; capacity 40,000 (3,000 movable seats on the track were removed after the 2002 World Cup; the tournament page prints 43,000 for 2002). Coordinates 33 12'2\" N 131 39'27\" E (33.20056 N 131.65750 E) as printed. Venue of the 2002 World Cup: 2002-06-10 Tunisia 1-1 Belgium (Group H, 39,700); 2002-06-13 Mexico 1-1 Italy (Group G, 39,291); 2002-06-16 Sweden 1-2 Senegal (Round of 16, 39,747).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oita_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "denka-big-swan-stadium",
+  "name": "Denka Big Swan Stadium (Niigata)",
+  "opened": 2001,
+  "capacity": 41684,
+  "ownedByClub": false,
+  "description": "Niigata stadium, Denka Big Swan Stadium (Niigata Stadium 2001-2007, Tohoku Denryoku Big Swan Stadium 2007-2013); groundbreaking November 1997, opened 29 April 2001; owner Niigata Prefecture, operator Albirex Niigata; tenants Albirex Niigata (2001-) and the Japan national team (select matches); capacity 41,684 (the tournament page prints 42,300 for 2002); record attendance 42,223 (Albirex Niigata v Omiya Ardija, 23 November 2003). Coordinates 37 52'57\" N 139 03'33\" E as printed. Venue of the 2002 World Cup: 2002-06-01 Republic of Ireland 1-1 Cameroon (Group E, 33,679); 2002-06-03 Croatia 0-1 Mexico (Group G, 32,239); 2002-06-15 Denmark 0-3 England (Round of 16, 40,582).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denka_Big_Swan_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ },
+ {
+  "id": "kashima-soccer-stadium",
+  "name": "Kashima Soccer Stadium (Kashima)",
+  "opened": 1993,
+  "capacity": 40728,
+  "ownedByClub": false,
+  "description": "Kashima (Ibaraki Prefecture) stadium, Kashima Soccer Stadium (sponsorship name Mercari Stadium); groundbreaking March 1992, opened May 1993, expanded 2001; owner Ibaraki Prefecture, operator Kashima Antlers; tenants Kashima Antlers (1993-) and the Japan national team (some games); capacity 40,728 (the tournament page prints 42,000 for 2002). Coordinates 35 59'30\" N 140 38'26\" E as printed. Architect, cost and record attendance not printed. Venue of the 2002 World Cup: 2002-06-02 Argentina 1-0 Nigeria (Group F, 34,050); 2002-06-05 Germany 1-1 Republic of Ireland (Group E, 35,854); 2002-06-08 Italy 1-2 Croatia (Group G, 36,472).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kashima_Soccer_Stadium",
+   "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+  ],
+  "notes": "R-249: facts as the stadium page prints them; capacity is the infobox figure. Source: the stadium page and the tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified."
+ }
+]
