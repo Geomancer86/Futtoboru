@@ -1,0 +1,14 @@
+{
+  "club": {
+    "sport-club-internacional-porto-alegre": {
+      "hook": "O time de Porto Alegre do Rolo Compressor, que conquistou oito campeonatos gaúchos em nove anos na década de 1940.",
+      "history": [
+        "O Internacional foi fundado em 4 de abril de 1909, em Porto Alegre, por Henrique Poppe Leão e seus irmãos Luiz Madeira e José Eduardo Poppe, e joga de vermelho e branco. Seu primeiro título estadual veio em 1927 e o segundo em 1934.",
+        "Entre 1940 e 1948 o seu time ofensivo, apelidado de Rolo Compressor, conquistou oito campeonatos gaúchos em nove anos; jogava no Estádio dos Eucaliptos, inaugurado em 1931. Adãozinho e Nena, do clube, estiveram na seleção brasileira da Copa do Mundo de 1950."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Sport_Club_Internacional"
+      ]
+    }
+  }
+}
