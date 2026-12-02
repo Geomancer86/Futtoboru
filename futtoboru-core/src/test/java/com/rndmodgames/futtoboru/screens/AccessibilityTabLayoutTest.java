@@ -148,9 +148,11 @@ class AccessibilityTabLayoutTest {
     }
 
     private static int tabIndex(SettingsScreen settings) {
-        // the Accessibility tab sits after Gameplay: Display, Look, Gameplay, Accessibility ...
+        // select the Accessibility tab by key, not position (the Match tab sits before it)
         assertTrue(settings.tabCount() >= 5);
-        return 3;
+        int index = settings.tabIndex(SettingsScreen.TAB_ACCESS);
+        assertTrue(index >= 0, "Accessibility tab is present");
+        return index;
     }
 
     private static void collect(Actor actor, List<String> texts) {
