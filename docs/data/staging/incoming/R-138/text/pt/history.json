@@ -1,0 +1,26 @@
+{
+ "club": {
+  "olaria-rio": {
+   "hook": "O clube suburbano carioca que voltou à primeira divisão em 1947 e inaugurou seu estádio no mesmo ano.",
+   "history": [
+    "O Olaria nasceu em 1º de julho de 1915 como Olaria Futebol Clube, formado por jovens do bairro e imigrantes portugueses na casa do capitão Alfredo de Oliveira. Em 1920 passou a Olaria Atlético Clube e trocou o preto e branco pelo azul e branco, ganhando o apelido de Azulão.",
+    "Depois da unificação do futebol do Rio em 1937, o clube ficou fora da nova federação e a sua existência foi ameaçada. Voltou à primeira divisão em 1947, ano em que foi inaugurado o estádio da Rua Bariri, em 6 de abril, com um amistoso em que o Fluminense venceu o Vasco por 5 a 4. Sob a presidência de Álvaro da Costa Mello (1945-49), terminou o Carioca de 1947 em sexto lugar, empatado com 17 pontos."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Olaria_Atl%C3%A9tico_Clube",
+    "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1947"
+   ]
+  },
+  "xv-de-novembro-piracicaba": {
+   "hook": "O time de Piracicaba que, em 1949, foi o primeiro campeão da Segunda Divisão paulista a ser promovido.",
+   "history": [
+    "O XV de Piracicaba foi fundado em 15 de novembro de 1913, quando as famílias Pousa e Guerrini, que organizavam o futebol amador da cidade, fundiram seus times; o dentista e capitão da Guarda Nacional Carlos Wingeter aceitou a presidência com a condição de que o clube levasse o nome da data da Proclamação da República. Suas cores são o preto e o branco.",
+    "Em 1948 a Segunda Divisão paulista passou de 14 para 43 clubes e o XV foi campeão, batendo Linense e Rio Pardo na fase final e o Lins por 5 a 1 na decisão; o título trouxe o acesso. Estreou na primeira divisão em 1949 e terminou em oitavo lugar, com 22 pontos em 22 jogos."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Esporte_Clube_XV_de_Novembro_(Piracicaba)",
+    "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1949"
+   ]
+  }
+ }
+}

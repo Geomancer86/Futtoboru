@@ -1,0 +1,25 @@
+[
+ {
+  "id": "maracana",
+  "name": "Maracanã (Estádio Municipal)",
+  "opened": 1950,
+  "description": "Rio de Janeiro's municipal stadium on the old Derby Club grounds in the Maracanã neighbourhood (coordinates 22°54'44\"S 43°13'49\"W, about -22.912222, -43.230278, from the es page), built from 2 August 1948 for the 1950 World Cup by a team of architects led by the winning design of Miguel Feldman, Waldir Ramos, Rafael Galvão, Oscar Valdetaro, Orlando Azevedo, Pedro Paulo Bernardes Bastos and Antônio Dias Carneiro. Design capacity 155,000 (155,250 in the winning design: 93,000 seats, 31,000 standing, 30,000 season-ticket seats, 500 in the honour box, 250 in boxes), the largest in the world at the time; opened on 16 June 1950 with a Rio v São Paulo state-team friendly (1-3, first goal by Didi).",
+  "capacity": 155000,
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Maracan%C3%A3",
+   "https://es.wikipedia.org/wiki/Estadio_Maracan%C3%A1"
+  ],
+  "notes": "R-138: the pt page gives 16 June 1950 as the opening (es infobox too) while the es text calls 24 June 1950 (Brazil 4-0 Mexico) the official inauguration; the es page also says construction began in early 1949 against 2 August 1948 on the infobox. The first Carioca held there was 1950 (decider 28 January 1951, 121,765). Record 199,854 present (173,850 paying) on 16 July 1950 is outside this batch. Present capacity 78,838."
+ },
+ {
+  "id": "rua-bariri",
+  "name": "Estádio Mourão Vieira Filho (Rua Bariri)",
+  "opened": 1947,
+  "capacity": 8300,
+  "description": "Olaria's ground on Rua Bariri in Rio de Janeiro, built as the club returned to the Carioca first division in 1947; it opened on 6 April 1947 with a friendly in which Fluminense beat Vasco 5-4. Listed capacity 8,300.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Olaria_Atl%C3%A9tico_Clube"
+  ],
+  "notes": "R-138: the pt page calls it Antonio Mourao Vieira Filho Stadium, known as Rua Bariri (also Estadio Mourao Filho); the page gives no coordinates."
+ }
+]
