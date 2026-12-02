@@ -1,0 +1,85 @@
+{
+ "club": {
+  "corinthians": {
+   "hook": "Amateurs' amateurs: the London club that supplied England's XI and never entered a cup.",
+   "history": [
+    "Corinthian FC was founded in London on 28 September 1882 by N. L. Jackson, the FA's assistant secretary, to bring the best amateur players together. The club's rules forbade it to enter any challenge cup or compete for any prize, so it played only friendlies and charity games, and it avoided Saturdays so that its men could still play for their own clubs.",
+    "Through the late 1880s most England caps went to Corinthians: of the men in the 1888-92 Home Championship XIs, a long list (Moon, the Walters brothers, Dewhurst, Lindley, Daft, Dunn and many more) carried the Corinthian name beside their own club. The club had no ground of its own in these years and borrowed grounds in London."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Corinthian_F.C."
+   ]
+  },
+  "old-etonians": {
+   "hook": "Eton's old boys, the last amateurs to win the FA Cup.",
+   "history": [
+    "The Old Etonians were the old boys of Eton College. They reached the FA Cup final six times, winning in 1879 and 1882, when they beat Blackburn Rovers 1-0 at the Oval, the last win by a purely amateur side.",
+    "By 1888 the professionals had overtaken them: their last main-round tie was a 6-0 defeat at Nottingham Forest in 1887-88, and they left the Cup after 1892-93 for the Amateur Cup. Arthur Dunn and R. C. Gosling still played for England in 1892."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Etonians_F.C."
+   ]
+  },
+  "oxford-university": {
+   "hook": "The undergraduates who won the 1874 FA Cup.",
+   "history": [
+    "Oxford University AFC was formed on 9 November 1871. It won the FA Cup in 1874, beating the Royal Engineers 2-0, and lost the finals of 1873, 1877 and 1880, after which it left the competition.",
+    "Its yearly match against Cambridge began on 30 March 1874. In 1889-91 Oxford men such as Currey, Jackson and Wilkinson still won England caps, usually playing for Corinthians as well."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oxford_University_A.F.C."
+   ]
+  },
+  "cambridge-university": {
+   "hook": "The other university eleven, in the Varsity match since 1874.",
+   "history": [
+    "Cambridge University AFC dates itself from 1856, though the date is not certain. It lost the first Varsity match to Oxford 1-0 on 30 March 1874 and then dominated the fixture for the rest of the century.",
+    "Henfrey and Cotterill won England caps in 1891 while at Cambridge. The club bought the Grange Road ground with the rugby club in 1895 for 4,300 pounds."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cambridge_University_A.F.C."
+   ]
+  },
+  "kilmarnock": {
+   "hook": "The Ayrshire club that played in the first Scottish Cup tie and sent three men to Scotland in 1891-92.",
+   "history": [
+    "Kilmarnock were founded in January 1869, perhaps earlier, by cricket enthusiasts; footballs were first kicked among Academy pupils on Barbadoes Green. They took rugby union rules in 1872, played in the first Scottish Cup tie in 1873 and from 1877 used Rugby Park off Dundonald Road.",
+    "They were not eligible when the Scottish League began in 1890 and were elected only in 1895. Even so, James Campbell, David McPherson and James Orr were capped for Scotland in 1891-92 while with the club."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kilmarnock_F.C.",
+    "https://en.wikipedia.org/wiki/Rugby_Park"
+   ]
+  },
+  "mossend-swifts": {
+   "hook": "A West Lothian shale-village club with two Scotland men.",
+   "history": [
+    "Mossend Swifts were founded in 1880 in the mining village of Mossend in West Lothian and played at Mossend Park from 1888. They won the Rosebery Charity Cup in 1888-89 and the East of Scotland Shield and King Cup in 1887-88.",
+    "Bob Boyd played for Scotland in 1889 and 1891 and Dave Ellis in 1892. The club merged with West Calder in 1903."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
+   ]
+  },
+  "queen-of-the-south-wanderers": {
+   "hook": "The Dumfries club expelled by the Scottish FA for professionalism in 1889.",
+   "history": [
+    "Queen of the South Wanderers were founded in Dumfries in 1876 and played at Nunholm, Caledonian Park and from 1887 Cresswell Park. Their long-serving David Calderhead won a Scotland cap against Ireland on 9 March 1889.",
+    "Later that year the Scottish FA expelled the club, its committee and two players for professionalism, and it dissolved. A new club, Leafield Swifts, later took the name."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Queen_of_the_South_Wanderers_F.C."
+   ]
+  },
+  "queens-park": {
+   "hook": "Scotland's oldest club, strictly amateur, the home of Hampden.",
+   "history": [
+    "Queen's Park were founded on 9 July 1867 at 3 Eglinton Terrace, Glasgow, and took their name, by one vote, from the Queen's Park recreation ground at Crosshill. They played in black and white hoops from 1873 and won the Scottish Cup ten times (1874-76, 1880-82, 1884, 1886, 1890, 1893), reaching the FA Cup final in 1884 and 1885.",
+    "The club was and stayed strictly amateur (motto 'Ludere causa ludendi'), so it refused to join the Scottish League in 1890 and played only cups and friendlies. Its men were the core of Scotland's teams: thirteen of them won caps in the 1888-92 Home Championship. Its second Hampden Park opened in October 1884."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C."
+   ]
+  }
+ }
+}

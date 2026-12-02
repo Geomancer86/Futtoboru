@@ -1,0 +1,25 @@
+[
+ {
+  "kind": "club",
+  "id": "queens-park",
+  "field": "notes",
+  "old": "R-26 minimal record: founded 9 July 1867 in Glasgow, Scotland's oldest club and strictly amateur. Needed as the opponent in the Scottish Cup quarter-final against Hearts, February 1893 (1-1, then 5-2 to Queen's Park). R-29 may deepen it (club, ground, place, history).",
+  "new": "R-26 minimal record: founded 9 July 1867 in Glasgow, Scotland's oldest club and strictly amateur. Needed as the opponent in the Scottish Cup quarter-final against Hearts, February 1893 (1-1, then 5-2 to Queen's Park). R-29 may deepen it (club, ground, place, history). R-29: first played at the Queen's Park recreation ground, Crosshill (1867); first enclosed Hampden Park 1873, lost to the Cathcart Circle railway in 1883 (a year at Clydesdale's Titwood), second Hampden Park opened October 1884 (hampden-park-1884). Strictly amateur: motto 'Ludere causa ludendi', declined to join the Scottish League formed in 1890 (joined 1900), so no league in 1890-92. Scottish Cup winners 1874-76, 1880-82, 1884, 1886, 1890, 1893 (runners-up 1892); Glasgow Cup 1889 and 1890; Glasgow Merchants Charity Cup 1891; FA Cup finalists 1884 and 1885. 13 men capped in the 1888-92 Home Championship XIs. Colours black and white hoops from 1873 (David Wotherspoon), nickname 'the Spiders'.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C.",
+   "https://en.wikipedia.org/wiki/Cathkin_Park"
+  ],
+  "notes": "R-29 amateur status: no Scottish League 1890-92."
+ },
+ {
+  "kind": "club",
+  "id": "queens-park",
+  "field": "origin",
+  "old": null,
+  "new": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C."
+  ],
+  "notes": "R-29: founded by 'a number of gentlemen' (YMCA men played early matches); origin 'other' is an interpretation."
+ }
+]
