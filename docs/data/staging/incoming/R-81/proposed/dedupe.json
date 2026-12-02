@@ -1,0 +1,20 @@
+[
+  {
+    "keep": "jasper-mcluckie-1865",
+    "drop": "jasper-mcluckie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jasper_McLuckie"
+    ],
+    "notes": "R-81: one page shows Bury and Aston Villa; staged at Bury 1899-1900 and Villa 1901-02, same man"
+  },
+  {
+    "keep": "johnny-darroch-1865",
+    "drop": "jack-darroch-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-81: Johnny Darroch page is in both the Sheffield Wednesday and Bury categories; the extract names no club, so probable"
+  }
+]
