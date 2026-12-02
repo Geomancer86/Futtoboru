@@ -156,6 +156,7 @@ public class FriendlyArranger {
         match.setMatchDateTime(date.atTime(KICK_OFF_HOUR, 0));
         match.setIsProposed(true);
         match.setIsAccepted(false);
+        com.rndmodgames.futtoboru.engine.finances.GateBook.fix(game(), match); // FC-01c
         own.getProposedMatches().add(match);
         Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", own.getName() + " invite " + opponent.getName()
                 + " to a friendly on " + date + (atHome ? " at home" : " away"));
@@ -242,6 +243,7 @@ public class FriendlyArranger {
             return reason;
         }
         match.setIsAccepted(true);
+        com.rndmodgames.futtoboru.engine.finances.GateBook.fix(g, match); // FC-01c: kept if the offer fixed it
         proposer.getScheduledMatches().add(match);
         manager.getScheduledMatches().add(match);
         FixtureOffers.close(g, match.getId(), FixtureOffer.ACCEPTED);
@@ -269,7 +271,8 @@ public class FriendlyArranger {
                 .invitationReplyBy(match.getMatchDateTime());
         message.setPlainTextMessage(fill(LanguageModLoader.getValue("fixture_offer_body"), from.getName(), date,
                 ground, FixtureOffers.describe(match.getFriendlyTerms()),
-                answerBy != null ? formatDate(answerBy.atStartOfDay()) : ""));
+                answerBy != null ? formatDate(answerBy.atStartOfDay()) : "")
+                + com.rndmodgames.futtoboru.engine.finances.GateBook.expectedLine(match)); // FC-01c
         message.setIsRead(false);
         message.setIsDeleted(false);
         com.rndmodgames.futtoboru.engine.messages.ReplyMarks.mark(message,
@@ -494,6 +497,7 @@ public class FriendlyArranger {
                 match.setMatchDateTime(day.atTime(KICK_OFF_HOUR, 0));
                 match.setIsProposed(false);
                 match.setIsAccepted(true);
+                com.rndmodgames.futtoboru.engine.finances.GateBook.fix(g, match); // FC-01c
                 own.getScheduledMatches().add(match);
                 opponent.getScheduledMatches().add(match);
                 count.merge(own, 1, Integer::sum);
