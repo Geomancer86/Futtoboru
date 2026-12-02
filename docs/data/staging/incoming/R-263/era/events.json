@@ -2571,5 +2571,465 @@
    "https://en.wikipedia.org/wiki/2009%E2%80%9310_Ligue_1"
   ],
   "notes": "R-263: 2009-10 Ligue 1 (20 clubs, 38 matches each): champions Marseille; relegated Le Mans, Boulogne, Grenoble; top scorer Mamadou Niang 18 goals; season 2009-08-08 to 2010-05-15 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 283 = losses 283; goals for 916 = goals against 916; points = 3W+D for every row): 1 Marseille 38-23-9-6 69-36 78; 2 Lyon 38-20-12-6 64-38 72; 3 Auxerre 38-20-11-7 42-29 71; 4 Lille 38-21-7-10 72-40 70; 5 Montpellier 38-20-9-9 50-40 69; 6 Bordeaux 38-19-7-12 58-40 64; 7 Lorient 38-16-10-12 54-42 58; 8 Monaco 38-15-10-13 39-45 55; 9 Rennes 38-14-11-13 52-41 53; 10 Valenciennes 38-14-10-14 50-50 52; 11 Lens 38-12-12-14 40-44 48; 12 Nancy 38-13-9-16 46-53 48; 13 Paris Saint-Germain 38-12-11-15 50-46 47; 14 Toulouse 38-12-11-15 36-36 47; 15 Nice 38-11-11-16 41-57 44; 16 Sochaux 38-11-8-19 28-52 41; 17 Saint-Étienne 38-10-10-18 27-45 40; 18 Le Mans 38-8-8-22 36-59 32; 19 Boulogne 38-7-10-21 31-62 31; 20 Grenoble 38-5-8-25 31-61 23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-eredivisie-champions-2006-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-04-29",
+  "effective": "2007-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-eredivisie-champions-2006-07",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_Eredivisie"
+  ],
+  "notes": "R-263: 2006-07 Eredivisie (18 clubs, 34 matches each): champions PSV; relegated ADO Den Haag, RKC Waalwijk; top scorer Afonso Alves 34 goals; season 2006-08-18 to 2007-04-29 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 236 = losses 236; goals for 915 = goals against 915; points = 3W+D for every row): 1 PSV 34-23-6-5 75-25 75; 2 Ajax 34-23-6-5 84-35 75; 3 AZ 34-21-9-4 83-31 72; 4 Twente 34-19-9-6 67-37 66; 5 Heerenveen 34-16-7-11 60-43 55; 6 Roda JC 34-15-9-10 47-36 54; 7 Feyenoord 34-15-8-11 56-66 53; 8 Groningen 34-15-6-13 54-54 51; 9 Utrecht 34-13-9-12 41-44 48; 10 NEC 34-12-8-14 36-44 44; 11 NAC Breda 34-12-7-15 43-54 43; 12 Vitesse Arnhem 34-10-8-16 50-55 38; 13 Sparta Rotterdam 34-10-7-17 40-66 37; 14 Heracles Almelo 34-7-11-16 32-64 32; 15 Willem II 34-8-7-19 31-64 31; 16 Excelsior 34-8-6-20 43-65 30; 17 RKC Waalwijk 34-6-9-19 33-60 27; 18 ADO Den Haag 34-3-8-23 40-72 17. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-eredivisie-champions-2007-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-30",
+  "effective": "2008-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-eredivisie-champions-2007-08",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_Eredivisie"
+  ],
+  "notes": "R-263: 2007-08 Eredivisie (18 clubs, 34 matches each): champions PSV; relegated Excelsior, VVV-Venlo; top scorer Klaas-Jan Huntelaar 33 goals; season 2007-08-17 to ? as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 236 = losses 236; goals for 956 = goals against 956; points = 3W+D for every row): 1 PSV 34-21-9-4 65-24 72; 2 Ajax 34-20-9-5 94-45 69; 3 NAC Breda 34-19-6-9 48-40 63; 4 Twente 34-17-11-6 52-32 62; 5 Heerenveen 34-18-6-10 88-48 60; 6 Feyenoord 34-18-6-10 64-41 60; 7 Groningen 34-15-6-13 53-54 51; 8 NEC 34-14-7-13 49-50 49; 9 Roda JC 34-12-11-11 55-55 47; 10 Utrecht 34-13-7-14 59-55 46; 11 AZ 34-11-10-13 48-53 43; 12 Vitesse Arnhem 34-12-7-15 46-55 43; 13 Sparta Rotterdam 34-9-7-18 52-76 34; 14 Heracles Almelo 34-8-8-18 34-64 32; 15 Willem II 34-8-7-19 40-49 31; 16 De Graafschap 34-7-9-18 33-64 30; 17 VVV-Venlo 34-7-8-19 44-76 29; 18 Excelsior 34-7-6-21 32-75 27. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-eredivisie-champions-2008-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-10",
+  "effective": "2009-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-eredivisie-champions-2008-09",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_Eredivisie"
+  ],
+  "notes": "R-263: 2008-09 Eredivisie (18 clubs, 34 matches each): champions AZ; relegated Volendam, De Graafschap; top scorer Mounir El Hamdaoui 23 goals; season 2008-08-29 to 2009-05-10 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 230 = losses 230; goals for 870 = goals against 870; points = 3W+D for every row): 1 AZ 34-25-5-4 66-22 80; 2 Twente 34-20-9-5 62-31 69; 3 Ajax 34-21-5-8 74-41 68; 4 PSV 34-19-8-7 71-33 65; 5 Heerenveen 34-17-9-8 66-57 60; 6 Groningen 34-17-5-12 53-36 56; 7 Feyenoord 34-12-9-13 54-46 45; 8 NAC Breda 34-13-6-15 44-54 45; 9 Utrecht 34-11-11-12 41-44 44; 10 Vitesse Arnhem 34-11-10-13 41-48 43; 11 NEC 34-9-15-10 41-40 42; 12 Willem II 34-10-7-17 35-58 37; 13 Sparta Rotterdam 34-9-8-17 46-66 35; 14 ADO Den Haag 34-8-8-18 41-58 32; 15 Heracles Almelo 34-7-11-16 35-53 32; 16 Roda JC 34-7-9-18 38-58 30; 17 De Graafschap 34-7-9-18 24-58 30; 18 Volendam 34-7-8-19 38-67 29. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-eredivisie-champions-2009-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-05-16",
+  "effective": "2010-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-eredivisie-champions-2009-10",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_Eredivisie"
+  ],
+  "notes": "R-263: 2009-10 Eredivisie (18 clubs, 34 matches each): champions Twente; relegated RKC Waalwijk, Sparta Rotterdam (Utrecht and Willem II marked O, play-off winners, on the page); top scorer Luis Suárez 35 goals; season 2009-07-31 to 2010-05-16 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 244 = losses 244; goals for 892 = goals against 892; points = 3W+D for every row): 1 Twente 34-27-5-2 63-23 86; 2 Ajax 34-27-4-3 106-20 85; 3 PSV 34-23-9-2 72-29 78; 4 Feyenoord 34-17-12-5 54-31 63; 5 AZ 34-19-5-10 64-34 62; 6 Heracles Almelo 34-17-5-12 54-49 56; 7 Utrecht 34-14-11-9 39-33 53; 8 Groningen 34-14-7-13 48-47 49; 9 Roda JC 34-14-5-15 56-60 47; 10 NAC Breda 34-12-10-12 42-49 46; 11 Heerenveen 34-11-4-19 44-64 37; 12 VVV-Venlo 34-8-11-15 43-57 35; 13 NEC 34-8-9-17 35-59 33; 14 Vitesse Arnhem 34-8-8-18 38-62 32; 15 ADO Den Haag 34-7-9-18 38-59 30; 16 Sparta Rotterdam 34-6-8-20 30-66 26; 17 Willem II 34-7-2-25 36-70 23; 18 RKC Waalwijk 34-5-0-29 30-80 15. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-primeira-liga-champions-2006-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-05-20",
+  "effective": "2007-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-primeira-liga-champions-2006-07",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_Primeira_Liga"
+  ],
+  "notes": "R-263: 2006-07 Primeira Liga (16 clubs, 30 matches each): champions Porto; relegated Beira-Mar, Desportivo das Aves; top scorer Liédson 15 goals; season 2006-08-25 to 2007-05-20 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 174 = losses 174; goals for 554 = goals against 554; points = 3W+D for every row): 1 Porto 30-22-3-5 65-20 69; 2 Sporting CP 30-20-8-2 54-15 68; 3 Benfica 30-20-7-3 55-20 67; 4 Braga 30-14-8-8 35-30 50; 5 Belenenses 30-15-4-11 36-29 49; 6 Paços de Ferreira 30-10-12-8 31-36 42; 7 União de Leiria 30-10-11-9 25-27 41; 8 Nacional 30-11-6-13 41-38 39; 9 Estrela da Amadora 30-9-8-13 23-36 35; 10 Boavista 30-8-11-11 32-34 35; 11 Marítimo 30-8-8-14 30-44 32; 12 Naval 30-7-11-12 28-37 32; 13 Académica 30-6-8-16 28-46 26; 14 Vitória de Setúbal 30-5-9-16 21-45 24; 15 Beira-Mar 30-4-11-15 28-55 23; 16 Desportivo das Aves 30-5-7-18 22-42 22. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-primeira-liga-champions-2007-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-05-11",
+  "effective": "2008-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-primeira-liga-champions-2007-08",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_Primeira_Liga"
+  ],
+  "notes": "R-263: 2007-08 Primeira Liga (16 clubs, 30 matches each): champions Porto; relegated Boavista, União de Leiria; top scorer Lisandro López 24 goals; season 2007-08-17 to 2008-05-11 as printed. Point deductions printed on the page: Porto:6 (attempted bribery of referees in 2003-04), Belenenses:3 (ineligible player). Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 165 = losses 165; goals for 553 = goals against 553; points differ from 3W+D by: Belenenses +3 (printed deductions: Porto:6 (attempted bribery of referees in 2003-04), Belenenses:3 (ineligible player))): 1 Porto 30-24-3-3 60-13 75; 2 Sporting CP 30-16-7-7 46-28 55; 3 Vitória de Guimarães 30-15-8-7 35-31 53; 4 Benfica 30-13-13-4 45-21 52; 5 Marítimo 30-14-4-12 39-28 46; 6 Vitória de Setúbal 30-11-12-7 37-33 45; 7 Braga 30-10-11-9 32-34 41; 8 Belenenses 30-11-10-9 35-33 40; 9 Boavista 30-8-12-10 32-41 36; 10 Nacional 30-9-8-13 23-28 35; 11 Naval 30-9-7-14 26-45 34; 12 Académica 30-6-14-10 31-38 32; 13 Estrela da Amadora 30-6-13-11 29-41 31; 14 Leixões 30-4-14-12 27-37 26; 15 Paços de Ferreira 30-6-7-17 31-49 25; 16 União de Leiria 30-3-7-20 25-53 16. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-primeira-liga-champions-2008-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-24",
+  "effective": "2009-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-primeira-liga-champions-2008-09",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_Primeira_Liga"
+  ],
+  "notes": "R-263: 2008-09 Primeira Liga (16 clubs, 30 matches each): champions Porto; relegated Estrela da Amadora, Trofense (Estrela relegated after the season for financial reasons, which saved Belenenses, per the page); top scorer Nenê 20 goals; season 2008-08-22 to 2009-05-24 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 176 = losses 176; goals for 552 = goals against 552; points = 3W+D for every row): 1 Porto 30-21-7-2 61-18 70; 2 Sporting CP 30-20-6-4 45-20 66; 3 Benfica 30-17-8-5 54-32 59; 4 Nacional 30-15-7-8 47-32 52; 5 Braga 30-13-11-6 38-21 50; 6 Leixões 30-12-9-9 30-31 45; 7 Académica 30-10-9-11 28-32 39; 8 Vitória de Guimarães 30-10-8-12 32-36 38; 9 Marítimo 30-9-10-11 35-36 37; 10 Paços de Ferreira 30-9-7-14 37-42 34; 11 Estrela da Amadora 30-8-10-12 26-38 34; 12 Rio Ave 30-8-6-16 20-35 30; 13 Naval 30-7-8-15 25-39 29; 14 Vitória de Setúbal 30-7-5-18 21-46 26; 15 Belenenses 30-5-9-16 28-52 24; 16 Trofense 30-5-8-17 25-42 23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-primeira-liga-champions-2009-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-05-09",
+  "effective": "2010-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-primeira-liga-champions-2009-10",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_Primeira_Liga"
+  ],
+  "notes": "R-263: 2009-10 Primeira Liga (16 clubs, 30 matches each): champions Benfica; relegated Leixões, Belenenses; top scorer Óscar Cardozo 26 goals; season 2009-08-14 to 2010-05-09 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 172 = losses 172; goals for 601 = goals against 601; points = 3W+D for every row): 1 Benfica 30-24-4-2 78-20 76; 2 Braga 30-22-5-3 48-20 71; 3 Porto 30-21-5-4 70-26 68; 4 Sporting CP 30-13-9-8 42-26 48; 5 Marítimo 30-11-8-11 42-43 41; 6 Vitória de Guimarães 30-11-8-11 31-34 41; 7 Nacional 30-10-9-11 36-46 39; 8 Naval 30-10-6-14 20-35 36; 9 União de Leiria 30-9-8-13 35-41 35; 10 Paços de Ferreira 30-8-11-11 32-37 35; 11 Académica 30-8-9-13 37-42 33; 12 Rio Ave 30-6-13-11 22-33 31; 13 Olhanense 30-5-14-11 31-46 29; 14 Vitória de Setúbal 30-5-10-15 29-57 25; 15 Belenenses 30-4-11-15 23-44 23; 16 Leixões 30-5-6-19 25-51 21. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-super-lig-champions-2006-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-06-30",
+  "effective": "2007-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-super-lig-champions-2006-07",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_S%C3%BCper_Lig"
+  ],
+  "notes": "R-263: 2006-07 Süper Lig (18 clubs, 34 matches each): champions Fenerbahçe; relegated Antalyaspor, Kayseri Erciyesspor, Sakaryaspor; top scorer Alex 19 goals; season 2006-08-04 to ? as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 217 = losses 217; goals for 736 = goals against 736; points = 3W+D for every row): 1 Fenerbahçe 34-20-10-4 65-31 70; 2 Beşiktaş 34-18-7-9 43-32 61; 3 Galatasaray 34-15-11-8 58-37 56; 4 Trabzonspor 34-15-7-12 54-44 52; 5 Kayserispor 34-13-12-9 54-43 51; 6 Gençlerbirliği 34-14-6-14 43-42 48; 7 Sivasspor 34-14-6-14 41-44 48; 8 Ankaraspor 34-10-17-7 43-38 47; 9 Konyaspor 34-12-9-13 42-44 45; 10 Bursaspor 34-12-9-13 36-42 45; 11 Gaziantepspor 34-11-10-13 31-39 43; 12 Manisaspor 34-11-9-14 41-45 42; 13 MKE Ankaragücü 34-11-9-14 32-39 42; 14 Denizlispor 34-9-14-11 33-40 41; 15 Çaykur Rizespor 34-11-7-16 34-40 40; 16 Antalyaspor 34-8-15-11 32-36 39; 17 Kayseri Erciyesspor 34-9-10-15 29-49 37; 18 Sakaryaspor 34-4-10-20 25-51 22. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-super-lig-champions-2007-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-30",
+  "effective": "2008-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-super-lig-champions-2007-08",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_S%C3%BCper_Lig"
+  ],
+  "notes": "R-263: 2007-08 Süper Lig (18 clubs, 34 matches each): champions Galatasaray; relegated Manisaspor, Çaykur Rizespor, Kasımpaşa; top scorer Semih Şentürk 17 goals; season 2007-08-10 to ? as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 236 = losses 236; goals for 786 = goals against 786; points = 3W+D for every row): 1 Galatasaray 34-24-7-3 64-23 79; 2 Fenerbahçe 34-22-7-5 72-37 73; 3 Beşiktaş 34-23-4-7 58-32 73; 4 Sivasspor 34-23-4-7 57-29 73; 5 Kayserispor 34-15-10-9 50-31 55; 6 Trabzonspor 34-14-7-13 44-39 49; 7 Denizlispor 34-13-6-15 48-48 45; 8 MKE Ankaragücü 34-11-10-13 36-44 43; 9 Gaziantepspor 34-11-10-13 36-45 43; 10 Ankaraspor 34-10-11-13 35-38 41; 11 Hacettepe Spor 34-10-10-14 30-36 40; 12 İstanbul B.B. 34-10-8-16 44-47 38; 13 Bursaspor 34-9-11-14 31-40 38; 14 Konyaspor 34-10-6-18 37-64 36; 15 Gençlerbirliği 34-9-8-17 44-51 35; 16 Manisaspor 34-7-8-19 42-62 29; 17 Çaykur Rizespor 34-7-8-19 32-64 29; 18 Kasımpaşa 34-8-5-21 26-56 29. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-super-lig-champions-2008-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-31",
+  "effective": "2009-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-super-lig-champions-2008-09",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_S%C3%BCper_Lig"
+  ],
+  "notes": "R-263: 2008-09 Süper Lig (18 clubs, 34 matches each): champions Beşiktaş; relegated Konyaspor, Kocaelispor, Hacettepe Spor; top scorer Milan Baroš 20 goals; season 2008-08-22 to 2009-05-31 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 234 = losses 234; goals for 787 = goals against 787; points = 3W+D for every row): 1 Beşiktaş 34-21-8-5 60-30 71; 2 Sivasspor 34-19-9-6 54-28 66; 3 Trabzonspor 34-19-8-7 54-34 65; 4 Fenerbahçe 34-18-7-9 60-36 61; 5 Galatasaray 34-18-7-9 57-39 61; 6 Bursaspor 34-16-10-8 47-36 58; 7 Kayserispor 34-13-11-10 38-26 50; 8 Gaziantepspor 34-12-11-11 46-48 47; 9 İstanbul B.B. 34-12-6-16 37-46 42; 10 Ankaraspor 34-11-8-15 36-42 41; 11 Eskişehirspor 34-10-10-14 45-49 40; 12 Antalyaspor 34-10-10-14 34-42 40; 13 MKE Ankaragücü 34-11-6-17 36-47 39; 14 Gençlerbirliği 34-10-8-16 38-50 38; 15 Denizlispor 34-11-5-18 39-52 38; 16 Konyaspor 34-10-8-16 35-46 38; 17 Kocaelispor 34-8-5-21 47-73 29; 18 Hacettepe Spor 34-5-7-22 24-63 22. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-super-lig-champions-2009-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-05-16",
+  "effective": "2010-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-super-lig-champions-2009-10",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_S%C3%BCper_Lig"
+  ],
+  "notes": "R-263: 2009-10 Süper Lig (18 clubs, 34 matches each): champions Bursaspor; relegated Diyarbakırspor, Denizlispor, Ankaraspor; top scorer Ariza Makukula 21 goals; season 2009-08-07 to 2010-05-16 as printed. Point deductions printed on the page: Ankaraspor: relegated by the federation on 7 October 2009; all its matches scratched and counted 3-0 to the opponents (row 0 points). Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 226 = losses 226; goals for 764 = goals against 764; points = 3W+D for every row (page-printed deductions Ankaraspor: relegated by the federation on 7 October 2009; all its matches scratched and counted 3-0 to the opponents (row 0 points) do not show in the rows)): 1 Bursaspor 34-23-6-5 65-26 75; 2 Fenerbahçe 34-23-5-6 61-28 74; 3 Galatasaray 34-19-7-8 61-35 64; 4 Beşiktaş 34-18-10-6 47-25 64; 5 Trabzonspor 34-16-9-9 53-32 57; 6 İstanbul B.B. 34-16-8-10 47-44 56; 7 Eskişehirspor 34-15-10-9 44-34 55; 8 Kayserispor 34-14-9-11 45-37 51; 9 Antalyaspor 34-14-7-13 49-38 49; 10 Gençlerbirliği 34-12-11-11 38-35 47; 11 Kasımpaşa 34-10-11-13 50-53 41; 12 MKE Ankaragücü 34-9-14-11 39-40 41; 13 Gaziantepspor 34-9-13-12 38-39 40; 14 Manisaspor 34-8-13-13 27-34 37; 15 Sivasspor 34-8-10-16 42-59 34; 16 Diyarbakırspor 34-6-9-19 28-54 27; 17 Denizlispor 34-6-8-20 30-49 26; 18 Ankaraspor 34-0-0-34 0-102 0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-russian-premier-league-champions-2006",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-11-26",
+  "effective": "2006-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-russian-premier-league-champions-2006",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Russian_Premier_League"
+  ],
+  "notes": "R-263: 2006 Russian Premier League (16 clubs, 30 matches each): champions CSKA Moscow; relegated Torpedo Moscow, Shinnik Yaroslavl; top scorer Roman Pavlyuchenko 18 goals; season 2006-03-17 to 2006-11-26 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 164 = losses 164; goals for 585 = goals against 585; points = 3W+D for every row): 1 CSKA Moscow 30-17-7-6 47-28 58; 2 Spartak Moscow 30-15-13-2 60-36 58; 3 Lokomotiv Moscow 30-15-8-7 47-34 53; 4 Zenit St. Petersburg 30-13-11-6 42-30 50; 5 Rubin Kazan 30-14-7-9 45-35 49; 6 FC Moscow 30-10-13-7 41-37 43; 7 Luch-Energiya Vladivostok 30-12-5-13 37-39 41; 8 Tom Tomsk 30-11-8-11 35-33 41; 9 Krylia Sovetov Samara 30-10-8-12 37-35 38; 10 Spartak Nalchik 30-10-8-12 31-34 38; 11 Saturn 30-7-16-7 29-24 37; 12 Rostov 30-10-6-14 42-48 36; 13 Amkar Perm 30-8-11-11 22-36 35; 14 Dynamo Moscow 30-8-10-12 31-40 34; 15 Torpedo Moscow 30-3-13-14 22-40 22; 16 Shinnik Yaroslavl 30-1-8-21 17-56 11. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-russian-premier-league-champions-2007",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-11-11",
+  "effective": "2007-11-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-russian-premier-league-champions-2007",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_Russian_Premier_League"
+  ],
+  "notes": "R-263: 2007 Russian Premier League (16 clubs, 30 matches each): champions Zenit St. Petersburg; relegated Kuban Krasnodar, Rostov; top scorer Roman Pavlyuchenko and Roman Adamov 20 each (infobox; the page's goalscorer table lists Pavlyuchenko at 14) goals; season 2007-03-10 to 2007-11-11 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 167 = losses 167; goals for 562 = goals against 562; points = 3W+D for every row): 1 Zenit St. Petersburg 30-18-7-5 54-32 61; 2 Spartak Moscow 30-17-8-5 50-30 59; 3 CSKA Moscow 30-14-11-5 43-24 53; 4 FC Moscow 30-15-7-8 40-32 52; 5 Saturn 30-11-12-7 34-28 45; 6 Dynamo Moscow 30-11-8-11 37-35 41; 7 Lokomotiv Moscow 30-11-8-11 39-42 41; 8 Amkar Perm 30-10-11-9 30-27 41; 9 Khimki 30-9-10-11 32-33 37; 10 Rubin Kazan 30-10-5-15 31-39 35; 11 Tom Tomsk 30-8-11-11 37-35 35; 12 Spartak Nalchik 30-8-9-13 29-38 33; 13 Krylia Sovetov Samara 30-8-8-14 35-46 32; 14 Luch-Energiya Vladivostok 30-8-8-14 26-39 32; 15 Kuban Krasnodar 30-7-11-12 27-38 32; 16 Rostov 30-2-12-16 18-44 18. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-russian-premier-league-champions-2008",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-11-22",
+  "effective": "2008-11-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-russian-premier-league-champions-2008",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008_Russian_Premier_League"
+  ],
+  "notes": "R-263: 2008 Russian Premier League (16 clubs, 30 matches each): champions Rubin Kazan; relegated Shinnik Yaroslavl, Luch-Energiya Vladivostok; top scorer Vágner Love 20 goals; season 2008-03-14 to 2008-11-22 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 165 = losses 165; goals for 578 = goals against 578; points = 3W+D for every row): 1 Rubin Kazan 30-18-6-6 44-26 60; 2 CSKA Moscow 30-16-8-6 53-24 56; 3 Dynamo Moscow 30-15-9-6 41-29 54; 4 Amkar Perm 30-14-9-7 31-22 51; 5 Zenit St. Petersburg 30-12-12-6 59-37 48; 6 Krylia Sovetov Samara 30-12-12-6 46-28 48; 7 Lokomotiv Moscow 30-13-8-9 37-32 47; 8 Spartak Moscow 30-11-11-8 43-39 44; 9 FC Moscow 30-9-11-10 34-36 38; 10 Terek Grozny 30-9-8-13 28-42 35; 11 Saturn 30-7-12-11 26-30 33; 12 Spartak Nalchik 30-8-8-14 30-39 32; 13 Tom Tomsk 30-7-8-15 23-39 29; 14 Khimki 30-6-9-15 34-54 27; 15 Shinnik Yaroslavl 30-5-7-18 25-48 22; 16 Luch-Energiya Vladivostok 30-3-12-15 24-53 21. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-russian-premier-league-champions-2009",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-11-29",
+  "effective": "2009-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-russian-premier-league-champions-2009",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009_Russian_Premier_League"
+  ],
+  "notes": "R-263: 2009 Russian Premier League (16 clubs, 30 matches each): champions Rubin Kazan; relegated Kuban Krasnodar, Khimki, FC Moscow (also expelled after the season, per the table notes); top scorer Welliton 21 goals; season 2009-03-14 to 2009-11-29 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 181 = losses 181; goals for 600 = goals against 600; points = 3W+D for every row): 1 Rubin Kazan 30-19-6-5 62-21 63; 2 Spartak Moscow 30-17-4-9 61-33 55; 3 Zenit St. Petersburg 30-15-9-6 48-27 54; 4 Lokomotiv Moscow 30-15-9-6 43-30 54; 5 CSKA Moscow 30-16-4-10 48-30 52; 6 FC Moscow 30-13-9-8 39-28 48; 7 Saturn 30-13-6-11 38-41 45; 8 Dynamo Moscow 30-12-6-12 31-37 42; 9 Tom Tomsk 30-11-8-11 31-39 41; 10 Krylia Sovetov Samara 30-10-6-14 32-42 36; 11 Spartak Nalchik 30-8-11-11 36-33 35; 12 Terek Grozny 30-9-6-15 33-48 33; 13 Amkar Perm 30-8-9-13 27-37 33; 14 Rostov 30-7-11-12 28-39 32; 15 Kuban Krasnodar 30-6-10-14 23-51 28; 16 Khimki 30-2-4-24 20-64 10. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-super-league-greece-champions-2006-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-05-13",
+  "effective": "2007-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-super-league-greece-champions-2006-07",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_Super_League_Greece"
+  ],
+  "notes": "R-263: 2006-07 Super League Greece (16 clubs, 30 matches each): champions Olympiacos; relegated Egaleo, Ionikos, Kerkyra; top scorer Nikos Liberopoulos 18 goals; season 2006-08-19 to 2007-05-13 as printed. Point deductions printed on the page: Ionikos:5 (2 for the chairman's attack on the referee on matchday 6, 3 for incidents on matchday 14). Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 178 = losses 178; goals for 558 = goals against 558; points differ from 3W+D by: Ionikos +5 (printed deductions: Ionikos:5 (2 for the chairman's attack on the referee on matchday 6, 3 for incidents on matchday 14))): 1 Olympiacos 30-22-5-3 62-23 71; 2 AEK Athens 30-18-8-4 60-27 62; 3 Panathinaikos 30-16-6-8 47-28 54; 4 Aris 30-11-13-6 32-26 46; 5 Panionios 30-12-9-9 33-31 45; 6 PAOK 30-13-6-11 32-29 45; 7 OFI 30-12-6-12 41-45 42; 8 Atromitos 30-10-10-10 40-44 40; 9 Ergotelis 30-11-6-13 30-32 39; 10 AEL 30-9-9-12 30-38 36; 11 Skoda Xanthi 30-8-12-10 24-22 36; 12 Apollon Kalamarias 30-9-8-13 27-36 35; 13 Iraklis 30-10-5-15 25-34 35; 14 Kerkyra 30-8-11-11 34-36 35; 15 Egaleo 30-7-7-16 27-45 28; 16 Ionikos 30-2-3-25 14-62 4. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-super-league-greece-champions-2007-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-05-14",
+  "effective": "2008-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-super-league-greece-champions-2007-08",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_Super_League_Greece"
+  ],
+  "notes": "R-263: 2007-08 Super League Greece (16 clubs, 30 matches each): champions Olympiacos; relegated Atromitos, Veria, Apollon Kalamarias; top scorer Ismael Blanco 19 goals; season 2007-09-01 to 2008-05-14 as printed. Point deductions printed on the page: Apollon Kalamarias:1 (the match v Olympiacos was awarded 0-3 for an ineligible player). Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 184 = losses 184; goals for 560 = goals against 560; points differ from 3W+D by: Apollon Kalamarias +1 (printed deductions: Apollon Kalamarias:1 (the match v Olympiacos was awarded 0-3 for an ineligible player))): 1 Olympiacos 30-21-7-2 58-23 70; 2 AEK Athens 30-22-2-6 65-17 68; 3 Panathinaikos 30-20-6-4 44-18 66; 4 Aris 30-14-8-8 32-20 50; 5 Panionios 30-13-6-11 39-42 45; 6 AEL 30-11-12-7 35-30 45; 7 Asteras Tripolis 30-11-11-8 28-24 44; 8 Skoda Xanthi 30-10-6-14 33-39 36; 9 PAOK 30-10-5-15 29-35 35; 10 Iraklis 30-8-11-11 28-33 35; 11 Levadiakos 30-10-3-17 31-51 33; 12 OFI 30-9-5-16 39-49 32; 13 Ergotelis 30-7-9-14 28-42 30; 14 Atromitos 30-8-5-17 23-36 29; 15 Veria 30-5-8-17 21-44 23; 16 Apollon Kalamarias 30-5-8-17 27-57 22. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-super-league-greece-champions-2008-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-31",
+  "effective": "2009-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-super-league-greece-champions-2008-09",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_Super_League_Greece"
+  ],
+  "notes": "R-263: 2008-09 Super League Greece (16 clubs, 30 matches each): champions Olympiacos; relegated OFI, Panserraikos, Thrasyvoulos; top scorer Ismael Blanco and Luciano Galletti 14 each goals; season 2008-08-30 to 2009-05-31 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 170 = losses 170; goals for 519 = goals against 519; points = 3W+D for every row): 1 Olympiacos 30-22-5-3 50-14 71; 2 PAOK 30-18-9-3 39-16 63; 3 Panathinaikos 30-17-10-3 51-18 61; 4 AEK Athens 30-14-13-3 40-24 55; 5 AEL 30-12-13-5 36-26 49; 6 Aris 30-13-8-9 30-31 47; 7 Skoda Xanthi 30-9-11-10 25-21 38; 8 Panionios 30-10-7-13 40-40 37; 9 Ergotelis 30-9-9-12 31-39 36; 10 Iraklis 30-8-9-13 22-38 33; 11 Panthrakikos 30-9-6-15 23-37 33; 12 Asteras Tripolis 30-7-12-11 33-31 33; 13 Levadiakos 30-9-5-16 28-36 32; 14 OFI 30-5-9-16 30-50 24; 15 Panserraikos 30-5-9-16 19-45 24; 16 Thrasyvoulos 30-3-5-22 22-53 14. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-super-league-greece-champions-2009-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-04-11",
+  "effective": "2010-04-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-super-league-greece-champions-2009-10",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_Super_League_Greece"
+  ],
+  "notes": "R-263: 2009-10 Super League Greece (16 clubs, 30 matches each): champions Panathinaikos; relegated Levadiakos, PAS Giannina, Panthrakikos; top scorer Djibril Cissé 23 goals; season 2009-08-22 to 2010-04-11 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 16 clubs; W+D+L = 30 for every row; points in table order; wins 184 = losses 184; goals for 561 = goals against 561; points = 3W+D for every row): 1 Panathinaikos 30-22-4-4 54-17 70; 2 Olympiacos 30-19-7-4 47-18 64; 3 PAOK 30-19-5-6 41-16 62; 4 AEK Athens 30-15-8-7 43-31 53; 5 Aris 30-12-10-8 35-28 46; 6 Kavala 30-10-9-11 31-32 39; 7 Atromitos 30-10-8-12 34-36 38; 8 AEL 30-10-7-13 31-42 37; 9 Panionios 30-9-10-11 34-35 37; 10 Iraklis 30-10-7-13 39-41 37; 11 Ergotelis 30-9-9-12 37-41 36; 12 Asteras Tripolis 30-10-6-14 29-36 36; 13 Skoda Xanthi 30-10-5-15 27-36 35; 14 Levadiakos 30-9-7-14 31-44 34; 15 PAS Giannina 30-7-7-16 27-46 28; 16 Panthrakikos 30-3-3-24 21-62 12. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
  }
 ]
