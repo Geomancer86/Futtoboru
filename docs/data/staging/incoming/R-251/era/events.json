@@ -4222,5 +4222,1757 @@
    "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
   ],
   "notes": "R-251: 2000 FIFA Club World Championship (Brazil, 5-14 Jan 2000, eight clubs, 14 matches, 43 goals, attendance 514,000): champions Corinthians (CONMEBOL host, 1998 Brasileirao winners), runners-up Vasco da Gama (1998 Copa Libertadores), third Necaxa (1999 CONCACAF Champions' Cup), fourth Real Madrid (1998 Intercontinental Cup). Others: Manchester United (1998-99 Champions League), Al-Nassr (1998 Asian Super Cup), Raja Casablanca (1999 CAF Champions League), South Melbourne (1999 Oceania Club Championship). Group tables computed from the staged matches at 3 points a win (agree with the printed ones; Group A Corinthians first on 7 points with Real Madrid level, Group B Necaxa ahead of Manchester United on 4 points as printed): Group A: Corinthians 3 2 1 0 6-2 7; Real Madrid 3 2 1 0 8-5 7; Al-Nassr 3 1 0 2 5-8 3; Raja Casablanca 3 0 0 3 5-9 0 Group B: Vasco da Gama 3 3 0 0 7-2 9; Necaxa 3 1 1 1 5-4 4; Manchester United 3 1 1 1 4-4 4; South Melbourne 3 0 0 3 1-7 0 (columns P W D L GF-GA Pts). Prize money: Corinthians 6M, Vasco 5M, Necaxa 4M, Real Madrid 3M, others 2.5M (USD). Best player Edilson, best goalkeeper Dida (Corinthians); top scorers Romario and Anelka (3 each); Fair Play Award Al-Nassr. Man of the final: not listed."
+ },
+ {
+  "id": "press-1999-0926-mls-1999-regular-season-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-09-26",
+  "effective": "1999-09-26",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0926-mls-1999-regular-season-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 regular season final overall table (32 games a team; W, shoot-out wins, L, GF, GA, Pts as printed; checked in code: W+SOW+L = GP, Pts = 3W + SOW, total GF = total GA: all pass): 1. D.C. United 32 played, 17 W, 6 shoot-out W, 9 L, GF 65, GA 43, 57 pts; 2. Los Angeles Galaxy 32 played, 17 W, 3 shoot-out W, 12 L, GF 49, GA 29, 54 pts; 3. Dallas Burn 32 played, 16 W, 3 shoot-out W, 13 L, GF 54, GA 35, 51 pts; 4. Chicago Fire 32 played, 15 W, 3 shoot-out W, 14 L, GF 51, GA 36, 48 pts; 5. Colorado Rapids 32 played, 14 W, 6 shoot-out W, 12 L, GF 38, GA 39, 48 pts; 6. Columbus Crew 32 played, 13 W, 6 shoot-out W, 13 L, GF 48, GA 39, 45 pts; 7. San Jose Clash 32 played, 9 W, 10 shoot-out W, 13 L, GF 48, GA 49, 37 pts; 8. Tampa Bay Mutiny 32 played, 9 W, 5 shoot-out W, 18 L, GF 51, GA 50, 32 pts; 9. Miami Fusion 32 played, 8 W, 5 shoot-out W, 19 L, GF 42, GA 59, 29 pts; 10. New England Revolution 32 played, 7 W, 5 shoot-out W, 20 L, GF 38, GA 53, 26 pts; 11. Kansas City Wizards 32 played, 6 W, 2 shoot-out W, 24 L, GF 33, GA 53, 20 pts; 12. MetroStars 32 played, 4 W, 3 shoot-out W, 25 L, GF 32, GA 64, 15 pts. Conferences: East D.C. United, Columbus Crew, Tampa Bay, Miami, New England, MetroStars; West LA Galaxy, Dallas, Chicago, Colorado, San Jose, Kansas City. D.C. United won the Supporters' Shield and the MLS Cup (third title). MVP Jason Kreis (Dallas Burn); top scorers Stern John, Roy Lassiter and Jason Kreis on 18 goals, Scoring Champion award to Kreis. Date is a placeholder inside the season (date certainty year)."
+ },
+ {
+  "id": "press-1999-1016-mls-1999-east-semi-final-g1-dc-united-miami-fusion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-16",
+  "effective": "1999-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1016-mls-1999-east-semi-final-g1-dc-united-miami-fusion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G1, 1999-10-16: D.C. United 2-0 Miami Fusion at RFK Stadium, Washington. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1024-mls-1999-east-semi-final-g2-miami-fusion-dc-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-24",
+  "effective": "1999-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1024-mls-1999-east-semi-final-g2-miami-fusion-dc-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G2, 1999-10-24: Miami Fusion 0-0 D.C. United at Lockhart Stadium, Fort Lauderdale. Goals: none. D.C. United won the shoot-out 3-2 (page prints 'Penalties 2-3' for Miami first); series won by D.C. United. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1017-mls-1999-east-semi-final-g1-columbus-crew-tampa-bay-mutiny",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-17",
+  "effective": "1999-10-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1017-mls-1999-east-semi-final-g1-columbus-crew-tampa-bay-mutiny",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G1, 1999-10-17: Columbus Crew 2-0 Tampa Bay Mutiny at Columbus Crew Stadium, Columbus. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1022-mls-1999-east-semi-final-g2-tampa-bay-mutiny-columbus-crew",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-22",
+  "effective": "1999-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1022-mls-1999-east-semi-final-g2-tampa-bay-mutiny-columbus-crew",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East semi-final G2, 1999-10-22: Tampa Bay Mutiny 0-2 Columbus Crew at Raymond James Stadium, Tampa. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1017-mls-1999-west-semi-final-g1-los-angeles-galaxy-colorado-rapids",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-17",
+  "effective": "1999-10-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1017-mls-1999-west-semi-final-g1-los-angeles-galaxy-colorado-rapids",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G1, 1999-10-17: Los Angeles Galaxy 3-0 Colorado Rapids at Rose Bowl, Pasadena. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1024-mls-1999-west-semi-final-g2-colorado-rapids-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-24",
+  "effective": "1999-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1024-mls-1999-west-semi-final-g2-colorado-rapids-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G2, 1999-10-24: Colorado Rapids 0-2 Los Angeles Galaxy at Mile High Stadium, Denver. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1016-mls-1999-west-semi-final-g1-dallas-burn-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-16",
+  "effective": "1999-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1016-mls-1999-west-semi-final-g1-dallas-burn-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G1, 1999-10-16: Dallas Burn 2-1 Chicago Fire at Cotton Bowl, Dallas. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1023-mls-1999-west-semi-final-g2-chicago-fire-dallas-burn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-23",
+  "effective": "1999-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1023-mls-1999-west-semi-final-g2-chicago-fire-dallas-burn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G2, 1999-10-23: Chicago Fire 4-0 Dallas Burn at Soldier Field, Chicago. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1027-mls-1999-west-semi-final-g3-dallas-burn-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-27",
+  "effective": "1999-10-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1027-mls-1999-west-semi-final-g3-dallas-burn-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West semi-final G3, 1999-10-27: Dallas Burn 3-2 Chicago Fire at Cotton Bowl, Dallas. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1031-mls-1999-east-final-g1-dc-united-columbus-crew",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-31",
+  "effective": "1999-10-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1031-mls-1999-east-final-g1-dc-united-columbus-crew",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East final G1, 1999-10-31: D.C. United 2-1 Columbus Crew at RFK Stadium, Washington. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1107-mls-1999-east-final-g2-columbus-crew-dc-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-07",
+  "effective": "1999-11-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1107-mls-1999-east-final-g2-columbus-crew-dc-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East final G2, 1999-11-07: Columbus Crew 5-1 D.C. United at Columbus Crew Stadium, Columbus. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1113-mls-1999-east-final-g3-dc-united-columbus-crew",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-13",
+  "effective": "1999-11-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1113-mls-1999-east-final-g3-dc-united-columbus-crew",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), East final G3, 1999-11-13: D.C. United 4-0 Columbus Crew at RFK Stadium, Washington. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1031-mls-1999-west-final-g1-los-angeles-galaxy-dallas-burn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-31",
+  "effective": "1999-10-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1031-mls-1999-west-final-g1-los-angeles-galaxy-dallas-burn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West final G1, 1999-10-31: Los Angeles Galaxy 2-1 Dallas Burn at Rose Bowl, Pasadena. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1107-mls-1999-west-final-g2-dallas-burn-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-07",
+  "effective": "1999-11-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1107-mls-1999-west-final-g2-dallas-burn-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West final G2, 1999-11-07: Dallas Burn 2-2 Los Angeles Galaxy at Cotton Bowl, Dallas. Goals: none. Dallas won the shoot-out 4-3 (series continued to game 3). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1111-mls-1999-west-final-g3-los-angeles-galaxy-dallas-burn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-11",
+  "effective": "1999-11-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1111-mls-1999-west-final-g3-los-angeles-galaxy-dallas-burn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS 1999 playoffs (best-of-three series; the page lists the first-named side first and does not label home and away), West final G3, 1999-11-11: Los Angeles Galaxy 3-1 Dallas Burn at Rose Bowl, Pasadena. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0924-mls-2000-regular-season-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-24",
+  "effective": "2000-09-24",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0924-mls-2000-regular-season-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 regular season final overall table (32 games a team; W, L, T, GF, GA, Pts as printed; checked in code: W+L+T = GP, Pts = 3W + T, total GF = total GA: all pass): 1. Kansas City Wizards 32 played, 16 W, 7 L, 9 T, GF 47, GA 29, 57 pts; 2. Chicago Fire 32 played, 17 W, 9 L, 6 T, GF 67, GA 51, 57 pts; 3. MetroStars 32 played, 17 W, 12 L, 3 T, GF 64, GA 56, 54 pts; 4. Tampa Bay Mutiny 32 played, 16 W, 12 L, 4 T, GF 62, GA 50, 52 pts; 5. Los Angeles Galaxy 32 played, 14 W, 10 L, 8 T, GF 47, GA 37, 50 pts; 6. Dallas Burn 32 played, 14 W, 14 L, 4 T, GF 54, GA 54, 46 pts; 7. New England Revolution 32 played, 13 W, 13 L, 6 T, GF 47, GA 49, 45 pts; 8. Colorado Rapids 32 played, 13 W, 15 L, 4 T, GF 43, GA 59, 43 pts; 9. Miami Fusion 32 played, 12 W, 15 L, 5 T, GF 54, GA 56, 41 pts; 10. Columbus Crew 32 played, 11 W, 16 L, 5 T, GF 48, GA 58, 38 pts; 11. D.C. United 32 played, 8 W, 18 L, 6 T, GF 44, GA 63, 30 pts; 12. San Jose Earthquakes 32 played, 7 W, 17 L, 8 T, GF 35, GA 50, 29 pts. Divisions: East MetroStars, New England, Miami, D.C. United; Central Chicago, Tampa Bay, Dallas, Columbus; West Kansas City, LA Galaxy, Colorado, San Jose. Kansas City Wizards won the Supporters' Shield and the MLS Cup. MVP Tony Meola (Kansas City); Golden Boot (Scoring Champion) Mamadou Diallo (Tampa Bay Mutiny), 26 goals. Date is a placeholder inside the season (date certainty year)."
+ },
+ {
+  "id": "press-2000-0915-mls-2000-quarter-final-g1-new-england-revolution-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-15",
+  "effective": "2000-09-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0915-mls-2000-quarter-final-g1-new-england-revolution-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-15: New England Revolution 1-2 Chicago Fire at Soldier Field, Chicago. Att. 10,476. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0919-mls-2000-quarter-final-g2-chicago-fire-new-england-revolution",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-19",
+  "effective": "2000-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0919-mls-2000-quarter-final-g2-chicago-fire-new-england-revolution",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-19: Chicago Fire 1-2 New England Revolution at Foxboro Stadium, Foxborough. Att. 10,723. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0922-mls-2000-quarter-final-g3-new-england-revolution-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-22",
+  "effective": "2000-09-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0922-mls-2000-quarter-final-g3-new-england-revolution-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G3, 2000-09-22: New England Revolution 0-6 Chicago Fire at Soldier Field, Chicago. Att. 5,972. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0914-mls-2000-quarter-final-g1-los-angeles-galaxy-tampa-bay-mutiny",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-14",
+  "effective": "2000-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0914-mls-2000-quarter-final-g1-los-angeles-galaxy-tampa-bay-mutiny",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-14: Los Angeles Galaxy 1-0 Tampa Bay Mutiny at Raymond James Stadium, Tampa. Att. 5,583. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0920-mls-2000-quarter-final-g2-tampa-bay-mutiny-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-20",
+  "effective": "2000-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0920-mls-2000-quarter-final-g2-tampa-bay-mutiny-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-20: Tampa Bay Mutiny 2-5 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 13,581. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0915-mls-2000-quarter-final-g1-dallas-burn-metrostars",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-15",
+  "effective": "2000-09-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0915-mls-2000-quarter-final-g1-dallas-burn-metrostars",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-15: Dallas Burn 1-1 MetroStars at Giants Stadium, East Rutherford. Att. 14,868. Goals: none. After extra time; the series sudden-death decider was won 1-0 by the MetroStars as printed ('AET; 0-1 ASDET'). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0920-mls-2000-quarter-final-g2-metrostars-dallas-burn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-20",
+  "effective": "2000-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0920-mls-2000-quarter-final-g2-metrostars-dallas-burn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-20: MetroStars 2-1 Dallas Burn at Cotton Bowl, Dallas. Att. 7,555. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0916-mls-2000-quarter-final-g1-colorado-rapids-kansas-city-wizards",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-16",
+  "effective": "2000-09-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0916-mls-2000-quarter-final-g1-colorado-rapids-kansas-city-wizards",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G1, 2000-09-16: Colorado Rapids 0-1 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 8,682. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0920-mls-2000-quarter-final-g2-kansas-city-wizards-colorado-rapids",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-20",
+  "effective": "2000-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0920-mls-2000-quarter-final-g2-kansas-city-wizards-colorado-rapids",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G2, 2000-09-20: Kansas City Wizards 0-0 Colorado Rapids at INVESCO Field at Mile High, Denver. Att. 8,789. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0924-mls-2000-quarter-final-g3-colorado-rapids-kansas-city-wizards",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-24",
+  "effective": "2000-09-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0924-mls-2000-quarter-final-g3-colorado-rapids-kansas-city-wizards",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Quarter-final G3, 2000-09-24: Colorado Rapids 2-3 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 4,156. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0926-mls-2000-semi-final-g1-metrostars-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-26",
+  "effective": "2000-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0926-mls-2000-semi-final-g1-metrostars-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G1, 2000-09-26: MetroStars 0-3 Chicago Fire at Soldier Field, Chicago. Att. 7,141. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0930-mls-2000-semi-final-g2-chicago-fire-metrostars",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-30",
+  "effective": "2000-09-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0930-mls-2000-semi-final-g2-chicago-fire-metrostars",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G2, 2000-09-30: Chicago Fire 0-2 MetroStars at Giants Stadium, East Rutherford. Att. 15,476. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1006-mls-2000-semi-final-g3-metrostars-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-06",
+  "effective": "2000-10-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1006-mls-2000-semi-final-g3-metrostars-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G3, 2000-10-06: MetroStars 2-3 Chicago Fire at Soldier Field, Chicago. Att. 10,133. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0929-mls-2000-semi-final-g1-los-angeles-galaxy-kansas-city-wizards",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-29",
+  "effective": "2000-09-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0929-mls-2000-semi-final-g1-los-angeles-galaxy-kansas-city-wizards",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G1, 2000-09-29: Los Angeles Galaxy 0-0 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 11,815. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1003-mls-2000-semi-final-g2-kansas-city-wizards-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-03",
+  "effective": "2000-10-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1003-mls-2000-semi-final-g2-kansas-city-wizards-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G2, 2000-10-03: Kansas City Wizards 1-1 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 20,849. Goals: none. After extra time; Kansas City won the series sudden-death extra time 1-0 after a 4-4 tie on points ('AET; 0-1 ASDET' as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1006-mls-2000-semi-final-g3-los-angeles-galaxy-kansas-city-wizards",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-06",
+  "effective": "2000-10-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1006-mls-2000-semi-final-g3-los-angeles-galaxy-kansas-city-wizards",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS 2000 playoffs (best-of-three series; the page lists the first-named side first; the first-listed side may not be the home side, venues as printed), Semi-final G3, 2000-10-06: Los Angeles Galaxy 0-1 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 8,320. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0909-mls-2001-regular-season-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-09",
+  "effective": "2001-09-09",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0909-mls-2001-regular-season-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 regular season final overall table as printed (the season was cut short after 11 September 2001, so teams played 26 or 27 games and playoff seeding used points per game; W, L, T, GF, GA, Pts as printed; checked in code: W+L+T = GP, Pts = 3W + T, total GF = total GA: all pass): 1. Miami Fusion 26 played, 16 W, 5 L, 5 T, GF 57, GA 36, 53 pts; 2. Chicago Fire 27 played, 16 W, 6 L, 5 T, GF 50, GA 30, 53 pts; 3. Los Angeles Galaxy 26 played, 14 W, 7 L, 5 T, GF 52, GA 36, 47 pts; 4. Columbus Crew 26 played, 13 W, 7 L, 6 T, GF 49, GA 36, 45 pts; 5. San Jose Earthquakes 26 played, 13 W, 7 L, 6 T, GF 47, GA 29, 45 pts; 6. MetroStars 26 played, 13 W, 10 L, 3 T, GF 38, GA 35, 42 pts; 7. Dallas Burn 26 played, 10 W, 11 L, 5 T, GF 48, GA 47, 35 pts; 8. Kansas City Wizards 27 played, 11 W, 13 L, 3 T, GF 33, GA 53, 36 pts; 9. New England Revolution 27 played, 7 W, 14 L, 6 T, GF 35, GA 52, 27 pts; 10. D.C. United 26 played, 8 W, 16 L, 2 T, GF 42, GA 50, 26 pts; 11. Colorado Rapids 26 played, 5 W, 13 L, 8 T, GF 36, GA 47, 23 pts; 12. Tampa Bay Mutiny 27 played, 4 W, 21 L, 2 T, GF 32, GA 68, 14 pts. Miami Fusion won the Supporters' Shield (2.04 points per game v 1.96 for Chicago). MLS Cup champions San Jose Earthquakes (first title). MVP and Golden Boot (Scoring Champion): Alex Pineda Chacon (Miami Fusion), 19 goals. Date is a placeholder inside the season (date certainty year)."
+ },
+ {
+  "id": "press-2001-0920-mls-2001-quarter-final-g1-dallas-burn-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-20",
+  "effective": "2001-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0920-mls-2001-quarter-final-g1-dallas-burn-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-20: Dallas Burn 0-2 Chicago Fire at Soldier Field, Chicago. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0923-mls-2001-quarter-final-g2-chicago-fire-dallas-burn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-23",
+  "effective": "2001-09-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0923-mls-2001-quarter-final-g2-chicago-fire-dallas-burn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-23: Chicago Fire 1-1 Dallas Burn at Cotton Bowl, Dallas. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0929-mls-2001-quarter-final-g3-dallas-burn-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-29",
+  "effective": "2001-09-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0929-mls-2001-quarter-final-g3-dallas-burn-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G3, 2001-09-29: Dallas Burn 0-2 Chicago Fire at Soldier Field, Chicago. Goals: none. Chicago advanced 7-1 on points. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0922-mls-2001-quarter-final-g1-kansas-city-wizards-miami-fusion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-22",
+  "effective": "2001-09-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0922-mls-2001-quarter-final-g1-kansas-city-wizards-miami-fusion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-22: Kansas City Wizards 0-2 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0926-mls-2001-quarter-final-g2-miami-fusion-kansas-city-wizards",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-26",
+  "effective": "2001-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0926-mls-2001-quarter-final-g2-miami-fusion-kansas-city-wizards",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-26: Miami Fusion 0-3 Kansas City Wizards at Arrowhead Stadium, Kansas City. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0929-mls-2001-quarter-final-g3-kansas-city-wizards-miami-fusion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-29",
+  "effective": "2001-09-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0929-mls-2001-quarter-final-g3-kansas-city-wizards-miami-fusion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G3, 2001-09-29: Kansas City Wizards 1-2 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: none. Miami advanced 6-3 on points. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0923-mls-2001-quarter-final-g1-metrostars-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-23",
+  "effective": "2001-09-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0923-mls-2001-quarter-final-g1-metrostars-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-23: MetroStars 1-1 Los Angeles Galaxy at Rose Bowl, Pasadena. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0926-mls-2001-quarter-final-g2-los-angeles-galaxy-metrostars",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-26",
+  "effective": "2001-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0926-mls-2001-quarter-final-g2-los-angeles-galaxy-metrostars",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-26: Los Angeles Galaxy 1-4 MetroStars at Giants Stadium, East Rutherford. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0929-mls-2001-quarter-final-g3-metrostars-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-29",
+  "effective": "2001-09-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0929-mls-2001-quarter-final-g3-metrostars-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G3, 2001-09-29: MetroStars 2-3 Los Angeles Galaxy at Rose Bowl, Pasadena. Goals: none. Series tied 4-4 on points; LA won the series sudden-death extra time 1-0 (goal at 8'). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0922-mls-2001-quarter-final-g1-san-jose-earthquakes-columbus-crew",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-22",
+  "effective": "2001-09-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0922-mls-2001-quarter-final-g1-san-jose-earthquakes-columbus-crew",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G1, 2001-09-22: San Jose Earthquakes 3-1 Columbus Crew at Columbus Crew Stadium, Columbus. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-0926-mls-2001-quarter-final-g2-columbus-crew-san-jose-earthquakes",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-09-26",
+  "effective": "2001-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0926-mls-2001-quarter-final-g2-columbus-crew-san-jose-earthquakes",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Quarter-final G2, 2001-09-26: Columbus Crew 0-3 San Jose Earthquakes at Spartan Stadium, San Jose. Goals: none. San Jose advanced 6-0 on points. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1010-mls-2001-semi-final-g1-los-angeles-galaxy-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-10",
+  "effective": "2001-10-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1010-mls-2001-semi-final-g1-los-angeles-galaxy-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G1, 2001-10-10: Los Angeles Galaxy 1-1 Chicago Fire at Soldier Field, Chicago. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1013-mls-2001-semi-final-g2-chicago-fire-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-13",
+  "effective": "2001-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1013-mls-2001-semi-final-g2-chicago-fire-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G2, 2001-10-13: Chicago Fire 0-1 Los Angeles Galaxy at Rose Bowl, Pasadena. Goals: none. After extra time as printed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1017-mls-2001-semi-final-g3-los-angeles-galaxy-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-17",
+  "effective": "2001-10-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1017-mls-2001-semi-final-g3-los-angeles-galaxy-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G3, 2001-10-17: Los Angeles Galaxy 2-1 Chicago Fire at Soldier Field, Chicago. Goals: none. After extra time as printed. LA advanced 7-1 on points. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1010-mls-2001-semi-final-g1-san-jose-earthquakes-miami-fusion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-10",
+  "effective": "2001-10-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1010-mls-2001-semi-final-g1-san-jose-earthquakes-miami-fusion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G1, 2001-10-10: San Jose Earthquakes 0-1 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1014-mls-2001-semi-final-g2-miami-fusion-san-jose-earthquakes",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-14",
+  "effective": "2001-10-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1014-mls-2001-semi-final-g2-miami-fusion-san-jose-earthquakes",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G2, 2001-10-14: Miami Fusion 0-4 San Jose Earthquakes at Spartan Stadium, San Jose. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2001-1017-mls-2001-semi-final-g3-san-jose-earthquakes-miami-fusion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-17",
+  "effective": "2001-10-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1017-mls-2001-semi-final-g3-san-jose-earthquakes-miami-fusion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS 2001 playoffs (best-of-three series; the page lists the first-named side first; venues as printed), Semi-final G3, 2001-10-17: San Jose Earthquakes 1-0 Miami Fusion at Lockhart Stadium, Fort Lauderdale. Goals: none. After extra time as printed. San Jose advanced 6-3 on points. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0922-mls-2002-regular-season-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-22",
+  "effective": "2002-09-22",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0922-mls-2002-regular-season-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_season"
+  ],
+  "notes": "R-251: MLS 2002 regular season final overall table (28 games a team; 10 clubs after Miami Fusion and Tampa Bay Mutiny folded; W, L, T, GF, GA, Pts as printed; checked in code: W+L+T = GP, Pts = 3W + T, total GF = total GA: all pass): 1. Los Angeles Galaxy 28 played, 16 W, 9 L, 3 T, GF 44, GA 33, 51 pts; 2. San Jose Earthquakes 28 played, 14 W, 11 L, 3 T, GF 45, GA 35, 45 pts; 3. Dallas Burn 28 played, 12 W, 9 L, 7 T, GF 44, GA 43, 43 pts; 4. Colorado Rapids 28 played, 13 W, 11 L, 4 T, GF 43, GA 48, 43 pts; 5. New England Revolution 28 played, 12 W, 14 L, 2 T, GF 49, GA 49, 38 pts; 6. Columbus Crew 28 played, 11 W, 12 L, 5 T, GF 44, GA 43, 38 pts; 7. Chicago Fire 28 played, 11 W, 13 L, 4 T, GF 43, GA 38, 37 pts; 8. Kansas City Wizards 28 played, 9 W, 10 L, 9 T, GF 37, GA 45, 36 pts; 9. MetroStars 28 played, 11 W, 15 L, 2 T, GF 41, GA 47, 35 pts; 10. D.C. United 28 played, 9 W, 14 L, 5 T, GF 31, GA 40, 32 pts. LA Galaxy won the Supporters' Shield and the MLS Cup (first title). MVP Carlos Ruiz (LA Galaxy), 24 goals; Scoring Champion award Taylor Twellman (New England Revolution) as printed (the page names Ruiz top goalscorer). Date is a placeholder inside the season (date certainty year)."
+ },
+ {
+  "id": "press-2002-0925-mls-2002-quarter-final-g1-kansas-city-wizards-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-25",
+  "effective": "2002-09-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0925-mls-2002-quarter-final-g1-kansas-city-wizards-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-25: Kansas City Wizards 2-3 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 14,585. Goals: none. After extra time (a.e.t. as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0928-mls-2002-quarter-final-g2-los-angeles-galaxy-kansas-city-wizards",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-28",
+  "effective": "2002-09-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0928-mls-2002-quarter-final-g2-los-angeles-galaxy-kansas-city-wizards",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-28: Los Angeles Galaxy 1-4 Kansas City Wizards at Arrowhead Stadium, Kansas City. Att. 9,484. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-1002-mls-2002-quarter-final-g3-kansas-city-wizards-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-02",
+  "effective": "2002-10-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1002-mls-2002-quarter-final-g3-kansas-city-wizards-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G3, 2002-10-02: Kansas City Wizards 2-5 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 14,713. Goals: none. Los Angeles advanced 6-3 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0926-mls-2002-quarter-final-g1-chicago-fire-new-england-revolution",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-26",
+  "effective": "2002-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0926-mls-2002-quarter-final-g1-chicago-fire-new-england-revolution",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-26: Chicago Fire 0-2 New England Revolution at Gillette Stadium, Foxborough. Att. 6,306. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0929-mls-2002-quarter-final-g2-new-england-revolution-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-29",
+  "effective": "2002-09-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0929-mls-2002-quarter-final-g2-new-england-revolution-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-29: New England Revolution 1-2 Chicago Fire at Cardinal Stadium, Naperville. Att. 9,434. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-1002-mls-2002-quarter-final-g3-chicago-fire-new-england-revolution",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-02",
+  "effective": "2002-10-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1002-mls-2002-quarter-final-g3-chicago-fire-new-england-revolution",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G3, 2002-10-02: Chicago Fire 0-2 New England Revolution at Gillette Stadium, Foxborough. Att. 6,954. Goals: none. New England advanced 6-3 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0926-mls-2002-quarter-final-g1-columbus-crew-san-jose-earthquakes",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-26",
+  "effective": "2002-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0926-mls-2002-quarter-final-g1-columbus-crew-san-jose-earthquakes",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-26: Columbus Crew 2-1 San Jose Earthquakes at Spartan Stadium, San Jose. Att. 8,069. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0928-mls-2002-quarter-final-g2-san-jose-earthquakes-columbus-crew",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-28",
+  "effective": "2002-09-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0928-mls-2002-quarter-final-g2-san-jose-earthquakes-columbus-crew",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-28: San Jose Earthquakes 1-2 Columbus Crew at Columbus Crew Stadium, Columbus. Att. 13,004. Goals: none. Columbus advanced 6-0 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0925-mls-2002-quarter-final-g1-colorado-rapids-dallas-burn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-25",
+  "effective": "2002-09-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0925-mls-2002-quarter-final-g1-colorado-rapids-dallas-burn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G1, 2002-09-25: Colorado Rapids 2-4 Dallas Burn at Cotton Bowl, Dallas. Att. 6,360. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0928-mls-2002-quarter-final-g2-dallas-burn-colorado-rapids",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-28",
+  "effective": "2002-09-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0928-mls-2002-quarter-final-g2-dallas-burn-colorado-rapids",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G2, 2002-09-28: Dallas Burn 0-1 Colorado Rapids at INVESCO Field at Mile High, Denver. Att. 9,637. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-1002-mls-2002-quarter-final-g3-colorado-rapids-dallas-burn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-02",
+  "effective": "2002-10-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1002-mls-2002-quarter-final-g3-colorado-rapids-dallas-burn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Quarter-final G3, 2002-10-02: Colorado Rapids 1-1 Dallas Burn at Cotton Bowl, Dallas. Att. 8,008. Goals: none. Colorado advanced in the series sudden-death overtime (1-0) after a 4-4 tie on points as printed; the sudden-death row has no date or venue of its own (the page may attach attendance 8,008 to it). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-1005-mls-2002-semi-final-g1-colorado-rapids-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-05",
+  "effective": "2002-10-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1005-mls-2002-semi-final-g1-colorado-rapids-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G1, 2002-10-05: Colorado Rapids 0-4 Los Angeles Galaxy at Rose Bowl, Pasadena. Att. 24,742. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-1009-mls-2002-semi-final-g2-los-angeles-galaxy-colorado-rapids",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-09",
+  "effective": "2002-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1009-mls-2002-semi-final-g2-los-angeles-galaxy-colorado-rapids",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G2, 2002-10-09: Los Angeles Galaxy 1-0 Colorado Rapids at INVESCO Field at Mile High, Denver. Att. 12,367. Goals: none. Los Angeles advanced 6-0 on points. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-1006-mls-2002-semi-final-g1-columbus-crew-new-england-revolution",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-06",
+  "effective": "2002-10-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1006-mls-2002-semi-final-g1-columbus-crew-new-england-revolution",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G1, 2002-10-06: Columbus Crew 0-0 New England Revolution at Gillette Stadium, Foxborough. Att. 11,387. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-1009-mls-2002-semi-final-g2-new-england-revolution-columbus-crew",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-09",
+  "effective": "2002-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1009-mls-2002-semi-final-g2-new-england-revolution-columbus-crew",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G2, 2002-10-09: New England Revolution 1-0 Columbus Crew at Columbus Crew Stadium, Columbus. Att. 10,245. Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-1012-mls-2002-semi-final-g3-columbus-crew-new-england-revolution",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-12",
+  "effective": "2002-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1012-mls-2002-semi-final-g3-columbus-crew-new-england-revolution",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_MLS_Cup_Playoffs"
+  ],
+  "notes": "R-251: MLS 2002 playoffs (the page prints series scores in points, not goals; the first-named side is listed first; the page's bracket is garbled and the listing carries ambiguities noted here), Semi-final G3, 2002-10-12: Columbus Crew 2-2 New England Revolution at Gillette Stadium, Foxborough. Att. 9,216. Goals: none. New England advanced 5-2 on points as printed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-1999-1121-mls-1999-mls-cup-los-angeles-galaxy-dc-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-21",
+  "effective": "1999-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1121-mls-1999-mls-cup-los-angeles-galaxy-dc-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_1999",
+   "https://en.wikipedia.org/wiki/1999_MLS_season"
+  ],
+  "notes": "R-251: MLS Cup 1999, 21 Nov 1999, 13:30, Foxboro Stadium, Foxborough, Massachusetts: Los Angeles Galaxy 0-2 D.C. United. Att. 44,910. Ref. Tim Weyland; assistants Nathan Clement, Craig Lowry; fourth official Brian Hall. Goals: Jaime Moreno 19', Ben Olsen 45+3'. Cup MVP Ben Olsen. Managers Sigi Schmid (Galaxy), Thomas Rongen (D.C. United). Galaxy XI: Kevin Hartman (22); Ezra Hendrickson (17); Robin Fraser (4, captain, off 9'); Greg Vanney (3); Danny Pena (2, off 73'); Paul Caligiuri (20); Mauricio Cienfuegos (10); Roy Myers (21, booked 90'); Clint Mathis (14); Cobi Jones (13, booked 24'); Carlos Hermosillo (27); substitutes Steve Jolley (5) on 9' (off 80'), Zak Ibsen (7) on 80', Simon Elliott (12) on 73'. D.C. United XI: Tom Presthus (22); Carey Talley (3, booked 69'); Eddie Pope (23); Carlos Llamosa (18, off 74'); Jeff Agoos (12); Richie Williams (16); Ben Olsen (14, booked 53'); John Maessner (20); Marco Etcheverry (10, captain); Jaime Moreno (9); Roy Lassiter (15, off 87'); substitutes Diego Sonora (4) on 74' (booked 76'), Geoff Aunger (5) on 87'. Regular season: D.C. United first with 57 points. Series games were played in the playoff rounds staged separately."
+ },
+ {
+  "id": "press-2000-1015-mls-2000-mls-cup-kansas-city-wizards-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-15",
+  "effective": "2000-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1015-mls-2000-mls-cup-kansas-city-wizards-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2000",
+   "https://en.wikipedia.org/wiki/2000_MLS_season"
+  ],
+  "notes": "R-251: MLS Cup 2000, 15 Oct 2000, 15:30 EDT, RFK Stadium, Washington, D.C.: Kansas City Wizards 1-0 Chicago Fire. Att. 39,159. Ref. Paul Tamberino; assistants Craig Lowry, George Vergara; fourth official Kevin Stott. Goal: Miklos Molnar 11'. Cup MVP Tony Meola. Managers Bob Gansler (Kansas City), Bob Bradley (Chicago). Kansas City XI: Tony Meola (1, booked 76'); Nick Garcia (3, booked 58'); Peter Vermes (6); Brandon Prideaux (4); Chris Klein (17, captain, off 88'); Kerry Zavagnin (15); Matt McKeon (2); Preki (11, off 74'); Chris Henderson (19); Mo Johnston (10, booked 48'); Miklos Molnar (7); substitutes Uche Okafor (20) on 74', Francisco Gomez (21) on 88'. Chicago XI: Zach Thornton (18); Jesse Marsch (15, off 59'); C.J. Brown (2); Carlos Bocanegra (12); Tenywa Bonseu (30, booked 76'); Dema Kovalenko (21, booked 47'); Diego Gutierrez (11, off 70'); Piotr Nowak (10, captain, off 83'); Chris Armas (14); Hristo Stoichkov (8); Ante Razov (9); substitutes Josh Wolff (16) on 59', DaMarcus Beasley (7) on 70', Lubos Kubik (5) on 83'."
+ },
+ {
+  "id": "press-2001-1021-mls-2001-mls-cup-los-angeles-galaxy-san-jose-earthquakes",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-21",
+  "effective": "2001-10-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1021-mls-2001-mls-cup-los-angeles-galaxy-san-jose-earthquakes",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2001",
+   "https://en.wikipedia.org/wiki/2001_MLS_season"
+  ],
+  "notes": "R-251: MLS Cup 2001, 21 Oct 2001, 12:30 EDT, Columbus Crew Stadium, Columbus, Ohio: Los Angeles Galaxy 1-2 San Jose Earthquakes after extra time (golden goal). Att. 21,626. Ref. Kevin Stott; assistants Roger Itaya, Daniel Wilson; fourth official Paul Tamberino. Goals: Landon Donovan 43', Dwayne De Rosario 96' (golden goal) for San Jose; Luis Hernandez 21' for Los Angeles. Cup MVP Dwayne De Rosario. Managers Frank Yallop (San Jose), Sigi Schmid (Los Angeles). San Jose XI: Joe Cannon (1); Jeff Agoos (12, captain); Jimmy Conrad (17, booked 28'); Troy Dayak (19); Wade Barrett (24); Ramiro Corrales (5); Ronnie Ekelund (6, booked 78'); Richard Mulrooney (8); Ian Russell (15, off 82'); Landon Donovan (10); Ronald Cerritos (20, off 85'); substitutes Zak Ibsen (22) on 82' (booked 83'), Dwayne De Rosario (14) on 85'. Los Angeles XI: Kevin Hartman (22); Greg Vanney (3); Ezra Hendrickson (17); Paul Caligiuri (20, booked 48', off 53'); Danny Califf (23, booked 76'); Peter Vagenas (8); Mauricio Cienfuegos (10); Simon Elliott (12); Cobi Jones (13, captain); Sasha Victorine (11, off 75'); Luis Hernandez (15); substitutes Adam Frye (18) on 53', Brian Mullan (16) on 75'. (The page's team headings for the two line-ups are misaligned; the XIs were assigned by manager and narrative.)"
+ },
+ {
+  "id": "press-2002-1020-mls-2002-mls-cup-los-angeles-galaxy-new-england-revolution",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-20",
+  "effective": "2002-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1020-mls-2002-mls-cup-los-angeles-galaxy-new-england-revolution",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2002",
+   "https://en.wikipedia.org/wiki/2002_MLS_season"
+  ],
+  "notes": "R-251: MLS Cup 2002, 20 Oct 2002, 13:30 EDT, Gillette Stadium, Foxborough, Massachusetts: Los Angeles Galaxy 1-0 New England Revolution after two extra-time periods (golden goal). Att. 61,316. Ref. Kevin Terry; assistants Greg Barkey, Richard Eddy; fourth official Michael Kennedy. Goal: Carlos Ruiz 113'. Cup MVP Carlos Ruiz. Managers Sigi Schmid (Galaxy), Steve Nicol (Revolution). Cards: Elliott 95' (LA); Franchino 24', Llamosa 60' (NE). Galaxy XI: Kevin Hartman (22); Danny Califf (23); Alexi Lalas (30); Tyrone Marshall (14); Ezra Hendrickson (17); Cobi Jones (13, captain); Simon Elliott (12); Mauricio Cienfuegos (10, off 62'); Sasha Victorine (11); Carlos Ruiz (20); Alejandro Moreno (as printed 10, off 67'); substitutes Peter Vagenas (8) on 62', Chris Albright (5) on 67'. Revolution XI: Adin Brown (24); Jay Heaps (6); Carlos Llamosa (18, off 92'); Daouda Kante (12); Joe Franchino (8, captain); Steve Ralston (14); Leo Cullen (2); Daniel Hernandez (7); Brian Kamler (5, off 90'); Wolde Harris (13, off 75'); Taylor Twellman (20); substitutes Rusty Pierce (19) on 92', Alex Pineda (10) on 75', Winston Griffiths (25) on 90'. (The page's line-up table is ambiguous about sides; assigned by the goalkeepers' teams.)"
+ },
+ {
+  "id": "press-1999-1001-us-open-cup-1999-final-rochester-rhinos-colorado-rapids",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-10-01",
+  "effective": "1999-10-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1001-us-open-cup-1999-final-rochester-rhinos-colorado-rapids",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-251: U.S. Open Cup 1999 final: Rochester Rhinos 2-0 Colorado Rapids, at Columbus Crew Stadium, Columbus, Ohio, attendance 4,555. The list page prints no match date, scorers or line-ups (gaps); the date is a placeholder inside the year (date certainty year)."
+ },
+ {
+  "id": "press-2000-1001-us-open-cup-2000-final-chicago-fire-miami-fusion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-01",
+  "effective": "2000-10-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1001-us-open-cup-2000-final-chicago-fire-miami-fusion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-251: U.S. Open Cup 2000 final: Chicago Fire 2-1 Miami Fusion, at Soldier Field, Chicago, Illinois, attendance 19,146. The list page prints no match date, scorers or line-ups (gaps); the date is a placeholder inside the year (date certainty year)."
+ },
+ {
+  "id": "press-2001-1001-us-open-cup-2001-final-los-angeles-galaxy-new-england-revolution",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-10-01",
+  "effective": "2001-10-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1001-us-open-cup-2001-final-los-angeles-galaxy-new-england-revolution",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-251: U.S. Open Cup 2001 final: Los Angeles Galaxy 2-1 New England Revolution after extra time, at Titan Stadium, Fullerton, California, attendance 4,195. The list page prints no match date, scorers or line-ups (gaps); the date is a placeholder inside the year (date certainty year)."
+ },
+ {
+  "id": "press-2002-1001-us-open-cup-2002-final-columbus-crew-los-angeles-galaxy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-01",
+  "effective": "2002-10-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1001-us-open-cup-2002-final-columbus-crew-los-angeles-galaxy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-251: U.S. Open Cup 2002 final: Columbus Crew 1-0 Los Angeles Galaxy, at Columbus Crew Stadium, Columbus, Ohio, attendance 6,054. The list page prints no match date, scorers or line-ups (gaps); the date is a placeholder inside the year (date certainty year)."
  }
 ]
