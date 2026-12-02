@@ -1,0 +1,76 @@
+[
+  {
+    "club": "juventus",
+    "players": [
+      "stefano-tacconi-1957",
+      "claudio-gentile-1953",
+      "antonio-cabrini-1957",
+      "massimo-bonini-1959",
+      "sergio-brio-1956",
+      "gaetano-scirea-1953",
+      "beniamino-vignola-1959",
+      "marco-tardelli-1954",
+      "paolo-rossi-1956",
+      "michel-platini-1955",
+      "zbigniew-boniek-1956",
+      "nicola-caricola-1963"
+    ],
+    "notes": "R-214: XI of the 1984 Cup Winners' Cup final (2-1 v Porto, Basel, 16 May 1984; manager Giovanni Trapattoni, captain Gaetano Scirea); Caricola on for Vignola 89'. The page prints one Juventus substitute only. Source: https://en.wikipedia.org/wiki/1984_European_Cup_Winners%27_Cup_final."
+  },
+  {
+    "club": "futebol-clube-do-porto",
+    "players": [
+      "ze-beto-1960",
+      "joao-pinto-futebol-clube-do-porto-1865",
+      "eduardo-luis-1955",
+      "lima-pereira-futebol-clube-do-porto-1865",
+      "eurico-gomes-1955",
+      "jaime-magalhaes-1962",
+      "antonio-frasco-1955",
+      "antonio-sousa-1957",
+      "fernando-gomes-1956",
+      "jaime-pacheco-1958",
+      "vermelhinho-1959",
+      "mickey-walsh-1954",
+      "jose-costa-1953"
+    ],
+    "notes": "R-214: XI of the 1984 Cup Winners' Cup final (1-2 v Juventus, Basel; manager António Morais, captain Fernando Gomes); Mickey Walsh on for Magalhães 64', José Costa on for Eduardo Luís 82'. The page prints two substitutes only. Source: https://en.wikipedia.org/wiki/1984_European_Cup_Winners%27_Cup_final."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "andoni-zubizarreta-1961",
+      "santiago-urquiaga-1958",
+      "jose-maria-nunez-1952",
+      "liceranzu-1959",
+      "andoni-goikoetxea-1956",
+      "miguel-de-andres-1957",
+      "dani-1951",
+      "patxi-salinas-1963",
+      "endika-1961",
+      "ismael-urtubi-1865",
+      "estanislao-argote-1956",
+      "jose-ramon-gallego-1959",
+      "manuel-sarabia-1957"
+    ],
+    "notes": "R-214: XI of the 1984 Copa del Rey final (1-0 v Barcelona, Santiago Bernabeu, 5 May 1984; Endika 14'; manager Javier Clemente, captain Dani Ruiz-Bazan). The page prints the surname as Urkiaga for Santiago Urquiaga; Gallego on for Argote 87', Sarabia on for Endika 61'. Lineups sit under the wrong headings on the page; assigned by manager and players. Source: https://en.wikipedia.org/wiki/1984_Copa_del_Rey_final."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "urruti-1952",
+      "tente-sanchez-fc-barcelona-1865",
+      "migueli-1951",
+      "julio-alberto-1958",
+      "victor-munoz-1957",
+      "jose-ramon-alexanko-1956",
+      "lobo-carrasco-fc-barcelona-1959",
+      "bernd-schuster-1959",
+      "juan-carlos-rojo-1959",
+      "diego-maradona-1960",
+      "marcos-alonso-1959",
+      "paco-clos-1960"
+    ],
+    "notes": "R-214: XI of the 1984 Copa del Rey final (0-1 v Athletic Bilbao; manager Cesar Luis Menotti, captain Tente Sanchez); Paco Clos on for Rojo 63'. Source: https://en.wikipedia.org/wiki/1984_Copa_del_Rey_final."
+  }
+]

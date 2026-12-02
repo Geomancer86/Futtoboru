@@ -1,0 +1,116 @@
+[
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "uli-stein-1954",
+      "manfred-kaltz-1953",
+      "bernd-wehmeyer-1952",
+      "ditmar-jakobs-1953",
+      "holger-hieronymus-1959",
+      "wolfgang-rolff-1959",
+      "jurgen-milewski-1957",
+      "jurgen-groh-1956",
+      "horst-hrubesch-1951",
+      "felix-magath-1953",
+      "lars-bastrup-1955",
+      "thomas-von-heesen-1961"
+    ],
+    "notes": "R-214: XI of the 1983 European Cup final (1-0 v Juventus, Athens, 25 May 1983; manager Ernst Happel, captain Horst Hrubesch); Lars Bastrup off 55', Thomas von Heesen on. Source: https://en.wikipedia.org/wiki/1983_European_Cup_final."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "dino-zoff-1942",
+      "claudio-gentile-1953",
+      "antonio-cabrini-1957",
+      "massimo-bonini-1959",
+      "sergio-brio-1956",
+      "gaetano-scirea-1953",
+      "roberto-bettega-1950",
+      "marco-tardelli-1954",
+      "paolo-rossi-1956",
+      "michel-platini-1955",
+      "zbigniew-boniek-1956",
+      "domenico-marocchino-1957"
+    ],
+    "notes": "R-214: XI of the 1983 European Cup final (0-1 v Hamburg; manager Giovanni Trapattoni, captain Dino Zoff); Domenico Marocchino on for Rossi 56'. Source: https://en.wikipedia.org/wiki/1983_European_Cup_final."
+  },
+  {
+    "club": "rsc-anderlecht",
+    "players": [
+      "jacky-munaron-1956",
+      "luka-peruzovic-1952",
+      "per-frimann-1962",
+      "juan-lozano-1955",
+      "michel-de-groote-1955",
+      "franky-vercauteren-1956",
+      "morten-olsen-1949",
+      "wim-hofkens-1958",
+      "erwin-vandenbergh-1959",
+      "ludo-coeck-1955",
+      "kenneth-brylle-1959",
+      "alex-czerniatynski-1865",
+      "walter-de-greef-1957",
+      "hugo-broos-1952"
+    ],
+    "notes": "R-214: 1983 UEFA Cup final (won 2-1 on aggregate v Benfica; manager Paul Van Himst, captain Franky Vercauteren). First-leg XI (Brussels, 4 May, 1-0): Munaron, Peruzovic, Frimann, Lozano, De Groote, Vercauteren, Olsen, Hofkens, Vandenbergh, Coeck, Brylle; Czerniatynski on 78'. Second-leg XI (Lisbon, 18 May, 1-1) as the first except De Greef and Broos for Hofkens and Czerniatynski's place; Brylle on for Vandenbergh 78'. Positions on the page are not reliable (kit headings out of order). Source: https://en.wikipedia.org/wiki/1983_UEFA_Cup_final."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "manuel-bento-1948",
+      "minervino-pietra-1954",
+      "humberto-coelho-1950",
+      "alvaro-magalhaes-1961",
+      "frederico-rosa-1957",
+      "carlos-manuel-1958",
+      "diamantino-miranda-1959",
+      "zoran-filipovic-1953",
+      "jose-luis-1958",
+      "fernando-chalana-1959",
+      "sheu-1953",
+      "nene-1949",
+      "bastos-lopes-1865",
+      "antonio-veloso-1957",
+      "glenn-stromberg-1960",
+      "joao-alves-1865"
+    ],
+    "notes": "R-214: 1983 UEFA Cup final (lost 1-2 on aggregate to Anderlecht; manager Sven-Goran Eriksson, captain Humberto Coelho). First leg XI: Bento, Pietra, Coelho, Magalhaes, Rosa, Carlos Manuel, Diamantino, Filipovic (off 68'), Jose Luis (sent off 75'), Chalana, Sheu; Nene and Bastos Lopes on. Second leg adds Veloso, Bastos Lopes, Nene, Stromberg, Diamantino, Chalana and Sheu; Filipovic and Joao Alves on. Source: https://en.wikipedia.org/wiki/1983_UEFA_Cup_final."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "urruti-1952",
+      "tente-sanchez-fc-barcelona-1865",
+      "migueli-1951",
+      "gerardo-fc-barcelona-1865",
+      "julio-alberto-1958",
+      "esteban-1955",
+      "victor-munoz-1957",
+      "bernd-schuster-1959",
+      "marcos-alonso-1959",
+      "diego-maradona-1960",
+      "lobo-carrasco-fc-barcelona-1959",
+      "enrique-moran-1953"
+    ],
+    "notes": "R-214: XI of the 1983 Copa del Rey final (2-1 v Real Madrid, La Romareda, Zaragoza, 4 June 1983; manager Cesar Luis Menotti, captain Tente Sanchez); Enrique Moran on 81'. The page prints the XIs under the wrong team headings; assigned by the scorers (Victor, Marcos). Source: https://en.wikipedia.org/wiki/1983_Copa_del_Rey_final."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "miguel-angel-1947",
+      "isidoro-san-jose-madrid-fc-1955",
+      "john-metgod-1958",
+      "francisco-bonet-1865",
+      "jose-antonio-camacho-1955",
+      "angel-madrid-fc-1865",
+      "uli-stielike-1954",
+      "ricardo-gallego-1959",
+      "jose-antonio-salguero-1865",
+      "juanito-1954",
+      "santillana-1952",
+      "isidro-madrid-fc-1865"
+    ],
+    "notes": "R-214: XI of the 1983 Copa del Rey final (1-2 v Barcelona; manager Alfredo Di Stefano, captain Santillana); Isidro on 75' for Juanito. Assigned by the scorer Santillana (the page headings are wrong). Source: https://en.wikipedia.org/wiki/1983_Copa_del_Rey_final."
+  }
+]
