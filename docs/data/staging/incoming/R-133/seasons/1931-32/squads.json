@@ -1,0 +1,20 @@
+[
+ {
+  "club": "athletic-club",
+  "players": [
+   "guillermo-gorostiza-1909",
+   "agustin-sauto-1908",
+   "jose-iraragorri-1912"
+  ],
+  "ground": "san-mames-1913",
+  "notes": "R-133: men the 1931-32 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_La_Liga"
+ },
+ {
+  "club": "fc-barcelona",
+  "players": [
+   "jose-samitier-1902"
+  ],
+  "ground": "les-corts-barcelona",
+  "notes": "R-133: men the 1931-32 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_La_Liga"
+ }
+]

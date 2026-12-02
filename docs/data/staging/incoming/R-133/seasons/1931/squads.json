@@ -1,0 +1,36 @@
+[
+ {
+  "club": "athletic-club",
+  "players": [
+   "gregorio-blasco-1909",
+   "jose-maria-castellanos-1909",
+   "angel-careaga-1913",
+   "juan-garizurieta-1908",
+   "jose-muguerza-1911",
+   "roberto-echevarria-1908",
+   "felipes-1865",
+   "jose-iraragorri-1912",
+   "agustin-sauto-1908",
+   "chirri-1865",
+   "guillermo-gorostiza-1909"
+  ],
+  "notes": "R-133: the XI of the 1931 Copa final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1931 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+ },
+ {
+  "club": "real-betis",
+  "players": [
+   "jesus-pedrosa-1865",
+   "andres-aranda-1905",
+   "jesusin-1865",
+   "peral-1865",
+   "enrique-soladrero-1913",
+   "adolfo-i-1865",
+   "timimi-1865",
+   "adolfo-ii-1865",
+   "romero-betis-1865",
+   "enrique-betis-1865",
+   "sanz-betis-1865"
+  ],
+  "notes": "R-133: the XI of the 1931 Copa final only (beaten finalists; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1931 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+ }
+]
