@@ -1,0 +1,3320 @@
+[
+  {
+    "id": "press-1959-san-lorenzo-champions-argentina-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-11-22",
+    "effective": "1959-11-22",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-san-lorenzo-champions-argentina-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1959_(Argentina)"
+    ],
+    "notes": "R-170: San Lorenzo champions of the 1959 Argentine Primera División (7th title overall, 4th in the professional era; the season ran 3 May to 22 November 1959, the page gives no clinch date, staged at the season end). 16 clubs, 30 rounds. Top scorer José Sanfilippo (San Lorenzo) 31. Central Córdoba (Rosario) relegated after a tie-break with Gimnasia y Esgrima (La Plata) on 25 points (tie-break table 7 v 4 points); Chacarita Juniors replaced it for 1960; Ferro Carril Oeste promoted from Primera B. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 San Lorenzo 45 pts, P30 W21 D3 L6, GF 75 GA 42; 2 Racing Club 38 pts, P30 W17 D4 L9, GF 80 GA 48; 3 Independiente 33 pts, P30 W11 D11 L8, GF 44 GA 37; 4 Ferro Carril Oeste 33 pts, P30 W10 D13 L7, GF 47 GA 41; 5 Newell's Old Boys 32 pts, P30 W12 D8 L10, GF 35 GA 36; 6 River Plate 32 pts, P30 W14 D4 L12, GF 49 GA 45; 7 Atlanta 32 pts, P30 W9 D14 L7, GF 34 GA 35; 8 Boca Juniors 30 pts, P30 W12 D6 L12, GF 51 GA 44; 9 Huracán 30 pts, P30 W9 D12 L9, GF 46 GA 57; 10 Estudiantes (LP) 28 pts, P30 W10 D8 L12, GF 52 GA 62; 11 Lanús 27 pts, P30 W10 D7 L13, GF 54 GA 59; 12 Vélez Sarsfield 26 pts, P30 W6 D14 L10, GF 43 GA 46; 13 Argentinos Juniors 25 pts, P30 W7 D11 L12, GF 46 GA 45; 14 Gimnasia y Esgrima (LP) 25 pts, P30 W9 D7 L14, GF 49 GA 62; 15 Rosario Central 23 pts, P30 W8 D7 L15, GF 38 GA 50; 16 Central Córdoba 21 pts, P30 W7 D7 L16, GF 32 GA 66. Check result: no flags."
+  },
+  {
+    "id": "press-1960-1127-independiente-champions-argentina-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-11-27",
+    "effective": "1960-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-1127-independiente-champions-argentina-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1960_(Argentina)"
+    ],
+    "notes": "R-170: Independiente champions of the 1960 Argentine Primera División (6th title overall, 4th in the professional era), decided on the last round, 27 November 1960: Independiente lost 1-0 to Atlanta but Racing Club beat Argentinos Juniors, which gave Independiente the title. Season 3 April to 27 November 1960, 16 clubs, 30 rounds. Top scorer José Sanfilippo (San Lorenzo) 34. Newell's Old Boys relegated (first relegation of its history per the page), replaced by Los Andes in 1961; Chacarita Juniors promoted from Primera B. Biggest win Racing 11-3 Rosario Central, 2 October 1960. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Independiente 41 pts, P30 W17 D7 L6, GF 49 GA 33; 2 River Plate 39 pts, P30 W16 D7 L7, GF 46 GA 29; 3 Argentinos Juniors 39 pts, P30 W15 D9 L6, GF 68 GA 48; 4 Racing Club 37 pts, P30 W14 D9 L7, GF 72 GA 43; 5 Boca Juniors 37 pts, P30 W13 D11 L6, GF 58 GA 36; 6 San Lorenzo 36 pts, P30 W14 D8 L8, GF 71 GA 45; 7 Vélez Sarsfield 33 pts, P30 W12 D9 L9, GF 48 GA 46; 8 Rosario Central 29 pts, P30 W10 D9 L11, GF 55 GA 71; 9 Chacarita Juniors 28 pts, P30 W9 D10 L11, GF 50 GA 53; 10 Huracán 28 pts, P30 W10 D8 L12, GF 48 GA 45; 11 Atlanta 27 pts, P30 W8 D11 L11, GF 49 GA 56; 12 Gimnasia y Esgrima (LP) 25 pts, P30 W9 D7 L14, GF 50 GA 60; 13 Estudiantes (LP) 23 pts, P30 W9 D5 L16, GF 44 GA 69; 14 Lanús 21 pts, P30 W5 D11 L14, GF 38 GA 54; 15 Ferro Carril Oeste 19 pts, P30 W5 D9 L16, GF 28 GA 58; 16 Newell's Old Boys 18 pts, P30 W6 D6 L18, GF 38 GA 66. Check result: no flags."
+  },
+  {
+    "id": "press-1961-1112-racing-club-champions-argentina-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-11-12",
+    "effective": "1961-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-1112-racing-club-champions-argentina-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1961_(Argentina)"
+    ],
+    "notes": "R-170: Racing Club champions of the 1961 Argentine Primera División (14th title overall, 5th in the professional era), clinching with three rounds left by beating San Lorenzo 3-2 at home; the text calls it the 28th round, the round-by-round list puts the match in round 27, 12 November (staged on that date). Season 16 April to 3 December 1961, 16 clubs, 30 rounds. Top scorer José Sanfilippo (San Lorenzo) 26. Lanús and Los Andes relegated on the 1959-61 averages; Quilmes promoted for 1962 (15 clubs). Independiente played at El Cilindro while its new ground was built; Los Andes played its home games at Quilmes. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Racing Club 47 pts, P30 W19 D9 L2, GF 68 GA 39; 2 San Lorenzo 40 pts, P30 W16 D8 L6, GF 56 GA 35; 3 River Plate 38 pts, P30 W15 D8 L7, GF 53 GA 30; 4 Atlanta 37 pts, P30 W13 D11 L6, GF 49 GA 34; 5 Boca Juniors 35 pts, P30 W14 D7 L9, GF 57 GA 33; 6 Independiente 33 pts, P30 W12 D9 L9, GF 46 GA 40; 7 Vélez Sarsfield 31 pts, P30 W10 D11 L9, GF 43 GA 38; 8 Chacarita Juniors 31 pts, P30 W12 D7 L11, GF 49 GA 53; 9 Gimnasia y Esgrima (LP) 28 pts, P30 W12 D4 L14, GF 56 GA 53; 10 Huracán 25 pts, P30 W7 D11 L12, GF 43 GA 51; 11 Argentinos Juniors 24 pts, P30 W10 D4 L16, GF 42 GA 56; 12 Lanús 24 pts, P30 W7 D10 L13, GF 36 GA 59; 13 Rosario Central 23 pts, P30 W7 D9 L14, GF 54 GA 69; 14 Estudiantes (LP) 22 pts, P30 W4 D14 L12, GF 29 GA 47; 15 Ferro Carril Oeste 21 pts, P30 W8 D5 L17, GF 38 GA 55; 16 Los Andes 21 pts, P30 W10 D1 L19, GF 38 GA 65. Check result: no flags."
+  },
+  {
+    "id": "press-1962-boca-juniors-champions-argentina-1962",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-15",
+    "effective": "1962-12-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-boca-juniors-champions-argentina-1962",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1962_(Argentina)"
+    ],
+    "notes": "R-170: Boca Juniors champions of the 1962 Argentine Primera División (14th title overall, 8th in the professional era; the page gives no clinch date, staged at the season end, 15 December 1962; season 25 March to 15 December). 15 clubs, 28 rounds. Top scorer Luis Artime (River Plate) 25. Quilmes and Ferro Carril Oeste relegated on the averages; Banfield promoted for 1963 (14 clubs). Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Boca Juniors 43 pts, P28 W18 D7 L3, GF 45 GA 18; 2 River Plate 41 pts, P28 W18 D5 L5, GF 61 GA 28; 3 Gimnasia y Esgrima (LP) 38 pts, P28 W16 D6 L6, GF 47 GA 28; 4 Independiente 35 pts, P28 W12 D11 L5, GF 41 GA 27; 5 Chacarita Juniors 30 pts, P28 W12 D6 L10, GF 51 GA 44; 6 Rosario Central 30 pts, P28 W10 D10 L8, GF 38 GA 31; 7 Atlanta 28 pts, P28 W11 D6 L11, GF 34 GA 28; 8 Huracán 28 pts, P28 W10 D8 L10, GF 36 GA 35; 9 Racing Club 26 pts, P28 W8 D10 L10, GF 39 GA 41; 10 Argentinos Juniors 23 pts, P28 W8 D7 L13, GF 46 GA 53; 11 San Lorenzo 22 pts, P28 W7 D8 L13, GF 39 GA 51; 12 Ferro Carril Oeste 22 pts, P28 W6 D10 L12, GF 34 GA 52; 13 Vélez Sarsfield 21 pts, P28 W5 D11 L12, GF 35 GA 55; 14 Estudiantes (LP) 20 pts, P28 W5 D10 L13, GF 34 GA 53; 15 Quilmes 13 pts, P28 W3 D7 L18, GF 26 GA 62. Check result: no flags."
+  },
+  {
+    "id": "press-1960-0320-penarol-champions-uruguay-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-03-20",
+    "effective": "1960-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0320-penarol-champions-uruguay-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1959"
+    ],
+    "notes": "R-170: Peñarol champions of the 1959 Uruguayan Primera División after a tie-break final against Nacional (both 26 points) on 20 March 1960 at the Estadio Centenario: Peñarol 2-0 (Cubilla 78', Linazza 87' pen.). The page notes the match was controversial because Peñarol fielded Linazza and Alberto Spencer, who had not played in the regular season. 10 clubs, two rounds, 91 matches (tie-break included), 287 goals. Top scorer Víctor Guaglianone (Montevideo Wanderers) 13. Racing promoted from the 1958 Segunda División. Relegation: the introduction and table say Danubio, the promotion section and infobox say Fénix; the page does not reconcile this. Title count: 21st per the introduction, 22nd per a table note; the page does not resolve this. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Nacional 26 pts, P18 W11 D4 L3, GF 33 GA 14; 2 Peñarol 26 pts, P18 W12 D2 L4, GF 35 GA 20; 3 Racing 21 pts, P18 W9 D3 L6, GF 28 GA 25; 4 Cerro 19 pts, P18 W8 D3 L7, GF 31 GA 32; 5 Montevideo Wanderers 18 pts, P18 W8 D2 L8, GF 32 GA 40; 6 Defensor 16 pts, P18 W6 D4 L8, GF 34 GA 35; 7 Rampla Juniors 15 pts, P18 W5 D5 L8, GF 26 GA 26; 8 Liverpool 15 pts, P18 W6 D3 L9, GF 25 GA 31; 9 Sud América 14 pts, P18 W6 D2 L10, GF 22 GA 30; 10 Danubio 10 pts, P18 W3 D4 L11, GF 19 GA 32. Check result: no flags."
+  },
+  {
+    "id": "press-1960-1218-penarol-champions-uruguay-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-18",
+    "effective": "1960-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-1218-penarol-champions-uruguay-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1960"
+    ],
+    "notes": "R-170: Peñarol champions of the 1960 Uruguayan Primera División, third title in a row, after a tie-break final against Cerro (both 28 points) on 18 December 1960 at the Estadio Centenario: Peñarol 3-1 (Spencer 26', Crescio 50' and 80'; Cerro: Waldemar González 53' pen.), 55,732, referee Esteban Marino. It was Cerro's first championship final. Top scorer Ángel Cabrera (Peñarol) 14. 10 clubs, 91 matches, 273 goals. Fénix (1959 Segunda División champion) promoted. Relegation: the section names Danubio, while the table legend marks Sud América (10th); the page does not reconcile this. As champion Peñarol entered the 1961 Copa de Campeones. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Peñarol 28 pts, P18 W11 D6 L1, GF 44 GA 18; 2 Cerro 28 pts, P18 W13 D2 L3, GF 42 GA 20; 3 Nacional 24 pts, P18 W10 D4 L4, GF 45 GA 21; 4 Fénix 16 pts, P18 W5 D6 L7, GF 19 GA 30; 5 Defensor 15 pts, P18 W3 D9 L6, GF 17 GA 22; 6 Racing 15 pts, P18 W7 D1 L10, GF 25 GA 32; 7 Montevideo Wanderers 15 pts, P18 W5 D5 L8, GF 19 GA 26; 8 Rampla Juniors 15 pts, P18 W5 D5 L8, GF 19 GA 32; 9 Liverpool 14 pts, P18 W6 D2 L10, GF 24 GA 35; 10 Sud América 10 pts, P18 W3 D4 L11, GF 15 GA 33. Check result: no flags."
+  },
+  {
+    "id": "press-1961-penarol-champions-uruguay-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-31",
+    "effective": "1961-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-penarol-champions-uruguay-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1961"
+    ],
+    "notes": "R-170: Peñarol champions of the 1961 Uruguayan Primera División (fourth in a row, 24th of the AUF per the page); with Nacional (2nd) qualified for the 1962 Copa de Campeones. Top scorer Alberto Spencer (Peñarol) 18. 10 clubs, two rounds, 90 matches, 300 goals; Danubio promoted as 1960 Segunda División champion. No dates printed. Relegation on the 1960-61 table: Sud América; Montevideo Wanderers and Fénix level on 27, Fénix won the play-off (25 March 1962 Fénix 4-0 Wanderers, 1 April 1962 Fénix 3-2 Wanderers) so Wanderers went down. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Peñarol 30 pts, P18 W13 D4 L1, GF 51 GA 22; 2 Nacional 27 pts, P18 W13 D1 L4, GF 39 GA 16; 3 Defensor 23 pts, P18 W9 D5 L4, GF 34 GA 27; 4 Danubio 17 pts, P18 W6 D5 L7, GF 25 GA 31; 5 Cerro 16 pts, P18 W3 D10 L5, GF 24 GA 26; 6 Rampla Juniors 15 pts, P18 W6 D3 L9, GF 25 GA 27; 7 Racing 15 pts, P18 W5 D5 L8, GF 30 GA 45; 8 Liverpool 14 pts, P18 W3 D8 L7, GF 23 GA 30; 9 Montevideo Wanderers 12 pts, P18 W3 D6 L9, GF 23 GA 35; 10 Fénix 11 pts, P18 W3 D5 L10, GF 26 GA 41. Check result: no flags."
+  },
+  {
+    "id": "press-1962-penarol-champions-uruguay-1962",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-31",
+    "effective": "1962-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-penarol-champions-uruguay-1962",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1962"
+    ],
+    "notes": "R-170: Peñarol champions of the 1962 Uruguayan Primera División, fifth in a row (25th of the AUF per the page): its first 'quinquenio de oro' (1958-62), tying Nacional's record. Top scorer Alberto Spencer (Peñarol) 17. 10 clubs, 18 rounds, 90 matches, 290 goals; no dates printed (the page gives the year only), no play-off. Relegation inconsistent: the page lists Montevideo Wanderers as relegated while Central is marked as leaving the top flight and finishes last in the descent table (22 points over two seasons). Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Peñarol 33 pts, P18 W16 D1 L1, GF 54 GA 9; 2 Nacional 27 pts, P18 W12 D3 L3, GF 43 GA 24; 3 Fénix 18 pts, P18 W8 D2 L8, GF 26 GA 36; 4 Defensor 17 pts, P18 W5 D7 L6, GF 28 GA 23; 5 Racing 17 pts, P18 W4 D9 L5, GF 30 GA 34; 6 Cerro 17 pts, P18 W6 D5 L7, GF 25 GA 29; 7 Rampla Juniors 15 pts, P18 W6 D3 L9, GF 24 GA 33; 8 Liverpool 15 pts, P18 W5 D5 L8, GF 24 GA 37; 9 Central 11 pts, P18 W4 D3 L11, GF 19 GA 31; 10 Danubio 10 pts, P18 W4 D2 L12, GF 17 GA 34. Check result: no flags."
+  },
+  {
+    "id": "press-1960-0110-palmeiras-champions-brazil-paulista-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-01-10",
+    "effective": "1960-01-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0110-palmeiras-champions-brazil-paulista-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1959"
+    ],
+    "notes": "R-170: Palmeiras champions of the 1959 Campeonato Paulista (13th title) after a best-of-three play-off against Santos at the Pacaembu, both finishing level on 63 points: 5 January 1960 Palmeiras 1-1 Santos, 7 January 1960 Santos 2-2 Palmeiras, 10 January 1960 Palmeiras 2-1 Santos (decisive). 20 clubs, 38 rounds. Top scorer Pelé (Santos): 44 goals per the infobox and lead, 46 per the scorers table. XV de Jaú, Nacional-SP and Comercial de São Paulo relegated. Santos scored 151 goals, Palmeiras conceded 32. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Santos 63 pts, P38 W30 D3 L5, GF 151 GA 53; 2 Palmeiras 63 pts, P38 W29 D5 L4, GF 107 GA 32; 3 Ferroviária 53 pts, P38 W23 D7 L8, GF 78 GA 44; 4 São Paulo 53 pts, P38 W22 D9 L7, GF 79 GA 38; 5 Corinthians 50 pts, P38 W23 D4 L11, GF 75 GA 45; 6 Portuguesa 45 pts, P38 W20 D5 L13, GF 86 GA 62; 7 Taubaté 37 pts, P38 W16 D5 L17, GF 56 GA 70; 8 Botafogo-SP 37 pts, P38 W12 D13 L13, GF 61 GA 52; 9 Noroeste 35 pts, P38 W16 D3 L19, GF 59 GA 67; 10 Juventus-SP 33 pts, P38 W11 D11 L16, GF 71 GA 67; 11 Jabaquara 32 pts, P38 W12 D8 L18, GF 50 GA 73; 12 XV de Piracicaba 32 pts, P38 W11 D10 L17, GF 54 GA 69; 13 Guarani 31 pts, P38 W12 D7 L19, GF 57 GA 81; 14 Comercial (Ribeirão Preto) 31 pts, P38 W12 D7 L19, GF 53 GA 77; 15 Ponte Preta 31 pts, P38 W12 D7 L19, GF 57 GA 86; 16 América-SP 30 pts, P38 W12 D6 L20, GF 44 GA 78; 17 Portuguesa Santista 29 pts, P38 W12 D5 L21, GF 54 GA 90; 18 XV de Jaú 27 pts, P38 W11 D5 L22, GF 48 GA 83; 19 Nacional-SP 26 pts, P38 W9 D8 L21, GF 57 GA 90; 20 Comercial de São Paulo 22 pts, P38 W6 D10 L22, GF 52 GA 92. Check result: no flags."
+  },
+  {
+    "id": "press-1960-1217-santos-champions-brazil-paulista-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-17",
+    "effective": "1960-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-1217-santos-champions-brazil-paulista-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1960"
+    ],
+    "notes": "R-170: Santos champions of the 1960 Campeonato Paulista (5th title): on 17 December Santos hosted Palmeiras at the Vila Belmiro needing a draw and won 2-1 (Pelé, Zito). The match infobox dates the same 2-1 to 10 January 1960 with scorers Zito, Pelé and Chinesinho, which the page does not resolve (the January date looks like the 1959 play-off date). 18 clubs, 34 rounds. Top scorer Pelé (Santos) 32. Ponte Preta relegated automatically; a 'Rebolo' play-off among Juventus, Corinthians de Presidente Prudente and América kept Juventus up. Biggest win Santos 7-0 América-SP, 16 October. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Santos 50 pts, P34 W22 D6 L6, GF 100 GA 44; 2 Portuguesa 48 pts, P34 W22 D4 L8, GF 74 GA 51; 3 Corinthians 44 pts, P34 W19 D6 L9, GF 57 GA 43; 4 Palmeiras 42 pts, P34 W16 D10 L8, GF 63 GA 48; 5 Noroeste 40 pts, P34 W17 D6 L11, GF 63 GA 46; 6 Ferroviária 39 pts, P34 W16 D7 L11, GF 72 GA 51; 7 Guarani 38 pts, P34 W14 D10 L10, GF 59 GA 52; 8 São Paulo 37 pts, P34 W13 D11 L10, GF 74 GA 56; 9 Botafogo 33 pts, P34 W13 D7 L14, GF 52 GA 59; 10 XV de Piracicaba 33 pts, P34 W11 D11 L12, GF 50 GA 48; 11 Comercial 31 pts, P34 W13 D5 L16, GF 57 GA 64; 12 Taubaté 30 pts, P34 W12 D6 L16, GF 44 GA 76; 13 Jabaquara 28 pts, P34 W10 D8 L16, GF 59 GA 73; 14 Portuguesa Santista 28 pts, P34 W12 D4 L18, GF 45 GA 53; 15 América 27 pts, P34 W10 D7 L17, GF 43 GA 62; 16 Juventus 24 pts, P34 W8 D8 L18, GF 52 GA 75; 17 Corinthians de Presidente Prudente 23 pts, P34 W10 D3 L21, GF 44 GA 70; 18 Ponte Preta 17 pts, P34 W4 D9 L21, GF 44 GA 81. Check result: no flags."
+  },
+  {
+    "id": "press-1961-1213-santos-champions-brazil-paulista-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-13",
+    "effective": "1961-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-1213-santos-champions-brazil-paulista-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1961"
+    ],
+    "notes": "R-170: Santos champions of the 1961 Campeonato Paulista (6th title per the infobox; the lead calls it bicampeão), the title-deciding match listed on 13 December 1961, Santos 6-2 Ferroviária at the Vila Belmiro (Pelé scored twice). First match 9 July, last 16 December 1961 (Santos 4-1 São Paulo). 16 clubs, 30 rounds. Top scorer Pelé (Santos) 47. Santos scored 113 goals. Portuguesa Santista relegated. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Santos 53 pts, P30 W25 D3 L2, GF 113 GA 33; 2 Palmeiras 50 pts, P30 W22 D6 L2, GF 82 GA 29; 3 São Paulo 41 pts, P30 W18 D5 L7, GF 73 GA 40; 4 Portuguesa 40 pts, P30 W19 D2 L9, GF 77 GA 56; 5 Ferroviária 38 pts, P30 W15 D8 L7, GF 65 GA 45; 6 Guarani 33 pts, P30 W15 D3 L12, GF 53 GA 42; 7 Corinthians 33 pts, P30 W12 D9 L9, GF 49 GA 48; 8 Botafogo 27 pts, P30 W10 D7 L13, GF 38 GA 57; 9 Comercial 26 pts, P30 W10 D6 L14, GF 38 GA 45; 10 Esportiva Guaratinguetá 24 pts, P30 W10 D4 L16, GF 43 GA 64; 11 XV de Piracicaba 24 pts, P30 W9 D6 L15, GF 49 GA 71; 12 Juventus 21 pts, P30 W10 D1 L19, GF 35 GA 74; 13 Taubaté 20 pts, P30 W7 D6 L17, GF 39 GA 62; 14 Noroeste 19 pts, P30 W6 D7 L17, GF 50 GA 74; 15 Jabaquara 19 pts, P30 W8 D3 L19, GF 43 GA 69; 16 Portuguesa Santista 12 pts, P30 W5 D2 L23, GF 31 GA 69. Check result: no flags."
+  },
+  {
+    "id": "press-1962-1205-santos-champions-brazil-paulista-1962",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-05",
+    "effective": "1962-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1205-santos-champions-brazil-paulista-1962",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1962"
+    ],
+    "notes": "R-170: Santos champions of the 1962 Campeonato Paulista (7th title), clinched on 5 December 1962 by beating São Paulo 5-2 at the Pacaembu with three games left. Season 7 July to 16 December 1962, 16 clubs, 30 rounds. Top scorer Pelé (Santos) 37. Taubaté relegated. Corinthians and São Paulo joint runners-up on 43. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Santos 51 pts, P30 W23 D5 L2, GF 102 GA 31; 2 São Paulo 43 pts, P30 W19 D5 L6, GF 66 GA 36; 3 Corinthians 43 pts, P30 W18 D7 L5, GF 77 GA 37; 4 Palmeiras 34 pts, P30 W14 D6 L10, GF 52 GA 44; 5 Portuguesa 33 pts, P30 W12 D9 L9, GF 42 GA 43; 6 Botafogo 32 pts, P30 W14 D4 L12, GF 65 GA 52; 7 Ferroviária 32 pts, P30 W13 D6 L11, GF 51 GA 44; 8 Guarani 29 pts, P30 W11 D7 L12, GF 50 GA 45; 9 Comercial 27 pts, P30 W11 D5 L14, GF 42 GA 51; 10 Esportiva 25 pts, P30 W9 D7 L14, GF 30 GA 48; 11 Juventus 25 pts, P30 W8 D9 L13, GF 30 GA 44; 12 Noroeste 25 pts, P30 W9 D7 L14, GF 51 GA 60; 13 XV de Piracicaba 24 pts, P30 W9 D6 L15, GF 41 GA 63; 14 Prudentina 23 pts, P30 W9 D5 L16, GF 38 GA 65; 15 Jabaquara 21 pts, P30 W8 D5 L17, GF 44 GA 72; 16 Taubaté 13 pts, P30 W4 D5 L21, GF 27 GA 73. Check result: no flags."
+  },
+  {
+    "id": "press-1959-1212-fluminense-champions-brazil-carioca-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-12",
+    "effective": "1959-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1212-fluminense-champions-brazil-carioca-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1959"
+    ],
+    "notes": "R-170: Fluminense champions of the 1959 Campeonato Carioca (17th title), clinched in the penultimate round on 12 December 1959 with a 2-0 win over Madureira at the Maracanã (40,305; the fixture list gives 40,302). First round 19 July, last 20 December 1959; the final round ended Botafogo 3-3 Fluminense. 12 clubs, 22 rounds; Fluminense's only defeat was 0-1 at Bangu on 30 August. Top scorer Quarentinha (Botafogo) 27. No relegation mentioned. 1,377,925 tickets sold. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Fluminense 38 pts, P22 W17 D4 L1, GF 45 GA 9; 2 Botafogo 32 pts, P22 W15 D2 L5, GF 61 GA 28; 3 Bangu 32 pts, P22 W13 D6 L3, GF 39 GA 20; 4 Vasco da Gama 31 pts, P22 W14 D3 L5, GF 60 GA 30; 5 America 29 pts, P22 W12 D5 L5, GF 37 GA 23; 6 Flamengo 28 pts, P22 W11 D6 L5, GF 48 GA 25; 7 Madureira 18 pts, P22 W7 D4 L11, GF 25 GA 40; 8 Canto do Rio 13 pts, P22 W4 D5 L13, GF 20 GA 37; 9 Olaria 13 pts, P22 W4 D5 L13, GF 19 GA 40; 10 Bonsucesso 12 pts, P22 W5 D2 L15, GF 25 GA 56; 11 São Cristóvão 11 pts, P22 W5 D1 L16, GF 25 GA 53; 12 Portuguesa 7 pts, P22 W3 D1 L18, GF 13 GA 56. Check result: no flags."
+  },
+  {
+    "id": "press-1960-1218-america-champions-brazil-carioca-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-18",
+    "effective": "1960-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-1218-america-champions-brazil-carioca-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1960"
+    ],
+    "notes": "R-170: América (Rio) champions of the 1960 Campeonato Carioca (7th title): the title match on 18 December 1960 at the Maracanã, America 2-1 Fluminense, 98,099 paying; the first final broadcast live by TV Tupi, TV Rio and TV Continental (the clubs then barred live broadcasts). 27 July to 18 December 1960, 12 clubs, 22 rounds. Top scorer Quarentinha (Botafogo) 25. America's only league defeat was to Bangu (score not printed). No relegation mentioned. 1,445,200 tickets sold. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 America 37 pts, P22 W16 D5 L1, GF 39 GA 15; 2 Fluminense 36 pts, P22 W16 D4 L2, GF 52 GA 17; 3 Botafogo 35 pts, P22 W15 D5 L2, GF 64 GA 24; 4 Flamengo 29 pts, P22 W12 D5 L5, GF 42 GA 26; 5 Vasco 28 pts, P22 W12 D4 L6, GF 36 GA 19; 6 Bangu 23 pts, P22 W10 D3 L9, GF 27 GA 27; 7 Olaria 16 pts, P22 W5 D6 L11, GF 25 GA 38; 8 Canto do Rio 14 pts, P22 W5 D4 L13, GF 19 GA 48; 9 Bonsucesso 13 pts, P22 W5 D3 L14, GF 35 GA 50; 10 Portuguesa 13 pts, P22 W5 D3 L14, GF 21 GA 41; 11 Madureira 11 pts, P22 W3 D5 L14, GF 20 GA 41; 12 São Cristóvão 9 pts, P22 W2 D5 L15, GF 11 GA 45. Check result: no flags."
+  },
+  {
+    "id": "press-1961-1228-botafogo-champions-brazil-carioca-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-28",
+    "effective": "1961-12-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-1228-botafogo-champions-brazil-carioca-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1961"
+    ],
+    "notes": "R-170: Botafogo champions of the 1961 Campeonato Carioca (63rd edition): last round, 28 December 1961, Botafogo 3-0 Flamengo at the Maracanã (China, Amarildo twice; Babá of Flamengo sent off). Botafogo's only defeat was 1-2 to America in the penultimate round. 12 clubs; the first round was a single round-robin, the top eight then played the second and third rounds, so the printed table combines stages (the four clubs eliminated played only 11 matches). Top scorer Amarildo (Botafogo) 18. No relegation printed (the bottom three are Canto do Rio, Bonsucesso, Madureira). The page is tagged as lacking reliable sources. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Botafogo 42 pts, P25 W18 D6 L1, GF 54 GA 18; 2 Flamengo 30 pts, P25 W12 D6 L7, GF 43 GA 29; 3 Vasco da Gama 30 pts, P25 W12 D6 L7, GF 34 GA 26; 4 Bangu 28 pts, P25 W10 D8 L7, GF 26 GA 20; 5 Fluminense 28 pts, P25 W10 D8 L7, GF 27 GA 28; 6 America 22 pts, P25 W8 D6 L11, GF 27 GA 25; 7 Olaria 21 pts, P25 W8 D5 L12, GF 24 GA 34; 8 São Cristóvão 17 pts, P25 W5 D7 L13, GF 14 GA 35; 9 Portuguesa 10 pts, P11 W4 D2 L5, GF 14 GA 15; 10 Canto do Rio 9 pts, P11 W3 D3 L5, GF 7 GA 13; 11 Bonsucesso 6 pts, P11 W2 D2 L7, GF 7 GA 19; 12 Madureira 1 pts, P11 W0 D1 L10, GF 5 GA 20. Check result: no flags."
+  },
+  {
+    "id": "press-1962-1215-botafogo-champions-brazil-carioca-1962",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-15",
+    "effective": "1962-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1215-botafogo-champions-brazil-carioca-1962",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1962"
+    ],
+    "notes": "R-170: Botafogo champions of the 1962 Campeonato Carioca, winning the final 3-0 over Flamengo at the Maracanã on 15 December 1962 (158,994 official, 147,043 paying; referee Armando Marques; Dida and Paulistinha sent off). First round from 1 July. 13 clubs, 24 rounds. Top scorer Saulzinho (Vasco da Gama) 18. Botafogo also received the honorary Taça Líder for its 1957, 1961 and 1962 titles. No relegation mentioned. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Botafogo 39 pts, P24 W17 D5 L2, GF 49 GA 14; 2 Flamengo 38 pts, P24 W18 D2 L4, GF 57 GA 15; 3 Fluminense 36 pts, P24 W17 D2 L5, GF 47 GA 15; 4 Vasco da Gama 35 pts, P24 W15 D5 L4, GF 51 GA 19; 5 Bangu 30 pts, P24 W12 D6 L6, GF 37 GA 25; 6 Olaria 27 pts, P24 W10 D7 L7, GF 36 GA 24; 7 America 24 pts, P24 W8 D8 L8, GF 33 GA 35; 8 Bonsucesso 21 pts, P24 W9 D3 L12, GF 32 GA 43; 9 Campo Grande 17 pts, P24 W5 D7 L12, GF 28 GA 48; 10 São Cristóvão 17 pts, P24 W6 D5 L13, GF 32 GA 46; 11 Portuguesa 12 pts, P24 W3 D6 L15, GF 13 GA 50; 12 Madureira 10 pts, P24 W2 D6 L16, GF 12 GA 50; 13 Canto do Rio 6 pts, P24 W0 D6 L18, GF 10 GA 53. Check result: no flags."
+  },
+  {
+    "id": "press-1959-1111-universidad-de-chile-champions-chile-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-11-11",
+    "effective": "1959-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1111-universidad-de-chile-champions-chile-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1959"
+    ],
+    "notes": "R-170: Universidad de Chile champions of the 1959 Chilean Primera División (second title): both it and Colo-Colo finished on 38 points and the decider on 11 November 1959 at the Estadio Nacional, Santiago, ended Universidad de Chile 2-1 (40,744). Season 18 April to 11 November 1959, 14 clubs. Top scorer José Benito Ríos (O'Higgins): 27 per the infobox, 22 per the scorers table. Deportes La Serena relegated per the infobox and averages table; a section also lists Green Cross. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Universidad de Chile 38 pts, P26 W16 D6 L4, GF 61 GA 34; 2 Colo-Colo 38 pts, P26 W16 D6 L4, GF 57 GA 32; 3 Santiago Wanderers 34 pts, P26 W13 D8 L5, GF 46 GA 33; 4 O'Higgins 34 pts, P26 W13 D8 L5, GF 51 GA 42; 5 Ferrobádminton 27 pts, P26 W9 D9 L8, GF 42 GA 40; 6 Unión Española 26 pts, P26 W9 D8 L9, GF 32 GA 38; 7 Magallanes 23 pts, P26 W11 D1 L14, GF 42 GA 49; 8 Universidad Católica 23 pts, P26 W9 D5 L12, GF 45 GA 53; 9 Everton 22 pts, P26 W8 D6 L12, GF 44 GA 42; 10 San Luis 22 pts, P26 W8 D6 L12, GF 39 GA 50; 11 Rangers 21 pts, P26 W6 D9 L11, GF 36 GA 47; 12 Audax Italiano 20 pts, P26 W7 D6 L13, GF 33 GA 41; 13 Palestino 19 pts, P26 W9 D1 L16, GF 48 GA 55; 14 Deportes La Serena 17 pts, P26 W6 D5 L15, GF 41 GA 61. Check result: no flags."
+  },
+  {
+    "id": "press-1960-colo-colo-champions-chile-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-04",
+    "effective": "1960-12-04",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-colo-colo-champions-chile-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1960"
+    ],
+    "notes": "R-170: Colo-Colo champions of the 1960 Chilean Primera División (eighth title; season 14 May to 4 December 1960, the page gives no clinch date, staged at the season end); qualified for the 1961 Copa de Campeones. 14 clubs. Top scorer Juan Falcón (Palestino) 21. Santiago Morning promoted. Relegation inconsistent: the infobox and averages table say Magallanes, the promotion/relegation section names Deportes La Serena. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Colo-Colo 35 pts, P26 W14 D7 L5, GF 52 GA 31; 2 Santiago Wanderers 32 pts, P26 W12 D8 L6, GF 43 GA 28; 3 Universidad de Chile 31 pts, P26 W14 D3 L9, GF 46 GA 40; 4 Everton 30 pts, P26 W13 D4 L9, GF 48 GA 39; 5 Palestino 29 pts, P26 W11 D7 L8, GF 50 GA 42; 6 Unión Española 27 pts, P26 W11 D5 L10, GF 40 GA 48; 7 Santiago Morning 25 pts, P26 W9 D7 L10, GF 36 GA 37; 8 O'Higgins 25 pts, P26 W8 D9 L9, GF 40 GA 44; 9 Magallanes 24 pts, P26 W11 D2 L13, GF 42 GA 38; 10 Audax Italiano 24 pts, P26 W7 D10 L9, GF 27 GA 32; 11 Rangers 24 pts, P26 W10 D4 L12, GF 32 GA 46; 12 San Luis 22 pts, P26 W9 D4 L13, GF 40 GA 45; 13 Ferrobádminton 18 pts, P26 W8 D2 L16, GF 40 GA 49; 14 Universidad Católica 18 pts, P26 W5 D8 L13, GF 41 GA 58. Check result: no flags."
+  },
+  {
+    "id": "press-1962-0105-universidad-catolica-champions-chile-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-01-05",
+    "effective": "1962-01-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0105-universidad-catolica-champions-chile-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1961"
+    ],
+    "notes": "R-170: Universidad Católica champions of the 1961 Chilean Primera División (third title): level with Universidad de Chile on 38 points, it won the decider 3-2 on 5 January 1962 after a first final on 2 January 1962 ended 1-1. Season 27 May 1961 to 5 January 1962, 14 clubs. Top scorers Honorino Landa (Unión Española) and Carlos Campos (Universidad de Chile) 24 each. Magallanes relegated per the relegation table; Rangers stayed because the league grew to 18 clubs for 1962. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Universidad Católica 38 pts, P26 W15 D8 L3, GF 69 GA 35; 2 Universidad de Chile 38 pts, P26 W13 D12 L1, GF 55 GA 28; 3 Colo-Colo 35 pts, P26 W13 D9 L4, GF 80 GA 47; 4 Santiago Morning 33 pts, P26 W12 D9 L5, GF 52 GA 34; 5 Everton 31 pts, P26 W11 D9 L6, GF 45 GA 40; 6 Santiago Wanderers 27 pts, P26 W11 D5 L10, GF 46 GA 49; 7 O'Higgins 26 pts, P26 W11 D4 L11, GF 41 GA 40; 8 Unión Española 26 pts, P26 W10 D6 L10, GF 51 GA 55; 9 Palestino 25 pts, P26 W11 D3 L12, GF 47 GA 60; 10 Ferrobádminton 22 pts, P26 W7 D8 L11, GF 38 GA 52; 11 Audax Italiano 21 pts, P26 W7 D7 L12, GF 46 GA 57; 12 Green Cross 15 pts, P26 W4 D7 L15, GF 39 GA 59; 13 San Luis 15 pts, P26 W5 D5 L16, GF 36 GA 58; 14 Rangers 12 pts, P26 W2 D8 L16, GF 31 GA 65. Check result: FLAGS (printed figures kept): goals for 676 v against 679."
+  },
+  {
+    "id": "press-1963-0316-universidad-de-chile-champions-chile-1962",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-03-16",
+    "effective": "1963-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0316-universidad-de-chile-champions-chile-1962",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1962"
+    ],
+    "notes": "R-170: Universidad de Chile champions of the 1962 Chilean Primera División (third title): level with Universidad Católica on 50 points, it won the decider ('Final de definición del Campeonato Nacional de 1962') 5-3 on 16 March 1963 at the Estadio Nacional, Santiago (74,163). Season 14 July 1962 to 16 March 1963, 18 clubs, 34 rounds. Top scorer Carlos Campos (Universidad de Chile) 34. Green Cross relegated. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Universidad de Chile 50 pts, P34 W21 D8 L5, GF 100 GA 48; 2 Universidad Católica 50 pts, P34 W22 D6 L6, GF 78 GA 47; 3 Colo-Colo 41 pts, P34 W17 D7 L10, GF 94 GA 67; 4 Deportes La Serena 41 pts, P34 W17 D7 L10, GF 67 GA 58; 5 Unión Española 38 pts, P34 W15 D8 L11, GF 63 GA 50; 6 Santiago Morning 37 pts, P34 W13 D11 L10, GF 53 GA 51; 7 Santiago Wanderers 35 pts, P34 W12 D11 L11, GF 49 GA 50; 8 Everton 35 pts, P34 W10 D15 L9, GF 53 GA 55; 9 Unión San Felipe 31 pts, P34 W10 D11 L13, GF 54 GA 54; 10 Audax Italiano 30 pts, P34 W8 D14 L12, GF 54 GA 61; 11 O'Higgins 30 pts, P34 W8 D14 L12, GF 54 GA 66; 12 Unión La Calera 29 pts, P34 W12 D5 L17, GF 52 GA 63; 13 Ferrobádminton 29 pts, P34 W8 D13 L13, GF 45 GA 61; 14 Magallanes 29 pts, P34 W9 D11 L14, GF 41 GA 62; 15 Rangers 28 pts, P34 W10 D8 L16, GF 42 GA 53; 16 Palestino 28 pts, P34 W7 D14 L13, GF 44 GA 59; 17 San Luis 26 pts, P34 W8 D10 L16, GF 49 GA 66; 18 Green Cross 25 pts, P34 W9 D7 L18, GF 58 GA 79. Check result: no flags."
+  },
+  {
+    "id": "press-1959-olimpia-champions-paraguay-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-31",
+    "effective": "1959-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-olimpia-champions-paraguay-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1959"
+    ],
+    "notes": "R-170: Olimpia champions of the 1959 Paraguayan Primera División (17th title; 49th edition; the page gives the year only). The page lists the 10 participating clubs without table, dates or top scorer and names no relegated club. No table printed on the page, so no check was possible."
+  },
+  {
+    "id": "press-1960-olimpia-champions-paraguay-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-18",
+    "effective": "1960-12-18",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-olimpia-champions-paraguay-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1960"
+    ],
+    "notes": "R-170: Olimpia champions of the 1960 Paraguayan Primera División, its fifth title in a row (season 1 March to 18 December 1960; the page gives no clinch date, staged at the season end). 10 clubs, three rounds, 27 matchdays. Top scorer Gilberto Penayo (Cerro Porteño) 18. As champion of 1959 Olimpia played the 1960 Copa de Campeones, losing the final to Peñarol. No relegation mentioned. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Olimpia 38 pts, P27 W16 D6 L5, GF 63 GA 22; 2 Cerro Porteño 32 pts, P27 W14 D4 L9, GF 57 GA 41; 3 Sportivo Luqueño 30 pts, P27 W11 D8 L8, GF 50 GA 39; 4 Nacional 29 pts, P27 W12 D5 L10, GF 47 GA 40; 5 Sol de América 27 pts, P27 W9 D9 L9, GF 39 GA 42; 6 Libertad 26 pts, P27 W11 D4 L12, GF 34 GA 45; 7 Atlético Tembetary 24 pts, P27 W8 D8 L11, GF 38 GA 45; 8 General Caballero 21 pts, P27 W7 D7 L13, GF 32 GA 48; 9 River Plate 18 pts, P27 W6 D6 L15, GF 29 GA 53; 10 Guaraní 16 pts, P27 W5 D6 L16, GF 27 GA 55. Check result: FLAGS (printed figures kept): goals for 416 v against 430; wins 99 v losses 108."
+  },
+  {
+    "id": "press-1961-cerro-porteno-champions-paraguay-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-23",
+    "effective": "1961-12-23",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-cerro-porteno-champions-paraguay-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1961"
+    ],
+    "notes": "R-170: Cerro Porteño champions of the 1961 Paraguayan Primera División, ending Olimpia's run of five titles; season 23 April to 23 December 1961 (the page gives no clinch date, staged at the season end). 11 clubs, double round-robin of 20 rounds; Cerro Porteño, Olimpia and Sportivo Luqueño finished level on 28 points and played a championship triangular (Cerro Porteño 7 points, Olimpia 5, Luqueño 0). Cerro Porteño qualified for its first Copa de Campeones (1962). Top scorer not stated. No relegation named: Presidente Hayes stayed after a play-off against Tembetary, Tembetary stayed after beating Rubio Ñu. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Cerro Porteño 28 pts, P20 W11 D6 L3, GF 43 GA 19; 2 Olimpia 28 pts, P20 W12 D4 L4, GF 39 GA 19; 3 Sportivo Luqueño 28 pts, P20 W12 D4 L4, GF 42 GA 23; 4 Guaraní 27 pts, P20 W9 D9 L2, GF 40 GA 29; 5 Libertad 24 pts, P20 W9 D6 L5, GF 36 GA 29; 6 Nacional 18 pts, P20 W6 D8 L6, GF 30 GA 26; 7 River Plate 16 pts, P20 W4 D8 L8, GF 21 GA 29; 8 Sportivo San Lorenzo 14 pts, P20 W4 D6 L10, GF 22 GA 39; 9 Sol de América 13 pts, P20 W5 D3 L12, GF 30 GA 43; 10 Presidente Hayes 13 pts, P20 W2 D7 L11, GF 25 GA 47; 11 Atlético Tembetary 11 pts, P20 W4 D3 L13, GF 25 GA 50. Check result: FLAGS (printed figures kept): Nacional points rule gives 20, printed 18; Presidente Hayes points rule gives 11, printed 13."
+  },
+  {
+    "id": "press-1959-1227-universitario-champions-peru-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-27",
+    "effective": "1959-12-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1227-universitario-champions-peru-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Peruvian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-170: Universitario champions of the 1959 Peruvian Primera División (8th title; season 11 July to 27 December 1959). Format: a first stage, then a Liguilla Final (top five) and a Liguilla Descenso (bottom five) whose Pld, W, D, L, GF, GA and Pts include the first-stage record; positions 6-10 are inferred from the group order. 10 clubs, 110 matches, 386 goals. Runner-up Sport Boys. Top scorer Daniel Ruiz (Universitario) 28. Unión América relegated (Mariscal Sucre had been relegated in 1958). Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Universitario 33 pts, P22 W15 D3 L4, GF 51 GA 30; 2 Sport Boys 28 pts, P22 W12 D4 L6, GF 40 GA 23; 3 Centro Iqueño 27 pts, P22 W11 D5 L6, GF 43 GA 36; 4 Deportivo Municipal 22 pts, P22 W7 D8 L7, GF 36 GA 37; 5 Sporting Cristal 20 pts, P22 W7 D6 L9, GF 37 GA 39; 6 Ciclista Lima 20 pts, P22 W7 D6 L9, GF 46 GA 45; 7 Mariscal Castilla 19 pts, P22 W6 D7 L9, GF 36 GA 41; 8 Atlético Chalaco 19 pts, P22 W8 D3 L11, GF 38 GA 49; 9 Alianza Lima 18 pts, P22 W7 D4 L11, GF 38 GA 42; 10 Unión América 14 pts, P22 W5 D4 L13, GF 21 GA 44. Check result: no flags."
+  },
+  {
+    "id": "press-1960-1218-universitario-champions-peru-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-18",
+    "effective": "1960-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-1218-universitario-champions-peru-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960_Peruvian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-170: Universitario champions of the 1960 Peruvian Primera División (9th title; season 27 August to 18 December 1960); qualified for the 1961 Copa Libertadores. 10 clubs, 90 matches, 336 goals. Top scorer Fernando Olaechea (Centro Iqueño) 18. Mariscal Castilla relegated. The page tags the table 'citation needed'. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Universitario 25 pts, P18 W11 D3 L4, GF 39 GA 26; 2 Sport Boys 24 pts, P18 W9 D6 L3, GF 29 GA 23; 3 Sporting Cristal 22 pts, P18 W9 D4 L5, GF 37 GA 26; 4 Deportivo Municipal 21 pts, P18 W9 D3 L6, GF 47 GA 33; 5 Centro Iqueño 20 pts, P18 W7 D6 L5, GF 35 GA 30; 6 Alianza Lima 16 pts, P18 W6 D4 L8, GF 27 GA 33; 7 Atlético Chalaco 15 pts, P18 W4 D7 L7, GF 29 GA 31; 8 Mariscal Sucre 14 pts, P18 W5 D4 L9, GF 36 GA 40; 9 Ciclista Lima 14 pts, P18 W5 D4 L9, GF 24 GA 40; 10 Mariscal Castilla 9 pts, P18 W4 D1 L13, GF 30 GA 54. Check result: FLAGS (printed figures kept): goals for 333 v against 336."
+  },
+  {
+    "id": "press-1962-0106-sporting-cristal-champions-peru-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-01-06",
+    "effective": "1962-01-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0106-sporting-cristal-champions-peru-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_Peruvian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-170: Sporting Cristal champions of the 1961 Peruvian Primera División (2nd title): level with Alianza Lima on 26 points, it won the title play-off 2-0 on 6 January 1962 at the Estadio Nacional, Lima; qualified for the 1962 Copa Libertadores. Season 5 August 1961 to 6 January 1962, 10 clubs, double round-robin. Top scorer Alberto Gallardo (Sporting Cristal) 18. Mariscal Sucre relegated. The page tags the table 'citation needed'. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Sporting Cristal 26 pts, P18 W12 D2 L4, GF 34 GA 21; 2 Alianza Lima 26 pts, P18 W11 D4 L3, GF 38 GA 16; 3 Centro Iqueño 20 pts, P18 W9 D2 L7, GF 35 GA 34; 4 Universitario 19 pts, P18 W6 D7 L5, GF 34 GA 26; 5 Deportivo Municipal 19 pts, P18 W8 D3 L7, GF 35 GA 32; 6 Defensor Lima 17 pts, P18 W6 D5 L7, GF 25 GA 28; 7 Atlético Chalaco 15 pts, P18 W6 D3 L9, GF 21 GA 29; 8 Sport Boys 15 pts, P18 W4 D7 L7, GF 12 GA 20; 9 Ciclista Lima 12 pts, P18 W5 D2 L11, GF 19 GA 32; 10 Mariscal Sucre 11 pts, P18 W4 D3 L11, GF 23 GA 38. Check result: no flags."
+  },
+  {
+    "id": "press-1963-alianza-lima-champions-peru-1962",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-01-06",
+    "effective": "1963-01-06",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-alianza-lima-champions-peru-1962",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_Peruvian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-170: Alianza Lima champions of the 1962 Peruvian Primera División (12th title; season 15 September 1962 to 6 January 1963, the page gives no clinch date, staged at the season end); qualified for the 1963 Copa Libertadores. 10 clubs, double round-robin. Top scorer Alberto Gallardo (Sporting Cristal) 22. KDT Nacional promoted; Atlético Chalaco relegated. The page tags the table 'citation needed'. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Alianza Lima 27 pts, P18 W12 D3 L3, GF 47 GA 18; 2 Sporting Cristal 25 pts, P18 W12 D1 L5, GF 42 GA 21; 3 Universitario 22 pts, P18 W8 D6 L4, GF 40 GA 30; 4 Centro Iqueño 21 pts, P18 W8 D5 L5, GF 39 GA 33; 5 Deportivo Municipal 20 pts, P18 W7 D6 L5, GF 22 GA 20; 6 Ciclista Lima 16 pts, P18 W6 D4 L8, GF 35 GA 37; 7 Defensor Lima 15 pts, P18 W6 D3 L9, GF 21 GA 35; 8 KDT Nacional 14 pts, P18 W4 D6 L8, GF 18 GA 29; 9 Sport Boys 11 pts, P18 W3 D5 L10, GF 14 GA 27; 10 Atlético Chalaco 9 pts, P18 W3 D3 L12, GF 22 GA 50. Check result: no flags."
+  },
+  {
+    "id": "press-1959-millonarios-champions-colombia-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-20",
+    "effective": "1959-12-20",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-millonarios-champions-colombia-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1959"
+    ],
+    "notes": "R-170: Millonarios champions of the 1959 Colombian Primera A (5th professional title; 8 March to 20 December 1959, the page gives no clinch date, staged at the last matchday). 12 clubs, four rounds, 44 matchdays, runner-up Independiente Medellín. Top scorer Felipe Marino (Independiente Medellín) 35; Osvaldo Panzutto (Santa Fe) 30 per the introduction, 26 per the scorers table. Table from RSSSF per the page. Some clubs have 42 or 43 matches: walkovers (Quindío-Tolima 1-0, Cúcuta-América), América leaving a match against Nacional 13 minutes from time, and a Nacional-Quindío match never played after the wake of ex-president Alfonso López Pumarejo. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Millonarios 58 pts, P44 W22 D14 L8, GF 85 GA 52; 2 Independiente Medellín 52 pts, P44 W20 D12 L12, GF 84 GA 66; 3 Deportivo Cali 50 pts, P44 W18 D14 L12, GF 81 GA 64; 4 Deportivo Pereira 46 pts, P43 W18 D10 L15, GF 94 GA 91; 5 Atlético Nacional 42 pts, P43 W16 D10 L17, GF 87 GA 87; 6 Santa Fe 42 pts, P42 W15 D12 L15, GF 78 GA 68; 7 Cúcuta Deportivo 42 pts, P44 W13 D16 L15, GF 80 GA 85; 8 Deportes Quindío 40 pts, P44 W13 D14 L17, GF 60 GA 70; 9 Atlético Bucaramanga 39 pts, P44 W14 D11 L19, GF 67 GA 78; 10 Unión Magdalena 38 pts, P44 W13 D12 L19, GF 52 GA 72; 11 Deportes Tolima 38 pts, P44 W12 D14 L18, GF 78 GA 95; 12 América de Cali 37 pts, P44 W12 D13 L19, GF 71 GA 89. Check result: no flags."
+  },
+  {
+    "id": "press-1960-santa-fe-champions-colombia-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-18",
+    "effective": "1960-12-18",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-santa-fe-champions-colombia-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1960"
+    ],
+    "notes": "R-170: Independiente Santa Fe champions of the 1960 Colombian Primera A (3rd title; 27 March to 18 December 1960, the page gives no clinch date, staged at the last matchday); qualified for the 1961 Copa de Campeones. Runner-up América de Cali. 12 clubs, four rounds, 264 matches, 815 goals; the second year in a row with 12 clubs. Top scorer Walter Marcolini (Deportivo Cali) 30; Castromán (Deportivo Cali) and Panzutto (Santa Fe) 25. Table from RSSSF per the page. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Santa Fe 61 pts, P44 W22 D17 L5, GF 95 GA 64; 2 América de Cali 55 pts, P44 W21 D13 L10, GF 62 GA 42; 3 Atlético Bucaramanga 54 pts, P44 W20 D14 L10, GF 74 GA 53; 4 Deportivo Cali 49 pts, P44 W20 D9 L15, GF 76 GA 71; 5 Independiente Medellín 48 pts, P44 W18 D12 L14, GF 64 GA 51; 6 Millonarios 45 pts, P44 W16 D13 L15, GF 69 GA 57; 7 Deportes Tolima 45 pts, P44 W16 D13 L15, GF 82 GA 85; 8 Deportes Quindío 43 pts, P44 W14 D15 L15, GF 64 GA 71; 9 Atlético Nacional 37 pts, P44 W15 D7 L22, GF 66 GA 72; 10 Unión Magdalena 32 pts, P44 W10 D12 L22, GF 57 GA 83; 11 Cúcuta Deportivo 30 pts, P44 W11 D8 L25, GF 49 GA 83; 12 Deportivo Pereira 29 pts, P44 W8 D13 L23, GF 57 GA 83. Check result: no flags."
+  },
+  {
+    "id": "press-1961-millonarios-champions-colombia-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-17",
+    "effective": "1961-12-17",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-millonarios-champions-colombia-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1961"
+    ],
+    "notes": "R-170: Millonarios champions of the 1961 Colombian Primera A (6th title; 12 March to 17 December 1961, the page gives no clinch date, staged at the last matchday); qualified for the 1962 Copa de Campeones. Runner-up Independiente Medellín. 12 clubs (Unión Magdalena absent; Once Caldas, a merger of Deportes Caldas and Once Deportivo, entered). Top scorer Alberto Perazzo (Santa Fe) 32 per the infobox and table, 31 in the text. Table from RSSSF per the page. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Millonarios 62 pts, P44 W25 D12 L7, GF 95 GA 56; 2 Independiente Medellín 54 pts, P44 W21 D12 L11, GF 72 GA 54; 3 Santa Fe 50 pts, P44 W21 D8 L15, GF 99 GA 73; 4 Cúcuta Deportivo 47 pts, P44 W16 D15 L13, GF 71 GA 66; 5 Deportivo Cali 46 pts, P44 W17 D12 L15, GF 75 GA 65; 6 Atlético Bucaramanga 44 pts, P44 W16 D12 L16, GF 61 GA 61; 7 Once Caldas 43 pts, P44 W15 D13 L16, GF 64 GA 58; 8 América de Cali 40 pts, P44 W15 D10 L19, GF 65 GA 74; 9 Deportivo Pereira 40 pts, P44 W15 D10 L19, GF 68 GA 82; 10 Deportes Quindío 37 pts, P44 W12 D13 L19, GF 54 GA 91; 11 Atlético Nacional 35 pts, P44 W13 D9 L22, GF 69 GA 90; 12 Deportes Tolima 30 pts, P44 W9 D12 L23, GF 53 GA 76. Check result: no flags."
+  },
+  {
+    "id": "press-1962-millonarios-champions-colombia-1962",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-09",
+    "effective": "1962-12-09",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-millonarios-champions-colombia-1962",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1962"
+    ],
+    "notes": "R-170: Millonarios champions of the 1962 Colombian Primera A (7th title, second in a row; 4 February to 9 December 1962, the page gives no clinch date, staged at the last matchday); qualified for the 1963 Copa de Campeones. Runner-up Deportivo Cali (104 goals, the best attack); Deportes Quindío conceded 102. 12 clubs, 264 matches, 893 goals. Top scorer José Omar Verdún (Cúcuta Deportivo) 36. Table from RSSSF per the page. Final table (as printed; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses): 1 Millonarios 61 pts, P44 W25 D11 L8, GF 96 GA 44; 2 Deportivo Cali 57 pts, P44 W25 D7 L12, GF 104 GA 61; 3 Deportivo Pereira 53 pts, P44 W21 D11 L12, GF 77 GA 71; 4 Once Caldas 52 pts, P44 W22 D8 L14, GF 84 GA 59; 5 América de Cali 52 pts, P44 W20 D12 L12, GF 72 GA 54; 6 Independiente Medellín 47 pts, P44 W18 D11 L15, GF 80 GA 81; 7 Atlético Bucaramanga 42 pts, P44 W16 D10 L18, GF 65 GA 66; 8 Cúcuta Deportivo 41 pts, P44 W16 D9 L19, GF 92 GA 92; 9 Santa Fe 39 pts, P44 W15 D9 L20, GF 69 GA 84; 10 Atlético Nacional 29 pts, P44 W10 D9 L25, GF 56 GA 96; 11 Deportes Tolima 29 pts, P44 W9 D11 L24, GF 47 GA 83; 12 Deportes Quindío 24 pts, P44 W6 D12 L26, GF 51 GA 102. Check result: FLAGS (printed figures kept): wins 203 v losses 205."
+  },
+  {
+    "id": "press-1960-0329-bahia-champions-taca-brasil-1959",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-03-29",
+    "effective": "1960-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0329-bahia-champions-taca-brasil-1959",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1959"
+    ],
+    "notes": "R-170: Bahia champions of the 1959 Taça Brasil (later recognised as the Campeonato Brasileiro de 1959): the second edition, run by the CBD from 23 August 1959 to 29 March 1960 with 16 state champions, 36 matches, 103 goals. Final v Santos: 10 December 1959 Santos 2-3 Bahia (Vila Belmiro; Pelé 15', Pepe 77' pen.; Biriba 26', Alencar 57', 89'; 23,000; referee Alberto da Gama Malcher; Santos XI Manga, Getúlio, Urubatão, Formiga, Dalmo, Zito, Jair Rosa Pinto, Dorval, Coutinho, Pelé, Pepe, coach Lula; Bahia XI Nadinho, Leone, Henrique, Beto (c), Vicente, Flávio, Bombeiro, Marito, Alencar, Léo, Biriba, coach Geninho); 30 December 1959 Bahia 0-2 Santos (Fonte Nova; Coutinho 7', Pelé 28'; 40,000; Santos XI Laércio, Feijó, Getúlio, Formiga, Dalmo, Zito, Urubatão, Dorval, Coutinho, Pelé, Pepe); decider 29 March 1960 Bahia 3-1 Santos at the Maracanã (Vicente 37', Léo 46', Alencar 76'; Coutinho 27'; 20,000 paying; referee Frederico Lopes). Earlier: Bahia beat Ceará in the Nordeste final (play-off 29 September 1959, 2-1 after extra time) and Sport in the Zona Norte final (27 October 3-2, 30 October Sport 6-0 Bahia, 3 November extra game Sport 0-2 Bahia), then Vasco da Gama in the semi-final (19 November Vasco 0-1 Bahia, 24 November Bahia 1-2 Vasco, 26 November extra game Bahia 1-0 Vasco); Santos beat Grêmio (4-1, 0-0) in the other semi-final. Top scorer Léo Briglia (Bahia) 8. The last 42,332 characters of the 242,332-character page were not read."
+  },
+  {
+    "id": "press-1960-palmeiras-champions-taca-brasil-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-12-31",
+    "effective": "1960-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-palmeiras-champions-taca-brasil-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1960"
+    ],
+    "notes": "R-170: Palmeiras champions of the 1960 Taça Brasil (first title; 17 state champions; runner-up Fortaleza). Final: first leg 22 December 1960 Fortaleza 1-3 Palmeiras at the Estádio Presidente Vargas (Benedito 52'; an unnamed Palmeiras scorer 8', Romeiro 17', Humberto 19'; referee João Etzel Filho; Palmeiras XI Valdir, Djalma Santos, Valdemar Carabina, Aldemar, Jorge, Zequinha, Chinesinho, Julinho Botelho, Romeiro, Humberto, Cruz, coach Osvaldo Brandão; Fortaleza coach França); second leg Palmeiras 8-2 Fortaleza at the Pacaembu (about 40,000; date and scorers not printed in the part read; aggregate 11-3). Semi-final: Palmeiras 0-0 Fluminense (9 November, Pacaembu), Fluminense 0-1 Palmeiras (Humberto, Maracanã). Top scorer Bececê (Fortaleza) 7. The title is staged at the year because the second-leg date was not read."
+  },
+  {
+    "id": "press-1961-1227-santos-champions-taca-brasil-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-12-27",
+    "effective": "1961-12-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-1227-santos-champions-taca-brasil-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1961"
+    ],
+    "notes": "R-170: Santos champions of the 1961 Taça Brasil (also 'Campeão Brasileiro de 1961', qualifying for the 1962 Copa Libertadores); runner-up Bahia; 18 clubs. Final: 22 December 1961 Bahia 1-1 Santos (Fonte Nova; Coutinho 3', Marito 53'; 41,893; referee Olten Ayres de Abreu); 27 December 1961 Santos 5-1 Bahia at the Vila Belmiro (Pelé 24', 30', 31'; Coutinho 33', 60'; Florisvaldo 90'; 18,662; referee Baymonilso Lisboa); aggregate 6-2. Santos XI Laércio, Lima, Mauro, Dalmo, Calvet, Zito, Dorval, Tite, Coutinho, Pelé, Pepe (coach Lula); Bahia XI Nadinho, Agnaldo, Henrique, Vicente, Florisvaldo, Flávio, Mário, Marito, Alencar, Léo, Biriba (coach Armando Simões). Top scorer Pelé 9. The earlier zone rounds could not be reliably read from the page text."
+  },
+  {
+    "id": "press-1963-0402-santos-champions-taca-brasil-1962",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-02",
+    "effective": "1963-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0402-santos-champions-taca-brasil-1962",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1962"
+    ],
+    "notes": "R-170: Santos champions of the 1962 Taça Brasil (second title; runner-up Botafogo; 18 clubs); the final was played in 1963: 19 March 1963 Santos 4-3 Botafogo at the Pacaembu (Pepe 33', 73'; Coutinho 47'; Dorval 56'; Quarentinha 13', Amoroso 66', Amarildo 89'); 31 March Botafogo 3-1 Santos at the Maracanã (Édison 31', Quarentinha 58', Amarildo 70', Rildo own goal 87'; 102,260); decider 2 April 1963 Botafogo 0-5 Santos at the Maracanã (Dorval 24', Pepe 39', Coutinho 54', Pelé 75', 80'; 70,324; coaches Lula and Marinho Rodrigues). Top scorer: the infobox names Araponga (Campinense) 8, the scorers section Coutinho (Santos) 7; the page contradicts itself. Zonal semi-final scores could not be read."
+  },
+  {
+    "id": "press-1959-0307-copa-america-1959-argentina-argentina-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-07",
+    "effective": "1959-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0307-copa-america-1959-argentina-argentina-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Argentina 6-1 Chile at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 4-1. Goals: ARG Manfredini 5', 50'; Callá 7'; Pizzuti 17', 39'; Belén 75'. CHI Álvarez 25'. Referee Washington Rodríguez (URU). Attendance 70,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0308-copa-america-1959-argentina-uruguay-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-08",
+    "effective": "1959-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0308-copa-america-1959-argentina-uruguay-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Uruguay 7-0 Bolivia at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 3-0. Goals: URU Sasía 5'; Escalada 12'; Guaglianone 17'; Borges 60', 65'; Douksas 69'; Pérez 89'. Referee Alberto da Gama Malcher (BRA). Attendance 35,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0310-copa-america-1959-argentina-brazil-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-10",
+    "effective": "1959-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0310-copa-america-1959-argentina-brazil-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Brazil 2-2 Peru at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 1-0. Goals: BRA Didí 24'; Pelé 48'. PER Seminario 59', 77'. Referee Juan Carlos Robles (CHI). Attendance 45,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0311-copa-america-1959-argentina-paraguay-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-11",
+    "effective": "1959-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0311-copa-america-1959-argentina-paraguay-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Paraguay 2-1 Chile at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 2-1. Goals: PAR Aveiro 8', 14'. CHI Sánchez 34' (pen.). Referee Luis Ventre (ARG). Attendance 45,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0311-copa-america-1959-argentina-argentina-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-11",
+    "effective": "1959-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0311-copa-america-1959-argentina-argentina-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Argentina 2-0 Bolivia at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 1-0. Goals: ARG Corbatta 2'; Callá 79'. Referee Juan Carlos Robles (CHI). Attendance 45,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0314-copa-america-1959-argentina-peru-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-14",
+    "effective": "1959-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0314-copa-america-1959-argentina-peru-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Peru 5-3 Uruguay at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 4-2. Goals: PER Loayza 4', 27', 42'; Joya 29', 79'. URU Demarco 2'; Douksas 31'; Sasía 81'. Referee Juan Carlos Robles (CHI). Attendance 40,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0315-copa-america-1959-argentina-paraguay-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-15",
+    "effective": "1959-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0315-copa-america-1959-argentina-paraguay-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Paraguay 5-0 Bolivia at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 3-0. Goals: PAR Ré 1', 21', 50'; Sanabria 11'; Aveiro 51'. Referee Alberto da Gama Malcher (BRA). Attendance 40,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0315-copa-america-1959-argentina-brazil-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-15",
+    "effective": "1959-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0315-copa-america-1959-argentina-brazil-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Brazil 3-0 Chile at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 2-0. Goals: BRA Pelé 43', 45'; Didí 89'. Referee Alberto Tejada Burga (PER). Attendance 40,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0318-copa-america-1959-argentina-uruguay-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-18",
+    "effective": "1959-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0318-copa-america-1959-argentina-uruguay-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Uruguay 3-1 Paraguay at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 2-0. Goals: URU Demarco 2'; Douksas 37'; Sasía 85'. PAR Aveiro 77'. Referee Juan Carlos Robles (CHI). Attendance 70,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0318-copa-america-1959-argentina-argentina-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-18",
+    "effective": "1959-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0318-copa-america-1959-argentina-argentina-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Argentina 3-1 Peru at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 2-0. Goals: ARG Corbatta 18' (pen.); Sosa 42'; Benítez 78' (own goal). PER Loayza 51'. Referee Alberto da Gama Malcher (BRA). Attendance 70,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0321-copa-america-1959-argentina-brazil-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-21",
+    "effective": "1959-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0321-copa-america-1959-argentina-brazil-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Brazil 4-2 Bolivia at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 3-2. Goals: BRA Pelé 16'; Paulo Valentim 18', 26'; Didí 89'. BOL Ramón Santos 12'; Aramayo 22'. Referee Luis Ventre (ARG). Attendance 25,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0321-copa-america-1959-argentina-chile-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-21",
+    "effective": "1959-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0321-copa-america-1959-argentina-chile-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Chile 1-1 Peru at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 0-1. Goals: CHI Tobar 77'. PER Loayza 12'. Referee Washington Rodríguez (URU). Attendance 50,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0322-copa-america-1959-argentina-argentina-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-22",
+    "effective": "1959-03-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0322-copa-america-1959-argentina-argentina-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Argentina 3-1 Paraguay at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 1-1. Goals: ARG Corbatta 15'; Sosa 63'; Cap 69'. PAR Parodi 36'. Referee Juan Carlos Robles (CHI). Attendance 50,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0326-copa-america-1959-argentina-chile-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-26",
+    "effective": "1959-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0326-copa-america-1959-argentina-chile-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Chile 5-2 Bolivia at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 3-1. Goals: CHI M. Soto 7', 42'; J. Soto 17', 51'; Sánchez 89'. BOL Alcócer 25', 76'. Referee Luis Ventre (ARG). Attendance 70,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0326-copa-america-1959-argentina-brazil-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-26",
+    "effective": "1959-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0326-copa-america-1959-argentina-brazil-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Brazil 3-1 Uruguay at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 0-1. Goals: BRA Paulo Valentim 62', 80', 89'. URU Escalada 36'. Referee Juan Carlos Robles (CHI). Attendance 70,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0329-copa-america-1959-argentina-peru-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-29",
+    "effective": "1959-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0329-copa-america-1959-argentina-peru-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Peru 0-0 Bolivia at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 0-0. Goals: none. Referee Washington Rodríguez (URU). Attendance 40,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0329-copa-america-1959-argentina-brazil-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-29",
+    "effective": "1959-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0329-copa-america-1959-argentina-brazil-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Brazil 4-1 Paraguay at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 2-1. Goals: BRA Pelé 25', 60', 63'; Chinesinho 35'. PAR Parodi 4'. Referee Juan Carlos Robles (CHI). Attendance 40,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0330-copa-america-1959-argentina-argentina-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-03-30",
+    "effective": "1959-03-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0330-copa-america-1959-argentina-argentina-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Argentina 4-1 Uruguay at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 1-0. Goals: ARG Belén 15', 60'; Sosa 55', 80'. URU Demarco 85'. Referee Isidro Ramírez (PAR). Attendance 80,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0402-copa-america-1959-argentina-paraguay-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-04-02",
+    "effective": "1959-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0402-copa-america-1959-argentina-paraguay-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Paraguay 2-1 Peru at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 1-0. Goals: PAR Aveiro 32', 68'. PER Gómez Sánchez 51'. Referee Alberto da Gama Malcher (BRA). Attendance 5,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0402-copa-america-1959-argentina-chile-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-04-02",
+    "effective": "1959-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0402-copa-america-1959-argentina-chile-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Chile 1-0 Uruguay at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 0-0. Goals: CHI Moreno 88'. Referee Alberto Tejada Burga (PER). Attendance 5,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0404-copa-america-1959-argentina-argentina-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-04-04",
+    "effective": "1959-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0404-copa-america-1959-argentina-argentina-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Argentina 1-1 Brazil at Estadio Monumental, Buenos Aires, 1959 (Argentina) South American Championship (single round-robin, 2-1-0 points), half-time 1-0. Goals: ARG Pizzuti 40'. BRA Pelé 58'. Referee Juan Carlos Robles (CHI). Attendance 85,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-0404-copa-america-1959-argentina-champions-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-04-04",
+    "effective": "1959-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "paraguay",
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-0404-copa-america-1959-argentina-champions-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Argentina)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: Argentina won the 1959 South American Championship (Copa América) at the Estadio Monumental, Buenos Aires (capacity 70,624 per the page), 7 March to 4 April 1959 (21 matches), its 12th title, clinched on the last day with a 1-1 draw against Brazil (85,000). Top scorer and best player Pelé (Brazil) 8; José Aveiro (Paraguay) 6; Paulo Valentim and Miguel Loayza 5; Rubén Sosa 4. The page prints no line-ups; the squads page lists seven squads (the Uruguay list was read in two parts). Final table (recomputed in code from the printed match results, 2-1-0 points; equal to the printed table for every team): 1 Argentina 11 pts, P6 W5 D1 L0, GF 19 GA 5; 2 Brazil 10 pts, P6 W4 D2 L0, GF 17 GA 7; 3 Paraguay 6 pts, P6 W3 D0 L3, GF 12 GA 12; 4 Peru 5 pts, P6 W1 D3 L2, GF 10 GA 11; 5 Chile 5 pts, P6 W2 D1 L3, GF 9 GA 14; 6 Uruguay 4 pts, P6 W2 D0 L4, GF 15 GA 14; 7 Bolivia 1 pts, P6 W0 D1 L5, GF 4 GA 23."
+  },
+  {
+    "id": "press-1959-1205-copa-america-1959-extra-ecuador-brazil-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-05",
+    "effective": "1959-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1205-copa-america-1959-extra-ecuador-brazil-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Brazil 3-2 Paraguay at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 2-1. Goals: BRA Paulo Pisaneschi 29', 39', 60'. PAR Parodi 40', 80' (pen.). Referee Carlos Ceballos (ECU). Attendance 35,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1206-copa-america-1959-extra-ecuador-ecuador-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-06",
+    "effective": "1959-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1206-copa-america-1959-extra-ecuador-ecuador-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Ecuador 0-4 Uruguay at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 0-2. Goals: URU Silveira 1' (pen.); Escalada 28'; Bergara 46'; Pérez 52' (match suspended at 80' after incidents in the crowd, result stood). Referee José Luis Praddaude (ARG). Attendance 55,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1209-copa-america-1959-extra-ecuador-argentina-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-09",
+    "effective": "1959-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1209-copa-america-1959-extra-ecuador-argentina-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Argentina 4-2 Paraguay at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 1-1. Goals: ARG Sanfilippo 8', 57', 89' (pen.); Pizzuti 81'. PAR Insfrán 30'; Cabral 90'. Referee Esteban Marino (URU). Attendance 15,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1212-copa-america-1959-extra-ecuador-uruguay-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-12",
+    "effective": "1959-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1212-copa-america-1959-extra-ecuador-uruguay-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Uruguay 3-0 Brazil at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 0-0. Goals: URU Escalada 49'; Bergara 67'; Sasía 75'. Referee José Luis Praddaude (ARG). Attendance 55,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1212-copa-america-1959-extra-ecuador-ecuador-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-12",
+    "effective": "1959-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1212-copa-america-1959-extra-ecuador-ecuador-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Ecuador 1-1 Argentina at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 1-0. Goals: ECU Raffo 20'. ARG Sosa 62'. Referee José Gomes Sobrinho (BRA). Attendance 55,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1216-copa-america-1959-extra-ecuador-uruguay-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-16",
+    "effective": "1959-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1216-copa-america-1959-extra-ecuador-uruguay-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Uruguay 5-0 Argentina at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 3-0. Goals: URU Silveira 9' (pen.), 55' (pen.); Bergara 15', 64'; Sasía 25'. Referee José Gomes Sobrinho (BRA). Attendance 50,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1219-copa-america-1959-extra-ecuador-ecuador-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-19",
+    "effective": "1959-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1219-copa-america-1959-extra-ecuador-ecuador-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Ecuador 1-3 Brazil at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 1-3. Goals: ECU Raffo 12'. BRA Paulo 23'; Geraldo 42'; Zé de Mello 45'. Referee Esteban Marino (URU). Attendance 55,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1222-copa-america-1959-extra-ecuador-argentina-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-22",
+    "effective": "1959-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1222-copa-america-1959-extra-ecuador-argentina-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Argentina 4-1 Brazil at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 2-0. Goals: ARG García 2'; Sanfilippo 26', 89', 90'. BRA Geraldo 64'. Referee Esteban Marino (URU). Attendance 42,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1222-copa-america-1959-extra-ecuador-uruguay-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-22",
+    "effective": "1959-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1222-copa-america-1959-extra-ecuador-uruguay-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Uruguay 1-1 Paraguay at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 0-1. Goals: URU Sasía 88'. PAR Parodi 32'. Referee José Luis Praddaude (ARG). Attendance 45,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1225-copa-america-1959-extra-ecuador-ecuador-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-25",
+    "effective": "1959-12-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1225-copa-america-1959-extra-ecuador-ecuador-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Ecuador 3-1 Paraguay at Estadio Modelo Alberto Spencer, Guayaquil, extra 1959 (Ecuador) South American Championship (single round-robin, 2-1-0 points), half-time 0-1. Goals: ECU Spencer 52'; Balseca 60'; Cañarte 89'. PAR Rómulo Gómez 11' (own goal). Referee José Gomes Sobrinho (BRA). Attendance 55,000. The page prints no line-ups (squads are staged by club in season 1959)."
+  },
+  {
+    "id": "press-1959-1225-copa-america-1959-ecuador-champions-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1959-12-25",
+    "effective": "1959-12-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "ecuador",
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1959-1225-copa-america-1959-ecuador-champions-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: Uruguay won the extra 1959 South American Championship (XXVII edition, 5 to 25 December 1959, Estadio Modelo Alberto Spencer, Guayaquil, capacity 42,000 per the page; 10 matches), its 10th continental title. Brazil was represented by Pernambuco clubs (Sport, Náutico, Santa Cruz) with Moacir of Vasco da Gama. Top scorer José Sanfilippo (Argentina) 6; Mario Bergara and Paulo Pisaneschi 4. Best player Alcides Silveira (Uruguay). Final table (recomputed in code from the printed match results, 2-1-0 points; equal to the printed table for every team): 1 Uruguay 7 pts, P4 W3 D1 L0, GF 13 GA 1; 2 Argentina 5 pts, P4 W2 D1 L1, GF 9 GA 9; 3 Brazil 4 pts, P4 W2 D0 L2, GF 7 GA 10; 4 Ecuador 3 pts, P4 W1 D1 L2, GF 5 GA 9; 5 Paraguay 1 pts, P4 W0 D1 L3, GF 6 GA 11."
+  },
+  {
+    "id": "press-1960-0419-libertadores-1960-penarol-v-jorge-wilstermann",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-04-19",
+    "effective": "1960-04-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0419-libertadores-1960-penarol-v-jorge-wilstermann",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Quarter-final, first leg: Peñarol 7-1 Jorge Wilstermann at Estadio Centenario, Montevideo (half-time 4-0). Goals: Peñarol Borges 13', 17'; Cubilla 20'; Spencer 35', 57', 66', 89'. Wilstermann Alcócer 48'. Referee Juan Carlos Robles (Chile). Attendance 35,000."
+  },
+  {
+    "id": "press-1960-0430-libertadores-1960-jorge-wilstermann-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-04-30",
+    "effective": "1960-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0430-libertadores-1960-jorge-wilstermann-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Quarter-final, second leg: Jorge Wilstermann 1-1 Peñarol at Estadio Hernando Siles, La Paz (half-time 0-1). Goals: Wilstermann López 55'. Peñarol Cubilla 43'. Referee José Luis Praddaude (Argentina). Attendance 30,000."
+  },
+  {
+    "id": "press-1960-0420-libertadores-1960-san-lorenzo-v-bahia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-04-20",
+    "effective": "1960-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0420-libertadores-1960-san-lorenzo-v-bahia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Quarter-final, first leg: San Lorenzo 3-0 Bahia at Estadio Jorge Newbery, Buenos Aires (half-time 0-0). Goals: San Lorenzo Rossi 60'; Ruiz 81'; Sanfilippo 89' (pen.). Referee Esteban Marino (Uruguay). Attendance 10,000."
+  },
+  {
+    "id": "press-1960-0503-libertadores-1960-bahia-v-san-lorenzo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-03",
+    "effective": "1960-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0503-libertadores-1960-bahia-v-san-lorenzo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Quarter-final, second leg: Bahia 3-2 San Lorenzo at Estadio Fonte Nova, Salvador (half-time 2-1). Goals: Bahia Carlito 12'; Flávio 40'; Marito 89' (pen.). San Lorenzo Sanfilippo 6', 57'. Referee Eustasio Catebeke (Paraguay). Attendance 18,000."
+  },
+  {
+    "id": "press-1960-0508-libertadores-1960-universidad-de-chile-v-millonarios",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-08",
+    "effective": "1960-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0508-libertadores-1960-universidad-de-chile-v-millonarios",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Quarter-final, first leg: Universidad de Chile 0-6 Millonarios at Estadio Nacional, Santiago (half-time 0-2). Goals: Millonarios Pizarro 4', 82'; Klinger 13', 67'; Micheli 54'; Larraz 71'. Referee Juan Carlos Armental (Uruguay). Attendance 18,000."
+  },
+  {
+    "id": "press-1960-0515-libertadores-1960-millonarios-v-universidad-de-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-15",
+    "effective": "1960-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0515-libertadores-1960-millonarios-v-universidad-de-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Quarter-final, second leg: Millonarios 1-0 Universidad de Chile at Estadio El Campín, Bogotá (half-time 0-0). Goals: Millonarios Pizarro 48'. Referee Juan Carlos Armental (Uruguay). Attendance 25,000."
+  },
+  {
+    "id": "press-1960-0518-libertadores-1960-penarol-v-san-lorenzo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-18",
+    "effective": "1960-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0518-libertadores-1960-penarol-v-san-lorenzo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Semi-final, first leg: Peñarol 1-1 San Lorenzo at Estadio Centenario, Montevideo (half-time 1-1). Goals: Linazza 2' and Boggio 18' (the page does not say which goal belongs to which side; Linazza is Peñarol, Boggio San Lorenzo). Referee Juan Carlos Robles (Chile). Attendance 55,000."
+  },
+  {
+    "id": "press-1960-0524-libertadores-1960-san-lorenzo-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-24",
+    "effective": "1960-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0524-libertadores-1960-san-lorenzo-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Semi-final, second leg: San Lorenzo 0-0 Peñarol at Estadio Jorge Newbery, Buenos Aires (half-time 0-0). Goals: none. Referee Juan Carlos Robles (Chile). Attendance 60,097."
+  },
+  {
+    "id": "press-1960-0529-libertadores-1960-penarol-v-san-lorenzo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-29",
+    "effective": "1960-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0529-libertadores-1960-penarol-v-san-lorenzo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Semi-final, play-off: Peñarol 2-1 San Lorenzo at Estadio Centenario, Montevideo (half-time 0-0). Goals: Peñarol Spencer 51' (61' in the en page), 89'. San Lorenzo Sanfilippo 86'. Referee José Dimas Larrosa (Paraguay). Attendance 45,882."
+  },
+  {
+    "id": "press-1960-0529-libertadores-1960-millonarios-v-olimpia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-05-29",
+    "effective": "1960-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0529-libertadores-1960-millonarios-v-olimpia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Semi-final, first leg: Millonarios 0-0 Olimpia at Estadio El Campín, Bogotá (half-time 0-0). Goals: none. Referee José Sundheim (Colombia). Attendance 35,000."
+  },
+  {
+    "id": "press-1960-0605-libertadores-1960-olimpia-v-millonarios",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-05",
+    "effective": "1960-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0605-libertadores-1960-olimpia-v-millonarios",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Semi-final, second leg: Olimpia 5-1 Millonarios at Estadio Defensores del Chaco, Asunción (half-time 3-0). Goals: Olimpia Doldán 15', 38'; Melgarejo 43'; Noriega 53' (own goal); Recalde 63'. Millonarios Pizarro 73'. Referee José Luis Praddaude (Argentina). Attendance 35,000."
+  },
+  {
+    "id": "press-1960-0612-libertadores-1960-penarol-v-olimpia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-12",
+    "effective": "1960-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0612-libertadores-1960-penarol-v-olimpia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Final, first leg: Peñarol 1-0 Olimpia at Estadio Centenario, Montevideo (half-time 0-0). Goals: Peñarol Spencer 79'. Referee Juan Carlos Robles (Chile). Attendance 44,690. Peñarol XI (es.wikipedia, coach Roberto Scarone): Luis Maidana, William Martínez, Salvador, Santiago Pino, Néstor Gonçalves, Walter Aguerre, Luis Cubilla, Carlos Linazza, Alberto Spencer, Júpiter Crescio, Carlos Borges. Olimpia XI (es.wikipedia, coach Aurelio González; Juan Lezcano sent off): Herminio Arias, Edelmiro Arévalo, Juan Lezcano, Mariano Osorio, Claudio Lezcano, Pascual Rojas, Vicente Rodríguez, Hipólito Recalde, Luis Doldán, Pedro Antonio Cabral, Teovaldo Melgarejo."
+  },
+  {
+    "id": "press-1960-0619-libertadores-1960-olimpia-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-19",
+    "effective": "1960-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0619-libertadores-1960-olimpia-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1960, Final, second leg: Olimpia 1-1 Peñarol at Estadio Puerto Sajonia (Defensores del Chaco), Asunción (half-time 1-0). Goals: Olimpia Recalde 28'. Peñarol Cubilla 83'. Referee José Luis Praddaude (Argentina). Attendance 20,000. Olimpia XI (es.wikipedia, coach Aurelio González): Herminio Arias, Edelmiro Arévalo, Juan Peralta, Pascual Rojas, Claudio Lezcano, Eligio Echagüe, Vicente Rodríguez, Hipólito Recalde, Luis Doldán, Pedro Antonio Cabral, Teovaldo Melgarejo. Peñarol XI (es.wikipedia, coach Roberto Scarone; the last name listed, Hohberg, came on, minute not given): Luis Maidana, William Martínez, Salvador, Santiago Pino, Néstor Gonçalves, Walter Aguerre, Luis Cubilla, Carlos Linazza, Alberto Spencer, José Mario Griecco, Carlos Borges, Juan Eduardo Hohberg."
+  },
+  {
+    "id": "press-1961-0402-libertadores-1961-santa-fe-v-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-04-02",
+    "effective": "1961-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0402-libertadores-1961-santa-fe-v-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Preliminary round, first leg: Santa Fe 3-0 Barcelona at venue not printed. Goals: scorers not printed. Referee n/d. Attendance n/d. Home side as the page prints it first."
+  },
+  {
+    "id": "press-1961-0409-libertadores-1961-barcelona-v-santa-fe",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-04-09",
+    "effective": "1961-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0409-libertadores-1961-barcelona-v-santa-fe",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Preliminary round, second leg: Barcelona 2-2 Santa Fe at venue not printed. Goals: scorers not printed. Referee n/d. Attendance n/d. Home side as the page prints it first."
+  },
+  {
+    "id": "press-1961-0409-libertadores-1961-colo-colo-v-olimpia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-04-09",
+    "effective": "1961-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0409-libertadores-1961-colo-colo-v-olimpia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Quarter-final, first leg: Colo-Colo 2-5 Olimpia at Estadio Nacional, Santiago (half-time 1-2). Goals: Colo-Colo Hormazábal 45'; Toro 88'. Olimpia González 12'; Cabral 37', 79'; Ferreira 48', 54'. Referee Esteban Marino (Uruguay). Attendance 17,780."
+  },
+  {
+    "id": "press-1961-0416-libertadores-1961-olimpia-v-colo-colo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-04-16",
+    "effective": "1961-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0416-libertadores-1961-olimpia-v-colo-colo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Quarter-final, second leg: Olimpia 1-2 Colo-Colo at Estadio Manuel Ferreira, Asunción (half-time 1-1). Goals: Olimpia González 1'. Colo-Colo Hormazábal 29'; Álvarez 67'. Referee Pablo Víctor Vaga (Uruguay). Attendance 35,000."
+  },
+  {
+    "id": "press-1961-0419-libertadores-1961-penarol-v-universitario",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-04-19",
+    "effective": "1961-04-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0419-libertadores-1961-penarol-v-universitario",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Quarter-final, first leg: Peñarol 5-0 Universitario at Estadio Centenario, Montevideo (half-time 2-0). Goals: Peñarol Joya 36', 63'; Spencer 44', 77'; Sasía 85'. Referee Juan Carlos Robles (Chile). Attendance 57,630."
+  },
+  {
+    "id": "press-1961-0430-libertadores-1961-jorge-wilstermann-v-santa-fe",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-04-30",
+    "effective": "1961-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0430-libertadores-1961-jorge-wilstermann-v-santa-fe",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Quarter-final, first leg: Jorge Wilstermann 3-2 Santa Fe at Estadio Félix Capriles, Cochabamba (half-time 2-1). Goals: Wilstermann López 8', 76'; Sánchez 17'. Santa Fe Panzutto 13'; Castro 86'. Referee Juan Carlos Robles (Chile). Attendance 35,000."
+  },
+  {
+    "id": "press-1961-0504-libertadores-1961-independiente-v-palmeiras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-04",
+    "effective": "1961-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0504-libertadores-1961-independiente-v-palmeiras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Quarter-final, first leg: Independiente 0-2 Palmeiras at Estadio Presidente Perón (El Cilindro), Avellaneda (half-time 0-1). Goals: Palmeiras Gildo 33'; Zequinha 85'. Referee José Dimas Larrosa (Paraguay). Attendance 25,000."
+  },
+  {
+    "id": "press-1961-0507-libertadores-1961-santa-fe-v-jorge-wilstermann",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-07",
+    "effective": "1961-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0507-libertadores-1961-santa-fe-v-jorge-wilstermann",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Quarter-final, second leg: Santa Fe 1-0 Jorge Wilstermann at Estadio El Campín, Bogotá (half-time 1-0). Goals: Santa Fe Claure 26' (own goal). Referee Luis Antonio Ventre (Argentina). Attendance 25,000."
+  },
+  {
+    "id": "press-1961-0511-libertadores-1961-palmeiras-v-independiente",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-11",
+    "effective": "1961-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0511-libertadores-1961-palmeiras-v-independiente",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Quarter-final, second leg: Palmeiras 1-0 Independiente at Estádio do Pacaembu, São Paulo (half-time 1-0). Goals: Palmeiras Scotto 40'. Referee José Dimas Larrosa (Paraguay). Attendance 40,000."
+  },
+  {
+    "id": "press-1961-0514-libertadores-1961-universitario-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-14",
+    "effective": "1961-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0514-libertadores-1961-universitario-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Quarter-final, second leg: Universitario 2-0 Peñarol at Estadio Nacional, Lima (half-time 2-0). Goals: Universitario Uribe 30'; Iwasaki 37'. Referee Juan Carlos Robles (Chile). Attendance 12,000."
+  },
+  {
+    "id": "press-1961-0521-libertadores-1961-penarol-v-olimpia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-21",
+    "effective": "1961-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0521-libertadores-1961-penarol-v-olimpia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Semi-final, first leg: Peñarol 3-1 Olimpia at Estadio Centenario, Montevideo (half-time 1-0). Goals: Peñarol Joya 20'; Cano 73'; Cubilla 87'. Olimpia González 50'. Referee Carlos Nai Foino (Argentina). Attendance 42,000."
+  },
+  {
+    "id": "press-1961-0521-libertadores-1961-santa-fe-v-palmeiras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-21",
+    "effective": "1961-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0521-libertadores-1961-santa-fe-v-palmeiras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Semi-final, first leg: Santa Fe 2-2 Palmeiras at Estadio El Campín, Bogotá (half-time 1-2). Goals: Santa Fe Perazzo 8'; Castro 52'. Palmeiras Gildo 7'; Chinezinho 39'. Referee João Etzel Filho (Brazil). Attendance 35,000."
+  },
+  {
+    "id": "press-1961-0527-libertadores-1961-olimpia-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-27",
+    "effective": "1961-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0527-libertadores-1961-olimpia-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Semi-final, second leg: Olimpia 1-2 Peñarol at Estadio Manuel Ferreira, Asunción (half-time 1-0). Goals: Olimpia Doldán 10'. Peñarol Sasía 77' (pen.); Cubilla 80'. Referee José Luis Praddaude (Argentina). Attendance 15,000."
+  },
+  {
+    "id": "press-1961-0528-libertadores-1961-palmeiras-v-santa-fe",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-05-28",
+    "effective": "1961-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0528-libertadores-1961-palmeiras-v-santa-fe",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Semi-final, second leg: Palmeiras 4-1 Santa Fe at Estádio do Pacaembu, São Paulo (half-time 3-0). Goals: Palmeiras Romeiro 3', 22'; Barbosa 44', 56'; Mottura 60'. (Santa Fe scorer not printed). Referee Ovidio Orrego (Colombia). Attendance 40,000."
+  },
+  {
+    "id": "press-1961-0604-libertadores-1961-penarol-v-palmeiras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-04",
+    "effective": "1961-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0604-libertadores-1961-penarol-v-palmeiras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Final, first leg: Peñarol 1-0 Palmeiras at Estadio Centenario, Montevideo (half-time 0-0). Goals: Peñarol Spencer 89'. Referee José Luis Praddaude (Argentina). Attendance 64,376. Peñarol XI (es.wikipedia, coach Roberto Scarone): Luis Maidana, William Martínez, Núber Cano, Edgardo González, Roberto Matosas, Walter Aguerre, Luis Cubilla, Ernesto Ledesma, Alberto Spencer, José Sasía, Juan Joya. Palmeiras XI (es.wikipedia, coach Armando Renganeschi; the last name listed, Nilton Santos, came on, the page does not say clearly for whom): Valdir de Moraes, Valdemar Carabina, Aldemar Santos, Djalma Santos, Zequinha, Geraldo da Silva, Julinho, Humberto Barbosa, Geraldo Scotto, Chinesinho, Gildo, Nilton Santos."
+  },
+  {
+    "id": "press-1961-0611-libertadores-1961-palmeiras-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-11",
+    "effective": "1961-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0611-libertadores-1961-palmeiras-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Copa de Campeones de América 1961, Final, second leg: Palmeiras 1-1 Peñarol at Estádio do Pacaembu, São Paulo (half-time 0-1). Goals: Peñarol Sasía 5' (2' in the en page). Palmeiras Nardo 70' (77' in the en page). Referee José Luis Praddaude (Argentina). Attendance 50,377 (50,000 in the en page). Palmeiras XI (es.wikipedia, coach Armando Renganeschi; the last name listed, Nardo, came on for José Romeiro): Valdir de Moraes, Valdemar Carabina, Aldemar Santos, Djalma Santos, Zequinha, Geraldo da Silva, Julinho, José Romeiro, Geraldo Scotto, Chinesinho, Gildo, Nardo. Peñarol XI (es.wikipedia, coach Roberto Scarone): Luis Maidana, William Martínez, Núber Cano, Edgardo González, Roberto Matosas, Walter Aguerre, Luis Cubilla, Ernesto Ledesma, Alberto Spencer, José Sasía, Juan Joya."
+  },
+  {
+    "id": "press-1962-0211-libertadores-1962-deportivo-municipal-v-cerro-porteno",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-11",
+    "effective": "1962-02-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0211-libertadores-1962-deportivo-municipal-v-cerro-porteno",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 1: Deportivo Municipal 2-1 Cerro Porteño at La Paz. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0215-libertadores-1962-cerro-porteno-v-deportivo-municipal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-15",
+    "effective": "1962-02-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0215-libertadores-1962-cerro-porteno-v-deportivo-municipal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 1: Cerro Porteño 3-2 Deportivo Municipal at Asunción. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0218-libertadores-1962-deportivo-municipal-v-santos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-18",
+    "effective": "1962-02-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0218-libertadores-1962-deportivo-municipal-v-santos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 1: Deportivo Municipal 3-4 Santos at La Paz. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0221-libertadores-1962-santos-v-deportivo-municipal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-21",
+    "effective": "1962-02-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0221-libertadores-1962-santos-v-deportivo-municipal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 1: Santos 6-1 Deportivo Municipal at Santos. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0225-libertadores-1962-cerro-porteno-v-santos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-25",
+    "effective": "1962-02-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0225-libertadores-1962-cerro-porteno-v-santos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 1: Cerro Porteño 1-1 Santos at Asunción. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0228-libertadores-1962-santos-v-cerro-porteno",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-28",
+    "effective": "1962-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0228-libertadores-1962-santos-v-cerro-porteno",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 1: Santos 9-1 Cerro Porteño at Santos. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0210-libertadores-1962-nacional-v-sporting-cristal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-10",
+    "effective": "1962-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0210-libertadores-1962-nacional-v-sporting-cristal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 2: Nacional 3-2 Sporting Cristal at Montevideo. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0214-libertadores-1962-racing-club-v-sporting-cristal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-14",
+    "effective": "1962-02-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0214-libertadores-1962-racing-club-v-sporting-cristal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 2: Racing Club 2-1 Sporting Cristal at Avellaneda. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0217-libertadores-1962-sporting-cristal-v-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-17",
+    "effective": "1962-02-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0217-libertadores-1962-sporting-cristal-v-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 2: Sporting Cristal 0-1 Nacional at Lima. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0220-libertadores-1962-sporting-cristal-v-racing-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-20",
+    "effective": "1962-02-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0220-libertadores-1962-sporting-cristal-v-racing-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 2: Sporting Cristal 2-1 Racing Club at Lima. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0224-libertadores-1962-nacional-v-racing-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-24",
+    "effective": "1962-02-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0224-libertadores-1962-nacional-v-racing-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 2: Nacional 3-2 Racing Club at Montevideo. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0227-libertadores-1962-racing-club-v-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-27",
+    "effective": "1962-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0227-libertadores-1962-racing-club-v-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 2: Racing Club 2-2 Nacional at Avellaneda. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0207-libertadores-1962-emelec-v-millonarios",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-07",
+    "effective": "1962-02-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0207-libertadores-1962-emelec-v-millonarios",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 3: Emelec 4-2 Millonarios at Guayaquil. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0210-libertadores-1962-universidad-catolica-v-emelec",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-10",
+    "effective": "1962-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0210-libertadores-1962-universidad-catolica-v-emelec",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 3: Universidad Católica 3-0 Emelec at Santiago. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0214-libertadores-1962-universidad-catolica-v-millonarios",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-14",
+    "effective": "1962-02-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0214-libertadores-1962-universidad-catolica-v-millonarios",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 3: Universidad Católica 4-1 Millonarios at Santiago. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0218-libertadores-1962-millonarios-v-universidad-catolica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-18",
+    "effective": "1962-02-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0218-libertadores-1962-millonarios-v-universidad-catolica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 3: Millonarios 1-1 Universidad Católica at Bogotá. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0221-libertadores-1962-emelec-v-universidad-catolica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-21",
+    "effective": "1962-02-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0221-libertadores-1962-emelec-v-universidad-catolica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 3: Emelec 7-2 Universidad Católica at Guayaquil. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0228-libertadores-1962-millonarios-v-emelec",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-02-28",
+    "effective": "1962-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0228-libertadores-1962-millonarios-v-emelec",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Group 3: Millonarios 3-1 Emelec at Bogotá. Goals: scorers not printed. Referee n/d. Attendance n/d."
+  },
+  {
+    "id": "press-1962-0708-libertadores-1962-universidad-catolica-v-santos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-08",
+    "effective": "1962-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0708-libertadores-1962-universidad-catolica-v-santos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Semi-final, first leg: Universidad Católica 1-1 Santos at Estadio Nacional, Santiago (half-time 0-0). Goals: Universidad Católica Nawacki 75'. Santos Lima 59'. Referee Alberto Tejada Burga (Peru). Attendance 27,236."
+  },
+  {
+    "id": "press-1962-0712-libertadores-1962-santos-v-universidad-catolica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-12",
+    "effective": "1962-07-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0712-libertadores-1962-santos-v-universidad-catolica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Semi-final, second leg: Santos 1-0 Universidad Católica at Estádio Vila Belmiro, Santos (half-time 1-0). Goals: Santos Zito 35'. Referee Alberto Tejada Burga (Peru). Attendance 35,000."
+  },
+  {
+    "id": "press-1962-0708-libertadores-1962-nacional-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-08",
+    "effective": "1962-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0708-libertadores-1962-nacional-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Semi-final, first leg: Nacional 2-1 Peñarol at Estadio Centenario, Montevideo (half-time 1-1). Goals: Nacional González 10'; Escalada 55'. Peñarol Moacir 32' (pen.). Referee Rubén Cabrera (Paraguay). Attendance 46,235."
+  },
+  {
+    "id": "press-1962-0718-libertadores-1962-penarol-v-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-18",
+    "effective": "1962-07-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0718-libertadores-1962-penarol-v-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Semi-final, second leg: Peñarol 3-1 Nacional at Estadio Centenario, Montevideo (half-time 1-0). Goals: Peñarol Cabrera 20'; Spencer 72', 78'. Nacional Douksas 68'. Referee Rubén Cabrera (Paraguay). Attendance 50,381."
+  },
+  {
+    "id": "press-1962-0722-libertadores-1962-penarol-v-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-22",
+    "effective": "1962-07-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0722-libertadores-1962-penarol-v-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Semi-final, play-off: Peñarol 1-1 Nacional at Estadio Centenario, Montevideo (half-time 1-1). Goals: Peñarol Spencer 69'. Nacional Acosta 61' (1-1 after extra time, 0-0 at 90'; Peñarol advanced on goal difference over the three meetings). Referee Alberto Tejada Burga (Peru). Attendance 58,058."
+  },
+  {
+    "id": "press-1962-0728-libertadores-1962-penarol-v-santos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-28",
+    "effective": "1962-07-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0728-libertadores-1962-penarol-v-santos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Final, first leg: Peñarol 1-2 Santos at Estadio Centenario, Montevideo (half-time 0-2). Goals: Peñarol Spencer 75'. Santos Coutinho 5', 44'. Referee Juan Carlos Robles (Chile). Attendance 50,085 (48,105 in the en page). Peñarol XI (pt.wikipedia, coach Béla Guttmann): Luis Maidana, Juan Lezcano, Núber Cano, Roberto Matosas, Edgardo González, Omar Caetano, Ángel Cabrera (Moacyr came on), Pedro Rocha, José Sasía, Alberto Spencer, Juan Joya. Santos XI (coach Lula): Gilmar, Lima, Mauro, Dalmo, Calvet, Zito, Dorval, Mengálvio, Pagão, Coutinho, Pepe (Osvaldo came on for Pepe)."
+  },
+  {
+    "id": "press-1962-0802-libertadores-1962-santos-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-08-02",
+    "effective": "1962-08-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0802-libertadores-1962-santos-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Final, second leg: Santos 2-3 Peñarol at Estádio Vila Belmiro, Santos (half-time 2-1). Goals: Santos Dorval 17', Mengálvio 35'. Peñarol Spencer 14', 49'; Sasía 51'. Suspended at 51' (official score) after home supporters attacked the referee; the rest was played unofficially (a Pagão 3-3 equaliser in that time did not count). Referee Juan Carlos Robles (Chile). Attendance 22,000 (18,000 in the en page). Peñarol XI (pt.wikipedia, coach Béla Guttmann): the same XI with Carlos Carranza for Cabrera (Tito came on for Carranza). Santos XI (coach Lula): the same XI as the first leg."
+  },
+  {
+    "id": "press-1962-0830-libertadores-1962-santos-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-08-30",
+    "effective": "1962-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0830-libertadores-1962-santos-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Copa Libertadores 1962, Final, play-off: Santos 3-0 Peñarol at Estadio Monumental, Buenos Aires (half-time 1-0). Goals: Caetano 11' (own goal, Peñarol); Pelé 48', 89'. Referee Leo Horn (Netherlands). Attendance 45,980 (60,000 in the en page). Peñarol XI (pt.wikipedia, coach Béla Guttmann): the same XI with Tito for Carranza, no substitutions. Santos XI (coach Lula): the same XI with Coutinho and Pelé in the forward line (Pelé in place of Pagão)."
+  },
+  {
+    "id": "press-1960-0619-penarol-champions-copa-de-campeones-1960",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-06-19",
+    "effective": "1960-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0619-penarol-champions-copa-de-campeones-1960",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1960",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1960",
+      "https://en.wikipedia.org/wiki/1960_Copa_Libertadores"
+    ],
+    "notes": "R-170: Peñarol won the first Copa de Campeones de América (1960, later the Copa Libertadores): final v Olimpia 1-0 (12 June, Montevideo, Spencer 79') and 1-1 (19 June, Asunción), won on points. Path: Wilstermann 7-1 and 1-1 (8-2 on aggregate), a semi-final v San Lorenzo 1-1, 0-0 and a play-off 2-1 (29 May, Estadio Centenario). Olimpia beat Millonarios 0-0, 5-1 in the other semi-final. Top scorers Alberto Spencer (Peñarol) 7; Rubén Pizarro (Millonarios) 4; José Sanfilippo (San Lorenzo) 4; Luis Cubilla 3. Knockout ties only, no tables. The es tournament page prints no line-ups; the final XIs come from the es page 'Final de la Copa de Campeones de América 1960' (the en finals page gives the same names with different positions; its introduction credits the late Peñarol equaliser in Asunción to Spencer where its tables give Cubilla 83')."
+  },
+  {
+    "id": "press-1961-0611-penarol-champions-copa-de-campeones-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-06-11",
+    "effective": "1961-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0611-penarol-champions-copa-de-campeones-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1961",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_de_Campeones_de_Am%C3%A9rica_1961",
+      "https://en.wikipedia.org/wiki/1961_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-170: Peñarol won the second Copa de Campeones de América (1961, 2 April to 11 June): final v Palmeiras 1-0 (4 June, Montevideo, Spencer 89', 64,376) and 1-1 (11 June, São Paulo), 2-1 on aggregate. 16 matches, 52 goals, nine countries (Venezuela did not take part); semi-finalists Olimpia and Santa Fe. Top scorer Osvaldo Panzutto (Santa Fe) 4; Spencer, Juan Joya, Alberto Perazzo and José Sasía 3. Santa Fe v Wilstermann was level 3-3 over two legs and Santa Fe went through by a draw of lots."
+  },
+  {
+    "id": "press-1962-0830-santos-champions-copa-libertadores-1962",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-08-30",
+    "effective": "1962-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0830-santos-champions-copa-libertadores-1962",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1962",
+      "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
+      "https://en.wikipedia.org/wiki/1962_Copa_Libertadores"
+    ],
+    "notes": "R-170: Santos won the 1962 Copa Libertadores: the final v Peñarol went to a play-off after Santos won the first leg 2-1 (28 July, Montevideo) and Peñarol the second 3-2 (2 August, Vila Belmiro), a match suspended at the 51st minute when home supporters attacked the referee, the remaining 39 minutes unofficial. CONMEBOL first ruled Peñarol the winner and set a play-off for 17 August; Santos refused to appear and protested to FIFA, demanding a European referee, so the play-off was moved to 30 August at the Estadio Monumental, Buenos Aires, and refereed by Leo Horn: Santos 3-0 (Caetano own goal 11', Pelé 48', 89'). 26 matches, 107 goals, 10 clubs (Peñarol entered at the semi-finals as 1961 holder). Top scorers Enrique Raymondi (Emelec), Alberto Spencer and Coutinho 6 each. Group 1 (recomputed from the printed results, 2-1-0; equal to the printed table: yes): Santos 7 pts P4 W3 D1 L0 GF 20 GA 6; Cerro Porteño 3 pts P4 W1 D1 L2 GF 6 GA 14; Deportivo Municipal 2 pts P4 W1 D0 L3 GF 8 GA 14. Group 2 (recomputed from the printed results, 2-1-0; equal to the printed table: yes): Nacional 7 pts P4 W3 D1 L0 GF 9 GA 6; Racing Club 3 pts P4 W1 D1 L2 GF 7 GA 8; Sporting Cristal 2 pts P4 W1 D0 L3 GF 5 GA 7. Group 3 (recomputed from the printed results, 2-1-0; equal to the printed table: yes): Universidad Católica 5 pts P4 W2 D1 L1 GF 10 GA 9; Emelec 4 pts P4 W2 D0 L2 GF 12 GA 10; Millonarios 3 pts P4 W1 D1 L2 GF 7 GA 10."
+  },
+  {
+    "id": "press-1960-0703-intercontinental-cup-1960-penarol-v-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-07-03",
+    "effective": "1960-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0703-intercontinental-cup-1960-penarol-v-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1960",
+      "https://en.wikipedia.org/wiki/1960_Intercontinental_Cup"
+    ],
+    "notes": "R-170: Intercontinental Cup 1960, first leg: Peñarol 0-0 Real Madrid at the Estadio Centenario, Montevideo, 71,872, referee José Luis Praddaude (Argentina). Peñarol XI (coach Roberto Scarone): Luis Maidana, Santiago Pino, William Martínez (c), Walter Aguerre, Néstor Gonçalves, Salvador, Luis Cubilla, Carlos Linazza, Juan Eduardo Hohberg, Alberto Spencer, Carlos Borges. Real Madrid XI (coach Miguel Muñoz): Rogelio Domínguez, José Santamaría, Marquitos, Pachín, José María Zárraga (c), José María Vidal, Luis del Sol, Canário, Alfredo Di Stéfano, Ferenc Puskás, Manolín Bueno (es.wikipedia; the en page prints the same names)."
+  },
+  {
+    "id": "press-1960-0904-intercontinental-cup-1960-real-madrid-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1960-09-04",
+    "effective": "1960-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1960-0904-intercontinental-cup-1960-real-madrid-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1960",
+      "https://en.wikipedia.org/wiki/1960_Intercontinental_Cup"
+    ],
+    "notes": "R-170: Intercontinental Cup 1960, second leg: Real Madrid 5-1 Peñarol at the Santiago Bernabéu, Madrid, referee Ken Aston (England); Real Madrid won the cup (5-1 on aggregate, 3-1 on points). Goals (es minutes, en minutes in brackets): Puskás 3' (2') and 9' (8'), Di Stéfano 4' (3'), Chus Herrera 44' (40'), Gento 51' (54'); Spencer 69' (80'). Attendance 120,000 (es) or 90,000 (en). Real Madrid XI: Rogelio Domínguez, José Santamaría, Marquitos, Pachín, José María Zárraga (c), José María Vidal, Luis del Sol, Chus Herrera, Alfredo Di Stéfano, Ferenc Puskás, Francisco Gento. Peñarol XI: Luis Maidana, Santiago Pino, William Martínez (c), Walter Aguerre, Francisco Majewski (in for Gonçalves), Salvador, Luis Cubilla, Carlos Linazza, Juan Eduardo Hohberg, Alberto Spencer, Carlos Borges."
+  },
+  {
+    "id": "press-1961-0904-intercontinental-cup-1961-benfica-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-09-04",
+    "effective": "1961-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0904-intercontinental-cup-1961-benfica-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1961",
+      "https://en.wikipedia.org/wiki/1961_Intercontinental_Cup"
+    ],
+    "notes": "R-170: Intercontinental Cup 1961, first leg: Benfica 1-0 Peñarol at the Estádio da Luz, Lisbon (half-time 0-0), Mário Coluna 60', referee Othmar Huber (Switzerland), attendance 40,000 (es) or 80,451 (en). Benfica XI (coach Béla Guttmann): Costa Pereira, Ângelo, Saraiva, Mário Rodrigues João, Fernando Cruz, Neto, José Augusto, Joaquim Santana, José Águas (c), Mário Coluna, Domiciano Cavém. Peñarol XI (coach Roberto Scarone): Luis Maidana, William Martínez (c), Núber Cano, Edgardo González, Néstor Gonçalves, Walter Aguerre, Luis Cubilla, Alberto Spencer, Ángel Rubén Cabrera, José Sasía, Ernesto Ledesma (es.wikipedia)."
+  },
+  {
+    "id": "press-1961-0917-intercontinental-cup-1961-penarol-v-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-09-17",
+    "effective": "1961-09-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0917-intercontinental-cup-1961-penarol-v-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1961",
+      "https://en.wikipedia.org/wiki/1961_Intercontinental_Cup"
+    ],
+    "notes": "R-170: Intercontinental Cup 1961, second leg: Peñarol 5-0 Benfica at the Estadio Centenario, Montevideo (half-time 4-0): Sasía 10' (pen.), Juan Joya 18', 28', Spencer 42', 58'; referee Carlos Nai Foino (Argentina), 56,358. Peñarol XI: Luis Maidana, William Martínez (c), Núber Cano, Edgardo González, Néstor Gonçalves, Walter Aguerre, Luis Cubilla, Ernesto Ledesma, José Sasía, Alberto Spencer, Juan Joya. Benfica XI: Costa Pereira, Ângelo, Saraiva, Mário Rodrigues João, Fernando Cruz, Neto, José Augusto, Joaquim Santana, Mendes, Mário Coluna (c), Domiciano Cavém (es.wikipedia)."
+  },
+  {
+    "id": "press-1961-0919-intercontinental-cup-1961-penarol-champions-playoff",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1961-09-19",
+    "effective": "1961-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1961-0919-intercontinental-cup-1961-penarol-champions-playoff",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1961",
+      "https://en.wikipedia.org/wiki/1961_Intercontinental_Cup"
+    ],
+    "notes": "R-170: Intercontinental Cup 1961, play-off: Peñarol 2-1 Benfica at the Estadio Centenario (half-time 2-1), Sasía 5' and 40' (pen.), Eusébio 35'; referee José Luis Praddaude (Argentina), 60,241; Peñarol won the cup after each side won a leg (2-2 on points). Peñarol XI (coach Roberto Scarone): Maidana, Martínez (c), Cano, E. González, Gonçalves, Aguerre, Cubilla, Ledesma, Sasía, Spencer, Joya. Benfica XI as printed by es.wikipedia (coach Béla Guttmann): Costa Pereira, Ângelo, Humberto, Neto, Fernando Cruz, António Simões, José Augusto, Eusébio, José Águas (c), Mário Coluna, Domiciano Cavém; the en page prints a different line (Costa Pereira, Ângelo Martins, Humberto Fernandes, Fernando Cruz, José Neto, Cavém, José Augusto, Eusébio, José Águas, Mário Coluna (c), António Simões)."
+  },
+  {
+    "id": "press-1962-0919-intercontinental-cup-1962-santos-v-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-19",
+    "effective": "1962-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0919-intercontinental-cup-1962-santos-v-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1962",
+      "https://en.wikipedia.org/wiki/1962_Intercontinental_Cup"
+    ],
+    "notes": "R-170: Intercontinental Cup 1962, first leg: Santos 3-2 Benfica at the Maracanã, Rio de Janeiro (half-time 1-0): Pelé 31', 85', Coutinho 64'; Santana 58' and 87' (en) or Eusébio 87' (es text; the es goal table lists Santana: the page contradicts itself); referee Rubén Cabrera (Paraguay); attendance 90,000 (es) or 85,459 (en). Santos XI (coach Luís Alonso Pérez 'Lula'): Gilmar, Dalmo, Mauro Ramos (c), Calvet, Zito, Dorval, Mengálvio, Lima, Pepe, Pelé, Coutinho. Benfica XI (coach Fernando Riera): Costa Pereira, Domiciano Cavém, Germano de Figueiredo, Ângelo Martins, José Neto, Fernando Cruz, José Augusto, Joaquim Santana, Eusébio, Mário Coluna (c), José Águas (es.wikipedia; the en page prints other names for part of the Benfica line: José Rita, Raúl Machado, Humberto Fernandes)."
+  },
+  {
+    "id": "press-1962-1011-intercontinental-cup-1962-benfica-v-santos-pele-hat-trick",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-10-11",
+    "effective": "1962-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1011-intercontinental-cup-1962-benfica-v-santos-pele-hat-trick",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1962",
+      "https://en.wikipedia.org/wiki/1962_Intercontinental_Cup"
+    ],
+    "notes": "R-170: Intercontinental Cup 1962, second leg: Benfica 2-5 Santos at the Estádio da Luz, Lisbon: Santos won the cup (its first Intercontinental title, 4-0 on points) with a Pelé hat-trick (es: Pepe 13', Pelé 35', 80', 90' pen., Coutinho 48'; en: Pelé 15', 25', 64', Coutinho 48', Pepe 77'; the pages differ on the minutes); Benfica Eusébio 85' and Santana 89'. Half-time 0-2 (es). Referee Pierre Schwinte (France); 73,000. The es page prints the same XIs as in the first leg for both sides (men staged from that list); the en page lists for Santos Gilmar (c), Olavo, Mauro Ramos, Calvet, Dalmo, Zito, Lima, Dorval, Coutinho, Pelé, Pepe and for Benfica Costa Pereira, Jacinto Santos, Raúl Machado and other names."
+  }
+]
