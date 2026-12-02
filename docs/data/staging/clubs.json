@@ -10217,9 +10217,10 @@
     "country": "bolivia",
     "origin": "school",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_The_Strongest"
+      "https://es.wikipedia.org/wiki/Club_The_Strongest",
+      "https://en.wikipedia.org/wiki/The_Strongest"
     ],
-    "notes": "R-141: founded 8 April 1908 in La Paz as the Strong Foot Ball Club by twelve young students led by José Villamil; yellow and black (from the Chayñita bird and the defunct Thunder FBC). Won the Copa Prefectural of 1911 (the first tournament in Bolivian football per the page), co-founded the La Paz association in 1914 (first champion). First international win 5 June 1927 over Coquimbo Unido; first professional match 15 July 1950 (2-2 v Litoral). Ground Estadio Hernando Siles (opened 16 January 1930)."
+    "notes": "R-141: founded 8 April 1908 in La Paz as the Strong Foot Ball Club by twelve young students led by José Villamil; yellow and black (from the Chayñita bird and the defunct Thunder FBC). Won the Copa Prefectural of 1911 (the first tournament in Bolivian football per the page), co-founded the La Paz association in 1914 (first champion). First international win 5 June 1927 over Coquimbo Unido; first professional match 15 July 1950 (2-2 v Litoral). Ground Estadio Hernando Siles (opened 16 January 1930). R-142: founded 8 April 1908 (place not named on the page); yellow and black, nicknames Tigre, Aurinegro, Gualdinegro and Decano. Campeonato Paceño 1914, 1916, 1917, 1922-25, 1930, 1935, 1938, 1943, 1945 and 1946; the page names the Estadio Hernando Siles, inaugurated by the club in 1930 with a 4-1 win over Universitario, as its earliest ground. Four men in Bolivia's 1950 World Cup squad (Achá, Capparelli, Ferrel, Saavedra). La Paz is inferred from the Campeonato Paceño (the page names no founding place). PM: merged parallel-lane duplicate `the-strongest-la-paz`."
   },
   {
     "id": "bolivar-la-paz",
@@ -10228,9 +10229,11 @@
     "founded": 1925,
     "country": "bolivia",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Bol%C3%ADvar"
+      "https://es.wikipedia.org/wiki/Club_Bol%C3%ADvar",
+      "https://en.wikipedia.org/wiki/Club_Bol%C3%ADvar"
     ],
-    "notes": "R-141: founded 12 April 1925 in a colonial house on calle Junín in La Paz, first president Carlos Terán, first named Club Atlético Literario Musical Bolívar; celeste. Entered the La Paz association in 1927 (runner-up in its first official tournament), first international win 1931 (2-1 v Gimnasia y Tiro de Salta), champion 1932 (halted by the Chaco War), 1937 and four times in a row 1939-42; won the first professional title in 1950. The page gives no 1940s ground date."
+    "notes": "R-141: founded 12 April 1925 in a colonial house on calle Junín in La Paz, first president Carlos Terán, first named Club Atlético Literario Musical Bolívar; celeste. Entered the La Paz association in 1927 (runner-up in its first official tournament), first international win 1931 (2-1 v Gimnasia y Tiro de Salta), champion 1932 (halted by the Chaco War), 1937 and four times in a row 1939-42; won the first professional title in 1950. The page gives no 1940s ground date. R-142: founded 12 April 1925 in La Paz by founders who met in a colonial house on Junín street, less than two blocks from Plaza Murillo; light blue (Los Celestes), nicknames La Academia, El Rey de Copas and El Más Grande. Championships 1932 (the first, in the amateur era), 1937, 1939-1942 and 1950 (the first title of the professional Primera División); Campeonato Paceño 1932, 1937, 1939, 1940, 1941, 1942 and 1950; Campeonato de Honor 1942. Four men in Bolivia's 1950 World Cup squad (Brown, Mena, Ugarte, Valencia). PM: merged parallel-lane duplicate `club-bolivar-la-paz`.",
+    "origin": "other"
   },
   {
     "id": "litoral-la-paz",
@@ -10358,5 +10361,113 @@
       "https://es.wikipedia.org/wiki/Panam%C3%A1_Sporting_Club"
     ],
     "notes": "R-141: founded 23 June 1923 in Guayaquil by boys who played near the Parque Montalvo and the San Alejo church (La Bahía); first called 'Flor de España', then renamed in honour of its benefactor, the Panamanian consul Ramón Vallarino; joined the Guayas federation 1926, won the 1933 Copa Janer, the Guayaquil amateur championship in 1938 and 1939. The page's colours conflict (yellow and black v striped kit); the page has a neutrality warning (fan-written)."
+  },
+  {
+    "id": "partizan-belgrade",
+    "name": "Partizan",
+    "fullName": "Fudbalski klub Partizan",
+    "founded": 1945,
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Partizan"
+    ],
+    "notes": "R-142: founded 4 October 1945 in Belgrade as the football section of the Central House of the Yugoslav Army 'Partizan', formed by young senior officers of the Yugoslav People's Army and Spanish Civil War veterans (named founders include Koča Popović, Peko Dapčević and Svetozar Vukmanović; first president Ratko Vujović); blue and red kits until 1958 (black and white after). Partizan Stadium its home since 1949. Seven men in Yugoslavia's 1950 World Cup squad (Atanacković, Bobek, Čolić, Z. Čajkovski, Firm, Jovanović, Mihajlović). Staged as serbia (Yugoslavia, proposal 8)."
+  },
+  {
+    "id": "red-star-belgrade",
+    "name": "Red Star Belgrade",
+    "fullName": "Fudbalski klub Crvena zvezda",
+    "founded": 1945,
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Red_Star_Belgrade"
+    ],
+    "notes": "R-142: formed on 4 March 1945 from a youth physical-culture society of the Serbian United Antifascist Youth League; the name was given by vice presidents Zoran Žujović and Slobodan Ćosić. First match on the founding day, 3-0 v the First Battalion of the Second Brigade of KNOJ. Yellow shirts with a red star at first (from FK Slavija), red shirts and white shorts in 1946, red-white vertical stripes from 1950; the 1946 People's Republic of Serbia League title (recognised by the Serbian FA on 14 May 2019) and Yugoslav Cups 1948, 1949 and 1950; first Yugoslav First League title 1951. Seven men in Yugoslavia's 1950 World Cup squad (Đajić, Mitić, Mrkušić, Ognjanov, Palfi, Stanković, Tomašević). Staged as serbia (Yugoslavia, proposal 8)."
+  },
+  {
+    "id": "hajduk-split",
+    "name": "Hajduk Split",
+    "fullName": "Hrvatski nogometni klub Hajduk Split",
+    "founded": 1911,
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HNK_Hajduk_Split"
+    ],
+    "notes": "R-142: founded 13 February 1911 in Split by students from Split studying in Prague, at the U Fleků inn (founders Fabjan Kaliterna, Lucijan Stella, Ivan Šakić, Vjekoslav Ivanišević); first kit red and white vertical stripes, white shirt with blue shorts from 1914; played at Stari Plac (Kod stare Plinare, originally Krajeva njiva) 1911-1979. Yugoslav champions 1927, 1929 and 1950 (the 1950 title without a defeat), Croatian champions 1940-41 and 1946. Refused to play in the Italian first division as 'AC Spalato' in 1941; reborn on the island of Vis on 7 May 1944 as the team of the Yugoslav resistance with the Partisans' red star; toured the Middle East and Malta in 1945 (over 90 matches, 74 won). Five men in Yugoslavia's 1950 World Cup squad (Beara, Broketa, Katnić, Radovniković, Vukas)."
+  },
+  {
+    "id": "malmo-ff",
+    "name": "Malmö FF",
+    "fullName": "Malmö Fotbollförening",
+    "founded": 1910,
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malm%C3%B6_FF"
+    ],
+    "notes": "R-142: founded 24 February 1910 by 19 members of BK Idrott at Malmö IP (shared with IFK Malmö, used 1910-1958); blue-and-white stripes at first, red-and-white stripes with black shorts after six months, sky blue from 1920. Swedish champions 1944 (the first title, clinched at Råsunda v AIK before 36,000), 1949 and 1950; Svenska Cupen 1944, 1946 and 1947; top three in the nine seasons after 1944, runners-up 1946 and 1948; unbeaten in 49 matches from 6 May 1949 to 1 June 1951. Eight men in Sweden's 1950 World Cup squad (Gärd, E. Jönsson, Månsson, E. Nilsson, S. Nilsson, Palmér, Rydell, Tapper)."
+  },
+  {
+    "id": "ifk-norrkoping",
+    "name": "IFK Norrköping",
+    "fullName": "Idrottsföreningen Kamraterna Norrköping",
+    "founded": 1897,
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFK_Norrk%C3%B6ping"
+    ],
+    "notes": "R-142: founded 29 May 1897 in Norrköping; white and blue; nicknames Peking and Kamraterna; home Idrottsparken (capacity 16,000 on the page). Allsvenskan champions 1942-43, 1944-45, 1945-46, 1946-47 and 1947-48, Svenska Cupen 1943 and 1945. Three men in Sweden's 1950 World Cup squad (Lindberg, Nordahl, Sundqvist)."
+  },
+  {
+    "id": "if-elfsborg",
+    "name": "IF Elfsborg",
+    "fullName": "Idrottsföreningen Elfsborg",
+    "founded": 1904,
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IF_Elfsborg"
+    ],
+    "notes": "R-142: founded 26 June 1904 as Borås Fotbollslag in the Ordenshuset at Landala, Borås; renamed IF Elfsborg in 1906; yellow and black from the Älvsborg Regiment. Allsvenskan champions 1936, 1939 and 1940; Ryavallen replaced Ramnavallen as its ground in 1941. Two men in Sweden's 1950 World Cup squad (Samuelsson, T. Svensson)."
+  },
+  {
+    "id": "club-america-mexico-city",
+    "name": "Club América",
+    "fullName": "Club de Fútbol América",
+    "founded": 1916,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Am%C3%A9rica"
+    ],
+    "notes": "R-142: founded 12 October 1916 in Mexico City by students of the Colegio Mascarones and the Colegio Marista de la Perpetua who merged their teams Récord and Colón; the name América was suggested by Pedro 'Cheto' Quintanilla and Rafael Garza is named as founder and chose the first kit (navy trousers, yellow shirt; later cream and blue). Four Primera Fuerza titles (the first in 1924-25, 1-0 v Asturias), which modern tallies exclude. Three men in Mexico's 1950 World Cup squad (Borbolla, Gutiérrez, Ochoa). The ground of the 1950s is not on the page."
+  },
+  {
+    "id": "cd-guadalajara",
+    "name": "Guadalajara",
+    "fullName": "Club Deportivo Guadalajara",
+    "founded": 1906,
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Guadalajara"
+    ],
+    "notes": "R-142: founded 8 May 1906 as Unión Football Club by Edgar Everaert (who arrived in Mexico in 1906); red, white and blue stripes modelled on Club Brugge; nicknames Chivas, Chivas Rayadas and Rebaño Sagrado. Played at Parque Oblatos from the 1930s to 1960. Regional Liga Occidental titles 1922-24 and 13 amateur titles between 1906 and 1943; no professional title before the first on 3 January 1957. Three men in Mexico's 1950 World Cup squad (G. Gómez, Prieto, Ruiz)."
+  },
+  {
+    "id": "sport-club-internacional-porto-alegre",
+    "name": "Internacional",
+    "fullName": "Sport Club Internacional",
+    "founded": 1909,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Sport_Club_Internacional"
+    ],
+    "notes": "R-142: founded 4 April 1909 in Porto Alegre by Henrique Poppe Leão with his brothers Luiz Madeira Poppe and José Eduardo Poppe; red and white; nicknames Inter, Colorado and Rolo Compressor. The page names the Estádio dos Eucaliptos (opened 1931, Menino Deus) but does not say it was the club's ground for the whole 1940s. The Rolo Compressor was its attacking side of 1940-1948 (eight state titles in nine years, the nickname given by the journalist Vicente Rao and famous after the 1945 title); state titles 1927, 1934 and 1940-48, the sixth in a row won on 18 November 1945 against Pelotas. Two men in Brazil's 1950 World Cup squad (Adãozinho, Nena). Only the pt page was read."
   }
 ]

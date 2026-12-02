@@ -4670,5 +4670,53 @@
       "https://es.wikipedia.org/wiki/Club_Sport_Emelec"
     ],
     "notes": "R-141: built first as a baseball diamond; no coordinates on the page."
+  },
+  {
+    "id": "estadio-independencia-belo-horizonte",
+    "name": "Estádio Independência",
+    "opened": 1950,
+    "capacity": 30000,
+    "description": "Belo Horizonte's stadium of América-MG (Estádio Raimundo Sampaio, today Arena Independência), built 1947-1950 and opened on 25 June 1950 per the page; initial capacity 30,000 (23,018 now). It hosted three 1950 World Cup matches: Yugoslavia 3-0 Switzerland (25 June, 7,336), United States 1-0 England (29 June, 10,151) and Uruguay 8-0 Bolivia (2 July, 5,284). Demolished apart from its dressing rooms in 2010 and rebuilt by 2012.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Independ%C3%AAncia_Stadium",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: coordinates printed on the page 19°54'30\"S 43°55'04\"W (not staged: no field). Owner and tenant América-MG. Record attendance 32,721 (Minas Gerais 1-0 Guanabara, 27 January 1963). The page prints the England match as 19 June; the group, main and squads pages say 29 June. Capacity staged as the 30,000 of the main page's venue table."
+  },
+  {
+    "id": "estadio-ilha-do-retiro-recife",
+    "name": "Estádio Ilha do Retiro",
+    "opened": 1937,
+    "capacity": 20000,
+    "description": "Sport Recife's stadium in Recife, Pernambuco, opened in 1937; at the 1950 World Cup it hosted one match, Chile 5-2 United States on 2 July 1950 (8,501). Current capacity 32,983 (26,300 limited).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Est%C3%A1dio_Ilha_do_Retiro",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: coordinates printed on the page 8°03'46\"S 34°54'10\"W (not staged: no field). Owner Sport Club do Recife; nickname 'Ilha'. The page's opening date is garbled in the extract read (it shows only July 4, 1937): staged by year. Record attendance 56,875 (Sport 2-0 Porto, 7 June 1998). Capacity staged as the 20,000 of the main page's venue table."
+  },
+  {
+    "id": "estadio-vila-capanema-curitiba",
+    "name": "Estádio Vila Capanema",
+    "opened": 1947,
+    "capacity": 10000,
+    "description": "Curitiba's Estádio Durival Britto e Silva, known as Vila Capanema, opened on 23 January 1947 and now Paraná Clube's ground (20,000 on the page, 20,083 after 2006). It hosted Spain 3-1 United States (25 June 1950, 9,511) and Sweden 2-2 Paraguay (29 June 1950, 7,903).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Est%C3%A1dio_Vila_Capanema",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: coordinates printed on the page 25°26'22\"S 49°15'21\"W (not staged: no field). Capacity staged as the 10,000 of the 1950 World Cup venue table on the main page. Record attendance not on the page."
+  },
+  {
+    "id": "estadio-dos-eucaliptos-porto-alegre",
+    "name": "Estádio dos Eucaliptos",
+    "opened": 1931,
+    "capacity": 20000,
+    "description": "Sport Club Internacional's ground in the Menino Deus district of Porto Alegre, opened on 15 March 1931 (maximum capacity 10,000 at first, 20,000 later), deactivated in 1969 and demolished in 2012. It hosted Yugoslavia 4-1 Mexico (28 June 1950, 11,078) and Switzerland 2-1 Mexico (2 July 1950, 3,580) at the 1950 World Cup.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Est%C3%A1dio_dos_Eucaliptos",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: coordinates printed on the page 30°3'42\"S 51°13'38\"W (not staged: no field). Record attendance 22,000, set in the inaugural match. The page's history section has a typo (15 March 15), the infobox says 15 March 1931."
   }
 ]

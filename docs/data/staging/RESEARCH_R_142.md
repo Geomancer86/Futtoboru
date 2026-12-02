@@ -30,3 +30,17 @@ Brazil's and Spain's single-name men are staged as printed (first name empty, `k
 1. The clubs of the gap list that have en pages (Real España, Atalanta, Valladolid, Dinamo Zagreb, Litoral, Ferroviario, the US clubs) as records, then their squad rows.
 2. The 1950 qualifying matches one by one (Group 5-6 Europe, Americas) with dates and scores.
 3. 1954 World Cup (Switzerland) as the next in the series, or the 1948 Olympic tournament.
+
+## Fold (R-142, 2026-12-02)
+- `incoming/R-142/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 184 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1950/squads.json`: 76 new, 0 identical, 1 differing, 1 squads unioned
+- `text/en/history.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1950/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
