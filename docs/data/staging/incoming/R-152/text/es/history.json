@@ -1,0 +1,114 @@
+{
+  "club": {
+    "fall-river-fc-marksmen": {
+      "hook": "El club de Massachusetts y Rhode Island de Sam Mark que ganó seis títulos de la American Soccer League.",
+      "history": [
+        "El Fall River F.C., los Marksmen, fue fundado en 1922 por Sam Mark después de que la candidatura del Fall River United a la American Soccer League fuera rechazada, y jugaba en el Mark's Stadium, al otro lado del límite con Rhode Island, en North Tiverton, para poder jugar los domingos pese a las leyes dominicales de Massachusetts.",
+        "Ganó la ASL en 1923-24, 1924-25, 1925-26, 1928-29, 1929 y 1930 y la National Challenge Cup en 1924, 1927, 1930 y 1931, con jugadores como Billy Gonsalves, Bert Patenaude y Harold Brittan, que fue además su primer entrenador. En 1931 la Depresión llevó a Mark a Nueva York, donde el club se fusionó con los New York Yankees."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fall_River_Marksmen",
+        "https://en.wikipedia.org/wiki/Fall_River_F.C."
+      ]
+    },
+    "bethlehem-steel-fc": {
+      "hook": "El club siderúrgico de Pensilvania que ganó cinco veces la Challenge Cup y la ASL de 1926-27.",
+      "history": [
+        "El Bethlehem Steel se formó en 1907 y se hizo profesional en 1914 de la mano del magnate del acero Charles Schwab, que fichó jugadores de Escocia e Inglaterra y construyó el Bethlehem Steel Athletic Field, el primer campo de fútbol estadounidense con gradas.",
+        "El club ganó cinco veces la National Challenge Cup (1915, 1916, 1918, 1919, 1926) y la American Soccer League de 1926-27, con Archie Stark marcando un récord de 67 goles en 1924-25. Su participación en la Copa contra el boicot de la ASL en 1928 desató la «guerra del fútbol» y desapareció en 1930."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bethlehem_Steel_F.C."
+      ]
+    },
+    "real-club-espana-mexico-city": {
+      "hook": "El club de la colonia española de Ciudad de México, campeón amateur nueve veces y campeón profesional en 1944-45.",
+      "history": [
+        "El Real Club España se fundó en 1912 por inmigrantes españoles que dejaron el México F.C., y recibió el título de «Real» del rey Alfonso XIII en 1920. Ganó la liga amateur de 1913-14 a 1916-17 y 1918-19 y la Primera Fuerza en 1923-24, 1929-30, 1933-34, 1935-36, 1939-40 y 1941-42.",
+        "En la primera temporada profesional, 1943-44, perdió el título contra el Asturias en un desempate, ganó la liga en 1944-45 y la Copa México en 1943-44, y dejó la liga tras 1949-50 por un conflicto con la federación."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Real_Club_Espa%C3%B1a"
+      ]
+    },
+    "asturias-mexico-city": {
+      "hook": "El club de la colonia asturiana de Ciudad de México y primer campeón profesional de México en 1943-44.",
+      "history": [
+        "El Club Asturias se fundó en 1918 por inmigrantes asturianos en Ciudad de México. Ganó la Primera Fuerza en 1922-23 y 1937-38 y cinco Copas México entre 1933 y 1941, y jugaba en el Parque Asturias, inaugurado en 1936 e incendiado en unos disturbios en 1939.",
+        "Ganó el primer título de liga profesional en 1943-44, al vencer al Real España por 4-1 en un desempate, y se retiró de la liga después de 1949-50."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CF_Asturias",
+        "https://en.wikipedia.org/wiki/Parque_Asturias"
+      ]
+    },
+    "necaxa-mexico-city": {
+      "hook": "El club «campeonísimo» de los años treinta, fundado por un ingeniero escocés en 1923.",
+      "history": [
+        "El Necaxa fue fundado en 1923 por el ingeniero escocés William Fraser y ganó cuatro ligas amateur entre 1932 y 1938, los años de los «Once Hermanos» y de su «campeonismo», la identidad ganadora bautizada por Paco Martínez de la Vega.",
+        "Su campo, el Parque Necaxa, se inauguró el 14 de septiembre de 1930. El club no jugó en la liga profesional mexicana desde 1943 hasta su regreso en 1950."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Necaxa"
+      ]
+    },
+    "atlante-mexico-city": {
+      "hook": "El «equipo del pueblo» de Ciudad de México, campeón profesional en 1946-47, cuarta temporada de la liga.",
+      "history": [
+        "El Atlante se fundó en 1916 en La Condesa, Ciudad de México, y se convirtió en «el equipo del pueblo» en los años veinte, cuando los hermanos Rosas y Juan Carreño, autor del primer gol olímpico de México en 1928, lo hicieron popular entre los aficionados obreros.",
+        "Ganó la Primera Fuerza en 1931-32 y 1940-41, fue socio fundador de la liga profesional en 1943 y logró su primer título en 1946-47, tras marcar 121 goles en 30 partidos la temporada anterior."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atlante_F.C."
+      ]
+    },
+    "club-leon": {
+      "hook": "El club de Guanajuato formado en 1943 que ganó dos ligas y una copa en sus seis primeras temporadas.",
+      "history": [
+        "El Unión-León se formó el 31 de agosto de 1943 con la fusión de la Unión de Curtidores y la Selección de Guanajuato, y disputó su primer partido profesional en 1944, una derrota por 5-3 ante el Atlante.",
+        "Fue subcampeón en 1946-47 y campeón en 1947-48 y en 1948-49, cuando ganó además la Copa México y se convirtió en el primer «campeonísimo» mexicano."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Le%C3%B3n"
+      ]
+    },
+    "deportivo-saprissa": {
+      "hook": "El club de San José que lleva el nombre de su patrocinador, Ricardo Saprissa, en primera desde 1949.",
+      "history": [
+        "El Saprissa se fundó en 1935 por Roberto Fernández y recibió el nombre de Ricardo Saprissa Aymá, que pagó las camisetas. Empezó en tercera división, ganó los títulos de tercera (1947) y segunda (1948) y llegó a primera en 1949.",
+        "En 1950 ganó la copa costarricense y fue subcampeón de liga, y hasta 1972 compartió el Estadio Nacional."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Saprissa"
+      ]
+    },
+    "la-alajuelense": {
+      "hook": "El club de Alajuela que en los años cuarenta se hizo el más laureado de la liga.",
+      "history": [
+        "La Alajuelense se fundó en 1919 y fue uno de los siete clubes de la primera liga nacional en 1921. Ganó su primer título en 1928 y el siguiente en 1939, y en 1941 ganó los seis partidos de la liga.",
+        "Compró el terreno de su estadio en 1940, jugó allí desde 1942, y la «Marcha de los Ladrillos» de sus aficionados estudiantes levantó las gradas en 1949, año en que volvió a ganar la liga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/L.D._Alajuelense"
+      ]
+    }
+  },
+  "person": {
+    "archie-stark-1897": {
+      "bio": "Nacido en Glasgow el 21 de diciembre de 1897, Stark fue el máximo goleador de la primera American Soccer League: 21 goles en 25 partidos con el New York S.C. en 1923-24 y 67 goles en 44 partidos con el Bethlehem Steel en 1924-25, la marca de una temporada que la página del club llama récord mundial. Jugó también en el Fall River F.C. y con Estados Unidos.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q634037",
+        "https://en.wikipedia.org/wiki/Bethlehem_Steel_F.C.",
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_American_Soccer_League"
+      ]
+    },
+    "harold-brittan-1894": {
+      "bio": "Nacido en Derby el 11 de noviembre de 1894, Brittan jugó en el Chelsea y el Leicester City antes de marcharse a Estados Unidos. Marcó 24 goles con el Philadelphia F.C. como máximo goleador de la primera temporada de la American Soccer League, 1921-22, entrenó a los Fall River Marksmen de 1922 a 1926 y más tarde encabezó al grupo de empresarios que compró el club de Fall River en 1931.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2799405",
+        "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)",
+        "https://en.wikipedia.org/wiki/Fall_River_F.C."
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "parque-asturias-mexico-city",
+    "name": "Parque Asturias",
+    "description": "Multi-sport stadium in Mexico City opened on 1 March 1936, tenants Asturias and Atlante; its stands burned in 1939 and it closed in 1966.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parque_Asturias"
+    ],
+    "notes": "R-152: opened 1 March 1936 with Asturias v Botafogo; capacity 25,000; page coordinates 19.40750 N, 99.13250 W (19 deg 24 min 27 sec N, 99 deg 07 min 57 sec W); complex with tennis and volleyball courts, a pool and bowling alleys; fans burned the wooden stands on 26 March 1939 (History section: 29 March) after a disputed decision in Asturias v Necaxa and the ground was largely destroyed; closed 1966 (the page says replaced by Estadio Azteca). No rent or landlord on the page.",
+    "opened": 1936,
+    "capacity": 25000
+  },
+  {
+    "id": "parque-necaxa-mexico-city",
+    "name": "Parque Necaxa",
+    "description": "Necaxa's own stadium in Mexico City, inaugurated on 14 September 1930 on land donated by the Fraser family.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Necaxa"
+    ],
+    "notes": "R-152: inaugurated 14 September 1930 on the bank of the La Piedad river; capacity about 15,000; clock tower with the club emblem; no coordinates on the page; the United States lost 7-3 here in September 1937 (US results page).",
+    "opened": 1930,
+    "capacity": 15000
+  },
+  {
+    "id": "marks-stadium-north-tiverton",
+    "name": "Mark's Stadium",
+    "description": "Stadium of the Fall River Marksmen at North Tiverton, Rhode Island, just over the Massachusetts line so that Sunday games were possible.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fall_River_Marksmen",
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_American_Soccer_League"
+    ],
+    "notes": "R-152: built by Sam Mark; infobox capacity 15,000; the page prints no coordinates and no opening date (no 'opened' year is staged); the 1925 ASL cup final drew 17,000 there on 29 March 1925; also staged the 1924-25 National Challenge Cup final (Shawsheen Indians 3-0 Chicago Canadian Club) and a 1946 Cup final leg; described as one of the first U.S. soccer-specific stadiums.",
+    "capacity": 15000
+  },
+  {
+    "id": "bethlehem-steel-athletic-field",
+    "name": "Bethlehem Steel Athletic Field",
+    "description": "Ground built by the steel company on Elizabeth Avenue, Bethlehem, Pennsylvania, in 1913, the first U.S. soccer field with stadium seating.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bethlehem_Steel_F.C."
+    ],
+    "notes": "R-152: no capacity or coordinates are printed on the page; the club first played at East End Field, Bethlehem, before this ground opened in 1913; 1914-15 Challenge Cup final played at Taylor Field, Bethlehem.",
+    "opened": 1913
+  }
+]

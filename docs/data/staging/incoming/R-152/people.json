@@ -1,0 +1,93 @@
+[
+  {
+    "id": "archie-stark-1897",
+    "firstName": "Archie",
+    "lastName": "Stark",
+    "born": "1897-12-21",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q634037",
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_American_Soccer_League"
+    ],
+    "notes": "R-152: Wikidata (born Glasgow, SPARQL on exact name with Fall River F.C. and Bethlehem Steel F.C. in his club list); ASL top scorer 1923-24 (New York S.C., 21 goals in 25 games) and 1924-25 (Bethlehem Steel, 67 goals in 44 games); United States international."
+  },
+  {
+    "id": "harold-brittan-1894",
+    "firstName": "Harold",
+    "lastName": "Brittan",
+    "born": "1894-11-11",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2799405",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)"
+    ],
+    "notes": "R-152: Wikidata (born Derby, SPARQL on exact name with Fall River F.C. and Bethlehem Steel F.C. in his club list; also Chelsea and Leicester City); top scorer of the first ASL season 1921-22 (24 goals, Philadelphia F.C.), coach of Fall River F.C. 1922-26, later led the group that bought the Fall River club in 1931."
+  },
+  {
+    "id": "davey-brown-1898",
+    "firstName": "Davey",
+    "lastName": "Brown",
+    "born": "1898-11-18",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10398160",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_American_Soccer_League"
+    ],
+    "notes": "R-152: Wikidata (born East Newark, SPARQL on exact name with New York Giants and Fall River F.C. in his club list); ASL top scorer 1926-27 (New York Giants, 52 goals); United States international."
+  },
+  {
+    "id": "andy-stevens-1901",
+    "firstName": "Andy",
+    "lastName": "Stevens",
+    "born": "1901-08-01",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q631995",
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_American_Soccer_League"
+    ],
+    "notes": "R-152: Wikidata (birthplace printed only as England, SPARQL on exact name with New Bedford Whalers in his club list); ASL top scorer 1925-26 (44 goals) and 1927-28 (30 goals) for New Bedford Whalers."
+  },
+  {
+    "id": "adalberto-lopez-1923",
+    "firstName": "Adalberto",
+    "lastName": "López",
+    "born": "1923-07-04",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q348039",
+      "https://en.wikipedia.org/wiki/Club_Le%C3%B3n"
+    ],
+    "notes": "R-152: Wikidata (born Guadalajara, SPARQL on exact name with Club León and Atlante in his club list); scored 33 goals for León in 1946-47 per the club page."
+  },
+  {
+    "id": "carlos-humberto-toledo-1919",
+    "firstName": "Carlos Humberto",
+    "lastName": "Toledo",
+    "born": "1919-08-10",
+    "country": "guatemala",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5042196",
+      "https://en.wikipedia.org/wiki/CCCF_Championship"
+    ],
+    "notes": "R-152: Wikidata (born Guatemala City, SPARQL on exact name, Municipal and the Guatemala national team in his club list); CCCF Championship top scorer (10 goals in 1946; 10 goals all-time per the CCCF page, which lists Jamie Meza first with 11); he scored in the 1943, 1946 and 1948 tournaments (a Toledo also scored three for El Salvador in 1941, probably a different man: the page does not say)."
+  },
+  {
+    "id": "jaime-meza-1865",
+    "firstName": "Jaime",
+    "lastName": "Meza",
+    "born": "1865",
+    "country": "costa-rica",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CCCF_Championship",
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: Costa Rica forward, CCCF Championship top scorer 1948 (11 goals) and the all-time leader (11 goals on the CCCF page, which calls him Jamie Meza and also credits him with top scorer of 1946); the one Wikidata item found for 'Jaime Meza' (born 1926-01-06, Cartago) lists no club, so it is not taken; birth year is the 1865 placeholder."
+  }
+]
