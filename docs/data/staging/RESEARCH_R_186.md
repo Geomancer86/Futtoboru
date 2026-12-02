@@ -54,3 +54,30 @@ Championship, and the European club finals exist; no note rows were needed. The 
 1. Club records for the unstaged 1970 squad clubs (Hammarby, Steaua, Alianza and Aguila of El Salvador, Grêmio, Atlético Mineiro, Maccabi Netanya, Hapoel Kfar Saba, Trakia Plovdiv, Lokomotiv Plovdiv).
 2. 1970-71 European club season and the 1970-71 English First Division (Arsenal double).
 3. 1974 World Cup qualifiers and finals in the same model.
+
+## Fold (R-186, 2026-12-02)
+- `incoming/R-186/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 210 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 239 new, 0 identical, 14 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1970/squads.json`: 92 new, 0 identical, 1 differing, 1 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `gigi-riva-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pierino-prati-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ove-kindvall-1943` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `atilio-ancheta-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `julio-montero-castillo-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ildo-maneiro-1947` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alexander-horvath-1938` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `karol-jokl-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `vladimir-hrivnak-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jan-zlocha-1942` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ivan-hrdlicka-1943` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jan-capkovic-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alexander-vencel-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gerd-muller-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1970/squads.json: `curcc` differs from the top-level record (top-level kept, sources/notes merged)

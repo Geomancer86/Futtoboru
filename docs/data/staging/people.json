@@ -192660,9 +192660,10 @@
     "country": "mexico",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 11), club as printed Guadalajara; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 11), club as printed Guadalajara; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. R-186: the 1970 World Cup squads page prints Isidoro Díaz (Mexico, León, shirt 16) born 14 March 1938 (1962 page: 14 March 1940); staged birth kept; same man (same national side)."
   },
   {
     "id": "arturo-chaires-1937",
@@ -196652,11 +196653,12 @@
     "id": "carlos-alberto-1865",
     "firstName": "Carlos",
     "lastName": "Alberto",
-    "born": "1865-01-01",
+    "born": "1944-07-17",
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
-      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
   },
@@ -197952,9 +197954,10 @@
     "country": "peru",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. R-186: the 1970 World Cup squads page prints Pedro Pablo León (Peru, Alianza Lima, shirt 9) born 26 March 1943 (1963 page: 29 June 1943); staged birth kept; same man (same national side)."
   },
   {
     "id": "nemesio-mosquera-1936",
@@ -199874,9 +199877,10 @@
     "country": "mexico",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 20), club as printed 'Pumas UNAM'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-179: 1966 World Cup squad of Mexico (shirt 20), club as printed 'Pumas UNAM'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. R-186: the 1970 World Cup squads page prints his birth as 30 December 1945 (1966 page: 20 December 1945); staged birth kept; also in the 1970 squad (shirt 9) and the XIs v Soviet Union-El Salvador group matches."
   },
   {
     "id": "ramiro-navarro-1943",
@@ -206103,9 +206107,10 @@
       "https://en.wikipedia.org/wiki/1969_European_Cup_final",
       "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final",
       "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
-      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg. R-185: named in the XI/substitutes of ac-milan 1968-69 (XI of the 1969 European Cup final (Milan 4-1 Ajax, manager Nereo Rocco)); birth 1946-12-13 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan). R-185: named in the XI/substitutes of ac-milan 1967-68 (XI of the 1968 Cup Winners' Cup final (Milan 2-0 Hamburg, Rotterdam)); birth 1946-12-13 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan). R-185: UEFA Euro 1968 final / replay XI (national side, no club record); birth 1946-12-13 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at)."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg. R-185: named in the XI/substitutes of ac-milan 1968-69 (XI of the 1969 European Cup final (Milan 4-1 Ajax, manager Nereo Rocco)); birth 1946-12-13 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan). R-185: named in the XI/substitutes of ac-milan 1967-68 (XI of the 1968 Cup Winners' Cup final (Milan 2-0 Hamburg, Rotterdam)); birth 1946-12-13 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan). R-185: UEFA Euro 1968 final / replay XI (national side, no club record); birth 1946-12-13 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at). R-186: 1970 World Cup squad of Italy (shirt 22), club as printed 'Milan'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "giorgio-rognoni-1946",
@@ -206345,9 +206350,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Ove_Kindvall",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg. R-186: 1970 World Cup squad of Sweden (shirt 9), club as printed 'Feyenoord'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "coen-moulijn-1937",
@@ -206438,9 +206444,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Julio_Montero_Castillo",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Nacional de Football). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1967 final, first leg."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Nacional de Football). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1967 final, first leg. R-186: 1970 World Cup squad of Uruguay (shirt 5), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "celio-1865-2",
@@ -206689,9 +206696,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Atilio_Ancheta",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Nacional de Football). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1969 final, first leg."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Nacional de Football). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1969 final, first leg. R-186: 1970 World Cup squad of Uruguay (shirt 2), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "ildo-maneiro-1947",
@@ -206702,9 +206710,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Ildo_Maneiro",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Nacional de Football). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1969 final, first leg."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Nacional de Football). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1969 final, first leg. R-186: 1970 World Cup squad of Uruguay (shirt 10), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "ruben-garcia-1865",
@@ -207195,9 +207204,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1944-02-08 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1944-02-08 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava). R-186: 1970 World Cup squad of Czechoslovakia (shirt 22), club as printed 'TJ Slovan CHZJD'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "jozef-fillo-1945",
@@ -207221,9 +207231,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1945-04-23 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1945-04-23 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava). R-186: 1970 World Cup squad of Czechoslovakia (shirt 14), club as printed 'TJ Slovan CHZJD'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "jan-zlocha-1942",
@@ -207234,9 +207245,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1942-03-24 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1942-03-24 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava). R-186: 1970 World Cup squad of Czechoslovakia (shirt 15), club as printed 'TJ Slovan CHZJD'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "alexander-horvath-1938",
@@ -207247,9 +207259,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1938-12-28 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1938-12-28 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava). R-186: 1970 World Cup squad of Czechoslovakia (shirt 5), club as printed 'TJ Slovan CHZJD'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "ivan-hrdlicka-1943",
@@ -207260,9 +207273,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1943-11-20 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1943-11-20 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava). R-186: 1970 World Cup squad of Czechoslovakia (shirt 16), club as printed 'TJ Slovan CHZJD'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "ludovit-cvetler-1938",
@@ -207312,9 +207326,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1945-08-29 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1945-08-29 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava). R-186: 1970 World Cup squad of Czechoslovakia (shirt 11), club as printed 'TJ Slovan CHZJD'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "jan-capkovic-1948",
@@ -207325,9 +207340,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1948-01-11 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1948-01-11 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava). R-186: 1970 World Cup squad of Czechoslovakia (shirt 21), club as printed 'TJ Slovan CHZJD'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "bohumil-bizon-1949",
@@ -207784,9 +207800,10 @@
       "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
       "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
       "https://en.wikipedia.org/wiki/1969%E2%80%9370_Bundesliga",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); birth 1944-11-07 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at). R-185: Serie A top scorer for Cagliari 1966-67, 1968-69, 1969-70 (league events); birth 1944-11-07 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at)."
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); birth 1944-11-07 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at). R-185: Serie A top scorer for Cagliari 1966-67, 1968-69, 1969-70 (league events); birth 1944-11-07 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at). R-186: 1970 World Cup squad of Italy (shirt 11), club as printed 'Cagliari'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "ilija-pantelic-yugoslavia-euro-1865",
@@ -207954,9 +207971,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1969%E2%80%9370_Bundesliga",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
-    "notes": "R-185: Bundesliga top scorer for Bayern Munich 1966-67 to 1969-70 (league events); birth 1945-11-03 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at)."
+    "notes": "R-185: Bundesliga top scorer for Bayern Munich 1966-67 to 1969-70 (league events); birth 1945-11-03 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at). R-186: 1970 World Cup squad of West Germany (shirt 13), club as printed 'Bayern Munich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "herve-revelli-1946",
@@ -207970,5 +207988,2874 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-185: Saint-Etienne forward and French top scorer (league events, 1969-70 European Cup first round); birth 1946-05-05 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at)."
+  },
+  {
+    "id": "juan-manuel-alejandrez-1944",
+    "firstName": "Juan Manuel",
+    "lastName": "Alejandrez",
+    "born": "1944-05-17",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 2), club as printed 'Cruz Azul'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "francisco-montes-1943",
+    "firstName": "Francisco",
+    "lastName": "Montes",
+    "born": "1943-04-22",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 4), club as printed 'Veracruz'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mario-perez-1946",
+    "firstName": "Mario",
+    "lastName": "Pérez",
+    "born": "1946-07-30",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 5), club as printed 'Club América'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marcos-rivas-1947",
+    "firstName": "Marcos",
+    "lastName": "Rivas",
+    "born": "1947-11-25",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 7), club as printed 'Atlante'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antonio-munguia-1942",
+    "firstName": "Antonio",
+    "lastName": "Munguía",
+    "born": "1942-06-27",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 8), club as printed 'Cruz Azul'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "horacio-lopez-salgado-1948",
+    "firstName": "Horacio",
+    "lastName": "López Salgado",
+    "born": "1948-09-15",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 10), club as printed 'Club América'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-vantolra-1943",
+    "firstName": "José",
+    "lastName": "Vantolrá",
+    "born": "1943-03-30",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 13), club as printed 'Toluca'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "javier-guzman-1945",
+    "firstName": "Javier",
+    "lastName": "Guzmán",
+    "born": "1945-01-09",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 14), club as printed 'Cruz Azul'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-pulido-1942",
+    "firstName": "Héctor",
+    "lastName": "Pulido",
+    "born": "1942-12-20",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 15), club as printed 'Cruz Azul'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "javier-valdivia-1941",
+    "firstName": "Javier",
+    "lastName": "Valdivia",
+    "born": "1941-12-04",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 19), club as printed 'Guadalajara'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "juan-ignacio-basaguren-1944",
+    "firstName": "Juan Ignacio",
+    "lastName": "Basaguren",
+    "born": "1944-07-21",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 20), club as printed 'Atlante'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "francisco-castrejon-1947",
+    "firstName": "Francisco",
+    "lastName": "Castrejón",
+    "born": "1947-06-11",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Mexico (shirt 22), club as printed 'Pumas UNAM'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "leonid-shmuts-1948",
+    "firstName": "Leonid",
+    "lastName": "Shmuts",
+    "born": "1948-10-08",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 1), club as printed 'CSKA Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "revaz-dzodzuashvili-1945",
+    "firstName": "Revaz",
+    "lastName": "Dzodzuashvili",
+    "born": "1945-04-15",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 4), club as printed 'Dinamo Tbilisi'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vladimir-kaplichny-1944",
+    "firstName": "Vladimir",
+    "lastName": "Kaplichny",
+    "born": "1944-02-26",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 5), club as printed 'CSKA Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "evgeny-lovchev-1949",
+    "firstName": "Evgeny",
+    "lastName": "Lovchev",
+    "born": "1949-01-29",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 6), club as printed 'Spartak Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gennady-logofet-1942",
+    "firstName": "Gennady",
+    "lastName": "Logofet",
+    "born": "1942-04-15",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 7), club as printed 'Spartak Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "valery-zykov-1944",
+    "firstName": "Valery",
+    "lastName": "Zykov",
+    "born": "1944-02-24",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 10), club as printed 'Dynamo Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kakhi-asatiani-1947",
+    "firstName": "Kakhi",
+    "lastName": "Asatiani",
+    "born": "1947-01-01",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 11), club as printed 'Dinamo Tbilisi'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nikolay-kiselyov-1946",
+    "firstName": "Nikolay",
+    "lastName": "Kiselyov",
+    "born": "1946-01-29",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 12), club as printed 'Spartak Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vladimir-muntyan-1946",
+    "firstName": "Vladimir",
+    "lastName": "Muntyan",
+    "born": "1946-09-14",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 14), club as printed 'Dynamo Kyiv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "anatoliy-byshovets-1946",
+    "firstName": "Anatoliy",
+    "lastName": "Byshovets",
+    "born": "1946-04-23",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 16), club as printed 'Dynamo Kyiv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gennady-yevryuzhikhin-1944",
+    "firstName": "Gennady",
+    "lastName": "Yevryuzhikhin",
+    "born": "1944-02-04",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 17), club as printed 'Dynamo Moscow'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "givi-nodia-1948",
+    "firstName": "Givi",
+    "lastName": "Nodia",
+    "born": "1948-01-02",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 19), club as printed 'Dinamo Tbilisi'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "anatoliy-puzach-1941",
+    "firstName": "Anatoliy",
+    "lastName": "Puzach",
+    "born": "1941-06-03",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 20), club as printed 'Dynamo Kyiv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vitaly-khmelnitsky-1943",
+    "firstName": "Vitaly",
+    "lastName": "Khmelnitsky",
+    "born": "1943-06-12",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Soviet Union (shirt 21), club as printed 'Dynamo Kyiv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "christian-piot-1947",
+    "firstName": "Christian",
+    "lastName": "Piot",
+    "born": "1947-10-04",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 1), club as printed 'Standard Liège'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georges-heylens-1941",
+    "firstName": "Georges",
+    "lastName": "Heylens",
+    "born": "1941-08-08",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 2), club as printed 'Anderlecht'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jean-thissen-1946",
+    "firstName": "Jean",
+    "lastName": "Thissen",
+    "born": "1946-04-21",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 3), club as printed 'Standard Liège'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nicolas-dewalque-1945",
+    "firstName": "Nicolas",
+    "lastName": "Dewalque",
+    "born": "1945-09-20",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 4), club as printed 'Standard Liège'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "leon-jeck-1947",
+    "firstName": "Léon",
+    "lastName": "Jeck",
+    "born": "1947-02-09",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 5), club as printed 'Standard Liège'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jean-dockx-1941",
+    "firstName": "Jean",
+    "lastName": "Dockx",
+    "born": "1941-05-24",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 6), club as printed 'RWD Molenbeek'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "leon-semmeling-1940",
+    "firstName": "Léon",
+    "lastName": "Semmeling",
+    "born": "1940-01-04",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 7), club as printed 'Standard Liège'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "wilfried-van-moer-1945",
+    "firstName": "Wilfried",
+    "lastName": "Van Moer",
+    "born": "1945-03-01",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 8), club as printed 'Standard Liège'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "johan-devrindt-1944",
+    "firstName": "Johan",
+    "lastName": "Devrindt",
+    "born": "1944-04-14",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 9), club as printed 'Anderlecht'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "paul-van-himst-1943",
+    "firstName": "Paul",
+    "lastName": "Van Himst",
+    "born": "1943-10-02",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 10), club as printed 'Anderlecht'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "wilfried-puis-1943",
+    "firstName": "Wilfried",
+    "lastName": "Puis",
+    "born": "1943-02-18",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 11), club as printed 'Anderlecht'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jean-marie-trappeniers-1942",
+    "firstName": "Jean-Marie",
+    "lastName": "Trappeniers",
+    "born": "1942-01-13",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 12), club as printed 'Anderlecht'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jacques-beurlet-1944",
+    "firstName": "Jacques",
+    "lastName": "Beurlet",
+    "born": "1944-12-21",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 13), club as printed 'Standard Liège'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "maurice-martens-1947",
+    "firstName": "Maurice",
+    "lastName": "Martens",
+    "born": "1947-06-05",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 14), club as printed 'Anderlecht'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "erwin-vandendaele-1945",
+    "firstName": "Erwin",
+    "lastName": "Vandendaele",
+    "born": "1945-03-05",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 15), club as printed 'Club Brugge'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "odilon-polleunis-1943",
+    "firstName": "Odilon",
+    "lastName": "Polleunis",
+    "born": "1943-05-01",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 16), club as printed 'Sint-Truiden'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jan-verheyen-1944",
+    "firstName": "Jan",
+    "lastName": "Verheyen",
+    "born": "1944-07-09",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 17), club as printed 'Beerschot'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "raoul-lambert-1944",
+    "firstName": "Raoul",
+    "lastName": "Lambert",
+    "born": "1944-10-20",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 18), club as printed 'Club Brugge'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pierre-carteus-1943",
+    "firstName": "Pierre",
+    "lastName": "Carteus",
+    "born": "1943-09-24",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 19), club as printed 'Club Brugge'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alfons-peeters-1943",
+    "firstName": "Alfons",
+    "lastName": "Peeters",
+    "born": "1943-01-21",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 20), club as printed 'Anderlecht'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "frans-janssens-1945",
+    "firstName": "Frans",
+    "lastName": "Janssens",
+    "born": "1945-09-25",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 21), club as printed 'Lierse'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jacques-duquesne-1940",
+    "firstName": "Jacques",
+    "lastName": "Duquesne",
+    "born": "1940-04-22",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Belgium (shirt 22), club as printed 'Olympic Charleroi'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "raul-magana-1940",
+    "firstName": "Raúl",
+    "lastName": "Magaña",
+    "born": "1940-02-24",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 1), club as printed 'FAS'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-rivas-1941",
+    "firstName": "Roberto",
+    "lastName": "Rivas",
+    "born": "1941-07-17",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 2), club as printed 'Alianza'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "salvador-mariona-1943",
+    "firstName": "Salvador",
+    "lastName": "Mariona",
+    "born": "1943-12-16",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 3), club as printed 'Alianza'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "santiago-cortes-1945",
+    "firstName": "Santiago",
+    "lastName": "Cortés",
+    "born": "1945-01-19",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 4), club as printed 'Atlético Marte'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "saturnino-osorio-1945",
+    "firstName": "Saturnino",
+    "lastName": "Osorio",
+    "born": "1945-01-06",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 5), club as printed 'Águila'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-quintanilla-1947",
+    "firstName": "José",
+    "lastName": "Quintanilla",
+    "born": "1947-10-29",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 6), club as printed 'Atlético Marte'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mauricio-rodriguez-1945",
+    "firstName": "Mauricio",
+    "lastName": "Rodríguez",
+    "born": "1945-09-12",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 7), club as printed 'Universidad'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Pipo"
+  },
+  {
+    "id": "jorge-vasquez-1945",
+    "firstName": "Jorge",
+    "lastName": "Vásquez",
+    "born": "1945-04-23",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 8), club as printed 'Universidad'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "juan-ramon-martinez-1948",
+    "firstName": "Juan Ramón",
+    "lastName": "Martínez",
+    "born": "1948-04-20",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 9), club as printed 'Águila'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "salvador-cabezas-1947",
+    "firstName": "Salvador",
+    "lastName": "Cabezas",
+    "born": "1947-02-28",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 10), club as printed 'ADLER'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ernesto-aparicio-1948",
+    "firstName": "Ernesto",
+    "lastName": "Aparicio",
+    "born": "1948-12-28",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 11), club as printed 'Atlético Marte'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mario-monge-1938",
+    "firstName": "Mario",
+    "lastName": "Monge",
+    "born": "1938-11-27",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 12), club as printed 'FAS'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "tomas-pineda-1946",
+    "firstName": "Tomás",
+    "lastName": "Pineda",
+    "born": "1946-01-21",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 13), club as printed 'Juventud Olimpica'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mauricio-manzano-1943",
+    "firstName": "Mauricio",
+    "lastName": "Manzano",
+    "born": "1943-09-30",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 14), club as printed 'FAS'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "david-cabrera-1945",
+    "firstName": "David",
+    "lastName": "Cabrera",
+    "born": "1945-09-12",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 15), club as printed 'FAS'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "genaro-sermeno-1948",
+    "firstName": "Genaro",
+    "lastName": "Sermeño",
+    "born": "1948-11-28",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 16), club as printed 'FAS'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jaime-portillo-1947",
+    "firstName": "Jaime",
+    "lastName": "Portillo",
+    "born": "1947-09-18",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 17), club as printed 'Alianza'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "guillermo-castro-1940",
+    "firstName": "Guillermo",
+    "lastName": "Castro",
+    "born": "1940-06-25",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 18), club as printed 'Atlético Marte'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "sergio-mendez-1942",
+    "firstName": "Sergio",
+    "lastName": "Méndez",
+    "born": "1942-02-14",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 19), club as printed 'Atlético Marte'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gualberto-fernandez-1941",
+    "firstName": "Gualberto",
+    "lastName": "Fernández",
+    "born": "1941-07-12",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 20), club as printed 'Atlante San Alejo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "elmer-acevedo-1946",
+    "firstName": "Elmer",
+    "lastName": "Acevedo",
+    "born": "1946-02-24",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 21), club as printed 'FAS'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alberto-villalta-1947",
+    "firstName": "Alberto",
+    "lastName": "Villalta",
+    "born": "1947-11-19",
+    "country": "el-salvador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of El Salvador (shirt 22), club as printed 'Atlético Marte'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "fabrizio-poletti-1943",
+    "firstName": "Fabrizio",
+    "lastName": "Poletti",
+    "born": "1943-07-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 4), club as printed 'Torino'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pierluigi-cera-1941",
+    "firstName": "Pierluigi",
+    "lastName": "Cera",
+    "born": "1941-02-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 5), club as printed 'Cagliari'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ugo-ferrante-1945",
+    "firstName": "Ugo",
+    "lastName": "Ferrante",
+    "born": "1945-07-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 6), club as printed 'Fiorentina'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "comunardo-niccolai-1946",
+    "firstName": "Comunardo",
+    "lastName": "Niccolai",
+    "born": "1946-12-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 7), club as printed 'Cagliari'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "giorgio-puia-1938",
+    "firstName": "Giorgio",
+    "lastName": "Puia",
+    "born": "1938-03-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 9), club as printed 'Torino'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mario-bertini-1944",
+    "firstName": "Mario",
+    "lastName": "Bertini",
+    "born": "1944-01-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 10), club as printed 'Internazionale'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dino-zoff-1942",
+    "firstName": "Dino",
+    "lastName": "Zoff",
+    "born": "1942-02-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 12), club as printed 'Napoli'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "giancarlo-de-sisti-1943",
+    "firstName": "Giancarlo",
+    "lastName": "De Sisti",
+    "born": "1943-03-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 16), club as printed 'Fiorentina'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "lido-vieri-1939",
+    "firstName": "Lido",
+    "lastName": "Vieri",
+    "born": "1939-07-16",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 17), club as printed 'Internazionale'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "sergio-gori-1946",
+    "firstName": "Sergio",
+    "lastName": "Gori",
+    "born": "1946-02-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 19), club as printed 'Cagliari'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-boninsegna-1943",
+    "firstName": "Roberto",
+    "lastName": "Boninsegna",
+    "born": "1943-11-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 20), club as printed 'Internazionale'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "giuseppe-furino-1946",
+    "firstName": "Giuseppe",
+    "lastName": "Furino",
+    "born": "1946-07-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Italy (shirt 21), club as printed 'Juventus'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ronnie-hellstrom-1949",
+    "firstName": "Ronnie",
+    "lastName": "Hellström",
+    "born": "1949-02-21",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 1), club as printed 'Hammarby Fotboll'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hans-selander-1945",
+    "firstName": "Hans",
+    "lastName": "Selander",
+    "born": "1945-03-15",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 2), club as printed 'Helsingborgs IF'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kurt-axelsson-1941",
+    "firstName": "Kurt",
+    "lastName": "Axelsson",
+    "born": "1941-11-10",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 3), club as printed 'Club Brugge'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "bjorn-nordqvist-1942",
+    "firstName": "Björn",
+    "lastName": "Nordqvist",
+    "born": "1942-10-06",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 4), club as printed 'IFK Norrköping'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roland-grip-1941",
+    "firstName": "Roland",
+    "lastName": "Grip",
+    "born": "1941-01-01",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 5), club as printed 'AIK'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "tommy-svensson-1945",
+    "firstName": "Tommy",
+    "lastName": "Svensson",
+    "born": "1945-03-04",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 6), club as printed 'Östers IF'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "bo-larsson-1944",
+    "firstName": "Bo",
+    "lastName": "Larsson",
+    "born": "1944-05-05",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 7), club as printed 'Malmö FF'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "leif-eriksson-1942",
+    "firstName": "Leif",
+    "lastName": "Eriksson",
+    "born": "1942-03-20",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 8), club as printed 'Örebro SK'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ove-grahn-1943",
+    "firstName": "Ove",
+    "lastName": "Grahn",
+    "born": "1943-05-09",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 10), club as printed 'Grasshopper'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "sven-gunnar-larsson-1940",
+    "firstName": "Sven-Gunnar",
+    "lastName": "Larsson",
+    "born": "1940-05-10",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 12), club as printed 'Örebro SK'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "claes-cronqvist-1944",
+    "firstName": "Claes",
+    "lastName": "Cronqvist",
+    "born": "1944-10-15",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 13), club as printed 'Djurgårdens IF'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "krister-kristensson-1942",
+    "firstName": "Krister",
+    "lastName": "Kristensson",
+    "born": "1942-07-25",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 14), club as printed 'Malmö FF'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "leif-malberg-1945",
+    "firstName": "Leif",
+    "lastName": "Målberg",
+    "born": "1945-09-01",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 15), club as printed 'IF Elfsborg'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "tomas-nordahl-1946",
+    "firstName": "Tomas",
+    "lastName": "Nordahl",
+    "born": "1946-05-24",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 16), club as printed 'Anderlecht'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ronney-pettersson-1940",
+    "firstName": "Ronney",
+    "lastName": "Pettersson",
+    "born": "1940-04-26",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 17), club as printed 'Djurgårdens IF'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "tom-turesson-1942",
+    "firstName": "Tom",
+    "lastName": "Turesson",
+    "born": "1942-05-17",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 18), club as printed 'Club Brugge'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "goran-nicklasson-1942",
+    "firstName": "Göran",
+    "lastName": "Nicklasson",
+    "born": "1942-08-20",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 19), club as printed 'IFK Göteborg'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jan-olsson-1944",
+    "firstName": "Jan",
+    "lastName": "Olsson",
+    "born": "1944-03-18",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 20), club as printed 'VfB Stuttgart'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "inge-ejderstedt-1946",
+    "firstName": "Inge",
+    "lastName": "Ejderstedt",
+    "born": "1946-12-24",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 21), club as printed 'Östers IF'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "sten-palsson-1945",
+    "firstName": "Sten",
+    "lastName": "Pålsson",
+    "born": "1945-12-04",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Sweden (shirt 22), club as printed 'GAIS'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "juan-mujica-1943",
+    "firstName": "Juan",
+    "lastName": "Mujica",
+    "born": "1943-12-22",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 6), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "julio-morales-1945",
+    "firstName": "Julio",
+    "lastName": "Morales",
+    "born": "1945-02-16",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 11), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-santos-1944",
+    "firstName": "Héctor",
+    "lastName": "Santos",
+    "born": "1944-10-29",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 12), club as printed 'Bella Vista'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rodolfo-sandoval-1948",
+    "firstName": "Rodolfo",
+    "lastName": "Sandoval",
+    "born": "1948-10-04",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 13), club as printed 'Peñarol'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "francisco-camera-1944",
+    "firstName": "Francisco",
+    "lastName": "Cámera",
+    "born": "1944-01-01",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 14), club as printed 'Bella Vista'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dagoberto-fontes-1943",
+    "firstName": "Dagoberto",
+    "lastName": "Fontes",
+    "born": "1943-06-06",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 15), club as printed 'Defensor'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ruben-bareno-1944",
+    "firstName": "Rúben",
+    "lastName": "Bareño",
+    "born": "1944-01-23",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 17), club as printed 'Cerro'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alberto-gomez-1944",
+    "firstName": "Alberto",
+    "lastName": "Gómez",
+    "born": "1944-06-10",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 18), club as printed 'Liverpool'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oscar-zubia-1946",
+    "firstName": "Oscar",
+    "lastName": "Zubía",
+    "born": "1946-02-08",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 19), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "julio-losada-1950",
+    "firstName": "Julio",
+    "lastName": "Losada",
+    "born": "1950-06-16",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 21), club as printed 'Peñarol'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "walter-corbo-1949",
+    "firstName": "Walter",
+    "lastName": "Corbo",
+    "born": "1949-05-02",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 22), club as printed 'Peñarol'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "itzhak-vissoker-1944",
+    "firstName": "Itzhak",
+    "lastName": "Vissoker",
+    "born": "1944-09-18",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 1), club as printed 'Hapoel Petah Tikva'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "shraga-bar-1948",
+    "firstName": "Shraga",
+    "lastName": "Bar",
+    "born": "1948-03-24",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 2), club as printed 'Maccabi Netanya'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "menachem-bello-1947",
+    "firstName": "Menachem",
+    "lastName": "Bello",
+    "born": "1947-12-26",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 3), club as printed 'Maccabi Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "david-primo-1946",
+    "firstName": "David",
+    "lastName": "Primo",
+    "born": "1946-05-05",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 4), club as printed 'Hapoel Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "zvi-rosen-1947",
+    "firstName": "Zvi",
+    "lastName": "Rosen",
+    "born": "1947-06-23",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 5), club as printed 'Maccabi Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "shmuel-rosenthal-1947",
+    "firstName": "Shmuel",
+    "lastName": "Rosenthal",
+    "born": "1947-04-22",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 6), club as printed 'Hapoel Petah Tikva'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "itzhak-shum-1948",
+    "firstName": "Itzhak",
+    "lastName": "Shum",
+    "born": "1948-09-01",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 7), club as printed 'Hapoel Kfar Saba'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "giora-spiegel-1947",
+    "firstName": "Giora",
+    "lastName": "Spiegel",
+    "born": "1947-07-27",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 8), club as printed 'Maccabi Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "yehoshua-feigenbaum-1947",
+    "firstName": "Yehoshua",
+    "lastName": "Feigenbaum",
+    "born": "1947-12-05",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 9), club as printed 'Hapoel Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mordechai-spiegler-1944",
+    "firstName": "Mordechai",
+    "lastName": "Spiegler",
+    "born": "1944-08-19",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 10), club as printed 'Maccabi Netanya'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "george-borba-1944",
+    "firstName": "George",
+    "lastName": "Borba",
+    "born": "1944-07-12",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 11), club as printed 'Hapoel Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "yishaayahu-schwager-1946",
+    "firstName": "Yisha'ayahu",
+    "lastName": "Schwager",
+    "born": "1946-02-10",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 12), club as printed 'Maccabi Haifa'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "yechezekel-chazom-1947",
+    "firstName": "Yechezekel",
+    "lastName": "Chazom",
+    "born": "1947-01-01",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 13), club as printed 'Hapoel Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "danny-shmulevich-rom-1940",
+    "firstName": "Danny",
+    "lastName": "Shmulevich-Rom",
+    "born": "1940-11-29",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 14), club as printed 'Maccabi Haifa'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rachamim-talbi-1943",
+    "firstName": "Rachamim",
+    "lastName": "Talbi",
+    "born": "1943-05-17",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 15), club as printed 'Maccabi Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "yochanan-vollach-1945",
+    "firstName": "Yochanan",
+    "lastName": "Vollach",
+    "born": "1945-05-14",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 16), club as printed 'Hapoel Haifa'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eli-ben-rimoz-1944",
+    "firstName": "Eli",
+    "lastName": "Ben Rimoz",
+    "born": "1944-11-20",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 17), club as printed 'Hapoel Jerusalem'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "moshe-romano-1946",
+    "firstName": "Moshe",
+    "lastName": "Romano",
+    "born": "1946-05-06",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 18), club as printed 'Shimshon Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roni-shuruk-1946",
+    "firstName": "Roni",
+    "lastName": "Shuruk",
+    "born": "1946-02-24",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 19), club as printed 'Hakoah Maccabi Ramat Gan'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "david-karako-1945",
+    "firstName": "David",
+    "lastName": "Karako",
+    "born": "1945-02-11",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 20), club as printed 'Maccabi Tel Aviv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "yechiel-hameiri-1946",
+    "firstName": "Yechiel",
+    "lastName": "Hameiri",
+    "born": "1946-08-20",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 21), club as printed 'Hapoel Haifa'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "yair-nossovsky-1937",
+    "firstName": "Yair",
+    "lastName": "Nossovsky",
+    "born": "1937-06-29",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Israel (shirt 22), club as printed 'Hapoel Kfar Saba'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "felix-1937",
+    "firstName": "",
+    "lastName": "Félix",
+    "born": "1937-12-24",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 1), club as printed 'Fluminense'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "piazza-1943",
+    "firstName": "",
+    "lastName": "Piazza",
+    "born": "1943-02-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 3), club as printed 'Cruzeiro'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "clodoaldo-1949",
+    "firstName": "",
+    "lastName": "Clodoaldo",
+    "born": "1949-09-26",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 5), club as printed 'Santos'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marco-antonio-1951",
+    "firstName": "",
+    "lastName": "Marco Antônio",
+    "born": "1951-02-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 6), club as printed 'Fluminense'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rivellino-1946",
+    "firstName": "",
+    "lastName": "Rivellino",
+    "born": "1946-01-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 11), club as printed 'Corinthians'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ado-1946",
+    "firstName": "",
+    "lastName": "Ado",
+    "born": "1946-07-04",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 12), club as printed 'Corinthians'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-miranda-1944",
+    "firstName": "Roberto",
+    "lastName": "Miranda",
+    "born": "1944-07-31",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 13), club as printed 'Botafogo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "baldocchi-1946",
+    "firstName": "",
+    "lastName": "Baldocchi",
+    "born": "1946-03-14",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 14), club as printed 'Palmeiras'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "fontana-1940",
+    "firstName": "",
+    "lastName": "Fontana",
+    "born": "1940-12-31",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 15), club as printed 'Cruzeiro'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "everaldo-1944",
+    "firstName": "",
+    "lastName": "Everaldo",
+    "born": "1944-09-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 16), club as printed 'Grêmio'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "joel-camargo-1946",
+    "firstName": "Joel",
+    "lastName": "Camargo",
+    "born": "1946-09-18",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 17), club as printed 'Santos'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "paulo-cezar-caju-1949",
+    "firstName": "Paulo Cézar",
+    "lastName": "Caju",
+    "born": "1949-06-16",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 18), club as printed 'Botafogo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dario-1946",
+    "firstName": "",
+    "lastName": "Dario",
+    "born": "1946-03-04",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 20), club as printed 'Atlético Mineiro'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ze-maria-1949",
+    "firstName": "",
+    "lastName": "Zé Maria",
+    "born": "1949-05-18",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 21), club as printed 'Portuguesa'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "leao-1949",
+    "firstName": "",
+    "lastName": "Leão",
+    "born": "1949-07-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Brazil (shirt 22), club as printed 'Palmeiras'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ivo-viktor-1942",
+    "firstName": "Ivo",
+    "lastName": "Viktor",
+    "born": "1942-05-21",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 1), club as printed 'VTJ Dukla Praha'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "karol-dobias-1947",
+    "firstName": "Karol",
+    "lastName": "Dobiaš",
+    "born": "1947-12-18",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 2), club as printed 'Spartak TAZ Trnava'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vaclav-migas-1944",
+    "firstName": "Václav",
+    "lastName": "Migas",
+    "born": "1944-09-16",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 3), club as printed 'TJ Sparta ČKD Praha'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vladimir-hagara-1943",
+    "firstName": "Vladimír",
+    "lastName": "Hagara",
+    "born": "1943-11-07",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 4), club as printed 'Spartak TAZ Trnava'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "bohumil-vesely-1945",
+    "firstName": "Bohumil",
+    "lastName": "Veselý",
+    "born": "1945-06-18",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 7), club as printed 'TJ Sparta ČKD Praha'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ladislav-petras-1946",
+    "firstName": "Ladislav",
+    "lastName": "Petráš",
+    "born": "1946-12-01",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 8), club as printed 'TJ Internacionál Slovnaft'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ladislav-kuna-1947",
+    "firstName": "Ladislav",
+    "lastName": "Kuna",
+    "born": "1947-04-03",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 9), club as printed 'Spartak TAZ Trnava'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jan-pivarnik-1947",
+    "firstName": "Ján",
+    "lastName": "Pivarník",
+    "born": "1947-11-13",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 12), club as printed 'VSS Košice'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "anton-flesar-1944",
+    "firstName": "Anton",
+    "lastName": "Flešár",
+    "born": "1944-05-08",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 13), club as printed 'Lokomotíva Košice'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jaroslav-pollak-1947",
+    "firstName": "Jaroslav",
+    "lastName": "Pollák",
+    "born": "1947-07-11",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 17), club as printed 'VSS Košice'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "frantisek-vesely-1943",
+    "firstName": "František",
+    "lastName": "Veselý",
+    "born": "1943-12-07",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 18), club as printed 'Slavia Prague'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "josef-jurkanin-1949",
+    "firstName": "Josef",
+    "lastName": "Jurkanin",
+    "born": "1949-03-05",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 19), club as printed 'TJ Sparta ČKD Praha'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "milan-albrecht-1950",
+    "firstName": "Milan",
+    "lastName": "Albrecht",
+    "born": "1950-07-16",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Czechoslovakia (shirt 20), club as printed 'Jednota Trenčín'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "necula-raducanu-1946",
+    "firstName": "Necula",
+    "lastName": "Răducanu",
+    "born": "1946-05-10",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 1), club as printed 'Rapid București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "lajos-satmareanu-1944",
+    "firstName": "Lajos",
+    "lastName": "Sătmăreanu",
+    "born": "1944-02-21",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 2), club as printed 'Steaua București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nicolae-lupescu-1940",
+    "firstName": "Nicolae",
+    "lastName": "Lupescu",
+    "born": "1940-12-17",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 3), club as printed 'Rapid București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mihai-mocanu-1942",
+    "firstName": "Mihai",
+    "lastName": "Mocanu",
+    "born": "1942-02-24",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 4), club as printed 'Petrolul Ploiești'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "cornel-dinu-1948",
+    "firstName": "Cornel",
+    "lastName": "Dinu",
+    "born": "1948-08-02",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 5), club as printed 'Dinamo București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dan-coe-1941",
+    "firstName": "Dan",
+    "lastName": "Coe",
+    "born": "1941-09-08",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 6), club as printed 'Rapid București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "emerich-dembrovschi-1945",
+    "firstName": "Emerich",
+    "lastName": "Dembrovschi",
+    "born": "1945-10-06",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 7), club as printed 'Dinamo Bacău'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nicolae-dobrin-1947",
+    "firstName": "Nicolae",
+    "lastName": "Dobrin",
+    "born": "1947-08-26",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 8), club as printed 'Argeș Pitești'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "florea-dumitrache-1948",
+    "firstName": "Florea",
+    "lastName": "Dumitrache",
+    "born": "1948-05-22",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 9), club as printed 'Dinamo București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "radu-nunweiller-1944",
+    "firstName": "Radu",
+    "lastName": "Nunweiller",
+    "born": "1944-11-16",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 10), club as printed 'Dinamo București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mircea-lucescu-1945",
+    "firstName": "Mircea",
+    "lastName": "Lucescu",
+    "born": "1945-07-29",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 11), club as printed 'Dinamo București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mihai-ivancescu-1942",
+    "firstName": "Mihai",
+    "lastName": "Ivăncescu",
+    "born": "1942-03-22",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 12), club as printed 'Steagul Roșu Brașov'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "augustin-deleanu-1944",
+    "firstName": "Augustin",
+    "lastName": "Deleanu",
+    "born": "1944-08-23",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 13), club as printed 'Dinamo București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vasile-gergely-1941",
+    "firstName": "Vasile",
+    "lastName": "Gergely",
+    "born": "1941-10-28",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 14), club as printed 'Dinamo București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ion-dumitru-1950",
+    "firstName": "Ion",
+    "lastName": "Dumitru",
+    "born": "1950-01-02",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 15), club as printed 'Rapid București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alexandru-neagu-1948",
+    "firstName": "Alexandru",
+    "lastName": "Neagu",
+    "born": "1948-07-19",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 16), club as printed 'Rapid București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gheorghe-tataru-1948",
+    "firstName": "Gheorghe",
+    "lastName": "Tătaru",
+    "born": "1948-05-05",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 17), club as printed 'Steaua București'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marin-tufan-1942",
+    "firstName": "Marin",
+    "lastName": "Tufan",
+    "born": "1942-10-14",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 18), club as printed 'Farul Constanța'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "flavius-domide-1946",
+    "firstName": "Flavius",
+    "lastName": "Domide",
+    "born": "1946-05-11",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 19), club as printed 'UTA Arad'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nicolae-pescaru-1943",
+    "firstName": "Nicolae",
+    "lastName": "Pescaru",
+    "born": "1943-03-27",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 20), club as printed 'Steagul Roșu Brașov'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "stere-adamache-1941",
+    "firstName": "Stere",
+    "lastName": "Adamache",
+    "born": "1941-08-17",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 21), club as printed 'Steagul Roșu Brașov'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gheorghe-gornea-1944",
+    "firstName": "Gheorghe",
+    "lastName": "Gornea",
+    "born": "1944-08-02",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Romania (shirt 22), club as printed 'UTA Arad'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "berti-vogts-1946",
+    "firstName": "Berti",
+    "lastName": "Vogts",
+    "born": "1946-12-30",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of West Germany (shirt 7), club as printed 'Borussia Mönchengladbach'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "klaus-fichtel-1944",
+    "firstName": "Klaus",
+    "lastName": "Fichtel",
+    "born": "1944-11-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of West Germany (shirt 11), club as printed 'Schalke 04'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hannes-lohr-1942",
+    "firstName": "Hannes",
+    "lastName": "Löhr",
+    "born": "1942-07-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of West Germany (shirt 17), club as printed '1. FC Köln'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "peter-dietrich-1944",
+    "firstName": "Peter",
+    "lastName": "Dietrich",
+    "born": "1944-03-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of West Germany (shirt 19), club as printed 'Borussia Mönchengladbach'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "manfred-manglitz-1940",
+    "firstName": "Manfred",
+    "lastName": "Manglitz",
+    "born": "1940-03-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of West Germany (shirt 21), club as printed '1. FC Köln'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "horst-wolter-1942",
+    "firstName": "Horst",
+    "lastName": "Wolter",
+    "born": "1942-06-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of West Germany (shirt 22), club as printed 'Eintracht Braunschweig'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "luis-rubinos-1940",
+    "firstName": "Luis",
+    "lastName": "Rubiños",
+    "born": "1940-12-31",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 1), club as printed 'Sporting Cristal'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "orlando-de-la-torre-1943",
+    "firstName": "Orlando",
+    "lastName": "de la Torre",
+    "born": "1943-11-21",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 3), club as printed 'Sporting Cristal'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-chumpitaz-1944",
+    "firstName": "Héctor",
+    "lastName": "Chumpitaz",
+    "born": "1944-04-12",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 4), club as printed 'Universitario'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nicolas-fuentes-1941",
+    "firstName": "Nicolás",
+    "lastName": "Fuentes",
+    "born": "1941-12-20",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 5), club as printed 'Universitario'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ramon-mifflin-1947",
+    "firstName": "Ramón",
+    "lastName": "Mifflin",
+    "born": "1947-04-05",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 6), club as printed 'Sporting Cristal'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-challe-1946",
+    "firstName": "Roberto",
+    "lastName": "Challe",
+    "born": "1946-11-24",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 7), club as printed 'Universitario'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "julio-baylon-1947",
+    "firstName": "Julio",
+    "lastName": "Baylón",
+    "born": "1947-12-10",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 8), club as printed 'Alianza Lima'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "teofilo-cubillas-1949",
+    "firstName": "Teófilo",
+    "lastName": "Cubillas",
+    "born": "1949-03-08",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 10), club as printed 'Alianza Lima'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ruben-correa-1941",
+    "firstName": "Rubén",
+    "lastName": "Correa",
+    "born": "1941-07-25",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 12), club as printed 'Universitario'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pedro-gonzalez-1943",
+    "firstName": "Pedro",
+    "lastName": "González",
+    "born": "1943-05-19",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 13), club as printed 'Universitario'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "javier-gonzalez-1939",
+    "firstName": "Javier",
+    "lastName": "González",
+    "born": "1939-05-11",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 15), club as printed 'Alianza Lima'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "felix-salinas-1939",
+    "firstName": "Félix",
+    "lastName": "Salinas",
+    "born": "1939-05-11",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 16), club as printed 'Universitario'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "luis-cruzado-1941",
+    "firstName": "Luis",
+    "lastName": "Cruzado",
+    "born": "1941-07-06",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 17), club as printed 'Universitario'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-del-castillo-1943",
+    "firstName": "José",
+    "lastName": "del Castillo",
+    "born": "1943-01-01",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 18), club as printed 'Sporting Cristal'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eladio-reyes-1948",
+    "firstName": "Eladio",
+    "lastName": "Reyes",
+    "born": "1948-01-08",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 19), club as printed 'Juan Aurich'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hugo-sotil-1949",
+    "firstName": "Hugo",
+    "lastName": "Sotil",
+    "born": "1949-05-18",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 20), club as printed 'Deportivo Municipal'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jesus-goyzueta-1947",
+    "firstName": "Jesus",
+    "lastName": "Goyzueta",
+    "born": "1947-01-01",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 21), club as printed 'Universitario'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oswaldo-ramirez-1947",
+    "firstName": "Oswaldo",
+    "lastName": "Ramírez",
+    "born": "1947-03-29",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Peru (shirt 22), club as printed 'Sport Boys'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "stefan-aladzhov-1947",
+    "firstName": "Stefan",
+    "lastName": "Aladzhov",
+    "born": "1947-10-18",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 4), club as printed 'Levski-Spartak Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georgi-popov-1944",
+    "firstName": "Georgi",
+    "lastName": "Popov",
+    "born": "1944-07-14",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 7), club as printed 'Trakia Plovdiv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hristo-bonev-1947",
+    "firstName": "Hristo",
+    "lastName": "Bonev",
+    "born": "1947-02-03",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 8), club as printed 'Lokomotiv Plovdiv'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "milko-gaydarski-1946",
+    "firstName": "Milko",
+    "lastName": "Gaydarski",
+    "born": "1946-03-18",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 12), club as printed 'Levski-Spartak Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "stoyan-yordanov-1944",
+    "firstName": "Stoyan",
+    "lastName": "Yordanov",
+    "born": "1944-01-29",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 13), club as printed 'CSKA SZ Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "asparuh-nikodimov-1945",
+    "firstName": "Asparuh",
+    "lastName": "Nikodimov",
+    "born": "1945-08-21",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 16), club as printed 'CSKA SZ Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "todor-kolev-1942",
+    "firstName": "Todor",
+    "lastName": "Kolev",
+    "born": "1942-04-29",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 17), club as printed 'Slavia Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dimitar-marashliev-1947",
+    "firstName": "Dimitar",
+    "lastName": "Marashliev",
+    "born": "1947-08-31",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 18), club as printed 'CSKA SZ Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vasil-mitkov-1943",
+    "firstName": "Vasil",
+    "lastName": "Mitkov",
+    "born": "1943-09-17",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 20), club as printed 'Levski-Spartak Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "bozhidar-grigorov-1945",
+    "firstName": "Bozhidar",
+    "lastName": "Grigorov",
+    "born": "1945-07-27",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 21), club as printed 'Slavia Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georgi-kamenski-1947",
+    "firstName": "Georgi",
+    "lastName": "Kamenski",
+    "born": "1947-02-03",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Bulgaria (shirt 22), club as printed 'Levski-Spartak Sofia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "allal-benkassou-1941",
+    "firstName": "Allal",
+    "lastName": "Benkassou",
+    "born": "1941-11-11",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 1), club as printed 'FAR Rabat'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "abdallah-lamrani-1946",
+    "firstName": "Abdallah",
+    "lastName": "Lamrani",
+    "born": "1946-01-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 2), club as printed 'FAR Rabat'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "boujemaa-benkhrif-1947",
+    "firstName": "Boujemaa",
+    "lastName": "Benkhrif",
+    "born": "1947-11-30",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 3), club as printed 'KAC Kenitra'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "moulay-khanousi-1939",
+    "firstName": "Moulay",
+    "lastName": "Khanousi",
+    "born": "1939-06-21",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 4), club as printed 'MAS Fes'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kacem-slimani-1948",
+    "firstName": "Kacem",
+    "lastName": "Slimani",
+    "born": "1948-07-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 5), club as printed 'RS Settat'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mohammed-mahroufi-1947",
+    "firstName": "Mohammed",
+    "lastName": "Mahroufi",
+    "born": "1947-01-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 6), club as printed 'DH Jadida'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "said-ghandi-1948",
+    "firstName": "Said",
+    "lastName": "Ghandi",
+    "born": "1948-08-16",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 7), club as printed 'RCA Casablanca'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "driss-bamous-1942",
+    "firstName": "Driss",
+    "lastName": "Bamous",
+    "born": "1942-12-15",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 8), club as printed 'FAR Rabat'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ahmed-faras-1946",
+    "firstName": "Ahmed",
+    "lastName": "Faras",
+    "born": "1946-12-07",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 9), club as printed 'Chabab Mohammedia'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mohammed-el-filali-1945",
+    "firstName": "Mohammed",
+    "lastName": "El Filali",
+    "born": "1945-07-09",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 10), club as printed 'Mouloudia Oujda'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "maouhoub-ghazouani-1946",
+    "firstName": "Maouhoub",
+    "lastName": "Ghazouani",
+    "born": "1946-01-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 11), club as printed 'FAR Rabat'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mohammed-hazzaz-1945",
+    "firstName": "Mohammed",
+    "lastName": "Hazzaz",
+    "born": "1945-11-30",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 12), club as printed 'MAS Fes'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jalili-fadili-1941",
+    "firstName": "Jalili",
+    "lastName": "Fadili",
+    "born": "1941-02-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 13), club as printed 'FAR Rabat'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "houmane-jarir-1944",
+    "firstName": "Houmane",
+    "lastName": "Jarir",
+    "born": "1944-11-30",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 14), club as printed 'RCA Casablanca'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hadi-dahane-1946",
+    "firstName": "Hadi",
+    "lastName": "Dahane",
+    "born": "1946-01-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 15), club as printed 'Union Sidi Kacem'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mustapha-choukri-1945",
+    "firstName": "Mustapha",
+    "lastName": "Choukri",
+    "born": "1945-01-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 16), club as printed 'RCA Casablanca'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ahmed-alaoui-1949",
+    "firstName": "Ahmed",
+    "lastName": "Alaoui",
+    "born": "1949-01-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 17), club as printed 'RS Settat'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "abdelkader-el-khiati-1945",
+    "firstName": "Abdelkader",
+    "lastName": "El Khiati",
+    "born": "1945-01-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 18), club as printed 'FAR Rabat'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "abdelkader-ouaraghli-1943",
+    "firstName": "Abdelkader",
+    "lastName": "Ouaraghli",
+    "born": "1943-01-01",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-186: 1970 World Cup squad of Morocco (shirt 19), club as printed 'WAC Casablanca'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   }
 ]
