@@ -259956,13 +259956,15 @@
     "id": "ruben-martinez-1865",
     "firstName": "Rubén",
     "lastName": "Martínez",
-    "born": "1865-01-01",
+    "born": "1964-11-27",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1991_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1991_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Mart%C3%ADnez_(footballer,_born_1964)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19910529-copa-libertadores-1991-final-first-leg-olimpia-v-colo-colo; press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260000,12 +260002,14 @@
     "id": "fernando-gamboa-1865",
     "firstName": "Fernando",
     "lastName": "Gamboa",
-    "born": "1865-01-01",
+    "born": "1970-10-28",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1992_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/Fernando_Gamboa",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19920610-copa-libertadores-1992-final-first-leg-newells-old-boys-v-sao-paulo; press-19920617-copa-libertadores-1992-final-second-leg-sao-paulo-v-newells-old-boys. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260013,12 +260017,14 @@
     "id": "eduardo-berizzo-1865",
     "firstName": "Eduardo",
     "lastName": "Berizzo",
-    "born": "1865-01-01",
+    "born": "1969-11-13",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1992_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/Eduardo_Berizzo",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19920610-copa-libertadores-1992-final-first-leg-newells-old-boys-v-sao-paulo; press-19920617-copa-libertadores-1992-final-second-leg-sao-paulo-v-newells-old-boys. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260039,12 +260045,14 @@
     "id": "mauricio-pochettino-1865",
     "firstName": "Mauricio",
     "lastName": "Pochettino",
-    "born": "1865-01-01",
+    "born": "1972-03-02",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1992_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/Mauricio_Pochettino",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19920610-copa-libertadores-1992-final-first-leg-newells-old-boys-v-sao-paulo; press-19920617-copa-libertadores-1992-final-second-leg-sao-paulo-v-newells-old-boys. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260065,12 +260073,14 @@
     "id": "julio-saldana-1865",
     "firstName": "Julio",
     "lastName": "Saldaña",
-    "born": "1865-01-01",
+    "born": "1967-11-14",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1992_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/Julio_Salda%C3%B1a",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19920610-copa-libertadores-1992-final-first-leg-newells-old-boys-v-sao-paulo; press-19920617-copa-libertadores-1992-final-second-leg-sao-paulo-v-newells-old-boys. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260091,7 +260101,7 @@
     "id": "ricardo-lunari-1865",
     "firstName": "Ricardo",
     "lastName": "Lunari",
-    "born": "1865-01-01",
+    "born": "1970-02-06",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
@@ -260099,7 +260109,9 @@
       "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Ricardo_Lunari",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19920610-copa-libertadores-1992-final-first-leg-newells-old-boys-v-sao-paulo; press-19920617-copa-libertadores-1992-final-second-leg-sao-paulo-v-newells-old-boys; press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260120,12 +260132,14 @@
     "id": "fabian-garfagnoli-1865",
     "firstName": "Fabián",
     "lastName": "Garfagnoli",
-    "born": "1865-01-01",
+    "born": "1970-08-17",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1992_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1992_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/Fabi%C3%A1n_Garfagnoli",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19920610-copa-libertadores-1992-final-first-leg-newells-old-boys-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260146,14 +260160,16 @@
     "id": "ronaldo-luiz-1865",
     "firstName": "Ronaldo",
     "lastName": "Luiz",
-    "born": "1865-01-01",
+    "born": "1966-08-14",
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Ronaldo_Luiz",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260178,13 +260194,15 @@
     "id": "leonel-contreras-1865",
     "firstName": "Leonel",
     "lastName": "Contreras",
-    "born": "1865-01-01",
+    "born": "1961-08-30",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Leonel_Contreras",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260192,13 +260210,15 @@
     "id": "daniel-lopez-1865",
     "firstName": "Daniel",
     "lastName": "López",
-    "born": "1865-01-01",
+    "born": "1969-03-06",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Daniel_L%C3%B3pez_(footballer,_born_1969)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260206,13 +260226,15 @@
     "id": "sergio-vazquez-1865",
     "firstName": "Sergio",
     "lastName": "Vázquez",
-    "born": "1865-01-01",
+    "born": "1965-11-23",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Sergio_V%C3%A1zquez",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260220,13 +260242,15 @@
     "id": "andres-romero-1865",
     "firstName": "Andrés",
     "lastName": "Romero",
-    "born": "1865-01-01",
+    "born": "1967-05-11",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Romero_(Chilean_footballer)",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260234,13 +260258,15 @@
     "id": "raimundo-tupper-1865",
     "firstName": "Raimundo",
     "lastName": "Tupper",
-    "born": "1865-01-01",
+    "born": "1969-01-07",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Raimundo_Tupper",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260248,13 +260274,15 @@
     "id": "nelson-parraguez-1865",
     "firstName": "Nelson",
     "lastName": "Parraguez",
-    "born": "1865-01-01",
+    "born": "1971-04-05",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Nelson_Parraguez",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260262,13 +260290,15 @@
     "id": "mario-lepe-1865",
     "firstName": "Mario",
     "lastName": "Lepe",
-    "born": "1865-01-01",
+    "born": "1965-03-25",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Mario_Lepe",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260276,13 +260306,15 @@
     "id": "juan-carlos-almada-1865",
     "firstName": "Juan",
     "lastName": "Carlos Almada",
-    "born": "1865-01-01",
+    "born": "1965-08-15",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Juan_Carlos_Almada",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260304,13 +260336,15 @@
     "id": "jose-cardozo-1865",
     "firstName": "José",
     "lastName": "Cardozo",
-    "born": "1865-01-01",
+    "born": "1971-03-19",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Saturnino_Cardozo",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260332,13 +260366,15 @@
     "id": "jose-luis-chilavert-1865",
     "firstName": "José",
     "lastName": "Luis Chilavert",
-    "born": "1865-01-01",
+    "born": "1965-07-27",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Chilavert",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260346,12 +260382,14 @@
     "id": "flavio-zandona-1865",
     "firstName": "Flavio",
     "lastName": "Zandoná",
-    "born": "1865-01-01",
+    "born": "1967-04-08",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/Flavio_Zandon%C3%A1",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260359,13 +260397,15 @@
     "id": "roberto-trotta-1865",
     "firstName": "Roberto",
     "lastName": "Trotta",
-    "born": "1865-01-01",
+    "born": "1969-01-28",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Roberto_Trotta",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260373,13 +260413,15 @@
     "id": "victor-sotomayor-1865",
     "firstName": "Víctor",
     "lastName": "Sotomayor",
-    "born": "1865-01-01",
+    "born": "1968-01-21",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Sotomayor",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260401,13 +260443,15 @@
     "id": "christian-bassedas-1865",
     "firstName": "Christian",
     "lastName": "Bassedas",
-    "born": "1865-01-01",
+    "born": "1973-02-16",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Christian_Bassedas",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260415,13 +260459,15 @@
     "id": "marcelo-gomez-1865",
     "firstName": "Marcelo",
     "lastName": "Gómez",
-    "born": "1865-01-01",
+    "born": "1970-12-08",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Marcelo_G%C3%B3mez",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260429,13 +260475,15 @@
     "id": "roberto-pompei-1865",
     "firstName": "Roberto",
     "lastName": "Pompei",
-    "born": "1865-01-01",
+    "born": "1970-03-14",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Roberto_Pompei",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260443,13 +260491,15 @@
     "id": "omar-asad-1865",
     "firstName": "Omar",
     "lastName": "Asad",
-    "born": "1865-01-01",
+    "born": "1971-04-09",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Omar_Asad",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260457,13 +260507,15 @@
     "id": "jose-oscar-flores-1865",
     "firstName": "José",
     "lastName": "Oscar Flores",
-    "born": "1865-01-01",
+    "born": "1971-05-16",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Turu_Flores",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260497,12 +260549,14 @@
     "id": "junior-baiano-1865",
     "firstName": "Júnior",
     "lastName": "Baiano",
-    "born": "1865-01-01",
+    "born": "1970-03-14",
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/J%C3%BAnior_Baiano",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260510,13 +260564,15 @@
     "id": "juninho-paulista-1865",
     "firstName": "Juninho",
     "lastName": "Paulista",
-    "born": "1865-01-01",
+    "born": "1973-02-22",
     "country": "brazil",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/Juninho_Paulista",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19931212-intercontinental-cup-1993-milan-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260524,13 +260580,15 @@
     "id": "hector-almandoz-1865",
     "firstName": "Héctor",
     "lastName": "Almandoz",
-    "born": "1865-01-01",
+    "born": "1969-01-17",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/H%C3%A9ctor_Almandoz",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260538,12 +260596,14 @@
     "id": "mauricio-pellegrino-1865",
     "firstName": "Mauricio",
     "lastName": "Pellegrino",
-    "born": "1865-01-01",
+    "born": "1971-10-05",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/Mauricio_Pellegrino",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260551,11 +260611,13 @@
     "id": "zvonko-milojevic-1865",
     "firstName": "Zvonko",
     "lastName": "Milojević",
-    "born": "1865-01-01",
+    "born": "1971-08-30",
     "country": "serbia",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Zvonko_Milojevi%C4%87",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260563,11 +260625,13 @@
     "id": "dusko-radinovic-1865",
     "firstName": "Duško",
     "lastName": "Radinović",
-    "born": "1865-01-01",
+    "born": "1963-02-08",
     "country": "serbia",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Du%C5%A1ko_Radinovi%C4%87",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260575,11 +260639,13 @@
     "id": "ilija-najdoski-1865",
     "firstName": "Ilija",
     "lastName": "Najdoski",
-    "born": "1865-01-01",
+    "born": "1964-03-26",
     "country": "serbia",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Ilija_Najdoski",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260587,11 +260653,13 @@
     "id": "goran-vasilijevic-1865",
     "firstName": "Goran",
     "lastName": "Vasilijević",
-    "born": "1865-01-01",
+    "born": "1965-08-27",
     "country": "serbia",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Goran_Vasilijevi%C4%87",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260599,11 +260667,13 @@
     "id": "sinisa-mihajlovic-1865",
     "firstName": "Siniša",
     "lastName": "Mihajlović",
-    "born": "1865-01-01",
+    "born": "1969-02-20",
     "country": "serbia",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Sini%C5%A1a_Mihajlovi%C4%87",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260611,11 +260681,13 @@
     "id": "vlada-stosic-1865",
     "firstName": "Vlada",
     "lastName": "Stošić",
-    "born": "1865-01-01",
+    "born": "1965-01-31",
     "country": "serbia",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Vlada_Sto%C5%A1i%C4%87",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260623,11 +260695,13 @@
     "id": "vladimir-jugovic-1865",
     "firstName": "Vladimir",
     "lastName": "Jugović",
-    "born": "1865-01-01",
+    "born": "1969-08-30",
     "country": "serbia",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Vladimir_Jugovi%C4%87",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260635,11 +260709,13 @@
     "id": "milorad-ratkovic-1865",
     "firstName": "Milorad",
     "lastName": "Ratković",
-    "born": "1865-01-01",
+    "born": "1964-10-15",
     "country": "serbia",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Milorad_Ratkovi%C4%87",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260660,11 +260736,13 @@
     "id": "ricardo-dabrowski-1865",
     "firstName": "Ricardo",
     "lastName": "Dabrowski",
-    "born": "1865-01-01",
+    "born": "1961-03-28",
     "country": "chile",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Ricardo_Dabrowski",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260672,11 +260750,13 @@
     "id": "albert-ferrer-1865",
     "firstName": "Albert",
     "lastName": "Ferrer",
-    "born": "1865-01-01",
+    "born": "1970-06-06",
     "country": "spain",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Albert_Ferrer",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260684,11 +260764,13 @@
     "id": "guillermo-amor-1865",
     "firstName": "Guillermo",
     "lastName": "Amor",
-    "born": "1865-01-01",
+    "born": "1967-12-04",
     "country": "spain",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Guillermo_Amor",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260696,11 +260778,13 @@
     "id": "pep-guardiola-1865",
     "firstName": "Pep",
     "lastName": "Guardiola",
-    "born": "1865-01-01",
+    "born": "1971-01-18",
     "country": "spain",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Pep_Guardiola",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260708,11 +260792,13 @@
     "id": "txiki-begiristain-1865",
     "firstName": "Txiki",
     "lastName": "Begiristain",
-    "born": "1865-01-01",
+    "born": "1964-08-12",
     "country": "spain",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Txiki_Begiristain",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260720,11 +260806,13 @@
     "id": "hristo-stoichkov-1865",
     "firstName": "Hristo",
     "lastName": "Stoichkov",
-    "born": "1865-01-01",
+    "born": "1966-02-08",
     "country": "spain",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260732,11 +260820,13 @@
     "id": "jon-andoni-goikoetxea-1865",
     "firstName": "Jon",
     "lastName": "Andoni Goikoetxea",
-    "born": "1865-01-01",
+    "born": "1965-10-21",
     "country": "spain",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Jon_Andoni_Goikoetxea",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260744,11 +260834,13 @@
     "id": "miguel-angel-nadal-1865",
     "firstName": "Miguel",
     "lastName": "Ángel Nadal",
-    "born": "1865-01-01",
+    "born": "1966-07-28",
     "country": "spain",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Nadal",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260756,12 +260848,14 @@
     "id": "sebastiano-rossi-1865",
     "firstName": "Sebastiano",
     "lastName": "Rossi",
-    "born": "1865-01-01",
+    "born": "1964-07-20",
     "country": "italy",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Sebastiano_Rossi",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260769,12 +260863,14 @@
     "id": "christian-panucci-1865",
     "firstName": "Christian",
     "lastName": "Panucci",
-    "born": "1865-01-01",
+    "born": "1973-04-12",
     "country": "italy",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Christian_Panucci",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260782,12 +260878,14 @@
     "id": "demetrio-albertini-1865",
     "firstName": "Demetrio",
     "lastName": "Albertini",
-    "born": "1865-01-01",
+    "born": "1971-08-23",
     "country": "italy",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Demetrio_Albertini",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260795,12 +260893,14 @@
     "id": "marcel-desailly-1865",
     "firstName": "Marcel",
     "lastName": "Desailly",
-    "born": "1865-01-01",
+    "born": "1968-09-07",
     "country": "italy",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Marcel_Desailly",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260808,11 +260908,13 @@
     "id": "alessandro-orlando-1865",
     "firstName": "Alessandro",
     "lastName": "Orlando",
-    "born": "1865-01-01",
+    "born": "1970-06-01",
     "country": "italy",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Alessandro_Orlando",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -260820,11 +260922,13 @@
     "id": "zvonimir-boban-1865",
     "firstName": "Zvonimir",
     "lastName": "Boban",
-    "born": "1865-01-01",
+    "born": "1968-10-08",
     "country": "italy",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Zvonimir_Boban",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },

@@ -29,3 +29,14 @@ Every table: W+D+L = P, points = 2W+D, sum GF = sum GA; flags are written in the
 1. Libertadores 1991-92 group matches from es pages; Minervén from another page title.
 2. Wikidata for the 16 remaining placeholders by their Spanish or Portuguese label.
 3. Copa América 1991 and 1993 line-ups.
+
+## Fold (R-229, 2026-12-02)
+- `incoming/R-229/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 83 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
