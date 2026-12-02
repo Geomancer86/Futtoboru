@@ -62,7 +62,10 @@ public final class Preseason {
 
     /** The dated sequence ({@code dayOffset} counts from the game's start date; the reminder has its own day). */
     static final List<Item> ITEMS = List.of(
-            new Item("register", 1, GameScreenId.RETAINED_LIST, c -> c.visited(GameScreenId.RETAINED_LIST)),
+            // RET-02a: the August job is to look over the men on the books, which is the Squad (the retained list
+            // opens only on 16 April); a visit to the closed register counts as well
+            new Item("register", 1, GameScreenId.MAIN_SQUAD,
+                    c -> c.visited(GameScreenId.MAIN_SQUAD) || c.visited(GameScreenId.RETAINED_LIST)),
             new Item("training", 3, GameScreenId.TRAINING,
                     c -> c.club().getTraining() != null && c.club().getTraining().isChosen()),
             new Item("friendlies", 5, GameScreenId.SCHEDULE, c -> friendlies(c.club()) >= FRIENDLIES_ASKED),

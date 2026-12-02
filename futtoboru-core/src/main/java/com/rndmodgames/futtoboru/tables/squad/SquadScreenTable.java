@@ -15,6 +15,8 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.RetainedListState;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -64,6 +66,9 @@ public class SquadScreenTable extends VisTable{
     private final TeamSheetEditor teamSheetEditor = new TeamSheetEditor();
     private final VisScrollPane teamSheetScrollPane = UiScroll.vertical(teamSheetEditor);
     private Cell<Actor> contentCell;
+    /** RET-02a: "Engagements" while the list is closed, "Retained list (9 to decide)" while open */
+    private final VisTextButton retainedListButton = new VisTextButton(
+            LanguageModLoader.getValue("retained_button_books"));
     
     //
     
@@ -147,7 +152,6 @@ public class SquadScreenTable extends VisTable{
         teamSheetScrollPane.setFadeScrollBars(false);
 
         // G-04: the retained list (engagements for next season; open from 16 April), beside the tabs
-        VisTextButton retainedListButton = new VisTextButton(LanguageModLoader.getValue("contracts_retained_list"));
         retainedListButton.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -249,6 +253,19 @@ public class SquadScreenTable extends VisTable{
 
         // G-01: the team sheet tab follows the displayed club
         showTab();
+        retainedListButton.setText(retainedButtonLabel());
+    }
+
+    /** RET-02a: the Squad button's label by the list's state */
+    private String retainedButtonLabel() {
+        ContractManager contracts = game != null && game.getGameEngine() != null
+                ? game.getGameEngine().getContractManager() : null;
+        SaveGame save = game != null ? game.getSession().getGame() : null;
+        if (contracts == null || save == null || !contracts.retainedListState().offersActions()) {
+            return LanguageModLoader.getValue("retained_button_books");
+        }
+        return LanguageModLoader.format("retained_button_open",
+                RetainedListState.toDecide(contracts.endingContracts(save.getCurrentClub())));
     }
 
     public Club getCurrentClub() {

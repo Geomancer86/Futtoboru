@@ -138,6 +138,11 @@ class PreseasonTests extends BaseTest {
     }
 
     @Test
+    void theRegisterLetterOpensTheSquadNotTheClosedRetainedList() {
+        assertEquals(GameScreenId.MAIN_SQUAD, Preseason.ITEMS.get(0).screen(), "RET-02a");
+    }
+
+    @Test
     void anItemClearsWhenItsActionIsDoneAndIsNotSentWhenDoneBeforehand() {
         passUntil(start.toLocalDate().plusDays(3));
         Message register = items().get(0);
