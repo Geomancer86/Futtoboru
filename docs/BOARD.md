@@ -12,6 +12,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | GATE-02a AI clubs raise and lower gate prices; holiday and cup prices (no season tickets: D25 keeps them out) (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/GATE-02a` | 2026-12-02 |
 | MOR-02 the unhappy man asks for his release or goes home, with his reason; answer by letter (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/MOR-02` | 2026-12-02 |
 | WS fix: PT1-13b loading a save shows Loading... (in-game load race being fixed) | WORKSTATION | `ws/PT1-13b` | 2026-12-02 |
+| WS lane: RET-02d every retained-list press visibly does something (terms panel, band bar, year cost, likely answer, Send count) — PT1-10 | WORKSTATION | `ws/RET-02d` | 2026-12-02 |
+| WS lane: MD-01a match hub: the preview's four steps, a way back from each (PT1-07) | WORKSTATION | `ws/MD-01a` | 2026-12-02 |
+| WS lane: MD-01f+g scoreboard on the minute ticker and result, reporter and crowd voices (default engine, PT1-12) | WORKSTATION | `ws/MD-01fg` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 

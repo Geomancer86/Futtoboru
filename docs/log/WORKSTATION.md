@@ -357,3 +357,4 @@
 - 2026-12-02 · MERGE · RET-02c @ 9f01a694 · retained list rows: trainer (word + stars, `ClubJudges.quality`) and committee advice with reasons (`AdviceWords`), disagreement mark, Follow the trainer / Follow the committee (draft only, `FollowAdvice`), register column "The trainer's word". `RetainedListScreenLayoutTest`.
 - 2026-12-02 · MERGE · MD-02f @ 200cf1a6 · watched-match stats: passes, found, %, fair charges, ball won off the dribbler (observer tally, golden unchanged), saved `T2:` (T1 read). Seeded match ~35% found. MD-02h now only needs PASS/CHARGE log events for rebuilt/per-half stats and voices.
 - 2026-12-02 · BATCH · sweep + golden + tally + RET + guards green on the merged tree; pushed (570a167e).
+- 2026-12-02 · CLAIM · ws/RET-02d, ws/MD-01a, ws/MD-01fg.
