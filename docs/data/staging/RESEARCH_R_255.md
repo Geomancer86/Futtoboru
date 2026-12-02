@@ -34,3 +34,22 @@ Dead: none hit. Not read: Wikidata (births), league season pages (see Gaps).
 1. League champions 2003-06 from es/pt season pages (R-243 method) with the clubs those tables name.
 2. Wikidata births for the 169 placeholders of this batch (club check, batches under 2000 characters).
 3. Libertadores/Sudamericana clubs without ids (Paysandu is staged twice, Fénix, Maracaibo, Santo André, Rocha, Sydney FC, Auckland City, Jeonbuk): club pages with en + es + pt histories.
+
+## Fold (R-255, 2026-12-02)
+- `incoming/R-255/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 69 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 169 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 108 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2003/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2004/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2005/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2006/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 0 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 0 new, 0 identical, 1 differing, 0 squads unioned
+- `text/pt/history.json`: 0 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - text/en/history.json: club `sao-paulo-futebol-clube` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `sao-paulo-futebol-clube` differs (the longer text kept, sources unioned)
+  - text/pt/history.json: club `sao-paulo-futebol-clube` differs (the longer text kept, sources unioned)

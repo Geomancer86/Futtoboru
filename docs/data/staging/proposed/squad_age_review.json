@@ -110,5 +110,12 @@
     "removed": "carlos-alberto-1865",
     "candidates": [],
     "reason": "age 60 in 2004-05: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "2004",
+    "club": "futebol-clube-do-porto",
+    "removed": "carlos-alberto-1865",
+    "candidates": [],
+    "reason": "age 60 in 2004: wrong same-name reuse; the right man is not staged (or ambiguous)"
   }
 ]
