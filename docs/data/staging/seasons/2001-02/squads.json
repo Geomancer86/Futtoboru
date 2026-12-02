@@ -115,5 +115,84 @@
     ],
     "ground": "anfield",
     "notes": "R-242: the XI, substitutes used and named unused substitutes of the final(s) of 2001-02 as printed on https://en.wikipedia.org/wiki/2001_UEFA_Super_Cup. Players listed once even if in several finals."
+  },
+  {
+    "club": "bayer-04-leverkusen",
+    "players": [
+      "hans-jorg-butt-1974",
+      "zoltan-sebescen-1975",
+      "boris-zivkovic-1975",
+      "lucio-1978",
+      "diego-placente-1977",
+      "carsten-ramelow-1974",
+      "bernd-schneider-1973",
+      "michael-ballack-1976",
+      "thomas-brdaric-1975",
+      "yildiray-basturk-1978",
+      "oliver-neuville-1973",
+      "dimitar-berbatov-1981",
+      "ulf-kirsten-1965",
+      "marko-babic-1865"
+    ],
+    "notes": "R-244: the XI and used substitutes of the final(s) staged for this season (see the events); only men a page places in the match."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "cesar-sanchez-1865",
+      "michel-salgado-1865",
+      "fernando-hierro-1968",
+      "ivan-helguera-1865",
+      "roberto-carlos-1865",
+      "claude-makelele-1865",
+      "luis-figo-1972",
+      "santiago-solari-1865",
+      "zinedine-zidane-1865",
+      "raul-1865",
+      "fernando-morientes-1865",
+      "steve-mcmanaman-1972",
+      "iker-casillas-1865",
+      "flavio-conceicao-1865"
+    ],
+    "notes": "R-244: the XI and used substitutes of the final(s) staged for this season (see the events); only men a page places in the match."
+  },
+  {
+    "club": "feyenoord",
+    "players": [
+      "edwin-zoetebier-1970",
+      "christian-gyan-1978",
+      "kees-van-wonderen-1969",
+      "patrick-paauwe-1975",
+      "tomasz-rzasa-1973",
+      "paul-bosvelt-1970",
+      "jon-dahl-tomasson-1976",
+      "shinji-ono-1979",
+      "bonaventure-kalou-1978",
+      "pierre-van-hooijdonk-1969",
+      "robin-van-persie-1983",
+      "leonardo-1865",
+      "johan-elmander-1981",
+      "ferry-de-haan-1972"
+    ],
+    "notes": "R-244: the XI and used substitutes of the final(s) staged for this season (see the events); only men a page places in the match."
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "jens-lehmann-1969",
+      "evanilson-1865",
+      "christian-worns-1972",
+      "jurgen-kohler-1965",
+      "dede-1865",
+      "stefan-reuter-1966",
+      "lars-ricken-1976",
+      "tomas-rosicky-1980",
+      "ewerthon-1981",
+      "jan-koller-1973",
+      "marcio-amoroso-1974",
+      "otto-addo-1975",
+      "jorg-heinrich-1865"
+    ],
+    "notes": "R-244: the XI and used substitutes of the final(s) staged for this season (see the events); only men a page places in the match."
   }
 ]
