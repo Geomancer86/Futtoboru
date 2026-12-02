@@ -267,3 +267,4 @@
 - 2026-12-01 · MERGE · R-26 @ ca758798, folded · 204 men from londonhearts line-ups, squads 1888-93; validate_staging 0 errors. Told R-29 that queens-park/hibernian/royal-arsenal now exist (enrich via corrections). CLAIM R-32 `ws/R-R-32` Argentina 6.
 - 2026-12-01 · MERGE · R-29 @ 9a6101da, folded · 7 amateur/international clubs, capped-men squads; validate_staging 0 errors. CLAIM R-33 `ws/R-R-33`.
 - 2026-12-01 · MERGE · R-32 @ eafece08, folded (13 corrections) · Argentina 1903 XI, Brown brothers, Moore twins; validate_staging 0 errors. CLAIM R-34 `ws/R-R-34` Hearts 2.
+- 2026-12-01 · MERGE · R-33 @ 16be0ccb, folded (19 corrections) · Fosse PDFs (thin), place fixes; hook run after commit by the lane, clean; validate_staging 0 errors. CLAIM R-35 `ws/R-R-35`.
