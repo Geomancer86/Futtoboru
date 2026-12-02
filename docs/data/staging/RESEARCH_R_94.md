@@ -32,3 +32,55 @@
 1. Squads for the 1913-15 gap clubs (Everton, Blackburn, Notts County, Derby, Sunderland, Oldham, Newcastle, Tottenham, Arsenal, Burnley, Wednesday, West Brom, Bolton, Middlesbrough, Preston, Wolves, Barnsley, Hull, Leeds City, Bury, Fulham) from "List of X players" pages and club heritage sites.
 2. Births via Wikipedia categories (R-71 method) for the 154 R-94 men; dedupe of the ids above (Jack Hall, Croal pair, Logan pair).
 3. The 1915 AGM and the 1919 election vote (Arsenal 18, Tottenham 8) with meeting dates; the wartime regional leagues 1915-19 and the Victory-year football.
+
+## Fold (R-94, 2026-12-02)
+- `incoming/R-94/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 110 new, 0 identical, 44 differing, 0 squads unioned
+- `seasons/1913-14/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914-15/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `jim-goodchild-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `eli-fletcher-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sid-hoad-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fred-howard-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-taylor-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-garner-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-henry-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-mcguire-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-wallace-1865-4` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-barber-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harold-edgley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `archie-dyke-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-mann-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-bovill-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `kenny-campbell-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bob-ferguson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-gracie-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ralph-holden-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-lowe-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-metcalf-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-miller-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bob-pursell-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `elisha-scott-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jackie-sheldon-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-anderson-1865-7` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-whalley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bert-crossthwaite-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-ball-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alec-mcclure-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-roulson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joseph-smith-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alf-tinkler-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-ballantyne-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-duncan-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `richard-gibson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-morgan-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-reed-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `andy-smith-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-smith-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-hall-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wilfred-littlewood-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-weston-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-morris-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charles-sprigg-1865` differs from the top-level record (top-level kept, sources/notes merged)
