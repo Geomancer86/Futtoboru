@@ -738,7 +738,7 @@ public final class CandidateSources {
         return b.toString();
     }
 
-    static String name(Person person) {
+    public static String name(Person person) {
         return person == null ? "" : ((person.getName() == null ? "" : person.getName()) + " "
                 + (person.getLastname() == null ? "" : person.getLastname())).trim();
     }

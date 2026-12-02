@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.contracts.TurnProfessional;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -203,9 +204,15 @@ public final class Signings {
         o.setKind(professional ? Offer.PROFESSIONAL : Offer.AMATEUR);
     }
 
+    /** AMATEUR-PRO: the form's terms as a semi-professional's (a smaller wage, no summer pay). */
+    public static void setSemiProfessional(Offer o) {
+        o.setKind(Offer.SEMI_PROFESSIONAL);
+        o.setSummerPence(0);
+    }
+
     public static void stepWage(Offer o, int shillings) {
         o.setWeeklyPence(Math.max(12, o.getWeeklyPence() + shillings * 12));
-        if (o.getSummerPence() > 0) {
+        if (o.getSummerPence() > 0 && !o.isSemiProfessional()) {
             o.setSummerPence(summerOf(o.getWeeklyPence()));
         }
     }
@@ -219,6 +226,9 @@ public final class Signings {
     }
 
     public static void toggleSummer(Offer o) {
+        if (o.isSemiProfessional()) {
+            return; // a semi-professional has no summer pay
+        }
         o.setSummerPence(o.getSummerPence() > 0 ? 0 : summerOf(o.getWeeklyPence()));
     }
 
@@ -297,7 +307,7 @@ public final class Signings {
         if (openOffer(game, club.getId(), p.getId()) != null) {
             return WAITING;
         }
-        if (offer.isProfessional() && !Registrations.professionalsAllowed(day)) {
+        if (offer.isPaid() && !Registrations.professionalsAllowed(day)) {
             return NO_PROFESSIONALS;
         }
         Offer last = lastOffer(game, club.getId(), p.getId());
@@ -305,7 +315,7 @@ public final class Signings {
         offer.setId(game.getIdAllocator().nextId());
         offer.setRound(last != null ? last.getRound() + 1 : 1);
         offer.setMade(now);
-        if (!offer.isProfessional()) {
+        if (!offer.isPaid()) {
             offer.setWeeklyPence(0);
             offer.setSummerPence(0);
             offer.setJob(null);
@@ -313,6 +323,9 @@ public final class Signings {
             offer.setSigningOnPence(0);
         } else {
             offer.setExpensesPence(0);
+            if (offer.isSemiProfessional()) {
+                offer.setSummerPence(0);
+            }
             // FIX-RED: an offer sent before the committee's first day (a new game's day one) went to a vote of nobody,
             // an automatic 0-1; the committee is made here as its first day would make it (same seeded members)
             if (root != null && game.getGameDate() != null) {
@@ -356,7 +369,7 @@ public final class Signings {
         double dist = distance(game, club, p, w);
         double stand = standing(game, club, season);
         boolean gentleman = gentleman(game, p);
-        if (!o.isProfessional()) {
+        if (!o.isPaid()) {
             ContractBand band = ContractManager.bandOf(game, club, season);
             double chance;
             if (gentleman) {
@@ -380,6 +393,9 @@ public final class Signings {
             return new Answer(Offer.REFUSED, REASON_SFA_BAN, null);
         }
         int want = wantedShillings(game, club, p, day, root);
+        if (o.isSemiProfessional()) {
+            want = Math.max(1, (int) Math.ceil(want * TurnProfessional.SEMI_SHARE));
+        }
         double jobYear = o.getJob() != null ? o.getJobPence() / 12.0 * 52 * (w.job() ? JOB_WORTH_WISHED : JOB_WORTH) : 0;
         double extras = o.getSummerPence() / 12.0 * ContractCalendar.SUMMER_WEEKS + jobYear + o.getSigningOnPence() / 12.0;
         double worth = o.getWeeklyPence() / 12.0 * ContractCalendar.SEASON_WEEKS + extras;
@@ -416,6 +432,7 @@ public final class Signings {
             withdrawStale(game, now);
             WatchTrips.daily(game, now, root);
             aiOffers(game, now, root);
+            TurnProfessional.aiDaily(game, now, root); // AMATEUR-PRO (D31): AI clubs put paid terms to their amateurs
             OpenToOffers.aiDaily(game, now); // SQD-03 (D31): AI clubs list a surplus man; rivals approach through Poaching
         }
     }
@@ -469,8 +486,8 @@ public final class Signings {
         c.setStartDate(now);
         c.setEndDate(ContractCalendar.seasonEnd(season));
         c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(now, c.getEndDate())));
-        if (o.isProfessional()) {
-            c.setContractType(ContractType.PROFESSIONAL);
+        if (o.isPaid()) {
+            c.setContractType(o.isSemiProfessional() ? ContractType.SEMI_PROFESSIONAL : ContractType.PROFESSIONAL);
             c.setWeeklyWage(Shortlists.pounds(o.getWeeklyPence()));
             c.setSummerWage(Shortlists.pounds(o.getSummerPence()));
             c.setSigningBonus(Shortlists.pounds(o.getSigningOnPence()));
@@ -495,7 +512,7 @@ public final class Signings {
         }
         Shortlists.book(club, o.getSigningOnPence(), now);
         // registered while still a candidate (the residence rule asks where he is from)
-        Registration reg = Registrations.register(game, club, p, o.isProfessional(), from, now);
+        Registration reg = Registrations.register(game, club, p, o.isPaid(), from, now);
         // R-04: what the club knew of him is kept; he leaves the pools and the free agents
         Candidate cand = Perception.candidateOf(game, p);
         if (cand != null) {
@@ -635,7 +652,7 @@ public final class Signings {
      * already pays; without it the AI signings put most clubs outside the League in debt (G-12a: they roughly break
      * even). Placeholder rule (D30 A3).
      */
-    static boolean affords(Club club, int weeklyPence) {
+    public static boolean affords(Club club, int weeklyPence) {
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         BigDecimal needed = Shortlists.pounds(weeklyPence).multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS))
                 .add(ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(RESERVE_WEEKS)));
@@ -674,10 +691,11 @@ public final class Signings {
 
     /** "45s a week, 20s in summer, a job at the mill, £2 on signing" style text of an offer */
     public static String terms(Offer o) {
-        if (!o.isProfessional()) {
+        if (!o.isPaid()) {
             return LanguageModLoader.format("signing_terms_amateur", money(o.getExpensesPence()));
         }
-        StringBuilder b = new StringBuilder(LanguageModLoader.format("signing_terms_wage", money(o.getWeeklyPence())));
+        StringBuilder b = new StringBuilder(LanguageModLoader.format(
+                o.isSemiProfessional() ? "signing_terms_semi_wage" : "signing_terms_wage", money(o.getWeeklyPence())));
         if (o.getSummerPence() > 0) {
             b.append(LanguageModLoader.format("signing_terms_summer", money(o.getSummerPence())));
         }
@@ -730,17 +748,17 @@ public final class Signings {
         return RESULT_KEY + result;
     }
 
-    static String money(Integer pence) {
+    public static String money(Integer pence) {
         return Money.format(Shortlists.pounds(pence != null ? pence : 0));
     }
 
-    static int pence(BigDecimal pounds) {
+    public static int pence(BigDecimal pounds) {
         return pounds == null ? 0 : pounds.multiply(BigDecimal.valueOf(240)).setScale(0, java.math.RoundingMode.HALF_UP)
                 .intValue();
     }
 
     /** an inbox letter (recruitment) for the player's club, opening the Shortlist */
-    static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body) {
+    public static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body) {
         Message m = new Message();
         m.setId(game.getIdAllocator().nextId());
         m.setCategory(MessageCategory.RECRUITMENT);

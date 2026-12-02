@@ -69,12 +69,14 @@ public final class SigningForm {
         t.add(new VisLabel(text("signing_form_kind"))).left();
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_amateur"), () -> Signings.setKind(draft, false), refresh), "signing_kind_amateur")).left();
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_professional"), () -> Signings.setKind(draft, true), refresh), "signing_kind_professional")).left();
-        String kindKey = draft.isProfessional() ? "signing_kind_professional" : "signing_kind_amateur";
+        t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(button(text("signing_kind_semi"), () -> Signings.setSemiProfessional(draft), refresh), "signing_kind_semi")).left();
+        String kindKey = draft.isSemiProfessional() ? "signing_kind_semi"
+                : draft.isProfessional() ? "signing_kind_professional" : "signing_kind_amateur";
         VisLabel kind = new VisLabel(text(kindKey));
         kind.setColor(UiTheme.color("accent"));
         t.add(kind).left().row();
 
-        if (draft.isProfessional()) {
+        if (draft.isPaid()) {
             t.add(new VisLabel(LanguageModLoader.format("signing_form_wage", money(draft.getWeeklyPence())))).left();
             t.add(button(text("signing_less"), () -> Signings.stepWage(draft, -STEP), refresh)).left();
             t.add(button(text("signing_more"), () -> Signings.stepWage(draft, STEP), refresh)).left();
@@ -221,7 +223,8 @@ public final class SigningForm {
 
     /** R-07f: "He asks about 35s a week. Above the band: a vote, likely refused. He would likely ask for more." */
     static String forecastText(SaveGame save, Club club, Player man, Offer draft, LocalDateTime today) {
-        SigningForecast.Forecast f = SigningForecast.of(save, club, man, draft.getWeeklyPence(), today.toLocalDate());
+        SigningForecast.Forecast f = SigningForecast.of(save, club, man, draft.getWeeklyPence(), today.toLocalDate(),
+                draft.isSemiProfessional());
         StringBuilder line = new StringBuilder(LanguageModLoader.format("signing_likely_asks",
                 money(f.aboutShillings() * 12)));
         line.append(' ').append(text(f.voteKey()));

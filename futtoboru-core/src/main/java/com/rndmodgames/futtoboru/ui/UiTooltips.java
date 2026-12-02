@@ -48,6 +48,7 @@ public final class UiTooltips {
             java.util.Map.entry("committee_title", "term_committee"),
             java.util.Map.entry("signing_kind_professional", "term_professional"),
             java.util.Map.entry("signing_kind_amateur", "term_amateur"),
+            java.util.Map.entry("signing_kind_semi", "term_semi_professional"),
             java.util.Map.entry("signing_form_signing_on", "term_signing_on"),
             java.util.Map.entry("player_amateur_expenses", "term_expenses"));
 

@@ -149,6 +149,15 @@ public final class Registrations {
      */
     public static Registration register(SaveGame game, Club club, Player p, boolean professional, Long fromClub,
             LocalDateTime now) {
+        return register(game, club, p, professional, fromClub, now, false);
+    }
+
+    /**
+     * As {@link #register(SaveGame, Club, Player, boolean, Long, LocalDateTime)}; {@code settled} is a man already in
+     * the club's squad (AMATEUR-PRO: an amateur turning professional lives there, so no residence wait or cost).
+     */
+    public static Registration register(SaveGame game, Club club, Player p, boolean professional, Long fromClub,
+            LocalDateTime now, boolean settled) {
         LocalDate day = now.toLocalDate();
         int season = CandidatePools.poolSeason(game, day);
         Registration r = new Registration(p.getId(), club.getId(), season, now);
@@ -157,7 +166,8 @@ public final class Registrations {
         if (professional && rule(RegistrationRule.Kind.REGISTRATION, day, true) != null) {
             days = FA_DAYS;
         }
-        if (professional && rule(RegistrationRule.Kind.RESIDENCE, day, true) != null && !isLocal(game, club, p)) {
+        if (professional && rule(RegistrationRule.Kind.RESIDENCE, day, true) != null && !settled
+                && !isLocal(game, club, p)) {
             days += RESIDENCE_DAYS;
             r.setResidence(true);
             Shortlists.book(club, RESIDENCE_COST_PENCE, now);

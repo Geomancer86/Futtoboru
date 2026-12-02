@@ -480,6 +480,7 @@ public class PlayerDetailScreenTable extends VisTable {
             // 1888 source gives any (a signing-on present comes in the 1890s)
             addReleaseButton(contractTable, contract);
             addBetterTermsButton(contractTable, contract);
+            addTurnProfessionalButtons(contractTable, contract);
             addOpenToOffersButton(contractTable);
         } else {
             contractTable.row();
@@ -658,6 +659,68 @@ public class PlayerDetailScreenTable extends VisTable {
             }
         });
         contractTable.add(terms).left().colspan(2);
+        contractTable.row();
+        if (why != null) {
+            VisLabel whyLabel = new VisLabel(LanguageModLoader.getValue(why));
+            whyLabel.setWrap(true);
+            whyLabel.setColor(UiTheme.color("state.negative"));
+            contractTable.add(whyLabel).left().colspan(2).width(UiTheme.size("col.wide"));
+            contractTable.row();
+        }
+    }
+
+    /**
+     * AMATEUR-PRO: on one of the player's own amateurs, "Offer professional terms" and "Offer semi-professional terms":
+     * the wage is on the button, the question names the terms and his likely answer, the committee votes first when
+     * the wage is over its band or means; the FA registers him if he accepts.
+     */
+    private void addTurnProfessionalButtons(VisTable contractTable,
+            com.rndmodgames.futtoboru.data.PlayerContract contract) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club mine = save != null ? save.getCurrentClub() : null;
+        if (mine == null || !contract.isAmateur()
+                || !com.rndmodgames.futtoboru.engine.recruitment.Shortlists.isHuman(save, squadOf(currentPlayer))) {
+            return;
+        }
+        final Player man = currentPlayer;
+        final java.time.LocalDate day = save.getGameDate().toLocalDate();
+        String why = com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.whyNot(save, mine, man, day);
+        VisTable row = new VisTable(true);
+        for (String kind : new String[] { com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.PROFESSIONAL,
+                com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.SEMI_PROFESSIONAL }) {
+            final com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.Terms terms =
+                    com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.draft(save, mine, man, kind, day);
+            final boolean semi = terms.semi();
+            VisTextButton b = new VisTextButton(LanguageModLoader.format(
+                    semi ? "turnpro_button_semi" : "turnpro_button_pro",
+                    com.rndmodgames.futtoboru.engine.finances.Money.format(terms.weekly())));
+            b.setDisabled(why != null || terms.weekly().signum() <= 0);
+            b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    if (b.isDisabled()) {
+                        return;
+                    }
+                    com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.Forecast f =
+                            com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.forecast(save, mine, man, kind, day);
+                    String likely = LanguageModLoader.getValue(f.chance() >= 0.75 ? "signing_likely_accept"
+                            : f.chance() >= 0.4 ? "signing_likely_more" : "signing_likely_refuse");
+                    com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.turnProfessional(b.getStage(),
+                            man.getPerson().getName() + " " + man.getPerson().getLastname(),
+                            com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.terms(terms), likely, () -> {
+                                com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.Result r =
+                                        com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.offer(save, mine,
+                                                man, terms, save.getGameDate(), futtoboru.random());
+                                com.rndmodgames.futtoboru.ui.UiDialogs.info(b.getStage(),
+                                        LanguageModLoader.getValue("turnpro_title"),
+                                        com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.answer(r, terms));
+                                updateDynamicComponents(man);
+                            });
+                }
+            });
+            row.add(b);
+        }
+        contractTable.add(row).left().colspan(2);
         contractTable.row();
         if (why != null) {
             VisLabel whyLabel = new VisLabel(LanguageModLoader.getValue(why));
