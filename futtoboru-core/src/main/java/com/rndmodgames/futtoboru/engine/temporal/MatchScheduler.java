@@ -40,8 +40,13 @@ public class MatchScheduler {
      * friendly, 2d League, 2.5d Cup for every club).
      */
     private BigDecimal ticketPrice(Club seller, Match match) {
-        return com.rndmodgames.futtoboru.data.ClubEconomy.pounds(com.rndmodgames.futtoboru.engine.finances.GatePrice
+        BigDecimal price = com.rndmodgames.futtoboru.data.ClubEconomy.pounds(com.rndmodgames.futtoboru.engine.finances.GatePrice
                 .matchPence(seller, economyOf(seller, match), match));
+        // CRAM-POLISH: the admission follows the price level (1.0 unless the world has inflation); the crowd does not
+        java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate()
+                : game.getCurrentGame().getGameDate().toLocalDate();
+        return com.rndmodgames.futtoboru.system.newgame.Inflation.apply(price,
+                com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(game.getCurrentGame(), day));
     }
 
     private com.rndmodgames.futtoboru.data.ClubEconomy economyOf(Club seller, Match match) {

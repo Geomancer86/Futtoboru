@@ -63,4 +63,20 @@ class InflationTests {
         LoadResult result = SaveCodec.decode(text);
         assertEquals("reduced", result.getGame().getWorld().get(WorldOptions.INFLATION));
     }
+
+    @Test
+    void wagesRentAndGatesFollowTheSameLevel() {
+        SaveGame game = game(Inflation.HISTORICAL);
+        BigDecimal start = Inflation.costFactor(game, LocalDate.of(1888, 11, 1));
+        BigDecimal later = Inflation.costFactor(game, LocalDate.of(1890, 11, 1));
+        BigDecimal wages = new BigDecimal("120.00");
+        assertEquals(wages, Inflation.apply(wages, start), "1.0 in the start season: untouched");
+        assertEquals(new BigDecimal("124.85"), Inflation.apply(wages, later), "two seasons of 2%");
+        assertEquals(new BigDecimal("0.0300"), Inflation.apply(new BigDecimal("0.0300"), start));
+        assertEquals(new BigDecimal("0.03"), Inflation.apply(new BigDecimal("0.0250"), Inflation.costFactor(game, LocalDate.of(1889, 10, 1))),
+                "a 2d gate becomes 2.04d, to the penny");
+        assertEquals(new BigDecimal("55.00"), Inflation.apply(new BigDecimal("55.00"),
+                Inflation.costFactor(game("off"), LocalDate.of(1891, 10, 1))));
+        assertEquals(null, Inflation.apply(null, later));
+    }
 }

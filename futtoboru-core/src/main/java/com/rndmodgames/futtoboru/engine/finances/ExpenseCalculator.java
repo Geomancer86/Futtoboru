@@ -118,9 +118,9 @@ public class ExpenseCalculator {
         ClubEconomy economy = ClubEconomies.of(game != null ? game.getCurrentGame() : null, club,
                 gameDate.toLocalDate());
         // CRAM-INFLATION: running costs drift with the season's price level (1.0 unless the world has inflation)
-        BigDecimal share = BigDecimal.valueOf(economy.getOverheads()).multiply(
-                com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(
-                        game != null ? game.getCurrentGame() : null, gameDate.toLocalDate()));
+        BigDecimal level = com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(
+                game != null ? game.getCurrentGame() : null, gameDate.toLocalDate());
+        BigDecimal share = BigDecimal.valueOf(economy.getOverheads()).multiply(level);
 
         // FIX-ECO: the close season (May-August) costs only what a club paid without football; every draw is still
         // made, so the playing season's figures and the month's stream stay as they were
@@ -142,7 +142,7 @@ public class ExpenseCalculator {
         BigDecimal[] other = calculateOtherExpenses(monthlyRandom);
         BigDecimal staffWages = staff[0].add(staff[1]);
         BigDecimal otherCosts = other[0].add(other[1]).add(other[2]).add(other[3]);
-        BigDecimal rent = calculateStadiumRent(stadium);
+        BigDecimal rent = com.rndmodgames.futtoboru.system.newgame.Inflation.apply(calculateStadiumRent(stadium), level);
         if (closeSeason) {
             // a tenant's ground goes back to its summer use (most 1888 League grounds were cricket grounds let to
             // the football club for the winter): no rent, upkeep or groundsman of his; an owner keeps one man on it.
@@ -169,7 +169,8 @@ public class ExpenseCalculator {
         expenses.setSubscriptions(economy.weeklySubscriptions());
         
         // Player wages (v1.0: from PlayerContract system)
-        expenses.setPlayerWages(calculatePlayerWages(club, gameDate));
+        expenses.setPlayerWages(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
+                calculatePlayerWages(club, gameDate), level)); // CRAM-POLISH: wages follow the price level
         
         // Travel expenses (calculated per match, not weekly)
         expenses.setTravelExpenses(BigDecimal.ZERO); // Calculated separately per away match

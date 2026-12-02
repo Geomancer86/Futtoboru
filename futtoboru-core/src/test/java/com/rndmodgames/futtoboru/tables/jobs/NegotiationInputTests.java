@@ -52,4 +52,26 @@ class NegotiationInputTests {
         assertNull(NegotiationInput.parseContractMonths("twelve"));
         assertNull(NegotiationInput.parseContractMonths(""));
     }
+
+    @Test
+    void sdSalariesAreReadAndRoundTrip() {
+        com.rndmodgames.futtoboru.system.GameOptions.setMoneyFormat(com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.SD);
+        try {
+            assertEquals(0, new BigDecimal("3.3750").compareTo(NegotiationInput.parseSalary("£3 7s 6d")));
+            assertEquals(0, new BigDecimal("3.3750").compareTo(NegotiationInput.parseSalary("3 7 6")));
+            assertEquals(0, new BigDecimal("0.0250").compareTo(NegotiationInput.parseSalary("6d")));
+            assertEquals(0, new BigDecimal("0.3750").compareTo(NegotiationInput.parseSalary("7s 6d")));
+            assertEquals(0, new BigDecimal("0.3750").compareTo(NegotiationInput.parseSalary("7 6")));
+            assertEquals(0, new BigDecimal("12.00").compareTo(NegotiationInput.parseSalary("12")), "bare is pounds");
+            for (String text : new String[] { "£3 7s 6d", "7s 6d", "9d", "£3", "£12 0s 6d", "5s", "11d" }) {
+                BigDecimal parsed = NegotiationInput.parseSalary(text);
+                assertEquals(text,
+                        com.rndmodgames.futtoboru.engine.finances.Money.formatSd(parsed), text);
+            }
+            assertNull(NegotiationInput.parseSalary("3 7s 6d 2d"));
+            assertNull(NegotiationInput.parseSalary("6d 7s"));
+        } finally {
+            com.rndmodgames.futtoboru.system.GameOptions.reset();
+        }
+    }
 }

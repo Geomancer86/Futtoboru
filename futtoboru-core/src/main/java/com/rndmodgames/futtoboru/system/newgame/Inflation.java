@@ -102,4 +102,15 @@ public final class Inflation {
         int seasons = ContractCalendar.seasonOf(day) - ContractCalendar.seasonOf(game.getGameStartDate().toLocalDate());
         return BigDecimal.valueOf(factor(mode, seasons)).setScale(6, RoundingMode.HALF_UP);
     }
+
+    /**
+     * CRAM-POLISH: {@code amount} at the price level {@code factor} (wages, rent, gates), to the penny; unchanged
+     * when the level is 1.0 (the start season, no mode), so nothing shifts there.
+     */
+    public static BigDecimal apply(BigDecimal amount, BigDecimal factor) {
+        if (amount == null || factor == null || factor.compareTo(BigDecimal.ONE) == 0) {
+            return amount;
+        }
+        return amount.multiply(factor).setScale(2, RoundingMode.HALF_UP);
+    }
 }

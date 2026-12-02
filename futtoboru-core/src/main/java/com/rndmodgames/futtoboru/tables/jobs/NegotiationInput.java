@@ -37,6 +37,10 @@ public final class NegotiationInput {
         if (text == null) {
             return null;
         }
+        BigDecimal sd = parseSd(text);
+        if (sd != null) {
+            return sd;
+        }
         String s = text.replace("£", "").replace(" ", "").replace(" ", "").trim();
         if (!AMOUNT.matcher(s).matches()) {
             return null;
@@ -55,6 +59,55 @@ public final class NegotiationInput {
             return null;
         }
         return amount;
+    }
+
+    private static final Pattern SD_PART = Pattern.compile("\\s*(\\d[\\d,]*)\\s*([sdSD]?)");
+
+    /**
+     * CRAM-POLISH: pounds, shillings and pence as typed ("£3 7s 6d", "7s 6d", "6d", "3 7 6"): a part with s or d is
+     * shillings or pence, a bare first part is pounds; with no letters at all, two parts are shillings and pence and
+     * three are pounds, shillings and pence (read only when the money format is £sd; a single bare number is pounds
+     * either way). Kept to four places so 7d survives the round trip. Null when the text is not in this form.
+     */
+    static BigDecimal parseSd(String text) {
+        String t = text.replace("£", "").trim();
+        boolean letters = t.matches(".*[sdSD].*");
+        if (!letters && com.rndmodgames.futtoboru.system.GameOptions.moneyFormat()
+                != com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.SD) {
+            return null;
+        }
+        java.util.regex.Matcher m = SD_PART.matcher(t);
+        java.util.List<String[]> parts = new java.util.ArrayList<>();
+        int at = 0;
+        while (at < t.length() && m.find(at) && m.start() == at) {
+            parts.add(new String[] { m.group(1).replace(",", ""), m.group(2).toLowerCase(java.util.Locale.ROOT) });
+            at = m.end();
+        }
+        if (at != t.length() || parts.isEmpty() || !letters && (parts.size() < 2 || parts.size() > 3)) {
+            return null;
+        }
+        long pence = 0;
+        int last = -1;
+        for (int i = 0; i < parts.size(); i++) {
+            String unit = parts.get(i)[1];
+            int rank;
+            if (unit.isEmpty()) {
+                rank = letters ? 0 : parts.size() == 3 ? i : i + 1; // 3 parts: p s d; 2 parts: s d
+                if (letters && i != 0) {
+                    return null;
+                }
+            } else {
+                rank = unit.equals("s") ? 1 : 2;
+            }
+            if (rank <= last || rank < 0 || parts.get(i)[0].length() > 7) {
+                return null;
+            }
+            last = rank;
+            long n = Long.parseLong(parts.get(i)[0]);
+            pence += rank == 0 ? n * 240 : rank == 1 ? n * 12 : n;
+        }
+        BigDecimal amount = BigDecimal.valueOf(pence).divide(BigDecimal.valueOf(240), 4, RoundingMode.HALF_UP);
+        return amount.signum() <= 0 || amount.compareTo(MAX_SALARY) > 0 ? null : amount;
     }
 
     /**

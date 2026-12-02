@@ -91,7 +91,7 @@ class FiguresModeTest extends BaseTest {
         assertTrue(GameOptions.showStars());
         GameOptions.setFiguresMode(FiguresMode.FIGURES);
         assertTrue(GameOptions.showFigures());
-        assertTrue(GameOptions.showStars());
+        assertFalse(GameOptions.showStars(), "CRAM-POLISH: figures show the number, not the stars");
         GameOptions.setShowFigures(true);
         assertEquals(FiguresMode.FIGURES, GameOptions.figuresMode());
         GameOptions.setShowFigures(false);
@@ -127,7 +127,17 @@ class FiguresModeTest extends BaseTest {
         GameOptions.setFiguresMode(FiguresMode.WORDS_STARS);
         assertTrue(new StarRating(rating).getPrefWidth() > 0f, "words and stars");
         GameOptions.setFiguresMode(FiguresMode.FIGURES);
-        assertTrue(new StarRating(rating).getPrefWidth() > 0f, "figures keep the stars beside the number");
+        assertEquals(0f, new StarRating(rating).getPrefWidth(), "figures: the number, no stars");
+        com.badlogic.gdx.scenes.scene2d.ui.Table verdict = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard
+                .verdict("good", rating, "3.0", false);
+        Set<String> texts = new HashSet<>();
+        check(verdict, "figures verdict", texts);
+        assertTrue(texts.stream().anyMatch(t -> t.contains("3.0") && t.contains("good")), "word and figure: " + texts);
+        GameOptions.setFiguresMode(FiguresMode.WORDS_STARS);
+        texts.clear();
+        check(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict("good", rating, "3.0", false),
+                "stars verdict", texts);
+        assertTrue(texts.stream().noneMatch(t -> t.contains("3.0")), "the figure shows only in figures mode");
     }
 
     @Test
