@@ -63,5 +63,64 @@
     ],
     "ground": "highbury",
     "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for CWC 1994 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "ally-maxwell-1965",
+      "david-robertson-1968",
+      "richard-gough-1962",
+      "dave-mcpherson-1964",
+      "stuart-mccall-1964",
+      "trevor-steven-1963",
+      "ian-ferguson-1967",
+      "ian-durrant-1966",
+      "mark-hateley-1961",
+      "colin-scott-1970",
+      "ally-mccoist-1962",
+      "neil-murray-1973",
+      "gordon-durie-1965",
+      "duncan-ferguson-1971"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "jim-leighton-1958",
+      "willie-miller-1969",
+      "graham-mitchell-1962",
+      "david-farrell-1969",
+      "steven-tweed-1972",
+      "gordon-hunter-1967",
+      "kevin-mcallister-1962",
+      "brian-hamilton-1967",
+      "keith-wright-1965",
+      "darren-jackson-1966",
+      "michael-o-neill-1969",
+      "chris-reid-1971",
+      "dave-beaumont-1963",
+      "gareth-evans-1967"
+    ],
+    "ground": "easter-road",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "dundee-united",
+    "players": [
+      "maurice-malpas-1962",
+      "brian-welsh-1969",
+      "jim-mcinally-1964",
+      "david-bowman-1964",
+      "david-hannah-1973",
+      "alex-cleland-1865",
+      "christian-dailly-1973",
+      "craig-brewster-1966",
+      "andy-mclaren-1973",
+      "gary-bollan-1973"
+    ],
+    "ground": "tannadice-park",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
   }
 ]

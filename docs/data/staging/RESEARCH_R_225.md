@@ -23,3 +23,13 @@
 1. Later rounds of the 1990-94 European competitions for Scottish, Welsh and Irish clubs (read each page past offset 100000).
 2. Welsh, Northern Irish and Republic of Ireland XIs and the Sep 1993 to May 1994 matches from other sources; Scottish Second Division tables.
 3. Scotland squads 1990-94 for Rangers, Aberdeen, Celtic, Hearts, Dundee United from club-season pages.
+
+## Fold (R-225, 2026-12-02)
+- `incoming/R-225/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 147 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 74 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1990-91/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1991-92/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1992-93/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1993-94/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
