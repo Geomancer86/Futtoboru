@@ -2652,5 +2652,15 @@
       "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C."
     ],
     "notes": "R-86 minimal record: the page says Boundary Park was originally opened for Oldham County F.C. and Pine Villa moved in after County folded in 1899; the opening year 1896 is not on the page read (placeholder from the page's date for the park, unverified; first-read text cut off). Capacity, rent and ownership not researched."
+  },
+  {
+    "id": "park-royal-qpr",
+    "name": "Park Royal (Queens Park Rangers)",
+    "ownedByClub": false,
+    "description": "New Park Royal, the ground Queens Park Rangers used for their 1907-08 Southern League season.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-89 minimal record: the 1907-08 QPR season page names the ground as 'New Park Royal'; opening year, capacity, rent and ownership not researched."
   }
 ]

@@ -35,3 +35,12 @@
 1. Squads for the gap clubs from the second halves of the "List of X players" pages and cup-final pages (Derby, Everton, Sunderland, Arsenal, Bury, Preston, Blackburn, Sheffield clubs, Leeds City, Barnsley, Glossop, Gainsborough, Chesterfield, Lincoln, Bradford Park Avenue, Newcastle 1908-09).
 2. Seasons 1909-10 and 1910-11 structure (Aston Villa champions, Manchester City Second Division 1910; Newcastle 1910 FA Cup; Old Trafford 1910; Lincoln elected 1909, Grimsby out 1910; Charity Shield 1909-10).
 3. Births via Wikipedia categories (R-71 method) for the 206 new men.
+
+## Fold (R-89, 2026-12-02)
+- `incoming/R-89/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 206 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907-08/squads.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908-09/squads.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
