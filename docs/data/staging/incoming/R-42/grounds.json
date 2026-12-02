@@ -1,0 +1,50 @@
+[
+  {
+    "id": "porteno-palermo-ground",
+    "name": "Porteno Palermo ground",
+    "description": "Field of Club Atletico Porteno in Palermo, Buenos Aires, between calle Fray Justo Santa Maria de Oro and Av. del Libertador (where the Rosedal now stands), used 1901-1909; earlier near Chacarita cemetery and in Boedo, later Av. Valentin Alsina (1915-45). Venue of the Alumni v Lomas final of 7 Oct 1906.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Porte%C3%B1o",
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Capacity and opening year not sourced."
+  },
+  {
+    "id": "estudiantes-palermo-ground",
+    "name": "Estudiantes Palermo ground",
+    "description": "First ground of Estudiantes (Buenos Aires): Av. Blandengues (today Av. del Libertador) and calle Oro, Palermo; in 1904 one of the important grounds of its time, on land now part of the Rosedal. Venue of the 17 Sep 1905 decider Estudiantes 1-1 Alumni.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires",
+      "https://www.rsssf.org/tablesa/arg1905.html"
+    ],
+    "notes": "Opening year taken as 1898 (club's founding, the page says 'first ground'); capacity not sourced."
+  },
+  {
+    "id": "river-plate-darsena-sur-ground",
+    "name": "River Plate Darsena Sur ground",
+    "description": "First field of River Plate in La Boca, east of the Darsena Sur of the port of Buenos Aires behind Wilson's coal yards; the club also played briefly at Sarandi (Avellaneda) before returning to La Boca; a covered stand and terrace on calle Gaboto were built in 1914.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate"
+    ],
+    "notes": "Dates of the moves not sourced."
+  },
+  {
+    "id": "reformer-campana-ground",
+    "name": "Reformer ground, Campana",
+    "description": "Field of Reformer Athletic Club in Campana, on today's calle Chiclana between Dr. L. de Dominicis and Guemes; the Club Ciudad de Campana stands there now.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Reformer_Athletic_Club"
+    ],
+    "notes": "Opening year not sourced."
+  },
+  {
+    "id": "gimnasia-y-esgrima-ground-buenos-aires",
+    "name": "Gimnasia y Esgrima ground (Estadio GEBA)",
+    "description": "Football ground of Club de Gimnasia y Esgrima de Buenos Aires, used by the Argentina national team for its home matches from 1910 and for the 1911 Alumni v Porteno playoff.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Buenos_Aires",
+      "https://en.wikipedia.org/wiki/1911_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Capacity printed as 18,000 in the history section and 12,000 in the stadium section (en Wikipedia); not entered."
+  }
+]
