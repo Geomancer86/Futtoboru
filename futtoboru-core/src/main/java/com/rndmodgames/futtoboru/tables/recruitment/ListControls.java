@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
+import java.util.function.Consumer;
+import java.util.function.IntConsumer;
 import java.util.function.Predicate;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -90,6 +92,7 @@ public final class ListControls<C> {
         String arrow = sorts(c) ? (descending ? " v" : " ^") : "";
         VisLabel label = new VisLabel(LanguageModLoader.getValue(key) + arrow);
         if (c != null) {
+            label.setName("sort-" + c.toString().toLowerCase(java.util.Locale.ROOT)); // QOL-13: tests click it
             label.addListener(new ClickListener() {
                 @Override
                 public void clicked(InputEvent event, float x, float y) {
@@ -107,10 +110,8 @@ public final class ListControls<C> {
 
     /** The filter bar: line box and, when asked for, the favoured check box. */
     public VisTable filterBar(Runnable refresh) {
-        VisTable bar = new VisTable(true);
-        bar.add(new VisLabel(LanguageModLoader.getValue("candidates_filter_line"))).left();
-        VisSelectBox<String> box = new VisSelectBox<>();
-        Array<String> names = new Array<>();
+        VisTable bar = bar();
+        java.util.List<String> names = new java.util.ArrayList<>();
         int selected = 0;
         for (int i = 0; i < LINES.length; i++) {
             names.add(LanguageModLoader.getValue(LINE_KEYS[i]));
@@ -118,32 +119,74 @@ public final class ListControls<C> {
                 selected = i;
             }
         }
-        box.setItems(names);
-        box.setSelectedIndex(selected);
+        choice(bar, "candidates_filter_line", names, selected, i -> line = LINES[i], refresh);
+        if (favouredBox) {
+            check(bar, "candidates_filter_favoured", favouredOnly, on -> favouredOnly = on, refresh);
+        }
+        return bar;
+    }
+
+    // ------------------------------------------------------------------ QOL-13: the shared filter row widgets
+
+    /** An empty filter row: a list adds its {@link #choice} boxes and {@link #check} boxes to it. */
+    public static VisTable bar() {
+        return new VisTable(true);
+    }
+
+    /**
+     * QOL-13: a labelled choice box on a filter row, named {@code "filter-" + labelKey} (headless tests pick by
+     * index). A new pick calls {@code pick} with its index, then {@code refresh}.
+     */
+    public static VisSelectBox<String> choice(VisTable bar, String labelKey, java.util.List<String> names,
+            int selected, IntConsumer pick, Runnable refresh) {
+        bar.add(new VisLabel(LanguageModLoader.getValue(labelKey))).left();
+        VisSelectBox<String> box = new VisSelectBox<>();
+        box.setName("filter-" + labelKey);
+        Array<String> items = new Array<>();
+        for (String n : names) {
+            items.add(n);
+        }
+        box.setItems(items);
+        box.setSelectedIndex(Math.max(0, Math.min(selected, names.size() - 1)));
+        int[] current = { box.getSelectedIndex() };
         box.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 int i = box.getSelectedIndex();
-                if (i >= 0 && i < LINES.length && LINES[i] != line) {
-                    line = LINES[i];
+                if (i >= 0 && i < names.size() && i != current[0]) {
+                    current[0] = i;
+                    pick.accept(i);
                     refresh.run();
                 }
             }
         });
-        bar.add(box).left();
-        if (!favouredBox) {
-            return bar;
-        }
-        VisCheckBox favoured = new VisCheckBox(LanguageModLoader.getValue("candidates_filter_favoured"));
-        favoured.setChecked(favouredOnly);
-        favoured.addListener(new ChangeListener() {
+        bar.add(box).left().padRight(UiTheme.space("md"));
+        return box;
+    }
+
+    /** QOL-13: a check box on a filter row, named {@code "filter-" + key}; a change calls {@code set}, then refresh. */
+    public static VisCheckBox check(VisTable bar, String key, boolean checked, Consumer<Boolean> set,
+            Runnable refresh) {
+        VisCheckBox box = new VisCheckBox(LanguageModLoader.getValue(key));
+        box.setName("filter-" + key);
+        box.setChecked(checked);
+        box.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                favouredOnly = favoured.isChecked();
+                set.accept(box.isChecked());
                 refresh.run();
             }
         });
-        bar.add(favoured).left().padLeft(UiTheme.space("lg"));
-        return bar;
+        bar.add(box).left().padLeft(UiTheme.space("lg"));
+        return box;
+    }
+
+    /** QOL-13: the words line a list shows when its filter leaves nothing (never a blank), named "filter-none". */
+    public static VisLabel noneLine(String key) {
+        VisLabel none = new VisLabel(LanguageModLoader.getValue(key));
+        none.setName("filter-none");
+        none.setWrap(true);
+        none.setColor(UiTheme.color("text.muted"));
+        return none;
     }
 }

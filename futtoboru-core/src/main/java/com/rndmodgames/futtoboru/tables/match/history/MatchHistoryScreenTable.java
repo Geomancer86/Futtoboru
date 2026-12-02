@@ -1,7 +1,8 @@
 package com.rndmodgames.futtoboru.tables.match.history;
 
 import java.time.format.DateTimeFormatter;
-import java.util.Collections;
+import java.util.ArrayList;
+import java.util.List;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -13,6 +14,11 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
+import com.rndmodgames.futtoboru.tables.match.history.MatchHistoryData.Column;
+import com.rndmodgames.futtoboru.tables.match.history.MatchHistoryData.Row;
+import com.rndmodgames.futtoboru.tables.recruitment.ListControls;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -21,7 +27,9 @@ import com.rndmodgames.futtoboru.system.Log;
 /**
  * Match History Screen Table v1
  * 
- * Displays all played matches with scores and allows clicking to view details
+ * Displays all played matches with scores and allows clicking to view details. QOL-13: a click on Date or Opponent
+ * sorts, a filter row keeps one competition, home or away, and one result (the shared {@link ListControls}, the
+ * data work {@link MatchHistoryData}); the choices stay for the session.
  * 
  * sources:
  *      - https://cdn.footballmanager.com/site/inline-images/Watford_%20Supporters.png
@@ -42,6 +50,21 @@ public class MatchHistoryScreenTable extends VisTable {
     // Selected match for viewing details
     private Match selectedMatch;
     
+    /** date, competition, opponent, ground, score, result, watch again */
+    private static final int COLUMNS = 7;
+    /** the ground filter's words: any, home, away (also the Ground column's words) */
+    private static final String[] GROUND_KEYS = { "history_filter_any_ground", "history_home", "history_away" };
+    /** the result filter's words: any, won, drawn, lost (also the Result column's words) */
+    private static final String[] RESULT_KEYS = { "history_filter_any_result", "history_filter_won",
+            "history_filter_drawn", "history_filter_lost" };
+
+    /** QOL-13: sort (newest first) and filters, kept while the screen lives (the session) */
+    private final ListControls<Column> controls = new ListControls<>(Column.DATE,
+            MatchHistoryData::defaultDescending, false);
+    private String competition;
+    private MatchHistoryData.Venue venue;
+    private MatchHistoryData.Result result;
+
     // Dynamic Components
     VisTable mainTable = new VisTable(true);
     
@@ -84,63 +107,96 @@ public class MatchHistoryScreenTable extends VisTable {
             return;
         }
         
-        // Sort matches by date (most recent first)
-        java.util.List<Match> sortedMatches = new java.util.ArrayList<>(currentClub.getPlayedMatches());
-        Collections.sort(sortedMatches, (match1, match2) -> {
-            if (match1.getMatchDateTime() == null || match2.getMatchDateTime() == null) {
-                return 0;
+        SaveGame save = game.getSession().getGame();
+        List<Row<Match>> all = new ArrayList<>();
+        for (Match match : currentClub.getPlayedMatches()) {
+            Row<Match> row = row(save, match);
+            if (row != null) {
+                all.add(row);
             }
-            return match2.getMatchDateTime().compareTo(match1.getMatchDateTime()); // Descending (newest first)
-        });
-        
+        }
+        List<String> competitions = MatchHistoryData.competitions(all);
+        if (competition != null && !competitions.contains(competition)) {
+            competition = null;
+        }
+
         // Header
         this.row().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("sm"));
         VisLabel headerLabel = new VisLabel(LanguageModLoader.getValue("match_history_title"));
         headerLabel.setFontScale(UiTheme.fontScale("title"));
-        this.add(headerLabel).colspan(5).left().padBottom(UiTheme.space("md")); // U-20 polish: left, like every title
-        
-        // Column headers
+        this.add(headerLabel).colspan(COLUMNS).left().padBottom(UiTheme.space("md")); // U-20 polish: left, like every title
+
+        // QOL-13: the filter row (competition, ground, result), remembered for the session
+        Runnable refresh = this::updateDynamicComponents;
+        VisTable bar = ListControls.bar();
+        List<String> names = new ArrayList<>();
+        names.add(LanguageModLoader.getValue("list_filter_every_competition"));
+        names.addAll(competitions);
+        ListControls.choice(bar, "list_filter_competition", names,
+                competition == null ? 0 : competitions.indexOf(competition) + 1,
+                i -> competition = i == 0 ? null : competitions.get(i - 1), refresh);
+        ListControls.choice(bar, "history_filter_ground", keys(GROUND_KEYS),
+                venue == null ? 0 : venue.ordinal() + 1,
+                i -> venue = i == 0 ? null : MatchHistoryData.Venue.values()[i - 1], refresh);
+        ListControls.choice(bar, "history_filter_result", keys(RESULT_KEYS),
+                result == null ? 0 : result.ordinal() + 1,
+                i -> result = i == 0 ? null : MatchHistoryData.Result.values()[i - 1], refresh);
+        this.row();
+        this.add(bar).colspan(COLUMNS).left().padBottom(UiTheme.space("xs"));
+
+        // Column headers: date and opponent sort
         this.row().padBottom(UiTheme.space("xs"));
-        this.add(new VisLabel(LanguageModLoader.getValue("history_date"))).width(UiTheme.size("col.long")).left();
-        this.add(new VisLabel(LanguageModLoader.getValue("history_home"))).expandX().left();
+        this.add(controls.heading("history_date", Column.DATE, refresh)).width(UiTheme.size("col.long")).left();
+        this.add(new VisLabel(LanguageModLoader.getValue("history_competition"))).width(UiTheme.size("col.wide")).left();
+        this.add(controls.heading("history_opponent", Column.OPPONENT, refresh)).expandX().left();
+        this.add(new VisLabel(LanguageModLoader.getValue("history_ground"))).width(UiTheme.size("col.value")).left();
         this.add(new VisLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.value")).center();
-        this.add(new VisLabel(LanguageModLoader.getValue("history_away"))).expandX().left();
+        this.add(new VisLabel(LanguageModLoader.getValue("history_result"))).width(UiTheme.size("col.value")).left();
         this.add(new VisLabel("")).width(UiTheme.size("col.value"));
-        
+
         // Separator
         this.row();
-        this.addSeparator().colspan(5);
-        
+        this.addSeparator().colspan(COLUMNS);
+
+        List<Row<Match>> shown = MatchHistoryData.apply(all, controls.column(), controls.descending(), competition,
+                venue, result);
+        if (shown.isEmpty()) {
+            this.row();
+            this.add(ListControls.noneLine("history_filter_none")).colspan(COLUMNS).left().growX();
+            return;
+        }
+
         // Date formatter
         DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language, not the machine's
-        
+
         // Display matches
-        for (Match match : sortedMatches) {
-            
-            // Get clubs (use SaveGame, not DatabaseLoader for current game state)
-            Club homeClub = game.getSession().getGame().getClubById(match.getHomeClubId());
-            Club awayClub = game.getSession().getGame().getClubById(match.getAwayClubId());
-            
-            if (homeClub == null || awayClub == null) {
-                Log.error(Log.UI_MATCH, "MatchHistoryScreenTable", "Could not find clubs for match");
-                continue;
-            }
-            
+        for (Row<Match> r : shown) {
+            Match match = r.ref();
+
             // Date
             this.row().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs"));
-            String matchDate = match.getMatchDateTime() != null 
-                ? match.getMatchDateTime().format(dateFormatter) 
+            String matchDate = r.date() != null
+                ? r.date().format(dateFormatter)
                 : LanguageModLoader.getValue("unknown");
             VisLabel dateLabel = new VisLabel(matchDate);
             dateLabel.setColor(UiTheme.color("text.secondary"));
             this.add(dateLabel).width(UiTheme.size("col.long")).left();
-            
-            // Home team, score and away team open the match result and report (G-03)
-            this.add(matchLink(homeClub.getName(), match)).expandX().left();
+            VisLabel comp = new VisLabel(r.competition());
+            comp.setColor(UiTheme.color("text.secondary"));
+            comp.setEllipsis(true);
+            this.add(comp).width(UiTheme.size("col.wide")).left();
+
+            // Opponent, score and result open the match result and report (G-03)
+            VisLabel opponent = matchLink(r.opponent(), match);
+            opponent.setName("history-row");
+            this.add(opponent).expandX().left();
+            this.add(new VisLabel(LanguageModLoader.getValue(r.home() ? GROUND_KEYS[1] : GROUND_KEYS[2])))
+                    .width(UiTheme.size("col.value")).left();
             int homeGoals = match.getHomeGoals() != null ? match.getHomeGoals() : 0;
             int awayGoals = match.getAwayGoals() != null ? match.getAwayGoals() : 0;
             this.add(matchLink(homeGoals + " - " + awayGoals, match)).width(UiTheme.size("col.value")).center();
-            this.add(matchLink(awayClub.getName(), match)).expandX().left();
+            this.add(new VisLabel(LanguageModLoader.getValue(RESULT_KEYS[r.result().ordinal() + 1])))
+                    .width(UiTheme.size("col.value")).left();
             // F-07: a match the ECS engine played can be watched again
             if (com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.canWatchAgain(match)) {
                 VisTextButton again = new VisTextButton(LanguageModLoader.getValue("history_watch_again"));
@@ -158,7 +214,36 @@ public class MatchHistoryScreenTable extends VisTable {
             }
         }
     }
-    
+
+    /** QOL-13: one played match as a row of the pure list data; null when a club is missing. */
+    private Row<Match> row(SaveGame save, Match match) {
+        if (match == null || save == null) {
+            return null;
+        }
+        Club homeClub = save.getClubById(match.getHomeClubId());
+        Club awayClub = save.getClubById(match.getAwayClubId());
+        if (homeClub == null || awayClub == null) {
+            Log.error(Log.UI_MATCH, "MatchHistoryScreenTable", "Could not find clubs for match");
+            return null;
+        }
+        boolean home = currentClub.getId().equals(homeClub.getId());
+        int homeGoals = match.getHomeGoals() != null ? match.getHomeGoals() : 0;
+        int awayGoals = match.getAwayGoals() != null ? match.getAwayGoals() : 0;
+        boolean friendly = match.getMatchType() == null || match.getMatchType() == Match.FRIENDLY_MATCH;
+        String name = friendly ? null : HomeDashboard.competitionName(save, match.getCompetitionId());
+        String competitionName = name != null ? name
+                : LanguageModLoader.getValue(friendly ? "list_filter_friendly" : "unknown");
+        return new Row<>(match, match.getMatchDateTime(), (home ? awayClub : homeClub).getName(), competitionName,
+                home, MatchHistoryData.resultOf(home, homeGoals, awayGoals));
+    }
+
+    private static List<String> keys(String[] keys) {
+        List<String> out = new ArrayList<>();
+        for (String k : keys) {
+            out.add(LanguageModLoader.getValue(k));
+        }
+        return out;
+    }
     /**
      * A link that opens the match. A LinkLabel without its own listener opens its text as a web address (VisUI's
      * default), so the row's links used to send "Preston North End" to the browser as well.
