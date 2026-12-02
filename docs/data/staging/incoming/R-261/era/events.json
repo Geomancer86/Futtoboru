@@ -1,5 +1,1109 @@
 [
  {
+  "id": "press-2004-0904-world-cup-qualifier-austria-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-04",
+  "effective": "2004-09-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0904-world-cup-qualifier-austria-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres00.html",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-09-04: Austria 2-2 England at Ernst-Happel-Stadion, Vienna; attendance 48,500; referee Lubos Michel (Slovakia). Goals: Austria: Roland Kollmann 71', Andreas Ivanschitz 73'. England: Frank Lampard 24', Steven Gerrard 64'. England XI (manager not printed): 1 David James; 2 Gary Neville; 3 Ashley Cole; 4 Steven Gerrard (off 82', Jamie Carragher on); 5 John Terry; 6 Ledley King; 7 David Beckham (c); 8 Frank Lampard; 9 Alan Smith (off 76', Jermain Defoe on); 10 Michael Owen; 11 Wayne Bridge (off 84', Joe Cole on). Austria XI as printed: Alexander Manninger, Joachim Standfest, Martin Stranzl, Martin Hiden, Emanuel Pogatetz, Gernot Sick, Dietmar Kuhbauer, Rene Aufhauser (Markus Kiesenebner 74'), Andreas Ivanschitz (c), Eduard Glieder (Roland Kollmann 68'), Mario Haas (Mario Hieblinger 90'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0904-world-cup-qualifier-azerbaijan-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-04",
+  "effective": "2004-09-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "azerbaijan",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0904-world-cup-qualifier-azerbaijan-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-09-04: Azerbaijan 1-1 Wales at Tofiq Bahramov Stadium, Baku; attendance 8,000; referee Edo Trivkovic (Croatia). Goals: Azerbaijan: Rashad Sadygov 55'. Wales: Gary Speed 47'. Kick-off 21:00. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0904-world-cup-qualifier-northern-ireland-v-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-04",
+  "effective": "2004-09-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0904-world-cup-qualifier-northern-ireland-v-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-09-04: Northern Ireland 0-3 Poland at Windsor Park, Belfast; attendance 12,487; referee Jan Wegereef. Goals as printed without team labels: Zurawski 4', Wlodarczyk 36', Krzynowek 56' (Poland). Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0904-world-cup-qualifier-republic-of-ireland-v-cyprus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-04",
+  "effective": "2004-09-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0904-world-cup-qualifier-republic-of-ireland-v-cyprus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-09-04: Republic of Ireland 3-0 Cyprus at Lansdowne Road, Dublin; attendance 35,900; referee Paniashvili (Georgia). Goals: Morrison 33', Andy Reid 38', Robbie Keane 55' (penalty). Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0908-world-cup-qualifier-poland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-08",
+  "effective": "2004-09-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0908-world-cup-qualifier-poland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres00.html",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-09-08: Poland 1-2 England at Slaski Stadium, Chorzow; attendance 38,000; referee Stefano Farina (Italy). Goals: Poland: Maciej Zurawski 48'. England: Jermain Defoe 37', Arkadiusz Glowacki 58' (own goal). England XI: 1 Paul Robinson; 2 Gary Neville (off 32', Jamie Carragher on); 3 Ashley Cole; 4 Steven Gerrard; 5 John Terry; 6 Ledley King; 7 David Beckham (c) (off 90', Owen Hargreaves on); 8 Frank Lampard; 9 Jermain Defoe (off 87', Kieron Dyer on); 10 Michael Owen; 11 Wayne Bridge. Poland XI as printed: Jerzy Dudek, Sebastian Mila (Mariusz Kukielka 62'), Tomasz Rzasa, Michal Zewlakow, Arkadiusz Glowacki, Jacek Bak (c), Grzegorz Rasiak (Andrzej Niedzielan 68'), Jacek Krzynowek, Maciej Zurawski, Mariusz Lewandowski, Kamil Kosowski (Damian Gorawski 79'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0908-world-cup-qualifier-wales-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-08",
+  "effective": "2004-09-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0908-world-cup-qualifier-wales-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-09-08: Wales 2-2 Northern Ireland at Millennium Stadium, Cardiff; attendance 63,500; referee Domenico Messina (Italy). Goals: Wales: John Hartson 32', Robert Earnshaw 74'. Northern Ireland: Jeff Whitley 10', David Healy 21'. Kick-off 20:00 BST. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0908-world-cup-qualifier-switzerland-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-08",
+  "effective": "2004-09-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0908-world-cup-qualifier-switzerland-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-09-08: Switzerland 1-1 Republic of Ireland at St. Jakob-Park, Basel; attendance 28,000; referee Vassaras (Greece). Goals: Switzerland: Yakin 17'. Republic of Ireland: Morrison 9'. Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0908-world-cup-qualifier-scotland-v-slovenia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-08",
+  "effective": "2004-09-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "slovenia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0908-world-cup-qualifier-scotland-v-slovenia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-09-08: Scotland 0-0 Slovenia at Hampden Park, Glasgow; attendance 38,279; referee not printed. No goals. Scorers, referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1009-world-cup-qualifier-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-09",
+  "effective": "2004-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1009-world-cup-qualifier-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres00.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-10-09: England 2-0 Wales at Old Trafford, Manchester; attendance 65,224; referee Terje Hauge (Norway). Goals: England: Frank Lampard 4', David Beckham 76'. Kick-off 15:00 BST. England XI: 1 Paul Robinson; 2 Gary Neville; 3 Ashley Cole; 4 Nicky Butt; 5 Rio Ferdinand; 6 Sol Campbell; 7 David Beckham (c) (off 85', Owen Hargreaves on); 8 Frank Lampard; 9 Wayne Rooney (off 86', Ledley King on); 10 Michael Owen; 11 Jermain Defoe (off 70', Alan Smith on). Wales XI as RSSSF prints it: Paul Jones, Mark Delaney, Danny Gabidon, Ben Thatcher, Simon Davies, Jason Koumas (Rob Earnshaw 73'), Gary Speed (c), Mark Pembridge (Carl Robinson 59'), Ryan Giggs, Craig Bellamy, John Hartson. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1009-world-cup-qualifier-azerbaijan-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-09",
+  "effective": "2004-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "azerbaijan",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1009-world-cup-qualifier-azerbaijan-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-10-09: Azerbaijan 0-0 Northern Ireland at Tofiq Bahramov Stadium, Baku; attendance 6,460; referee Attila Hanacsek. No goals. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1009-world-cup-qualifier-scotland-v-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-09",
+  "effective": "2004-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1009-world-cup-qualifier-scotland-v-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-10-09: Scotland 0-1 Norway at Hampden Park, Glasgow; attendance 48,882; referee not printed. Goals: not printed. Scorers, referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1009-world-cup-qualifier-france-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-09",
+  "effective": "2004-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1009-world-cup-qualifier-france-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-10-09: France 0-0 Republic of Ireland at Stade de France, Saint-Denis; attendance 78,863; referee Ibanez (Spain). No goals. Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1013-world-cup-qualifier-azerbaijan-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-13",
+  "effective": "2004-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "azerbaijan",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1013-world-cup-qualifier-azerbaijan-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres00.html",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-10-13: Azerbaijan 0-1 England at Tofiq Bakhramov Stadium, Baku; attendance 15,000; referee Alain Hamer (Luxembourg). Goals: England: Michael Owen 22'. England XI: 1 Paul Robinson; 2 Gary Neville; 3 Ashley Cole; 4 Nicky Butt; 5 Rio Ferdinand; 6 Sol Campbell; 7 Jermaine Jenas (off 72', Shaun Wright-Phillips on); 8 Frank Lampard; 9 Wayne Rooney (off 85', Joe Cole on); 10 Michael Owen (c); 11 Jermain Defoe (off 55', Alan Smith on). Azerbaijan XI as printed: Dzakhangir Gasanzade, Avtandil Gadzhiev, Rashad Sadygov (c), Rafael Amirbekov, Mahir Shukyurov, Aslan Kerimov, Emin Guliyev (Ilgar Kurbanov 75'), Kamal Guliyev, Anatoli Ponomarev, Nadir Nabiev (Rashad Abdullayev 79'), Samir Aliyev (Kurban Kurbanov 59'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1013-world-cup-qualifier-wales-v-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-13",
+  "effective": "2004-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1013-world-cup-qualifier-wales-v-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-10-13: Wales 2-3 Poland at Millennium Stadium, Cardiff; attendance 56,685; referee Alain Sars (France). Goals: Wales: Robert Earnshaw 56', John Hartson 90'. Poland: Tomasz Frankowski 72', Maciej Zurawski 81', Jacek Krzynowek 85'. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1013-world-cup-qualifier-northern-ireland-v-austria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-13",
+  "effective": "2004-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1013-world-cup-qualifier-northern-ireland-v-austria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-10-13: Northern Ireland 3-3 Austria at Windsor Park, Belfast; attendance 11,810; referee Mark Shield. Goals as printed without team labels: Healy 36', Schopp 14', Schopp 72', Mayrleb 59', Murdock 58', Elliott 90+4' (the page prints no team labels; the scores 3-3 as printed). Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1013-world-cup-qualifier-moldova-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-13",
+  "effective": "2004-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "moldova",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1013-world-cup-qualifier-moldova-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-10-13: Moldova 1-1 Scotland at Stadionul Republican, Chisinau; attendance 7,000; referee not printed. Goals: Scotland: Steven Thompson (minute not printed). Referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1013-world-cup-qualifier-republic-of-ireland-v-faroe-islands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-10-13",
+  "effective": "2004-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1013-world-cup-qualifier-republic-of-ireland-v-faroe-islands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2004-10-13: Republic of Ireland 2-0 Faroe Islands at Lansdowne Road, Dublin; attendance 36,000; referee Lajuks (Latvia). Goals: Robbie Keane 14' (penalty), 32'. Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0326-world-cup-qualifier-england-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-03-26",
+  "effective": "2005-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0326-world-cup-qualifier-england-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-03-26: England 4-0 Northern Ireland at Old Trafford, Manchester; attendance 65,239 (62,239 on the Northern Ireland page); referee Wolfgang Stark (Germany). Goals: Joe Cole 47', Michael Owen 52', Chris Baird 54' (own goal; the Northern Ireland page prints Owen 54' instead), Frank Lampard 62'. Half-time 0-0. Kick-off 15:00. England XI (coach Eriksson): Robinson; G. Neville; A. Cole; Gerrard (off 72', Hargreaves on); Ferdinand; Terry; Beckham (c) (off 72', Dyer on); Lampard; Rooney (off 80', Defoe on); Owen; J. Cole. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0326-world-cup-qualifier-italy-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-03-26",
+  "effective": "2005-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0326-world-cup-qualifier-italy-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-03-26: Italy 2-0 Scotland at San Siro, Milan; attendance 40,745; referee not printed. Goals: not printed. Scorers, referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0326-world-cup-qualifier-israel-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-03-26",
+  "effective": "2005-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0326-world-cup-qualifier-israel-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-03-26: Israel 1-1 Republic of Ireland at Ramat Gan Stadium, Ramat Gan; attendance 44,000; referee Ivanov (Russia). Goals: Israel: Suan 90'. Republic of Ireland: Morrison 4'. Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0330-world-cup-qualifier-england-v-azerbaijan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-03-30",
+  "effective": "2005-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "azerbaijan",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0330-world-cup-qualifier-england-v-azerbaijan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-03-30: England 2-0 Azerbaijan at St James' Park, Newcastle; attendance 49,046; referee Paulo Manuel Gomes Costa (Portugal). Goals: Steven Gerrard 51', David Beckham 62'. Half-time 0-0. Kick-off 19:45. England XI (coach Eriksson): Robinson; G. Neville; A. Cole; Gerrard; Ferdinand (off 77', King on); Terry; Beckham (c) (off 84', Defoe on); Lampard; Rooney (off 77', Dyer on); Owen; J. Cole. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0330-world-cup-qualifier-austria-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-03-30",
+  "effective": "2005-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0330-world-cup-qualifier-austria-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-03-30: Austria 1-0 Wales at Ernst-Happel-Stadion, Vienna; attendance 29,500; referee Manuel Mejuto Gonzalez (Spain). Goals: Austria: Aufhauser 87'. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0330-world-cup-qualifier-poland-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-03-30",
+  "effective": "2005-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0330-world-cup-qualifier-poland-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-03-30: Poland 1-0 Northern Ireland at Polish Army Stadium, Warsaw; attendance 13,515; referee Peter Frojdfeldt. Goals: Zurawski 87'. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0226-world-cup-qualifier-wales-v-austria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-02-26",
+  "effective": "2005-02-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0226-world-cup-qualifier-wales-v-austria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-02-26: Wales 0-2 Austria at Millennium Stadium, Cardiff; attendance 47,760; referee Paul Allaerts (Belgium). Goals: Austria: Vastic 81', Stranzl 85'. Flag: the page summary printed the date 26 February 2005 (the other qualifiers of the period are in March, June and September); staged as printed. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0604-world-cup-qualifier-scotland-v-moldova",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-06-04",
+  "effective": "2005-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "moldova",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0604-world-cup-qualifier-scotland-v-moldova",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-06-04: Scotland 2-0 Moldova at Hampden Park, Glasgow; attendance 45,317; referee not printed. Goals: Christian Dailly, James McFadden (minutes not printed). Referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0604-world-cup-qualifier-republic-of-ireland-v-israel",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-06-04",
+  "effective": "2005-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0604-world-cup-qualifier-republic-of-ireland-v-israel",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-06-04: Republic of Ireland 2-2 Israel at Lansdowne Road, Dublin; attendance 36,000; referee Vassaras (Greece). Goals: Republic of Ireland: Harte 6', Robbie Keane 11'. Israel: Yehiel 39', Nimni 45' (penalty). Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0608-world-cup-qualifier-belarus-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-06-08",
+  "effective": "2005-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belarus",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0608-world-cup-qualifier-belarus-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-06-08: Belarus 0-0 Scotland at Dinamo Stadium, Minsk; attendance 28,287; referee not printed. No goals. Referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0608-world-cup-qualifier-faroe-islands-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-06-08",
+  "effective": "2005-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0608-world-cup-qualifier-faroe-islands-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-06-08: Faroe Islands 0-2 Republic of Ireland at Torsvollur, Torshavn; attendance 4,500; referee Guevnov (Bulgaria). Goals: Harte 51' (penalty), Kilbane 58'. Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0903-world-cup-qualifier-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-03",
+  "effective": "2005-09-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0903-world-cup-qualifier-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-09-03: Wales 0-1 England at Millennium Stadium, Cardiff; attendance 70,795 (70,715 on the Wales page); referee Valentin Ivanov (Russia). Goals: England: Joe Cole 54'. Half-time 0-0. England XI (coach Eriksson): Robinson; Young L.; A. Cole; Gerrard (off 84', Richardson on); Ferdinand; Carragher; Beckham (c); Lampard; Rooney; Wright-Phillips (off 68', Defoe on); J. Cole (off 76', Hargreaves on). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0903-world-cup-qualifier-northern-ireland-v-azerbaijan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-03",
+  "effective": "2005-09-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "azerbaijan",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0903-world-cup-qualifier-northern-ireland-v-azerbaijan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-09-03: Northern Ireland 2-0 Azerbaijan at Windsor Park, Belfast; attendance 12,000; referee Dejan Stanisic. Goals: Elliott 60', Feeney 84' (penalty). Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0903-world-cup-qualifier-scotland-v-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-03",
+  "effective": "2005-09-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0903-world-cup-qualifier-scotland-v-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-09-03: Scotland 1-1 Italy at Hampden Park, Glasgow; attendance 50,185; referee not printed. Goals: Kenny Miller (Scotland; the Italian scorer is not printed). Referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0907-world-cup-qualifier-northern-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-07",
+  "effective": "2005-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0907-world-cup-qualifier-northern-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-09-07: Northern Ireland 1-0 England at Windsor Park, Belfast; attendance 14,069; referee Massimo Busacca (Switzerland). Goals: Northern Ireland: David Healy 74'. Half-time 0-0. Kick-off 19:45. England XI (coach Eriksson): Robinson; Young L.; A. Cole; Gerrard (off 76', Defoe on); Ferdinand; Carragher; Beckham (c); Lampard (off 80', Hargreaves on); Rooney; Owen; Wright-Phillips (off 54', J. Cole on). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0907-world-cup-qualifier-poland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-07",
+  "effective": "2005-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0907-world-cup-qualifier-poland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-09-07: Poland 1-0 Wales at Polish Army Stadium, Warsaw; attendance 13,500; referee Claus Bo Larsen (Denmark). Goals: Zurawski 52'. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0907-world-cup-qualifier-norway-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-07",
+  "effective": "2005-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0907-world-cup-qualifier-norway-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-09-07: Norway 1-2 Scotland at Ullevaal Stadion, Oslo; attendance 24,904; referee not printed. Goals: Scotland: Kenny Miller (2) (the Norwegian scorer is not printed). Referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0907-world-cup-qualifier-republic-of-ireland-v-france",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-07",
+  "effective": "2005-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0907-world-cup-qualifier-republic-of-ireland-v-france",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-09-07: Republic of Ireland 0-1 France at Lansdowne Road, Dublin; attendance 36,000; referee Fandel (Germany). Goals: France: Henry 68'. Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1008-world-cup-qualifier-england-v-austria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-08",
+  "effective": "2005-10-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1008-world-cup-qualifier-england-v-austria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-08: England 1-0 Austria at Old Trafford, Manchester; attendance 64,822; referee Luis Medina Cantalejo (Spain). Goals: Frank Lampard 25' (penalty). Half-time 1-0. Kick-off 16:00. England XI (coach Eriksson): Robinson; Young L.; Carragher; Gerrard; Terry; Campbell (off 65', Ferdinand on); Beckham (c); Lampard; Crouch; Owen (off 81', Richardson on); J. Cole (off 62', King on). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1008-world-cup-qualifier-england-v-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-08",
+  "effective": "2005-10-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1008-world-cup-qualifier-england-v-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres05.html",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-08: England 2-1 Poland at Old Trafford, Manchester; attendance 65,467; referee Kim Milton Nielsen (Denmark). Goals: England: Michael Owen 43', Frank Lampard 80'. Poland: Tomasz Frankowski 45+1'. Half-time 1-1. Kick-off 19:45. Flag: the RSSSF summary printed the date 08/10/2005 for both this match and England v Austria (kick-offs 16:00 and 19:45 at the same ground); staged under the printed date. England XI (coach Eriksson): Robinson; Young L.; Carragher; King; Ferdinand; Terry; Wright-Phillips (off 67', Crouch on); Lampard; Rooney; Owen (c) (off 84', Jenas on); J. Cole (off 87', Smith A. on). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1008-world-cup-qualifier-scotland-v-belarus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-08",
+  "effective": "2005-10-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belarus",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1008-world-cup-qualifier-scotland-v-belarus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-08: Scotland 0-1 Belarus at Hampden Park, Glasgow; attendance 51,105; referee not printed. Goals: not printed. Scorers, referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1008-world-cup-qualifier-northern-ireland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-08",
+  "effective": "2005-10-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1008-world-cup-qualifier-northern-ireland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-08: Northern Ireland 2-3 Wales at Windsor Park, Belfast; attendance 13,451; referee Ruud Bossen (Netherlands). Goals: Northern Ireland: Gillespie 47', Davis 50'. Wales: S. Davies 27', Robinson 37', Giggs 81'. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1008-world-cup-qualifier-cyprus-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-08",
+  "effective": "2005-10-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cyprus",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1008-world-cup-qualifier-cyprus-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-08: Cyprus 0-1 Republic of Ireland at Neo GSP Stadium, Nicosia; attendance 13,546; referee Kassai (Hungary). Goals: Elliott 6'. Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1012-world-cup-qualifier-wales-v-azerbaijan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-12",
+  "effective": "2005-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "azerbaijan",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1012-world-cup-qualifier-wales-v-azerbaijan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-12: Wales 2-0 Azerbaijan at Millennium Stadium, Cardiff; attendance 32,628; referee Martin Hansson (Sweden). Goals: Ryan Giggs 3', 51'. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1012-world-cup-qualifier-austria-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-12",
+  "effective": "2005-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1012-world-cup-qualifier-austria-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-12: Austria 2-0 Northern Ireland at Ernst-Happel-Stadion, Vienna; attendance 12,500; referee Athanassios Briakos. Goals: Aufhauser 44', 90'. Line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1012-world-cup-qualifier-slovenia-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-12",
+  "effective": "2005-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "slovenia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1012-world-cup-qualifier-slovenia-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(2000%E2%80%932019)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-12: Slovenia 0-3 Scotland at Arena Petrol, Celje; attendance 9,100; referee not printed. Goals: Scotland: Darren Fletcher, James McFadden, Paul Hartley (minutes not printed). Referee and line-ups not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1012-world-cup-qualifier-republic-of-ireland-v-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-12",
+  "effective": "2005-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1012-world-cup-qualifier-republic-of-ireland-v-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932009)",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, 2005-10-12: Republic of Ireland 0-0 Switzerland at Lansdowne Road, Dublin; attendance 35,000; referee Merk (Germany). No goals. Line-up not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, minutes and attendances are unverified."
+ },
+ {
   "id": "press-2006-0609-world-cup-germany-v-costa-rica",
   "kind": "authority",
   "authority": "press",
@@ -1651,5 +2755,259 @@
    "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup"
   ],
   "notes": "R-261: host of the 2006 FIFA World Cup chosen at Zürich, Switzerland: the first two rounds of voting on 6 July 2000, the final round on 7 July 2000. Votes as printed (round 1 / round 2 / round 3): Germany 10 / 11 / 12; South Africa 6 / 11 / 11; England 5 / 2 / not printed; Morocco 3 / not printed / not printed. Germany won over South Africa. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so the figures are unverified."
+ },
+ {
+  "id": "press-2005-1001-world-cup-qualifier-uefa-group-1-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-01",
+  "effective": "2005-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "andorra",
+    "armenia",
+    "czech-republic",
+    "finland",
+    "netherlands",
+    "north-macedonia",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1001-world-cup-qualifier-uefa-group-1-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, Group 1: Netherlands, Czech Republic, Romania, Finland, Macedonia, Armenia, Andorra. Final table (P W D L GF-GA Pts): Netherlands 12 10 2 0 27-3 32 (qualified); Czech Republic 12 9 0 3 35-12 27 (qualified); Romania 12 8 1 3 20-10 25 (play-off); Finland 12 5 1 6 21-19 16; Macedonia 12 2 3 7 11-24 9; Armenia 12 2 1 9 9-25 7; Andorra 12 1 2 9 4-34 5. Results as the grid prints them, home team first (dates, venues, attendances and scorers are not printed on the page read; dated matches of England, Scotland, Wales, Northern Ireland and the Republic of Ireland are staged separately): Netherlands v Czech Republic 2-0, v Romania 2-0, v Finland 3-1, v Macedonia 0-0, v Armenia 2-0, v Andorra 4-0; Czech Republic v Netherlands 0-2, v Romania 1-0, v Finland 4-3, v Macedonia 6-1, v Armenia 4-1, v Andorra 8-1; Romania v Netherlands 0-2, v Czech Republic 2-0, v Finland 2-1, v Macedonia 2-1, v Armenia 3-0, v Andorra 2-0; Finland v Netherlands 0-4, v Czech Republic 0-3, v Romania 0-1, v Macedonia 5-1, v Armenia 3-1, v Andorra 3-0; Macedonia v Netherlands 2-2, v Czech Republic 0-2, v Romania 1-2, v Finland 0-3, v Armenia 3-0, v Andorra 0-0; Armenia v Netherlands 0-1, v Czech Republic 0-3, v Romania 1-1, v Finland 0-2, v Macedonia 1-2, v Andorra 2-1; Andorra v Netherlands 0-3, v Czech Republic 0-4, v Romania 1-5, v Finland 0-0, v Macedonia 1-0, v Armenia 0-3. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores and tables are unverified."
+ },
+ {
+  "id": "press-2005-1001-world-cup-qualifier-uefa-group-2-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-01",
+  "effective": "2005-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "albania",
+    "denmark",
+    "georgia",
+    "greece",
+    "kazakhstan",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1001-world-cup-qualifier-uefa-group-2-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, Group 2: Ukraine, Turkey, Denmark, Greece, Albania, Georgia, Kazakhstan. Final table (P W D L GF-GA Pts): Ukraine 12 7 4 1 18-7 25 (qualified); Turkey 12 6 5 1 23-9 23 (play-off); Denmark 12 6 4 2 24-12 22; Greece 12 6 3 3 15-9 21; Albania 12 4 1 7 11-20 13; Georgia 12 2 4 6 14-25 10; Kazakhstan 12 0 1 11 6-29 1. Results as the grid prints them, home team first (dates, venues, attendances and scorers are not printed on the page read; dated matches of England, Scotland, Wales, Northern Ireland and the Republic of Ireland are staged separately): Ukraine v Turkey 0-1, v Denmark 1-0, v Greece 1-1, v Albania 2-2, v Georgia 2-0, v Kazakhstan 2-0; Turkey v Ukraine 0-3, v Denmark 2-2, v Greece 0-0, v Albania 2-0, v Georgia 1-1, v Kazakhstan 4-0; Denmark v Ukraine 1-1, v Turkey 1-1, v Greece 1-0, v Albania 3-1, v Georgia 6-1, v Kazakhstan 3-0; Greece v Ukraine 0-1, v Turkey 0-0, v Denmark 2-1, v Albania 2-0, v Georgia 1-0, v Kazakhstan 3-1; Albania v Ukraine 0-2, v Turkey 0-1, v Denmark 0-2, v Greece 2-1, v Georgia 3-2, v Kazakhstan 2-1; Georgia v Ukraine 1-1, v Turkey 2-5, v Denmark 2-2, v Greece 1-3, v Albania 2-0, v Kazakhstan 0-0; Kazakhstan v Ukraine 1-2, v Turkey 0-6, v Denmark 1-2, v Greece 1-2, v Albania 0-1, v Georgia 1-2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores and tables are unverified."
+ },
+ {
+  "id": "press-2005-1001-world-cup-qualifier-uefa-group-3-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-01",
+  "effective": "2005-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "estonia",
+    "latvia",
+    "liechtenstein",
+    "luxembourg",
+    "portugal",
+    "russia",
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1001-world-cup-qualifier-uefa-group-3-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, Group 3: Portugal, Slovakia, Russia, Estonia, Latvia, Liechtenstein, Luxembourg. Final table (P W D L GF-GA Pts): Portugal 12 9 3 0 35-5 30 (qualified); Slovakia 12 6 5 1 24-8 23 (play-off); Russia 12 6 5 1 23-12 23; Estonia 12 5 2 5 16-17 17; Latvia 12 4 3 5 18-21 15; Liechtenstein 12 2 2 8 13-23 8; Luxembourg 12 0 0 12 5-48 0. Results as the grid prints them, home team first (dates, venues, attendances and scorers are not printed on the page read; dated matches of England, Scotland, Wales, Northern Ireland and the Republic of Ireland are staged separately): Portugal v Slovakia 2-0, v Russia 7-1, v Estonia 4-0, v Latvia 3-0, v Liechtenstein 2-1, v Luxembourg 6-0; Slovakia v Portugal 1-1, v Russia 0-0, v Estonia 1-0, v Latvia 4-1, v Liechtenstein 7-0, v Luxembourg 3-1; Russia v Portugal 0-0, v Slovakia 1-1, v Estonia 4-0, v Latvia 2-0, v Liechtenstein 2-0, v Luxembourg 5-1; Estonia v Portugal 0-1, v Slovakia 1-2, v Russia 1-1, v Latvia 2-1, v Liechtenstein 2-0, v Luxembourg 4-0; Latvia v Portugal 0-2, v Slovakia 1-1, v Russia 1-1, v Estonia 2-2, v Liechtenstein 1-0, v Luxembourg 4-0; Liechtenstein v Portugal 2-2, v Slovakia 0-0, v Russia 1-2, v Estonia 1-2, v Latvia 1-3, v Luxembourg 3-0; Luxembourg v Portugal 0-5, v Slovakia 0-4, v Russia 0-4, v Estonia 0-2, v Latvia 3-4, v Liechtenstein 0-4. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores and tables are unverified."
+ },
+ {
+  "id": "press-2005-1001-world-cup-qualifier-uefa-group-4-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-01",
+  "effective": "2005-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "cyprus",
+    "france",
+    "ireland",
+    "israel",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1001-world-cup-qualifier-uefa-group-4-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, Group 4: France, Switzerland, Israel, Republic of Ireland, Cyprus, Faroe Islands. Final table (P W D L GF-GA Pts): France 10 5 5 0 14-2 20 (qualified); Switzerland 10 4 6 0 18-7 18 (play-off); Israel 10 4 6 0 15-10 18; Republic of Ireland 10 4 5 1 12-5 17; Cyprus 10 1 1 8 8-20 4; Faroe Islands 10 0 1 9 4-27 1. Results as the grid prints them, home team first (dates, venues, attendances and scorers are not printed on the page read; dated matches of England, Scotland, Wales, Northern Ireland and the Republic of Ireland are staged separately): France v Switzerland 0-0, v Israel 0-0, v Republic of Ireland 0-0, v Cyprus 4-0, v Faroe Islands 3-0; Switzerland v France 1-1, v Israel 1-1, v Republic of Ireland 1-1, v Cyprus 1-0, v Faroe Islands 6-0; Israel v France 1-1, v Switzerland 2-2, v Republic of Ireland 1-1, v Cyprus 2-1, v Faroe Islands 2-1; Republic of Ireland v France 0-1, v Switzerland 0-0, v Israel 2-2, v Cyprus 3-0, v Faroe Islands 2-0; Cyprus v France 0-2, v Switzerland 1-3, v Israel 1-2, v Republic of Ireland 0-1, v Faroe Islands 2-2; Faroe Islands v France 0-2, v Switzerland 1-3, v Israel 0-2, v Republic of Ireland 0-2, v Cyprus 0-3. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores and tables are unverified."
+ },
+ {
+  "id": "press-2005-1001-world-cup-qualifier-uefa-group-5-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-01",
+  "effective": "2005-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "belarus",
+    "italy",
+    "moldova",
+    "norway",
+    "scotland",
+    "slovenia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1001-world-cup-qualifier-uefa-group-5-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, Group 5: Italy, Norway, Scotland, Slovenia, Belarus, Moldova. Final table (P W D L GF-GA Pts): Italy 10 7 2 1 17-8 23 (qualified); Norway 10 5 3 2 12-7 18 (play-off); Scotland 10 3 4 3 9-7 13; Slovenia 10 3 3 4 10-13 12; Belarus 10 2 4 4 12-14 10; Moldova 10 1 2 7 5-16 5. Results as the grid prints them, home team first (dates, venues, attendances and scorers are not printed on the page read; dated matches of England, Scotland, Wales, Northern Ireland and the Republic of Ireland are staged separately): Italy v Norway 2-1, v Scotland 2-0, v Slovenia 1-0, v Belarus 4-3, v Moldova 2-1; Norway v Italy 0-0, v Scotland 1-2, v Slovenia 3-0, v Belarus 1-1, v Moldova 1-0; Scotland v Italy 1-1, v Norway 0-1, v Slovenia 0-0, v Belarus 0-1, v Moldova 2-0; Slovenia v Italy 1-0, v Norway 2-3, v Scotland 0-3, v Belarus 1-1, v Moldova 3-0; Belarus v Italy 1-4, v Norway 0-1, v Scotland 0-0, v Slovenia 1-1, v Moldova 4-0; Moldova v Italy 0-1, v Norway 0-0, v Scotland 1-1, v Slovenia 1-2, v Belarus 2-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores and tables are unverified."
+ },
+ {
+  "id": "press-2005-1001-world-cup-qualifier-uefa-group-6-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-01",
+  "effective": "2005-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "austria",
+    "azerbaijan",
+    "england",
+    "ireland",
+    "poland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1001-world-cup-qualifier-uefa-group-6-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, Group 6: England, Poland, Austria, Northern Ireland, Wales, Azerbaijan. Final table (P W D L GF-GA Pts): England 10 8 1 1 17-5 25 (qualified); Poland 10 8 0 2 27-9 24 (qualified); Austria 10 4 3 3 15-12 15; Northern Ireland 10 2 3 5 10-18 9; Wales 10 2 2 6 10-15 8; Azerbaijan 10 0 3 7 1-21 3. Results as the grid prints them, home team first (dates, venues, attendances and scorers are not printed on the page read; dated matches of England, Scotland, Wales, Northern Ireland and the Republic of Ireland are staged separately): England v Poland 2-1, v Austria 1-0, v Northern Ireland 4-0, v Wales 2-0, v Azerbaijan 2-0; Poland v England 1-2, v Austria 3-2, v Northern Ireland 1-0, v Wales 1-0, v Azerbaijan 8-0; Austria v England 2-2, v Poland 1-3, v Northern Ireland 2-0, v Wales 1-0, v Azerbaijan 2-0; Northern Ireland v England 1-0, v Poland 0-3, v Austria 3-3, v Wales 2-3, v Azerbaijan 2-0; Wales v England 0-1, v Poland 2-3, v Austria 0-2, v Northern Ireland 2-2, v Azerbaijan 2-0; Azerbaijan v England 0-1, v Poland 0-3, v Austria 0-0, v Northern Ireland 0-0, v Wales 1-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores and tables are unverified."
+ },
+ {
+  "id": "press-2005-1001-world-cup-qualifier-uefa-group-7-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-01",
+  "effective": "2005-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "belgium",
+    "bosnia-and-herzegovina",
+    "lithuania",
+    "san-marino",
+    "serbia",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1001-world-cup-qualifier-uefa-group-7-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, Group 7: Serbia and Montenegro, Spain, Bosnia and Herzegovina, Belgium, Lithuania, San Marino. Final table (P W D L GF-GA Pts): Serbia and Montenegro 10 6 4 0 16-1 22 (qualified); Spain 10 5 5 0 19-3 20 (play-off); Bosnia and Herzegovina 10 4 4 2 12-9 16; Belgium 10 3 3 4 16-11 12; Lithuania 10 2 4 4 8-9 10; San Marino 10 0 0 10 2-40 0. Results as the grid prints them, home team first (dates, venues, attendances and scorers are not printed on the page read; dated matches of England, Scotland, Wales, Northern Ireland and the Republic of Ireland are staged separately): Serbia and Montenegro v Spain 0-0, v Bosnia and Herzegovina 1-0, v Belgium 0-0, v Lithuania 2-0, v San Marino 5-0; Spain v Serbia and Montenegro 1-1, v Bosnia and Herzegovina 1-1, v Belgium 2-0, v Lithuania 1-0, v San Marino 5-0; Bosnia and Herzegovina v Serbia and Montenegro 0-0, v Spain 1-1, v Belgium 1-0, v Lithuania 1-1, v San Marino 3-0; Belgium v Serbia and Montenegro 0-2, v Spain 0-2, v Bosnia and Herzegovina 4-1, v Lithuania 1-1, v San Marino 8-0; Lithuania v Serbia and Montenegro 0-2, v Spain 0-0, v Bosnia and Herzegovina 0-1, v Belgium 1-1, v San Marino 4-0; San Marino v Serbia and Montenegro 0-3, v Spain 0-6, v Bosnia and Herzegovina 1-3, v Belgium 1-2, v Lithuania 0-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores and tables are unverified."
+ },
+ {
+  "id": "press-2005-1001-world-cup-qualifier-uefa-group-8-results",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-01",
+  "effective": "2005-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "bulgaria",
+    "croatia",
+    "hungary",
+    "iceland",
+    "malta",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1001-world-cup-qualifier-uefa-group-8-results",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA qualifying, Group 8: Croatia, Sweden, Bulgaria, Hungary, Iceland, Malta. Final table (P W D L GF-GA Pts): Croatia 10 7 3 0 21-5 24 (qualified); Sweden 10 8 0 2 30-4 24 (play-off); Bulgaria 10 4 3 3 17-17 15; Hungary 10 4 2 4 13-14 14; Iceland 10 1 1 8 14-27 4; Malta 10 0 3 7 4-32 3. Results as the grid prints them, home team first (dates, venues, attendances and scorers are not printed on the page read; dated matches of England, Scotland, Wales, Northern Ireland and the Republic of Ireland are staged separately): Croatia v Sweden 1-0, v Bulgaria 2-2, v Hungary 3-0, v Iceland 4-0, v Malta 3-0; Sweden v Croatia 0-1, v Bulgaria 3-0, v Hungary 3-0, v Iceland 3-1, v Malta 6-0; Bulgaria v Croatia 1-3, v Sweden 0-3, v Hungary 2-0, v Iceland 3-2, v Malta 4-1; Hungary v Croatia 0-0, v Sweden 0-1, v Bulgaria 1-1, v Iceland 3-2, v Malta 4-0; Iceland v Croatia 1-3, v Sweden 1-4, v Bulgaria 1-3, v Hungary 2-3, v Malta 4-1; Malta v Croatia 1-1, v Sweden 0-7, v Bulgaria 1-1, v Hungary 0-2, v Iceland 0-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores and tables are unverified."
+ },
+ {
+  "id": "press-2005-1001-world-cup-qualifier-uefa-second-round-play-offs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-10-01",
+  "effective": "2005-10-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "spain",
+    "slovakia",
+    "switzerland",
+    "turkey",
+    "norway",
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1001-world-cup-qualifier-uefa-second-round-play-offs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-261: 2006 FIFA World Cup (Germany), UEFA second round (play-offs between the best runners-up as the page prints them; dates, venues and scorers not printed on the page read): Spain 6-2 Slovakia on aggregate (first leg 5-1, second leg 1-1); Switzerland 4-4 Turkey on aggregate (first leg 2-0, second leg 2-4; Switzerland went through on away goals); Norway 0-2 Czech Republic (first leg 0-1, second leg 0-1). Spain, Switzerland and the Czech Republic are in the finals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores and tables are unverified."
  }
 ]
