@@ -332,10 +332,15 @@ public class FriendlyArranger {
             if (opponent == null) {
                 Log.warn(Log.ENGINE_SCHEDULING, "FriendlyArranger: dropping friendly " + match.getId()
                         + ", opponent not found");
+                FixtureOffers.close(game(), match.getId(), FixtureOffer.LAPSED);
                 continue;
             }
             Reason reason = decide(match, club, opponent, today);
             answers.put(match.getId(), reason);
+            // INV-01: an offer on record (an AI club's to the manager's club, answered here when he has left it)
+            // is closed like any other, never left open
+            FixtureOffers.close(game(), match.getId(),
+                    reason == Reason.NONE ? FixtureOffer.ACCEPTED : FixtureOffer.DECLINED);
             if (reason == Reason.NONE) {
                 match.setIsProposed(false);
                 match.setIsAccepted(true);
