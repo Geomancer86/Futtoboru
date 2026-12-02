@@ -60,6 +60,14 @@ public final class Supporters {
         return BAND_LIMITS.length;
     }
 
+    /** D46: the mood's band edges as the cuts of its stars (a star and its word never disagree) */
+    public static final double[] STAR_CUTS = { 20, 40, 60, 80 };
+
+    /** D46: the mood 0..100 as exact stars: the secretary hears the crowd directly, no doubt */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating stars(int mood) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(mood, STAR_CUTS);
+    }
+
     /** @return the bundle key of the mood's word */
     public static String bandKey(int mood) {
         return "supporters_mood_" + band(mood);

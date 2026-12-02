@@ -79,7 +79,12 @@ final class CompareCard {
         row(card, "candidates_col_name", CandidateSourcesText.name(ours.getPerson()), CandidateSourcesText.name(his));
         row(card, "candidates_col_age", age(ours, today), age(man, today));
         row(card, "candidates_col_position", position(ours), position(man));
-        row(card, "candidates_col_trainer", view(game, save, ours), view(game, save, man));
+        VisLabel label = new VisLabel(LanguageModLoader.getValue("candidates_col_trainer"));
+        label.setColor(UiTheme.color("text.secondary"));
+        card.add(label).left().top();
+        card.add(view(game, save, ours)).left().top().width(UiTheme.size("col.wide"));
+        card.add(view(game, save, man)).left().top().width(UiTheme.size("col.wide"));
+        card.row();
         return card;
     }
 
@@ -94,10 +99,18 @@ final class CompareCard {
     }
 
     /** the trainer's word on a man: level, how sure, period words (our own man is exactly known) */
-    private static String view(Futtoboru game, SaveGame save, Player p) {
+    private static VisTable view(Futtoboru game, SaveGame save, Player p) {
         Perception.Report report = Perception.report(save, p, game.random());
         boolean keeper = p.getPosition() == Position.GOALKEEPER;
-        return CandidateSourcesText.trainerLine(CandidateOpinions.trainer(report, keeper), report.consensus(), p);
+        VisLabel words = new VisLabel(CandidateSourcesText.trainerLine(CandidateOpinions.trainer(report, keeper),
+                report.consensus(), p));
+        words.setWrap(true);
+        VisTable cell = new VisTable();
+        cell.add(words).left().width(UiTheme.size("col.wide")).row();
+        // D46: his stars under the words, as sure as his view (our own man is known exactly)
+        cell.add(PerceptionCard.stars(CandidateSourcesText.levelStars(CandidateOpinions.trainerRanges(report), keeper)))
+                .left();
+        return cell;
     }
 
     private static VisLabel head(String key) {

@@ -42,9 +42,13 @@ public final class TrialControl {
         }
         Trial last = Trials.latest(save, club.getId(), man.getId());
         if (last != null && last.isPlayed()) {
-            cell.add(secondary(LanguageModLoader.format("trial_done",
+            // D46: the mark in words and its stars (a mark in the paper: exact for every judge)
+            VisTable done = new VisTable();
+            done.add(secondary(LanguageModLoader.format("trial_done",
                     LanguageModLoader.getValue(Trials.wordsKey(last.getMarkTenths())))))
-                    .width(UiTheme.size("col.wide")).left();
+                    .width(UiTheme.size("col.wide")).left().row();
+            done.add(PerceptionCard.stars(Trials.markStars(last.getMarkTenths()))).left();
+            cell.add(done).left();
             return cell;
         }
         Match friendly = Trials.nextFriendly(save, club, today);

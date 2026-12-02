@@ -270,7 +270,14 @@ public class CandidatesScreenTable extends VisTable {
             // precise as the trainer's own view), then each judge
             VisTable trainer = new VisTable();
             if (v.trainer().seen()) {
-                trainer.add(PerceptionCard.strong(CandidateSourcesText.trainerLevel(v.trainer()))).left().row();
+                boolean keeperMan = p.getPosition() == Position.GOALKEEPER;
+                // D46: the level in strong type with its stars, as sure as the trainer's own view
+                VisTable level = new VisTable();
+                level.add(PerceptionCard.strong(CandidateSourcesText.trainerLevel(v.trainer()))).left()
+                        .padRight(UiTheme.space("xs"));
+                level.add(PerceptionCard.stars(CandidateSourcesText.levelStars(
+                        CandidateOpinions.trainerRanges(r.report()), keeperMan))).left();
+                trainer.add(level).left().row();
                 VisLabel detail = Cards.dim(CandidateSourcesText.trainerDetail(v.trainer(), r.report().consensus(), p));
                 detail.setWrap(true);
                 trainer.add(detail).left().width(UiTheme.size("col.candidate.trainer")).row();
@@ -282,11 +289,18 @@ public class CandidatesScreenTable extends VisTable {
                 unseen.setColor(UiTheme.color("text.muted"));
                 trainer.add(unseen).left().row();
             }
-            String judges = CandidateSourcesText.judgeLines(r.judges());
-            if (!judges.isEmpty()) {
-                VisLabel said = new VisLabel(judges.substring(1));
+            // D46: each judge's words, his stars under them (as sure as his own view)
+            for (CandidateOpinions.Judge j : r.judges()) {
+                VisLabel said = new VisLabel(CandidateSourcesText.judgeLine(j));
                 said.setWrap(true);
                 trainer.add(said).left().width(UiTheme.size("col.candidate.trainer")).padTop(UiTheme.space("xxs")).row();
+                trainer.add(PerceptionCard.stars(CandidateSourcesText.judgeStars(j))).left().row();
+            }
+            String doubt = CandidateSourcesText.disagreeLine(r.judges());
+            if (!doubt.isEmpty()) {
+                VisLabel said = new VisLabel(doubt);
+                said.setWrap(true);
+                trainer.add(said).left().width(UiTheme.size("col.candidate.trainer")).row();
             }
             rows.add(trainer).left().top().width(UiTheme.size("col.candidate.trainer"));
             // what the committee favours
