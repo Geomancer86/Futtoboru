@@ -11,6 +11,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS lane A (D45): CAL-01 ECS engine inside the E-20 bands (goals ~4.45, H/D/A ~59/17/24), from the parked ws/CAL-01-ecs-goals | WORKSTATION | `ws/CAL-01b` | 2026-12-02 |
 | WS lane: RET-02c retained list shows the trainer's and the committee's advice per man, with reasons (PT1-09) | WORKSTATION | `ws/RET-02c` | 2026-12-02 |
+| WS lane (D45): MD-02f watched-match stats: passes, pass %, fair charges (tally from action records; saved form T2) — PT1-12 | WORKSTATION | `ws/MD-02f` | 2026-12-02 |
 | WS fix: PT1-13 Continue hangs with no busy indicator | WORKSTATION | `ws/PT1-13-busy` | 2026-12-02 |
 | WS test: TEST-01 headless screen sweep: every in-game screen built at 1280x720 and 2560x1440 on a seeded game, no exception, nothing past an edge (D46) | WORKSTATION | `ws/TEST-01-sweep` | 2026-12-02 |
 | COM-01 a motion put to the committee, one a month; the vote shown by name (PARITY_GAPS_PLAN; ahead of a played season, placeholders) | BOOK3PRO | `b3/COM-01` | 2026-12-02 |

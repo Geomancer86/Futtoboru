@@ -346,3 +346,4 @@
 - 2026-12-02 · CLAIM · ws/RET-02c.
 - 2026-12-02 · MERGE · R-87 @ 2e3a5cc2, folded (48 corrections, 1 merge) · Spain 1915-20; validate 0 errors. CLAIM R-90 births+depth 1903-07. Queued R-91 Italy.
 - 2026-12-02 · MERGE · MD-02b @ 9471bcd9 · watch: `KitColours` clash rule (away → change sheet or neutral recolour; threshold 120 placeholder, 16/66 League pairings clash), side-colour ground marks, label modes (L). Bug found in lane: every kit chip was the outline ink (near-black) → chips everywhere now from the index shirt colour, preview/result apply the clash rule. Two bundle conflicts (B3's MOR-04) resolved by union; guards + kit/preview/venue tests green.
+- 2026-12-02 · CLAIM · ws/MD-02f.
