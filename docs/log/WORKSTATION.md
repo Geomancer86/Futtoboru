@@ -539,3 +539,4 @@
 - 2026-12-02 · MERGE · R-214 @ 27771bdf, folded · continental Europe 1982-86; Steaua one record; validate 0 errors. CLAIM R-217 Scotland/Wales/Ireland 1986-90.
 - 2026-12-02 · MERGE · R-215 @ cf8ee807, folded (5 corrections) · 1986 World Cup; validate 0 errors. CLAIM R-218 South America 1987-90.
 - 2026-12-02 · MERGE · R-217 @ f0c8654f, folded (2 corrections); Hearts–Velež marked unverified · Scotland/Wales/Ireland 1986-90; validate 0 errors. CLAIM R-219 continental Europe 1986-90.
+- 2026-12-02 · MERGE · R-216 @ d26a8ded, folded · England 1986-90; validate 0 errors. CLAIM R-220 1990 World Cup.

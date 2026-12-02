@@ -1,0 +1,82 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "bruce-grobbelaar-1957",
+      "gary-ablett-1965",
+      "steve-staunton-1969",
+      "steve-nicol-1961",
+      "ronnie-whelan-1961",
+      "alan-hansen-1955",
+      "peter-beardsley-1961",
+      "john-aldridge-1958",
+      "ray-houghton-1962",
+      "john-barnes-1963",
+      "steve-mcmahon-1961",
+      "barry-venison-1964",
+      "ian-rush-1961"
+    ],
+    "ground": "anfield",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1988-89 as printed on https://en.wikipedia.org/wiki/1989_FA_Cup_final."
+  },
+  {
+    "club": "everton",
+    "players": [
+      "neville-southall-1958",
+      "neil-mcdonald-1965",
+      "pat-van-den-hauwe-1960",
+      "kevin-ratcliffe-1960",
+      "dave-watson-1961",
+      "paul-bracewell-1962",
+      "pat-nevin-1963",
+      "trevor-steven-1963",
+      "graeme-sharp-1960",
+      "tony-cottee-1965",
+      "kevin-sheedy-1959",
+      "ian-wilson-1958",
+      "stuart-mccall-1964"
+    ],
+    "ground": "goodison-park",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1988-89 as printed on https://en.wikipedia.org/wiki/1989_FA_Cup_final."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "steve-sutton-1961",
+      "brian-laws-1961",
+      "stuart-pearce-1962",
+      "des-walker-1965",
+      "terry-wilson-1969",
+      "steve-hodge-1962",
+      "tommy-gaynor-1963",
+      "neil-webb-1963",
+      "nigel-clough-1966",
+      "lee-chapman-1959",
+      "garry-parker-1965",
+      "steve-chettle-1968",
+      "lee-glover-1970"
+    ],
+    "ground": "city-ground-nottingham",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1988-89 as printed on https://en.wikipedia.org/wiki/1989_Football_League_Cup_final."
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "les-sealey-1957",
+      "tim-breacker-1965",
+      "ashley-grimes-1957",
+      "david-preece-1963",
+      "steve-foster-1957",
+      "dave-beaumont-1963",
+      "danny-wilson-1960",
+      "roy-wegerle-1964",
+      "mick-harford-1959",
+      "ricky-hill-1959",
+      "kingsley-black-1968",
+      "darron-mcdonough-1962",
+      "raphael-meade-1962"
+    ],
+    "ground": "kenilworth-road",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1988-89 as printed on https://en.wikipedia.org/wiki/1989_Football_League_Cup_final."
+  }
+]

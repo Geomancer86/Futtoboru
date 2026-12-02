@@ -1,0 +1,81 @@
+[
+  {
+    "club": "wimbledon-old-centrals",
+    "players": [
+      "dave-beasant-1959",
+      "clive-goodyear-1961",
+      "eric-young-1960",
+      "andy-thorn-1966",
+      "terry-phelan-1967",
+      "lawrie-sanchez-1959",
+      "vinnie-jones-1965",
+      "dennis-wise-1966",
+      "alan-cork-1959",
+      "john-fashanu-1962",
+      "terry-gibson-1962",
+      "john-scales-1966",
+      "laurie-cunningham-1956"
+    ],
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1987-88 as printed on https://en.wikipedia.org/wiki/1988_FA_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "bruce-grobbelaar-1957",
+      "gary-gillespie-1960",
+      "gary-ablett-1965",
+      "alan-hansen-1955",
+      "nigel-spackman-1960",
+      "steve-nicol-1961",
+      "ray-houghton-1962",
+      "steve-mcmahon-1961",
+      "john-barnes-1963",
+      "john-aldridge-1958",
+      "peter-beardsley-1961",
+      "craig-johnston-1960",
+      "jan-molby-1963"
+    ],
+    "ground": "anfield",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1987-88 as printed on https://en.wikipedia.org/wiki/1988_FA_Cup_final."
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "andy-dibble-1965",
+      "tim-breacker-1965",
+      "rob-johnson-1962",
+      "ricky-hill-1959",
+      "steve-foster-1957",
+      "malachy-donaghy-1957",
+      "danny-wilson-1960",
+      "brian-stein-1957",
+      "mick-harford-1959",
+      "david-preece-1963",
+      "kingsley-black-1968",
+      "mark-stein-1966",
+      "ashley-grimes-1957"
+    ],
+    "ground": "kenilworth-road",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1987-88 as printed on https://en.wikipedia.org/wiki/1988_Football_League_Cup_final."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "john-lukic-1960",
+      "nigel-winterburn-1963",
+      "kenny-sansom-1958",
+      "michael-thomas-1967",
+      "gus-caesar-1966",
+      "tony-adams-1966",
+      "david-rocastle-1967",
+      "paul-davis-1961",
+      "alan-smith-1962",
+      "perry-groves-1965",
+      "kevin-richardson-1962",
+      "martin-hayes-1966",
+      "niall-quinn-1966"
+    ],
+    "ground": "highbury",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1987-88 as printed on https://en.wikipedia.org/wiki/1988_Football_League_Cup_final."
+  }
+]

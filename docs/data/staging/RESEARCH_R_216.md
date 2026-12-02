@@ -28,3 +28,20 @@ All 16 tables: W+D+L = 42 / 40 / 38 (First: 22, 21, 20, 20 clubs), 44 (Second 19
 1. England 1990-91 to 1993-94 (the readmission year, the Premier League decision and the Taylor-era stadium rebuilding, Euro 1992).
 2. Scotland, Wales and Ireland 1986-90 (Scottish Premier Division, Scottish Cup and League Cup finals, internationals incl. the 1986 and 1990 World Cup squads).
 3. Grounds of this period: Plough Lane (original), Hillsborough Stadium, Ayresome Park, Roker Park, Burnden Park, Maine Road.
+
+## Fold (R-216, 2026-12-02)
+- `incoming/R-216/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 79 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 104 new, 0 identical, 5 differing, 0 squads unioned
+- `seasons/1986-87/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1987-88/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1988-89/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1989-90/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `dave-beaumont-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ian-wilson-1958` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mel-sterland-1961` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `nico-claesen-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `stuart-mccall-1964` differs from the top-level record (top-level kept, sources/notes merged)

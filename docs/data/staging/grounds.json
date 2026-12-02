@@ -5993,5 +5993,17 @@
       "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
     ],
     "notes": "R-215: opened 1971 (first match and architect not printed); owner Universidad Autónoma de Guadalajara; tenants Tecos 1971-2026 and others; the stadium page prints 30,015 as the capacity at the 1986 World Cup after a renovation (current 18,779), while the tournament page's unpaired venue table pairs 30,015 with Toluca and 30,531 with Zapopan; coordinates 20.69389 N, 103.41611 W. 1986 World Cup matches: 1986-06-03 Algeria 1-1 Northern Ireland (Group D, 22,000); 1986-06-07 Northern Ireland 1-2 Spain (Group D, 28,000); 1986-06-11 Portugal 1-3 Morocco (Group F, 28,000). The stadium page prints the Morocco-Portugal attendance as 24,000; the Group F page's 28,000 is used."
+  },
+  {
+    "id": "kenilworth-road",
+    "name": "Kenilworth Road",
+    "opened": 1905,
+    "capacity": 12056,
+    "ownedByClub": false,
+    "description": "Luton Town's ground in Bury Park, Luton, Bedfordshire (1 Maple Road East), where the club has played since 1905.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenilworth_Road"
+    ],
+    "notes": "R-216: opened 1905, the year Luton Town moved in. Capacity 12,056 is the present infobox figure (not 1987-90). Coordinates 51.88417, -0.43167. Owned by Luton Borough Council, which bought the freehold from the club in February 1989 for 3.25 million pounds (so the club owned it before that date; ownedByClub is the present state). Record attendance 30,069, Luton Town v Blackpool, FA Cup sixth-round replay, 4 March 1959. 1987-90 facts as the page prints: chairman David Evans banned away supporters from the start of 1986-87 after a 1985 riot, the ban lasting four seasons with exceptions for cup matches and being repealed before 1990-91; a replacement artificial pitch was installed in summer 1989 at 60,000 pounds after a Football League Commission found excessive wear."
   }
 ]

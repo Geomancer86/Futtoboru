@@ -248178,9 +248178,11 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q1333795",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
     ],
-    "notes": "R-215: 1986 FIFA World Cup squad of Belgium (shirt 16, club Standard Liège, Belgium; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-215: 1986 FIFA World Cup squad of Belgium (shirt 16, club Standard Liège, Belgium; birth date as printed on the squads page). Country = the national team. R-216: birth 1962-10-01 from Wikidata Q1333795 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1986-87."
   },
   {
     "id": "nigel-worthington-1961",
@@ -249296,9 +249298,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q3147339",
-      "https://www.londonhearts.com/scotland/games/19870526.html"
+      "https://www.londonhearts.com/scotland/games/19870526.html",
+      "https://en.wikipedia.org/wiki/1989_FA_Cup_final"
     ],
-    "notes": "R-217: birth 1958-03-27 from Wikidata Q3147339 (exact English label, footballer, a club of the page in his Wikidata club list: Leicester City F.C.; Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Leicester City 1987, Everton 1987-88 (Scotland)."
+    "notes": "R-217: birth 1958-03-27 from Wikidata Q3147339 (exact English label, footballer, a club of the page in his Wikidata club list: Leicester City F.C.; Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Leicester City 1987, Everton 1987-88 (Scotland). R-216: birth 1958-03-27 from Wikidata Q3147339 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1988-89."
   },
   {
     "id": "steve-clarke-1963",
@@ -249543,9 +249546,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q706113",
-      "https://www.londonhearts.com/scotland/games/19900328.html"
+      "https://www.londonhearts.com/scotland/games/19900328.html",
+      "https://en.wikipedia.org/wiki/1989_FA_Cup_final"
     ],
-    "notes": "R-217: birth 1964-06-10 from Wikidata Q706113 (exact English label, footballer, a club of the page in his Wikidata club list: Everton F.C.; Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1990 (Scotland)."
+    "notes": "R-217: birth 1964-06-10 from Wikidata Q706113 (exact English label, footballer, a club of the page in his Wikidata club list: Everton F.C.; Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1990 (Scotland). R-216: birth 1964-06-10 from Wikidata Q706113 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1988-89."
   },
   {
     "id": "chris-morris-1963",
@@ -249699,9 +249703,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q1334680",
-      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final"
+      "https://en.wikipedia.org/wiki/1989_Scottish_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
     ],
-    "notes": "R-217: birth 1961-10-01 from Wikidata Q1334680 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1989 Scottish Cup final."
+    "notes": "R-217: birth 1961-10-01 from Wikidata Q1334680 (exact English label, footballer, a club of the page in his Wikidata club list: Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Rangers 1989 Scottish Cup final. R-216: birth 1961-10-01 from Wikidata Q1334680 (exact English label, footballer, a club of the match in his Wikidata club list: Sheffield Wednesday F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1988-11-16."
   },
   {
     "id": "theo-snelders-1963",
@@ -249985,9 +249990,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q5228317",
-      "https://en.wikipedia.org/wiki/1987_UEFA_Cup_final"
+      "https://en.wikipedia.org/wiki/1987_UEFA_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
     ],
-    "notes": "R-217: birth 1963-12-10 from Wikidata Q5228317 (exact English label, footballer, a club of the page in his Wikidata club list: Dundee United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Dundee United 1987 UEFA Cup final."
+    "notes": "R-217: birth 1963-12-10 from Wikidata Q5228317 (exact English label, footballer, a club of the page in his Wikidata club list: Dundee United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Dundee United 1987 UEFA Cup final. R-216: birth 1963-12-10 from Wikidata Q5228317 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1988-89."
   },
   {
     "id": "tony-cascarino-1962",
@@ -250079,5 +250085,1407 @@
       "https://www.londonhearts.com/scotland/games/19890530.html"
     ],
     "notes": "R-217: Celtic 1986 League Cup final, Scotland 1989-90 (Aston Villa, Bayern Munich). Wikidata Q122798 (club list holds Celtic, Aston Villa, Bayern Munich, Scotland) carries two birth dates, 1963-02-10 and 1967-01-01, so no single birth is staged; 1865 is a placeholder (Burnley precedent)."
+  },
+  {
+    "id": "alan-cork-1959",
+    "firstName": "Alan",
+    "lastName": "Cork",
+    "born": "1959-03-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4706416",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1959-03-04 from Wikidata Q4706416 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
+  },
+  {
+    "id": "alan-pardew-1961",
+    "firstName": "Alan",
+    "lastName": "Pardew",
+    "born": "1961-07-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q360491",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1961-07-18 from Wikidata Q360491 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "alan-smith-1962",
+    "firstName": "Alan",
+    "lastName": "Smith",
+    "born": "1962-11-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q703932",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1962-11-21 from Wikidata Q703932 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1987-88, England national side 1988-11-16, England national side 1989-02-08, England national side 1989-03-08, England national side 1989-06-03."
+  },
+  {
+    "id": "andy-barlow-1965",
+    "firstName": "Andy",
+    "lastName": "Barlow",
+    "born": "1965-11-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4760398",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-11-24 from Wikidata Q4760398 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "andy-dibble-1965",
+    "firstName": "Andy",
+    "lastName": "Dibble",
+    "born": "1965-05-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4760597",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-05-08 from Wikidata Q4760597 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1987-88."
+  },
+  {
+    "id": "andy-gray-1964",
+    "firstName": "Andy",
+    "lastName": "Gray",
+    "born": "1964-02-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q525927",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1964-02-22 from Wikidata Q525927 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "andy-rhodes-1964",
+    "firstName": "Andy",
+    "lastName": "Rhodes",
+    "born": "1964-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3616559",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1964-08-23 from Wikidata Q3616559 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "andy-ritchie-1960",
+    "firstName": "Andy",
+    "lastName": "Ritchie",
+    "born": "1960-11-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4761233",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1960-11-28 from Wikidata Q4761233 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "andy-thorn-1966",
+    "firstName": "Andy",
+    "lastName": "Thorn",
+    "born": "1966-11-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4761406",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1966-11-12 from Wikidata Q4761406 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88, Crystal Palace 1989-90."
+  },
+  {
+    "id": "brian-kilcline-1962",
+    "firstName": "Brian",
+    "lastName": "Kilcline",
+    "born": "1962-05-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4964350",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1962-05-07 from Wikidata Q4964350 (exact English label, footballer, a club of the match in his Wikidata club list: Coventry City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Coventry City 1986-87."
+  },
+  {
+    "id": "brian-laws-1961",
+    "firstName": "Brian",
+    "lastName": "Laws",
+    "born": "1961-10-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q912498",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1961-10-14 from Wikidata Q912498 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89, Nottingham Forest 1989-90."
+  },
+  {
+    "id": "brian-marwood-1960",
+    "firstName": "Brian",
+    "lastName": "Marwood",
+    "born": "1960-02-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q544946",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1960-02-02 from Wikidata Q544946 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1988-11-16."
+  },
+  {
+    "id": "clayton-blackmore-1964",
+    "firstName": "Clayton",
+    "lastName": "Blackmore",
+    "born": "1964-09-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1099281",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1964-09-23 from Wikidata Q1099281 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1989-90."
+  },
+  {
+    "id": "clive-goodyear-1961",
+    "firstName": "Clive",
+    "lastName": "Goodyear",
+    "born": "1961-01-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5134579",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1961-01-15 from Wikidata Q5134579 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
+  },
+  {
+    "id": "danny-wilson-1960",
+    "firstName": "Danny",
+    "lastName": "Wilson",
+    "born": "1960-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q180319",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1960-01-01 from Wikidata Q180319 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1987-88, Luton Town 1988-89."
+  },
+  {
+    "id": "darron-mcdonough-1962",
+    "firstName": "Darron",
+    "lastName": "McDonough",
+    "born": "1962-11-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5225324",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1962-11-07 from Wikidata Q5225324 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1988-89."
+  },
+  {
+    "id": "dave-beasant-1959",
+    "firstName": "Dave",
+    "lastName": "Beasant",
+    "born": "1959-03-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q282812",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1959-03-20 from Wikidata Q282812 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88, England national side 1989-11-15, England national side 1989-12-13."
+  },
+  {
+    "id": "david-madden-1963",
+    "firstName": "David",
+    "lastName": "Madden",
+    "born": "1963-01-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5237030",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1963-01-06 from Wikidata Q5237030 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "david-phillips-1963",
+    "firstName": "David",
+    "lastName": "Phillips",
+    "born": "1963-07-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q194645",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1963-07-29 from Wikidata Q194645 (exact English label, footballer, a club of the match in his Wikidata club list: Coventry City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Coventry City 1986-87."
+  },
+  {
+    "id": "david-platt-1966",
+    "firstName": "David",
+    "lastName": "Platt",
+    "born": "1966-06-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q312143",
+      "https://www.rsssf.org/tablese/eng-intres80.html",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1966-06-10 from Wikidata Q312143 (exact English label, footballer, a club of the match in his Wikidata club list: Aston Villa F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1989-11-15, England national side 1989-12-13, England national side 1990-03-28, England national side 1990-05-15."
+  },
+  {
+    "id": "david-preece-1963",
+    "firstName": "David",
+    "lastName": "Preece",
+    "born": "1963-05-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q784227",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1963-05-28 from Wikidata Q784227 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1987-88, Luton Town 1988-89."
+  },
+  {
+    "id": "david-rocastle-1967",
+    "firstName": "David",
+    "lastName": "Rocastle",
+    "born": "1967-05-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q764158",
+      "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1967-05-02 from Wikidata Q764158 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1986-87, Arsenal 1987-88, England national side 1988-09-14, England national side 1988-11-16, England national side 1989-02-08, England national side 1989-03-08, England national side 1989-04-26, England national side 1989-06-03, England national side 1989-06-07, England national side 1989-09-06, England national side 1989-10-11, England national side 1989-12-13, England national side 1990-05-15."
+  },
+  {
+    "id": "david-seaman-1963",
+    "firstName": "David",
+    "lastName": "Seaman",
+    "born": "1963-09-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q214498",
+      "https://www.rsssf.org/tablese/eng-intres80.html",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1963-09-19 from Wikidata Q214498 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1988-11-16, England national side 1989-06-07, England national side 1990-04-25."
+  },
+  {
+    "id": "denis-irwin-1965",
+    "firstName": "Denis",
+    "lastName": "Irwin",
+    "born": "1965-10-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q317807",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-10-31 from Wikidata Q317807 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "dennis-wise-1966",
+    "firstName": "Dennis",
+    "lastName": "Wise",
+    "born": "1966-12-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q326438",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1966-12-16 from Wikidata Q326438 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
+  },
+  {
+    "id": "des-walker-1965",
+    "firstName": "Des",
+    "lastName": "Walker",
+    "born": "1965-11-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q709059",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1965-11-26 from Wikidata Q709059 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89, Nottingham Forest 1989-90, England national side 1988-09-14, England national side 1988-10-19, England national side 1989-02-08, England national side 1989-03-08, England national side 1989-04-26, England national side 1989-05-23, England national side 1989-05-27, England national side 1989-06-03, England national side 1989-06-07, England national side 1989-09-06, England national side 1989-10-11, England national side 1989-11-15, England national side 1989-12-13, England national side 1990-03-28, England national side 1990-04-25, England national side 1990-05-15, England national side 1990-05-22."
+  },
+  {
+    "id": "earl-barrett-1967",
+    "firstName": "Earl",
+    "lastName": "Barrett",
+    "born": "1967-04-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q275634",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1967-04-28 from Wikidata Q275634 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "eric-young-1960",
+    "firstName": "Eric",
+    "lastName": "Young",
+    "born": "1960-03-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3048435",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1960-03-25 from Wikidata Q3048435 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
+  },
+  {
+    "id": "frankie-bunn-1962",
+    "firstName": "Frankie",
+    "lastName": "Bunn",
+    "born": "1962-11-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5490925",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1962-11-06 from Wikidata Q5490925 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "franz-carr-1966",
+    "firstName": "Franz",
+    "lastName": "Carr",
+    "born": "1966-09-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3752126",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1966-09-24 from Wikidata Q3752126 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1989-90."
+  },
+  {
+    "id": "garry-parker-1965",
+    "firstName": "Garry",
+    "lastName": "Parker",
+    "born": "1965-09-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1494519",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-09-07 from Wikidata Q1494519 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89, Nottingham Forest 1989-90."
+  },
+  {
+    "id": "gary-ablett-1965",
+    "firstName": "Gary",
+    "lastName": "Ablett",
+    "born": "1965-11-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q520532",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-11-19 from Wikidata Q520532 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1987-88, Liverpool 1988-89."
+  },
+  {
+    "id": "gary-crosby-1964",
+    "firstName": "Gary",
+    "lastName": "Crosby",
+    "born": "1964-05-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5524919",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1964-05-08 from Wikidata Q5524919 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1989-90."
+  },
+  {
+    "id": "gary-o-reilly-1961",
+    "firstName": "Gary",
+    "lastName": "O'Reilly",
+    "born": "1961-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10395426",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1961-03-21 from Wikidata Q10395426 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "gary-pallister-1965",
+    "firstName": "Gary",
+    "lastName": "Pallister",
+    "born": "1965-06-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q380231",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1965-06-30 from Wikidata Q380231 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1989-90, England national side 1988-04-27, England national side 1988-11-16."
+  },
+  {
+    "id": "gary-williams-1963",
+    "firstName": "Gary",
+    "lastName": "Williams",
+    "born": "1963-06-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5526167",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1963-06-08 from Wikidata Q5526167 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "geoff-thomas-1964",
+    "firstName": "Geoff",
+    "lastName": "Thomas",
+    "born": "1964-08-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3028760",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1964-08-05 from Wikidata Q3028760 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "graham-rodger-1967",
+    "firstName": "Graham",
+    "lastName": "Rodger",
+    "born": "1967-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5593185",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1967-04-01 from Wikidata Q5593185 (exact English label, footballer, a club of the match in his Wikidata club list: Coventry City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Coventry City 1986-87."
+  },
+  {
+    "id": "greg-downs-1958",
+    "firstName": "Greg",
+    "lastName": "Downs",
+    "born": "1958-12-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10389163",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1958-12-13 from Wikidata Q10389163 (exact English label, footballer, a club of the match in his Wikidata club list: Coventry City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Coventry City 1986-87."
+  },
+  {
+    "id": "gus-caesar-1966",
+    "firstName": "Gus",
+    "lastName": "Caesar",
+    "born": "1966-03-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q525483",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1966-03-05 from Wikidata Q525483 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1987-88."
+  },
+  {
+    "id": "ian-wright-1963",
+    "firstName": "Ian",
+    "lastName": "Wright",
+    "born": "1963-11-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q312595",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1963-11-03 from Wikidata Q312595 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "john-fashanu-1962",
+    "firstName": "John",
+    "lastName": "Fashanu",
+    "born": "1962-09-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1351907",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1962-09-18 from Wikidata Q1351907 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88, England national side 1989-05-23, England national side 1989-05-27."
+  },
+  {
+    "id": "john-lukic-1960",
+    "firstName": "John",
+    "lastName": "Lukic",
+    "born": "1960-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q165998",
+      "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1960-12-11 from Wikidata Q165998 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1986-87, Arsenal 1987-88."
+  },
+  {
+    "id": "john-pemberton-1964",
+    "firstName": "John",
+    "lastName": "Pemberton",
+    "born": "1964-11-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6252457",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1964-11-18 from Wikidata Q6252457 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "john-salako-1969",
+    "firstName": "John",
+    "lastName": "Salako",
+    "born": "1969-02-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3182416",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1969-02-11 from Wikidata Q3182416 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "john-scales-1966",
+    "firstName": "John",
+    "lastName": "Scales",
+    "born": "1966-07-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q276159",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1966-07-04 from Wikidata Q276159 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
+  },
+  {
+    "id": "keith-houchen-1960",
+    "firstName": "Keith",
+    "lastName": "Houchen",
+    "born": "1960-07-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6384515",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1960-07-25 from Wikidata Q6384515 (exact English label, footballer, a club of the match in his Wikidata club list: Coventry City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Coventry City 1986-87."
+  },
+  {
+    "id": "kingsley-black-1968",
+    "firstName": "Kingsley",
+    "lastName": "Black",
+    "born": "1968-06-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6413284",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1968-06-22 from Wikidata Q6413284 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1987-88, Luton Town 1988-89."
+  },
+  {
+    "id": "lawrie-sanchez-1959",
+    "firstName": "Lawrie",
+    "lastName": "Sanchez",
+    "born": "1959-10-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q919436",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1959-10-22 from Wikidata Q919436 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
+  },
+  {
+    "id": "lee-chapman-1959",
+    "firstName": "Lee",
+    "lastName": "Chapman",
+    "born": "1959-12-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1811754",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1959-12-05 from Wikidata Q1811754 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89."
+  },
+  {
+    "id": "lee-dixon-1964",
+    "firstName": "Lee",
+    "lastName": "Dixon",
+    "born": "1964-03-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q353358",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1964-03-17 from Wikidata Q353358 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1990-04-25."
+  },
+  {
+    "id": "lee-glover-1970",
+    "firstName": "Lee",
+    "lastName": "Glover",
+    "born": "1970-04-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10396753",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1970-04-24 from Wikidata Q10396753 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89."
+  },
+  {
+    "id": "lee-martin-1968",
+    "firstName": "Lee",
+    "lastName": "Martin",
+    "born": "1968-02-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1802999",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1968-02-05 from Wikidata Q1802999 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1989-90."
+  },
+  {
+    "id": "les-sealey-1957",
+    "firstName": "Les",
+    "lastName": "Sealey",
+    "born": "1957-09-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3436844",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1957-09-29 from Wikidata Q3436844 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1989-90, Luton Town 1988-89."
+  },
+  {
+    "id": "lloyd-mcgrath-1965",
+    "firstName": "Lloyd",
+    "lastName": "McGrath",
+    "born": "1965-02-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6662621",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-02-24 from Wikidata Q6662621 (exact English label, footballer, a club of the match in his Wikidata club list: Coventry City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Coventry City 1986-87."
+  },
+  {
+    "id": "mark-bright-1962",
+    "firstName": "Mark",
+    "lastName": "Bright",
+    "born": "1962-06-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6766855",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1962-06-06 from Wikidata Q6766855 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "mark-robins-1969",
+    "firstName": "Mark",
+    "lastName": "Robins",
+    "born": "1969-12-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1900410",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1969-12-22 from Wikidata Q1900410 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1989-90."
+  },
+  {
+    "id": "mark-stein-1966",
+    "firstName": "Mark",
+    "lastName": "Stein",
+    "born": "1966-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3849565",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1966-01-29 from Wikidata Q3849565 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1987-88."
+  },
+  {
+    "id": "martin-hayes-1966",
+    "firstName": "Martin",
+    "lastName": "Hayes",
+    "born": "1966-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q543890",
+      "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1966-03-21 from Wikidata Q543890 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1986-87, Arsenal 1987-88."
+  },
+  {
+    "id": "michael-thomas-1967",
+    "firstName": "Michael",
+    "lastName": "Thomas",
+    "born": "1967-08-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q275823",
+      "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1967-08-24 from Wikidata Q275823 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1986-87, Arsenal 1987-88, England national side 1988-11-16, England national side 1989-12-13."
+  },
+  {
+    "id": "mick-harford-1959",
+    "firstName": "Mick",
+    "lastName": "Harford",
+    "born": "1959-02-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6838221",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1959-02-12 from Wikidata Q6838221 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1987-88, Luton Town 1988-89, England national side 1988-02-17, England national side 1988-09-14."
+  },
+  {
+    "id": "micky-gynn-1961",
+    "firstName": "Micky",
+    "lastName": "Gynn",
+    "born": "1961-08-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6838914",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1961-08-19 from Wikidata Q6838914 (exact English label, footballer, a club of the match in his Wikidata club list: Coventry City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Coventry City 1986-87."
+  },
+  {
+    "id": "mike-milligan-1967",
+    "firstName": "Mike",
+    "lastName": "Milligan",
+    "born": "1967-02-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3313456",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1967-02-20 from Wikidata Q3313456 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "mike-phelan-1962",
+    "firstName": "Mike",
+    "lastName": "Phelan",
+    "born": "1962-09-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q325580",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1962-09-24 from Wikidata Q325580 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1989-90, England national side 1989-11-15."
+  },
+  {
+    "id": "mitchell-thomas-1964",
+    "firstName": "Mitchell",
+    "lastName": "Thomas",
+    "born": "1964-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6881420",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1964-10-02 from Wikidata Q6881420 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1986-87."
+  },
+  {
+    "id": "neil-adams-1965",
+    "firstName": "Neil",
+    "lastName": "Adams",
+    "born": "1965-11-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1721884",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-11-23 from Wikidata Q1721884 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "neil-mcdonald-1965",
+    "firstName": "Neil",
+    "lastName": "McDonald",
+    "born": "1965-11-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6988972",
+      "https://en.wikipedia.org/wiki/1989_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-11-02 from Wikidata Q6988972 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1988-89."
+  },
+  {
+    "id": "neil-webb-1963",
+    "firstName": "Neil",
+    "lastName": "Webb",
+    "born": "1963-07-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q463295",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1963-07-30 from Wikidata Q463295 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1989-90, Nottingham Forest 1988-89, England national side 1987-09-09, England national side 1987-10-14, England national side 1987-11-11, England national side 1988-02-17, England national side 1988-03-23, England national side 1988-05-21, England national side 1988-05-28, England national side 1988-06-12, England national side 1988-06-18, England national side 1988-09-14, England national side 1988-10-19, England national side 1989-02-08, England national side 1989-03-08, England national side 1989-04-26, England national side 1989-05-23, England national side 1989-05-27, England national side 1989-06-03, England national side 1989-06-07, England national side 1989-09-06."
+  },
+  {
+    "id": "niall-quinn-1966",
+    "firstName": "Niall",
+    "lastName": "Quinn",
+    "born": "1966-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q335831",
+      "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1966-10-06 from Wikidata Q335831 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1986-87, Arsenal 1987-88."
+  },
+  {
+    "id": "nick-henry-1969",
+    "firstName": "Nick",
+    "lastName": "Henry",
+    "born": "1969-02-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10398900",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1969-02-21 from Wikidata Q10398900 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "nigel-clough-1966",
+    "firstName": "Nigel",
+    "lastName": "Clough",
+    "born": "1966-03-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1989584",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1966-03-19 from Wikidata Q1989584 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89, Nottingham Forest 1989-90, England national side 1989-05-23."
+  },
+  {
+    "id": "nigel-jemson-1969",
+    "firstName": "Nigel",
+    "lastName": "Jemson",
+    "born": "1969-08-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7032482",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1969-08-10 from Wikidata Q7032482 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1989-90."
+  },
+  {
+    "id": "nigel-martyn-1966",
+    "firstName": "Nigel",
+    "lastName": "Martyn",
+    "born": "1966-08-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q291022",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1966-08-11 from Wikidata Q291022 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "nigel-spackman-1960",
+    "firstName": "Nigel",
+    "lastName": "Spackman",
+    "born": "1960-12-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q725894",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1960-12-02 from Wikidata Q725894 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1987-88, Liverpool 1986-87."
+  },
+  {
+    "id": "nigel-winterburn-1963",
+    "firstName": "Nigel",
+    "lastName": "Winterburn",
+    "born": "1963-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q373415",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1963-12-11 from Wikidata Q373415 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1987-88, England national side 1989-11-15."
+  },
+  {
+    "id": "paul-davis-1961",
+    "firstName": "Paul",
+    "lastName": "Davis",
+    "born": "1961-12-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q426236",
+      "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1961-12-09 from Wikidata Q426236 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1986-87, Arsenal 1987-88."
+  },
+  {
+    "id": "paul-gascoigne-1967",
+    "firstName": "Paul",
+    "lastName": "Gascoigne",
+    "born": "1967-05-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q13002",
+      "https://www.rsssf.org/tablese/eng-intres80.html",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1967-05-27 from Wikidata Q13002 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1988-09-14, England national side 1988-11-16, England national side 1989-04-26, England national side 1989-05-23, England national side 1989-05-27, England national side 1989-09-06, England national side 1990-03-28, England national side 1990-04-25, England national side 1990-05-15, England national side 1990-05-22."
+  },
+  {
+    "id": "paul-ince-1967",
+    "firstName": "Paul",
+    "lastName": "Ince",
+    "born": "1967-10-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q311171",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1967-10-21 from Wikidata Q311171 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1989-90."
+  },
+  {
+    "id": "paul-parker-1964",
+    "firstName": "Paul",
+    "lastName": "Parker",
+    "born": "1964-04-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q769780",
+      "https://www.rsssf.org/tablese/eng-intres80.html",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1964-04-04 from Wikidata Q769780 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1989-04-26, England national side 1989-05-23, England national side 1989-06-07, England national side 1989-12-13, England national side 1990-05-22."
+  },
+  {
+    "id": "paul-warhurst-1969",
+    "firstName": "Paul",
+    "lastName": "Warhurst",
+    "born": "1969-09-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1722877",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1969-09-26 from Wikidata Q1722877 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "perry-groves-1965",
+    "firstName": "Perry",
+    "lastName": "Groves",
+    "born": "1965-04-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1337424",
+      "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-04-19 from Wikidata Q1337424 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1986-87, Arsenal 1987-88."
+  },
+  {
+    "id": "phil-barber-1965",
+    "firstName": "Phil",
+    "lastName": "Barber",
+    "born": "1965-06-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7181676",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-06-10 from Wikidata Q7181676 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "raphael-meade-1962",
+    "firstName": "Raphael",
+    "lastName": "Meade",
+    "born": "1962-11-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7293994",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1962-11-22 from Wikidata Q7293994 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1988-89."
+  },
+  {
+    "id": "richard-shaw-1968",
+    "firstName": "Richard",
+    "lastName": "Shaw",
+    "born": "1968-09-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3934876",
+      "https://en.wikipedia.org/wiki/1990_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1968-09-11 from Wikidata Q3934876 (exact English label, footballer, a club of the match in his Wikidata club list: Crystal Palace F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Crystal Palace 1989-90."
+  },
+  {
+    "id": "rick-holden-1964",
+    "firstName": "Rick",
+    "lastName": "Holden",
+    "born": "1964-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7331462",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1964-09-09 from Wikidata Q7331462 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "rob-johnson-1962",
+    "firstName": "Rob",
+    "lastName": "Johnson",
+    "born": "1962-02-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7340250",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1962-02-22 from Wikidata Q7340250 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1987-88."
+  },
+  {
+    "id": "roger-palmer-1959",
+    "firstName": "Roger",
+    "lastName": "Palmer",
+    "born": "1959-01-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7358761",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1959-01-30 from Wikidata Q7358761 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
+  },
+  {
+    "id": "roy-wegerle-1964",
+    "firstName": "Roy",
+    "lastName": "Wegerle",
+    "born": "1964-03-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1363420",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1964-03-19 from Wikidata Q1363420 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1988-89."
+  },
+  {
+    "id": "steve-bull-1965",
+    "firstName": "Steve",
+    "lastName": "Bull",
+    "born": "1965-03-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q370489",
+      "https://www.rsssf.org/tablese/eng-intres80.html",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1965-03-28 from Wikidata Q370489 (exact English label, footballer, a club of the match in his Wikidata club list: Wolverhampton Wanderers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1989-05-27, England national side 1989-06-07, England national side 1989-12-13, England national side 1990-04-25, England national side 1990-05-15, England national side 1990-05-22."
+  },
+  {
+    "id": "steve-chettle-1968",
+    "firstName": "Steve",
+    "lastName": "Chettle",
+    "born": "1968-09-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q175660",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1968-09-27 from Wikidata Q175660 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89, Nottingham Forest 1989-90."
+  },
+  {
+    "id": "steve-sedgley-1968",
+    "firstName": "Steve",
+    "lastName": "Sedgley",
+    "born": "1968-05-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7613883",
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1968-05-26 from Wikidata Q7613883 (exact English label, footballer, a club of the match in his Wikidata club list: Coventry City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Coventry City 1986-87."
+  },
+  {
+    "id": "steve-staunton-1969",
+    "firstName": "Steve",
+    "lastName": "Staunton",
+    "born": "1969-01-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q316717",
+      "https://en.wikipedia.org/wiki/1989_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1969-01-19 from Wikidata Q316717 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1988-89."
+  },
+  {
+    "id": "steve-sutton-1961",
+    "firstName": "Steve",
+    "lastName": "Sutton",
+    "born": "1961-04-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2347330",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1961-04-16 from Wikidata Q2347330 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89, Nottingham Forest 1989-90."
+  },
+  {
+    "id": "stuart-pearce-1962",
+    "firstName": "Stuart",
+    "lastName": "Pearce",
+    "born": "1962-04-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q356418",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1962-04-24 from Wikidata Q356418 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89, Nottingham Forest 1989-90, England national side 1987-05-19, England national side 1987-05-23, England national side 1987-09-09, England national side 1988-02-17, England national side 1988-04-27, England national side 1988-09-14, England national side 1988-10-19, England national side 1988-11-16, England national side 1989-02-08, England national side 1989-03-08, England national side 1989-04-26, England national side 1989-05-23, England national side 1989-05-27, England national side 1989-06-03, England national side 1989-06-07, England national side 1989-09-06, England national side 1989-10-11, England national side 1989-11-15, England national side 1989-12-13, England national side 1990-03-28, England national side 1990-04-25, England national side 1990-05-15, England national side 1990-05-22."
+  },
+  {
+    "id": "terry-gibson-1962",
+    "firstName": "Terry",
+    "lastName": "Gibson",
+    "born": "1962-12-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5758435",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1962-12-23 from Wikidata Q5758435 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
+  },
+  {
+    "id": "terry-phelan-1967",
+    "firstName": "Terry",
+    "lastName": "Phelan",
+    "born": "1967-03-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2711003",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1967-03-16 from Wikidata Q2711003 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
+  },
+  {
+    "id": "terry-wilson-1969",
+    "firstName": "Terry",
+    "lastName": "Wilson",
+    "born": "1969-02-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7705154",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1969-02-08 from Wikidata Q7705154 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89, Nottingham Forest 1989-90."
+  },
+  {
+    "id": "tim-breacker-1965",
+    "firstName": "Tim",
+    "lastName": "Breacker",
+    "born": "1965-07-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3991350",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-07-02 from Wikidata Q3991350 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Luton Town 1987-88, Luton Town 1988-89."
+  },
+  {
+    "id": "tommy-gaynor-1963",
+    "firstName": "Tommy",
+    "lastName": "Gaynor",
+    "born": "1963-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10396959",
+      "https://en.wikipedia.org/wiki/1989_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_Football_League_Cup_final"
+    ],
+    "notes": "R-216: birth 1963-01-29 from Wikidata Q10396959 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1988-89, Nottingham Forest 1989-90."
+  },
+  {
+    "id": "tony-adams-1966",
+    "firstName": "Tony",
+    "lastName": "Adams",
+    "born": "1966-10-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q299391",
+      "https://en.wikipedia.org/wiki/1987_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1966-10-10 from Wikidata Q299391 (exact English label, footballer, a club of the match in his Wikidata club list: Arsenal F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Arsenal 1986-87, Arsenal 1987-88, England national side 1987-02-18, England national side 1987-04-29, England national side 1987-05-19, England national side 1987-09-09, England national side 1987-10-14, England national side 1987-11-11, England national side 1988-03-23, England national side 1988-04-27, England national side 1988-05-21, England national side 1988-05-24, England national side 1988-05-28, England national side 1988-06-12, England national side 1988-06-15, England national side 1988-06-18, England national side 1988-09-14, England national side 1988-10-19, England national side 1988-11-16."
+  },
+  {
+    "id": "tony-cottee-1965",
+    "firstName": "Tony",
+    "lastName": "Cottee",
+    "born": "1965-07-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q348642",
+      "https://en.wikipedia.org/wiki/1989_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-216: birth 1965-07-11 from Wikidata Q348642 (exact English label, footballer, a club of the match in his Wikidata club list: West Ham United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1988-89, England national side 1986-09-10, England national side 1986-10-15, England national side 1988-04-27, England national side 1988-09-14, England national side 1988-10-19, England national side 1989-05-23, England national side 1989-05-27."
+  },
+  {
+    "id": "tony-dorigo-1965",
+    "firstName": "Tony",
+    "lastName": "Dorigo",
+    "born": "1965-12-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q173824",
+      "https://www.rsssf.org/tablese/eng-intres80.html",
+      "https://www.rsssf.org/tablese/eng-intres90.html"
+    ],
+    "notes": "R-216: birth 1965-12-31 from Wikidata Q173824 (exact English label, footballer, a club of the match in his Wikidata club list: Chelsea F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1989-12-13, England national side 1990-04-25, England national side 1990-05-15."
+  },
+  {
+    "id": "trevor-peake-1865",
+    "firstName": "Trevor",
+    "lastName": "Peake",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_FA_Cup_final"
+    ],
+    "notes": "R-216: placeholder birth year 1865. Seen at: Coventry City 1986-87. The Wikidata item (Trevor Peake, Q16189440, born 1957-02-10) lists Lincoln City and Luton Town but not Coventry City, the club the 1987 FA Cup final page places him at, so no birth is staged (club-check rule). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "vinnie-jones-1965",
+    "firstName": "Vinnie",
+    "lastName": "Jones",
+    "born": "1965-01-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q296822",
+      "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
+    ],
+    "notes": "R-216: birth 1965-01-05 from Wikidata Q296822 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
   }
 ]
