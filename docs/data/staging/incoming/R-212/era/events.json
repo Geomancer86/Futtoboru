@@ -1,0 +1,3860 @@
+[
+ {
+  "id": "press-1983-dundee-united-scottish-premier-division-champions-1982-83",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-14",
+  "effective": "1983-05-14",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-dundee-united-scottish-premier-division-champions-1982-83",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_Scottish_Premier_Division"
+  ],
+  "notes": "R-212: Dundee United won the 1982-83 Scottish Premier Division. Dundee United's first Premier Division and first Scottish title; they clinched it on the final day with a 2-1 win over Dundee at Dens Park, with Celtic and Aberdeen level on 55 points behind them (the page prints no manager for United). Morton and Kilmarnock were relegated. Top scorer Charlie Nicholas (Celtic), 29 goals. The page's list of European places is not reproduced (it conflicts with the tie pages). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 536; W+D+L = games (36); 2W+D = points; wins = losses; goals for = goals against; points descending; FLAGS (not corrected): goals for 536 v against 537): 1 Dundee United 24-8-4 90-35 56; 2 Celtic 25-5-6 90-36 55; 3 Aberdeen 25-5-6 76-25 55; 4 Rangers 13-12-11 53-41 38; 5 St Mirren 11-12-13 47-51 34; 6 Dundee 9-11-16 42-53 29; 7 Hibernian 7-15-14 35-51 29; 8 Motherwell 11-5-20 39-73 27; 9 Morton 6-8-22 36-81 20; 10 Kilmarnock 3-11-22 28-91 17. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-aberdeen-scottish-premier-division-champions-1983-84",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-12",
+  "effective": "1984-05-12",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-aberdeen-scottish-premier-division-champions-1983-84",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Scottish_Premier_Division"
+  ],
+  "notes": "R-212: Aberdeen won the 1983-84 Scottish Premier Division. Aberdeen's second Premier Division and third Scottish title, seven points ahead of Celtic (the page prints no manager; Alex Ferguson managed Aberdeen per the cup-final pages). St Johnstone and Motherwell were relegated. Top scorer Brian McClair, 23 goals. Willie Miller (Aberdeen) was Players' Player of the Year and Footballer of the Year. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 533; W+D+L = games (36); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Aberdeen 25-7-4 78-21 57; 2 Celtic 21-8-7 80-41 50; 3 Dundee United 18-11-7 67-39 47; 4 Rangers 15-12-9 53-41 42; 5 Heart of Midlothian 10-16-10 38-47 36; 6 St Mirren 9-14-13 55-59 32; 7 Hibernian 12-7-17 45-55 31; 8 Dundee 11-5-20 50-74 27; 9 St Johnstone 10-3-23 36-81 23; 10 Motherwell 4-7-25 31-75 15. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-aberdeen-scottish-premier-division-champions-1984-85",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-05-11",
+  "effective": "1985-05-11",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-aberdeen-scottish-premier-division-champions-1984-85",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_Scottish_Premier_Division"
+  ],
+  "notes": "R-212: Aberdeen won the 1984-85 Scottish Premier Division. Aberdeen won seven points ahead of Celtic; the page names no manager. Ranking: points, goal difference, goals scored (Rangers 38 ahead of St Mirren 38 on goal difference). Dumbarton and Morton were relegated. Top scorer Frank McDougall, 23 goals. The page notes it is the third straight title for a club outside the Old Firm. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 522; W+D+L = games (36); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Aberdeen 27-5-4 89-26 59; 2 Celtic 22-8-6 77-30 52; 3 Dundee United 20-7-9 67-33 47; 4 Rangers 13-12-11 47-38 38; 5 St Mirren 17-4-15 51-56 38; 6 Dundee 15-7-14 48-50 37; 7 Heart of Midlothian 13-5-18 47-64 31; 8 Hibernian 10-7-19 38-61 27; 9 Dumbarton 6-7-23 29-64 19; 10 Morton 5-2-29 29-100 12. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-celtic-scottish-premier-division-champions-1985-86",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-03",
+  "effective": "1986-05-03",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-celtic-scottish-premier-division-champions-1985-86",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_Scottish_Premier_Division"
+  ],
+  "notes": "R-212: Celtic won the 1985-86 Scottish Premier Division. Celtic won on goal difference (+29 v +26) after Hearts, two points clear and needing a draw at Dundee on the last day, lost 2-0 at Dens Park (both goals late from substitute Albert Kidd) while Celtic beat St Mirren 5-0 at Love Street. Celtic's 5th Premier Division and 34th Scottish title; the page names no manager. Relegation was suspended for league reconstruction (Motherwell and Clydebank stayed). Top scorer Ally McCoist, 24 goals. No league match was televised from September 1985 to March 1986 (a TV dispute). Richard Gough (Dundee United) was PFA Players' Player of the Year, Sandy Jardine (Hearts) Footballer of the Year. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 498; W+D+L = games (36); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Celtic 20-10-6 67-38 50; 2 Heart of Midlothian 20-10-6 59-33 50; 3 Dundee United 18-11-7 59-31 47; 4 Aberdeen 16-12-8 62-31 44; 5 Rangers 13-9-14 53-45 35; 6 Dundee 14-7-15 45-51 35; 7 St Mirren 13-5-18 42-63 31; 8 Hibernian 11-6-19 49-63 28; 9 Motherwell 7-6-23 33-66 20; 10 Clydebank 6-8-22 29-77 20. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-st-johnstone-scottish-first-division-champions-1982-83",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-14",
+  "effective": "1983-05-14",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-st-johnstone-scottish-first-division-champions-1982-83",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_Scottish_First_Division"
+  ],
+  "notes": "R-212: St Johnstone won the 1982-83 Scottish First Division. St Johnstone and Hearts were promoted; Dunfermline Athletic and Queen's Park relegated. Top scorer Bobby Williamson, 23 goals. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 786; W+D+L = games (39); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 St Johnstone 25-5-9 59-37 55; 2 Heart of Midlothian 22-10-7 79-38 54; 3 Clydebank 20-10-9 72-49 50; 4 Partick Thistle 20-9-10 66-45 49; 5 Airdrieonians 16-7-16 62-46 39; 6 Alloa Athletic 14-11-14 52-52 39; 7 Dumbarton 13-10-16 50-59 36; 8 Falkirk 15-6-18 45-55 36; 9 Raith Rovers 13-8-18 64-63 34; 10 Clyde 14-6-19 55-66 34; 11 Hamilton Academical 11-12-16 54-66 34; 12 Ayr United 12-8-19 45-61 32; 13 Dunfermline Athletic 7-17-15 39-69 31; 14 Queen's Park 6-11-22 44-80 23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-morton-scottish-first-division-champions-1983-84",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-12",
+  "effective": "1984-05-12",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-morton-scottish-first-division-champions-1983-84",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Scottish_First_Division"
+  ],
+  "notes": "R-212: Morton won the 1983-84 Scottish First Division. Morton and Dumbarton were promoted; Raith Rovers and Alloa Athletic relegated. Top scorers John McNeil and James Fry, 17 each. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 769; W+D+L = games (39); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Morton 21-12-6 75-46 54; 2 Dumbarton 20-11-8 66-44 51; 3 Partick Thistle 19-8-12 67-50 46; 4 Clydebank 16-13-10 62-50 45; 5 Brechin City 14-14-11 56-58 42; 6 Kilmarnock 16-6-17 57-53 38; 7 Falkirk 16-6-17 46-54 38; 8 Clyde 12-13-14 53-50 37; 9 Hamilton Academical 11-14-14 43-46 36; 10 Airdrieonians 13-10-16 45-53 36; 11 Meadowbank Thistle 12-10-17 49-69 34; 12 Ayr United 10-12-17 56-70 32; 13 Raith Rovers 10-11-18 53-62 31; 14 Alloa Athletic 8-10-21 41-64 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-motherwell-scottish-first-division-champions-1984-85",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-05-11",
+  "effective": "1985-05-11",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-motherwell-scottish-first-division-champions-1984-85",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_Scottish_First_Division"
+  ],
+  "notes": "R-212: Motherwell won the 1984-85 Scottish First Division. Motherwell and Clydebank were promoted; Meadowbank Thistle and St Johnstone relegated. Top scorer Gerry McCoy, 22 goals. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 757; W+D+L = games (39); 2W+D = points; wins = losses; goals for = goals against; points descending; FLAGS (not corrected): goals for 757 v against 748): 1 Motherwell 21-8-10 62-26 50; 2 Clydebank 17-14-8 57-37 48; 3 Falkirk 19-7-13 65-54 45; 4 Hamilton Academical 16-11-12 48-49 43; 5 Airdrieonians 17-8-14 70-59 42; 6 Forfar Athletic 14-13-12 54-49 41; 7 Ayr United 15-9-15 57-52 39; 8 Clyde 14-11-14 47-48 39; 9 Brechin City 14-9-16 49-57 37; 10 East Fife 12-12-15 55-56 36; 11 Partick Thistle 13-9-17 50-55 35; 12 Kilmarnock 12-10-17 42-61 34; 13 Meadowbank Thistle 11-10-18 50-66 32; 14 St Johnstone 10-5-24 51-79 25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-hamilton-academical-scottish-first-division-champions-1985-86",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-03",
+  "effective": "1986-05-03",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-hamilton-academical-scottish-first-division-champions-1985-86",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_Scottish_First_Division"
+  ],
+  "notes": "R-212: Hamilton Academical won the 1985-86 Scottish First Division. Hamilton Academical and Falkirk were promoted; Ayr United and Alloa Athletic relegated. Top scorer Ken Eadie, 22 goals. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 761; W+D+L = games (39); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Hamilton Academical 24-8-7 77-44 56; 2 Falkirk 17-11-11 57-39 45; 3 Kilmarnock 18-8-13 62-49 44; 4 Forfar Athletic 17-10-12 51-43 44; 5 East Fife 14-15-10 54-46 43; 6 Dumbarton 16-11-12 59-52 43; 7 Morton 14-11-14 57-63 39; 8 Partick Thistle 10-16-13 53-64 36; 9 Airdrieonians 12-11-16 51-50 35; 10 Brechin City 13-9-17 58-64 35; 11 Clyde 9-17-13 49-59 35; 12 Montrose 10-14-15 43-54 34; 13 Ayr United 10-11-18 41-60 31; 14 Alloa Athletic 6-14-19 49-74 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-brechin-city-scottish-second-division-champions-1982-83",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-14",
+  "effective": "1983-05-14",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-brechin-city-scottish-second-division-champions-1982-83",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_Scottish_Second_Division"
+  ],
+  "notes": "R-212: Brechin City won the 1982-83 Scottish Second Division. Brechin City and Meadowbank Thistle were promoted; the page states no relegation (Montrose finished bottom). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 800; W+D+L = games (39); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Brechin City 21-13-5 77-38 55; 2 Meadowbank Thistle 23-8-8 64-45 54; 3 Arbroath 21-7-11 78-51 49; 4 Forfar Athletic 18-12-9 58-38 48; 5 Stirling Albion 18-10-11 57-41 46; 6 East Fife 16-11-12 68-43 43; 7 Queen of the South 17-8-14 75-55 42; 8 Cowdenbeath 13-12-14 54-53 38; 9 Berwick Rangers 13-10-16 47-60 36; 10 Albion Rovers 14-6-19 55-66 34; 11 Stenhousemuir 7-15-17 43-66 29; 12 Stranraer 10-7-22 46-79 27; 13 East Stirlingshire 7-9-23 41-79 23; 14 Montrose 8-6-25 37-86 22. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-forfar-athletic-scottish-second-division-champions-1983-84",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-12",
+  "effective": "1984-05-12",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-forfar-athletic-scottish-second-division-champions-1983-84",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Scottish_Second_Division"
+  ],
+  "notes": "R-212: Forfar Athletic won the 1983-84 Scottish Second Division. Forfar Athletic and East Fife were promoted; the page states no relegation (Albion Rovers finished bottom). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 713; W+D+L = games (39); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Forfar Athletic 27-9-3 73-31 63; 2 East Fife 20-7-12 57-43 47; 3 Berwick Rangers 16-11-12 56-38 43; 4 Stirling Albion 14-14-11 51-41 42; 5 Arbroath 18-6-15 51-46 42; 6 Queen of the South 16-10-13 51-46 42; 7 Stenhousemuir 14-11-14 47-57 39; 8 Stranraer 13-12-14 47-47 38; 9 Dunfermline Athletic 13-10-16 44-45 36; 10 Queen's Park 14-8-17 58-63 36; 11 East Stirlingshire 10-11-18 52-66 31; 12 Montrose 12-7-20 36-56 31; 13 Cowdenbeath 10-9-20 44-58 29; 14 Albion Rovers 8-11-20 46-76 27. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-montrose-scottish-second-division-champions-1984-85",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-05-11",
+  "effective": "1985-05-11",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-montrose-scottish-second-division-champions-1984-85",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_Scottish_Second_Division"
+  ],
+  "notes": "R-212: Montrose won the 1984-85 Scottish Second Division. Montrose and Alloa Athletic were promoted; the page states no relegation (Arbroath finished bottom). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 720; W+D+L = games (39); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Montrose 22-9-8 57-40 53; 2 Alloa Athletic 20-10-9 58-40 50; 3 Dunfermline Athletic 17-15-7 61-36 49; 4 Cowdenbeath 18-11-10 68-39 47; 5 Stenhousemuir 15-15-9 45-43 45; 6 Stirling Albion 15-13-11 62-47 43; 7 Raith Rovers 18-6-15 69-57 42; 8 Queen of the South 10-14-15 42-56 34; 9 Albion Rovers 13-8-18 49-72 34; 10 Queen's Park 12-9-18 48-55 33; 11 Stranraer 13-6-20 52-67 32; 12 East Stirlingshire 8-15-16 38-53 31; 13 Berwick Rangers 8-12-19 36-49 28; 14 Arbroath 9-7-23 35-66 25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-dunfermline-athletic-scottish-second-division-champions-1985-86",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-03",
+  "effective": "1986-05-03",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-dunfermline-athletic-scottish-second-division-champions-1985-86",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_Scottish_Second_Division"
+  ],
+  "notes": "R-212: Dunfermline Athletic won the 1985-86 Scottish Second Division. Dunfermline Athletic and Queen of the South were promoted; the page states no relegation (Stranraer finished bottom). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 814; W+D+L = games (39); 2W+D = points; wins = losses; goals for = goals against; points descending; FLAGS (not corrected): goals for 814 v against 824): 1 Dunfermline Athletic 23-11-5 91-47 57; 2 Queen of the South 23-9-7 71-36 55; 3 Meadowbank Thistle 19-11-9 68-45 49; 4 Queen's Park 19-8-12 61-39 46; 5 Stirling Albion 18-8-13 57-53 44; 6 St Johnstone 18-6-15 63-55 42; 7 Stenhousemuir 16-8-15 55-63 40; 8 Arbroath 15-9-15 56-50 39; 9 Raith Rovers 15-7-17 67-65 37; 10 Cowdenbeath 14-9-16 52-53 37; 11 East Stirlingshire 11-6-22 49-69 28; 12 Berwick Rangers 7-11-21 45-80 25; 13 Albion Rovers 8-8-23 38-86 24; 14 Stranraer 9-5-25 41-83 23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-athlone-town-league-of-ireland-champions-1982-83",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-01",
+  "effective": "1983-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-athlone-town-league-of-ireland-champions-1982-83",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_League_of_Ireland"
+  ],
+  "notes": "R-212: Athlone Town won the 1982-83 League of Ireland. Athlone Town's 2nd title; the printed points fit 3 points for a win and 1 for a draw (a new system this season; checked with 3W+D). Top scorer Noel Larkin (Athlone Town), 18 goals. Sligo Rovers took the Cup Winners' Cup place as 1982-83 FAI Cup winners, Athlone Town the European Cup, Drogheda United the UEFA Cup. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 528; W+D+L = games (26); 3W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Athlone Town 20-5-1 61-24 65; 2 Drogheda United 14-7-5 43-18 49; 3 Dundalk 14-6-6 32-17 48; 4 Bohemians 13-7-6 42-26 46; 5 Shelbourne 13-5-8 50-45 44; 6 Shamrock Rovers 10-8-8 39-25 38; 7 St Patrick's Athletic 10-7-9 38-38 37; 8 Limerick United 10-5-11 43-35 35; 9 Finn Harps 9-8-9 36-33 35; 10 Waterford United 8-8-10 31-44 32; 11 Galway United 6-8-12 33-44 26; 12 Sligo Rovers 4-9-13 27-48 21; 13 UCD 4-4-18 29-63 16; 14 Home Farm 2-3-21 24-68 9. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-shamrock-rovers-league-of-ireland-champions-1983-84",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-01",
+  "effective": "1984-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-shamrock-rovers-league-of-ireland-champions-1983-84",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_League_of_Ireland"
+  ],
+  "notes": "R-212: Shamrock Rovers won the 1983-84 League of Ireland. Shamrock Rovers' 11th title. Top scorer Alan Campbell (Shamrock Rovers), 24 goals. European places: Shamrock Rovers the European Cup, Bohemians the UEFA Cup, UCD the Cup Winners' Cup as 1983-84 FAI Cup winners. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 493; W+D+L = games (26); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Shamrock Rovers 19-4-3 64-15 42; 2 Bohemians 13-10-3 39-20 36; 3 Athlone Town 15-4-7 44-28 34; 4 Limerick City 13-7-6 38-26 33; 5 Shelbourne 9-10-7 41-34 28; 6 UCD 9-10-7 24-23 28; 7 Dundalk 9-9-8 38-31 27; 8 Waterford United 10-6-10 34-34 26; 9 Finn Harps 8-8-10 36-46 24; 10 St Patrick's Athletic 8-7-11 36-37 23; 11 Drogheda United 10-2-14 37-54 22; 12 Galway United 6-9-11 26-33 21; 13 Home Farm 4-4-18 16-54 12; 14 Sligo Rovers 2-4-20 20-58 8. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-shamrock-rovers-league-of-ireland-champions-1984-85",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-05-01",
+  "effective": "1985-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-shamrock-rovers-league-of-ireland-champions-1984-85",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_League_of_Ireland"
+  ],
+  "notes": "R-212: Shamrock Rovers won the 1984-85 League of Ireland. Shamrock Rovers' 12th title. Sligo Rovers, Drogheda United, Finn Harps and Longford Town were relegated. Top scorers Tommy Gaynor (Limerick City) and Michael O'Connor (Athlone Town), 17 each. Galway United took the Cup Winners' Cup place as 1984-85 FAI Cup runners-up. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 693; W+D+L = games (30); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Shamrock Rovers 22-5-3 63-21 49; 2 Bohemians 19-5-6 57-29 43; 3 Athlone Town 17-6-7 54-28 40; 4 University College Dublin 12-14-4 41-26 38; 5 Limerick City 16-5-9 61-40 37; 6 Galway United 9-11-10 49-43 29; 7 Waterford United 11-7-12 44-41 29; 8 Dundalk 9-10-11 34-39 28; 9 Cork City 10-8-12 30-39 28; 10 Home Farm 11-5-14 43-47 27; 11 St Patrick's Athletic 10-7-13 36-45 27; 12 Shelbourne 9-8-13 39-46 26; 13 Sligo Rovers 7-12-11 34-47 26; 14 Drogheda United 7-10-13 43-60 24; 15 Finn Harps 6-7-17 38-71 19; 16 Longford Town 3-4-23 27-71 10. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-shamrock-rovers-league-of-ireland-champions-1985-86",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-01",
+  "effective": "1986-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-shamrock-rovers-league-of-ireland-champions-1985-86",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_League_of_Ireland"
+  ],
+  "notes": "R-212: Shamrock Rovers won the 1985-86 League of Ireland. Shamrock Rovers' 13th title (the first Premier Division of 12 clubs). Shelbourne and UCD were relegated. Top scorer Tommy Gaynor (Limerick City), 15 goals. Waterford United took the Cup Winners' Cup place as 1985-86 FAI Cup runners-up. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 338; W+D+L = games (22); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Shamrock Rovers 15-3-4 44-17 33; 2 Galway United 12-7-3 42-19 31; 3 Dundalk 12-6-4 35-16 30; 4 Bohemians 8-11-3 27-22 27; 5 Waterford United 8-10-4 27-25 26; 6 St Patrick's Athletic 8-9-5 23-19 25; 7 Limerick City 10-4-8 45-28 24; 8 Athlone Town 6-7-9 23-27 19; 9 Home Farm 5-5-12 15-30 15; 10 Cork City 3-7-12 23-44 13; 11 Shelbourne 3-7-12 15-40 13; 12 UCD 2-4-16 19-51 8. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-linfield-irish-league-champions-1982-83",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-04-30",
+  "effective": "1983-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-linfield-irish-league-champions-1982-83",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_Irish_League"
+  ],
+  "notes": "R-212: Linfield won the 1982-83 Irish League. Linfield's 35th title. Top scorer Jim Campbell, 15 goals. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 399; W+D+L = games (22); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Linfield 15-5-2 43-13 35; 2 Glentoran 14-2-6 49-21 30; 3 Coleraine 11-6-5 44-25 28; 4 Portadown 10-6-6 29-17 26; 5 Crusaders 11-3-8 35-26 25; 6 Cliftonville 10-4-8 30-24 24; 7 Ards 9-4-9 40-41 22; 8 Ballymena United 8-4-10 32-41 20; 9 Distillery 7-4-11 23-46 18; 10 Glenavon 6-4-12 26-37 16; 11 Larne 6-3-13 31-40 15; 12 Bangor 1-3-18 17-68 5. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-linfield-irish-league-champions-1983-84",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-04-30",
+  "effective": "1984-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-linfield-irish-league-champions-1983-84",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Irish_League"
+  ],
+  "notes": "R-212: Linfield won the 1983-84 Irish League. Linfield's 36th title and third in a row. Larne's 13 points include a 2-point deduction (the page's note), so Larne's 2W+D differs by design. Top scorers Martin McGaughey and Trevor Anderson, 15 each. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 522; W+D+L = games (26); 2W+D = points; wins = losses; goals for = goals against; points descending; FLAGS (not corrected): Larne 2W+D=15 printed 13): 1 Linfield 22-1-3 76-23 45; 2 Glentoran 18-6-2 65-19 42; 3 Cliftonville 12-7-7 28-23 31; 4 Ards 9-11-6 32-26 29; 5 Coleraine 11-6-9 44-34 28; 6 Ballymena United 10-8-8 32-30 28; 7 Glenavon 10-7-9 41-33 27; 8 Crusaders 11-5-10 38-41 27; 9 Distillery 11-4-11 35-42 26; 10 Portadown 9-6-11 28-31 24; 11 Newry Town 8-3-15 30-48 19; 12 Bangor 4-6-16 24-57 14; 13 Larne 7-1-18 25-58 13; 14 Carrick Rangers 3-3-20 24-57 9. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-linfield-irish-league-champions-1984-85",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-04-30",
+  "effective": "1985-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-linfield-irish-league-champions-1984-85",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_Irish_League"
+  ],
+  "notes": "R-212: Linfield won the 1984-85 Irish League. Linfield's 37th title. Top scorer Martin McGaughey, 34 goals. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 556; W+D+L = games (26); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Linfield 17-5-4 70-22 39; 2 Coleraine 14-8-4 56-31 36; 3 Glentoran 14-6-6 53-26 34; 4 Portadown 13-4-9 33-29 30; 5 Cliftonville 10-8-8 37-36 28; 6 Crusaders 9-10-7 34-37 28; 7 Glenavon 11-4-11 45-53 26; 8 Ballymena United 9-7-10 37-36 25; 9 Distillery 8-8-10 35-41 24; 10 Larne 10-2-14 37-47 22; 11 Ards 8-5-13 32-40 21; 12 Newry Town 7-6-13 39-57 20; 13 Bangor 5-9-12 24-39 19; 14 Carrick Rangers 3-6-17 24-62 12. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-linfield-irish-league-champions-1985-86",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-04-30",
+  "effective": "1986-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-linfield-irish-league-champions-1985-86",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_Irish_League"
+  ],
+  "notes": "R-212: Linfield won the 1985-86 Irish League. Linfield's 38th title. Top scorer Trevor Anderson, 14 goals. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 503; W+D+L = games (26); 2W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Linfield 20-3-3 59-16 43; 2 Coleraine 16-3-7 51-31 35; 3 Ards 12-7-7 37-19 31; 4 Glentoran 14-3-9 42-26 31; 5 Crusaders 13-5-8 42-34 31; 6 Larne 10-8-8 49-34 28; 7 Ballymena United 10-7-9 43-30 27; 8 Cliftonville 8-9-9 31-34 25; 9 Distillery 9-6-11 30-49 24; 10 Portadown 10-3-13 22-32 23; 11 Glenavon 5-11-10 26-36 21; 12 Bangor 6-6-14 31-45 18; 13 Newry Town 6-5-15 28-59 17; 14 Carrick Rangers 2-6-18 12-58 10. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0521-scottish-cup-final-aberdeen-rangers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-21",
+  "effective": "1983-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0521-scottish-cup-final-aberdeen-rangers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983_Scottish_Cup_final"
+  ],
+  "notes": "R-212: Scottish Cup final, Saturday 21 May 1983, Hampden Park, Glasgow, 62,970, referee David Syme: Aberdeen 1-0 Rangers after extra time (Eric Black 116'). Aberdeen (manager Alex Ferguson, captain Willie Miller): Jim Leighton; Doug Rougvie (off, minute not printed); Alex McLeish; Willie Miller; John McMaster; Gordon Strachan; Neale Cooper; Neil Simpson; Peter Weir (off, minute not printed); Eric Black; Mark McGhee; substitutes Andy Watson and John Hewitt (on, minutes printed as ?). Rangers (manager John Greig, captain John McClelland): Peter McCloy; Ally Dawson; Dave McPherson; Craig Paterson; John McClelland; Bobby Russell; Dave MacKinnon; Jim Bett; Davie Cooper (off); Sandy Clark; John MacDonald (off); substitutes Billy Davies and Gordon Dalziel (the page prints the substitution markers 1' and 2', not real minutes). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0519-scottish-cup-final-aberdeen-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-19",
+  "effective": "1984-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0519-scottish-cup-final-aberdeen-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984_Scottish_Cup_final"
+  ],
+  "notes": "R-212: Scottish Cup final, Saturday 19 May 1984, Hampden Park, Glasgow, 58,900, referee Bob Valentine: Aberdeen 2-1 Celtic after extra time (Eric Black 23', Mark McGhee 98'; Paul McStay 86'). Roy Aitken (Celtic) was sent off in the 39th minute. Aberdeen (manager Alex Ferguson, captain Willie Miller): Jim Leighton; Stewart McKimmie; Alex McLeish; Willie Miller; Doug Rougvie (off); Gordon Strachan; Neale Cooper; Neil Simpson; Peter Weir (off); Eric Black; Mark McGhee; substitutes Billy Stark and Dougie Bell (on; minutes printed as ?). Celtic (manager David Hay, captain Danny McGrain): Pat Bonner; Danny McGrain; Willie McStay; Roy Aitken; Mark Reid (off); Davie Provan; Paul McStay (off); Murdo MacLeod; Tommy Burns; Brian McClair; Frank McGarvey; substitutes Graeme Sinclair and Jim Melrose (on; minutes printed as ?). The page does not say which substitute replaced which player. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0518-scottish-cup-final-celtic-dundee-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-05-18",
+  "effective": "1985-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0518-scottish-cup-final-celtic-dundee-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985_Scottish_Cup_final"
+  ],
+  "notes": "R-212: Scottish Cup final, Saturday 18 May 1985, Hampden Park, Glasgow, 60,346, referee Brian McGinlay: Dundee United 1-2 Celtic (Stuart Beedie 55' (the article text prints 53'); Davie Provan 77', Frank McGarvey 84'). Man of the match Roy Aitken (Celtic). Dundee United (manager Jim McLean, captain Paul Hegarty): Hamish McAlpine; Maurice Malpas; Stuart Beedie (off 78'); Richard Gough; Paul Hegarty; David Narey; Eamonn Bannon; Ralph Milne; Billy Kirkwood; Paul Sturrock; Davie Dodds; substitute John Holt (on 78'; Tommy Coyne named, not used). Celtic (manager David Hay, captain Danny McGrain): Pat Bonner; Willie McStay; Danny McGrain; Roy Aitken; Tom McAdam; Murdo MacLeod; Davie Provan; Paul McStay (off 75'); Mo Johnston; Tommy Burns (off 65'); Frank McGarvey; substitutes Brian McClair (on 65') and Pierce O'Leary (on 75'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0510-scottish-cup-final-aberdeen-hearts",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-10",
+  "effective": "1986-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0510-scottish-cup-final-aberdeen-hearts",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1986_Scottish_Cup_final"
+  ],
+  "notes": "R-212: Scottish Cup final, Saturday 10 May 1986, Hampden Park, Glasgow, 62,841, referee Hugh Alexander: Aberdeen 3-0 Heart of Midlothian (John Hewitt 5' and 49', Billy Stark 75'). Walter Kidd (Hearts captain) was sent off (straight red, minute not printed). Aberdeen (manager Alex Ferguson, captain Willie Miller): Jim Leighton; Stewart McKimmie; Alex McLeish; Willie Miller; Tommy McQueen; Jim Bett; Neale Cooper; John McMaster (off); Peter Weir; John Hewitt (off); Frank McDougall; substitutes Billy Stark and Joe Miller (on; minutes printed as ?). Hearts (manager Alex MacDonald, captain Walter Kidd): Henry Smith; Walter Kidd; Sandy Jardine; Craig Levein; Brian Whittaker; Gary Mackay; Neil Berry; Kenny Black; John Colquhoun; Sandy Clark; John Robertson; substitutes George Cowie and Billy MacKay (no minutes printed; the page does not say whether they played). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1204-scottish-league-cup-final-celtic-rangers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-12-04",
+  "effective": "1982-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1204-scottish-league-cup-final-celtic-rangers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_Scottish_League_Cup"
+  ],
+  "notes": "R-212: Scottish League Cup final, Saturday 4 December 1982, 15:00, Hampden Park, Glasgow, 55,372, referee Kenny Hope: Celtic 2-1 Rangers (Charlie Nicholas 23', Murdo MacLeod 31'; Jim Bett 46'). Celtic (manager Billy McNeill, captain Danny McGrain): Packie Bonner; Danny McGrain; Graeme Sinclair; Roy Aitken; Tom McAdam; Murdo MacLeod; Davie Provan; Paul McStay (off); Frank McGarvey; Tommy Burns; Charlie Nicholas; substitute Mark Reid. Rangers (manager John Greig, captain Derek Johnstone): Jim Stewart; Dave MacKinnon; Ian Redford; John McClelland; Craig Paterson; Jim Bett; Davie Cooper; Robert Prytz (off); Derek Johnstone; Bobby Russell (off); Gordon Smith; substitutes Ally Dawson and John MacDonald. Substitution minutes are not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0325-scottish-league-cup-final-rangers-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-03-25",
+  "effective": "1984-03-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0325-scottish-league-cup-final-rangers-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984_Scottish_League_Cup_final_(March)",
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Scottish_League_Cup"
+  ],
+  "notes": "R-212: Scottish League Cup final (1983-84), Sunday 25 March 1984, Hampden Park, Glasgow, 66,369, referee Bob Valentine: Rangers 3-2 Celtic after extra time (Ally McCoist 44' pen, 61', 104'; Brian McClair 67', Mark Reid 89' pen). Rangers (manager Jock Wallace, captain John McClelland): Peter McCloy; Jimmy Nicholl; Ally Dawson; John McClelland; Craig Paterson; Davie Cooper; Bobby Russell; Dave McPherson; John MacDonald (off); Sandy Clark (off); Ally McCoist; substitutes Hugh Burns and Colin McAdam (on). Celtic (manager David Hay, captain Danny McGrain): Packie Bonner; Danny McGrain; Tom McAdam; Roy Aitken; Murdo MacLeod; Tommy Burns; Davie Provan (off); Paul McStay; Mark Reid; Frank McGarvey (off); Brian McClair; substitutes Graeme Sinclair and Jim Melrose (on). The page prints the substitution markers 1' and 2', not real minutes (the day of the week is mine from the date). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-1028-scottish-league-cup-final-rangers-dundee-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-10-28",
+  "effective": "1984-10-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-1028-scottish-league-cup-final-rangers-dundee-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984_Scottish_League_Cup_final_(October)",
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_Scottish_League_Cup"
+  ],
+  "notes": "R-212: Scottish League Cup final (1984-85), Sunday 28 October 1984, Hampden Park, Glasgow, 44,698, referee Brian McGinlay: Rangers 1-0 Dundee United (Iain Ferguson 44'). Rangers (manager Jock Wallace, captain Craig Paterson): Peter McCloy; Dave McPherson; Ally Dawson; John McClelland; Craig Paterson; Cammy Fraser; Bobby Russell; Iain Ferguson; Ian Redford; Davie Cooper; Ally McCoist; substitutes Robert Prytz and David Mitchell (listed with 1' and 2' markers; the page does not show who they replaced). Dundee United (manager Jim McLean, captain Maurice Malpas): Hamish McAlpine; John Holt; Maurice Malpas; Richard Gough; David Narey; Paul Hegarty; Eamonn Bannon; Ralph Milne; Billy Kirkwood; Paul Sturrock; Davie Dodds; substitutes John Clark and Stuart Beedie (Holt and Milne marked off, pairing unclear). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-1027-scottish-league-cup-final-aberdeen-hibernian",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-10-27",
+  "effective": "1985-10-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-1027-scottish-league-cup-final-aberdeen-hibernian",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_Scottish_League_Cup"
+  ],
+  "notes": "R-212: Scottish League Cup final (1985-86), Sunday 27 October 1985, 15:00, Hampden Park, Glasgow, 40,061, referee George Smith (the infobox prints Bob Valentine: flagged): Aberdeen 3-0 Hibernian (Eric Black 10' and 63', Billy Stark 12'). Aberdeen (manager Alex Ferguson, captain Willie Miller): Jim Leighton; Stewart McKimmie; Brian Mitchell; Billy Stark; Alex McLeish; Willie Miller; Eric Black; Neil Simpson; Frank McDougall; Neale Cooper; John Hewitt; substitutes named Steve Gray and Peter Weir (no minutes printed). Hibernian (manager John Blackley, captain Gordon Chisholm): Alan Rough; Alan Sneddon; Iain Munro; Ally Brazil; Mark Fulton; Gordon Hunter; Paul Kane; Gordon Chisholm; Steve Cowan; Gordon Durie; Joe McBride; substitutes John Collins and Colin Harris (minutes unknown). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-0818-cwc-prelim-aberdeen-sion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-08-18",
+  "effective": "1982-08-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-0818-cwc-prelim-aberdeen-sion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 preliminary round, first leg: Aberdeen 7-0 Sion (Pittodrie, 18 August 1982); second leg Sion 1-4 Aberdeen (Stade Tourbillon, 1 September 1982): Aberdeen won 11-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-0915-cwc-r1-aberdeen-dinamo-tirana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-09-15",
+  "effective": "1982-09-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-0915-cwc-r1-aberdeen-dinamo-tirana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 first round: Aberdeen 1-0 Dinamo Tirana (Pittodrie, 15 September 1982) and Dinamo Tirana 0-0 Aberdeen (Qemal Stafa Stadium, 29 September 1982): Aberdeen won 1-0 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1020-cwc-r2-aberdeen-lech-poznan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-10-20",
+  "effective": "1982-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1020-cwc-r2-aberdeen-lech-poznan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 second round: Aberdeen 2-0 Lech Poznan (Pittodrie, 20 October 1982) and Lech Poznan 0-1 Aberdeen (Stadion Miejski, Poznan, 3 November 1982): Aberdeen won 3-0 on aggregate (one fetch summary labelled these first-round legs; the round is the second, as the other rounds' dates show). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0302-cwc-qf-bayern-munich-aberdeen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-03-02",
+  "effective": "1983-03-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0302-cwc-qf-bayern-munich-aberdeen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 quarter-final: Bayern Munich 0-0 Aberdeen (Olympiastadion, Munich, 2 March 1983) and Aberdeen 3-2 Bayern Munich (Pittodrie, 16 March 1983): Aberdeen won 3-2 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0406-cwc-sf-aberdeen-waterschei",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-04-06",
+  "effective": "1983-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0406-cwc-sf-aberdeen-waterschei",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 semi-final: Aberdeen 5-1 Waterschei Thor (Pittodrie, 6 April 1983) and Waterschei 1-0 Aberdeen (Andre Dumontstadion, Genk, 19 April 1983): Aberdeen won 5-2 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0511-cwc-final-aberdeen-real-madrid",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-11",
+  "effective": "1983-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0511-cwc-final-aberdeen-real-madrid",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983_European_Cup_Winners%27_Cup_final",
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 final, 11 May 1983, Nya Ullevi, Gothenburg, 17,804, referee Gianfranco Menegali (Italy): Aberdeen 2-1 Real Madrid after extra time (Eric Black 7', John Hewitt 112'; Juanito 14' pen). Aberdeen (manager Alex Ferguson, captain Willie Miller): Jim Leighton; Doug Rougvie; Alex McLeish; Willie Miller; John McMaster; Neale Cooper; Gordon Strachan; Neil Simpson; Peter Weir; Eric Black (off 87'); Mark McGhee; substitute John Hewitt (on 87'); other named substitutes Stuart Kennedy, Bryan Gunn, Andy Watson, Ian Angus (not stated as used). Real Madrid (manager Alfredo Di Stefano, captain Santillana): Agustin; Juan Jose; John Metgod; Paco Bonet; Jose Antonio Camacho (off 91'); Angel; Ricardo Gallego (booked 98'); Uli Stielike; Isidro (off 103'); Juanito; Santillana; substitutes Isidoro San Jose (on 91'), Jose Antonio Salguero (on 103'); also named Miguel Angel, Francisco Garcia Hernandez, Ito. Real Madrid is staged under its early-name club id madrid-fc. Aberdeen's route: Sion 11-1, Dinamo Tirana 1-0, Lech Poznan 3-0, Bayern Munich 3-2, Waterschei 5-2 (separate tie events). Shirt numbers on the page do not line up with the listed order, so the order here is the page's list order. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1122-super-cup-hamburg-aberdeen-first-leg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-11-22",
+  "effective": "1983-11-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1122-super-cup-hamburg-aberdeen-first-leg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983_European_Super_Cup"
+  ],
+  "notes": "R-212: European Super Cup 1983, first leg, Tuesday 22 November 1983, Volksparkstadion, Hamburg, 15,000, referee Vojtech Christov (Czechoslovakia): Hamburger SV 0-0 Aberdeen. Hamburg (manager Ernst Happel, captain Felix Magath): Uli Stein; Ditmar Jakobs; Holger Hieronymus; Bernd Wehmeyer; Jurgen Groh; Michael Schroder; Jimmy Hartwig (off 46'); Felix Magath; Wolfgang Rolff; Dieter Schatzschneider; Thomas von Heesen; substitute Wolfram Wuttke (on 46'). Aberdeen (manager Alex Ferguson, captain Willie Miller): Jim Leighton; Neale Cooper; Doug Rougvie (booked 44'); Neil Simpson; Alex McLeish; Willie Miller; Gordon Strachan; John Hewitt; Mark McGhee; Dougie Bell; Peter Weir; no substitutes listed. The page's headings are mislabelled in places; teams were matched by flags and scorelines. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1220-super-cup-aberdeen-hamburg-second-leg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-12-20",
+  "effective": "1983-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1220-super-cup-aberdeen-hamburg-second-leg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983_European_Super_Cup"
+  ],
+  "notes": "R-212: European Super Cup 1983, second leg, 20 December 1983, Pittodrie, Aberdeen, 22,500, referee Horst Brummeier (Austria): Aberdeen 2-0 Hamburger SV (Neil Simpson 47', Mark McGhee 65'); Aberdeen won 2-0 on aggregate, the club's only Super Cup. Aberdeen (manager Alex Ferguson, captain Willie Miller): Jim Leighton; Stewart McKimmie; John McMaster; Neil Simpson; Alex McLeish; Willie Miller; Gordon Strachan; John Hewitt (off 65'); Mark McGhee; Dougie Bell; Peter Weir; substitute Eric Black (on 65'). Hamburg (manager Ernst Happel): Uli Stein; Manfred Kaltz (off 68'); Ditmar Jakobs; Holger Hieronymus; Bernd Wehmeyer; Jurgen Groh; Michael Schroder; Jimmy Hartwig; Felix Magath (captain); Wolfgang Rolff; Dieter Schatzschneider (off 41'); substitutes Wolfram Wuttke (on 41') and Allan Hansen (on 68'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0914-ec-r1-hamrun-spartans-dundee-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-14",
+  "effective": "1983-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0914-ec-r1-hamrun-spartans-dundee-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup",
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Dundee_United_F.C._season"
+  ],
+  "notes": "R-212: European Cup 1983-84 first round: Hamrun Spartans 0-3 Dundee United (Ta' Qali National Stadium, 14 September 1983, 13,000; scorers Reilly, Bannon, Stark per the club page) and Dundee United 3-0 Hamrun Spartans (Tannadice Park, 28 September 1983, 9,000; Ralph Milne 29' and 46', Billy Kirkwood 44'): Dundee United won 6-0 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1019-ec-r2-standard-liege-dundee-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-10-19",
+  "effective": "1983-10-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1019-ec-r2-standard-liege-dundee-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup",
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Dundee_United_F.C._season"
+  ],
+  "notes": "R-212: European Cup 1983-84 second round: Standard Liege 0-0 Dundee United (Stade Maurice Dufrasne, Liege, 19 October 1983) and Dundee United 4-0 Standard Liege (Tannadice Park, 2 November 1983, 16,674; Milne 26' and 44', Paul Hegarty 51', Davie Dodds 68'): Dundee United won 4-0 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0307-ec-qf-rapid-wien-dundee-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-03-07",
+  "effective": "1984-03-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0307-ec-qf-rapid-wien-dundee-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup",
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Dundee_United_F.C._season"
+  ],
+  "notes": "R-212: European Cup 1983-84 quarter-final: Rapid Wien 2-1 Dundee United (Gerhard Hanappi Stadium, Vienna, 7 March 1984, 17,000; Hagmayr 76', Kranjcar 86'; Derek Stark 30') and Dundee United 1-0 Rapid Wien (Tannadice Park, 21 March 1984, 16,674; Dodds 21'): 2-2 on aggregate, Dundee United through on away goals (the club page's table prints the first-leg venue as Stade de Sclessin, the tournament page as Vienna: flagged). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0411-ec-sf-dundee-united-roma-first-leg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-04-11",
+  "effective": "1984-04-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0411-ec-sf-dundee-united-roma-first-leg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup",
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Dundee_United_F.C._season"
+  ],
+  "notes": "R-212: European Cup 1983-84 semi-final, first leg, 11 April 1984, Tannadice Park, 20,543: Dundee United 2-0 Roma (Davie Dodds 48', Derek Stark 60' per the club page). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0425-ec-sf-roma-dundee-united-second-leg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-04-25",
+  "effective": "1984-04-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0425-ec-sf-roma-dundee-united-second-leg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup",
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Dundee_United_F.C._season"
+  ],
+  "notes": "R-212: European Cup 1983-84 semi-final, second leg, 25 April 1984, Stadio Olimpico, Rome, 68,060: Roma 3-0 Dundee United (Roberto Pruzzo 23' and 38', Agostino Di Bartolomei 58' pen); Roma won 3-2 on aggregate. The page notes the tie was controversial and that Roma were later alleged to have bribed the second-leg referee Michel Vautrot. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-0915-ec-r1-celtic-ajax",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-09-15",
+  "effective": "1982-09-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-0915-ec-r1-celtic-ajax",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup"
+  ],
+  "notes": "R-212: European Cup 1982-83 first round: Celtic 2-2 Ajax (Celtic Park, 15 September 1982) and Celtic 2-1 Ajax (second leg, venue and date not printed in the part read): Celtic won 4-3 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-ec-r2-real-sociedad-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-11-03",
+  "effective": "1982-11-03",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "scotland",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-ec-r2-real-sociedad-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup"
+  ],
+  "notes": "R-212: European Cup 1982-83 second round: Real Sociedad 2-0 Celtic and Real Sociedad 1-2 Celtic (as printed by the bracket; dates and venues not read): Real Sociedad won 3-2 on aggregate. The leg order and scores come from the bracket and are unverified. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-0915-ec-r1-17-nentori-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-09-15",
+  "effective": "1982-09-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-0915-ec-r1-17-nentori-linfield",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup"
+  ],
+  "notes": "R-212: European Cup 1982-83 first round: 17 Nentori (Albania) 1-0 Linfield (Qemal Stafa Stadium, Tirana, 15 September 1982) and Linfield 2-1 17 Nentori (second leg, date and venue not printed): 2-2 on aggregate, 17 Nentori through on away goals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-0915-cwc-r1-limerick-az",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-09-15",
+  "effective": "1982-09-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-0915-cwc-r1-limerick-az",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 first round: Limerick 1-1 AZ (Markets Field, 15 September 1982) and AZ 1-0 Limerick (Alkmaarderhout, 30 September 1982): AZ won 2-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-0817-cwc-prelim-swansea-braga",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-08-17",
+  "effective": "1982-08-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-0817-cwc-prelim-swansea-braga",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 preliminary round: Swansea City 3-0 Braga (Vetch Field, 17 August 1982) and Braga 1-0 Swansea City (Estadio 1 de Maio, 25 August 1982): Swansea City won 3-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-0915-cwc-r1-swansea-sliema-wanderers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-09-15",
+  "effective": "1982-09-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-0915-cwc-r1-swansea-sliema-wanderers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 first round: Swansea City 12-0 Sliema Wanderers (Vetch Field, 15 September 1982) and Sliema Wanderers 0-5 Swansea City (National Stadium, Ta' Qali, 29 September 1982): Swansea City won 17-0 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1020-cwc-r2-swansea-paris-saint-germain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-10-20",
+  "effective": "1982-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1020-cwc-r2-swansea-paris-saint-germain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1982-83 second round: Swansea City 0-1 Paris Saint-Germain (Vetch Field, 20 October 1982) and Paris Saint-Germain 2-0 Swansea City (Parc des Princes, 3 November 1982): PSG won 3-0 on aggregate. (The Coleraine v Tottenham Hotspur tie is an English tie and skipped.) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0824-cwc-prelim-swansea-magdeburg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-08-24",
+  "effective": "1983-08-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0824-cwc-prelim-swansea-magdeburg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1983-84 preliminary round: Swansea City 1-1 Magdeburg (Vetch Field, 24 August 1983) and Magdeburg 1-0 Swansea City (Ernst Grube Stadion, 31 August 1983): Magdeburg won 2-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0914-cwc-r1-sligo-rovers-haka",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-14",
+  "effective": "1983-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0914-cwc-r1-sligo-rovers-haka",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1983-84 first round: Sligo Rovers 0-1 Haka (The Showgrounds, 14 September 1983) and Haka 3-0 Sligo Rovers (Tehtaan kentta, Valkeakoski, 28 September 1983): Haka won 4-0 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0914-cwc-r1-glentoran-paris-saint-germain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-14",
+  "effective": "1983-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0914-cwc-r1-glentoran-paris-saint-germain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1983-84 first round: Glentoran 1-2 Paris Saint-Germain (The Oval, Belfast, 14 September 1983) and Paris Saint-Germain 2-1 Glentoran (Parc des Princes, 28 September 1983): PSG won 4-2 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0914-cwc-r1-ia-aberdeen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-14",
+  "effective": "1983-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0914-cwc-r1-ia-aberdeen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1983-84 first round: IA (Iceland) 1-2 Aberdeen (Laugardalsvollur, Reykjavik, 14 September 1983) and Aberdeen 1-1 IA (Pittodrie, 28 September 1983): Aberdeen won 3-2 on aggregate (the Icelandic club is listed on the page as IA; the town Akranes is not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0914-cwc-r1-valletta-rangers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-14",
+  "effective": "1983-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0914-cwc-r1-valletta-rangers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1983-84 first round: Valletta 0-8 Rangers (Ta' Qali National Stadium, 14 September 1983) and Rangers 10-0 Valletta (Ibrox, 28 September 1983): Rangers won 18-0 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-uefa-r1-celtic-agf",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-14",
+  "effective": "1983-09-14",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-uefa-r1-celtic-agf",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1983-84 first round: Celtic against AGF (Denmark), legs printed as 1-0 and 4-1, Celtic 5-1 on aggregate (order, dates and venues not printed; scheduled 11-14 and 27-28 September 1983). The 1983-84 Premier Division page's list of European places names Celtic for the Cup Winners' Cup: the tie page prints the UEFA Cup, which is staged here. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-uefa-r1-st-mirren-feyenoord",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-14",
+  "effective": "1983-09-14",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-uefa-r1-st-mirren-feyenoord",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1983-84 first round: St Mirren 0-1 Feyenoord and 0-2 (legs as printed; dates and venues not printed): Feyenoord won 3-0 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-uefa-r1-sparta-rotterdam-coleraine",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-14",
+  "effective": "1983-09-14",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-uefa-r1-sparta-rotterdam-coleraine",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1983-84 first round: Sparta Rotterdam 4-0 Coleraine and 1-1 (legs as printed; dates and venues not printed): Sparta won 5-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0919-ec-r1-aberdeen-bfc-dynamo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-19",
+  "effective": "1984-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0919-ec-r1-aberdeen-bfc-dynamo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_European_Cup"
+  ],
+  "notes": "R-212: European Cup 1984-85 first round: Aberdeen 2-1 BFC Dynamo (Pittodrie, 19 September 1984) and BFC Dynamo 2-1 Aberdeen (second leg, date and venue not printed; aggregate 3-3): BFC Dynamo won 5-4 on penalties. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0919-ec-r1-linfield-shamrock-rovers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-19",
+  "effective": "1984-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0919-ec-r1-linfield-shamrock-rovers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_European_Cup"
+  ],
+  "notes": "R-212: European Cup 1984-85 first round: Linfield 0-0 Shamrock Rovers (Windsor Park, Belfast, 19 September 1984) and Shamrock Rovers 1-1 Linfield (second leg, date and venue not printed): 1-1 on aggregate, Linfield through on away goals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0919-cwc-r1-wrexham-porto",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-19",
+  "effective": "1984-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0919-cwc-r1-wrexham-porto",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1984-85 first round: Wrexham 1-0 Porto (Racecourse Ground, 19 September 1984) and Porto 4-3 Wrexham (Estadio das Antas, 3 October 1984): 4-4 on aggregate, Wrexham through on away goals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0919-cwc-r1-gent-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-19",
+  "effective": "1984-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0919-cwc-r1-gent-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1984-85 first round: Gent 1-0 Celtic (Jules Ottenstadion, 19 September 1984) and Celtic 3-0 Gent (Celtic Park, 3 October 1984): Celtic won 3-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0919-cwc-r1-ballymena-united-hamrun-spartans",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-19",
+  "effective": "1984-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0919-cwc-r1-ballymena-united-hamrun-spartans",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1984-85 first round: Ballymena United 0-1 Hamrun Spartans (Ballymena Showgrounds, 19 September 1984) and Hamrun Spartans 2-1 Ballymena United (Ta' Qali National Stadium, 26 September 1984): Hamrun won 3-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-1024-cwc-r2-roma-wrexham",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-10-24",
+  "effective": "1984-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-1024-cwc-r2-roma-wrexham",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1984-85 second round: Roma 2-0 Wrexham (24 October 1984; venue not printed) and Roma 1-0 Wrexham (second leg, date and venue not printed): Roma won 3-0 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-cwc-r2-rapid-wien-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-11-07",
+  "effective": "1984-11-07",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "scotland",
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-cwc-r2-rapid-wien-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1984-85 second round: Rapid Wien 3-1 Celtic (first leg) and Rapid Wien 1-0 Celtic (second leg, replayed at Old Trafford, Manchester, after an incident involving a Celtic supporter; the replayed leg's date and the first attempt's score are not read): Rapid Wien won 4-1 on aggregate as printed. Dates and venues not read, month placeholder; as the summary printed the second leg may be the replay. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0918-uefa-r1-bohemians-rangers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-18",
+  "effective": "1984-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0918-uefa-r1-bohemians-rangers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1984-85 first round: Bohemians 3-2 Rangers (Dalymount Park, Dublin, 18 September 1984) and the return leg printed Bohemians 0-2 Rangers (date 2-3 October 1984 window; venue not printed): Rangers won 4-3 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-uefa-r1-aik-dundee-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-18",
+  "effective": "1984-09-18",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-uefa-r1-aik-dundee-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1984-85 first round: AIK 1-0 Dundee United and AIK 0-3 Dundee United (legs as printed; dates and venues not printed): Dundee United won 3-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0918-uefa-r1-glentoran-standard-liege",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-18",
+  "effective": "1984-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0918-uefa-r1-glentoran-standard-liege",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1984-85 first round: Glentoran 1-1 Standard Liege (The Oval, Belfast, 18 September 1984) and the return Glentoran 0-2 Standard Liege (date and venue not printed): Standard Liege won 3-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-uefa-r1-paris-saint-germain-hearts",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-18",
+  "effective": "1984-09-18",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "scotland",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-uefa-r1-paris-saint-germain-hearts",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1984-85 first round: Paris Saint-Germain 4-0 Heart of Midlothian and Paris Saint-Germain 2-2 Heart of Midlothian (as printed; dates and venues not printed): PSG won 6-2 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0918-ec-r1-linfield-servette",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0918-ec-r1-linfield-servette",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_European_Cup"
+  ],
+  "notes": "R-212: European Cup 1985-86 first round: Linfield 2-2 Servette (Windsor Park, Belfast, 18 September 1985) and Linfield 1-2 Servette (as printed; second leg venue not read): Servette won 4-3 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0918-ec-r1-ia-aberdeen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0918-ec-r1-ia-aberdeen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_European_Cup"
+  ],
+  "notes": "R-212: European Cup 1985-86 first round: IA (Iceland) against Aberdeen, legs printed 1-3 and 1-4 (18 September 1985 for the first; second-leg date and venues not printed): Aberdeen won 7-2 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-ec-r2-aberdeen-ifk-goteborg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-10-02",
+  "effective": "1985-10-02",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "scotland",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-ec-r2-aberdeen-ifk-goteborg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_European_Cup"
+  ],
+  "notes": "R-212: European Cup 1985-86 second round: Aberdeen against IFK Goteborg, 2-2 on aggregate, Goteborg through on away goals (the bracket only; leg scores, dates and venues not clearly printed, month placeholder). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0918-ec-r1-budapest-honved-shamrock-rovers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0918-ec-r1-budapest-honved-shamrock-rovers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_European_Cup"
+  ],
+  "notes": "R-212: European Cup 1985-86 first round: Budapest Honved 2-0 Shamrock Rovers (Illovszky Rudolf Stadium, Budapest, 18 September 1985) and Honved 3-1 Shamrock Rovers (as printed): Honved won 5-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0918-cwc-r1-atletico-madrid-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0918-cwc-r1-atletico-madrid-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1985-86 first round: Atletico Madrid 1-1 Celtic (Vicente Calderon, 18 September 1985) and Celtic 1-2 Atletico Madrid (Celtic Park, 2 October 1985): Atletico won 3-2 on aggregate. Atletico is staged under athletic-club-de-madrid. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0918-cwc-r1-fredrikstad-bangor-city",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0918-cwc-r1-fredrikstad-bangor-city",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1985-86 first round: Fredrikstad 1-1 Bangor City (Fredrikstad Stadion, 18 September 1985) and Bangor City 0-0 Fredrikstad (Farrar Road, Bangor, 2 October 1985): 1-1 on aggregate, Fredrikstad through on away goals. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0918-cwc-r1-lyngby-galway-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0918-cwc-r1-lyngby-galway-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1985-86 first round: Lyngby 1-0 Galway United (Idraetsparken, Copenhagen, 18 September 1985) and Galway United 2-3 Lyngby (Galway Sportsgrounds, 2 October 1985): Lyngby won 4-2 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0918-cwc-r1-fram-reykjavik-glentoran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0918-cwc-r1-fram-reykjavik-glentoran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1985-86 first round: Fram Reykjavik 3-1 Glentoran (Laugardalsvollur, 18 September 1985) and Glentoran 1-0 Fram (The Oval, Belfast, 2 October 1985): Fram won 3-2 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-1023-cwc-r2-bangor-city-atletico-madrid",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-10-23",
+  "effective": "1985-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-1023-cwc-r2-bangor-city-atletico-madrid",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-212: European Cup Winners' Cup 1985-86 second round: Bangor City 0-2 Atletico Madrid (Farrar Road, Bangor, 23 October 1985) and Atletico Madrid 1-0 Bangor City (second leg, date and venue not printed): Atletico won 3-0 on aggregate. Atletico is staged under athletic-club-de-madrid. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-uefa-r1-bohemians-dundee-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-uefa-r1-bohemians-dundee-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1985-86 first round: Bohemians 2-5 Dundee United and Bohemians 2-2 Dundee United (legs as printed, both with Bohemians listed first; dates and venues not printed; between 11-19 September and 1-3 October 1985): Dundee United won 7-4 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-uefa-r1-rangers-osasuna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "scotland",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-uefa-r1-rangers-osasuna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1985-86 first round: Rangers 1-0 Osasuna and Rangers 0-2 Osasuna (as printed; dates and venues not printed): Osasuna won 2-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0917-uefa-r1-slavia-prague-st-mirren",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-17",
+  "effective": "1985-09-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0917-uefa-r1-slavia-prague-st-mirren",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1985-86 first round: Slavia Prague 1-0 St Mirren (Stadion Eden, Prague, 17 September 1985) and the return printed Slavia Prague 0-3 St Mirren after extra time (date and venue not printed): St Mirren won 3-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-uefa-r1-coleraine-lokomotive-leipzig",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-18",
+  "effective": "1985-09-18",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-uefa-r1-coleraine-lokomotive-leipzig",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_UEFA_Cup"
+  ],
+  "notes": "R-212: UEFA Cup 1985-86 first round: Coleraine 1-1 Lokomotive Leipzig and Coleraine 0-5 Lokomotive Leipzig (as printed, both with Coleraine listed first; dates and venues not printed): Lokomotive Leipzig won 6-1 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1013-scotland-v-east-germany-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-10-13",
+  "effective": "1982-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1013-scotland-v-east-germany-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19821013.html"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (round 1 of 6), Wednesday 13 October 1982, Hampden Park, 40,319, referee Georges Konrath (France): Scotland 2-0 East Germany (half-time 0-0; John Wark 53', Paul Sturrock 75'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); David Narey (Dundee United); Alan Hansen (Liverpool); Willie Miller (Aberdeen); Frank Gray (Leeds United); Gordon Strachan (Aberdeen); Graeme Souness (Liverpool, captain); John Wark (Ipswich Town); Steve Archibald (Tottenham Hotspur); Alan Brazil (Ipswich Town); John Robertson (Nottingham Forest); substitute Paul Sturrock (Dundee United) for Alan Brazil 70'. East Germany: Bodo Rudwaleit (Dynamo Berlin); Norbert Trieloff (Dynamo Berlin); Ronald Kreer (Lokomotive Leipzig, booked 60'); Dirk Stahmann (Magdeburg); Rudiger Schnuphase (Carl Zeiss Jena, captain); Reinhard Hafner (Dynamo Dresden, off 72'); Hans-Jurgen Dorner (Dynamo Dresden, off 72'); Frank Baum (Lokomotive Leipzig); Hans-Uwe Pilz (Dynamo Dresden); Joachim Streich (Magdeburg); Hans-Jurgen Riediger (Dynamo Berlin); substitutes Matthias Liebers (Lokomotive Leipzig) and Jurgen Pommerenke (Magdeburg), both 72'. (The Wikipedia season page names Souness as the second scorer; the match page names Sturrock: the match page is followed.) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1117-switzerland-v-scotland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-11-17",
+  "effective": "1982-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1117-switzerland-v-scotland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19821117.html"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (round 2 of 6), Wednesday 17 November 1982, Wankdorf Stadion, Bern, 26,000, referee Vojtech Christov (Czechoslovakia): Switzerland 2-0 Scotland (half-time 0-0; Claudio Sulser 49', Andre Egli 60'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); David Narey (Dundee United); Frank Gray (Leeds United); Graeme Souness (Liverpool, captain); Alan Hansen (Liverpool); Willie Miller (Aberdeen); John Wark (Ipswich Town); Gordon Strachan (Aberdeen); Paul Sturrock (Dundee United); Alan Brazil (Ipswich Town); John Robertson (Nottingham Forest); substitute Steve Archibald (Tottenham Hotspur) for Paul Sturrock 46'. Switzerland: Erich Burgener (Servette, captain); Heinz Ludi (FC Zurich); Andre Egli (Grasshopper Zurich); Alain Geiger (Servette); Roger Wehrli (Grasshopper Zurich); Michel Decastel (Servette); Heinz Hermann (Grasshopper Zurich); Lucien Favre (Servette); Raimondo Ponte (Grasshopper Zurich); Claudio Sulser (Grasshopper Zurich); Rudolf Elsener (FC Zurich); substitutes Umberto Barberis (AS Monaco) for Decastel and Hans-Peter Zwicker (FC Zurich) for Elsener (times not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1215-belgium-v-scotland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-12-15",
+  "effective": "1982-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1215-belgium-v-scotland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19821215.html"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (round 3 of 6), Wednesday 15 December 1982, Heysel Stadion, Brussels, 48,877, referee Antonio Jose da Silva Garrido (Portugal): Belgium 3-2 Scotland (half-time 2-2; Kenny Dalglish 13' and 35'; Erwin Vandenbergh 25', Francois van der Elst 38' and 63'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); David Narey (Dundee United); Frank Gray (Leeds United); Roy Aitken (Celtic); Alex McLeish (Aberdeen); Alan Hansen (Liverpool); Gordon Strachan (Aberdeen); Steve Archibald (Tottenham Hotspur); Kenny Dalglish (Liverpool); Jim Bett (Rangers); Graeme Souness (Liverpool, captain); substitutes Tommy Burns (Celtic) for Strachan 77' and Paul Sturrock (Dundee United) for Bett 77'. Belgium: Jean-Marie Pfaff (Bayern Munich); Eric Gerets (Standard Liege, captain); Jos Daerden (Standard Liege); Walter Meeuws (Standard Liege); Marc Baecke (Beveren); Frank Vercauteren (Anderlecht); Francois van der Elst (West Ham United); Guy Vandersmissen (Standard Liege); Erwin Vandenbergh (Anderlecht); Ludo Coeck (Anderlecht); Jan Ceulemans (Club Brugge); substitutes Rene Verheyen and Maurice de Schrijver (both Lokeren; not stated as used). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0330-scotland-v-switzerland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-03-30",
+  "effective": "1983-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0330-scotland-v-switzerland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19830330.html"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (round 4 of 6), Wednesday 30 March 1983, Hampden Park, 36,895, referee Charles Corver (Netherlands): Scotland 2-2 Switzerland (half-time 0-1; Andre Egli 15', Heinz Hermann 58'; John Wark 70', Charlie Nicholas 76'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Frank Gray (Leeds United); Graeme Souness (Liverpool, captain); Alan Hansen (Liverpool); Willie Miller (Aberdeen); John Wark (Ipswich Town); Gordon Strachan (Aberdeen); Kenny Dalglish (Liverpool); Charlie Nicholas (Celtic); Peter Weir (Aberdeen); substitute Alex McLeish (Aberdeen) for Alan Hansen 46' (direction inferred by the summary from the table layout). Switzerland: Erich Burgener (Servette, captain); Alain Geiger (Servette); Roger Wehrli (Grasshopper Zurich); Andre Egli (Grasshopper Zurich); Heinz Ludi (FC Zurich); Michel Decastel (Servette); Lucien Favre (Toulouse); Heinz Hermann (Grasshopper Zurich); Claudio Sulser (Grasshopper Zurich); Raimondo Ponte (Grasshopper Zurich); Rudolf Elsener (FC Zurich); substitutes Hans-Peter Zwicker (Lausanne) and Charly In-Albon (Grasshopper Zurich) (replaced players and times not clear). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0524-scotland-v-northern-ireland-home-championship-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-24",
+  "effective": "1983-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0524-scotland-v-northern-ireland-home-championship-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19830524.html"
+  ],
+  "notes": "R-212: British Home Championship 1982-83, Tuesday 24 May 1983, Hampden Park, 16,379, referee Keith Hackett (England): Scotland 0-0 Northern Ireland (half-time 0-0). Scotland manager Jock Stein. Scotland: Billy Thomson (St Mirren); Ally Dawson (Rangers); Richard Gough (Dundee United); Neil Simpson (Aberdeen); Paul Hegarty (Dundee United, captain icon in that row); David Narey (Dundee United); John Wark (Ipswich Town); Eamonn Bannon (Dundee United); Andy Gray (Wolverhampton Wanderers); Tommy Burns (Celtic); Charlie Nicholas (Celtic); substitute Gordon Strachan (Aberdeen) for Neil Simpson 65'. Northern Ireland: Pat Jennings (Arsenal); Jimmy Nicholl (Rangers); Mal Donaghy (Luton Town); John O'Neill (Leicester City); John McClelland (Rangers); Martin O'Neill (Notts County); Gerry Mullan (Glentoran); Sammy McIlroy (Stoke City); Gerry Armstrong (Mallorca); Billy Hamilton (Burnley); Ian Stewart (Queens Park Rangers); substitutes Chris Nicholl (Grimsby Town) and Noel Brotherston (Blackburn Rovers) (no times printed). The page prints no Northern Ireland manager. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0528-wales-v-scotland-home-championship-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-28",
+  "effective": "1983-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0528-wales-v-scotland-home-championship-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19830528.html"
+  ],
+  "notes": "R-212: British Home Championship 1982-83, Saturday 28 May 1983, Ninian Park, Cardiff, 14,100, referee Malcolm Moffat (Northern Ireland): Wales 0-2 Scotland (half-time 1-0; Andy Gray 11', Alan Brazil 67'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Frank Gray (Leeds United); David Narey (Dundee United); Alex McLeish (Aberdeen); Willie Miller (Aberdeen); Gordon Strachan (Aberdeen); Eamonn Bannon (Dundee United); Andy Gray (Wolverhampton Wanderers); Alan Brazil (Ipswich Town); Graeme Souness (Liverpool, captain); no substitutes. Wales: Neville Southall (Everton); Joey Jones (Chelsea); Neil Slatter (Bristol Rovers); Brian Flynn (Burnley); Paul Price (Tottenham Hotspur); Kevin Ratcliffe (Everton); Peter Nicholas (Arsenal); Ken Jackett (Watford); Jeremy Charles (Swansea City); Mickey Thomas (Stoke City); Gordon Davies (Fulham); substitute Steve Lowndes (Newport County; minute not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0612-canada-v-scotland-friendly-12-june-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-06-12",
+  "effective": "1983-06-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0612-canada-v-scotland-friendly-12-june-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19830612.html"
+  ],
+  "notes": "R-212: Friendly, Sunday 12 June 1983, Empire Stadium, Vancouver, 14,942, referee Philip Clarke (Canada): Canada 0-2 Scotland (half-time 1-0; Gordon Strachan pen 36', Mark McGhee 75'). Scotland manager Jock Stein. Scotland: Billy Thomson (St Mirren); Richard Gough (Dundee United); Ally Dawson (Rangers); David Narey (Dundee United); Alex McLeish (Aberdeen); Willie Miller (Aberdeen, captain icon in that row); Gordon Strachan (Aberdeen); Paul Sturrock (Dundee United); Charlie Nicholas (Celtic); Tommy Burns (Celtic); Eamonn Bannon (Dundee United); substitutes Graeme Souness (Liverpool) for Strachan 70' and Mark McGhee (Aberdeen) for Nicholas 37'. Canada: Tino Lettieri (Vancouver Whitecaps); Bob Iarusci (New York Cosmos); Bob Lenarduzzi (Vancouver Whitecaps); Ian Bridge (Vancouver Whitecaps); Bruce Wilson (Toronto Blizzard); Gerry Gray (New York Cosmos); Randy Ragan (Toronto Blizzard); Peter Roe (Tampa Bay Rowdies); Mike Sweeney (Vancouver Whitecaps); Ed McNally (Hamilton Steelers); Dale Mitchell (Tacoma Stars); substitutes John Connor and Terry Felix (not stated as used). The summary says the table layout was jumbled. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0616-canada-v-scotland-friendly-16-june-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-06-16",
+  "effective": "1983-06-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0616-canada-v-scotland-friendly-16-june-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19830616.html"
+  ],
+  "notes": "R-212: Friendly, Thursday 16 June 1983, Commonwealth Stadium, Edmonton, 12,258, referee Rolando Fusco (Canada): Canada 0-3 Scotland (half-time 1-0; Charlie Nicholas 20', Richard Gough 51', Graeme Souness 89'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Frank Gray (Leeds United); David Narey (Dundee United); Alex McLeish (Aberdeen); Willie Miller (Aberdeen); Gordon Strachan (Aberdeen, off 54'); Paul Sturrock (Dundee United); Charlie Nicholas (Celtic); Mark McGhee (Aberdeen, off 46'); Graeme Souness (Liverpool, captain); substitutes Roy Aitken (Celtic) for Strachan 54' and Andy Gray (Wolverhampton Wanderers) for McGhee 46'. Canada: Tino Lettieri; Bob Iarusci; Bob Lenarduzzi; Ian Bridge; Bruce Wilson; Gerry Gray; Randy Ragan; Peter Roe; Mike Sweeney; Ed McNally; Dale Mitchell; substitute Terry Felix (no time printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0619-canada-v-scotland-friendly-19-june-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-06-19",
+  "effective": "1983-06-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0619-canada-v-scotland-friendly-19-june-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19830619.html"
+  ],
+  "notes": "R-212: Friendly, Sunday 19 June 1983, Varsity Stadium, Toronto, 15,500, referee Antonio Evangelista (Canada): Canada 0-2 Scotland (half-time 2-0; Andy Gray 17' and 32'). Scotland manager Jock Stein. Scotland (eleven printed, the page also lists Thomas Burns and Gordon Strachan without a club in the XI table): Jim Leighton (Aberdeen); Richard Gough (Dundee United); Ally Dawson (Rangers); David Narey (Dundee United); Alex McLeish (Aberdeen); Willie Miller (Aberdeen); Roy Aitken (Celtic); Paul Sturrock (Dundee United); Charlie Nicholas (Celtic); Andy Gray (Wolverhampton Wanderers); Graeme Souness (Liverpool, captain); substitutes Tommy Burns (Celtic) for David Narey 65' and Gordon Strachan (Aberdeen) for Andy Gray 46' (as the summary printed; the second is odd since Gray scored twice, flagged). Canada: Chris Turner (Seattle Sounders); Paul Lee; Ian Bridge (Vancouver Whitecaps); Terry Moore (Tulsa Roughnecks); Bruce Wilson (Toronto Blizzard); Gerry Gray (New York Cosmos); Peter Roe (Tampa Bay Rowdies); John Connor; Colin Miller (Toronto Blizzard); Terry Felix (Vancouver Whitecaps); Dale Mitchell (Tacoma Stars); substitutes Craig Martin (Hamilton Steelers) and Ed McNally (Hamilton Steelers). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0921-scotland-v-uruguay-friendly-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-21",
+  "effective": "1983-09-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0921-scotland-v-uruguay-friendly-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19830921.html"
+  ],
+  "notes": "R-212: Friendly, Wednesday 21 September 1983, Hampden Park, 20,541, referee David Richardson (England): Scotland 2-0 Uruguay (half-time 1-0; John Robertson pen 24', Davie Dodds 55'). Jorge Barrios (Uruguay) was sent off. Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Arthur Albiston (Manchester United); Graeme Souness (Liverpool, captain); Alex McLeish (Aberdeen); Willie Miller (Aberdeen); Kenny Dalglish (Liverpool); Paul McStay (Celtic); Frank McGarvey (Celtic); John Wark (Ipswich Town); John Robertson (Derby County); substitutes Neil Simpson (Aberdeen) for McStay 77' and Davie Dodds (Dundee United) for McGarvey 17'. Uruguay: Rodolfo Rodriguez (Cerro); Nelson Gutierrez (Penarol); Eduardo Acevedo (Defensor); Victor Diogo (Penarol); Nelson Agresta (Sud America); Washington Gonzalez (Racing Club); Venancio Ramos (Penarol); Jorge Barrios (Montevideo Wanderers); Alberto Santelli (Penarol); Mario Saralegui (Penarol); Luis Acosta (Montevideo Wanderers); substitutes Nestor Montelongo, Carlos Aguilera, Alfredo de los Santos (no times printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1012-scotland-v-belgium-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-10-12",
+  "effective": "1983-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1012-scotland-v-belgium-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19831012.html"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (round 5 of 6), Wednesday 12 October 1983, Hampden Park, 20,465, referee Enzo Barbaresco (Italy): Scotland 1-1 Belgium (half-time 0-1; Frank Vercauteren 30'; Charlie Nicholas 49'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Arthur Albiston (Manchester United); John Wark (Ipswich Town); Alex McLeish (Aberdeen); Willie Miller (Aberdeen, captain); Kenny Dalglish (Liverpool); Paul McStay (Celtic); Charlie Nicholas (Arsenal); Jim Bett (Lokeren); John Robertson (Derby County); substitutes Roy Aitken (Celtic) for Wark 80' and Frank McGarvey (Celtic) for Nicholas 75'. Belgium: Jean-Marie Pfaff (Bayern Munich); Eric Gerets (AC Milan, captain); Luc Millecamps (Waregem); Walter Meeuws (Standard Liege); Michel Wintacq (Standard Liege); Frank Vercauteren (Anderlecht); Francois van der Elst (Lokeren); Nico Claesen (Seraing); Eddy Voordeckers (Waterschei); Ludo Coeck (Inter Milan); Jan Ceulemans (Club Brugge); substitute Michel De Wolf (Gent; no time printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1116-east-germany-v-scotland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-11-16",
+  "effective": "1983-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1116-east-germany-v-scotland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19831116.html"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (round 6 of 6), Wednesday 16 November 1983, Kurt Wabbel Stadion, Halle, 18,000, referee Franz Wohrer (Austria): East Germany 2-1 Scotland (half-time 0-2 as printed, which does not fit the goal minutes: flagged; Ronald Kreer 33', Joachim Streich 43'; Eamonn Bannon 78'). Scotland manager Jock Stein. Scotland: Billy Thomson (St Mirren); Richard Gough (Dundee United); Arthur Albiston (Manchester United); John Wark (Ipswich Town); Alex McLeish (Aberdeen); Willie Miller (Aberdeen, captain); Gordon Strachan (Aberdeen); Paul McStay (Celtic); Kenny Dalglish (Liverpool); Steve Archibald (Tottenham Hotspur); Eamonn Bannon (Dundee United); substitute Frank McGarvey (Celtic) for McStay 61'. East Germany: Bodo Rudwaleit (Dynamo Berlin); Dirk Stahmann (Magdeburg); Ronald Kreer (Lokomotive Leipzig); Rainer Troppa (Dynamo Berlin); Uwe Zotzsche (Lokomotive Leipzig); Hans-Uwe Pilz (Dynamo Dresden); Rainer Ernst (Dynamo Berlin); Christian Backs (Dynamo Berlin); Wolfgang Steinbach (Magdeburg); Joachim Streich (Magdeburg, captain); Hans Richter (Lokomotive Leipzig); substitute Jurgen Raab (Carl Zeiss Jena) for Ernst 87'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1213-northern-ireland-v-scotland-home-championship-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-12-13",
+  "effective": "1983-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1213-northern-ireland-v-scotland-home-championship-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19831213.html"
+  ],
+  "notes": "R-212: British Home Championship 1983-84 (round 1 of 3), Tuesday 13 December 1983, Windsor Park, Belfast, 12,000, referee Neil Midgley (England): Northern Ireland 2-0 Scotland (half-time 0-1 as printed, which does not fit Norman Whiteside 17' and Sammy McIlroy 56' for Northern Ireland: flagged). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Doug Rougvie (Aberdeen); Graeme Souness (Liverpool, captain); Alex McLeish (Aberdeen); Roy Aitken (Celtic); Gordon Strachan (Aberdeen); Paul McStay (Celtic); Frank McGarvey (Celtic); Davie Dodds (Dundee United); Peter Weir (Aberdeen); substitute Mark McGhee (Aberdeen) for McGarvey 58'. Northern Ireland: Pat Jennings (Arsenal); Jimmy Nicholl (Rangers); Mal Donaghy (Luton Town); John McClelland (Rangers); Gerard McElhinney (Bolton Wanderers); Paul Ramsey (Leicester City); Terry Cochrane (Gillingham); Sammy McIlroy (Stoke City); Billy Hamilton (Burnley); Norman Whiteside (Manchester United); Ian Stewart (Queens Park Rangers); substitute John O'Neill (Leicester City; minute and player replaced not printed). The page marks no Northern Ireland captain. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0228-scotland-v-wales-home-championship-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-02-28",
+  "effective": "1984-02-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0228-scotland-v-wales-home-championship-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19840228.html"
+  ],
+  "notes": "R-212: British Home Championship 1983-84 (round 2 of 3), Tuesday 28 February 1984, Hampden Park, 17,294 (the Wales results page prints 21,542), referee Jack Poucher (Northern Ireland): Scotland 2-1 Wales (half-time 1-0; Davie Cooper pen 37', Mo Johnston 78'; Robbie James 47'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Arthur Albiston (Manchester United); Graeme Souness (Liverpool, captain); Alex McLeish (Aberdeen); Willie Miller (Aberdeen); Paul Sturrock (Dundee United); Paul McStay (Celtic); Frank McGarvey (Celtic); Jim Bett (Lokeren); Davie Cooper (Rangers); substitutes Roy Aitken (Celtic) for McStay 75' and Mo Johnston (Watford) for McGarvey 46'. Wales: Neville Southall (Everton); Jeff Hopkins (Fulham); Joey Jones (Chelsea); Ken Jackett (Watford); Kevin Ratcliffe (Everton); Jeremy Charles (Queens Park Rangers); Mark James (Stoke City); Brian Flynn (Burnley); Ian Rush (Liverpool); Mickey Thomas (Chelsea); Alan Curtis (Southampton); substitutes Gordon Davies (Fulham) and Paul Price (Tottenham Hotspur) (listed against Rush and Curtis; no minutes printed). The page marks no Wales captain. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0601-france-v-scotland-friendly-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-06-01",
+  "effective": "1984-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0601-france-v-scotland-friendly-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19840601.html"
+  ],
+  "notes": "R-212: Friendly, Friday 1 June 1984, Stade Velodrome, Marseille, 24,641, referee Luigi Agnolin (Italy): France 2-0 Scotland (half-time 0-2 as printed, which cannot be right for a home 2-0: flagged; Alain Giresse 14', Bernard Lacombe 29'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Ray Stewart (West Ham United); Willie Miller (Aberdeen, captain); Alex McLeish (Aberdeen); Maurice Malpas (Dundee United); Gordon Strachan (Aberdeen); John Wark (Liverpool); Steve Archibald (Tottenham Hotspur); Jim Bett (Lokeren); Mo Johnston (Watford); substitutes Charlie Nicholas (Arsenal) for Gough 67' and Neil Simpson (Aberdeen) for Strachan 46'. France: Joel Bats (Auxerre); Patrick Battiston (Bordeaux); Yvon Le Roux (Monaco); Maxime Bossis (Nantes); Manuel Amoros (Monaco); Alain Giresse (Bordeaux); Jean Tigana (Bordeaux); Michel Platini (Juventus); Luis Fernandez (Paris Saint-Germain); Bernard Lacombe (Bordeaux); Bruno Bellone (Monaco); substitutes Bernard Genghini, Daniel Bravo (both Monaco), Didier Six (Aston Villa) (not stated as used). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0912-scotland-v-yugoslavia-friendly-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-09-12",
+  "effective": "1984-09-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0912-scotland-v-yugoslavia-friendly-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19840912.html"
+  ],
+  "notes": "R-212: Friendly, Wednesday 12 September 1984, Hampden Park, 16,492, referee Keith Hackett (England): Scotland 6-1 Yugoslavia (half-time 3-1; Davie Cooper 12', Graeme Souness 18', Kenny Dalglish 31', Paul Sturrock 65', Mo Johnston 67', Charlie Nicholas 80'; Fadil Vokrri 11'). Scotland manager Jock Stein. Scotland: Jim Leighton (Aberdeen); Steve Nicol (Liverpool); Arthur Albiston (Manchester United); Graeme Souness (Sampdoria, captain); Alex McLeish (Aberdeen); Willie Miller (Aberdeen); Kenny Dalglish (Liverpool); John Wark (Liverpool); Mo Johnston (Celtic); Jim Bett (Lokeren); Davie Cooper (Rangers); substitutes Charlie Nicholas (Arsenal) for Dalglish 54', Paul McStay (Celtic) for Wark 46', Paul Sturrock (Dundee United) for Cooper 64'. Yugoslavia: Dragan Pantelic (Radnicki Nis); Branko Miljus (Hajduk Split); Mirsad Baljic (Zeljeznicar); Miodrag Jesic (Partizan); Vladimir Matijevic (Velez Mostar); Ljubomir Radanovic (Partizan); Edin Bahtic (Zeljeznicar); Blaz Sliskovic (Hajduk Split); Fadil Vokrri (Pristina); Petar Georgijevski (Vardar); Zoran Batrovic (Pristina); substitutes Ranko Stojic, Davor Josic, Darko Pancev, Nenad Gracan (replaced players and times not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-1016-scotland-v-east-germany-friendly-1985",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-10-16",
+  "effective": "1985-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-1016-scotland-v-east-germany-friendly-1985",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19851016.html"
+  ],
+  "notes": "R-212: Friendly, Wednesday 16 October 1985, Hampden Park, 38,062, referee Joseph Worrall (England): Scotland 0-0 East Germany (half-time 0-0). Scotland manager Alex Ferguson (caretaker after Jock Stein's death). Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Arthur Albiston (Manchester United); Graeme Souness (Sampdoria, captain); Alex McLeish (Aberdeen); Willie Miller (Aberdeen); Kenny Dalglish (Liverpool); Steve Nicol (Liverpool); Mo Johnston (Celtic); Roy Aitken (Celtic); Davie Cooper (Rangers); substitutes Andy Goram (Oldham Athletic) for Leighton 52', David Speedie (Chelsea) for Johnston 64', Paul McStay (Celtic) for Aitken 82'. East Germany: Rene Muller (Lokomotive Leipzig, captain); Frank Rohde (Dynamo Berlin); Ronald Kreer (Lokomotive Leipzig); Carsten Sanger (Rot-Weiss Erfurt); Uwe Zotzsche (Lokomotive Leipzig); Hans-Uwe Pilz (Dynamo Dresden); Matthias Liebers (Lokomotive Leipzig); Jorg Stubner (Dynamo Dresden); Andreas Thom (Dynamo Berlin); Ulf Kirsten (Dynamo Dresden); Rainer Ernst (Dynamo Berlin); substitutes Jorg Weissflog (Wismut Aue) and Andreas Bielau (Carl Zeiss Jena) (no times printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0128-israel-v-scotland-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-01-28",
+  "effective": "1986-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0128-israel-v-scotland-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19860128.html"
+  ],
+  "notes": "R-212: Friendly, Tuesday 28 January 1986, National Stadium, Ramat Gan, 7,000, referee Albert Thomas (Netherlands): Israel 0-1 Scotland (half-time 0-0; Paul McStay 60'). Scotland manager Alex Ferguson. Scotland: Jim Leighton (Aberdeen); Richard Gough (Dundee United); Maurice Malpas (Dundee United); Roy Aitken (Celtic); David Narey (Dundee United); Willie Miller (Aberdeen, captain); Jim Bett (Aberdeen); Paul McStay (Celtic); Graeme Sharp (Everton); Charlie Nicholas (Arsenal); Eamonn Bannon (Dundee United); substitute Paul Sturrock (Dundee United) for Sharp 68'. Israel: Avi Ran (Maccabi Haifa); Eitan Aharoni (Maccabi Haifa); Menashe Shimonov (Maccabi Tel Aviv); Avi Cohen (Maccabi Tel Aviv, captain); Zion Marili (Maccabi Haifa); Uri Malmilian (Beitar Jerusalem); Rifaat Turk (Hapoel Jerusalem); Efraim Davidi (Hapoel Beer Sheva); Moti Ivanir (Maccabi Tel Aviv); Zahi Armeli (Maccabi Haifa); Eli Ohana (Beitar Jerusalem); substitutes Eli Cohen (Hapoel Tel Aviv) 46', Roni Rosenthal (Maccabi Haifa) 56', Rafi Osmo (Maccabi Haifa) 70', Eyal Begleiter (Maccabi Petah Tikva) 85' (who they replaced is not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0326-scotland-v-romania-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-03-26",
+  "effective": "1986-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0326-scotland-v-romania-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19860326.html"
+  ],
+  "notes": "R-212: Friendly, Wednesday 26 March 1986, Hampden Park, 48,927, referee Volker Roth (West Germany): Scotland 3-0 Romania (half-time 2-0; Gordon Strachan 18', Richard Gough 27', Roy Aitken 82'). Kenny Dalglish earned his 100th cap, the first Scotland player to do so (the 1985-86 season page). Scotland manager Alex Ferguson. Scotland: Andy Goram (Oldham Athletic); Richard Gough (Dundee United); Maurice Malpas (Dundee United); Graeme Souness (Sampdoria); David Narey (Dundee United); Willie Miller (Aberdeen); Kenny Dalglish (Liverpool, captain); Gordon Strachan (Manchester United); Graeme Sharp (Everton); Roy Aitken (Celtic); Eamonn Bannon (Dundee United); substitutes Alan Hansen (Liverpool) for Miller 46', Pat Nevin (Chelsea) for Strachan 60', Charlie Nicholas (Arsenal) for Sharp 72'. Romania: Silviu Lung (Universitatea Craiova); Mircea Rednic (Dinamo Bucuresti); Lica Movila (Dinamo Bucuresti); Nicolae Ungureanu (Universitatea Craiova); Ioan Andone (Dinamo Bucuresti); Gino Iorgulescu (Sportul Studentesc, captain); Marcel Coras (Sportul Studentesc); Michael Klein (Corvinul Hunedoara); Rodion Camataru (Universitatea Craiova); Dorin Mateut (Corvinul Hunedoara); Gheorghe Hagi (Sportul Studentesc); substitutes Alexandru Nicolae (Dinamo Bucuresti) for Iorgulescu 46', Romulus Gabor (Corvinul Hunedoara) for Coras 70', Nica Cireasa (Chimia Ramnicu Valcea) for Andone 75'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0429-netherlands-v-scotland-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-04-29",
+  "effective": "1986-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0429-netherlands-v-scotland-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19860429.html"
+  ],
+  "notes": "R-212: Friendly, Tuesday 29 April 1986, Philips Stadion, Eindhoven, 14,500, referee Helmut Kohl (Austria): Netherlands 0-0 Scotland (half-time 0-0). Scotland manager Alex Ferguson. Scotland: Andy Goram (Oldham Athletic); Maurice Malpas (Dundee United); Arthur Albiston (Manchester United); David Narey (Dundee United); Alex McLeish (Aberdeen); Willie Miller (Aberdeen, captain); Paul Sturrock (Dundee United); Jim Bett (Aberdeen); Ally McCoist (Rangers); Bobby Connor (Dundee); Davie Cooper (Rangers); no substitute data on the page. Netherlands: Hans van Breukelen (PSV); Danny Blind (Ajax); Sonny Silooy (Ajax); Ronald Koeman (PSV); Adri van Tiggelen (Anderlecht); Jan Wouters (Utrecht); Gerald Vanenburg (Ajax); Michel Valke (Feyenoord); John van 't Schip (Ajax); John Bosman (Ajax); Rob de Wit (Ajax); substitute Wilbert Suvrijn (Roda JC; no time printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0910-jock-stein-dies-after-wales-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-09-10",
+  "effective": "1985-09-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0910-jock-stein-dies-after-wales-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_in_Scottish_football"
+  ],
+  "notes": "R-212: Jock Stein, the Scotland manager, collapsed at the side of the pitch just after the final whistle of Wales 1-1 Scotland at Ninian Park, Cardiff, on 10 September 1985 and died shortly afterwards, aged 62 (the page's wording). Scotland's draw secured a World Cup play-off place. His assistant Alex Ferguson, the Aberdeen manager, took charge as caretaker. The match itself was a 1986 World Cup qualifier and is not staged (a later lane). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-0922-wales-v-norway-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-09-22",
+  "effective": "1982-09-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-0922-wales-v-norway-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Wales 1-0 Norway, Vetch Field, Swansea, 4,340 (Ian Rush). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1215-yugoslavia-v-wales-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-12-15",
+  "effective": "1982-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1215-yugoslavia-v-wales-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Yugoslavia 4-4 Wales, Gradski Stadion, Titograd, 15,000 (Brian Flynn, Ian Rush, Joey Jones, Robbie James for Wales; the page lists the four Wales scorers without minutes). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0427-wales-v-bulgaria-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-04-27",
+  "effective": "1983-04-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0427-wales-v-bulgaria-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Wales 1-0 Bulgaria, Racecourse Ground, Wrexham, 9,006 (Jeremy Charles). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0531-northern-ireland-v-wales-home-championship-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-31",
+  "effective": "1983-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0531-northern-ireland-v-wales-home-championship-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: British Home Championship 1982-83: Northern Ireland 0-1 Wales, Windsor Park, Belfast, 8,000 (Gordon Davies 64'). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0612-wales-v-brazil-friendly-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-06-12",
+  "effective": "1983-06-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0612-wales-v-brazil-friendly-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Wales 1-1 Brazil, Ninian Park, Cardiff, 30,000 (Brian Flynn for Wales). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0921-norway-v-wales-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-21",
+  "effective": "1983-09-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0921-norway-v-wales-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Norway 0-0 Wales, Ullevaal Stadion, Oslo, 17,575. Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1012-wales-v-romania-friendly-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-10-12",
+  "effective": "1983-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1012-wales-v-romania-friendly-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Wales 5-0 Romania, Racecourse Ground, Wrexham, 4,161 (Ian Rush 2, Mickey Thomas, Robbie James, Alan Curtis). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1116-bulgaria-v-wales-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-11-16",
+  "effective": "1983-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1116-bulgaria-v-wales-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Bulgaria 1-0 Wales, Vasil Levski National Stadium, Sofia, 8,000. Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1214-wales-v-yugoslavia-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-12-14",
+  "effective": "1983-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1214-wales-v-yugoslavia-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Wales 1-1 Yugoslavia, Ninian Park, Cardiff, 24,000 (Robbie James). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0522-wales-v-northern-ireland-home-championship-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-22",
+  "effective": "1984-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0522-wales-v-northern-ireland-home-championship-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: British Home Championship 1983-84: Wales 1-1 Northern Ireland, Vetch Field, Swansea, 7,845 (Mark Hughes 51'; Gerry Armstrong 73', per the Northern Ireland page). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0606-norway-v-wales-friendly-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-06-06",
+  "effective": "1984-06-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0606-norway-v-wales-friendly-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Norway 1-0 Wales, Lerkendal Stadion, Trondheim, 15,970. Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0610-israel-v-wales-friendly-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-06-10",
+  "effective": "1984-06-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0610-israel-v-wales-friendly-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Israel 0-0 Wales, Ramat Gan Stadium, 3,000. Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0226-wales-v-norway-friendly-1985",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-02-26",
+  "effective": "1985-02-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0226-wales-v-norway-friendly-1985",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Wales 1-1 Norway, Racecourse Ground, Wrexham, 4,532 (Ian Rush). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0605-norway-v-wales-friendly-1985",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-06-05",
+  "effective": "1985-06-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0605-norway-v-wales-friendly-1985",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Norway 4-2 Wales, Brann Stadion, Bergen, 5,596 (Steve Lovell, Mark Hughes). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-1016-wales-v-hungary-friendly-1985",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-10-16",
+  "effective": "1985-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-1016-wales-v-hungary-friendly-1985",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Wales 0-3 Hungary, Ninian Park, Cardiff, 3,505. Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0225-saudi-arabia-v-wales-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-02-25",
+  "effective": "1986-02-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0225-saudi-arabia-v-wales-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Saudi Arabia 1-2 Wales, Prince Saud bin Jalawi Stadium, Khobar, 20,000 (Neil Slatter, Gordon Davies). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0326-republic-of-ireland-v-wales-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-03-26",
+  "effective": "1986-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0326-republic-of-ireland-v-wales-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: Friendly: Republic of Ireland 0-1 Wales, Lansdowne Road, Dublin, 16,500 (Ian Rush 17'). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0421-wales-v-uruguay-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-04-21",
+  "effective": "1986-04-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0421-wales-v-uruguay-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Wales 0-0 Uruguay, Racecourse Ground, Wrexham, 11,154. Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0510-canada-v-wales-friendly-10-may-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-10",
+  "effective": "1986-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0510-canada-v-wales-friendly-10-may-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Canada 2-0 Wales, Esther Shiner Stadium, Toronto, 13,142. Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0519-canada-v-wales-friendly-19-may-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-19",
+  "effective": "1986-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0519-canada-v-wales-friendly-19-may-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Canada 0-3 Wales, Empire Stadium, Vancouver, 9,007 (Dean Saunders 2, Malcolm Allen). Wales matches: no line-ups or referees printed on the results page (the two Scotland matches carry XIs in the Scotland events).  Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-swansea-city-welsh-cup-winners-1982-83",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-31",
+  "effective": "1983-05-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-swansea-city-welsh-cup-winners-1982-83",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-212: Welsh Cup final 1982-83, two legs (dates not printed): Wrexham 1-2 Swansea City at the Racecourse Ground (2,295), then Swansea City 2-0 Wrexham at the Vetch Field (5,630): Swansea City won 4-1 on aggregate as printed (the page prints the aggregate as 3-2: its own legs sum to 4-1, flagged). Swansea entered the 1983-84 Cup Winners' Cup. No line-ups or scorers printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-shrewsbury-town-welsh-cup-winners-1983-84",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-31",
+  "effective": "1984-05-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-shrewsbury-town-welsh-cup-winners-1983-84",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-212: Welsh Cup final 1983-84, two legs (dates not printed): Shrewsbury Town 2-1 Wrexham at Gay Meadow (2,607), then Wrexham 0-0 Shrewsbury Town at the Racecourse Ground (3,148): Shrewsbury Town, an English club, won 2-1 on aggregate; Wrexham, the runners-up, took the Welsh place in the 1984-85 Cup Winners' Cup (they played Porto). No line-ups or scorers printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-shrewsbury-town-welsh-cup-winners-1984-85",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-05-31",
+  "effective": "1985-05-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-shrewsbury-town-welsh-cup-winners-1984-85",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-212: Welsh Cup final 1984-85, two legs (dates not printed): Shrewsbury Town 3-1 Bangor City at Gay Meadow (1,507), then Bangor City 0-2 Shrewsbury Town at Farrar Road (1,800): Shrewsbury Town won 5-1 on aggregate; Bangor City, the runners-up, took the Welsh place in the 1985-86 Cup Winners' Cup. No line-ups or scorers printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-wrexham-welsh-cup-winners-1985-86",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-31",
+  "effective": "1986-05-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-wrexham-welsh-cup-winners-1985-86",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+  ],
+  "notes": "R-212: Welsh Cup final 1985-86, a single match (date not printed): Wrexham 1-1 Kidderminster Harriers at the Racecourse Ground (5,035); the replay at Aggborough, Kidderminster (4,304) is printed 1-2 and Wrexham won. No line-ups or scorers printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-sligo-rovers-fai-cup-winners-1982-83",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-05-01",
+  "effective": "1983-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-sligo-rovers-fai-cup-winners-1982-83",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FAI_Cup"
+  ],
+  "notes": "R-212: FAI Cup final 1982-83 (date not printed): Sligo Rovers 2-1 Bohemians at Dalymount Park, 8,500. Sligo Rovers took the 1983-84 Cup Winners' Cup place. No scorers or line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-ucd-fai-cup-winners-1983-84",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-01",
+  "effective": "1984-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-ucd-fai-cup-winners-1983-84",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FAI_Cup"
+  ],
+  "notes": "R-212: FAI Cup final 1983-84 (dates not printed): UCD 0-0 Shamrock Rovers at Dalymount Park (8,000), replay UCD 2-1 Shamrock Rovers at Tolka Park (6,500). UCD took the 1984-85 Cup Winners' Cup place. No scorers or line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-shamrock-rovers-fai-cup-winners-1984-85",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-05-01",
+  "effective": "1985-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-shamrock-rovers-fai-cup-winners-1984-85",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FAI_Cup"
+  ],
+  "notes": "R-212: FAI Cup final 1984-85 (date not printed): Shamrock Rovers 1-0 Galway United at Dalymount Park, 7,000. Galway United took the 1985-86 Cup Winners' Cup place. No scorers or line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-shamrock-rovers-fai-cup-winners-1985-86",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-01",
+  "effective": "1986-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-shamrock-rovers-fai-cup-winners-1985-86",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FAI_Cup"
+  ],
+  "notes": "R-212: FAI Cup final 1985-86 (date not printed): Shamrock Rovers 2-0 Waterford United at Dalymount Park, 11,500. No scorers or line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0430-irish-cup-final-linfield-glentoran-1983",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-04-30",
+  "effective": "1983-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0430-irish-cup-final-linfield-glentoran-1983",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_Irish_Cup"
+  ],
+  "notes": "R-212: Irish Cup final 1982-83, Saturday 30 April 1983, Windsor Park, Belfast: Linfield 1-1 Glentoran (McKeown pen for Linfield; Mullan for Glentoran). Replay Saturday 7 May 1983, The Oval, Belfast: Glentoran 2-1 Linfield (Jameson 2; McGaughey). Glentoran won the cup. Attendances not printed; no line-ups. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0505-irish-cup-final-ballymena-united-carrick-rangers-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-05",
+  "effective": "1984-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0505-irish-cup-final-ballymena-united-carrick-rangers-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_Irish_Cup"
+  ],
+  "notes": "R-212: Irish Cup final 1983-84, Saturday 5 May 1984, Windsor Park, Belfast: Ballymena United 4-1 Carrick Rangers (Fox 8', Crockard 47', Harrison pen 65', Speak 76'; Fellowes 90'). Attendance not printed; no line-ups. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0504-irish-cup-final-glentoran-linfield-1985",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-05-04",
+  "effective": "1985-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0504-irish-cup-final-glentoran-linfield-1985",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1984%E2%80%9385_Irish_Cup"
+  ],
+  "notes": "R-212: Irish Cup final 1984-85, Saturday 4 May 1985, The Oval, Belfast: Glentoran 1-1 Linfield (Gerry Mullan 24'; Lindsay McKeown 42'). Replay Saturday 11 May 1985, Windsor Park, Belfast: Linfield 0-1 Glentoran (own goal by Mooney 36'). Glentoran won the cup. No attendances or line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0503-irish-cup-final-glentoran-coleraine-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-03",
+  "effective": "1986-05-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0503-irish-cup-final-glentoran-coleraine-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1985%E2%80%9386_Irish_Cup"
+  ],
+  "notes": "R-212: Irish Cup final 1985-86, Saturday 3 May 1986, Windsor Park, Belfast, 8,000: Glentoran 2-1 Coleraine (Gerry Mullan and Paul Millar; Felix Healy pen). No minutes or line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1013-austria-v-northern-ireland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-10-13",
+  "effective": "1982-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1013-austria-v-northern-ireland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Austria 2-0 Northern Ireland, Praterstadion, Vienna, 9,885 (Schachner 3' and 39'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1117-northern-ireland-v-west-germany-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-11-17",
+  "effective": "1982-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1117-northern-ireland-v-west-germany-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Northern Ireland 1-0 West Germany, Windsor Park, Belfast, 15,000 (Ian Stewart 18'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1215-albania-v-northern-ireland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-12-15",
+  "effective": "1982-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "albania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1215-albania-v-northern-ireland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Albania 0-0 Northern Ireland, Qemal Stafa Stadium, Tirana, 25,000. Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0330-northern-ireland-v-turkey-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-03-30",
+  "effective": "1983-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0330-northern-ireland-v-turkey-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Northern Ireland 2-1 Turkey, Windsor Park, Belfast, 20,000 (Martin O'Neill 5', John McClelland 18'; Sengun 55'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0427-northern-ireland-v-albania-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-04-27",
+  "effective": "1983-04-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "albania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0427-northern-ireland-v-albania-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Northern Ireland 1-0 Albania, Windsor Park, Belfast, 12,000 (Ian Stewart 54'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0921-northern-ireland-v-austria-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-21",
+  "effective": "1983-09-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0921-northern-ireland-v-austria-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Northern Ireland 3-1 Austria, Windsor Park, Belfast, 18,013 (Billy Hamilton 28', Norman Whiteside 67', Martin O'Neill 89'; Gasselich 83'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1012-turkey-v-northern-ireland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-10-12",
+  "effective": "1983-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1012-turkey-v-northern-ireland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: Turkey 1-0 Northern Ireland, 19 Mayis Stadium, Ankara, 21,096 (Terim 17'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1116-west-germany-v-northern-ireland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-11-16",
+  "effective": "1983-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1116-west-germany-v-northern-ireland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying: West Germany 0-1 Northern Ireland, Volksparkstadion, Hamburg, 61,418 (Norman Whiteside 50'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-1016-northern-ireland-v-israel-friendly-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-10-16",
+  "effective": "1984-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-1016-northern-ireland-v-israel-friendly-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Northern Ireland 3-0 Israel, Windsor Park, Belfast, 10,000 (Whiteside 3', Quinn 26', Doherty 44'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0327-spain-v-northern-ireland-friendly-1985",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-03-27",
+  "effective": "1985-03-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0327-spain-v-northern-ireland-friendly-1985",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Spain 0-0 Northern Ireland, Estadio Lluis Sitjar, Palma de Mallorca, 30,000. Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0226-france-v-northern-ireland-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-02-26",
+  "effective": "1986-02-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0226-france-v-northern-ireland-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: France 0-0 Northern Ireland, Parc des Princes, Paris, 28,909. Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0326-northern-ireland-v-denmark-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-03-26",
+  "effective": "1986-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0326-northern-ireland-v-denmark-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Northern Ireland 1-1 Denmark, Windsor Park, Belfast, 20,000 (McDonald 39'; Christensen 79'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0423-northern-ireland-v-morocco-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-04-23",
+  "effective": "1986-04-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0423-northern-ireland-v-morocco-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: Friendly: Northern Ireland 2-1 Morocco, Windsor Park, Belfast, 12,000 (Clarke 13', Quinn 86'; Timoumi pen 65'). Northern Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0526-northern-ireland-win-the-last-british-home-championship-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-26",
+  "effective": "1984-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0526-northern-ireland-win-the-last-british-home-championship-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983%E2%80%9384_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-212: The 1983-84 British Home Championship, the last staged, was won by Northern Ireland on goal difference after Scotland and England drew 1-1 in the final game (26 May 1984, Hampden Park). Final table as printed (P W D L GF GA Pts): Northern Ireland 3-1-1-1 3-2 3; Wales 3-1-1-1 3-3 3; England 3-1-1-1 2-2 3; Scotland 3-1-1-1 3-4 3 (every team on 3 points; ranking by goal difference as the page says, which does not fit Wales and England listed below Northern Ireland: flagged). Northern Ireland's results (the England match is not staged here): 2-0 v Scotland on 13 December 1983, 1-1 v Wales on 22 May 1984. The event date is the day of that last game. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-0922-netherlands-v-republic-of-ireland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-09-22",
+  "effective": "1982-09-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-0922-netherlands-v-republic-of-ireland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (group 7): Netherlands 2-1 Republic of Ireland, De Kuip, Rotterdam, 20,500 (Schoenaker 1', Gullit 64'; Daly 79'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1013-republic-of-ireland-v-iceland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-10-13",
+  "effective": "1982-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "iceland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1013-republic-of-ireland-v-iceland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (group 7): Republic of Ireland 2-0 Iceland, Lansdowne Road, Dublin, 23,371 (Stapleton 36', Grealish 75'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1982-1117-republic-of-ireland-v-spain-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1982-11-17",
+  "effective": "1982-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1982-1117-republic-of-ireland-v-spain-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (group 7): Republic of Ireland 3-3 Spain, Lansdowne Road, Dublin, 35,000 (Grimes 2', Stapleton 64' and 76'; Maceda 31', Martin own goal 47', Munoz 60'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0330-malta-v-republic-of-ireland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-03-30",
+  "effective": "1983-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "malta"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0330-malta-v-republic-of-ireland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (group 7): Malta 0-1 Republic of Ireland, Ta' Qali, 6,487 (Stapleton 89'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0427-spain-v-republic-of-ireland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-04-27",
+  "effective": "1983-04-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0427-spain-v-republic-of-ireland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (group 7): Spain 2-0 Republic of Ireland, La Romareda, Zaragoza, 45,000 (Santillana 49', Rincon 89'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-0921-iceland-v-republic-of-ireland-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-09-21",
+  "effective": "1983-09-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "iceland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-0921-iceland-v-republic-of-ireland-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (group 7): Iceland 0-3 Republic of Ireland, Laugardalsvollur, Reykjavik, 13,706 (Waddock 16', Robinson 21', Walsh 81'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1012-republic-of-ireland-v-netherlands-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-10-12",
+  "effective": "1983-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1012-republic-of-ireland-v-netherlands-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (group 7): Republic of Ireland 2-3 Netherlands, Dalymount Park, Dublin, 28,000 (Waddock 7', Brady pen 35'; Gullit 51' and 75', van Basten 65'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1983-1116-republic-of-ireland-v-malta-euro-1984-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1983-11-16",
+  "effective": "1983-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "malta"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1983-1116-republic-of-ireland-v-malta-euro-1984-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: UEFA Euro 1984 qualifying (group 7): Republic of Ireland 8-0 Malta, Dalymount Park, Dublin, 11,000 (Lawrenson 25' and 63', Stapleton pen 28', O'Callaghan 35', Sheedy 74', Brady 76' and 88', Daly 86'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0404-israel-v-republic-of-ireland-friendly-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-04-04",
+  "effective": "1984-04-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0404-israel-v-republic-of-ireland-friendly-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: Friendly: Israel 3-0 Republic of Ireland, Bloomfield Stadium, Tel Aviv, 10,000 (Ohana 3', Armeli 62', Sinai 65'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0523-republic-of-ireland-v-poland-friendly-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-05-23",
+  "effective": "1984-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0523-republic-of-ireland-v-poland-friendly-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: Friendly: Republic of Ireland 0-0 Poland, Dalymount Park, Dublin, 8,000. Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0603-china-v-republic-of-ireland-japan-cup-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-06-03",
+  "effective": "1984-06-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0603-china-v-republic-of-ireland-japan-cup-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: 1984 Japan Cup (Kirin Cup): China 0-1 Republic of Ireland, Maruyama Stadium, Sapporo (attendance not listed; O'Keefe 57'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1984-0808-republic-of-ireland-v-mexico-friendly-1984",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1984-08-08",
+  "effective": "1984-08-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1984-0808-republic-of-ireland-v-mexico-friendly-1984",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: Friendly: Republic of Ireland 0-0 Mexico, Dalymount Park, Dublin, 5,100. Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0205-republic-of-ireland-v-italy-friendly-1985",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-02-05",
+  "effective": "1985-02-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0205-republic-of-ireland-v-italy-friendly-1985",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: Friendly: Republic of Ireland 1-2 Italy, Dalymount Park, Dublin, 40,000 (Waddock 53'; Rossi pen 5', Altobelli 18'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1985-0526-republic-of-ireland-v-spain-friendly-1985",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1985-05-26",
+  "effective": "1985-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1985-0526-republic-of-ireland-v-spain-friendly-1985",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: Friendly: Republic of Ireland 0-0 Spain, Flower Lodge, Cork, 15,000. Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0423-republic-of-ireland-v-uruguay-friendly-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-04-23",
+  "effective": "1986-04-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0423-republic-of-ireland-v-uruguay-friendly-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: Friendly: Republic of Ireland 1-1 Uruguay, Lansdowne Road, Dublin, 14,000 (Daly pen 38'; Paz 22'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0525-iceland-v-republic-of-ireland-iceland-triangular-tournament-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-25",
+  "effective": "1986-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "iceland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0525-iceland-v-republic-of-ireland-iceland-triangular-tournament-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: Iceland Triangular Tournament: Iceland 1-2 Republic of Ireland, Laugardalsvollur, Reykjavik, 4,246 (Gudjohnsen 40'; McGrath 34', Daly 84'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1986-0527-czechoslovakia-v-republic-of-ireland-iceland-triangular-tournament-1986",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1986-05-27",
+  "effective": "1986-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1986-0527-czechoslovakia-v-republic-of-ireland-iceland-triangular-tournament-1986",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)"
+  ],
+  "notes": "R-212: Iceland Triangular Tournament: Czechoslovakia 0-1 Republic of Ireland, Laugardalsvollur, Reykjavik, 1,000 (Stapleton 82'). Republic of Ireland matches: no line-ups or referees printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ }
+]
