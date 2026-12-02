@@ -1,0 +1,38 @@
+[
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "jim-sanders-1932",
+      "joe-kennedy-1925",
+      "len-millard-1919",
+      "jimmy-dudley-1928",
+      "jimmy-dugdale-1932",
+      "ray-barlow-1926",
+      "frank-griffin-1928",
+      "reg-ryan-1925",
+      "ronnie-allen-1929",
+      "johnny-nicholls-1931",
+      "george-lee-1919"
+    ],
+    "ground": "the-hawthorns",
+    "notes": "R-154: the XI of the 1954 FA Cup final only (marked); winners 3-2; manager Vic Buckingham; Len Millard captain. The page prints the heading \"Preston North End\" above Albion's XI and no heading above Preston's: assigned by the scorers and the managers (the page does not say which club each manager led; Buckingham = Albion and Symon = Preston are inferred from the scorers and the order). No captain is marked for Preston."
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "george-thompson-1926",
+      "willie-cunningham-1925",
+      "joe-walton-1925",
+      "tommy-docherty-1928",
+      "joe-marston-1926",
+      "willie-forbes-1922",
+      "tom-finney-1922",
+      "bobby-foster-1929",
+      "charlie-wayman-1922",
+      "jimmy-baxter-1925",
+      "angus-morrison-1924"
+    ],
+    "ground": "deepdale",
+    "notes": "R-154: the XI of the 1954 FA Cup final only (marked); runners-up; manager Scot Symon."
+  }
+]

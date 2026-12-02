@@ -1,0 +1,38 @@
+[
+  {
+    "club": "newcastle-united",
+    "players": [
+      "jack-fairbrother-1917",
+      "bobby-cowell-1922",
+      "bobby-corbett-1922",
+      "joe-harvey-1918",
+      "frank-brennan-1924",
+      "charlie-crowe-1924",
+      "tommy-walker-1923",
+      "ernie-taylor-1925",
+      "jackie-milburn-1924",
+      "george-robledo-1926",
+      "bobby-mitchell-1924"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-154: the XI of the 1951 FA Cup final only (marked); winners 2-0; manager Stan Seymour; Joe Harvey captain. The page prints the bold heading \"Blackpool\" above Newcastle's XI and no heading above Blackpool's: assigned by the scorer (Milburn), Slater (Blackpool) and the managers."
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "george-farm-1924",
+      "eddie-shimwell-1920",
+      "tommy-garrett-1926",
+      "harry-johnston-1919",
+      "eric-hayward-1917",
+      "hugh-kelly-1865",
+      "stanley-matthews-1915",
+      "jackie-mudie-1930",
+      "stan-mortensen-1921",
+      "bill-slater-1927",
+      "bill-perry-1930"
+    ],
+    "ground": "bloomfield-road",
+    "notes": "R-154: the XI of the 1951 FA Cup final only (marked); runners-up; manager Joe Smith."
+  }
+]

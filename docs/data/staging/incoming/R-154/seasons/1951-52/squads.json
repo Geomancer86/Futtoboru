@@ -1,0 +1,38 @@
+[
+  {
+    "club": "newcastle-united",
+    "players": [
+      "ronnie-simpson-1930",
+      "bobby-cowell-1922",
+      "alf-mcmichael-1927",
+      "joe-harvey-1918",
+      "frank-brennan-1924",
+      "ted-robledo-1928",
+      "tommy-walker-1923",
+      "billy-foulkes-1926",
+      "jackie-milburn-1924",
+      "george-robledo-1926",
+      "bobby-mitchell-1924"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-154: the XI of the 1952 FA Cup final only (marked); winners 1-0; manager Stan Seymour; Joe Harvey captain. The page prints the heading \"Arsenal\" above Newcastle's XI and no heading above Arsenal's: assigned by the managers, captains and the scorer."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "george-swindin-1914",
+      "walley-barnes-1920",
+      "lionel-smith-1920",
+      "alex-forbes-1925",
+      "ray-daniel-1928",
+      "joe-mercer-1914",
+      "freddie-cox-1920",
+      "jimmy-logie-1919",
+      "cliff-holton-1929",
+      "doug-lishman-1923",
+      "don-roper-1922"
+    ],
+    "ground": "highbury",
+    "notes": "R-154: the XI of the 1952 FA Cup final only (marked); runners-up; manager Tom Whittaker."
+  }
+]
