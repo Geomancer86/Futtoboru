@@ -19658,11 +19658,12 @@
     "id": "jim-cassidy-1865",
     "firstName": "Jim",
     "lastName": "Cassidy",
-    "born": "1865",
+    "born": "1869-12-02",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
+      "https://en.wikipedia.org/wiki/Jim_Cassidy_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Scottish forward; Bolton 1889-98 (219 apps) per the Wikipedia players list; the list gives no first name beyond Jim."
   },
@@ -19793,11 +19794,12 @@
     "id": "dan-allsopp-1865",
     "firstName": "Dan",
     "lastName": "Allsopp",
-    "born": "1865",
+    "born": "1871-02-13",
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players",
+      "https://en.wikipedia.org/wiki/Dan_Allsopp"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper; Forest 1892-1900 (245 apps) per the Wikipedia players list (spelt Allsopp there; Wikipedia page `Dan_Allsop` is 404)."
   },
@@ -19914,11 +19916,12 @@
     "id": "geordie-anderson-1865",
     "firstName": "Geordie",
     "lastName": "Anderson",
-    "born": "1865",
+    "born": "1870-04-16",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players",
+      "https://en.wikipedia.org/wiki/Geordie_Anderson"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Centre half; Blackburn 1892-97 and 1898-1900 (200 apps) per the Wikipedia players list (no nationality given there: Scotland guessed from the name)."
   },
@@ -20189,11 +20192,12 @@
     "id": "harry-fletcher-1865",
     "firstName": "Harry",
     "lastName": "Fletcher",
-    "born": "1865",
+    "born": "1873-06-13",
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players",
+      "https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Grimsby 1892-97, 1900-02, 1905-09 (273 apps, 92 goals in all) per the Wikipedia players list."
   },
@@ -24034,5 +24038,17 @@
       "https://londonhearts.com/scores/games/189505181.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+  },
+  {
+    "id": "fred-spiksley-1870",
+    "firstName": "Fred",
+    "lastName": "Spiksley",
+    "born": "1870-01-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Spiksley"
+    ],
+    "notes": "R-37. Frederick Spiksley, winger, born Gainsborough; Sheffield Wednesday 1891-1903 per his page; named 'Spikesley' in the Wednesday XI v Everton 26 Nov 1892 (bluecorrespondent.co.uk)."
   }
 ]

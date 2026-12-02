@@ -31,3 +31,10 @@ Validated with `python tools/data/validate_staging.py --incoming R-37`: 0 errors
 1. Read the remaining Blue Correspondent chunks (offsets 300000+ of Sep-Mar pages, Feb 200000+ and April 100000+) for more opposing XIs (Wednesday, Burnley, Accrington, Darwen, Bolton league match), plus the Everton pages for Aug and May.
 2. Surname-to-full-name pass for the XI men left out (Toone, Whitelaw, Bramley, McGregor, Earp, Scott, Grier, Cowan, Stewart, Horton, McCulloch, Nicholson, Hay...) via Wikipedia player pages or club heritage sites.
 3. Bootle/Darwen/Crewe/Northwich/Walsall: FA Cup 1892-93 qualifying and first-round reports with XIs.
+
+## Fold (R-37, 2026-12-01)
+- `incoming/R-37/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `people.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1892-93/squads.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
