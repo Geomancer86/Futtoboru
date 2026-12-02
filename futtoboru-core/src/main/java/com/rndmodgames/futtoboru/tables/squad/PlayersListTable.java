@@ -124,7 +124,7 @@ public class PlayersListTable extends VisTable {
         for (Attribute a : ATTRIBUTES) {
             // U-20: an attribute is two columns, the sortable name over the value and an empty header over the change
             this.add(UiTooltips.tip(controls.heading(a.key(), a.column(), refresh), "tip_attr_" + a.tip()))
-                    .minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
+                    .left().minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
             this.add(new VisLabel(""));
         }
         this.row();
@@ -306,7 +306,7 @@ public class PlayersListTable extends VisTable {
      * change beside it smaller and coloured ("+1.5" up, "-2.0" down, nothing when it did not move).
      */
     private void addAttributeCell(Player player, String attributeName, Float value) {
-        String valueText = value != null ? GameFormat.decimal(value, 1) : LanguageModLoader.getValue("not_available");
+        boolean figures = com.rndmodgames.futtoboru.system.GameOptions.showFigures();
         String changeText = "";
         if (changeCalculator != null && value != null) {
             AttributeChangeCalculator.AttributeChangeResult result =
@@ -316,8 +316,25 @@ public class PlayersListTable extends VisTable {
                 changeText = result.getDisplayText();
             }
         }
-        this.add(new VisLabel(valueText)).minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
-        this.add(com.rndmodgames.futtoboru.tables.player.Cards.changeLabel(changeText)).left();
+        // STARS-01 (D46): our own men are fully known (R-04): exact stars, the band word on hover; the figure beside
+        // them only with "Show figures" on
+        com.badlogic.gdx.scenes.scene2d.Actor shown;
+        if (value == null) {
+            shown = new VisLabel(LanguageModLoader.getValue("not_available"));
+        } else {
+            VisTable cell = new VisTable();
+            cell.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
+                    LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.recruitment.Perception.bandKey(
+                            com.rndmodgames.futtoboru.engine.recruitment.Perception.exact(value))),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.exact(value)));
+            if (figures) {
+                cell.add(new VisLabel(GameFormat.decimal(value, 1))).padLeft(UiTheme.space("xxs"));
+            }
+            shown = cell;
+        }
+        this.add(shown).left().minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
+        this.add(com.rndmodgames.futtoboru.tables.player.Cards.changeLabel(
+                com.rndmodgames.futtoboru.tables.player.Cards.changeShown(changeText, figures))).left();
     }
 
     public List<Player> getCurrentPlayers() {
