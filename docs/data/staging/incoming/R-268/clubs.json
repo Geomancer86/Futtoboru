@@ -2117,5 +2117,1118 @@
         ]
       }
     ]
+  },
+  {
+    "id": "fc-thun",
+    "name": "Thun",
+    "fullName": "Fussballclub Thun 1898",
+    "country": "switzerland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Thun"
+    ],
+    "notes": "R-268: page prints founded 1 May 1898, no former names; first top flight 1953-54 (relegated after one season), back in 2001-02, Swiss runners-up 2004-05 (so the 2005-06 Champions League group stage); Challenge League 2009-10 and 2024-25; Swiss Cup runners-up 1954-55 and 2018-19; relegated 2019-20 after a play-off against Vaduz; first Super League title 3 May 2026 (as printed). Stockhorn Arena capacity 10,000, inaugurated 2011 as Arena Thun, the Stockhorn name from 2014. First 100,000 of 125,769 characters read.",
+    "founded": 1898
+  },
+  {
+    "id": "fk-mlada-boleslav",
+    "name": "Mladá Boleslav",
+    "fullName": "Fotbalový klub Mladá Boleslav a.s.",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+    ],
+    "notes": "R-268: page prints founded 1902 as Studentska XI (the official predecessor Mladoboleslavsky SK founded 1910); names with years as printed. Bought in 2001 by the local construction company Gema, joint-stock company, first Czech First League season 2003-04 (page text) and in the top flight since 2004; runners-up 2005-06; Czech 2. Liga 2003-04, Bohemian Football League 1997-98; Czech Cup 2010-11 and 2015-16; Conference League league phase 2024-25. Lokotrans Arena capacity 5,000; the history section says a new stadium opened in 1965 but the page does not say it is the same ground. First 100,000 of 117,493 characters read.",
+    "founded": 1902,
+    "nameHistory": [
+      {
+        "name": "Studentská XI Mladá Boleslav",
+        "from": 1902,
+        "to": 1907,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "SK Mladá Boleslav",
+        "from": 1907,
+        "to": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "Mladoboleslavský SK",
+        "from": 1910,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "SK Aston Villa Mladá Boleslav",
+        "from": 1919,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "TJ Slavoj Mladá Boleslav",
+        "from": 1919,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "ZSJ AZNP Mladá Boleslav",
+        "from": 1949,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "TJ Spartak Mladá Boleslav",
+        "from": 1950,
+        "to": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "TJ Auto Škoda Mladá Boleslav",
+        "from": 1966,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "FK Mladá Boleslav",
+        "from": 1990,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "FK Slavia Mladá Boleslav",
+        "from": 1992,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "FK Bohemians Mladá Boleslav",
+        "from": 1994,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      },
+      {
+        "name": "FK Mladá Boleslav",
+        "from": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mlad%C3%A1_Boleslav"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nk-zadar",
+    "name": "Zadar",
+    "fullName": "Nogometni klub Zadar",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Zadar"
+    ],
+    "notes": "R-268: page prints Fiskulturno drustvo Zadar founded 26 April 1945, football department became NK Zadar on 9 February 1949; Zadarkomerc 1992 and NK Zadar official name since 2001 (the end year of Zadarkomerc is as the page implies); founding member of the Croatian First League 1992, top tier 1992-99, 2001-05 and 2007-15; Prva HNL runners-up 1995-96 (as printed), Druga HNL runners-up 2006-07; no title or cup win printed; administratively relegated to the Third League after 2018-19; dissolved in July 2020 over bankruptcy, HNK Zadar named successor. Stadion Stanovi opened 1979 (navbox), capacity 5,860 (infobox) or 3,858 (stadium section).",
+    "founded": 1945,
+    "nameHistory": [
+      {
+        "name": "Fiskulturno društvo Zadar",
+        "from": 1945,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zadar"
+        ]
+      },
+      {
+        "name": "NK Zadar",
+        "from": 1949,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zadar"
+        ]
+      },
+      {
+        "name": "Zadarkomerc",
+        "from": 1992,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zadar"
+        ]
+      },
+      {
+        "name": "NK Zadar",
+        "from": 2001,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zadar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nk-inter-zapresic",
+    "name": "Inter Zaprešić",
+    "fullName": "Nogometni klub Inter Zaprešić",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Inter_Zapre%C5%A1i%C4%87"
+    ],
+    "notes": "R-268: page prints founded 25 June 1929 as NK Sava (names and years as listed); Croatian Cup 1992 (the first season of the Croatian top flight), top-flight runners-up 2004-05, Second League 2002-03, 2006-07, 2014-15; European debut in the 2005-06 UEFA Cup, lost to Red Star Belgrade; dissolved in July 2022 over financial problems (21 July in the infobox, 20 July in the lead). Stadion SRC Zapresic (Ivan Laljak-Ivic Stadium) opened 1962, capacity 5,228.",
+    "founded": 1929,
+    "nameHistory": [
+      {
+        "name": "NK Sava",
+        "from": 1929,
+        "to": 1932,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Inter_Zapre%C5%A1i%C4%87"
+        ]
+      },
+      {
+        "name": "HŠK Jelačić",
+        "from": 1932,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Inter_Zapre%C5%A1i%C4%87"
+        ]
+      },
+      {
+        "name": "NK Zaprešić",
+        "from": 1945,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Inter_Zapre%C5%A1i%C4%87"
+        ]
+      },
+      {
+        "name": "NK Jugokeramika",
+        "from": 1962,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Inter_Zapre%C5%A1i%C4%87"
+        ]
+      },
+      {
+        "name": "NK Inker Zaprešić",
+        "from": 1991,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Inter_Zapre%C5%A1i%C4%87"
+        ]
+      },
+      {
+        "name": "NK Inter Zaprešić",
+        "from": 2003,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Inter_Zapre%C5%A1i%C4%87"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diosgyori-vtk",
+    "name": "Diósgyőr",
+    "fullName": "Diósgyőri Vasgyárak Testgyakorló Köre",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+    ],
+    "notes": "R-268: page prints founded 6 February 1910 by local working-class youth (names and years as printed); no top-flight title; second division 1945, 1949-50, 1953, 1956, 1962-63, 1973-74, 2010-11, 2022-23; Hungarian Cup 1976-77 and 1979-80, League Cup 2013-14; third in 1978-79; longest top-flight run 2011-2021; promoted in 2023, infobox shows relegation to NB II after 2025-26. Diosgyori Stadion (DVTK-Stadium) capacity 15,325, officially opened 5 May 2018. The tables' Diosgyor is this id. First 100,000 of 176,709 characters read.",
+    "founded": 1910,
+    "nameHistory": [
+      {
+        "name": "Diósgyőri VTK",
+        "from": 1910,
+        "to": 1938,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőri MÁVAG SC",
+        "from": 1938,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőri VTK",
+        "from": 1945,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőri Vasas",
+        "from": 1951,
+        "to": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőri VTK Miskolc",
+        "from": 1956,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőr FC",
+        "from": 1992,
+        "to": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőri VTK",
+        "from": 2000,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "DVTK 1910",
+        "from": 2003,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőri Balaton FC",
+        "from": 2004,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőri VTK",
+        "from": 2005,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőri VTK-BORSODI",
+        "from": 2007,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      },
+      {
+        "name": "Diósgyőri VTK",
+        "from": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_VTK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kaposvari-rakoczi-fc",
+    "name": "Kaposvár",
+    "fullName": "Kaposvári Rákóczi FC",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaposv%C3%A1ri_R%C3%A1k%C3%B3czi_FC"
+    ],
+    "notes": "R-268: page prints founded 15 August 1923 by workers at a local sugar factory; the page does not list former names (its seasons table uses several names inconsistently, not staged). Second division 1979-80 and 1986-87, third division 11 titles from 1941-42 to 2017-18, promoted to the top flight after 1979-80; relegated 2014, county league 2015-16, back in the top flight after 2018-19 and relegated June 2020; no national cup win printed. Rakoczi Stadion capacity 7,000 (4,500 seated), opening not printed. The tables' Kaposvar is this id. First 100,000 of 130,559 characters read.",
+    "founded": 1923
+  },
+  {
+    "id": "pfc-marek-dupnitsa",
+    "name": "Marek Dupnitsa",
+    "fullName": "Football Club Marek Dupnitsa",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Marek_Dupnitsa"
+    ],
+    "notes": "R-268: page prints founded 1915 in the infobox while the text says four Dupnitsa clubs merged in 1947 to form Marek; no former names printed; after 2014-15 the owners dissolved the club and registered FC Marek 1915. Top flight from 1948, 29 seasons, last in 2015, best finishes third in 1948 and 1976-77 (UEFA Cup 1977-78 after the third place); Bulgarian Cup 1978; Second League 2013-14, Third League 2022-23. Stadion Bonchuk capacity 16,000 (infobox) or 16,050 (text), opening not printed.",
+    "founded": 1915
+  },
+  {
+    "id": "fc-politehnica-iasi-1945",
+    "name": "Politehnica Iași",
+    "fullName": "Fotbal Club Politehnica Iași",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Politehnica_Ia%C8%99i_(1945)"
+    ],
+    "notes": "R-268: page prints founded 27 April 1945 by students of the Gheorghe Asachi Technical University as Sportul Studentesc Iasi, renamed Politehnica within a month; CSMS Iasi 1962-67; Poli Unirea Iasi from 2001 after merging with Unirea 2000 (end of that name not printed; the 1967-2001 name Politehnica is implied, not printed). Liga II 1959-60, 1961-62, 1967-68, 1972-73, 1981-82, 2003-04; Liga III 2001-02; 28 top-flight seasons between 1960 and 2010; relegated from Liga I in 2010 and bankrupt over debts. Page says the 2010 FC Politehnica Iasi regards itself as the continuation. No cup win printed. Emil Alexandrescu Stadium capacity 11,390, opening not printed. The tables' Politehnica Iasi is this id.",
+    "founded": 1945,
+    "nameHistory": [
+      {
+        "name": "Sportul Studențesc Iași",
+        "from": 1945,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Politehnica_Ia%C8%99i_(1945)"
+        ]
+      },
+      {
+        "name": "Asociația Sportivă Politehnica Iași",
+        "from": 1945,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Politehnica_Ia%C8%99i_(1945)"
+        ]
+      },
+      {
+        "name": "CSMS Iași",
+        "from": 1962,
+        "to": 1967,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Politehnica_Ia%C8%99i_(1945)"
+        ]
+      },
+      {
+        "name": "Politehnica Iași",
+        "from": 1967,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Politehnica_Ia%C8%99i_(1945)"
+        ]
+      },
+      {
+        "name": "Poli Unirea Iași",
+        "from": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Politehnica_Ia%C8%99i_(1945)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ofc-belasitsa-petrich",
+    "name": "Belasitsa Petrich",
+    "fullName": "OFC Belasitsa Petrich",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Belasitsa_Petrich"
+    ],
+    "notes": "R-268: page prints founded 1923 as FC Manush Voivoda (names and years as listed, the end of Spartak is printed as unknown and set to 1957, when DFS Belasitsa was formed by merging local clubs); top flight from 1980, Bulgarian Cup semi-final 1981 (lost 6-0 to Botev Plovdiv), best league finish sixth in 2005-06, relegated 2009; fell to the regional amateur league, Southwest Third League 2021-22 and back in the Second League; no title or cup win printed. Stadion Tsar Samuil capacity 9,500, opening not printed.",
+    "founded": 1923,
+    "nameHistory": [
+      {
+        "name": "FC Manush Voivoda",
+        "from": 1923,
+        "to": 1928,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Belasitsa_Petrich"
+        ]
+      },
+      {
+        "name": "FC Lubomir Vesov",
+        "from": 1928,
+        "to": 1931,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Belasitsa_Petrich"
+        ]
+      },
+      {
+        "name": "FC Macedonia",
+        "from": 1931,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Belasitsa_Petrich"
+        ]
+      },
+      {
+        "name": "FC Ilinden",
+        "from": 1946,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Belasitsa_Petrich"
+        ]
+      },
+      {
+        "name": "FC Spartak",
+        "from": 1948,
+        "to": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Belasitsa_Petrich"
+        ]
+      },
+      {
+        "name": "DFS Belasitsa",
+        "from": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Belasitsa_Petrich"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gif-sundsvall",
+    "name": "GIF Sundsvall",
+    "fullName": "Gymnastik- och Idrottsföreningen Sundsvall",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GIF_Sundsvall"
+    ],
+    "notes": "R-268: page prints founded 25 August 1903 at Matilda Anderssons Cafe; initials originally tied to the temperance movement (a teetotallers' club until restrictions eased in 1920); top tier from 1965, Allsvenskan including 2015-19; Division 1 Norra 1990 and 1999, Superettan runners-up 2011, 2014, 2021; Norrlandska Masterskapet 1942; no national title or cup win printed. NP3 Arena (formerly Idrottsparken and Norrporten Arena 2006-2016) capacity 8,000, inaugurated 6 August 1903.",
+    "founded": 1903
+  },
+  {
+    "id": "gefle-if",
+    "name": "Gefle",
+    "fullName": "Gefle Idrottsförening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gefle_IF"
+    ],
+    "notes": "R-268: page prints founded 5 December 1882 as Gefle SK, renamed Gefle IF only months later (the date and the year of the change are not printed, 1883 is not stated by the page and the end year of the first name is left as 1883 for ordering only); winter sports first, football training from 1896 under the English-born Robert Carrick; Rosenska Pokalen 1899, 1900, 1902; skipped the Svenska Masterskapet over travel costs; top flight from 2004 after Superettan runners-up; Division 1 Norra 2022. Gavlevallen capacity 6,500, opened for the 2015 season. The tables' Gefle IF is this id.",
+    "founded": 1882,
+    "nameHistory": [
+      {
+        "name": "Gefle SK",
+        "from": 1882,
+        "to": 1883,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gefle_IF"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-saturn-ramenskoye",
+    "name": "Saturn",
+    "fullName": "Football Club Saturn Moscow Region",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Saturn_Ramenskoye"
+    ],
+    "notes": "R-268: page prints founded 1946 as Krylya Sovetov (names and years as printed: Trud 1958-59, Saturn 1960-2002, Saturn-REN TV February 2002 to January 2004, Saturn 2004-2023 and again from 2025, Leon Saturn from July 2023 until a sponsorship ended in late 2024); based in Ramenskoye but representing all of Moscow Oblast; Soviet Amateur Cup (KFK) 1976; dissolved in January 2011 over debts and re-formed on the base of FC Saturn-2; professional league again 2013-14, amateur before 2015-16, third tier 2016-17; 2006 Russian Premier League record of 16 draws. Saturn Stadium capacity 14,685, opening not printed.",
+    "founded": 1946,
+    "nameHistory": [
+      {
+        "name": "Krylya Sovetov",
+        "from": 1946,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Saturn_Ramenskoye"
+        ]
+      },
+      {
+        "name": "Trud",
+        "from": 1958,
+        "to": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Saturn_Ramenskoye"
+        ]
+      },
+      {
+        "name": "Saturn",
+        "from": 1960,
+        "to": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Saturn_Ramenskoye"
+        ]
+      },
+      {
+        "name": "Saturn-REN TV",
+        "from": 2002,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Saturn_Ramenskoye"
+        ]
+      },
+      {
+        "name": "Saturn",
+        "from": 2004,
+        "to": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Saturn_Ramenskoye"
+        ]
+      },
+      {
+        "name": "Leon Saturn",
+        "from": 2023,
+        "to": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Saturn_Ramenskoye"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-shinnik-yaroslavl",
+    "name": "Shinnik Yaroslavl",
+    "fullName": "Football Club Shinnik Yaroslavl",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Shinnik_Yaroslavl"
+    ],
+    "notes": "R-268: page prints founded 1957 as Khimik (kept until 1960); from 1961 affiliated with the Yaroslavl Tyre Factory (new name and logo used until the 1990s); 1,346 matches in USSR championships (523 wins, 376 draws, 447 defeats); no title or cup win printed (the league table shows first place in 2001 and 2007 without labelling them titles); Russian First League, 8th of 18 in 2025-26. Shinnik Stadium capacity 22,990, opening not printed.",
+    "founded": 1957,
+    "nameHistory": [
+      {
+        "name": "Khimik",
+        "from": 1957,
+        "to": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Shinnik_Yaroslavl"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "denizlispor",
+    "name": "Denizlispor",
+    "fullName": "Denizlispor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Denizlispor"
+    ],
+    "notes": "R-268: page prints founded 26 May 1966 by merging two youth sports clubs from Denizli's Caybasi district; sponsor-linked names Tekden Denizlispor 2013-14, Abali Denizlispor 2019, Yukatel Denizlispor 2019-21, Altas Denizlispor 2021-23 (not staged as names); fifth in the 2001-02 Super Lig, then the UEFA Cup (beat Lorient, Sparta Prague and Lyon, lost to Porto in the fourth round); TFF First League 2018-19; Turkish Cup semi-finals 1984-85, 2004-05, 2005-06; dropped to the Regional Amateur League after 2024-25. Denizli Ataturk Stadium capacity 18,745, built 1950. First 100,000 of 130,575 characters read.",
+    "founded": 1966
+  },
+  {
+    "id": "fc-volyn-lutsk",
+    "name": "Volyn Lutsk",
+    "fullName": "FC Volyn Lutsk",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Volyn_Lutsk"
+    ],
+    "notes": "R-268: page prints founded 1960 (infobox year only; the history section says the name was adopted on 3 April 1960) under the Avanhard sports society; Torpedo from 1968 when the Lutsk Automobile Plant became sponsor; names and years as listed. Ukrainian SSR championship 1989 (lost the promotion play-off), Ukrainian Premier League from 1992, First League 2001-02; no cup win printed. Avanhard Stadium capacity 12,080, opening not printed. First 100,000 of 153,631 characters read.",
+    "founded": 1960,
+    "nameHistory": [
+      {
+        "name": "Volyn",
+        "from": 1960,
+        "to": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Volyn_Lutsk"
+        ]
+      },
+      {
+        "name": "Torpedo",
+        "from": 1968,
+        "to": 1972,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Volyn_Lutsk"
+        ]
+      },
+      {
+        "name": "SC Lutsk",
+        "from": 1972,
+        "to": 1977,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Volyn_Lutsk"
+        ]
+      },
+      {
+        "name": "Torpedo",
+        "from": 1977,
+        "to": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Volyn_Lutsk"
+        ]
+      },
+      {
+        "name": "Volyn",
+        "from": 1989,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Volyn_Lutsk"
+        ]
+      },
+      {
+        "name": "SC Volyn-1",
+        "from": 2001,
+        "to": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Volyn_Lutsk"
+        ]
+      },
+      {
+        "name": "Volyn",
+        "from": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Volyn_Lutsk"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-obolon-kyiv",
+    "name": "Obolon Kyiv",
+    "fullName": "Football Club Obolon Kyiv",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+    ],
+    "notes": "R-268: page prints founded 13 June 1992 by enthusiasts at the Zmina sports school in Kyiv (names and years as listed); the Obolon brewery sponsored it 1999-2013; withdrew from the First League in early 2013 over funding and was re-formed as Obolon-Brovar in amateur competitions; top flight 2002-05, 2009-12 and from 2023-24 (second in 2022-23); Second League 1998-99 and 2000-01, amateur championship 1994-95; no First League or cup title printed. Obolon Arena capacity 5,100, played there since 2002 (opening not printed). The tables' Obolon Kyiv is this id.",
+    "founded": 1992,
+    "nameHistory": [
+      {
+        "name": "FC Zmina",
+        "from": 1992,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+        ]
+      },
+      {
+        "name": "FC Zmina-Obolon",
+        "from": 1993,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+        ]
+      },
+      {
+        "name": "FC Obolon",
+        "from": 1995,
+        "to": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+        ]
+      },
+      {
+        "name": "FC Obolon-PPO",
+        "from": 1997,
+        "to": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+        ]
+      },
+      {
+        "name": "FC Obolon JSC",
+        "from": 1999,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+        ]
+      },
+      {
+        "name": "FC Obolon",
+        "from": 2001,
+        "to": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+        ]
+      },
+      {
+        "name": "FC Obolon-Brovar",
+        "from": 2013,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+        ]
+      },
+      {
+        "name": "FC Obolon",
+        "from": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Obolon-Brovar_Kyiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-zorya-luhansk",
+    "name": "Zorya Luhansk",
+    "fullName": "Football Club Zorya Luhansk",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+    ],
+    "notes": "R-268: page prints founded 5 May 1923 (infobox; the text says the modern club was established on 10 April 1964 when the factory sports club merged with Trudovi Rezervy), roots in a 1923 factory team Metalist of the Luhansk steam locomotive plant; names and years as listed. Soviet Top League 1972 (as Zaria Voroshilovgrad), Soviet First League 1962 and 1966, Second League 1986, Ukrainian SSR championship 1938, 1962, 1986; Ukrainian First League 2005-06, Second League 2002-03; Soviet Cup runners-up 1974 and 1975, Ukrainian Cup runners-up 2015-16 and 2020-21; relocated to Zaporizhzhia after 2014. The page lists Slavutych-Arena (Zaporizhzhia) and Avanhard Stadium (Luhansk) with one capacity of 12,000 that is not tied to a ground, so no ground record is made. First 100,000 of 160,610 characters read.",
+    "founded": 1923,
+    "nameHistory": [
+      {
+        "name": "Metallist Lugansk",
+        "from": 1923,
+        "to": 1936,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      },
+      {
+        "name": "Dzerzhinets Voroshilovgrad",
+        "from": 1936,
+        "to": 1941,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      },
+      {
+        "name": "Dzerzhinets Voroshilovgrad",
+        "from": 1948,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      },
+      {
+        "name": "Avangard Voroshilovgrad",
+        "from": 1953,
+        "to": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      },
+      {
+        "name": "SC Zaria Lugansk",
+        "from": 1960,
+        "to": 1964,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      },
+      {
+        "name": "Zaria Lugansk",
+        "from": 1964,
+        "to": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      },
+      {
+        "name": "Zaria Voroshilovgrad",
+        "from": 1970,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      },
+      {
+        "name": "Zaria Lugansk",
+        "from": 1990,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      },
+      {
+        "name": "Zorya-MALS Luhansk",
+        "from": 1992,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      },
+      {
+        "name": "Zorya Luhansk",
+        "from": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Zorya_Luhansk"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gks-gornik-leczna",
+    "name": "Górnik Łęczna",
+    "fullName": "Górniczy Klub Sportowy Górnik Łęczna",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/G%C3%B3rnik_%C5%81%C4%99czna"
+    ],
+    "notes": "R-268: page prints founded 20 September 1979 for local coal miners, funded by the nearby Bogdanka Coal Mine; GKS Bogdanka from February 2011 for sponsorship, return to the old name announced 23 July 2013 (the end year is the page's announcement year). II liga 1987-88, 1995-96, 2007-08, 2019-20; Ekstraklasa 2003-2007 (match-fixing scandal, relegated to the third tier); Polish Cup semi-final 2022-23; men's football department a separate business entity since 1 January 2007. Stadion Gornika Leczna capacity 7,200, opening not printed.",
+    "founded": 1979,
+    "nameHistory": [
+      {
+        "name": "GKS Bogdanka",
+        "from": 2011,
+        "to": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/G%C3%B3rnik_%C5%81%C4%99czna"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mzks-arka-gdynia",
+    "name": "Arka Gdynia",
+    "fullName": "Morski Związkowy Klub Sportowy Arka Gdynia",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arka_Gdynia"
+    ],
+    "notes": "R-268: page prints founded 1929 (day not printed) by workers of the Port of Gdynia as Klub Sportowy Gdynia; names with years as printed (MIR formed 1949, Kolejarz-Arka 1952, MZKS Gdynia 1964 after merging with Doker Gdynia, Arka 1972). Polish Cup 1978-79 (the first club from the Baltic coast to win it) and 2016-17, Super Cup 2017 and 2018; I liga 2015-16 and 2024-25; relegated 1982, back 2005, relegated 2011. Stadion GOSiR capacity 15,139, completed 2011.",
+    "founded": 1929,
+    "nameHistory": [
+      {
+        "name": "Klub Sportowy Gdynia",
+        "from": 1929,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Arka_Gdynia"
+        ]
+      },
+      {
+        "name": "Rybacki Klub Sportowy MIR",
+        "from": 1949,
+        "to": 1952,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Arka_Gdynia"
+        ]
+      },
+      {
+        "name": "Kolejarz-Arka Gdynia",
+        "from": 1952,
+        "to": 1964,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Arka_Gdynia"
+        ]
+      },
+      {
+        "name": "MZKS Gdynia",
+        "from": 1964,
+        "to": 1972,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Arka_Gdynia"
+        ]
+      },
+      {
+        "name": "Arka Gdynia",
+        "from": 1972,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Arka_Gdynia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ksv-roeselare",
+    "name": "Roeselare",
+    "fullName": "Koninklijke Sport Vereniging Roeselare",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.S.V._Roeselare"
+    ],
+    "notes": "R-268: page prints created 20 July 1921 and registered as a merger on 1 July 1999 (K.S.K. Roeselare and K.F.C. Roeselare, keeping matricule 134); earlier names De Verenigde Vrienden (1900, later Red Star Roeselare), Union Sportive Roulers (1902), S.K. Roeselare (c. 1921) as printed; no title or cup win; Second Division runners-up 2004-05 and final round winners 2005, First Division B runners-up 2016-17; first promotion 2005, top flight 2005-06 to 2009-10; dissolved in 2020 after relegation to the third tier and bankruptcy. Schiervelde Stadion capacity 9,490, opening not printed.",
+    "founded": 1921,
+    "nameHistory": [
+      {
+        "name": "De Verenigde Vrienden",
+        "from": 1900,
+        "to": 1902,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.V._Roeselare"
+        ]
+      },
+      {
+        "name": "Union Sportive Roulers",
+        "from": 1902,
+        "to": 1921,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.V._Roeselare"
+        ]
+      },
+      {
+        "name": "SK Roeselare",
+        "from": 1921,
+        "to": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.V._Roeselare"
+        ]
+      },
+      {
+        "name": "KSV Roeselare",
+        "from": 1999,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.V._Roeselare"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ksc-lokeren",
+    "name": "Lokeren",
+    "fullName": "Koninklijke Sporting Club Lokeren Oost-Vlaanderen",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.S.C._Lokeren_Oost-Vlaanderen"
+    ],
+    "notes": "R-268: page prints founded 22 January 1923 as Racing Club Lokeren; a 1970 merger with Koninklijke Standaard FC Lokeren created KSC Lokeren; merged with K Sint-Niklase SKE in 2000; the name with the province added in 2003 (as printed). First top flight 1974-75, runners-up 1980-81 (and that season's cup final), Second Division 1995-96, Belgian Cup 2011-12 and 2013-14; relegated to First Division B in 2018; declared bankrupt on 20 April 2020 with 5 million euro debts, agreed to merge with KSV Temse into a new fourth-level club. Daknamstadion capacity 12,136, opening not printed. The tables' Lokeren and Sporting Lokeren are this id. First 100,000 of 119,764 characters read.",
+    "founded": 1923,
+    "nameHistory": [
+      {
+        "name": "Racing Club Lokeren",
+        "from": 1923,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.C._Lokeren_Oost-Vlaanderen"
+        ]
+      },
+      {
+        "name": "Racing Athletiek- en Football Club Lokeren",
+        "from": 1945,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.C._Lokeren_Oost-Vlaanderen"
+        ]
+      },
+      {
+        "name": "Koninklijke Racing Club Lokeren",
+        "from": 1951,
+        "to": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.C._Lokeren_Oost-Vlaanderen"
+        ]
+      },
+      {
+        "name": "Koninklijke Sporting Club Lokeren",
+        "from": 1970,
+        "to": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.C._Lokeren_Oost-Vlaanderen"
+        ]
+      },
+      {
+        "name": "Sporting Lokeren Sint-Niklaas Waasland",
+        "from": 2000,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.C._Lokeren_Oost-Vlaanderen"
+        ]
+      },
+      {
+        "name": "KSC Lokeren Oost-Vlaanderen",
+        "from": 2003,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.S.C._Lokeren_Oost-Vlaanderen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mfk-ruzomberok",
+    "name": "Ružomberok",
+    "fullName": "Mestský Futbalový klub Ružomberok",
+    "country": "slovakia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+    ],
+    "notes": "R-268: page prints founded 1906 (day and month not printed) as Rozsahegyi Sport Club (infobox), Concordia Ruzomberok 1906, later names and years as listed; promoted to the Second Division in 1993 and the top flight in 1997; Slovak First League 2005-06 and Slovak Cup 2005-06 (centenary year), Slovak Cup 2023-24. Stadion pod Cebratom capacity 4,876, opening not printed. First 100,000 of 146,868 characters read.",
+    "founded": 1906,
+    "nameHistory": [
+      {
+        "name": "Concordia Ružomberok",
+        "from": 1906,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+        ]
+      },
+      {
+        "name": "DSO Iskra Ružomberok",
+        "from": 1953,
+        "to": 1955,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+        ]
+      },
+      {
+        "name": "Iskra Ružomberok",
+        "from": 1955,
+        "to": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+        ]
+      },
+      {
+        "name": "TJ BZVIL Ružomberok",
+        "from": 1957,
+        "to": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+        ]
+      },
+      {
+        "name": "TJ BZ Ružomberok",
+        "from": 1989,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+        ]
+      },
+      {
+        "name": "ŠK Texicom Ružomberok",
+        "from": 1992,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+        ]
+      },
+      {
+        "name": "MŠK Ružomberok",
+        "from": 1995,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+        ]
+      },
+      {
+        "name": "MŠK SCP Ružomberok",
+        "from": 1996,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+        ]
+      },
+      {
+        "name": "MFK Ružomberok",
+        "from": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/MFK_Ru%C5%BEomberok"
+        ]
+      }
+    ]
   }
 ]
