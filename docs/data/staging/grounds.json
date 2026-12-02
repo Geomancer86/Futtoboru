@@ -4611,5 +4611,64 @@
       "https://en.wikipedia.org/wiki/Stadio_Filadelfia"
     ],
     "notes": "R-140: coordinates printed on the page 45.038194 N, 7.658500 E (not staged: no field). Owner not stated on the page. Renovated in 1946 after wartime bombing (cost 8,000,000 lire; 2,500,000 in 1926). Records on the page: it hosted six of Torino's seven Serie A titles (not counting the one revoked in 1927); Torino went 100 matches unbeaten from 17 Jan 1943 to Superga; the 10-0 win over Alessandria is still the Serie A record. Capacity staged 30,000 (the 1932 figure; no 1940s figure printed). Torino scored nine v Pro Livorno here on the last day of 1945-46 (Grande Torino page)."
+  },
+  {
+    "id": "estadio-el-campin",
+    "name": "Estadio Nemesio Camacho El Campín",
+    "opened": 1938,
+    "capacity": 36343,
+    "description": "Bogotá's stadium, home of Millonarios and Santa Fe; opened on 10 August 1938. Millonarios' professional debut there on 15 August 1948 (6-0 v Once Deportivo) drew about 25,000. Listed capacity 36,343 today.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Millonarios_F%C3%BAtbol_Club",
+      "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
+      "https://es.wikipedia.org/wiki/Historia_de_Millonarios_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-141: opening 10 August 1938 and capacity 36,343 are the present-day figures on the Millonarios and Santa Fe pages (the 1948-50 capacity is not printed); the page gives no coordinates."
+  },
+  {
+    "id": "estadio-olimpico-pascual-guerrero",
+    "name": "Estadio Olímpico Pascual Guerrero",
+    "opened": 1937,
+    "capacity": 37899,
+    "description": "Cali's stadium, home of América de Cali, opened on 20 July 1937; América's first professional match there, on 15 August 1948, was a 4-0 win over Independiente Medellín. Listed capacity 37,899 today.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Am%C3%A9rica_de_Cali"
+    ],
+    "notes": "R-141: opening 20 July 1937 and capacity 37,899 as printed on the América de Cali page; no coordinates on the page."
+  },
+  {
+    "id": "estadio-palogrande",
+    "name": "Estadio Palogrande",
+    "opened": 1936,
+    "capacity": 28678,
+    "description": "The stadium of Manizales, home of Deportes Caldas (Once Caldas), inaugurated in 1936 and reformed in 1994. Listed capacity 28,678 today.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Once_Caldas"
+    ],
+    "notes": "R-141: the Once Caldas page gives only the year 1936 for the inauguration; the Santa Fe page says Santa Fe opened the 1948 championship there with a 1-1 draw against Once Deportivo on 15 August 1948."
+  },
+  {
+    "id": "estadio-hernando-siles",
+    "name": "Estadio Hernando Siles",
+    "opened": 1930,
+    "capacity": 41143,
+    "description": "La Paz's stadium in the Miraflores district, 3,601 metres above sea level, opened on 16 January 1930 (The Strongest page); home of The Strongest, Bolívar and Litoral. Capacity 41,143 in the infobox (body text 42,000 to 45,143).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_The_Strongest",
+      "https://es.wikipedia.org/wiki/Club_Bol%C3%ADvar",
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Litoral_(La_Paz)"
+    ],
+    "notes": "R-141: the opening date is from The Strongest page; the Bolívar page does not date it (its infobox 12 April 1976 'inauguración' is not read as the stadium's opening); capacity figures conflict between pages (41,143 / 42,000 / 45,143)."
+  },
+  {
+    "id": "estadio-george-capwell",
+    "name": "Estadio George Capwell",
+    "opened": 1945,
+    "capacity": 40000,
+    "description": "Emelec's stadium in Guayaquil (San Martín y avenida Quito), opened on 21 October 1945 (the lead; the history section says 20 October); first football match 2 December 1945, Emelec 5-4 Manta-Bahía. Capacity 40,000 in the infobox, 39,059 official in the stadium section.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sport_Emelec"
+    ],
+    "notes": "R-141: built first as a baseball diamond; no coordinates on the page."
   }
 ]
