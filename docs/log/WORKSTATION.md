@@ -595,3 +595,8 @@
 - 2026-12-02 · MERGE · R-247 @ db6f5215 (2 corrections) and R-246 @ 152f5ed5 (partial), folded · SA club gap fill + Europe's other leagues 1994-2002; validate 0 errors. CLAIM R-249 2002 World Cup, R-250 Europe cup finals + clubs.
 - 2026-12-02 · MERGE · R-248 @ d85ea1b9, folded · Scotland/Wales/Ireland 1998-2002; validate 0 errors. CLAIM R-251 rest of the world 1998-2002.
 - 2026-12-02 · MERGE · R-250 @ 0b1badc5 (partial), folded · 137 European cup finals + 26 clubs; dynamo-kyiv → ukraine; validate 0 errors. CLAIM R-252 European club gap fill.
+- 2026-12-02 · PLAYTEST (first human play) · producer logged bugs in futtoboru-private/playtests/playtest_2026-12-04_bugs.txt. TRIAGE:
+  FIXING NOW (claimed): PT-FIX-SQUASH (inbox+negotiation width squash), PT-FIX-RECRUIT (counter-offer dead + trial greyed), PT-FIX-STATS (legacy match-stats label overflow), PT-FIX-MENU-GOALS (main-menu goal perspective, producer top-3 #1).
+  QUEUED — ENGINE TRACK (E-21 viewer, for the engine session): players all face one way not running direction; players push injured/downed men; want crowd behind the goals; crowd should reflect tickets sold. Big animation/engine effort, not a quick fix.
+  QUEUED — FEATURES: clickable player-name links to the player detail screen everywhere; negotiation UI/UX overhaul + contextual help (contracts are core); candidates screen QoL + committee/coach suggestions; movable/resizable+persistent match stat widgets; offer professional/semi-pro contract to amateurs (today only "promise a place").
+  QUEUED — DESIGN: match-engine crowd/polish analysis + design, open an HTML page when done (producer asked).

@@ -21,6 +21,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CRAM-INFLATION (producer: ship now, defaults A): inflation World option Off/Reduced/Historical (default Historical, ~1-3%/yr) + small annual finance drift; keep/repin EconomySeasonTests, per ERA_ECONOMY_MONEY | WORKSTATION | `ws/CRAM-INFLATION` | 2026-12-02 |
 | CRAM-AUDIO-TEST (producer-designed): in-game Sound test panel in the Match settings tab — a small match-engine-styled window that plays candidate samples + the matching sprite animation, for auditioning; NO match-wide audio until approved, per MATCH_AUDIO_GRAPHICS | WORKSTATION | `ws/CRAM-AUDIO-TEST` | 2026-12-02 |
 | CRAM-POLISH: three loose ends — inflation drift on wages/rent/gates (keep EconomySeasonTests green), £sd salary input parsing, FIGURES mode = number not stars | WORKSTATION | `ws/CRAM-POLISH` | 2026-12-02 |
+| PT-FIX-SQUASH (playtest, D31): the "content pushed right / screen grows / squished to the right" layout bug on Inbox>Continue (InboxScreenTable) AND the counter-offer/tempted screen (NegotiationScreenTable) — find the common root, fix both | WORKSTATION | `ws/PT-FIX-SQUASH` | 2026-12-02 |
+| PT-FIX-RECRUIT (playtest, D31): counter-offer for a tempted player does nothing; "Offer trial" is always greyed — recruitment/negotiation logic+enablement (NegotiationScreenTable, TrialControl, Trials, Signings) | WORKSTATION | `ws/PT-FIX-RECRUIT` | 2026-12-02 |
+| PT-FIX-STATS (playtest, D31): legacy post-match Match Statistics — middle labels overrun the away/right column (MatchResultScreenTable / MatchStatsTable) | WORKSTATION | `ws/PT-FIX-STATS` | 2026-12-02 |
+| PT-FIX-MENU-GOALS (playtest top-3 #1, D31): main-menu top-bar goal art has skewed perspective — fix (MainMenuManager + menu art) | WORKSTATION | `ws/PT-FIX-MENU-GOALS` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
