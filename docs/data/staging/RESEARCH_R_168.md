@@ -33,3 +33,12 @@ Dead (404): 1957 NAFC Championship, List of Egyptian football champions, 1951-52
 1. The CCCF 1951/1953 and 1951 Asian Games squads articles, the 1954 and 1958 Asian Games squads, and the AFCON 1959 and 1962 (UAR, Ethiopia) editions with the 1960 Olympics Africa/Asia context.
 2. Egypt Cup and Sultan Hussein Cup finals 1950-58; Ismaily, Al Masry, Zamalek 1950s club pages (some Zamalek already staged); Hapoel Tel Aviv and the Israeli State Cup finals.
 3. Asian Games and Asian Cup 1960s (1962 Jakarta, 1960 Asian Cup in Seoul) plus Wikidata births for the Asian Cup scorers (Choi Chung-min, Woo Sang-kwon, Chu Wing Wah).
+
+## Fold (R-168, 2026-12-02)
+- `incoming/R-168/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 110 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

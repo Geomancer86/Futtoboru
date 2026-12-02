@@ -186256,5 +186256,96 @@
       "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
     ],
     "notes": "R-167: 1958 World Cup squad (shirt 21, Brazil); birth date as printed on the squads page, caps and club as printed."
+  },
+  {
+    "id": "ad-diba-1927",
+    "firstName": "",
+    "lastName": "Ad-Diba",
+    "born": "1927-11-17",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q255204",
+      "https://en.wikipedia.org/wiki/1957_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-168: Egypt forward (Al-Ittihad Alexandria per the squads page); scored 4 in the 1957 Africa Cup of Nations final and 5 in the tournament, best player. Birth from Wikidata (SPARQL, exact en label); the club or role is as printed on the tournament page, not checked against his own article."
+  },
+  {
+    "id": "raafat-attia-1934",
+    "firstName": "Raafat",
+    "lastName": "Attia",
+    "born": "1934-02-06",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7278381",
+      "https://en.wikipedia.org/wiki/1957_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-168: Egypt forward (Al-Ittihad Alexandria per the squads page); scored the first goal in Africa Cup of Nations history (penalty, 21', 10 Feb 1957). Birth from Wikidata (SPARQL, exact en label); the club or role is as printed on the tournament page, not checked against his own article."
+  },
+  {
+    "id": "hanafy-bastan-1922",
+    "firstName": "Hanafy",
+    "lastName": "Bastan",
+    "born": "1922-01-06",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5646832",
+      "https://en.wikipedia.org/wiki/1957_Africa_Cup_of_Nations"
+    ],
+    "notes": "R-168: Egypt defender (Zamalek per the squads page) and captain of the 1957 Africa Cup of Nations winners. Birth from Wikidata (SPARQL, exact en label); the club or role is as printed on the tournament page, not checked against his own article."
+  },
+  {
+    "id": "nahum-stelmach-1936",
+    "firstName": "Nahum",
+    "lastName": "Stelmach",
+    "born": "1936-07-19",
+    "country": "israel",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2704548",
+      "https://en.wikipedia.org/wiki/1956_AFC_Asian_Cup"
+    ],
+    "notes": "R-168: Israel forward, top scorer of the 1956 AFC Asian Cup with 4 goals. Birth from Wikidata (SPARQL, exact en label); the club or role is as printed on the tournament page, not checked against his own article."
+  },
+  {
+    "id": "toshio-iwatani-1925",
+    "firstName": "Toshio",
+    "lastName": "Iwatani",
+    "born": "1925-10-24",
+    "country": "japan",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2535911",
+      "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games"
+    ],
+    "notes": "R-168: Japan forward; scored twice in the 2-0 bronze medal match v Afghanistan at the 1951 Asian Games. Birth from Wikidata (SPARQL, exact en label); the club or role is as printed on the tournament page, not checked against his own article."
+  },
+  {
+    "id": "ramang-1924",
+    "firstName": "",
+    "lastName": "Ramang",
+    "born": "1924-04-24",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7288968",
+      "https://en.wikipedia.org/wiki/Football_at_the_1954_Asian_Games"
+    ],
+    "notes": "R-168: Indonesia forward; scored v Japan (10') and India (51', 69') and in the bronze medal match at the 1954 Asian Games. Birth from Wikidata (SPARQL, exact en label); the club or role is as printed on the tournament page, not checked against his own article."
+  },
+  {
+    "id": "pansanttom-venkatesh-1926",
+    "firstName": "Pansanttom",
+    "lastName": "Venkatesh",
+    "born": "1926-09-08",
+    "country": "india",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16962583",
+      "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games"
+    ],
+    "notes": "R-168: India forward; scored in the 1951 Asian Games quarter-final and semi-final on India's way to gold. Birth from Wikidata (SPARQL, exact en label); the club or role is as printed on the tournament page, not checked against his own article."
   }
 ]

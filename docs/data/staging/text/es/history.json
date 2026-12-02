@@ -6209,6 +6209,66 @@
         "https://en.wikipedia.org/wiki/N%C3%AEmes_Olympique",
         "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
       ]
+    },
+    "atlas-guadalajara": {
+      "hook": "El club rojinegro de Guadalajara, fundado en un bar en 1916 y campeón de México por primera vez en 1950-51.",
+      "history": [
+        "El Atlas se fundó el 15 de agosto de 1916 en un bar de Guadalajara y tomó el rojo y el negro del Ampleforth College, cuyo santo patrón, san Lorenzo, pasó a ser también el del club. Se le conoce como Los Rojinegros, Los Zorros y La Academia.",
+        "Ganó su primera Copa México en 1945-46 ante el Atlante y otra en 1949-50, y en 1950-51 conquistó por primera vez la liga con doce victorias en 22 partidos. Dos años después, tras perder 4-0 con el Tampico, descendió y regresó a Primera la temporada siguiente."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atlas_F.C."
+      ]
+    },
+    "deportivo-toluca": {
+      "hook": "Los Diablos Rojos de Toluca, ascendidos en 1953 y campeones de la Copa México en 1956.",
+      "history": [
+        "El Toluca se fundó el 12 de febrero de 1917 por empresarios y aficionados al deporte de la ciudad. Su primer uniforme era camiseta blanca con pantalón azul; el rojo y el blanco fueron los colores principales desde 1929, y son los Diablos Rojos.",
+        "Después del Campo del Tívoli (1921-1952) se mudó al Campo Patria, donde el estadio actual se inauguró el 8 de agosto de 1954. Ingresó a la Segunda División en 1950-51, la ganó el 18 de enero de 1953 con un empate 3-3 ante el Irapuato, debutó en Primera el 9 de agosto de 1953 venciendo 2-1 al Atlante y ganó la Copa México el 27 de mayo de 1956, 2-1 al Irapuato."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Toluca_F.C."
+      ]
+    },
+    "marte-mexico-city": {
+      "hook": "El club de los soldados de la Ciudad de México que se mudó a Cuernavaca y ganó la liga de 1953-54.",
+      "history": [
+        "El Marte se fundó en la Ciudad de México en 1928, con una primera plantilla formada sobre todo por soldados mexicanos. Jugó en la Primera Fuerza amateur de 1928 a 1943 y ganó su título de 1928-29.",
+        "Permaneció en la Primera División hasta 1955. En 1953 se trasladó a Cuernavaca, y en 1953-54 ganó la liga y, en 1954, el Campeón de Campeones. El club se disolvió poco después, se refundó en 1992 como Marte Morelos y volvió a disolverse en 2001."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Deportivo_Marte"
+      ]
+    },
+    "tersana-sc": {
+      "hook": "Un club de la Administración Marítima, fundado bajo el protectorado británico y subcampeón de Al Ahly en 1949-50.",
+      "history": [
+        "El Tersana Sporting Club se estableció en 1921, cuando Egipto era un protectorado británico, por el mayor inglés E. W. Slaughter, su primer presidente. Se formó sobre todo para el personal de la Administración Marítima, hoy Ministerio de Riego, de la que toma el nombre.",
+        "El club ganó la Copa de Egipto en 1923 y 1929 y la Copa Sultán Hussein en 1928 y 1930. Tuvo su sede primero en Bulaq, luego en Agouza, y en 1958 se trasladó a Mit Okba. En 1949-50 terminó empatado con Al Ahly y perdió por 2-1 el desempate por el título."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tersana_SC"
+      ]
+    },
+    "maccabi-tel-aviv": {
+      "hook": "Fundado en Jaffa en 1906, el equipo dominante del fútbol israelí temprano y cinco veces campeón entre 1949 y 1958.",
+      "history": [
+        "El Maccabi Tel Aviv nació en 1906 en Jaffa como la Asociación HaRishon Le Zion-Yafo y adoptó su nombre actual en 1909, cuando se estableció la ciudad de Tel Aviv. En 1922 fue el primer club de fútbol judío en participar en competiciones locales.",
+        "Entre 1949-50 y 1957-58 ganó la liga cinco veces, en 1949-50, 1951-52, 1953-54, 1955-56 y 1957-58, y la Copa del Estado en 1954, con un 4-0 al Maccabi Netanya que fue su primer doblete, y en 1958, con un 2-0 al Hapoel Haifa."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maccabi_Tel_Aviv_F.C."
+      ]
+    },
+    "hapoel-petah-tikva": {
+      "hook": "El primer club de fuera de Tel Aviv en ganar la liga israelí, en 1954-55.",
+      "history": [
+        "El Hapoel Petah Tikva sitúa su origen en 1926, con la sección de fútbol establecida en 1934. Llegó a segunda división en 1938 y jugó su primera temporada en la máxima categoría en 1941-42, dos años después de construir un nuevo estadio en la calle Abarbanel.",
+        "En 1954-55, con el entrenador Moshe Varon, fue el primer club de fuera de Tel Aviv en ganar la liga. Fue subcampeón en 1955-56, 1956-57 y 1957-58, y ganó su primera Copa del Estado en 1957, con un 2-1 al Maccabi Jaffa."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hapoel_Petah_Tikva_F.C."
+      ]
     }
   },
   "person": {
@@ -6708,6 +6768,55 @@
         "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads",
         "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_Group_2",
         "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_knockout_stage"
+      ]
+    },
+    "ad-diba-1927": {
+      "bio": "Ad-Diba, nacido el 17 de noviembre de 1927, jugó en el Al-Ittihad de Alejandría y en la selección de Egipto. Marcó el gol de la victoria en la semifinal de 1957 ante Sudán y los cuatro de la final (4-0 a Etiopía, minutos 2, 7, 68 y 89), y fue máximo goleador con cinco y mejor jugador de la primera Copa Africana de Naciones.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q255204",
+        "https://en.wikipedia.org/wiki/1957_Africa_Cup_of_Nations"
+      ]
+    },
+    "raafat-attia-1934": {
+      "bio": "Raafat Attia, nacido el 6 de febrero de 1934, jugó en el Al-Ittihad de Alejandría y en la selección de Egipto. El 10 de febrero de 1957 marcó el primer gol de la historia de la Copa Africana de Naciones, un penalti en el minuto 21 de la victoria 2-1 de Egipto sobre Sudán en semifinales.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7278381",
+        "https://en.wikipedia.org/wiki/1957_Africa_Cup_of_Nations"
+      ]
+    },
+    "hanafy-bastan-1922": {
+      "bio": "Hanafy Bastan, nacido el 6 de enero de 1922, fue defensa del Zamalek y capitán de la selección de Egipto que ganó la primera Copa Africana de Naciones en Jartum en febrero de 1957; la página del torneo lo muestra con el trofeo.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q5646832",
+        "https://en.wikipedia.org/wiki/1957_Africa_Cup_of_Nations"
+      ]
+    },
+    "nahum-stelmach-1936": {
+      "bio": "Nahum Stelmach, nacido el 19 de julio de 1936, fue el delantero de Israel en la primera Copa Asiática de la AFC, en Hong Kong en septiembre de 1956: marcó en los tres partidos de Israel (uno a Hong Kong, uno a Corea del Sur y dos a Vietnam del Sur) y fue máximo goleador con cuatro goles.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2704548",
+        "https://en.wikipedia.org/wiki/1956_AFC_Asian_Cup"
+      ]
+    },
+    "toshio-iwatani-1925": {
+      "bio": "Toshio Iwatani, nacido el 24 de octubre de 1925, marcó los dos goles (minutos 40 y 45) de la victoria de Japón por 2-0 sobre Afganistán en el partido por la medalla de bronce de los Juegos Asiáticos de 1951 en Nueva Delhi, y fue uno de los cuatro máximos goleadores del torneo.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2535911",
+        "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games"
+      ]
+    },
+    "ramang-1924": {
+      "bio": "Ramang, nacido el 24 de abril de 1924, jugó con Indonesia en los Juegos Asiáticos de 1954 en Manila: marcó a Japón (5-3), dos veces a la India (4-0) y en el partido por el bronce, perdido 4-5 ante Birmania.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q7288968",
+        "https://en.wikipedia.org/wiki/Football_at_the_1954_Asian_Games"
+      ]
+    },
+    "pansanttom-venkatesh-1926": {
+      "bio": "Pansanttom Venkatesh, nacido el 8 de septiembre de 1926, marcó para la India en la victoria 3-0 sobre Indonesia en cuartos (minuto 45) y en la 3-0 sobre Afganistán en semifinales (minuto 10) en los Juegos Asiáticos de 1951 en Nueva Delhi, donde la India ganó el oro, y fue uno de los cuatro máximos goleadores.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q16962583",
+        "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games"
       ]
     }
   }
