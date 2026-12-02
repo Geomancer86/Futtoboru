@@ -235791,9 +235791,11 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q355923",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
     ],
-    "notes": "R-209: 1982 FIFA World Cup squad of Italy (shirt 16, MF, club Roma; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-209: 1982 FIFA World Cup squad of Italy (shirt 16, MF, club Roma; birth date as printed on the squads page). Country = the national team. R-211: birth 1955-03-13 from Wikidata Q355923 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
   },
   {
     "id": "daniele-massaro-1961",
@@ -237147,9 +237149,11 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q222675",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
     ],
-    "notes": "R-209: 1982 FIFA World Cup squad of Belgium (shirt 9, FW, club Lierse; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-209: 1982 FIFA World Cup squad of Belgium (shirt 9, FW, club Lierse; birth date as printed on the squads page). Country = the national team. R-211: birth 1959-01-26 from Wikidata Q222675 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
   },
   {
     "id": "jan-ceulemans-1957",
@@ -237231,9 +237235,11 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q651582",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
     ],
-    "notes": "R-209: 1982 FIFA World Cup squad of Belgium (shirt 21, FW, club Antwerp; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-209: 1982 FIFA World Cup squad of Belgium (shirt 21, FW, club Antwerp; birth date as printed on the squads page). Country = the national team. R-211: birth 1960-07-28 from Wikidata Q651582 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
   },
   {
     "id": "jacky-munaron-1956",
@@ -237243,9 +237249,11 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q670545",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
     ],
-    "notes": "R-209: 1982 FIFA World Cup squad of Belgium (shirt 22, GK, club Anderlecht; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-209: 1982 FIFA World Cup squad of Belgium (shirt 22, GK, club Anderlecht; birth date as printed on the squads page). Country = the national team. R-211: birth 1956-09-08 from Wikidata Q670545 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
   },
   {
     "id": "juan-barbas-1959",
@@ -237855,9 +237863,11 @@
     "country": "czech-republic",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q204978",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
     ],
-    "notes": "R-209: 1982 FIFA World Cup squad of Czechoslovakia (shirt 8, MF, club Rapid Wien; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-209: 1982 FIFA World Cup squad of Czechoslovakia (shirt 8, MF, club Rapid Wien; birth date as printed on the squads page). Country = the national team. R-211: birth 1948-12-02 from Wikidata Q204978 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
   },
   {
     "id": "tomas-kriz-1959",
@@ -238983,9 +238993,13 @@
     "country": "ireland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q380223",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1983_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final"
     ],
-    "notes": "R-209: 1982 FIFA World Cup squad of Northern Ireland (shirt 16, FW, club Manchester United; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-209: 1982 FIFA World Cup squad of Northern Ireland (shirt 16, FW, club Manchester United; birth date as printed on the squads page). Country = the national team. R-211: birth 1965-05-07 from Wikidata Q380223 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1982-83; Manchester United 1984-85."
   },
   {
     "id": "johnny-jameson-1958",
@@ -239514,5 +239528,2105 @@
       "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_6"
     ],
     "notes": "R-209: Soviet Union 1982 World Cup player named in the match line-ups (group 6 pages, second round Group A); the squads page text for the Soviet Union was cut off and no birth was read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "adrian-heath-1961",
+    "firstName": "Adrian",
+    "lastName": "Heath",
+    "born": "1961-01-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q373122",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-01-11 from Wikidata Q373122 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1985-86."
+  },
+  {
+    "id": "agostino-di-bartolomei-1955",
+    "firstName": "Agostino",
+    "lastName": "Di Bartolomei",
+    "born": "1955-04-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q395648",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1955-04-08 from Wikidata Q395648 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "alan-davies-1961",
+    "firstName": "Alan",
+    "lastName": "Davies",
+    "born": "1961-12-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q528966",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-12-05 from Wikidata Q528966 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1982-83."
+  },
+  {
+    "id": "alan-harper-1960",
+    "firstName": "Alan",
+    "lastName": "Harper",
+    "born": "1960-11-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2636716",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-11-01 from Wikidata Q2636716 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85."
+  },
+  {
+    "id": "alan-irvine-1958",
+    "firstName": "Alan",
+    "lastName": "Irvine",
+    "born": "1958-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2830524",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-07-12 from Wikidata Q2830524 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84."
+  },
+  {
+    "id": "alan-judge-1960",
+    "firstName": "Alan",
+    "lastName": "Judge",
+    "born": "1960-05-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4707005",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-05-14 from Wikidata Q4707005 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "alan-mcdonald-1963",
+    "firstName": "Alan",
+    "lastName": "McDonald",
+    "born": "1963-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q714511",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-10-12 from Wikidata Q714511 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Queens Park Rangers 1985-86."
+  },
+  {
+    "id": "ally-dick-1965",
+    "firstName": "Ally",
+    "lastName": "Dick",
+    "born": "1965-04-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4161445",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1965-04-25 from Wikidata Q4161445 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1983-84."
+  },
+  {
+    "id": "andy-thomas-1962",
+    "firstName": "Andy",
+    "lastName": "Thomas",
+    "born": "1962-12-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4761388",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-12-16 from Wikidata Q4761388 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "arnor-gujohnsen-1961",
+    "firstName": "Arnór",
+    "lastName": "Guðjohnsen",
+    "born": "1961-04-30",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q557163",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-04-30 from Wikidata Q557163 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "ashley-grimes-1957",
+    "firstName": "Ashley",
+    "lastName": "Grimes",
+    "born": "1957-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3443433",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-08-02 from Wikidata Q3443433 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1982-83."
+  },
+  {
+    "id": "astutillo-malgioglio-1958",
+    "firstName": "Astutillo",
+    "lastName": "Malgioglio",
+    "born": "1958-05-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3627671",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-05-03 from Wikidata Q3627671 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "barry-venison-1964",
+    "firstName": "Barry",
+    "lastName": "Venison",
+    "born": "1964-08-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q276157",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1964-08-16 from Wikidata Q276157 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85."
+  },
+  {
+    "id": "beniamino-vignola-1959",
+    "firstName": "Beniamino",
+    "lastName": "Vignola",
+    "born": "1959-06-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q817291",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-06-12 from Wikidata Q817291 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "bob-bolder-1958",
+    "firstName": "Bob",
+    "lastName": "Bolder",
+    "born": "1958-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3641272",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-10-02 from Wikidata Q3641272 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1983-84."
+  },
+  {
+    "id": "bobby-mimms-1963",
+    "firstName": "Bobby",
+    "lastName": "Mimms",
+    "born": "1963-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q888630",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-10-12 from Wikidata Q888630 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1985-86."
+  },
+  {
+    "id": "brian-stein-1957",
+    "firstName": "Brian",
+    "lastName": "Stein",
+    "born": "1957-10-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2925011",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1957-10-19 from Wikidata Q2925011 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1984-02-29."
+  },
+  {
+    "id": "bruno-limido-1961",
+    "firstName": "Bruno",
+    "lastName": "Limido",
+    "born": "1961-03-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1410942",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-03-07 from Wikidata Q1410942 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "cesare-prandelli-1957",
+    "firstName": "Cesare",
+    "lastName": "Prandelli",
+    "born": "1957-08-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q218380",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-08-19 from Wikidata Q218380 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "chris-pile-1967",
+    "firstName": "Chris",
+    "lastName": "Pile",
+    "born": "1967-04-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5107769",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1967-04-04 from Wikidata Q5107769 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1984-85."
+  },
+  {
+    "id": "chris-ramsey-1962",
+    "firstName": "Chris",
+    "lastName": "Ramsey",
+    "born": "1962-04-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5107822",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-04-28 from Wikidata Q5107822 (exact English label, footballer, a club of the match in his Wikidata club list: Brighton & Hove Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83."
+  },
+  {
+    "id": "chris-turner-1958",
+    "firstName": "Chris",
+    "lastName": "Turner",
+    "born": "1958-09-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5108332",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-09-15 from Wikidata Q5108332 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85."
+  },
+  {
+    "id": "chris-waddle-1960",
+    "firstName": "Chris",
+    "lastName": "Waddle",
+    "born": "1960-12-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q352878",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1960-12-14 from Wikidata Q352878 (exact English label, footballer, a club of the match in his Wikidata club list: Newcastle United F.C., Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1985-03-26; England national side 1985-05-25; England national side 1985-06-06; England national side 1985-06-09; England national side 1985-06-12."
+  },
+  {
+    "id": "clive-walker-1957",
+    "firstName": "Clive",
+    "lastName": "Walker",
+    "born": "1957",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q605027",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth year 1957 from Wikidata Q605027 (exact English label, footballer, club list holds a club a page places him at: Sunderland A.F.C.); the item prints two birth dates in the read (two birth values printed, 1957-06-25 and 1957-05-26; year only), so the year only is staged. Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85."
+  },
+  {
+    "id": "danny-thomas-1961",
+    "firstName": "Danny",
+    "lastName": "Thomas",
+    "born": "1961-11-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5220885",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1961-11-12 from Wikidata Q5220885 (exact English label, footballer, a club of the match in his Wikidata club list: Coventry City F.C., Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1983-84; England national side 1983-06-12; England national side 1983-06-18."
+  },
+  {
+    "id": "danny-wallace-1964",
+    "firstName": "Danny",
+    "lastName": "Wallace",
+    "born": "1964-01-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179926",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1964-01-21 from Wikidata Q1179926 (exact English label, footballer, a club of the match in his Wikidata club list: Southampton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1986-01-29."
+  },
+  {
+    "id": "dario-bonetti-1961",
+    "firstName": "Dario",
+    "lastName": "Bonetti",
+    "born": "1961-08-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1449429",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-08-05 from Wikidata Q1449429 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "dave-langan-1957",
+    "firstName": "Dave",
+    "lastName": "Langan",
+    "born": "1957-02-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5229148",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-02-15 from Wikidata Q5229148 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "dave-watson-1961",
+    "firstName": "Dave",
+    "lastName": "Watson",
+    "born": "1961-11-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1173381",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1961-11-20 from Wikidata Q1173381 (exact English label, footballer, a club of the match in his Wikidata club list: Norwich City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Norwich City 1984-85; England national side 1984-06-10; England national side 1984-06-13; England national side 1984-06-17; England national side 1985-06-09."
+  },
+  {
+    "id": "david-bardsley-1964",
+    "firstName": "David",
+    "lastName": "Bardsley",
+    "born": "1964-09-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3017454",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1964-09-11 from Wikidata Q3017454 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "david-corner-1966",
+    "firstName": "David",
+    "lastName": "Corner",
+    "born": "1966-05-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1174075",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1966-05-15 from Wikidata Q1174075 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85."
+  },
+  {
+    "id": "david-hodgson-1960",
+    "firstName": "David",
+    "lastName": "Hodgson",
+    "born": "1960-08-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q552132",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-08-06 from Wikidata Q552132 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85; Liverpool 1983-84."
+  },
+  {
+    "id": "dennis-van-wijk-1962",
+    "firstName": "Dennis",
+    "lastName": "van Wijk",
+    "born": "1962-12-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q357901",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-12-16 from Wikidata Q357901 (exact English label, footballer, a club of the match in his Wikidata club list: Norwich City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Norwich City 1984-85."
+  },
+  {
+    "id": "derek-mountfield-1962",
+    "firstName": "Derek",
+    "lastName": "Mountfield",
+    "born": "1962-11-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1200077",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-11-02 from Wikidata Q1200077 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85; Everton 1985-86."
+  },
+  {
+    "id": "derek-statham-1959",
+    "firstName": "Derek",
+    "lastName": "Statham",
+    "born": "1959-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3023771",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1959-03-24 from Wikidata Q3023771 (exact English label, footballer, a club of the match in his Wikidata club list: West Bromwich Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1983-02-23; England national side 1983-06-12; England national side 1983-06-15."
+  },
+  {
+    "id": "dirk-vekeman-1960",
+    "firstName": "Dirk",
+    "lastName": "Vekeman",
+    "born": "1960-09-25",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2771660",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-09-25 from Wikidata Q2771660 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "emidio-oddi-1956",
+    "firstName": "Emidio",
+    "lastName": "Oddi",
+    "born": "1956-07-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3724167",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1956-07-22 from Wikidata Q3724167 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "enzo-scifo-1966",
+    "firstName": "Enzo",
+    "lastName": "Scifo",
+    "born": "1966-02-19",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q221432",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1966-02-19 from Wikidata Q221432 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "francesco-vincenzi-1956",
+    "firstName": "Francesco",
+    "lastName": "Vincenzi",
+    "born": "1956-09-30",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3750804",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1956-09-30 from Wikidata Q3750804 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "franco-tancredi-1955",
+    "firstName": "Franco",
+    "lastName": "Tancredi",
+    "born": "1955-01-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q783771",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1955-01-10 from Wikidata Q783771 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "frank-arnesen-1956",
+    "firstName": "Frank",
+    "lastName": "Arnesen",
+    "born": "1956-09-30",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q353969",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1956-09-30 from Wikidata Q353969 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "gary-stevens-1962",
+    "firstName": "Gary",
+    "lastName": "Stevens",
+    "born": "1962-03-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1494812",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1962-03-30 from Wikidata Q1494812 (exact English label, footballer, a club of the match in his Wikidata club list: Brighton & Hove Albion F.C., Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83; Tottenham Hotspur 1983-84; England national side 1986-04-23; England national side 1986-05-17."
+  },
+  {
+    "id": "gary-bannister-1960",
+    "firstName": "Gary",
+    "lastName": "Bannister",
+    "born": "1960-07-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3098517",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-07-22 from Wikidata Q3098517 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Queens Park Rangers 1985-86."
+  },
+  {
+    "id": "gary-bennett-1961",
+    "firstName": "Gary",
+    "lastName": "Bennett",
+    "born": "1961-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5524689",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-12-04 from Wikidata Q5524689 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85."
+  },
+  {
+    "id": "gary-briggs-1959",
+    "firstName": "Gary",
+    "lastName": "Briggs",
+    "born": "1959-06-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5524756",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-06-21 from Wikidata Q5524756 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "gary-gillespie-1960",
+    "firstName": "Gary",
+    "lastName": "Gillespie",
+    "born": "1960-07-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q939490",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-07-05 from Wikidata Q939490 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1983-84; Liverpool 1984-85."
+  },
+  {
+    "id": "gary-howlett-1865",
+    "firstName": "Gary",
+    "lastName": "Howlett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: 1865 placeholder birth; no Wikidata item whose club list holds a club a page places him at (exact English label, footballer). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83."
+  },
+  {
+    "id": "gary-lineker-1960",
+    "firstName": "Gary",
+    "lastName": "Lineker",
+    "born": "1960-11-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q47778",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1960-11-30 from Wikidata Q47778 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C., Leicester City F.C., Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1985-86; England national side 1984-05-26; England national side 1985-03-26; England national side 1985-05-25; England national side 1985-06-06."
+  },
+  {
+    "id": "gary-mabbutt-1961",
+    "firstName": "Gary",
+    "lastName": "Mabbutt",
+    "born": "1961-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q716756",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1961-08-23 from Wikidata Q716756 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1983-84; England national side 1982-10-13; England national side 1982-11-17; England national side 1982-12-15; England national side 1983-02-23."
+  },
+  {
+    "id": "gary-stevens-1963",
+    "firstName": "Gary",
+    "lastName": "Stevens",
+    "born": "1963-03-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q431278",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1963-03-27 from Wikidata Q431278 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85; Everton 1985-86; England national side 1985-06-06; England national side 1985-06-12."
+  },
+  {
+    "id": "george-reilly-1865",
+    "firstName": "George",
+    "lastName": "Reilly",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: 1865 placeholder birth; no Wikidata item whose club list holds a club a page places him at (exact English label, footballer). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "georges-grun-1962",
+    "firstName": "Georges",
+    "lastName": "Grün",
+    "born": "1962-01-25",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q602873",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-01-25 from Wikidata Q602873 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "gerry-ryan-1955",
+    "firstName": "Gerry",
+    "lastName": "Ryan",
+    "born": "1955-10-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5553019",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1955-10-04 from Wikidata Q5553019 (exact English label, footballer, a club of the match in his Wikidata club list: Brighton & Hove Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83."
+  },
+  {
+    "id": "gordon-chisholm-1960",
+    "firstName": "Gordon",
+    "lastName": "Chisholm",
+    "born": "1960-04-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5584977",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-04-08 from Wikidata Q5584977 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85."
+  },
+  {
+    "id": "graeme-sharp-1960",
+    "firstName": "Graeme",
+    "lastName": "Sharp",
+    "born": "1960-10-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q46981",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-10-16 from Wikidata Q46981 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85; Everton 1985-86."
+  },
+  {
+    "id": "graham-moseley-1953",
+    "firstName": "Graham",
+    "lastName": "Moseley",
+    "born": "1953-11-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5593087",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1953-11-16 from Wikidata Q5593087 (exact English label, footballer, a club of the match in his Wikidata club list: Brighton & Hove Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83."
+  },
+  {
+    "id": "graham-pearce-1959",
+    "firstName": "Graham",
+    "lastName": "Pearce",
+    "born": "1959-07-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5593136",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-07-08 from Wikidata Q5593136 (exact English label, footballer, a club of the match in his Wikidata club list: Brighton & Hove Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83."
+  },
+  {
+    "id": "ian-atkins-1957",
+    "firstName": "Ian",
+    "lastName": "Atkins",
+    "born": "1957-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1655435",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-01-16 from Wikidata Q1655435 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1984-85."
+  },
+  {
+    "id": "ian-culverhouse-1964",
+    "firstName": "Ian",
+    "lastName": "Culverhouse",
+    "born": "1964-09-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5981326",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1964-09-22 from Wikidata Q5981326 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1983-84."
+  },
+  {
+    "id": "ian-dawes-1963",
+    "firstName": "Ian",
+    "lastName": "Dawes",
+    "born": "1963-02-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16195031",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-02-22 from Wikidata Q16195031 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Queens Park Rangers 1985-86."
+  },
+  {
+    "id": "jan-molby-1963",
+    "firstName": "Jan",
+    "lastName": "Mølby",
+    "born": "1963-07-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q375781",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-07-04 from Wikidata Q375781 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1985-86; Liverpool 1984-85."
+  },
+  {
+    "id": "jesper-olsen-1961",
+    "firstName": "Jesper",
+    "lastName": "Olsen",
+    "born": "1961-03-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q453438",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-03-20 from Wikidata Q453438 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1984-85."
+  },
+  {
+    "id": "jim-arnold-1950",
+    "firstName": "Jim",
+    "lastName": "Arnold",
+    "born": "1950-08-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3178727",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1950-08-06 from Wikidata Q3178727 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1984-85."
+  },
+  {
+    "id": "jim-beglin-1963",
+    "firstName": "Jim",
+    "lastName": "Beglin",
+    "born": "1963",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q928480",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth year 1963 from Wikidata Q928480 (exact English label, footballer, club list holds a club a page places him at: Liverpool F.C.); the item prints two birth dates in the read (two birth values printed, 1963-07-22 and 1963-07-29; year only), so the year only is staged. Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1985-86; Liverpool 1984-85."
+  },
+  {
+    "id": "johann-gross-1865",
+    "firstName": "Johann",
+    "lastName": "Gröss",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: 1865 placeholder birth; no Wikidata item whose club list holds a club a page places him at (exact English label, footballer). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "john-aldridge-1958",
+    "firstName": "John",
+    "lastName": "Aldridge",
+    "born": "1958-09-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q342826",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-09-18 from Wikidata Q342826 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "john-bailey-1957",
+    "firstName": "John",
+    "lastName": "Bailey",
+    "born": "1957-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1667047",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-04-01 from Wikidata Q1667047 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85."
+  },
+  {
+    "id": "john-barnes-1963",
+    "firstName": "John",
+    "lastName": "Barnes",
+    "born": "1963-11-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10536",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1963-11-07 from Wikidata Q10536 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84; England national side 1983-05-28; England national side 1983-06-12; England national side 1983-06-15; England national side 1983-06-18."
+  },
+  {
+    "id": "john-byrne-1961",
+    "firstName": "John",
+    "lastName": "Byrne",
+    "born": "1961-02-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q951618",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-02-01 from Wikidata Q951618 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Queens Park Rangers 1985-86."
+  },
+  {
+    "id": "john-trewick-1957",
+    "firstName": "John",
+    "lastName": "Trewick",
+    "born": "1957-06-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6261255",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-06-03 from Wikidata Q6261255 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "karl-brauneder-1960",
+    "firstName": "Karl",
+    "lastName": "Brauneder",
+    "born": "1960-03-13",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1257846",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-03-13 from Wikidata Q1257846 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "kenneth-brylle-1959",
+    "firstName": "Kenneth",
+    "lastName": "Brylle",
+    "born": "1959-05-22",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1371989",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-05-22 from Wikidata Q1371989 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Wikidata label 'Kenneth Brylle Larsen'; the page prints 'Kenneth Brylle'. Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "kenny-jackett-1962",
+    "firstName": "Kenny",
+    "lastName": "Jackett",
+    "born": "1962-01-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10601",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-01-05 from Wikidata Q10601 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "kerry-dixon-1961",
+    "firstName": "Kerry",
+    "lastName": "Dixon",
+    "born": "1961-07-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q703734",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1961-07-24 from Wikidata Q703734 (exact English label, footballer, a club of the match in his Wikidata club list: Chelsea F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1985-06-09; England national side 1985-06-12; England national side 1985-06-16; England national side 1986-02-26; England national side 1986-05-17."
+  },
+  {
+    "id": "kevin-brock-1962",
+    "firstName": "Kevin",
+    "lastName": "Brock",
+    "born": "1962-09-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6395902",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-09-09 from Wikidata Q6395902 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "kevin-macdonald-1960",
+    "firstName": "Kevin",
+    "lastName": "MacDonald",
+    "born": "1960",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q614111",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth year 1960 from Wikidata Q614111 (exact English label, footballer, club list holds a club a page places him at: Liverpool F.C.); the item prints two birth dates in the read (two birth values printed, 1960-11-22 and 1960-12-22; year only), so the year only is staged. Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1985-86."
+  },
+  {
+    "id": "kevin-moran-1956",
+    "firstName": "Kevin",
+    "lastName": "Moran",
+    "born": "1956-04-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q940663",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1983_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1956-04-29 from Wikidata Q940663 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1982-83; Manchester United 1984-85."
+  },
+  {
+    "id": "kevin-richardson-1962",
+    "firstName": "Kevin",
+    "lastName": "Richardson",
+    "born": "1962-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q966909",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-12-04 from Wikidata Q966909 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C., Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85."
+  },
+  {
+    "id": "kurt-garger-1960",
+    "firstName": "Kurt",
+    "lastName": "Garger",
+    "born": "1960-09-15",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1793548",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-09-15 from Wikidata Q1793548 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "lee-sinnott-1965",
+    "firstName": "Lee",
+    "lastName": "Sinnott",
+    "born": "1965-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6515084",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1965-07-12 from Wikidata Q6515084 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "leo-lainer-1960",
+    "firstName": "Leo",
+    "lastName": "Lainer",
+    "born": "1960-09-10",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q282521",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-09-10 from Wikidata Q282521 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "leroy-rosenior-1964",
+    "firstName": "Leroy",
+    "lastName": "Rosenior",
+    "born": "1964-08-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6529026",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1964-08-24 from Wikidata Q6529026 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Queens Park Rangers 1985-86."
+  },
+  {
+    "id": "les-phillips-1963",
+    "firstName": "Les",
+    "lastName": "Phillips",
+    "born": "1963-01-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6529862",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-01-07 from Wikidata Q6529862 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "les-taylor-1956",
+    "firstName": "Les",
+    "lastName": "Taylor",
+    "born": "1956-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6530027",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1956-12-04 from Wikidata Q6530027 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "louie-donowa-1964",
+    "firstName": "Louie",
+    "lastName": "Donowa",
+    "born": "1964-09-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3395544",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1964-09-24 from Wikidata Q3395544 (exact English label, footballer, a club of the match in his Wikidata club list: Norwich City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Norwich City 1984-85."
+  },
+  {
+    "id": "luciano-bodini-1954",
+    "firstName": "Luciano",
+    "lastName": "Bodini",
+    "born": "1954-02-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1446681",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1954-02-12 from Wikidata Q1446681 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "luciano-favero-1957",
+    "firstName": "Luciano",
+    "lastName": "Favero",
+    "born": "1957-10-11",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1371042",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-10-11 from Wikidata Q1371042 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "luther-blissett-1958",
+    "firstName": "Luther",
+    "lastName": "Blissett",
+    "born": "1958-02-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10531",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1958-02-01 from Wikidata Q10531 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1982-10-13; England national side 1982-12-15; England national side 1983-02-23; England national side 1983-03-30; England national side 1983-04-27."
+  },
+  {
+    "id": "malcolm-shotton-1957",
+    "firstName": "Malcolm",
+    "lastName": "Shotton",
+    "born": "1957-02-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3843849",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-02-16 from Wikidata Q3843849 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "mark-barham-1962",
+    "firstName": "Mark",
+    "lastName": "Barham",
+    "born": "1962-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q693137",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1962-07-12 from Wikidata Q693137 (exact English label, footballer, a club of the match in his Wikidata club list: Norwich City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Norwich City 1984-85; England national side 1983-06-12; England national side 1983-06-15."
+  },
+  {
+    "id": "mark-bowen-1963",
+    "firstName": "Mark",
+    "lastName": "Bowen",
+    "born": "1963-12-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1092611",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-12-07 from Wikidata Q1092611 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1983-84."
+  },
+  {
+    "id": "mark-chamberlain-1961",
+    "firstName": "Mark",
+    "lastName": "Chamberlain",
+    "born": "1961-11-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q860937",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1961-11-19 from Wikidata Q860937 (exact English label, footballer, a club of the match in his Wikidata club list: Stoke City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1982-12-15; England national side 1983-09-21; England national side 1984-05-26; England national side 1984-06-02; England national side 1984-06-10."
+  },
+  {
+    "id": "mark-falco-1960",
+    "firstName": "Mark",
+    "lastName": "Falco",
+    "born": "1960-10-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3849476",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-10-22 from Wikidata Q3849476 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1983-84."
+  },
+  {
+    "id": "mark-hateley-1961",
+    "firstName": "Mark",
+    "lastName": "Hateley",
+    "born": "1961-11-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q703717",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1961-11-07 from Wikidata Q703717 (exact English label, footballer, a club of the match in his Wikidata club list: Portsmouth F.C., AC Milan). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1984-06-02; England national side 1984-06-10; England national side 1984-06-13; England national side 1984-06-17; England national side 1984-09-12."
+  },
+  {
+    "id": "mark-hughes-1963",
+    "firstName": "Mark",
+    "lastName": "Hughes",
+    "born": "1963-11-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q214513",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-11-01 from Wikidata Q214513 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1984-85."
+  },
+  {
+    "id": "mark-tullio-strukelj-1962",
+    "firstName": "Mark Tullio",
+    "lastName": "Strukelj",
+    "born": "1962-06-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3849575",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-06-23 from Wikidata Q3849575 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Printed 'Mark Tullio Strukelj' on the final page. Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "mark-wright-1963",
+    "firstName": "Mark",
+    "lastName": "Wright",
+    "born": "1963-08-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q526694",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1963-08-01 from Wikidata Q526694 (exact English label, footballer, a club of the match in his Wikidata club list: Southampton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1984-05-02; England national side 1984-09-12; England national side 1985-03-26; England national side 1985-06-06; England national side 1985-06-12."
+  },
+  {
+    "id": "martin-allen-1965",
+    "firstName": "Martin",
+    "lastName": "Allen",
+    "born": "1965-08-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3850026",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1965-08-14 from Wikidata Q3850026 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Queens Park Rangers 1985-86."
+  },
+  {
+    "id": "massimo-bonini-1959",
+    "firstName": "Massimo",
+    "lastName": "Bonini",
+    "born": "1959-10-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q68043",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-10-13 from Wikidata Q68043 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "massimo-briaschi-1958",
+    "firstName": "Massimo",
+    "lastName": "Briaschi",
+    "born": "1958-05-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1485330",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-05-12 from Wikidata Q1485330 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "michael-konsel-1962",
+    "firstName": "Michael",
+    "lastName": "Konsel",
+    "born": "1962-03-06",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q691814",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-03-06 from Wikidata Q691814 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "michael-robinson-1958",
+    "firstName": "Michael",
+    "lastName": "Robinson",
+    "born": "1958-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1929070",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-07-12 from Wikidata Q1929070 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C., Brighton & Hove Albion F.C., Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83; Liverpool 1983-84; Queens Park Rangers 1985-86."
+  },
+  {
+    "id": "michel-de-groote-1955",
+    "firstName": "Michel",
+    "lastName": "De Groote",
+    "born": "1955-10-18",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3309411",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1955-10-18 from Wikidata Q3309411 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "michele-nappi-1951",
+    "firstName": "Michele",
+    "lastName": "Nappi",
+    "born": "1951-08-30",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3856729",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1951-08-30 from Wikidata Q3856729 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "mike-duxbury-1959",
+    "firstName": "Mike",
+    "lastName": "Duxbury",
+    "born": "1959-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q963888",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1983_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1959-09-01 from Wikidata Q963888 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1982-83; Manchester United 1984-85; England national side 1983-11-16; England national side 1984-02-29; England national side 1984-05-02."
+  },
+  {
+    "id": "mo-johnston-1963",
+    "firstName": "Mo",
+    "lastName": "Johnston",
+    "born": "1963-04-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1342936",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-04-13 from Wikidata Q1342936 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "morten-olsen-1949",
+    "firstName": "Morten",
+    "lastName": "Olsen",
+    "born": "1949-08-14",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q310103",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1949-08-14 from Wikidata Q310103 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "neil-price-1964",
+    "firstName": "Neil",
+    "lastName": "Price",
+    "born": "1964-02-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10459711",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1964-02-15 from Wikidata Q10459711 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "neil-smillie-1958",
+    "firstName": "Neil",
+    "lastName": "Smillie",
+    "born": "1958-07-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6989321",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-07-19 from Wikidata Q6989321 (exact English label, footballer, a club of the match in his Wikidata club list: Brighton & Hove Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83."
+  },
+  {
+    "id": "neville-southall-1958",
+    "firstName": "Neville",
+    "lastName": "Southall",
+    "born": "1958-09-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q436650",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-09-16 from Wikidata Q436650 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85."
+  },
+  {
+    "id": "nick-pickering-1963",
+    "firstName": "Nick",
+    "lastName": "Pickering",
+    "born": "1963-08-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3065122",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1963-08-04 from Wikidata Q3065122 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Printed 'Nigel Pickering' in the RSSSF England line-up (Sunderland); staged as the Wikidata footballer Nick Pickering (Sunderland in his club list), the same club - flagged. Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85; England national side 1983-06-18."
+  },
+  {
+    "id": "nicola-caricola-1963",
+    "firstName": "Nicola",
+    "lastName": "Caricola",
+    "born": "1963-02-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q368406",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-02-13 from Wikidata Q368406 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "nigel-callaghan-1962",
+    "firstName": "Nigel",
+    "lastName": "Callaghan",
+    "born": "1962-09-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7032280",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-09-12 from Wikidata Q7032280 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "odoacre-chierico-1959",
+    "firstName": "Odoacre",
+    "lastName": "Chierico",
+    "born": "1959-03-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1614185",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-03-28 from Wikidata Q1614185 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "pat-van-den-hauwe-1960",
+    "firstName": "Pat",
+    "lastName": "Van Den Hauwe",
+    "born": "1960-12-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q94864",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-12-16 from Wikidata Q94864 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1984-85; Everton 1985-86."
+  },
+  {
+    "id": "paul-atkinson-1961",
+    "firstName": "Paul",
+    "lastName": "Atkinson",
+    "born": "1961-08-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7149127",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-08-14 from Wikidata Q7149127 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "paul-barron-1953",
+    "firstName": "Paul",
+    "lastName": "Barron",
+    "born": "1953-09-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7149246",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1953-09-16 from Wikidata Q7149246 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Queens Park Rangers 1985-86."
+  },
+  {
+    "id": "paul-bracewell-1962",
+    "firstName": "Paul",
+    "lastName": "Bracewell",
+    "born": "1962-07-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q550487",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1962-07-19 from Wikidata Q550487 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1984-85; Everton 1985-86; England national side 1985-06-12; England national side 1985-06-16."
+  },
+  {
+    "id": "paul-haylock-1865",
+    "firstName": "Paul",
+    "lastName": "Haylock",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: 1865 placeholder birth; no Wikidata item whose club list holds a club a page places him at (exact English label, footballer). Country is the nation of his club or national side (nationality not read). Seen at: Norwich City 1984-85."
+  },
+  {
+    "id": "paul-mcgrath-1959",
+    "firstName": "Paul",
+    "lastName": "McGrath",
+    "born": "1959-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q380200",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-12-04 from Wikidata Q380200 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1984-85."
+  },
+  {
+    "id": "paul-walsh-1962",
+    "firstName": "Paul",
+    "lastName": "Walsh",
+    "born": "1962-10-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1362206",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1962-10-01 from Wikidata Q1362206 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1984-85; England national side 1983-06-12; England national side 1983-06-15; England national side 1983-06-18; England national side 1984-02-29."
+  },
+  {
+    "id": "paulo-roberto-falcao-1953",
+    "firstName": "Paulo Roberto",
+    "lastName": "Falcão",
+    "born": "1953-10-16",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q312454",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1953-10-16 from Wikidata Q312454 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "per-frimann-1962",
+    "firstName": "Per",
+    "lastName": "Frimann",
+    "born": "1962-06-04",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1357383",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-06-04 from Wikidata Q1357383 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "peter-beardsley-1961",
+    "firstName": "Peter",
+    "lastName": "Beardsley",
+    "born": "1961-01-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q344989",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1961-01-18 from Wikidata Q344989 (exact English label, footballer, a club of the match in his Wikidata club list: Newcastle United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1986-01-29; England national side 1986-02-26; England national side 1986-03-26; England national side 1986-05-17; England national side 1986-05-24."
+  },
+  {
+    "id": "peter-davenport-1961",
+    "firstName": "Peter",
+    "lastName": "Davenport",
+    "born": "1961-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1334416",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1961-03-24 from Wikidata Q1334416 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1985-03-26."
+  },
+  {
+    "id": "peter-hrstic-1961",
+    "firstName": "Peter",
+    "lastName": "Hrstic",
+    "born": "1961-09-24",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16589759",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-09-24 from Wikidata Q16589759 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "peter-mendham-1960",
+    "firstName": "Peter",
+    "lastName": "Mendham",
+    "born": "1960-04-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7175848",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-04-09 from Wikidata Q7175848 (exact English label, footballer, a club of the match in his Wikidata club list: Norwich City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Norwich City 1984-85."
+  },
+  {
+    "id": "peter-pacult-1959",
+    "firstName": "Peter",
+    "lastName": "Pacult",
+    "born": "1959-10-28",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q683780",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-10-28 from Wikidata Q683780 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "peter-reid-1956",
+    "firstName": "Peter",
+    "lastName": "Reid",
+    "born": "1956-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q360514",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1956-06-20 from Wikidata Q360514 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85; Everton 1985-86; England national side 1985-06-09; England national side 1985-06-12."
+  },
+  {
+    "id": "ray-houghton-1962",
+    "firstName": "Ray",
+    "lastName": "Houghton",
+    "born": "1962-01-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q703538",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-01-09 from Wikidata Q703538 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "reinhard-kienast-1959",
+    "firstName": "Reinhard",
+    "lastName": "Kienast",
+    "born": "1959-09-02",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q876649",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-09-02 from Wikidata Q876649 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "remi-moses-1960",
+    "firstName": "Remi",
+    "lastName": "Moses",
+    "born": "1960-11-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4299645",
+      "https://en.wikipedia.org/wiki/1983_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-11-14 from Wikidata Q4299645 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1982-83."
+  },
+  {
+    "id": "richard-cooke-1965",
+    "firstName": "Richard",
+    "lastName": "Cooke",
+    "born": "1965-09-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1614696",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1965-09-04 from Wikidata Q1614696 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1983-84."
+  },
+  {
+    "id": "ricky-hill-1959",
+    "firstName": "Ricky",
+    "lastName": "Hill",
+    "born": "1959-03-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10379449",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1959-03-03 from Wikidata Q10379449 (exact English label, footballer, a club of the match in his Wikidata club list: Luton Town F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1982-09-22; England national side 1982-10-13; England national side 1986-01-29."
+  },
+  {
+    "id": "roberto-pruzzo-1955",
+    "firstName": "Roberto",
+    "lastName": "Pruzzo",
+    "born": "1955-04-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q515901",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1955-04-01 from Wikidata Q515901 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "rudi-weinhofer-1962",
+    "firstName": "Rudi",
+    "lastName": "Weinhofer",
+    "born": "1962-05-07",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7376971",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-05-07 from Wikidata Q7376971 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "sebastiano-nela-1961",
+    "firstName": "Sebastiano",
+    "lastName": "Nela",
+    "born": "1961-03-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q978010",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-03-13 from Wikidata Q978010 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "sergio-brio-1956",
+    "firstName": "Sergio",
+    "lastName": "Brio",
+    "born": "1956-08-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q68056",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1956-08-19 from Wikidata Q68056 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "stefano-tacconi-1957",
+    "firstName": "Stefano",
+    "lastName": "Tacconi",
+    "born": "1957-05-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q375012",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-05-13 from Wikidata Q375012 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
+  },
+  {
+    "id": "steve-berry-1963",
+    "firstName": "Steve",
+    "lastName": "Berry",
+    "born": "1963-04-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7611941",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-04-04 from Wikidata Q7611941 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85."
+  },
+  {
+    "id": "steve-bruce-1960",
+    "firstName": "Steve",
+    "lastName": "Bruce",
+    "born": "1960-12-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q331904",
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1960-12-31 from Wikidata Q331904 (exact English label, footballer, a club of the match in his Wikidata club list: Norwich City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Norwich City 1984-85."
+  },
+  {
+    "id": "steve-gatting-1959",
+    "firstName": "Steve",
+    "lastName": "Gatting",
+    "born": "1959-05-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q948885",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1959-05-29 from Wikidata Q948885 (exact English label, footballer, a club of the match in his Wikidata club list: Brighton & Hove Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83."
+  },
+  {
+    "id": "steve-hodge-1962",
+    "firstName": "Steve",
+    "lastName": "Hodge",
+    "born": "1962-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q166307",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1962-10-25 from Wikidata Q166307 (exact English label, footballer, a club of the match in his Wikidata club list: Aston Villa F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1986-03-26; England national side 1986-04-23; England national side 1986-05-24."
+  },
+  {
+    "id": "steve-hunt-1956",
+    "firstName": "Steve",
+    "lastName": "Hunt",
+    "born": "1956-08-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7609536",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1956-08-04 from Wikidata Q7609536 (exact English label, footballer, a club of the match in his Wikidata club list: West Bromwich Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: England national side 1984-05-26; England national side 1984-06-02."
+  },
+  {
+    "id": "steve-mcmahon-1961",
+    "firstName": "Steve",
+    "lastName": "McMahon",
+    "born": "1961-08-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q706593",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-08-20 from Wikidata Q706593 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1985-86."
+  },
+  {
+    "id": "steve-nicol-1961",
+    "firstName": "Steve",
+    "lastName": "Nicol",
+    "born": "1961-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q287911",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1961-12-11 from Wikidata Q287911 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1985-86; Liverpool 1983-84; Liverpool 1984-85."
+  },
+  {
+    "id": "steve-sherwood-1953",
+    "firstName": "Steve",
+    "lastName": "Sherwood",
+    "born": "1953-12-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7613909",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1953-12-10 from Wikidata Q7613909 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "steve-terry-1962",
+    "firstName": "Steve",
+    "lastName": "Terry",
+    "born": "1962-06-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7614108",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1962-06-14 from Wikidata Q7614108 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+  },
+  {
+    "id": "steve-wicks-1956",
+    "firstName": "Steve",
+    "lastName": "Wicks",
+    "born": "1956-10-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7614299",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1956-10-03 from Wikidata Q7614299 (exact English label, footballer, a club of the match in his Wikidata club list: Queens Park Rangers F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Queens Park Rangers 1985-86."
+  },
+  {
+    "id": "tony-grealish-1956",
+    "firstName": "Tony",
+    "lastName": "Grealish",
+    "born": "1956-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7822482",
+      "https://en.wikipedia.org/wiki/1983_FA_Cup_final"
+    ],
+    "notes": "R-211: birth 1956-09-21 from Wikidata Q7822482 (exact English label, footballer, a club of the match in his Wikidata club list: Brighton & Hove Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83."
+  },
+  {
+    "id": "tony-parks-1963",
+    "firstName": "Tony",
+    "lastName": "Parks",
+    "born": "1963-01-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7823128",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-01-26 from Wikidata Q7823128 (exact English label, footballer, a club of the match in his Wikidata club list: Tottenham Hotspur F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Tottenham Hotspur 1983-84."
+  },
+  {
+    "id": "trevor-hebberd-1958",
+    "firstName": "Trevor",
+    "lastName": "Hebberd",
+    "born": "1958-06-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3998499",
+      "https://en.wikipedia.org/wiki/1986_Football_League_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-06-19 from Wikidata Q3998499 (exact English label, footballer, a club of the match in his Wikidata club list: Oxford United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oxford United 1985-86."
+  },
+  {
+    "id": "trevor-steven-1963",
+    "firstName": "Trevor",
+    "lastName": "Steven",
+    "born": "1963-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q465970",
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
+      "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final",
+      "https://www.rsssf.org/tablese/eng-intres80.html"
+    ],
+    "notes": "R-211: birth 1963-09-21 from Wikidata Q465970 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85; Everton 1985-86; England national side 1985-03-26; England national side 1985-06-06."
+  },
+  {
+    "id": "ubaldo-righetti-1963",
+    "firstName": "Ubaldo",
+    "lastName": "Righetti",
+    "born": "1963-03-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q200933",
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "notes": "R-211: birth 1963-03-01 from Wikidata Q200933 (exact English label, footballer, a club of the match in his Wikidata club list: AS Roma). Country is the nation of his club or national side (nationality not read). Seen at: Roma 1983-84."
+  },
+  {
+    "id": "walter-de-greef-1957",
+    "firstName": "Walter",
+    "lastName": "De Greef",
+    "born": "1957-11-12",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1370906",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1957-11-12 from Wikidata Q1370906 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "wim-hofkens-1958",
+    "firstName": "Wim",
+    "lastName": "Hofkens",
+    "born": "1958-03-27",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2758089",
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "notes": "R-211: birth 1958-03-27 from Wikidata Q2758089 (exact English label, footballer, a club of the match in his Wikidata club list: R.S.C. Anderlecht). Country is the nation of his club or national side (nationality not read). Seen at: Anderlecht 1983-84."
+  },
+  {
+    "id": "zlatko-kranjcar-1956",
+    "firstName": "Zlatko",
+    "lastName": "Kranjčar",
+    "born": "1956-11-15",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q207166",
+      "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
+    ],
+    "notes": "R-211: birth 1956-11-15 from Wikidata Q207166 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
   }
 ]

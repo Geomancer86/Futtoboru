@@ -28,3 +28,20 @@ All 16 tables: W+D+L = 42 (46 for the Thirds and Fourths), points = 3W+D, goals 
 1. England 1986-87 to 1989-90: Liverpool 1988 and 1990, Arsenal 1989 (Anfield), Hillsborough (15 Apr 1989) and the Taylor Report, the 1986 and 1990 World Cup squads.
 2. Grounds and clubs of this period: Heysel, Valley Parade, Vicarage Road, Carrow Road, Loftus Road, Goldstone Ground, Manor Ground (Oxford).
 3. League Cup/FA Cup routes and semi-finals 1983-86, and the Scotland/Wales/Ireland 1982-86 sides.
+
+## Fold (R-211, 2026-12-02)
+- `incoming/R-211/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 73 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 157 new, 0 identical, 6 differing, 0 squads unioned
+- `seasons/1982-83/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1983-84/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1984-85/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1985-86/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alexandre-czerniatynski-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `antonin-panenka-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bruno-conti-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `erwin-vandenbergh-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jacky-munaron-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `norman-whiteside-1965` differs from the top-level record (top-level kept, sources/notes merged)

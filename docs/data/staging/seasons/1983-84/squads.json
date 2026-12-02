@@ -1,0 +1,135 @@
+[
+  {
+    "club": "as-roma",
+    "players": [
+      "franco-tancredi-1955",
+      "michele-nappi-1951",
+      "dario-bonetti-1961",
+      "ubaldo-righetti-1963",
+      "paulo-roberto-falcao-1953",
+      "sebastiano-nela-1961",
+      "bruno-conti-1955",
+      "toninho-cerezo-1955",
+      "roberto-pruzzo-1955",
+      "agostino-di-bartolomei-1955",
+      "francesco-graziani-1952",
+      "odoacre-chierico-1959",
+      "mark-tullio-strukelj-1962",
+      "astutillo-malgioglio-1958",
+      "emidio-oddi-1956",
+      "francesco-vincenzi-1956"
+    ],
+    "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1983-84 as printed on https://en.wikipedia.org/wiki/1984_European_Cup_final."
+  },
+  {
+    "club": "everton",
+    "players": [
+      "neville-southall-1958",
+      "gary-stevens-1963",
+      "john-bailey-1957",
+      "kevin-ratcliffe-1960",
+      "derek-mountfield-1962",
+      "peter-reid-1956",
+      "trevor-steven-1963",
+      "adrian-heath-1961",
+      "graeme-sharp-1960",
+      "andy-gray-1955",
+      "kevin-richardson-1962",
+      "alan-harper-1960",
+      "alan-irvine-1958",
+      "kevin-sheedy-1959",
+      "andy-king-1956"
+    ],
+    "ground": "goodison-park",
+    "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1983-84 as printed on https://en.wikipedia.org/wiki/1984_FA_Cup_final, https://en.wikipedia.org/wiki/1984_Football_League_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "bruce-grobbelaar-1957",
+      "phil-neal-1951",
+      "alan-kennedy-1954",
+      "mark-lawrenson-1957",
+      "ronnie-whelan-1961",
+      "alan-hansen-1955",
+      "kenny-dalglish-1951",
+      "sammy-lee-1959",
+      "ian-rush-1961",
+      "craig-johnston-1960",
+      "graeme-souness-1953",
+      "michael-robinson-1958",
+      "steve-nicol-1961",
+      "bob-bolder-1958",
+      "david-hodgson-1960",
+      "gary-gillespie-1960"
+    ],
+    "ground": "anfield",
+    "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1983-84 as printed on https://en.wikipedia.org/wiki/1984_Football_League_Cup_final, https://en.wikipedia.org/wiki/1984_European_Cup_final."
+  },
+  {
+    "club": "rsc-anderlecht",
+    "players": [
+      "jacky-munaron-1956",
+      "georges-grun-1962",
+      "walter-de-greef-1957",
+      "morten-olsen-1949",
+      "michel-de-groote-1955",
+      "wim-hofkens-1958",
+      "enzo-scifo-1966",
+      "rene-vandereycken-1953",
+      "kenneth-brylle-1959",
+      "erwin-vandenbergh-1959",
+      "alexandre-czerniatynski-1960",
+      "franky-vercauteren-1956",
+      "frank-arnesen-1956",
+      "dirk-vekeman-1960",
+      "per-frimann-1962",
+      "arnor-gujohnsen-1961"
+    ],
+    "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1983-84 as printed on https://en.wikipedia.org/wiki/1984_UEFA_Cup_final."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "tony-parks-1963",
+      "danny-thomas-1961",
+      "graham-roberts-1959",
+      "paul-miller-1959",
+      "chris-hughton-1958",
+      "gary-stevens-1962",
+      "steve-perryman-1951",
+      "micky-hazard-1960",
+      "tony-galvin-1956",
+      "mark-falco-1960",
+      "steve-archibald-1956",
+      "gary-mabbutt-1961",
+      "garth-crooks-1958",
+      "richard-cooke-1965",
+      "ian-culverhouse-1964",
+      "ray-clemence-1948",
+      "osvaldo-ardiles-1952",
+      "ally-dick-1965",
+      "mark-bowen-1963"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1983-84 as printed on https://en.wikipedia.org/wiki/1984_UEFA_Cup_final."
+  },
+  {
+    "club": "watford",
+    "players": [
+      "steve-sherwood-1953",
+      "david-bardsley-1964",
+      "neil-price-1964",
+      "les-taylor-1956",
+      "steve-terry-1962",
+      "lee-sinnott-1965",
+      "nigel-callaghan-1962",
+      "mo-johnston-1963",
+      "george-reilly-1865",
+      "kenny-jackett-1962",
+      "john-barnes-1963",
+      "paul-atkinson-1961"
+    ],
+    "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1983-84 as printed on https://en.wikipedia.org/wiki/1984_FA_Cup_final."
+  }
+]
