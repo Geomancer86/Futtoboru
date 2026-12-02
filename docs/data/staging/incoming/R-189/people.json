@@ -1,0 +1,171 @@
+[
+ {
+  "id": "karoly-fater-1940",
+  "firstName": "Károly",
+  "lastName": "Fatér",
+  "born": "1940-04-09",
+  "country": "hungary",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Hungary (shirt 1, goalkeeper), club as printed 'Csepel'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "ivan-menczel-1941",
+  "firstName": "Iván",
+  "lastName": "Menczel",
+  "born": "1941-12-14",
+  "country": "hungary",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Hungary (shirt 5, defender), club as printed 'Vasas'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "lajos-dunai-1942",
+  "firstName": "Lajos",
+  "lastName": "Dunai",
+  "born": "1942-11-29",
+  "country": "hungary",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Hungary (shirt 3, defender), club as printed 'MTK'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "laszlo-nagy-1949",
+  "firstName": "László",
+  "lastName": "Nagy",
+  "born": "1949-10-21",
+  "country": "hungary",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Hungary (shirt 11, forward), club as printed 'Újpesti Dózsa'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "atanas-gerov-1945",
+  "firstName": "Atanas",
+  "lastName": "Gerov",
+  "born": "1945-10-08",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 2, defender), club as printed 'Lokomotiv Sofia'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "georgi-hristakiev-1944",
+  "firstName": "Georgi",
+  "lastName": "Hristakiev",
+  "born": "1944-05-28",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 3, defender), club as printed 'Lokomotiv Sofia'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "kiril-ivkov-1946",
+  "firstName": "Kiril",
+  "lastName": "Ivkov",
+  "born": "1946-06-21",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 5, defender), club as printed 'Levski Sofia'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "ivaylo-georgiev-1942",
+  "firstName": "Ivaylo",
+  "lastName": "Georgiev",
+  "born": "1942-10-31",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 6, midfielder), club as printed 'Lokomotiv Sofia'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "yancho-dimitrov-1943",
+  "firstName": "Yancho",
+  "lastName": "Dimitrov",
+  "born": "1943-03-11",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 15, midfielder), club as printed 'Beroe Stara Zagora'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "atanas-mihaylov-1949",
+  "firstName": "Atanas",
+  "lastName": "Mihaylov",
+  "born": "1949-07-05",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 10, midfielder), club as printed 'Lokomotiv Sofia'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "tsvetan-veselinov-1947",
+  "firstName": "Tsvetan",
+  "lastName": "Veselinov",
+  "born": "1947-04-27",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 7, forward), club as printed 'Levski Sofia'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "kiril-stankov-1949",
+  "firstName": "Kiril",
+  "lastName": "Stankov",
+  "born": "1949-05-20",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 12, midfielder), club as printed 'CSKA Sofia'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ },
+ {
+  "id": "georgi-ivanov-1947",
+  "firstName": "Georgi",
+  "lastName": "Ivanov",
+  "born": "1947-05-10",
+  "country": "bulgaria",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+  ],
+  "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 16, forward), club as printed 'Akademik Sofia'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+ }
+]
